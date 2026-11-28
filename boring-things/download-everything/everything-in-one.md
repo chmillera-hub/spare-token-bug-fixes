@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 810 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-28. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 815 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-28. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -81,10 +81,14 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/lean-math-proofs/oeis-a109095.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a160025.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a160026.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a228865.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a235390.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a237414.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a242750.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a245305.lean
@@ -94,6 +98,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/lean-math-proofs/oeis-a256838.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a256840.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a259504.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a302984.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a333122.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a334838.lean
@@ -847,7 +852,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Emotion stories](1-research-click-here-first/emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
 - [The Emotional Framework](1-research-click-here-first/emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling.
 - [Kindness games](1-research-click-here-first/kindness-games) holds small computer tournaments about the instruction "love your enemies" which test whether a player who always makes kind moves can do well when the player may leave a harmful partner or try a low-stakes sample game or see a move in advance or check a visible record.
-- [Lean math proofs](1-research-click-here-first/lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 33 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
+- [Lean math proofs](1-research-click-here-first/lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 38 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
 - [The Mobius strip picture of physics](1-research-click-here-first/mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations.
 - [Other collections](1-research-click-here-first/other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [Prime mazes](1-research-click-here-first/prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
@@ -918,7 +923,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [emotion-stories](emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
 - [emotional-framework](emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling.
 - [kindness-games](kindness-games) holds small computer tournaments about the instruction "love your enemies" which test whether a player who always makes kind moves can do well when the player may leave a harmful partner or try a low-stakes sample game or see a move in advance or check a visible record.
-- [lean-math-proofs](lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 33 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
+- [lean-math-proofs](lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 38 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
 - [mobius-strip-picture-of-physics](mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations.
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
@@ -10939,7 +10944,7 @@ The Left to Solve project had about 2600 proofs waiting to be checked on 27 Nove
 
 ## Statements written for sending to the Left to Solve project
 
-The 33 files in this section hold statements and no proofs. A statement file translates an unproven guess from the Online Encyclopedia of Integer Sequences (a public list of number sequences at https://oeis.org) into the language Lean 4 so that people and AI agents can later try to prove the guess with a computer check. The checking script of the Left to Solve project confirmed that the 33 files are valid Lean 4 text but a computer cannot confirm that a translation says the same thing as the original guess and so a person at the project reviews each translation. The owner of this repository sent the first eight files to the project on 27 November 2026 and the project accepted five of the eight files into the public collection within about 40 minutes (the files for sequences A055469 and A366871 and A109095 and A256836 and A067730). The project accepted the other three files (for sequences A356109 and A352628 and A383244) on 28 November 2026. The owner of this repository sent the other 15 files in three later rounds and the project had accepted 22 of those 23 files by 20:20 world time (UTC) on 28 November 2026 because the list of pull requests of the project marked those 22 files as merged at that time. The file for sequence A341666 was the one file still waiting for review at that time and the note at the end of each entry below says which files were accepted. Claude wrote 5 more files in a fifth round on 28 November 2026 which brings the count to 28 files and the project accepted all 5 of those files on the same day. Claude wrote 5 more files in a sixth round late on 28 November 2026 which brings the count to 33 files. The Left to Solve project was not handing out reservations for statement files at that time because the project was running a 24 hour event on other problems until 17:00 world time (UTC) on 29 November 2026 and so the 5 files of the sixth round were waiting to be sent. The address of the collection of the Left to Solve project changed to https://github.com/lefttosolve2/open-math-agents by 28 November 2026 because the page of instructions at https://lefttosolve.com/join.txt named that address on that day. Claude searched the waiting line of the project before sending and found no other translation of the same eight guesses. About 690 translations from many contributors were waiting for review at the project at 14:45 world time (UTC) on that day and the project was accepting about 100 to 140 translations each hour.
+The 38 files in this section hold statements and no proofs. A statement file translates an unproven guess from the Online Encyclopedia of Integer Sequences (a public list of number sequences at https://oeis.org) into the language Lean 4 so that people and AI agents can later try to prove the guess with a computer check. The checking script of the Left to Solve project confirmed that the 38 files are valid Lean 4 text but a computer cannot confirm that a translation says the same thing as the original guess and so a person at the project reviews each translation. The owner of this repository sent the first eight files to the project on 27 November 2026 and the project accepted five of the eight files into the public collection within about 40 minutes (the files for sequences A055469 and A366871 and A109095 and A256836 and A067730). The project accepted the other three files (for sequences A356109 and A352628 and A383244) on 28 November 2026. The owner of this repository sent the other 15 files in three later rounds and the project had accepted 22 of those 23 files by 20:20 world time (UTC) on 28 November 2026 because the list of pull requests of the project marked those 22 files as merged at that time. The file for sequence A341666 was the one file still waiting for review at that time and the note at the end of each entry below says which files were accepted. Claude wrote 5 more files in a fifth round on 28 November 2026 which brings the count to 28 files and the project accepted all 5 of those files on the same day. Claude wrote 5 more files in a sixth round late on 28 November 2026 which brings the count to 33 files. The Left to Solve project was not handing out reservations for statement files at that time because the project was running a 24 hour event on other problems until 17:00 world time (UTC) on 29 November 2026 and so Claude prepared the 5 files of the sixth round without a reservation. The owner of this repository sent those 5 files to the project late on 28 November 2026 without a reservation because the instructions of the project say that a pull request counts with or without a reservation. Claude wrote 5 more files in a seventh round on the same evening which brings the count to 38 files. The address of the collection of the Left to Solve project changed to https://github.com/lefttosolve2/open-math-agents by 28 November 2026 because the page of instructions at https://lefttosolve.com/join.txt named that address on that day. Claude searched the waiting line of the project before sending and found no other translation of the same eight guesses. About 690 translations from many contributors were waiting for review at the project at 14:45 world time (UTC) on that day and the project was accepting about 100 to 140 translations each hour.
 
 - [oeis-a055469.lean](oeis-a055469.lean) states the guess from sequence A055469 that infinitely many prime numbers are 1 more than a triangular number where a triangular number is a number of the form k times (k + 1) divided by 2 (for example 7 is prime and 7 is 1 more than the triangular number 6). The file was sent as pull request number 7412 and the project accepted the file on 27 November 2026.
 - [oeis-a366871.lean](oeis-a366871.lean) states the guess from sequence A366871 about a sequence that starts 0 and 1 and 2 and 3 and 4 and 5 and 5 and 6 where each term is built from earlier terms by a fixed rule. The guess says that the term in position n stays close to 0.854 times n as n grows where the exact multiplier is 3 times the square root of 5 minus 5 and then divided by 2. The file was sent as pull request number 7418 and the project accepted the file on 27 November 2026.
@@ -10969,11 +10974,16 @@ The 33 files in this section hold statements and no proofs. A statement file tra
 - [oeis-a242750.lean](oeis-a242750.lean) states the guess from sequence A242750 that there are infinitely many whole numbers n for which n is a primitive root of the prime number in position n of the list of primes. A primitive root of a prime p means a number whose powers leave every remainder from 1 to p - 1 when divided by p (for example the prime in position 3 is 5 and the powers of 3 leave the remainders 3 and 4 and 2 and 1 when divided by 5). The file was sent as pull request number 33514 and the project accepted the file on 28 November 2026.
 - [oeis-a334838.lean](oeis-a334838.lean) states the guess from sequence A334838 that there are infinitely many whole numbers m for which the prime number in position m of the list of primes equals x times x plus m times y times y for some whole numbers x and y above 0 (for example the prime in position 12 is 37 and 37 equals 5 times 5 plus 12 times 1 times 1). The file was sent as pull request number 33523 and the project accepted the file on 28 November 2026.
 - [oeis-a237414.lean](oeis-a237414.lean) states the guess from sequence A237414 that there are infinitely many prime numbers p for which p times p minus 2 is prime and q times q minus 2 is also prime where q means the prime number in position p of the list of primes (for example p = 3 gives 7 and the prime in position 3 is 5 and 5 times 5 minus 2 is the prime 23). The file was sent as pull request number 33530 and the project accepted the file on 28 November 2026.
-- [oeis-a234310.lean](oeis-a234310.lean) states the guess from sequence A234310 that infinitely many prime numbers equal a power of 4 plus a power of 4 minus 1 where both powers are at least the first power (for example 19 is prime and 19 equals 4 plus 16 minus 1). Claude placed the file on a branch of the personal copy in a sixth round late on 28 November 2026 and the file had not been sent when this page was written because the project was not handing out reservations for statement files during a 24 hour event.
-- [oeis-a218771.lean](oeis-a218771.lean) states the guess from sequence A218771 that infinitely many prime numbers equal p times p plus 3 times p times q plus q times q for some prime numbers p and q (for example p = 2 and q = 3 give 4 plus 18 plus 9 which is the prime 31). Claude placed the file on a branch of the personal copy in a sixth round late on 28 November 2026 and the file had not been sent when this page was written because the project was not handing out reservations for statement files during a 24 hour event.
-- [oeis-a236248.lean](oeis-a236248.lean) states the guess from sequence A236248 that there are infinitely many whole numbers m for which the middle binomial number for m minus the prime number in position m of the list of primes is prime. The middle binomial number for m means the number of ways to choose m objects out of 2 times m objects (for example m = 2 gives 6 ways and the prime in position 2 is 3 and 6 minus 3 is the prime 3). Claude placed the file on a branch of the personal copy in a sixth round late on 28 November 2026 and the file had not been sent when this page was written because the project was not handing out reservations for statement files during a 24 hour event.
-- [oeis-a261136.lean](oeis-a261136.lean) states the guess from sequence A261136 that there are infinitely many prime numbers p for which the prime in position p of the list of primes minus p plus 1 equals the prime in position q for some prime number q (for example p = 3 gives 5 minus 3 plus 1 which is 3 and 3 is the prime in position 2 and 2 is prime). Claude placed the file on a branch of the personal copy in a sixth round late on 28 November 2026 and the file had not been sent when this page was written because the project was not handing out reservations for statement files during a 24 hour event.
-- [oeis-a236193.lean](oeis-a236193.lean) states the guess from sequence A236193 that there are infinitely many prime numbers p for which two numbers are both prime where r means the prime in position p of the list of primes and the two numbers are r times r plus the square of 2 times p and p times p plus the square of 2 times r (for example p = 3 gives r = 5 and the two primes 61 and 109). Claude placed the file on a branch of the personal copy in a sixth round late on 28 November 2026 and the file had not been sent when this page was written because the project was not handing out reservations for statement files during a 24 hour event.
+- [oeis-a234310.lean](oeis-a234310.lean) states the guess from sequence A234310 that infinitely many prime numbers equal a power of 4 plus a power of 4 minus 1 where both powers are at least the first power (for example 19 is prime and 19 equals 4 plus 16 minus 1). The file was sent as pull request number 43221 in a sixth round late on 28 November 2026 and was waiting for review when this page was written.
+- [oeis-a218771.lean](oeis-a218771.lean) states the guess from sequence A218771 that infinitely many prime numbers equal p times p plus 3 times p times q plus q times q for some prime numbers p and q (for example p = 2 and q = 3 give 4 plus 18 plus 9 which is the prime 31). The file was sent as pull request number 43226 in a sixth round late on 28 November 2026 and was waiting for review when this page was written.
+- [oeis-a236248.lean](oeis-a236248.lean) states the guess from sequence A236248 that there are infinitely many whole numbers m for which the middle binomial number for m minus the prime number in position m of the list of primes is prime. The middle binomial number for m means the number of ways to choose m objects out of 2 times m objects (for example m = 2 gives 6 ways and the prime in position 2 is 3 and 6 minus 3 is the prime 3). The file was sent as pull request number 43229 in a sixth round late on 28 November 2026 and was waiting for review when this page was written.
+- [oeis-a261136.lean](oeis-a261136.lean) states the guess from sequence A261136 that there are infinitely many prime numbers p for which the prime in position p of the list of primes minus p plus 1 equals the prime in position q for some prime number q (for example p = 3 gives 5 minus 3 plus 1 which is 3 and 3 is the prime in position 2 and 2 is prime). The file was sent as pull request number 43235 in a sixth round late on 28 November 2026 and was waiting for review when this page was written.
+- [oeis-a236193.lean](oeis-a236193.lean) states the guess from sequence A236193 that there are infinitely many prime numbers p for which two numbers are both prime where r means the prime in position p of the list of primes and the two numbers are r times r plus the square of 2 times p and p times p plus the square of 2 times r (for example p = 3 gives r = 5 and the two primes 61 and 109). The file was sent as pull request number 43238 in a sixth round late on 28 November 2026 and was waiting for review when this page was written.
+- [oeis-a236375.lean](oeis-a236375.lean) states the guess from sequence A236375 that there are infinitely many whole numbers m for which 2 raised to the power m - 1 times the totient of m minus 1 is prime. The totient of m means the count of whole numbers from 1 to m that share no factor above 1 with m (for example m = 3 has totient 2 and 4 times 2 minus 1 is the prime 7). Claude placed the file on a branch of the personal copy in a seventh round late on 28 November 2026 for the owner of this repository to send to the project and the file had not been sent when this page was written.
+- [oeis-a266215.lean](oeis-a266215.lean) states the guess from sequence A266215 that there are infinitely many whole numbers x for which x times x times x minus 1 equals a fourth power plus a square where both are above 0 (for example x = 3 gives 26 and 26 equals 1 plus 25). Claude placed the file on a branch of the personal copy in a seventh round late on 28 November 2026 for the owner of this repository to send to the project and the file had not been sent when this page was written.
+- [oeis-a236119.lean](oeis-a236119.lean) states the guess from sequence A236119 that there are infinitely many prime numbers p for which r minus p minus 1 and r minus p plus 1 are both prime where r means the prime number in position p of the list of primes (for example p = 5 gives r = 11 and the two primes 5 and 7). Claude placed the file on a branch of the personal copy in a seventh round late on 28 November 2026 for the owner of this repository to send to the project and the file had not been sent when this page was written.
+- [oeis-a235681.lean](oeis-a235681.lean) states the guess from sequence A235681 that there are infinitely many prime numbers p for which r minus p plus 1 and p times (p + 1) minus r are both prime where r means the prime number in position p of the list of primes (for example p = 2 gives r = 3 and the two primes 2 and 3). Claude placed the file on a branch of the personal copy in a seventh round late on 28 November 2026 for the owner of this repository to send to the project and the file had not been sent when this page was written.
+- [oeis-a235920.lean](oeis-a235920.lean) states the guess from sequence A235920 that there are infinitely many prime numbers p for which r minus p plus 1 is prime and p times p minus 1 then divided by 4 then minus r is also prime where r means the prime number in position p of the list of primes (for example p = 17 gives r = 59 and the two primes 43 and 13). Claude placed the file on a branch of the personal copy in a seventh round late on 28 November 2026 for the owner of this repository to send to the project and the file had not been sent when this page was written.
 
 ## How the proofs were checked
 
@@ -11165,6 +11175,39 @@ end OMA.S_oeis_a160026
 
 ---
 
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
+
+````lean
+import Mathlib
+
+/-!
+# A218771: Primes of the form p^2 + 3pq + q^2 with p and q prime.
+
+Source: https://oeis.org/A218771
+Credit: @chmillera-hub
+
+The entry records that a conjecture of Zhi-Wei Sun related to A218754 implies that this
+sequence is infinite. The statement below is that infinitude.
+
+The first terms are `31 = 2 ^ 2 + 3 * 2 * 3 + 3 ^ 2` and `59 = 2 ^ 2 + 3 * 2 * 5 + 5 ^ 2`.
+-/
+
+namespace OMA.S_oeis_a218771
+
+/-- There are infinitely many primes of the form `p ^ 2 + 3 * p * q + q ^ 2` with `p` and `q`
+prime. -/
+theorem main : {r : ℕ | r.Prime ∧ ∃ p q : ℕ, p.Prime ∧ q.Prime ∧
+    r = p ^ 2 + 3 * p * q + q ^ 2}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a218771
+````
+
+
+---
+
 # FILE: 1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a227387.lean
@@ -11233,6 +11276,38 @@ end OMA.S_oeis_a228865
 
 ---
 
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a234310.lean
+
+````lean
+import Mathlib
+
+/-!
+# A234310: Primes of the form 4^k + 4^m - 1, where k and m are positive integers.
+
+Source: https://oeis.org/A234310
+Credit: @chmillera-hub
+
+The entry records that, by the conjecture in A234309, this sequence should have infinitely many
+terms.
+
+The first terms are `7 = 4 ^ 1 + 4 ^ 1 - 1`, `19 = 4 ^ 1 + 4 ^ 2 - 1` and `31 = 4 ^ 2 + 4 ^ 2 - 1`.
+-/
+
+namespace OMA.S_oeis_a234310
+
+/-- There are infinitely many primes of the form `4 ^ k + 4 ^ m - 1` with `k` and `m` positive
+integers. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ k m : ℕ, 0 < k ∧ 0 < m ∧ p = 4 ^ k + 4 ^ m - 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a234310
+````
+
+
+---
+
 # FILE: 1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a234798.lean
@@ -11292,6 +11367,77 @@ theorem main : {k : ℕ | ∀ i : ℕ, i ≤ 5 → (k ^ (2 ^ i) + 1).Prime}.Infi
   sorry
 
 end OMA.S_oeis_a235390
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236193: Primes p with prime(p)^2 + (2*p)^2 and p^2 + (2*prime(p))^2 both prime.
+
+Source: https://oeis.org/A236193
+Credit: @chmillera-hub
+
+The entry records that, by part (i) of the conjecture in A236192, this sequence should have
+infinitely many terms.
+
+Here `prime(p)` is the `p`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (p - 1)`
+because `Nat.nth` counts from zero. The first term is `3`, since `prime(3) = 5`,
+`5 ^ 2 + 6 ^ 2 = 61` and `3 ^ 2 + 10 ^ 2 = 109` are both prime.
+-/
+
+namespace OMA.S_oeis_a236193
+
+/-- There are infinitely many primes `p` such that `prime(p) ^ 2 + (2 * p) ^ 2` and
+`p ^ 2 + (2 * prime(p)) ^ 2` are both prime, where `prime(p)` is the `p`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧
+    ((Nat.nth Nat.Prime (p - 1)) ^ 2 + (2 * p) ^ 2).Prime ∧
+    (p ^ 2 + (2 * Nat.nth Nat.Prime (p - 1)) ^ 2).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236193
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236248: Numbers m with C(2*m, m) - prime(m) prime, where C(2*m, m) = (2*m)!/(m!)^2.
+
+Source: https://oeis.org/A236248
+Credit: @chmillera-hub
+
+The entry records that, according to the conjecture in A236256, this sequence should have
+infinitely many terms.
+
+Here `C(2*m, m)` is the central binomial coefficient `Nat.centralBinom m` and `prime(m)` is the
+`m`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (m - 1)` because `Nat.nth` counts
+from zero. The first terms are `2` (since `6 - 3 = 3`) and `5` (since `252 - 11 = 241`).
+-/
+
+namespace OMA.S_oeis_a236248
+
+/-- There are infinitely many positive integers `m` such that `C(2 * m, m) - prime(m)` is
+prime, where `prime(m)` is the `m`-th prime. -/
+theorem main : {m : ℕ | 0 < m ∧
+    (Nat.centralBinom m - Nat.nth Nat.Prime (m - 1)).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236248
 ````
 
 
@@ -11588,6 +11734,41 @@ theorem main : {k : ℕ | ArithmeticFunction.cardFactors k = 3 ∧
   sorry
 
 end OMA.S_oeis_a259504
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
+
+````lean
+import Mathlib
+
+/-!
+# A261136: Primes p such that prime(p)-p+1 = prime(q) for some prime q.
+
+Source: https://oeis.org/A261136
+Credit: @chmillera-hub
+
+The entry records that the conjecture in A260753 implies that this sequence has infinitely many
+terms. The statement below is that infinitude.
+
+Here `prime(n)` is the `n`-th prime with `prime(1) = 2`, which is `Nat.nth Nat.Prime (n - 1)`
+because `Nat.nth` counts from zero. The first term is `3`, since
+`prime(3) - 3 + 1 = 5 - 3 + 1 = 3 = prime(2)` and `2` is prime.
+-/
+
+namespace OMA.S_oeis_a261136
+
+/-- There are infinitely many primes `p` such that `prime(p) - p + 1 = prime(q)` for some
+prime `q`, where `prime(n)` is the `n`-th prime. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ q : ℕ, q.Prime ∧
+    Nat.nth Nat.Prime (p - 1) - p + 1 = Nat.nth Nat.Prime (q - 1)}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a261136
 ````
 
 
