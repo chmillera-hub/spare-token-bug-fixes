@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-28",
- "file_count": 1582,
- "total_bytes": 103941757,
+ "file_count": 1583,
+ "total_bytes": 103949726,
  "files": [
   {
    "path": ".gitignore",
@@ -1828,7 +1828,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 41228,
+   "bytes": 41589,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2350,7 +2350,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 32642,
+   "bytes": 32992,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -2517,6 +2517,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/cup-on-the-well.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/cup-on-the-well.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/cynicism-makes-its-own-evidence.md",
+   "title": "Cynicism that makes its own evidence: three reflections on adding to the mess and then blaming human nature",
+   "bytes": 7258,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/cynicism-makes-its-own-evidence.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/cynicism-makes-its-own-evidence.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/dare-third-option.md",

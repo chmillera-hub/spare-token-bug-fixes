@@ -1,10 +1,10 @@
 # Deep dives
 
-This folder holds the 85 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 86 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 85 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 86 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 85 reflections sorted by title
+## The 86 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -20,6 +20,7 @@ The same 85 reflections are also listed on the [social media vibes page](../READ
 - [Counting what a comment asks for shows more than counting happy and sad words](behavior-count-not-mood.md) explains why counting the behavior that each comment asks for such as removing a person shows more than counting positive and negative words and ends with five quick points.
 - [A crowd that watches and asks nobody to do anything](watching-crowd.md) reports that 118 of 171 comments about a famous executive asked nobody to do anything while living people who could answer were in the same thread and ends with five quick points.
 - [A cup of water left on the wall of a covered well](cup-on-the-well.md) uses a village well with a paid cover as a picture of knowledge that already exists and cannot be reached by a person with no money and follows one villager who leaves a cup of stream water on the wall with a truthful sign and ends with two quick points.
+- [Cynicism that makes its own evidence: three reflections on adding to the mess and then blaming human nature](cynicism-makes-its-own-evidence.md) describes a loop in which a person treats others badly or stays silent and then points at the damage as proof that people are rotten and offers naming the act and doing the opposite act as the way out.
 - [The dare and the third option: two reflections on answering someone who refuses to stop](dare-third-option.md) holds two reflections on a person or a ruler who keeps harming others and dares a nonviolent person to strike back and explains a third option which is distance and plain public description and speaking to the next listener and equipping the people the violent one loves.
 - [A deep dive with thirteen payoffs: eight reflections on writing for almost no audience](thirteen-payoffs.md) holds eight reflections on a writer who posts long careful replies from a small account and counts thirteen separate payoffs from each reply and uses a story about a painter to explain that work enjoyed during the making and saved in several places loses nothing when few people respond.
 - [Deep dive: a possible link between male loneliness and a woman's fear of being left alone with a baby](fear-of-being-left.md) reflects on a possible link between male loneliness and a woman's fear of being left alone with a baby and no income and lists what lawmakers and employers and neighbors could do so that a baby's survival does not hang on one man's paycheck and ends with quick points.
