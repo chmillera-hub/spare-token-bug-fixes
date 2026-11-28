@@ -284,6 +284,32 @@ If I want to recommend someone to find assistance with their emotions, I want to
 
 It might sound complicated, but I know I’d have the most open, loving connection with an advice-giver who, for example, wrote down the exact words they used and invited me to mark anything that felt dismissive. If they then offered to change the phrasing and asked for my feedback, I’d feel truly seen and valued. Imagine if they said, ‘Let’s keep a list of any words that felt off, with alternative phrases we can use in the future.’ If they even made a point of updating it during our conversations, getting up with a laugh and a groan each time they catch themselves—that would make my heart feel understood. I could picture myself laughing with them, feeling grateful to be with someone who truly cared about honoring my emotional experience.” 🙂
 
+### 4. What a feeling of hollowness or the abyss or the void might indicate
+
+> **Who wrote this:** The author of this repository supplied the idea in this section from lived experience on 28 November 2026 and an AI chatbot (Claude) wrote the wording.
+
+**What the sensation can feel like:** A hollow chest or a sense of standing at the edge of an abyss or a void and the sensation can show up in the middle of a birthday party or a holiday meal or a vacation when everything on the surface looks pleasant.
+
+**Possible purpose:** In my lived experience hollowness indicates a gap. On one side of the gap a person is empathizing with suffering which can be the person's own suffering or the suffering of others. On the other side of the gap the person wants to speak that suffering out loud and the environment suppresses the speaking. The suppression works through predicted threats of abandonment or of being shut out by a group or of being labeled as mentally unwell for bringing the subject up.
+
+**When the gap is widest:** The gap is widest around clear human suffering that people nearby treat as unmentionable. Examples are human beings held in cages against their will and police officers or soldiers touching people without consent and food and housing being kept behind a price so that a person without money can go without meals or sleep outside. A person may stay silent about those subjects because a manager could fire the person which means lost rent money and lost food money or because friends and family could stop talking to the person which means isolation.
+
+**To satisfy its need:** The sensation asks for the suffering to be spoken and heard. The person does not need to repair the suffering first and does not need the power to open any locked door. Saying one plain sentence to someone who will listen can begin to close the gap such as "part of me is enjoying today and part of me is troubled that people are locked in cages right now." Writing the sentence down or saying the sentence aloud while alone is a first step when no listener is available yet.
+
+**Which family members may be standing nearby:** Sadness may be present because the suffering matters to the person. Loneliness may be present because nobody in the room knows what the person is carrying. Fear may be present because Fear is predicting punishment for speaking. Doubt may be asking whether the person is the one with the problem since everyone else appears content. Naming each one and asking what each one needs can turn one large empty sensation into several smaller signals that each have a plan.
+
+**An example of a short dialogue:**
+
+Hollowness: "Everyone is smiling and I feel empty."
+
+Consciousness: "I notice you. What are you seeing that nobody here is saying?"
+
+Hollowness: "People are suffering not far from this table and I am not allowed to mention the suffering."
+
+Consciousness: "You are allowed to tell me. I will not shut you out for saying so. Let's find one person or one page where those words can be spoken."
+
+**A note on the cost of speaking:** Speaking can cost a person an invitation or a friendship. One way to manage that cost is to try the sentence first with the one person most likely to listen and to notice who leans in because being known by one person may ease hollowness more than being accepted by a room that requires silence.
+
 ---
 
 ## Example Emotion Reference List
