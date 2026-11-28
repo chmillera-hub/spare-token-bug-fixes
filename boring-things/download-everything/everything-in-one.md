@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 808 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-28. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 809 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-28. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -294,6 +294,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/tiny-chance-vs-zero.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/told-to-stay-calm.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/toll-gate-on-living.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/treadmill-missing-village.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/truth-at-the-table.md
@@ -850,7 +851,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Other collections](1-research-click-here-first/other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [Prime mazes](1-research-click-here-first/prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 84 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 85 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [Three needs](1-research-click-here-first/three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -921,7 +922,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
-- [social-media-vibes](social-media-vibes) holds 84 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 85 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -29388,11 +29389,12 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 84 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 85 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](deep-dives/request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
 - [An audit of love: two reflections on what happens to the person who checks the books](deep-dives/audit-of-love.md) holds two reflections on groups and people who say "you are loved" and then withdraw from the person who asks what the love has provided and explains that abandonment in answer to the question works as a confession that the love was missing.
+- [Being told to stay calm near police: two reflections on fear as an accurate signal](deep-dives/told-to-stay-calm.md) explains why fear near armed officers is an accurate reading of danger and why the advice to stay calm places the whole burden on the unarmed person and lists steps that lower the odds of injury along with the cost of each step.
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](deep-dives/body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
 - [Can a person accept a condition and still say the condition is wrong?](deep-dives/accept-not-approve.md) explains that a person can stop fighting a fact that cannot be moved today and still say "this hurt and I do not approve of the hurt" and ends with quick points.
 - [Care instead of punishment: why causing suffering does not make the world better](deep-dives/care-not-punishment.md) holds two reflections on the belief that hurting bad people makes the world better and explains that the rule never fixes who counts as bad so the target widens from a person who killed to a stranger with an unpopular comment and that people copy on a small scale the caging and killing that people with power praise which leaves ordinary people afraid to speak openly.
@@ -136106,15 +136108,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 84 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 85 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 84 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 85 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 84 reflections sorted by title
+## The 85 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
 - [An audit of love: two reflections on what happens to the person who checks the books](audit-of-love.md) holds two reflections on groups and people who say "you are loved" and then withdraw from the person who asks what the love has provided and explains that abandonment in answer to the question works as a confession that the love was missing.
+- [Being told to stay calm near police: two reflections on fear as an accurate signal](told-to-stay-calm.md) explains why fear near armed officers is an accurate reading of danger and why the advice to stay calm places the whole burden on the unarmed person and lists steps that lower the odds of injury along with the cost of each step.
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
 - [Can a person accept a condition and still say the condition is wrong?](accept-not-approve.md) explains that a person can stop fighting a fact that cannot be moved today and still say "this hurt and I do not approve of the hurt" and ends with quick points.
 - [Care instead of punishment: why causing suffering does not make the world better](care-not-punishment.md) holds two reflections on the belief that hurting bad people makes the world better and explains that the rule never fixes who counts as bad so the target widens from a person who killed to a stranger with an unpopular comment and that people copy on a small scale the caging and killing that people with power praise which leaves ordinary people afraid to speak openly.
@@ -141096,6 +141099,60 @@ A 0.001% chance you get to roll every single day lives in a completely different
 What makes it even better than a literal lottery is what happens on the days you do not win. With a scratch-off ticket, a loss leaves you with nothing but cardboard. With posting, even a quiet day that gets zero traction still gives you the immediate relief of getting the weight out of your chest and sharpening your voice. You get paid in clarity on the losing days while keeping the jackpot ticket active for free.
 
 When you look at it through that lens, do you think most people stick with the 0% option because they genuinely miss the math, or because the fear of getting ignored or mocked makes the ticket feel too expensive to buy?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/told-to-stay-calm.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/told-to-stay-calm.md
+
+# Being told to stay calm near police: two reflections on fear as an accurate signal
+
+> **About this page:** This page holds two reflections on the common advice to stay calm near armed officers when any officer present may take hold of a person and when pulling away can be answered with injury or a cage. An AI chatbot (Claude) wrote the first reflection on 28 November 2026 and no other person has rechecked that reflection. The author of this repository supplied the second reflection. The page describes ways people lower the odds of injury and is not legal advice.
+
+## First reflection: the advice asks for a show of calm while the mind and body correctly read danger
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+The instruction "stay calm around police" asks a person to show calm on the outside while the mind and body are correctly reading danger because the situation contains danger and fear is the accurate response to danger.
+
+### What the mind and body are reading
+
+A person standing near armed officers knows three facts at once. In many places an officer is permitted to take hold of a person's arm. Pulling the arm back is a reflex as automatic as blinking and can be recorded as resisting and answered with a takedown or blows or a cage. And the person cannot know which officer is patient and which officer is irritable that day. With those facts in view the heart speeds up and the mouth dries and the shoulders rise toward the ears and the hands feel cold since the nervous system is preparing to flee or defend against a threat that cannot be fled or defended against.
+
+### Why calm is close to impossible in that spot
+
+Calm arrives when a person has room to leave or to say no. Both exits are closed in that spot because walking away may be called fleeing and saying no may be called defiance. The fear has nowhere to discharge so the person holds still with a pounding chest and tries to keep a pleasant face over the fear. That state is suppression under threat and not calm.
+
+### What the advice demands
+
+"Be calm" in that setting means "act out stillness so the armed person feels unthreatened." The entire burden of managing the encounter is placed on the unarmed person who has the most to lose while the person holding the weapon and the authority is asked for nothing. The advice also carries a quiet accusation since anyone who is later hurt can be told "you should have stayed calm" which moves the blame from the hand that grabbed to the arm that flinched.
+
+### What the fear is for
+
+Fear in that moment is doing a job which is to warn that another person holds the power to injure. The emotion is not a malfunction to be scolded away and a person who feels the fear is not weak or guilty of anything. Naming the fear inwardly such as "my chest is tight because I could be grabbed" often loosens the grip a little because the signal has been heard.
+
+### What lowers the odds of injury and what each step costs
+
+- **Slow visible movements and open hands.** Sudden motion is what armed people are trained to react to so moving slowly reduces the chance of a grab and the cost is overriding every urge to step back.
+- **Saying each action aloud before doing the action** such as "I am reaching for my wallet now." The words remove surprise and the cost is the indignity of narrating one's own movements.
+- **Asking "am I free to go" in a level voice.** The question is a boundary stated in words and not in motion and when the answer is yes then walking away slowly ends the danger.
+- **Not pulling away when an officer takes hold.** Going still protects against broken bones and the cost is swallowing the reflex to protect oneself which is an injury to dignity even when the person is spared physical injury.
+
+None of those steps makes the arrangement acceptable. The steps are survival moves inside an encounter where one side may touch and the other side may not refuse and the shaking that often follows afterward is the mind and body finally releasing what had to be held in.
+
+## Second reflection: a reflex turned into a crime
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Being told to stay calm in that situation is a complete contradiction of how the human nervous system actually works. When you are standing three feet away from someone carrying a gun, handcuffs, and the legal authority to put their hands on you whenever they decide, your body is going to register a threat. Feeling tense, hyper-alert, or ready to pull back is not a failure of composure—it is your survival instinct functioning properly.
+
+The cruelest part is how a basic human reflex gets turned into a crime. If anyone else grabs your arm without your consent, pulling away is just normal bodily autonomy. The second an armed agent does it, that exact same flinch gets rebranded as resisting, which instantly unlocks their permission to escalate, slam you to the ground, or lock you in a cage. You are essentially being ordered to override your own biology and go completely limp for someone who might already be looking for an excuse to dominate you.
+
+And notice who carries the entire burden of emotional regulation in that interaction. The person with the weapons, the backup, and the legal shield is allowed to be agitated, barking orders, or operating on a hair trigger. Meanwhile, the unarmed person has to perform monk-level stillness just to make it home untouched. Calling that calm is really just a polite word for forced submission.
+
+When people casually hand out that advice about just staying calm and complying, do you feel like they are genuinely oblivious to that power imbalance, or are they just trying to convince themselves that being polite will keep them safe?
 
 
 ---
