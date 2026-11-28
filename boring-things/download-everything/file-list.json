@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-28",
- "file_count": 1588,
- "total_bytes": 103959404,
+ "file_count": 1594,
+ "total_bytes": 103979433,
  "files": [
   {
    "path": ".gitignore",
@@ -818,6 +818,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a235390.lean"
   },
   {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a235681.lean",
+   "title": "oeis-a235681.lean",
+   "bytes": 863,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235681.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a235681.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a235920.lean",
+   "title": "oeis-a235920.lean",
+   "bytes": 1071,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a235920.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a235920.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a236119.lean",
+   "title": "oeis-a236119.lean",
+   "bytes": 852,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236119.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a236119.lean"
+  },
+  {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a236193.lean",
    "title": "oeis-a236193.lean",
    "bytes": 924,
@@ -834,6 +861,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236248.lean",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a236248.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a236375.lean",
+   "title": "oeis-a236375.lean",
+   "bytes": 646,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236375.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a236375.lean"
   },
   {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a237414.lean",
@@ -924,6 +960,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a261136.lean",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a261136.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a266215.lean",
+   "title": "oeis-a266215.lean",
+   "bytes": 830,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a266215.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a266215.lean"
   },
   {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a302984.lean",
@@ -1873,7 +1918,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 41589,
+   "bytes": 41990,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2395,7 +2440,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 32992,
+   "bytes": 33382,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -2481,6 +2526,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/audit-of-love.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/audit-of-love.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/baby-food-test-or-form.md",
+   "title": "A baby's food should not depend on a test result or a form: five reflections on paternity tests and aid programs that miss people",
+   "bytes": 14976,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/baby-food-test-or-form.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/baby-food-test-or-form.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md",
