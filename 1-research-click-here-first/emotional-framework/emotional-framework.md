@@ -292,7 +292,7 @@ It might sound complicated, but I know I’d have the most open, loving connecti
 
 **Possible purpose:** In my lived experience hollowness indicates a gap. On one side of the gap a person is empathizing with suffering which can be the person's own suffering or the suffering of others. On the other side of the gap the person wants to speak that suffering out loud and the environment suppresses the speaking. The suppression works through predicted threats of abandonment or of being shut out by a group or of being labeled as mentally unwell for bringing the subject up.
 
-**When the gap is widest:** The gap is widest around clear human suffering that people nearby treat as unmentionable. Examples are human beings held in cages against their will and police officers or soldiers touching people without consent and food and housing being kept behind a price so that a person without money can go without meals or sleep outside. A person may stay silent about those subjects because a manager could fire the person which means lost rent money and lost food money or because friends and family could stop talking to the person which means isolation.
+**When the gap is widest:** The gap is widest around clear human suffering that people nearby treat as unmentionable. Examples are human beings held in cages against their will anywhere in the society the person belongs to and police officers or soldiers touching people without consent and food and housing being kept behind a price so that a person without money can go without meals or sleep outside. The suffering does not need to be within sight because knowing that the suffering is happening somewhere in the same society can weigh on a person in any room. A person may stay silent about those subjects because a manager could fire the person which means lost rent money and lost food money or because friends and family could stop talking to the person which means isolation.
 
 **To satisfy its need:** The sensation asks for the suffering to be spoken and heard. The person does not need to repair the suffering first and does not need the power to open any locked door. Saying one plain sentence to someone who will listen can begin to close the gap such as "part of me is enjoying today and part of me is troubled that people are locked in cages right now." Writing the sentence down or saying the sentence aloud while alone is a first step when no listener is available yet.
 
@@ -304,7 +304,7 @@ Hollowness: "Everyone is smiling and I feel empty."
 
 Consciousness: "I notice you. What are you seeing that nobody here is saying?"
 
-Hollowness: "People are suffering not far from this table and I am not allowed to mention the suffering."
+Hollowness: "People are suffering somewhere in the society I belong to and I am not allowed to mention the suffering."
 
 Consciousness: "You are allowed to tell me. I will not shut you out for saying so. Let's find one person or one page where those words can be spoken."
 
