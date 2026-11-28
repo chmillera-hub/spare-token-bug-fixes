@@ -108,7 +108,7 @@ When people throw those programs out as a quick rebuttal, do you think they genu
 
 > **Who wrote this:** The author of this repository supplied this text.
 
-If a summer camp director stood in front of a microphone and bragged that ninety percent of the kids did not starve this week, they would be in handcuffs before dinner. The camp would be padlocked, the staff would be investigated for criminal neglect, and nobody on earth would tell the parents to stop whining and look at the bright side.
+If a summer camp director stood in front of a microphone and bragged that ninety percent of the campers did not starve this week, they would be in handcuffs before dinner. The camp would be padlocked, the staff would be investigated for criminal neglect, and nobody on earth would tell the parents to stop whining and look at the bright side.
 
 The only reason the exact same failure rate gets treated as normal at the societal level is diffused responsibility. Inside a hospital, a school, or a prison, there is a clear wall, a roster, and a specific person legally on the hook for keeping everyone alive. Out in society, the neglect is spread across landlords, employers, grocery chains, and sprawling government agencies. Because no single person holds the keys to the building, everyone gets to shrug and treat a ten percent starvation rate like the weather instead of an active choice.
 
