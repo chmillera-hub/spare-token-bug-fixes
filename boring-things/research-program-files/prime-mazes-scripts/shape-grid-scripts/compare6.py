@@ -13,9 +13,9 @@ async def main():
             print('--- grid size',k,'with',T,'random digit strings for each shape')
             for kind,s in res.items(): print('%-5s rooms %4d | avg score %5.2f%% of max | largest region %5.2f%% of rooms | longest walk %5.2f%% of rooms | regions per room %.3f | any door point in %4.1f%% of trials'%(kind,s['n'],s['pct'],s['big'],s['walk'],s['reg'],100*s['any']))
         imgs={}; sc={}
-        names={'tri':'Triangles','sq':'Squares','pent':'Five sided','hex':'Hexagons','oct':'Eight sided + squares','ten':'Ten sided + fillers'}
+        names={'tri':'Triangles','sq':'Squares','pent':'Five sided','hex':'Hexagons','oct':'Eight sided + squares','ten':'Ten sided + bow ties'}
         for kind in names:
-            r=await pg.evaluate('''kind=>{el("grid").value=kind;el("src").value="pi";el("size").value=12;syncBoxes();setup();finishAll();var M=S.M,i=regionInfo(M);return [el("cv").toDataURL("image/png"),i.big,S.walk.len,i.door,2*M.T.n+M.T.doorMax,M.T.n]}''',kind)
+            r=await pg.evaluate('''kind=>{el("grid").value=kind;el("mode").value="fill";el("skipSmall").value="read";el("src").value="pi";el("size").value=12;syncBoxes();setup();finishAll();var M=S.M,i=regionInfo(M);return [el("cv").toDataURL("image/png"),i.big,S.walk.len,i.door,2*M.T.n+M.T.doorMax,M.T.n]}''',kind)
             imgs[kind]=Image.open(io.BytesIO(base64.b64decode(r[0].split(',')[1]))).convert('RGB'); sc[kind]=r[1:]
         f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',32); cell=900
         sheet=Image.new('RGB',(2*cell,3*(cell+60)),'white'); d=ImageDraw.Draw(sheet)

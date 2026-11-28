@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 832 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-28. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 837 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-28. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -77,14 +77,17 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/lean-math-proofs/HyperbolicGroupsResiduallyFinite.hyperbolic_residuallyFinite_iff_exists_finiteIndex_ne_top.R1.H1.lean
 - 1-research-click-here-first/lean-math-proofs/README.md
 - 1-research-click-here-first/lean-math-proofs/oeis-a055469.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a072669.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a109095.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a160025.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a160026.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a187058.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a191457.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a191458.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a218771.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a219033.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a224481.lean
@@ -99,6 +102,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/lean-math-proofs/oeis-a236193.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a236248.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a236375.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a236509.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a237414.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a242750.lean
@@ -121,6 +125,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/lean-math-proofs/oeis-a342065.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a352628.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a356109.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a356856.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a366871.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a383244.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a396060.lean
@@ -11066,6 +11071,39 @@ end OMA.S_oeis_a055469
 
 ---
 
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a066649.lean
+
+````lean
+import Mathlib
+
+/-!
+# A066649: Primes of the form a^2 + b^3 with a, b > 0.
+
+Source: https://oeis.org/A066649
+Credit: @chmillera-hub
+
+The entry records that, on a conjecture discussed in a 2025 preprint of Merikoski, this
+sequence is infinite. The statement below is that infinitude.
+
+The first terms are `2 = 1 ^ 2 + 1 ^ 3`, `5 = 2 ^ 2 + 1 ^ 3` and `17 = 4 ^ 2 + 1 ^ 3`, and
+`233 = 15 ^ 2 + 2 ^ 3` is a term.
+-/
+
+namespace OMA.S_oeis_a066649
+
+/-- There are infinitely many primes of the form `a ^ 2 + b ^ 3` with `a` and `b` positive
+integers. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ a b : ℕ, 0 < a ∧ 0 < b ∧ p = a ^ 2 + b ^ 3}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a066649
+````
+
+
+---
+
 # FILE: 1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a067730.lean
@@ -11173,6 +11211,42 @@ theorem main : ∀ N a b : ℕ, 2 ≤ a → a < N → 2 ≤ b → b < N →
   sorry
 
 end OMA.S_oeis_a109095
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a133123.lean
+
+````lean
+import Mathlib
+
+/-!
+# A133123: Double Sophie Germain semiprimes: semiprimes s such that s1=2s+1 and s2=2s1+1 are also semiprimes.
+
+Source: https://oeis.org/A133123
+Credit: @chmillera-hub
+
+The entry records that the conjecture of Dickson implies this sequence is infinite. The
+statement below is that infinitude.
+
+A semiprime is a product of exactly two primes, counted with multiplicity, which means
+`ArithmeticFunction.cardFactors` takes the value 2. The first term is `38 = 2 * 19`, with
+`2 * 38 + 1 = 77 = 7 * 11` and `2 * 77 + 1 = 155 = 5 * 31`.
+-/
+
+namespace OMA.S_oeis_a133123
+
+/-- There are infinitely many semiprimes `s` such that `2 * s + 1` and `2 * (2 * s + 1) + 1`
+are also semiprimes. -/
+theorem main : {s : ℕ | ArithmeticFunction.cardFactors s = 2 ∧
+    ArithmeticFunction.cardFactors (2 * s + 1) = 2 ∧
+    ArithmeticFunction.cardFactors (2 * (2 * s + 1) + 1) = 2}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a133123
 ````
 
 
@@ -11336,6 +11410,41 @@ theorem main : {p : ℕ | p.Prime ∧
   sorry
 
 end OMA.S_oeis_a191458
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a206246.lean
+
+````lean
+import Mathlib
+
+/-!
+# A206246: Numbers k such that the greatest prime divisor p of k^2+1 has the property that (p - k)^2 + 1 = p.
+
+Source: https://oeis.org/A206246
+Credit: @chmillera-hub
+
+The entry records the conjecture that the set of these numbers is infinite.
+
+The difference `p - k` can be negative, so the equation is stated over the integers. The first
+terms are `1, 3, 7, 13, 21, 31, 43`. For example `31 ^ 2 + 1 = 2 * 13 * 37` and
+`(37 - 31) ^ 2 + 1 = 37`, and `43 ^ 2 + 1 = 2 * 5 * 5 * 37` and `(37 - 43) ^ 2 + 1 = 37`.
+-/
+
+namespace OMA.S_oeis_a206246
+
+/-- There are infinitely many `k` such that the greatest prime divisor `p` of `k ^ 2 + 1`
+satisfies `(p - k) ^ 2 + 1 = p`. -/
+theorem main : {k : ℕ | ∃ p : ℕ, p.Prime ∧ p ∣ k ^ 2 + 1 ∧
+    (∀ q : ℕ, q.Prime → q ∣ k ^ 2 + 1 → q ≤ p) ∧
+    ((p : ℤ) - (k : ℤ)) ^ 2 + 1 = (p : ℤ)}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a206246
 ````
 
 
@@ -11816,6 +11925,44 @@ theorem main : {m : ℕ | 0 < m ∧ (2 ^ (m - 1) * Nat.totient m - 1).Prime}.Inf
   sorry
 
 end OMA.S_oeis_a236375
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236443.lean
+
+````lean
+import Mathlib
+
+/-!
+# A236443: Primes which start a Cunningham chain of length 4 where every entity of the chain is smallest of twin prime.
+
+Source: https://oeis.org/A236443
+Credit: @chmillera-hub
+
+The entry records that this sequence is infinite under the conjecture of Dickson. The statement
+below is that infinitude.
+
+A Cunningham chain of length 4 starting at `p` is `p, 2p + 1, 4p + 3, 8p + 7`, all prime. The
+entry lists every prime whose four chain members are each the smaller member of a twin prime
+pair, whether or not the chain can be continued: the listed term `392071679` has
+`16p + 15` prime as well. The first term is `253679`.
+-/
+
+namespace OMA.S_oeis_a236443
+
+/-- There are infinitely many primes `p` such that `p`, `2 * p + 1`, `4 * p + 3` and
+`8 * p + 7` are all prime and each of them plus `2` is also prime. -/
+theorem main : {p : ℕ | p.Prime ∧ (p + 2).Prime ∧
+    (2 * p + 1).Prime ∧ (2 * p + 3).Prime ∧
+    (4 * p + 3).Prime ∧ (4 * p + 5).Prime ∧
+    (8 * p + 7).Prime ∧ (8 * p + 9).Prime}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a236443
 ````
 
 
@@ -12557,6 +12704,42 @@ theorem main : {k : ℕ | (k ^ 2 + 1).Prime ∧ (k ^ 2 + 3).Prime ∧ (k ^ 2 + 7
   sorry
 
 end OMA.S_oeis_a356109
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a356856.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a356856.lean
+
+````lean
+import Mathlib
+
+/-!
+# A356856: Primes p such that the least positive primitive root of p (A001918) divides p-1.
+
+Source: https://oeis.org/A356856
+Credit: @chmillera-hub
+
+The entry records that if the conjecture of Artin is true then this sequence is infinite,
+because it contains all primes with primitive root 2. The statement below is that infinitude.
+
+A positive integer `g` is a primitive root of a prime `p` when its residue class has
+multiplicative order `p - 1` in `ZMod p`. The least positive primitive root of `2` is `1`.
+The first terms are `2, 3, 5, 7, 11, 13, 19`, and `71` is a term because its least primitive
+root is `7` and `7` divides `70`.
+-/
+
+namespace OMA.S_oeis_a356856
+
+/-- There are infinitely many primes `p` such that the least positive primitive root of `p`
+divides `p - 1`. -/
+theorem main : {p : ℕ | p.Prime ∧ ∃ g : ℕ,
+    IsLeast {h : ℕ | 0 < h ∧ orderOf (h : ZMod p) = p - 1} g ∧ g ∣ p - 1}.Infinite := by
+  sorry
+
+end OMA.S_oeis_a356856
 ````
 
 
@@ -14853,11 +15036,12 @@ This folder holds experiments that turn the digits of prime numbers into mazes. 
 - [champion-primes.png](champion-primes.png) is a picture of eight primes drawn on door grids with the digits inside the rooms.
 - [counting-on-large-squares.png](counting-on-large-squares.png) is a picture of the counting numbers on square grids of sizes 32 to 35.
 - [counting-on-small-squares.png](counting-on-small-squares.png) is a picture of the counting numbers on square grids of sizes 12 to 15.
-- [disappearing-squares.png](disappearing-squares.png) is a picture of the digits of pi on the ten sided grid where a square disappears when a large room picks a door into the square.
+- [disappearing-fill-in-rooms.png](disappearing-fill-in-rooms.png) is a picture of the digits of pi on the eight sided grid and the ten sided grid where a fill in room disappears when a large room picks a door into that room.
 - [door-grids-zero-north.png](door-grids-zero-north.png) is a picture of six grids of 40 by 40 rooms under the version of the rule where 0 opens north.
 - [door-grids.png](door-grids.png) is a picture of six grids of 40 by 40 rooms fed by different number sources.
 - [equal-digits-findings.md](equal-digits-findings.md) reports high scoring sequences that use all ten digits equally often: perfect grids for every size from 4 by 4 to 8 by 8 rooms and all 25200 repeating blocks of ten different digits and the equations (a*n + b) mod 10.
 - [equation-search-findings.md](equation-search-findings.md) reports an equation that uses the grid width and maxes every grid size from 2 by 2 to 12 by 12 rooms plus a search of 14589 equations that ignore the grid width where the best reached 47% of the possible total.
+- [fraction-digits.png](fraction-digits.png) is a picture of ten growing walks on ten sided rooms where each fraction 1/n is read alone by its first digits.
 - [growing-rooms.png](growing-rooms.png) is a picture of twelve pictures that grow from one room after 900 numbers each.
 - [hallway-walk-findings.md](hallway-walk-findings.md) reports a rule where each number is the length of a hallway and the walker turns right after each hallway: the digits of the primes written in one row drift 969 steps east because primes with 4 digits line up with the 4 directions.
 - [hallway-walks.png](hallway-walks.png) is a picture of eight hallway walks.
@@ -14873,20 +15057,22 @@ This folder holds experiments that turn the digits of prime numbers into mazes. 
 - [neat-shapes-findings.md](neat-shapes-findings.md) lists the smallest primes that draw rows and columns and nested rings and spirals and staircases and combs and bricks and zigzags on grids up to 6 by 6 rooms.
 - [neat-shapes.png](neat-shapes.png) is a picture of ten primes that draw neat shapes.
 - [new-sequences.png](new-sequences.png) is a picture of ten runs with polynomial formulas and Fibonacci numbers and other added sequences.
-- [open-squares.png](open-squares.png) is a picture of eight runs on the eight sided grid and the ten sided grid where the squares start with every door open.
-- [order-test-findings.md](order-test-findings.md) reports five follow up tests: true order against shuffled order for 32 sequences (the order matters for Collatz step counts and the digits of the primes and makes no measurable difference for whole primes) and Fibonacci cousins (80 of 100 starting pairs close on ten sided rooms) and primes in rooms with 7 or 11 or 13 doors (a straight march away from the one forbidden door) and the loop of the primes with 5 digits (7.84 times as wide as the loop for 4 digits) and sequences that never block on hat tiles.
+- [open-fill-in-rooms.png](open-fill-in-rooms.png) is a picture of eight runs on the eight sided grid and the ten sided grid where the fill in rooms start with every door open.
+- [order-test-findings.md](order-test-findings.md) reports five follow up tests: true order against shuffled order for 32 sequences (the order matters most for Collatz step counts and the running totals of the primes and the digits of the primes) and Fibonacci cousins (80 of 100 starting pairs close on ten sided rooms) and primes in rooms with 7 or 11 or 13 doors (a straight march away from the one forbidden door) and the loop of the primes with 5 digits (7.69 times as wide as the loop for 4 digits) and sequences that never block on hat tiles.
 - [patterns-summary.md](patterns-summary.md) is a summary of the patterns that stand out across all the maze tests and which of them come from how primes are written.
 - [pi-large-grids.png](pi-large-grids.png) is a picture of the digits of pi on squares and hexagons side by side at grid sizes 30 and 40.
 - [pi-small-grids.png](pi-small-grids.png) is a picture of the digits of pi on squares and hexagons side by side at grid sizes 12 and 20.
 - [random-search-findings.md](random-search-findings.md) reports a search of random numbers for the highest three part score on five grid sizes (a random number reached the highest possible 48 on 4 by 4 rooms) plus single digit changes that reached the highest possible score on grids up to 8 by 8 rooms and high scoring numbers for 10 by 10 and 12 by 12 rooms.
 - [ranking-list-zero-north.txt](ranking-list-zero-north.txt) is a plain text ranking of primes by maze score under the version of the rule where 0 opens north.
 - [ranking-list.txt](ranking-list.txt) is a plain text ranking of primes by maze score under the version of the rule where 1 opens north.
-- [shape-grids-findings.md](shape-grids-findings.md) reports door mazes on other shapes of room: hexagons against squares (the counting numbers make exactly as many kinds of pattern as a room has doors) and five other shapes including the Einstein hat tile with 14 doors and pictures that grow from one room (whole primes on hexagons never step back) and four rules for the squares between large rooms and 25 added number sequences and towers that show repeat visits and a score for growing pictures and closed loops (the Fibonacci walk on ten sided rooms returns to the start every 60 numbers) and loops inside loops from the digits of the primes and the straight climb of whole primes on hexagons.
-- [shapes-animation.html](shapes-animation.html) is a program for a web browser that switches between seven shapes of room (triangles and squares and five sided rooms and hexagons and eight sided rooms and ten sided rooms and the Einstein hat tile) and between a fixed grid and a picture that grows from one room and offers 32 number sequences plus a box for typed digits and a landscape view where each room is a tower that rises with each visit and a pinch zoom and a score for growing pictures (largest region plus longest walk). The program opens on the ten sided rooms in growing mode.
+- [running-total-digits.png](running-total-digits.png) is a picture of six growing walks on ten sided rooms where the first digits of the running totals of 1 + 1/2 + 1/3 pick the doors.
+- [shape-grids-findings.md](shape-grids-findings.md) reports door mazes on other shapes of room: hexagons against squares (the counting numbers make exactly as many kinds of pattern as a room has doors) and five other shapes including the Einstein hat tile with 14 doors and pictures that grow from one room (whole primes on hexagons never step back) and four rules for the fill in rooms between large rooms (squares on the eight sided grid and bow ties on the ten sided grid) and 25 added number sequences and towers that show repeat visits and a score for growing pictures and closed loops (the Fibonacci walk on ten sided rooms returns to the start every 60 numbers) and loops inside loops from the digits of the primes and the straight climb of whole primes on hexagons and spirals from reading the first digits of the running totals of 1 + 1/2 + 1/3 or of each fraction alone.
+- [shapes-animation.html](shapes-animation.html) is a program for a web browser that switches between seven shapes of room (triangles and squares and five sided rooms and hexagons and eight sided rooms and regular ten sided rooms with bow tie fill in rooms and the Einstein hat tile) and between a fixed grid and a picture that grows from one room and offers 32 number sequences plus a box for typed digits and a landscape view where each room is a tower that rises with each visit and a pinch zoom and a score for growing pictures (largest region plus longest walk). The program opens on the ten sided rooms in growing mode Every room has exactly one door on each side. The program keeps a list of finished growing walks with a small copy of each picture.
 - [six-grids-pi.png](six-grids-pi.png) is a picture of the digits of pi on six shapes of room.
 - [small-hexagons-counting.png](small-hexagons-counting.png) is a picture of the counting numbers on hexagon grids of sizes 12 to 17.
 - [ten-patterns.png](ten-patterns.png) is a picture of ten sequences on growing ten sided rooms with the longest walk drawn in red.
-- [ten-sided-ranking.md](ten-sided-ranking.md) ranks 32 number sequences on growing ten sided rooms by rooms placed plus longest walk (two polynomial formulas that never step back lead with about 9360 and eight closed loops sit at the bottom) and explains the patterns: why the last digits of every polynomial repeat and why whole primes climb and the drift of the golden ratio digits and the circuit of 21 hats that traps the counting numbers on the Einstein hat tile and the runs of equal Collatz step counts.
+- [ten-sided-bow-ties.png](ten-sided-bow-ties.png) is a picture of six sample runs that show the regular ten sided rooms and the bow tie fill in rooms.
+- [ten-sided-ranking.md](ten-sided-ranking.md) ranks 32 number sequences on growing ten sided rooms by rooms placed plus longest walk (x cubed plus x reaches the highest possible score of 10802 and eight closed loops sit at the bottom) and explains the patterns: why the last digits of every polynomial repeat and why whole primes climb and the drift of the golden ratio digits and the circuit of 21 hats that traps the counting numbers on the Einstein hat tile and the runs of equal Collatz step counts.
 - [three-part-score-ranking-zero-north.md](three-part-score-ranking-zero-north.md) ranks primes by a three part score (largest region plus longest walk plus 1 door point for each spot on the outer wall where a player could enter and walk to the opposite side) under the version of the rule where 0 opens north: all 1061 primes with 4 digits in order and the score counts for all 45086079 primes with 9 digits (91720 tie at the highest score of 30) and the best of 20000 random primes for grids of 4 by 4 and 5 by 5 rooms.
 - [visit-towers.png](visit-towers.png) is a picture of eight growing runs drawn as stacks and as a landscape of towers.
 
@@ -15810,49 +15996,57 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 > **About this page:** One AI model (Claude) wrote this page on 27 November 2026. The author of this repository asked whether anything stood out in the door walk experiments and the chatbot named five tests the chatbot wanted to run. The author said to run the tests and upload the results. So the choice of tests on this page is the chatbot's choice and the experiments rest on rules the author set on the earlier pages in this folder. The numbers are measurements from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The facts about last digits and about primes are standard mathematics and the page claims no new result. No other person has reviewed the page yet.
 
+> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
+
 ## The setup in brief
 
-A walk starts in one room. Each number picks a door. A new room appears when the space behind the door is empty and the walk steps into the old room when a room is already there. On ten sided rooms the door is the last digit of the number. The score is the number of rooms placed plus the longest walk that never enters a room twice. The page [ten-sided-ranking.md](ten-sided-ranking.md) has the full rules and a ranking of 32 sequences.
+A walk starts in one room. Each number picks a door. A new room appears when the space behind the door is empty and the walk steps into the old room when a room is already there. On ten sided rooms the door is the last digit of the number and every side of a room holds exactly one door. The score is the number of rooms placed plus the longest walk that never enters a room twice. The page [ten-sided-ranking.md](ten-sided-ranking.md) has the full rules and the door directions and a ranking of 32 sequences.
 
 ## Test 1: does the order of the numbers matter or only how often each door is picked?
 
 Each of the 32 sequences ran once in true order with 3600 numbers and then 10 times with the same numbers shuffled. Shuffling keeps how often each door is picked and destroys the order. A true score far from the shuffled scores means the order carries structure.
 
-A gauge for luck: one run of random digits scored 2222 while shuffled copies of the same digits averaged 2808 with a spread of 198. So a gap of about 3 spreads can happen by luck alone and the page treats only larger gaps as a finding.
+A gauge for luck: one run of random digits scored 3086 while shuffled copies of the same digits averaged 2886 with a spread of 218. So a gap of about one spread happens by luck alone. An earlier run of the same gauge showed a gap of about 3 spreads so the page treats only gaps well beyond 3 spreads as a finding.
 
 **Sequences where the true order scores far above the shuffled order on ten sided rooms**
 
-- Digits of the primes written in one row: 5447 against 3959 shuffled which is 14.5 spreads above. The cause is the first digit that stays the same for long stretches.
-- Running totals of the primes: 4401 against 2680 shuffled which is 8.0 spreads above.
-- Collatz step counts: 4441 against 2655 shuffled which is 7.4 spreads above. The cause is the runs of neighbors with equal step counts.
-- x squared minus x plus 1 and x squared plus x plus 41: about 9360 against about 7190 shuffled because the true order never steps back.
+- Collatz step counts: 4642 against 2669 shuffled which is 10.5 spreads above. The cause is the runs of neighbors with equal step counts.
+- Running totals of the primes: 4241 against 2746 shuffled which is 9.3 spreads above.
+- Digits of the primes written in one row: 5297 against 3916 shuffled which is 6.3 spreads above. The cause is the first digit that stays the same for long stretches.
+- x cubed plus x: 10802 against 9675 shuffled because the true order never steps back.
+- Doubling numbers: 9002 against 7137 shuffled.
 
-**Sequences where the order makes no measurable difference**
+**Sequences where the order makes little or no measurable difference**
 
-- Whole primes: 5943 against 6016 shuffled which is 0.2 spreads below. The ribbon of the primes on ten sided rooms comes from which last digits primes have and not from the order of the primes.
-- Divisor counts: 6296 against 6214 shuffled.
-- Digits of the golden ratio: 3089 against 3045 shuffled.
-- Digits of pi and e and the square root of 2 and the prime gaps and the partition numbers all sit within 2 spreads of their shuffled scores.
+- Digits of pi: 3003 against 2870 shuffled.
+- Digits of the golden ratio: 3326 against 3038 shuffled.
+- Digits of e and the square root of 2 and the prime gaps and the partition numbers all sit within 2 spreads of their shuffled scores.
+- Factorials: 10796 against 10798 shuffled because nearly every factorial picks door 0.
+
+**Sequences where the true order scores a little below the shuffled order**
+
+- Whole primes: 6718 against 6934 shuffled. The gap is only 3% of the score and is 5.6 spreads because the shuffled scores barely vary. A likely cause is that two primes in a row avoid sharing a last digit so a prime that ends in 3 is followed by a prime that ends in 7 more often than chance gives and that pair is a step followed by its exact reverse.
+- Divisor counts: 6362 against 6546 shuffled which is also about 3% lower.
 
 **Sequences where the true order scores far below the shuffled order**
 
-- Every closed loop: the counting numbers (26 against 2818 shuffled) and the square numbers (16 against 2952) and the Fibonacci numbers (97 against 2879) and five more. The same doors in shuffled order wander like random digits. So a freeze is caused by the order and not by which doors are used.
-- The Recaman sequence (806 against 2682) and the whole part of n times the natural logarithm of n (641 against 2664). Both keep walking back over old rooms because neighbors in these sequences have related last digits.
-- 2 times x squared minus 1 (5043 against 5991) because the ladder spends two of every five numbers on returns.
+- Every closed loop: the counting numbers (26 against 2754 shuffled) and the square numbers (13 against 2018) and the Fibonacci numbers (101 against 2590) and five more. The same doors in shuffled order wander like random digits. So a freeze is caused by the order and not by which doors are used.
+- The Recaman sequence (871 against 2777) and the whole part of n times the natural logarithm of n (595 against 2713). Both keep walking back over old rooms because neighbors in these sequences have related last digits.
+- x squared minus x plus 1 and x squared plus x plus 41 (5042 against about 7128) because the cycle of last digits holds a step right followed at once by a step left.
 
 ## Test 2: is the closed loop of the Fibonacci numbers on ten sided rooms luck?
 
 Partly. A cousin of the Fibonacci numbers starts from a different pair of numbers and follows the same adding rule. The last digits of a cousin depend only on the starting pair of last digits so there are 100 starting pairs. The pairs fall into 6 cycles.
 
-- The cycle of 60 last digits (the Fibonacci numbers and 59 other pairs) closes: one lap moves the walk 0 rooms right and 0 rooms down.
+- The cycle of 60 last digits (the Fibonacci numbers and 59 other pairs) closes: one lap moves the walk 0 rooms sideways and 0 rows up or down. One lap visits 39 ten sided rooms and with the bow ties the picture holds 65 rooms.
 - The cycle of 20 last digits (pairs such as 0 then 2) also closes.
-- The cycle of 12 last digits drifts 1 room up for each lap. This cycle holds the Lucas numbers 1 then 3 then 4 then 7 then 11.
-- The cycle of 4 last digits drifts 1 room down for each lap and the cycle of 3 drifts 1 room down and the pair 0 then 0 goes straight up.
+- The cycle of 12 last digits drifts 2 rows up for each lap. This cycle holds the Lucas numbers 1 then 3 then 4 then 7 then 11.
+- The cycle of 4 last digits drifts 2 rows down for each lap and the cycle of 3 drifts 2 rows down and the pair 0 then 0 goes straight up.
 - So 80 of the 100 starting pairs make a closed loop on ten sided rooms.
 
-The sideways part has a reason. The last digit of a Fibonacci number 30 places later is 10 minus the last digit now. Door d and door 10 minus d always cancel sideways on a ten sided room: door 1 goes up and right and door 9 goes up and left. So the sideways move is zero for every one of the six cycles.
+The sideways part has a reason. The last digit of a Fibonacci number 30 places later is 10 minus the last digit now. A regular ten sided room is its own mirror image left to right so door d and door 10 minus d are mirror images: door 1 goes up and right and door 9 goes up and left. So the sideways move is zero for every one of the six cycles.
 
-The up and down part has no such reason that the chatbot could find. The pairs of doors leave moves of 2 up or 1 up or 1 down or 2 down and for the cycle of 60 these happen to add to zero. For the cycle of 12 the same sum leaves 1 room.
+The up and down part has no such reason that the chatbot could find. Door d and door 10 minus d together leave 4 rows up for the digit 0 and 2 rows up for the digits 1 and 9 and nothing for 2 and 8 and nothing for 3 and 7 and 2 rows down for 4 and 6 and 4 rows down for the digit 5. For the cycle of 60 these happen to add to zero. For the cycle of 12 the same sum leaves 2 rows.
 
 On eight sided rooms none of the 8 cycles close. Every starting pair drifts.
 
@@ -15872,15 +16066,25 @@ The march is far straighter than random picks from the same doors would give. Ra
 
 Yes. The page [shape-grids-findings.md](shape-grids-findings.md) predicted a loop about 8 times wider for the digits of the primes with 5 digits because there are 8363 such primes against 1061 primes with 4 digits. This run read all 46534 digits of the primes below 100000.
 
-- Primes with 2 digits: the loop is 13 rooms wide and 9 rooms tall.
-- Primes with 3 digits: 73 rooms wide and 56 rooms tall.
-- Primes with 4 digits: 555 rooms wide and 389 rooms tall.
-- Primes with 5 digits: 4351 rooms wide and 2964 rooms tall.
-- The loop for 5 digits is 7.84 times as wide and 7.62 times as tall as the loop for 4 digits.
+- Primes with 2 digits: the loop is 9 rooms wide and 8 rows tall.
+- Primes with 3 digits: 55 rooms wide and 50 rows tall.
+- Primes with 4 digits: 423 rooms wide and 361 rows tall.
+- Primes with 5 digits: 3251 rooms wide and 2724 rows tall.
+- The loop for 5 digits is 7.69 times as wide and 7.55 times as tall as the loop for 4 digits.
 
-The drift for each prime with 5 digits matches the earlier prediction closely: 1.03 right and 1.25 up for first digit 1 (predicted 1.00 and 1.25) and 0.97 right and 0.75 down for first digit 4 (predicted 1.00 and 0.75) and 0.99 left and 1.28 up for first digit 9 (predicted 1.00 and 1.25).
+The drift for each prime with 5 digits matches the prediction closely. The prediction adds the door of the first digit plus zero for the middle digits plus half a row upward for the last digit.
 
-No loop closes. The end of the loop for 5 digits sits 436 rooms right and 1404 rooms above the start of that loop because more primes start with a low digit than with a high digit and because the last digit adds a steady upward push.
+- First digit 1: 0.52 rooms right and 1.50 rows up (predicted 0.50 and 1.50).
+- First digit 2: 1.00 rooms right and 0.54 rows up (predicted 1.00 and 0.50).
+- First digit 3: 1.03 rooms right and 0.48 rows up (predicted 1.00 and 0.50).
+- First digit 4: 0.47 rooms right and 0.53 rows down (predicted 0.50 and 0.50).
+- First digit 5: 0.01 rooms left and 1.50 rows down (predicted 0.00 and 1.50).
+- First digit 6: 0.49 rooms left and 0.51 rows down (predicted 0.50 and 0.50).
+- First digit 7: 1.02 rooms left and 0.49 rows up (predicted 1.00 and 0.50).
+- First digit 8: 0.94 rooms left and 0.53 rows up (predicted 1.00 and 0.50).
+- First digit 9: 0.50 rooms left and 1.51 rows up (predicted 0.50 and 1.50).
+
+No loop closes. The end of the loop for 5 digits sits 322 rooms right and 2446 rows above the start of that loop because more primes start with a low digit than with a high digit and because the last digit adds a steady upward push.
 
 The picture [loops-of-prime-digits.png](loops-of-prime-digits.png) shows the three loops: red for 3 digits and blue for 4 digits and green for 5 digits. Each loop has a small knot where the first digit changes.
 
@@ -18475,6 +18679,8 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 > **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository. The author proposed every test and every rule on this page: hexagon rooms in place of square rooms and counting numbers on both shapes and other shapes of room and the Einstein hat tile and pictures that grow from one room and squares that read no numbers and towers that show visits. The chatbot wrote the programs and ran the counts. The numbers are measurements from the program [shapes-animation.html](shapes-animation.html) in this folder and from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The outline of the hat tile is the published shape and the page claims no new result about the hat tile. No other person has reviewed the page or the programs yet.
 
+> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
+
 ## The rule that every test shares
 
 Each room reads one number and opens one door. The doors of a room are counted clockwise starting from the door that points most nearly north. The count goes around again when the number is larger than the number of doors so a 7 in a room with 6 doors opens door 1.
@@ -18510,10 +18716,10 @@ The program [shapes-animation.html](shapes-animation.html) switches between seve
 - Five sided rooms with 5 doors in the pattern known as the Cairo tiling.
 - Hexagons with 6 doors.
 - Eight sided rooms with squares between them.
-- Ten sided rooms with squares between them. No flat grid can give every room ten neighbors because the average number of neighbors in a flat grid cannot go above 6. So a large room here is an eight sided outline where two of the slanted sides hold two doors each.
+- Ten sided rooms with bow tie rooms between them. Each large room is a regular ten sided shape with one door on each side. Regular ten sided shapes cannot cover a flat surface alone so the rooms sit in staggered rows and each gap between two rooms of a row is a fill in room shaped like a bow tie with 6 sides and 6 doors. The picture [ten-sided-bow-ties.png](ten-sided-bow-ties.png) shows the tiling.
 - The Einstein hat tile with 13 sides. One side is twice as long as the short sides and holds two doors so a hat has 14 doors.
 
-Average scores for random digits at grid size 12 as a percentage of the highest possible score: triangles 8.8% and squares 10.1% and five sided rooms 10.5% and hexagons 11.6% and the eight sided mix 13.9% and the ten sided mix 13.7%. These averages come from the first version of the ten sided grid where each square was cut into two halves. The picture [six-grids-pi.png](six-grids-pi.png) shows the digits of pi on the six grids.
+Average scores for random digits at grid size 12 as a percentage of the highest possible score (400 runs each with every room reading a digit): triangles 9.0% and squares 10.4% and five sided rooms 10.9% and hexagons 11.5% and the eight sided mix 14.0% and the ten sided mix 11.9%. The picture [six-grids-pi.png](six-grids-pi.png) shows the digits of pi on the six grids.
 
 ## What happens when the picture grows from one room?
 
@@ -18534,25 +18740,25 @@ Findings from 3600 numbers unless a line says otherwise:
 
 The picture [growing-rooms.png](growing-rooms.png) shows twelve growing pictures after 900 numbers each.
 
-## What should happen to the squares between the large rooms?
+## What should happen to the fill in rooms between the large rooms?
 
-The author tried four rules for the squares on the eight sided grid and the ten sided grid.
+The eight sided grid has squares between the large rooms and the ten sided grid has bow tie rooms between the large rooms. The author tried four rules and both kinds of fill in room follow the same rules. Every score in this section is on a grid of size 12 which holds 113 rooms on the eight sided grid and 120 rooms on the ten sided grid with 64 large rooms on each.
 
-- **Squares read numbers like any room.** Digits of pi on a grid of size 12 scored 31 of 258 on the eight sided grid and 48 of 258 on the ten sided grid.
-- **Squares read no numbers and start with every door open.** The whole grid is one region before the first number is read so two of the three score parts stop measuring anything. The picture [open-squares.png](open-squares.png) shows this rule.
-- **Squares read no numbers and start with every door closed.** The scores drop to about 5% because the squares stop opening doors.
-- **Squares read no numbers and a square disappears when a large room picks a door into the square.** A square that has disappeared keeps every door open. The scores land in a middle range that still differs from one sequence to the next. The picture [disappearing-squares.png](disappearing-squares.png) shows the digits of pi on the ten sided grid under this rule.
+- **Fill in rooms read numbers like any room.** Digits of pi scored 31 of 258 on the eight sided grid and 91 of 286 on the ten sided grid. Random digits averaged 14.0% and 12.0% over 100 runs.
+- **Fill in rooms read no numbers and start with every door open.** The whole grid is one region before the first number is read so two of the three score parts stop measuring anything. The picture [open-fill-in-rooms.png](open-fill-in-rooms.png) shows this rule.
+- **Fill in rooms read no numbers and start with every door closed.** The scores drop because the fill in rooms stop opening doors. Random digits averaged 6.0% and 4.7%.
+- **Fill in rooms read no numbers and a fill in room disappears when a large room picks a door into that room.** A fill in room that has disappeared keeps every door open. The scores land in a middle range that still differs from one sequence to the next. The picture [disappearing-fill-in-rooms.png](disappearing-fill-in-rooms.png) shows the digits of pi on both grids under this rule.
 
-The author then set one more rule for the longest walk: a square that reads no numbers is not a step of the walk. A walk passes from one large room straight to another large room when a square joins the two rooms. The highest possible score on a grid of size 12 is then 209 which is 113 rooms for the largest region plus 64 large rooms for the longest walk plus 32 outside doors.
+The author then set one more rule for the longest walk: a fill in room that reads no numbers is not a step of the walk. A walk passes from one large room straight to another large room when a fill in room joins the two rooms. The highest possible score is then 209 on the eight sided grid (113 rooms plus 64 large rooms plus 32 outside doors) and 230 on the ten sided grid (120 rooms plus 64 large rooms plus 46 outside doors).
 
-Scores on a grid of size 12 under the disappearing rule with the walk rule (each score is a lower bound because the search for the longest walk ran out of time):
+Scores under the disappearing rule with the walk rule (each score is a lower bound because the search for the longest walk ran out of time):
 
-- Digits of pi: 132 of 209 on the eight sided grid and 146 of 209 on the ten sided grid.
-- Digits of the primes written in one row: 157 and 177.
-- Whole primes: 169 and 157.
-- Counting numbers: 156 and 166.
-- Prime gaps: 47 and 172. The eight sided score is low because even numbers pick only the straight doors on that grid so no square ever disappears.
-- Random digits averaged 63.1% on the eight sided grid and 66.9% on the ten sided grid over 100 runs each.
+- Digits of pi: 132 of 209 on the eight sided grid and 140 of 230 on the ten sided grid.
+- Digits of the primes written in one row: 157 of 209 and 148 of 230.
+- Whole primes: 169 of 209 and 82 of 230. The ten sided score is low because primes end in 1 or 3 or 7 or 9 and only doors 3 and 7 lead into a bow tie on that grid.
+- Counting numbers: 156 of 209 and 182 of 230.
+- Prime gaps: 47 of 209 and 166 of 230. The eight sided score is low because even numbers pick only the straight doors on that grid so no square ever disappears.
+- Random digits averaged 63.0% on the eight sided grid and 65.5% on the ten sided grid over 100 runs each.
 
 ## Which new number sequences were added?
 
@@ -18587,26 +18793,26 @@ The program also lets a reader pinch a growing picture with two fingers to zoom 
 
 Some sequences return to the starting room again and again so the picture stops growing and only the towers rise.
 
-- **Counting numbers.** The walk returns to the start after every 4 numbers on squares and every 6 on hexagons and every 8 on eight sided rooms and every 10 on ten sided rooms. The reason is that each of these rooms looks the same after a half turn. One lap picks every door once so each step is cancelled by the step through the opposite door. On ten sided rooms the ring holds 10 large rooms and 6 squares.
-- **Running totals of 1 + 2 + 3 + 4.** The last digits of the totals repeat every 20 numbers and the walk on ten sided rooms is back at the start after every 20 numbers. The picture is a cluster of 9 large rooms and 4 squares.
-- **Fibonacci numbers on ten sided rooms.** The last digits of the Fibonacci numbers repeat every 60 numbers which is a known fact. The walk is back at the start after every 60 numbers so the picture stays at 64 rooms (38 large rooms and 26 squares) and 147 open doors from 60 numbers up to 3600 numbers. The most visited room had 4 visits after 60 numbers and 240 visits after 3600 numbers. The cycle of 60 explains why the moves repeat. The chatbot found no reason why the lap ends on the starting room. On eight sided rooms the same numbers drift by a fixed diagonal step every 60 numbers and never close (4205 rooms after 3600 numbers).
+- **Counting numbers.** The walk returns to the start after every 4 numbers on squares and every 6 on hexagons and every 8 on eight sided rooms and every 10 on ten sided rooms. The reason is that each of these rooms looks the same after a half turn. One lap picks every door once so each step is cancelled by the step through the opposite door. On ten sided rooms the ring holds 10 ten sided rooms and 6 bow ties.
+- **Running totals of 1 + 2 + 3 + 4.** The last digits of the totals repeat every 20 numbers and the walk on ten sided rooms is back at the start after every 20 numbers. The picture is a cluster of 11 ten sided rooms and 4 bow ties.
+- **Fibonacci numbers on ten sided rooms.** The last digits of the Fibonacci numbers repeat every 60 numbers which is a known fact. The walk is back at the start after every 60 numbers so the picture stays at 65 rooms (39 ten sided rooms and 26 bow ties) and 138 open doors from 60 numbers up to 3600 numbers. The most visited room had 4 visits after 60 numbers and 240 visits after 3600 numbers. The page [order-test-findings.md](order-test-findings.md) shows why the sideways part of the lap cancels. On eight sided rooms the same numbers drift by a fixed diagonal step every 60 numbers and never close (4205 rooms after 3600 numbers).
 
 ## What pattern do the digits of the primes make on ten sided rooms?
 
 The digits of the primes written in one row make loops inside loops. The cause is the first digit. Every prime in a long stretch starts with the same digit so the walk is pushed through the same door once for each prime until the first digit changes. The ten doors are numbered clockwise so a rising first digit turns the push around the clock.
 
-With 3600 digits the small loop is the primes with 3 digits and the large arc is the primes with 4 digits up to 7499. Measured drift for each prime with 4 digits in room widths:
+With 3600 digits the small loop is the primes with 3 digits and the large arc is the primes with 4 digits up to 7499. Measured drift for each prime with 4 digits:
 
-- First digit 1 (135 primes): 0.98 right and 1.35 up.
-- First digit 2 (127 primes): 0.97 right and 1.18 up.
-- First digit 3 (120 primes): 1.04 right and 0.25 up.
-- First digit 4 (119 primes): 1.08 right and 0.66 down.
-- First digit 5 (114 primes): 0.04 right and 0.80 down.
-- First digit 6 (117 primes): 1.07 left and 0.73 down.
+- First digit 1 (135 primes): 0.51 rooms right and 1.59 rows up.
+- First digit 2 (127 primes): 0.98 rooms right and 0.46 rows up.
+- First digit 3 (120 primes): 1.05 rooms right and 0.47 rows up.
+- First digit 4 (119 primes): 0.60 rooms right and 0.50 rows down.
+- First digit 5 (114 primes): 0.03 rooms left and 1.53 rows down.
+- First digit 6 (117 primes): 0.53 rooms left and 0.48 rows down.
 
-A prediction made before measuring matched closely. The prediction adds the door of the first digit plus zero for the middle digits (all ten doors cancel on average) plus a quarter of a room upward for the last digit (the doors 1 and 3 and 7 and 9 average to a small upward push). The prediction gives 1.00 right and 1.25 up for first digit 1 and 1.00 right and 0.75 down for first digit 4.
+A prediction matched closely. The prediction adds the door of the first digit plus zero for the middle digits (all ten doors cancel on average) plus half a row upward for the last digit (the doors 1 and 3 and 7 and 9 average to half a row up). The prediction gives 0.50 rooms right and 1.50 rows up for first digit 1 and 0.50 rooms right and 0.50 rows down for first digit 4.
 
-The second digit does the same on a smaller scale because about ten primes in a row share a second digit. The primes from 7001 to 7499 moved only 0.14 rooms left for each prime because the second digits 0 to 4 point up or right. By the same reasoning the primes with 5 digits should trace a loop about 8 times wider. That wider loop is a prediction and was not run.
+The second digit does the same on a smaller scale because about ten primes in a row share a second digit. By the same reasoning the primes with 5 digits should trace a loop about 8 times wider. The page [order-test-findings.md](order-test-findings.md) ran that test and measured 7.69 times as wide.
 
 The loops come from how primes are written in base ten. Any list of rising numbers written in one row would curl in a similar way.
 
@@ -18621,6 +18827,32 @@ The sideways position is a running tally of the two kinds of prime.
 - The primes picked the same door twice in a row 40.1% of the time. A fair coin would give 50%. The extra switching makes the path a tight zigzag.
 
 Both the small lead of remainder 5 and the avoidance of repeats are known effects in the study of primes. The page [random-questions.md](../prime-richness/random-questions.md) measures the same two effects on a circle.
+
+## What happens when a room reads the first digits of a running total or of a fraction?
+
+The author asked for the sum 1 + 1/2 + 1/3 + 1/4 with only the first digits of each step used to pick the door. The program has two such choices and a menu for how many digits to read. Every run below is on growing ten sided rooms with 3600 steps.
+
+**Running totals.** Each step adds one more term and reads the first digits of the total as one whole number. With 3 digits the totals 1 and 1.5 and 1.8333 and 2.0833 become 100 and 150 and 183 and 208.
+
+- 1 digit: a few straight lines that each run about 2.7 times longer than the one before because the first digit changes at steps 4 and 11 and 31 and 83 and 227 and 616 and 1674. Each of those is about e times the one before since the total grows like the natural logarithm of the step number. The score is 10358 with no step back.
+- 2 digits: a clean spiral where each loop is about 2.7 times larger than the loop inside. One trip around the ten doors takes the total up by exactly 1. The score is 9317 with 2 steps back.
+- 3 digits: tightly packed loops that each grow by about 1.1 times. The score is at least 7817.
+- 4 and 5 and 6 digits: a dense cluster and then curls and straight runs because the last digit read jumps several doors at each step until the terms shrink. The scores are at least 782 and 978 and 1934.
+
+**Each fraction read alone.** The author then asked for each fraction 1/n read alone so that 1/3 reads as 3 or 33 or 333 and 1/4 reads as 2 or 25 or 250. A second menu sets where the digits start.
+
+- Starting at the first digit that is not zero with 1 digit: a chain of straight lines that grows ten times longer in each round because the first digit falls from 9 to 1 as n climbs from 11 to 100 and the same fall repeats from 101 to 1000. The score is at least 8498.
+- Starting at the first digit that is not zero with 2 digits: three nested spirals where each is a ten times larger copy of the one before. The score is at least 6782 with 43 steps back.
+- Starting at the first digit that is not zero with 3 and 4 and 6 digits: overlapping nests and then wandering clusters. The scores are at least 3405 and 973 and 2793.
+- Starting right after the decimal point: once n passes 10 for 1 digit or 100 for 2 digits or 1000 for 3 digits every fraction reads as 0 so the walk goes straight up. The scores are 10794 and 10736 and at least 10144. With 4 digits the cutoff is 10000 which is past the end of the run so the picture is a growing spiral with a score of at least 9316.
+
+The pictures [running-total-digits.png](running-total-digits.png) and [fraction-digits.png](fraction-digits.png) show these runs.
+
+## What else did the program gain?
+
+- A list of finished growing walks at the bottom of the page. Each entry shows a small copy of the finished picture and the score and the settings. One button replays the walk and another button removes that one entry.
+- The text under the picture keeps a fixed height so the lines do not jump while a walk plays.
+- The visit numbers in the stacks view and the landscape view are drawn on top of the red line of the longest walk.
 
 ## How does this connect to food and shelter and deep human connection?
 
@@ -18642,56 +18874,72 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Ranking of number sequences on growing ten sided rooms and the patterns behind the scores
 
-> **About this page:** One AI model (Claude) wrote this page on 27 November 2026 from a back and forth chat with the author of this repository. The author asked for a ranking of sequences on the ten sided rooms and sent screenshots of single runs and asked what pattern each picture shows. The chatbot ran the counts and wrote the explanations. The numbers are measurements from the program [shapes-animation.html](shapes-animation.html) in this folder and from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The facts about last digits are standard arithmetic and the page claims no new result. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 27 and 28 November 2026 from a back and forth chat with the author of this repository. The author asked for a ranking of sequences on the ten sided rooms and sent screenshots of single runs and asked what pattern each picture shows. The chatbot ran the counts and wrote the explanations. The numbers are measurements from the program [shapes-animation.html](shapes-animation.html) in this folder and from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The facts about last digits are standard arithmetic and the page claims no new result. No other person has reviewed the page yet.
+
+> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
 
 ## The setup
 
-The picture starts with one ten sided room. Each number picks one of the 10 doors so the door is the last digit of the number. Door 0 points up. Doors 1 and 2 point up and right. Door 3 points right. Door 4 points down and right. Door 5 points down. Doors 6 and 7 point down and left. Door 8 points left. Door 9 points up and left. A diagonal door passes through a square and the square appears as an extra room. A new large room appears when the space behind a door is empty. The walk steps into the old room when a room is already there.
+Each large room is a regular ten sided shape with one door on each side. Regular ten sided shapes cannot cover a flat surface alone so the rooms sit in staggered rows and each gap between two rooms of a row is a fill in room shaped like a bow tie with 6 sides. The picture [ten-sided-bow-ties.png](ten-sided-bow-ties.png) shows the tiling.
 
-The score is the number of rooms placed plus the longest walk through open doors that never enters a room twice. A square counts as a room placed and does not count as a step of the walk. Each sequence got 3600 numbers. The words at least mean the search for the longest walk ran out of time.
+The picture starts with one ten sided room. Each number picks one of the 10 doors so the door is the last digit of the number.
+
+- Door 0 leads up through a bow tie into the room two rows above.
+- Door 1 leads into the room one row up and half a room to the right.
+- Doors 2 and 3 lead through the bow tie on the right into the next room of the same row.
+- Door 4 leads into the room one row down and half a room to the right.
+- Door 5 leads down through a bow tie into the room two rows below.
+- Door 6 leads into the room one row down and half a room to the left.
+- Doors 7 and 8 lead through the bow tie on the left into the next room of the same row.
+- Door 9 leads into the room one row up and half a room to the left.
+
+A bow tie reads no number. A door that leads into a bow tie places the bow tie as an extra room and the walk passes straight through. The score is the number of rooms placed plus the longest walk through open doors that never enters a room twice. A bow tie counts as a room placed and does not count as a step of the walk. Each sequence got 3600 numbers. The words at least mean the search for the longest walk ran out of time.
+
+The highest possible score with 3600 numbers is 10802 because every step can add at most 2 rooms (a bow tie and a ten sided room) and the walk can hold at most 3601 ten sided rooms.
 
 ## The ranking
 
-1. x squared minus x plus 1: at least 9362 (5761 rooms plus a walk of 3601)
-2. x squared plus x plus 41: at least 9361 (5761 plus 3600)
-3. x cubed plus x: 7922 (4321 plus 3601)
-4. Doubling numbers: at least 7205 (4503 plus 2702)
-5. Tripling numbers: at least 7205 (4503 plus 2702)
-6. Factorials: 7202 (3603 plus 3599)
-7. Catalan numbers: at least 6998 (3681 plus 3317)
-8. Divisor counts: at least 6296 (4409 plus 1887)
-9. Whole primes: at least 5943 (4077 plus 1866)
-10. Last digit of each prime: at least 5943 (the same walk as whole primes)
-11. Digits of the primes written in one row: at least 5447 (4182 plus 1265)
-12. 2 times x squared minus 1: 5043 (4321 plus 722)
-13. Count of smaller numbers that share no factor: at least 4724
-14. Collatz step counts: at least 4441
-15. Running totals of the primes: at least 4401
-16. Prime gaps: at least 4204
-17. Digits of pi: at least 3234
-18. Digits of the golden ratio: at least 3089
-19. Random digits: about 2947 on average over 5 runs
-20. Digits of e: at least 2774
-21. Digits of the square root of 2: at least 2674
-22. Partition numbers: at least 2145
-23. Recaman sequence: at least 806
-24. Whole part of n times the natural logarithm of n: at least 641
-25. Fibonacci numbers: at least 97
+1. x cubed plus x: 10802 (7201 rooms plus a walk of 3601) which is the highest possible score
+2. Factorials: 10796 (7196 plus 3600)
+3. Catalan numbers: at least 10219 (6791 plus 3428)
+4. Doubling numbers: at least 9002 (5401 plus 3601)
+5. 2 times x squared minus 1: at least 7931 (5041 plus 2890)
+6. Tripling numbers: at least 7213 (5401 plus 1812)
+7. Whole primes: at least 6718 (4300 plus 2418)
+8. Last digit of each prime: at least 6718 (the same walk as whole primes)
+9. Divisor counts: at least 6362 (4063 plus 2299)
+10. Count of smaller numbers that share no factor: at least 6246
+11. Digits of the primes written in one row: at least 5297 (4027 plus 1270)
+12. Prime gaps: at least 5158
+13. x squared plus x plus 41: 5042 (2881 plus 2161)
+14. x squared minus x plus 1: 5042 (2881 plus 2161)
+15. Collatz step counts: at least 4642
+16. Running totals of the primes: at least 4241
+17. Digits of the golden ratio: at least 3326
+18. Digits of e: at least 3183
+19. Digits of pi: at least 3003
+20. Random digits: about 2890 on average over 10 runs
+21. Digits of the square root of 2: at least 2812
+22. Partition numbers: at least 2804
+23. Recaman sequence: at least 871
+24. Whole part of n times the natural logarithm of n: at least 595
+25. Fibonacci numbers: at least 101
 26. Counting numbers: 26
-27. x to the power 5: 26
-28. Cube numbers: 24
-29. Running totals of 1 + 2 + 3 + 4: 22
-30. Square numbers: 16
-31. x squared plus 1: 15
-32. x to the power 4: 10
+27. Cube numbers: 26
+28. x to the power 5: 26
+29. Running totals of 1 + 2 + 3 + 4: 26
+30. x squared plus 1: 16
+31. Square numbers: 13
+32. x to the power 4: 9
 
 The picture [ten-patterns.png](ten-patterns.png) shows ten of these runs.
 
 ## What separates the top from the bottom?
 
-- The top sequences never step back. The last digits of x squared minus x plus 1 repeat as 1 3 7 3 1 and those five doors add up to 3 rooms right and 1 room up. The walk had zero steps back in 3600 numbers.
-- The bottom eight sequences are closed loops. Each has last digits that repeat in a short cycle whose doors cancel out. The picture stops growing within the first 13 numbers (59 for the Fibonacci numbers) and every later number only raises towers.
-- The digits of pi and e and the golden ratio and the square root of 2 land within a few hundred points of random digits.
+- The top sequence reaches the highest possible score. The last digits of x cubed plus x repeat as 2 0 0 8 0. Every one of those doors passes through a bow tie so every step adds 2 rooms and one cycle moves the walk 6 rows up with no step back.
+- Every factorial from 120 onward ends in 0 so the walk goes straight up through one bow tie after another.
+- The bottom eight sequences are closed loops. Each has last digits that repeat in a short cycle whose doors cancel out. The picture stops growing within the first 14 numbers (60 for the Fibonacci numbers) and every later number only raises towers.
+- The digits of pi and e and the golden ratio and the square root of 2 land close to random digits.
 
 ## Do the last digits of every polynomial repeat?
 
@@ -18699,32 +18947,33 @@ Yes for every polynomial with whole number coefficients. Adding 10 to x does not
 
 On the ten sided rooms a polynomial walk therefore has one of two fates. When the doors of one cycle cancel the picture freezes into a small loop. When the doors do not cancel the walk shifts by the same step after every cycle and marches in a straight band.
 
-- **Square numbers.** The last digits are 1 4 9 6 5 6 9 4 1 0. The walk goes out two rooms and returns and then goes out three rooms the other way and returns. The picture is 6 large rooms and 4 squares. Two end rooms get one visit in each lap and the other four rooms get two visits.
-- **2 times x squared minus 1.** The last digits are 1 7 7 1 9. The walk steps to a side room and returns and steps to the opposite side room and returns and then moves one room up and left. The picture is a ladder. Each room on the middle line gets 3 visits and each cycle adds 6 rooms.
-- **Factorials.** Every factorial from 120 onward ends in 0 so the walk goes straight up.
+- **Square numbers.** The last digits are 1 4 9 6 5 6 9 4 1 0. The walk goes out two rooms and returns and then goes out three rooms the other way and returns. The picture is 6 ten sided rooms and 1 bow tie. Two end rooms get one visit in each lap and the other four rooms get two visits.
+- **x squared minus x plus 1.** The last digits are 1 3 7 3 1. The walk steps up and right and then right and then straight back left and then right again and then up and right. One cycle moves the walk 2 rooms right and 2 rows up and two of every five numbers are spent on a step back. That is why this formula scores 5042 and not near the top.
+- **2 times x squared minus 1.** The last digits are 1 7 7 1 9. One cycle moves the walk one and a half rooms left and 3 rows up with no step back.
+- **Counting numbers and cube numbers and x to the power 5.** Each cycle uses every door once. A regular ten sided room looks the same after a half turn so each door is cancelled by the opposite door and the walk closes a ring of 10 ten sided rooms and 6 bow ties.
 
 A formula with a fraction can have a longer cycle: the running totals of 1 + 2 + 3 + 4 repeat every 20 values.
 
 ## Why do whole primes climb on ten sided rooms?
 
-Every prime after 5 ends in 1 or 3 or 7 or 9 so only four doors are used. Door 1 and door 7 are opposite and cancel. Door 9 pushes up and left and door 3 pushes right. The net push is one room upward for about every four primes.
+Every prime after 5 ends in 1 or 3 or 7 or 9 so only four doors are used. Door 3 leads one room right and door 7 leads one room left so those two cancel. Door 1 and door 9 both lead one row up. So the net push is one row upward for about every two primes.
 
 - Among the first 3600 primes 892 end in 1 and 910 end in 3 and 903 end in 7 and 893 end in 9.
-- The walk ended 882 rooms above the start which is 0.245 rooms for each prime.
-- The walk ended 7 rooms right of the start and stayed between 9 rooms left and 15 rooms right.
-- A prime ending in 1 sits next to a prime ending in 7 at 563 places. Each such pair sends the walk out and straight back which accounts for about half of the 1204 steps back.
+- The walk ended 1783 rows above the start which is 0.495 rows for each prime.
+- The walk ended 7.5 rooms right of the start and stayed between 8 rooms left and 11.5 rooms right.
+- The walk stepped back into an old room 558 times. In 546 places a prime that ends in 3 sits next to a prime that ends in 7 and each such pair sends the walk one room sideways and straight back.
 
 ## What do the digits of the golden ratio do?
 
-The first 3481 digits make a wandering cloud that drifted up and right. The walk ended 75 rooms right and 95 rooms up which is 121 rooms from the start. The cloud measures about 153 rooms along the diagonal from lower left to upper right and about 52 rooms across.
+The first 3481 digits make a wandering cloud that drifted up and to the right. The walk ended 43 rooms right and 134 rows up. The cloud measures 72 rooms wide and 171 rows tall and holds 1682 different ten sided rooms.
 
-- The room favors that diagonal because two doors point up and right and two doors point down and left. In 2000 walks with random digits the average cloud measured about 91 rooms along that diagonal and about 73 across.
-- The digit 6 showed up 309 times and the digit 1 showed up 376 times where an even spread gives about 348. That left 734 steps up and right against 674 steps down and left.
-- 6.7% of the 2000 random walks ended farther from the start. So the drift is within what chance produces and the page does not claim a property of the golden ratio.
+- In 2000 walks with random digits the average cloud measured about 65 rooms wide and 102 rows tall.
+- The digit 6 showed up 309 times and the digit 5 showed up 330 times where an even spread gives about 348. Both of those digits push downward so the shortage left the walk drifting up.
+- 5.8% of the 2000 random walks ended farther from the start. So the drift is within what chance produces and the page does not claim a property of the golden ratio.
 
 ## What happens with counting numbers on the Einstein hat tile?
 
-The walk places 44 hats and then falls into a closed circuit. The hat runs read the counting numbers from 10 upward.
+The walk places 44 hats and then falls into a closed circuit. The hat runs read the counting numbers from 10 upward. The hat results do not depend on the ten sided rooms.
 
 - The last new hat was placed at the 57th number. No hat was placed after that in 3249 numbers.
 - The walk then repeats the same lap every 28 numbers. One lap visits 17 hats once and 4 hats twice and spends 3 numbers on doors where no hat fits.
@@ -18751,7 +19000,7 @@ A ranking of number walks does not feed or house a person. The tie is that the w
 - No other person has rerun the programs.
 - The longest walk is a lower bound wherever the page says at least. Neighbors in the middle of the ranking could swap places with a longer search.
 - The ranking used 3600 numbers and a different count could reorder the middle of the list.
-- The chatbot traced the square numbers and the ladder by hand from the door directions and checked the counts against the author's screenshots.
+- The chatbot traced the short cycles with a program that uses only the door directions and compared the traces with runs of the full program.
 
 
 ---
@@ -210510,24 +210759,27 @@ Most viewed pages
 - 1-research-click-here-first/prime-mazes/champion-primes.png (79328 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/champion-primes.png
 - 1-research-click-here-first/prime-mazes/counting-on-large-squares.png (105992 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/counting-on-large-squares.png
 - 1-research-click-here-first/prime-mazes/counting-on-small-squares.png (250863 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/counting-on-small-squares.png
-- 1-research-click-here-first/prime-mazes/disappearing-squares.png (16691 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/disappearing-squares.png
+- 1-research-click-here-first/prime-mazes/disappearing-fill-in-rooms.png (103472 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/disappearing-fill-in-rooms.png
 - 1-research-click-here-first/prime-mazes/door-grids-zero-north.png (85674 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/door-grids-zero-north.png
 - 1-research-click-here-first/prime-mazes/door-grids.png (85860 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/door-grids.png
-- 1-research-click-here-first/prime-mazes/growing-rooms.png (141855 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/growing-rooms.png
+- 1-research-click-here-first/prime-mazes/fraction-digits.png (275633 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/fraction-digits.png
+- 1-research-click-here-first/prime-mazes/growing-rooms.png (132969 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/growing-rooms.png
 - 1-research-click-here-first/prime-mazes/hallway-walks.png (198200 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/hallway-walks.png
 - 1-research-click-here-first/prime-mazes/hexagon-animation.html (32240 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/hexagon-animation.html
 - 1-research-click-here-first/prime-mazes/large-hexagons-counting.png (469776 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/large-hexagons-counting.png
-- 1-research-click-here-first/prime-mazes/loops-of-prime-digits.png (7373 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/loops-of-prime-digits.png
+- 1-research-click-here-first/prime-mazes/loops-of-prime-digits.png (7538 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/loops-of-prime-digits.png
 - 1-research-click-here-first/prime-mazes/maze-animation.html (30474 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/maze-animation.html
 - 1-research-click-here-first/prime-mazes/neat-shapes.png (112525 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/neat-shapes.png
 - 1-research-click-here-first/prime-mazes/new-sequences.png (377408 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/new-sequences.png
-- 1-research-click-here-first/prime-mazes/open-squares.png (202739 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/open-squares.png
+- 1-research-click-here-first/prime-mazes/open-fill-in-rooms.png (236320 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/open-fill-in-rooms.png
 - 1-research-click-here-first/prime-mazes/pi-large-grids.png (274670 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/pi-large-grids.png
 - 1-research-click-here-first/prime-mazes/pi-small-grids.png (257498 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/pi-small-grids.png
-- 1-research-click-here-first/prime-mazes/shapes-animation.html (71062 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/shapes-animation.html
-- 1-research-click-here-first/prime-mazes/six-grids-pi.png (332711 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/six-grids-pi.png
+- 1-research-click-here-first/prime-mazes/running-total-digits.png (209244 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/running-total-digits.png
+- 1-research-click-here-first/prime-mazes/shapes-animation.html (82384 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/shapes-animation.html
+- 1-research-click-here-first/prime-mazes/six-grids-pi.png (338580 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/six-grids-pi.png
 - 1-research-click-here-first/prime-mazes/small-hexagons-counting.png (532681 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/small-hexagons-counting.png
-- 1-research-click-here-first/prime-mazes/ten-patterns.png (225586 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ten-patterns.png
+- 1-research-click-here-first/prime-mazes/ten-patterns.png (185530 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ten-patterns.png
+- 1-research-click-here-first/prime-mazes/ten-sided-bow-ties.png (170900 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ten-sided-bow-ties.png
 - 1-research-click-here-first/prime-mazes/visit-towers.png (112194 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/visit-towers.png
 - 1-research-click-here-first/prime-richness/checker.html (21845 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/checker.html
 - 1-research-click-here-first/prime-richness/lamp-diagram.svg (5623 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/lamp-diagram.svg
@@ -211013,26 +211265,26 @@ Most viewed pages
 - boring-things/research-program-files/prime-mazes-scripts/ranking_extra_results.json (203 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/ranking_extra_results.json
 - boring-things/research-program-files/prime-mazes-scripts/ranking_extra_results_zero_north.json (221 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/ranking_extra_results_zero_north.json
 - boring-things/research-program-files/prime-mazes-scripts/ranking_list.py (3864 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/ranking_list.py
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/compare6.py (2760 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/compare6.py
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/compare6.py (2814 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/compare6.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/counting_hex.py (2630 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/counting_hex.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/counting_ring.py (1271 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/counting_ring.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/counting_square.py (2404 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/counting_square.py
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_cousins.py (2003 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_cousins.py
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_cousins.py (1632 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_cousins.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_loop.py (1139 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_loop.py
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/five_digit_loop.py (1946 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/five_digit_loop.py
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fill_in_rules.py (2474 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fill_in_rules.py
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/five_digit_loop.py (2013 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/five_digit_loop.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/hat_collatz_runs.py (2124 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/hat_collatz_runs.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/hat_counting_trap.py (1766 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/hat_counting_trap.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/hex_compare.py (4917 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/hex_compare.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/hexagon_prime_race.py (743 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/hexagon_prime_race.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/pi_compare.py (1478 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/pi_compare.py
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/prime_digit_loops.py (3057 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/prime_digit_loops.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/prime_door_counts.py (1442 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/prime_door_counts.py
 - boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/random_compare.py (2199 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/random_compare.py
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores.py (2322 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores.py
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores_results.json (17268 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores_results.json
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_digit_walks.py (1850 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_digit_walks.py
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking.py (2120 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking.py
-- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking_results.json (6722 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking_results.json
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores.py (2361 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores.py
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores_results.json (17408 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores_results.json
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_digit_walks.py (3581 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_digit_walks.py
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking.py (2168 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking.py
+- boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking_results.json (6896 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking_results.json
 - boring-things/research-program-files/prime-mazes-scripts/three_part_score.py (5377 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/three_part_score.py
 - boring-things/research-program-files/prime-mazes-scripts/three_part_score_page.py (7254 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/three_part_score_page.py
 - boring-things/research-program-files/prime-mazes-scripts/three_part_score_results_zero_north.json (286054 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/three_part_score_results_zero_north.json

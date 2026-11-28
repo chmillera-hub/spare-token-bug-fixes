@@ -25,12 +25,18 @@ button.main{background:var(--btn);color:var(--btntext);border-color:var(--btn);m
 .small{font-size:14px;color:var(--muted);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;margin-top:6px;font-size:14px;font-variant-numeric:tabular-nums}
 .grid2 b{font-weight:600}
+#now{min-height:7.5em;line-height:1.5}
+#hatStats div,#gridStats div{min-height:3em;line-height:1.5}
+#hatStats b,#gridStats b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#walkNote{min-height:6.2em;line-height:1.5}
+#sThreeLine{min-height:3em}
 .check{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--text);margin-top:10px}
 .check input{width:18px;height:18px}
 .note{border-left:3px solid var(--line);padding-left:10px;color:var(--muted);font-size:14px}
 .hide{display:none}
 .rk{display:flex;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
 .rk:first-child{border-top:none}
+.rk img.big{width:132px;height:132px;flex:0 0 132px}
 .rk img{width:92px;height:92px;flex:0 0 92px;border-radius:6px;border:1px solid var(--line);background:var(--card)}
 .rk .pos{font-size:17px;font-weight:700;flex:0 0 2.1em;text-align:center}
 .rk .txt{min-width:0;flex:1;font-size:14px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
@@ -52,7 +58,7 @@ h2{font-size:16px;font-weight:600;margin:0 0 4px}
 <option value="pent">Five sided rooms (5 doors)</option>
 <option value="hex">Hexagons (6 doors)</option>
 <option value="oct">Eight sided rooms with small squares between them (8 doors and 4 doors)</option>
-<option value="ten" selected>Ten sided rooms with plain squares between them (10 doors and 6 doors)</option>
+<option value="ten" selected>Ten sided rooms with bow tie rooms between them (10 doors and 6 doors)</option>
 <option value="hat">Einstein hat tiles that grow from one tile (13 sides and 14 doors)</option>
 </select>
 <label for="mode" style="display:block;margin-top:10px">How the rooms appear</label>
@@ -61,7 +67,7 @@ h2{font-size:16px;font-weight:600;margin:0 0 4px}
 <p class="note" style="margin:10px 0 0">Pinch the picture with two fingers to zoom. Zoom now: <span id="zoomV">1</span> times.</p>
 <label class="check"><input type="checkbox" id="follow" checked> Keep the room where the walk stands in the middle while zoomed in</label>
 <p class="note" id="zoomNote" style="margin:4px 0 0">Drag the picture with one finger to look around while zoomed in. Tap the picture twice to return to the whole picture.</p></div>
-<div class="hide" id="skipBox"><label for="skipSmall" style="display:block;margin-top:10px">The squares between the large rooms</label><select id="skipSmall"><option value="vanish">Squares read no numbers and a square disappears when a large room picks a door into the square</option><option value="closed">Squares read no numbers and start with every door closed</option><option value="open">Squares read no numbers and start with every door open</option><option value="read">Squares read numbers like any other room</option></select></div>
+<div class="hide" id="skipBox"><label for="skipSmall" style="display:block;margin-top:10px">The fill in rooms between the large rooms (squares or bow ties)</label><select id="skipSmall"><option value="vanish">Fill in rooms read no numbers and a fill in room disappears when a large room picks a door into that room</option><option value="closed">Fill in rooms read no numbers and start with every door closed</option><option value="open">Fill in rooms read no numbers and start with every door open</option><option value="read">Fill in rooms read numbers like any other room</option></select></div>
 <div class="row">
 <button class="main" id="play">Play</button>
 <button id="step">One step</button>
@@ -123,9 +129,14 @@ h2{font-size:16px;font-weight:600;margin:0 0 4px}
 <option value="divisors">How many divisors each counting number has</option>
 <option value="totient">How many smaller numbers share no factor with each counting number</option>
 <option value="recaman">Recaman sequence (step back by n when possible and forward otherwise)</option>
+<option value="harmonic">Running totals of 1 + 1/2 + 1/3 + 1/4 read by their first digits</option>
+<option value="fractions">Digits of each fraction: 1/1 then 1/2 then 1/3 then 1/4 (each fraction read alone)</option>
 <option value="own">My own number or digits (type in the box that appears)</option>
 </select>
 
+<div id="harmBox" class="hide"><label for="harmDigits" style="display:block;margin-top:10px">How many digits to read at each step</label><select id="harmDigits"><option value="1">1 digit</option><option value="2">2 digits</option><option value="3" selected>3 digits</option><option value="4">4 digits</option><option value="5">5 digits</option><option value="6">6 digits</option><option value="7">7 digits</option><option value="8">8 digits</option></select>
+<div id="fracStartBox" class="hide"><label for="fracStart" style="display:block;margin-top:10px">Where the digits of each fraction start</label><select id="fracStart"><option value="sig">At the first digit that is not zero (1/20 reads 5 then 50 then 500)</option><option value="point">Right after the decimal point (1/20 reads 0 then 5 then 50)</option></select></div>
+<p class="note" id="digNote" style="margin:6px 0 0"></p></div>
 <div id="ownBox" class="hide">
 <label for="own">My own digits (the grid is sized to fit the digits)</label>
 <input type="text" id="own" inputmode="numeric" value="" placeholder="Paste or type a number here" autocomplete="off">
@@ -152,12 +163,21 @@ h2{font-size:16px;font-weight:600;margin:0 0 4px}
 <p><b>Growing from one room.</b> The second menu switches any shape from a fixed grid to a picture that grows. The picture starts with one room. Each number picks a door of the current room. If the space behind the door is empty a new room appears there and the walk steps into the new room. If an old room already sits behind the door the door opens and the walk steps into the old room. The walk reads the next number from whichever room the walk is standing in. The slider sets how many numbers are read.</p>
 <p><b>The score of a growing picture.</b> A growing picture is scored by the largest region plus the longest walk. The largest region is the largest group of rooms joined through open doors. The longest walk is the longest route through open doors that never visits a room twice and the picture draws that route as a red line. A room that was visited many times still counts as one room in both parts. A square that reads no numbers counts as a room of the region and does not count as a step of the walk. The words at least appear when the search for the longest walk ran out of time.</p>
 <p><b>Visit counts in the growing pictures.</b> A room in a growing picture can be visited many times because the walk often steps back into an old room. A menu sets how the visits are shown. The stacks setting draws one more outline for each visit so a room visited five times looks like five plates on top of each other. The landscape setting tilts the picture and draws each room as a tower whose height is the number of visits. A stack stops rising after 8 visits and a tower stops rising after 40 visits and a number on top then shows the true count where the room is large enough to hold a number. Pinching a growing picture with two fingers enlarges the picture up to 40 times. A check box keeps the room where the walk stands in the middle while the picture builds and dragging the picture with one finger moves the view. Two quick taps return to the whole picture.</p>
-<p><b>Squares that read no numbers.</b> The eight sided grid and the ten sided grid have squares between the large rooms. A third menu sets how the squares behave. With the first setting the numbers go only into the large rooms and every square starts with all doors closed so a square joins a region only when a large room opens a door into the square. On a fixed grid a square that reads no numbers is not a step of the longest walk. A walk passes from one large room straight to another large room when a square joins the two rooms and only the large rooms are counted. The highest possible score then counts every room once for the largest region and every large room once for the longest walk. In the growing pictures with the first setting a door that leads into a square places the square and the walk stays in the large room because a square reads no number. A further setting makes a square disappear when a large room picks a door into the square. A square that has disappeared has all doors open from then on so the large rooms around the square are joined through the empty space. In the growing pictures the disappearing setting behaves like the open setting because a square appears only when a door is picked into the square. With the open setting every square starts with all doors open which joins the whole fixed grid into one region before the first number is read and in the growing pictures the walk passes straight through a square into the large room on the far side. With the third setting a square reads a number like any other room.</p>
+<p><b>The ten sided rooms.</b> Each large room is a regular ten sided shape and every side holds exactly one door so the number of doors equals the number of sides. Regular ten sided shapes cannot cover a flat surface alone so the rooms sit in staggered rows and each gap between two rooms of a row is a room shaped like a bow tie with 6 sides and 6 doors. A ten sided room touches four other ten sided rooms through doors 1 and 4 and 6 and 9. Door 0 and door 5 lead into the bow tie above and the bow tie below. Doors 2 and 3 lead into the bow tie on the right and doors 7 and 8 lead into the bow tie on the left.</p>
+<p><b>Fill in rooms that read no numbers.</b> The eight sided grid has squares between the large rooms and the ten sided grid has bow tie rooms between the large rooms. Both kinds of fill in room follow the same rules and a third menu sets how the fill in rooms behave. With the first setting the numbers go only into the large rooms and a fill in room disappears when a large room picks a door into that room. A fill in room that has disappeared has all doors open from then on so the large rooms around the gap are joined through the empty space. With the closed setting every fill in room starts with all doors closed and joins a region only when a large room opens a door into that room. With the open setting every fill in room starts with all doors open. With the last setting a fill in room reads a number like any other room. On a fixed grid a fill in room that reads no numbers is not a step of the longest walk and the highest possible score counts only the large rooms for the walk. In the growing pictures a door that leads into a fill in room places that room and the walk passes straight through into the large room on the far side.</p>
 <p><b>The extra number sequences.</b> The menu of numbers also holds the terms of several sums that go on forever and the digits of several famous numbers. Some sequences such as the factorials grow past what the program can hold exactly. A term that large is replaced by the remainder after dividing by 10090080 because that remainder picks the same door in a room with any number of doors from 1 to 16. In a fixed grid the label inside a room then shows the remainder and not the full term.</p>
+<p><b>The running totals of 1 + 1/2 + 1/3 + 1/4.</b> This choice adds one more term at each step and reads the first digits of the running total as one whole number. With 3 digits the totals 1 and 1.5 and 1.8333 and 2.0833 become 100 and 150 and 183 and 208. A menu sets how many first digits are read. On a ten sided room the door is the last of the digits that are read so 3 digits means the third digit of each running total picks the door.</p>
+<p><b>The digits of each fraction.</b> This choice reads each fraction 1/1 and 1/2 and 1/3 and 1/4 alone without adding the fractions together. A menu sets how many digits are read and a second menu sets where the digits start. Starting at the first digit that is not zero reads 1/3 as 3 or 33 or 333 and 1/4 as 2 or 25 or 250 and 1/20 as 5 or 50 or 500. Starting right after the decimal point reads 1/20 as 0 or 5 or 50 so a fraction smaller than the digits can show reads as 0.</p>
 <p><b>The dashed outer walls.</b> A dashed wall on the outside of the grid marks an outside door. A room on the edge counts once for each side of the grid that the room touches (top or bottom or left or right). A dashed wall turns green with a green arrow when a player can enter there and walk through joined rooms to the opposite side of the grid and leave. Each green door is worth 1 door point.</p>
 <p><b>The colors.</b> Every region with two or more rooms is filled with one of six colors and the six largest regions each get a different color. A room joined to no other room stays white.</p>
 <p><b>The scores.</b> A region is a group of rooms joined by open doors. The longest walk is the most rooms a walker can visit without entering a room twice. The three part score is the largest region plus the longest walk plus the door points. The highest possible score is every room for the region plus every room for the walk plus every outside door. The grids hold different numbers of rooms so the percent is the fair number to compare between shapes.</p>
 <p class="note"><b>About this page:</b> One AI model (Claude) wrote this program on 27 November 2026 after the author of this repository asked for the door maze on other shapes of room and for one program that switches between the shapes. No flat grid can give every room ten neighbors so the ten sided grid mixes large rooms with ten doors and plain squares. Two of the four slanted sides of a large room hold two doors each which is how an eight sided outline gets ten doors. Both doors on such a side lead into the same square so a square has six doors. The outline of the hat tile is the published shape and the growing rule for the hats was proposed by the author. No other person has reviewed the program yet.</p>
+</div>
+<div class="card" id="walkCard">
+<h2>Finished growing walks</h2>
+<p class="small" id="walkRankNote">Finish a growing walk and the walk appears in this list with a small copy of the finished picture. The list is ordered by score which is the largest region plus the longest walk. Each entry has a button that removes that one entry.</p>
+<div id="walkList"></div>
+<div class="row"><button id="walkClear">Clear the list of walks</button></div>
 </div>
 <div class="card" id="rankCard">
 <h2>Ranking of the mazes tried so far</h2>
@@ -213,8 +233,15 @@ var EXTRA={
 };
 var EXC={};
 function extraNums(src,need){var c=EXC[src];if(!c||c.length<need){c=EXC[src]=EXTRA[src].gen(Math.max(need,400));}return c.slice(0,need);}
+// running totals of 1 + 1/2 + 1/3 and so on: each total is cut to its first X digits and the digits are read as one whole number
+function firstDigits(v,X){var e=Math.floor(Math.log10(v)+1e-12);return Math.floor(v*Math.pow(10,X-1-e)+1e-7);}
+function harmonicNums(need,X){var out=[],h=0;for(var n=1;n<=need;n++){h+=1/n;out.push(firstDigits(h,X));}return out;}
+// the digits of each fraction 1/n read alone. "point" starts right after the decimal point and "sig" starts at the first digit that is not zero. Whole number arithmetic keeps every digit exact
+function fractionNums(need,X,start){var out=[],P=Math.pow(10,X);for(var n=1;n<=need;n++){if(start==="point")out.push(Math.floor(P/n)%P);else{var k=1;while(k<n)k*=10;out.push(Math.floor(k*P/10/n));}}return out;}
 function numbersFor(src,need,ownText){
   var out=[],i;
+  if(src==="harmonic")return harmonicNums(need,Number(el("harmDigits").value));
+  if(src==="fractions")return fractionNums(need,Number(el("harmDigits").value),el("fracStart").value);
   if(EXTRA[src])return extraNums(src,need);
   if(src==="primedigits"){var s="";for(i=0;s.length<need;i++)s+=PR[i];return s.slice(0,need).split("").map(Number);}
   if(src==="wholeprime")return PR.slice(0,need);
@@ -227,9 +254,9 @@ function numbersFor(src,need,ownText){
 }
 
 // ---------- the six grids: each grid is a list of rooms and each room is a polygon ----------
-var GRIDNAME={tri:"triangle",sq:"square",pent:"five sided",hex:"hexagon",oct:"eight sided and square",ten:"ten sided and square"};
+var GRIDNAME={tri:"triangle",sq:"square",pent:"five sided",hex:"hexagon",oct:"eight sided and square",ten:"ten sided and bow tie"};
 function innerSize(kind,k){return kind==="pent"?Math.max(1,Math.round(k/1.4142)):kind==="oct"?Math.max(2,Math.round(k/1.4142)):kind==="ten"?Math.max(2,Math.round(k/1.4142)):k;}
-function roomCount(kind,k){var m=innerSize(kind,k);return kind==="pent"?2*m*(m+1):kind==="oct"?m*m+(m-1)*(m-1):kind==="ten"?m*m+(m-1)*(m-1):k*k;}
+function roomCount(kind,k){var m=innerSize(kind,k);return kind==="pent"?2*m*(m+1):kind==="oct"?m*m+(m-1)*(m-1):kind==="ten"?m*m+m*(m-1):k*k;}
 function polygons(kind,k){
   var P=[],m=innerSize(kind,k),r,c,a,b,i,j;
   if(kind==="sq"){for(r=0;r<k;r++)for(c=0;c<k;c++)P.push({p:[[c,r],[c+1,r],[c+1,r+1],[c,r+1]],band:r});}
@@ -247,7 +274,16 @@ function polygons(kind,k){
       if(b<m)for(a=0;a<=m;a++)P.push({p:[[2*a,2*b]].concat(left(a,b),[[2*a,2*b+2]],right(a-1,b).slice().reverse()),band:2*b+1});
     }
   }
-  else{ // eight sided rooms with squares or ten sided rooms with split squares
+  else if(kind==="ten"){ // regular ten sided rooms in staggered rows with a bow tie room (6 sides) in each gap between two rooms of a row
+    var R10=1/Math.cos(Math.PI/10),w10=4*Math.cos(0.3*Math.PI),h10=2*Math.sin(0.3*Math.PI);
+    var vtx=function(cx,cy,deg){var f=deg*Math.PI/180;return [cx+R10*Math.cos(f),cy-R10*Math.sin(f)];};
+    for(j=0;j<m;j++){
+      for(i=0;i<m;i++){var cx10=(i+(j%2)/2)*w10,cy10=j*h10,pp=[];for(a=0;a<10;a++)pp.push(vtx(cx10,cy10,36*a));P.push({p:pp,band:j});
+        if(i<m-1){var bx=cx10+w10;P.push({p:[vtx(cx10,cy10,36),vtx(cx10,cy10,0),vtx(cx10,cy10,-36),vtx(bx,cy10,216),vtx(bx,cy10,180),vtx(bx,cy10,144)],band:j});}
+      }
+    }
+  }
+  else{ // eight sided rooms with squares
     var L=1+Math.SQRT2,s=Math.SQRT2/2,ten=kind==="ten";
     for(j=0;j<m;j++){
       for(i=0;i<m;i++){
@@ -389,6 +425,8 @@ function stepHat(Wd){
 function hatNumbers(src,need,ownText){
   var out=[],i,d;
   function pairs(digits){var o=[];for(var q=0;q+1<digits.length&&o.length<need;q+=2)o.push(digits[q]*10+digits[q+1]);return o;}
+  if(src==="harmonic")return harmonicNums(need,Number(el("harmDigits").value));
+  if(src==="fractions")return fractionNums(need,Number(el("harmDigits").value),el("fracStart").value);
   if(EXTRA[src])return EXTRA[src].digits?pairs(extraNums(src,2*need)):extraNums(src,need);
   if(src==="wholeprime"){for(i=0;out.length<need;i++)if(PR[i]>=10)out.push(PR[i]);return out;}
   if(src==="counting"){for(i=10;out.length<need;i++)out.push(i);return out;}
@@ -413,7 +451,7 @@ function drawHat(){
   var pal=[css("--r1"),css("--r2"),css("--r5"),css("--r3"),css("--r4"),css("--r0")],dark=css("--now");
   Wd.tiles.forEach(function(t){g.beginPath();t.p.forEach(function(p,q){if(q===0)g.moveTo(X(p),Y(p));else g.lineTo(X(p),Y(p));});g.closePath();g.fillStyle=t.mirror?dark:pal[t.col%6];g.globalAlpha=t.mirror?0.85:1;g.fill();g.globalAlpha=1;});
   var cur=Wd.tiles[Wd.cur];if(!Wd.done){g.beginPath();cur.p.forEach(function(p,q){if(q===0)g.moveTo(X(p),Y(p));else g.lineTo(X(p),Y(p));});g.closePath();g.fillStyle=css("--walk");g.globalAlpha=0.45;g.fill();g.globalAlpha=1;}
-  var lw=(sc*Z>=20?3:(sc*Z>=9?2:1.2))/Z;g.strokeStyle=css("--wall");g.lineWidth=lw;g.lineCap="round";g.beginPath();
+  var lw=(sc*Z>=20?3:(sc*Z>=9?2:1.2))/Z;if(THUMB&&sc<9)lw*=2.4;g.strokeStyle=css("--wall");g.lineWidth=lw;g.lineCap="round";g.beginPath();
   var drawn={};Wd.tiles.forEach(function(t){t.e.forEach(function(ed){if(drawn[ed.key]||Wd.open[ed.key])return;drawn[ed.key]=1;g.moveTo(X(ed.pa),Y(ed.pa));g.lineTo(X(ed.pb),Y(ed.pb));});});
   g.stroke();
   if(el("showWalk").checked){ // a thin line through each open door from tile center to tile center
@@ -422,6 +460,7 @@ function drawHat(){
     g.stroke();g.globalAlpha=1;
   }
   if(el("showDigits").checked&&sc*Z>=16){g.fillStyle=css("--text");g.textAlign="center";g.textBaseline="middle";g.font="600 "+Math.min(26/Z,sc*1.1)+"px system-ui,sans-serif";Wd.tiles.forEach(function(t){g.fillText(String(t.idx+1),X(t.c),Y(t.c));});}
+  if(Wd.grid==="ten"&&sc*Z>=7)Wd.tiles.forEach(function(t){if(t.e.length>=Wd.bigDoors)doorTicks(g,t.p,X,Y,Math.max(2.5/Z,sc*0.16),css("--wall"),lw);});
   if(S.walk&&S.walk.path&&S.walk.path.length>1&&el("showWalk").checked){g.strokeStyle="#d03030";g.lineWidth=Math.max(1.5/Z,lw*1.5);g.lineJoin="round";g.beginPath();S.walk.path.forEach(function(ix,q){var c=Wd.tiles[ix].c;if(q===0)g.moveTo(X(c),Y(c));else g.lineTo(X(c),Y(c));});g.stroke();}
   var st=Wd.tiles[0];g.strokeStyle=css("--open");g.lineWidth=lw*1.6;g.beginPath();g.arc(X(st.c),Y(st.c),Math.max(4/Z,sc*0.9),0,2*Math.PI);g.stroke();g.restore();
 }
@@ -453,6 +492,15 @@ function applyZoom(z){VIEW.z=Math.max(1,Math.min(40,z));if(VIEW.z<=1.02){VIEW.z=
     cv.addEventListener("touchmove",function(e){if(e.touches.length>1&&grows())e.preventDefault();},{passive:false});
     cv.addEventListener("wheel",function(e){if(!e.ctrlKey||!grows())return;e.preventDefault();applyZoom(VIEW.z*Math.exp(-e.deltaY*0.01));},{passive:false});});
 })();
+// A room with ten doors has an eight sided outline: two slanted sides hold two doors each. A short mark across the wall shows where one door ends and the next door begins
+function doorTicks(g,pts,PX,PY,len,col,w){
+  g.strokeStyle=col;g.lineWidth=w;g.beginPath();var m=pts.length;
+  for(var i=0;i<m;i++){var a=pts[(i+m-1)%m],b=pts[i],c=pts[(i+1)%m],ux=b[0]-a[0],uy=b[1]-a[1],vx=c[0]-b[0],vy=c[1]-b[1];
+    if(Math.abs(ux*vy-uy*vx)>1e-6*(Math.abs(ux)+Math.abs(uy)+1))continue;
+    var x1=PX(a),y1=PY(a),x2=PX(c),y2=PY(c),dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy)||1,nx=-dy/L*len,ny=dx/L*len,bx=PX(b),by=PY(b);
+    g.moveTo(bx-nx,by-ny);g.lineTo(bx+nx,by+ny);}
+  g.stroke();
+}
 function drawTowers(view){
   var cv=el("cv"),g=cv.getContext("2d"),W=cv.width,Wd=S.M,pad=30,x0=1e9,x1=-1e9,y0=1e9,y1=-1e9,maxV=1;
   Wd.tiles.forEach(function(t){if(t.visits>maxV)maxV=t.visits;t.p.forEach(function(p){if(p[0]<x0)x0=p[0];if(p[0]>x1)x1=p[0];if(p[1]<y0)y0=p[1];if(p[1]>y1)y1=p[1];});});
@@ -467,6 +515,7 @@ function drawTowers(view){
   var order=Wd.tiles.slice().sort(function(a,b){return a.c[1]-b.c[1]||a.c[0]-b.c[0];}),lw=(sc*ts*Z>=24?1.4:(sc*ts*Z>=8?0.8:0.4))/Z;
   g.lineJoin="round";g.textAlign="center";g.textBaseline="middle";
   function path(t,dy){g.beginPath();t.p.forEach(function(p,q){if(q===0)g.moveTo(X(p),Y(p)-dy);else g.lineTo(X(p),Y(p)-dy);});g.closePath();}
+  var labels=[];
   order.forEach(function(t){
     var col=t.mirror?dark:pal[t.col%6],L=Math.min(t.visits,cap),H=L*hz,i;
     if(three){
@@ -474,15 +523,19 @@ function drawTowers(view){
       sides.sort(function(u,v){return u[2]-v[2];});
       sides.forEach(function(sd){g.beginPath();g.moveTo(X(sd[0]),Y(sd[0]));g.lineTo(X(sd[1]),Y(sd[1]));g.lineTo(X(sd[1]),Y(sd[1])-H);g.lineTo(X(sd[0]),Y(sd[0])-H);g.closePath();g.fillStyle=col;g.fill();g.fillStyle="rgba(0,0,0,0.32)";g.fill();if(lw*Z>=0.8){g.strokeStyle=wall;g.lineWidth=lw*0.5;g.stroke();}});
       path(t,H);g.fillStyle=col;g.fill();g.fillStyle="rgba(255,255,255,"+Math.min(0.35,L/cap*0.35)+")";g.fill();g.strokeStyle=wall;g.lineWidth=lw;g.stroke();
+      if(Wd.grid==="ten"&&sc*ts*Z>=16&&t.e.length>=Wd.bigDoors)doorTicks(g,t.p,X,function(p){return Y(p)-H;},Math.max(2.5/Z,sc*0.16),wall,lw);
     }else{
       for(i=0;i<L;i++){path(t,i*hz);g.fillStyle=col;g.fill();g.strokeStyle=wall;g.lineWidth=lw;g.stroke();}
+      if(Wd.grid==="ten"&&sc*ts*Z>=16&&t.e.length>=Wd.bigDoors)doorTicks(g,t.p,X,function(p){return Y(p)-(L-1)*hz;},Math.max(2.5/Z,sc*0.16),wall,lw);
       H=(L-1)*hz;
     }
     if(t.idx===Wd.cur&&!Wd.done){path(t,H);g.fillStyle=css("--walk");g.globalAlpha=0.5;g.fill();g.globalAlpha=1;}
     var fs=Math.min(22/Z,sc*ts*0.34);
-    if(fs*Z>=7&&(t.visits>cap||(t.visits>=2&&fs*Z>=11))){g.fillStyle=text;g.font="700 "+fs+"px system-ui,sans-serif";g.fillText(String(t.visits),X(t.c),Y(t.c)-H);}
+    if(fs*Z>=7&&(t.visits>cap||(t.visits>=2&&fs*Z>=11)))labels.push([String(t.visits),X(t.c),Y(t.c)-H,fs]);
   });
   if(S.walk&&S.walk.path&&S.walk.path.length>1&&el("showWalk").checked){g.strokeStyle="#d03030";g.lineWidth=Math.max(1.5/Z,lw*1.8);g.lineJoin="round";g.beginPath();S.walk.path.forEach(function(ix,q){var t=Wd.tiles[ix],hh=three?Math.min(t.visits,cap)*hz:(Math.min(t.visits,cap)-1)*hz;if(q===0)g.moveTo(X(t.c),Y(t.c)-hh);else g.lineTo(X(t.c),Y(t.c)-hh);});g.stroke();}
+  // the visit numbers are drawn last so the red line of the longest walk never covers a number
+  g.textAlign="center";g.textBaseline="middle";g.lineJoin="round";labels.forEach(function(q){g.font="700 "+q[3]+"px system-ui,sans-serif";g.strokeStyle=css("--card");g.lineWidth=q[3]*0.32;g.strokeText(q[0],q[1],q[2]);g.fillStyle=text;g.fillText(q[0],q[1],q[2]);});
   var st=Wd.tiles[0];g.strokeStyle=css("--open");g.lineWidth=Math.max(1.5/Z,lw*1.6);g.beginPath();g.ellipse(X(st.c),Y(st.c),Math.max(4/Z,sc*ts*0.45),Math.max(4/Z,sc*ts*0.45)*ky,0,0,2*Math.PI);g.stroke();g.restore();
   el("walkNote").textContent="The most visited room was visited "+maxV+" times."+(maxV>cap?" A stack stops rising after "+cap+" visits and a number on top shows the true count where the room is large enough to hold a number.":"");
 }
@@ -587,6 +640,7 @@ function setup(){
   var kind=el("grid").value,src=el("src").value,k=Number(el("size").value),nums;
   if(kind==="hat")el("mode").value="grow";
   el("skipBox").className=kind==="oct"||kind==="ten"?"":"hide";
+  if(src==="harmonic"||src==="fractions"){el("digNote").textContent="The first numbers read are "+numbersFor(src,8,"").join(" then ")+".";}
   var grow=el("mode").value==="grow";el("viewBox").className=grow?"":"hide";
   el("gridStats").className=grow?"grid2 hide":"grid2";el("sThreeLine").className=grow?"stat hide":"stat";el("hatStats").className=grow?"grid2":"grid2 hide";
   el("sizeWord").textContent=grow?"Amount of numbers":"Grid size";el("roomsWord").textContent=grow?"numbers read":"rooms";
@@ -594,7 +648,7 @@ function setup(){
   if(grow){
     if(kind==="hat"){nums=hatNumbers(src,k*k,el("own").value);if(nums.length<1)nums=[31,41,59,26,53,58,97,93];S.M=newHatWorld(nums);}
     else{nums=numbersFor(src,src==="own"?0:k*k,el("own").value);if(nums.length<1)nums=[1,2,3,4,5,6,7,8,9];S.M=newGrowWorld(kind,nums,skipOn(kind));}
-    S.walk=null;S.recorded=true;
+    S.walk=null;S.recorded=true;S.walkRecorded=false;
     el("sizeV").textContent=k;el("roomsV").textContent=nums.length;el("now").textContent="Press Play to read the first number.";el("walkNote").textContent="";el("ruleText").textContent="";
     hatScores();drawHat();return;
   }
@@ -615,7 +669,7 @@ function ruleText(kind){
   if(kind==="tri")return "A triangle room has 3 doors so the count goes around again at 3. A triangle that points down has a north door and a triangle that points up starts with the door on the upper right.";
   if(kind==="pent")return "A five sided room has 5 doors so the count goes around again at 5 which gives every door exactly two of the ten digits. The rooms sit in four different turns so the first door is whichever door of that room points most nearly north.";
   if(kind==="oct")return "An eight sided room has 8 doors and a small square room has 4 doors so the count goes around again at 8 in a large room and at 4 in a small room.";
-  return "A ten sided room has 10 doors so every digit from 0 to 9 opens a different door. A square between the large rooms has 6 doors because two of the four sides of the square hold two doors each. Both doors on such a side lead into the same large room.";
+  return "A ten sided room has 10 sides and 10 doors so every digit from 0 to 9 opens a different door. A bow tie room between two ten sided rooms has 6 sides and 6 doors.";
 }
 function scores(full){
   var M=S.M,info=regionInfo(M),n=M.T.n;
@@ -673,6 +727,7 @@ function draw(){
       var cx=X(cell.c),cy=Y(cell.c),ex=X(ed.m),ey=Y(ed.m),dx=ex-cx,dy=ey-cy,dl=Math.hypot(dx,dy)||1,ux=dx/dl,uy=dy/dl,q=Math.max(2.5,Math.min(unit*0.085,dl*0.2)),bx=cx+dx*0.78,by=cy+dy*0.78;
       g.beginPath();g.moveTo(bx+ux*q,by+uy*q);g.lineTo(bx-ux*q*0.6-uy*q*0.8,by-uy*q*0.6+ux*q*0.8);g.lineTo(bx-ux*q*0.6+uy*q*0.8,by-uy*q*0.6-ux*q*0.8);g.closePath();g.fill();}
   }
+  if(T.kind==="ten"&&unit>=14)for(i=0;i<n;i++)if(T.cells[i].e.length===10)doorTicks(g,T.cells[i].p,X,Y,Math.max(2.5,unit*0.07),css("--wall"),1.5);
   if(M.done&&S.walk&&el("showWalk").checked&&S.walk.path.length>1){
     g.strokeStyle=css("--walk");g.lineWidth=Math.max(2,unit*0.12);g.lineJoin="round";g.globalAlpha=0.8;g.beginPath();
     for(i=0;i<S.walk.path.length;i++){cell=T.cells[S.walk.path[i]];if(i===0)g.moveTo(X(cell.c),Y(cell.c));else g.lineTo(X(cell.c),Y(cell.c));}
@@ -697,6 +752,46 @@ function recordFinished(){
   if(RANK.length>60)RANK.length=60;
   lastAdded=key;saveRank();showRank();
 }
+
+// ---------- list of finished growing walks ----------
+var THUMB=false,WALKS=[],WALKKEY="multiGridGrowingWalks1",lastWalk=null;
+try{var savedW=JSON.parse(localStorage.getItem(WALKKEY)||"[]");if(Array.isArray(savedW))WALKS=savedW;}catch(e){WALKS=[];}
+function saveWalks(){try{localStorage.setItem(WALKKEY,JSON.stringify(WALKS));}catch(e){try{WALKS.forEach(function(w,i){if(i>=12)w.pic="";});localStorage.setItem(WALKKEY,JSON.stringify(WALKS));}catch(e2){}}}
+function recordWalk(){
+  var M=S.M;if(!M.done||S.walkRecorded||!S.walk)return;S.walkRecorded=true;
+  var kind=el("grid").value,src=el("src").value,k=Number(el("size").value),hd=el("harmDigits").value,fs=el("fracStart").value,skip=el("skipSmall").value,own=src==="own"?el("own").value.replace(/[^0-9]/g,""):"";
+  var label=el("src").options[el("src").selectedIndex].textContent.replace(/\s*\(.*\)\s*$/,"");
+  if(src==="harmonic")label+=" ("+hd+(hd==="1"?" digit":" digits")+")";
+  if(src==="fractions")label+=" ("+hd+(hd==="1"?" digit":" digits")+(fs==="sig"?" from the first digit that is not zero)":" from the decimal point)");
+  if(src==="own")label=own.length>44?own.slice(0,20)+" ... "+own.slice(-20):own;
+  var key=kind+"|"+(kind==="oct"||kind==="ten"?skip:"")+"|"+src+"|"+(src==="harmonic"||src==="fractions"?hd+fs:"")+"|"+(src==="own"?own:k)+(src==="random"?"|"+Date.now():"");
+  var keepV={z:VIEW.z,px:VIEW.px,py:VIEW.py};VIEW.z=1;VIEW.px=0;VIEW.py=0;THUMB=true;drawHat();THUMB=false;
+  var small=document.createElement("canvas");small.width=264;small.height=264;var sg=small.getContext("2d");sg.imageSmoothingQuality="high";sg.drawImage(el("cv"),0,0,264,264);
+  var pic="";try{pic=small.toDataURL("image/png");}catch(e){}
+  VIEW.z=keepV.z;VIEW.px=keepV.px;VIEW.py=keepV.py;drawHat();
+  var hs=hatSummary(M),mv=0;M.tiles.forEach(function(t){if(t.visits>mv)mv=t.visits;});
+  var entry={key:key,label:label,kind:kind,src:src,k:k,hd:hd,fs:fs,skip:skip,own:own.length<=600?own:"",view:el("view").value,score:S.walk.score,cut:!!S.walk.cut,rooms:hs.tiles,walk:S.walk.len,back:hs.back,read:hs.read,maxv:mv,pic:pic};
+  WALKS=WALKS.filter(function(e){return e.key!==key;});WALKS.push(entry);
+  WALKS.sort(function(a,b){return b.score-a.score;});if(WALKS.length>40)WALKS.length=40;
+  lastWalk=key;saveWalks();showWalks();
+}
+function shapeName(kind){return kind==="hat"?"Einstein hat tiles":GRIDNAME[kind]+" rooms";}
+function showWalks(){
+  var box=el("walkList");box.innerHTML="";el("walkClear").className=WALKS.length?"":"hide";
+  WALKS.forEach(function(e,i){
+    var row=document.createElement("div");row.className="rk"+(e.key===lastWalk?" new":"");
+    var pos=document.createElement("div");pos.className="pos";pos.textContent=(i+1)+".";row.appendChild(pos);
+    if(e.pic){var im=document.createElement("img");im.className="big";im.src=e.pic;im.alt="Small copy of the finished walk";row.appendChild(im);}
+    var t=document.createElement("div");t.className="txt";
+    var b=document.createElement("b");b.textContent="Score "+(e.cut?"at least ":"")+e.score;t.appendChild(b);
+    var d1=document.createElement("div");d1.textContent=e.label+" on "+shapeName(e.kind)+" with "+e.read+" numbers";t.appendChild(d1);
+    var d2=document.createElement("div");d2.textContent=e.rooms+" rooms placed + longest walk "+(e.cut?"at least ":"")+e.walk;t.appendChild(d2);
+    var d3=document.createElement("div");d3.textContent=e.back+" steps back into an old room and at most "+e.maxv+" visits to one room";t.appendChild(d3);
+    if(e.src!=="random"&&(e.src!=="own"||e.own)){var again=document.createElement("button");again.textContent="Show this walk again";again.onclick=function(){el("grid").value=e.kind;el("mode").value="grow";el("src").value=e.src;el("harmDigits").value=e.hd;el("fracStart").value=e.fs;el("skipSmall").value=e.skip;el("size").value=e.k;if(e.src==="own")el("own").value=e.own;if(e.view)el("view").value=e.view;syncBoxes();setup();finishAll();window.scrollTo({top:0,behavior:"smooth"});};t.appendChild(again);}
+    var del=document.createElement("button");del.textContent="Remove this walk";del.style.marginLeft="6px";del.onclick=function(){WALKS=WALKS.filter(function(x){return x.key!==e.key;});saveWalks();showWalks();};t.appendChild(del);
+    row.appendChild(t);box.appendChild(row);
+  });
+}
 function showRank(){
   var box=el("rankList");box.innerHTML="";el("rankClear").className=RANK.length?"":"hide";
   RANK.forEach(function(e,i){
@@ -708,6 +803,7 @@ function showRank(){
     var d1=document.createElement("div");d1.textContent=e.label+" on "+e.n+" "+GRIDNAME[e.kind]+" rooms";t.appendChild(d1);
     var d2=document.createElement("div");d2.textContent="Largest region "+e.big+" + longest walk "+e.walk+" + door points "+e.door;t.appendChild(d2);
     if(e.digits){var again=document.createElement("button");again.textContent="Show this maze again";again.onclick=function(){el("grid").value=e.kind;el("src").value="own";el("own").value=e.digits;syncBoxes();setup();finishAll();window.scrollTo({top:0,behavior:"smooth"});};t.appendChild(again);}
+    var del=document.createElement("button");del.textContent="Remove this maze";del.style.marginLeft="6px";del.onclick=function(){RANK=RANK.filter(function(x){return x.key!==e.key;});saveRank();showRank();};t.appendChild(del);
     row.appendChild(t);box.appendChild(row);
   });
 }
@@ -715,13 +811,13 @@ function stop(){if(S.timer){clearInterval(S.timer);S.timer=null;}el("play").text
 function describe(r){var T=S.M.T,m=T.cells[r.room].e.length;return "Room "+(r.room+1)+": "+r.num+" opens door "+r.door+" of the "+m+" doors"+(r.ok?"":" (outside the grid)");}
 function afterSteps(last){
   var M=S.M,end=M.done;if(end)stop();
-  if(M.kind==="hat"||M.kind==="grow"){hatScores();drawHat();if(last)el("now").textContent=M.kind==="hat"?describeHat(last):describeGrow(last);if(end){var hs=hatSummary(M),gw=S.walk;el("now").textContent="Finished: "+hs.tiles+" rooms were placed from "+hs.read+" numbers. The score is "+(gw&&gw.cut?"at least ":"")+(gw?gw.score:0)+" which is a largest region of "+(gw?gw.big:0)+" rooms plus a longest walk of "+(gw&&gw.cut?"at least ":"")+(gw?gw.len:0)+" rooms.";}return;}
+  if(M.kind==="hat"||M.kind==="grow"){hatScores();drawHat();if(last)el("now").textContent=M.kind==="hat"?describeHat(last):describeGrow(last);if(end){var hs=hatSummary(M),gw=S.walk;el("now").textContent="Finished: "+hs.tiles+" rooms were placed from "+hs.read+" numbers. The score is "+(gw&&gw.cut?"at least ":"")+(gw?gw.score:0)+" which is a largest region of "+(gw?gw.big:0)+" rooms plus a longest walk of "+(gw&&gw.cut?"at least ":"")+(gw?gw.len:0)+" rooms.";recordWalk();}return;}
   scores(end);draw();
   if(last)el("now").textContent=describe(last);
   if(end){recordFinished();var w=S.walk;el("now").textContent="Finished: the grid has "+M.regions+" regions and the longest walk visits "+(w&&w.cut?"at least ":"")+(w?w.len:0)+" rooms.";}
 }
 function stepAny(M){return M.kind==="hat"?stepHat(M):M.kind==="grow"?stepGrow(M):stepMaze(M);}
-function describeGrow(r){var b="Number "+r.num+" picks door "+r.door+" of the "+r.of+" doors of room "+(r.from+1)+": ";if(r.stay)return b+(r.kind==="new"?"a new square is placed behind the door and the walk stays in room "+(r.from+1):r.kind==="old tile"?"the door opens into an old square and the walk stays in room "+(r.from+1):"the door into the square was already open so the walk stays in room "+(r.from+1));if(r.through)b+="the walk passes through the open square and ";return b+(r.kind==="new"?"a new room is placed":r.kind==="old tile"?"the door opens into old room "+(r.to+1):"the door was already open so the walk steps into room "+(r.to+1));}
+function describeGrow(r){var b="Number "+r.num+" picks door "+r.door+" of the "+r.of+" doors of room "+(r.from+1)+": ";if(r.stay)return b+(r.kind==="new"?"a new fill in room is placed behind the door and the walk stays in room "+(r.from+1):r.kind==="old tile"?"the door opens into an old fill in room and the walk stays in room "+(r.from+1):"the door into the fill in room was already open so the walk stays in room "+(r.from+1));if(r.through)b+="the walk passes through the open fill in room and ";return b+(r.kind==="new"?"a new room is placed":r.kind==="old tile"?"the door opens into old room "+(r.to+1):"the door was already open so the walk steps into room "+(r.to+1));}
 function finishAll(){stop();if(S.M.done)setup();var last=null;while(!S.M.done)last=stepAny(S.M);afterSteps(last);}
 function play(){
   if(S.timer){stop();return;}
@@ -734,8 +830,8 @@ el("play").onclick=play;
 el("step").onclick=function(){stop();if(S.M.done)setup();afterSteps(stepAny(S.M));};
 el("finish").onclick=finishAll;
 el("reset").onclick=setup;
-function syncBoxes(){var v=el("src").value;el("ownBox").className=v==="own"?"":"hide";el("sizeBox").className=v==="own"?"hide":"";}
-el("grid").onchange=setup;el("skipSmall").onchange=setup;el("view").onchange=draw;el("follow").onchange=draw;el("mode").onchange=function(){if(el("grid").value==="hat"&&el("mode").value==="fill")el("grid").value="hex";setup();};
+function syncBoxes(){var v=el("src").value;el("harmBox").className=v==="harmonic"||v==="fractions"?"":"hide";el("fracStartBox").className=v==="fractions"?"":"hide";el("ownBox").className=v==="own"?"":"hide";el("sizeBox").className=v==="own"?"hide":"";}
+el("grid").onchange=setup;el("skipSmall").onchange=setup;el("harmDigits").onchange=setup;el("fracStart").onchange=setup;el("view").onchange=draw;el("follow").onchange=draw;el("mode").onchange=function(){if(el("grid").value==="hat"&&el("mode").value==="fill")el("grid").value="hex";setup();};
 el("src").onchange=function(){syncBoxes();setup();};
 el("own").oninput=setup;el("ownClear").onclick=function(){el("own").value="";setup();el("own").focus();};
 el("size").oninput=function(){setup();};
@@ -744,6 +840,7 @@ el("showDigits").onchange=draw;el("showWalk").onchange=draw;el("showOpen").oncha
 el("speedV").textContent=SPEEDS[Number(el("speed").value)];
 if(window.matchMedia)window.matchMedia("(prefers-color-scheme:dark)").addEventListener("change",draw);
 el("rankClear").onclick=function(){RANK=[];lastAdded=null;saveRank();showRank();};
+el("walkClear").onclick=function(){WALKS=[];lastWalk=null;saveWalks();showWalks();};showWalks();
 syncBoxes();setup();showRank();
 </script>
 </body>

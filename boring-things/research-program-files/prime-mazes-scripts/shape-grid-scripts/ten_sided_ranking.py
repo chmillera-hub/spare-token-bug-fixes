@@ -6,7 +6,7 @@ async def main():
         b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
         pg=await b.new_page(viewport={'width':390,'height':844})
         await pg.goto('file://'+os.path.abspath('shapes-animation.html'))
-        srcs=await pg.evaluate('()=>Array.from(el("src").options).map(o=>[o.value,o.textContent]).filter(o=>o[0]!=="own")')
+        srcs=await pg.evaluate('()=>Array.from(el("src").options).map(o=>[o.value,o.textContent]).filter(o=>o[0]!=="own"&&o[0]!=="harmonic"&&o[0]!=="fractions")')
         rows=[]
         for v,label in srcs:
             reps=5 if v=='random' else 1
@@ -15,7 +15,7 @@ async def main():
                 r=await pg.evaluate('''v=>{var N=3600,nums=numbersFor(v,N,""),Wd=newGrowWorld("ten",nums,"vanish"),lastNew=0,ret=0,L=2.414213562;
                   for(var i=1;i<=N;i++){var t=Wd.tiles.length;stepGrow(Wd);if(Wd.tiles.length>t)lastNew=i;if(Wd.cur===0)ret++;}
                   var g=growScore(Wd),big=0,mv=0,x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;Wd.tiles.forEach(function(t){if(t.e.length>=Wd.bigDoors)big++;if(t.visits>mv)mv=t.visits;if(t.c[0]<x0)x0=t.c[0];if(t.c[0]>x1)x1=t.c[0];if(t.c[1]<y0)y0=t.c[1];if(t.c[1]>y1)y1=t.c[1];});
-                  return {score:g.score,region:g.big,walk:g.len,cut:g.cut,large:big,back:Wd.back,maxv:mv,w:Math.round((x1-x0)/L)+1,h:Math.round((y1-y0)/L)+1,lastNew:lastNew,ret:ret};}''',v)
+                  return {score:g.score,region:g.big,walk:g.len,cut:g.cut,large:big,back:Wd.back,maxv:mv,w:Math.round((x1-x0)/2.3511)+1,h:Math.round((y1-y0)/1.618)+1,lastNew:lastNew,ret:ret};}''',v)
                 acc.append(r)
             r=acc[0]
             if reps>1:

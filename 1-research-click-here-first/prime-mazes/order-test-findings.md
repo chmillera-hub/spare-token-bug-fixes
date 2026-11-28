@@ -2,49 +2,57 @@
 
 > **About this page:** One AI model (Claude) wrote this page on 27 November 2026. The author of this repository asked whether anything stood out in the door walk experiments and the chatbot named five tests the chatbot wanted to run. The author said to run the tests and upload the results. So the choice of tests on this page is the chatbot's choice and the experiments rest on rules the author set on the earlier pages in this folder. The numbers are measurements from the programs in the folder boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts. The facts about last digits and about primes are standard mathematics and the page claims no new result. No other person has reviewed the page yet.
 
+> **Correction on 28 November 2026:** An earlier version of this page used rooms that the page called ten sided although each room had an eight sided outline that carried ten doors. The author of this repository then set the rule that the number of doors must equal the number of sides. Every result for ten sided rooms on this page was rerun on regular ten sided rooms with bow tie shaped fill in rooms and the numbers below are the rerun numbers.
+
 ## The setup in brief
 
-A walk starts in one room. Each number picks a door. A new room appears when the space behind the door is empty and the walk steps into the old room when a room is already there. On ten sided rooms the door is the last digit of the number. The score is the number of rooms placed plus the longest walk that never enters a room twice. The page [ten-sided-ranking.md](ten-sided-ranking.md) has the full rules and a ranking of 32 sequences.
+A walk starts in one room. Each number picks a door. A new room appears when the space behind the door is empty and the walk steps into the old room when a room is already there. On ten sided rooms the door is the last digit of the number and every side of a room holds exactly one door. The score is the number of rooms placed plus the longest walk that never enters a room twice. The page [ten-sided-ranking.md](ten-sided-ranking.md) has the full rules and the door directions and a ranking of 32 sequences.
 
 ## Test 1: does the order of the numbers matter or only how often each door is picked?
 
 Each of the 32 sequences ran once in true order with 3600 numbers and then 10 times with the same numbers shuffled. Shuffling keeps how often each door is picked and destroys the order. A true score far from the shuffled scores means the order carries structure.
 
-A gauge for luck: one run of random digits scored 2222 while shuffled copies of the same digits averaged 2808 with a spread of 198. So a gap of about 3 spreads can happen by luck alone and the page treats only larger gaps as a finding.
+A gauge for luck: one run of random digits scored 3086 while shuffled copies of the same digits averaged 2886 with a spread of 218. So a gap of about one spread happens by luck alone. An earlier run of the same gauge showed a gap of about 3 spreads so the page treats only gaps well beyond 3 spreads as a finding.
 
 **Sequences where the true order scores far above the shuffled order on ten sided rooms**
 
-- Digits of the primes written in one row: 5447 against 3959 shuffled which is 14.5 spreads above. The cause is the first digit that stays the same for long stretches.
-- Running totals of the primes: 4401 against 2680 shuffled which is 8.0 spreads above.
-- Collatz step counts: 4441 against 2655 shuffled which is 7.4 spreads above. The cause is the runs of neighbors with equal step counts.
-- x squared minus x plus 1 and x squared plus x plus 41: about 9360 against about 7190 shuffled because the true order never steps back.
+- Collatz step counts: 4642 against 2669 shuffled which is 10.5 spreads above. The cause is the runs of neighbors with equal step counts.
+- Running totals of the primes: 4241 against 2746 shuffled which is 9.3 spreads above.
+- Digits of the primes written in one row: 5297 against 3916 shuffled which is 6.3 spreads above. The cause is the first digit that stays the same for long stretches.
+- x cubed plus x: 10802 against 9675 shuffled because the true order never steps back.
+- Doubling numbers: 9002 against 7137 shuffled.
 
-**Sequences where the order makes no measurable difference**
+**Sequences where the order makes little or no measurable difference**
 
-- Whole primes: 5943 against 6016 shuffled which is 0.2 spreads below. The ribbon of the primes on ten sided rooms comes from which last digits primes have and not from the order of the primes.
-- Divisor counts: 6296 against 6214 shuffled.
-- Digits of the golden ratio: 3089 against 3045 shuffled.
-- Digits of pi and e and the square root of 2 and the prime gaps and the partition numbers all sit within 2 spreads of their shuffled scores.
+- Digits of pi: 3003 against 2870 shuffled.
+- Digits of the golden ratio: 3326 against 3038 shuffled.
+- Digits of e and the square root of 2 and the prime gaps and the partition numbers all sit within 2 spreads of their shuffled scores.
+- Factorials: 10796 against 10798 shuffled because nearly every factorial picks door 0.
+
+**Sequences where the true order scores a little below the shuffled order**
+
+- Whole primes: 6718 against 6934 shuffled. The gap is only 3% of the score and is 5.6 spreads because the shuffled scores barely vary. A likely cause is that two primes in a row avoid sharing a last digit so a prime that ends in 3 is followed by a prime that ends in 7 more often than chance gives and that pair is a step followed by its exact reverse.
+- Divisor counts: 6362 against 6546 shuffled which is also about 3% lower.
 
 **Sequences where the true order scores far below the shuffled order**
 
-- Every closed loop: the counting numbers (26 against 2818 shuffled) and the square numbers (16 against 2952) and the Fibonacci numbers (97 against 2879) and five more. The same doors in shuffled order wander like random digits. So a freeze is caused by the order and not by which doors are used.
-- The Recaman sequence (806 against 2682) and the whole part of n times the natural logarithm of n (641 against 2664). Both keep walking back over old rooms because neighbors in these sequences have related last digits.
-- 2 times x squared minus 1 (5043 against 5991) because the ladder spends two of every five numbers on returns.
+- Every closed loop: the counting numbers (26 against 2754 shuffled) and the square numbers (13 against 2018) and the Fibonacci numbers (101 against 2590) and five more. The same doors in shuffled order wander like random digits. So a freeze is caused by the order and not by which doors are used.
+- The Recaman sequence (871 against 2777) and the whole part of n times the natural logarithm of n (595 against 2713). Both keep walking back over old rooms because neighbors in these sequences have related last digits.
+- x squared minus x plus 1 and x squared plus x plus 41 (5042 against about 7128) because the cycle of last digits holds a step right followed at once by a step left.
 
 ## Test 2: is the closed loop of the Fibonacci numbers on ten sided rooms luck?
 
 Partly. A cousin of the Fibonacci numbers starts from a different pair of numbers and follows the same adding rule. The last digits of a cousin depend only on the starting pair of last digits so there are 100 starting pairs. The pairs fall into 6 cycles.
 
-- The cycle of 60 last digits (the Fibonacci numbers and 59 other pairs) closes: one lap moves the walk 0 rooms right and 0 rooms down.
+- The cycle of 60 last digits (the Fibonacci numbers and 59 other pairs) closes: one lap moves the walk 0 rooms sideways and 0 rows up or down. One lap visits 39 ten sided rooms and with the bow ties the picture holds 65 rooms.
 - The cycle of 20 last digits (pairs such as 0 then 2) also closes.
-- The cycle of 12 last digits drifts 1 room up for each lap. This cycle holds the Lucas numbers 1 then 3 then 4 then 7 then 11.
-- The cycle of 4 last digits drifts 1 room down for each lap and the cycle of 3 drifts 1 room down and the pair 0 then 0 goes straight up.
+- The cycle of 12 last digits drifts 2 rows up for each lap. This cycle holds the Lucas numbers 1 then 3 then 4 then 7 then 11.
+- The cycle of 4 last digits drifts 2 rows down for each lap and the cycle of 3 drifts 2 rows down and the pair 0 then 0 goes straight up.
 - So 80 of the 100 starting pairs make a closed loop on ten sided rooms.
 
-The sideways part has a reason. The last digit of a Fibonacci number 30 places later is 10 minus the last digit now. Door d and door 10 minus d always cancel sideways on a ten sided room: door 1 goes up and right and door 9 goes up and left. So the sideways move is zero for every one of the six cycles.
+The sideways part has a reason. The last digit of a Fibonacci number 30 places later is 10 minus the last digit now. A regular ten sided room is its own mirror image left to right so door d and door 10 minus d are mirror images: door 1 goes up and right and door 9 goes up and left. So the sideways move is zero for every one of the six cycles.
 
-The up and down part has no such reason that the chatbot could find. The pairs of doors leave moves of 2 up or 1 up or 1 down or 2 down and for the cycle of 60 these happen to add to zero. For the cycle of 12 the same sum leaves 1 room.
+The up and down part has no such reason that the chatbot could find. Door d and door 10 minus d together leave 4 rows up for the digit 0 and 2 rows up for the digits 1 and 9 and nothing for 2 and 8 and nothing for 3 and 7 and 2 rows down for 4 and 6 and 4 rows down for the digit 5. For the cycle of 60 these happen to add to zero. For the cycle of 12 the same sum leaves 2 rows.
 
 On eight sided rooms none of the 8 cycles close. Every starting pair drifts.
 
@@ -64,15 +72,25 @@ The march is far straighter than random picks from the same doors would give. Ra
 
 Yes. The page [shape-grids-findings.md](shape-grids-findings.md) predicted a loop about 8 times wider for the digits of the primes with 5 digits because there are 8363 such primes against 1061 primes with 4 digits. This run read all 46534 digits of the primes below 100000.
 
-- Primes with 2 digits: the loop is 13 rooms wide and 9 rooms tall.
-- Primes with 3 digits: 73 rooms wide and 56 rooms tall.
-- Primes with 4 digits: 555 rooms wide and 389 rooms tall.
-- Primes with 5 digits: 4351 rooms wide and 2964 rooms tall.
-- The loop for 5 digits is 7.84 times as wide and 7.62 times as tall as the loop for 4 digits.
+- Primes with 2 digits: the loop is 9 rooms wide and 8 rows tall.
+- Primes with 3 digits: 55 rooms wide and 50 rows tall.
+- Primes with 4 digits: 423 rooms wide and 361 rows tall.
+- Primes with 5 digits: 3251 rooms wide and 2724 rows tall.
+- The loop for 5 digits is 7.69 times as wide and 7.55 times as tall as the loop for 4 digits.
 
-The drift for each prime with 5 digits matches the earlier prediction closely: 1.03 right and 1.25 up for first digit 1 (predicted 1.00 and 1.25) and 0.97 right and 0.75 down for first digit 4 (predicted 1.00 and 0.75) and 0.99 left and 1.28 up for first digit 9 (predicted 1.00 and 1.25).
+The drift for each prime with 5 digits matches the prediction closely. The prediction adds the door of the first digit plus zero for the middle digits plus half a row upward for the last digit.
 
-No loop closes. The end of the loop for 5 digits sits 436 rooms right and 1404 rooms above the start of that loop because more primes start with a low digit than with a high digit and because the last digit adds a steady upward push.
+- First digit 1: 0.52 rooms right and 1.50 rows up (predicted 0.50 and 1.50).
+- First digit 2: 1.00 rooms right and 0.54 rows up (predicted 1.00 and 0.50).
+- First digit 3: 1.03 rooms right and 0.48 rows up (predicted 1.00 and 0.50).
+- First digit 4: 0.47 rooms right and 0.53 rows down (predicted 0.50 and 0.50).
+- First digit 5: 0.01 rooms left and 1.50 rows down (predicted 0.00 and 1.50).
+- First digit 6: 0.49 rooms left and 0.51 rows down (predicted 0.50 and 0.50).
+- First digit 7: 1.02 rooms left and 0.49 rows up (predicted 1.00 and 0.50).
+- First digit 8: 0.94 rooms left and 0.53 rows up (predicted 1.00 and 0.50).
+- First digit 9: 0.50 rooms left and 1.51 rows up (predicted 0.50 and 1.50).
+
+No loop closes. The end of the loop for 5 digits sits 322 rooms right and 2446 rows above the start of that loop because more primes start with a low digit than with a high digit and because the last digit adds a steady upward push.
 
 The picture [loops-of-prime-digits.png](loops-of-prime-digits.png) shows the three loops: red for 3 digits and blue for 4 digits and green for 5 digits. Each loop has a small knot where the first digit changes.
 

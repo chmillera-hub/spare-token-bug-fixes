@@ -8,7 +8,7 @@ async def main():
         b=await p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
         pg=await b.new_page()
         await pg.goto('file://'+os.path.abspath('shapes-animation.html'))
-        srcs=await pg.evaluate('()=>Array.from(el("src").options).map(o=>[o.value,o.textContent]).filter(o=>o[0]!=="own")')
+        srcs=await pg.evaluate('()=>Array.from(el("src").options).map(o=>[o.value,o.textContent]).filter(o=>o[0]!=="own"&&o[0]!=="harmonic"&&o[0]!=="fractions")')
         out=[]
         for v,label in srcs:
             r=await pg.evaluate('''v=>{var N=3600;

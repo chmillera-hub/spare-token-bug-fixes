@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-28",
- "file_count": 1605,
- "total_bytes": 104001259,
+ "file_count": 1613,
+ "total_bytes": 104760565,
  "files": [
   {
    "path": ".gitignore",
@@ -728,6 +728,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a055469.lean"
   },
   {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a066649.lean",
+   "title": "oeis-a066649.lean",
+   "bytes": 686,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a066649.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a066649.lean"
+  },
+  {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a067730.lean",
    "title": "oeis-a067730.lean",
    "bytes": 1033,
@@ -753,6 +762,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a109095.lean",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a109095.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a133123.lean",
+   "title": "oeis-a133123.lean",
+   "bytes": 932,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a133123.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a133123.lean"
   },
   {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a160025.lean",
@@ -798,6 +816,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a191458.lean",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a191458.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a206246.lean",
+   "title": "oeis-a206246.lean",
+   "bytes": 920,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a206246.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a206246.lean"
   },
   {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a218771.lean",
@@ -924,6 +951,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236375.lean",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a236375.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a236443.lean",
+   "title": "oeis-a236443.lean",
+   "bytes": 1076,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a236443.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a236443.lean"
   },
   {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a236509.lean",
@@ -1122,6 +1158,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a356109.lean",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a356109.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a356856.lean",
+   "title": "oeis-a356856.lean",
+   "bytes": 984,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a356856.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a356856.lean"
   },
   {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a366871.lean",
@@ -1324,7 +1369,7 @@
   {
    "path": "1-research-click-here-first/prime-mazes/README.md",
    "title": "Prime mazes",
-   "bytes": 10821,
+   "bytes": 11707,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/README.md",
@@ -1385,13 +1430,13 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/counting-on-small-squares.png"
   },
   {
-   "path": "1-research-click-here-first/prime-mazes/disappearing-squares.png",
-   "title": "disappearing-squares.png",
-   "bytes": 16691,
+   "path": "1-research-click-here-first/prime-mazes/disappearing-fill-in-rooms.png",
+   "title": "disappearing-fill-in-rooms.png",
+   "bytes": 103472,
    "type": "png",
    "area": "research",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/disappearing-squares.png",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/disappearing-squares.png"
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/disappearing-fill-in-rooms.png",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/disappearing-fill-in-rooms.png"
   },
   {
    "path": "1-research-click-here-first/prime-mazes/door-grids-zero-north.png",
@@ -1430,9 +1475,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/equation-search-findings.md"
   },
   {
+   "path": "1-research-click-here-first/prime-mazes/fraction-digits.png",
+   "title": "fraction-digits.png",
+   "bytes": 275633,
+   "type": "png",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/fraction-digits.png",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/fraction-digits.png"
+  },
+  {
    "path": "1-research-click-here-first/prime-mazes/growing-rooms.png",
    "title": "growing-rooms.png",
-   "bytes": 141855,
+   "bytes": 132969,
    "type": "png",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/growing-rooms.png",
@@ -1477,7 +1531,7 @@
   {
    "path": "1-research-click-here-first/prime-mazes/loops-of-prime-digits.png",
    "title": "loops-of-prime-digits.png",
-   "bytes": 7373,
+   "bytes": 7538,
    "type": "png",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/loops-of-prime-digits.png",
@@ -1565,18 +1619,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/new-sequences.png"
   },
   {
-   "path": "1-research-click-here-first/prime-mazes/open-squares.png",
-   "title": "open-squares.png",
-   "bytes": 202739,
+   "path": "1-research-click-here-first/prime-mazes/open-fill-in-rooms.png",
+   "title": "open-fill-in-rooms.png",
+   "bytes": 236320,
    "type": "png",
    "area": "research",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/open-squares.png",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/open-squares.png"
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/open-fill-in-rooms.png",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/open-fill-in-rooms.png"
   },
   {
    "path": "1-research-click-here-first/prime-mazes/order-test-findings.md",
    "title": "Five follow up tests on the door walks: shuffled order and Fibonacci cousins and prime door counts and wider loops and hat tiles that never block",
-   "bytes": 9859,
+   "bytes": 11793,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/order-test-findings.md",
@@ -1637,9 +1691,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/ranking-list.txt"
   },
   {
+   "path": "1-research-click-here-first/prime-mazes/running-total-digits.png",
+   "title": "running-total-digits.png",
+   "bytes": 209244,
+   "type": "png",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/running-total-digits.png",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/running-total-digits.png"
+  },
+  {
    "path": "1-research-click-here-first/prime-mazes/shape-grids-findings.md",
    "title": "Questions about door mazes on other shapes of room and on pictures that grow",
-   "bytes": 17546,
+   "bytes": 21793,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/shape-grids-findings.md",
@@ -1648,7 +1711,7 @@
   {
    "path": "1-research-click-here-first/prime-mazes/shapes-animation.html",
    "title": "shapes-animation.html",
-   "bytes": 71062,
+   "bytes": 82384,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/shapes-animation.html",
@@ -1657,7 +1720,7 @@
   {
    "path": "1-research-click-here-first/prime-mazes/six-grids-pi.png",
    "title": "six-grids-pi.png",
-   "bytes": 332711,
+   "bytes": 338580,
    "type": "png",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/six-grids-pi.png",
@@ -1675,16 +1738,25 @@
   {
    "path": "1-research-click-here-first/prime-mazes/ten-patterns.png",
    "title": "ten-patterns.png",
-   "bytes": 225586,
+   "bytes": 185530,
    "type": "png",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ten-patterns.png",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/ten-patterns.png"
   },
   {
+   "path": "1-research-click-here-first/prime-mazes/ten-sided-bow-ties.png",
+   "title": "ten-sided-bow-ties.png",
+   "bytes": 170900,
+   "type": "png",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ten-sided-bow-ties.png",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-mazes/ten-sided-bow-ties.png"
+  },
+  {
    "path": "1-research-click-here-first/prime-mazes/ten-sided-ranking.md",
    "title": "Ranking of number sequences on growing ten sided rooms and the patterns behind the scores",
-   "bytes": 9141,
+   "bytes": 10930,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/ten-sided-ranking.md",
@@ -12205,7 +12277,7 @@
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/compare6.py",
    "title": "compare6.py",
-   "bytes": 2760,
+   "bytes": 2814,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/compare6.py",
@@ -12241,7 +12313,7 @@
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_cousins.py",
    "title": "fibonacci_cousins.py",
-   "bytes": 2003,
+   "bytes": 1632,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_cousins.py",
@@ -12257,9 +12329,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fibonacci_loop.py"
   },
   {
+   "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fill_in_rules.py",
+   "title": "fill_in_rules.py",
+   "bytes": 2474,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fill_in_rules.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/fill_in_rules.py"
+  },
+  {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/five_digit_loop.py",
    "title": "five_digit_loop.py",
-   "bytes": 1946,
+   "bytes": 2013,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/five_digit_loop.py",
@@ -12311,15 +12392,6 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/pi_compare.py"
   },
   {
-   "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/prime_digit_loops.py",
-   "title": "prime_digit_loops.py",
-   "bytes": 3057,
-   "type": "py",
-   "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/prime_digit_loops.py",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/prime_digit_loops.py"
-  },
-  {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/prime_door_counts.py",
    "title": "prime_door_counts.py",
    "bytes": 1442,
@@ -12340,7 +12412,7 @@
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores.py",
    "title": "shuffle_scores.py",
-   "bytes": 2322,
+   "bytes": 2361,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores.py",
@@ -12349,7 +12421,7 @@
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores_results.json",
    "title": "shuffle_scores_results.json",
-   "bytes": 17268,
+   "bytes": 17408,
    "type": "json",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/shuffle_scores_results.json",
@@ -12358,7 +12430,7 @@
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_digit_walks.py",
    "title": "ten_sided_digit_walks.py",
-   "bytes": 1850,
+   "bytes": 3581,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_digit_walks.py",
@@ -12367,7 +12439,7 @@
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking.py",
    "title": "ten_sided_ranking.py",
-   "bytes": 2120,
+   "bytes": 2168,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking.py",
@@ -12376,7 +12448,7 @@
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking_results.json",
    "title": "ten_sided_ranking_results.json",
-   "bytes": 6722,
+   "bytes": 6896,
    "type": "json",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/shape-grid-scripts/ten_sided_ranking_results.json",
