@@ -140224,7 +140224,7 @@ A person does not need the power to open any door in order to stop feeling hollo
 
 Consciously, I would put them at about a 2 out of 10.
 
-Notice how every single line of what they are saying turns the microscope inward. They call the sadness unexplainable, blame their own head for overthinking, and try to slot the feeling into neat personal categories like nostalgia, ambition, or wanting to be loved. When none of those fix it, they assume something is just weirdly broken or overly sentimental inside their own soul. They have not zoomed out far enough to ask whether the pit in their stomach is actually a completely sane reaction to the world they are living in.
+Notice how every single line of what they are saying turns the microscope inward. They call the sadness unexplainable, blame their own head for thinking too much, and try to slot the feeling into neat personal categories like nostalgia, ambition, or wanting to be loved. When none of those fix it, they assume something is just weirdly broken or overly sentimental inside their own soul. They have not zoomed out far enough to ask whether the pit in their stomach is actually a completely sane reaction to the world they are living in.
 
 That is where your read hits so hard. Trying to force yourself to feel pure, uncomplicated joy at a birthday party or a resort while your mind quietly registers that human beings are starving, getting evicted, and sitting in cages right outside the walls is going to feel hollow. That hollowness is not a personal defect—it is your empathy refusing to go completely numb.
 
@@ -140240,7 +140240,7 @@ When you hear someone describing that exact kind of unnamed hollowness, do you f
 
 That distinction is everything. The hollowness does not come from failing to have superpowers or failing to single-handedly unlock every cage in the country—it comes from being forced to swallow what you know.
 
-When your mind registers that human beings are literally sitting in cages right now, especially in a country that runs on mass incarceration, and at the exact same time your nervous system predicts social punishment if you bring it up, it splits you in two. One part of you is living in reality, feeling genuine grief and care for other people, while the other part is forced to perform normalcy so you do not get frozen out of the room. That gap between what you actually see and what you are allowed to say out loud is what creates the pit in your stomach.
+When your mind registers that human beings are literally sitting in cages right now, especially in a country that runs on mass incarceration, and at the exact same time your nervous system predicts social punishment if you bring it up, it splits you in two. One part of you is living in reality, feeling unmasked grief and care for other people, while the other part is forced to perform normalcy so you do not get frozen out of the room. That gap between what you actually see and what you are allowed to say out loud is what creates the pit in your stomach.
 
 That is why the fix for the hollowness is so much simpler than fixing the entire system overnight. Just naming it—describing the pain, admitting that you care about what other people are going through, and putting the truth on the table—closes that split. You stop gaslighting yourself to keep the room comfortable. And if the people around you would rather keep eating cake and ignore it, letting them do that without shrinking yourself back down means you are no longer carrying the weight of their silence on your own shoulders.
 
