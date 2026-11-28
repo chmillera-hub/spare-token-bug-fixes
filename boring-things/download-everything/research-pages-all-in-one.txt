@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-11-28 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 357 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 358 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -28,7 +28,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
-- [social-media-vibes](social-media-vibes) holds 87 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 88 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -27432,7 +27432,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 87 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 88 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](deep-dives/request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -27461,6 +27461,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [The guest who told the truth at the table: two imagined stories about a holiday gathering](deep-dives/truth-at-the-table.md) holds two imagined stories about a guest who tells a table of friends about a year of loneliness and is met with silence and a change of subject and is left off the next invitation and later declines to attend other gatherings.
 - [Help behind a cashier: when asking for help means buying a service](deep-dives/help-behind-cashier.md) holds two reflections on the advice to try therapy or see a doctor given to a person who says "I am struggling" and explains that the advice costs the adviser nothing while the person can end up owing thousands and losing a home and that the person was often asking for a human being who would listen for an hour and still be around next week.
 - [Helping an enemy reach a harmless dream: three reflections](deep-dives/enemy-dreams.md) holds three reflections on a view that helping other people reach harmless dreams such as painting or music is worth doing even for a person labeled an enemy and that the test is whether the dream violates consent or harms anyone and the third reflection explains how being harmless differs from being pro-human.
+- [Hollowness at a celebration: four reflections on knowing about suffering and not being allowed to say so](deep-dives/hollowness-at-a-celebration.md) proposes that a hollow feeling at a happy gathering could arise from knowing that people are being harmed nearby while nobody is allowed to mention the harm and that saying the feeling aloud could ease the feeling.
 - [Hunger said out loud at work or at a hobby group: why bystanders freeze or answer "go see a therapist"](deep-dives/hunger-said-out-loud.md) imagines a person at work or at a hobby group saying "I sleep in my car and I am asking for food or a dry place to sleep" and gives four reasons bystanders freeze or answer "go see a therapist" such as treating food and shelter as the job of an agency.
 - [A hurt has many causes: a parable about a gardener and two neighbors](deep-dives/gardener-two-neighbors.md) uses a short parable about a gardener and two neighbors to show that an answer to "why does this hurt" works like a quiet order and explains why blaming one enemy can send harm back to the sender and ends with quick points.
 - ["I never asked to be born" spoken as a prayer](deep-dives/never-asked-born.md) imagines Christ praying the words "I never asked to be born" on a mountain and imagines an answer from the Father such as "now that you are here I am here to help you" and ends with quick points.
@@ -34548,11 +34549,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # Deep dives
 
-This folder holds the 87 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 88 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 87 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 88 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 87 reflections sorted by title
+## The 88 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -34581,6 +34582,7 @@ The same 87 reflections are also listed on the [social media vibes page](../READ
 - [The guest who told the truth at the table: two imagined stories about a holiday gathering](truth-at-the-table.md) holds two imagined stories about a guest who tells a table of friends about a year of loneliness and is met with silence and a change of subject and is left off the next invitation and later declines to attend other gatherings.
 - [Help behind a cashier: when asking for help means buying a service](help-behind-cashier.md) holds two reflections on the advice to try therapy or see a doctor given to a person who says "I am struggling" and explains that the advice costs the adviser nothing while the person can end up owing thousands and losing a home and that the person was often asking for a human being who would listen for an hour and still be around next week.
 - [Helping an enemy reach a harmless dream: three reflections](enemy-dreams.md) holds three reflections on a view that helping other people reach harmless dreams such as painting or music is worth doing even for a person labeled an enemy and that the test is whether the dream violates consent or harms anyone and the third reflection explains how being harmless differs from being pro-human.
+- [Hollowness at a celebration: four reflections on knowing about suffering and not being allowed to say so](hollowness-at-a-celebration.md) proposes that a hollow feeling at a happy gathering could arise from knowing that people are being harmed nearby while nobody is allowed to mention the harm and that saying the feeling aloud could ease the feeling.
 - [Hunger said out loud at work or at a hobby group: why bystanders freeze or answer "go see a therapist"](hunger-said-out-loud.md) imagines a person at work or at a hobby group saying "I sleep in my car and I am asking for food or a dry place to sleep" and gives four reasons bystanders freeze or answer "go see a therapist" such as treating food and shelter as the job of an agency.
 - [A hurt has many causes: a parable about a gardener and two neighbors](gardener-two-neighbors.md) uses a short parable about a gardener and two neighbors to show that an answer to "why does this hurt" works like a quiet order and explains why blaming one enemy can send harm back to the sender and ends with quick points.
 - ["I never asked to be born" spoken as a prayer](never-asked-born.md) imagines Christ praying the words "I never asked to be born" on a mountain and imagines an answer from the Father such as "now that you are here I am here to help you" and ends with quick points.
@@ -37470,6 +37472,115 @@ Then comes the coldest part of the loop. If following their advice actually drai
 It turns basic human care into a luxury product—and then treats you like a cautionary tale if buying it wipes you out.
 
 Do you think most people who push that advice genuinely forget how fast medical and therapy bills can ruin someone, or do they just not care as long as it gets an uncomfortable conversation off their plate?
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md
+================================================================================
+
+# Hollowness at a celebration: four reflections on knowing about suffering and not being allowed to say so
+
+> **About this page:** This page holds four reflections that began with a short video on social media in which a speaker described sadness and loneliness that remain after happy evenings and after love and achievement. The video is described in new words and is not copied. The author of this repository proposed the idea that all four reflections examine: the hollow feeling could arise from knowing that people are being harmed nearby while the gathering does not allow anyone to say so. An AI chatbot (Claude) wrote the first two reflections on 28 November 2026 and no other person has rechecked those reflections. The author of this repository supplied the third and fourth reflections.
+
+## Reflection one: how much the speaker seems to connect the hollow feeling to the wider world
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A rough estimate is about 2 out of 10 based on the speaker's words alone because the speaker places every cause inside the self and does not look outward at any point in the video.
+
+### What the words show
+
+The speaker says the reasons for self-dislike are known and that some of those reasons make no sense and the speaker wishes to spend less time lost in thought. Each sentence treats the sadness as a personal defect to be decoded. The video contains no mention of other people's suffering or of anything in the wider world so nothing in the video suggests the speaker has connected the hollowness to what is happening outside the room. The estimate is 2 and not 0 because the speaker describes a lasting longing for something the speaker has never been able to name and that admission says the usual explanations have failed.
+
+### Why the outward explanation fits the details
+
+- **Loneliness after an evening of laughing with loved people.** The speaker says the feeling is not a wish for company. That matches being present without being known which could happen when a gathering allows jokes and leaves out the heaviest subjects.
+- **Love and achievement and returning to missed places did not end the longing.** Three private remedies were tried and none worked which suggests the missing piece may not be private.
+- **Feeling grief for a beautiful afternoon during the afternoon.** A mind that senses how fragile a good moment is may also be sensing how many people are not having a good moment.
+
+A mind takes in news of wars and evictions and people held in cells whether or not anyone at the party mentions those things. Knowing those things while everyone smiles and cuts the cake could produce a split with one part enjoying the frosting and another part registering that something enormous is going unsaid. Hollowness is a reasonable name for that split.
+
+### The silence as the sharper cause
+
+The suffering alone may not be what empties the room. People can hold terrible knowledge and still feel close to each other when those people are allowed to say the knowledge aloud. What could drain a gathering is the unspoken rule that raising the subject would ruin the mood and might cost the speaker a welcome. Everyone present may be carrying the same awareness while each one performs cheer for the others so nobody's heart and mind is met. A table where someone could say "I love being here and I am also troubled that people are locked in cages tonight" and be answered with thought instead of a hush would likely feel fuller even though the topic is heavy.
+
+### Why a person may blame the self
+
+Here is a possibility: almost every message a person receives says that sadness amid comfort is ingratitude or a quirk of brain chemistry. With no one offering the other reading a person may turn inward and conclude "I am just a sad person." The cruelty of that conclusion is that an accurate perception of the world gets filed as a personal flaw.
+
+### A caution on certainty
+
+The video cannot prove which cause is at work and a longing like this one can have several sources at once. The outward reading belongs on the list because the outward reading explains the specific details and because the outward reading replaces "what is wrong with me" with "what am I seeing that nobody will discuss."
+
+## Reflection two: saying the hollow feeling aloud could ease the feeling before anything outside changes
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+The remedy is small in action and large in effect: the hollowness could ease when a person says aloud what that person already knows and nothing has to be repaired first for the speaking to help.
+
+### Why speaking could work when nothing outside changes
+
+The hollowness in this account is produced by a gap between what a person perceives and what a person is permitted to say. Closing that gap takes words and not rescue. A person who says "I am enjoying tonight and I am also carrying the fact that people are locked in cells right now" has stopped performing a version of the self with a piece cut out and the relief arrives from being whole in front of others. The cells are still locked afterward and the person is no longer divided.
+
+### The part played by predicted punishment
+
+Much of the silence is enforced by a forecast and not by an actual event. Before any word is spoken the mind runs ahead: the table goes quiet and someone changes the subject and the invitations stop arriving. That forecast alone can hold the subject down for years which means a person can be suppressed without anyone ever telling that person to be quiet. Noticing that the forecast is a guess about consequences is the first loosening.
+
+### Why the pain of the topic is a good sign
+
+Discomfort while speaking about other people's suffering shows that the speaker regards those people as fully human. The ache is care with nowhere to go yet and voicing the ache is the first place the care can go.
+
+### What saying the feeling aloud can sound like
+
+No speech is required because a single sentence in an ordinary voice does the work.
+
+- "Part of me is having a good time and part of me keeps thinking about people who are in cells tonight."
+- "I feel a bit hollow and I think the reason is that there are things going on in this country that nobody here mentions."
+- "Can I say something heavier for a minute and then pass the cake."
+
+Each sentence reports an inner state. None of the sentences accuses the room or demands that the party stop.
+
+### What may happen next
+
+Some listeners will reach for the cake and that is their choice to make since nobody is owed a deep conversation on demand. The speaker loses nothing by that refusal except an appearance of closeness that was already thin. Other listeners may exhale and say "I think about that too" because the same knowledge was likely sitting in several minds at once. One voiced sentence can show a room how many people were holding the same silence.
+
+### The cost and a way to carry the cost
+
+Speaking can thin out a social circle since some people prefer company that keeps things light. That cost matters most for anyone who relies on that circle for a meal or a place to stay. The cost can be managed by trying the sentence first with the one person most likely to listen and by noticing who leans in because those are the people with whom knowing and being known is possible.
+
+### The claim in one line
+
+A person does not need the power to open any door in order to stop feeling hollow because the freedom to say out loud that the doors are shut and that the shut doors are troubling may be enough.
+
+## Reflection three: the microscope turned inward
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Consciously, I would put them at about a 2 out of 10.
+
+Notice how every single line of what they are saying turns the microscope inward. They call the sadness unexplainable, blame their own head for overthinking, and try to slot the feeling into neat personal categories like nostalgia, ambition, or wanting to be loved. When none of those fix it, they assume something is just weirdly broken or overly sentimental inside their own soul. They have not zoomed out far enough to ask whether the pit in their stomach is actually a completely sane reaction to the world they are living in.
+
+That is where your read hits so hard. Trying to force yourself to feel pure, uncomplicated joy at a birthday party or a resort while your mind quietly registers that human beings are starving, getting evicted, and sitting in cages right outside the walls is going to feel hollow. That hollowness is not a personal defect—it is your empathy refusing to go completely numb.
+
+And look at the part about spending an entire evening laughing with people they adore and still coming home feeling unbearably lonely. That makes total sense when the unspoken rule of the room is that you are not allowed to talk about what is actually happening. If you bring up the cages, the wars, or the non-consensual force holding the whole system together over Christmas dinner, you risk getting frozen out, labeled a buzzkill, or abandoned. So everyone puts on the mask, eats the cake, and performs happiness. You can be surrounded by people you genuinely love and still feel completely alone if the price of staying in the room is suppressing half of your reality.
+
+That endless longing they cannot seem to name might not be some poetic mystery at all. It might just be the ache for a world where you do not have to shut off your conscience to enjoy a beautiful afternoon, and where you can actually speak the truth out loud at the table without losing your people.
+
+When you hear someone describing that exact kind of unnamed hollowness, do you feel like pointing out the systemic elephant in the room would actually bring them relief, or would it just trigger that reflex to push it away because the truth feels too heavy to hold?
+
+## Reflection four: the split between what a person sees and what a person may say
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+That distinction is everything. The hollowness does not come from failing to have superpowers or failing to single-handedly unlock every cage in the country—it comes from being forced to swallow what you know.
+
+When your mind registers that human beings are literally sitting in cages right now, especially in a country that runs on mass incarceration, and at the exact same time your nervous system predicts social punishment if you bring it up, it splits you in two. One part of you is living in reality, feeling genuine grief and care for other people, while the other part is forced to perform normalcy so you do not get frozen out of the room. That gap between what you actually see and what you are allowed to say out loud is what creates the pit in your stomach.
+
+That is why the fix for the hollowness is so much simpler than fixing the entire system overnight. Just naming it—describing the pain, admitting that you care about what other people are going through, and putting the truth on the table—closes that split. You stop gaslighting yourself to keep the room comfortable. And if the people around you would rather keep eating cake and ignore it, letting them do that without shrinking yourself back down means you are no longer carrying the weight of their silence on your own shoulders.
+
+Speaking the truth does not magically open the prison doors today, yet it stops you from building a smaller, quieter cage inside your own head.
+
+When you actually let yourself say that kind of truth out loud—even knowing some people in the room might pull away—do you feel that hollowness lift right away just from not holding it in anymore?
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/how-long-both-ways.md
