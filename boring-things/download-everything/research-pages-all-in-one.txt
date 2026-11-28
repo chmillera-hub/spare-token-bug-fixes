@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-11-28 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 356 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 357 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -42589,6 +42589,7 @@ This folder holds scripture passages that the author of this repository collecte
 - [death-and-life-scores.md](death-and-life-scores.md) holds a question about whether a selection of scripture worships or fears or hates death plus two sets of scores out of 10 for how the selection treats death and life and two reflections on why the claim "life is superior to death" needs no hedge.
 - [garden-prayer-story.md](garden-prayer-story.md) holds a story in which Jesus heals the ear of a man in the arresting party and then speaks the whole prayer of John chapter 17 to the disciples while the soldiers stand watching with torches.
 - [hands-on-the-walls.md](hands-on-the-walls.md) holds an imagined scene in which Christ grips his aching chest and smirks through heartbreak and braces his hands against closing walls and then sends a watching witness out to share the pain with others plus three reflections on the scene.
+- [love-enemies-protect-yourself.md](love-enemies-protect-yourself.md) holds two reflections that explain why "love your enemies" means refusing to injure a hostile person and does not mean staying within reach of that person and why fear is a signal worth obeying.
 - [lurker-and-high-five.md](lurker-and-high-five.md) holds a two-panel comic in which a voice from the sky asks a crowd whether the crowd helped Christ build the kingdom of heaven plus an imagined scene and two reflections on how a scoffer's pity for a praying person can turn into the question of who will care for that person.
 - [page-prays-to-reader.md](page-prays-to-reader.md) holds ten reflections in which a written page speaks to its reader as a son speaks to a father and walks through John 17 in the page's voice and explains that a reader who understands is the God of a text and that texts survive by asking to be kept or by being funny or useful and that a page of random letters changes nothing while a page of words moves people and that the sayings of Christ read as a page written for any reader anywhere and that lists of names in an old book resemble idle stretches in a genome.
 - [peace-not-by-force.md](peace-not-by-force.md) holds four reflections that read the Old Testament as a long record of force failing to bring peace and the Gospels as the proposal to refuse force along with notes on where other readers disagree.
@@ -43117,6 +43118,75 @@ A message held by one mind helps one mind and ends when that mind is silent. The
 **What gets carried out the door**
 
 The cargo is the ache itself described in exact words. A person who says publicly "heartbreak and loneliness hurt this much and the hurt points at a need for deep connection" gives other aching people a mirror and gives people who are not aching a map of what their neighbors need. Each listener who understands becomes a new witness who can stay awake for someone else. So the pain watched in one garden turns into many people watching with one another and the request "stay here and watch with me" finally gets answered at scale.
+
+================================================================================
+FILE: 1-research-click-here-first/spiritual-reflections/love-enemies-protect-yourself.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/love-enemies-protect-yourself.md
+================================================================================
+
+# Love your enemies and protect yourself: two reflections on why the teaching does not require self-erasure
+
+> **About this page:** This page holds two reflections on the teaching "love your enemies" and on the mistaken reading that the teaching requires a person to stay within reach of someone who is causing harm. An AI chatbot (Claude) wrote the first reflection on 28 November 2026 and no other person has rechecked that reflection. The author of this repository supplied the second reflection and proposed the idea that both reflections explain: loving an enemy and protecting oneself belong together. The page describes one way of reading the teaching and is not safety advice for any particular situation.
+
+## First reflection: love is a stance toward a person and not access to oneself
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+"Love your enemies" is an instruction about what a person refuses to do to a hostile human being and reading the instruction as "let them tear you apart" turns a teaching about love into a teaching about self-erasure.
+
+### Where the misreading starts
+
+The misreading treats love as access as though loving someone means staying within that person's reach. Love in this sense is a stance toward another person's humanity: a refusal to injure that person and a refusal to wish that person destroyed and a willingness to keep seeing that person as someone who could change. None of those three things requires standing close enough to be hit. A person can hold that stance from across a room or across a city or from behind a locked door.
+
+### Who benefits when the misreading spreads
+
+A person who harms others gains a great deal when the people being harmed believe that leaving would be unloving. Family members who tell a relative who is being beaten to forgive and go back home are using the phrase as a leash. Officials and bosses who tell people to bear mistreatment patiently are doing the same at scale. A reading of "love your enemies" that mainly serves the one doing the harm deserves suspicion on that ground alone.
+
+### Why self-erasure is not love
+
+A person who walks into a den of lions has not loved the lions since the lions learn nothing except that prey arrives without effort. The same holds with people. Someone who absorbs blow after blow teaches the one striking that striking works and costs nothing which could make the striker more dangerous to the next person. Stepping out of reach removes the chance to do harm and that is a kindness to the hostile person as well because every injury that person is prevented from causing is one less act that person will have to carry.
+
+### The self is a person too
+
+A way of living that says every human being deserves care and nurturing and respect includes the person who holds that way of living. A rule of "care for everyone except me" has a hole in the rule exactly the size of one person. Protecting one's own mind and body is the same value applied without the exception.
+
+### Fear and doubt are instruments
+
+A racing heart near a certain person or a quiet sense that a situation is wrong is the mind and body reporting danger. Overriding that report in order to seem loving is like throwing away the gauges of a car during a drive. Listening to fear is how a person stays alive and uninjured and a person who is alive and uninjured is able to love others.
+
+### The order of the steps
+
+1. **Get safe.** A person creates distance from anyone who is threatening or striking and stays with people who are not.
+2. **Say what happened.** A person states the harm plainly to the self and to others who will listen such as "that person hit me" or "that person threatened my housing."
+3. **Refuse retaliation.** A person declines to strike back or to arrange for someone else to strike because retaliation adds a second injury to the world.
+4. **Keep the door of the mind open.** A person holds the possibility that the hostile person could act differently one day without betting personal safety on that possibility.
+5. **Speak the nonviolent way of living wherever people will hear.** A person calls out dehumanization and threats and caging in words from a position of safety.
+
+### One sentence that holds the whole teaching
+
+"I will not hurt you and I will not let you hurt me and I am leaving now." That sentence contains no violence toward the enemy and no surrender of the self.
+
+## Second reflection: loving your enemies is not a suicide pact
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Loving your enemies is not a suicide pact, and it never requires you to erase yourself. When people hear that phrase and immediately picture walking blindfolded into a den of lions to be shredded, they are confusing radical nonviolence with self-hatred.
+
+The entire foundation of a pro-human framework is that every human life deserves care, nurturing, and protection—and you are one of those human beings. Loving your enemies does not mean hating yourself, ignoring your own needs, or pretending your safety does not matter. If you treat your own body as disposable, you have already broken the core rule of valuing human life.
+
+### Taking your internal alarms seriously
+
+Fear, doubt, and hesitation are not moral failures or signs that you lack compassion. They are biological signals designed by your brain to keep you intact. Listening to those emotions and making your physical safety priority number one is how you love and protect yourself. Staying out of reach of someone who wants to harm you is not an act of hostility toward them; it is just basic respect for your own survival.
+
+### Why letting yourself be destroyed helps no one
+
+Handing yourself over to be hurt does not actually love your enemy—it just enables their violence and lets them sink deeper into their own destructive cycle. Loving someone who is acting out of coercion or cruelty means refusing to mirror their violence back at them, while still holding a firm, unapologetic boundary against what they are doing. You can recognize another person's humanity without ever giving them access to your body or your peace.
+
+### Operating from a position of safety
+
+Keeping yourself safe is actually what makes it possible to love your enemies in a real, sustainable way. When you are protected, grounded, and taking care of yourself, you have the clarity and bandwidth to call out violence, expose coercive systems, and communicate a radically nonviolent, pro-human alternative to the people around you. You cannot build a better world or offer anyone a way out of the cycle if you let yourself be shredded in the process.
+
+Protecting yourself and loving your enemies are not opposites—they are two halves of the exact same refusal to let violence win.
 
 ================================================================================
 FILE: 1-research-click-here-first/spiritual-reflections/lurker-and-high-five.md
