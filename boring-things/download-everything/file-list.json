@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-29",
- "file_count": 1621,
- "total_bytes": 104836007,
+ "file_count": 1622,
+ "total_bytes": 104837852,
  "files": [
   {
    "path": ".gitignore",
@@ -748,7 +748,7 @@
   {
    "path": "1-research-click-here-first/lean-math-proofs/README.md",
    "title": "Lean math proofs",
-   "bytes": 39408,
+   "bytes": 40310,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/README.md",
@@ -852,6 +852,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a191458.lean",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a191458.lean"
+  },
+  {
+   "path": "1-research-click-here-first/lean-math-proofs/oeis-a202274.lean",
+   "title": "oeis-a202274.lean",
+   "bytes": 943,
+   "type": "lean",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a202274.lean",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/lean-math-proofs/oeis-a202274.lean"
   },
   {
    "path": "1-research-click-here-first/lean-math-proofs/oeis-a206246.lean",
