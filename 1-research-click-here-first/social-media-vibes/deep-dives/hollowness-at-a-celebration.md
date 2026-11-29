@@ -146,6 +146,6 @@ The void people feel at holidays, vacations, and celebrations is not some poetic
 
 So you swallow it. You force yourself to laugh, you blow out the candles, and you pretend the alarm in your head is not ringing.
 
-When you split yourself in half like that—holding genuine empathy for human suffering on the inside while performing carefree normalcy on the outside—it hollows you out. You go home from a room full of people you adore feeling an unbearable, crushing emptiness, and then you blame yourself for not being able to just enjoy a nice afternoon.
+When you split yourself in half like that—holding unmasked empathy for human suffering on the inside while performing carefree normalcy on the outside—it hollows you out. You go home from a room full of people you adore feeling an unbearable, crushing emptiness, and then you blame yourself for not being able to just enjoy a nice afternoon.
 
 There is nothing wrong with your ability to feel joy. You are just trying to celebrate inside a room that forbids you from speaking the truth, and the silence required to keep the party going is what creates the void.
