@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-29",
  "file_count": 1624,
- "total_bytes": 104847598,
+ "total_bytes": 104851503,
  "files": [
   {
    "path": ".gitignore",
@@ -2143,7 +2143,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 43435,
+   "bytes": 43436,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2665,7 +2665,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 34783,
+   "bytes": 34784,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3267,8 +3267,8 @@
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md",
-   "title": "Praise for unpaid family care: two reflections on a story about a grandson and the work families do without pay",
-   "bytes": 7915,
+   "title": "Praise for unpaid family care: four reflections on a story about a grandson and the work families do without pay",
+   "bytes": 11818,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md",
