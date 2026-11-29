@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-28",
- "file_count": 1615,
- "total_bytes": 104804113,
+ "file_count": 1619,
+ "total_bytes": 104827341,
  "files": [
   {
    "path": ".gitignore",
@@ -73,11 +73,29 @@
   {
    "path": "1-research-click-here-first/authority-and-power/README.md",
    "title": "Authority and power",
-   "bytes": 1096,
+   "bytes": 2558,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/authority-and-power/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/authority-and-power/blank-face-and-consent.md",
+   "title": "The blank face that meets the words \"I do not consent\"",
+   "bytes": 7046,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/blank-face-and-consent.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/authority-and-power/blank-face-and-consent.md"
+  },
+  {
+   "path": "1-research-click-here-first/authority-and-power/ignorance-and-power.md",
+   "title": "Ignorance multiplied by power",
+   "bytes": 5912,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/ignorance-and-power.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/authority-and-power/ignorance-and-power.md"
   },
   {
    "path": "1-research-click-here-first/authority-and-power/ladle-and-police.md",
@@ -87,6 +105,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/ladle-and-police.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/authority-and-power/ladle-and-police.md"
+  },
+  {
+   "path": "1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md",
+   "title": "Why mocking pictures fit a critique of people who hold armed authority",
+   "bytes": 2676,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/authority-and-power/mocking-metaphors-and-power.md"
+  },
+  {
+   "path": "1-research-click-here-first/authority-and-power/record-then-remove-power.md",
+   "title": "Telling people in power on the record and then removing the power to send armed agents",
+   "bytes": 6134,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/authority-and-power/record-then-remove-power.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/authority-and-power/record-then-remove-power.md"
   },
   {
    "path": "1-research-click-here-first/authority-and-power/robot-act-lawmakers.md",
@@ -11485,7 +11521,7 @@
   {
    "path": "boring-things/download-everything/README.md",
    "title": "Download everything",
-   "bytes": 4000,
+   "bytes": 3998,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/README.md",
