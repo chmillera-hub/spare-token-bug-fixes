@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 843 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-29. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 845 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-28. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -121,6 +121,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/lean-math-proofs/oeis-a261136.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a266215.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a274507.lean
+- 1-research-click-here-first/lean-math-proofs/oeis-a300869.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a302984.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a333122.lean
 - 1-research-click-here-first/lean-math-proofs/oeis-a334838.lean
@@ -284,6 +285,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/flower-messages-list.txt
 - 1-research-click-here-first/social-media-vibes/deep-dives/flower-messages.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/four-ingredients-love.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/gardener-two-neighbors.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/go-on-two-words.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/graded-not-answered.md
@@ -885,7 +887,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Other collections](1-research-click-here-first/other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [Prime mazes](1-research-click-here-first/prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 89 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 90 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [Three needs](1-research-click-here-first/three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -956,7 +958,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
-- [social-media-vibes](social-media-vibes) holds 89 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 90 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -12631,6 +12633,40 @@ theorem main : {p : ℕ | p.Prime ∧ ∃ q : ℕ, q.Prime ∧ (q + 8).Prime ∧
   sorry
 
 end OMA.S_oeis_a274507
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/lean-math-proofs/oeis-a300869.lean
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a300869.lean
+
+````lean
+import Mathlib
+
+/-!
+# A300869: Odd numbers m such that sigma(x) = m has more than 1 solution.
+
+Source: https://oeis.org/A300869
+Credit: @chmillera-hub
+
+The entry records that the Goormaghtigh conjecture implies that 31 is the only prime in this
+sequence. The statement below is that 31 is the only prime in the sequence.
+
+Here `sigma` is the sum of divisors function `ArithmeticFunction.sigma 1`. The number `31` is in
+the sequence because `sigma(16) = 1 + 2 + 4 + 8 + 16 = 31` and `sigma(25) = 1 + 5 + 25 = 31`.
+-/
+
+namespace OMA.S_oeis_a300869
+
+/-- If an odd prime `m` is the sum of divisors of two different numbers then `m = 31`. -/
+theorem main : ∀ m : ℕ, m.Prime → Odd m →
+    (∃ x y : ℕ, x ≠ y ∧ ArithmeticFunction.sigma 1 x = m ∧
+      ArithmeticFunction.sigma 1 y = m) → m = 31 := by
+  sorry
+
+end OMA.S_oeis_a300869
 ````
 
 
@@ -30577,7 +30613,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 89 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 90 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](deep-dives/request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -30660,6 +30696,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [What the ready-made condolence phrases in a 1919 phrase book offer a grieving person](deep-dives/condolence-phrases.md) asks what the ready-made condolence phrases in a free 1919 phrase book offer a grieving person and reports a reading of 228 phrases in which 108 point to God or Scripture and 38 praise the person who died and 35 state sympathy and 4 offer an act or presence or ask to hear back and none is a question and the page ends with two things a person can do.
 - [When a crowd is asked for advice many voices choose removal](deep-dives/crowd-chooses-removal.md) reports that about 37 percent of 364 comments under a homeowner's question asked for a person to be controlled or removed or punished while about 10 percent asked for care and ends with five quick points.
 - [When feeling good is called bad: three reflections on ignoring what the mind and body report](deep-dives/feelings-as-signals.md) holds three reflections on advice that tells people to distrust their own feelings and explains that a good feeling reports a need being met and that boredom and sadness and fear are messages too and that a person trained to ignore every inner signal becomes easier to command and may grow numb to other people.
+- [When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages](deep-dives/games-and-shows-stop-holding-attention.md) proposes that entertainment could lose its pull on a person who knows that close to two million people are held in cages in the same country and who has nowhere to say so.
 - [When the word manipulation is used without saying what happened: two reflections](deep-dives/word-manipulation.md) holds two reflections supplied by the author on the word manipulation and explains that the word can be stretched from real deceit to cover ordinary persuasion that a person later regrets and that an online crowd can use the word after an accusation about physical intimacy to get a person dismissed from a job without asking what was said or done.
 - [Where does a person's attention land in a story with several people?](deep-dives/attention-lands.md) explains that a mind brings attention to one person at a time so a commenter who focuses on one person in a story with several people is using attention in the natural way and ends with quick points.
 - [Who asked Jesus how his own heart was](deep-dives/who-asked-jesus.md) asks whether anyone in the four Gospel accounts asks Jesus how his own heart is doing and reports a reading of 127 questions put to Jesus in the World English Bible that found none about his feelings and lists seven moments where the question was close and ends with two things a person can do.
@@ -137300,11 +137337,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 89 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 90 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 89 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 90 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 89 reflections sorted by title
+## The 90 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -137387,6 +137424,7 @@ The same 89 reflections are also listed on the [social media vibes page](../READ
 - [What the ready-made condolence phrases in a 1919 phrase book offer a grieving person](condolence-phrases.md) asks what the ready-made condolence phrases in a free 1919 phrase book offer a grieving person and reports a reading of 228 phrases in which 108 point to God or Scripture and 38 praise the person who died and 35 state sympathy and 4 offer an act or presence or ask to hear back and none is a question and the page ends with two things a person can do.
 - [When a crowd is asked for advice many voices choose removal](crowd-chooses-removal.md) reports that about 37 percent of 364 comments under a homeowner's question asked for a person to be controlled or removed or punished while about 10 percent asked for care and ends with five quick points.
 - [When feeling good is called bad: three reflections on ignoring what the mind and body report](feelings-as-signals.md) holds three reflections on advice that tells people to distrust their own feelings and explains that a good feeling reports a need being met and that boredom and sadness and fear are messages too and that a person trained to ignore every inner signal becomes easier to command and may grow numb to other people.
+- [When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages](games-and-shows-stop-holding-attention.md) proposes that entertainment could lose its pull on a person who knows that close to two million people are held in cages in the same country and who has nowhere to say so.
 - [When the word manipulation is used without saying what happened: two reflections](word-manipulation.md) holds two reflections supplied by the author on the word manipulation and explains that the word can be stretched from real deceit to cover ordinary persuasion that a person later regrets and that an online crowd can use the word after an accusation about physical intimacy to get a person dismissed from a job without asking what was said or done.
 - [Where does a person's attention land in a story with several people?](attention-lands.md) explains that a mind brings attention to one person at a time so a commenter who focuses on one person in a story with several people is using attention in the natural way and ends with quick points.
 - [Who asked Jesus how his own heart was](who-asked-jesus.md) asks whether anyone in the four Gospel accounts asks Jesus how his own heart is doing and reports a reading of 127 questions put to Jesus in the World English Bible that found none about his feelings and lists seven moments where the question was close and ends with two things a person can do.
@@ -140290,6 +140328,64 @@ Love between two people can be described by four ingredients and the four can be
 So the restating does more than swap vocabulary. Depth and trust and freedom and a future are conditions that have to be true for love to exist. Complex and pro human and expansive and continuity are qualities a person can see and practice today. The first set describes the house and the second set describes how to behave in a way that builds the house.
 
 The second set also works as a quick check on any reply or any piece of advice. A person can ask whether the reply was complex and pro human and expansive and continuous and get an answer in seconds. A dating app fails all four because an app sorts people by a photo in under a second and forgets a face just as fast. A paid hour of touch fails on continuity by design because the hour ends when the clock does. A person who holds the many layers of another person and wants that person's good and helps that person's life grow larger and carries the shared story across the years is giving all four at once and all four at once is what loving someone for a lifetime means.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
+
+# When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages
+
+> **About this page:** This page holds two reflections on an idea the author of this repository proposed: a person whose video games and shows no longer absorb attention could be carrying the knowledge that people are held in cages and seized by armed officers somewhere in the same society while having nowhere to say so. An AI chatbot (Claude) wrote the first reflection on 28 November 2026 and no other person has rechecked that reflection. The author of this repository supplied the second reflection. The two counts in the first reflection are taken from the reports linked at the bottom of the page.
+
+## First reflection: a mind that is holding heavy knowledge has less attention left for a story
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A best guess is that most adults in the United States live with the knowledge that people are held in cages and seized by armed officers because nearly everyone has been shown what cages and armed seizures look like and very few people have been given a place to say what was seen.
+
+### The size of what is off screen
+
+A report from the Department of Justice counted about 1,852,900 people held in state or federal prisons or local jails at the end of 2023. A research group that also counts immigration detention and youth facilities put the total at 1,973,000 people in a report from 2026. Either figure is roughly the population of a large city locked inside buildings.
+
+### What the person on the couch may be experiencing
+
+Here is a possibility offered with goodwill: the person on the couch is not choosing bliss over conscience because the person may not be experiencing bliss at all. A game that used to absorb four hours now holds attention for twenty minutes. A show plays while the eyes drift to the wall. The person may conclude "I am bored" or "I am tired" or "something is off with my brain" because those are the explanations on offer. Another explanation is that part of the mind is busy holding knowledge that has nowhere to go and a mind carrying a weight that size has less attention left over for a story.
+
+### Why entertainment could stop working as a cover
+
+Distraction works when the thing being avoided is small. A person can forget a parking ticket for an evening. A person may not be able to fully forget that fellow human beings are being held against their will under the same rules that govern the person's own street because that knowledge concerns the person's own safety as well. The amount of distraction may then have to keep rising while the relief keeps shrinking which is how any numbing agent behaves when used against a wound that is still open.
+
+### Whether people believe a happy life is possible alongside the cages
+
+Many people may believe so in words because advertisements and holiday specials present happiness as a private project built from purchases and pleasant evenings. The flatness on the couch could be evidence that the belief does not hold all the way down. A person can say "that has nothing to do with me" and still feel a hollow chest.
+
+### What could change the picture
+
+The dullness is not a moral failing and no person needs to give up games or shows as a penalty. What may bring the color back is saying the unsaid thing to one other person such as "I think part of why nothing feels fun is that I know people are locked up right now and nobody talks about that." Speaking the knowledge could free the part of the mind that was holding the knowledge down and a mind with less to suppress has more room for joy and for other people.
+
+## Second reflection: the bargain that the nervous system does not honor
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Millions of people are sitting on their couches right now blaming aging, burnout, or bad writing for why their video games feel flat and their Netflix queue cannot hold their attention anymore. They are trying to troubleshoot their hobbies when the actual problem is the quiet horror sitting in the background of their own lives.
+
+The unspoken bargain of modern society is supposed to be simple: keep your head down, work your job, buy the holiday gifts, ignore the people being locked in cages or crushed off-screen, and in exchange, you get to enjoy your little slice of comfort. The catch is that the human nervous system does not actually honor that bargain.
+
+Escapism only works when your brain feels safe enough and clean enough to let its guard down. Once you know—really know—that the stability of your neighborhood is backed by non-consensual force, and that tens of thousands of fellow human beings are being annihilated mentally, emotionally, and physically inside concrete buildings down the road, a part of your mind refuses to sign off on the bliss. You can load up a game or queue up a show, yet your conscience is still running in the background like a heavy program eating up all your memory. Nothing hits as hard because you are trying to relax inside a burning building while pretending you do not smell the smoke.
+
+What makes it so tragic is how thoroughly people misdiagnose that flatness. Instead of realizing that their joy is being strangled by living in a system they know is cruel, they assume they just need a better distraction, a new purchase, a different job, or a vacation. They keep trying to entertain their way out of moral injury, wondering why the comfort feels thinner every year.
+
+You cannot actually compartmentalize your way into genuine peace while other people are being crushed to maintain the status quo. The numbness on the couch is just the bill coming due.
+
+Do you think that flatness is actually the first crack in the wall for a lot of people—the moment their distractions finally stop working well enough to keep them asleep—or do most people just double down and look for louder ways to numb it out?
+
+## Sources for the counts
+
+- [Correctional Populations in the United States 2023](https://ojp.gov/library/publications/correctional-populations-united-states-2023-statistical-tables) is the Department of Justice report.
+- [U.S. Remains World Leader in Number of People Incarcerated](https://eji.org/news/u-s-remains-world-leader-in-number-of-people-incarcerated/) summarizes the research group's report from 2026.
 
 
 ---
