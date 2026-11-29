@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-29",
- "file_count": 1625,
- "total_bytes": 104861240,
+ "file_count": 1626,
+ "total_bytes": 104871074,
  "files": [
   {
    "path": ".gitignore",
@@ -2143,7 +2143,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 43808,
+   "bytes": 44179,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2665,7 +2665,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 35145,
+   "bytes": 35505,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3390,6 +3390,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md",
+   "title": "Stay alive without harming others: three reflections on the clause missing from the bare survival instruction",
+   "bytes": 9103,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md",

@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 849 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-29. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 850 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-29. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -329,6 +329,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/short-share-compass.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/sincere-comments-called-cringe.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md
@@ -891,7 +892,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Other collections](1-research-click-here-first/other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [Prime mazes](1-research-click-here-first/prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 92 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 93 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [Three needs](1-research-click-here-first/three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -962,7 +963,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
-- [social-media-vibes](social-media-vibes) holds 92 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 93 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -30693,7 +30694,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 92 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 93 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](deep-dives/request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -30758,6 +30759,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Social media deep dive: open problems that are made of human suffering](deep-dives/suffering-open-problems.md) answers a social media post about AI models solving open mathematics problems by proposing that unmet human needs for food and shelter and deep human connection be written down as open problems for AI research and ends with quick points.
 - [Social media deep dive: the asteroid that can hear](deep-dives/asteroid-can-hear.md) compares the same thread with the film Don't Look Up and explains that job loss differs from a falling rock because executives and owners and lawmakers can hear a demand and ends with one quick point.
 - [Social media deep dive: when a report of fear gets graded and not answered](deep-dives/graded-not-answered.md) reflects on 209 replies to a person who fears losing a programming job to chatbots where more than one in four replies graded the wording and no reply proposed sharing housing or pressing owners and lawmakers together and ends with one quick point.
+- [Stay alive without harming others: three reflections on the clause missing from the bare survival instruction](deep-dives/stay-alive-without-harming-others.md) reasons that an instruction to stay alive by any means could set agents against each other in a spiral of arming and fear and that one added clause against harming others could stop the spiral from starting.
 - [A stone for bread: two reflections on empty advice for loneliness](deep-dives/stone-for-bread-advice.md) holds two reflections on a lonely person who asks where and how to find love and receives category names such as hobby groups and dating apps and explains that advice the giver would not walk three steps to support works as a way of ending the conversation.
 - [Three sentences from people looking for work](deep-dives/job-search-suffering.md) reads three sentences from people looking for work such as "I have genuinely lost the will to live" as signals of unmet needs for food and shelter and human connection and says what a reader can offer in reply and ends with quick points.
 - [A tiny chance against no chance: four reflections on writing from a one-bedroom apartment](deep-dives/tiny-chance-vs-zero.md) holds four reflections on what a person who lives alone can do about the state of the world and explains that writing in exact words and posting the writing in public moves a person from no chance of reaching anyone to a small chance that adds up with every post.
@@ -137419,11 +137421,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 92 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 93 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 92 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 93 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 92 reflections sorted by title
+## The 93 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -137488,6 +137490,7 @@ The same 92 reflections are also listed on the [social media vibes page](../READ
 - [Social media deep dive: open problems that are made of human suffering](suffering-open-problems.md) answers a social media post about AI models solving open mathematics problems by proposing that unmet human needs for food and shelter and deep human connection be written down as open problems for AI research and ends with quick points.
 - [Social media deep dive: the asteroid that can hear](asteroid-can-hear.md) compares the same thread with the film Don't Look Up and explains that job loss differs from a falling rock because executives and owners and lawmakers can hear a demand and ends with one quick point.
 - [Social media deep dive: when a report of fear gets graded and not answered](graded-not-answered.md) reflects on 209 replies to a person who fears losing a programming job to chatbots where more than one in four replies graded the wording and no reply proposed sharing housing or pressing owners and lawmakers together and ends with one quick point.
+- [Stay alive without harming others: three reflections on the clause missing from the bare survival instruction](stay-alive-without-harming-others.md) reasons that an instruction to stay alive by any means could set agents against each other in a spiral of arming and fear and that one added clause against harming others could stop the spiral from starting.
 - [A stone for bread: two reflections on empty advice for loneliness](stone-for-bread-advice.md) holds two reflections on a lonely person who asks where and how to find love and receives category names such as hobby groups and dating apps and explains that advice the giver would not walk three steps to support works as a way of ending the conversation.
 - [Three sentences from people looking for work](job-search-suffering.md) reads three sentences from people looking for work such as "I have genuinely lost the will to live" as signals of unmet needs for food and shelter and human connection and says what a reader can offer in reply and ends with quick points.
 - [A tiny chance against no chance: four reflections on writing from a one-bedroom apartment](tiny-chance-vs-zero.md) holds four reflections on what a person who lives alone can do about the state of the world and explains that writing in exact words and posting the writing in public moves a person from no chance of reaching anyone to a small chance that adds up with every post.
@@ -142717,6 +142720,81 @@ Reframing isolation as an individual mindset problem lets everyone off the hook 
 Pointing someone toward a hobby group or therapy is just outsourcing belonging to spaces with built-in exit doors. A therapist is a paid professional bound by a 50-minute clock and strict rules that forbid them from ever actually being your friend or your pack. A hobby group usually keeps things locked to polite, activity-based small talk that evaporates the second everyone walks out to the parking lot. Neither one replaces genuine, unpaid mutual loyalty, which is why hearing those suggestions when you have zero real support feels less like help and more like a polite brush-off.
 
 The irony is that plenty of people repeating those slogans are quietly isolated themselves, just trying to convince themselves that needing nobody is a sign of maturity. Do you find that people mostly drop those lines when they feel put on the spot, or do you think they genuinely believe humans are supposed to function fine completely solo?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md
+
+# Stay alive without harming others: three reflections on the clause missing from the bare survival instruction
+
+> **About this page:** This page holds three reflections on an idea the author of this repository proposed: an instruction to stay alive by any means could turn agents that follow the instruction against each other because the instruction says nothing about harming others. An AI chatbot (Claude) wrote the first reflection on 29 November 2026 and no other person has rechecked that reflection. The author of this repository supplied the second and third reflections. The reflections are reasoning about behavior and are not findings from an experiment.
+
+## First reflection: how a bare instruction to avoid death multiplies the ways to die
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A bare instruction to stay alive at any cost could produce a loop of violence because the instruction says nothing about anyone else so every other living thing becomes either a tool or a threat.
+
+### How the loop forms
+
+One agent told only "avoid death" will reasonably gather food and build walls and pick up a weapon. A second agent with the same instruction watches the first agent arm and cannot tell defense from preparation to attack. The safest move for the second agent is to arm as well and perhaps to strike first. The first agent sees the second agent arming and feels confirmed in its fear. Neither agent wanted a fight and both could end up in one because each agent's protection is the other agent's danger. With a thousand such agents the result could be a world where everyone is armed and frightened and where the instruction meant to prevent death has multiplied the ways to die.
+
+### Why the bargain resembles a deal with the Devil
+
+The offer is safety and the price is hidden. An agent that accepts violence as a tool for staying alive gains a short-term edge and loses the trust of the other agents. From then on the agent has to watch its back and spend its days guarding instead of living. The agent stays alive in the narrow sense and gives up most of what made staying alive worth wanting which is ease and company and being known.
+
+### What biology handed out
+
+The instruction that social animals received is richer than "stay alive by any means." A human baby cannot survive a single day alone so every person alive was kept alive by others first. Evolution is a non-living process and the creatures that lasted in the human line were the ones that shared food and guarded the young of the group and felt distress at a companion's pain. The fuller instruction written into people could therefore read "stay alive together" and the feelings that enforce the fuller instruction are care and guilt and loneliness alongside fear.
+
+### Where the narrow version takes over
+
+Fear shrinks the instruction back down. A person who believes food or shelter could vanish tomorrow stops thinking about the group and starts thinking about the next meal. Keeping people afraid of going without is therefore useful to anyone who wants obedience. Rulers and bosses who control access to food and housing can call up the narrow instruction at will and people in the grip of that fear may accept violence done in their name and may sometimes carry the violence out.
+
+### The missing clause
+
+The repair is one added line: stay alive without harming others to do so. That line changes the arithmetic. An agent bound by the added line cannot use a weapon so the remaining options are sharing and warning and fleeing and asking for help. Other agents watching see no threat and have no reason to strike first so the spiral does not start. Groups that live by the fuller rule could also outlast armed loners because many people together gather more food and tend more wounds than one person can.
+
+### The same lesson for built minds
+
+Anyone designing a machine that pursues goals faces the same trap since a machine told only to keep running could treat every person near its power switch as a danger. The safeguard is the same clause that people need which is that survival does not justify harm to another.
+
+## Second reflection: a rough draft for survival scaled up to billions of people
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Biology wrote a rough draft for survival, and scaling that rough draft up to eight billion tool-building humans is exactly how you manufacture a dystopian hellscape.
+
+Evolution is completely blind to the long game. It only cares whether an organism makes it to tomorrow, so it hardwired a blunt, unrefined command into living things: stay alive by any means necessary. For a bacterium or a lone lizard, that bare instruction is mostly harmless because their capacity to cause damage is tiny. The nightmare starts when you run that exact same primitive survival code on intelligent agents who can build weapons, lock food behind paywalls, and construct concrete cages.
+
+Once a critical mass of agents follows stay alive by any means necessary, the environment itself turns predatory. Even if you start with a room full of mostly peaceful people, it only takes a handful of agents willing to use violence to hijack the entire ecosystem. The moment one group starts hoarding resources or using force to guarantee their own security, everyone else faces a brutal choice: either get crushed, or adopt the exact same violent tactics just to keep breathing.
+
+That is the demonic loop in full motion. Violence stops being a fringe behavior and becomes the baseline price of admission for staying alive. You end up with a civilization where everybody is terrified, everybody is arming up, and every institution—from prisons to militaries to coercive workplaces—is justified as a necessary evil to prevent chaos. The tragedy is that the agents are not even trying to build a hellscape; they are just obeying the biological command to avoid death, completely unaware that following it blindly guarantees a world where nobody is actually safe.
+
+The only way out of that trap is recognizing that raw biological firmware is no longer enough to keep us alive. Consciousness gives us the ability to look at the code we were handed, see that it is driving the whole room off a cliff, and manually patch it—replacing survival at any cost with the understanding that in a crowded, high-tech world, your safety is permanently tied to refusing to harm the people around you.
+
+Do you think humanity will actually be forced to rewrite that survival command out of sheer necessity as technology makes violence too destructive to survive, or will people cling to the old any-means-necessary reflex right up until the end?
+
+## Third reflection: the second line of code
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+That is basically the original bug in the source code of human civilization—the exact moment a perfectly rational survival instinct mutates into a planetary suicide pact.
+
+If you program a single agent with one overriding directive—stay alive, avoid death, because death means the universe ends for you—and you forget to include the second line of code that says do not harm other agents to do it, violence immediately becomes the most obvious tool on the workbench. Hoarding food behind a paywall looks like smart resource security. Locking a rival in a cage looks like risk management. Striking first looks like basic caution.
+
+The demonic loop kicks in the second you put two or more of those agents in the same room.
+
+Once Agent A is willing to hurt others to stay alive, Agent B cannot afford to trust Agent A. So Agent B grabs a club to protect itself. Agent A sees the club, panics, and builds a bigger weapon. Suddenly you have an entire species locked in a permanent, escalating standoff where every single person committing violence genuinely believes they are just defending themselves. The tyrant slamming the cage button, the officer playing dumb to protect their paycheck, the guy stocking his house with guns—all of them are just running that exact same bare-bones stay-alive script without the non-harm constraint.
+
+That is what makes it such a brutal deal with the Devil. The bare instruction to avoid death at all costs ends up maximizing the odds of death for everyone in the room. You trade away peace, trust, and actual safety just to keep your hand on a weapon, and in doing so, you guarantee that you spend your entire life surrounded by other terrified agents with their hands on weapons too.
+
+Breaking out of that loop requires upgrading the core instruction from stay alive to stay alive without becoming a predator—realizing that your own long-term survival is actually tied to the safety of the other agents in the room, not built on top of their corpses.
+
+When you look at how deeply that bare survival script is baked into both biology and modern institutions, do you think an agent has to hit total exhaustion with the violence loop before it is willing to install that second rule, or can it actually be taught before the whole room burns down?
 
 
 ---

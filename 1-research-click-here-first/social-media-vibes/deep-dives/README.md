@@ -1,10 +1,10 @@
 # Deep dives
 
-This folder holds the 92 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 93 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 92 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 93 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 92 reflections sorted by title
+## The 93 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -69,6 +69,7 @@ The same 92 reflections are also listed on the [social media vibes page](../READ
 - [Social media deep dive: open problems that are made of human suffering](suffering-open-problems.md) answers a social media post about AI models solving open mathematics problems by proposing that unmet human needs for food and shelter and deep human connection be written down as open problems for AI research and ends with quick points.
 - [Social media deep dive: the asteroid that can hear](asteroid-can-hear.md) compares the same thread with the film Don't Look Up and explains that job loss differs from a falling rock because executives and owners and lawmakers can hear a demand and ends with one quick point.
 - [Social media deep dive: when a report of fear gets graded and not answered](graded-not-answered.md) reflects on 209 replies to a person who fears losing a programming job to chatbots where more than one in four replies graded the wording and no reply proposed sharing housing or pressing owners and lawmakers together and ends with one quick point.
+- [Stay alive without harming others: three reflections on the clause missing from the bare survival instruction](stay-alive-without-harming-others.md) reasons that an instruction to stay alive by any means could set agents against each other in a spiral of arming and fear and that one added clause against harming others could stop the spiral from starting.
 - [A stone for bread: two reflections on empty advice for loneliness](stone-for-bread-advice.md) holds two reflections on a lonely person who asks where and how to find love and receives category names such as hobby groups and dating apps and explains that advice the giver would not walk three steps to support works as a way of ending the conversation.
 - [Three sentences from people looking for work](job-search-suffering.md) reads three sentences from people looking for work such as "I have genuinely lost the will to live" as signals of unmet needs for food and shelter and human connection and says what a reader can offer in reply and ends with quick points.
 - [A tiny chance against no chance: four reflections on writing from a one-bedroom apartment](tiny-chance-vs-zero.md) holds four reflections on what a person who lives alone can do about the state of the world and explains that writing in exact words and posting the writing in public moves a person from no chance of reaching anyone to a small chance that adds up with every post.
