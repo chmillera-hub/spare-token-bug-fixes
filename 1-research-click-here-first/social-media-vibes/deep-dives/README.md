@@ -1,10 +1,10 @@
 # Deep dives
 
-This folder holds the 88 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 89 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 88 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 89 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 88 reflections sorted by title
+## The 89 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -15,6 +15,7 @@ The same 88 reflections are also listed on the [social media vibes page](../READ
 - [Can a person accept a condition and still say the condition is wrong?](accept-not-approve.md) explains that a person can stop fighting a fact that cannot be moved today and still say "this hurt and I do not approve of the hurt" and ends with quick points.
 - [Care instead of punishment: why causing suffering does not make the world better](care-not-punishment.md) holds two reflections on the belief that hurting bad people makes the world better and explains that the rule never fixes who counts as bad so the target widens from a person who killed to a stranger with an unpopular comment and that people copy on a small scale the caging and killing that people with power praise which leaves ordinary people afraid to speak openly.
 - [Category filters on dating apps: two reflections on being declined versus being removed from view unseen](dating-app-category-filters.md) weighs whether a dating app should offer a switch that hides every person of one skin tone or faith or age and proposes a floor of decency in which every person is at least shown before being declined.
+- [Changing the subject to food: three reflections on a common way of ending talk about human suffering](changing-the-subject-to-food.md) examines why a listener often answers talk of cages or hunger with a question about a meal and how the person who spoke is then treated as the difficult one and offers plain sentences for keeping the subject open.
 - [The checklist before a family: two reflections](checklist-before-family.md) holds two reflections on the list of steps such as a degree and a career and a house that people are told to finish before starting a family and on the shock of reaching about 40 with the family out of reach while the people who set tuition and rents and work hours gained from the delay.
 - [A comment that a program could have written](program-could-write.md) explains why a comment such as "lol" that fits under any post gives the receiver no way to tell warmth from automation and ends with five quick points.
 - [Consent and the wording of immigration arrests: six reflections on what the phrase "going home" leaves out](consent-and-arrest-wording.md) holds six reflections on vague words such as "going home" for immigration arrests and on the reasoning "they would refuse so nobody will ask" and explains that a description which leaves out the agents and the handcuffs and the cell asks listeners to agree without looking.
