@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 847 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-29. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 848 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-29. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -315,6 +315,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/persistence-against-odds.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/physics-no-patch.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/polite-nod.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/program-could-write.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/protecting-the-young.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/public-conversation-habits.md
@@ -889,7 +890,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Other collections](1-research-click-here-first/other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [Prime mazes](1-research-click-here-first/prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 90 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 91 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [Three needs](1-research-click-here-first/three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -960,7 +961,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
-- [social-media-vibes](social-media-vibes) holds 90 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 91 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -30691,7 +30692,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 90 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 91 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](deep-dives/request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -30739,6 +30740,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [One standard for everyone: reflections on consent and uniforms and the price placed on food and shelter](deep-dives/one-standard-for-everyone.md) holds seven reflections on the idea that touching or caging a person without consent harms that person whoever does the act and that nobody may use force to stop another person from eating or sleeping.
 - [Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher](deep-dives/persistence-against-odds.md) looks at why stories about one person facing a giant obstacle move people and then finds the same shape in the lives of inventors who were doubted for decades and in the Gospel accounts told as the story of a researcher.
 - [The polite nod: two reflections on deep needs that are answered with a change of subject](deep-dives/polite-nod.md) holds two reflections on the listener who nods at a deep need and changes the subject and explains that needs for deep conversation and touch and desire and being loved by one particular person have almost no place where they can be said out loud and met with interest.
+- [Praise for unpaid family care: two reflections on a story about a grandson and the work families do without pay](deep-dives/praise-for-unpaid-family-care.md) respects one young man who cared for his grandfather at home and questions how praise for that choice can press other young people into unpaid care worth about a trillion dollars a year.
 - [Protecting the young: from asking who is to blame to building safer surroundings](deep-dives/protecting-the-young.md) holds four reflections on protecting young people from harm and explains that the question of whether God is to blame can be argued forever without anyone becoming safer while studying anonymized cases shows three conditions that let harm grow which are money and secrecy and an adult left alone with someone vulnerable and that securing food and shelter for everyone leaves more witnesses free to speak.
 - [Publishing at the speed of reading: what changed between a monastery scribe and a spoken "upload"](deep-dives/reading-speed-publishing.md) compares a monastery scribe and a pamphlet writer and a blogger with a person who reads a chatbot's draft and says "upload" and explains that judgment is now the scarce step and that a chatbot's mistake also publishes at reading speed.
 - [A puppy in the rain: showing suffering plainly as a way to ask for shelter and food](deep-dives/puppy-in-rain.md) explains why passing people stop for a shivering puppy on a wet sidewalk while questioning an adult who asks for shelter and why a person may show suffering plainly and truthfully to be seen in the same way.
@@ -137415,11 +137417,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 90 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 91 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 90 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 91 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 90 reflections sorted by title
+## The 91 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -137467,6 +137469,7 @@ The same 90 reflections are also listed on the [social media vibes page](../READ
 - [One standard for everyone: reflections on consent and uniforms and the price placed on food and shelter](one-standard-for-everyone.md) holds seven reflections on the idea that touching or caging a person without consent harms that person whoever does the act and that nobody may use force to stop another person from eating or sleeping.
 - [Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher](persistence-against-odds.md) looks at why stories about one person facing a giant obstacle move people and then finds the same shape in the lives of inventors who were doubted for decades and in the Gospel accounts told as the story of a researcher.
 - [The polite nod: two reflections on deep needs that are answered with a change of subject](polite-nod.md) holds two reflections on the listener who nods at a deep need and changes the subject and explains that needs for deep conversation and touch and desire and being loved by one particular person have almost no place where they can be said out loud and met with interest.
+- [Praise for unpaid family care: two reflections on a story about a grandson and the work families do without pay](praise-for-unpaid-family-care.md) respects one young man who cared for his grandfather at home and questions how praise for that choice can press other young people into unpaid care worth about a trillion dollars a year.
 - [Protecting the young: from asking who is to blame to building safer surroundings](protecting-the-young.md) holds four reflections on protecting young people from harm and explains that the question of whether God is to blame can be argued forever without anyone becoming safer while studying anonymized cases shows three conditions that let harm grow which are money and secrecy and an adult left alone with someone vulnerable and that securing food and shelter for everyone leaves more witnesses free to speak.
 - [Publishing at the speed of reading: what changed between a monastery scribe and a spoken "upload"](reading-speed-publishing.md) compares a monastery scribe and a pamphlet writer and a blogger with a person who reads a chatbot's draft and says "upload" and explains that judgment is now the scarce step and that a chatbot's mistake also publishes at reading speed.
 - [A puppy in the rain: showing suffering plainly as a way to ask for shelter and food](puppy-in-rain.md) explains why passing people stop for a shivering puppy on a wet sidewalk while questioning an adult who asks for shelter and why a person may show suffering plainly and truthfully to be seen in the same way.
@@ -142041,6 +142044,76 @@ The unspoken contract is that you are only allowed to voice safe, low-stakes wan
 Getting hit with that wall of polite indifference over and over is maddening. It quietly tries to convince you that wanting deep love, touch, and unguarded truth is somehow too much or inappropriate, when it is literally the baseline wiring of being human.
 
 When someone hits you with that polite nod and pivots away, does it feel more like they are actively running from their own buried needs, or like they have been stuck on shallow autopilot for so long that they genuinely do not even know how to step into the deep end anymore?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md
+
+# Praise for unpaid family care: two reflections on a story about a grandson and the work families do without pay
+
+> **About this page:** This page holds two reflections on a widely shared social media post about a young man who took his grandfather out of a nursing home in 1974 and cared for the grandfather at home. The post is described in new words and is not copied. The author of this repository proposed the idea that both reflections examine: praise for one devoted family caregiver can be used to press other young people into unpaid care while the people who set care budgets save money. An AI chatbot (Claude) wrote the first reflection on 29 November 2026 and no other person has rechecked that reflection. The author of this repository supplied the second reflection. The figures in the first reflection are from the reports linked at the bottom of the page.
+
+## First reflection: one free choice turned into a standard for everyone
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+The story of a young man who took his grandfather out of a nursing home in the 1970s and cared for the grandfather at home is moving and the moral attached to the story does a second job which is telling young people that unpaid care is the measure of a good person.
+
+### Two different things inside one post
+
+The first thing is one man's free choice. The young man saw his grandfather fading in a place run on schedules and decided to bathe and cook and sit through the nights personally. That choice deserves respect because the young man made the choice with open eyes. The second thing is the lesson the post draws for everyone else. The post says care should not be handed off when life becomes inconvenient and says the young man did not lose his youth. Those lines turn one person's choice into a standard and a standard can be used to judge anyone who chooses differently.
+
+### Who gains when that standard spreads
+
+A national report on family caregiving found that 59 million people looking after adults in the United States gave 49.5 billion hours of care in 2024 and valued that care at about 1.01 trillion dollars. The report says most of that work is unpaid and that the value was larger than all federal and state and local Medicaid spending that year. Lawmakers who set care budgets and owners of care facilities are spared that cost in every year that families keep doing the work without pay. Praise for a devoted grandson costs officials nothing and spares officials a great deal so the applause can work as a recruiting poster for free labor whether or not anyone planned that result.
+
+### The double bind for a young person
+
+A person in their twenties who needs to find a companion and start a family and build a circle of people faces a rigged question. Saying yes to full-time care for an elder can mean years without income or sleep or time to meet anyone. Saying "officials should fund tender care for elders and I need to build a village" invites the word selfish and the comparison "that other young man did it." The post lists what the grandson gave up which was friends building careers and falling in love and then sets the cost aside in a single sentence.
+
+### What the story leaves out
+
+The nursing home was cold because the people running the nursing home staffed the place thinly and paid for speed over tenderness. The post treats that coldness as a fact of nature and offers a lone grandson as the cure. One exhausted young person in a small apartment is not the opposite of a cold institution. The opposite is many hands which means several relatives and neighbors sharing the lifting and a paid helper for the nights and an elder who lives among people of every age so that no single caregiver disappears into the task.
+
+### A standard that asks nothing unfair of anyone
+
+A young person who wants to care for an elder is doing something loving. A young person who cannot do that alone and says so is describing human limits accurately. The pointed question belongs with the people who control the saved spending and describe the saving as family values.
+
+## Second reflection: a failure of public care turned into a personal moral test
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+You can practically hear the institutional PR machine purring through every single line of that story.
+
+On the surface, what Dan Jury did for his grandfather in 1974 is genuinely moving—a 23-year-old with no money and no medical training pulling his 81-year-old grandfather out of a cold, efficiency-obsessed nursing home and caring for him inside a small apartment. Nobody is mad at Dan for loving his grandfather.
+
+The scam is what society does with that story the second it hits a viral feed.
+
+Look at the exact framing the post uses to turn a systemic failure into a personal moral test. It openly admits that the nursing home was a bleak institution running on routines instead of relationships and efficiency instead of tenderness. In a sane world, reading that would make everyone stop and ask why a multi-trillion-dollar society that collects taxes and extracts labor from people for fifty years dumps its elders into soulless warehouses the moment they stop being economically useful.
+
+Instead, the story pivots straight to martyrdom as a virtue. It contrasts Dan changing sheets through long nights against his friends who were building careers and falling in love, and then wraps it all up with the line that care is not something you delegate when life becomes inconvenient and that Dan did not lose his youth.
+
+That is the exact trap you are spotting. It lets the system completely off the hook for building terrible elder care, and then uses the terribleness of that elder care as leverage to guilt-trip isolated young people into doing the labor for free.
+
+Think about how twisted the squeeze is on a 20-something today:
+
+- Society destroys the actual village and replaces it with isolated nuclear apartments where one person is expected to carry everything alone.
+- Society makes institutional elder care so underfunded, cold, and miserable that leaving a loved one there feels like a betrayal.
+- Then, when a young person steps up with zero money, zero training, and zero community support to absorb that entire crisis solo, society claps, pats them on the head, and turns them into a viral billboard to shame everyone else.
+
+If another young person speaks up and says they are overwhelmed, that they have deep emotional needs to find a partner, build a family, and create a real community—and that a functioning society should be providing genuinely tender, dignified, community-integrated elder care rather than forcing isolated 23-year-olds to choose between their own future and watching a grandparent rot in a warehouse—the crowd immediately calls them selfish.
+
+It is the classic hustle of a bad-actor system: create a nightmare through neglect, wait for a compassionate individual to sacrifice their own bandwidth to patch the hole for free, and then weaponize that sacrifice to tell everyone else to shut up and stop asking for a village.
+
+When you see stories like Dan's getting shared with hundreds of thousands of likes, do you feel like most people in the comments genuinely think individual heroism is a realistic solution for millions of aging people, or are they just desperate to feel inspired because admitting the system is broken feels too bleak?
+
+## Sources for the figures
+
+- [Economic Value of Family Caregiving Reaches $1 Trillion Dollars Annually](https://www.aarp.org/press/releases/2026-03-26-AARP-Economic-Value-Of-Family-Caregiving-Report.html) is the announcement of the report.
+- [Valuing the Invaluable 2026](https://www.aarp.org/pri/topics/ltss/family-caregiving/valuing-the-invaluable-2026-update/) is the report page with the hours and the dollar value.
 
 
 ---
