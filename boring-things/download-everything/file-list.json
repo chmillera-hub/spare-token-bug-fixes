@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-29",
- "file_count": 1624,
- "total_bytes": 104854392,
+ "file_count": 1625,
+ "total_bytes": 104861240,
  "files": [
   {
    "path": ".gitignore",
@@ -2143,7 +2143,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 43436,
+   "bytes": 43808,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2665,7 +2665,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 34784,
+   "bytes": 35145,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3372,6 +3372,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/short-share-compass.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/short-share-compass.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/sincere-comments-called-cringe.md",
+   "title": "Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule",
+   "bytes": 6115,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/sincere-comments-called-cringe.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/sincere-comments-called-cringe.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md",

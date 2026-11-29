@@ -1,10 +1,10 @@
 # Deep dives
 
-This folder holds the 91 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 92 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 91 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 92 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 91 reflections sorted by title
+## The 92 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -62,6 +62,7 @@ The same 91 reflections are also listed on the [social media vibes page](../READ
 - [A request to rename a sport read as a loyalty test: two reflections](loyalty-test.md) holds two reflections on reading a president's reported request to rename a football league as a loyalty test which means a costly ask that shows which followers will give up something loved such as the word "football."
 - [A sentence that can travel alone](sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
 - [The share of short comments hints at why a crowd showed up](short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
+- [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
 - [A social animal in a solitary enclosure: two reflections on the advice given to lonely people](solitary-enclosure.md) holds two reflections on the gap between giving a lonely zoo animal companions and telling a lonely human being to learn to be alone and explains that loneliness is a signal about missing people and that a hobby group or a paid session is not a pack.
 - [Social media deep dive: "This is not just an economic problem anymore"](not-just-economic.md) reflects on the social media sentence "this is not just an economic problem anymore" and explains that care which was only ever pay is absent when a person most needs care and ends with quick points.
 - [Social media deep dive: how do you unify with people who want to kill you?](unify-with-enemies.md) answers the social media question "how can I unify with people that want to kill me" by describing how helping a person who hates become fed and housed and deeply known can leave less room for hatred and then gives the same answer in a voice modeled on Christ.
