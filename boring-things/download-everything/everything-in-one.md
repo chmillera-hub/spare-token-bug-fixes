@@ -211406,6 +211406,50 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 How to read the numbers: a view is one page opened in a browser. A unique visitor is one person or device and the author's own visits are counted. A clone is one full copy of the repository pulled by a program. A unique cloner is one machine and not one person because every automatic rebuild of the website and every chatbot session pulls a copy from a different machine.
 
+## 29 November 2026 (morning)
+
+This entry covers 15 November to 28 November.
+
+- Views: 180
+- Unique visitors: 21
+- Clones: 1961
+- Unique cloners: 551
+- Stars and forks and watchers: 0 and 0 and 0
+- Uploads recorded in the repository history from 15 November to 28 November: 310 (each upload starts one automatic website rebuild and each rebuild pulls one copy)
+
+Sites that sent visitors
+
+- X (shown as t.co): 24 views from 12 visitors
+- Instagram: 3 views from 3 visitors
+- github.com: 2 views from 2 visitors
+- Google: 1 view from 1 visitor
+- Facebook: 1 view from 1 visitor
+
+Most viewed pages
+
+- Front page: 42 views from 19 visitors
+- The research folder named 1-research-click-here-first: 15 views from 2 visitors
+- The activity summary page: 6 views from 2 visitors
+- Two folders inside the research folder: 5 views from 2 visitors and 4 views from 2 visitors
+- Three pages inside the research folder: 4 views from 1 visitor and 3 views from 2 visitors and 3 views from 2 visitors
+- The traffic page itself: 4 views from 1 visitor
+
+What the daily graphs show
+
+- Views were highest on the last day of the window near 28 November at about 52 in one day and the next highest day was near 20 November at about 28.
+- Unique visitors reached the highest single day near 21 November with 6 visitors and the last day of the window had 4 visitors.
+- Clones rose and fell between about 50 and about 245 a day with high days near 16 November and 21 November and 27 November.
+
+## What changed between 25 November and 29 November
+
+- Unique visitors held nearly level at 21 where the earlier entry had 22. The two windows overlap for 15 November to 24 November so most of the visitors are counted in both entries.
+- Views fell from 290 to 180 because the busy first days of the repository from 11 November to 14 November are no longer inside the fourteen-day window.
+- Instagram sent 3 visitors where the earlier entry had 1 visitor. X sent 12 visitors where the earlier entry had 13 so X is still the largest source of visitors.
+- The front page was opened by 19 of the 21 visitors and the research folder was opened by 2 visitors so most visitors still looked at the front page on github.com and did not open a folder there. Visitors who read the website version at chmillera-hub.github.io are not counted on this page because GitHub provides no counter for the website version.
+- The last day of the window had about 52 views which is the busiest single day since the first week of the repository. The recording does not show which pages those views opened.
+- Clones fell from 2812 to 1961 and unique cloners fell from 678 to 551. At least 310 of the clones trace to automatic website rebuilds after uploads. The chatbot's estimate is that most of the remaining clones were made by automated programs because GitHub does not show who made each copy.
+- Stars and forks and watchers stayed at 0.
+
 ## 25 November 2026 (early morning)
 
 This entry covers 11 November to 24 November.
