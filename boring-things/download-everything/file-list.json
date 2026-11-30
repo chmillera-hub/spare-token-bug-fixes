@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-30",
- "file_count": 1645,
- "total_bytes": 104922315,
+ "file_count": 1664,
+ "total_bytes": 105742728,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 11018,
+   "bytes": 11407,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -438,6 +438,51 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/delivery-routes/route-guessing-findings.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/delivery-routes/route-guessing-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/digit-building/README.md",
+   "title": "Digit building",
+   "bytes": 1355,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/digit-building/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/digit-building/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/digit-building/basic-five-digits.md",
+   "title": "Every number from 1 to 2853 made from five digits",
+   "bytes": 89809,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/digit-building/basic-five-digits.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/digit-building/basic-five-digits.md"
+  },
+  {
+   "path": "1-research-click-here-first/digit-building/factorial-five-digits.md",
+   "title": "Every number from 1 to 28402 made from five digits with gluing and factorials",
+   "bytes": 509944,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/digit-building/factorial-five-digits.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/digit-building/factorial-five-digits.md"
+  },
+  {
+   "path": "1-research-click-here-first/digit-building/glued-five-digits.md",
+   "title": "Every number from 1 to 10138 made from five digits with gluing",
+   "bytes": 188844,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/digit-building/glued-five-digits.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/digit-building/glued-five-digits.md"
+  },
+  {
+   "path": "1-research-click-here-first/digit-building/nine-digits.md",
+   "title": "Using each digit from 1 to 9 exactly once to build every number",
+   "bytes": 3308,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/digit-building/nine-digits.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/digit-building/nine-digits.md"
   },
   {
    "path": "1-research-click-here-first/emotion-stories/01-to-13-stories.md",
@@ -4843,7 +4888,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 12978,
+   "bytes": 13395,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -11674,7 +11719,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 19379,
+   "bytes": 20235,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -11832,6 +11877,132 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/random_routes_test.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/delivery-routes-scripts/random_routes_test.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/basic_list.py",
+   "title": "basic_list.py",
+   "bytes": 1689,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/basic_list.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/basic_list.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/evalexpr.py",
+   "title": "evalexpr.py",
+   "bytes": 1486,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/evalexpr.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/evalexpr.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/factorial_search.py",
+   "title": "factorial_search.py",
+   "bytes": 1429,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/factorial_search.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/factorial_search.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/fastfinal.py",
+   "title": "fastfinal.py",
+   "bytes": 1799,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/fastfinal.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/fastfinal.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/five_levels.py",
+   "title": "five_levels.py",
+   "bytes": 1485,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/five_levels.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/five_levels.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/glued_factorial_lists.py",
+   "title": "glued_factorial_lists.py",
+   "bytes": 3057,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/glued_factorial_lists.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/glued_factorial_lists.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/glued_search.py",
+   "title": "glued_search.py",
+   "bytes": 992,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/glued_search.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/glued_search.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/levels_lib.py",
+   "title": "levels_lib.py",
+   "bytes": 1054,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/levels_lib.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/levels_lib.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/levels_lib_big.py",
+   "title": "levels_lib_big.py",
+   "bytes": 1055,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/levels_lib_big.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/levels_lib_big.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/nine_examples.py",
+   "title": "nine_examples.py",
+   "bytes": 2969,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/nine_examples.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/nine_examples.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/nine_sets.py",
+   "title": "nine_sets.py",
+   "bytes": 3877,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/nine_sets.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/nine_sets.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/nine_small_pass.py",
+   "title": "nine_small_pass.py",
+   "bytes": 1386,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/nine_small_pass.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/nine_small_pass.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/nine_sum_product_pass.py",
+   "title": "nine_sum_product_pass.py",
+   "bytes": 1670,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/nine_sum_product_pass.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/nine_sum_product_pass.py"
+  },
+  {
+   "path": "boring-things/research-program-files/digit-building-scripts/target_check.py",
+   "title": "target_check.py",
+   "bytes": 1543,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/digit-building-scripts/target_check.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/digit-building-scripts/target_check.py"
   },
   {
    "path": "boring-things/research-program-files/factorial-powers-scripts/binary_power_count.py",
