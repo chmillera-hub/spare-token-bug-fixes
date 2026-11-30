@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
-Built on 2026-11-29 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 368 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+Built on 2026-11-30 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
+This file holds 375 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -23,6 +23,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [delivery-routes](delivery-routes) holds computer tests of how close 10000 guesses land to the shortest possible delivery route (the traveling salesman problem) which show that blind random routes are 209% longer than the shortest route at 52 stops while routes built by driving to the nearest unvisited stop 9 times out of 10 are 6% longer.
 - [emotion-stories](emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
 - [emotional-framework](emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling.
+- [factorial-powers](factorial-powers) holds computer searches about factorials and perfect powers which include the all-twos equation 2! + 2 = 2² and the nearest perfect power to every factorial from 0! to 25! and each factorial written as two or three powers added together and the 38 whole numbers up to 100 million that cannot be written as three or fewer different powers.
 - [lean-math-proofs](lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 56 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
 - [mobius-strip-picture-of-physics](mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations.
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
@@ -14016,6 +14017,378 @@ Consciousness: "You are allowed to tell me. I will not shut you out for saying s
 Use a list of emotions to explore and identify what you’re feeling, or consult other emotion lists available online. If you’re uncertain, try describing your active situation to an AI and ask it to help identify the emotion based on what you’ve shared. This can help you give a name to the specific body sensation you’re experiencing.
 
 19 emotions: Anger 😡, Annoyance 😒, Boredom 🥱, Doubt 🤔, Efficiency ⏰, Embarrassment 😳, Fear 😨, Frugality 💰, Guilt 😔, Happiness, Humor, Hunger 🤤, Impulsivity 🐶, Loneliness 🥺, Love, Sadness ❤️, Overwhelm 😖, Tiredness 😴, Wellness 🤕
+
+================================================================================
+FILE: 1-research-click-here-first/factorial-powers/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/README.md
+================================================================================
+
+# Factorial powers
+
+This folder holds computer searches about factorials (such as 5! = 5 × 4 × 3 × 2 × 1 = 120) and perfect powers (such as 5² = 25 and 2³ = 8) which an AI model (Claude) ran on 30 November 2026 from questions that the author of this repository proposed one at a time. No other person has rechecked the pages and the program files sit in boring-things/research-program-files/factorial-powers-scripts.
+
+- [all-twos.md](all-twos.md) shows the equation 2! + 2 = 2² where every number is a 2 and explains why 2 is the one positive whole number where adding the number to itself and multiplying the number by itself give the same result and adds the all-threes partner 3! + 3 = 3².
+- [gaps-in-trios.md](gaps-in-trios.md) lists the 38 whole numbers up to 100 million that cannot be written as three or fewer different powers (the largest is 26375) and shows how each one is reached by adding or subtracting a small number.
+- [nearest-powers.md](nearest-powers.md) lists the nearest perfect power to every factorial from 0! to 25! (the smallest n in x! + n = y² first with positive n and then with any power and then with negative n) and a streak where the smallest n is itself a perfect square from 4! to 16! except 12!.
+- [pairs-of-powers.md](pairs-of-powers.md) writes each factorial from 0! to 25! as two powers added together with the smallest bases (such as 4! = 2³ + 2⁴ and 9! = 6⁷ + 288²) and explains why most factorials from 7! upward have no such pair.
+- [plus-n-squares.md](plus-n-squares.md) covers the open problem x! + 1 = y² and shows why the equation x! + n = y² can be fully settled when n is not a perfect square and lists every solution found for square n from 1 to 900.
+- [trios-of-powers.md](trios-of-powers.md) shows that every factorial from 4! upward is a sum of different powers of 2 and that every factorial from 4! to 300! needs three powers or fewer and gives one three-power form for each factorial up to 25!.
+
+================================================================================
+FILE: 1-research-click-here-first/factorial-powers/all-twos.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/all-twos.md
+================================================================================
+
+# Two factorial plus two equals two squared
+
+> **About this page:** An AI chatbot (Claude) wrote this page on 30 November 2026 during a chat about the equation x! + n = y² (a factorial plus a number landing on a perfect square). The author of this repository found the all-twos result funny and asked for the result to be kept here. No other person has rechecked the page.
+
+2! + 2 = 2²
+
+Every number in the equation is a 2 because the equation comes from the smallest positive number n that turns the factorial 2! into a perfect square. The factorial 2! means 2 × 1 so 2! equals 2. Adding 2 gives 4 and 4 is 2 squared which means the whole equation reads 2 + 2 = 4 = 2 × 2.
+
+## Why the number 2 can pull this off
+
+The number 2 is the one positive whole number where adding the number to itself gives the same result as multiplying the number by itself. A short proof shows this because a + a = a × a means 2a = a² and dividing both sides by a (when a is not zero) leaves a = 2. Zero also passes since 0 + 0 = 0 × 0 = 0 but zero passes because every expression with zero collapses to nothing.
+
+The number 2 keeps returning 4 at every step up the ladder of operations because each operation built by repeating the previous one comes back to the previous operation applied once to 2 and 2. Repeated adding gives 2 + 2 = 4 and repeated multiplying gives 2 × 2 = 4 and raising to a power gives 2² = 4 and stacking a tower of two 2s as powers also gives 4.
+
+The factorial adds one more trick because 2! = 2 which makes 2 one of only two numbers whose factorial equals the number itself (1 is the other since 1! = 1). So in 2! + 2 = 2² the factorial leaves 2 unchanged and then the adding and the squaring land on the same 4 because 2 is the number where adding and multiplying and powering all agree.
+
+## The all-threes partner
+
+The equation x! + x = x² has exactly two whole-number solutions which are x = 2 and x = 3 because the algebra below leaves no room for any other number.
+
+2! + 2 = 2² because 2 + 2 = 4
+3! + 3 = 3² because 6 + 3 = 9
+
+Moving x to the other side gives x! = x² − x = x × (x − 1) and since x! also equals x × (x − 1)! dividing both sides by x leaves (x − 1)! = x − 1. Only 1 and 2 have a factorial equal to the number itself (1! = 1 and 2! = 2) because every number from 3 upward has a bigger factorial (3! = 6 and 4! = 24) which means x − 1 must be 1 or 2 and so x must be 2 or 3. The small cases fail on their own terms because 0! + 0 = 1 while 0² = 0 and 1! + 1 = 2 while 1² = 1.
+
+The all-twos equation and the all-threes equation share one source because the factorial of the number just below (1! for x = 2 and 2! for x = 3) equals that smaller number itself and that single fact collapses each equation into matching digits.
+
+## Where the all-twos equation sits among its neighbors
+
+The page [nearest-powers.md](nearest-powers.md) ranks every factorial from 0! to 25! by the smallest positive number n that makes x! + n a perfect square. The all-twos equation ranks second because three factorials need only n = 1 to reach a square (4! + 1 = 5² and 5! + 1 = 11² and 7! + 1 = 71²) and 2! is the only factorial in that range that needs n = 2.
+
+The page [pairs-of-powers.md](pairs-of-powers.md) adds a cousin where every base is a 2 because 4! = 24 = 8 + 16 = 2³ + 2⁴.
+
+================================================================================
+FILE: 1-research-click-here-first/factorial-powers/gaps-in-trios.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/gaps-in-trios.md
+================================================================================
+
+# Whole numbers that cannot be written as three powers or fewer
+
+> **About this page:** An AI chatbot (Claude) ran this search on 30 November 2026 in a chat with the author of this repository and the author of this repository proposed both questions on the page (which numbers fail and how close each failing number gets with a small n added or subtracted). No other person has rechecked the search and the chatbot did not run a web search to check whether the lists are already published. The program files sit in boring-things/research-program-files/factorial-powers-scripts (gaps_search.py and gaps_nearest.py).
+
+The rules match the page [trios-of-powers.md](trios-of-powers.md) because every base is 2 or more and every power is 2 or more and no power value is used twice (so 2² added a hundred times is not allowed). A search of every whole number up to 100 million found exactly 38 numbers that cannot be written as a sum of three or fewer such powers:
+
+1 2 3 5 6 7 10 11 14 15 18 19 22 23 26 30
+46 54 55 86 87 102 103 111 118 119 147 151 167
+335 1391 1455 1607 1679 1775 1991
+25887 26375
+
+- Nothing fails between 26375 and 100 million and the chatbot's guess is that 26375 is the last failure because large numbers have so many cubes and higher powers below them that a failure would need every option to miss at once but the guess has no proof.
+- Every failure from 151 upward leaves remainder 7 after division by 8 which is the form the proven three-square theorem blocks so three squares can never reach those numbers and each of those numbers also misses every combination that includes a cube or a higher power.
+- Small numbers fail because few powers sit below them (only 4 and 8 and 9 and 16 and 25 and 27 sit under 30) and with no repeats allowed many small numbers have no combination that lands exactly. For example 30 fails because 4 + 25 = 29 and 4 + 8 + 16 = 28 both fall just short.
+- Requiring exactly three powers (not one or two) adds 26 more failures for 64 in all with 26375 still the largest. The full list for exactly three is 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 22 23 24 25 26 27 30 31 32 34 35 36 41 43 46 54 55 58 59 64 86 87 91 96 102 103 111 118 119 128 130 147 151 167 223 335 1391 1455 1607 1679 1775 1991 25887 26375.
+
+## How close each failing number gets
+
+Every failing number from 7 upward sits 1 away from a number that works which means n is always +1 or −1 there. Each form below uses the fewest powers and then the smallest bases and both directions are shown when both tie:
+
+1 = 2² − 3
+2 = 2² − 2
+3 = 2² − 1
+5 = 2² + 1
+6 = 2² + 2 or 2³ − 2
+7 = 2³ − 1
+10 = 3² + 1
+11 = 2² + 2³ − 1
+14 = 2² + 3² + 1
+15 = 2⁴ − 1
+18 = 2³ + 3² + 1
+19 = 2² + 2⁴ − 1
+22 = 2² + 2³ + 3² + 1
+23 = 2³ + 2⁴ − 1
+26 = 5² + 1 or 3³ − 1
+30 = 2² + 5² + 1 or 2² + 3³ − 1
+46 = 3² + 6² + 1 or 2² + 2⁴ + 3³ − 1
+54 = 2² + 7² + 1
+55 = 2³ + 2⁴ + 2⁵ − 1
+86 = 2² + 3⁴ + 1
+87 = 2³ + 2⁴ + 2⁶ − 1
+102 = 2² + 2⁴ + 3⁴ + 1
+103 = 2² + 10² − 1
+111 = 2² + 5² + 3⁴ + 1 or 2⁴ + 2⁵ + 2⁶ − 1
+118 = 6² + 3⁴ + 1
+119 = 2² + 2⁴ + 10² − 1
+147 = 5² + 11² + 1 or 3³ + 11² − 1
+151 = 5² + 5³ + 1 or 3³ + 5³ − 1
+167 = 3² + 2⁵ + 5³ + 1 or 2³ + 2⁵ + 2⁷ − 1
+335 = 3³ + 2⁶ + 3⁵ + 1 or 2⁴ + 2⁶ + 2⁸ − 1
+1391 = 6² + 5⁴ + 3⁶ + 1 or 5³ + 3⁵ + 2¹⁰ − 1
+1455 = 10² + 5⁴ + 3⁶ + 1 or 5³ + 11³ − 1
+1607 = 2⁵ + 3⁵ + 11³ + 1 or 2³ + 40² − 1
+1679 = 2² + 7³ + 11³ + 1 or 2⁷ + 2⁸ + 6⁴ − 1
+1775 = 5³ + 5⁴ + 2¹⁰ + 1 or 2⁴ + 2⁵ + 12³ − 1
+1991 = 5³ + 29² + 2¹⁰ + 1 or 7³ + 5⁴ + 2¹⁰ − 1
+25887 = 10³ + 21³ + 5⁶ + 1 or 92² + 132² − 1
+26375 = 3⁶ + 21³ + 2¹⁴ + 1 or 2¹⁰ + 6⁵ + 26³ − 1
+
+- The number 6 is the one failure past 3 that needs a step of 2 because both neighbors 5 and 7 also fail which leaves 4 and 8 as the nearest numbers that work.
+- The forms with −1 often come out in pure powers of 2 because most large failures leave remainder 7 after division by 8 so adding 1 gives a multiple of 8 with few 1s in its binary digits (for example 335 + 1 = 336 = 256 + 64 + 16 which gives 335 = 2⁴ + 2⁶ + 2⁸ − 1).
+- The last two failures 25887 and 26375 each have a working number on both sides which means the gaps in this world of three powers are single isolated numbers.
+
+================================================================================
+FILE: 1-research-click-here-first/factorial-powers/nearest-powers.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/nearest-powers.md
+================================================================================
+
+# The nearest perfect power to each factorial from 0! to 25!
+
+> **About this page:** An AI chatbot (Claude) computed every number on this page on 30 November 2026 in a chat with the author of this repository and the author of this repository proposed each version of the question (positive n first and then any power and then negative n). No other person has rechecked the numbers and the chatbot did not run a web search to check whether the lists are already published. The program files sit in boring-things/research-program-files/factorial-powers-scripts (nearest_power_above.py and nearest_power_both_sides.py).
+
+## Smallest positive n that makes x! + n a perfect square
+
+0! + 3 = 2²
+1! + 3 = 2²
+2! + 2 = 2²
+3! + 3 = 3²
+4! + 1 = 5²
+5! + 1 = 11²
+6! + 9 = 27²
+7! + 1 = 71²
+8! + 81 = 201²
+9! + 729 = 603²
+10! + 225 = 1905²
+11! + 324 = 6318²
+12! + 39169 = 21887²
+13! + 82944 = 78912²
+14! + 176400 = 295260²
+15! + 215296 = 1143536²
+16! + 3444736 = 4574144²
+17! + 26167684 = 18859678²
+18! + 114349225 = 80014835²
+19! + 255004929 = 348776577²
+20! + 1158920361 = 1559776269²
+21! + 11638526761 = 7147792819²
+22! + 42128246889 = 33526120083²
+23! + 191052974116 = 160785623546²
+24! + 97216010329 = 787685471323²
+25! + 2430400258225 = 3938427356615²
+
+Ranking the same lines from the smallest n to the largest mostly follows the order of x because bigger factorials sit where squares are spaced farther apart. Two places break the order which are 9! (n = 729 ranks below 10! and 11!) and 24! (a smaller n than 23!) because each factorial lands at an essentially random spot between two neighboring squares.
+
+## A streak where n is itself a perfect square
+
+For every x from 4 to 16 except 12 the smallest n is itself a perfect square (1 and 1 and 9 and 1 and 81 and 729 and 225 and 324 and then 288² and 420² and 464² and 1856²). A perfect-square n = k² means x! splits into two factors that differ by exactly 2k such as 8! = 192 × 210 which gives 8! + 9² = 201² because 201 sits halfway between 192 and 210.
+
+Small factorials are packed with divisors which makes two factors near the square root of x! likely to sit close together and in that case the next square above x! is exactly the square of the midpoint between those factors. The streak breaks for good at 17! (every x from 17 to 25 has a non-square smallest n) because keeping the streak would need two factors within roughly the fourth root of x! of each other and divisors stop clustering that tightly as factorials grow. The value n = 1 is the extreme end of the same streak because n = 1 needs two factors exactly 2 apart.
+
+## Allowing any whole-number power of 2 or more
+
+A power of 1 is left out because a power of 1 would make every number a perfect power and n = 1 would win for every factorial. Allowing cubes and higher powers changes the list in only two places:
+
+3! + 2 = 2³ (n drops from 3 to 2 because 8 sits closer above 6 than the square 9)
+6! + 9 = 3⁶ (n stays 9 but 729 is 27² and 9³ and 3⁶ at once)
+
+Every other line stays a square because cubes and higher powers spread out far faster than squares so the nearest perfect power above a large factorial is almost always a square.
+
+For 8! the number 81 cannot drop lower under any power because the nearest perfect power of each kind above 40320 sits much farther away: squares need n = 81 (201² = 40401) while cubes need n = 2555 (35³ = 42875) and fourth powers need n = 10305 (15⁴ = 50625) and fifth powers need n = 18729 (9⁵ = 59049) and sixth powers need n = 6336 (6⁶ = 46656) and seventh powers need n = 37805 (5⁷ = 78125) and the next higher powers need n = 25216 (4⁸ = 2¹⁶ = 65536).
+
+## Allowing negative n (the n closest to zero)
+
+0! + 0 = 1²
+1! + 0 = 1²
+2! − 1 = 1²
+3! + 2 = 2³ (tied with 3! − 2 = 2²)
+4! + 1 = 5²
+5! + 1 = 11²
+6! + 9 = 3⁶
+7! + 1 = 71²
+8! + 81 = 201²
+9! − 476 = 602²
+10! + 225 = 1905²
+11! + 324 = 6318²
+12! − 4604 = 21886²
+13! + 82944 = 78912²
+14! + 176400 = 295260²
+15! + 215296 = 1143536²
+16! + 3444736 = 4574144²
+17! − 11551671 = 18859677²
+18! − 45680444 = 80014834²
+19! + 255004929 = 348776577²
+20! + 1158920361 = 1559776269²
+21! − 2657058876 = 7147792818²
+22! − 24923993276 = 33526120082²
+23! − 130518272975 = 160785623545²
+24! + 97216010329 = 787685471323²
+25! + 2430400258225 = 3938427356615²
+
+- Negative n helps for ten factorials and the biggest gains are at 9! (476 beats 729) and 12! (4604 beats 39169).
+- No factorial past 1! can reach n = 0 because a prime between x/2 and x appears exactly once in x! and a perfect power of any kind needs every prime to appear a matching number of times (a multiple of 2 or 3 and so on). That makes n = 1 or n = −1 the best possible result from 2! upward which means 2! − 1 = 1² and 4! + 1 = 5² and 5! + 1 = 11² and 7! + 1 = 71² sit at the closest possible spot.
+- From 9! to 25! the sign of n splits seven negative and ten positive because each factorial lands either in the upper half or the lower half of the gap between two squares in a way that behaves close to random.
+
+================================================================================
+FILE: 1-research-click-here-first/factorial-powers/pairs-of-powers.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/pairs-of-powers.md
+================================================================================
+
+# Each factorial from 0! to 25! written as two powers added together
+
+> **About this page:** An AI chatbot (Claude) ran this search on 30 November 2026 in a chat with the author of this repository and the author of this repository proposed the question and the ranking rule (smaller bases win so 3⁶ would beat 6³). No other person has rechecked the search and the chatbot did not run a web search to check whether the list is already published. The program files sit in boring-things/research-program-files/factorial-powers-scripts (pairs_small_base_search.py and pairs_cube_search.c).
+
+The question asks for x! = a^p + b^q where every base is a positive whole number and every power is 2 or more. The winning pair for each factorial is the pair with the smallest largest base. The search covered every possible pair for every factorial from 0! to 25! which means a line that says "no pair" has no pair at all under these rules.
+
+0! = 1 has no pair
+1! = 1 has no pair
+2! = 1² + 1²
+3! = 6 has no pair
+4! = 2³ + 2⁴
+5! = 120 has no pair
+6! = 12² + 24²
+7! has no pair
+8! has no pair
+9! = 6⁷ + 288²
+10! through 18! have no pair
+19! = 132480³ + 345427200²
+20! has no pair
+21! = 2769984³ + 5462360064² (a second pair 2173500³ + 6389296200² loses because the second square base is larger)
+22! through 25! have no pair
+
+- 4! = 2³ + 2⁴ joins the all-twos family on the page [all-twos.md](all-twos.md) because 24 = 8 + 16 uses base 2 twice with the neighboring powers 3 and 4.
+- 9! = 6⁷ + 288² echoes another list because 288² = 82944 is also the n in 13! + 82944 = 78912² on the page [nearest-powers.md](nearest-powers.md) and the chatbot found no reason that ties 9! to 13! so the echo looks like a coincidence.
+- 0! and 1! fail because the smallest sum of two positive powers is 1² + 1² = 2 while a base of 0 would give 0² + 1² = 1.
+
+## Why most factorials from 7! upward have no pair
+
+A whole number is a sum of two squares only when every prime that leaves remainder 3 after division by 4 appears an even number of times among the factors of the number. For every factorial from 7! to 25! at least one such prime (3 or 7 or 11 or 19 or 23) appears an odd number of times (for example 7 appears exactly once in 7! through 13!) which rules out two squares and forces any pair to use a cube or a higher power. Pairs with cubes are rare because cubes are spread far apart which explains why 19! and 21! are the only large factorials with a pair.
+
+The search checked every pair with a smaller base up to 1000000 and then checked every cube base up to the cube root of x! for 20! through 25! with a C program. That covers every remaining case because two squares are already ruled out and a fifth or higher power with a base over 1000000 is larger than 25!.
+
+================================================================================
+FILE: 1-research-click-here-first/factorial-powers/plus-n-squares.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/plus-n-squares.md
+================================================================================
+
+# A factorial plus a number landing on a perfect square
+
+> **About this page:** An AI chatbot (Claude) ran the searches on this page on 30 November 2026 in a chat with the author of this repository and no other person has rechecked the numbers. The equation x! + 1 = y² is a famous open problem that is easy to look up and the page includes the problem as background for the searches about other values of n. The chatbot did not run a web search to check whether the square-n search results are already published. The program files sit in boring-things/research-program-files/factorial-powers-scripts (plus_n_search.py).
+
+## Background: a factorial plus 1
+
+The equation x! + 1 = y² has three known solutions because every computer search so far finds squares at x = 4 and x = 5 and x = 7 and nowhere else.
+
+4! + 1 = 25 = 5²
+5! + 1 = 121 = 11²
+7! + 1 = 5041 = 71²
+
+Rewriting the equation as x! = (y − 1)(y + 1) shows why these three work because the factorial has to split into two whole numbers that differ by exactly 2 (24 = 4 × 6 and 120 = 10 × 12 and 5040 = 70 × 72). Nobody has proven whether a fourth solution exists which makes the equation an open problem in number theory that has stood since the 1870s.
+
+The usual way to prove a number is not a square fails here because the usual way looks for a small prime where the number leaves a remainder that no square can leave. The factorial x! is divisible by every prime up to x so x! + 1 leaves remainder 1 after division by each of those primes and a remainder of 1 is always possible for a square.
+
+## When n is not a perfect square the whole question can be settled
+
+For any n that is not a perfect square the equation x! + n = y² has finitely many solutions and a short check finds them all because a proven fact of number theory says that any non-square n leaves a forbidden remainder (a remainder no square can leave) after division by some prime p. Once x reaches p the factorial x! is divisible by p which means x! + n leaves the same forbidden remainder as n from then on and can never be a square.
+
+For example n = 2 is fully settled because a square divided by 3 leaves remainder 0 or 1 but never 2 so x! + 2 leaves remainder 2 for every x of 3 or more and testing x = 0 and 1 and 2 by hand finds the one solution 2! + 2 = 2². The value n = −1 is settled the same way since x! − 1 leaves remainder 2 after division by 3 once x reaches 3 which leaves only 1! − 1 = 0² and 2! − 1 = 1².
+
+The value n = 0 is also settled because for every x of 2 or more a prime between x/2 and x appears exactly once among the factors of x! and a perfect square needs every prime to appear an even number of times.
+
+## When n is a perfect square every case stays open
+
+When n = k² the remainder argument fails for every prime because k² is itself a square and leaves a square remainder everywhere which means every square n is an open problem of the same kind as n = 1. The factoring view still works because x! + k² = y² becomes x! = (y − k)(y + k) so the factorial has to split into two numbers that differ by exactly 2k.
+
+A search of every square n from 1 to 900 with x up to 1499 found these solutions:
+
+n = 1 gives 4! + 1 = 5² and 5! + 1 = 11² and 7! + 1 = 71²
+n = 9 gives 6! + 9 = 27²
+n = 25 gives 4! + 25 = 7²
+n = 49 gives 5! + 49 = 13²
+n = 64 gives 6! + 64 = 28²
+n = 81 gives 8! + 81 = 201²
+n = 121 gives 6! + 121 = 29²
+n = 144 gives 7! + 144 = 72²
+n = 169 gives 5! + 169 = 17²
+n = 225 gives 10! + 225 = 1905²
+n = 289 gives 7! + 289 = 73²
+n = 324 gives 11! + 324 = 6318²
+n = 484 gives 8! + 484 = 202²
+n = 576 gives 6! + 576 = 36²
+n = 729 gives 9! + 729 = 603²
+n = 841 gives 5! + 841 = 31²
+
+- The value n = 1 stands out because n = 1 has three solutions while every other square in the range has at most one.
+- The squares n = 4 and 16 and 36 and 100 and 196 and 256 and 361 and 400 and 441 and 529 and 625 and 676 and 784 and 900 had no solution with x up to 1499 but nobody has a proof that those values have no solution anywhere.
+- Every solution found has x of 11 or less and nothing turns up from there to x = 1499 which fits the picture that factorials grow so fast that a factorial plus a fixed square almost never lands exactly on another square.
+
+The unproven abc conjecture (a guess about how the prime factors of a sum relate to the prime factors of the parts) would guarantee finitely many solutions for every square n but would still leave room for a solution too large for any computer search to reach.
+
+================================================================================
+FILE: 1-research-click-here-first/factorial-powers/trios-of-powers.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/trios-of-powers.md
+================================================================================
+
+# Factorials written as three or more powers added together
+
+> **About this page:** An AI chatbot (Claude) ran every search on this page on 30 November 2026 in a chat with the author of this repository and the author of this repository proposed the rules (no base of 1 and no power of 1 and no power used twice). No other person has rechecked the numbers and the chatbot did not run a web search to check whether the results are already published. The program files sit in boring-things/research-program-files/factorial-powers-scripts (binary_power_count.py and trios_examples_small.py and trios_examples_large.py and trios_test_to_300.py).
+
+Under those rules every factorial from 4! upward can be written as a sum of powers while 0! and 1! and 2! fail because each is smaller than the smallest allowed power (2² = 4) and 3! = 6 fails because 4 is the only allowed power under 6 and the leftover 2 is not a power.
+
+## The lowest possible base works every time: base 2
+
+Every factorial from 4! upward is divisible by 4 which means the binary digits of the factorial hold a 0 in the ones place and the twos place so every 1 in the binary digits stands for a power of 2 with an exponent of 2 or more. Binary never uses a power twice which means each factorial is already a sum of different powers of 2:
+
+4! = 2³ + 2⁴
+5! = 2³ + 2⁴ + 2⁵ + 2⁶
+6! = 2⁴ + 2⁶ + 2⁷ + 2⁹
+7! = 2⁴ + 2⁵ + 2⁷ + 2⁸ + 2⁹ + 2¹²
+
+Base 2 is the smallest base allowed so no other sum can beat these on base but the number of terms grows (10! needs 11 powers of 2 and 15! needs 18 and 25! needs 30).
+
+## The fewest powers for each factorial
+
+One power is impossible because no factorial past 1! is a perfect power and two powers work only for 4! and 6! and 9! and 19! and 21! (see [pairs-of-powers.md](pairs-of-powers.md)). Every other factorial from 5! to 25! takes exactly three powers. The examples below show one form each and the chatbot did not search for the smallest bases among the three-power forms:
+
+4! = 2³ + 2⁴
+5! = 2² + 4² + 10²
+6! = 12² + 24²
+7! = 12² + 36² + 60²
+8! = 80² + 104² + 152²
+9! = 6⁷ + 288²
+10! = 64² + 336² + 152³
+11! = 3088² + 3616² + 4160²
+12! = 246² + 854² + 782³
+13! = 29600² + 45536² + 57248²
+14! = 103040² + 170464² + 217952²
+15! = 587680² + 660160² + 725600²
+16! = 2350720² + 2640640² + 2902400²
+17! = 9144192² + 10888320² + 12390144²
+18! = 43895040² + 46195968² + 48389376²
+19! = 132480³ + 345427200²
+20! = 803509760² + 900536320² + 988083200²
+21! = 2769984³ + 5462360064²
+22! = 18050782720² + 19356304384² + 20579199488²
+23! = 44396715520² + 92829604352² + 123545995264²
+24! = 340474135552² + 545628520960² + 59137216³
+25! = 488218499072² + 3178439259648² + 172918208³
+
+The proven three-square theorem says a whole number is a sum of three squares unless the number becomes 7 more than a multiple of 8 after every factor of 4 is divided out. The factorials 10! and 12! and 24! and 25! land on that blocked form which is why their three-power forms swap one square for a cube.
+
+## Every factorial from 4! to 300! needs three powers or fewer
+
+A second search found a form with three powers or fewer for every factorial from 4! to 300! and none needed a fourth power. The answer has to say "or fewer" because no three different allowed powers add to 4! = 24 (the allowed powers under 24 are 4 and 8 and 9 and 16) while two powers work (2³ + 2⁴).
+
+Up to 300! the factorials that land on the blocked form for three squares are 10 and 12 and 24 and 25 and 48 and 49 and 54 and 60 and 78 and 91 and 96 and 97 and 107 and 114 and 120 and 121 and 142 and 151 and 167 and 170 and 172 and 180 and 192 and 193 and 212 and 222 and 226 and 238 and 240 and 241 and 246 and 252 and 270 and 279 (34 factorials in all) and every one of them worked as two squares plus a cube.
+
+The blocked factorials come in neighbor pairs such as 24 and 25 and 48 and 49 and 96 and 97 and 120 and 121 and 192 and 193 and 240 and 241 because in each pair the second number leaves remainder 1 after division by 8. Multiplying by a number with remainder 1 leaves the remainder after division by 8 unchanged and the next factorial is the previous factorial times that number so a blocked factorial passes the block on to the next factorial.
+
+## The chatbot's guess for all factorials
+
+The chatbot's guess is that every factorial from 4! upward can be written as three powers or fewer and the guess rests on counting rather than on a proof. The three-square theorem already covers every factorial that avoids the blocked form. For a blocked factorial a huge number of cubes sit below the factorial and each cube subtracted leaves a remainder with a small but real chance of being two squares added together so the expected number of working forms grows far beyond the number of atoms in the universe. The chatbot does not know of a theorem that rules out every one of those chances failing at once which is why the claim stays a guess.
+
+The page [gaps-in-trios.md](gaps-in-trios.md) lists every whole number up to 100 million that cannot be written as three powers or fewer and the largest one found is 26375. Every factorial from 8! upward is bigger than 26375 (8! = 40320) and the smaller factorials 4! and 5! and 6! and 7! (24 and 120 and 720 and 5040) are not on that list which means the guess above holds for every factorial if 26375 really is the last number that fails.
 
 ================================================================================
 FILE: 1-research-click-here-first/free-bug-fixes-video.md
