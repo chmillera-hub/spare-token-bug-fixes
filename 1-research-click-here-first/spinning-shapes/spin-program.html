@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spin a flat shape into a solid shape</title>
+<style>
+  :root { --bg:#14161c; --panel:#1e2129; --text:#e8e6e1; --dim:#a7a49c; --accent:#f2b544; --line:#343844; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:12px 12px 40px; }
+  h1 { font-size:1.25rem; margin:4px 0 2px; }
+  .sub { color:var(--dim); font-size:.92rem; margin:0 0 10px; }
+  #wrap { position:relative; width:100%; background:#0d0f13; border:1px solid var(--line); border-radius:12px; overflow:hidden; touch-action:none; }
+  canvas { width:100%; aspect-ratio:1/1; display:block; touch-action:none; }
+  .head { display:flex; justify-content:space-between; gap:10px; padding:7px 10px; font-size:.74rem; line-height:1.35; }
+  .head .set { flex:1; }
+  #wrap .head { color:#b9b5ac; border-bottom:1px solid #262a33; }
+  #fwrap .head { color:#4f4a41; border-bottom:1px solid #ddd4c0; }
+  #hint { position:absolute; left:10px; bottom:8px; font-size:.78rem; color:#7f7c75; pointer-events:none; }
+  #legend { color:var(--dim); text-align:right; white-space:nowrap; }
+  .sw { display:inline-block; width:10px; height:10px; border-radius:2px; vertical-align:middle; margin-left:4px; }
+  #explain { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:10px 0; min-height:7.5em; }
+  #explain b { color:var(--accent); }
+  .presets { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
+  .presets button { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:7px 12px; font-size:.9rem; }
+  .presets button.on { border-color:var(--accent); color:var(--accent); }
+  .row { display:flex; flex-wrap:wrap; gap:10px; margin:8px 0; align-items:center; }
+  label { font-size:.9rem; color:var(--dim); }
+  select { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 8px; font-size:.95rem; }
+  .slider { width:100%; margin:6px 0; }
+  .slider .top { display:flex; justify-content:space-between; font-size:.9rem; color:var(--dim); }
+  .slider .top span:last-child { color:var(--text); }
+  input[type=range] { width:100%; accent-color:var(--accent); }
+  .btn2 { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:8px 14px; font-weight:600; font-size:.95rem; }
+  .btn { background:var(--accent); color:#1b1b1b; border:0; border-radius:8px; padding:8px 14px; font-weight:600; font-size:.95rem; }
+  .note { color:var(--dim); font-size:.85rem; margin-top:14px; }
+  .tabs { display:flex; gap:6px; margin:6px 0 4px; }
+  .tabs button { flex:1; background:var(--panel); color:var(--dim); border:1px solid var(--line); border-radius:10px; padding:9px 6px; font-size:.95rem; }
+  .tabs button.on { color:#1b1b1b; background:var(--accent); border-color:var(--accent); font-weight:600; }
+  #fwrap { position:relative; width:100%; background:#f4efe3; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  #fcv { width:100%; aspect-ratio:1/1; display:block; }
+  #flegend { color:#6b665c; text-align:right; white-space:nowrap; }
+  #fexplain { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:10px 0; min-height:7.5em; }
+  #fexplain b { color:var(--accent); }
+  .plabel { font-size:.85rem; color:var(--dim); margin:12px 0 -4px; }
+  #fstats { background:#262a33; border:1px solid var(--line); border-radius:12px; padding:10px 14px; margin:10px 0; font-size:.92rem; display:none; }
+  #flap { position:absolute; left:8px; right:8px; bottom:6px; background:rgba(244,239,227,0.88); border-radius:6px; padding:2px 6px; font-size:.82rem; color:#6b665c; pointer-events:none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Spin a flat shape into a solid shape</h1>
+  <div class="tabs"><button id="tab3d" class="on">Solid shapes in 3D</button><button id="tabFlat">Imprints on flat paper</button></div>
+  <section id="sec3d">
+  <p class="sub">Pick a flat shape and watch the shape sweep around a center line or slide along a straight path so the path the shape traces becomes a three dimensional surface.</p>
+
+  <div class="presets" id="presets"></div>
+
+  <div id="wrap">
+    <div class="head"><div class="set" id="set3d"></div><div id="legend">one side<span class="sw" style="background:#e8873a"></span><br>other side<span class="sw" style="background:#3f8fd0"></span><br>flat shape<span class="sw" style="background:#ffe14d"></span></div></div>
+    <canvas id="cv"></canvas>
+    <div id="hint">Drag to turn and pinch to zoom and double tap to reset</div>
+  </div>
+
+  <div id="explain"></div>
+
+  <div class="row">
+    <button class="btn" id="play">Play the sweep again</button>
+    <label><input type="checkbox" id="auto"> Turn the view slowly</label>
+  </div>
+  <div class="slider"><div class="top"><span>Time for one full sweep</span><span id="secsVal">6 seconds</span></div>
+    <input type="range" id="secs" min="1" max="40" step="1" value="6"></div>
+
+  <div class="row">
+    <label>Flat shape
+      <select id="shape">
+        <option value="circle">Circle</option>
+        <option value="half">Half circle</option>
+        <option value="square">Square</option>
+        <option value="tri">Triangle</option>
+        <option value="right">Right triangle</option>
+        <option value="hex">Hexagon</option>
+        <option value="star">Star</option>
+        <option value="line">Straight line</option>
+      </select>
+    </label>
+    <label>Motion
+      <select id="motion">
+        <option value="spin">Spin around a center line</option>
+        <option value="slide">Slide along a straight path</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="slider"><div class="top"><span id="distLabel">Distance from the center line</span><span id="distVal"></span></div>
+    <input type="range" id="dist" min="0" max="5" step="0.1" value="2"></div>
+  <div class="slider"><div class="top"><span>Twist of the shape during the full trip</span><span id="twistVal"></span></div>
+    <input type="range" id="twist" min="0" max="1080" step="15" value="0"></div>
+  <div class="slider"><div class="top"><span>How much of the trip is finished</span><span id="sweepVal"></span></div>
+    <input type="range" id="sweep" min="0" max="1" step="0.005" value="1"></div>
+
+  <p class="note">Each surface is drawn from about four thousand small flat pieces. Pieces that face the viewer on one side of the surface are orange and pieces that show the other side are blue so a surface with just one side such as a Mobius strip shows a sudden color jump where the orange side runs into the blue side.</p>
+  </section>
+
+  <section id="secFlat" style="display:none">
+  <p class="sub">Picture a big circle drawn on paper next to a small circle. The big circle travels around the small circle and leaves a copy of its outline every few steps so the pile of outlines tricks the eye into seeing a donut even though every line lies flat on the paper. Other shapes can make the same trip and the blue moving shape keeps going for a few laps so you can watch the moving shape pass through the pattern.</p>
+  <div class="presets" id="fpresets"></div>
+  <div id="fwrap">
+    <div class="head"><div class="set" id="fset"></div><div id="flegend">small circle<span class="sw" style="background:#d9a400"></span><br>imprints<span class="sw" style="background:#c45c20"></span><br>moving shape<span class="sw" style="background:#1f5fa0"></span></div></div>
+    <canvas id="fcv"></canvas>
+    <div id="flap"></div>
+  </div>
+  <div id="fexplain"></div>
+  <div class="plabel">Spacing set by a list of numbers</div>
+  <div class="presets" id="fspresets"></div>
+  <div id="fstats"></div>
+  <div class="row"><button class="btn" id="fplay">Play the trip again</button><button class="btn2" id="fpause">Pause</button></div>
+  <div class="slider"><div class="top"><span>Speed</span><span id="fspeedVal"></span></div>
+    <input type="range" id="fspeed" min="0" max="100" step="1" value="41"></div>
+  <div class="row">
+    <label>Moving shape
+      <select id="fshape">
+        <option value="circle">Circle</option>
+        <option value="oval">Oval</option>
+        <option value="half">Half circle</option>
+        <option value="crescent">Crescent moon</option>
+        <option value="heart">Heart</option>
+        <option value="tri">Triangle</option>
+        <option value="square">Square</option>
+        <option value="rect">Long rectangle</option>
+        <option value="diamond">Diamond</option>
+        <option value="pent">Pentagon</option>
+        <option value="hex">Hexagon</option>
+        <option value="oct">Octagon</option>
+        <option value="plus">Plus sign</option>
+        <option value="star">Star</option>
+        <option value="line">Straight line</option>
+      </select>
+    </label>
+    <label>Motion
+      <select id="fmotion">
+        <option value="pivot">Pivot around the small circle</option>
+        <option value="slide">Travel around without turning</option>
+        <option value="spin">Spin on its own middle while traveling</option>
+        <option value="upright">Stand upright like slices of a donut</option>
+        <option value="coin">Spin in place like a coin</option>
+      </select>
+    </label>
+    <label>Spacing between imprints
+      <select id="fspace">
+        <option value="even">Even spacing</option>
+        <option value="pi">Digits of pi</option>
+        <option value="e">Digits of e</option>
+        <option value="root2">Digits of the square root of 2</option>
+        <option value="golden">Digits of the golden ratio</option>
+        <option value="f7">Digits of 1 divided by 7</option>
+        <option value="f13">Digits of 1 divided by 13</option>
+        <option value="f81">Digits of 1 divided by 81</option>
+        <option value="random">Random digits</option>
+        <option value="count">Counting numbers 1 then 2 then 3</option>
+        <option value="odd">Odd numbers 1 then 3 then 5</option>
+        <option value="tri">Triangle numbers 1 then 3 then 6</option>
+        <option value="sq">Square numbers 1 then 4 then 9</option>
+        <option value="cube">Cube numbers 1 then 8 then 27</option>
+        <option value="prime">Prime numbers 2 then 3 then 5</option>
+        <option value="fib">Fibonacci numbers 1 then 1 then 2 then 3</option>
+        <option value="pow2">Doubling 1 then 2 then 4</option>
+      </select>
+    </label>
+  </div>
+  <div class="slider" id="fspinsBox"><div class="top"><span>Turns of the shape on its own middle in one trip</span><span id="fspinsVal"></span></div>
+    <input type="range" id="fspins" min="-6" max="6" step="0.5" value="2"></div>
+  <div class="slider"><div class="top"><span>Laps for the moving shape</span><span id="flapsVal"></span></div>
+    <input type="range" id="flaps" min="1" max="6" step="1" value="3"></div>
+  <div class="slider"><div class="top"><span>Size of the small circle</span><span id="fsmallVal"></span></div>
+    <input type="range" id="fsmall" min="0.1" max="2" step="0.05" value="0.5"></div>
+  <div class="slider"><div class="top"><span>Gap between the small circle and the moving shape</span><span id="fgapVal"></span></div>
+    <input type="range" id="fgap" min="-2" max="2" step="0.05" value="0"></div>
+  <div class="slider" id="fcountBox"><div class="top"><span>Number of imprints in one trip</span><span id="fcountVal"></span></div>
+    <input type="range" id="fcount" min="6" max="120" step="1" value="48"></div>
+  <div class="slider seqbox"><div class="top"><span>Units in one trip around</span><span id="funitsVal"></span></div>
+    <input type="range" id="funits" min="7" max="1000" step="1" value="360"></div>
+  <div class="slider seqbox"><div class="top"><span>Most imprints before stopping</span><span id="fmaxVal"></span></div>
+    <input type="range" id="fmax" min="10" max="2000" step="10" value="500"></div>
+  <div class="slider seqbox"><div class="top"><span>Stop when a number in the list goes above</span><span id="fcapVal"></span></div>
+    <input type="range" id="fcap" min="10" max="10000" step="10" value="5000"></div>
+  <div class="slider"><div class="top"><span>Tilt of the paper away from you</span><span id="ftiltVal"></span></div>
+    <input type="range" id="ftilt" min="0" max="85" step="1" value="0"></div>
+  <p class="note">The moving shape always has a size of about 1 unit. A gap of 0 means the moving shape starts just touching the small circle and a gap below 0 means the moving shape overlaps the small circle. Imprints get laid down during the first trip only because later trips would lay new outlines exactly on top of the old outlines. The blue moving shape then keeps traveling for the extra laps so you can watch the shape slide through the finished pattern. A short blue line inside the moving shape marks one edge of the shape so you can see the shape turn even when the shape is a circle. When the spacing comes from a list of numbers each number in the list says how many units the shape travels before leaving the next imprint so the list of pi digits 3 then 1 then 4 leaves imprints after 3 units and then 1 more unit and then 4 more units. With 360 units in one trip each unit equals one degree of the trip around the small circle.</p>
+  </section>
+</main>
+
+<script>
+(() => {
+const cv = document.getElementById('cv');
+const ctx = cv.getContext('2d');
+const $ = id => document.getElementById(id);
+
+// ---------- flat shapes (u = outward from the center line, v = up) ----------
+function edges(corners, per) {
+  const pts = [];
+  for (let k = 0; k < corners.length; k++) {
+    const a = corners[k], b = corners[(k + 1) % corners.length];
+    for (let s = 0; s < per; s++) {
+      const t = s / per;
+      pts.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]);
+    }
+  }
+  return pts;
+}
+function regular(n, r, start) {
+  const c = [];
+  for (let k = 0; k < n; k++) { const a = start + k * 2 * Math.PI / n; c.push([r * Math.cos(a), r * Math.sin(a)]); }
+  return c;
+}
+function makeShape(kind) {
+  if (kind === 'circle') { const p = []; for (let k = 0; k < 40; k++) { const a = k / 40 * 2 * Math.PI; p.push([Math.cos(a), Math.sin(a)]); } return { pts: p, closed: true }; }
+  if (kind === 'half') {
+    const p = [];
+    for (let k = 0; k <= 32; k++) { const a = -Math.PI / 2 + k / 32 * Math.PI; p.push([Math.cos(a), Math.sin(a)]); }
+    for (let k = 1; k < 8; k++) p.push([0, 1 - k / 4]);
+    return { pts: p, closed: true };
+  }
+  if (kind === 'square') return { pts: edges([[-1, -1], [1, -1], [1, 1], [-1, 1]], 10), closed: true };
+  if (kind === 'tri') return { pts: edges(regular(3, 1.25, Math.PI / 2), 14), closed: true };
+  if (kind === 'right') return { pts: edges([[0, -1], [1.3, -1], [0, 1.3]], 14), closed: true };
+  if (kind === 'hex') return { pts: edges(regular(6, 1.15, 0), 7), closed: true };
+  if (kind === 'star') {
+    const c = []; for (let k = 0; k < 10; k++) { const a = Math.PI / 2 + k * Math.PI / 5; const r = k % 2 ? 0.5 : 1.25; c.push([r * Math.cos(a), r * Math.sin(a)]); }
+    return { pts: edges(c, 4), closed: true };
+  }
+  // straight line
+  const p = []; for (let k = 0; k <= 16; k++) p.push([0, -1.2 + k / 16 * 2.4]);
+  return { pts: p, closed: false };
+}
+
+// ---------- presets ----------
+const PRESETS = [
+  { name: 'Torus', shape: 'circle', motion: 'spin', dist: 2.2, twist: 0,
+    text: '<b>Torus.</b> A circle spun around a center line that the circle never touches makes a ring shaped like a donut which is called a torus. The hole in the middle stays open because every point of the circle stays at least 1.2 units away from the center line during the whole spin. So a circle does make a torus as long as the circle stays clear of the center line.' },
+  { name: 'Sphere', shape: 'half', motion: 'spin', dist: 0, twist: 0,
+    text: '<b>Sphere.</b> A half circle with the flat edge lying on the center line makes a sphere because every point on the curved edge sits the same distance from the middle of the flat edge and the spin never changes that distance. A full circle centered on the line also makes a sphere but the sphere gets traced twice since the left half and the right half sweep the same surface.' },
+  { name: 'Apple', shape: 'circle', motion: 'spin', dist: 0.6, twist: 0,
+    text: '<b>Apple shape.</b> A circle that crosses the center line makes an apple shape with a dimple at the top and bottom because the small part of the circle on the far side of the line sweeps through the same space as the large part. The surface passes through itself inside so the inner part looks like a lemon tucked into the apple.' },
+  { name: 'Cylinder', shape: 'square', motion: 'spin', dist: 1, twist: 0,
+    text: '<b>Cylinder.</b> A square with one side lying on the center line makes a solid cylinder like a soup can because the far side of the square sweeps the round wall while the top and bottom sides sweep the flat round lids.' },
+  { name: 'Square ring', shape: 'square', motion: 'spin', dist: 2.6, twist: 0,
+    text: '<b>Square ring.</b> A square spun at a distance from the center line makes a thick ring like a metal washer because every slice cut through the ring from the center line outward shows the original square.' },
+  { name: 'Cone', shape: 'right', motion: 'spin', dist: 0, twist: 0,
+    text: '<b>Cone.</b> A right triangle with one leg standing on the center line makes a cone because the slanted edge gets closer to the line as the edge rises so the circles it sweeps shrink to a point at the top.' },
+  { name: 'Mobius strip', shape: 'line', motion: 'spin', dist: 2.6, twist: 180,
+    text: '<b>Mobius strip.</b> A straight line spun around the center line while the line turns upside down once makes a Mobius strip because the end of the strip meets the start with the top edge joined to the bottom edge. The two faces of the strip become one face so the color jump marks the spot where the side painted orange runs straight into the side painted blue without crossing any edge.' },
+  { name: 'Two sided band', shape: 'line', motion: 'spin', dist: 2.6, twist: 360,
+    text: '<b>Band with a full twist.</b> A straight line that turns all the way around once during the spin makes a twisted band that still has two separate sides because the line ends the trip right side up again so orange meets orange and blue meets blue with no color jump.' },
+  { name: 'Triangle ring', shape: 'tri', motion: 'spin', dist: 2.8, twist: 120,
+    text: '<b>Triangle ring with a one third turn.</b> A triangle that turns one third of a full turn during the spin makes a ring whose three flat faces join into one long face because each face of the triangle meets the next face at the end of the trip. An ant walking along one face would cross all three faces and walk around the ring three times before returning to the starting spot.' },
+  { name: 'Star ring', shape: 'star', motion: 'spin', dist: 3, twist: 72,
+    text: '<b>Twisted star ring.</b> A star that turns one fifth of a full turn during the spin makes a ring with grooves that wind around five times before joining up because each point of the star lands on the next point at the end of the trip.' },
+  { name: 'Cube', shape: 'square', motion: 'slide', dist: 2, twist: 0,
+    text: '<b>Cube.</b> Spinning can never make a cube because every slice taken straight across a spun shape is a circle so spun shapes always have round slices. A cube needs a different motion which is sliding a square straight along a path by a length equal to the side of the square.' },
+  { name: 'Twisted tower', shape: 'square', motion: 'slide', dist: 5, twist: 180,
+    text: '<b>Twisted tower.</b> A square that slides along a straight path while the square turns half a full turn makes a twisted column like a drill bit or a twisted stick of candy because each corner of the square traces a spiral along the path.' }
+];
+
+// ---------- state ----------
+const S = { shape: 'circle', motion: 'spin', dist: 2.2, twist: 0, sweep: 1, yaw: 0.55, pitch: 0.42, zoom: 1, auto: false, preset: 0, secs: 6 };
+let playing = false, playStart = 0, lastT = performance.now();
+let mesh = null, fitR = 1;
+
+function build() {
+  const sh = makeShape(S.shape);
+  const P = sh.pts, N = P.length;
+  let cu = 0, cv = 0; for (const p of P) { cu += p[0]; cv += p[1]; } cu /= N; cv /= N;
+  if (S.shape === 'half') { cu = 4 / (3 * Math.PI); cv = 0; }
+  if (S.shape === 'right') { cu = 1.3 / 3; cv = (-1 - 1 + 1.3) / 3; }
+  const M = 72;
+  const tw = S.twist * Math.PI / 180;
+  const L = Math.max(S.dist, 0.05);
+  const rows = [];
+  for (let j = 0; j <= M; j++) {
+    const t = j / M;
+    const ph = tw * t, c = Math.cos(ph), s = Math.sin(ph);
+    const row = [];
+    for (const [u0, v0] of P) {
+      const u = cu + (u0 - cu) * c - (v0 - cv) * s;
+      const v = cv + (u0 - cu) * s + (v0 - cv) * c;
+      if (S.motion === 'spin') {
+        const th = 2 * Math.PI * t, r = u + S.dist;
+        row.push([r * Math.cos(th), v, r * Math.sin(th)]);
+      } else {
+        row.push([u, v, L * t - L / 2]);
+      }
+    }
+    rows.push(row);
+  }
+  let R = 0;
+  for (const row of rows) for (const p of row) R = Math.max(R, Math.hypot(p[0], p[1], p[2]));
+  fitR = Math.max(R, 1.5);
+  mesh = { rows, N, M, closed: sh.closed, P };
+}
+
+// ---------- drawing ----------
+let W = 600, H = 600, dpr = 1;
+function resize() {
+  const r = cv.getBoundingClientRect();
+  dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = r.width; H = r.height;
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+const LIGHT = (() => { const l = [-0.45, 0.65, 0.62]; const n = Math.hypot(...l); return l.map(x => x / n); })();
+
+function draw(coarse) {
+  const st = coarse ? 2 : 1;
+  ctx.fillStyle = '#0d0f13'; ctx.fillRect(0, 0, W, H);
+  const cy = Math.cos(S.yaw), sy = Math.sin(S.yaw), cp = Math.cos(S.pitch), sp = Math.sin(S.pitch);
+  const scale = Math.min(W, H) * 0.40 / fitR * S.zoom;
+  const camD = fitR * 6;
+  function view(p) {
+    const x1 = p[0] * cy + p[2] * sy, z1 = -p[0] * sy + p[2] * cy;
+    const y2 = p[1] * cp - z1 * sp, z2 = p[1] * sp + z1 * cp;
+    return [x1, y2, z2];
+  }
+  function proj(v) { const f = camD / (camD - v[2]); return [W / 2 + v[0] * scale * f, H / 2 - v[1] * scale * f]; }
+
+  const { rows, N, M, closed } = mesh;
+  const jmax = Math.max(1, Math.round(S.sweep * M));
+  const V = []; const Q = [];
+  const jl = []; for (let j = 0; j < jmax; j += st) jl.push(j); jl.push(jmax);
+  const il = []; for (let i = 0; i < N; i += st) il.push(i); if (!closed && il[il.length - 1] !== N - 1) il.push(N - 1);
+  for (let j = 0; j <= jmax; j++) {
+    if (j !== 0 && j !== jmax && j % st) { V.push(null); Q.push(null); continue; }
+    const vr = [], qr = []; for (const p of rows[j]) { const v = view(p); vr.push(v); qr.push(proj(v)); } V.push(vr); Q.push(qr);
+  }
+
+  // center line or straight path
+  let ymax = 0; for (const row of rows) for (const p of row) ymax = Math.max(ymax, Math.abs(p[1]));
+  const guide = S.motion === 'spin'
+    ? [view([0, -ymax * 1.35 - 0.3, 0]), view([0, ymax * 1.35 + 0.3, 0])]
+    : [view([0, 0, -S.dist / 2 - 1]), view([0, 0, S.dist / 2 + 1])];
+  const g0 = proj(guide[0]), g1 = proj(guide[1]);
+  ctx.setLineDash([6, 6]); ctx.strokeStyle = '#6d6a63'; ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.moveTo(g0[0], g0[1]); ctx.lineTo(g1[0], g1[1]); ctx.stroke(); ctx.setLineDash([]);
+
+  const faces = [];
+  const icount = closed ? N : N - 1;
+  const bands = 8;
+  const ic = closed ? il.length : il.length - 1;
+  for (let jj = 0; jj < jl.length - 1; jj++) {
+    const j = jl[jj], j2 = jl[jj + 1];
+    for (let ii = 0; ii < ic; ii++) {
+      const i = il[ii], i2 = il[(ii + 1) % il.length];
+      const a = V[j][i], b = V[j][i2], c = V[j2][i2], d = V[j2][i];
+      const e1 = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], e2 = [d[0] - a[0], d[1] - a[1], d[2] - a[2]];
+      let n = [e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]];
+      let nl = Math.hypot(n[0], n[1], n[2]);
+      if (nl < 1e-9) { const e3 = [c[0] - b[0], c[1] - b[1], c[2] - b[2]]; n = [e3[1] * e2[2] - e3[2] * e2[1], e3[2] * e2[0] - e3[0] * e2[2], e3[0] * e2[1] - e3[1] * e2[0]]; nl = Math.hypot(n[0], n[1], n[2]); if (nl < 1e-9) continue; }
+      n = n.map(x => x / nl);
+      const z = (a[2] + b[2] + c[2] + d[2]) / 4;
+      const front = n[2] > 0;
+      const lit = 0.30 + 0.70 * Math.abs(n[0] * LIGHT[0] + n[1] * LIGHT[1] + n[2] * LIGHT[2]);
+      const stripe = Math.floor(i / icount * bands) % 2 ? 0.80 : 1;
+      const L = Math.round((front ? 58 : 52) * lit * stripe);
+      const col = front ? `hsl(26,80%,${L}%)` : `hsl(207,65%,${L}%)`;
+      faces.push({ z, q: [Q[j][i], Q[j][i2], Q[j2][i2], Q[j2][i]], col });
+    }
+  }
+  // flat end caps when the trip is not finished or when the shape slides
+  if (closed && (S.sweep < 0.999 || S.motion === 'slide')) {
+    for (const j of [0, jmax]) {
+      let z = 0; for (const v of V[j]) z += v[2]; z /= N;
+      faces.push({ z, q: Q[j], col: 'rgba(255,225,77,0.22)', cap: true });
+    }
+  }
+  faces.sort((a, b) => a.z - b.z);
+  ctx.lineJoin = 'round';
+  for (const f of faces) {
+    ctx.beginPath(); ctx.moveTo(f.q[0][0], f.q[0][1]);
+    for (let k = 1; k < f.q.length; k++) ctx.lineTo(f.q[k][0], f.q[k][1]);
+    ctx.closePath();
+    ctx.fillStyle = f.col; ctx.fill();
+    if (!f.cap) { ctx.strokeStyle = f.col; ctx.lineWidth = coarse ? 1 : 0.6; ctx.stroke(); }
+  }
+  // the flat shape at the front of the sweep
+  ctx.strokeStyle = '#ffe14d'; ctx.lineWidth = 2.5;
+  ctx.beginPath(); const fq = Q[jmax];
+  ctx.moveTo(fq[0][0], fq[0][1]); for (let k = 1; k < fq.length; k++) ctx.lineTo(fq[k][0], fq[k][1]);
+  if (closed) ctx.closePath(); ctx.stroke();
+  // faint guide on top so the center line shows through
+  ctx.setLineDash([6, 6]); ctx.strokeStyle = 'rgba(200,196,186,0.28)'; ctx.lineWidth = 1.2;
+  ctx.beginPath(); ctx.moveTo(g0[0], g0[1]); ctx.lineTo(g1[0], g1[1]); ctx.stroke(); ctx.setLineDash([]);
+}
+
+// ---------- text ----------
+const SHAPE_NAMES = { circle: 'circle', half: 'half circle', square: 'square', tri: 'triangle', right: 'right triangle', hex: 'hexagon', star: 'star', line: 'straight line' };
+function customText() {
+  const nm = SHAPE_NAMES[S.shape];
+  const tw = S.twist;
+  const twText = tw === 0 ? 'with no twist so every slice through the surface shows the same flat shape at the same tilt'
+    : `while the ${nm} turns ${tw} degrees around its own middle which is ${(tw / 180).toFixed(2).replace(/\.00$/, '')} half turns so the surface winds as the trip goes on`;
+  if (S.motion === 'spin') {
+    return `<b>Your own setting.</b> A ${nm} spins all the way around the center line at a distance of ${S.dist.toFixed(1)} units ${twText}. Spun shapes always have round slices when cut straight across the center line because every point of the flat shape travels on a circle around that line.`;
+  }
+  return `<b>Your own setting.</b> A ${nm} slides along a straight path for ${S.dist.toFixed(1)} units ${twText}. Slid shapes keep the same slice all along the path because every point of the flat shape travels on a straight line.`;
+}
+function setText() { $('explain').innerHTML = S.preset >= 0 ? PRESETS[S.preset].text : customText(); }
+
+function syncInputs() {
+  $('shape').value = S.shape; $('motion').value = S.motion;
+  $('dist').value = S.dist; $('twist').value = S.twist; $('sweep').value = S.sweep;
+  $('distLabel').textContent = S.motion === 'spin' ? 'Distance from the center line' : 'Length of the straight path';
+  $('distVal').textContent = S.dist.toFixed(1) + ' units';
+  const sn = { circle: 'Circle', half: 'Half circle', square: 'Square', tri: 'Triangle', right: 'Right triangle', hex: 'Hexagon', star: 'Star', line: 'Straight line' }[S.shape];
+  $('set3d').innerHTML = S.motion === 'spin'
+    ? `${sn} spun around a center line<br>Distance from the line ${S.dist.toFixed(1)} units<br>Twist ${S.twist} degrees in one trip`
+    : `${sn} slid along a straight path<br>Path length ${S.dist.toFixed(1)} units<br>Twist ${S.twist} degrees along the path`;
+  $('twistVal').textContent = S.twist + ' degrees';
+  $('sweepVal').textContent = Math.round(S.sweep * 100) + ' percent';
+  document.querySelectorAll('#presets button').forEach((b, k) => b.classList.toggle('on', k === S.preset));
+}
+
+function play() { playing = true; playStart = performance.now(); lastT = playStart; S.sweep = 0; req(); }
+
+const pc = $('presets');
+PRESETS.forEach((p, k) => {
+  const b = document.createElement('button'); b.textContent = p.name;
+  b.onclick = () => { Object.assign(S, { shape: p.shape, motion: p.motion, dist: p.dist, twist: p.twist, preset: k }); build(); syncInputs(); setText(); play(); };
+  pc.appendChild(b);
+});
+function custom() { S.preset = -1; build(); syncInputs(); setText(); poke(); }
+$('shape').onchange = e => { S.shape = e.target.value; custom(); play(); };
+$('motion').onchange = e => { S.motion = e.target.value; custom(); play(); };
+$('dist').oninput = e => { S.dist = +e.target.value; custom(); };
+$('twist').oninput = e => { S.twist = +e.target.value; custom(); };
+$('sweep').oninput = e => { playing = false; S.sweep = +e.target.value; syncInputs(); poke(); };
+$('play').onclick = play;
+$('secs').oninput = e => { const old = S.secs; S.secs = +e.target.value; $('secsVal').textContent = S.secs + (S.secs === 1 ? ' second' : ' seconds'); if (playing) playStart = performance.now() - S.sweep * S.secs * 1000; };
+$('auto').onchange = e => { S.auto = e.target.checked; lastT = performance.now(); req(); };
+
+// ---------- touch: drag turns and pinch zooms and double tap resets ----------
+const ptrs = new Map(); let pinch0 = 0, zoom0 = 1, moved = false, lastTap = 0, downAt = 0;
+cv.addEventListener('pointerdown', e => {
+  cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (ptrs.size === 1) { moved = false; downAt = performance.now(); }
+  if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch0 = Math.hypot(a.x - b.x, a.y - b.y); zoom0 = S.zoom; moved = true; }
+});
+cv.addEventListener('pointermove', e => {
+  if (!ptrs.has(e.pointerId)) return;
+  const old = ptrs.get(e.pointerId); const now = { x: e.clientX, y: e.clientY };
+  if (ptrs.size === 1) {
+    const dx = now.x - old.x, dy = now.y - old.y;
+    if (Math.abs(dx) + Math.abs(dy) > 1) moved = true;
+    S.yaw += dx * 0.01; S.pitch = Math.max(-1.5, Math.min(1.5, S.pitch + dy * 0.01)); poke();
+  }
+  ptrs.set(e.pointerId, now);
+  if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; const d = Math.hypot(a.x - b.x, a.y - b.y); if (pinch0 > 0) S.zoom = Math.max(0.3, Math.min(6, zoom0 * d / pinch0)); poke(); }
+});
+function up(e) {
+  if (!ptrs.has(e.pointerId)) return;
+  ptrs.delete(e.pointerId);
+  if (ptrs.size === 0 && !moved && performance.now() - downAt < 300) {
+    const t = performance.now();
+    if (t - lastTap < 350) { S.yaw = 0.55; S.pitch = 0.42; S.zoom = 1; lastTap = 0; } else lastTap = t;
+  }
+  if (ptrs.size === 0) { poke();
+  }
+  if (ptrs.size < 2) pinch0 = 0;
+}
+cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+cv.addEventListener('wheel', e => { e.preventDefault(); S.zoom = Math.max(0.3, Math.min(6, S.zoom * Math.exp(-e.deltaY * 0.001))); poke(); }, { passive: false });
+
+// ---------- loop: draw only when something changes ----------
+let raf = 0, lastMove = 0, fineTimer = 0;
+function req() { if (!raf) raf = requestAnimationFrame(tick); }
+function poke() { lastMove = performance.now(); req(); }
+function tick(t) {
+  raf = 0;
+  const dt = Math.min(0.05, (t - lastT) / 1000); lastT = t;
+  if (playing) {
+    S.sweep = Math.min(1, (t - playStart) / (S.secs * 1000));
+    if (S.sweep >= 1) playing = false;
+    $('sweep').value = S.sweep; $('sweepVal').textContent = Math.round(S.sweep * 100) + ' percent';
+  }
+  if (S.auto && ptrs.size === 0) S.yaw += dt * 0.25;
+  const busy = playing || S.auto || ptrs.size > 0 || t - lastMove < 150;
+  draw(busy);
+  if (playing || S.auto) req();
+  else if (busy) { clearTimeout(fineTimer); fineTimer = setTimeout(req, 180); }
+}
+window.addEventListener('resize', () => { resize(); req(); });
+const first = PRESETS[0];
+Object.assign(S, { shape: first.shape, motion: first.motion, dist: first.dist, twist: first.twist, preset: 0 });
+resize(); build(); syncInputs(); setText(); S.sweep = 0.62;
+req();
+setTimeout(play, 400);
+window.__S = S; window.__build = () => { build(); syncInputs(); setText(); req(); };
+window.__redraw3d = () => { resize(); req(); };
+})();
+</script>
+
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+const cv = $('fcv'), ctx = cv.getContext('2d');
+const buf = document.createElement('canvas'), bctx = buf.getContext('2d');
+
+function regular(n, r, start) { const c = []; for (let k = 0; k < n; k++) { const a = start + k * 2 * Math.PI / n; c.push([r * Math.cos(a), r * Math.sin(a)]); } return c; }
+function edges(corners, per) { const p = []; for (let k = 0; k < corners.length; k++) { const a = corners[k], b = corners[(k + 1) % corners.length]; for (let s = 0; s < per; s++) { const t = s / per; p.push([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]); } } return p; }
+function arc(cx, cy, r, a0, a1, n) { const p = []; for (let k = 0; k <= n; k++) { const a = a0 + (a1 - a0) * k / n; p.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]); } return p; }
+const OUT = {};
+function outline(kind) {
+  if (OUT[kind]) return OUT[kind];
+  let p;
+  if (kind === 'circle') p = arc(0, 0, 1, 0, 2 * Math.PI * 71 / 72, 71);
+  else if (kind === 'oval') p = arc(0, 0, 1, 0, 2 * Math.PI * 71 / 72, 71).map(([x, y]) => [x, y * 0.5]);
+  else if (kind === 'half') p = arc(0, -0.3, 1, 0, Math.PI, 36).concat(edges([[-1, -0.3], [1, -0.3]], 12).slice(0, 12));
+  else if (kind === 'crescent') {
+    const c = 0.5, r2 = 0.8, x = (1 - r2 * r2 + c * c) / (2 * c), y = Math.sqrt(1 - x * x);
+    const al = Math.atan2(y, x), be = Math.atan2(y, x - c);
+    p = arc(0, 0, 1, al, 2 * Math.PI - al, 48).concat(arc(c, 0, r2, 2 * Math.PI - be, be, 36).slice(1, -1));
+  }
+  else if (kind === 'heart') { p = []; for (let k = 0; k < 72; k++) { const t = k / 72 * 2 * Math.PI; p.push([16 * Math.sin(t) ** 3 / 16.5, -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) / 16.5 + 0.1]); } }
+  else if (kind === 'square') p = edges([[-0.85, -0.85], [0.85, -0.85], [0.85, 0.85], [-0.85, 0.85]], 6);
+  else if (kind === 'rect') p = edges([[-1, -0.3], [1, -0.3], [1, 0.3], [-1, 0.3]], 6);
+  else if (kind === 'diamond') p = edges([[1, 0], [0, 0.6], [-1, 0], [0, -0.6]], 6);
+  else if (kind === 'tri') p = edges(regular(3, 1, Math.PI / 2), 8);
+  else if (kind === 'pent') p = edges(regular(5, 1, Math.PI / 2), 6);
+  else if (kind === 'hex') p = edges(regular(6, 1, 0), 4);
+  else if (kind === 'oct') p = edges(regular(8, 1, Math.PI / 8), 3);
+  else if (kind === 'plus') { const a = 1, b = 0.3; p = edges([[b, -b], [a, -b], [a, b], [b, b], [b, a], [-b, a], [-b, b], [-a, b], [-a, -b], [-b, -b], [-b, -a], [b, -a]], 2); }
+  else if (kind === 'line') { p = []; for (let k = 0; k <= 12; k++) p.push([-1 + k / 6, 0]); for (let k = 11; k > 0; k--) p.push([-1 + k / 6, 0]); }
+  else { const c = []; for (let k = 0; k < 10; k++) { const a = Math.PI / 2 + k * Math.PI / 5; c.push([(k % 2 ? 0.42 : 1) * Math.cos(a), (k % 2 ? 0.42 : 1) * Math.sin(a)]); } p = edges(c, 3); }
+  return (OUT[kind] = p);
+}
+// a marker from the middle of the shape toward one edge so turning shows even on a circle
+const MARK = { circle: [0.8, 0], oval: [0.8, 0], half: [0, 0.5], crescent: [-0.8, 0], heart: [0, -0.5], square: [0.7, 0], rect: [0.8, 0], diamond: [0.8, 0], tri: [0, 0.75], pent: [0, 0.75], hex: [0.8, 0], oct: [0.8, 0], plus: [0.8, 0], line: [0.9, 0], star: [0, 0.8] };
+
+const SP = [
+  { name: 'Pi digits', set: { space: 'pi' },
+    text: '<b>Spacing from the digits of pi.</b> The shape travels 3 units and then 1 unit and then 4 units and then 1 unit and then 5 units and leaves an imprint after each step. One trip around holds 360 units so one unit equals one degree. After 500 imprints the pattern fills 271 of the 360 spots which sits within ten spots of random digits because the digits of pi behave like random digits as far as anyone has measured. Raising the most imprints to 2000 fills all 360 spots.' },
+  { name: 'One seventh', set: { space: 'f7' },
+    text: '<b>Spacing from 1 divided by 7.</b> The digits 1 4 2 8 5 7 repeat forever and add up to 27 so every six imprints the whole group of six shifts 27 units forward. The numbers 27 and 360 share the factor 9 which means the shifting group can reach just 240 of the 360 spots no matter how many imprints get added.' },
+  { name: 'Random digits', set: { space: 'random' },
+    text: '<b>Spacing from random digits.</b> Digits picked at random by a computer give a pattern to compare against. After 500 imprints the random digits fill 281 of the 360 spots which is within ten spots of the digits of pi and e and the square root of 2.' },
+  { name: 'Odd numbers', set: { space: 'odd' },
+    text: '<b>Spacing from the odd numbers.</b> The steps are 1 then 3 then 5 and the running totals of the odd numbers are the square numbers 1 then 4 then 9 then 16. So every imprint lands on a square number of units and the square numbers reach just 36 of the 360 spots because the remainders of squares repeat in a cycle the same way the last digits of squares repeat. Adding more imprints never adds a new spot.' },
+  { name: 'Square numbers', set: { space: 'sq' },
+    text: '<b>Spacing from the square numbers.</b> The steps are 1 then 4 then 9 then 16 and the list stops before the first square above 5000 which is 71 times 71. The 70 imprints land on 62 of the 360 spots and the running totals of the squares repeat in a cycle so even an endless list would reach just 216 of the 360 spots.' },
+  { name: 'Primes', set: { space: 'prime' },
+    text: '<b>Spacing from the prime numbers.</b> The steps are 2 then 3 then 5 then 7 and the shape travels more than 2000 trips around while leaving 500 imprints. The pattern fills 268 of the 360 spots which lands within a few spots of the digits of pi even though the prime steps grow into the thousands.' },
+  { name: 'Doubling', set: { space: 'pow2' },
+    text: '<b>Spacing from doubling.</b> The steps are 1 then 2 then 4 then 8 so the list passes 5000 after just 13 numbers. The 13 imprints land on 13 different spots but the pattern stays thin because the steps grow so fast that the list runs out before the trip fills in.' }
+];
+const FP = [
+  { name: 'Donut from above', shape: 'circle', motion: 'pivot', small: 0.5, gap: 0, count: 48, tilt: 0,
+    text: '<b>Donut from above.</b> The circle pivots around the small circle and the pile of outlines looks like a donut seen from straight above. The inner and outer edges look solid because near those edges every outline runs almost alongside the edge so dozens of lines crowd into a thin band. The middle looks curved because the outlines cross each other there at steep angles which forms a mesh the eye reads as the rounded top of a tube.' },
+  { name: 'Donut on a table', shape: 'circle', motion: 'pivot', small: 0.5, gap: 0, count: 48, tilt: 62,
+    text: '<b>Donut lying on a table.</b> Tilting the paper squashes every circle into an oval and the eye reads squashed circles as round things seen at a slant. The ring of ovals looks like a donut resting on a table even though every outline still lies flat on the paper which means the tube of the donut has no real thickness.' },
+  { name: 'Real donut slices', shape: 'circle', motion: 'upright', small: 0.5, gap: 0, count: 36, tilt: 62,
+    text: '<b>Slices of a real donut.</b> Here each circle stands upright like a thin slice cut from a real donut and then gets drawn as the slice would look on the tilted page. The outline of the pile now has the true shape of a solid donut. Comparing this button with the button for the donut on a table shows how close the flat trick gets to the real shape.' },
+  { name: 'Coin rolling', shape: 'circle', motion: 'spin', spins: 2, small: 1, gap: 0, count: 24, tilt: 0,
+    text: '<b>Coin rolling around an equal coin.</b> The small circle now has the same size as the moving circle and the moving circle rolls around the small circle without slipping. Watch the blue marker line because the marker turns all the way around twice in one trip even though the two coins have the same size. The extra turn happens because the rolling coin also travels once around the center so the trip adds one turn on top of the turn from rolling.' },
+  { name: 'Overlapping', shape: 'circle', motion: 'pivot', small: 0.3, gap: -0.9, count: 48, tilt: 55,
+    text: '<b>Overlapping circles.</b> When the moving circle overlaps the small circle every imprint wraps all the way around the middle of the page. The empty patch in the middle now has a different cause because the patch sits inside every imprint at once instead of outside every imprint.' },
+  { name: 'Globe lines', shape: 'circle', motion: 'coin', small: 0.5, gap: 0, count: 18, tilt: 0,
+    text: '<b>Globe lines.</b> A circle spinning in place like a coin on a table gets drawn narrower and narrower as the circle turns edge on. The narrow ovals stacked together look like the lines on a globe that run from the north pole to the south pole so the eye sees a ball. Imprints stop after half a turn because the second half would retrace the same ovals.' },
+  { name: 'Heart ring', shape: 'heart', motion: 'pivot', small: 0.4, gap: 0, count: 36, tilt: 0,
+    text: '<b>Heart ring.</b> A heart pivots around the small circle with the point of the heart always aimed the same way relative to the small circle. Every spot on the heart traces its own circle around the center so the pile becomes a ring whose outer edge is the circle traced by the part of the heart farthest from the center.' },
+  { name: 'Crescent swirl', shape: 'crescent', motion: 'pivot', small: 0.3, gap: -0.5, count: 40, tilt: 0,
+    text: '<b>Crescent swirl.</b> A crescent moon pivots around a tiny circle with the hollow side facing away from the center. The round back of the crescent reaches past the middle of the page so every imprint crosses over the small circle and the pile turns into a dense web with rings of crossings.' },
+  { name: 'Oval spinner', shape: 'oval', motion: 'spin', spins: 3, small: 0.4, gap: 0, count: 60, tilt: 0,
+    text: '<b>Oval spinner.</b> An oval spins on its own middle three times while traveling once around the small circle. Relative to the small circle the oval turns twice per trip because one of the three turns gets used up by the trip itself. Each of those two turns brings both long ends of the oval past the outer edge so the outer edge of the pile gets four bulges.' },
+  { name: 'Plus sign', shape: 'plus', motion: 'spin', spins: -1, small: 0.6, gap: 0, count: 48, tilt: 0,
+    text: '<b>Plus sign turning backward.</b> A plus sign travels around the small circle while turning on its own middle once in the backward direction. Relative to the small circle the plus sign turns twice per trip because the backward turn adds to the turn from the trip itself. Each of those two turns brings all four arms past the outer edge so the outer edge gets eight points.' },
+  { name: 'Line dance', shape: 'line', motion: 'spin', spins: 0.5, small: 0.3, gap: -0.5, count: 60, tilt: 0,
+    text: '<b>Line dance.</b> A straight line turns half a turn on its own middle in each trip so the line needs two trips before the line returns to the starting tilt. The straight lines never curve yet the pile of lines outlines a curved edge with one sharp point because each line touches the curved edge at one spot and the eye fills in the curve between the spots.' },
+  { name: 'Triangle tumbler', shape: 'tri', motion: 'spin', spins: -2, small: 0.5, gap: 0, count: 54, tilt: 0,
+    text: '<b>Triangle tumbler.</b> A triangle tumbles backward twice while traveling around the small circle. Relative to the small circle the triangle turns three times per trip because the two backward turns add to the turn from the trip itself. Each of those three turns brings all three corners past the outer edge so the outer edge gets nine points.' },
+  { name: 'Square ring', shape: 'square', motion: 'pivot', small: 0.6, gap: 0, count: 40, tilt: 0,
+    text: '<b>Square ring.</b> A square that pivots around the small circle turns as the square travels so the square always shows the same face to the small circle. The corners trace the outer edge of the ring and the flat sides trace the inner edge.' },
+  { name: 'Square sliding', shape: 'square', motion: 'slide', small: 0.6, gap: 0, count: 40, tilt: 0,
+    text: '<b>Square that never turns.</b> This square travels around the small circle while every side stays level like a picture frame carried around a room. The pile looks like a woven grid of straight lines instead of a smooth ring because every side of every imprint runs exactly level or exactly upright.' },
+  { name: 'Star flower', shape: 'star', motion: 'pivot', small: 0.2, gap: -0.3, count: 60, tilt: 0,
+    text: '<b>Star flower.</b> A star pivoting close to a tiny circle leaves outlines whose points sweep out a ring of petals because each point of the star traces its own circle around the center.' }
+];
+
+const DIG = {"pi": "3141592653589793238462643383279502884197169399375105820974944592307816406286208998628034825342117067982148086513282306647093844609550582231725359408128481117450284102701938521105559644622948954930381964428810975665933446128475648233786783165271201909145648566923460348610454326648213393607260249141273724587006606315588174881520920962829254091715364367892590360011330530548820466521384146951941511609433057270365759591953092186117381932611793105118548074462379962749567351885752724891227938183011949129833673362440656643086021394946395224737190702179860943702770539217176293176752384674818467669405132000568127145263560827785771342757789609173637178721468440901224953430146549585371050792279689258923542019956112129021960864034418159813629774771309960518707211349999998372978049951059731732816096318595024459455346908302642522308253344685035261931188171010003137838752886587533208381420617177669147303598253490428755468731159562863882353787593751957781857780532171226806613001927876611195909216420198938095257201065485863278865936153381827968230301952035301852968995773622599413891249721775283479131515574857242454150695950829533116861727855889075098381754637464939319255060400927701671139009848824012858361603563707660104710181942955596198946767837449448255379774726847104047534646208046684259069491293313677028989152104752162056966024058038150193511253382430035587640247496473263914199272604269922796782354781636009341721641219924586315030286182974555706749838505494588586926995690927210797509302955321165344987202755960236480665499119881834797753566369807426542527862551818417574672890977772793800081647060016145249192173217214772350141441973568548161361157352552133475741849468438523323907394143334547762416862518983569485562099219222184272550254256887671790494601653466804988627232791786085784383827967976681454100953883786360950680064225125205117392984896084128488626945604241965285022210661186306744278622039194945047123713786960956364371917287467764657573962413890865832645995813390478027590099465764078951269468398352595709825822620522489407", "e": "2718281828459045235360287471352662497757247093699959574966967627724076630353547594571382178525166427427466391932003059921817413596629043572900334295260595630738132328627943490763233829880753195251019011573834187930702154089149934884167509244761460668082264800168477411853742345442437107539077744992069551702761838606261331384583000752044933826560297606737113200709328709127443747047230696977209310141692836819025515108657463772111252389784425056953696770785449969967946864454905987931636889230098793127736178215424999229576351482208269895193668033182528869398496465105820939239829488793320362509443117301238197068416140397019837679320683282376464804295311802328782509819455815301756717361332069811250996181881593041690351598888519345807273866738589422879228499892086805825749279610484198444363463244968487560233624827041978623209002160990235304369941849146314093431738143640546253152096183690888707016768396424378140592714563549061303107208510383750510115747704171898610687396965521267154688957035035402123407849819334321068170121005627880235193033224745015853904730419957777093503660416997329725088687696640355570716226844716256079882651787134195124665201030592123667719432527867539855894489697096409754591856956380236370162112047742722836489613422516445078182442352948636372141740238893441247963574370263755294448337998016125492278509257782562092622648326277933386566481627725164019105900491644998289315056604725802778631864155195653244258698294695930801915298721172556347546396447910145904090586298496791287406870504895858671747985466775757320568128845920541334053922000113786300945560688166740016984205580403363795376452030402432256613527836951177883863874439662532249850654995886234281899707733276171783928034946501434558897071942586398772754710962953741521115136835062752602326484728703920764310059584116612054529703023647254929666938115137322753645098889031360205724817658511806303644281231496550704751025446501172721155519486685080036853228183152196003735625279449515828418829478761085263981395599006737648292244375287184624578036192981971399", "root2": "1414213562373095048801688724209698078569671875376948073176679737990732478462107038850387534327641572735013846230912297024924836055850737212644121497099935831413222665927505592755799950501152782060571470109559971605970274534596862014728517418640889198609552329230484308714321450839762603627995251407989687253396546331808829640620615258352395054745750287759961729835575220337531857011354374603408498847160386899970699004815030544027790316454247823068492936918621580578463111596668713013015618568987237235288509264861249497715421833420428568606014682472077143585487415565706967765372022648544701585880162075847492265722600208558446652145839889394437092659180031138824646815708263010059485870400318648034219489727829064104507263688131373985525611732204024509122770022694112757362728049573810896750401836986836845072579936472906076299694138047565482372899718032680247442062926912485905218100445984215059112024944134172853147810580360337107730918286931471017111168391658172688941975871658215212822951848847208969463386289156288276595263514054226765323969461751129160240871551013515045538128756005263146801712740265396947024030051749531886292563138518816347800156936917688185237868405228783762938921430065586956868596459515550164472450983689603688732311438941557665104088391429233811320605243362948531704991577175622854974143899918802176243096520656421182731672625753959471725593463723863226148274262220867115583959992652117625269891754098815934864008345708518147223181420407042650905653233339843645786579679651926729239987536661721598257886026336361782749599421940377775368142621773879919455139723127406689832998989538672882285637869774966251996658352577619893932284534473569479496295216889148549253890475582883452609652409654288939453864662574492755638196441031697983306185201937938494005715633372054806854057586799967012137223947582142630658513221740883238294728761739364746783743196000159218880734785761725221186749042497736692920731109636972160893370866115673458533483329525467585164471075784860246360083444911481858765555428645512331421992631133251797", "golden": "1618033988749894848204586834365638117720309179805762862135448622705260462818902449707207204189391137484754088075386891752126633862223536931793180060766726354433389086595939582905638322661319928290267880675208766892501711696207032221043216269548626296313614438149758701220340805887954454749246185695364864449241044320771344947049565846788509874339442212544877066478091588460749988712400765217057517978834166256249407589069704000281210427621771117778053153171410117046665991466979873176135600670874807101317952368942752194843530567830022878569978297783478458782289110976250030269615617002504643382437764861028383126833037242926752631165339247316711121158818638513316203840052221657912866752946549068113171599343235973494985090409476213222981017261070596116456299098162905552085247903524060201727997471753427775927786256194320827505131218156285512224809394712341451702237358057727861600868838295230459264787801788992199027077690389532196819861514378031499741106926088674296226757560523172777520353613936210767389376455606060592165894667595519004005559089502295309423124823552122124154440064703405657347976639723949499465845788730396230903750339938562102423690251386804145779956981224457471780341731264532204163972321340444494873023154176768937521030687378803441700939544096279558986787232095124268935573097045095956844017555198819218020640529055189349475926007348522821010881946445442223188913192946896220023014437702699230078030852611807545192887705021096842493627135925187607778846658361502389134933331223105339232136243192637289106705033992822652635562090297986424727597725655086154875435748264718141451270006023890162077732244994353088999095016803281121943204819643876758633147985719113978153978074761507722117508269458639320456520989698555678141069683728840587461033781054443909436835835813811311689938555769754841491445341509129540700501947754861630754226417293946803673198058618339183285991303960720144559504497792120761247856459161608370594987860069701894098864007644361709334172709191433650137157660114803814306262380514321173481510055901345610"};
+function fracDigits(den, n) { let r = 1, out = ''; for (let k = 0; k < n; k++) { r *= 10; out += Math.floor(r / den); r %= den; } return out; }
+function seqSteps(key, maxN, cap) {
+  const out = [];
+  const push = v => { if (v > cap || out.length >= maxN) return false; out.push(v); return true; };
+  let digits = null;
+  if (DIG[key]) digits = DIG[key];
+  else if (key === 'f7') digits = fracDigits(7, 2050);
+  else if (key === 'f13') digits = fracDigits(13, 2050);
+  else if (key === 'f81') digits = fracDigits(81, 2050);
+  else if (key === 'random') { let x = 12345; digits = ''; for (let k = 0; k < 2050; k++) { x = (x * 1103515245 + 12345) % 2147483648; digits += Math.floor(x / 2147483648 * 10); } }
+  if (digits) { for (const ch of digits) if (!push(+ch)) break; return out; }
+  if (key === 'prime') { for (let n = 2; ; n++) { let p = true; for (let q = 2; q * q <= n; q++) if (n % q === 0) { p = false; break; } if (p && !push(n)) break; } return out; }
+  if (key === 'fib') { let a = 1, b = 1; while (push(a)) { [a, b] = [b, a + b]; } return out; }
+  if (key === 'pow2') { let a = 1; while (push(a)) a *= 2; return out; }
+  for (let n = 1; ; n++) {
+    const v = key === 'count' ? n : key === 'odd' ? 2 * n - 1 : key === 'tri' ? n * (n + 1) / 2 : key === 'sq' ? n * n : n * n * n;
+    if (!push(v)) break;
+  }
+  return out;
+}
+const F = { shape: 'circle', motion: 'pivot', spins: 2, laps: 3, small: 0.5, gap: 0, count: 48, tilt: 0, preset: 0, space: 'even', units: 360, maxN: 500, cap: 5000, speed: 6 };
+let seqPos = null, stats = null;
+let playing = false, paused = false, pos = 0, lastFT = 0, raf = 0, W = 600, H = 600, dpr = 1, sc = 1;
+let bufDone = 0, cache = null;
+
+function trips() { if (F.motion !== 'spin') return 1; return Math.abs(F.spins - Math.round(F.spins)) > 1e-9 ? 2 : 1; }
+function tripAngle() { return F.motion === 'coin' ? Math.PI : 2 * Math.PI; }
+function rad() { return Math.max(...outline(F.shape).map(([u]) => u)); }
+// position of every outline point when the trip has turned by angle th
+function pose(th, pts) {
+  const d = F.motion === 'coin' ? 0 : F.small + F.gap + rad();
+  const c = Math.cos(th), s = Math.sin(th);
+  if (F.motion === 'upright') return pts.map(([u, v]) => [(d + u) * c, -v, (d + u) * s]);
+  if (F.motion === 'coin') return pts.map(([u, v]) => [u * c, u * s, v]);
+  const r = F.motion === 'pivot' ? th : F.motion === 'slide' ? 0 : F.spins * th;
+  const cr = Math.cos(r), sr = Math.sin(r);
+  return pts.map(([u, v]) => [d * c + u * cr - v * sr, 0, d * s + u * sr + v * cr]);
+}
+function toScreen(p) {
+  const t = F.tilt * Math.PI / 180;
+  return [W / 2 + p[0] * sc, H / 2 + (p[2] * Math.cos(t) - p[1] * Math.sin(t)) * sc];
+}
+function rebuild() {
+  // imprint angles and the scale that fits every imprint on the page
+  const A = tripAngle();
+  const P = outline(F.shape);
+  const imps = [];
+  if (F.space === 'even') { seqPos = null; const n = F.count * trips(); for (let k = 0; k < n; k++) imps.push(pose(A * k / F.count, P)); }
+  else {
+    const steps = seqSteps(F.space, F.maxN, F.cap);
+    seqPos = []; let p = 0;
+    for (const st of steps) { p += st; seqPos.push(p); }
+    for (const q of seqPos) imps.push(pose(A * q / F.units, P));
+  }
+  sc = 1; let ext = Math.max(1.2, F.small * 1.1);
+  for (const im of imps) for (const p of im) { const q = toScreen(p); ext = Math.max(ext, Math.abs(q[0] - W / 2), Math.abs(q[1] - H / 2)); }
+  sc = Math.min(W, H) * 0.45 / ext;
+  cache = imps.map(im => im.map(toScreen));
+  bctx.setTransform(1, 0, 0, 1, 0, 0); bctx.fillStyle = '#f4efe3'; bctx.fillRect(0, 0, buf.width, buf.height);
+  bctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  bufDone = 0;
+  stats = F.space === 'even' ? null : measure();
+  showStats();
+}
+// how much of the trip the imprints fill: spots used and the widest empty stretch
+function measure() {
+  const U = F.units, used = new Uint8Array(U);
+  for (const q of seqPos) used[((q % U) + U) % U] = 1;
+  let spots = 0; for (const u of used) spots += u;
+  let gap = 0;
+  if (spots) {
+    let first = used.indexOf(1), run = 0;
+    for (let k = 1; k <= U; k++) { const i = (first + k) % U; if (used[i]) { gap = Math.max(gap, run); run = 0; } else run++; }
+  } else gap = U;
+  const total = seqPos.length ? seqPos[seqPos.length - 1] : 0;
+  return { n: seqPos.length, spots, gap, total };
+}
+const SPN = { pi: 'digits of pi', e: 'digits of e', root2: 'digits of the square root of 2', golden: 'digits of the golden ratio', f7: 'digits of 1 divided by 7', f13: 'digits of 1 divided by 13', f81: 'digits of 1 divided by 81', random: 'random digits', count: 'counting numbers', odd: 'odd numbers', tri: 'triangle numbers', sq: 'square numbers', cube: 'cube numbers', prime: 'prime numbers', fib: 'Fibonacci numbers', pow2: 'doubling numbers' };
+function showStats() {
+  const el = $('fstats');
+  if (!stats) { el.style.display = 'none'; return; }
+  el.style.display = 'block';
+  const big = x => x.toLocaleString('en-US').replace(/,/g, ' ');
+  const laps = stats.total / F.units;
+  const share = 100 * stats.spots / F.units;
+  el.innerHTML = `The ${SPN[F.space]} gave <b>${stats.n}</b> imprints before stopping and the shape traveled ${big(stats.total)} units which is ${laps < 10 ? laps.toFixed(1) : big(Math.round(laps))} trips around.<br>The imprints landed on <b>${stats.spots} of the ${F.units}</b> possible spots around the trip which fills <b>${share.toFixed(1)} percent</b> of the spots because every step is a whole number of units so imprints can land only on whole unit marks.<br>${stats.n - stats.spots} imprints landed on a spot that already held an imprint and the widest stretch of the trip with no imprint spans ${stats.gap} units.`;
+}
+function addImprints(upto) {
+  const al = Math.min(0.55, 6 / Math.sqrt(Math.max(cache.length, 1)));
+  bctx.strokeStyle = `rgba(196,92,32,${al.toFixed(3)})`; bctx.lineWidth = cache.length > 150 ? 1 : 1.3; bctx.lineJoin = 'round';
+  for (; bufDone < Math.min(upto, cache.length); bufDone++) {
+    const q = cache[bufDone]; bctx.beginPath(); q.forEach((p, i) => i ? bctx.lineTo(p[0], p[1]) : bctx.moveTo(p[0], p[1])); bctx.closePath(); bctx.stroke();
+  }
+}
+function drawSeq(p) {
+  const n = cache.length, A = tripAngle(), U = F.units;
+  const end = Math.max(0, n - 1);
+  const ps = playing ? Math.min(p, end) : end;
+  const k = Math.floor(ps), laid = n ? k + 1 : 0;
+  addImprints(laid);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(buf, 0, 0); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  drawSmall();
+  let q = n ? seqPos[k] : 0, label = `Imprint ${laid} of ${n}`;
+  if (playing && n && k + 1 < n) {
+    const step = seqPos[k + 1] - seqPos[k];
+    const full = Math.floor(step / U), rest = step - full * U;
+    q += (ps - k) * rest;
+    const un = v => v === 1 ? '1 unit' : `${v} units`;
+    label += ` and the next step is ${un(step)}` + (full ? ` which is ${full} full ${full === 1 ? 'trip' : 'trips'} plus ${un(rest)}` : '');
+  } else label = `Imprint ${n} of ${n} and the list is finished`;
+  drawMover(A * q / U);
+  $('flap').textContent = label;
+  return p >= end;
+}
+function drawSmall() {
+  if (F.motion === 'coin') return;
+  ctx.strokeStyle = '#d9a400'; ctx.lineWidth = 2.4; ctx.beginPath();
+  for (let i = 0; i <= 72; i++) { const a = i / 72 * 2 * Math.PI; const q = toScreen([F.small * Math.cos(a), 0, F.small * Math.sin(a)]); i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); }
+  ctx.stroke();
+}
+function drawMover(th) {
+  const body = pose(th, outline(F.shape)).map(toScreen);
+  ctx.beginPath(); body.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath();
+  ctx.fillStyle = 'rgba(31,95,160,0.16)'; ctx.fill();
+  ctx.strokeStyle = '#1f5fa0'; ctx.lineWidth = 2.6; ctx.stroke();
+  const [m0, m1] = pose(th, [[0, 0], MARK[F.shape]]).map(toScreen);
+  ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(m0[0], m0[1]); ctx.lineTo(m1[0], m1[1]); ctx.stroke();
+  ctx.fillStyle = '#1f5fa0'; ctx.beginPath(); ctx.arc(m0[0], m0[1], 3.2, 0, 2 * Math.PI); ctx.fill();
+}
+function draw(p) {
+  if (F.space !== 'even') return drawSeq(p);
+  const T = trips(), A = tripAngle();
+  const laps = Math.max(F.laps, T);
+  const lapPos = Math.min(laps, p / F.count);          // laps finished so far
+  const impLaid = Math.min(cache.length, Math.floor(p) + 1);
+  addImprints(playing ? impLaid : cache.length);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(buf, 0, 0); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  if (F.motion !== 'coin') {
+    ctx.strokeStyle = '#d9a400'; ctx.lineWidth = 2.4; ctx.beginPath();
+    for (let i = 0; i <= 72; i++) { const a = i / 72 * 2 * Math.PI; const q = toScreen([F.small * Math.cos(a), 0, F.small * Math.sin(a)]); i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); }
+    ctx.stroke();
+  }
+  // the moving shape
+  const th = A * (playing ? lapPos : laps);
+  const body = pose(th, outline(F.shape)).map(toScreen);
+  ctx.beginPath(); body.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath();
+  ctx.fillStyle = 'rgba(31,95,160,0.16)'; ctx.fill();
+  ctx.strokeStyle = '#1f5fa0'; ctx.lineWidth = 2.6; ctx.stroke();
+  const [m0, m1] = pose(th, [[0, 0], MARK[F.shape]]).map(toScreen);
+  ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(m0[0], m0[1]); ctx.lineTo(m1[0], m1[1]); ctx.stroke();
+  ctx.fillStyle = '#1f5fa0'; ctx.beginPath(); ctx.arc(m0[0], m0[1], 3.2, 0, 2 * Math.PI); ctx.fill();
+  const shownLap = playing ? Math.min(laps, Math.floor(lapPos) + 1) : laps;
+  $('flap').textContent = `Lap ${shownLap} of ${laps}` + (T > 1 ? ' with imprints laid in the first two laps' : '');
+  return lapPos >= laps;
+}
+function tick(t) {
+  raf = 0;
+  if (!cache) rebuild();
+  const dt = Math.min(0.1, Math.max(0, (t - lastFT) / 1000)); lastFT = t;
+  if (playing && !paused) pos += dt * F.speed;
+  const done = draw(playing ? pos : 1e12);
+  if (playing && done) playing = false;
+  if (playing && !paused) req();
+  $('fpause').textContent = playing && paused ? 'Keep going' : 'Pause';
+}
+function req() { if (!raf) raf = requestAnimationFrame(tick); }
+function resize() {
+  const r = cv.getBoundingClientRect(); if (!r.width) return;
+  dpr = Math.min(window.devicePixelRatio || 1, 2);
+  W = r.width; H = r.height;
+  cv.width = buf.width = Math.round(W * dpr); cv.height = buf.height = Math.round(H * dpr);
+  cache = null;
+}
+function play() { playing = true; paused = false; pos = 0; lastFT = performance.now(); cache = null; req(); }
+function togglePause() {
+  if (!playing) { play(); return; }
+  paused = !paused;
+  if (!paused) lastFT = performance.now();
+  req();
+}
+const speedOf = x => 0.5 * Math.pow(400, x / 100);
+
+const SN = { circle: 'circle', oval: 'oval', half: 'half circle', crescent: 'crescent moon', heart: 'heart', tri: 'triangle', square: 'square', rect: 'long rectangle', diamond: 'diamond', pent: 'pentagon', hex: 'hexagon', oct: 'octagon', plus: 'plus sign', star: 'star', line: 'straight line' };
+function customText() {
+  const nm = SN[F.shape];
+  const sp = F.spins;
+  const how = { pivot: `pivots around the small circle so the ${nm} turns to keep facing the small circle`,
+    slide: `travels around the small circle without turning so every edge of the ${nm} keeps pointing in the same direction`,
+    spin: `travels around the small circle while turning ${Math.abs(sp)} ${Math.abs(sp) === 1 ? 'time' : 'times'} on its own middle ${sp < 0 ? 'in the backward direction' : 'in the forward direction'} during each trip`,
+    upright: `stands upright like a slice of a donut while the slice travels around the small circle`,
+    coin: `spins in place like a coin so the ${nm} gets drawn narrower as the ${nm} turns edge on` }[F.motion];
+  if (F.space !== 'even') return `<b>Your own setting.</b> A ${nm} ${how}. The gaps between imprints come from the ${SPN[F.space]} with ${F.units} units in one trip around so each number in the list says how many units the shape travels before leaving the next imprint.`;
+  return `<b>Your own setting.</b> A ${nm} ${how}. The first trip leaves ${F.count} imprints with the paper tilted ${F.tilt} degrees away from you and the blue shape then keeps going for ${Math.max(F.laps, trips())} laps in total so you can see how the moving shape passes through the pattern of imprints.`;
+}
+function sync() {
+  $('fshape').value = F.shape; $('fmotion').value = F.motion;
+  $('fspins').value = F.spins; $('flaps').value = F.laps;
+  $('fsmall').value = F.small; $('fgap').value = F.gap; $('fcount').value = F.count; $('ftilt').value = F.tilt;
+  $('fspinsBox').style.display = F.motion === 'spin' ? '' : 'none';
+  $('fspace').value = F.space; $('funits').value = F.units; $('fmax').value = F.maxN; $('fcap').value = F.cap;
+  const seq = F.space !== 'even';
+  document.querySelectorAll('.seqbox').forEach(e => e.style.display = seq ? '' : 'none');
+  $('fcountBox').style.display = seq ? 'none' : '';
+  $('flaps').parentElement.style.display = seq ? 'none' : '';
+  $('funitsVal').textContent = F.units + ' units';
+  $('fmaxVal').textContent = F.maxN + ' imprints';
+  $('fcapVal').textContent = F.cap.toLocaleString('en-US').replace(/,/g, ' ');
+  $('fspinsVal').textContent = F.spins + (Math.abs(F.spins) === 1 ? ' turn' : ' turns');
+  $('flapsVal').textContent = F.laps + (F.laps === 1 ? ' lap' : ' laps');
+  $('fsmallVal').textContent = F.small.toFixed(2) + ' units';
+  $('fgapVal').textContent = F.gap.toFixed(2) + ' units';
+  $('fcountVal').textContent = F.count + ' imprints';
+  $('ftiltVal').textContent = F.tilt + ' degrees';
+  const SNC = { circle: 'Circle', oval: 'Oval', half: 'Half circle', crescent: 'Crescent moon', heart: 'Heart', tri: 'Triangle', square: 'Square', rect: 'Long rectangle', diamond: 'Diamond', pent: 'Pentagon', hex: 'Hexagon', oct: 'Octagon', plus: 'Plus sign', star: 'Star', line: 'Straight line' }[F.shape];
+  const mv = { pivot: 'pivoting around the small circle', slide: 'traveling around without turning', spin: `turning ${F.spins} times on its own middle per trip`, upright: 'standing upright like donut slices', coin: 'spinning in place like a coin' }[F.motion];
+  const big = x => x.toLocaleString('en-US').replace(/,/g, ' ');
+  const sp = F.space === 'even'
+    ? `Even spacing with ${F.count} imprints per trip and ${Math.max(F.laps, trips())} laps`
+    : `Spacing from the ${SPN[F.space]} with ${F.units} units per trip<br>Stops at ${F.maxN} imprints or after a number above ${big(F.cap)}`;
+  $('fset').innerHTML = `${SNC} ${mv}<br>${sp}<br>Small circle ${F.small.toFixed(2)} and gap ${F.gap.toFixed(2)} and tilt ${F.tilt} degrees`;
+  $('fexplain').innerHTML = F.preset >= 100 ? SP[F.preset - 100].text : F.preset >= 0 ? FP[F.preset].text : customText();
+  document.querySelectorAll('#fpresets button').forEach((b, k) => b.classList.toggle('on', k === F.preset));
+  document.querySelectorAll('#fspresets button').forEach((b, k) => b.classList.toggle('on', k + 100 === F.preset));
+}
+FP.forEach((p, k) => {
+  const b = document.createElement('button'); b.textContent = p.name;
+  b.onclick = () => { Object.assign(F, { shape: p.shape, motion: p.motion, spins: p.spins ?? F.spins, small: p.small, gap: p.gap, count: p.count, tilt: p.tilt, space: 'even', preset: k }); sync(); play(); };
+  $('fpresets').appendChild(b);
+});
+SP.forEach((p, k) => {
+  const b = document.createElement('button'); b.textContent = p.name;
+  b.onclick = () => { Object.assign(F, { shape: 'circle', motion: 'pivot', small: 0.5, gap: 0, tilt: 0, units: 360, maxN: 500, cap: 5000 }, p.set, { preset: 100 + k }); sync(); play(); };
+  $('fspresets').appendChild(b);
+});
+function custom(again) { F.preset = -1; sync(); if (again) play(); else { playing = false; cache = null; req(); } }
+$('fshape').onchange = e => { F.shape = e.target.value; custom(true); };
+$('fmotion').onchange = e => { F.motion = e.target.value; custom(true); };
+$('fspins').oninput = e => { F.spins = +e.target.value; custom(); };
+$('flaps').oninput = e => { F.laps = +e.target.value; sync(); };
+$('fsmall').oninput = e => { F.small = +e.target.value; custom(); };
+$('fgap').oninput = e => { F.gap = +e.target.value; custom(); };
+$('fcount').oninput = e => { F.count = +e.target.value; custom(); };
+$('ftilt').oninput = e => { F.tilt = +e.target.value; custom(); };
+$('fspace').onchange = e => { F.space = e.target.value; custom(true); };
+$('funits').oninput = e => { F.units = +e.target.value; custom(); };
+$('fmax').oninput = e => { F.maxN = +e.target.value; custom(); };
+$('fcap').oninput = e => { F.cap = +e.target.value; custom(); };
+$('fplay').onclick = play;
+$('fpause').onclick = togglePause;
+$('fspeed').oninput = e => { F.speed = speedOf(+e.target.value); showSpeed(); };
+function showSpeed() { const v = F.speed; $('fspeedVal').textContent = (v < 10 ? v.toFixed(1) : Math.round(v)) + ' imprints per second'; }
+F.speed = speedOf(+$('fspeed').value); showSpeed();
+window.addEventListener('resize', () => { resize(); req(); });
+
+function show(flat) {
+  $('sec3d').style.display = flat ? 'none' : '';
+  $('secFlat').style.display = flat ? '' : 'none';
+  $('tab3d').classList.toggle('on', !flat); $('tabFlat').classList.toggle('on', flat);
+  if (flat) { resize(); if (!window.__flatStarted) { window.__flatStarted = true; sync(); play(); } else req(); }
+  else if (window.__redraw3d) window.__redraw3d();
+}
+$('tab3d').onclick = () => show(false);
+$('tabFlat').onclick = () => show(true);
+window.__F = F; window.__showFlat = show;
+})();
+</script>
+</body>
+</html>

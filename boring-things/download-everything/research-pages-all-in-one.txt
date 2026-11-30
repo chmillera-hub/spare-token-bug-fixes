@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-11-30 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 382 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 390 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -17,9 +17,11 @@ Every item in this folder is written for a person to read and the items are grou
 - [animated-videos](animated-videos) holds two animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy) and plain text files of every spoken line.
 - [authority-and-power](authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [bible-quote-builder](bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
+- [block-stacking](block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge (steps of 1 then 1/2 then 1/3 reach farther forever but carry no extra weight while steps of 1 then 1/4 then 1/9 stop near 1.645 units and carry weight) with the weight that breaks off each part of the stack and a program with big buttons that shows the stack holding or tipping.
 - [book-of-mormon-readings](book-of-mormon-readings) holds chapters of the Book of Mormon in the original wording and in modern English starting with chapter 3 of the Book of Mosiah.
 - [christ-voice](christ-voice) holds short scripts where Christ talks with the warrior prince Vegeta (four scripts in word patterns counted from the red-letter words of the World English Bible and three interactions in a two-part shape counted from passages rated as hitting hard).
 - [Cooperation games](cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
+- [cube-sums](cube-sums) holds questions and answers about adding whole cubes together which show that the first cubes add up to a flat square and that two cubes never make a cube yet miss by exactly one piece infinitely often and that gaps of 4 and 5 can never happen and which pairs of cubes rebuild into the box closest to a cube (the closest pair with no common factor up to side 5000 is 3397 and 3923 which make 4634 by 4635 by 4636).
 - [delivery-routes](delivery-routes) holds computer tests of how close 10000 guesses land to the shortest possible delivery route (the traveling salesman problem) which show that blind random routes are 209% longer than the shortest route at 52 stops while routes built by driving to the nearest unvisited stop 9 times out of 10 are 6% longer.
 - [digit-building](digit-building) holds computer searches for a counting puzzle where digits joined with math operations must build every whole number from 1 upward which means five digits reach 2853 with + − × ÷ ^ and reach 10138 when digits may be glued into longer numbers and reach 28402 when factorials are added and the nine digits 1 to 9 used once each reach at least 8000000.
 - [emotion-stories](emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
@@ -31,6 +33,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
 - [social-media-vibes](social-media-vibes) holds 94 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -55,6 +58,10 @@ A phone game named Squad Rush runs in a web browser at this address: https://chm
 A prime maze program runs in a web browser at this address and shows a maze being built one room at a time from the digits of primes: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-mazes/maze-animation.html
 
 A door maze program with seven shapes of room runs in a web browser at this address and shows mazes on triangles and squares and hexagons and other shapes including pictures that grow from one room: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-mazes/shapes-animation.html
+
+A block stacking program runs in a web browser at this address and shows a stack of blocks holding or tipping when a weight rests on the top block: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html
+
+A spinning shapes program runs in a web browser at this address and spins flat shapes into solid shapes or leaves outline copies on flat paper: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/spin-program.html
 
 A prime richness checker runs in a web browser at this address and reports how many primes the outputs of a typed equation contain compared with the number line: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-richness/checker.html
 
@@ -3260,6 +3267,119 @@ What the fourth rule changed:
 - The second way is to download the program file from this address and open the downloaded file in any web browser: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html
 
 ================================================================================
+FILE: 1-research-click-here-first/block-stacking/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/README.md
+================================================================================
+
+# Block stacking
+
+This folder holds questions and answers about stacking blocks so the pile leans out past a table edge and a program that shows the stack holding or tipping. The author of this repository asked the questions and set the rules for the program and an AI model (Claude) wrote the program and the page on 29 and 30 November 2026 and no other person has rechecked the page.
+
+- [stack-findings.md](stack-findings.md) compares the classic stack with steps 1 then 1/2 then 1/3 (reach grows forever and the stack can carry no extra weight) against steps 1 then 1/4 then 1/9 (reach stops near 1.645 units and the stack can carry weight) and gives the weight that breaks off each part of the stack for weights placed at different distances past the table edge and the seesaw rule for tipping the whole stack off the table.
+- [stack-program.html](stack-program.html) is a program for a web browser with large buttons: pick a rule and a number of blocks and set a small weight or a resting block of any length on the top block and press Play to see whether the stack holds (Pause and Reset buttons and a fall that takes 5 seconds by default).
+
+The program runs at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html
+
+The checking program sits in the folder boring-things/research-program-files/block-stacking-scripts.
+
+================================================================================
+FILE: 1-research-click-here-first/block-stacking/stack-findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-findings.md
+================================================================================
+
+# Questions about stacking blocks past a table edge and how much weight the stack can carry
+
+> **About this page:** One AI model (Claude) wrote this page on 29 and 30 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. The author started from a short video about the classic stack where each block sticks out 1 then 1/2 then 1/3 past the block under it and asked what changes when the steps are 1 then 1/4 then 1/9 instead and how much extra weight each stack can carry. Every number comes from the program stacking_checks.py in the folder boring-things/research-program-files/block-stacking-scripts and the printed results sit beside the program. The balance rules are standard physics. The weight tables are measurements made for this page. No other person has reviewed the page yet.
+
+Every block on this page is 2 units long and weighs 1. The top block sticks out 1 unit past the block under it and the next block sticks out by the next number in the list. A level holds when the combined balance point of everything above that level sits at or behind the outer edge of the block below.
+
+## What does the stack look like when the steps follow 1 over n squared instead of 1 over n?
+
+The stack turns into a short ledge sitting on an almost straight column.
+
+- With steps 1 then 1/2 then 1/3 the top block keeps reaching farther as blocks get added because 1 + 1/2 + 1/3 grows forever. Twenty blocks reach 3.60 units past the table edge and 1000 blocks reach 7.49 units and one million blocks reach 14.39 units.
+- With steps 1 then 1/4 then 1/9 the reach stops growing near 1.645 units because 1 + 1/4 + 1/9 adds up to pi × pi divided by 6. Twenty blocks reach 1.596 units and 1000 blocks reach 1.644 units.
+- With halving steps 1 then 1/2 then 1/4 the reach stops near 2 units.
+
+## Why is the 1 over n squared stack more stable?
+
+In the 1 over n stack every block sticks out the most it possibly can. So at every level the balance point of the blocks above sits exactly on the edge of the block below and the stack holds with nothing to spare.
+
+The squares rule shifts the block at level k by 1 over k × k which is just 1 over k of the allowed amount. So below the top the balance points sit safely inside the edges and deep in the stack each balance point sits almost a full unit behind the edge.
+
+## How much extra weight fits on the top block?
+
+The answer depends on where the middle of the weight sits. These numbers are for the 1 over n squared stack and come out the same for 20 blocks and for 1000 blocks.
+
+- On the tip of the top block: no extra weight at all. Both rules start with a step of 1 so the top block already hangs exactly half off.
+- A quarter unit in front of the middle of the top block: no extra weight at all for the same reason.
+- On the middle of the top block: up to 2 block weights and after that the top two blocks tip over the edge of the third block.
+- A quarter unit behind the middle: up to 10.5 block weights.
+- Half a unit behind the middle: up to about 137 block weights.
+- Three quarters of a unit behind the middle or on the back end: as heavy as anyone likes because the weight sits behind the edge of every block below.
+
+The 1 over n stack cannot hold even a tiny extra weight anywhere on the top block because some lower level always sits exactly on an edge while the top block reaches out past that edge.
+
+## When does a stack need a counterweight?
+
+A rule that pushes blocks out farther than 1 over n needs help. With steps 1 over the square root of n and 2 blocks a counterweight of at least 1.414 block weights on the back end of the top block holds the stack. With 3 or more blocks no weight on the top block can save the stack because the back end of the top block already sits past the edges of the lower blocks so any weight there pushes those levels the wrong way.
+
+## How heavy does a weight need to be to break off different parts of the stack?
+
+The stack splits into three zones by where the middle of the weight sits measured from the table edge. These numbers are for the 1 over n squared stack with 30 blocks.
+
+- **Behind the table edge.** Nothing ever tips however heavy the weight gets because every edge in the stack sits in front of the weight.
+- **Between the table edge and the middle of the top block (0.61 units out).** Something tips at a definite weight and the closer the weight sits to the table edge the heavier the weight needs to be and the deeper the part that breaks away.
+- **In front of the middle of the top block.** Any weight at all tips the top block.
+
+The middle zone for 30 blocks:
+
+- 0.05 units past the table edge: the top 22 blocks tip at 477.5 block weights.
+- 0.1 units out: the top 13 blocks tip at 167.2.
+- 0.15 units out: the top 9 blocks tip at 79.5.
+- 0.2 units out: the top 7 blocks tip at 44.2.
+- 0.3 units out: the top 4 blocks tip at 17.2.
+- 0.4 units out: the top 3 blocks tip at 7.8.
+- 0.5 units out: the top 2 blocks tip at 3.6.
+- 0.6 units out: the top 2 blocks tip at 2.1.
+
+Near the table edge halving the distance makes the needed weight roughly four times heavier: going from 0.2 to 0.1 units out raises the weight from 44.2 to 167.2 with 30 blocks and from 63.3 to 308.9 with 1000 blocks. That pattern is a reading of the numbers and not a proven rule.
+
+The program on this folder measures the position from the middle of the top block and each tap of the back arrow moves the weight 0.1 units. The same zone with 25 blocks counted that way:
+
+- On the middle (0.61 units past the table edge): the top 2 blocks tip at 2.0 block weights.
+- 0.1 units behind the middle: the top 2 blocks tip at 3.3.
+- 0.2 units behind: the top 3 blocks tip at 7.2.
+- 0.3 units behind: the top 4 blocks tip at 15.5.
+- 0.4 units behind: the top 6 blocks tip at 38.8.
+- 0.5 units behind: the top 12 blocks tip at 136.9.
+- 0.6 units behind (0.01 units past the table edge): all 25 blocks tip off the table together at about 3701.
+
+## Does the whole stack ever tip off the table as one piece?
+
+Tipping the whole stack off the table works like a seesaw resting on the table edge. The weight times its distance past the edge has to beat the stack's own weight times how far the stack's balance point sits behind the edge.
+
+- For 20 blocks the balance point sits 0.82 units behind the edge so the whole stack needs about 16.4 divided by the distance.
+- For 30 blocks the balance point sits 0.867 units behind the edge so the whole stack needs about 26.0 divided by the distance (260 block weights at 0.1 units out and 26 at 1 unit out).
+- For 1000 blocks the balance point sits 0.993 units behind the edge so the whole stack needs about 992.5 divided by the distance.
+
+In every case from 0.05 units out and beyond an upper part breaks off at a smaller weight than the whole stack needs so the whole stack does not go as one piece.
+
+Adding blocks mostly strengthens the bottom of the stack. Going from 30 blocks to 1000 blocks moves the weight that breaks off the first part at 0.5 units out from 3.6 to 4.7 block weights and at 0.1 units out from 167.2 to 308.9 while the whole stack gets about 38 times harder to tip.
+
+## What happens with a resting block on top instead of a small weight?
+
+A resting block of any length counts as one weight whose balance point sits at the middle of the resting block. So the tables above hold for a resting block too as long as the middle of the resting block stays over the top block. Once the middle of the resting block passes the tip or the back end of the top block the resting block slides off by itself.
+
+- A block 1 unit long with its front edge on the middle line of the top block of a 20 block squares stack tips the top 12 blocks at about 137 block weights while tipping all 20 blocks off the table as one piece would take about 171. With 1000 blocks the top 12 blocks still go first at the same weight while the whole stack would need about 6896.
+- A block half a unit long in the same spot tips the top 3 blocks at 10.5 block weights and tipping all 20 blocks would take about 47.
+- A block 5 units long weighing 1 rests safely with its middle on the middle line of the top block and any position farther forward tips the top block.
+
+## Where is the program?
+
+[stack-program.html](stack-program.html) runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html and lets a visitor pick the rule and the number of blocks with plus and minus buttons and set a small weight or a resting block on the top block and press Play to watch whether the stack holds. Small marks show the balance point of each level: green has room to spare and gold sits exactly on an edge and red sits past an edge. A strip at the top of the drawing lists every setting so a screenshot carries the settings with the picture.
+
+================================================================================
 FILE: 1-research-click-here-first/book-of-mormon-readings/README.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-of-mormon-readings/README.md
 ================================================================================
@@ -4014,6 +4134,222 @@ The hopeful half is that the tools can be handed back. A friend who says "you ca
 ## The program files
 
 The six Python files that produced every number sit in the folder named cooperation-games-scripts inside boring-things/research-program-files. Each file runs with the command "python3" followed by the file name.
+
+================================================================================
+FILE: 1-research-click-here-first/cube-sums/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/README.md
+================================================================================
+
+# Cube sums
+
+This folder holds questions and answers about adding whole cubes together and what is left over when the pieces are rebuilt into a bigger cube or into a box. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the page on 30 November 2026 and no other person has rechecked the page.
+
+- [cube-findings.md](cube-findings.md) shows that the first cubes always add up to a flat square and lists runs of cubes that make an exact cube (such as sides 3 to 5 making side 6) and explains why two cubes never make a cube while two recipes miss by exactly one piece forever and which leftover sizes can never happen (4 and 5 and every gap that leaves 4 or 5 after dividing by 9) and ranks the boxes closest to a cube with a deeper search up to side 5000 (the closest pair with no common factor is 3397 and 3923 which make 4634 by 4635 by 4636).
+
+The programs sit in the folder boring-things/research-program-files/cube-sums-scripts.
+
+================================================================================
+FILE: 1-research-click-here-first/cube-sums/cube-findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/cube-findings.md
+================================================================================
+
+# Questions about adding cubes together and the leftover pieces
+
+> **About this page:** One AI model (Claude) wrote this page on 30 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. Every number comes from the programs cube_checks.py and cube_boxes.c in the folder boring-things/research-program-files/cube-sums-scripts and the printed results sit beside the programs. The facts that the first cubes add up to a square and that two whole cubes never add up to a whole cube are standard mathematics. The searches for the boxes closest to a cube are measurements made for this page and the chatbot did not check whether someone published the same lists before. No other person has reviewed the page yet.
+
+Every cube on this page is built from small unit cubes called pieces. A cube with side 3 holds 3 × 3 × 3 = 27 pieces.
+
+## What happens when the cubes with sides 1 and 2 and 3 and onward are added together?
+
+The pieces always make a flat square one piece thick and never a bigger cube after the first step. The total of the first n cubes equals (1 + 2 + … + n) × (1 + 2 + … + n).
+
+- 1 + 8 = 9 which is a 3 by 3 square.
+- 1 + 8 + 27 = 36 which is a 6 by 6 square.
+- 1 + 8 + 27 + 64 = 100 which is a 10 by 10 square.
+
+The reason is that a cube with side 4 can be sliced into 4 flat slabs of 4 by 4 pieces. Those slabs fit around two sides of the square built from the smaller cubes like an L shaped border. So each new cube adds one border and the result stays a square.
+
+Here is the nearest cube for the first totals. A plus sign means pieces left over after building the cube below the total and a minus sign means pieces missing from the cube above the total.
+
+- Cubes 1 to 2 hold 9 pieces: the cube with side 2 leaves 1 piece over.
+- Cubes 1 to 3 hold 36 pieces: the cube with side 3 leaves 9 pieces over.
+- Cubes 1 to 4 hold 100 pieces: the cube with side 5 is 25 pieces short.
+- Cubes 1 to 5 hold 225 pieces: the cube with side 6 leaves 9 pieces over.
+- Cubes 1 to 10 hold 3025 pieces: the cube with side 14 leaves 281 pieces over.
+- Cubes 1 to 19 hold 36100 pieces: the cube with side 33 leaves 163 pieces over.
+- Cubes 1 to 20 hold 44100 pieces: the cube with side 35 leaves 1225 pieces over.
+
+The 9 leftover pieces for cubes 1 to 5 are exactly the first two cubes 1 + 8 because the cubes with sides 3 and 4 and 5 fit together into a cube with side 6 (27 + 64 + 125 = 216).
+
+A square number is a cube only when the side of the square is itself a cube. So the total from 1 would need 1 + 2 + … + n to be a cube and a proven result says that happens only when n is 1. The program agreed for every n up to 100000.
+
+## Do some runs of cubes add up to an exact cube?
+
+Yes when the run starts partway up. These runs start below side 60 and end below side 200.
+
+- Sides 3 to 5 make a cube with side 6.
+- Sides 11 to 14 make a cube with side 20.
+- Sides 3 to 22 make a cube with side 40.
+- Sides 6 to 30 make a cube with side 60.
+- Sides 15 to 34 make a cube with side 70.
+- Sides 6 to 69 make a cube with side 180.
+- Sides 11 to 109 make a cube with side 330.
+- Sides 34 to 158 make a cube with side 540.
+
+## Can two cubes add up to a cube with no leftover pieces?
+
+No. Two whole cubes never add up to a whole cube and the same holds for every power above 2. The case of cubes was proven centuries ago and the full theorem for every power was finished in 1994. The program checked every pair of cubes with sides up to 600 and found no pair that adds up to a cube.
+
+Flat squares behave differently. A 3 by 3 square and a 4 by 4 square hold 9 + 16 = 25 tiles which rebuild into a 5 by 5 square. That fact is why a triangle with sides 3 and 4 and 5 has a square corner.
+
+The outline of the proof for cubes goes like this. Suppose some pair of cubes did fit perfectly. The proof shows how to use that fit to build a smaller pair that also fits and then a smaller pair again forever. Whole numbers cannot shrink forever because they would reach 1 and stop so the first perfect fit could never have existed.
+
+## Can three cubes add up to a cube?
+
+Yes. These are the first few with sides below 30.
+
+- Sides 3 and 4 and 5 make a cube with side 6 (27 + 64 + 125 = 216).
+- Sides 1 and 6 and 8 make a cube with side 9 (1 + 216 + 512 = 729).
+- Sides 6 and 8 and 10 make a cube with side 12.
+- Sides 3 and 10 and 18 make a cube with side 19.
+- Sides 4 and 17 and 22 make a cube with side 25.
+- Sides 7 and 14 and 17 make a cube with side 20.
+- Sides 11 and 15 and 27 make a cube with side 29.
+
+## How close can two cubes get to a cube?
+
+As close as one single piece and that happens infinitely often. Two recipes give a new example for every whole number t.
+
+**One piece left over.** A cube with side 9 × t⁴ plus a cube with side 9 × t³ + 1 holds exactly one piece more than a cube with side 9 × t⁴ + 3 × t.
+
+- t = 1 gives sides 9 and 10 against side 12 (1729 = 1728 + 1).
+- t = 2 gives sides 144 and 73 against side 150.
+- t = 3 gives sides 729 and 244 against side 738.
+- t = 5 gives sides 5625 and 1126 against side 5640.
+
+**One piece short.** A cube with side 9 × t³ − 1 plus a cube with side 9 × t⁴ − 3 × t holds exactly one piece less than a cube with side 9 × t⁴.
+
+- t = 1 gives sides 8 and 6 against side 9 (728 = 729 − 1).
+- t = 2 gives sides 71 and 138 against side 144.
+- t = 3 gives sides 242 and 720 against side 729.
+
+Multiplied out each recipe leaves a formula in t with powers up to t¹². Such a formula can equal zero at no more than 12 values of t unless the formula is zero everywhere. The program checked both recipes at every t from 1 to 2000 and found exact agreement each time so both recipes hold for every whole number t.
+
+The program also listed every pair with sides from 2 to 2999 that misses a cube by exactly one piece. There are 21 such pairs. The recipes give some of them and others stand alone such as sides 64 and 94 against side 103 (one over) and sides 135 and 138 against side 172 (one short) and sides 334 and 438 against side 495 (one over) and sides 1938 and 2820 against side 3097 (one short).
+
+The near miss with sides 6 and 8 and the three cube fit with sides 1 and 6 and 8 are the same fact because the missing piece is a cube with side 1. The number 1729 is also 1 + 1728 so 1729 is the smallest number that splits into two cubes in two different ways.
+
+## Which leftover sizes show up and which never show up?
+
+The program checked every pair with sides from 2 to 999 and compared the total with the nearest cube bigger than both cubes in the pair so a small cube resting beside a big cube does not count.
+
+- Exactly 1 missing: 8 pairs and the first is sides 6 and 8 against side 9.
+- Exactly 1 left over: 6 pairs and the first is sides 9 and 10 against side 12.
+- Exactly 2 missing: 5 pairs and the first is sides 5 and 6 against side 7 (341 = 343 − 2).
+- Exactly 3 left over: 1 pair which is sides 4 and 4 against side 5 (128 = 125 + 3).
+- Exactly 6 missing: 3 pairs and the first is sides 43 and 58 against side 65.
+- Exactly 7 left over: 2 pairs and the first is sides 32 and 104 against side 105.
+- Exactly 9 missing: 1 pair which is sides 52 and 216 against side 217.
+
+Some gaps can never happen. Every whole cube divided by 9 leaves a remainder of 0 or 1 or 8. So two cubes minus a third cube leave a remainder between minus 3 and plus 3 after dividing by 9. That rules out a gap of 4 or 5 or 13 or 14 or 22 or 23 and so on forever whether the pieces are missing or left over. The search found none of those gaps.
+
+Other gaps did not show up in the search without being ruled out such as exactly 2 left over and exactly 3 missing and exactly 6 left over. Those gaps might appear with bigger cubes.
+
+Doubling every side multiplies every volume by 8 so the gap gets multiplied by 8 too. Sides 6 and 8 miss side 9 by 1 piece so sides 12 and 16 miss side 18 by exactly 8 pieces.
+
+## What if the pieces may form a box with rectangular sides?
+
+Then a box with no leftover always exists because the total of two cubes always splits as (a + b) × (a × a − a × b + b × b) where a and b are the two sides. So the pieces always fit into a slab one piece thick.
+
+- Sides 2 and 3 hold 35 pieces which is a slab 5 by 7.
+- Sides 3 and 4 hold 91 pieces which is a slab 7 by 13.
+
+Since a + b always divides the total the total of two cubes is never a prime number except 1 + 1 = 2. Two squares behave differently because 1 + 4 = 5 is prime.
+
+A box with every side at least 2 needs the total to break into at least three prime factors counting repeats. Sides 9 and 10 hold 1729 pieces which is a box 7 by 13 by 19. Sides 2 and 3 hold 35 = 5 × 7 pieces which has only two prime factors so the flat slab is the best box possible. Among all 19900 pairs with sides up to 199 the program found 1320 pairs (about 6.6 percent) whose total has only two prime factors.
+
+## Which pairs make the box closest to a cube?
+
+The score of a box is the longest side divided by the shortest side so a perfect cube would score exactly 1. For each pair the program picks the box with the lowest score and on a tie the box with less outside surface. Here are the 435 pairs with different sides from 1 to 30.
+
+**Top 15**
+
+1. Sides 9 and 27 make 27 by 27 by 28 with score 1.037.
+2. Sides 18 and 24 make 26 by 27 by 28 with score 1.077.
+3. Sides 14 and 16 make 18 by 19 by 20 with score 1.111.
+4. Sides 4 and 8 make 8 by 8 by 9 with score 1.125.
+5. Sides 8 and 16 make 16 by 16 by 18 with score 1.125.
+6. Sides 12 and 24 make 24 by 24 by 27 with score 1.125.
+7. Sides 16 and 20 make 21 by 24 by 24 with score 1.143.
+8. Sides 12 and 18 make 18 by 20 by 21 with score 1.167.
+9. Sides 8 and 28 make 26 by 27 by 32 with score 1.231.
+10. Sides 11 and 13 make 14 by 14 by 18 with score 1.286.
+11. Sides 22 and 26 make 28 by 28 by 36 with score 1.286.
+12. Sides 19 and 29 make 28 by 31 by 36 with score 1.286.
+13. Sides 18 and 27 make 27 by 27 by 35 with score 1.296.
+14. Sides 6 and 18 make 16 by 18 by 21 with score 1.312.
+15. Sides 6 and 30 make 27 by 28 by 36 with score 1.333.
+
+**Bottom 10**
+
+426. Sides 9 and 28 make 1 by 37 by 613 with score 613.
+427. Sides 19 and 28 make 1 by 47 by 613 with score 613.
+428. Sides 14 and 29 make 1 by 43 by 631 with score 631.
+429. Sides 18 and 29 make 1 by 47 by 643 with score 643.
+430. Sides 8 and 29 make 1 by 37 by 673 with score 673.
+431. Sides 11 and 30 make 1 by 41 by 691 with score 691.
+432. Sides 3 and 28 make 1 by 31 by 709 with score 709.
+433. Sides 25 and 28 make 1 by 53 by 709 with score 709.
+434. Sides 7 and 30 make 1 by 37 by 739 with score 739.
+435. Sides 2 and 29 make 1 by 31 by 787 with score 787.
+
+No pair ever falls to a single row 1 by 1 by N because a + b always divides the total. The bottom pairs all have a total equal to a + b times one big prime such as 31 × 787 for sides 2 and 29 so the pieces have no way to regroup into three similar sides. The top pairs have totals packed with small prime factors such as 19656 = 2 × 2 × 2 × 3 × 3 × 3 × 7 × 13 for sides 18 and 24 which regroups into 26 by 27 by 28.
+
+## Does a deeper search with bigger cubes find boxes even closer to a cube?
+
+Yes and the scores keep creeping toward 1 without ever reaching 1. The program cube_boxes.c checked all 12497500 pairs with different sides up to 5000.
+
+**Closest boxes overall**
+
+- Sides 3738 and 4578 make 5291 by 5292 by 5292 with score 1.000189.
+- Sides 289 and 4913 make 4913 by 4913 by 4914 with score 1.000204.
+- Sides 256 and 4096 make 4096 by 4096 by 4097 with score 1.000244.
+- Sides 2394 and 3654 make 3968 by 3969 by 3969 with score 1.000252.
+- Sides 1988 and 3304 make 3528 by 3528 by 3529 with score 1.000283.
+- Sides 2375 and 2755 make 3249 by 3249 by 3250 with score 1.000308.
+
+**A family that gets as close as anyone wants**
+
+When the small cube has side t × t and the big cube has side t × t × t the small cube holds exactly enough pieces to cover one face of the big cube in a single layer. So the two cubes make a box one layer taller than a cube: 4 and 8 make 8 by 8 by 9 and 25 and 125 make 125 by 125 by 126 and 289 and 4913 make 4913 by 4913 by 4914. The score of that box is 1 + 1 divided by t × t × t so bigger t always gets closer to 1. A score of exactly 1 would be a true cube which the theorem rules out.
+
+**Pairs whose sides share no common factor**
+
+Many of the closest boxes come from scaled copies of smaller pairs (doubling both sides doubles every side of the box and keeps the score). The pairs whose two sides share no common factor are the ones that are new each time.
+
+- Sides 3397 and 3923 make 4634 by 4635 by 4636 with score 1.000432 which is three sides in a row.
+- Sides 1391 and 1681 make 1952 by 1952 by 1953 with score 1.000512 which is a cube with one extra layer.
+- Sides 649 and 1847 make 1872 by 1874 by 1874 with score 1.001068.
+- Sides 1099 and 3125 make 3168 by 3169 by 3172 with score 1.001263.
+- Sides 361 and 2285 make 2286 by 2289 by 2289 with score 1.001312.
+
+**Boxes whose sides differ by at most 1 or 2**
+
+A box whose longest and shortest sides differ by 1 is as close to a cube as a box can be without being a cube. Up to side 5000 the program found 35 pairs that make such a box. Sixteen of them come from the family above and only one pair has sides with no common factor: 1391 and 1681 make 1952 by 1952 by 1953. A box whose sides differ by exactly 2 came from 53 more pairs and apart from the tiny pair 1 and 2 (1 by 3 by 3) the pairs with no common factor are sides 11 and 37 (36 by 38 by 38) and 61 and 179 (180 by 182 by 182) and 103 and 347 (349 by 350 by 351) and 166 and 197 (229 by 231 by 231) and 649 and 1847 (1872 by 1874 by 1874) and 3397 and 3923 (4634 by 4635 by 4636).
+
+**How the scores spread out**
+
+Of the 12497500 pairs up to side 5000:
+
+- 2874 pairs score 1.01 or less.
+- 7832 pairs score above 1.01 and up to 1.02.
+- 53341 pairs score above 1.02 and up to 1.05.
+- 146756 pairs score above 1.05 and up to 1.1.
+- 498526 pairs score above 1.1 and up to 1.25.
+- 705103 pairs score above 1.25 and up to 1.5.
+- 1257052 pairs score above 1.5 and up to 2.
+- 9826016 pairs score above 2 which is about 78.6 percent of all pairs.
+
+So a box close to a cube is rare and depends on the total splitting into many small prime factors.
 
 ================================================================================
 FILE: 1-research-click-here-first/delivery-routes/README.md
@@ -63002,10 +63338,12 @@ This folder holds computer counts of how often prime numbers show up in the outp
 - [random-questions.md](random-questions.md) continues the questions and answers: random sequences on the two circles (200 out of 200 when the range is wider than the circle) and the sequence 0 + 1 − 2 + 3 − 4 that fills both circles in exactly N steps on every even circle size and three patterns of the primes on the literal circle and the slow growing sum of one over the height of each zeta zero (3.53295 for the 4520 zeros below height 5000) and how the count of zeros passes the count of composite numbers near 3820.
 - [cycle-questions.md](cycle-questions.md) continues the questions and answers: every digit of a polynomial counted from the right repeats in a cycle and the primes have no cycle so no polynomial with whole number coefficients outputs the primes and tests of 1830 ways to pick primes by position found no cycle and each new prime breaks the cycle left by the smaller primes starting at the square of the prime and the numbers each prime is the first to cross off and why a capped list of primes can be matched by a polynomial with fractions that fails right after the cap.
 - [sqrt-level-questions.md](sqrt-level-questions.md) continues the questions and answers: the sum of one over the square of each prime (about 0.4522474200) and the square root of a prime as the level below the square and why the primes enter the critical line with a size of one over the square root and a scan where the primes cancel most strongly beside the first zero at 14.13 and how many more steps a fair walk needs for each extra step of drift.
+- [crossing-questions.md](crossing-questions.md) continues the questions and answers: which primes are the sum of two squares and how often the running total of the primes is prime (36303 of the first million totals) and 31 as the one prime below one trillion that is the divisor sum of two numbers (16 and 25) and the numbers with the most such sources and why the 6 in the formula for the sum of squares comes from the same spacing that lets 2 and 3 cross out two thirds of all numbers and the share each pair of primes crosses out and how much of each prime's work smaller primes already did and why every pair of primes overlaps exactly at chance.
+- [growth-questions.md](growth-questions.md) continues the questions and answers: 2 to the power n against n to the power ln n and where ln(n!) and n × ln n and n! and n to the power n fit on one ladder (n × ln n and n to the power ln n touch only at n = e) and how digit cycles relate to how hard a problem is (a cycle and a short recipe with growing work and no recipe at all) and why an exact circle or straight line is so rare.
 - [takes-on-circle-tests.md](takes-on-circle-tests.md) is a short reflection by the chatbot on the circle tests so far: what the two-circle test measures (divisibility habits and not randomness) and how each rule change removed an unfair penalty and what is known mathematics against what is a new record and three loose ends and the weak points.
 - [two-prime-sums.md](two-prime-sums.md) counts the ways each even number up to 16 million is a sum of two primes: the last even number with fewer than 100 ways (11672) and fewer than 1000 ways (195368) and the lowest count in each range against the simple formula (the real count runs about 1.14 times the formula) and the counts for powers of 2 plus timings for checking a prime against finding a prime plus quick reference facts and untested ideas about how much knowing an answer lowers the work of solving.
 - [spin-animation.html](spin-animation.html) is an animation program for a web browser that goes with spin-questions.md and term-questions.md and rank-questions.md and block-questions.md: pick one of 107 sequences (every sequence from the rankings on rank-questions.md and the digit blocks and polynomials and Collatz sequences from block-questions.md) and a number of marks on a circle and press Play to see which marks get hit. Two circles side by side show the cumulative rule (each term moves the arrow so the arrow shows the running total) and the literal rule (the arrow lands on the term itself).
-- [all-questions.txt](all-questions.txt) is one plain text file that joins the eighteen questions and answers pages (log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md) so a reader can copy the whole discussion at once.
+- [all-questions.txt](all-questions.txt) is one plain text file that joins the twenty questions and answers pages (log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md and crossing-questions.md and growth-questions.md) so a reader can copy the whole discussion at once.
 - [ranked-list.md](ranked-list.md) is a master list that ranks 723 equations and running sums and other recipes from the most primes down to no primes (−100%). Each line shows how many outputs were tested and the share of the outputs that were prime and the wobble on the percentage and the odds that plain luck explains the result.
 - [grouped-list.md](grouped-list.md) holds the same 723 lines sorted into 35 groups by type (such as equations that start with n² or sums and running totals or digit tricks or recipes built from π) with a ranking inside each group.
 - [equation-list.md](equation-list.md) ranks 86 equations by how many primes the outputs contain and gives the raw counts and the reason for each percentage where a reason is known.
@@ -63800,6 +64138,117 @@ Nobody has proven that the digits of the square root of 2 stay balanced forever 
 
 - The "could be luck" column on the master lists applies the square root standard to each recipe. The critical line claim applies that standard to the plain number line.
 - The stronger bump rule and the recipes that block small primes are sieves and the square sieve on this page shows how a sieve can leave a fixed share standing.
+
+================================================================================
+FILE: 1-research-click-here-first/prime-richness/crossing-questions.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/crossing-questions.md
+================================================================================
+
+# Questions about primes as sums and how much the primes overlap when crossing out numbers
+
+> **About this page:** One AI model (Claude) wrote this page on 28 and 29 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the eighteen earlier question pages in this folder (the last one is [sqrt-level-questions.md](sqrt-level-questions.md)). The numbers are measurements from the program crossing_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/crossing-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. No other person has reviewed the page yet.
+
+## Which primes are the sum of two squares?
+
+A prime is the sum of two squares exactly when the prime is 2 or the prime leaves a remainder of 1 after dividing by 4. So 5 = 1 + 4 and 13 = 4 + 9 and 17 = 1 + 16 and 29 = 4 + 25 and 37 = 1 + 36 and 41 = 16 + 25 work while 3 and 7 and 11 and 19 and 23 and 31 fail.
+
+The failing half ties to digit cycles. The remainder of a square after dividing by 4 follows a cycle of length 2: an even number squared leaves 0 and an odd number squared leaves 1. Two squares added together leave 0 or 1 or 2 and never 3 so a prime that leaves 3 is shut out before any search begins. The working half needs a longer proof that starts from a whole number whose square plus 1 is a multiple of the prime (2 × 2 + 1 = 5 and 5 × 5 + 1 = 26 = 2 × 13) and shrinks that multiple down to the prime itself. Each prime that works has exactly one pair of squares apart from swapping the order.
+
+## How often is the running total of the primes also a prime?
+
+The running totals are 2 and then 2 + 3 = 5 and then 2 + 3 + 5 = 10 and onward. The program counted the prime totals among the first million running totals.
+
+- First 100 totals: 10 are prime.
+- First 1000 totals: 76 are prime.
+- First 10000 totals: 593 are prime.
+- First 100000 totals: 4444 are prime.
+- First 1000000 totals: 36303 are prime which is about 3.6 percent.
+
+The first prime totals come after 1 and 2 and 4 and 6 and 12 and 14 and 60 and 64 primes (2 and 5 and 17 and 41 and 197 and 281 and 7699 and 8893).
+
+After the first step a total that uses an odd count of primes is even because 2 is the one even prime. So only the totals at even steps can be prime. Treating each of those totals as an ordinary odd number of the same size gives a chance of 2 divided by the natural logarithm of the total. That prediction gives 4446 for the first 100000 totals against the true 4444 and 36540 for the first million against the true 36303. The prediction says the prime totals never run out but as far as the chatbot knows nobody has proven that.
+
+## Which primes are the divisor sum of some number?
+
+The divisor sum of a number adds up every whole number that divides it. The divisors of 16 are 1 and 2 and 4 and 8 and 16 which add to 31 and the divisors of 25 are 1 and 5 and 25 which also add to 31.
+
+A divisor sum can be prime only when the starting number is a power of one prime because a starting number built from two different primes has a divisor sum that splits into two factors. The program checked every prime power whose divisor sum stays below one trillion.
+
+- 4730 primes below one trillion are the divisor sum of some number.
+- Just one of them has two starting numbers and that prime is 31.
+- Below 1000 the primes that are divisor sums are 3 and 7 and 13 and 31 and 127 and 307 so most primes such as 5 and 11 and 17 are the divisor sum of nothing.
+
+The divisor sum of 16 is 11111 when counting in twos and the divisor sum of 25 is 111 when counting in fives. So 31 is a string of ones in two counting systems at once which is extremely rare. That 31 is the only odd prime with two starting numbers is a widely expected guess and not a proven fact as far as the chatbot knows.
+
+## Which numbers are the divisor sum of the most starting numbers?
+
+Numbers that are not prime can collect many starting numbers. The program counted every number up to 20 million. Each number in this list has more starting numbers than every smaller number.
+
+- 12 has 2 (6 and 11).
+- 24 has 3.
+- 72 has 5 (30 and 46 and 51 and 55 and 71).
+- 168 has 6.
+- 360 has 9.
+- 720 has 15.
+- 1440 has 21.
+- 10080 has 58.
+- 40320 has 111.
+- 362880 has 382.
+- 3628800 has 1195.
+- 14515200 has 2437.
+
+The record numbers carry many divisors and several are products of the counting numbers (24 = 1 × 2 × 3 × 4 and 40320 is the product of 1 through 8 and 3628800 is the product of 1 through 10). About 83.3 percent of the numbers up to 20 million are the divisor sum of nothing.
+
+## Does the 6 in the formula for the sum of squares relate to 2 and 3 crossing out most numbers?
+
+The sum 1 + 4 + 9 + … + n × n equals n × (n + 1) × (2n + 1) ÷ 6 and the division always comes out whole for the same reason that 2 and 3 cross out two thirds of all numbers.
+
+- One of n and n + 1 is always even because every second number is a multiple of 2.
+- One of n and n + 1 and 2n + 1 is always a multiple of 3 because every third number is a multiple of 3 (when n leaves a remainder of 1 after dividing by 3 the number 2n + 1 is the multiple).
+
+The 6 first appears for a picture reason: six copies of the stepped pyramid with layers of 1 and 4 and 9 blocks fill a box n by n + 1 by 2n + 1.
+
+The running totals of higher powers have their own denominators. Fourth powers divide by 30 = 2 × 3 × 5 and sixth powers by 42 = 2 × 3 × 7 and tenth powers by 66 = 2 × 3 × 11 and twelfth powers by 2730 = 2 × 3 × 5 × 7 × 13. A known theorem gives the rule: a prime shows up when that prime minus 1 divides the even power. The primes 2 and 3 show up in every one because 2 minus 1 = 1 and 3 minus 1 = 2 divide every even number. The same 1/6 also gives the −1/12 for 1 + 2 + 3 + … because −1/12 is −1/2 of 1/6.
+
+## What share of all numbers does each pair of primes cross out alone?
+
+A pair p and q crosses out (p + q − 1) out of every p × q numbers because the multiples of p × q get crossed out by both primes and count once.
+
+- 2 and 3: 66.67 percent.
+- 5 and 7: 31.43 percent.
+- 11 and 13: 16.08 percent.
+- 17 and 19: 10.84 percent.
+- 23 and 29: 7.65 percent.
+- 31 and 37: 5.84 percent.
+- 41 and 43: 4.71 percent.
+- 47 and 53: 3.97 percent.
+- 59 and 61: 3.31 percent.
+- 67 and 71: 2.88 percent.
+
+A count of every number up to one million matched each share to two decimal places. With the pairs working in order the new share and the share left uncrossed run 66.67 new and 33.33 left for 2 and 3 then 10.48 new and 22.86 left for 5 and 7 then 3.68 new and 19.18 left for 11 and 13 and so on down to 0.38 new and 12.78 left after 67 and 71.
+
+## How much of each prime's work was already done by smaller primes?
+
+The share of a prime's multiples already crossed out by smaller primes equals the share of all numbers that the smaller primes crossed out.
+
+- 3: 50.00 percent because every other multiple of 3 is even.
+- 5: 66.67 percent.
+- 7: 73.33 percent.
+- 11: 77.14 percent.
+- 13: 79.22 percent.
+- 23: 82.90 percent.
+- 47: 85.83 percent.
+- 97: 87.84 percent.
+
+The first number a prime crosses out that no smaller prime already got is the prime times itself because every smaller multiple has a smaller factor. Crossing out the multiples of every prime up to 1000 among the numbers up to one million made 2197839 marks on 921501 different numbers so 58.1 percent of the marks landed on numbers already crossed out. The most marked numbers got 7 marks and the first is 510510 = 2 × 3 × 5 × 7 × 11 × 13 × 17.
+
+## Which primes overlap the least when crossing out numbers?
+
+Every pair of different primes overlaps exactly at the rate that chance predicts from their sizes. Being a multiple of 5 and being a multiple of 7 are independent because all 35 combinations of the two remainders show up once in every stretch of 35 numbers. Counts up to one million: 2 and 3 both hit 166666 numbers against 166666.7 predicted and 5 and 7 both hit 28571 against 28571.4 and 89 and 97 both hit 115 against 115.8.
+
+Crossing numbers that share a factor overlap more than chance by exactly the largest shared factor: 4 and 6 overlap twice as much as chance and 9 and 15 overlap three times as much while 4 and 9 overlap at chance. So the primes are already the most efficient crossers possible.
+
+The total number of marks does not depend on the order of the primes and neither does the set of numbers crossed out. Changing the order only changes which prime gets labeled as the one doing repeat work: with 2 first the prime 3 looks half wasted and with 3 first the prime 2 looks one third wasted.
 
 ================================================================================
 FILE: 1-research-click-here-first/prime-richness/cycle-questions.md
@@ -65130,6 +65579,54 @@ These recipes use three inputs and no numbers at all and each test picks the thr
 ## Program files
 
 The folder boring-things/research-program-files/prime-richness-scripts holds the Python files behind the list and the file master_list_data.json holds every line of the list with the raw counts.
+
+================================================================================
+FILE: 1-research-click-here-first/prime-richness/growth-questions.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/growth-questions.md
+================================================================================
+
+# Questions about how fast formulas grow and how digit cycles relate to hard problems
+
+> **About this page:** One AI model (Claude) wrote this page on 29 and 30 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the nineteen earlier question pages in this folder (the last one is [crossing-questions.md](crossing-questions.md)). The numbers are measurements from the program growth_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/crossing-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The orbit figures in the last part are standard published values stated from memory and were not computed. The idea of comparing digit cycles with the difficulty of problems is the author's idea and the three tier picture is the chatbot's framing of that idea. No other person has reviewed the page yet.
+
+## Which grows faster: 2 to the power n or n to the power of the natural logarithm of n?
+
+2 to the power n wins at every whole number n from 1 upward. Taking natural logarithms turns 2 to the power n into n × 0.693 which grows like a straight line and turns n to the power ln n into ln n × ln n which is a squared logarithm. The program compared both from n = 1 to 1000 in small steps and 2 to the power n came out bigger at every point. The two run closest near n = 3 to 5 where 2 to the power n is still about 2.4 times bigger (2 to the power 4 = 16 while 4 to the power ln 4 is about 6.8).
+
+- At n = 10 the first is about 5 times bigger.
+- At n = 20 the first is about 130 times bigger.
+- At n = 100 the first has 31 digits and the second about 10 digits.
+
+The exponent ln n keeps growing so n to the power ln n passes every fixed power of n: n × n near n = 7.4 and n × n × n near n = 20 and n to the power 10 near n = 22026. People who measure the work a problem takes call this middle rung quasi-polynomial.
+
+## Where do ln(n!) and ln(n to the power n) fit?
+
+- ln(n!) adds ln 1 + ln 2 + … + ln n and lands near n × ln n − n. At n = 1000 that shortcut gives 5907.8 against the true 5912.1.
+- ln(n to the power n) is exactly n × ln n because the logarithm pulls the exponent down in front.
+- The gap between the two is close to n − ½ × ln(2 × pi × n) which matches to three decimals at n = 100 (96.778) and at n = 1000 (995.627). So n to the power n is about e to the power n divided by the square root of 2 × pi × n times as big as n!.
+- n × ln n and n to the power ln n touch at exactly one point which is n = e = 2.718. Writing t for ln n turns them into t × e to the power t and e to the power (t × t) and the two are equal only when t = 1.
+
+The full ladder from slowest to fastest runs ln(n!) and then n × ln n and then n to the power ln n and then 2 to the power n and then n! (which passes 2 to the power n at n = 4 because 24 beats 16) and then n to the power n.
+
+n! counts the orders of n different items and n to the power n counts the ways to fill n slots when each slot can take any of the n items. With 10 slots about 1 filling in 2756 uses all 10 items once each. Sorting n items by asking which of two items is bigger needs at least log base 2 of n! questions which is about n × log base 2 of n.
+
+## How do digit cycles relate to how hard a problem is?
+
+The last digits of any polynomial repeat in a cycle so a fixed amount of memory reproduces those digits forever. The primes have no digit cycle and a machine with a fixed amount of memory cannot read a number and say prime or not prime for every number. So a cycle goes with a finite description and the primes need resources that grow.
+
+Three tiers sort the cases better than two:
+
+- **A cycle.** A finite loop holds everything such as the six digits 142857 of 1 divided by 7.
+- **A short recipe with growing work.** The digits of the square root of 2 and the list of primes never cycle yet a few lines of instructions produce every digit or every prime and each further one costs more work.
+- **No recipe at all.** A sequence of fair coin flips has no description shorter than the sequence itself.
+
+A polynomial through the 78498 primes below one million exists but needs degree 78497 so the formula is as large as the list and condenses nothing. A lack of cycles signals that a fixed lookup loop cannot solve a problem and does not by itself signal slowness: checking whether one number is prime is fast. The best delivery route through many stops is slow for a different reason which is the count of routes (181440 round trips for 10 cities and about 60 quadrillion for 20 cities). Precision enters that problem in the version where distances are straight lines on a map because comparing two routes means comparing two sums of square roots and how many digits are enough is an open question as far as the chatbot knows.
+
+## Why is an exact circle or an exact straight line so rare?
+
+A straight line is the one bend of exactly zero inside a continuous range of bends and a circular orbit is the one ellipse with a stretch of exactly zero. A dart thrown at a ruler has zero chance of landing on one named point so no accident can be counted on to produce an exact value. In the same way a number picked at random from the number line has digits that never cycle with a chance of 100 percent because the fractions with repeating digits take up no room among all numbers.
+
+Exact shapes appear in nature when a process forces the special value: a string pulled tight goes straight because straight is the shortest path and a close moon settles into a near circle because tides keep draining the stretch of its orbit and a soap bubble becomes a sphere because the film shrinks to the smallest surface. Planet orbits are ellipses because an ellipse is the normal shape for one body circling another and a circle would need one exact speed aimed exactly sideways. Earth's orbit has a stretch of about 0.017 so Earth sits about 147 million kilometers from the Sun at the closest point and about 152 million at the farthest and the sunlight reaching Earth changes by about 7 percent over the year which keeps conditions for growing food steady.
 
 ================================================================================
 FILE: 1-research-click-here-first/prime-richness/half-dial-questions.md
@@ -85406,6 +85903,121 @@ The site section where the thread sits asks commenters to judge the poster.
 - No other person has rechecked the counts which means every count here is unconfirmed.
 
 ================================================================================
+FILE: 1-research-click-here-first/spinning-shapes/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/README.md
+================================================================================
+
+# Spinning shapes
+
+This folder holds questions and answers about the solid shapes made by spinning a flat shape around a center line and about the donut pictures made by leaving copies of a flat outline on paper plus the program that draws both. The author of this repository proposed the experiments and an AI model (Claude) wrote the program and the page on 29 and 30 November 2026 and no other person has rechecked the page.
+
+- [spin-findings.md](spin-findings.md) explains which flat shapes spin into a torus or a sphere or a cone or a Mobius strip and why spinning can never make a cube and why a pile of flat outlines looks like a donut and how many points appear when the traveling shape also turns and what share of 360 marks the imprints fill when a list of numbers sets the gaps (271 for the digits of pi and 240 for 1 divided by 7 and 36 for the odd numbers) and why one circle sat alone in the drawing for the square numbers.
+- [spin-program.html](spin-program.html) is a program for a web browser with a tab for solid shapes and a tab for flat paper imprints.
+
+The program runs at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/spin-program.html
+
+The checking program sits in the folder boring-things/research-program-files/spinning-shapes-scripts.
+
+================================================================================
+FILE: 1-research-click-here-first/spinning-shapes/spin-findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/spin-findings.md
+================================================================================
+
+# Questions about spinning flat shapes into solid shapes and leaving imprints on flat paper
+
+> **About this page:** One AI model (Claude) wrote this page on 29 and 30 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. The author proposed every experiment on this page: spinning a flat shape around a center line and a flat circle traveling around a smaller circle while leaving copies of its outline and gaps between the copies set by lists such as the digits of pi or the square numbers. The shapes made by spinning are standard geometry. The counts in the last two parts come from the program spacing_checks.py in the folder boring-things/research-program-files/spinning-shapes-scripts and the printed results sit beside the program. No other person has reviewed the page yet.
+
+## What solid shape does a flat shape make when the flat shape spins around a center line?
+
+- A circle that never touches the center line makes a ring shaped like a donut which is called a torus. The hole stays open because every point of the circle stays away from the line during the whole spin.
+- A half circle with its flat edge lying on the center line makes a sphere because every point on the curved edge sits the same distance from the middle of the flat edge and the spin never changes that distance.
+- A circle that crosses the center line makes an apple shape with a dimple at the top and the bottom because the part of the circle on the far side of the line sweeps through the same space as the near part.
+- A square with one side lying on the center line makes a solid cylinder like a soup can.
+- A square spun at a distance from the line makes a thick ring like a metal washer.
+- A right triangle with one leg standing on the center line makes a cone because the slanted edge moves closer to the line as the edge rises.
+
+## What shape makes a Mobius strip?
+
+A straight line spun around the center line while the line turns upside down once makes a Mobius strip. The end of the strip meets the start with the top edge joined to the bottom edge so the two faces become one face. The program colors one side of every surface orange and the other side blue and on the Mobius strip the orange runs straight into the blue at the join without crossing any edge.
+
+A line that turns all the way around once makes a twisted band that still has two separate sides because the line ends the trip right side up again.
+
+A triangle that turns one third of a full turn during the spin makes a ring whose three flat faces join into one long face. Someone walking along one face would cross all three faces and go around the ring three times before returning to the start.
+
+## Can spinning make a cube?
+
+No. Every slice cut straight across a spun shape is a circle because every point of the flat shape travels on a circle around the center line. A cube has square slices so a cube needs a different motion which is sliding a square along a straight path by a length equal to the side of the square. A square that turns while sliding makes a twisted column like a drill bit.
+
+## Why does a pile of flat circle outlines look like a donut?
+
+Picture a big circle drawn on paper next to a small circle. The big circle travels around the small circle and leaves a copy of its outline every few steps.
+
+- The inner and outer edges of the pile look solid because near those edges every outline runs almost alongside the edge so dozens of lines crowd into a thin band.
+- The middle of the ring looks rounded because the outlines cross each other there at steep angles which forms a mesh that the eye reads as the curved top of a tube.
+- Tilting the paper squashes every circle into an oval and the eye reads squashed circles as round things seen at a slant so the ring of ovals looks like a donut resting on a table.
+
+The flat pile has no real thickness. Standing each circle upright like a thin slice of a real donut gives the true outline of a solid donut and the program shows both side by side.
+
+A circle spinning in place like a coin gets drawn narrower as the circle turns edge on. The narrow ovals stacked together look like the lines on a globe that run from pole to pole so the eye sees a ball.
+
+## What happens when the traveling shape also spins on its own middle?
+
+The number of points on the outer edge of the pile follows a simple rule: count how many turns the shape makes relative to the small circle during one trip and multiply by the number of arms or corners of the shape.
+
+- A plus sign that turns once backward while traveling once forward turns twice relative to the small circle. Two turns times four arms gives 8 points.
+- A triangle that turns twice backward turns three times relative to the small circle. Three turns times three corners gives 9 points.
+- An oval that turns three times forward turns twice relative to the small circle because one turn gets used up by the trip itself. Two turns times two long ends gives 4 bulges.
+
+A coin rolled all the way around an equal coin turns twice and not once because the trip around the center adds one turn on top of the turn from rolling. A marker line drawn inside the moving circle makes the extra turn easy to see.
+
+## What happens when a list of numbers sets the gaps between imprints?
+
+Each number in a list says how many units the shape travels before leaving the next imprint. One trip around the small circle holds 360 units so one unit equals one degree. The digits of pi 3 then 1 then 4 leave imprints after 3 units and then 1 more unit and then 4 more units. A list stops at 500 imprints or when a number in the list passes 5000. Every step is a whole number of units so imprints can land only on the 360 whole unit marks and the fill counts how many of those marks hold at least one imprint.
+
+- Digits of pi: 271 of 360 marks.
+- Digits of e: 271 marks.
+- Digits of the square root of 2: 271 marks.
+- Digits of the golden ratio: 280 marks.
+- Random digits from the program: 281 marks.
+- Prime numbers: 268 marks.
+- Digits of 1 divided by 81: 267 marks.
+- Digits of 1 divided by 7: 240 marks.
+- Digits of 1 divided by 13: 160 marks.
+- Counting numbers: 96 marks.
+- Triangle numbers: 72 marks from 99 imprints.
+- Square numbers: 62 marks from 70 imprints (71 × 71 is the first square above 5000).
+- Odd numbers: 36 marks.
+- Fibonacci numbers: 19 marks from 19 imprints.
+- Doubling: 13 marks from 13 imprints.
+- Cube numbers: 12 marks from 17 imprints.
+
+Three groups show up.
+
+- The digits of pi and e and the square root of 2 fill almost the same share as random digits. With 2000 imprints the digits of pi fill all 360 marks.
+- A repeating fraction gets locked out of some marks forever. The digits 1 4 2 8 5 7 of 1 divided by 7 add up to 27 in each cycle and 27 and 360 share the factor 9 so the shifting group of six imprints can reach just 240 of the 360 marks no matter how many imprints get added.
+- Lists built from a polynomial get trapped too. The odd numbers add up to running totals 1 then 4 then 9 then 16 which are the square numbers and the remainders of the squares after dividing by 360 repeat in a cycle the same way the last digits of the squares repeat. So the odd numbers reach just 36 marks and a run of 200000 odd numbers never added a 37th mark. The square numbers can reach at most 216 marks and the counting numbers at most 96 marks even with endless lists.
+
+The primes fill almost the same share as the digits of pi even though the prime steps grow into the thousands and the shape travels more than 2000 trips around.
+
+## Why did one circle sit alone in the drawing for the square numbers?
+
+With the cutoff raised to 10000 the square numbers give 100 imprints. The program counts marks clockwise from the right side of the small circle and imprint number n lands at the running total 1 + 4 + 9 + … + n × n which equals n × (n + 1) × (2n + 1) ÷ 6.
+
+- Imprint 85 lands at 208335 units which is 578 full trips plus 255 units so imprint 85 sits on mark 255 just left of the top.
+- The nearest other imprints sit on mark 229 (imprint 73) and mark 230 (imprint 84) which are 25 units back and on mark 270 (imprint 67) which is 15 units ahead. The empty stretch from mark 230 to mark 255 is the widest gap in the drawing.
+
+Two reasons leave that stretch empty.
+
+- **A permanent block.** The running totals of the squares divided by 5 leave remainders that repeat every 10 numbers as 1 0 4 0 0 1 0 4 0 0 and a remainder of 2 or 3 never shows up. Since 360 is a multiple of 5 a mark leaves the same remainder as the running total that lands there. So no mark ending in 2 or 3 or 7 or 8 can ever be hit which blocks 144 of the 360 marks forever. Inside the empty stretch that blocks marks 232 and 233 and 237 and 238 and 242 and 243 and 247 and 248 and 252 and 253.
+- **Timing.** The other marks in the stretch do get reached but later than imprint 100. Mark 234 waits until imprint 108 and mark 240 until imprint 144 and mark 239 until imprint 1438.
+
+The marks repeat every 2160 imprints so 100 imprints show less than 5 percent of the full cycle. Over one full cycle the 216 reachable marks get hit between 6 and 18 times each: marks ending in 0 or 5 get 18 hits and the others get 6 because a 0 shows up six times in each group of 10 remainders while a 1 and a 4 show up twice each. The lonely mark 255 is one of the busiest marks over the long run. The full cycle is also a mirror image of itself from top to bottom so mark 255 and its mirror mark 105 both get 18 hits.
+
+## Where is the program?
+
+[spin-program.html](spin-program.html) runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/spin-program.html and has two tabs. The tab for solid shapes spins or slides a flat shape with an adjustable twist and has twelve ready made examples such as the torus and the sphere and the Mobius strip and the cube. The tab for flat paper sends one of 15 flat shapes around a small circle and leaves imprints with even spacing or spacing set by one of 16 number lists and has a speed control and a pause button and a strip at the top of the drawing that lists every setting so a screenshot carries the settings with the picture.
+
+================================================================================
 FILE: 1-research-click-here-first/spiritual-reflections/README.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/README.md
 ================================================================================
@@ -93185,6 +93797,9 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html (1906201 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html
 
+1-research-click-here-first/block-stacking/stack-program.html (35900 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-program.html
+
 1-research-click-here-first/lean-math-proofs/ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.R1.H2.lean (5375 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/ElliottHalberstamConjecture.elliott_halberstam.variants.bombieri_vinogradov.R1.H2.lean
 
@@ -93488,7 +94103,7 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 1-research-click-here-first/prime-mazes/visit-towers.png (112194 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/visit-towers.png
 
-1-research-click-here-first/prime-richness/all-questions.txt (278179 bytes)
+1-research-click-here-first/prime-richness/all-questions.txt (292855 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/all-questions.txt
 
 1-research-click-here-first/prime-richness/checker.html (21845 bytes)
@@ -93619,6 +94234,9 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 
 1-research-click-here-first/social-media-vibes/generic-phrases-10000.txt (385467 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/generic-phrases-10000.txt
+
+1-research-click-here-first/spinning-shapes/spin-program.html (70962 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/spin-program.html
 
 1-research-click-here-first/spiritual-reflections/where-were-you-comic.jpg (210202 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/where-were-you-comic.jpg

@@ -1,0 +1,30 @@
+pi imprints 500 spots 271 of 360 units traveled 2212
+e imprints 500 spots 271 of 360 units traveled 2280
+root2 imprints 500 spots 271 of 360 units traveled 2278
+golden imprints 500 spots 280 of 360 units traveled 2267
+random imprints 500 spots 281 of 360 units traveled 2267
+f7 imprints 500 spots 240 of 360 units traveled 2246
+f13 imprints 500 spots 160 of 360 units traveled 2248
+f81 imprints 500 spots 267 of 360 units traveled 2045
+count imprints 500 spots 96 of 360 units traveled 125250
+odd imprints 500 spots 36 of 360 units traveled 250000
+tri imprints 99 spots 72 of 360 units traveled 166650
+sq imprints 70 spots 62 of 360 units traveled 116795
+cube imprints 17 spots 12 of 360 units traveled 23409
+prime imprints 500 spots 268 of 360 units traveled 824693
+fib imprints 19 spots 19 of 360 units traveled 10945
+pow2 imprints 13 spots 13 of 360 units traveled 8191
+pi with 2000 imprints fills 360
+== spots ever reached by endless lists (long runs) ==
+odd numbers 36
+square numbers 216
+counting numbers 96
+1/7 digits 240
+== the lonely circle in the square numbers drawing (100 imprints) ==
+imprint 85 total 208335 trips 578 spot 255
+imprints at spot 230 [84] at 270 [67]
+spots between 231 and 254 ever reached and first imprint {231: 846, 234: 108, 235: 109, 236: 151, 239: 1438, 240: 144, 241: 906, 244: 168, 245: 610, 246: 436, 249: 778, 250: 172, 251: 646, 254: 228}
+remainders of running totals of squares after dividing by 5 for n = 1 to 10 [1, 0, 4, 0, 0, 1, 0, 4, 0, 0]
+cycle length of the spots 2160
+hits in one full cycle: spot 255 18 spot 105 18 most 18 least 6 spots 216
+mirror symmetric True
