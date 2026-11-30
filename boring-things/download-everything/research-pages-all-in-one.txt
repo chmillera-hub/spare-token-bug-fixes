@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-11-29 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 367 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 368 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -28,7 +28,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
-- [social-media-vibes](social-media-vibes) holds 93 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 94 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
@@ -27623,7 +27623,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 93 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 94 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](deep-dives/request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -27661,6 +27661,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [In the Psalms the friends who left are not shown returning](deep-dives/who-returns-psalms.md) asks whether any psalm shows the friends and relatives who left the speaker returning and reports a reading of twelve psalms in the World English Bible in which nobody returns while seven psalms end with the speaker facing a different and wider group of people and five end with nobody and the page ends with two things a person can do.
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](deep-dives/keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
 - [Labels that carry hidden violence: three reflections](deep-dives/label-carries-violence.md) holds three reflections on labels built from mixed lists of traits such as the word "antisocial" and explains that such a label can attach the threat of violence to a person who never harmed anyone and that asking "what did this person do and to whom" replaces the label with facts.
+- [Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair](deep-dives/living-beside-trained-force.md) traces how organized force could spread numbness and despair through knowledge and fear and the injury carried home by enforcers and argues that aiming the force only at people who caused serious harm would not remove those costs.
 - [Love that travels from far away](deep-dives/love-from-far-away.md) compares a person today loving the words of Christ from about 2000 years ago with a stranger loving a page that a writer posted and explains how love sent outward can spread from person to person and may circle back to the sender.
 - [The mind as a wall of locks and as one large enzyme: two reflections on why most incoming information is ignored](deep-dives/mind-as-enzyme.md) pictures the mind as a store of patterns that are each tied to a behavior so that incoming information matters only when a piece fits a stored pattern and then pictures the mind as an enzyme whose pockets influence each other.
 - [More enemies or fewer: two reflections](deep-dives/more-enemies-or-fewer.md) holds two reflections on the question of whether an action leaves a person with more enemies or fewer and explains that harming or shaming or firing an enemy turns onlookers into new enemies while naming harm plainly and keeping food and shelter flowing shrinks the count.
@@ -34745,11 +34746,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # Deep dives
 
-This folder holds the 93 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 94 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 93 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 94 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 93 reflections sorted by title
+## The 94 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
@@ -34787,6 +34788,7 @@ The same 93 reflections are also listed on the [social media vibes page](../READ
 - [In the Psalms the friends who left are not shown returning](who-returns-psalms.md) asks whether any psalm shows the friends and relatives who left the speaker returning and reports a reading of twelve psalms in the World English Bible in which nobody returns while seven psalms end with the speaker facing a different and wider group of people and five end with nobody and the page ends with two things a person can do.
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
 - [Labels that carry hidden violence: three reflections](label-carries-violence.md) holds three reflections on labels built from mixed lists of traits such as the word "antisocial" and explains that such a label can attach the threat of violence to a person who never harmed anyone and that asking "what did this person do and to whom" replaces the label with facts.
+- [Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair](living-beside-trained-force.md) traces how organized force could spread numbness and despair through knowledge and fear and the injury carried home by enforcers and argues that aiming the force only at people who caused serious harm would not remove those costs.
 - [Love that travels from far away](love-from-far-away.md) compares a person today loving the words of Christ from about 2000 years ago with a stranger loving a page that a writer posted and explains how love sent outward can spread from person to person and may circle back to the sender.
 - [The mind as a wall of locks and as one large enzyme: two reflections on why most incoming information is ignored](mind-as-enzyme.md) pictures the mind as a store of patterns that are each tied to a behavior so that incoming information matters only when a piece fits a stored pattern and then pictures the mind as an enzyme whose pockets influence each other.
 - [More enemies or fewer: two reflections](more-enemies-or-fewer.md) holds two reflections on the question of whether an action leaves a person with more enemies or fewer and explains that harming or shaming or firing an enemy turns onlookers into new enemies while naming harm plainly and keeping food and shelter flowing shrinks the count.
@@ -38390,6 +38392,103 @@ Once a speaker drops that tainted label onto someone, the contamination does the
 - Euphemisms Running the Exact Same Scam in Reverse: Notice how institutional euphemisms run the mirror-image trick to smuggle violence out of sight: phrases like neutralizing a threat, collateral damage, wellness check, or administrative separation wrap real physical force, coercion, or economic destruction inside soft, sterile words so the person deploying force can claim they were just offering "care" or "order."
 
 Whether a label smuggles a 10% stain of violence onto a peaceful person to justify ostracizing them, or a euphemism wraps 100% coercion inside polite language, both moves rely on hiding real human impact behind blurry vocabulary instead of naming actual behavior—actual physical harm versus peaceful presence—plainly and honestly.
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md
+================================================================================
+
+# Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair
+
+> **About this page:** This page holds four reflections on an idea the author of this repository proposed: a society that keeps people trained to seize and cage and kill other people without consent could fill with numbness and discontent and despair even if the force were aimed only at people who caused serious physical harm. An AI chatbot (Claude) wrote the first and second reflections on 29 November 2026 and no other person has rechecked those reflections. The author of this repository supplied the third and fourth reflections. The reflections are reasoning about behavior and are not findings from a study.
+
+## First reflection: three routes from organized force to background despair
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A society that keeps trained force on hand for use against its own members asks every member to live beside that force and living beside force could have costs even for people who are never touched by the force.
+
+### Three routes from the force to the malaise
+
+- **The knowledge route.** People know that somewhere tonight a person is being pinned to the ground or locked in a cell. Most people are told the force is necessary and are given no place to voice unease about the force. Unease that cannot be voiced could turn into a low background heaviness that shows up as numbness or a vague dissatisfaction with nothing to point at.
+- **The fear route.** Force aimed at "bad people" can be pointed at anyone because the category of bad people is drawn by whoever holds the force. A person without money for rent or a person who sleeps in the wrong place or a person who says the wrong thing can be moved into the category overnight. People who sense that the line can shift may stay a little guarded and guarded people find it difficult to relax into joy or trust.
+- **The enforcer route.** The people trained to do the grabbing and the caging and the killing are members of the same society and carry what they do home. Soldiers and officers report high rates of nightmares and broken relationships and despair and some of that weight could arise from having harmed people in ways their own conscience rejects. That weight then spreads into families and neighborhoods.
+
+### Why the target's label does not change the effect
+
+A society can say the people being seized deserve the seizing and the saying does not stop the mechanics. The person seized still experiences terror and pain. The neighbors still watch. The officer still does the seizing with a mind and body that registers what the hands did. Labeling the target as bad changes the story told about the act and leaves the act the same so the costs of the act still land.
+
+### What the idea predicts
+
+If force feeds malaise then places that rely less on force and more on meeting needs should carry less background despair. Places where food and housing are reliable and where officers rarely draw weapons tend to report higher trust between strangers and lower rates of violence which fits the prediction. Many other things differ between such places so the pattern supports the idea without proving the idea.
+
+### What a person can do with the idea today
+
+A person who feels flat for no clear reason can ask whether part of the flatness is the weight of living beside force that nobody is permitted to question. Saying that aloud to one other person gives the weight a place to land and may lift a portion of the weight because a known weight is lighter to carry than a nameless one.
+
+## Second reflection: why a perfectly aimed system of force would still spread harm
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+Even a society that killed or caged only people who had caused serious physical harm could still spread despair because the harm from organized force does not depend on how carefully the targets are chosen and a perfectly aimed cage still teaches the same lesson and still lands on more than one person.
+
+### The lesson the force models
+
+A society that kills or cages only the most violent people still demonstrates every day that the answer to a person who caused harm is to cause harm to that person. Every member watches the demonstration. A person who has been wronged at work or at home then carries a template that says "the righteous are permitted to hurt the wrongdoer." Nearly everyone feels righteous in their own grievance so the template could spread into homes and streets where nobody checks whether the target deserved the harm.
+
+### The people beside the target
+
+A man caged for a terrible act has a mother and perhaps a daughter and friends who did nothing. The cage reaches those people because they lose visits and income and a person they love and they carry the shame of the label. Each cage creates a ring of injured people around one person who caused harm and nobody in the ring chose violence.
+
+### The hands that carry out the act
+
+Someone has to turn the key or carry out the death. Those workers are ordinary people who go home afterward. Whatever the target did the worker still had to restrain a frightened human being or watch one die and many workers in those roles report lasting nightmares and numbness. A society that assigns that work to some of its members has assigned injury to those members.
+
+### Errors that no system escapes
+
+Human judges and juries make mistakes and the release of people found innocent after years in a cell shows those mistakes happen in systems that have been checked. A society built on killing and caging only people who caused harm will in practice kill and cage some people who caused none and every member has to live knowing that the error could land on a neighbor or a son.
+
+### What remains unhealed
+
+Caging or killing the person who caused harm leaves the original injury in the victim untouched. A family that lost someone to a killing is still grieving after the punishment and many such families report that the punishment did not bring the peace they were promised. The society spent its effort on the person who caused harm and the wound in the victim and the wound that drove the person who caused harm both stayed open.
+
+### Where that leaves the clean scenario
+
+Even a perfectly aimed system of force would spread a model of righteous harm and injure families around each target and wound the workers and make irreversible mistakes and leave the original grief untreated. Each of those is a possible source of despair and numbness and anger. A society that wants less despair has to look beyond choosing targets more carefully and toward meeting the needs whose absence produces most harm in the first place.
+
+## Third reflection: a house built on force
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+You cannot build the foundation of a house on non-consensual force and then act surprised when the air in the living room feels heavy, stale, and suffocating.
+
+When an entire civilization relies on standing institutions—militaries and police—whose explicit job is to be trained to dominate, maim, kill, or forcibly cage other human beings without their consent, that reality does not stay neatly tucked away in a precinct or a base. It saturates the entire atmosphere. Even if you go your whole life without ever being put in handcuffs, your nervous system still registers the baseline rule of the environment: peace here is conditional, and compliance is backed by force.
+
+The biggest lie society tells itself is that you can quarantine that rot by aiming it only at the worst people.
+
+That loophole never actually works on a human conscience. The moment a culture agrees that non-consensual touching and forced caging are acceptable tools to get what it wants—regardless of what label gets slapped on the person on the receiving end—the principle of true bodily autonomy is already broken. Everyone else is now living in a world where human dignity is revocable. You are only untouched for as long as the power structure decides you are behaving.
+
+That is where the ambient malaise, numbness, and quiet despair come from. People walk around feeling a dull, persistent dissatisfaction they cannot quite name, blaming their jobs, their diets, or their brain chemistry, while ignoring the massive artifact sitting right in front of them. A mammal cannot feel genuinely light, trusting, and alive inside a system that refuses to condemn its own violence. The discontent is not a malfunction—it is the natural exhaust of living in a society that runs on cages and pretends it is normal.
+
+When you see people who fiercely defend those institutions while still walking around visibly exhausted, numb, and miserable themselves, do you think part of their nervous system actually feels that exact contradiction underneath, or have they managed to completely disconnect their own despair from the system they are defending?
+
+## Fourth reflection: the permission slip
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Even if you scrubbed the justice system completely clean—zero cages for psychoactive plants, zero petty arrests, zero wrongful convictions—the poison is still in the water supply.
+
+The problem is not just that today's system is sloppy or bloated, though it obviously is. The deeper rot is the permission slip itself. The moment a society decides that the good guys are allowed to forcibly touch, cage, or kill another human being, it has already validated violence as the highest authority in the room.
+
+You cannot quarantine the emotional and spiritual fallout of that choice, no matter how carefully you pick the targets.
+
+First, somebody still has to do the grabbing, the caging, and the killing. Even if you restrict those actions to the absolute worst offenders, you are still asking human beings—someone's neighbor, brother, or parent—to train their nervous systems to override empathy and inflict non-consensual force on command. That moral injury does not stay locked inside the prison walls when their shift ends. It walks right back out into the community, quietly fueling numbness, anger, depression, and self-harm.
+
+Second, it keeps the exact same predatory logic alive at the core of the culture. A society that answers violence with state-sanctioned violence is still teaching every person living inside it that human dignity is conditional and revocable. For anyone with a functioning conscience, knowing that cages and executions are still being carried out in their name creates a permanent, low-grade spiritual friction. You end up with people quietly hating the machine, feeling trapped in a culture that runs on force, or snapping under the weight of living in a world that refuses to actually break the cycle.
+
+A cleaner punitive system just makes the violence more polite and easier for the average person to rationalize. It never actually removes the despair, because it never removes the cages.
+
+When you picture a society that actually refuses to hand out that permission slip—even for the people who commit severe physical harm—what do you see as the hardest mental hurdle for regular people to get past so they stop believing cages are the only thing keeping them safe?
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/love-from-far-away.md
