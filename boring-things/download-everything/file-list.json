@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-29",
  "file_count": 1627,
- "total_bytes": 104883708,
+ "total_bytes": 104883714,
  "files": [
   {
    "path": ".gitignore",
@@ -406,7 +406,7 @@
   {
    "path": "1-research-click-here-first/cooperation-games/love-your-enemies-report.md",
    "title": "Love your enemies as a game: how exits and sample games and previews and visible records change whether kindness survives",
-   "bytes": 13388,
+   "bytes": 13391,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cooperation-games/love-your-enemies-report.md",
@@ -11611,11 +11611,65 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 18607,
+   "bytes": 18610,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/README.md"
+  },
+  {
+   "path": "boring-things/research-program-files/cooperation-games-scripts/1_exit.py",
+   "title": "1_exit.py",
+   "bytes": 1534,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/1_exit.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cooperation-games-scripts/1_exit.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cooperation-games-scripts/2_sample_game.py",
+   "title": "2_sample_game.py",
+   "bytes": 2341,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/2_sample_game.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cooperation-games-scripts/2_sample_game.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cooperation-games-scripts/3_sample_game_heavy_penalty.py",
+   "title": "3_sample_game_heavy_penalty.py",
+   "bytes": 2345,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/3_sample_game_heavy_penalty.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cooperation-games-scripts/3_sample_game_heavy_penalty.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cooperation-games-scripts/4_buffer.py",
+   "title": "4_buffer.py",
+   "bytes": 3215,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/4_buffer.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cooperation-games-scripts/4_buffer.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cooperation-games-scripts/5_record_check.py",
+   "title": "5_record_check.py",
+   "bytes": 2233,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/5_record_check.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cooperation-games-scripts/5_record_check.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cooperation-games-scripts/6_record_check_all_kind_players_check.py",
+   "title": "6_record_check_all_kind_players_check.py",
+   "bytes": 2125,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/6_record_check_all_kind_players_check.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cooperation-games-scripts/6_record_check_all_kind_players_check.py"
   },
   {
    "path": "boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp",
@@ -11715,60 +11769,6 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/random_routes_test.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/delivery-routes-scripts/random_routes_test.py"
-  },
-  {
-   "path": "boring-things/research-program-files/kindness-games-scripts/1_exit.py",
-   "title": "1_exit.py",
-   "bytes": 1534,
-   "type": "py",
-   "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/kindness-games-scripts/1_exit.py",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/kindness-games-scripts/1_exit.py"
-  },
-  {
-   "path": "boring-things/research-program-files/kindness-games-scripts/2_sample_game.py",
-   "title": "2_sample_game.py",
-   "bytes": 2341,
-   "type": "py",
-   "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/kindness-games-scripts/2_sample_game.py",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/kindness-games-scripts/2_sample_game.py"
-  },
-  {
-   "path": "boring-things/research-program-files/kindness-games-scripts/3_sample_game_heavy_penalty.py",
-   "title": "3_sample_game_heavy_penalty.py",
-   "bytes": 2345,
-   "type": "py",
-   "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/kindness-games-scripts/3_sample_game_heavy_penalty.py",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/kindness-games-scripts/3_sample_game_heavy_penalty.py"
-  },
-  {
-   "path": "boring-things/research-program-files/kindness-games-scripts/4_buffer.py",
-   "title": "4_buffer.py",
-   "bytes": 3215,
-   "type": "py",
-   "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/kindness-games-scripts/4_buffer.py",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/kindness-games-scripts/4_buffer.py"
-  },
-  {
-   "path": "boring-things/research-program-files/kindness-games-scripts/5_record_check.py",
-   "title": "5_record_check.py",
-   "bytes": 2233,
-   "type": "py",
-   "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/kindness-games-scripts/5_record_check.py",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/kindness-games-scripts/5_record_check.py"
-  },
-  {
-   "path": "boring-things/research-program-files/kindness-games-scripts/6_record_check_all_kind_players_check.py",
-   "title": "6_record_check_all_kind_players_check.py",
-   "bytes": 2125,
-   "type": "py",
-   "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/kindness-games-scripts/6_record_check_all_kind_players_check.py",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/kindness-games-scripts/6_record_check_all_kind_players_check.py"
   },
   {
    "path": "boring-things/research-program-files/mobius-strip-calculations/README.md",

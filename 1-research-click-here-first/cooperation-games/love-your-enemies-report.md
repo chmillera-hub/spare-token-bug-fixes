@@ -124,4 +124,4 @@ The hopeful half is that the tools can be handed back. A friend who says "you ca
 
 ## The program files
 
-The six Python files that produced every number sit in the folder named kindness-games-scripts inside boring-things/research-program-files. Each file runs with the command "python3" followed by the file name.
+The six Python files that produced every number sit in the folder named cooperation-games-scripts inside boring-things/research-program-files. Each file runs with the command "python3" followed by the file name.
