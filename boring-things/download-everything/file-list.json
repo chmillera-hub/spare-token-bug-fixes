@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-29",
  "file_count": 1627,
- "total_bytes": 104883190,
+ "total_bytes": 104883186,
  "files": [
   {
    "path": ".gitignore",
@@ -3133,7 +3133,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md",
    "title": "Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair",
-   "bytes": 11343,
+   "bytes": 11339,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md",
