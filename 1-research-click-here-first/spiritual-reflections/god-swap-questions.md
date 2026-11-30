@@ -1,6 +1,6 @@
 # Twenty questions put to believers answered with the word God read as humanity
 
-> **About this page:** This page holds twenty questions that a video creator and the commenters under the video put to a person who holds beliefs about God and an answer to each question with the word "God" read as humanity or as the radically nonviolent pro-human framework that Jesus taught. Question 9 carries a closer look at what a non-resistant nonbeliever is along with a comparison to a person who sees an apple fall and cannot read the equations for gravity. The page also counts how many of the twenty questions the commenters answered and holds a reflection on what the swap does to the long argument between defenders of belief and online skeptics. An AI chatbot (Claude) wrote the questions and the answers and the closer look at question 9 and the count on 30 November 2026 and no other person has rechecked those parts. The author of this repository supplied the closing reflection. Commenters are described by what each comment said and not by name.
+> **About this page:** This page holds twenty questions that a video creator and the commenters under the video put to a person who holds beliefs about God and an answer to each question with the word "God" read as humanity or as the radically nonviolent pro-human framework that Jesus taught. Question 9 carries a closer look at what a non-resistant nonbeliever is along with a comparison to a person who sees an apple fall and cannot read the equations for gravity and a comparison to an onlooker who watches an explorer cross an invisible bridge and waits to see many more people cross. The page also counts how many of the twenty questions the commenters answered and holds a reflection on what the swap does to the long argument between defenders of belief and online skeptics. An AI chatbot (Claude) wrote the questions and the answers and the closer look at question 9 and the count on 30 November 2026 and no other person has rechecked those parts. The author of this repository supplied the closing reflection. Commenters are described by what each comment said and not by name.
 
 ## How the answers read the word God
 
@@ -46,7 +46,7 @@ The number matters for a different reason under the substitution because nobody 
 
 #### A closer look at question 9: what a non-resistant nonbeliever is
 
-> **Who wrote this:** An AI chatbot (Claude) wrote this closer look on 30 November 2026 after the author of this repository proposed the reading of the term under the word swap and the falling apple comparison. No other person has rechecked this part.
+> **Who wrote this:** An AI chatbot (Claude) wrote this closer look on 30 November 2026 after the author of this repository proposed the reading of the term under the word swap and the falling apple comparison and the invisible bridge comparison. No other person has rechecked this part.
 
 **The usual meaning.** In debates about whether God exists a non-resistant nonbeliever is a person who would welcome a relationship with God and still cannot believe because the evidence never convinced that person. The person is not rebelling or refusing out of anger or dodging rules the person dislikes which is why the word "non-resistant" sits in the name. Two commenters in the thread fit the label exactly because both kept praying and reading scripture and attending church while wanting badly to believe and belief still never arrived. The argument built on the idea runs like this: a perfectly loving God who wants a relationship with every person would make sure every open person had enough evidence to believe so even one open person who cannot believe counts as evidence against a perfectly loving God who stays hidden.
 
@@ -70,6 +70,22 @@ The comparison holds one more useful piece. Long before the relativity equations
 - Keep food and shelter flowing to everyone including people who are hostile to you.
 
 The comparison breaks in one place and the break raises the bar for the explainer. Gravity pulls the apple down whether anyone believes the equations or not so nobody risks a body by doubting gravity. Nonviolence works differently because the outcome for one person depends partly on how many people nearby also refuse violence which means a person adopting nonviolence places a bet with their own mind and body at stake. So that person reasonably wants both a translation the person can understand and a demonstration the person can watch such as people nearby living by the framework and staying safe and fed.
+
+**The invisible bridge comparison.** The author of this repository also compared the non-resistant nonbeliever to a scene from an adventure film in which an explorer faces a chasm crossed by a bridge nobody can see. In the author's telling the explorer throws sand onto the invisible bridge so the sand outlines the walkway and then walks across safely and then points back at a silent onlooker and says "your turn." The onlooker answers in effect: "I saw you cross and I can see the sand on the bridge but I am not stepping onto that bridge until I see many more people cross it. Sorry boss."
+
+The onlooker is reasoning well because one crossing is a sample of one and a fall into a chasm cannot be undone. The amount of evidence a careful person needs grows with the cost of being wrong so a person asked to bet their life reasonably wants many crossings and not one. The explorer who crossed is not wrong to celebrate the crossing and the explorer is also not owed the onlooker's trust just because the explorer made the crossing. A finger pointing across a chasm works like the fist on the table in the apple comparison because both demand a step without lowering the risk of the step.
+
+Each piece of the scene maps onto the pro-human framework. The chasm is the danger of being destroyed by someone using violence. The invisible bridge is nonviolence which holds weight while staying out of sight because the harm that nonviolence prevents never shows up on camera. The sand is anything that makes the bridge visible such as written step-by-step instructions and public accounts of people who refused violence and stayed fed and housed and alive. The explorer is a practitioner who already crossed. The onlooker is the non-resistant nonbeliever.
+
+The scene points to several things a practitioner could do instead of pointing and waiting:
+
+- **Throw more sand.** Clearer and more detailed instructions outline more of the walkway because a person can trust a path the person can picture step by step.
+- **Cross many times in public.** Repeated crossings in plain view raise the count of crossings the onlooker has seen so the onlooker's evidence grows without the onlooker taking any risk.
+- **Hold a rope.** A rope tied on the far side stands for a safety net of food and shelter and companionship so a person who tries nonviolence and stumbles does not fall all the way into hunger or homelessness or isolation.
+- **Walk beside the onlooker.** A practitioner who steps onto the bridge next to the onlooker shares the risk of the first step rather than shouting from the far side.
+- **Respect the wait.** An onlooker who stays on the near side for now is never punished for waiting because the framework rules out punishment for nonbelief.
+
+One difference between a physical bridge and the bridge of nonviolence matters a great deal. A physical bridge grows more dangerous as more people crowd onto the bridge because the weight adds up. The bridge of nonviolence works the other way because a person refusing violence is safer when many people nearby also refuse violence so every new crossing makes the bridge sturdier for the next person. The onlooker's demand to see many people cross is therefore more than caution because a crowd of crossers is part of what makes the crossing safe.
 
 ### 10. Is endless punishment for limited harm just?
 
