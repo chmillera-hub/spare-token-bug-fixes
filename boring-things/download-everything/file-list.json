@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-11-30",
- "file_count": 1664,
- "total_bytes": 105742728,
+ "file_count": 1666,
+ "total_bytes": 105766720,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 11407,
+   "bytes": 11489,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -3826,7 +3826,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/README.md",
    "title": "Spiritual reflections",
-   "bytes": 3965,
+   "bytes": 4798,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/README.md",
@@ -3860,6 +3860,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spiritual-reflections/garden-prayer-story.md"
   },
   {
+   "path": "1-research-click-here-first/spiritual-reflections/god-swap-questions.md",
+   "title": "Twenty questions put to believers answered with the word God read as humanity",
+   "bytes": 18605,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/god-swap-questions.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spiritual-reflections/god-swap-questions.md"
+  },
+  {
    "path": "1-research-click-here-first/spiritual-reflections/hands-on-the-walls.md",
    "title": "Hands on the walls: a scene of heartbreak and a witness sent out the door",
    "bytes": 11850,
@@ -3867,6 +3876,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/hands-on-the-walls.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spiritual-reflections/hands-on-the-walls.md"
+  },
+  {
+   "path": "1-research-click-here-first/spiritual-reflections/jesus-loves-you-phrase.md",
+   "title": "What a stranger might mean by \"Jesus loves you\": a reflection on a clumsy kind of care",
+   "bytes": 4390,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/jesus-loves-you-phrase.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/spiritual-reflections/jesus-loves-you-phrase.md"
   },
   {
    "path": "1-research-click-here-first/spiritual-reflections/love-enemies-protect-yourself.md",
@@ -4888,7 +4906,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 13395,
+   "bytes": 13477,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",

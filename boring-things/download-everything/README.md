@@ -26,7 +26,7 @@ The one text file holds the pages written for reading. The one text file leaves 
 
 ## How fresh the lists are
 
-The zip address and the git command always give the newest files. The five built files in this folder were last rebuilt on 28 November 2026 and show the repository as of that day. A file added after that day is still public and still downloadable and is missing from the lists until the lists are rebuilt.
+The zip address and the git command always give the newest files. The five built files in this folder were last rebuilt on 30 November 2026 and show the repository as of that day. A file added after that day is still public and still downloadable and is missing from the lists until the lists are rebuilt.
 
 ## How to rebuild the lists
 
