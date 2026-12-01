@@ -204274,7 +204274,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds questions and answers about the connections between the numbers 2 and 4 and 16 and e. The author of this repository asked the questions and an AI model (Claude) ran the checks and wrote the page on 1 December 2026 and no other person has rechecked the page.
 
-- [connections.md](connections.md) covers where the power of 2 that makes a number matches the square root of the number (only at 4 and 16) and a list of connections between 2 and 4 in adding and primes and number systems and the physical world and why 2 pairs with 4 and not with 5 and how e sits between 2 and 4 (compound interest squeezes e between 2 and 4 then 9/4 and 27/8 and so on) and the source of the fractions that slide down toward e (losses turned upside down) and why e/2 sits close to the natural log of 4 and why 4 ln 2 sits close to e (both are the same fact as 2 to the power 4 = 16 sitting near e to the power e = 15.154).
+- [connections.md](connections.md) covers where the power of 2 that makes a number matches the square root of the number (only at 4 and 16) and a list of connections between 2 and 4 in adding and primes and number systems and the physical world and why 2 pairs with 4 and not with 5 and how e sits between 2 and 4 (compound interest squeezes e between 2 and 4 then 9/4 and 27/8 and so on) and the source of the fractions that slide down toward e (losses turned upside down) and what happens with n + 2 or n + 3 in place of n + 1 (every shift still lands on e and the shift decides the side and the speed) and why e/2 sits close to the natural log of 4 and why 4 ln 2 sits close to e (both are the same fact as 2 to the power 4 = 16 sitting near e to the power e = 15.154).
 
 The checking program sits in the folder boring-things/research-program-files/two-and-four-scripts.
 
@@ -204376,6 +204376,25 @@ The reason e always sits between each pair is an area. The natural log of (n + 1
 Both fractions close in slowly: the upper fraction sits about e/(2n) above e (0.1125 above e for monthly payments against e/24 = 0.1133). Using the power n + 1/2 in place of n + 1 lands between the two partners and closes in far faster: the error shrinks to about e/(12 × n × n) (0.0015 for monthly payments and 0.0000017 for daily payments). The first step of that faster sequence is (1 + 1/1) to the power 1.5 = 2.828 which is the multiplying middle of 2 and 4.
 
 A different family of fractions also squeezes e from both sides: the best fractions for e with small bottoms go 3 then 8/3 then 11/4 then 19/7 then 87/32 then 106/39 then 193/71 and so on and switch between above e and below e at every step. The fractions above e in that family are 3 and 11/4 = 2.75 and 87/32 = 2.71875 and 193/71 = 2.71831.
+
+## What happens with n + 2 or n + 3 in place of n + 1?
+
+Every shift still lands on e in the end because (1 + 1/n) to the power (n + k) equals (1 + 1/n) to the power n times (1 + 1/n) to the power k and the second factor shrinks to 1 as n grows. The shift k decides the starting point and the side and the speed:
+
+- n + 1 goes 4 then 27/8 = 3.375 then 256/81 = 3.160 and sits about 0.5 × e/n above e.
+- n + 2 goes 8 then 81/16 = 5.063 then 1024/243 = 4.214 then 15625/4096 = 3.815 and still reads 2.72236 at n = 1000 which is about 1.5 × e/n above e.
+- n + 3 goes 16 then 243/32 = 7.594 then 4096/729 = 5.619 and sits about 2.5 × e/n above e. The first step 16 is the shared swap value of 2 and 4.
+- n + 5 starts at 64 and sits about 4.5 × e/n above e.
+- The first step doubles with each extra shift because the first step is 2 to the power (k + 1) and each extra shift adds about one more e/n of distance: at n = 1000 the n + 1 version sits 0.00136 above e and the n + 2 version 0.00408 above and the n + 3 version 0.0068 above.
+
+The side flips at a shift of one half:
+
+- Shifts below one half climb toward e from below: n + 0 goes 2 then 2.25 then 2.370 and sits about 0.5 × e/n below e and n − 1 goes 1 then 1.5 then 1.778 and sits about 1.5 × e/n below e.
+- A shift of exactly one half lands closest because the distance shrinks like e/(12 × n × n) which is the fast in-between power from the part on fractions above e.
+- The distance is about (k − 1/2) × e/n so the shifts mirror around one half: n + 1 and n + 0 sit the same distance from e on opposite sides and n + 2 and n − 1 do too at about 1.5 × e/n.
+- The program found every shift of one half or more sliding steadily downward and every shift below one half climbing steadily upward for every n up to 2000.
+
+Only the versions with shifts 0 and 1 swap powers. At n = 10 the n and n + 1 versions give 15.1699 both ways while the n and n + 2 versions give 19.9104 one way and 19.4242 the other way. The swap needs (n + gap)/n to equal ((n + 1)/n) to the power of the gap and that only works for a gap of 1: with a gap of 2 the left side is (n + 2)/n while the right side is (n + 1) squared over n squared which is bigger by 1/(n × n).
 
 ## What is 4 divided by e?
 
@@ -256547,7 +256566,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder prime-richness-scripts/heegner-scripts holds heegner_checks.py (the count of splitting patterns for every d up to 2000 and the prime runs and the near whole numbers e to the power (pi × √d) and the norms that cannot happen and the recipe (x + 1) ÷ 4 on the primes below one million and needs mpmath) with the printed results in heegner_checks_output.txt.
 - The folder random-products-scripts holds products_checks.py (products of random fractions with a coin deciding the top or the smaller number on top and the step where a computer number reaches exactly 0 and products that settle and never settle) and past_one_checks.py (one million runs of adding random numbers until the total passes 1) with the printed results beside both files.
 - The folder rounding-digits-scripts holds cutting_checks.py (cutting off against rounding and retold rounding chains and 200000 tests of rounding from cut-off digits and an index shortened after each of 600000 changes) and halves_checks.py (one million roundings with halves up and halves down and halves to even) and network_checks.py (the 16-bit number format bfloat16 copied inside an ordinary computer and needs numpy) with the printed results beside each file.
-- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e) with the printed results in connection_checks_output.txt.
+- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt.
 
 
 ---
@@ -257534,8 +257553,8 @@ Most viewed pages
 - boring-things/research-program-files/social-media-vibes-scripts/short-comment-check.py (1810 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/short-comment-check.py
 - boring-things/research-program-files/spinning-shapes-scripts/spacing_checks.py (4097 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks.py
 - boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt (1611 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt
-- boring-things/research-program-files/two-and-four-scripts/connection_checks.py (5982 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks.py
-- boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt (6595 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt
+- boring-things/research-program-files/two-and-four-scripts/connection_checks.py (7087 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks.py
+- boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt (8442 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt
 - boring-things/research-program-files/unanswered-questions-scripts/arc_test.py (1154 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/arc_test.py
 - boring-things/research-program-files/unanswered-questions-scripts/audit_fs.py (1981 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/audit_fs.py
 - boring-things/research-program-files/unanswered-questions-scripts/celsius_axis.py (1137 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/celsius_axis.py

@@ -92,3 +92,21 @@ for a in cf[1:]:
     k0, k1 = k1, a * k1 + k0
     out.append(Fraction(h1, k1))
 print([(str(f), round(float(f), 6), 'above' if f > e else 'below') for f in out])
+
+print('== Shifted powers (1 + 1/n) to the power (n + k)')
+for k in [-1, 0, 0.5, 1, 2, 3, 5]:
+    vals = [(1 + 1 / n) ** (n + k) for n in (1, 2, 3, 10, 100, 1000)]
+    lead = [round(((1 + 1 / n) ** (n + k) - e) * n / e, 4) for n in (10, 100, 10000)]
+    seq = [(1 + 1 / n) ** (n + k) for n in range(1, 2001)]
+    down = all(seq[i] > seq[i + 1] for i in range(len(seq) - 1))
+    up = all(seq[i] < seq[i + 1] for i in range(len(seq) - 1))
+    print('shift', k, ' values at n = 1 2 3 10 100 1000:', [round(v, 5) for v in vals], '  (value - e) x n / e at n = 10 100 10000:', lead, ' steadily', 'down' if down else ('up' if up else 'mixed'), 'for n up to 2000')
+for k in [2, 3]:
+    print('shift', k, 'as fractions:', [str(Fraction(n + 1, n) ** (n + k)) for n in range(1, 5)])
+for k in [1, 2, 3]:
+    print('distance above e at n = 1000 for shift', k, ':', round((1 + 1 / 1000) ** (1000 + k) - e, 5))
+n = 10
+for k in [1, 2]:
+    a = (1 + 1 / n) ** n
+    b = (1 + 1 / n) ** (n + k)
+    print('swap test at n = 10 with gap', k, ': a to the power b =', round(a ** b, 4), '  b to the power a =', round(b ** a, 4))

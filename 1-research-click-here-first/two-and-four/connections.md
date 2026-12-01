@@ -90,6 +90,25 @@ Both fractions close in slowly: the upper fraction sits about e/(2n) above e (0.
 
 A different family of fractions also squeezes e from both sides: the best fractions for e with small bottoms go 3 then 8/3 then 11/4 then 19/7 then 87/32 then 106/39 then 193/71 and so on and switch between above e and below e at every step. The fractions above e in that family are 3 and 11/4 = 2.75 and 87/32 = 2.71875 and 193/71 = 2.71831.
 
+## What happens with n + 2 or n + 3 in place of n + 1?
+
+Every shift still lands on e in the end because (1 + 1/n) to the power (n + k) equals (1 + 1/n) to the power n times (1 + 1/n) to the power k and the second factor shrinks to 1 as n grows. The shift k decides the starting point and the side and the speed:
+
+- n + 1 goes 4 then 27/8 = 3.375 then 256/81 = 3.160 and sits about 0.5 × e/n above e.
+- n + 2 goes 8 then 81/16 = 5.063 then 1024/243 = 4.214 then 15625/4096 = 3.815 and still reads 2.72236 at n = 1000 which is about 1.5 × e/n above e.
+- n + 3 goes 16 then 243/32 = 7.594 then 4096/729 = 5.619 and sits about 2.5 × e/n above e. The first step 16 is the shared swap value of 2 and 4.
+- n + 5 starts at 64 and sits about 4.5 × e/n above e.
+- The first step doubles with each extra shift because the first step is 2 to the power (k + 1) and each extra shift adds about one more e/n of distance: at n = 1000 the n + 1 version sits 0.00136 above e and the n + 2 version 0.00408 above and the n + 3 version 0.0068 above.
+
+The side flips at a shift of one half:
+
+- Shifts below one half climb toward e from below: n + 0 goes 2 then 2.25 then 2.370 and sits about 0.5 × e/n below e and n − 1 goes 1 then 1.5 then 1.778 and sits about 1.5 × e/n below e.
+- A shift of exactly one half lands closest because the distance shrinks like e/(12 × n × n) which is the fast in-between power from the part on fractions above e.
+- The distance is about (k − 1/2) × e/n so the shifts mirror around one half: n + 1 and n + 0 sit the same distance from e on opposite sides and n + 2 and n − 1 do too at about 1.5 × e/n.
+- The program found every shift of one half or more sliding steadily downward and every shift below one half climbing steadily upward for every n up to 2000.
+
+Only the versions with shifts 0 and 1 swap powers. At n = 10 the n and n + 1 versions give 15.1699 both ways while the n and n + 2 versions give 19.9104 one way and 19.4242 the other way. The swap needs (n + gap)/n to equal ((n + 1)/n) to the power of the gap and that only works for a gap of 1: with a gap of 2 the left side is (n + 2)/n while the right side is (n + 1) squared over n squared which is bigger by 1/(n × n).
+
 ## What is 4 divided by e?
 
 4 divided by e = 1.4715 measures the distance from e to 4 by multiplying because 4 is 1.4715 times e. The adding distance is 4 − e = 1.282. On the other side e divided by 2 = 1.3591 so e is 1.3591 times 2. The two steps multiply to exactly 2 because (e ÷ 2) × (4 ÷ e) = 4 ÷ 2 and the two e's cancel. The first step is smaller than the second step which matches e sitting closer to 2 on a multiplying scale. The number e/2 = 1.3591 is also the average total when random numbers between 0 and 1 get added until the total passes 1 (see the folder random-products).

@@ -83,3 +83,18 @@ n 365  upper - e 0.003723  e/(2n) 0.003724   power n + 1/2: 2.7182835  minus e 1
 square root of 2 x 4 = 2.82843 = (1 + 1/1) to the power 1.5
 best fractions for e (continued fraction of e):
 [('2', 2.0, 'below'), ('3', 3.0, 'above'), ('8/3', 2.666667, 'below'), ('11/4', 2.75, 'above'), ('19/7', 2.714286, 'below'), ('87/32', 2.71875, 'above'), ('106/39', 2.717949, 'below'), ('193/71', 2.71831, 'above'), ('1264/465', 2.71828, 'below'), ('1457/536', 2.718284, 'above'), ('2721/1001', 2.718282, 'below'), ('23225/8544', 2.718282, 'above')]
+== Shifted powers (1 + 1/n) to the power (n + k)
+shift -1  values at n = 1 2 3 10 100 1000: [1.0, 1.5, 1.77778, 2.35795, 2.67803, 2.71421]   (value - e) x n / e at n = 10 100 10000: [-1.3256, -1.4807, -1.4998]  steadily up for n up to 2000
+shift 0  values at n = 1 2 3 10 100 1000: [2.0, 2.25, 2.37037, 2.59374, 2.70481, 2.71692]   (value - e) x n / e at n = 10 100 10000: [-0.4582, -0.4955, -0.5]  steadily up for n up to 2000
+shift 0.5  values at n = 1 2 3 10 100 1000: [2.82843, 2.75568, 2.73707, 2.72034, 2.7183, 2.71828]   (value - e) x n / e at n = 10 100 10000: [0.0076, 0.0008, 0.0]  steadily down for n up to 2000
+shift 1  values at n = 1 2 3 10 100 1000: [4.0, 3.375, 3.16049, 2.85312, 2.73186, 2.71964]   (value - e) x n / e at n = 10 100 10000: [0.496, 0.4996, 0.5]  steadily down for n up to 2000
+shift 2  values at n = 1 2 3 10 100 1000: [8.0, 5.0625, 4.21399, 3.13843, 2.75918, 2.72236]   (value - e) x n / e at n = 10 100 10000: [1.5456, 1.5046, 1.5]  steadily down for n up to 2000
+shift 3  values at n = 1 2 3 10 100 1000: [16.0, 7.59375, 5.61866, 3.45227, 2.78677, 2.72508]   (value - e) x n / e at n = 10 100 10000: [2.7002, 2.5196, 2.5002]  steadily down for n up to 2000
+shift 5  values at n = 1 2 3 10 100 1000: [64.0, 17.08594, 9.98872, 4.17725, 2.84279, 2.73054]   (value - e) x n / e at n = 10 100 10000: [5.3672, 4.5803, 4.5008]  steadily down for n up to 2000
+shift 2 as fractions: ['8', '81/16', '1024/243', '15625/4096']
+shift 3 as fractions: ['16', '243/32', '4096/729', '78125/16384']
+distance above e at n = 1000 for shift 1 : 0.00136
+distance above e at n = 1000 for shift 2 : 0.00408
+distance above e at n = 1000 for shift 3 : 0.0068
+swap test at n = 10 with gap 1 : a to the power b = 15.1699   b to the power a = 15.1699
+swap test at n = 10 with gap 2 : a to the power b = 19.9104   b to the power a = 19.4242

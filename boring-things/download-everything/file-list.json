@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
  "file_count": 1731,
- "total_bytes": 106398241,
+ "total_bytes": 106403590,
  "files": [
   {
    "path": ".gitignore",
@@ -4348,7 +4348,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/README.md",
    "title": "Two and four",
-   "bytes": 1035,
+   "bytes": 1166,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/README.md",
@@ -4357,7 +4357,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/connections.md",
    "title": "Connections between 2 and 4 and 16 and e",
-   "bytes": 12800,
+   "bytes": 15012,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/connections.md",
@@ -12034,7 +12034,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 24000,
+   "bytes": 24054,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -14500,7 +14500,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/connection_checks.py",
    "title": "connection_checks.py",
-   "bytes": 5982,
+   "bytes": 7087,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks.py",
@@ -14509,7 +14509,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt",
    "title": "connection_checks_output.txt",
-   "bytes": 6595,
+   "bytes": 8442,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt",
