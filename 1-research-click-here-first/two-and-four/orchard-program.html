@@ -191,7 +191,7 @@ document.getElementById('mBest').onclick = () => setMode('best');
 document.getElementById('dn').onclick = () => { if (mode === 'around') { if (aN > aroundMin) aN--; } else { if (bN > bestMin) bN--; } draw(); };
 document.getElementById('up').onclick = () => { if (mode === 'around') { if (aN < aroundMax) aN++; } else { if (bN < bestMax) bN++; } draw(); };
 document.getElementById('bNext').onclick = () => { bestIdx = (bestIdx + 1) % bestList.length; cur = bestList[bestIdx].slice(); draw(); };
-setMode('around');
+setMode('best');
 </script>
 </body>
 </html>
