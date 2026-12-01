@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
  "file_count": 1750,
- "total_bytes": 106606654,
+ "total_bytes": 106606861,
  "files": [
   {
    "path": ".gitignore",
@@ -4393,7 +4393,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/orchard-program.html",
    "title": "orchard-program.html",
-   "bytes": 20183,
+   "bytes": 20390,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-program.html",

@@ -62,7 +62,7 @@ p.note { font-size:14px; color:var(--dim); line-height:1.5; }
 <div>Every hidden lamp is a lamp in view pushed k times farther out on the same line so its light is 1/k² as strong. Adding 1 + 1/4 + 1/9 + … = pi²/6 copies of every lamp in view makes the light from all lamps grow pi²/6 times faster than the light from lamps in view. Each line doubles the reach of a square grid of lamps around a tree spot and multiplies the growth ratio by 6 so the estimate wobbles in toward pi² = 9.8696. These grids reach far past the pictures (up to 10241 by 10241 lamps).</div>
 </div>
 <p class="note" id="noteAround">A tree hides when you and a closer tree and the tree itself sit on one straight line. The share for the endless grid uses the rule 6/pi² × (1 + 1/2² + … + 1/(d − 1)² skipping numbers that share a prime with d) ÷ (the product of 1 − 1/p² over the primes p of d) where d is the bottom number of the fraction that says where you stand. Brightness counts each lamp as 1 divided by the distance squared so 1 unit is one lamp seen from 1 step away. The grid grows one row and one column at a time.</p>
-<p class="note hide" id="noteBest">The left picture puts you on a best tree spot (the tree at that spot removed) and rings every tree spot that sees the most trees in gold. Tap Next best spot to step through them. Each lamp gives 1 divided by its distance squared so 1 unit is one lamp seen from 1 step away. The light above each picture counts every lamp and then only the lamps in view (a lamp hidden behind a closer lamp on the same line is left out). The Light map button shades every tree spot by the light it receives from all lamps and then from the lamps in view and then turns the map off. The right picture puts you at the exact middle of the grid and rings the middle in blue. In a grid with an odd number of trees per side the middle is the middle tree spot. In a grid with an even number per side the middle sits between the four middle trees so no tree is removed and the prime 2 can never hide a tree which is why the middle sees more trees than every tree spot in every even grid from 2 by 2 to 60 by 60 apart from a tie in the 4 by 4 grid. In odd grids from 5 by 5 to 61 by 61 every best tree spot sits where the distances to each pair of facing walls are 1 or a prime apart from tied best spots at 9 steps in the 11 and 23 and 29 grids. The grid grows one row and one column at a time.</p>
+<p class="note hide" id="noteBest">The left picture puts you on a best tree spot (the tree at that spot removed) and rings every tree spot that sees the most trees in gold. Tap Next best spot to step through them. Each lamp gives 1 divided by its distance squared so 1 unit is one lamp seen from 1 step away. The light above each picture counts every lamp and then only the lamps in view (a lamp hidden behind a closer lamp on the same line is left out). The Light map button shades every tree spot by the light it receives from all lamps and then from the lamps in view and then turns the map off. Both maps use one shared scale where the brightest tile is the brightest tree spot under all lamps so the tiles for lamps in view always look dimmer because those lamps are only part of all the lamps. The right picture puts you at the exact middle of the grid and rings the middle in blue. In a grid with an odd number of trees per side the middle is the middle tree spot. In a grid with an even number per side the middle sits between the four middle trees so no tree is removed and the prime 2 can never hide a tree which is why the middle sees more trees than every tree spot in every even grid from 2 by 2 to 60 by 60 apart from a tie in the 4 by 4 grid. In odd grids from 5 by 5 to 61 by 61 every best tree spot sits where the distances to each pair of facing walls are 1 or a prime apart from tied best spots at 9 steps in the 11 and 23 and 29 grids. The grid grows one row and one column at a time.</p>
 </main>
 <script>
 function gcd(a, b) { while (b) { const t = a % b; a = b; b = t; } return a; }
@@ -159,14 +159,13 @@ function mapRange(m, N) {
   for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) { const v = m[i][j]; if (v < lo) { lo = v; lo2 = [i, j]; } if (v > hi) { hi = v; hi2 = [i, j]; } }
   return { lo, hi, lo2, hi2 };
 }
-function gridPicture(N, a, b, ringList, ringColor, map) {
+function gridPicture(N, a, b, ringList, ringColor, map, scaleHi) {
   const step = 190 / N, off = 5 + step / 2;
   const X = i => (off + step * i).toFixed(1), Y = j => (off + step * (N - 1 - j)).toFixed(1);
   let h = '', vis = 0, tot = 0, lit = 0, litVis = 0;
   if (map) {
-    const r = mapRange(map, N), span = (r.hi - r.lo) || 1;
     for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
-      const t = (map[i][j] - r.lo) / span;
+      const t = map[i][j] / scaleHi;
       h += '<rect x="' + (off + step * (i - 0.5)).toFixed(2) + '" y="' + (off + step * (N - 1 - j - 0.5)).toFixed(2) + '" width="' + step.toFixed(2) + '" height="' + step.toFixed(2) + '" fill="#ef9f27" opacity="' + (0.04 + 0.66 * t).toFixed(3) + '"/>';
     }
   }
@@ -191,10 +190,11 @@ function drawBest() {
   if (cacheN !== N) { computeCounts(N); bestIdx = 0; cur = bestList[0].slice(); }
   const [a, b] = cur;
   const map = lightMode === 1 ? lightAll : (lightMode === 2 ? lightSeen : null);
-  const left = gridPicture(N, a, b, bestList, '#ba7517', map);
+  const scaleHi = mapRange(lightAll, N).hi;
+  const left = gridPicture(N, a, b, bestList, '#ba7517', map, scaleHi);
   document.getElementById('gBest').innerHTML = left.h;
   const c = (N - 1) / 2;
-  const right = gridPicture(N, c, c, [[c, c]], '#378add', map);
+  const right = gridPicture(N, c, c, [[c, c]], '#378add', map, scaleHi);
   document.getElementById('gMid').innerHTML = right.h;
   const pct = r => (100 * r.vis / r.tot).toFixed(1) + '%';
   const lightLines = r => '<br>light <b>' + r.lit.toFixed(2) + '</b> from all lamps<br><b>' + r.litVis.toFixed(2) + '</b> from lamps in view';
