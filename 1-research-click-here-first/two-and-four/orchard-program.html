@@ -45,13 +45,15 @@ p.note { font-size:14px; color:var(--dim); line-height:1.5; }
 <span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5" fill="#1d9e75"/></svg> first tree on a line of sight</span>
 <span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="2.2" fill="#888780"/></svg> hidden behind a closer tree</span>
 <span id="keyBest" class="hide"><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#ba7517" stroke-width="2"/></svg> best tree spot</span>
+<span id="keyLight" class="hide"><svg viewBox="0 0 14 14"><rect x="1" y="1" width="12" height="12" fill="#ef9f27" opacity="0.7"/></svg> brighter tile means more light at that tree spot</span>
 <span id="keyMid" class="hide"><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#378add" stroke-width="2"/></svg> middle of the grid</span>
 </div>
 <div class="row"><span class="label" id="sizeLabel">Grid size</span><button class="big" id="dn">− smaller</button><button class="big" id="up">+ bigger</button></div>
 <div class="row" id="spots"><span class="label">Where you stand</span></div>
 <div class="row hide" id="bestButtons"><span class="label">Left picture</span><button id="bNext">Next best spot</button></div>
+<div class="row hide" id="lightButtons"><span class="label">Light map (shades every tree spot by the light it receives)</span><button id="bLight">Light map: off</button></div>
 <p class="note" id="noteAround">A tree hides when you and a closer tree and the tree itself sit on one straight line. The share for the endless grid uses the rule 6/pi² × (1 + 1/2² + … + 1/(d − 1)² skipping numbers that share a prime with d) ÷ (the product of 1 − 1/p² over the primes p of d) where d is the bottom number of the fraction that says where you stand. Brightness counts each lamp as 1 divided by the distance squared so 1 unit is one lamp seen from 1 step away. The grid grows one row and one column at a time.</p>
-<p class="note hide" id="noteBest">The left picture puts you on a best tree spot (the tree at that spot removed) and rings every tree spot that sees the most trees in gold. Tap Next best spot to step through them. The right picture puts you at the exact middle of the grid and rings the middle in blue. In a grid with an odd number of trees per side the middle is the middle tree spot. In a grid with an even number per side the middle sits between the four middle trees so no tree is removed and the prime 2 can never hide a tree which is why the middle sees more trees than every tree spot in every even grid from 2 by 2 to 60 by 60 apart from a tie in the 4 by 4 grid. In odd grids from 5 by 5 to 61 by 61 every best tree spot sits where the distances to each pair of facing walls are 1 or a prime apart from tied best spots at 9 steps in the 11 and 23 and 29 grids. The grid grows one row and one column at a time.</p>
+<p class="note hide" id="noteBest">The left picture puts you on a best tree spot (the tree at that spot removed) and rings every tree spot that sees the most trees in gold. Tap Next best spot to step through them. Each lamp gives 1 divided by its distance squared so 1 unit is one lamp seen from 1 step away. The light above each picture counts every lamp and then only the lamps in view (a lamp hidden behind a closer lamp on the same line is left out). The Light map button shades every tree spot by the light it receives from all lamps and then from the lamps in view and then turns the map off. The right picture puts you at the exact middle of the grid and rings the middle in blue. In a grid with an odd number of trees per side the middle is the middle tree spot. In a grid with an even number per side the middle sits between the four middle trees so no tree is removed and the prime 2 can never hide a tree which is why the middle sees more trees than every tree spot in every even grid from 2 by 2 to 60 by 60 apart from a tie in the 4 by 4 grid. In odd grids from 5 by 5 to 61 by 61 every best tree spot sits where the distances to each pair of facing walls are 1 or a prime apart from tied best spots at 9 steps in the 11 and 23 and 29 grids. The grid grows one row and one column at a time.</p>
 </main>
 <script>
 function gcd(a, b) { while (b) { const t = a % b; a = b; b = t; } return a; }
@@ -112,17 +114,23 @@ function drawAround() {
 const bestMin = 2, bestMax = 41;
 let bN = 7;
 let counts = null, bestList = [], worstList = [], bestIdx = 0, cur = null, cacheN = 0;
+let lightAll = null, lightSeen = null, lightMode = 0;
 function computeCounts(N) {
   const cop = [];
   for (let x = 0; x < N; x++) { cop.push([]); for (let y = 0; y < N; y++) cop[x].push(gcd(x, y) === 1 ? 1 : 0); }
-  counts = [];
+  const inv = [];
+  for (let x = 0; x < N; x++) { inv.push([]); for (let y = 0; y < N; y++) inv[x].push((x || y) ? 1 / (x * x + y * y) : 0); }
+  counts = []; lightAll = []; lightSeen = [];
   let best = -1, worst = 1e9;
   for (let a = 0; a < N; a++) {
-    counts.push([]);
+    counts.push([]); lightAll.push([]); lightSeen.push([]);
     for (let b = 0; b < N; b++) {
-      let c = 0;
-      for (let i = 0; i < N; i++) { const row = cop[Math.abs(i - a)]; for (let j = 0; j < N; j++) c += row[Math.abs(j - b)]; }
-      counts[a].push(c);
+      let c = 0, la = 0, ls = 0;
+      for (let i = 0; i < N; i++) {
+        const row = cop[Math.abs(i - a)], irow = inv[Math.abs(i - a)];
+        for (let j = 0; j < N; j++) { const d = Math.abs(j - b); c += row[d]; la += irow[d]; if (row[d]) ls += irow[d]; }
+      }
+      counts[a].push(c); lightAll[a].push(la); lightSeen[a].push(ls);
       if (c > best) best = c;
       if (c < worst) worst = c;
     }
@@ -137,16 +145,29 @@ function pairs(list, N) {
   return [...seen].sort((x, y) => parseInt(x) - parseInt(y)).slice(0, 6).join(' or ');
 }
 // Draws one picture of the N by N grid with the viewer at (a, b) which may sit halfway between trees.
-function gridPicture(N, a, b, ringList, ringColor) {
+function mapRange(m, N) {
+  let lo = Infinity, hi = -Infinity, lo2 = null, hi2 = null;
+  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) { const v = m[i][j]; if (v < lo) { lo = v; lo2 = [i, j]; } if (v > hi) { hi = v; hi2 = [i, j]; } }
+  return { lo, hi, lo2, hi2 };
+}
+function gridPicture(N, a, b, ringList, ringColor, map) {
   const step = 190 / N, off = 5 + step / 2;
   const X = i => (off + step * i).toFixed(1), Y = j => (off + step * (N - 1 - j)).toFixed(1);
-  let h = '', vis = 0, tot = 0, litVis = 0;
+  let h = '', vis = 0, tot = 0, lit = 0, litVis = 0;
+  if (map) {
+    const r = mapRange(map, N), span = (r.hi - r.lo) || 1;
+    for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
+      const t = (map[i][j] - r.lo) / span;
+      h += '<rect x="' + (off + step * (i - 0.5)).toFixed(2) + '" y="' + (off + step * (N - 1 - j - 0.5)).toFixed(2) + '" width="' + step.toFixed(2) + '" height="' + step.toFixed(2) + '" fill="#ef9f27" opacity="' + (0.04 + 0.66 * t).toFixed(3) + '"/>';
+    }
+  }
   const half = (a !== Math.floor(a));
   for (let i = 0; i < N; i++) {
     for (let j = 0; j < N; j++) {
       if (i === a && j === b) continue;
       tot++;
       const dx = i - a, dy = j - b, r2 = dx * dx + dy * dy;
+      lit += 1 / r2;
       const g = half ? gcd(Math.abs(2 * dx), Math.abs(2 * dy)) : gcd(Math.abs(dx), Math.abs(dy));
       if (g === 1) { vis++; litVis += 1 / r2; h += '<circle cx="' + X(i) + '" cy="' + Y(j) + '" r="' + (step * 0.3).toFixed(2) + '" fill="#1d9e75"/>'; }
       else { h += '<circle cx="' + X(i) + '" cy="' + Y(j) + '" r="' + (step * 0.12).toFixed(2) + '" fill="#888780"/>'; }
@@ -154,26 +175,36 @@ function gridPicture(N, a, b, ringList, ringColor) {
   }
   for (const [p, q] of ringList) h += '<circle cx="' + X(p) + '" cy="' + Y(q) + '" r="' + (step * 0.46).toFixed(2) + '" fill="none" stroke="' + ringColor + '" stroke-width="' + Math.max(0.8, Math.min(step * 0.09, 4)).toFixed(2) + '"/>';
   h += '<circle cx="' + X(a) + '" cy="' + Y(b) + '" r="' + (step * 0.36).toFixed(2) + '" fill="#d85a30"/>';
-  return { h, vis, tot, litVis };
+  return { h, vis, tot, lit, litVis };
 }
 function drawBest() {
   const N = bN;
   if (cacheN !== N) { computeCounts(N); bestIdx = 0; cur = bestList[0].slice(); }
   const [a, b] = cur;
-  const left = gridPicture(N, a, b, bestList, '#ba7517');
+  const map = lightMode === 1 ? lightAll : (lightMode === 2 ? lightSeen : null);
+  const left = gridPicture(N, a, b, bestList, '#ba7517', map);
   document.getElementById('gBest').innerHTML = left.h;
   const c = (N - 1) / 2;
-  const right = gridPicture(N, c, c, [[c, c]], '#378add');
+  const right = gridPicture(N, c, c, [[c, c]], '#378add', map);
   document.getElementById('gMid').innerHTML = right.h;
   const pct = r => (100 * r.vis / r.tot).toFixed(1) + '%';
-  document.getElementById('tBest').innerHTML = 'Best spot<br><b>' + left.vis + ' of ' + left.tot + '</b> = <b>' + pct(left) + '</b>';
-  document.getElementById('tMid').innerHTML = 'Middle<br><b>' + right.vis + ' of ' + right.tot + '</b> = <b>' + pct(right) + '</b>';
+  const lightLines = r => '<br>light <b>' + r.lit.toFixed(2) + '</b> from all lamps<br><b>' + r.litVis.toFixed(2) + '</b> from lamps in view';
+  document.getElementById('tBest').innerHTML = 'Best spot<br><b>' + left.vis + ' of ' + left.tot + '</b> = <b>' + pct(left) + '</b>' + lightLines(left);
+  document.getElementById('tMid').innerHTML = 'Middle<br><b>' + right.vis + ' of ' + right.tot + '</b> = <b>' + pct(right) + '</b>' + lightLines(right);
+  let mapLine = '';
+  if (map) {
+    const r = mapRange(map, N);
+    mapLine = '<br>Light map (' + (lightMode === 1 ? 'all lamps' : 'lamps in view') + '): brightest tree spot <b>' + r.hi.toFixed(2) + '</b> at wall distances <b>' + pairs([r.hi2], N) + '</b> and dimmest <b>' + r.lo.toFixed(2) + '</b> at wall distances <b>' + pairs([r.lo2], N) + '</b>';
+  }
   const midWhere = (N % 2) ? 'on the middle tree spot (that tree removed)' : 'between the four middle trees';
   strip.innerHTML = 'Mode: <b>Best spot finder</b> · Grid: <b>' + N + ' by ' + N + '</b> · <b>' + (N * N) + '</b> trees' +
     '<br>Left: you stand <b>' + a + ' and ' + (N - 1 - a) + '</b> steps from the side walls and <b>' + b + ' and ' + (N - 1 - b) + '</b> steps from the top and bottom walls and see <b>' + left.vis + ' of ' + left.tot + ' = ' + pct(left) + '</b> of the trees (best spot ' + (bestIdx + 1) + ' of ' + bestList.length + ')' +
     '<br>Right: you stand ' + midWhere + ' and see <b>' + right.vis + ' of ' + right.tot + ' = ' + pct(right) + '</b> of the trees' +
     '<br>All best tree spots sit at wall distances <b>' + pairs(bestList, N) + '</b> · Worst tree spot sees <b>' + counts[worstList[0][0]][worstList[0][1]] + '</b>' +
-    '<br>Lamp brightness with blocking: <b>' + left.litVis.toFixed(2) + '</b> units at the best spot and <b>' + right.litVis.toFixed(2) + '</b> at the middle';
+    '<br>Light from all lamps: <b>' + left.lit.toFixed(2) + '</b> at the best spot and <b>' + right.lit.toFixed(2) + '</b> at the middle · from lamps in view: <b>' + left.litVis.toFixed(2) + '</b> and <b>' + right.litVis.toFixed(2) + '</b>' + mapLine;
+  document.getElementById('bLight').textContent = 'Light map: ' + ['off', 'all lamps', 'lamps in view'][lightMode];
+  document.getElementById('bLight').classList.toggle('on', lightMode > 0);
+  document.getElementById('keyLight').classList.toggle('hide', lightMode === 0);
   document.getElementById('sizeLabel').textContent = 'Grid size: ' + N + ' by ' + N;
   document.getElementById('dn').disabled = (N <= bestMin);
   document.getElementById('up').disabled = (N >= bestMax);
@@ -184,7 +215,8 @@ function setMode(m) {
   document.getElementById('mAround').classList.toggle('on', m === 'around');
   document.getElementById('mBest').classList.toggle('on', m === 'best');
   for (const id of ['g', 'spots', 'noteAround']) document.getElementById(id).classList.toggle('hide', m !== 'around');
-  for (const id of ['pair', 'bestButtons', 'noteBest', 'keyBest', 'keyMid']) document.getElementById(id).classList.toggle('hide', m !== 'best');
+  if (m !== 'best') document.getElementById('keyLight').classList.add('hide');
+  for (const id of ['pair', 'bestButtons', 'lightButtons', 'noteBest', 'keyBest', 'keyMid']) document.getElementById(id).classList.toggle('hide', m !== 'best');
   draw();
 }
 document.getElementById('mAround').onclick = () => setMode('around');
@@ -192,6 +224,7 @@ document.getElementById('mBest').onclick = () => setMode('best');
 document.getElementById('dn').onclick = () => { if (mode === 'around') { if (aN > aroundMin) aN--; } else { if (bN > bestMin) bN--; } draw(); };
 document.getElementById('up').onclick = () => { if (mode === 'around') { if (aN < aroundMax) aN++; } else { if (bN < bestMax) bN++; } draw(); };
 document.getElementById('bNext').onclick = () => { bestIdx = (bestIdx + 1) % bestList.length; cur = bestList[bestIdx].slice(); draw(); };
+document.getElementById('bLight').onclick = () => { lightMode = (lightMode + 1) % 3; draw(); };
 setMode('best');
 </script>
 </body>
