@@ -149,3 +149,39 @@ grid = sum(1 / (a * a + b * b) for a in range(-Rr, Rr + 1) for b in range(-Rr, R
 print('grid total with reach 100', round(grid, 4), '  sum of ways(n)/n', round(sum(ways[n] / n for n in range(1, Mm + 1)), 4), '  average ways', round(sum(ways) / Mm, 4), '  pi x (1 + 1/2 + ... + 1/10000)', round(pi * sum(1 / n for n in range(1, Mm + 1)), 4))
 print('ways for 1 to 10', [(n, ways[n]) for n in range(1, 11)])
 print('constant pi x (2 x 0.5772 + 2 ln 2 + 3 ln pi - 4 ln gamma(1/4)) =', round(pi * (2 * gam + 2 * math.log(2) + 3 * math.log(pi) - 4 * math.log(math.gamma(0.25))), 6), '  gamma(1/4) =', round(math.gamma(0.25), 4))
+
+print('== Visible dots for square grids with the viewer in the middle')
+def visible_count(Nn):
+    if Nn % 2:
+        h = (Nn - 1) // 2
+        c = np.arange(-h, h + 1)
+    else:
+        h = Nn // 2
+        c = np.arange(-h, h) * 2 + 1
+    X, Y = np.meshgrid(c, c, indexing='ij')
+    g = np.gcd(np.abs(X), np.abs(Y))
+    m = (X != 0) | (Y != 0)
+    return int(np.sum((g == 1) & m)), int(np.sum(m))
+for Nn in [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 20, 21, 40, 41, 100, 101, 200, 201, 1000, 1001, 2000, 2001, 4000, 4001]:
+    v, t = visible_count(Nn)
+    pred = (8 if Nn % 2 == 0 else 6) / pi ** 2 * t
+    print(Nn, 'by', Nn, ' visible', v, 'of', t, '  prediction', round(pred), '  miss', v - round(pred), '  miss share', round(100 * (v - pred) / t, 3), 'percent')
+
+print('== Best tree spot to stand on in a square grid (the tree at that spot removed)')
+def isprime(n):
+    return n > 1 and all(n % d for d in range(2, int(n ** 0.5) + 1))
+for Nn in [7, 11, 15, 21, 25, 31, 41, 51, 61]:
+    c = np.arange(Nn)
+    X, Y = np.meshgrid(c, c, indexing='ij')
+    M = np.zeros((Nn, Nn), int)
+    for a in range(Nn):
+        for b in range(Nn):
+            U = X - a
+            V = Y - b
+            m = (U != 0) | (V != 0)
+            M[a, b] = int(np.sum((np.gcd(np.abs(U), np.abs(V)) == 1) & m))
+    best = M.max()
+    w = list(zip(*np.where(M == best)))
+    dist = sorted(set((int(min(t, Nn - 1 - t)), int(max(t, Nn - 1 - t))) for a, b in w for t in (a, b)))
+    ok = all((d == 1 or isprime(d)) and isprime(e) for d, e in dist)
+    print(Nn, 'by', Nn, ' best', int(best), ' center', int(M[(Nn - 1) // 2, (Nn - 1) // 2]), ' worst', int(M.min()), '  best wall distances', dist, '  all prime or 1 and a prime:', ok)

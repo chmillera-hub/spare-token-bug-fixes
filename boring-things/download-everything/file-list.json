@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
  "file_count": 1750,
- "total_bytes": 106521743,
+ "total_bytes": 106535641,
  "files": [
   {
    "path": ".gitignore",
@@ -4366,7 +4366,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/README.md",
    "title": "Two and four",
-   "bytes": 4121,
+   "bytes": 4353,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/README.md",
@@ -4384,7 +4384,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/orchard-findings.md",
    "title": "Questions about seeing trees and lamps in a grid",
-   "bytes": 14401,
+   "bytes": 17643,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-findings.md",
@@ -4393,7 +4393,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/orchard-program.html",
    "title": "orchard-program.html",
-   "bytes": 6075,
+   "bytes": 11497,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-program.html",
@@ -14617,7 +14617,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/orchard_checks.py",
    "title": "orchard_checks.py",
-   "bytes": 6858,
+   "bytes": 8560,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks.py",
@@ -14626,7 +14626,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt",
    "title": "orchard_checks_output.txt",
-   "bytes": 4325,
+   "bytes": 7625,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt",

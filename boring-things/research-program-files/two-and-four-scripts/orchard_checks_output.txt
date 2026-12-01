@@ -65,3 +65,38 @@ square-root spiral: 16 triangles turn 351.2 degrees and reach 4.1231
 grid total with reach 100 31.5202   sum of ways(n)/n 31.5202   average ways 3.1416   pi x (1 + 1/2 + ... + 1/10000) 30.7487
 ways for 1 to 10 [(1, 4), (2, 4), (3, 0), (4, 4), (5, 8), (6, 0), (7, 0), (8, 4), (9, 4), (10, 8)]
 constant pi x (2 x 0.5772 + 2 ln 2 + 3 ln pi - 4 ln gamma(1/4)) = 2.584982   gamma(1/4) = 3.6256
+== Visible dots for square grids with the viewer in the middle
+2 by 2  visible 4 of 4   prediction 3   miss 1   miss share 18.943 percent
+3 by 3  visible 8 of 8   prediction 5   miss 3   miss share 39.207 percent
+4 by 4  visible 12 of 16   prediction 13   miss -1   miss share -6.057 percent
+5 by 5  visible 16 of 24   prediction 15   miss 1   miss share 5.874 percent
+6 by 6  visible 28 of 36   prediction 29   miss -1   miss share -3.279 percent
+7 by 7  visible 32 of 48   prediction 29   miss 3   miss share 5.874 percent
+8 by 8  visible 52 of 64   prediction 52   miss 0   miss share 0.193 percent
+9 by 9  visible 48 of 80   prediction 49   miss -1   miss share -0.793 percent
+10 by 10  visible 76 of 100   prediction 81   miss -5   miss share -5.057 percent
+11 by 11  visible 80 of 120   prediction 73   miss 7   miss share 5.874 percent
+20 by 20  visible 332 of 400   prediction 324   miss 8   miss share 1.943 percent
+21 by 21  visible 256 of 440   prediction 267   miss -11   miss share -2.611 percent
+40 by 40  visible 1268 of 1600   prediction 1297   miss -29   miss share -1.807 percent
+41 by 41  visible 1024 of 1680   prediction 1021   miss 3   miss share 0.16 percent
+100 by 100  visible 8028 of 10000   prediction 8106   miss -78   miss share -0.777 percent
+101 by 101  visible 6192 of 10200   prediction 6201   miss -9   miss share -0.087 percent
+200 by 200  visible 32604 of 40000   prediction 32423   miss 181   miss share 0.453 percent
+201 by 201  visible 24352 of 40400   prediction 24560   miss -208   miss share -0.515 percent
+1000 by 1000  visible 810644 of 1000000   prediction 810569   miss 75   miss share 0.007 percent
+1001 by 1001  visible 608928 of 1002000   prediction 609143   miss -215   miss share -0.021 percent
+2000 by 2000  visible 3243460 of 4000000   prediction 3242278   miss 1182   miss share 0.03 percent
+2001 by 2001  visible 2433536 of 4004000   prediction 2434140   miss -604   miss share -0.015 percent
+4000 by 4000  visible 12965164 of 16000000   prediction 12969112   miss -3948   miss share -0.025 percent
+4001 by 4001  visible 9732704 of 16008000   prediction 9731697   miss 1007   miss share 0.006 percent
+== Best tree spot to stand on in a square grid (the tree at that spot removed)
+7 by 7  best 34  center 32  worst 25   best wall distances [(1, 5), (3, 3)]   all prime or 1 and a prime: True
+11 by 11  best 80  center 80  worst 65   best wall distances [(1, 9), (3, 7), (5, 5)]   all prime or 1 and a prime: False
+15 by 15  best 146  center 144  worst 129   best wall distances [(1, 13), (7, 7)]   all prime or 1 and a prime: True
+21 by 21  best 282  center 256  worst 256   best wall distances [(1, 19), (7, 13)]   all prime or 1 and a prime: True
+25 by 25  best 398  center 368  worst 361   best wall distances [(5, 19), (11, 13)]   all prime or 1 and a prime: True
+31 by 31  best 608  center 576  worst 557   best wall distances [(11, 19), (13, 17)]   all prime or 1 and a prime: True
+41 by 41  best 1050  center 1024  worst 981   best wall distances [(11, 29), (17, 23)]   all prime or 1 and a prime: True
+51 by 51  best 1626  center 1600  worst 1545   best wall distances [(19, 31)]   all prime or 1 and a prime: True
+61 by 61  best 2311  center 2224  worst 2205   best wall distances [(13, 47), (19, 41)]   all prime or 1 and a prime: True

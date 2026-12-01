@@ -1,6 +1,6 @@
 # Questions about seeing trees and lamps in a grid
 
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program orchard_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The rule for the share of visible trees from a spot that sits a fraction of the way between trees was worked out in the chat and checked against measurements and the chatbot did not search for whether the rule is already published. The facts about real tree trunks and about the dark night sky are stated from memory. The last part (1 + 1/2 + 1/3 + … as lamps) answers a later question from the same day. [orchard-program.html](orchard-program.html) in this folder draws the grid and lets a visitor pick a spot and a grid size. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program orchard_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The rule for the share of visible trees from a spot that sits a fraction of the way between trees was worked out in the chat and checked against measurements and the chatbot did not search for whether the rule is already published. The facts about real tree trunks and about the dark night sky are stated from memory. The last part (1 + 1/2 + 1/3 + … as lamps) answers a later question from the same day. The parts on how the count of visible trees grows and on the best tree spot in a square grid also answer later questions from the same day and the chatbot did not search for whether the best spot pattern is already published. [orchard-program.html](orchard-program.html) in this folder draws the grid and lets a visitor pick a spot and a grid size. No other person has reviewed the page yet.
 
 Picture a tree (or a lamp) at every whole-number point of a flat grid and a person standing somewhere in the grid. A tree hides when the person and a closer tree and the tree itself sit on one straight line.
 
@@ -43,6 +43,31 @@ A tree hides behind another only when the person and both trees sit on one strai
 - The rule: visible share = 6/pi² × (1 + 1/2² + … + 1/(d − 1)² skipping any number that shares a prime with d) ÷ (the product of (1 − 1/p²) over the primes p that divide d). Halves give 6/pi² × 1 ÷ 3/4 = 8/pi² = 81.06% and thirds give 6/pi² × (1 + 1/4) ÷ 8/9 = 135/(16 × pi²) = 85.49% and quarters give 6/pi² × (1 + 1/9) ÷ 3/4 = 80/(9 × pi²) = 90.06% and sixths give 6/pi² × (1 + 1/25) ÷ (3/4 × 8/9) = 234/(25 × pi²) = 94.84%. The program matched the rule to within 0.0001 for every spot it measured.
 - Every percentage is a fraction times 1/pi² and no e appears because nothing grows by compounding. As d grows the starting piece of the squares sum approaches pi²/6 and cancels the 6/pi² in front so the share climbs toward 100%.
 - A spot at sixths (94.8%) beats a spot at sevenths (92.6%) even though 7 is bigger than 6 because the primes 2 and 3 can never hide anything from a sixths spot while from a sevenths spot the primes 2 and 3 still hide trees. This mirrors the rows: prime rows are the clearest rows while the primes inside the position of the person lose their power to block.
+
+## Does the count of visible trees grow predictably with the grid?
+
+The count grows predictably in the long run and wobbles a little along the way. With the person in the middle of a square grid of N by N trees the count settles toward 6/pi² × the number of trees when N is odd (the person stands on the middle tree spot with that tree removed) and toward 8/pi² × the number of trees when N is even (the person stands in the middle of the middle square). The program counted these:
+
+- 11 by 11: 80 of 120 trees visible while the rule predicts 73.
+- 21 by 21: 256 of 440 trees visible while the rule predicts 267.
+- 101 by 101: 6192 of 10200 trees visible while the rule predicts 6201.
+- 1001 by 1001: 608928 of 1002000 trees visible while the rule predicts 609143 so the miss is 0.02% of the trees.
+- 4000 by 4000: 12965164 of 16000000 trees visible while the rule predicts 12969112 so the miss is 0.025% of the trees.
+- 4001 by 4001: 9732704 of 16008000 trees visible while the rule predicts 9731697 so the miss is 0.006% of the trees.
+
+The miss as a share of the trees shrinks as the grid grows because the miss counted in trees grows much more slowly than the number of trees. Doubling the side roughly multiplies the visible count by 4 because the number of trees multiplies by 4 and the visible share stays near the same fraction. The miss jumps between too many and too few from one size to the next because whether the trees near the edge share a factor with the distance from the person depends on the exact side length.
+
+## Which tree spot in a square grid sees the most trees?
+
+In a square grid with a person standing on a tree spot (with that tree removed) the center is usually not the best spot. The program checked every tree spot in odd square grids from 7 by 7 to 61 by 61 and these are some of the results:
+
+- 7 by 7: the best spots see 34 trees and sit where the distances to each pair of facing walls are 1 and 5 steps or 3 and 3 steps while the center sees 32.
+- 11 by 11: the best spots see 80 trees and the center ties for best with spots at 1 and 9 steps or 3 and 7 steps.
+- 21 by 21: the best spots see 282 trees at 1 and 19 steps or 7 and 13 steps while the center sees 256.
+- 41 by 41: the best spots see 1050 trees at 11 and 29 steps or 17 and 23 steps while the center sees 1024.
+- 61 by 61: the best spots see 2311 trees at 13 and 47 steps or 19 and 41 steps while the center sees 2224.
+
+In every size tested apart from 11 by 11 each of those wall distances is a prime or 1 and the two distances add up to the side minus 1 (which is always true for two facing walls). The 11 by 11 grid breaks the pattern with a tied best spot at 1 and 9 steps because 9 = 3 × 3 is not a prime. The pattern was found by measurement in nine grid sizes and the chatbot has no proof and no reason for the pattern. The Best spot finder mode in [orchard-program.html](orchard-program.html) rings these best spots in gold and has buttons that jump to a best spot and to the center and to the worst spot.
 
 ## What is the total brightness if the trees are lamps?
 
