@@ -158,3 +158,9 @@ for p, denom in [(1, 1 - 4), (2, 1 - 8), (3, 1 - 16)]:
         print('power', p, ' damping', x, '  odd pile', round(odd, 4), '  even pile', round(even, 4), '  odd minus even', round(odd - even, 6))
     print('   settled odd minus even divided by', denom, 'gives zeta(-%d) =' % p, mp.nstr(mp.zeta(-p), 10))
 print('squares: exact odd minus even with damping x is x(1 - x)/(1 + x)^3 which is about (1 - x)/8 near x = 1:', [round(x * (1 - x) / (1 + x) ** 3, 8) for x in [0.99, 0.999, 0.9999]])
+
+print('== Later question: how does the pull of the circle build the 1 x 2 x 3?')
+for xv in [0.25, 0.5, 1.0, 1.5]:
+    print('x =', xv, '  sine', round(math.sin(xv), 5), '  gap below the line x', round(xv - math.sin(xv), 5), '  x^3/6', round(xv ** 3 / 6, 5), '  x^3/6 - x^5/120', round(xv ** 3 / 6 - xv ** 5 / 120, 5))
+print('line x/1 then triangle x^2/2 (half a square) then corner pyramid x^3/6 (base triangle x^2/2 times height x divided by 3)')
+print('volume of the corner pyramid with three edges of length 1 by sampling:', round(float(np.mean(np.random.default_rng(1).random((2000000, 3)).sum(axis=1) <= 1)), 4), '  1/6 =', round(1 / 6, 4))

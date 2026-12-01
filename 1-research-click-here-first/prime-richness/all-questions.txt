@@ -3742,6 +3742,22 @@ Is 10 × √5 close to e^pi for a reason?
 As far as the chatbot can tell no. 10 × √5 = 22.3607 and e^pi = 23.1407 so e^pi sits 3.5% higher. Among the numbers m × √n for whole numbers m up to 20 and n up to 100 (skipping perfect squares) the program found 21 expressions that land closer to e^pi (a few share the same value) such as 3 × √59 = 23.0434 and 7 × √11 = 23.2164. A much closer lookalike is e^pi − pi = 19.99909998 which sits within 0.0009 of 20 and as far as the chatbot knows has no known source.
 
 ----------------------------------------
+How does writing √−163 as √(163 × i²) relate to spirals and the zeta function?
+----------------------------------------
+
+i is a quarter turn around a circle and i² is a half turn that lands on −1 so −163 = 163 × i² and taking the square root halves the turn which gives √163 × i: a step 12.767 long pointing straight up. e raised to a number with an across part and an up part lands on a spiral because the across part sets how far from the center the point sits and the up part sets its angle while multiplying by i swaps those two jobs.
+
+- The special function uses e raised to (2 × pi × i × the point) and the point for 163 is 1/2 + 6.38 × i. The across part 1/2 turns into a spin of half a turn (the minus sign) and the up part meets the extra i so i × i = −1 turns the spin into a shrink. The point ends up at 180 degrees and 0.0000000000000000038 from the center. Larger special numbers sit closer to the center: 0.0000011 for 19 and 0.0000000011 for 43 and 0.0000000000068 for 67.
+- Each piece 1 ÷ n^s of the zeta function is an arrow whose length is 1 ÷ n to the across part of s and whose angle spins by the up part × the natural log of n. On the line where the across part is 1/2 the arrows shrink like 1 ÷ √n. At the first zero (up part 14.1347) the arrow for 2 has length 0.7071 and lands at 158.6 degrees after spinning 561.4 degrees and the arrow for 3 has length 0.5774 and lands at 190.3 degrees. As far as the chatbot knows the walk that flips every second arrow settles back at its start at every zero on the 1/2 line.
+- In the zeta function the 1/2 shrinks and the up part spins while in the special function the extra i flips the roles. As far as the chatbot knows the two halves have different sources: the zeta 1/2 is the center of the mirror between s and 1 − s and the 1/2 at the 163 point is there because the whole numbers of the √−163 system include halves such as (1 + √−163) ÷ 2.
+
+----------------------------------------
+Is the arrow length 0.577 the constant 0.5772?
+----------------------------------------
+
+The arrow length is 1 ÷ √3 = 0.577350 while the constant left over when the natural log of n is subtracted from 1 + 1/2 + … + 1/n is 0.577216 (the program got 0.6264 at n = 10 and 0.5822 at 100 and 0.5777 at 1000 and 0.5772162 at one million). The two differ by 0.00013 and as far as the chatbot knows no formula ties them so the match looks like a coincidence because the fraction 71/123 = 0.577236 lands six times closer. The constant does belong to the zeta function as the leftover next to its blow-up at 1 and it sits inside the 2.585 in the lamp brightness: 2.585 = pi × (2 × the constant + 2 × ln 2 + 3 × ln pi − 4 × ln 3.6256) where 3.6256 is the factorial-style function at 1/4.
+
+----------------------------------------
 How does one-way splitting work with base 10?
 ----------------------------------------
 

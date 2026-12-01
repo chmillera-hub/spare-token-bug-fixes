@@ -1,6 +1,6 @@
 # Questions about seeing trees and lamps in a grid
 
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program orchard_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The rule for the share of visible trees from a spot that sits a fraction of the way between trees was worked out in the chat and checked against measurements and the chatbot did not search for whether the rule is already published. The facts about real tree trunks and about the dark night sky are stated from memory. The last part (1 + 1/2 + 1/3 + … as lamps) answers a later question from the same day. The parts on how the count of visible trees grows and on the best tree spot in a square grid and on the gap between the best spot and the center also answer later questions from the same day and the chatbot did not search for whether the best spot pattern is already published. The last part (the trees inside 640320³ + 744) answers a later question from the same day. [orchard-program.html](orchard-program.html) in this folder draws the grid and lets a visitor pick a spot and a grid size. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program orchard_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The rule for the share of visible trees from a spot that sits a fraction of the way between trees was worked out in the chat and checked against measurements and the chatbot did not search for whether the rule is already published. The facts about real tree trunks and about the dark night sky are stated from memory. The last part (1 + 1/2 + 1/3 + … as lamps) answers a later question from the same day. The parts on how the count of visible trees grows and on the best tree spot in a square grid and on the gap between the best spot and the center also answer later questions from the same day and the chatbot did not search for whether the best spot pattern is already published. The part on the trees inside 640320³ + 744 answers a later question from the same day. The parts on pi² in the lamp light and the brightest tree spot and gravity and the drum skin answer still later questions and the shortfall of 3.581 and the ladder of estimates are new measurements that the chatbot did not search for. [orchard-program.html](orchard-program.html) in this folder draws the grid and lets a visitor pick a spot and a grid size. No other person has reviewed the page yet.
 
 Picture a tree (or a lamp) at every whole-number point of a flat grid and a person standing somewhere in the grid. A tree hides when the person and a closer tree and the tree itself sit on one straight line.
 
@@ -136,3 +136,41 @@ Blocking takes less light from the middle of a square because the four nearest l
 ## Do the trees show up inside the near whole number 640320³ + 744?
 
 The trees do show up. The functions behind the near whole number e to the power (pi × √163) are sums over every tree of a square grid and each sum splits into the same sum over the visible trees times 1 + 1/2^k + 1/3^k + … by the same stretching trick that gives the 6/pi² share. The square grid of trees is also the exact grid where the special function behind the near whole number equals 1728 = 12 × 12 × 12. The page [heegner-questions.md](../prime-richness/heegner-questions.md) has the measured numbers.
+
+## Where does pi squared hide in the lamp light?
+
+Every hidden lamp is a lamp in view pushed k times farther out on the same line so its light is 1/k² as strong. Each lamp in view therefore brings along 1 + 1/4 + 1/9 + … = pi²/6 = 1.645 of its own light and the light from all lamps should be 1.645 times the light from lamps in view. In a square grid the copies of lamps near the edge land outside the grid so the all-lamps total stays short of 1.645 × the in-view total by a fixed amount (3.415 at a reach of 10 steps and 3.588 at 20 and close to 3.581 from 320 steps on). Comparing only the light added by doubling the reach cancels that fixed shortfall so 6 × (all-lamps light added ÷ in-view light added) closes in on pi²:
+
+- reach 10 to 20 steps: 9.4798
+- reach 20 to 40 steps: 10.0177
+- reach 40 to 80 steps: 9.7552
+- reach 80 to 160 steps: 9.8779
+- reach 160 to 320 steps: 9.8450
+- reach 320 to 640 steps: 9.8811
+- reach 640 to 1280 steps: 9.8611
+- reach 1280 to 2560 steps: 9.8700
+- reach 2560 to 5120 steps (a grid of 10241 by 10241 lamps): 9.8684 against pi² = 9.8696
+
+From the middle of a square the doubled copies never hide anything because the prime 2 can never hide a tree there so the light from all lamps grows pi²/8 times faster than the light from lamps in view. 8 × that growth ratio gave 10.2409 and then 9.6671 and 9.9196 and 9.8380 and 9.8976 and 9.8553 and 9.8730 from 20 by 20 up to 2560 by 2560. The Best spot finder in [orchard-program.html](orchard-program.html) has a box that shows the ladder one doubling at a time and [lamp-copies-animation.html](lamp-copies-animation.html) steps through the idea one line of sight at a time.
+
+## Which tree spot gets the most light?
+
+In the 21 by 21 grid the center gets the most light from all lamps (18.05). Counting only the lamps in view the brightest tree spot moves one step off center to the spot 9 and 11 steps from the walls (13.18 against 13.05 at the center) because the center loses whole rows of lamps hidden behind its nearest neighbors while a spot one step over keeps more of its close lamps in view. The light map in the program shades every tree spot on one shared scale so the map for lamps in view always looks dimmer than the map for all lamps.
+
+## Could gravity equal to pi squared show up in the lamps?
+
+These are creative pictures and not physics claims. As far as the chatbot knows gravity sits near pi squared because the meter was first proposed as the length of a pendulum that takes one second per swing which turns half a circle per second so (pi per second)² × 1 length = pi² (that length is 0.99362 of the meter of today).
+
+- An endless row of lamps one step apart gives exactly pi² = 9.8696 units of light at the spot halfway between two lamps (9.6698 from the lamps within 10 steps each way and 9.8676 within 1000). A spot a fraction of the way between two lamps gets pi² ÷ (the sine of pi × that fraction)² so a third of the way gives 13.1595 and a quarter gives 19.7392 and the halfway spot is the dimmest spot on the row. The pendulum meter also lands on a half (half a turn per second) and both pi² values grow from the sine wave at its top. Real pulls from opposite sides cancel at a midpoint so this picture needs a pull that adds as an amount the way light does.
+- Gravity passes through matter so gravity acts like the light from all lamps while sight acts like the light from lamps in view. In that metaphor pi² = 6 × how much faster the all-lamps light grows than the in-view light where 6 = 1 × 2 × 3 from the sine wave.
+- Counting only lamps in view multiplies the long-range growth of the light by exactly 6/pi² which would be the factor if a pull were partly blocked by matter in between. As far as the chatbot knows no experiment has found gravity being blocked that way.
+
+## How do the lamps match sand patterns on a vibrating drum skin?
+
+The lamp at m across and n up matches the vibration of a square drum skin clamped at its edges with m bumps across and n bumps up and the pitch of that vibration rises with the lamp's distance from the corner (the square root of m² + n²). Sand sprinkled on the skin collects on the lines that stay still.
+
+- A hidden lamp is a tiled copy: the pattern with 2 across and 4 up is the pattern with 1 across and 2 up shrunk into a 2 by 2 grid of tiles with the bumps flipping up and down from tile to tile (the program found no difference in size between the two). So the lamps in view are the patterns that are not a tiling of a smaller pattern and 6/pi² = 60.8% of all patterns are like that.
+- A line of sight is a family of overtones: 1 and 2 then 2 and 4 then 3 and 6 vibrate in one direction at 1 and 2 and 3 times the base pitch like the overtones of a guitar string.
+- A string pulled up at its middle and let go rings each odd overtone k at 1/k² the strength of the base note and each even overtone at zero because the middle is a still point for the even overtones. The odd overtones add up to exactly the height of the pull because 1 + 1/9 + 1/25 + … = pi²/8 (the program got 1.233699 against 1.233701) which is the same pi²/8 as the middle of a square in the grid of trees.
+- Lamps at the same distance vibrate at the same pitch so the drum can ring them together. 1 and 2 with 2 and 1 share the square root of 5 and mixing them turns two crossing sand lines into one diagonal line. 1 and 7 with 5 and 5 with 7 and 1 share the square root of 50 while 1 and 8 with 4 and 7 with 7 and 4 with 8 and 1 share the square root of 65. How many lamps share a distance depends on the primes that leave remainder 1 after dividing by 4.
+- As far as the chatbot knows the classic sand demo uses a stiff metal plate with free edges which follows a messier equation so real plate figures only roughly match these drum skin patterns.

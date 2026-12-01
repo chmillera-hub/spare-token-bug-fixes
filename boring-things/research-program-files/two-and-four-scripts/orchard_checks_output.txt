@@ -173,3 +173,38 @@ even 800  best tree spot share 0.60871  middle share 0.81099  gap share 0.20228
 even 1000  best tree spot share 0.60855  middle share 0.81064  gap share 0.2021
 even 1600  best tree spot share 0.60839  middle share 0.81014  gap share 0.20175
 even 2000  best tree spot share 0.60837  middle share 0.81086  gap share 0.20249
+== Later question: where does pi squared hide in the lamp light?
+reach 10: all lamps 18.0543  lamps in view 13.0517  shortfall (pi^2/6 x in view - all) 3.4148
+reach 20: all lamps 22.2552  lamps in view 15.7105  shortfall (pi^2/6 x in view - all) 3.5875  growth ratio 1.5800  x 6 = 9.4798
+reach 40: all lamps 26.5325  lamps in view 18.2724  shortfall (pi^2/6 x in view - all) 3.5243  growth ratio 1.6696  x 6 = 10.0177
+reach 80: all lamps 30.8486  lamps in view 20.9270  shortfall (pi^2/6 x in view - all) 3.5750  growth ratio 1.6259  x 6 = 9.7552
+reach 160: all lamps 35.1842  lamps in view 23.5605  shortfall (pi^2/6 x in view - all) 3.5713  growth ratio 1.6463  x 6 = 9.8779
+reach 320: all lamps 39.5295  lamps in view 26.2088  shortfall (pi^2/6 x in view - all) 3.5821  growth ratio 1.6408  x 6 = 9.8450
+reach 640: all lamps 43.8798  lamps in view 28.8503  shortfall (pi^2/6 x in view - all) 3.5771  growth ratio 1.6468  x 6 = 9.8811
+reach 1280: all lamps 48.2325  lamps in view 31.4987  shortfall (pi^2/6 x in view - all) 3.5808  growth ratio 1.6435  x 6 = 9.8611
+reach 2560: all lamps 52.5865  lamps in view 34.1455  shortfall (pi^2/6 x in view - all) 3.5807  growth ratio 1.6450  x 6 = 9.8700
+reach 5120: all lamps 56.9410  lamps in view 36.7931  shortfall (pi^2/6 x in view - all) 3.5812  growth ratio 1.6447  x 6 = 9.8684
+middle of a square in a 20 by 20 grid: all lamps 22.1033  lamps in view 19.7087
+middle of a square in a 40 by 40 grid: all lamps 26.4553  lamps in view 23.1083  8 x growth ratio = 10.2409
+middle of a square in a 80 by 80 grid: all lamps 30.8096  lamps in view 26.7118  8 x growth ratio = 9.6671
+middle of a square in a 160 by 160 grid: all lamps 35.1646  lamps in view 30.2240  8 x growth ratio = 9.9196
+middle of a square in a 320 by 320 grid: all lamps 39.5197  lamps in view 33.7654  8 x growth ratio = 9.8380
+middle of a square in a 640 by 640 grid: all lamps 43.8749  lamps in view 37.2856  8 x growth ratio = 9.8976
+middle of a square in a 1280 by 1280 grid: all lamps 48.2301  lamps in view 40.8209  8 x growth ratio = 9.8553
+middle of a square in a 2560 by 2560 grid: all lamps 52.5852  lamps in view 44.3499  8 x growth ratio = 9.8730
+== Later question: which tree spot in a 21 by 21 grid gets the most light?
+brightest with all lamps 18.05 at (10, 10)   brightest with lamps in view 13.18 at (9, 11)   center 18.05 and 13.05
+== Later question: could gravity equal to pi squared show up in the lamps?
+endless row of lamps one step apart  spot a fraction 0.5000 of the way between two lamps: light 9.8696  pi^2 / sin^2(pi x fraction) = 9.8696
+endless row of lamps one step apart  spot a fraction 0.3333 of the way between two lamps: light 13.1595  pi^2 / sin^2(pi x fraction) = 13.1595
+endless row of lamps one step apart  spot a fraction 0.2500 of the way between two lamps: light 19.7392  pi^2 / sin^2(pi x fraction) = 19.7392
+endless row of lamps one step apart  spot a fraction 0.1000 of the way between two lamps: light 103.3558  pi^2 / sin^2(pi x fraction) = 103.3558
+  halfway spot with lamps within 10 steps each way: 9.66977
+  halfway spot with lamps within 100 steps each way: 9.849605
+  halfway spot with lamps within 1000 steps each way: 9.867604
+in view growth ÷ all lamps growth (12/pi) ÷ (2 pi) = 0.6079271018540267   6/pi^2 = 0.6079271018540267
+pendulum taking 1 second per swing turns half a circle per second: (pi per second)^2 x 1 length = 9.869604401089358   length in meters of today 0.9936213855661317
+== Later question: how do the lamps match sand patterns on a vibrating drum skin?
+pattern 2 across 4 up equals the 1 across 2 up pattern tiled 2 by 2 up to sign flips: largest difference in size 0.0
+lamps at distance squared 5: [(1, 2), (2, 1)]   distance squared 50: [(1, 7), (5, 5), (7, 1)]   distance squared 65: [(1, 8), (4, 7), (7, 4), (8, 1)]
+string plucked at its middle: odd overtones 1/k^2 add to 1.233699   pi^2/8 = 1.233701   so 8/pi^2 x the sum = 0.999999

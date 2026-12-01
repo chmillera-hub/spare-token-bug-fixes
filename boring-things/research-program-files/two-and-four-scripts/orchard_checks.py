@@ -207,3 +207,81 @@ for Nn in [20, 40, 60, 100, 200, 400, 800, 1000, 1600, 2000]:
     M = spot_counts(Nn, cop); T = Nn * Nn - 1
     best = int(M.max()); mid = middle_count(Nn)
     print('even', Nn, ' best tree spot share', round(best / T, 5), ' middle share', round(mid / (Nn * Nn), 5), ' gap share', round(mid / (Nn * Nn) - best / T, 5))
+
+print('== Later question: where does pi squared hide in the lamp light?')
+Lmax = 5120
+xs = np.arange(Lmax + 1, dtype=float)
+XX, YY = np.meshgrid(xs, xs, indexing='ij')
+rr = np.maximum(XX, YY).astype(int)
+ww = np.where((XX == 0) | (YY == 0), 2.0, 4.0)
+ww[0, 0] = 0
+with np.errstate(divide='ignore', invalid='ignore'):
+    vv = np.where(rr > 0, ww / (XX * XX + YY * YY), 0.0)
+ringsum = np.bincount(rr.ravel(), weights=vv.ravel(), minlength=Lmax + 1)
+la_cum = np.cumsum(ringsum)
+mob = np.ones(Lmax + 1, dtype=int)
+isp2 = np.ones(Lmax + 1, bool); isp2[:2] = False
+for q in range(2, Lmax + 1):
+    if isp2[q]:
+        isp2[2 * q::q] = False
+        mob[q::q] *= -1
+        mob[q * q::q * q] = 0
+def lv_cum(Rr):
+    return sum(mob[d] * la_cum[Rr // d] / (d * d) for d in range(1, Rr + 1) if mob[d])
+prev = None
+for Rr in [10 * 2 ** k for k in range(10)]:
+    a_, b_ = la_cum[Rr], lv_cum(Rr)
+    line = 'reach %d: all lamps %.4f  lamps in view %.4f  shortfall (pi^2/6 x in view - all) %.4f' % (Rr, a_, b_, pi ** 2 / 6 * b_ - a_)
+    if prev:
+        ratio = (a_ - prev[0]) / (b_ - prev[1])
+        line += '  growth ratio %.4f  x 6 = %.4f' % (ratio, 6 * ratio)
+    print(line)
+    prev = (a_, b_)
+def mid_lights(Nn):
+    u = 2 * np.arange(Nn) + 1 - Nn
+    U, V = np.meshgrid(u, u)
+    g = np.gcd(np.abs(U), np.abs(V))
+    r2 = (U ** 2 + V ** 2) / 4.0
+    return np.sum(1 / r2), np.sum(1 / r2[g == 1])
+prev = None
+for Nn in [20, 40, 80, 160, 320, 640, 1280, 2560]:
+    a_, b_ = mid_lights(Nn)
+    line = 'middle of a square in a %d by %d grid: all lamps %.4f  lamps in view %.4f' % (Nn, Nn, a_, b_)
+    if prev:
+        line += '  8 x growth ratio = %.4f' % (8 * (a_ - prev[0]) / (b_ - prev[1]))
+    print(line)
+    prev = (a_, b_)
+
+print('== Later question: which tree spot in a 21 by 21 grid gets the most light?')
+Nn = 21
+cc = np.arange(Nn)
+best_all = None; best_view = None
+for a0 in range(Nn):
+    for b0 in range(Nn):
+        U = cc[:, None] - a0; V = cc[None, :] - b0
+        r2 = (U ** 2 + V ** 2).astype(float)
+        m = r2 > 0
+        lit_all = np.sum(1 / r2[m]); lit_view = np.sum(1 / r2[m & (np.gcd(np.abs(U), np.abs(V)) == 1)])
+        if best_all is None or lit_all > best_all[0]: best_all = (lit_all, a0, b0)
+        if best_view is None or lit_view > best_view[0]: best_view = (lit_view, a0, b0)
+        if (a0, b0) == (10, 10): center = (lit_all, lit_view)
+print('brightest with all lamps %.2f at %s   brightest with lamps in view %.2f at %s   center %.2f and %.2f' % (best_all[0], best_all[1:], best_view[0], best_view[1:], center[0], center[1]))
+
+print('== Later question: could gravity equal to pi squared show up in the lamps?')
+for f in [0.5, 1 / 3, 0.25, 0.1]:
+    s_ = sum(1 / (n + f) ** 2 for n in range(-200000, 200000))
+    print('endless row of lamps one step apart  spot a fraction %.4f of the way between two lamps: light %.4f  pi^2 / sin^2(pi x fraction) = %.4f' % (f, s_, pi ** 2 / math.sin(pi * f) ** 2))
+for Nn in [10, 100, 1000]:
+    print('  halfway spot with lamps within', Nn, 'steps each way:', round(sum(1 / (n + 0.5) ** 2 for n in range(-Nn, Nn)), 6))
+print('in view growth ÷ all lamps growth (12/pi) ÷ (2 pi) =', (12 / pi) / (2 * pi), '  6/pi^2 =', 6 / pi ** 2)
+print('pendulum taking 1 second per swing turns half a circle per second: (pi per second)^2 x 1 length =', pi ** 2, '  length in meters of today', 9.80665 / pi ** 2)
+
+print('== Later question: how do the lamps match sand patterns on a vibrating drum skin?')
+xg = np.linspace(0, 1, 401)
+Xg, Yg = np.meshgrid(xg, xg, indexing='ij')
+big = np.sin(2 * pi * Xg) * np.sin(4 * pi * Yg)
+small = np.sin(pi * ((2 * Xg) % 1)) * np.sin(2 * pi * ((2 * Yg) % 1))
+print('pattern 2 across 4 up equals the 1 across 2 up pattern tiled 2 by 2 up to sign flips: largest difference in size', round(float(np.max(np.abs(np.abs(big) - np.abs(small)))), 9))
+print('lamps at distance squared 5:', [(m, n) for m in range(1, 8) for n in range(1, 8) if m * m + n * n == 5], '  distance squared 50:', [(m, n) for m in range(1, 8) for n in range(1, 8) if m * m + n * n == 50], '  distance squared 65:', [(m, n) for m in range(1, 9) for n in range(1, 9) if m * m + n * n == 65])
+odd = sum(1 / k ** 2 for k in range(1, 400001, 2))
+print('string plucked at its middle: odd overtones 1/k^2 add to', round(odd, 6), '  pi^2/8 =', round(pi ** 2 / 8, 6), '  so 8/pi^2 x the sum =', round(8 / pi ** 2 * odd, 6))

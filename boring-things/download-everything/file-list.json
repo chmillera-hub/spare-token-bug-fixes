@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
  "file_count": 1750,
- "total_bytes": 106606861,
+ "total_bytes": 106633617,
  "files": [
   {
    "path": ".gitignore",
@@ -2017,7 +2017,7 @@
   {
    "path": "1-research-click-here-first/prime-richness/README.md",
    "title": "Prime richness",
-   "bytes": 16659,
+   "bytes": 16775,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/README.md",
@@ -2026,7 +2026,7 @@
   {
    "path": "1-research-click-here-first/prime-richness/all-questions.txt",
    "title": "all-questions.txt",
-   "bytes": 314463,
+   "bytes": 317287,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/all-questions.txt",
@@ -2134,7 +2134,7 @@
   {
    "path": "1-research-click-here-first/prime-richness/heegner-questions.md",
    "title": "Questions about number systems where every number splits into primes one way",
-   "bytes": 16105,
+   "bytes": 18852,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/heegner-questions.md",
@@ -4366,7 +4366,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/README.md",
    "title": "Two and four",
-   "bytes": 5209,
+   "bytes": 6209,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/README.md",
@@ -4384,7 +4384,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/orchard-findings.md",
    "title": "Questions about seeing trees and lamps in a grid",
-   "bytes": 20094,
+   "bytes": 26142,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-findings.md",
@@ -4411,7 +4411,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/pi-squared-sixths.md",
    "title": "Questions about pi squared divided by 6",
-   "bytes": 20208,
+   "bytes": 21599,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/pi-squared-sixths.md",
@@ -13834,7 +13834,7 @@
   {
    "path": "boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks.py",
    "title": "heegner_checks.py",
-   "bytes": 9716,
+   "bytes": 11086,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks.py",
@@ -13843,7 +13843,7 @@
   {
    "path": "boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks_output.txt",
    "title": "heegner_checks_output.txt",
-   "bytes": 5880,
+   "bytes": 7523,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks_output.txt",
@@ -14617,7 +14617,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/orchard_checks.py",
    "title": "orchard_checks.py",
-   "bytes": 10072,
+   "bytes": 14444,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks.py",
@@ -14626,7 +14626,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt",
    "title": "orchard_checks_output.txt",
-   "bytes": 17672,
+   "bytes": 21604,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt",
@@ -14671,7 +14671,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/sixths_checks.py",
    "title": "sixths_checks.py",
-   "bytes": 9068,
+   "bytes": 9715,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks.py",
@@ -14680,7 +14680,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt",
    "title": "sixths_checks_output.txt",
-   "bytes": 6983,
+   "bytes": 7649,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt",

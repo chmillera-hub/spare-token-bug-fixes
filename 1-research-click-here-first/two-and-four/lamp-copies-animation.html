@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hidden lamps and pi squared</title>
+<style>
+:root { --text-primary:#1f1f1d; --text-secondary:#5f5e5a; --line:#d3d1c7; --chip:#f1efe8; --bg:#ffffff; }
+@media (prefers-color-scheme: dark) { :root { --text-primary:#f1efe8; --text-secondary:#b4b2a9; --line:#444441; --chip:#2c2c2a; --bg:#1b1b19; } }
+body { margin:0; background:var(--bg); color:var(--text-primary); font-family:system-ui, sans-serif; }
+main { max-width:560px; margin:0 auto; padding:12px; }
+h1 { font-size:20px; font-weight:500; margin:6px 0 10px; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+button { font-size:17px; padding:12px 22px; border-radius:10px; border:1px solid var(--line); background:var(--chip); color:var(--text-primary); }
+.t { font:400 14px system-ui, sans-serif; fill:var(--text-primary); }
+.ts { font:400 12px system-ui, sans-serif; fill:var(--text-secondary); }
+.th { font:500 14px system-ui, sans-serif; fill:var(--text-primary); }
+.c-teal { fill:#1D9E75; stroke:#0F6E56; }
+.c-gray { fill:#B4B2A9; stroke:#888780; }
+.c-coral { fill:#D85A30; stroke:#993C1D; }
+.c-amber { fill:#EF9F27; stroke:#BA7517; }
+p.note { font-size:14px; color:var(--text-secondary); line-height:1.5; }
+</style>
+</head>
+<body>
+<main>
+<h1>Hidden lamps and pi squared</h1>
+<h2 class="sr-only">Step by step animation showing how hidden lamps behind each lamp in view add 1 + 1/4 + 1/9 + … of its light which gives pi squared over 6</h2>
+<style>
+.cap{font-size:15px;line-height:1.6;color:var(--text-primary);min-height:96px;margin:0 0 8px}
+.nav{display:flex;gap:10px;align-items:center;margin-top:10px}
+.dots{margin-left:auto;font-size:14px;color:var(--text-secondary)}
+</style>
+<p class="cap" id="cap"></p>
+<svg id="pic" width="100%" viewBox="0 0 380 400" role="img"><title>Lamps around a viewer</title><desc>A grid of lamps with lines of sight and bars of light</desc></svg>
+<div class="nav"><button id="back">Back</button><button id="next">Next</button><span class="dots" id="dots"></span></div>
+<p class="note">One AI model (Claude) made this page for the author of this repository. No other person has reviewed it yet. The numbers in the last step come from the program orchard_checks.py in boring-things/research-program-files/two-and-four-scripts and the page orchard-findings.md in this folder explains them.</p>
+<script>
+const svg=document.getElementById('pic'),cap=document.getElementById('cap'),dots=document.getElementById('dots');
+const R=4,S=26,CX=190,CY=132;
+function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a}
+let A=0,V=0;for(let i=-R;i<=R;i++)for(let j=-R;j<=R;j++){if(!i&&!j)continue;const l=1/(i*i+j*j);A+=l;if(gcd(i,j)===1)V+=l}
+const Z=Math.PI*Math.PI/6;
+const caps=[
+'You stand on a tree spot and every other spot holds a lamp. A lamp k steps away sends you 1 ÷ k² light so a lamp 1 step away gives 1 unit and a lamp 2 steps away gives 1/4.',
+'Look straight right. The first lamp is in view and the lamps 2 and 3 and 4 steps out hide behind it. Each hidden lamp is a copy of the front lamp pushed 2 or 3 or 4 times farther so it adds 1/4 and 1/9 and 1/16 of the front lamp.',
+'Every line works the same way. On this slanted line the front lamp gives 1/5 and its copy 2 times farther gives 1/4 of that. The copies 3 and 4 times farther sit past the edge of the grid (dashed).',
+'Add every line. Each lamp in view drags along 1 + 1/4 + 1/9 + … = 1.645 of its own light so all lamps should be 1.645 × the lamps in view. Copies past the edge go missing so the total falls short by a fixed amount.',
+'Doubling the reach adds a new ring of lamps and the fixed shortfall cancels out. The new all-lamp light ÷ the new in-view light lands near 1.645 and 6 × 1.645 = pi² = 9.8696. Each dot is one doubling.'];
+function lamp(x,y,cls,r){return `<circle class="${cls}" cx="${x}" cy="${y}" r="${r}" stroke-width="0.5"/>`}
+function grid(dir){let h='';const on=new Set();
+ if(dir){for(let k=1;k<=R;k++){const i=dir[0]*k,j=dir[1]*k;if(Math.abs(i)<=R&&Math.abs(j)<=R)on.add(i+','+j)}
+  const fx=CX+dir[0]*S*R*1.3,fy=CY-dir[1]*S*R*1.3;h+=`<line x1="${CX}" y1="${CY}" x2="${fx}" y2="${fy}" stroke="#BA7517" stroke-width="1.5" stroke-dasharray="4 4"/>`}
+ for(let i=-R;i<=R;i++)for(let j=-R;j<=R;j++){if(!i&&!j)continue;const x=CX+i*S,y=CY-j*S;const vis=gcd(i,j)===1;
+  if(dir){if(on.has(i+','+j))h+=lamp(x,y,vis?'c-teal':'c-gray',vis?9:6);else h+=lamp(x,y,'c-gray',2.5)}
+  else h+=lamp(x,y,vis?'c-teal':'c-gray',vis?6:3)}
+ h+=lamp(CX,CY,'c-coral',9);return h}
+function bars(cut,label){let h='',x=30,y=286;const W=150;const parts=[1,1/4,1/9,1/16,1/25,1/36];let tot=0;
+ parts.forEach((p,k)=>{const w=W*p;const inside=k<cut;
+  h+=`<rect x="${x}" y="${y}" width="${Math.max(w-1,1)}" height="28" rx="2" class="${k===0?'c-teal':'c-amber'}" ${inside?'':'fill-opacity="0.15" stroke-dasharray="3 3"'} stroke-width="0.5"/>`;
+  if(inside)tot+=p;x+=w});
+ const end=30+W*Z;h+=`<line x1="${end}" y1="${y-8}" x2="${end}" y2="${y+36}" stroke="#888780" stroke-width="1" stroke-dasharray="3 3"/>`;
+ h+=`<text class="ts" x="30" y="${y-12}">${label}</text>`;
+ h+=`<text class="t" x="30" y="${y+56}">inside the grid: ${tot.toFixed(3)} × front lamp</text>`;
+ h+=`<text class="t" x="30" y="${y+78}">forever: 1.645 × front lamp (dashed mark)</text>`;return h}
+function chart(n){const est=[9.4798,10.0177,9.7552,9.8779,9.8450,9.8811,9.8611,9.8700,9.8684];const lo=9.35,hi=10.1,top=40,bot=330,l=50,r=350;
+ const Y=v=>bot-(v-lo)/(hi-lo)*(bot-top),X=k=>l+k*(r-l)/8;let h='';
+ h+=`<line x1="${l}" y1="${Y(Z*6)}" x2="${r}" y2="${Y(Z*6)}" stroke="#BA7517" stroke-width="1" stroke-dasharray="5 4"/>`;
+ h+=`<text class="ts" x="${r}" y="${Y(Z*6)-8}" text-anchor="end">pi² = 9.8696</text>`;
+ h+=`<line x1="${l}" y1="${bot}" x2="${r}" y2="${bot}" stroke="#888780" stroke-width="0.5"/>`;
+ let path='';for(let k=0;k<n;k++){path+=(k?'L':'M')+X(k)+' '+Y(est[k])}
+ if(n>1)h+=`<path d="${path}" fill="none" stroke="#1D9E75" stroke-width="1.5"/>`;
+ for(let k=0;k<n;k++){h+=lamp(X(k),Y(est[k]),'c-teal',5);}
+ if(n){const k=n-1;h+=`<text class="th" x="${l}" y="${bot+30}">reach ${10*2**k} to ${10*2**(k+1)}: ${est[k].toFixed(4)}</text>`}
+ h+=`<text class="ts" x="${l}" y="${bot+52}">first dot 21 by 21 · last dot 10241 by 10241</text>`;return h}
+let step=0,timer=null;
+function draw(){clearInterval(timer);cap.textContent=caps[step];dots.textContent=(step+1)+' of '+caps.length;
+ let h='';
+ if(step===0){h=grid(null);h+=`<text class="t" x="30" y="300">orange dot: you</text><text class="t" x="30" y="324">green: lamps in view · gray: hidden</text>`}
+ if(step===1){h=grid([1,0])+bars(4,'light on this line measured in front lamps')}
+ if(step===2){h=grid([1,2])+bars(2,'same pattern: 1 then 1/4 then 1/9 …')}
+ if(step===3){h=grid(null);
+  h+=`<text class="t" x="30" y="282">within 4 steps: lamps in view ${V.toFixed(2)}</text>`;
+  h+=`<text class="t" x="30" y="306">all lamps ${A.toFixed(2)}</text>`;
+  h+=`<text class="t" x="30" y="330">1.645 × ${V.toFixed(2)} = ${(Z*V).toFixed(2)}</text>`;
+  h+=`<text class="th" x="30" y="356">short by ${(Z*V-A).toFixed(2)} from copies past the edge</text>`;
+  h+=`<text class="ts" x="30" y="380">big grids stay short by about 3.58</text>`}
+ if(step===4){let n=0;svg.innerHTML=chart(0);timer=setInterval(()=>{n++;svg.innerHTML=chart(n);if(n>=9)clearInterval(timer)},700);return}
+ svg.innerHTML=h}
+document.getElementById('next').onclick=()=>{step=(step+1)%caps.length;draw()};
+document.getElementById('back').onclick=()=>{step=(step+caps.length-1)%caps.length;draw()};
+draw();
+</script>
+</main>
+</body>
+</html>

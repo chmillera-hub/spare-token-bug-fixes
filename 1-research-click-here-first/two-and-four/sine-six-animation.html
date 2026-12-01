@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 1 × 2 × 3 in the sine wave</title>
+<style>
+:root { --text-primary:#1f1f1d; --text-secondary:#5f5e5a; --line:#d3d1c7; --chip:#f1efe8; --bg:#ffffff; }
+@media (prefers-color-scheme: dark) { :root { --text-primary:#f1efe8; --text-secondary:#b4b2a9; --line:#444441; --chip:#2c2c2a; --bg:#1b1b19; } }
+body { margin:0; background:var(--bg); color:var(--text-primary); font-family:system-ui, sans-serif; }
+main { max-width:560px; margin:0 auto; padding:12px; }
+h1 { font-size:20px; font-weight:500; margin:6px 0 10px; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+button { font-size:17px; padding:12px 22px; border-radius:10px; border:1px solid var(--line); background:var(--chip); color:var(--text-primary); }
+.t { font:400 14px system-ui, sans-serif; fill:var(--text-primary); }
+.ts { font:400 12px system-ui, sans-serif; fill:var(--text-secondary); }
+.th { font:500 14px system-ui, sans-serif; fill:var(--text-primary); }
+.c-teal { fill:#1D9E75; stroke:#0F6E56; }
+.c-gray { fill:#B4B2A9; stroke:#888780; }
+.c-coral { fill:#D85A30; stroke:#993C1D; }
+.c-amber { fill:#EF9F27; stroke:#BA7517; }
+p.note { font-size:14px; color:var(--text-secondary); line-height:1.5; }
+</style>
+</head>
+<body>
+<main>
+<h1>The 1 × 2 × 3 in the sine wave</h1>
+<h2 class="sr-only">Four step animation showing that the sine wave falls below a straight line by x cubed over 1 × 2 × 3 and how that 6 gives pi squared over 6</h2>
+<style>
+.cap{font-size:15px;line-height:1.6;color:var(--text-primary);min-height:120px;margin:0 0 8px}
+.nav{display:flex;gap:10px;align-items:center;margin-top:10px}
+.dots{margin-left:auto;font-size:14px;color:var(--text-secondary)}
+</style>
+<p class="cap" id="cap"></p>
+<svg id="pic" width="100%" viewBox="0 0 380 300" role="img"><title>Sine wave steps</title><desc>A point on a circle traces a sine wave and the shapes behind 1 × 2 × 3</desc></svg>
+<div class="nav"><button id="back">Back</button><button id="next">Next</button><span class="dots" id="dots"></span></div>
+<p class="note">One AI model (Claude) made this page for the author of this repository. No other person has reviewed it yet. The page pi-squared-sixths.md in this folder explains the steps and the program sixths_checks.py in boring-things/research-program-files/two-and-four-scripts checks the numbers.</p>
+<script>
+const svg=document.getElementById('pic'),cap=document.getElementById('cap'),dots=document.getElementById('dots');
+const caps=[
+'A point travels around a circle at a steady speed and its height draws the sine wave. At first the height grows like the straight dashed line x. The circle keeps pulling the point back so the wave sags below the line by a gap that starts out as x³ ÷ 6.',
+'The pull back toward the center equals the height so the pull grows like x (a line: x ÷ 1). The speed lost adds up the pull which is a triangle: half a square (x² ÷ 2). The height lost adds up the speed lost which is a corner pyramid: the triangle times the height divided by 3 (x³ ÷ 2 ÷ 3). Each new layer divides by the next whole number so the gap is x³ ÷ (1 × 2 × 3) = x³ ÷ 6.',
+'The sine wave touches zero at pi and 2 pi and 3 pi and every other multiple of pi. A curve pinned to those points can be written as one long product: (1 − x²/pi²) × (1 − x²/4pi²) × (1 − x²/9pi²) × … Multiplying out the x² piece gives −(1 + 1/4 + 1/9 + …) ÷ pi².',
+'The sag from the circle says that same x² piece equals −1 ÷ 6. Both descriptions belong to one wave so they must match: (1 + 1/4 + 1/9 + …) ÷ pi² = 1 ÷ 6. So 1 + 1/4 + 1/9 + … = pi² ÷ 6 = 1.6449 and the 6 under pi² is the 1 × 2 × 3 from the sag.'];
+let step=0,raf=null,t0=0;
+function T(x,y,s,c,a){return `<text class="${c||'t'}" x="${x}" y="${y}" ${a?'text-anchor="'+a+'"':''}>${s}</text>`}
+function stepCircle(now){const x=((now-t0)/1000*0.55)%Math.PI;const cx=70,cy=150,r=50,gx=140,k=50,sx=68;
+ let h=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#888780" stroke-width="1"/>`;
+ h+=`<line x1="${gx}" y1="${cy}" x2="${gx+Math.PI*sx}" y2="${cy}" stroke="#888780" stroke-width="0.5"/>`;
+ h+=`<line x1="${gx}" y1="${cy}" x2="${gx+2.5*sx}" y2="${cy-2.5*k}" stroke="#888780" stroke-width="1.5" stroke-dasharray="5 4"/>`;
+ let d='';for(let u=0;u<=x;u+=0.02){d+=(u?'L':'M')+(gx+u*sx).toFixed(1)+' '+(cy-Math.sin(u)*k).toFixed(1)}
+ h+=`<path d="${d}" fill="none" stroke="#1D9E75" stroke-width="2.5"/>`;
+ const px=cx+r*Math.cos(x),py=cy-r*Math.sin(x),qx=gx+x*sx,qy=cy-Math.sin(x)*k,ly=cy-x*k;
+ h+=`<line x1="${px}" y1="${py}" x2="${qx}" y2="${qy}" stroke="#888780" stroke-width="0.5" stroke-dasharray="2 3"/>`;
+ if(ly>20)h+=`<line x1="${qx}" y1="${qy}" x2="${qx}" y2="${ly}" stroke="#BA7517" stroke-width="3"/>`;
+ h+=`<circle class="c-coral" cx="${px}" cy="${py}" r="6"/><circle class="c-coral" cx="${qx}" cy="${qy}" r="5"/>`;
+ h+=T(gx+2.5*sx-4,cy-2.5*k+14,'line x','ts','end');
+ h+=T(20,226,'x = '+x.toFixed(2)+'   height = '+Math.sin(x).toFixed(3));
+ h+=T(20,250,'gap below the line = '+(x-Math.sin(x)).toFixed(3),'t');
+ h+=T(20,274,'x³ ÷ 6 = '+(x*x*x/6).toFixed(3)+' (close while x is small)','ts');
+ svg.innerHTML=h;raf=requestAnimationFrame(stepCircle)}
+function stepShapes(){let h='';
+ h+=`<line x1="25" y1="140" x2="105" y2="140" stroke="#1D9E75" stroke-width="4"/>`;
+ h+=`<rect x="145" y="60" width="80" height="80" fill="none" stroke="#888780" stroke-width="1"/><polygon class="c-teal" points="145,140 225,140 225,60" stroke-width="0.5"/>`;
+ const O=[265,140],A=[325,140],B=[265,80],C=[290,120];
+ h+=`<rect x="265" y="80" width="60" height="60" fill="none" stroke="#888780" stroke-width="1"/><polyline points="265,80 290,60 350,60 350,120 325,140" fill="none" stroke="#888780" stroke-width="1"/><line x1="325" y1="80" x2="350" y2="60" stroke="#888780" stroke-width="1"/>`;
+ h+=`<polygon class="c-teal" points="${A} ${B} ${C}" stroke-width="0.5"/><polygon class="c-teal" points="${O} ${A} ${B}" fill-opacity="0.5" stroke-width="0.5"/>`;
+ h+=T(65,172,'line','th','middle')+T(65,192,'x ÷ 1','t','middle');
+ h+=T(185,172,'triangle','th','middle')+T(185,192,'x² ÷ 2','t','middle');
+ h+=T(308,172,'pyramid','th','middle')+T(308,192,'x³ ÷ 6','t','middle');
+ h+=T(190,232,'÷ 1 then ÷ 2 then ÷ 3','th','middle');
+ h+=T(190,256,'1 × 2 × 3 = 6','t','middle');
+ h+=T(190,280,'at x = 1: gap 0.158 against 1/6 = 0.167','ts','middle');
+ svg.innerHTML=h}
+function stepZeros(){const gx=20,cy=110,sx=340/(3*Math.PI),k=60;let h='';
+ h+=`<line x1="${gx}" y1="${cy}" x2="${gx+340}" y2="${cy}" stroke="#888780" stroke-width="0.5"/>`;
+ let d='';for(let u=0;u<=3*Math.PI;u+=0.03){d+=(u?'L':'M')+(gx+u*sx).toFixed(1)+' '+(cy-Math.sin(u)*k).toFixed(1)}
+ h+=`<path d="${d}" fill="none" stroke="#1D9E75" stroke-width="2.5"/>`;
+ ['pi','2 pi','3 pi'].forEach((s,i)=>{const x=gx+(i+1)*Math.PI*sx;h+=`<circle class="c-coral" cx="${x}" cy="${cy}" r="6"/>`+T(x,cy+28,s,'ts','middle')});
+ h+=T(190,210,'pinned to zero at every multiple of pi','th','middle');
+ h+=T(190,236,'(1 − x²/pi²)(1 − x²/4pi²)(1 − x²/9pi²) …','t','middle');
+ h+=T(190,262,'x² piece: −(1 + 1/4 + 1/9 + …) ÷ pi²','ts','middle');
+ svg.innerHTML=h}
+function stepSum(now){const n=Math.min(60,1+Math.floor((now-t0)/250));let s=0;for(let i=1;i<=n;i++)s+=1/(i*i);
+ const Z=Math.PI*Math.PI/6,W=300,x0=40,sc=W/1.8;let h='';
+ h+=`<rect x="${x0}" y="80" width="${(s*sc).toFixed(1)}" height="40" rx="2" class="c-teal" stroke-width="0.5"/>`;
+ h+=`<line x1="${x0+Z*sc}" y1="66" x2="${x0+Z*sc}" y2="134" stroke="#BA7517" stroke-width="2" stroke-dasharray="5 4"/>`;
+ h+=T(x0+Z*sc,58,'pi² ÷ 6 = 1.6449','ts','middle');
+ h+=T(x0,160,'terms added: '+n,'t')+T(x0,184,'1 + 1/4 + 1/9 + … = '+s.toFixed(4),'th');
+ h+=T(x0,214,'sag from the circle: x³ ÷ (1 × 2 × 3)','t')+T(x0,238,'zeros of the wave: 1 + 1/4 + 1/9 + …','t')+T(x0,266,'matching them puts the 6 under pi²','ts');
+ svg.innerHTML=h;if(n<60)raf=requestAnimationFrame(stepSum)}
+function draw(){cancelAnimationFrame(raf);cap.textContent=caps[step];dots.textContent=(step+1)+' of 4';t0=performance.now();
+ if(step===0)raf=requestAnimationFrame(stepCircle);if(step===1)stepShapes();if(step===2)stepZeros();if(step===3)raf=requestAnimationFrame(stepSum)}
+document.getElementById('next').onclick=()=>{step=(step+1)%4;draw()};
+document.getElementById('back').onclick=()=>{step=(step+3)%4;draw()};
+draw();
+</script>
+</main>
+</body>
+</html>

@@ -190,3 +190,19 @@ print('e^pi =', ep, '  10 x sqrt5 =', 10 * math.sqrt(5), '  ratio', ep / (10 * m
 closer = sorted((abs(m * math.sqrt(n) - ep), m, n) for m in range(1, 21) for n in range(2, 101) if math.isqrt(n) ** 2 != n and abs(m * math.sqrt(n) - ep) < ep - 10 * math.sqrt(5))
 print(len(closer), 'expressions m x sqrt(n) with m up to 20 and n up to 100 land closer to e^pi; closest', [(m, n, round(m * math.sqrt(n), 4)) for _, m, n in closer[:4]])
 print('e^pi - pi =', ep - math.pi)
+
+print('== Later question: how does the square root of -163 as the square root of (163 x i squared) relate to spirals?')
+mpmath.mp.dps = 30
+for dd in [19, 43, 67, 163]:
+    print('d =', dd, '  the point sits at angle 180 degrees and distance e^(-pi sqrt d) =', mpmath.nstr(mpmath.exp(-mpmath.pi * mpmath.sqrt(dd)), 4), 'from the center')
+print('e^(2 pi i x 1/2) =', mpmath.nstr(mpmath.exp(2j * mpmath.pi * 0.5), 6))
+tz = 14.134725141734693
+for nn in range(1, 6):
+    spin = tz * math.log(nn)
+    print('zeta arrow', nn, 'at the first zero: length 1/sqrt(n) =', round(1 / math.sqrt(nn), 4), '  spins', round(math.degrees(spin), 1), 'degrees clockwise  lands at', round((-math.degrees(spin)) % 360, 1), 'degrees')
+
+print('== Later question: is the arrow length 0.577 the constant 0.5772?')
+print('1/sqrt3 =', 1 / math.sqrt(3), '  the constant =', mpmath.nstr(mpmath.euler, 15), '  gap', 1 / math.sqrt(3) - float(mpmath.euler), '  71/123 =', 71 / 123)
+for nn in [10, 100, 1000, 10 ** 6]:
+    print('1 + 1/2 + ... + 1/n minus ln n at n =', nn, ':', mpmath.nstr(mpmath.harmonic(nn) - mpmath.log(nn), 10))
+print('lamp constant pi x (2 x constant + 2 ln 2 + 3 ln pi - 4 ln Gamma(1/4)) =', mpmath.nstr(mpmath.pi * (2 * mpmath.euler + 2 * mpmath.log(2) + 3 * mpmath.log(mpmath.pi) - 4 * mpmath.log(mpmath.gamma(0.25))), 10), '  Gamma(1/4) =', mpmath.nstr(mpmath.gamma(0.25), 6))
