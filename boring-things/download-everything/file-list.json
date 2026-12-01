@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
  "file_count": 1752,
- "total_bytes": 106649841,
+ "total_bytes": 106658139,
  "files": [
   {
    "path": ".gitignore",
@@ -2413,7 +2413,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 48799,
+   "bytes": 49232,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2935,7 +2935,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 39984,
+   "bytes": 40406,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4366,7 +4366,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/README.md",
    "title": "Two and four",
-   "bytes": 6209,
+   "bytes": 6826,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/README.md",
@@ -4420,7 +4420,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/pi-squared-sixths.md",
    "title": "Questions about pi squared divided by 6",
-   "bytes": 21599,
+   "bytes": 24507,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/pi-squared-sixths.md",
@@ -14689,7 +14689,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/sixths_checks.py",
    "title": "sixths_checks.py",
-   "bytes": 9715,
+   "bytes": 11420,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks.py",
@@ -14698,7 +14698,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt",
    "title": "sixths_checks_output.txt",
-   "bytes": 7649,
+   "bytes": 9862,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt",

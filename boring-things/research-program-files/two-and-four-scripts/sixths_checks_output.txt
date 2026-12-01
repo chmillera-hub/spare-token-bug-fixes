@@ -104,3 +104,25 @@ x = 1.0   sine 0.84147   gap below the line x 0.15853   x^3/6 0.16667   x^3/6 - 
 x = 1.5   sine 0.99749   gap below the line x 0.50251   x^3/6 0.5625   x^3/6 - x^5/120 0.49922
 line x/1 then triangle x^2/2 (half a square) then corner pyramid x^3/6 (base triangle x^2/2 times height x divided by 3)
 volume of the corner pyramid with three edges of length 1 by sampling: 0.1667   1/6 = 0.1667
+== Later question: where does pi/6 inside pi x pi/6 come from?
+pi/6 = 0.5235987755982988 radians = 30.0 degrees  sine 0.5   angle whose sine is 1/2 0.5235987755982989
+  terms 1  middle number of Pascal triangle 2   weighted sum 0.5   3 x weighted sum 1.5   plain sum 1.0
+  terms 2  middle number of Pascal triangle 6   weighted sum 0.541667   3 x weighted sum 1.625   plain sum 1.25
+  terms 3  middle number of Pascal triangle 20   weighted sum 0.547222   3 x weighted sum 1.641667   plain sum 1.361111
+  terms 4  middle number of Pascal triangle 70   weighted sum 0.548115   3 x weighted sum 1.644345   plain sum 1.423611
+  terms 5  middle number of Pascal triangle 252   weighted sum 0.548274   3 x weighted sum 1.644821   plain sum 1.463611
+  terms 6  middle number of Pascal triangle 924   weighted sum 0.548304   3 x weighted sum 1.644912   plain sum 1.491389
+  terms 7  middle number of Pascal triangle 3432   weighted sum 0.54831   3 x weighted sum 1.644929   plain sum 1.511797
+  terms 8  middle number of Pascal triangle 12870   weighted sum 0.548311   3 x weighted sum 1.644933   plain sum 1.527422
+2 x (pi/6)^2 = 0.5483113556160754   pi^2/18 = 0.5483113556160755   6 x (pi/6)^2 = 1.6449340668482262
+ball that just fits in a cube fills 0.5235987755982988 = pi/6
+lamp row: spot a sixth of the way between two lamps gets pi^2 / sin^2(pi/6) = 39.47841760435744 = 4 pi^2 = 39.47841760435743
+== Later question: is there a spectrum from pi^2/6 to pi^2?
+lamp spot looking one way 1.644934  pi^2/6 1.644934   both ways 3.289867  pi^2/3 3.289868   halfway spot both ways 9.869603  pi^2 9.869604
+grid spot at a fraction with bottom number 1 : all lamps / lamps in view = pi^2 / 6.0
+grid spot at a fraction with bottom number 2 : all lamps / lamps in view = pi^2 / 8.0
+grid spot at a fraction with bottom number 3 : all lamps / lamps in view = pi^2 / 8.4375
+grid spot at a fraction with bottom number 4 : all lamps / lamps in view = pi^2 / 8.8889
+grid spot at a fraction with bottom number 6 : all lamps / lamps in view = pi^2 / 9.36
+grid spot at a fraction with bottom number 12 : all lamps / lamps in view = pi^2 / 9.6181
+grid spot at a fraction with bottom number 30 : all lamps / lamps in view = pi^2 / 9.7866

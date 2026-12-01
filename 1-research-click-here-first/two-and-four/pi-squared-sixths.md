@@ -1,6 +1,6 @@
 # Questions about pi squared divided by 6
 
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program sixths_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The physics of very cold atoms and the 1978 result about the sum over cubes are stated from memory. The last three parts (pi squared over 8 times 4/3 and the gear picture and the factorials of the sine wave) answer later questions from the same day. The parts on the zeta function at −3 and at 3 and on the cycle of i and on pulling zeros apart answer still later questions and the wedge value 2.0008005 is a new measurement that the chatbot did not search for. The part on the pull of the circle answers a later question. The page about gravity and pi in the folder mobius-strip-picture-of-physics shows pi squared divided by 6 as the pull of an endless row of equal beads. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program sixths_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The physics of very cold atoms and the 1978 result about the sum over cubes are stated from memory. The last three parts (pi squared over 8 times 4/3 and the gear picture and the factorials of the sine wave) answer later questions from the same day. The parts on the zeta function at −3 and at 3 and on the cycle of i and on pulling zeros apart answer still later questions and the wedge value 2.0008005 is a new measurement that the chatbot did not search for. The parts on the pull of the circle and on pi/6 and on a spectrum from pi²/6 to pi² answer later questions. The page about gravity and pi in the folder mobius-strip-picture-of-physics shows pi squared divided by 6 as the pull of an endless row of equal beads. No other person has reviewed the page yet.
 
 ## How does pi squared divided by 6 connect to the primes and to a square cut into six pieces?
 
@@ -105,3 +105,23 @@ A point traveling around a circle at a steady speed draws the sine wave with its
 - The height lost adds up the speed lost which makes a corner pyramid equal to the base triangle times the height divided by 3 (x³ ÷ 2 ÷ 3 = x³ ÷ 6). Random sampling put the corner pyramid with three edges of length 1 at 0.1667 of the cube which is 1/6.
 
 So the sine wave sags below the line x by about x³ ÷ (1 × 2 × 3). At x = 0.5 the gap is 0.02057 against 0.02083 and at x = 1 the gap is 0.15853 against 0.16667 and the next piece x⁵ ÷ 120 = x⁵ ÷ (1 × 2 × 3 × 4 × 5) brings the estimate to 0.15833. The sine wave also touches zero at every multiple of pi which lets the wave be written as (1 − x²/pi²) × (1 − x²/4pi²) × … and matching the x² piece of that product with the sag forces 1 + 1/4 + 1/9 + … = pi²/6. [sine-six-animation.html](sine-six-animation.html) in this folder steps through the picture.
+
+## What is the source of the pi/6 inside pi × pi/6?
+
+In the sine wave the two pi's travel together because the wave touches zero every pi steps and the formula for pi²/6 uses the squared distance to each zero while the 6 arrives separately as 1 × 2 × 3. The number pi/6 on its own still has meanings that touch pi²/6:
+
+- pi/6 is the 30 degree angle whose sine is exactly 1/2. The middle numbers of Pascal's triangle (2 and 6 and 20 and 70 and 252) build the square of that angle: 1/(1 × 2) + 1/(4 × 6) + 1/(9 × 20) + 1/(16 × 70) + … = 0.548311 = 2 × (pi/6)². Three times that sum is 1.644934 = pi²/6 so 1 + 1/4 + 1/9 + … = 6 × (pi/6)². The Pascal version closes in much faster because the middle numbers of Pascal's triangle roughly quadruple at each step: after 4 terms the plain sum reaches 1.4236 while 3 × the Pascal sum already reaches 1.6443.
+- A ball that just fits in a cube fills pi/6 = 52.36% of the cube so pi²/6 = pi × (the share of a cube filled by its ball). The chatbot knows no reason for pi²/6 to grow from that ball and treats the split as a lookalike. The page [ball-findings.md](ball-findings.md) explains the source of the 6 in pi/6 for the ball (6 = 2 × 3 from the three dimensions).
+- In an endless row of lamps one step apart a spot one sixth of the way between two lamps receives pi² ÷ (the sine of pi/6)² = pi² ÷ (1/2)² = 4 × pi² = 39.48 units of light which is four times the light at the halfway spot.
+
+## Is there a spectrum from pi²/6 to pi²?
+
+An endless row of lamps one step apart walks from pi²/6 to pi² in three stops which turns the second pi in pi × (pi/6) into pi/3 and then into pi:
+
+- Standing on a lamp spot (that lamp removed) and counting only the lamps on one side gives 1 + 1/4 + 1/9 + … = pi²/6 = 1.645.
+- Counting both sides doubles the light to pi²/3 = 3.290 because the other side is a mirror copy.
+- Sliding to the spot halfway between two lamps puts every lamp at a half-odd distance (1/2 and 3/2 and 5/2 and so on) so each side gives 4 × (1 + 1/9 + 1/25 + …) = 4 × pi²/8 = pi²/2 and both sides give exactly pi² = 9.8696.
+
+At a fraction f of the way between two lamps the light is pi² ÷ (the sine of pi × f)² which falls to its lowest value of exactly pi² at the halfway spot because the sine reaches its top value of 1 at a half turn. So pi² is the floor of the whole row.
+
+The grid of trees runs a spectrum the other way. The light from all lamps divided by the light from lamps in view is pi²/6 at a tree spot and pi²/8 at the middle of a square and pi²/8.44 at thirds and pi²/8.89 at quarters and pi²/9.36 at sixths and pi²/9.62 at twelfths and pi²/9.79 at thirtieths. The bottom number climbs toward pi² as fewer lines of trees pass through the spot and at a spot off every line the ratio reaches pi²/pi² = 1 because every lamp is in view.

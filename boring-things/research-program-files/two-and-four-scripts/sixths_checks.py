@@ -164,3 +164,25 @@ for xv in [0.25, 0.5, 1.0, 1.5]:
     print('x =', xv, '  sine', round(math.sin(xv), 5), '  gap below the line x', round(xv - math.sin(xv), 5), '  x^3/6', round(xv ** 3 / 6, 5), '  x^3/6 - x^5/120', round(xv ** 3 / 6 - xv ** 5 / 120, 5))
 print('line x/1 then triangle x^2/2 (half a square) then corner pyramid x^3/6 (base triangle x^2/2 times height x divided by 3)')
 print('volume of the corner pyramid with three edges of length 1 by sampling:', round(float(np.mean(np.random.default_rng(1).random((2000000, 3)).sum(axis=1) <= 1)), 4), '  1/6 =', round(1 / 6, 4))
+
+print('== Later question: where does pi/6 inside pi x pi/6 come from?')
+print('pi/6 =', pi / 6, 'radians =', round(math.degrees(pi / 6), 6), 'degrees  sine', round(math.sin(pi / 6), 12), '  angle whose sine is 1/2', math.asin(0.5))
+ws = 0
+for n in range(1, 9):
+    ws += 1 / (n * n * math.comb(2 * n, n))
+    print('  terms', n, ' middle number of Pascal triangle', math.comb(2 * n, n), '  weighted sum', round(ws, 6), '  3 x weighted sum', round(3 * ws, 6), '  plain sum', round(sum(1 / k ** 2 for k in range(1, n + 1)), 6))
+print('2 x (pi/6)^2 =', 2 * (pi / 6) ** 2, '  pi^2/18 =', pi ** 2 / 18, '  6 x (pi/6)^2 =', 6 * (pi / 6) ** 2)
+print('ball that just fits in a cube fills', 4 / 3 * pi * 0.5 ** 3, '= pi/6')
+print('lamp row: spot a sixth of the way between two lamps gets pi^2 / sin^2(pi/6) =', pi ** 2 / math.sin(pi / 6) ** 2, '= 4 pi^2 =', 4 * pi ** 2)
+
+print('== Later question: is there a spectrum from pi^2/6 to pi^2?')
+one = sum(1 / n ** 2 for n in range(1, 2000001))
+print('lamp spot looking one way', round(one, 6), ' pi^2/6', round(pi ** 2 / 6, 6), '  both ways', round(2 * one, 6), ' pi^2/3', round(pi ** 2 / 3, 6), '  halfway spot both ways', round(sum(1 / (n + 0.5) ** 2 for n in range(-2000000, 2000000)), 6), ' pi^2', round(pi ** 2, 6))
+for d in [1, 2, 3, 4, 6, 12, 30]:
+    ps = [p for p in range(2, d + 1) if d % p == 0 and all(p % q for q in range(2, int(p ** 0.5) + 1))]
+    prod = 1.0
+    for p in ps:
+        prod *= 1 - 1 / p ** 2
+    sm = sum(1 / j ** 2 for j in range(1, d) if math.gcd(j, d) == 1) if d > 1 else 1.0
+    shr = 6 / pi ** 2 * sm / prod
+    print('grid spot at a fraction with bottom number', d, ': all lamps / lamps in view = pi^2 /', round(pi ** 2 * shr, 4))

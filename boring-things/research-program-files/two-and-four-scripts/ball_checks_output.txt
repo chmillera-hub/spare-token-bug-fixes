@@ -1,0 +1,30 @@
+== Share of its box that a ball fills in each dimension (ball touching every wall)
+dimension 1  share 1.0   from the volume formula 1.0   pi/(2 x d) step -
+dimension 2  share 0.785398   from the volume formula 0.7853982   pi/(2 x d) step 0.785398
+dimension 3  share 0.523599   from the volume formula 0.5235988   pi/(2 x d) step 0.523599
+dimension 4  share 0.308425   from the volume formula 0.3084251   pi/(2 x d) step 0.392699
+dimension 5  share 0.164493   from the volume formula 0.1644934   pi/(2 x d) step 0.314159
+dimension 6  share 0.080746   from the volume formula 0.08074551   pi/(2 x d) step 0.261799
+dimension 7  share 0.036912   from the volume formula 0.03691223   pi/(2 x d) step 0.224399
+dimension 8  share 0.015854   from the volume formula 0.01585434   pi/(2 x d) step 0.19635
+pi/4 = 0.7853981633974483   pi/6 = 0.5235987755982988   pi^2/32 = 0.30842513753404244   pi^2/60 = 0.16449340668482262   pi^3/384 = 0.08074551218828077   pi^2/60 x 10 = 1.6449340668482264
+== Equal pieces
+straight grid of circles 0.7853981633974483   honeycomb circles pi/(2 sqrt3) 0.9068996821171089
+straight grid of balls 0.5235987755982988   best stacking of balls pi/(3 sqrt2) 0.7404804896930609
+== First pieces after the big ball (exact)
+corner ball radius 0.1339745962155614   8 corner balls add 0.08058347039309464   total 0.6041822459913935
+corner cube side 0.21132486540518708   8 corner cubes add 0.0754991027012474   total 0.5990978782995462
+== Staircase 1 + 1/2 + ... + 1/n against the smooth area ln n
+n = 10   staircase minus smooth 0.6263832
+n = 100   staircase minus smooth 0.5822073
+n = 1000   staircase minus smooth 0.5777156
+n = 1000000   staircase minus smooth 0.5772162
+first slivers [0.3069, 0.0945, 0.0457, 0.0269, 0.0177]   all slivers up to one million 0.5772152   constant 0.5772156649
+lamps within a circle of reach 100 : light minus 2 pi ln R = 2.5851
+lamps within a circle of reach 1000 : light minus 2 pi ln R = 2.5849
+lamps within a circle of reach 3000 : light minus 2 pi ln R = 2.585
+== Filling the gaps with the biggest sphere or the biggest cube that fits each time (cube built from 160 x 160 x 160 small blocks)
+spheres  pieces and percent filled: [(1, np.float64(52.35)), (9, np.float64(60.32)), (25, np.float64(65.82)), (50, np.float64(70.26)), (100, np.float64(74.11)), (200, np.float64(77.56)), (400, np.float64(80.47)), (800, np.float64(82.9))]
+   empty space kept after each doubling from 50 pieces on: [np.float64(0.871), np.float64(0.867), np.float64(0.87), np.float64(0.876)]
+cubes  pieces and percent filled: [(1, np.float64(52.35)), (9, np.float64(59.37)), (25, np.float64(65.48)), (50, np.float64(72.93)), (100, np.float64(77.43)), (200, np.float64(82.3)), (400, np.float64(85.94)), (800, np.float64(88.47))]
+   empty space kept after each doubling from 50 pieces on: [np.float64(0.834), np.float64(0.784), np.float64(0.794), np.float64(0.82)]
