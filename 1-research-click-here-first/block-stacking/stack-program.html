@@ -11,6 +11,13 @@
   main { max-width:720px; margin:0 auto; padding:12px 12px 40px; }
   h1 { font-size:1.25rem; margin:4px 0 2px; }
   .sub { color:var(--dim); font-size:.92rem; margin:0 0 10px; }
+  #result { padding:11px 12px; font-weight:700; font-size:1rem; text-align:center; transition:background .25s; }
+  #result.idle { background:#262a33; color:#c9c5bc; }
+  #result.testing { background:#2b4a7a; color:#fff; animation:pulse .5s ease-in-out infinite alternate; }
+  #result.hold { background:#2f6b3f; color:#fff; }
+  #result.tip { background:#8e2f2b; color:#fff; }
+  @keyframes pulse { from { opacity:.65; } to { opacity:1; } }
+  .plabel { font-size:.85rem; color:var(--dim); margin:10px 0 -4px; }
   .presets { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
   .presets button { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:7px 12px; font-size:.9rem; }
   .presets button.on { border-color:var(--accent); color:var(--accent); }
@@ -56,11 +63,15 @@
   <h1>Stacking blocks past the table edge</h1>
   <p class="sub">Each block is 2 units long and weighs 1. The rule sets how far each block sticks out past the block under it so the top block sticks out 1 unit and the next block sticks out the next number in the list. The program checks every level to see whether the blocks above that level balance on the edge of the block below.</p>
 
+  <div class="plabel">Glued counterweight examples</div>
+  <div class="presets" id="cwPresets"></div>
+  <div class="plabel">Other examples</div>
   <div class="presets" id="presets"></div>
 
   <div id="wrap">
     <div class="head"><div id="set"></div><div class="key">safe balance point<span class="sw" style="background:#5fc27a"></span><br>exactly on the edge<span class="sw" style="background:#f2b544"></span><br>past the edge<span class="sw" style="background:#e5534b"></span></div></div>
     <canvas id="cv"></canvas>
+    <div id="result" class="idle"></div>
   </div>
 
   <div class="actions"><button class="big go" id="play">▶ Play</button><button class="big" id="pause">Pause</button><button class="big" id="reset">Reset</button></div>
@@ -74,6 +85,9 @@
     <div class="stepper"><div class="lbl">Weight<br><span id="wVal"></span></div><button id="wMinus">−</button><button id="wPlus">+</button></div>
     <div class="stepper"><div class="lbl">Position<br><span id="posVal"></span></div><button id="pLeft">◀</button><button id="pRight">▶</button></div>
     <div class="stepper" id="sideBox"><div class="lbl">Length of the resting block<br><span id="sideVal"></span></div><button id="sMinus">−</button><button id="sPlus">+</button></div>
+    <div class="ctl" id="glueBox"><div class="lbl">How the resting block holds on</div>
+      <div class="chips" id="glueChips"><button data-v="1">Glued to the top block</button><button data-v="0">Loose</button></div></div>
+    <div class="stepper"><div class="lbl">Load hanging from the tip<br><span id="loadVal"></span></div><button id="lMinus">−</button><button id="lPlus">+</button></div>
     <div class="stepper"><div class="lbl">How long the fall takes<br><span id="fallVal"></span></div><button id="fMinus">−</button><button id="fPlus">+</button></div>
     <div class="ctl"><div class="lbl">When the stack tips</div>
       <div class="chips" id="waitChips"><button data-v="1">Only after I press Play</button><button data-v="0">Right away</button></div></div>
@@ -83,14 +97,14 @@
   <div id="tips"></div>
   <div id="explain"></div>
 
-  <p class="note">A level balances when the combined balance point of everything above that level sits over the block below and not past the outer edge of that block. The small marks show those balance points with one mark per level. When a level fails the blocks above that level tip over the edge so the drawing shows them falling. The weight always rests on the top block. The plus and minus buttons for the weight step by 1 up to 10 and then by 5 up to 100 and then by 10 up to 1000 and then by 100 up to 10000 and holding a button down keeps stepping faster. The arrow buttons move the weight 0.1 units at a time. A resting block counts as one weight whose balance point sits at the middle of the block and the resting block slides off the top block when that middle passes either end of the top block. The middle line of the top block sits right over the edge of the second block. When the stack tips only after you press Play the stack stays still while you set things up.</p>
+  <p class="note">A level balances when the combined balance point of everything above that level sits over the block below and not past the outer edge of that block. The small marks show those balance points with one mark per level. When a level fails the blocks above that level tip over the edge so the drawing shows them falling. The weight always rests on the top block. The plus and minus buttons for the weight step by 1 up to 10 and then by 5 up to 100 and then by 10 up to 1000 and then by 100 up to 10000 and holding a button down keeps stepping faster. The arrow buttons move the weight 0.1 units at a time. A resting block counts as one weight whose balance point sits at the middle of the block. A loose resting block slides off the top block when that middle passes either end of the top block while a glued resting block stays attached wherever the block still touches the top block so a long glued block can hang out behind the stack as a counterweight. The load hangs from the tip of the top block and moves the balance point of every level toward the open air. The middle line of the top block sits right over the edge of the second block. When the stack tips only after you press Play the stack stays still while you set things up.</p>
 </main>
 
 <script>
 (() => {
 const $ = id => document.getElementById(id);
 const cv = $('cv'), ctx = cv.getContext('2d');
-const G = { rule: 'h', pow: 1.5, n: 20, w: 0, x: 0, place: 'free', side: 1, c: 0, wait: true, tested: false, fallSecs: 5, preset: 0 };
+const G = { rule: 'h', pow: 1.5, n: 8, w: 10, x: 0, place: 'block', side: 5, c: -2, glue: true, load: 0, wait: true, tested: false, fallSecs: 5, preset: 0 };
 const frontLabel = () => { const c = G.c; return Math.abs(c) < 0.05 ? 'right over the middle line of the top block' : Math.abs(c - 1) < 0.05 ? 'right over the tip of the top block' : Math.abs(c + 1) < 0.05 ? 'right over the back end of the top block' : `${nice(Math.abs(c))} units ${c > 0 ? 'in front of' : 'behind'} the middle line of the top block`; };
 const clampFront = () => { const lim = 1 + G.side / 2 - 0.1; G.c = Math.round(Math.max(-lim, Math.min(lim, G.c)) * 100) / 100; };
 const wOf = v => v <= 0 ? 0 : Math.pow(10, -2 + 6 * v / 100);
@@ -118,7 +132,23 @@ const PRESETS = [
   { name: 'Block on the 1 over n stack', set: { rule: 'h', n: 20, w: 0, place: 'block', c: -0.5, side: 1 },
     text: '<b>The same block on the 1 over n stack.</b> Every level of this stack already balances exactly on an edge so any weight at all tips part of the stack. The middle of this block sits right over the edge of the third block so the top two levels stay balanced while every level below the third block gets pushed past its edge by any weight at all.' },
   { name: 'Block 5 units long', set: { rule: 'sq', n: 20, w: 1, place: 'block', c: 0, side: 5 },
-    text: '<b>A block 5 units long weighing 1.</b> The block starts with its middle right over the middle line of the top block which sits right over the edge of the second block. Use the arrow buttons to slide the block 0.1 units at a time and press Play to test each spot. The resting block itself slides off once its middle passes the tip or the back end of the top block. Before that happens the stack can still tip when the middle of the block sits far enough forward.' },
+    text: '<b>A block 5 units long weighing 1.</b> The block starts with its middle right over the middle line of the top block which sits right over the edge of the second block. Use the arrow buttons to slide the block 0.1 units at a time and press Play to test each spot. The block starts glued to the top block so the block stays attached wherever the block still touches the top block. Sliding the block forward tips the top block with any weight while sliding the block backward turns the block into a counterweight until a heavy enough block pulls the top block backward off the back end of the second block. Switch the block to loose to see a loose block slide off once its middle passes either end of the top block.' },
+  { name: 'Counterweight on the 1 over n stack', cw: true, set: { rule: 'h', n: 8, w: 10, place: 'block', glue: true, side: 5, c: -2, load: 0 },
+    text: '<b>A glued counterweight on the classic stack.</b> Eight blocks follow the 1 over n rule and a block 5 units long weighing 10 is glued to the top block with its middle 2 units behind the middle of the top block. Every level of this stack balances exactly on an edge with no weight on top so the glued block has to sit in a narrow window. Tap an arrow and press Play after each tap. The stack holds while the middle of the glued block sits from 2.2 to 1.8 units behind the middle of the top block. One more tap backward pulls the top block backward off the back end of the second block because the heavy glued block hangs too far behind. One more tap forward carries the middle of the glued block past the table edge so all 8 blocks tip off the table together. Taller stacks leave a smaller window: 5 blocks give 10 safe spots and 10 blocks give 3 and 12 blocks give just 1 and 15 or more blocks give none.' },
+  { name: 'Light weight on a long lever', cw: true, set: { rule: 'sq', n: 20, w: 1, place: 'block', glue: true, side: 20, c: -10.9, load: 8 },
+    text: '<b>A light weight on a long lever.</b> A block 20 units long glued to the top block of a 1 over n squared stack works like a lever arm. A counterweight of just 1 block weight glued with its middle 10.9 units behind the middle of the top block lets the tip carry a load of 8. The panel shows the load can range from about 2.3 to about 8.6 because a smaller load lets the long lever pull the top block backward and a bigger load tips the top 3 blocks forward.' },
+  { name: 'Lever for a huge load', cw: true, set: { rule: 'sq', n: 20, w: 85, place: 'block', glue: true, side: 20, c: -6.7, load: 200 },
+    text: '<b>A lever for a huge load.</b> The same 20 unit lever weighing 85 with its middle 6.7 units behind the middle of the top block lets the tip carry a load of 200 block weights which is ten times the weight of the whole stack of 20 blocks. The load must stay between about 133 and about 335 because the heavy counterweight needs a heavy load to keep the top block from tipping backward.' },
+  { name: 'Too much counterweight', cw: true, set: { rule: 'sq', n: 20, w: 30, place: 'block', glue: true, side: 5, c: -3, load: 0 },
+    text: '<b>Too much counterweight.</b> A block 5 units long weighing 30 glued 3 units behind the middle of the top block pulls the top block backward off the back end of the second block even though the rest of the stack is fine. A counterweight can fail in the backward direction too. Add a load of 10 at the tip and press Play to bring the stack back into balance because the panel shows the tip needs at least about 9.3 block weights to cancel the pull.' },
+  { name: 'Knife edge balance', cw: true, set: { rule: 'pow', pow: 0.5, n: 4, w: 1, place: 'block', glue: true, side: 6.5, c: -4, load: 0 },
+    text: '<b>Knife edge balance.</b> Four blocks follow 1 over the square root of n and lean out 2.78 units which is farther than the classic rule allows. A block 6.5 units long weighing 1 glued with its middle 4 units behind the middle of the top block holds all four blocks but only just: the counterweight may weigh between 0.969 and 1.000 so the gold mark shows a level sitting exactly on an edge. One tap of the arrow in either direction or one tap of the weight button breaks the balance.' },
+  { name: 'Counterweight for a tip load', cw: true, set: { rule: 'sq', n: 20, w: 9, place: 'block', glue: true, side: 6, c: -3.9, load: 10 },
+    text: '<b>A glued counterweight lets the tip carry a load.</b> Without help the tip of the top block can carry no load at all because the top block already hangs exactly half off. Here a block 6 units long and weighing 9 is glued to the top block with its middle 3.9 units behind the middle of the top block so the glued block hangs out behind the stack like the back end of a seesaw. With that counterweight the tip can carry a load between about 5 and about 23 block weights. Too small a load lets the counterweight pull the top block backward off the back end of the second block and too big a load tips the top 6 blocks forward. Press Play to see the stack hold a load of 10 and then try other loads.' },
+  { name: 'Counterweight saves a stretched stack', cw: true, set: { rule: 'pow', pow: 0.5, n: 3, w: 1, place: 'block', glue: true, side: 4, c: -2.9, load: 0 },
+    text: '<b>A counterweight holds a stack that leans out farther than the 1 over n rule allows.</b> The steps follow 1 over the square root of n so 3 blocks lean out 2.284 units while 3 blocks under the 1 over n rule reach just 1.833 units. With no help all three blocks fall off the table. A block 4 units long glued to the top block with its middle 2.9 units behind the middle of the top block holds the stack when the glued block weighs between about 0.71 and about 2.22. A lighter block lets all three blocks fall forward and a heavier block pulls the top block backward off the back end of the second block. A search of glued blocks up to 20 units long found that 4 blocks under this rule can only just balance and 5 or more cannot be saved by weight on the top block because the counterweight pulls the top block backward before the lower levels get enough help.' },
+  { name: '1 over n stack with a load', cw: true, set: { rule: 'h', n: 20, w: 1, place: 'block', glue: true, side: 10, c: -5.3, load: 0.5 },
+    text: '<b>The classic stack carries a load with a careful counterweight.</b> Every level of the 1 over n stack balances exactly on an edge so the tip can carry no load on its own. A block 10 units long and weighing 1 glued with its middle 5.3 units behind the middle of the top block reaches back past the table edge. With that counterweight the tip can carry a load between about 0.43 and about 0.75 block weights and with a load of 0.5 the counterweight itself must weigh between about 0.67 and about 1.06. The window is narrow because too much counterweight tips the top block backward while too little lets all 20 blocks fall off the table.' },
   { name: 'Halving', set: { rule: 'half', n: 20, w: 0, x: 0 },
     text: '<b>Halving.</b> Each block sticks out half as far as the block above it so the steps are 1 then 1/2 then 1/4. The overhang stops growing near 2 units and the stack settles into a straight column even faster than the squares rule. The first two steps 1 and 1/2 match the 1 over n rule so the top two levels still sit exactly on edges.' }
 ];
@@ -138,30 +168,54 @@ function analyze() {
   const xw = G.place === 'free' ? R[1] - 1 + G.x : R[1] - 1 + G.c;   // middle of the weight
   // a resting block slides off the top block when its own middle sits past either end of the top block
   const c = G.c;
-  const plank = G.place === 'block' && G.w > 0 ? (c > 1 + 1e-9 ? 'front' : c < -1 - 1e-9 ? 'back' : null) : null;
+  // a glued block stays put while a loose block slides off once its own middle passes either end of the top block
+  const plank = G.place === 'block' && G.w > 0 && !G.glue ? (c > 1 + 1e-9 ? 'front' : c < -1 - 1e-9 ? 'back' : null) : null;
   const Wt = plank ? 0 : G.w;
+  const L = G.load, xl = R[1];             // load hanging from the tip of the top block
   const lv = [];
-  let S = 0, lo = 0, hi = Infinity, rescue = true, hiK = 0, loK = 0;
+  let S = 0, lo = 0, hi = Infinity, rescue = true, hiK = 0, loK = 0, loadMax = Infinity, loadK = 0, hiBack = false, loadMin = 0, loadMinK = 0;
   for (let k = 1; k <= n; k++) {
     S += R[k] - 1;
     const r = R[k + 1];
-    const slack = k * r - S;                 // room left at this level with no extra weight
-    const com = (S + Wt * xw) / (k + Wt);  // balance point with the weight
+    const slack = k * r - S + L * (r - xl);  // room left at this level with the load but without the extra weight
+    const com = (S + Wt * xw + L * xl) / (k + Wt + L);  // balance point with the weight and the load
     const margin = r - com;
     const tipW = xw > r + 1e-12 ? Math.max(0, slack / (xw - r)) : slack < -1e-12 ? 0 : Infinity;
-    lv.push({ k, r, com, margin, slack, tipW });
-    if (xw > r + 1e-12) { const v = slack / (xw - r); if (v < hi) { hi = v; hiK = k; } }
+    const slackW = k * r - S + Wt * (r - xw);  // room left with the weight but without the load
+    if (xl > r + 1e-12) { const v = slackW / (xl - r); if (v < loadMax) { loadMax = v; loadK = k; } }
+    // tipping backward off the back end of the block below (the table has no back end)
+    const b = r - 2, back = k < n ? com - b : Infinity;
+    if (k < n) {
+      const needW = S - k * b + L * (xl - b);        // weight at xw behind b may be at most needW / (b - xw)
+      if (xw < b - 1e-12) { const v = needW / (b - xw); if (v < hi) { hi = v; hiK = k; hiBack = true; } }
+      const needL = k * b - S + Wt * (b - xw);       // the load must be at least needL / (xl - b)
+      const v2 = needL / (xl - b); if (v2 > loadMin) { loadMin = v2; loadMinK = k; }
+    }
+    lv.push({ k, r, com, margin, slack, tipW, back });
+    if (xw > r + 1e-12) { const v = slack / (xw - r); if (v < hi) { hi = v; hiK = k; hiBack = false; } }
     else if (xw < r - 1e-12) { const v = -slack / (r - xw); if (v > lo) { lo = v; loK = k; } }
     else if (slack < -1e-12) rescue = false;
   }
   // when several levels fail the weakest one goes first: smallest tipping weight and the deepest level on ties
   let fail = 0, best = Infinity;
-  for (const L of lv) if (L.margin < -1e-9 && (L.tipW < best - 1e-12 || (Math.abs(L.tipW - best) <= 1e-12 && L.k > fail))) { best = L.tipW; fail = L.k; }
+  for (const Q of lv) if (Q.margin < -1e-9 && Q.tipW < Infinity && (Q.tipW < best - 1e-12 || (Math.abs(Q.tipW - best) <= 1e-12 && Q.k > fail))) { best = Q.tipW; fail = Q.k; }
+  if (!fail) { let worst = -1e-9; for (const Q of lv) if (Q.margin < worst - 1e-12 || (Q.margin < -1e-9 && Math.abs(Q.margin - worst) <= 1e-12 && Q.k > fail)) { worst = Q.margin; fail = Q.k; } }
+  // a load past its limit breaks the level that limits the load and a weight below its minimum breaks the level that needs it
+  if (L > 0 && L > loadMax + 1e-12 && lv[loadK - 1].margin < -1e-9) fail = loadK;
+  else if (Wt < lo - 1e-12 && loK && lv[loK - 1].margin < -1e-9) fail = loK;
+  let failBack = false;
+  if (!fail) {
+    let worst = -1e-9;
+    for (const Q of lv) if (Q.back < worst - 1e-12 || (Q.back < -1e-9 && Math.abs(Q.back - worst) <= 1e-12 && Q.k > fail)) { worst = Q.back; fail = Q.k; }
+    if (fail) failBack = true;
+  }
   if (lo > hi + 1e-12) rescue = false;
-  return { d, R, xw, lv, fail, lo, hi, rescue, hiK, loK, plank };
+  return { d, R, xw, xl, lv, fail, failBack, lo, hi, hiBack, rescue, hiK, loK, plank, loadMax, loadK, loadMin, loadMinK };
 }
 
-let W = 600, H = 630, dpr = 1, anim = 0, animStart = 0, raf = 0, A = null, lastSx = 50;
+let W = 600, H = 630, dpr = 1, anim = 0, animStart = 0, raf = 0, A = null, lastSx = 50, playAt = -1e9;
+const TEST_MS = 900;
+const testing = () => G.wait && G.tested && performance.now() < playAt + TEST_MS;
 const hidden = () => G.wait && !G.tested;
 let pausedAt = null;
 const nowT = () => pausedAt ?? performance.now();
@@ -173,13 +227,14 @@ function resize() {
 function draw() {
   const { R, xw, lv } = A, n = G.n;
   const fail = hidden() ? 0 : A.fail;
+  const fdir = A.failBack ? -1 : 1;     // a backward fall turns the other way around the back end of the block below
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.fillStyle = '#0d0f13'; ctx.fillRect(0, 0, W, H);
   let xmin = -2.6, xmax = Math.max(R[1], xw + 0.3) + 0.6;
   if (G.place === 'block' && G.w > 0) { xmin = Math.min(xmin, R[1] - 1 + G.c - G.side / 2 - 0.3); xmax = Math.max(xmax, R[1] - 1 + G.c + G.side / 2 + 0.5); }
   for (let k = 1; k <= n; k++) xmin = Math.min(xmin, R[k] - 2 - 0.3);
   const top = 46, bottom = 40;
-  const sx = (W - 20) / (xmax - xmin); lastSx = sx;
+  const sx = (W - 20 - (G.load > 0 ? 80 : 0)) / (xmax - xmin); lastSx = sx;
   const wPx = G.w > 0 ? (G.place === 'free' ? 10 + 8 * Math.sqrt(Math.min(G.w, 20)) : 22) : 0;
   const th = Math.max(0.6, Math.min(sx * 0.55, (H - top - bottom - wPx - 8) / (n + 0.6)));
   const X = x => 10 + (x - xmin) * sx;
@@ -187,7 +242,7 @@ function draw() {
   // keep the camera still during a fall and wide enough to hold the fallen blocks
   const MAXA = 1.25;
   let fpx = 0, fpy = 0;
-  if (fail) { fpx = X(R[fail + 1]); fpy = Y(n - fail); }
+  if (fail) { fpx = X(R[fail + 1] - (A.failBack ? 2 : 0)); fpy = Y(n - fail); }
   {
     let mnx = 0, mxx = W, mny = top - 40, mxy = H;
     const add = (x, y) => { if (x < mnx) mnx = x; if (x > mxx) mxx = x; if (y < mny) mny = y; if (y > mxy) mxy = y; };
@@ -196,10 +251,11 @@ function draw() {
     const pts = [];
     for (let k = 1; k <= (fail || 0); k++) { const x0 = X(R[k] - 2), x1 = X(R[k]), y1 = Y(n - k + 1), y0 = Y(n - k); pts.push([x0, y0], [x1, y0], [x0, y1], [x1, y1]); }
     if ((fail || plankFall) && G.w > 0) { const cx = X(xw), yb = Y(n); pts.push([cx - bw / 2, yb], [cx + bw / 2, yb], [cx - bw / 2, yb - wPx - 18], [cx + bw / 2, yb - wPx - 18]); }
+    if (fail && G.load > 0) { const lx = X(R[1]), ly = Y(n - 1); pts.push([lx, ly], [lx + 90, ly + 50]); }
     const ppx = A.plank === 'back' ? X(R[1] - 2) : X(R[1]), ppy = Y(n), psg = A.plank === 'back' ? -1 : 1;
     for (const a of [0.3, 0.6, 0.9, MAXA]) {
       if (plankFall) { const c = Math.cos(psg * a), sn = Math.sin(psg * a); for (const [x, y] of pts) add(ppx + (x - ppx) * c - (y - ppy) * sn, ppy + (x - ppx) * sn + (y - ppy) * c); continue; }
-      const c = Math.cos(a), sn = Math.sin(a);
+      const c = Math.cos(fdir * a), sn = Math.sin(fdir * a);
       for (const [x, y] of pts) add(fpx + (x - fpx) * c - (y - fpy) * sn, fpy + (x - fpx) * sn + (y - fpy) * c);
     }
     const k = Math.min(1, (W - 8) / (mxx - mnx), (H - 8) / (mxy - mny));
@@ -221,8 +277,8 @@ function draw() {
   // tipping part
   let ang = 0, px = 0, py = 0;
   if (fail) {
-    const t = Math.min(1, (nowT() - animStart) / (G.fallSecs * 1000));
-    ang = MAXA * t * t; px = fpx; py = fpy;
+    const t = Math.max(0, Math.min(1, (nowT() - animStart) / (G.fallSecs * 1000)));
+    ang = fdir * MAXA * t * t; px = fpx; py = fpy;
   }
   const showMarks = th >= 5 && !hidden();
   for (let k = n; k >= 1; k--) {
@@ -239,9 +295,11 @@ function draw() {
   }
   // balance marks on top of each supporting surface
   if (showMarks) {
+    const shown = testing() ? Math.floor((performance.now() - playAt) / TEST_MS * (n + 1)) : n + 1;
     for (const L of lv) {
+      if (n - L.k >= shown) continue;   // during the test the marks appear from the table upward
       const tilt = fail && L.k < fail;
-      const col = L.margin < -1e-9 ? '#e5534b' : L.margin < 1e-9 ? '#f2b544' : '#5fc27a';
+      const col = (L.margin < -1e-9 || L.back < -1e-9) ? '#e5534b' : (L.margin < 1e-9 || L.back < 1e-9) ? '#f2b544' : '#5fc27a';
       const yy = Y(n - L.k);
       ctx.save();
       if (tilt) { ctx.translate(px, py); ctx.rotate(ang); ctx.translate(-px, -py); }
@@ -262,7 +320,7 @@ function draw() {
   if (G.w > 0) {
     ctx.save();
     if (!hidden() && A.plank) {
-      const t = Math.min(1, (nowT() - animStart) / (G.fallSecs * 1000)), a = MAXA * t * t * (A.plank === 'back' ? -1 : 1);
+      const t = Math.max(0, Math.min(1, (nowT() - animStart) / (G.fallSecs * 1000))), a = MAXA * t * t * (A.plank === 'back' ? -1 : 1);
       const qx = A.plank === 'back' ? X(R[1] - 2) : X(R[1]), qy = Y(n);
       ctx.translate(qx, qy); ctx.rotate(a); ctx.translate(-qx, -qy);
     } else if (fail) { ctx.translate(px, py); ctx.rotate(ang); ctx.translate(-px, -py); }
@@ -271,19 +329,52 @@ function draw() {
     ctx.fillStyle = '#4b6fa8'; ctx.fillRect(cx - bw / 2, yb - bh, bw, bh);
     ctx.strokeStyle = '#9db8e6'; ctx.lineWidth = 1; ctx.strokeRect(cx - bw / 2 + 0.5, yb - bh + 0.5, bw - 1, bh - 1);
     ctx.fillStyle = '#e8e6e1'; ctx.font = '600 12px system-ui'; ctx.textAlign = 'center';
-    ctx.fillText(nice(G.w), cx, yb - bh - 4);
+    ctx.fillText(nice(G.w) + (G.place === 'block' && G.glue ? ' glued' : ''), cx, yb - bh - 4);
+    if (G.place === 'block' && G.glue) { ctx.strokeStyle = '#f2b544'; ctx.lineWidth = 2; ctx.setLineDash([4, 3]); ctx.beginPath(); ctx.moveTo(Math.max(cx - bw / 2, X(R[1] - 2)), yb); ctx.lineTo(Math.min(cx + bw / 2, X(R[1])), yb); ctx.stroke(); ctx.setLineDash([]); }
+    ctx.restore();
+  }
+  // the load hanging from the tip of the top block
+  if (G.load > 0) {
+    ctx.save();
+    if (fail) { ctx.translate(px, py); ctx.rotate(ang); ctx.translate(-px, -py); }
+    const lx = X(R[1]) - 2, ly = Y(n - 1);
+    const lw = Math.min(30, 12 + 3 * Math.sqrt(G.load)), lh = lw;
+    // the box hangs just in front of the tip so the box never covers the blocks below
+    ctx.strokeStyle = '#d9d4c7'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(lx + 2, ly + 14); ctx.stroke();
+    ctx.fillStyle = '#b0413e'; ctx.fillRect(lx + 2, ly + 14, lw, lh);
+    ctx.fillStyle = '#e8e6e1'; ctx.font = '600 12px system-ui'; ctx.textAlign = 'left';
+    ctx.fillText(`load ${nice(G.load)}`, lx + lw + 6, ly + 14 + lh / 2 + 4);
     ctx.restore();
   }
 }
+let wasTesting = false;
 function tick() {
-  raf = 0; draw();
-  if ((A.fail || A.plank) && !hidden() && pausedAt === null && performance.now() - animStart < G.fallSecs * 1000 + 50) raf = requestAnimationFrame(tick);
+  raf = 0; draw(); showResult();
+  const tNow = testing();
+  if (wasTesting && !tNow) status();   // reveal the written verdict once the test sweep ends
+  wasTesting = tNow;
+  if (testing() || ((A.fail || A.plank) && !hidden() && pausedAt === null && performance.now() - animStart < G.fallSecs * 1000 + 50)) raf = requestAnimationFrame(tick);
+}
+function showResult() {
+  const el = $('result'), n = G.n;
+  const topK = k => k === n ? 'the whole stack' : k === 1 ? 'the top block' : `the top ${k} blocks`;
+  let cls, txt;
+  if (hidden()) { cls = 'idle'; txt = 'Ready. Press Play to let go of the stack.'; }
+  else if (testing()) { cls = 'testing'; txt = 'Testing every level from the table up…'; }
+  else if (A.plank) { cls = 'tip'; txt = 'The loose block slides off the top block.'; }
+  else if (A.fail) { const v = A.fail === 1 || A.fail === n ? 'tips' : 'tip'; cls = 'tip'; txt = A.failBack ? `It falls backward: ${topK(A.fail)} ${v} off the back end of the block below.` : `It falls: ${topK(A.fail)} ${v} over ${A.fail === n ? 'the table edge' : 'the edge of the block below'}.`; }
+  else {
+    const exact = A.lv.some(Q => Math.abs(Q.margin) <= 1e-9 || Math.abs(Q.back) <= 1e-9);
+    cls = 'hold'; txt = exact ? 'It holds. Every level balances and at least one sits exactly on an edge.' : 'It holds. Every level balances with room to spare.';
+  }
+  el.className = cls; el.textContent = txt;
+  $('play').textContent = testing() ? 'Testing…' : (G.wait && G.tested ? '▶ Play again' : '▶ Play');
 }
 function update(restartAnim = true) {
   A = analyze();
   if (restartAnim) animStart = performance.now();
   if (!raf) raf = requestAnimationFrame(tick);
-  status(); sync();
+  status(); sync(); showResult();
 }
 const f3 = v => (Math.abs(v) < 5e-4 ? 0 : v).toFixed(3);
 const unitsWord = v => `${f3(v)} units`;
@@ -292,24 +383,30 @@ function status() {
   const below = k => k + 1 > G.n ? 'the table' : `block ${k + 1}`;
   const topK = k => k === 1 ? 'the top block' : `the top ${k} blocks`;
   const n = G.n;
-  const exact = lv.filter(L => Math.abs(L.margin) <= 1e-9).length;
+  const exact = lv.filter(L => Math.abs(L.margin) <= 1e-9 || Math.abs(L.back) <= 1e-9).length;
+  if (testing()) { $('status').innerHTML = 'Testing every level from the table up…'; $('tips').innerHTML = 'The weight limits show up here when the test ends.'; return; }
   if (hidden()) {
     const where = G.place === 'block' ? `in a block ${nice(G.side)} units long with its middle ${frontLabel()}` : 'on the top block';
-    $('status').innerHTML = `The top block reaches <b>${R[1].toFixed(3)} units</b> past the table edge which is ${(R[1] / 2).toFixed(3)} block lengths.<br>The stack holds still while you set it up. ${G.w > 0 ? `A weight of <b>${nice(G.w)}</b> block weights sits ${where}.` : 'No extra weight sits on the stack yet.'} Press <b>Play</b> to let go and see whether the stack holds.`;
+    $('status').innerHTML = `The top block reaches <b>${R[1].toFixed(3)} units</b> past the table edge which is ${(R[1] / 2).toFixed(3)} block lengths.<br>The stack holds still while you set it up. ${G.w > 0 ? `A weight of <b>${nice(G.w)}</b> block weights sits ${where}.` : 'No extra weight sits on the stack yet.'} ${G.load > 0 ? ` A load of <b>${nice(G.load)}</b> block weights hangs from the tip.` : ''} Press <b>Play</b> to let go and see whether the stack holds.`;
     $('tips').innerHTML = 'The weight limits for each part of the stack show up here after you press Play.';
     return;
   }
   let s = `The top block reaches <b>${R[1].toFixed(3)} units</b> past the table edge which is ${(R[1] / 2).toFixed(3)} block lengths.<br>`;
   if (A.plank) s += `<b>The resting block slides off.</b> The middle of the resting block sits past the ${A.plank === 'front' ? 'tip' : 'back end'} of the top block so the resting block tips off before the stack feels the weight. Press Reset to put the block back.<br>`;
-  if (fail) s += `<b>The stack tips.</b> The balance point of ${topK(fail)}${G.w ? ' and the weight' : ''} sits ${unitsWord(-lv[fail - 1].margin)} past the edge of ${below(fail)} so ${fail === 1 ? 'that block falls' : 'those blocks fall'}. Press Reset to stand the stack back up.<br>`;
+  if (fail && A.failBack) s += `<b>The stack tips backward.</b> The balance point of ${topK(fail)}${G.w ? ' and the weight' : ''}${G.load ? ' and the load' : ''} sits ${unitsWord(-lv[fail - 1].back)} behind the back end of ${below(fail)} so ${fail === 1 ? 'that block falls' : 'those blocks fall'} backward. Press Reset to stand the stack back up.<br>`;
+  else if (fail) s += `<b>The stack tips.</b> The balance point of ${topK(fail)}${G.w ? ' and the weight' : ''}${G.load ? ' and the load' : ''} sits ${unitsWord(-lv[fail - 1].margin)} past the edge of ${below(fail)} so ${fail === 1 ? 'that block falls' : 'those blocks fall'}. Press Reset to stand the stack back up.<br>`;
   else if (exact === n) s += `Every level balances exactly on an edge so the stack holds with nothing to spare.<br>`;
   else s += `Every level balances. ${exact ? `${exact} ${exact === 1 ? 'level sits' : 'levels sit'} exactly on an edge and the rest have room to spare.` : 'Every level has room to spare.'}<br>`;
   const pos = G.place === 'block' ? `in a block ${nice(G.side)} units long with its middle ${frontLabel()}` : G.x <= -0.995 ? 'on the back end of the top block' : G.x >= 0.995 ? 'on the tip of the top block' : Math.abs(G.x) < 0.005 ? 'on the middle of the top block' : `${nice(Math.abs(G.x))} units ${G.x > 0 ? 'toward the tip' : 'toward the back'} from the middle of the top block`;
   if (!rescue) s += `A weight ${pos} cannot keep every level balanced because some level needs the weight pulled back while another level needs the weight pushed out.`;
   else if (hi === Infinity) s += `A weight ${pos} can be as heavy as you like${lo > 1e-9 ? ` once the weight reaches at least <b>${lo.toFixed(3)}</b> block weights` : ''} because the weight sits behind the edge of every block below so extra weight only pulls each balance point back from the edge.`;
-  else if (lo > 1e-9) s += `A weight ${pos} keeps the stack up when the weight is between <b>${lo.toFixed(3)}</b> and <b>${hi.toFixed(3)}</b> block weights. Less than that lets ${topK(loK)} tip and more than that tips ${topK(hiK)} over the edge of ${below(hiK)}.`;
+  else if (lo > 1e-9) s += `A weight ${pos} keeps the stack up when the weight is between <b>${lo.toFixed(3)}</b> and <b>${hi.toFixed(3)}</b> block weights. Less than that lets ${topK(loK)} tip forward and more than that tips ${topK(hiK)} ${A.hiBack ? 'backward off the back end of' : 'over the edge of'} ${below(hiK)}.`;
   else if (hi < 1e-9) s += `<b>No extra weight</b> fits ${pos} because ${topK(hiK)} already ${hiK === 1 ? 'balances' : 'balance'} exactly on the edge of ${below(hiK)} so any weight at this spot pushes that balance point past the edge.`;
-  else s += `A weight ${pos} can be at most <b>${hi.toFixed(3)}</b> block weights before ${topK(hiK)} ${hiK === 1 ? 'tips' : 'tip'} over the edge of ${below(hiK)}.`;
+  else s += `A weight ${pos} can be at most <b>${hi.toFixed(3)}</b> block weights before ${topK(hiK)} ${hiK === 1 ? 'tips' : 'tip'} ${A.hiBack ? 'backward off the back end of' : 'over the edge of'} ${below(hiK)}.`;
+  const lm = A.loadMax;
+  s += '<br>' + (lm < 1e-9 ? `<b>The tip cannot carry any load</b> with the extra weight where it sits now because ${topK(A.loadK)} already ${A.loadK === 1 ? 'balances' : 'balance'} on or past the edge of ${below(A.loadK)}.`
+    : `The tip can carry a load of up to <b>${lm.toFixed(3)}</b> block weights with the extra weight where it sits now before ${topK(A.loadK)} ${A.loadK === 1 ? 'tips' : 'tip'} over the edge of ${below(A.loadK)}.`);
+  if (A.loadMin > 1e-9) s += ` The tip also needs a load of at least <b>${A.loadMin.toFixed(3)}</b> block weights or else ${topK(A.loadMinK)} ${A.loadMinK === 1 ? 'tips' : 'tip'} backward off the back end of ${below(A.loadMinK)} because the counterweight pulls too hard.`;
   $('status').innerHTML = s;
   tipsPanel();
 }
@@ -336,7 +433,9 @@ function tipsPanel() {
 }
 function sync() {
   const chip = (id, v) => document.querySelectorAll(`#${id} button`).forEach(b => b.classList.toggle('on', b.dataset.v === String(v)));
-  chip('ruleChips', G.rule); chip('placeChips', G.place); chip('waitChips', G.wait ? 1 : 0);
+  chip('ruleChips', G.rule); chip('placeChips', G.place); chip('waitChips', G.wait ? 1 : 0); chip('glueChips', G.glue ? 1 : 0);
+  $('glueBox').style.display = G.place === 'block' ? '' : 'none';
+  $('loadVal').textContent = nice(G.load) + (G.load === 1 ? ' block weight' : ' block weights');
   $('sideVal').textContent = nice(G.side) + ' units';
   $('fallVal').textContent = G.fallSecs + (G.fallSecs === 1 ? ' second' : ' seconds');
   $('sideBox').style.display = G.place === 'free' ? 'none' : '';
@@ -350,20 +449,23 @@ function sync() {
   $('wVal').textContent = nice(G.w) + (G.w === 1 ? ' block weight' : ' block weights');
   const rn = { h: 'Rule 1 over n', sq: 'Rule 1 over n squared', pow: `Rule 1 over n to the power ${G.pow.toFixed(2)}`, half: 'Rule halving 1 then 1/2 then 1/4' }[G.rule];
   const wp = G.place === 'free' ? `at the ${$('posVal').textContent}` : `as a block ${nice(G.side)} units long with its middle ${frontLabel()}`;
-  $('set').innerHTML = `${rn}<br>${G.n} blocks each 2 units long and weighing 1<br>Extra weight ${nice(G.w)} ${wp}`;
-  document.querySelectorAll('#presets button').forEach((b, k) => b.classList.toggle('on', k === G.preset));
+  $('set').innerHTML = `${rn}<br>${G.n} blocks each 2 units long and weighing 1<br>Extra weight ${nice(G.w)} ${wp}${G.place === 'block' ? (G.glue ? ' and glued' : ' and loose') : ''}<br>Load ${nice(G.load)} hanging from the tip`;
+  document.querySelectorAll('#presets button, #cwPresets button').forEach(b => b.classList.toggle('on', +b.dataset.k === G.preset));
   $('explain').innerHTML = G.preset >= 0 ? PRESETS[G.preset].text : '<b>Your own setting.</b> Use the buttons to try other rules and weights and watch the balance marks. A green mark has room to spare and a gold mark sits exactly on an edge and a red mark sits past an edge.';
 }
+G.preset = PRESETS.findIndex(p => p.name === 'Counterweight on the 1 over n stack');
 PRESETS.forEach((p, k) => {
   const b = document.createElement('button'); b.textContent = p.name;
-  b.onclick = () => { stopSim(); Object.assign(G, { place: 'free', side: 1, c: 0 }, p.set, { preset: k, tested: false }); clampFront(); update(); };
-  $('presets').appendChild(b);
+  b.dataset.k = k;
+  b.onclick = () => { stopSim(); Object.assign(G, { place: 'free', side: 1, c: 0, glue: true, load: 0 }, p.set, { preset: k, tested: false }); clampFront(); update(); };
+  $(p.cw ? 'cwPresets' : 'presets').appendChild(b);
 });
 const own = () => { G.preset = -1; G.tested = false; };
 const chipClick = (id, fn) => document.querySelectorAll(`#${id} button`).forEach(b => b.addEventListener('click', () => { stopSim(); fn(b.dataset.v); update(); }));
 chipClick('ruleChips', v => { G.rule = v; own(); });
 chipClick('placeChips', v => { G.place = v; clampFront(); own(); });
 chipClick('waitChips', v => { G.wait = v === '1'; G.tested = false; });
+chipClick('glueChips', v => { G.glue = v === '1'; own(); });
 const NGRID = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 20, 25, 30, 40, 50, 75, 100, 150, 200, 300, 500, 750, 1000];
 const PGRID = [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2, 2.5, 3];
 const FGRID = [1, 2, 3, 5, 8, 12, 20];
@@ -376,7 +478,7 @@ const wUp = () => { G.w = GRID.find(v => v > G.w + 1e-9) ?? G.w; };
 const wDown = () => { let b = 0; for (const v of GRID) if (v < G.w - 1e-9) b = v; G.w = b; };
 const r1 = v => Math.round(v * 10) / 10;
 const moveBy = du => { if (G.place === 'free') G.x = Math.max(-1, Math.min(1, r1(G.x + du))); else { G.c = r1(G.c + du); clampFront(); } };
-const sideBy = ds => { G.side = Math.max(0.5, Math.min(10, G.side + ds)); clampFront(); };
+const sideBy = ds => { G.side = Math.max(0.5, Math.min(20, G.side + ds)); clampFront(); };
 function hold(id, fn) {
   const el = $(id); let timer = 0, count = 0;
   const fire = () => { stopSim(); fn(); own(); update(); count++; };
@@ -390,13 +492,16 @@ function hold(id, fn) {
   el.addEventListener('contextmenu', e => e.preventDefault());
 }
 hold('wMinus', wDown); hold('wPlus', wUp);
+const LGRID = [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1].concat(GRID.filter(v => v > 1));
+hold('lMinus', () => { let b = 0; for (const v of LGRID) if (v < G.load - 1e-9) b = v; G.load = b; });
+hold('lPlus', () => { G.load = LGRID.find(v => v > G.load + 1e-9) ?? G.load; });
 hold('pLeft', () => moveBy(-0.1)); hold('pRight', () => moveBy(0.1));
 hold('sMinus', () => sideBy(-0.5)); hold('sPlus', () => sideBy(0.5));
 hold('nMinus', () => { G.n = down(NGRID, G.n); }); hold('nPlus', () => { G.n = up(NGRID, G.n); });
 hold('powMinus', () => { G.pow = down(PGRID, G.pow); }); hold('powPlus', () => { G.pow = up(PGRID, G.pow); });
 const fallBtn = (id, f) => $(id).addEventListener('click', () => { G.fallSecs = f(FGRID, G.fallSecs); sync(); });
 fallBtn('fMinus', down); fallBtn('fPlus', up);
-$('play').onclick = () => { stopSim(); unpause(); G.tested = true; update(true); };
+$('play').onclick = () => { stopSim(); unpause(); G.tested = true; playAt = performance.now(); animStart = playAt + (G.wait ? TEST_MS : 0); update(false); };
 $('reset').onclick = () => { stopSim(); unpause(); G.tested = false; update(true); };
 function unpause() { pausedAt = null; $('pause').textContent = 'Pause'; }
 $('pause').onclick = () => {

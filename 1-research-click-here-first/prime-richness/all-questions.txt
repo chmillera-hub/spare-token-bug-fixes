@@ -1,6 +1,6 @@
-Questions and answers about logarithms and e and primes: all twenty parts in one file
+Questions and answers about logarithms and e and primes: all twenty-two parts in one file
 
-About this file: One AI model (Claude) wrote this file on 21 and 22 and 23 and 27 and 28 and 29 and 30 November 2026 from a back and forth chat with the author of this repository. The file joins twenty pages from this folder into one plain text file so a reader can copy the whole discussion at once. The twenty pages are log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md and crossing-questions.md and growth-questions.md. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The facts are standard mathematics that a search will turn up so the file claims no new result. A program rechecked every figure apart from the orbit figures in part 20 and no other person has reviewed the file yet.
+About this file: One AI model (Claude) wrote this file on 21 and 22 and 23 and 27 and 28 and 29 and 30 November and 1 December 2026 from a back and forth chat with the author of this repository. The file joins twenty-two pages from this folder into one plain text file so a reader can copy the whole discussion at once. The twenty-two pages are log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md and crossing-questions.md and growth-questions.md and collatz-loop-questions.md and heegner-questions.md. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The facts are standard mathematics that a search will turn up so the file claims no new result. A program rechecked every figure apart from the orbit figures in part 20 and the facts marked as stated from memory in parts 21 and 22 and no other person has reviewed the file yet.
 
 
 ============================================================
@@ -3595,3 +3595,127 @@ Why is an exact circle or an exact straight line so rare?
 A straight line is the one bend of exactly zero inside a continuous range of bends and a circular orbit is the one ellipse with a stretch of exactly zero. A dart thrown at a ruler has zero chance of landing on one named point so no accident can be counted on to produce an exact value. In the same way a number picked at random from the number line has digits that never cycle with a chance of 100 percent because the fractions with repeating digits take up no room among all numbers.
 
 Exact shapes appear in nature when a process forces the special value: a string pulled tight goes straight because straight is the shortest path and a close moon settles into a near circle because tides keep draining the stretch of its orbit and a soap bubble becomes a sphere because the film shrinks to the smallest surface. Planet orbits are ellipses because an ellipse is the normal shape for one body circling another and a circle would need one exact speed aimed exactly sideways. Earth's orbit has a stretch of about 0.017 so Earth sits about 147 million kilometers from the Sun at the closest point and about 152 million at the farthest and the sunlight reaching Earth changes by about 7 percent over the year which keeps conditions for growing food steady.
+
+
+============================================================
+PART 21: Questions about loops in the Collatz rule and patterns that fail only at huge numbers
+============================================================
+
+----------------------------------------
+What would a loop in the Collatz rule look like besides 4 then 2 then 1?
+----------------------------------------
+
+The Collatz rule halves an even number and turns an odd number n into 3 × n + 1. A loop that starts at n and uses k tripling steps and m halving steps must land back on n so the start has to satisfy n × (2 to the power m − 3 to the power k) = S where S is a whole number built from the positions of the tripling steps. So a loop start is n = S divided by (2 to the power m − 3 to the power k).
+
+- For the known loop 1 then 4 then 2 the counts are k = 1 and m = 2 and S = 1 so n = 1 divided by (4 − 3) = 1.
+- A second loop of positive numbers needs 2 to the power m to sit just above 3 to the power k so the bottom of the fraction stays small enough for n to be a whole number. The program listed the record close pairs: 2 to the power 8 divided by 3 to the power 5 = 1.0535 and 2 to the power 27 divided by 3 to the power 17 = 1.0393 and 2 to the power 46 divided by 3 to the power 29 = 1.0253 and 2 to the power 65 divided by 3 to the power 41 = 1.0115 and the records keep shrinking up to 2 to the power 485 divided by 3 to the power 306 = 1.00102. Each closer pair forces a longer loop with a larger start which is one reason no second loop has turned up.
+- The program followed every start from 1 to 1000000 and every path reached 1. The longest path below one million starts at 837799 and takes 524 steps. As far as the chatbot knows checks by other people have reached about 2 to the power 68 with no loop and no runaway path found.
+
+----------------------------------------
+Do loops show up in cousins of the Collatz rule?
+----------------------------------------
+
+Loops show up right away in close cousins of the rule which shows what a loop would look like:
+
+- The same rule on negative numbers has three loops among the starts from −1 to −10000: −1 then −2 and −5 then −14 then −7 then −20 then −10 and an 18 step loop that starts at −17 and runs −17 −50 −25 −74 −37 −110 −55 −164 −82 −41 −122 −61 −182 −91 −272 −136 −68 −34. For the −5 loop the counts are k = 2 and m = 3 so the bottom of the fraction is 8 − 9 = −1 and the start is 5 divided by −1 = −5.
+- The rule 3 × n − 1 on positive numbers gives the same three loops with the signs flipped: 1 then 2 and 5 then 14 then 7 then 20 then 10 and the 18 step loop from 17.
+- The rule 5 × n + 1 gives three loops among the starts from 1 to 2000: 1 6 3 16 8 4 2 and 13 66 33 166 83 416 208 104 52 26 and 17 86 43 216 108 54 27 136 68 34. Another 1743 of those 2000 starts passed 10 to the power 15 without looping. Under 5 × n + 1 an odd step multiplies by about 5 and is always followed by a halving and a path meets about one more halving for each odd step so the trio multiplies by about 5 × 1/2 × 1/2 = 5/4 and most paths climb away. Under 3 × n + 1 the same trio multiplies by about 3/4 so paths drift down.
+
+----------------------------------------
+What are famous patterns that held for a long time and then failed?
+----------------------------------------
+
+The program rechecked these failures:
+
+- n × n + n + 41 is prime for every n from 0 to 39 and fails at n = 40 with 1681 = 41 × 41.
+- 2 to the power (2 to the power k) plus 1 gives the primes 3 and 5 and 17 and 257 and 65537 for k = 0 to 4 and a guess from the 1600s said every number of this kind is prime. The next one at k = 5 is 4294967297 = 641 × 6700417.
+- Among the primes from 3 upward the primes that leave a remainder of 3 when divided by 4 stay ahead of the primes that leave a remainder of 1 until 26861 where the remainder 1 primes first lead 1473 to 1472.
+- The prime pieces of x to the power n minus 1 (the cyclotomic polynomials) use only the coefficients 0 and 1 and −1 for every n up to 104 and the first −2 appears at n = 105.
+- A guess said a fifth power needs at least five fifth powers to add up to the fifth power. The guess fails because 27 to the power 5 + 84 to the power 5 + 110 to the power 5 + 133 to the power 5 = 144 to the power 5 = 61917364224. The same guess for fourth powers fails because 95800 to the power 4 + 217519 to the power 4 + 414560 to the power 4 = 422481 to the power 4.
+- n to the power 17 + 9 and (n + 1) to the power 17 + 9 share no common factor for every n the program tried from 1 to 20000. Published work says the first n with a common factor is the 52 digit number 8424432925592889329288197322308900672459420460792433. The program confirmed the common factor at that n and did not confirm that no smaller n works.
+- 1 + 1141 × y × y is never a perfect square for any y from 1 up to a 26 digit number. The program found the smallest y = 30693385322765657197397208 with the method of continued fractions.
+
+Stated from memory and not computed:
+
+- At least half of the numbers from 2 up to n have an odd count of prime factors (counted with repeats) for every n below 906150257 and the pattern first fails at n = 906150257.
+- The count of primes stays below the standard smooth estimate called the logarithmic integral for every number anyone has checked and still the order flips somewhere below about 10 to the power 316.
+- Give each number a score of 0 when a prime factor repeats and otherwise +1 for an even count of prime factors and −1 for an odd count. A guess said the running total of the scores never grows bigger in size than the square root of n. The guess has been disproved even though no exact failing n is known.
+
+
+============================================================
+PART 22: Questions about number systems where every number splits into primes one way
+============================================================
+
+----------------------------------------
+Where do the Heegner numbers come from?
+----------------------------------------
+
+There are exactly nine Heegner numbers: 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163. Each one marks a number system where every number breaks into primes in just one way.
+
+With ordinary whole numbers every number splits into primes in exactly one way so 60 is always 2 × 2 × 3 × 5. Mathematicians build bigger number systems by adding a new number such as the square root of −d and then ask whether splitting into primes still has only one answer.
+
+- Adding the square root of −5 breaks the rule because 6 = 2 × 3 and also 6 = (1 + √−5) × (1 − √−5) and none of those four pieces can be broken further.
+- Adding the square root of −163 keeps the rule because every number in that system still splits in exactly one way.
+
+The program counted the essentially different splitting patterns for every d from 1 to 2000 with no repeated prime factor and found exactly one pattern for d = 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163 and two or more patterns for every other d. As d grows the number of patterns tends to grow roughly like the square root of d so systems with one-way splitting get rarer and stop. The proof that 163 is truly the last one came in the middle of the 1900s after a long struggle.
+
+----------------------------------------
+How do the Heegner numbers give prime-making formulas?
+----------------------------------------
+
+Each Heegner number d from 7 up gives the formula n × n + n + p with p = (d + 1) ÷ 4. Each formula makes primes for every n from 0 up to p − 2 and fails right after when the value becomes p × p:
+
+- d = 7 gives n × n + n + 2 which is prime at n = 0 and fails at 4 = 2 × 2.
+- d = 11 gives n × n + n + 3 which is prime for n = 0 to 1 and fails at 9 = 3 × 3.
+- d = 19 gives n × n + n + 5 which is prime for n = 0 to 3 and fails at 25.
+- d = 43 gives n × n + n + 11 which is prime for n = 0 to 9 and fails at 121.
+- d = 67 gives n × n + n + 17 which is prime for n = 0 to 15 and fails at 289.
+- d = 163 gives n × n + n + 41 which is prime for n = 0 to 39 and fails at 1681 = 41 × 41.
+
+A small prime factor inside one of those values would force a second way of splitting numbers in the system with the square root of −d and one-way splitting forbids a second way. Since 163 is the largest Heegner number 41 is the largest p that gives such a perfect run so no formula of this shape beats 40 primes in a row.
+
+----------------------------------------
+Why is e to the power (pi × √163) almost a whole number?
+----------------------------------------
+
+The program found e to the power (pi × √163) = 262537412640768743.99999999999925 which sits less than a trillionth away from the whole number 640320 × 640320 × 640320 + 744 = 262537412640768744. The smaller Heegner numbers do the same thing less sharply: for 67 the value misses a whole number by about 0.0000013 and for 43 by about 0.0002 and for 19 by about 0.22. The near misses come from the same one-way splitting property.
+
+----------------------------------------
+How does one-way splitting work with base 10?
+----------------------------------------
+
+Base 10 does not change which numbers are prime or how a number splits into primes because base 10 is only a way of writing numbers down with ten digit symbols. The splitting depends on the amounts themselves.
+
+- Sixty is written 60 in base 10 and 111100 in base 2 and splits as 2 × 2 × 3 × 5 under both spellings.
+- Seven is written 7 in base 10 and 111 in base 2 and stays prime under both spellings.
+
+Base 10 does change digit patterns because the digits record how a number relates to powers of ten:
+
+- A number divides by 3 when the digits add up to a multiple of 3 because 10 leaves a remainder of 1 when divided by 3.
+- 1/7 repeats the six digits 142857 because ten has to be multiplied by itself six times before the result leaves a remainder of 1 when divided by 7.
+- A fraction stops after a few digits exactly when the bottom number is built from 2s and 5s because 10 = 2 × 5.
+
+Each number in the system with the square root of −d looks like a + b × √−d where a and b are ordinary whole numbers written in base 10 as usual. Each such number has a size called the norm which equals a × a + d × b × b and the norm of a product equals the product of the norms. So any piece of a number must have a norm that divides the norm of the whole number.
+
+What happens to the number 10 itself:
+
+- In the system with i (the square root of −1) the number 10 breaks further than 2 × 5 because 2 = (1 + i) × (1 − i) and 5 = (2 + i) × (2 − i) so 10 = (1 + i) × (1 − i) × (2 + i) × (2 − i). Since 1 is a Heegner number this longer split is the only split of 10 in the i system apart from swapping in factors such as −1 or i that act like the sign of a number.
+- The split 5 = (2 + i) × (2 − i) is the same fact as 5 = 2 × 2 + 1 × 1 which is why primes that leave a remainder of 1 when divided by 4 are sums of two squares (13 = 2 × 2 + 3 × 3 and 17 = 1 × 1 + 4 × 4 and 29 = 2 × 2 + 5 × 5). A prime such as 3 or 7 that leaves a remainder of 3 stays unbroken in the i system and is not a sum of two squares.
+- In the system with the square root of −10 the number 10 has two different splits because 10 = 2 × 5 and also 10 = −1 × √−10 × √−10. None of 2 or 5 or √−10 can be broken further there because a smaller piece would need a norm of 2 or 5 and a × a + 10 × b × b never equals 2 or 5 for whole numbers a and b. The same system gives 14 = 2 × 7 = (2 + √−10) × (2 − √−10) because 2 × 2 + 10 × 1 × 1 = 14.
+
+----------------------------------------
+Does (x + 1) ÷ 4 turn primes into primes?
+----------------------------------------
+
+The recipe (x + 1) ÷ 4 does not turn primes into primes in general because for most prime inputs the result is a fraction or a whole number that is not prime.
+
+- A prime that leaves a remainder of 1 when divided by 4 gives a fraction such as 1.5 from 5 and 3.5 from 13.
+- A prime that leaves a remainder of 3 gives a whole number and most of those whole numbers are not prime: 23 gives 6 and 31 gives 8 and 47 gives 12 and 59 gives 15 and 83 gives 21.
+- Of the 78498 primes below one million exactly 2310 give a prime result which is about 3 in 100.
+
+The first six primes that give a prime result are 7 and 11 and 19 and 43 and 67 and 163 which are exactly the Heegner numbers from 7 up. The match breaks at the seventh: 211 gives 53 which is prime while 211 is not a Heegner number because n × n + n + 53 already fails at n = 1 with 55 = 5 × 11. The list then goes on with 283 giving 71 and 331 giving 83 and 523 giving 131. The chatbot knows no reason that would make the match last exactly six steps and guesses that the match is luck among small numbers.
+
+The Heegner numbers are forced to give primes for two reasons:
+
+- The formula n × n + n + p equals p itself at n = 0 and one-way splitting forces every value from n = 0 to n = p − 2 to be prime so p has to be prime.
+- The input d is forced to be prime too because a d built from two different primes breaks one-way splitting every time. For d = 15 = 3 × 5 the result (15 + 1) ÷ 4 = 4 and in the system with √−15 the number 4 splits as 2 × 2 and also as ((1 + √−15) ÷ 2) × ((1 − √−15) ÷ 2). The number 2 cannot be broken further there because a piece of norm 2 would need a × a + 15 × b × b = 8 for whole numbers a and b and no whole numbers do that.

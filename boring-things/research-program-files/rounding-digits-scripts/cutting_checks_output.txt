@@ -1,0 +1,21 @@
+== Pi cut off and rounded
+2 places  cut off 3.14   rounded 3.14
+3 places  cut off 3.141   rounded 3.142
+4 places  cut off 3.1415   rounded 3.1416
+5 places  cut off 3.14159   rounded 3.14159
+== One rounding can change every digit
+2.99996 cut off to 4 places 2.9999   rounded to 3 places 3.000
+== Rounding in steps against rounding once (halves up)
+2.445 -> 2 places 2.45 -> 1 place 2.5   straight to 1 place 2.4
+2.445 cut to 2 places then 1 place 2.4   cut straight to 1 place 2.4
+== Retelling chains from 8 places down to 1 place (halves up)
+pi chain ['3.1415927', '3.141593', '3.14159', '3.1416', '3.142', '3.14', '3.1'] no mismatch 
+e chain ['2.7182818', '2.718282', '2.71828', '2.7183', '2.718', '2.72', '2.7'] no mismatch 
+ln 2 chain ['0.6931472', '0.693147', '0.69315', '0.6932', '0.693', '0.69', '0.7'] mismatch (chain, once) [('0.6932', '0.6931')]
+square root of 2 chain ['1.4142136', '1.414214', '1.41421', '1.4142', '1.414', '1.41', '1.4'] no mismatch 
+golden ratio chain ['1.6180340', '1.618034', '1.61803', '1.6180', '1.618', '1.62', '1.6'] no mismatch 
+== 200000 random numbers: round from cut-off digits and from rounded digits
+rounding from cut-off digits missed 0 times
+rounding from rounded digits missed 3900 times
+== An index of 1000 shortened to 3 places after each of 600000 small random changes
+exact 922.96   cut off 653.955   rounded 922.781

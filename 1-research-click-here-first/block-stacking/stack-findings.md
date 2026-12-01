@@ -1,6 +1,6 @@
 # Questions about stacking blocks past a table edge and how much weight the stack can carry
 
-> **About this page:** One AI model (Claude) wrote this page on 29 and 30 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. The author started from a short video about the classic stack where each block sticks out 1 then 1/2 then 1/3 past the block under it and asked what changes when the steps are 1 then 1/4 then 1/9 instead and how much extra weight each stack can carry. Every number comes from the program stacking_checks.py in the folder boring-things/research-program-files/block-stacking-scripts and the printed results sit beside the program. The balance rules are standard physics. The weight tables are measurements made for this page. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 29 and 30 November and 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. The author started from a short video about the classic stack where each block sticks out 1 then 1/2 then 1/3 past the block under it and asked what changes when the steps are 1 then 1/4 then 1/9 instead and how much extra weight each stack can carry. Every number comes from the programs stacking_checks.py and counterweight_checks.py in the folder boring-things/research-program-files/block-stacking-scripts and the printed results sit beside the programs. The author asked later for the resting block to be glued to the top block so the resting block can work as a counterweight and the parts about glued counterweights cover that version. The balance rules are standard physics. The weight tables are measurements made for this page. No other person has reviewed the page yet.
 
 Every block on this page is 2 units long and weighs 1. The top block sticks out 1 unit past the block under it and the next block sticks out by the next number in the list. A level holds when the combined balance point of everything above that level sits at or behind the outer edge of the block below.
 
@@ -86,6 +86,48 @@ A resting block of any length counts as one weight whose balance point sits at t
 - A block half a unit long in the same spot tips the top 3 blocks at 10.5 block weights and tipping all 20 blocks would take about 47.
 - A block 5 units long weighing 1 rests safely with its middle on the middle line of the top block and any position farther forward tips the top block.
 
+## What changes when the resting block is glued to the top block?
+
+A loose resting block slides off once the middle of the resting block passes the tip or the back end of the top block. A glued block stays attached so the glued block can hang far behind the stack and pull the balance point of the upper levels backward like the back end of a seesaw. Gluing also opens a second way to fail: too much pull backward tips the top blocks backward off the back end of the block below. The program now checks every level in both directions. The bottom level only fails forward because the table reaches far back.
+
+## Where can a glued counterweight sit on the 1 over n stack?
+
+Every level of the classic 1 over n stack balances exactly on an edge with nothing on top so a glued counterweight has to pull every level backward without pulling the top block off the back end of the second block. For a glued block weighing 10 and moved in steps of 0.1 units the middle of the glued block may sit these distances behind the middle of the top block:
+
+- 3 blocks: from 0.9 to 2.2 units behind (14 spots)
+- 4 blocks: from 1.1 to 2.2 units behind (12 spots)
+- 5 blocks: from 1.3 to 2.2 units behind (10 spots)
+- 6 blocks: from 1.5 to 2.2 units behind (8 spots)
+- 8 blocks: from 1.8 to 2.2 units behind (5 spots)
+- 10 blocks: from 2.0 to 2.2 units behind (3 spots)
+- 12 blocks: exactly 2.2 units behind (1 spot)
+- 15 blocks and 20 blocks: no spot works
+
+The back limit of 2.2 units stays the same for every stack because 2.3 units behind pulls the top block backward off the second block. The front limit moves back as blocks get added because each new block at the bottom needs the balance point pulled farther back. At 15 blocks the two limits cross and no spot is left.
+
+## How much load can the tip carry with a glued counterweight?
+
+A load hung at the tip of the top block pulls forward and a glued counterweight pulls backward so the two can cancel. The program searched glued blocks up to 20 units long and counterweights up to 100 block weights and loads up to 200 block weights (the search stopped at 200) and kept every level at least a small distance away from an edge:
+
+- The 20 block 1 over n squared stack carries a load of 8 with a counterweight of just 1 on a glued block 20 units long whose middle sits 10.9 units behind the middle of the top block.
+- The same stack carries a load of 35 with a counterweight of 5 in the same spot.
+- The same stack carries a load of 200 (ten times the weight of the whole stack) with a counterweight of 85 whose middle sits 6.7 units behind.
+- A 10 block 1 over n stack also reaches a load of 200 with a counterweight of 100 whose middle sits 7.9 units behind.
+- A 20 block 1 over n stack reaches a load of only 1 because the stack already leans out 3.598 units and every level sits on an edge.
+
+## Which glued counterweight examples does the program include?
+
+The program has a row of buttons named "Glued counterweight examples". The program checked each example and measured the range of loads and the range of counterweights that keep the stack standing:
+
+- **Counterweight on the 1 over n stack** (the starting example): 8 blocks with a glued block 5 units long weighing 10 whose middle sits 2 units behind the middle of the top block. The stack holds and stays standing while the glued block sits from 1.8 to 2.2 units behind.
+- **Light weight on a long lever**: the 20 block 1 over n squared stack with a glued block 20 units long weighing 1 whose middle sits 10.9 units behind carries a load of 8. The load may range from 2.3 to 8.6 and the counterweight from 0.923 to 2.921.
+- **Lever for a huge load**: the same lever weighing 85 with its middle 6.7 units behind carries a load of 200. The load may range from 132.5 to 335.3 because the heavy counterweight needs a heavy load to keep the top block from tipping backward.
+- **Too much counterweight**: a glued block 5 units long weighing 30 whose middle sits 3 units behind pulls the top block backward off the second block. A load of at least 9.333 at the tip brings the stack back into balance.
+- **Knife edge balance**: 4 blocks with steps of 1 over the square root of n lean out 2.784 units and a glued block 6.5 units long weighing 1 whose middle sits 4 units behind holds them with a balance point sitting exactly on an edge. The counterweight may only weigh from 0.969 to 1.000.
+- **Counterweight for a tip load**: the 20 block 1 over n squared stack with a glued block 6 units long weighing 9 whose middle sits 3.9 units behind carries a load of 10. The load may range from 5.033 to 22.95 and the counterweight from 3.544 to 16.842.
+- **Counterweight saves a stretched stack**: 3 blocks with steps of 1 over the square root of n lean out 2.284 units (the 1 over n rule reaches only 1.833 units with 3 blocks) and fall with no help. A glued block 4 units long whose middle sits 2.9 units behind holds them when the glued block weighs from 0.71 to 2.222.
+- **1 over n stack with a load**: the 20 block 1 over n stack with a glued block 10 units long weighing 1 whose middle sits 5.3 units behind carries a load of 0.5. The load may range from 0.433 to 0.751 and the counterweight from 0.666 to 1.061.
+
 ## Where is the program?
 
-[stack-program.html](stack-program.html) runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html and lets a visitor pick the rule and the number of blocks with plus and minus buttons and set a small weight or a resting block on the top block and press Play to watch whether the stack holds. Small marks show the balance point of each level: green has room to spare and gold sits exactly on an edge and red sits past an edge. A strip at the top of the drawing lists every setting so a screenshot carries the settings with the picture.
+[stack-program.html](stack-program.html) runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html and lets a visitor pick the rule and the number of blocks with plus and minus buttons and set a small weight or a resting block on the top block and press Play to watch whether the stack holds. A switch marks the resting block as glued or loose and a plus and minus button sets a load at the tip of the top block. The program opens on the glued counterweight example with 8 blocks. A bar under the drawing says "Testing every level from the table up" while the program checks the levels and then says whether the stack holds or falls forward or falls backward. Small marks show the balance point of each level: green has room to spare and gold sits exactly on an edge and red sits past an edge. A strip at the top of the drawing lists every setting so a screenshot carries the settings with the picture.

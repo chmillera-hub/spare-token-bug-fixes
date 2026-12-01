@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-11-30",
- "file_count": 1688,
- "total_bytes": 106014624,
+ "built_on": "2026-12-01",
+ "file_count": 1715,
+ "total_bytes": 106138222,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 13222,
+   "bytes": 14181,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -316,7 +316,7 @@
   {
    "path": "1-research-click-here-first/block-stacking/README.md",
    "title": "Block stacking",
-   "bytes": 1400,
+   "bytes": 1944,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/README.md",
@@ -325,7 +325,7 @@
   {
    "path": "1-research-click-here-first/block-stacking/stack-findings.md",
    "title": "Questions about stacking blocks past a table edge and how much weight the stack can carry",
-   "bytes": 8939,
+   "bytes": 14738,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-findings.md",
@@ -334,7 +334,7 @@
   {
    "path": "1-research-click-here-first/block-stacking/stack-program.html",
    "title": "stack-program.html",
-   "bytes": 35900,
+   "bytes": 51159,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-program.html",
@@ -1999,7 +1999,7 @@
   {
    "path": "1-research-click-here-first/prime-richness/README.md",
    "title": "Prime richness",
-   "bytes": 15326,
+   "bytes": 16313,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/README.md",
@@ -2008,7 +2008,7 @@
   {
    "path": "1-research-click-here-first/prime-richness/all-questions.txt",
    "title": "all-questions.txt",
-   "bytes": 292855,
+   "bytes": 306562,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/all-questions.txt",
@@ -2049,6 +2049,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/coin-flip-questions.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/coin-flip-questions.md"
+  },
+  {
+   "path": "1-research-click-here-first/prime-richness/collatz-loop-questions.md",
+   "title": "Questions about loops in the Collatz rule and patterns that fail only at huge numbers",
+   "bytes": 6200,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/collatz-loop-questions.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/collatz-loop-questions.md"
   },
   {
    "path": "1-research-click-here-first/prime-richness/crossing-questions.md",
@@ -2103,6 +2112,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/half-dial-questions.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/half-dial-questions.md"
+  },
+  {
+   "path": "1-research-click-here-first/prime-richness/heegner-questions.md",
+   "title": "Questions about number systems where every number splits into primes one way",
+   "bytes": 8116,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/heegner-questions.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/heegner-questions.md"
   },
   {
    "path": "1-research-click-here-first/prime-richness/ladder-questions.md",
@@ -2301,6 +2319,69 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/two-prime-sums.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/two-prime-sums.md"
+  },
+  {
+   "path": "1-research-click-here-first/random-products/README.md",
+   "title": "Random products",
+   "bytes": 1174,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/random-products/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/random-products/past-one-findings.md",
+   "title": "Questions about adding random numbers until the total passes 1",
+   "bytes": 2324,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/past-one-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/random-products/past-one-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/random-products/products-findings.md",
+   "title": "Questions about multiplying random fractions again and again",
+   "bytes": 5366,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/products-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/random-products/products-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/rounding-digits/README.md",
+   "title": "Rounding digits",
+   "bytes": 1507,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/rounding-digits/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/rounding-digits/cutting-findings.md",
+   "title": "Questions about cutting off digits against rounding",
+   "bytes": 6813,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/cutting-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/rounding-digits/cutting-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/rounding-digits/halves-findings.md",
+   "title": "Questions about which way to round an exact half",
+   "bytes": 3566,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/halves-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/rounding-digits/halves-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/rounding-digits/network-findings.md",
+   "title": "Questions about rounding inside neural networks",
+   "bytes": 4954,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/network-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/rounding-digits/network-findings.md"
   },
   {
    "path": "1-research-click-here-first/scattered-pages-reflection.md",
@@ -4996,7 +5077,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 14361,
+   "bytes": 15013,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -11827,11 +11908,29 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 21519,
+   "bytes": 23625,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/README.md"
+  },
+  {
+   "path": "boring-things/research-program-files/block-stacking-scripts/counterweight_checks.py",
+   "title": "counterweight_checks.py",
+   "bytes": 5791,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt",
+   "title": "counterweight_checks_output.txt",
+   "bytes": 2501,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/block-stacking-scripts/stacking_checks.py",
@@ -13202,6 +13301,42 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/coin_flip_questions_check.py"
   },
   {
+   "path": "boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks.py",
+   "title": "collatz_checks.py",
+   "bytes": 3599,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks_output.txt",
+   "title": "collatz_checks_output.txt",
+   "bytes": 1937,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks.py",
+   "title": "counterexample_checks.py",
+   "bytes": 3043,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks_output.txt",
+   "title": "counterexample_checks_output.txt",
+   "bytes": 1181,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks_output.txt"
+  },
+  {
    "path": "boring-things/research-program-files/prime-richness-scripts/crossing-scripts/crossing_checks.py",
    "title": "crossing_checks.py",
    "bytes": 4720,
@@ -13470,6 +13605,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/zfun.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/zfun.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks.py",
+   "title": "heegner_checks.py",
+   "bytes": 4458,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks_output.txt",
+   "title": "heegner_checks_output.txt",
+   "bytes": 2910,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/prime-richness-scripts/hybrid.py",
@@ -14001,6 +14154,96 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/zeta_digits.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/zeta_digits.py"
+  },
+  {
+   "path": "boring-things/research-program-files/random-products-scripts/past_one_checks.py",
+   "title": "past_one_checks.py",
+   "bytes": 1014,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/past_one_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/random-products-scripts/past_one_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/random-products-scripts/past_one_checks_output.txt",
+   "title": "past_one_checks_output.txt",
+   "bytes": 1001,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/past_one_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/random-products-scripts/past_one_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/random-products-scripts/products_checks.py",
+   "title": "products_checks.py",
+   "bytes": 3839,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/products_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/random-products-scripts/products_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/random-products-scripts/products_checks_output.txt",
+   "title": "products_checks_output.txt",
+   "bytes": 1855,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/products_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/random-products-scripts/products_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/rounding-digits-scripts/cutting_checks.py",
+   "title": "cutting_checks.py",
+   "bytes": 2565,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/cutting_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rounding-digits-scripts/cutting_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/rounding-digits-scripts/cutting_checks_output.txt",
+   "title": "cutting_checks_output.txt",
+   "bytes": 1365,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/cutting_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rounding-digits-scripts/cutting_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/rounding-digits-scripts/halves_checks.py",
+   "title": "halves_checks.py",
+   "bytes": 1621,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/halves_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rounding-digits-scripts/halves_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/rounding-digits-scripts/halves_checks_output.txt",
+   "title": "halves_checks_output.txt",
+   "bytes": 1175,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/halves_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rounding-digits-scripts/halves_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/rounding-digits-scripts/network_checks.py",
+   "title": "network_checks.py",
+   "bytes": 2756,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/network_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rounding-digits-scripts/network_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt",
+   "title": "network_checks_output.txt",
+   "bytes": 954,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/social-media-vibes-scripts/count-sentences.py",

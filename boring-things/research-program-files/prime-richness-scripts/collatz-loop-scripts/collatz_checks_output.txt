@@ -1,0 +1,31 @@
+== Every start from 1 to 1000000 reaches 1 under 3n + 1
+all reached 1   longest path below one million starts at 837799 with 524 steps
+== Loops of 3n + 1 for starts from -1 to -10000
+loop of length 2 : (-1, -2)    odd steps 1  halvings 1  2^m - 3^k = -1
+loop of length 5 : (-5, -14, -7, -20, -10)    odd steps 2  halvings 3  2^m - 3^k = -1
+loop of length 18 : (-17, -50, -25, -74, -37, -110, -55, -164, -82, -41, -122, -61, -182, -91, -272, -136, -68, -34)    odd steps 7  halvings 11  2^m - 3^k = -139
+== Loops of 3n - 1 for starts from 1 to 10000
+loop of length 2 : (1, 2)    odd steps 1  halvings 1  2^m - 3^k = -1
+loop of length 5 : (5, 14, 7, 20, 10)    odd steps 2  halvings 3  2^m - 3^k = -1
+loop of length 18 : (17, 50, 25, 74, 37, 110, 55, 164, 82, 41, 122, 61, 182, 91, 272, 136, 68, 34)    odd steps 7  halvings 11  2^m - 3^k = -139
+== Loops of 5n + 1 for starts from 1 to 2000 (paths that pass 10^15 count as unresolved)
+loop of length 7 : (1, 6, 3, 16, 8, 4, 2)   odd steps 2  halvings 5  2^m - 5^k = 7
+loop of length 10 : (17, 86, 43, 216, 108, 54, 27, 136, 68, 34)   odd steps 3  halvings 7  2^m - 5^k = 3
+loop of length 10 : (13, 66, 33, 166, 83, 416, 208, 104, 52, 26)   odd steps 3  halvings 7  2^m - 5^k = 3
+unresolved starts 1743
+== The loop equation on the loop 1 4 2 and on the loop -5 -14 -7 -20 -10
+loop (1, 4, 2)   odd steps 1  halvings 2   n = S / (2^m - 3^k) = 1 / 1 = 1
+loop (-5, -14, -7, -20, -10)   odd steps 2  halvings 3   n = S / (2^m - 3^k) = 5 / -1 = -5
+loop (-1, -2)   odd steps 1  halvings 1   n = S / (2^m - 3^k) = 1 / -1 = -1
+== Powers of 2 that sit closest above powers of 3
+2^2 / 3^1 = 1.333333333333
+2^5 / 3^3 = 1.185185185185
+2^8 / 3^5 = 1.053497942387
+2^27 / 3^17 = 1.039318248344
+2^46 / 3^29 = 1.025329407757
+2^65 / 3^41 = 1.011528851809
+2^149 / 3^94 = 1.009418849414
+2^233 / 3^147 = 1.007313248387
+2^317 / 3^200 = 1.005212039547
+2^401 / 3^253 = 1.003115213731
+2^485 / 3^306 = 1.001022761796

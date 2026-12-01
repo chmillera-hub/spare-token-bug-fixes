@@ -1,0 +1,15 @@
+== One million numbers with two decimal places rounded to one decimal place. Exact total 4996032.32
+   halves up  drift 4969.78   average push per rounding 0.00496978
+   halves down  drift -5010.42   average push per rounding -0.00501042
+   halves to even  drift -13.62   average push per rounding -0.00001362
+   cut off  drift -45008.92   average push per rounding -0.04500892
+== One million numbers with twelve decimal places rounded to one decimal place. Exact total 4998120.126652857605
+   halves up  drift -39.226652857605   average push per rounding -0.000039226652857605
+   halves down  drift -39.226652857605   average push per rounding -0.000039226652857605
+   halves to even  drift -39.226652857605   average push per rounding -0.000039226652857605
+   cut off  drift -49929.826652857605   average push per rounding -0.049929826652857605
+== Lean against random wobble when one digit gets dropped (halves up)
+average push 0.05 steps   random wobble per rounding 0.2872 steps
+lean passes the wobble after about 33.0 roundings
+after one million roundings: lean 50000 steps   wobble about 287 steps
+cut off average push -0.45 steps which is 9.0 times the halves-up lean

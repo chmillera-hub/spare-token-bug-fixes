@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 873 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-11-30. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 882 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -189,12 +189,14 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/prime-richness/block-questions.md
 - 1-research-click-here-first/prime-richness/champions-467.txt
 - 1-research-click-here-first/prime-richness/coin-flip-questions.md
+- 1-research-click-here-first/prime-richness/collatz-loop-questions.md
 - 1-research-click-here-first/prime-richness/crossing-questions.md
 - 1-research-click-here-first/prime-richness/cycle-questions.md
 - 1-research-click-here-first/prime-richness/equation-list.md
 - 1-research-click-here-first/prime-richness/grouped-list.md
 - 1-research-click-here-first/prime-richness/growth-questions.md
 - 1-research-click-here-first/prime-richness/half-dial-questions.md
+- 1-research-click-here-first/prime-richness/heegner-questions.md
 - 1-research-click-here-first/prime-richness/ladder-questions.md
 - 1-research-click-here-first/prime-richness/lamp-questions.md
 - 1-research-click-here-first/prime-richness/large-number-test.md
@@ -215,6 +217,13 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/prime-richness/takes-on-circle-tests.md
 - 1-research-click-here-first/prime-richness/term-questions.md
 - 1-research-click-here-first/prime-richness/two-prime-sums.md
+- 1-research-click-here-first/random-products/README.md
+- 1-research-click-here-first/random-products/past-one-findings.md
+- 1-research-click-here-first/random-products/products-findings.md
+- 1-research-click-here-first/rounding-digits/README.md
+- 1-research-click-here-first/rounding-digits/cutting-findings.md
+- 1-research-click-here-first/rounding-digits/halves-findings.md
+- 1-research-click-here-first/rounding-digits/network-findings.md
 - 1-research-click-here-first/scattered-pages-reflection.md
 - 1-research-click-here-first/social-media-vibes/README.md
 - 1-research-click-here-first/social-media-vibes/angry-thread-comments.txt
@@ -904,7 +913,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Animated videos](1-research-click-here-first/animated-videos) holds two animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy) and plain text files of every spoken line.
 - [Authority and power](1-research-click-here-first/authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [Bible quote builder](1-research-click-here-first/bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
-- [Block stacking](1-research-click-here-first/block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge with the weight that breaks off each part of the stack plus a program with big buttons that shows the stack holding or tipping.
+- [Block stacking](1-research-click-here-first/block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge with the weight that breaks off each part of the stack and where a counterweight glued to the top block may sit plus a program with big buttons that shows the stack holding or tipping.
 - [Book of Mormon readings](1-research-click-here-first/book-of-mormon-readings) holds chapters of the Book of Mormon in the original wording and in modern English starting with chapter 3 of the Book of Mosiah.
 - [Christ voice scripts](1-research-click-here-first/christ-voice) holds short scripts where Christ talks with the warrior prince Vegeta (four scripts in word patterns counted from the red-letter words of the World English Bible and three interactions in a two-part shape counted from passages rated as hitting hard).
 - [Cooperation games](1-research-click-here-first/cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
@@ -919,6 +928,8 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Other collections](1-research-click-here-first/other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [Prime mazes](1-research-click-here-first/prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
+- [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
+- [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
 - [Social media vibes](1-research-click-here-first/social-media-vibes) holds 94 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity.
@@ -980,7 +991,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [animated-videos](animated-videos) holds two animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy) and plain text files of every spoken line.
 - [authority-and-power](authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [bible-quote-builder](bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
-- [block-stacking](block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge (steps of 1 then 1/2 then 1/3 reach farther forever but carry no extra weight while steps of 1 then 1/4 then 1/9 stop near 1.645 units and carry weight) with the weight that breaks off each part of the stack and a program with big buttons that shows the stack holding or tipping.
+- [block-stacking](block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge (steps of 1 then 1/2 then 1/3 reach farther forever but carry no extra weight while steps of 1 then 1/4 then 1/9 stop near 1.645 units and carry weight) with the weight that breaks off each part of the stack and where a counterweight glued to the top block may sit and how big a load the tip can carry with a glued counterweight and a program with big buttons that shows the stack holding or tipping forward or backward.
 - [book-of-mormon-readings](book-of-mormon-readings) holds chapters of the Book of Mormon in the original wording and in modern English starting with chapter 3 of the Book of Mosiah.
 - [christ-voice](christ-voice) holds short scripts where Christ talks with the warrior prince Vegeta (four scripts in word patterns counted from the red-letter words of the World English Bible and three interactions in a two-part shape counted from passages rated as hitting hard).
 - [Cooperation games](cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
@@ -995,6 +1006,8 @@ Every item in this folder is written for a person to read and the items are grou
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
+- [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
+- [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
 - [social-media-vibes](social-media-vibes) holds 94 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity.
@@ -4290,14 +4303,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Block stacking
 
-This folder holds questions and answers about stacking blocks so the pile leans out past a table edge and a program that shows the stack holding or tipping. The author of this repository asked the questions and set the rules for the program and an AI model (Claude) wrote the program and the page on 29 and 30 November 2026 and no other person has rechecked the page.
+This folder holds questions and answers about stacking blocks so the pile leans out past a table edge and a program that shows the stack holding or tipping. The author of this repository asked the questions and set the rules for the program and an AI model (Claude) wrote the program and the page on 29 and 30 November and 1 December 2026 and no other person has rechecked the page.
 
-- [stack-findings.md](stack-findings.md) compares the classic stack with steps 1 then 1/2 then 1/3 (reach grows forever and the stack can carry no extra weight) against steps 1 then 1/4 then 1/9 (reach stops near 1.645 units and the stack can carry weight) and gives the weight that breaks off each part of the stack for weights placed at different distances past the table edge and the seesaw rule for tipping the whole stack off the table.
-- [stack-program.html](stack-program.html) is a program for a web browser with large buttons: pick a rule and a number of blocks and set a small weight or a resting block of any length on the top block and press Play to see whether the stack holds (Pause and Reset buttons and a fall that takes 5 seconds by default).
+- [stack-findings.md](stack-findings.md) compares the classic stack with steps 1 then 1/2 then 1/3 (reach grows forever and the stack can carry no extra weight) against steps 1 then 1/4 then 1/9 (reach stops near 1.645 units and the stack can carry weight) and gives the weight that breaks off each part of the stack for weights placed at different distances past the table edge and the seesaw rule for tipping the whole stack off the table and where a counterweight glued to the top block may sit (a weight of 10 on the 1 over n stack has 5 safe spots with 8 blocks and none with 15 blocks) and how big a load the tip can carry with a glued counterweight (200 block weights on the 20 block 1 over n squared stack) and the range of loads and counterweights for each example in the program.
+- [stack-program.html](stack-program.html) is a program for a web browser with large buttons: pick a rule and a number of blocks and set a small weight or a resting block of any length on the top block and glue the resting block in place as a counterweight and hang a load at the tip and press Play to see whether the stack holds or falls forward or falls backward (a bar under the drawing shows the test running and the result and the program has Pause and Reset buttons and two rows of examples).
 
 The program runs at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html
 
-The checking program sits in the folder boring-things/research-program-files/block-stacking-scripts.
+The checking programs sit in the folder boring-things/research-program-files/block-stacking-scripts.
 
 
 ---
@@ -4308,7 +4321,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Questions about stacking blocks past a table edge and how much weight the stack can carry
 
-> **About this page:** One AI model (Claude) wrote this page on 29 and 30 November 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. The author started from a short video about the classic stack where each block sticks out 1 then 1/2 then 1/3 past the block under it and asked what changes when the steps are 1 then 1/4 then 1/9 instead and how much extra weight each stack can carry. Every number comes from the program stacking_checks.py in the folder boring-things/research-program-files/block-stacking-scripts and the printed results sit beside the program. The balance rules are standard physics. The weight tables are measurements made for this page. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 29 and 30 November and 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers. The author started from a short video about the classic stack where each block sticks out 1 then 1/2 then 1/3 past the block under it and asked what changes when the steps are 1 then 1/4 then 1/9 instead and how much extra weight each stack can carry. Every number comes from the programs stacking_checks.py and counterweight_checks.py in the folder boring-things/research-program-files/block-stacking-scripts and the printed results sit beside the programs. The author asked later for the resting block to be glued to the top block so the resting block can work as a counterweight and the parts about glued counterweights cover that version. The balance rules are standard physics. The weight tables are measurements made for this page. No other person has reviewed the page yet.
 
 Every block on this page is 2 units long and weighs 1. The top block sticks out 1 unit past the block under it and the next block sticks out by the next number in the list. A level holds when the combined balance point of everything above that level sits at or behind the outer edge of the block below.
 
@@ -4394,9 +4407,51 @@ A resting block of any length counts as one weight whose balance point sits at t
 - A block half a unit long in the same spot tips the top 3 blocks at 10.5 block weights and tipping all 20 blocks would take about 47.
 - A block 5 units long weighing 1 rests safely with its middle on the middle line of the top block and any position farther forward tips the top block.
 
+## What changes when the resting block is glued to the top block?
+
+A loose resting block slides off once the middle of the resting block passes the tip or the back end of the top block. A glued block stays attached so the glued block can hang far behind the stack and pull the balance point of the upper levels backward like the back end of a seesaw. Gluing also opens a second way to fail: too much pull backward tips the top blocks backward off the back end of the block below. The program now checks every level in both directions. The bottom level only fails forward because the table reaches far back.
+
+## Where can a glued counterweight sit on the 1 over n stack?
+
+Every level of the classic 1 over n stack balances exactly on an edge with nothing on top so a glued counterweight has to pull every level backward without pulling the top block off the back end of the second block. For a glued block weighing 10 and moved in steps of 0.1 units the middle of the glued block may sit these distances behind the middle of the top block:
+
+- 3 blocks: from 0.9 to 2.2 units behind (14 spots)
+- 4 blocks: from 1.1 to 2.2 units behind (12 spots)
+- 5 blocks: from 1.3 to 2.2 units behind (10 spots)
+- 6 blocks: from 1.5 to 2.2 units behind (8 spots)
+- 8 blocks: from 1.8 to 2.2 units behind (5 spots)
+- 10 blocks: from 2.0 to 2.2 units behind (3 spots)
+- 12 blocks: exactly 2.2 units behind (1 spot)
+- 15 blocks and 20 blocks: no spot works
+
+The back limit of 2.2 units stays the same for every stack because 2.3 units behind pulls the top block backward off the second block. The front limit moves back as blocks get added because each new block at the bottom needs the balance point pulled farther back. At 15 blocks the two limits cross and no spot is left.
+
+## How much load can the tip carry with a glued counterweight?
+
+A load hung at the tip of the top block pulls forward and a glued counterweight pulls backward so the two can cancel. The program searched glued blocks up to 20 units long and counterweights up to 100 block weights and loads up to 200 block weights (the search stopped at 200) and kept every level at least a small distance away from an edge:
+
+- The 20 block 1 over n squared stack carries a load of 8 with a counterweight of just 1 on a glued block 20 units long whose middle sits 10.9 units behind the middle of the top block.
+- The same stack carries a load of 35 with a counterweight of 5 in the same spot.
+- The same stack carries a load of 200 (ten times the weight of the whole stack) with a counterweight of 85 whose middle sits 6.7 units behind.
+- A 10 block 1 over n stack also reaches a load of 200 with a counterweight of 100 whose middle sits 7.9 units behind.
+- A 20 block 1 over n stack reaches a load of only 1 because the stack already leans out 3.598 units and every level sits on an edge.
+
+## Which glued counterweight examples does the program include?
+
+The program has a row of buttons named "Glued counterweight examples". The program checked each example and measured the range of loads and the range of counterweights that keep the stack standing:
+
+- **Counterweight on the 1 over n stack** (the starting example): 8 blocks with a glued block 5 units long weighing 10 whose middle sits 2 units behind the middle of the top block. The stack holds and stays standing while the glued block sits from 1.8 to 2.2 units behind.
+- **Light weight on a long lever**: the 20 block 1 over n squared stack with a glued block 20 units long weighing 1 whose middle sits 10.9 units behind carries a load of 8. The load may range from 2.3 to 8.6 and the counterweight from 0.923 to 2.921.
+- **Lever for a huge load**: the same lever weighing 85 with its middle 6.7 units behind carries a load of 200. The load may range from 132.5 to 335.3 because the heavy counterweight needs a heavy load to keep the top block from tipping backward.
+- **Too much counterweight**: a glued block 5 units long weighing 30 whose middle sits 3 units behind pulls the top block backward off the second block. A load of at least 9.333 at the tip brings the stack back into balance.
+- **Knife edge balance**: 4 blocks with steps of 1 over the square root of n lean out 2.784 units and a glued block 6.5 units long weighing 1 whose middle sits 4 units behind holds them with a balance point sitting exactly on an edge. The counterweight may only weigh from 0.969 to 1.000.
+- **Counterweight for a tip load**: the 20 block 1 over n squared stack with a glued block 6 units long weighing 9 whose middle sits 3.9 units behind carries a load of 10. The load may range from 5.033 to 22.95 and the counterweight from 3.544 to 16.842.
+- **Counterweight saves a stretched stack**: 3 blocks with steps of 1 over the square root of n lean out 2.284 units (the 1 over n rule reaches only 1.833 units with 3 blocks) and fall with no help. A glued block 4 units long whose middle sits 2.9 units behind holds them when the glued block weighs from 0.71 to 2.222.
+- **1 over n stack with a load**: the 20 block 1 over n stack with a glued block 10 units long weighing 1 whose middle sits 5.3 units behind carries a load of 0.5. The load may range from 0.433 to 0.751 and the counterweight from 0.666 to 1.061.
+
 ## Where is the program?
 
-[stack-program.html](stack-program.html) runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html and lets a visitor pick the rule and the number of blocks with plus and minus buttons and set a small weight or a resting block on the top block and press Play to watch whether the stack holds. Small marks show the balance point of each level: green has room to spare and gold sits exactly on an edge and red sits past an edge. A strip at the top of the drawing lists every setting so a screenshot carries the settings with the picture.
+[stack-program.html](stack-program.html) runs in a web browser at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html and lets a visitor pick the rule and the number of blocks with plus and minus buttons and set a small weight or a resting block on the top block and press Play to watch whether the stack holds. A switch marks the resting block as glued or loose and a plus and minus button sets a load at the tip of the top block. The program opens on the glued counterweight example with 8 blocks. A bar under the drawing says "Testing every level from the table up" while the program checks the levels and then says whether the stack holds or falls forward or falls backward. Small marks show the balance point of each level: green has room to spare and gold sits exactly on an edge and red sits past an edge. A strip at the top of the drawing lists every setting so a screenshot carries the settings with the picture.
 
 
 ---
@@ -62979,10 +63034,12 @@ This folder holds computer counts of how often prime numbers show up in the outp
 - [sqrt-level-questions.md](sqrt-level-questions.md) continues the questions and answers: the sum of one over the square of each prime (about 0.4522474200) and the square root of a prime as the level below the square and why the primes enter the critical line with a size of one over the square root and a scan where the primes cancel most strongly beside the first zero at 14.13 and how many more steps a fair walk needs for each extra step of drift.
 - [crossing-questions.md](crossing-questions.md) continues the questions and answers: which primes are the sum of two squares and how often the running total of the primes is prime (36303 of the first million totals) and 31 as the one prime below one trillion that is the divisor sum of two numbers (16 and 25) and the numbers with the most such sources and why the 6 in the formula for the sum of squares comes from the same spacing that lets 2 and 3 cross out two thirds of all numbers and the share each pair of primes crosses out and how much of each prime's work smaller primes already did and why every pair of primes overlaps exactly at chance.
 - [growth-questions.md](growth-questions.md) continues the questions and answers: 2 to the power n against n to the power ln n and where ln(n!) and n × ln n and n! and n to the power n fit on one ladder (n × ln n and n to the power ln n touch only at n = e) and how digit cycles relate to how hard a problem is (a cycle and a short recipe with growing work and no recipe at all) and why an exact circle or straight line is so rare.
+- [collatz-loop-questions.md](collatz-loop-questions.md) continues the questions and answers: what a second loop in the Collatz rule would need (a power of 2 sitting just above a power of 3) and the loops that do appear in cousin rules such as 3n + 1 on negative numbers and 5n + 1 and famous patterns that held for a long time and then failed (n × n + n + 41 at 40 and the prime race at 26861 and a common factor first appearing at a 52 digit number).
+- [heegner-questions.md](heegner-questions.md) continues the questions and answers: the nine Heegner numbers 1 2 3 7 11 19 43 67 163 that mark number systems where every number splits into primes one way and the prime runs of n × n + n + 41 and its smaller cousins and why base 10 does not change how a number splits and whether (x + 1) ÷ 4 turns primes into primes (2310 of the 78498 primes below one million and the first six are exactly the Heegner numbers from 7 up).
 - [takes-on-circle-tests.md](takes-on-circle-tests.md) is a short reflection by the chatbot on the circle tests so far: what the two-circle test measures (divisibility habits and not randomness) and how each rule change removed an unfair penalty and what is known mathematics against what is a new record and three loose ends and the weak points.
 - [two-prime-sums.md](two-prime-sums.md) counts the ways each even number up to 16 million is a sum of two primes: the last even number with fewer than 100 ways (11672) and fewer than 1000 ways (195368) and the lowest count in each range against the simple formula (the real count runs about 1.14 times the formula) and the counts for powers of 2 plus timings for checking a prime against finding a prime plus quick reference facts and untested ideas about how much knowing an answer lowers the work of solving.
 - [spin-animation.html](spin-animation.html) is an animation program for a web browser that goes with spin-questions.md and term-questions.md and rank-questions.md and block-questions.md: pick one of 107 sequences (every sequence from the rankings on rank-questions.md and the digit blocks and polynomials and Collatz sequences from block-questions.md) and a number of marks on a circle and press Play to see which marks get hit. Two circles side by side show the cumulative rule (each term moves the arrow so the arrow shows the running total) and the literal rule (the arrow lands on the term itself).
-- [all-questions.txt](all-questions.txt) is one plain text file that joins the twenty questions and answers pages (log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md and crossing-questions.md and growth-questions.md) so a reader can copy the whole discussion at once.
+- [all-questions.txt](all-questions.txt) is one plain text file that joins the twenty-two questions and answers pages (log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md and crossing-questions.md and growth-questions.md and collatz-loop-questions.md and heegner-questions.md) so a reader can copy the whole discussion at once.
 - [ranked-list.md](ranked-list.md) is a master list that ranks 723 equations and running sums and other recipes from the most primes down to no primes (−100%). Each line shows how many outputs were tested and the share of the outputs that were prime and the wobble on the percentage and the odds that plain luck explains the result.
 - [grouped-list.md](grouped-list.md) holds the same 723 lines sorted into 35 groups by type (such as equations that start with n² or sums and running totals or digit tricks or recipes built from π) with a ranking inside each group.
 - [equation-list.md](equation-list.md) ranks 86 equations by how many primes the outputs contain and gives the raw counts and the reason for each percentage where a reason is known.
@@ -62999,9 +63056,9 @@ The checker runs in a web browser at this address: https://chmillera-hub.github.
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/all-questions.txt
 
 ````text
-Questions and answers about logarithms and e and primes: all twenty parts in one file
+Questions and answers about logarithms and e and primes: all twenty-two parts in one file
 
-About this file: One AI model (Claude) wrote this file on 21 and 22 and 23 and 27 and 28 and 29 and 30 November 2026 from a back and forth chat with the author of this repository. The file joins twenty pages from this folder into one plain text file so a reader can copy the whole discussion at once. The twenty pages are log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md and crossing-questions.md and growth-questions.md. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The facts are standard mathematics that a search will turn up so the file claims no new result. A program rechecked every figure apart from the orbit figures in part 20 and no other person has reviewed the file yet.
+About this file: One AI model (Claude) wrote this file on 21 and 22 and 23 and 27 and 28 and 29 and 30 November and 1 December 2026 from a back and forth chat with the author of this repository. The file joins twenty-two pages from this folder into one plain text file so a reader can copy the whole discussion at once. The twenty-two pages are log-questions.md and ladder-questions.md and reciprocal-questions.md and pi-ripples-questions.md and prime-pieces-questions.md and coin-flip-questions.md and lamp-questions.md and strip-questions.md and half-dial-questions.md and root-questions.md and sky-questions.md and spin-questions.md and term-questions.md and rank-questions.md and block-questions.md and random-questions.md and cycle-questions.md and sqrt-level-questions.md and crossing-questions.md and growth-questions.md and collatz-loop-questions.md and heegner-questions.md. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The facts are standard mathematics that a search will turn up so the file claims no new result. A program rechecked every figure apart from the orbit figures in part 20 and the facts marked as stated from memory in parts 21 and 22 and no other person has reviewed the file yet.
 
 
 ============================================================
@@ -66596,6 +66653,130 @@ Why is an exact circle or an exact straight line so rare?
 A straight line is the one bend of exactly zero inside a continuous range of bends and a circular orbit is the one ellipse with a stretch of exactly zero. A dart thrown at a ruler has zero chance of landing on one named point so no accident can be counted on to produce an exact value. In the same way a number picked at random from the number line has digits that never cycle with a chance of 100 percent because the fractions with repeating digits take up no room among all numbers.
 
 Exact shapes appear in nature when a process forces the special value: a string pulled tight goes straight because straight is the shortest path and a close moon settles into a near circle because tides keep draining the stretch of its orbit and a soap bubble becomes a sphere because the film shrinks to the smallest surface. Planet orbits are ellipses because an ellipse is the normal shape for one body circling another and a circle would need one exact speed aimed exactly sideways. Earth's orbit has a stretch of about 0.017 so Earth sits about 147 million kilometers from the Sun at the closest point and about 152 million at the farthest and the sunlight reaching Earth changes by about 7 percent over the year which keeps conditions for growing food steady.
+
+
+============================================================
+PART 21: Questions about loops in the Collatz rule and patterns that fail only at huge numbers
+============================================================
+
+----------------------------------------
+What would a loop in the Collatz rule look like besides 4 then 2 then 1?
+----------------------------------------
+
+The Collatz rule halves an even number and turns an odd number n into 3 × n + 1. A loop that starts at n and uses k tripling steps and m halving steps must land back on n so the start has to satisfy n × (2 to the power m − 3 to the power k) = S where S is a whole number built from the positions of the tripling steps. So a loop start is n = S divided by (2 to the power m − 3 to the power k).
+
+- For the known loop 1 then 4 then 2 the counts are k = 1 and m = 2 and S = 1 so n = 1 divided by (4 − 3) = 1.
+- A second loop of positive numbers needs 2 to the power m to sit just above 3 to the power k so the bottom of the fraction stays small enough for n to be a whole number. The program listed the record close pairs: 2 to the power 8 divided by 3 to the power 5 = 1.0535 and 2 to the power 27 divided by 3 to the power 17 = 1.0393 and 2 to the power 46 divided by 3 to the power 29 = 1.0253 and 2 to the power 65 divided by 3 to the power 41 = 1.0115 and the records keep shrinking up to 2 to the power 485 divided by 3 to the power 306 = 1.00102. Each closer pair forces a longer loop with a larger start which is one reason no second loop has turned up.
+- The program followed every start from 1 to 1000000 and every path reached 1. The longest path below one million starts at 837799 and takes 524 steps. As far as the chatbot knows checks by other people have reached about 2 to the power 68 with no loop and no runaway path found.
+
+----------------------------------------
+Do loops show up in cousins of the Collatz rule?
+----------------------------------------
+
+Loops show up right away in close cousins of the rule which shows what a loop would look like:
+
+- The same rule on negative numbers has three loops among the starts from −1 to −10000: −1 then −2 and −5 then −14 then −7 then −20 then −10 and an 18 step loop that starts at −17 and runs −17 −50 −25 −74 −37 −110 −55 −164 −82 −41 −122 −61 −182 −91 −272 −136 −68 −34. For the −5 loop the counts are k = 2 and m = 3 so the bottom of the fraction is 8 − 9 = −1 and the start is 5 divided by −1 = −5.
+- The rule 3 × n − 1 on positive numbers gives the same three loops with the signs flipped: 1 then 2 and 5 then 14 then 7 then 20 then 10 and the 18 step loop from 17.
+- The rule 5 × n + 1 gives three loops among the starts from 1 to 2000: 1 6 3 16 8 4 2 and 13 66 33 166 83 416 208 104 52 26 and 17 86 43 216 108 54 27 136 68 34. Another 1743 of those 2000 starts passed 10 to the power 15 without looping. Under 5 × n + 1 an odd step multiplies by about 5 and is always followed by a halving and a path meets about one more halving for each odd step so the trio multiplies by about 5 × 1/2 × 1/2 = 5/4 and most paths climb away. Under 3 × n + 1 the same trio multiplies by about 3/4 so paths drift down.
+
+----------------------------------------
+What are famous patterns that held for a long time and then failed?
+----------------------------------------
+
+The program rechecked these failures:
+
+- n × n + n + 41 is prime for every n from 0 to 39 and fails at n = 40 with 1681 = 41 × 41.
+- 2 to the power (2 to the power k) plus 1 gives the primes 3 and 5 and 17 and 257 and 65537 for k = 0 to 4 and a guess from the 1600s said every number of this kind is prime. The next one at k = 5 is 4294967297 = 641 × 6700417.
+- Among the primes from 3 upward the primes that leave a remainder of 3 when divided by 4 stay ahead of the primes that leave a remainder of 1 until 26861 where the remainder 1 primes first lead 1473 to 1472.
+- The prime pieces of x to the power n minus 1 (the cyclotomic polynomials) use only the coefficients 0 and 1 and −1 for every n up to 104 and the first −2 appears at n = 105.
+- A guess said a fifth power needs at least five fifth powers to add up to the fifth power. The guess fails because 27 to the power 5 + 84 to the power 5 + 110 to the power 5 + 133 to the power 5 = 144 to the power 5 = 61917364224. The same guess for fourth powers fails because 95800 to the power 4 + 217519 to the power 4 + 414560 to the power 4 = 422481 to the power 4.
+- n to the power 17 + 9 and (n + 1) to the power 17 + 9 share no common factor for every n the program tried from 1 to 20000. Published work says the first n with a common factor is the 52 digit number 8424432925592889329288197322308900672459420460792433. The program confirmed the common factor at that n and did not confirm that no smaller n works.
+- 1 + 1141 × y × y is never a perfect square for any y from 1 up to a 26 digit number. The program found the smallest y = 30693385322765657197397208 with the method of continued fractions.
+
+Stated from memory and not computed:
+
+- At least half of the numbers from 2 up to n have an odd count of prime factors (counted with repeats) for every n below 906150257 and the pattern first fails at n = 906150257.
+- The count of primes stays below the standard smooth estimate called the logarithmic integral for every number anyone has checked and still the order flips somewhere below about 10 to the power 316.
+- Give each number a score of 0 when a prime factor repeats and otherwise +1 for an even count of prime factors and −1 for an odd count. A guess said the running total of the scores never grows bigger in size than the square root of n. The guess has been disproved even though no exact failing n is known.
+
+
+============================================================
+PART 22: Questions about number systems where every number splits into primes one way
+============================================================
+
+----------------------------------------
+Where do the Heegner numbers come from?
+----------------------------------------
+
+There are exactly nine Heegner numbers: 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163. Each one marks a number system where every number breaks into primes in just one way.
+
+With ordinary whole numbers every number splits into primes in exactly one way so 60 is always 2 × 2 × 3 × 5. Mathematicians build bigger number systems by adding a new number such as the square root of −d and then ask whether splitting into primes still has only one answer.
+
+- Adding the square root of −5 breaks the rule because 6 = 2 × 3 and also 6 = (1 + √−5) × (1 − √−5) and none of those four pieces can be broken further.
+- Adding the square root of −163 keeps the rule because every number in that system still splits in exactly one way.
+
+The program counted the essentially different splitting patterns for every d from 1 to 2000 with no repeated prime factor and found exactly one pattern for d = 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163 and two or more patterns for every other d. As d grows the number of patterns tends to grow roughly like the square root of d so systems with one-way splitting get rarer and stop. The proof that 163 is truly the last one came in the middle of the 1900s after a long struggle.
+
+----------------------------------------
+How do the Heegner numbers give prime-making formulas?
+----------------------------------------
+
+Each Heegner number d from 7 up gives the formula n × n + n + p with p = (d + 1) ÷ 4. Each formula makes primes for every n from 0 up to p − 2 and fails right after when the value becomes p × p:
+
+- d = 7 gives n × n + n + 2 which is prime at n = 0 and fails at 4 = 2 × 2.
+- d = 11 gives n × n + n + 3 which is prime for n = 0 to 1 and fails at 9 = 3 × 3.
+- d = 19 gives n × n + n + 5 which is prime for n = 0 to 3 and fails at 25.
+- d = 43 gives n × n + n + 11 which is prime for n = 0 to 9 and fails at 121.
+- d = 67 gives n × n + n + 17 which is prime for n = 0 to 15 and fails at 289.
+- d = 163 gives n × n + n + 41 which is prime for n = 0 to 39 and fails at 1681 = 41 × 41.
+
+A small prime factor inside one of those values would force a second way of splitting numbers in the system with the square root of −d and one-way splitting forbids a second way. Since 163 is the largest Heegner number 41 is the largest p that gives such a perfect run so no formula of this shape beats 40 primes in a row.
+
+----------------------------------------
+Why is e to the power (pi × √163) almost a whole number?
+----------------------------------------
+
+The program found e to the power (pi × √163) = 262537412640768743.99999999999925 which sits less than a trillionth away from the whole number 640320 × 640320 × 640320 + 744 = 262537412640768744. The smaller Heegner numbers do the same thing less sharply: for 67 the value misses a whole number by about 0.0000013 and for 43 by about 0.0002 and for 19 by about 0.22. The near misses come from the same one-way splitting property.
+
+----------------------------------------
+How does one-way splitting work with base 10?
+----------------------------------------
+
+Base 10 does not change which numbers are prime or how a number splits into primes because base 10 is only a way of writing numbers down with ten digit symbols. The splitting depends on the amounts themselves.
+
+- Sixty is written 60 in base 10 and 111100 in base 2 and splits as 2 × 2 × 3 × 5 under both spellings.
+- Seven is written 7 in base 10 and 111 in base 2 and stays prime under both spellings.
+
+Base 10 does change digit patterns because the digits record how a number relates to powers of ten:
+
+- A number divides by 3 when the digits add up to a multiple of 3 because 10 leaves a remainder of 1 when divided by 3.
+- 1/7 repeats the six digits 142857 because ten has to be multiplied by itself six times before the result leaves a remainder of 1 when divided by 7.
+- A fraction stops after a few digits exactly when the bottom number is built from 2s and 5s because 10 = 2 × 5.
+
+Each number in the system with the square root of −d looks like a + b × √−d where a and b are ordinary whole numbers written in base 10 as usual. Each such number has a size called the norm which equals a × a + d × b × b and the norm of a product equals the product of the norms. So any piece of a number must have a norm that divides the norm of the whole number.
+
+What happens to the number 10 itself:
+
+- In the system with i (the square root of −1) the number 10 breaks further than 2 × 5 because 2 = (1 + i) × (1 − i) and 5 = (2 + i) × (2 − i) so 10 = (1 + i) × (1 − i) × (2 + i) × (2 − i). Since 1 is a Heegner number this longer split is the only split of 10 in the i system apart from swapping in factors such as −1 or i that act like the sign of a number.
+- The split 5 = (2 + i) × (2 − i) is the same fact as 5 = 2 × 2 + 1 × 1 which is why primes that leave a remainder of 1 when divided by 4 are sums of two squares (13 = 2 × 2 + 3 × 3 and 17 = 1 × 1 + 4 × 4 and 29 = 2 × 2 + 5 × 5). A prime such as 3 or 7 that leaves a remainder of 3 stays unbroken in the i system and is not a sum of two squares.
+- In the system with the square root of −10 the number 10 has two different splits because 10 = 2 × 5 and also 10 = −1 × √−10 × √−10. None of 2 or 5 or √−10 can be broken further there because a smaller piece would need a norm of 2 or 5 and a × a + 10 × b × b never equals 2 or 5 for whole numbers a and b. The same system gives 14 = 2 × 7 = (2 + √−10) × (2 − √−10) because 2 × 2 + 10 × 1 × 1 = 14.
+
+----------------------------------------
+Does (x + 1) ÷ 4 turn primes into primes?
+----------------------------------------
+
+The recipe (x + 1) ÷ 4 does not turn primes into primes in general because for most prime inputs the result is a fraction or a whole number that is not prime.
+
+- A prime that leaves a remainder of 1 when divided by 4 gives a fraction such as 1.5 from 5 and 3.5 from 13.
+- A prime that leaves a remainder of 3 gives a whole number and most of those whole numbers are not prime: 23 gives 6 and 31 gives 8 and 47 gives 12 and 59 gives 15 and 83 gives 21.
+- Of the 78498 primes below one million exactly 2310 give a prime result which is about 3 in 100.
+
+The first six primes that give a prime result are 7 and 11 and 19 and 43 and 67 and 163 which are exactly the Heegner numbers from 7 up. The match breaks at the seventh: 211 gives 53 which is prime while 211 is not a Heegner number because n × n + n + 53 already fails at n = 1 with 55 = 5 × 11. The list then goes on with 283 giving 71 and 331 giving 83 and 523 giving 131. The chatbot knows no reason that would make the match last exactly six steps and guesses that the match is luck among small numbers.
+
+The Heegner numbers are forced to give primes for two reasons:
+
+- The formula n × n + n + p equals p itself at n = 0 and one-way splitting forces every value from n = 0 to n = p − 2 to be prime so p has to be prime.
+- The input d is forced to be prime too because a d built from two different primes breaks one-way splitting every time. For d = 15 = 3 × 5 the result (15 + 1) ÷ 4 = 4 and in the system with √−15 the number 4 splits as 2 × 2 and also as ((1 + √−15) ÷ 2) × ((1 − √−15) ÷ 2). The number 2 cannot be broken further there because a piece of norm 2 would need a × a + 15 × b × b = 8 for whole numbers a and b and no whole numbers do that.
 ````
 
 
@@ -67392,6 +67573,51 @@ Nobody has proven that the digits of the square root of 2 stay balanced forever 
 
 - The "could be luck" column on the master lists applies the square root standard to each recipe. The critical line claim applies that standard to the plain number line.
 - The stronger bump rule and the recipes that block small primes are sieves and the square sieve on this page shows how a sieve can leave a fixed share standing.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/collatz-loop-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/collatz-loop-questions.md
+
+# Questions about loops in the Collatz rule and patterns that fail only at huge numbers
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the twenty earlier question pages in this folder (the last one is [growth-questions.md](growth-questions.md)). The numbers are measurements from the programs collatz_checks.py and counterexample_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts and the printed results sit beside the programs. The mathematics is standard and the page claims no new result. The facts marked as stated from memory were not computed. No other person has reviewed the page yet.
+
+## What would a loop in the Collatz rule look like besides 4 then 2 then 1?
+
+The Collatz rule halves an even number and turns an odd number n into 3 × n + 1. A loop that starts at n and uses k tripling steps and m halving steps must land back on n so the start has to satisfy n × (2 to the power m − 3 to the power k) = S where S is a whole number built from the positions of the tripling steps. So a loop start is n = S divided by (2 to the power m − 3 to the power k).
+
+- For the known loop 1 then 4 then 2 the counts are k = 1 and m = 2 and S = 1 so n = 1 divided by (4 − 3) = 1.
+- A second loop of positive numbers needs 2 to the power m to sit just above 3 to the power k so the bottom of the fraction stays small enough for n to be a whole number. The program listed the record close pairs: 2 to the power 8 divided by 3 to the power 5 = 1.0535 and 2 to the power 27 divided by 3 to the power 17 = 1.0393 and 2 to the power 46 divided by 3 to the power 29 = 1.0253 and 2 to the power 65 divided by 3 to the power 41 = 1.0115 and the records keep shrinking up to 2 to the power 485 divided by 3 to the power 306 = 1.00102. Each closer pair forces a longer loop with a larger start which is one reason no second loop has turned up.
+- The program followed every start from 1 to 1000000 and every path reached 1. The longest path below one million starts at 837799 and takes 524 steps. As far as the chatbot knows checks by other people have reached about 2 to the power 68 with no loop and no runaway path found.
+
+## Do loops show up in cousins of the Collatz rule?
+
+Loops show up right away in close cousins of the rule which shows what a loop would look like:
+
+- The same rule on negative numbers has three loops among the starts from −1 to −10000: −1 then −2 and −5 then −14 then −7 then −20 then −10 and an 18 step loop that starts at −17 and runs −17 −50 −25 −74 −37 −110 −55 −164 −82 −41 −122 −61 −182 −91 −272 −136 −68 −34. For the −5 loop the counts are k = 2 and m = 3 so the bottom of the fraction is 8 − 9 = −1 and the start is 5 divided by −1 = −5.
+- The rule 3 × n − 1 on positive numbers gives the same three loops with the signs flipped: 1 then 2 and 5 then 14 then 7 then 20 then 10 and the 18 step loop from 17.
+- The rule 5 × n + 1 gives three loops among the starts from 1 to 2000: 1 6 3 16 8 4 2 and 13 66 33 166 83 416 208 104 52 26 and 17 86 43 216 108 54 27 136 68 34. Another 1743 of those 2000 starts passed 10 to the power 15 without looping. Under 5 × n + 1 an odd step multiplies by about 5 and is always followed by a halving and a path meets about one more halving for each odd step so the trio multiplies by about 5 × 1/2 × 1/2 = 5/4 and most paths climb away. Under 3 × n + 1 the same trio multiplies by about 3/4 so paths drift down.
+
+## What are famous patterns that held for a long time and then failed?
+
+The program rechecked these failures:
+
+- n × n + n + 41 is prime for every n from 0 to 39 and fails at n = 40 with 1681 = 41 × 41.
+- 2 to the power (2 to the power k) plus 1 gives the primes 3 and 5 and 17 and 257 and 65537 for k = 0 to 4 and a guess from the 1600s said every number of this kind is prime. The next one at k = 5 is 4294967297 = 641 × 6700417.
+- Among the primes from 3 upward the primes that leave a remainder of 3 when divided by 4 stay ahead of the primes that leave a remainder of 1 until 26861 where the remainder 1 primes first lead 1473 to 1472.
+- The prime pieces of x to the power n minus 1 (the cyclotomic polynomials) use only the coefficients 0 and 1 and −1 for every n up to 104 and the first −2 appears at n = 105.
+- A guess said a fifth power needs at least five fifth powers to add up to the fifth power. The guess fails because 27 to the power 5 + 84 to the power 5 + 110 to the power 5 + 133 to the power 5 = 144 to the power 5 = 61917364224. The same guess for fourth powers fails because 95800 to the power 4 + 217519 to the power 4 + 414560 to the power 4 = 422481 to the power 4.
+- n to the power 17 + 9 and (n + 1) to the power 17 + 9 share no common factor for every n the program tried from 1 to 20000. Published work says the first n with a common factor is the 52 digit number 8424432925592889329288197322308900672459420460792433. The program confirmed the common factor at that n and did not confirm that no smaller n works.
+- 1 + 1141 × y × y is never a perfect square for any y from 1 up to a 26 digit number. The program found the smallest y = 30693385322765657197397208 with the method of continued fractions.
+
+Stated from memory and not computed:
+
+- At least half of the numbers from 2 up to n have an odd count of prime factors (counted with repeats) for every n below 906150257 and the pattern first fails at n = 906150257.
+- The count of primes stays below the standard smooth estimate called the logarithmic integral for every number anyone has checked and still the order flips somewhere below about 10 to the power 316.
+- Give each number a score of 0 when a prime factor repeats and otherwise +1 for an even count of prime factors and −1 for an odd count. A guess said the running total of the scores never grows bigger in size than the square root of n. The guess has been disproved even though no exact failing n is known.
 
 
 ---
@@ -69116,6 +69342,81 @@ Deep human connection: the page offers one small thing. Another person can reche
 40. 0.00397 is the height of the small hump between the two close zeros near the pitch 7005.
 41. 0.2841 is the middle weight of the blended row.
 42. 0.8085 and 85.699 are the dial setting and the pitch of the first zero of the blended row that sits off the line.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-richness/heegner-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/heegner-questions.md
+
+# Questions about number systems where every number splits into primes one way
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the twenty-one earlier question pages in this folder (the last one is [collatz-loop-questions.md](collatz-loop-questions.md)). The numbers are measurements from the program heegner_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/heegner-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The proof that the list stops at 163 and the proof that one-way splitting forces the prime runs are standard results stated from memory. No other person has reviewed the page yet.
+
+## Where do the Heegner numbers come from?
+
+There are exactly nine Heegner numbers: 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163. Each one marks a number system where every number breaks into primes in just one way.
+
+With ordinary whole numbers every number splits into primes in exactly one way so 60 is always 2 × 2 × 3 × 5. Mathematicians build bigger number systems by adding a new number such as the square root of −d and then ask whether splitting into primes still has only one answer.
+
+- Adding the square root of −5 breaks the rule because 6 = 2 × 3 and also 6 = (1 + √−5) × (1 − √−5) and none of those four pieces can be broken further.
+- Adding the square root of −163 keeps the rule because every number in that system still splits in exactly one way.
+
+The program counted the essentially different splitting patterns for every d from 1 to 2000 with no repeated prime factor and found exactly one pattern for d = 1 and 2 and 3 and 7 and 11 and 19 and 43 and 67 and 163 and two or more patterns for every other d. As d grows the number of patterns tends to grow roughly like the square root of d so systems with one-way splitting get rarer and stop. The proof that 163 is truly the last one came in the middle of the 1900s after a long struggle.
+
+## How do the Heegner numbers give prime-making formulas?
+
+Each Heegner number d from 7 up gives the formula n × n + n + p with p = (d + 1) ÷ 4. Each formula makes primes for every n from 0 up to p − 2 and fails right after when the value becomes p × p:
+
+- d = 7 gives n × n + n + 2 which is prime at n = 0 and fails at 4 = 2 × 2.
+- d = 11 gives n × n + n + 3 which is prime for n = 0 to 1 and fails at 9 = 3 × 3.
+- d = 19 gives n × n + n + 5 which is prime for n = 0 to 3 and fails at 25.
+- d = 43 gives n × n + n + 11 which is prime for n = 0 to 9 and fails at 121.
+- d = 67 gives n × n + n + 17 which is prime for n = 0 to 15 and fails at 289.
+- d = 163 gives n × n + n + 41 which is prime for n = 0 to 39 and fails at 1681 = 41 × 41.
+
+A small prime factor inside one of those values would force a second way of splitting numbers in the system with the square root of −d and one-way splitting forbids a second way. Since 163 is the largest Heegner number 41 is the largest p that gives such a perfect run so no formula of this shape beats 40 primes in a row.
+
+## Why is e to the power (pi × √163) almost a whole number?
+
+The program found e to the power (pi × √163) = 262537412640768743.99999999999925 which sits less than a trillionth away from the whole number 640320 × 640320 × 640320 + 744 = 262537412640768744. The smaller Heegner numbers do the same thing less sharply: for 67 the value misses a whole number by about 0.0000013 and for 43 by about 0.0002 and for 19 by about 0.22. The near misses come from the same one-way splitting property.
+
+## How does one-way splitting work with base 10?
+
+Base 10 does not change which numbers are prime or how a number splits into primes because base 10 is only a way of writing numbers down with ten digit symbols. The splitting depends on the amounts themselves.
+
+- Sixty is written 60 in base 10 and 111100 in base 2 and splits as 2 × 2 × 3 × 5 under both spellings.
+- Seven is written 7 in base 10 and 111 in base 2 and stays prime under both spellings.
+
+Base 10 does change digit patterns because the digits record how a number relates to powers of ten:
+
+- A number divides by 3 when the digits add up to a multiple of 3 because 10 leaves a remainder of 1 when divided by 3.
+- 1/7 repeats the six digits 142857 because ten has to be multiplied by itself six times before the result leaves a remainder of 1 when divided by 7.
+- A fraction stops after a few digits exactly when the bottom number is built from 2s and 5s because 10 = 2 × 5.
+
+Each number in the system with the square root of −d looks like a + b × √−d where a and b are ordinary whole numbers written in base 10 as usual. Each such number has a size called the norm which equals a × a + d × b × b and the norm of a product equals the product of the norms. So any piece of a number must have a norm that divides the norm of the whole number.
+
+What happens to the number 10 itself:
+
+- In the system with i (the square root of −1) the number 10 breaks further than 2 × 5 because 2 = (1 + i) × (1 − i) and 5 = (2 + i) × (2 − i) so 10 = (1 + i) × (1 − i) × (2 + i) × (2 − i). Since 1 is a Heegner number this longer split is the only split of 10 in the i system apart from swapping in factors such as −1 or i that act like the sign of a number.
+- The split 5 = (2 + i) × (2 − i) is the same fact as 5 = 2 × 2 + 1 × 1 which is why primes that leave a remainder of 1 when divided by 4 are sums of two squares (13 = 2 × 2 + 3 × 3 and 17 = 1 × 1 + 4 × 4 and 29 = 2 × 2 + 5 × 5). A prime such as 3 or 7 that leaves a remainder of 3 stays unbroken in the i system and is not a sum of two squares.
+- In the system with the square root of −10 the number 10 has two different splits because 10 = 2 × 5 and also 10 = −1 × √−10 × √−10. None of 2 or 5 or √−10 can be broken further there because a smaller piece would need a norm of 2 or 5 and a × a + 10 × b × b never equals 2 or 5 for whole numbers a and b. The same system gives 14 = 2 × 7 = (2 + √−10) × (2 − √−10) because 2 × 2 + 10 × 1 × 1 = 14.
+
+## Does (x + 1) ÷ 4 turn primes into primes?
+
+The recipe (x + 1) ÷ 4 does not turn primes into primes in general because for most prime inputs the result is a fraction or a whole number that is not prime.
+
+- A prime that leaves a remainder of 1 when divided by 4 gives a fraction such as 1.5 from 5 and 3.5 from 13.
+- A prime that leaves a remainder of 3 gives a whole number and most of those whole numbers are not prime: 23 gives 6 and 31 gives 8 and 47 gives 12 and 59 gives 15 and 83 gives 21.
+- Of the 78498 primes below one million exactly 2310 give a prime result which is about 3 in 100.
+
+The first six primes that give a prime result are 7 and 11 and 19 and 43 and 67 and 163 which are exactly the Heegner numbers from 7 up. The match breaks at the seventh: 211 gives 53 which is prime while 211 is not a Heegner number because n × n + n + 53 already fails at n = 1 with 55 = 5 × 11. The list then goes on with 283 giving 71 and 331 giving 83 and 523 giving 131. The chatbot knows no reason that would make the match last exactly six steps and guesses that the match is luck among small numbers.
+
+The Heegner numbers are forced to give primes for two reasons:
+
+- The formula n × n + n + p equals p itself at n = 0 and one-way splitting forces every value from n = 0 to n = p − 2 to be prime so p has to be prime.
+- The input d is forced to be prime too because a d built from two different primes breaks one-way splitting every time. For d = 15 = 3 × 5 the result (15 + 1) ÷ 4 = 4 and in the system with √−15 the number 4 splits as 2 × 2 and also as ((1 + √−15) ÷ 2) × ((1 − √−15) ÷ 2). The number 2 cannot be broken further there because a piece of norm 2 would need a × a + 15 × b × b = 8 for whole numbers a and b and no whole numbers do that.
 
 
 ---
@@ -73263,6 +73564,266 @@ The second and third questions now have first answers on the page known-answer-f
 ## Programs
 
 The file pair_sum_counts.py makes every count on this page about ways and saves the counts in pair_sum_results.json. The file prime_timing.py makes the timing figures and saves the figures in prime_timing_results.json. Both files sit in boring-things/research-program-files/prime-richness-scripts/pair-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/random-products/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/README.md
+
+# Random products
+
+This folder holds questions and answers about multiplying random fractions together again and again and about adding random numbers until the total passes 1. The author of this repository asked the questions and an AI model (Claude) ran the tests and wrote the pages on 1 December 2026 and no other person has rechecked the pages.
+
+- [past-one-findings.md](past-one-findings.md) shows that adding random numbers between 0 and 1 until the total reaches 1 takes e = 2.718 numbers on average and gives the chance of needing exactly 2 or 3 or 4 or more numbers (exactly 6 numbers has a chance of 1 in 144) and the average final total of e divided by 2.
+- [products-findings.md](products-findings.md) follows a product of random fractions: with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number always on top the product shrinks like e to the power −n which a computer rounds to exactly zero after about 747 steps and the page explains which infinite products settle on a final value.
+
+The checking programs sit in the folder boring-things/research-program-files/random-products-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/random-products/past-one-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/past-one-findings.md
+
+# Questions about adding random numbers until the total passes 1
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program past_one_checks.py in the folder boring-things/research-program-files/random-products-scripts and the printed results sit beside the program. The facts are standard probability and the page claims no new result. No other person has reviewed the page yet.
+
+Every random number on this page sits between 0 and 1 with every value equally likely.
+
+## How many random numbers does it take on average for the total to reach 1 or more?
+
+It takes e = 2.71828 numbers on average. The chance that the first n numbers still add up to less than 1 is exactly 1 divided by n! because the region where n numbers add up to less than 1 is a corner piece that takes up 1 part in n! of the full cube of possible values. The average count adds up those chances: 1 + 1 + 1/2 + 1/6 + 1/24 + … which is the series for e. The program ran one million trials and found an average count of 2.717034.
+
+## What is the chance of needing exactly n numbers?
+
+The chance of needing exactly n numbers is (n − 1) divided by n!. The program's shares from one million trials sit beside each formula value:
+
+- 2 numbers: 1/2 (program 0.500467)
+- 3 numbers: 1/3 (program 0.333465)
+- 4 numbers: 1/8 (program 0.124517)
+- 5 numbers: 1/30 (program 0.033289)
+- 6 numbers: 1/144 (program 0.006854)
+- 7 numbers: 1/840 (program 0.001219)
+
+## Is the chance of needing six numbers the natural log of 2?
+
+The chance of needing six numbers is 5/720 = 1/144 = 0.006944 which reads as 0.6944% and the natural log of 2 is 0.693147. The two agree only in the first two digits (0.69) so the match is a coincidence of digits and not a hidden link.
+
+## How big is the total when the total first passes 1?
+
+The final total averages e divided by 2 = 1.35914 and the program found 1.35959. Each random number averages 1/2 and the average count is e so the average total is e × 1/2. That shortcut works because the choice to stop depends only on the numbers already drawn and never peeks at the next number.
+
+
+---
+
+# FILE: 1-research-click-here-first/random-products/products-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/products-findings.md
+
+# Questions about multiplying random fractions again and again
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program products_checks.py in the folder boring-things/research-program-files/random-products-scripts and the printed results sit beside the program. The facts are standard probability and the page claims no new result. No other person has reviewed the page yet.
+
+Every random number on this page sits between 0 and 1 with every value equally likely.
+
+## If a coin decides which of two random numbers goes on top does the product stay near 1?
+
+The product does not settle near 1. Each step multiplies by a ratio such as 0.3 divided by 0.8 or 0.8 divided by 0.3 and taking the natural log turns the product into a running total of up and down steps of random size. That running total is a random walk with no lean so the middle of all the outcomes stays at 1 while a typical outcome wanders farther and farther from 1 in both directions.
+
+- After 100 steps the program found an average natural log of 0.049 across 20000 runs (no lean) and a spread of 14.08 which matches the square root of 2 × 100 = 14.14.
+- Only 13.06% of the runs ended within a factor of 10 of 1 and 49.65% ended below 1.
+- So after 100 steps a typical product sits near e to the power 14 (about 1.2 million) or near 1 divided by that number.
+
+The spread grows like the square root of 2 × n because each step adds the natural log of one random number and takes away the natural log of another and each of those logs has a spread of 1.
+
+## What if the smaller number always goes on top?
+
+The smaller of two random numbers divided by the larger turns out to be a plain random number between 0 and 1. The program checked 400000 such ratios and found an average of 0.5006 with each tenth from 0 to 1 holding about 10% of the ratios. So the product becomes a product of plain random numbers and each factor takes about 1 away from the natural log on average which means the product shrinks like e to the power −n.
+
+- After 100 steps the average natural log was −100.08 with a spread of 9.99 and the middle outcome was −99.74 which sits close to the formula −(n − 1/3) = −99.67.
+- With the bigger number always on top everything runs in reverse: the average natural log after 100 steps was +100.04 so the product grows like e to the power n (about 2.69 × 10 to the power 43 after 100 steps).
+- With whole numbers from 1 to 100 in place of random fractions and the smaller number on top the product loses 0.4148 decimal digits per step on average. Plain random fractions lose 0.4343 digits per step which is 1 divided by the natural log of 10.
+
+## Does the product ever reach exactly zero or infinity?
+
+In exact mathematics no finite number of steps reaches exactly 0 because every factor sits above 0 and no finite number of steps reaches infinity because every factor is finite. The product heads toward 0 (or toward infinity with the bigger number on top) without arriving. A computer is different because a 64-bit computer number runs out of room near 5 × 10 to the power −324 and then becomes exactly 0. In the program the smaller-on-top product hit exactly 0 after a middle value of 747 steps (the fewest was 651 and the most was 846 across 2000 runs).
+
+## How fast is the shrinking compared with 1 over n squared?
+
+The smaller-on-top product shrinks like e to the power −n which beats every power of n. After 100 steps e to the power −100 is about 3.7 × 10 to the power −44 while 1 divided by 100 squared is only 0.0001. The coin version grows or shrinks like e to the power of plus or minus the square root of 2 × n which is slower than e to the power n and still eventually faster than any power of n.
+
+## Is the random product an infinite product that settles on a final value?
+
+An infinite product settles on a final value only when the factors approach 1 fast enough. The random factors never approach 1 so the random products never settle.
+
+- Multiplying 1 + 1/k for k from 1 to N gives exactly N + 1 (11 and then 101 and then 1001) so the product grows forever even though the factors approach 1.
+- Multiplying 1 + 1/k² settles at sinh(pi) divided by pi = 3.676078 and the program reached 3.676041 at N = 100000.
+- With a fair coin choosing 1 + 1/k or 1 − 1/k for each k from 2 upward the product settles on a final value that differs from run to run. One run read 0.7464 and 0.7223 and 0.7174 and 0.7186 at k = 1000 and 10000 and 100000 and one million. The random signs cancel the slow 1/k part and the leftover acts like 1/k² which settles.
+
+## Which equations describe these random products?
+
+- With a coin deciding the top the natural log of the product follows a bell curve centered at 0 with a spread of the square root of 2 × n so the product itself follows the shape called log-normal.
+- With the smaller number on top the natural log of the product is minus a sum of n amounts that each average 1 so the natural log follows the shape called the gamma distribution with an average of −n and a spread of the square root of n. The middle product sits near e to the power −(n − 1/3).
+
+
+---
+
+# FILE: 1-research-click-here-first/rounding-digits/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/README.md
+
+# Rounding digits
+
+This folder holds questions and answers about shortening a number by cutting off the extra digits or by rounding the last digit. The author of this repository asked the questions and an AI model (Claude) ran the tests and wrote the pages on 1 December 2026 and no other person has rechecked the pages.
+
+- [cutting-findings.md](cutting-findings.md) compares cutting off digits with rounding: cut-off digits always stay true digits of the original number and a later reader can still round correctly from them (0 misses in 200000 tests) while rounding an already rounded number missed about 2 times in 100 and a retold chain turns ln 2 = 0.69314718 into 0.6932 when the correct four place value is 0.6931 and a stock index that was cut off after every trade fell to less than half the true value.
+- [halves-findings.md](halves-findings.md) measures the lean that builds up when exact halves always round up or always round down (one twentieth of a step per rounding when one digit gets dropped) and shows how sending each exact half to the even neighbor removes the lean.
+- [network-findings.md](network-findings.md) explains how neural networks round numbers stored with only about 3 significant digits and how the people who build the networks keep rounding errors from piling up (a 32-bit running total and a 32-bit master copy of every weight and random rounding) with test results.
+
+The checking programs sit in the folder boring-things/research-program-files/rounding-digits-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/rounding-digits/cutting-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/cutting-findings.md
+
+# Questions about cutting off digits against rounding
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program cutting_checks.py in the folder boring-things/research-program-files/rounding-digits-scripts and the printed results sit beside the program. The facts about rounding are standard and the page claims no new result. The figures about the Vancouver Stock Exchange index come from published accounts found by a web search and were not computed. The idea that cut-off digits are safer to pass along is the author's idea and the advice in the last part is the chatbot's opinion. No other person has reviewed the page yet.
+
+## Is it safer to cut off digits than to round?
+
+For a number that gets written down and passed along the author's idea holds up. Cutting off keeps every shown digit a true digit of the original number so a reader can trust the shown digits as the start of the full sequence. Rounding can change the last digit and sometimes a whole chain of digits so a rounded number can stop matching the original.
+
+- Pi starts 3.14159265 so cutting off at four decimal places gives 3.1415 and every digit there is a digit of pi. Rounding gives 3.1416 and the final 6 sits where pi has a 5.
+- A cut-off number tells a reader where the true value sits: 3.1415 cut off means the true value lies from 3.1415 up to just under 3.1416.
+- Cutting off in two steps gives the same result as cutting off once because 2.445 cut to 2.44 and then to 2.4 matches 2.445 cut straight to 2.4.
+- One rounding can change every digit because 2.99996 rounded to three decimal places becomes 3.000 while cutting off at four places keeps 2.9999.
+- Rounding in two steps can give a different answer than rounding once. With halves rounded up 2.445 rounds to 2.45 and then to 2.5 while 2.445 rounded straight to one decimal place gives 2.4.
+
+## What happens when people retell a rounded number again and again?
+
+The author pictured a chain where one person reads pi as 3.14159... and the next person rounds the number to 3.1416 and the next person rounds again to 3.142 and starts telling others that pi is 3.142. Each step in the pi chain happens to be a correct rounding of pi because rounding pi straight to three decimal places also gives 3.142. The damage happens when the label "rounded" falls off along the way: a listener who hears "pi is 3.142" and treats the digits as cut off will believe pi sits from 3.142 up to 3.143 and the real pi at 3.14159 sits outside that whole range.
+
+A retold chain can also produce a rounded number that is simply wrong. The natural log of 2 (the power that e must be raised to so the result equals 2) starts 0.69314718.
+
+- Rounding in steps from eight decimal places goes 0.6931472 then 0.693147 then 0.69315 then 0.6932.
+- Rounding straight from the original to four places gives 0.6931 because the digits after 0.6931 are 4718 which is less than half a step.
+- The 5 in 0.69315 was created by an earlier rounding and the false 5 then pushed the next rounding up.
+- Pi and e and the square root of 2 and the golden ratio made it through the same chain from eight decimal places down to one decimal place with no mistake.
+
+The three dots in 3.14159... signal that the digits were cut off and that the sequence continues. The signal only works when the dots are saved for cut-off digits because writing 3.1416... after rounding tells the reader that every shown digit is a true digit of pi.
+
+## Can a later reader still round correctly from cut-off digits?
+
+A later reader can always round correctly from cut-off digits when halves round up. The true value sits inside a known step just above the cut-off digits and no rounding boundary can fall inside that step because every rounding boundary lands exactly on the grid of the cut-off digits. A rounded number lacks that guarantee because a reader cannot tell whether the original sat above or below the shown digits.
+
+The program tested 200000 random numbers with 20 decimal places. Each test shortened a number to between 2 and 8 places and then rounded again to fewer places:
+
+- Rounding from cut-off digits matched rounding from the full original every time (0 misses).
+- Rounding from already rounded digits missed 3900 times which is about 2 in 100.
+
+## What is the cost of cutting off?
+
+Cutting off always pushes a positive number down so the small errors pile up in one direction while rounding errors go up about as often as down and mostly cancel.
+
+- In January 1982 a stock index at the Vancouver Stock Exchange started at 1000. After each trade the new value was cut off to three decimal places and the index changed about 3000 times a day. When people corrected the error in late November 1983 the index rose from 524.811 to 1098.892 which means the cutting off had wiped out more than half the true value.
+- The program ran 600000 small random changes on a number starting at 1000 and shortened the number to three decimal places after every change. The exact value ended at 922.96 and the rounded version ended at 922.781 and the cut-off version ended at 653.955 because each cut threw away about half a thousandth on average.
+
+A cut-off number can also sit almost a full step below the true value: 1.9999 cut off to no decimal places gives 1 while rounding gives 2.
+
+## Is there a catch with cutting off?
+
+Cutting off only gives true digits when the digits being cut are exact. Suppose a calculation gives 1.9999999 when the true answer is 2.0000001. Cutting off gives 1.9999 which is not the start of 2.0000. So a number that sits very close to a digit boundary needs many extra digits of work before anyone can be sure of the cut-off digits.
+
+## Which is better: rounding or cutting off?
+
+The chatbot's opinion is to cut off to keep and to round to show. A stored number needs every digit to be true so later people can work from the digits and a final answer needs to sit as close as possible to the true value for the one person reading the answer.
+
+- Keep the full number or a long cut-off copy with three dots as the record.
+- Never feed a shortened number back into the next calculation because that step is what wrecked the Vancouver index.
+- Round only at the last moment for the person reading and label the number as rounded so nobody mistakes the digits for true digits.
+- When an error in one direction could hurt someone shorten toward the safe side: a posted weight limit for a bridge gets shortened downward so the sign never claims more than the bridge can hold and the fuel for a trip gets pushed upward so a driver never runs out of fuel partway.
+
+
+---
+
+# FILE: 1-research-click-here-first/rounding-digits/halves-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/halves-findings.md
+
+# Questions about which way to round an exact half
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program halves_checks.py in the folder boring-things/research-program-files/rounding-digits-scripts and the printed results sit beside the program. The facts about rounding are standard and the page claims no new result. The names of rounding rules used by computer chips and by people who keep money records are stated from memory. No other person has reviewed the page yet.
+
+## Does rounding every exact half up build an error?
+
+Always rounding exact halves up builds a steady upward lean and always rounding halves down builds a steady downward lean because each exact half gets pushed the same way every time. The lean only comes from the exact-half cases so the size of the lean depends on how often exact halves show up.
+
+## How big does the lean get?
+
+- When a number loses one digit such as 4.35 shortened to one decimal place the dropped digit is a 5 about 1 time in 10 and each of those halves pushes the result up by half a step. So the average push is one twentieth of a step per rounding.
+- The program rounded one million numbers with two decimal places to one decimal place. Against the exact total of 4996032.32 the halves-up total drifted +4969.78 and the halves-down total drifted −5010.42 and the total with halves sent to the even neighbor drifted only −13.62. Cutting off drifted −45008.92 which is about nine times the halves-up lean.
+- With twelve decimal places no exact half ever showed up so halves up and halves down and halves to the even neighbor gave the identical drift of −39.23 over one million roundings. The −39.23 is the random up and down error that mostly cancels.
+
+## What kind of error is the lean?
+
+The lean is a bias which means a push in one fixed direction that grows in step with the number of roundings. The random part of rounding error grows only roughly like the square root of the number of roundings. With one dropped digit the average push is 0.05 steps and the random wobble of a single rounding is about 0.287 steps so the lean overtakes the random part after about 33 roundings. After one million roundings the lean adds up to about 50000 steps while the random part is only about 287 steps.
+
+## Where does the lean show up in real life?
+
+- Prices in cents rounded to the dime or the dollar end in 5 often enough that halves up pushes the totals up.
+- A score of 89.5 rounded to 90 moves every score that sits exactly on a half mark upward and lifts the average score.
+- Measurements recorded to half units such as a temperature of 20.5 degrees are full of exact halves.
+
+## How does sending halves to the even neighbor fix the lean?
+
+The even rule sends each exact half to the neighbor that ends in an even digit so 2.5 goes down to 2 and 3.5 goes up to 4 and the halves split about evenly between up and down. Computer chips that follow the common standard for numbers with a decimal point use the even rule by default and people who keep money records often call the even rule banker's rounding. The one quirk is that rounded halves always land on even numbers so rounded data ends in even digits slightly more often than in odd digits. Flipping a fair coin for each exact half avoids even that pattern while still cancelling the lean on average.
+
+
+---
+
+# FILE: 1-research-click-here-first/rounding-digits/network-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/network-findings.md
+
+# Questions about rounding inside neural networks
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program network_checks.py in the folder boring-things/research-program-files/rounding-digits-scripts which copies the 16-bit number format inside an ordinary computer and the printed results sit beside the program. The descriptions of how chips and training programs handle rounding are standard practice stated from memory and specific chips may differ. The page claims no new result. No other person has reviewed the page yet.
+
+## Do neural networks cut off digits or round?
+
+Neural networks almost always round to the nearest value and almost never cut off because inside a long calculation cutting off builds up error much faster than rounding does. Cutting off never changes a stored number such as pi when people retell pi. Inside a calculation every step makes a new number with new extra digits and cutting off throws those new digits away in the same direction every time so the losses add up.
+
+## How fast does each kind of error grow?
+
+The program started a total at 1000 and applied one million random changes between −1 and 1 and shortened the total to three decimal places after every change.
+
+- With cutting off the error was −0.0512 after 100 steps and −0.4937 after 1000 steps and −4.989 after 10000 steps and −49.90 after 100000 steps and −472.69 after one million steps. The error grows ten times whenever the number of steps grows ten times.
+- With rounding (halves sent to the even neighbor) the error was −0.0042 after 100 steps and −0.0117 after 1000 steps and −0.0151 after 10000 steps and +0.0099 after 100000 steps and −0.0737 after one million steps. The pushes go up about as often as down and mostly cancel so the error grows only roughly like the square root of the number of steps.
+
+## How many digits do neural networks keep?
+
+Many networks store numbers in a 16-bit format called bfloat16 which keeps 8 significant binary digits (about 3 significant decimal digits) so the chips can move and multiply numbers faster. Between 1 and 2 the numbers the format can hold sit 0.0078125 apart. So 1.9999 rounds to 2.0 while cutting off gives 1.9921875.
+
+## How do the people who build neural networks keep rounding errors from piling up?
+
+- **Ties go to the even neighbor.** Chips that follow the common number standard round to the nearest value and send a number sitting exactly halfway to the neighbor ending in an even binary digit so exact halves go up half the time and down half the time.
+- **Sums happen in a bigger container.** The chips multiply in 16 bits but add the products in a 32-bit running total that keeps about 7 significant digits and round only once at the end. In the program a 16-bit running total of 100000 random numbers between 0 and 1 got stuck at 256 with rounding and at 129 with cutting off because each new number became too small to move the total. With random rounding the 16-bit total reached 48896 and a 32-bit total reached 49948.52 against the exact 49948.79.
+- **Training keeps a 32-bit master copy of every weight.** Each learning step changes a weight by a tiny amount that would vanish in 16 bits. In the program adding 0.0001 to a weight of 1.0 ten thousand times in 16 bits left the weight at exactly 1.0 with rounding and with cutting off while a 32-bit copy reached 2.00017 against the exact 2.
+- **Random rounding.** A value 30 percent of the way to the next step rounds up 30 percent of the time so the error averages out to zero and tiny updates survive on average. In the program random rounding brought the same weight to 2.047. As far as the chatbot knows some AI chips build random rounding into the hardware.
+- **Scaling tiny numbers up first.** Training programs multiply very small learning signals by a large factor before storing the signals in 16 bits so the signals do not fall to zero and then divide the factor back out.
+- **Shrinking a finished model with care.** When people squeeze a trained model to 8 or 4 bits some methods choose up or down for each weight so the errors cancel across a whole row of weights and other methods nudge the weights not yet shortened to make up for the error that the already shortened weights introduced.
+
+## Where does cutting off still fit?
+
+Cutting off still fits stored records such as the digits of pi that get passed from person to person because every cut-off digit stays a true digit and a later reader can round correctly from cut-off digits (see [cutting-findings.md](cutting-findings.md) in this folder for the test of 200000 numbers). Inside a calculation rounding to the nearest value plus a bigger container for sums is what keeps the error small.
 
 
 ---
@@ -254501,10 +255062,14 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder prime-mazes-scripts holds the programs behind the pages in the prime-mazes folder: grid_tools.py (shared parts) and door_grid.py (longest walks for every prime with 4 digits and with 9 digits) and maze_test.py (crossings and maze scores and a grid of 300 by 300 rooms and primes built to make one hallway) and ranking_list.py and hallways.py and draw_grids.py (the pictures). The programs need numpy and gmpy2 and matplotlib and the two programs that test every prime with 9 digits need about 3 GB of memory and several minutes each.
 - The folder factorial-powers-scripts holds the programs behind the folder factorial-powers in the research folder: plus_n_search.py (x! + n = y² for small n and square n) and nearest_power_above.py and nearest_power_both_sides.py (the nearest perfect power to each factorial) and pairs_small_base_search.py and pairs_cube_search.c (factorials as two powers; compile the C file with gcc -O2 -o pairs pairs_cube_search.c -lm) and binary_power_count.py and trios_examples_small.py and trios_examples_large.py and trios_test_to_300.py (factorials as three powers) and gaps_search.py and gaps_nearest.py (numbers that cannot be three powers or fewer; run python3 gaps_search.py 100000000 for the full search). The Python files need the packages gmpy2 and numpy and sympy.
 - The folder digit-building-scripts holds the programs behind the folder digit-building in the research folder: five_levels.py and levels_lib.py and levels_lib_big.py (values that one to four digits can make) and basic_list.py (the list from 1 to 2853) and glued_search.py and factorial_search.py and fastfinal.py and target_check.py (the records 10138 and 28402 and the recheck of 28403 with bigger limits) and glued_factorial_lists.py (the lists from 1 to 10138 and from 1 to 28402) and nine_sets.py and nine_small_pass.py and nine_sum_product_pass.py and nine_examples.py (the nine-digit search; run python3 nine_sets.py 5 first and then python3 nine_small_pass.py 8e6 300 and then python3 nine_sum_product_pass.py 8e6 300 found9.npy) and evalexpr.py (the exact calculator that rechecked every line). The Python files need the packages numpy and sympy.
-- The folder block-stacking-scripts holds stacking_checks.py (overhangs and the weight that tips each part of a stack of blocks for each spot on the top block) with the printed results in stacking_checks_output.txt and runs with "python3 stacking_checks.py".
+- The folder block-stacking-scripts holds stacking_checks.py (overhangs and the weight that tips each part of a stack of blocks for each spot on the top block) with the printed results in stacking_checks_output.txt and runs with "python3 stacking_checks.py" and counterweight_checks.py (where a counterweight glued to the top block may sit and the range of loads and counterweights for each glued example in the program and a grid search for the largest load at the tip) with the printed results in counterweight_checks_output.txt.
 - The folder cube-sums-scripts holds cube_checks.py (sums of cubes and the nearest cube and runs of cubes that make a cube and pairs that miss a cube by one piece and leftover sizes and the box ranking for sides up to 30) and cube_boxes.c (the deeper search for boxes closest to a cube which compiles with "gcc -O2 -o cube_boxes cube_boxes.c -lm" and runs as "./cube_boxes 5000") with the printed results beside both files.
 - The folder prime-richness-scripts/crossing-scripts holds crossing_checks.py (sums of two squares and running totals of the primes and divisor sums and the share each pair of primes crosses out and needs numpy) and growth_checks.py (the growth ladder from ln(n!) to n to the power n) with the printed results beside both files.
 - The folder spinning-shapes-scripts holds spacing_checks.py (how many of 360 marks the imprints fill when a list of numbers sets the gaps and the lonely circle in the drawing for the square numbers and needs mpmath) with the printed results in spacing_checks_output.txt.
+- The folder prime-richness-scripts/collatz-loop-scripts holds collatz_checks.py (every start up to one million under the Collatz rule and the loops of 3n + 1 on negative numbers and of 3n − 1 and of 5n + 1 and the loop equation and the powers of 2 that sit closest above powers of 3) and counterexample_checks.py (n × n + n + 41 and 2 to the power 32 plus 1 and the prime race at 26861 and the first coefficient −2 at n = 105 and the fifth power and fourth power sums and the common factor at a 52 digit number and the smallest y for 1 + 1141 y² as a square) with the printed results beside both files.
+- The folder prime-richness-scripts/heegner-scripts holds heegner_checks.py (the count of splitting patterns for every d up to 2000 and the prime runs and the near whole numbers e to the power (pi × √d) and the norms that cannot happen and the recipe (x + 1) ÷ 4 on the primes below one million and needs mpmath) with the printed results in heegner_checks_output.txt.
+- The folder random-products-scripts holds products_checks.py (products of random fractions with a coin deciding the top or the smaller number on top and the step where a computer number reaches exactly 0 and products that settle and never settle) and past_one_checks.py (one million runs of adding random numbers until the total passes 1) with the printed results beside both files.
+- The folder rounding-digits-scripts holds cutting_checks.py (cutting off against rounding and retold rounding chains and 200000 tests of rounding from cut-off digits and an index shortened after each of 600000 changes) and halves_checks.py (one million roundings with halves up and halves down and halves to even) and network_checks.py (the 16-bit number format bfloat16 copied inside an ordinary computer and needs numpy) with the printed results beside each file.
 
 
 ---
@@ -254787,7 +255352,7 @@ Most viewed pages
 - 1-research-click-here-first/bible-quote-builder/old/program-1-letters.html (121033 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-1-letters.html
 - 1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html (1599078 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html
 - 1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html (1906201 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html
-- 1-research-click-here-first/block-stacking/stack-program.html (35900 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-program.html
+- 1-research-click-here-first/block-stacking/stack-program.html (51159 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-program.html
 - 1-research-click-here-first/emotion-stories/all-stories-in-one.md (732585 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/all-stories-in-one.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx (52640 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx
 - 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-all-mobius.png (43699 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-all-mobius.png
@@ -255223,6 +255788,8 @@ Most viewed pages
 - boring-things/bug-fixes/video/fix-count.txt (3 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/video/fix-count.txt
 - boring-things/bug-fixes/video/free-bug-fixes.mp4 (21994332 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/video/free-bug-fixes.mp4
 - boring-things/download-everything/build-download-files.py (8178 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/build-download-files.py
+- boring-things/research-program-files/block-stacking-scripts/counterweight_checks.py (5791 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks.py
+- boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt (2501 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt
 - boring-things/research-program-files/block-stacking-scripts/stacking_checks.py (4388 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks.py
 - boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt (4683 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt
 - boring-things/research-program-files/cooperation-games-scripts/1_exit.py (1534 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/1_exit.py
@@ -255372,6 +255939,10 @@ Most viewed pages
 - boring-things/research-program-files/prime-richness-scripts/bumped_pieces.py (2119 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/bumped_pieces.py
 - boring-things/research-program-files/prime-richness-scripts/champions.py (869 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/champions.py
 - boring-things/research-program-files/prime-richness-scripts/coin_flip_questions_check.py (3166 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/coin_flip_questions_check.py
+- boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks.py (3599 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks.py
+- boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks_output.txt (1937 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/collatz_checks_output.txt
+- boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks.py (3043 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks.py
+- boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks_output.txt (1181 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/collatz-loop-scripts/counterexample_checks_output.txt
 - boring-things/research-program-files/prime-richness-scripts/crossing-scripts/crossing_checks.py (4720 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/crossing-scripts/crossing_checks.py
 - boring-things/research-program-files/prime-richness-scripts/crossing-scripts/crossing_checks_output.txt (4844 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/crossing-scripts/crossing_checks_output.txt
 - boring-things/research-program-files/prime-richness-scripts/crossing-scripts/growth_checks.py (1609 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/crossing-scripts/growth_checks.py
@@ -255401,6 +255972,8 @@ Most viewed pages
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/p7_pure.py (4067 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/p7_pure.py
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/p8_detector.py (1735 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/p8_detector.py
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/zfun.py (1503 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/zfun.py
+- boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks.py (4458 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks.py
+- boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks_output.txt (2910 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/heegner-scripts/heegner_checks_output.txt
 - boring-things/research-program-files/prime-richness-scripts/hybrid.py (1586 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/hybrid.py
 - boring-things/research-program-files/prime-richness-scripts/ladder_questions_check.py (4830 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/ladder_questions_check.py
 - boring-things/research-program-files/prime-richness-scripts/lamp_questions_check.py (3640 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/lamp_questions_check.py
@@ -255460,6 +256033,16 @@ Most viewed pages
 - boring-things/research-program-files/prime-richness-scripts/wild_batch.py (6279 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/wild_batch.py
 - boring-things/research-program-files/prime-richness-scripts/wild_batch_results.json (15768 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/wild_batch_results.json
 - boring-things/research-program-files/prime-richness-scripts/zeta_digits.py (1643 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/zeta_digits.py
+- boring-things/research-program-files/random-products-scripts/past_one_checks.py (1014 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/past_one_checks.py
+- boring-things/research-program-files/random-products-scripts/past_one_checks_output.txt (1001 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/past_one_checks_output.txt
+- boring-things/research-program-files/random-products-scripts/products_checks.py (3839 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/products_checks.py
+- boring-things/research-program-files/random-products-scripts/products_checks_output.txt (1855 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/products_checks_output.txt
+- boring-things/research-program-files/rounding-digits-scripts/cutting_checks.py (2565 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/cutting_checks.py
+- boring-things/research-program-files/rounding-digits-scripts/cutting_checks_output.txt (1365 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/cutting_checks_output.txt
+- boring-things/research-program-files/rounding-digits-scripts/halves_checks.py (1621 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/halves_checks.py
+- boring-things/research-program-files/rounding-digits-scripts/halves_checks_output.txt (1175 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/halves_checks_output.txt
+- boring-things/research-program-files/rounding-digits-scripts/network_checks.py (2756 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/network_checks.py
+- boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt (954 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt
 - boring-things/research-program-files/social-media-vibes-scripts/count-sentences.py (1090 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/count-sentences.py
 - boring-things/research-program-files/social-media-vibes-scripts/count-themes.py (2605 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/count-themes.py
 - boring-things/research-program-files/social-media-vibes-scripts/count-words-phrases.py (3367 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/count-words-phrases.py
