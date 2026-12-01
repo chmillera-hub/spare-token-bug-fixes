@@ -93,3 +93,60 @@ for a, b in [(2, 5), (2, 7), (3, 5), (3, 7)]:
             rec.append('%d^%d / %d^%d = %.5f' % (a, x, b, y, r))
     print('near misses for', a, 'and', b, ':', rec[1:6])
 print('gaps: 9 - 8 =', 9 - 8, ' 27 - 25 =', 27 - 25, ' 128 - 125 =', 128 - 125, '  three thirds (5/4)^3 =', (5 / 4) ** 3, '  128/125 =', 128 / 125)
+
+print('== Later question: do 3 to the power 12 and 2 to the power 19 ever come that close again?')
+L3 = math.log2(3)
+x = L3
+chain = []
+for _ in range(16):
+    a = int(math.floor(x)); chain.append(a); x = 1 / (x - a)
+print('chain of whole numbers that builds log2(3) =', L3, ':', chain)
+best = 1.0
+for n in range(1, 200001):
+    v = n * L3
+    m = round(v)
+    d = v - m
+    if abs(d) < best:
+        best = abs(d)
+        print('  record: %d fifths against %d octaves  miss %+.5f cents  ratio %.8f' % (n, m - n, 1200 * d, 2 ** d))
+for N in [100, 1000, 10000]:
+    hits = [n for n in range(1, N + 1) if abs(n * L3 - round(n * L3)) * 1200 < 23.46]
+    print('stacks from 1 to', N, 'that land within 23.46 cents:', len(hits), ' share', round(len(hits) / N, 4), ' first ones', hits[:6])
+p = 2 * 23.46 / 1200
+print('share expected if landings were spread evenly', round(p, 4), '  chance of at least one in the first 12 stacks', round(1 - (1 - p) ** 12, 3))
+for k in [12, 41, 53]:
+    s = round(k * math.log2(1.5))
+    print(k, 'equal steps: fifth =', s, 'steps =', round(1200 * s / k, 4), 'cents  pure fifth', round(1200 * math.log2(1.5), 4), '  off by', round(1200 * s / k - 1200 * math.log2(1.5), 4), 'cents')
+
+print('== Later question: is the 41 in the tuning list the same 41 as in n x n + n + 41?')
+def isp(n):
+    return n > 1 and all(n % d for d in range(2, math.isqrt(n) + 1))
+for q in [2, 3, 5, 11, 17, 41, 13, 23]:
+    run = 0
+    while isp(run * run + run + q):
+        run += 1
+    print('n x n + n + %d gives %d primes in a row   4 x %d - 1 = %d' % (q, run, q, 4 * q - 1))
+print('41 = 3 x 12 + 5:', 41 == 3 * 12 + 5, '  sqrt(163) =', math.sqrt(163), '  2 x sqrt(41) =', 2 * math.sqrt(41))
+for d in [11, 19, 43, 67, 163]:
+    k = math.isqrt(d)
+    print(d, '=', k, 'squared +', d - k * k)
+
+print('== Later question: is the Egyptian pi as close to pi as gravity is to pi squared?')
+eg = 256 / 81
+g0 = 9.80665
+print('256/81 sits', round(100 * (eg / math.pi - 1), 4), 'percent above pi')
+print('pi squared sits', round(100 * (math.pi ** 2 / g0 - 1), 4), 'percent above standard gravity 9.80665')
+def g_lat(deg):
+    s = math.sin(math.radians(deg)) ** 2
+    return 9.7803253359 * (1 + 0.00193185265241 * s) / math.sqrt(1 - 0.00669437999013 * s)
+for deg in [0, 30, 45, 50, 60, 90]:
+    print('  latitude', deg, ' sea level gravity', round(g_lat(deg), 5), '  pi squared above it by', round(100 * (math.pi ** 2 / g_lat(deg) - 1), 4), 'percent')
+lo, hi = 0.0, 90.0
+target = math.pi ** 2 / (eg / math.pi)
+for _ in range(60):
+    mid = (lo + hi) / 2
+    if g_lat(mid) < target:
+        lo = mid
+    else:
+        hi = mid
+print('the two gaps match at sea level gravity', round(target, 5), 'which happens near latitude', round(lo, 2))

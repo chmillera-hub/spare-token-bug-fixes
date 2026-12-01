@@ -1,6 +1,6 @@
 # Questions about number systems where every number splits into primes one way
 
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the twenty-one earlier question pages in this folder (the last one is [collatz-loop-questions.md](collatz-loop-questions.md)). The numbers are measurements from the program heegner_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/heegner-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The proof that the list stops at 163 and the proof that one-way splitting forces the prime runs are standard results stated from memory. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The page continues the twenty-one earlier question pages in this folder (the last one is [collatz-loop-questions.md](collatz-loop-questions.md)). The numbers are measurements from the program heegner_checks.py in the folder boring-things/research-program-files/prime-richness-scripts/heegner-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The proof that the list stops at 163 and the proof that one-way splitting forces the prime runs are standard results stated from memory. The parts on the square root of 163 and on 744 and 1728 answer later questions from the same day and the facts about the special function and its two simpler building blocks are standard results stated from memory and checked by the program. No other person has reviewed the page yet.
 
 ## Where do the Heegner numbers come from?
 
@@ -29,6 +29,21 @@ A small prime factor inside one of those values would force a second way of spli
 ## Why is e to the power (pi × √163) almost a whole number?
 
 The program found e to the power (pi × √163) = 262537412640768743.99999999999925 which sits less than a trillionth away from the whole number 640320 × 640320 × 640320 + 744 = 262537412640768744. The smaller Heegner numbers do the same thing less sharply: for 67 the value misses a whole number by about 0.0000013 and for 43 by about 0.0002 and for 19 by about 0.22. The near misses come from the same one-way splitting property.
+
+## Is the square root of 163 close to 12 for a reason?
+
+The square root of 163 is 12.767 which sits closer to 13 than to 12. The square root lands near 12.8 for a simple reason: 163 = 4 × 41 − 1 so the square root of 163 sits just under the square root of 4 × 41 = 2 × the square root of 41 = 12.806. The page [powers-two-three.md](../two-and-four/powers-two-three.md) explains why the 41 in piano tuning and the 41 in n × n + n + 41 look like a coincidence.
+
+## What is the source of 744 and 1728 and do they connect to −1/12 and the grid of trees?
+
+The whole number 640320 × 640320 × 640320 + 744 grows out of a special function that equals −640320 × 640320 × 640320 at the point built from the square root of −163. The same special function equals 1728 = 12 × 12 × 12 at the point built from the square root of −1 which is the square grid of trees on the page [orchard-findings.md](../two-and-four/orchard-findings.md). The program traced the numbers back to their sources:
+
+- The special function is built from two simpler functions whose first numbers are 240 and −504 and those numbers equal 2 divided by the zeta function at −3 (which is 1/120) and 2 divided by the zeta function at −5 (which is −1/252).
+- 1728 = 3 × 240 + 2 × 504 so 1728 is built from the zeta values at −3 and −5.
+- 744 = 3 × 240 + 24 where the 24 grows out of a piece of the function raised to the 24th power and 2 divided by the zeta value at −1 (which is −1/12) equals −24. So the −1/12 really does live inside 744 while 1728 is built from the next two values of the same zeta function.
+- 640320 = 12 × 53360 and 744 = 12 × 62 but being a multiple of 12 alone is weak evidence because one whole number in every twelve is a multiple of 12. The prime factors of 640320 are 2 to the power 6 × 3 × 5 × 23 × 29.
+- The two simpler functions are sums over every tree of a grid. Writing each tree's position as one number that holds both the across count and the up count (across + up × i where i is the square root of −1) the program summed 1 divided by that number to the 4th power over every tree within 400 steps of the middle and got 3.1512099. The same sum over only the visible trees times (1 + 1/2⁴ + 1/3⁴ + …) gave 3.1512106 and the exact value for the endless grid is 3.1512120. The match is the same stretching trick that gives 6/pi² as the share of visible trees because every tree is a visible tree stretched by a whole number.
+- The square grid of trees has 8 symmetries (four quarter turns times a mirror flip) so the 12 in 1728 is not a count of the grid's symmetries. The 12 notes of a piano grow from stacking fifths and have no tie the chatbot knows of to the special function.
 
 ## How does one-way splitting work with base 10?
 

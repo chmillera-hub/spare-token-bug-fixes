@@ -34,3 +34,17 @@ first primes with a prime result: [(7, 2), (11, 3), (19, 5), (43, 11), (67, 17),
 remainder-3 primes below 120 and their results: [(3, 1), (7, 2), (11, 3), (19, 5), (23, 6), (31, 8), (43, 11), (47, 12), (59, 15), (67, 17), (71, 18), (79, 20), (83, 21), (103, 26), (107, 27)]
 primes below one million 78498   with a prime result 2310   share 0.0294
 211 gives 53 and n*n + n + 53 at n = 1 is 55 = 5 x 11
+== Later question: is the square root of 163 close to 12 for a reason?
+sqrt(163) = 12.767145334803704   2 x sqrt(41) = 12.806248474865697   163 = 4 x 41 - 1: True
+== Later question: where do 744 and 1728 come from?
+E4 cubed starts [1, 720, 179280]   E6 squared starts [1, -1008, 220752]   difference starts [0, 1728, -41472]
+1728 = 3 x 240 + 2 x 504: True
+q x product of (1 - q^n) to the power 24 starts (after the leading q) [1, -24, 252]
+special function = 1/q + 744 + 196884 q + ...   744 = 3 x 240 + 24: True
+zeta(-1) = -0.0833333333333333333333333333333333333333333333333333333333333  zeta(-3) = 0.00833333333333333333333333333333333333333333333333333333333333  zeta(-5) = -0.00396825396825396825396825396825396825396825396825396825396825
+2/zeta(-1) = -24.0  2/zeta(-3) = 240.0  2/zeta(-5) = -504.0
+640320 = 2^6 x 3 x 5 x 23 x 29: True   640320 / 12 = 53360   744 / 12 = 62
+== Later question: does the grid of trees show up inside those functions?
+sum of 1/(across + up x i)^4 over every tree within 400 steps: 3.1512099
+zeta(4) x the same sum over visible trees only: 3.1512106
+exact value for the endless grid: 3.151212002

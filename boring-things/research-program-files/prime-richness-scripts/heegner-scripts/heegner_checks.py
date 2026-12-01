@@ -96,3 +96,51 @@ print('first primes with a prime result:', [(p, (p + 1) // 4) for p in good[:14]
 print('remainder-3 primes below 120 and their results:', [(p, (p + 1) // 4) for p in ps if p < 120 and p % 4 == 3])
 print('primes below one million', len(ps), '  with a prime result', len(good), '  share', round(len(good) / len(ps), 4))
 print('211 gives 53 and n*n + n + 53 at n = 1 is', 1 + 1 + 53, '= 5 x 11')
+
+print('== Later question: is the square root of 163 close to 12 for a reason?')
+print('sqrt(163) =', math.sqrt(163), '  2 x sqrt(41) =', 2 * math.sqrt(41), '  163 = 4 x 41 - 1:', 163 == 4 * 41 - 1)
+
+print('== Later question: where do 744 and 1728 come from?')
+M = 8
+def sigma(n, k):
+    return sum(d ** k for d in range(1, n + 1) if n % d == 0)
+def mul(a, b):
+    r = [0] * M
+    for i in range(M):
+        for j in range(M - i):
+            r[i + j] += a[i] * b[j]
+    return r
+E4 = [1] + [240 * sigma(n, 3) for n in range(1, M)]
+E6 = [1] + [-504 * sigma(n, 5) for n in range(1, M)]
+E43 = mul(mul(E4, E4), E4)
+E62 = mul(E6, E6)
+print('E4 cubed starts', E43[:3], '  E6 squared starts', E62[:3], '  difference starts', [x - y for x, y in zip(E43, E62)][:3])
+print('1728 = 3 x 240 + 2 x 504:', 1728 == 3 * 240 + 2 * 504)
+D = [1] + [0] * (M - 1)
+for n in range(1, M):
+    f = [0] * M; f[0] = 1; f[n] = -1
+    for _ in range(24):
+        D = mul(D, f)
+print('q x product of (1 - q^n) to the power 24 starts (after the leading q)', D[:3])
+inv = [0] * M; inv[0] = 1
+for i in range(1, M):
+    inv[i] = -sum(D[j] * inv[i - j] for j in range(1, i + 1))
+jser = mul(E43, inv)
+print('special function = 1/q +', jser[1], '+', jser[2], 'q + ...   744 = 3 x 240 + 24:', 744 == 3 * 240 + 24)
+print('zeta(-1) =', mpmath.zeta(-1), ' zeta(-3) =', mpmath.zeta(-3), ' zeta(-5) =', mpmath.zeta(-5))
+print('2/zeta(-1) =', 2 / mpmath.zeta(-1), ' 2/zeta(-3) =', 2 / mpmath.zeta(-3), ' 2/zeta(-5) =', 2 / mpmath.zeta(-5))
+print('640320 = 2^6 x 3 x 5 x 23 x 29:', 640320 == 2 ** 6 * 3 * 5 * 23 * 29, '  640320 / 12 =', 640320 // 12, '  744 / 12 =', 744 // 12)
+
+print('== Later question: does the grid of trees show up inside those functions?')
+import numpy as np
+Ng = 400
+c = np.arange(-Ng, Ng + 1)
+X, Y = np.meshgrid(c, c)
+Z = X + 1j * Y
+mask = (X != 0) | (Y != 0)
+vis = mask & (np.gcd(np.abs(X), np.abs(Y)) == 1)
+alls = np.sum(1 / Z[mask].astype(complex) ** 4).real
+viss = np.sum(1 / Z[vis].astype(complex) ** 4).real
+print('sum of 1/(across + up x i)^4 over every tree within', Ng, 'steps:', round(alls, 7))
+print('zeta(4) x the same sum over visible trees only:', round(float(mpmath.zeta(4)) * viss, 7))
+print('exact value for the endless grid:', mpmath.nstr(mpmath.gamma(0.25) ** 8 / (960 * mpmath.pi ** 2), 10))

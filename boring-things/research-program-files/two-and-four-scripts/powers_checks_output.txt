@@ -21,3 +21,50 @@ near misses for 2 and 7 : ['2^14 / 7^5 = 0.97483', '2^73 / 7^26 = 1.00610', '2^3
 near misses for 3 and 5 : ['3^3 / 5^2 = 1.08000', '3^19 / 5^13 = 0.95212', '3^22 / 5^15 = 1.02829', '3^41 / 5^28 = 0.97906', '3^63 / 5^43 = 1.00677']
 near misses for 3 and 7 : ['3^7 / 7^4 = 0.91087', '3^16 / 7^9 = 1.06674', '3^23 / 7^13 = 0.97166', '3^62 / 7^35 = 1.00713', '3^271 / 7^153 = 0.99968']
 gaps: 9 - 8 = 1  27 - 25 = 2  128 - 125 = 3   three thirds (5/4)^3 = 1.953125   128/125 = 1.024
+== Later question: do 3 to the power 12 and 2 to the power 19 ever come that close again?
+chain of whole numbers that builds log2(3) = 1.584962500721156 : [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1]
+  record: 1 fifths against 1 octaves  miss -498.04500 cents  ratio 0.75000000
+  record: 2 fifths against 1 octaves  miss +203.91000 cents  ratio 1.12500000
+  record: 5 fifths against 3 octaves  miss -90.22500 cents  ratio 0.94921875
+  record: 12 fifths against 7 octaves  miss +23.46001 cents  ratio 1.01364326
+  record: 41 fifths against 24 octaves  miss -19.84496 cents  ratio 0.98860255
+  record: 53 fifths against 31 octaves  miss +3.61505 cents  ratio 1.00209031
+  record: 306 fifths against 179 octaves  miss -1.76974 cents  ratio 0.99897828
+  record: 665 fifths against 389 octaves  miss +0.07558 cents  ratio 1.00004366
+  record: 15601 fifths against 9126 octaves  miss -0.03150 cents  ratio 0.99998181
+  record: 31867 fifths against 18641 octaves  miss +0.01258 cents  ratio 1.00000726
+  record: 79335 fifths against 46408 octaves  miss -0.00634 cents  ratio 0.99999634
+  record: 111202 fifths against 65049 octaves  miss +0.00623 cents  ratio 1.00000360
+  record: 190537 fifths against 111457 octaves  miss -0.00011 cents  ratio 0.99999994
+stacks from 1 to 100 that land within 23.46 cents: 3  share 0.03  first ones [41, 53, 94]
+stacks from 1 to 1000 that land within 23.46 cents: 38  share 0.038  first ones [41, 53, 94, 106, 147, 159]
+stacks from 1 to 10000 that land within 23.46 cents: 390  share 0.039  first ones [41, 53, 94, 106, 147, 159]
+share expected if landings were spread evenly 0.0391   chance of at least one in the first 12 stacks 0.38
+12 equal steps: fifth = 7 steps = 700.0 cents  pure fifth 701.955   off by -1.955 cents
+41 equal steps: fifth = 24 steps = 702.439 cents  pure fifth 701.955   off by 0.484 cents
+53 equal steps: fifth = 31 steps = 701.8868 cents  pure fifth 701.955   off by -0.0682 cents
+== Later question: is the 41 in the tuning list the same 41 as in n x n + n + 41?
+n x n + n + 2 gives 1 primes in a row   4 x 2 - 1 = 7
+n x n + n + 3 gives 2 primes in a row   4 x 3 - 1 = 11
+n x n + n + 5 gives 4 primes in a row   4 x 5 - 1 = 19
+n x n + n + 11 gives 10 primes in a row   4 x 11 - 1 = 43
+n x n + n + 17 gives 16 primes in a row   4 x 17 - 1 = 67
+n x n + n + 41 gives 40 primes in a row   4 x 41 - 1 = 163
+n x n + n + 13 gives 1 primes in a row   4 x 13 - 1 = 51
+n x n + n + 23 gives 1 primes in a row   4 x 23 - 1 = 91
+41 = 3 x 12 + 5: True   sqrt(163) = 12.767145334803704   2 x sqrt(41) = 12.806248474865697
+11 = 3 squared + 2
+19 = 4 squared + 3
+43 = 6 squared + 7
+67 = 8 squared + 3
+163 = 12 squared + 19
+== Later question: is the Egyptian pi as close to pi as gravity is to pi squared?
+256/81 sits 0.6016 percent above pi
+pi squared sits 0.642 percent above standard gravity 9.80665
+  latitude 0  sea level gravity 9.78033   pi squared above it by 0.9128 percent
+  latitude 30  sea level gravity 9.79325   pi squared above it by 0.7797 percent
+  latitude 45  sea level gravity 9.8062   pi squared above it by 0.6466 percent
+  latitude 50  sea level gravity 9.8107   pi squared above it by 0.6004 percent
+  latitude 60  sea level gravity 9.81918   pi squared above it by 0.5136 percent
+  latitude 90  sea level gravity 9.83218   pi squared above it by 0.3806 percent
+the two gaps match at sea level gravity 9.81058 which happens near latitude 49.86
