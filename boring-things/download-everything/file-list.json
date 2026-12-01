@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
  "file_count": 1743,
- "total_bytes": 106448274,
+ "total_bytes": 106448340,
  "files": [
   {
    "path": ".gitignore",
@@ -1504,7 +1504,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md",
    "title": "Powers of 2 and powers of 3 inside twisted ribbons",
-   "bytes": 5150,
+   "bytes": 5216,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md",

@@ -57658,7 +57658,7 @@ The edge of a twisted band always runs 2 laps along the band while the twisting 
 ## Where does the twisting in space live?
 
 - The edge of a band with n half twists is one piece when n is odd and two pieces when n is even (the program checked n = 1 to 9).
-- The edge winds 2 times along the band and n half turns around the band which makes the knot called the (2, n) torus knot. One half twist (the Mobius strip) gives a plain unknotted edge and three half twists give the trefoil which is the same knot as on the page knots-from-cutting.md and nine half twists give a knot with 9 crossings.
+- The edge winds 2 times along the band and n half turns around the band which makes a torus knot (a knot that lies on the surface of a donut) winding 2 times one way and n times the other. One half twist (the Mobius strip) gives a plain unknotted edge and three half twists give the trefoil which is the same knot as on the page knots-from-cutting.md and nine half twists give a knot with 9 crossings.
 
 ## How does never meeting keep one strand?
 
