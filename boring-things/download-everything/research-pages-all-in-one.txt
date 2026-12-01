@@ -96715,8 +96715,14 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 1-research-click-here-first/squad-rush-game/play.html (80282 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/squad-rush-game/play.html
 
+1-research-click-here-first/two-and-four/lamp-copies-animation.html (7688 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/lamp-copies-animation.html
+
 1-research-click-here-first/two-and-four/orchard-program.html (20390 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-program.html
+
+1-research-click-here-first/two-and-four/sine-six-animation.html (8536 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/sine-six-animation.html
 
 1-research-click-here-first/unanswered-questions/arc-pygame-ce.png (1743 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/arc-pygame-ce.png

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
- "file_count": 1750,
- "total_bytes": 106633617,
+ "file_count": 1752,
+ "total_bytes": 106649841,
  "files": [
   {
    "path": ".gitignore",
@@ -4382,6 +4382,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/connections.md"
   },
   {
+   "path": "1-research-click-here-first/two-and-four/lamp-copies-animation.html",
+   "title": "lamp-copies-animation.html",
+   "bytes": 7688,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/lamp-copies-animation.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/lamp-copies-animation.html"
+  },
+  {
    "path": "1-research-click-here-first/two-and-four/orchard-findings.md",
    "title": "Questions about seeing trees and lamps in a grid",
    "bytes": 26142,
@@ -4425,6 +4434,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/powers-two-three.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/powers-two-three.md"
+  },
+  {
+   "path": "1-research-click-here-first/two-and-four/sine-six-animation.html",
+   "title": "sine-six-animation.html",
+   "bytes": 8536,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/sine-six-animation.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/sine-six-animation.html"
   },
   {
    "path": "1-research-click-here-first/unanswered-questions/README.md",
