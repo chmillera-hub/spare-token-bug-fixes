@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-01 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 413 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 414 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -39,7 +39,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
-- [two-and-four](two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e: where the power of 2 that makes a number matches the square root of the number and why 2 pairs with 4 and not with 5 and how compound interest squeezes e between 2 and 4 and the source of the fractions that slide down toward e.
+- [two-and-four](two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi: where the power of 2 that makes a number matches the square root of the number and why 2 pairs with 4 and not with 5 and how compound interest squeezes e between 2 and 4 and the source of the fractions that slide down toward e and how pi ties to 2 and 4 through quarter turns and the ancient Egyptian value 256/81.
 - [unanswered-questions](unanswered-questions) holds experiments where the chatbot hunted for public questions that nobody had answered and then tried to answer the questions (a mistake found in a published number list and a partial answer about an old Turkish coin and sixty-four more).
 - [voynich-manuscript](voynich-manuscript) holds three pages about an unreadable book from the early 1400s which cover who probably made the book and where the book was probably made and a second run of the spelling-pattern tests.
 - [word-evolution](word-evolution) holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive and the folder includes a live program with sliders.
@@ -90794,11 +90794,12 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # Two and four
 
-This folder holds questions and answers about the connections between the numbers 2 and 4 and 16 and e. The author of this repository asked the questions and an AI model (Claude) ran the checks and wrote the page on 1 December 2026 and no other person has rechecked the page.
+This folder holds questions and answers about the connections between the numbers 2 and 4 and 16 and e and pi. The author of this repository asked the questions and an AI model (Claude) ran the checks and wrote the pages on 1 December 2026 and no other person has rechecked the pages.
 
 - [connections.md](connections.md) covers where the power of 2 that makes a number matches the square root of the number (only at 4 and 16) and a list of connections between 2 and 4 in adding and primes and number systems and the physical world and why 2 pairs with 4 and not with 5 and how e sits between 2 and 4 (compound interest squeezes e between 2 and 4 then 9/4 and 27/8 and so on) and the source of the fractions that slide down toward e (losses turned upside down) and what happens with n + 2 or n + 3 in place of n + 1 (every shift still lands on e and the shift decides the side and the speed) and why e/2 sits close to the natural log of 4 and why 4 ln 2 sits close to e (both are the same fact as 2 to the power 4 = 16 sitting near e to the power e = 15.154).
+- [pi-connections.md](pi-connections.md) covers the connections between 2 and 4 and 16 and pi: circles and quarter turns and the ancient Egyptian value 256/81 that is also a fraction sliding down toward e and the quarter pi sum whose signs follow remainders after dividing by 4 (the same counting behind primes that are sums of two squares) and a product and formulas built with 4 and 16 and pi in base 16 and where pi sits on the hill shared by 2 and 4 and e (pi's swap partner is 2.3822) and chances and a pendulum.
 
-The checking program sits in the folder boring-things/research-program-files/two-and-four-scripts.
+The checking programs sit in the folder boring-things/research-program-files/two-and-four-scripts.
 
 ================================================================================
 FILE: 1-research-click-here-first/two-and-four/connections.md
@@ -90939,6 +90940,54 @@ Two opposite pulls nearly cancel inside 4 ln 2:
 - 1.0827 × 0.9421 = 1.0200 which leaves the 2% gap and for every later swapping pair both pulls shrink together.
 
 The same closeness shows up in other forms because each form is the same comparison rescaled: the natural log of 2 = 0.6931 against e/4 = 0.6796 and 2 against e to the power (e/4) = 1.9730 and 4 against e to the power (e/2) = 3.8928 and 16 against e to the power e = 15.154.
+
+================================================================================
+FILE: 1-research-click-here-first/two-and-four/pi-connections.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/pi-connections.md
+================================================================================
+
+# Connections between 2 and 4 and 16 and pi
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The question is the author's question and the answers are the chatbot's answers shortened. The numbers are measurements from the program pi_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The history (the ancient Egyptian rule and the year of the base 16 formula) and the zigzag puzzle are stated from memory. The companion page [connections.md](connections.md) in this folder covers 2 and 4 and 16 and e. No other person has reviewed the page yet.
+
+## What ties pi to 2 and 4 and 16?
+
+The biggest surprise: the fraction 256/81 that slides down toward e (the third step of (1 + 1/n) to the power (n + 1)) is also the value of pi written down in ancient Egypt.
+
+## Circles and turns
+
+- A full turn is 2 × pi and a quarter turn is pi/2 so halves and quarters of a turn give 2 and 4 their links to pi.
+- The 4-step cycle of i (the square root of −1) is four quarter turns: e to the power (i × pi/2) equals i so i to the power 4 equals 1 because four quarter turns make one full turn.
+- The surface of a sphere is 4 × pi × the radius squared which is exactly 4 flat circles of the same radius.
+- A circle inside a square fills pi/4 = 78.5% of the square so 4 × the share of random dots landing inside the circle estimates pi.
+- A staircase line that hugs a circle 1 unit wide keeps a total length of 4 however fine the steps get while the circle itself measures pi so a length can jump when a zigzag gets squeezed into a curve.
+- The ancient Egyptian value of pi was 256/81 = 3.16049 from a rule that a circle 9 units wide has the same area as a square with sides of 8 units. The fraction 256/81 equals (4/3) to the power 4 which is the third fraction sliding down toward e and 256 = 16 × 16. The same fraction sits 0.0189 above pi and 0.4422 above e.
+
+## Sums and products built with 2 and 4 and 16
+
+- pi/4 = 1 − 1/3 + 1/5 − 1/7 + … and the signs follow remainders after dividing by 4: odd numbers with remainder 1 get a plus and odd numbers with remainder 3 get a minus. One million terms gave 3.1415917 after multiplying by 4.
+- The signs have a reason. The number of ways to write a number as a sum of two squares (counting order and signs) equals 4 × (the count of divisors with remainder 1 after dividing by 4 − the count of divisors with remainder 3) and the program confirmed that rule for every number from 1 to 1000 (5 has 8 ways and 25 has 12 ways and 65 has 16 ways). On average a number has pi ways because the dots with x × x + y × y up to N fill a circle of area pi × N (the program counted 3.141549 × N dots at N = one million). Averaging the divisor rule gives 4 × (1 − 1/3 + 1/5 − …) = pi so the quarter pi sum and the primes that are sums of two squares grow out of the same counting.
+- pi/2 = (4/3) × (16/15) × (36/35) × … where each factor is 4 × n × n divided by (4 × n × n − 1). One million factors gave 3.1415919 after multiplying by 2.
+- An old formula for computing pi by hand reads pi = 16 × arctan(1/5) − 4 × arctan(1/239).
+- pi in base 16 reads 3.243F6A8885A3… and a formula found in 1995 builds pi from powers of 1/16 with the numbers 4 and 2 inside: pi = the sum over k of (1/16 to the power k) × (4/(8k + 1) − 2/(8k + 4) − 1/(8k + 5) − 1/(8k + 6)). The formula lets anyone compute a single base 16 digit far out without computing the digits before it and each base 16 digit holds 4 binary digits.
+- The sum of 1 over the squares 1 + 1/4 + 1/9 + 1/16 + … equals pi squared divided by 6 and the even squares give exactly one quarter of the total because 1 divided by (2k) squared equals 1/4 × 1 divided by k squared.
+
+## pi on the same hill as 2 and 4 and e
+
+- The x-th root of x makes a lopsided hill with the peak 1.44467 at e. 2 and 4 sit at the same height 1.41421 and pi sits on the right slope at 1.43962 between 4 and the peak. Since e sits at the top e to the power pi = 23.1407 beats pi to the power e = 22.4592.
+- pi has a swap partner on the left slope at 2.3822 because 2.3822 to the power pi = pi to the power 2.3822 = 15.2862. That shared value sits between 16 (the shared value of 2 and 4) and e to the power e = 15.154 because pi sits between e and 4.
+- The factorial of one half equals the square root of pi divided by 2 = 0.886227.
+- n factorial is about the square root of (2 × pi × n) × (n/e) to the power n which puts 2 and pi and e in one formula: for 10 the estimate gives 3598696 against the true 3628800.
+
+## Chance and the physical world
+
+- A needle as long as the gap between parallel floor lines crosses a line with a chance of 2/pi = 63.66%.
+- Two random whole numbers share no common factor with a chance of 6 divided by pi squared = 60.79%.
+- A pendulum 1 meter long takes about 2.0064 seconds for a full back-and-forth swing because the swing time is 2 × pi × the square root of (length divided by gravity) and gravity of 9.81 sits close to pi squared = 9.87.
+
+## Why do the links to pi feel different from the links to e?
+
+e ties to 2 and 4 through growth because compound interest squeezes e between 2 and 4 and the later swapping pairs. pi ties to 2 and 4 through turning because a circle splits into 2 halves and 4 quarter turns and remainders after dividing by 4 decide how dots fall inside a circle. The Egyptian fraction 256/81 is the one spot where the two families touch.
 
 ================================================================================
 FILE: 1-research-click-here-first/unanswered-questions/README.md
