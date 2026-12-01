@@ -1,0 +1,85 @@
+== The power of 2 that makes n against the square root of n
+n 1  power of 2 0.0  square root 1.0  gap -1.0
+n 2  power of 2 1.0  square root 1.4142  gap -0.4142
+n 3  power of 2 1.585  square root 1.7321  gap -0.1471
+n 4  power of 2 2.0  square root 2.0  gap 0.0
+n 5  power of 2 2.3219  square root 2.2361  gap 0.0859
+n 8  power of 2 3.0  square root 2.8284  gap 0.1716
+n 8.3255  power of 2 3.0575  square root 2.8854  gap 0.1721
+n 10  power of 2 3.3219  square root 3.1623  gap 0.1597
+n 16  power of 2 4.0  square root 4.0  gap 0.0
+n 20  power of 2 4.3219  square root 4.4721  gap -0.1502
+n 100  power of 2 6.6439  square root 10.0  gap -3.3561
+whole numbers up to 100000 where the two match: [4, 16]
+biggest gap between 4 and 16 sits at n = 4 / (ln 2)^2 = 8.3255
+base where the two curves only touch: e to the power 2/e = 2.08707   touching point: square root = e so n = e squared = 7.3891
+check: the power of that base making e squared equals e: 2.7182818285
+== 2 combined with itself
+whole numbers a from 1 to 1000 with a + a = a x a = a to the power a: [2]
+2 + 2 = 4  2 x 2 = 4  2 to the power 2 = 4  tower of two 2s = 4
+pairs of different whole numbers up to 200 with a to the power b = b to the power a: [(2, 4)]
+== Primes
+numbers up to 2000 that are not prime and do not divide the product of all smaller numbers: [4]
+primes below 60 with remainder when divided by 4 and a way to write them as two squares: [(2, 2, (1, 1)), (3, 3, 'no'), (5, 1, (1, 2)), (7, 3, 'no'), (11, 3, 'no'), (13, 1, (2, 3)), (17, 1, (1, 4)), (19, 3, 'no'), (23, 3, 'no'), (29, 1, (2, 5)), (31, 3, 'no'), (37, 1, (1, 6)), (41, 1, (4, 5)), (43, 3, 'no'), (47, 3, 'no'), (53, 1, (2, 7)), (59, 3, 'no')]
+== Powers of i
+[1j, (-1+0j), (-0-1j), (1+0j), 1j, (-1+0j), (-0-1j), (1+0j)]
+== Base 2 and base 10
+in base 2: 2 is 10  4 is 100  16 is 10000
+1/2 = 0.5  1/5 = 0.2  1/4 = 0.25  1/25 = 0.04  2 to the power 10 = 1024
+== Where e sits between 2 and 4
+adding middle 3  multiplying middle 2.8284
+share of the way from 2 to 4 by adding 0.3591   by multiplying 0.4427
+4 - e = 1.2817   e - 2 = 0.7183
+e / 2 = 1.3591   4 / e = 1.4715   product = 2.0
+== Compound interest: (1 + 1/n) to the power n and to the power n + 1
+n 1  lower 2.0  upper 4.0  a^c 16.0  c^a 16.0  natural log of the shared value 2.77259
+n 2  lower 2.25  upper 3.375  a^c 15.4389  c^a 15.4389  natural log of the shared value 2.73689
+n 3  lower 2.37037  upper 3.160494  a^c 15.2969  c^a 15.2969  natural log of the shared value 2.72765
+n 4  lower 2.441406  upper 3.051758  a^c 15.24  c^a 15.24  natural log of the shared value 2.72392
+n 12  lower 2.613035  upper 2.830788  a^c 15.1653  c^a 15.1653  natural log of the shared value 2.71901
+n 365  lower 2.714567  upper 2.722005  a^c 15.1543  c^a 15.1543  natural log of the shared value 2.71828
+n 1000000  lower 2.71828  upper 2.718283  a^c 15.1543  c^a 15.1543  natural log of the shared value 2.71828
+e to the power e = 15.1543
+== The hill of the x-th root of x
+x 1  x-th root of x 1.0   natural log of x divided by x 0.0
+x 2  x-th root of x 1.41421   natural log of x divided by x 0.34657
+x 2.7183  x-th root of x 1.44467   natural log of x divided by x 0.36788
+x 3  x-th root of x 1.44225   natural log of x divided by x 0.3662
+x 4  x-th root of x 1.41421   natural log of x divided by x 0.34657
+x 10  x-th root of x 1.25893   natural log of x divided by x 0.23026
+x 100  x-th root of x 1.04713   natural log of x divided by x 0.04605
+== Roots that turn a number into e
+2  root number = natural log = 0.6931   result 2.718281828459045
+4  root number = natural log = 1.3863   result 2.718281828459045
+10  root number = natural log = 2.3026   result 2.7182818284590446
+16  root number = natural log = 2.7726   result 2.718281828459045
+2 to the power 1.4427 = e   4 to the power 0.7213 = e
+three nearby numbers: 1 / ln 2 = 1.4427  e-th root of e = 1.44467  cube root of 3 = 1.44225
+== e / 2 against the natural log of 4 and e against 4 ln 2
+e/2 = 1.3591  ln 4 = 1.3863  gap 0.0272  ratio 1.02
+4 ln 2 = 2.7726  = ln 16 = 2.7726   e = 2.7183
+split: 2 x 4 against e x e 1.0827   hill height at 2 and 4 against the top 0.9421   product 1.02
+other forms: ln 2 0.6931 against e/4 0.6796 | 2 against e^(e/4) 1.973 | 4 against e^(e/2) 3.8928 | 16 against e^e 15.1543
+== Where the fractions that approach e from above come from
+n 1  upper 4 = 4.0  lower 2 = 2.0   keep after losing 1/2 per step 2 times: 1/4  flipped 4
+n 2  upper 27/8 = 3.375  lower 9/4 = 2.25   keep after losing 1/3 per step 3 times: 8/27  flipped 27/8
+n 3  upper 256/81 = 3.16049  lower 64/27 = 2.37037   keep after losing 1/4 per step 4 times: 81/256  flipped 256/81
+n 4  upper 3125/1024 = 3.05176  lower 625/256 = 2.44141   keep after losing 1/5 per step 5 times: 1024/3125  flipped 3125/1024
+n 5  upper 46656/15625 = 2.98598  lower 7776/3125 = 2.48832   keep after losing 1/6 per step 6 times: 15625/46656  flipped 46656/15625
+n 6  upper 823543/279936 = 2.9419  lower 117649/46656 = 2.52163   keep after losing 1/7 per step 7 times: 279936/823543  flipped 823543/279936
+area under 1 over x from n to n + 1 sits between 1/(n + 1) and 1/n:
+n 1  1/(n+1) = 0.5  area = ln(1 + 1/n) = 0.69315  1/n = 1.0
+n 2  1/(n+1) = 0.33333  area = ln(1 + 1/n) = 0.40547  1/n = 0.5
+n 3  1/(n+1) = 0.25  area = ln(1 + 1/n) = 0.28768  1/n = 0.33333
+n 4  1/(n+1) = 0.2  area = ln(1 + 1/n) = 0.22314  1/n = 0.25
+n 5  1/(n+1) = 0.16667  area = ln(1 + 1/n) = 0.18232  1/n = 0.2
+distance above e against e/(2n) and the in-between power n + 1/2 against e/(12 n^2):
+n 1  upper - e 1.281718  e/(2n) 1.359141   power n + 1/2: 2.8284271  minus e 0.1101453  e/(12 n^2) 0.2265235
+n 2  upper - e 0.656718  e/(2n) 0.67957   power n + 1/2: 2.755676  minus e 0.0373941  e/(12 n^2) 0.0566309
+n 3  upper - e 0.442212  e/(2n) 0.453047   power n + 1/2: 2.7370679  minus e 0.0187861  e/(12 n^2) 0.0251693
+n 12  upper - e 0.112506  e/(2n) 0.113262   power n + 1/2: 2.7197334  minus e 0.0014515  e/(12 n^2) 0.0015731
+n 100  upper - e 0.01358  e/(2n) 0.013591   power n + 1/2: 2.7183043  minus e 2.24e-05  e/(12 n^2) 2.27e-05
+n 365  upper - e 0.003723  e/(2n) 0.003724   power n + 1/2: 2.7182835  minus e 1.7e-06  e/(12 n^2) 1.7e-06
+square root of 2 x 4 = 2.82843 = (1 + 1/1) to the power 1.5
+best fractions for e (continued fraction of e):
+[('2', 2.0, 'below'), ('3', 3.0, 'above'), ('8/3', 2.666667, 'below'), ('11/4', 2.75, 'above'), ('19/7', 2.714286, 'below'), ('87/32', 2.71875, 'above'), ('106/39', 2.717949, 'below'), ('193/71', 2.71831, 'above'), ('1264/465', 2.71828, 'below'), ('1457/536', 2.718284, 'above'), ('2721/1001', 2.718282, 'below'), ('23225/8544', 2.718282, 'above')]

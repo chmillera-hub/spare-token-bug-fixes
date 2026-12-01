@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
- "file_count": 1727,
- "total_bytes": 106370884,
+ "file_count": 1731,
+ "total_bytes": 106398241,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 14182,
+   "bytes": 14521,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -4346,6 +4346,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/three-needs/what-blocks-dinner.md"
   },
   {
+   "path": "1-research-click-here-first/two-and-four/README.md",
+   "title": "Two and four",
+   "bytes": 1035,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/two-and-four/connections.md",
+   "title": "Connections between 2 and 4 and 16 and e",
+   "bytes": 12800,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/connections.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/connections.md"
+  },
+  {
    "path": "1-research-click-here-first/unanswered-questions/README.md",
    "title": "Unanswered questions",
    "bytes": 13349,
@@ -5185,7 +5203,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 15014,
+   "bytes": 15245,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -12016,7 +12034,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 23625,
+   "bytes": 24000,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -14478,6 +14496,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/two-and-four-scripts/connection_checks.py",
+   "title": "connection_checks.py",
+   "bytes": 5982,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/connection_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt",
+   "title": "connection_checks_output.txt",
+   "bytes": 6595,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/unanswered-questions-scripts/arc_test.py",
