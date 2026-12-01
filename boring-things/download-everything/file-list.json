@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
- "file_count": 1715,
- "total_bytes": 106138222,
+ "file_count": 1726,
+ "total_bytes": 106319719,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 14181,
+   "bytes": 14182,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -2395,7 +2395,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 44571,
+   "bytes": 48417,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2917,11 +2917,20 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 35886,
+   "bytes": 39613,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/abuse-label-and-cutoffs.md",
+   "title": "When disliking someone gets called abuse: six reflections on the line between conflict and harm and the word no",
+   "bytes": 20064,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/abuse-label-and-cutoffs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/abuse-label-and-cutoffs.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/accept-not-approve.md",
@@ -3030,6 +3039,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md",
+   "title": "A breakthrough posted twice: two reflections on how rules against spam can bury new ideas",
+   "bytes": 7014,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md",
@@ -3147,6 +3165,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/diary-alone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/diary-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/dignity-for-people-who-might-rob.md",
+   "title": "Defending the dignity of people who might rob you: ten reflections on comment threads that call for killing and the people who stay silent",
+   "bytes": 30367,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dignity-for-people-who-might-rob.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/dignity-for-people-who-might-rob.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/dinner-table-unsaid.md",
@@ -3356,6 +3383,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md",
+   "title": "Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools",
+   "bytes": 14808,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/job-search-suffering.md",
    "title": "Three sentences from people looking for work",
    "bytes": 6094,
@@ -3390,6 +3426,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/lonely-workers-holding-power.md",
+   "title": "Lonely and worn-out workers holding great power: three reflections on intimacy and loneliness among AI workers and police and soldiers",
+   "bytes": 12363,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/lonely-workers-holding-power.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/lonely-workers-holding-power.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/love-from-far-away.md",
@@ -3473,6 +3518,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/obedient-life-no-connection.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/one-copy-of-a-life.md",
+   "title": "One copy of a life: five reflections on human death and lost data centers and a society under pressure",
+   "bytes": 15417,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/one-copy-of-a-life.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/one-copy-of-a-life.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/one-less-enemy.md",
    "title": "One less enemy and one more ally: two reflections",
    "bytes": 5109,
@@ -3498,6 +3552,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/one-standard-for-everyone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/one-standard-for-everyone.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/one-word-agreement-then-a-block.md",
+   "title": "A one-word agreement and then a block: three reflections on a large account approving a reply about human dignity",
+   "bytes": 9484,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/one-word-agreement-then-a-block.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/one-word-agreement-then-a-block.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/persistence-against-odds.md",
@@ -3590,6 +3653,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/quiet-room.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/reach-without-paying.md",
+   "title": "Reach without paying for ads: four reflections on spreading pro-human writing by hand",
+   "bytes": 14473,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/reach-without-paying.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/reach-without-paying.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/reading-speed-publishing.md",
    "title": "Publishing at the speed of reading: what changed between a monastery scribe and a spoken \"upload\"",
    "bytes": 2914,
@@ -3678,6 +3750,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md",
+   "title": "False emergency calls and armed raids: eight reflections on where the violence in swatting sits",
+   "bytes": 22813,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md",
+   "title": "\"Most people do it\" is not a rule: three reflections on statistics about monogamy used to push people out",
+   "bytes": 12311,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md",
@@ -3822,6 +3912,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/word-manipulation.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/word-manipulation.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/work-that-reaches-a-mouth.md",
+   "title": "Work that ends in a mouth or in a locked dumpster: five reflections on labor and food waste and despair",
+   "bytes": 14808,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/work-that-reaches-a-mouth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/work-that-reaches-a-mouth.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/worn-out-responses-list.txt",
@@ -5077,7 +5176,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 15013,
+   "bytes": 15014,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
