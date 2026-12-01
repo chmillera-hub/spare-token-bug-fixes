@@ -50,3 +50,21 @@ Ms = GMs / G
 rs = 2 * GMs / c ** 2
 print('black hole with the mass of the Sun: edge radius', round(rs, 1), 'm  edge area 4 pi r^2 =', round(4 * pi * rs ** 2), '  16 pi G^2 M^2 / c^4 =', round(16 * pi * GMs ** 2 / c ** 4))
 print('predicted glow temperature hbar c^3 / (8 pi G M k) =', hbar * c ** 3 / (8 * pi * G * Ms * kB), 'kelvin')
+
+print('== Adding gravity levels at whole-number distances')
+z2 = pi ** 2 / 6
+print('levels at 1 to 5 radii', [round(g / n ** 2, 3) for n in range(1, 6)], '  sum of every level = g x pi^2/6 =', round(g * z2, 3))
+print('row of equal beads: total pull over the pull of the nearest bead =', round(sum(1 / n ** 2 for n in range(1, 10 ** 6)), 6), '  pi^2/6 =', round(z2, 6), '  share of the nearest bead', round(1 / z2, 4))
+print('energy to lift 1 kg out of Earth gravity g x R =', round(g * Re / 1e6, 2), 'million joules   staircase version x pi^2/6 =', round(g * Re * z2 / 1e6, 2))
+print('prime families of beads: powers of 2 pull', sum(1 / 4 ** k for k in range(60)), ' powers of 3 pull', sum(1 / 9 ** k for k in range(60)), ' powers of 5 pull', round(sum(1 / 25 ** k for k in range(60)), 6), '= 25/24')
+
+print('== Gravity set to exactly pi squared (the 2-second pendulum meter)')
+newm = g / pi ** 2
+print('new meter in today meters', round(newm, 6))
+print('levels in new units', [round(pi ** 2 / n ** 2, 4) for n in range(1, 6)], '  sum pi^4/6 =', round(pi ** 4 / 6, 4))
+print('15 x (1 + 1/16 + 1/81 + ...) =', round(15 * sum(1 / n ** 4 for n in range(1, 100000)), 4), '  15 x (1 + 1/16) =', 15 * (1 + 1 / 16))
+for L in [1, 2, 4, 16, pi ** 2 / 4, math.e ** 2 / 4]:
+    print('pendulum length', round(L, 4), 'new meters swings in', round(2 * math.sqrt(L), 4), 'seconds')
+Rn = Re / newm
+print('Earth radius in new meters', round(Rn), '  low orbit 2 x square root(radius) =', round(2 * math.sqrt(Rn)), 'seconds =', round(2 * math.sqrt(Rn) / 60, 1), 'minutes   tunnel', round(math.sqrt(Rn) / 60, 1), 'minutes')
+print('fall in the first second pi^2/2 =', round(pi ** 2 / 2, 4), 'new meters   speed of light', round(c / newm), 'new meters per second')

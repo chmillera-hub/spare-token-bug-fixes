@@ -21,3 +21,20 @@ light bending at the edge of the Sun 4GM/(c^2 R) = 1.751 arcseconds
 extra turn of Mercury per century = 42.98 arcseconds
 black hole with the mass of the Sun: edge radius 2953.3 m  edge area 4 pi r^2 = 109599939   16 pi G^2 M^2 / c^4 = 109599939
 predicted glow temperature hbar c^3 / (8 pi G M k) = 6.170260406347456e-08 kelvin
+== Adding gravity levels at whole-number distances
+levels at 1 to 5 radii [9.807, 2.452, 1.09, 0.613, 0.392]   sum of every level = g x pi^2/6 = 16.131
+row of equal beads: total pull over the pull of the nearest bead = 1.644933   pi^2/6 = 1.644934   share of the nearest bead 0.6079
+energy to lift 1 kg out of Earth gravity g x R = 62.48 million joules   staircase version x pi^2/6 = 102.77
+prime families of beads: powers of 2 pull 1.3333333333333333  powers of 3 pull 1.125  powers of 5 pull 1.041667 = 25/24
+== Gravity set to exactly pi squared (the 2-second pendulum meter)
+new meter in today meters 0.993621
+levels in new units [9.8696, 2.4674, 1.0966, 0.6169, 0.3948]   sum pi^4/6 = 16.2348
+15 x (1 + 1/16 + 1/81 + ...) = 16.2348   15 x (1 + 1/16) = 15.9375
+pendulum length 1 new meters swings in 2.0 seconds
+pendulum length 2 new meters swings in 2.8284 seconds
+pendulum length 4 new meters swings in 4.0 seconds
+pendulum length 16 new meters swings in 8.0 seconds
+pendulum length 2.4674 new meters swings in 3.1416 seconds
+pendulum length 1.8473 new meters swings in 2.7183 seconds
+Earth radius in new meters 6411899   low orbit 2 x square root(radius) = 5064 seconds = 84.4 minutes   tunnel 42.2 minutes
+fall in the first second pi^2/2 = 4.9348 new meters   speed of light 301716994 new meters per second

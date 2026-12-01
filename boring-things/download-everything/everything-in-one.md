@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 900 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 901 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -436,6 +436,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/two-and-four/README.md
 - 1-research-click-here-first/two-and-four/connections.md
 - 1-research-click-here-first/two-and-four/pi-connections.md
+- 1-research-click-here-first/two-and-four/pi-squared-sixths.md
 - 1-research-click-here-first/two-and-four/powers-two-three.md
 - 1-research-click-here-first/unanswered-questions/README.md
 - 1-research-click-here-first/unanswered-questions/animation-y-limit.md
@@ -55554,7 +55555,7 @@ This page is the main document and the folder also holds thirteen shorter pages 
 - [twist-joining-finding.md](twist-joining-finding.md) reports a computer test that joined Mobius strips end to end and found that a left-handed strip and a right-handed strip cancel into a plain loop while two left-handed strips add into one locked full twist which matches the way electric charge adds.
 - [notebook-physics-ideas.md](notebook-physics-ideas.md) gathers physics ideas from an earlier notebook such as time as the equal sign between two snapshots of the universe and forces as density of context and black holes that throw out simple strips from the top and the bottom.
 - [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
-- [gravity-pi-reflection.md](gravity-pi-reflection.md) is a reflection on why gravity of 9.81 sits close to pi squared (a choice of measuring units and not a property of ribbons) and where pi really sits inside gravity such as the 4 × pi of a pull spreading over spheres and circles near a mass falling short of flat-space pi and how an inward flow of strips would produce the 4 × pi on its own.
+- [gravity-pi-reflection.md](gravity-pi-reflection.md) is a reflection on why gravity of 9.81 sits close to pi squared (a choice of measuring units and not a property of ribbons) and where pi really sits inside gravity such as the 4 × pi of a pull spreading over spheres and circles near a mass falling short of flat-space pi and how an inward flow of strips would produce the 4 × pi on its own and what the gravity levels at whole-number distances add up to (pi squared/6 times surface gravity like an endless row of equal beads) and what changes if the meter were redefined so gravity equals exactly pi squared (a pendulum 4 units long swings in 4 seconds).
 - [powers-finding.md](powers-finding.md) explores the idea that powers of 2 act like the flat side of a Mobius strip and powers of 3 like the side in three dimensions and finds that a curve winding a power of 2 times one way and a power of 3 times the other always closes as one strand which gives an endless family of different knots.
 - [mobius-physics.txt](mobius-physics.txt) is a plain text copy of this document for copying into another program.
 - [mobius-physics.docx](mobius-physics.docx) is a word processor copy of this document.
@@ -56108,7 +56109,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Reflection on gravity and pi and the ribbon picture
 
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program gravity_pi_checks.py in the folder boring-things/research-program-files/mobius-strip-calculations and the printed results sit beside the program. The physics is standard and the page claims no new result. The history of the meter and the belt fact are stated from memory. The links to the ribbon picture of this folder are offered as ways of imagining and not as tested physics. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The last two parts (gravity levels added up and gravity set to exactly pi squared) answer later questions from the same day. The numbers are measurements from the program gravity_pi_checks.py in the folder boring-things/research-program-files/mobius-strip-calculations and the printed results sit beside the program. The physics is standard and the page claims no new result. The history of the meter and the belt fact are stated from memory. The links to the ribbon picture of this folder are offered as ways of imagining and not as tested physics. No other person has reviewed the page yet.
 
 ## Why does gravity of 9.81 sit close to pi squared?
 
@@ -56145,6 +56146,27 @@ Unit-free numbers stay the same in meters or in feet so unit-free numbers are wh
 - The unit-free gravity strength between two protons (G × the proton mass squared ÷ (the reduced quantum constant × the speed of light)) is 5.9 × 10 to the power −39.
 
 A ribbon model that explains gravity would need to produce numbers like these from the length and twist and spin rate of the strips.
+
+## What happens when the gravity levels at whole-number distances get added up?
+
+1/n squared is the inverse square law so 1 + 1/4 + 1/9 + … adds up the strength of gravity at 1 and 2 and 3 and more radii away from the center of a planet.
+
+- Gravity is 9.807 at the surface of the Earth (1 radius from the center) and 2.452 at 2 radii and 1.090 at 3 radii and 0.613 at 4 radii and 0.392 at 5 radii because each level is 9.807 × 1/n squared. Adding every level gives 9.807 × pi squared/6 = 16.131.
+- Picture a straight row of equal beads with a test point at one end so the nearest bead sits at distance 1 and the next at 2 and so on forever. The total pull equals the pull of the nearest bead × pi squared/6 = 1.6449 so the nearest bead supplies 60.79% of the total which is 6/pi squared (the same number as the chance that two random whole numbers share no factor).
+- Lifting 1 kilogram completely out of the gravity of the Earth takes 62.48 million joules when the pull weakens smoothly with distance. Holding the pull at the starting value of each whole-radius step gives a staircase total that is pi squared/6 times bigger (102.77 million joules) because the smooth area under 1/x squared from 1 outward is exactly 1 while the staircase adds 1 + 1/4 + 1/9 + …
+- Every whole-number distance splits into primes in one way so the row of beads splits into prime families. Beads at 1 and 2 and 4 and 8 and more pull 4/3 and beads at 1 and 3 and 9 and 27 and more pull 9/8 and beads at the powers of 5 pull 25/24. Multiplying the pulls of all the families gives the pull of the whole row because each distance such as 12 = 2 × 2 × 3 gets built exactly once from one choice in each family (1/12 squared = 1/2 to the power 4 × 1/3 squared). So the prime product for pi squared/6 is the gravity of the whole row assembled from prime families.
+
+## What if the meter were redefined so gravity equals exactly pi squared?
+
+Shrinking the meter by 0.64% to the length of the 2-second pendulum (0.993621 of a meter today) makes gravity exactly pi squared in the new units at the latitude where the pendulum was measured.
+
+- The gravity levels become pi squared = 9.8696 and pi squared/4 = 2.4674 and pi squared/9 = 1.0966 and so on and they add up to pi squared × pi squared/6 = pi to the power 4 divided by 6 = 16.2348 against 16.131 with the meter of today.
+- pi to the power 4 divided by 6 equals exactly 15 × (1 + 1/16 + 1/81 + 1/256 + …) where the sum runs over 1 divided by each whole number to the fourth power and the second term is 1/16 = 1 over 2 to the power 4. The total sits 1.5% above 16 = 2 to the power 4 = 4 squared and the chatbot guesses that the closeness to 16 is luck among small numbers while the identity with fourth powers is exact.
+- A pendulum swings back and forth in 2 × the square root of the length in seconds so a length of 1 swings in 2 seconds and a length of 4 in 4 seconds and a length of 16 in 8 seconds. Length 4 is the only length where the swing time in seconds equals the length in new meters because 2 × the square root of L equals L only when the square root of L is 2 which is the same fact as 2 + 2 = 2 × 2.
+- A length of 2 swings in 2.8284 seconds which is the multiplying middle of 2 and 4 and doubling any pendulum multiplies the swing time by the square root of 2 = 1.41421 (that echo holds in any units because swing time grows with the square root of length). A pendulum that swings in pi seconds is pi squared/4 = 2.4674 new meters long and one that swings in e seconds is e squared/4 = 1.8473 new meters long.
+- A dropped object falls pi squared/2 = 4.9348 new meters in the first second.
+- The radius of the Earth is 6411899 new meters so a satellite skimming the surface circles once in 2 × the square root of the radius = 5064 seconds = 84.4 minutes which is the formula of a pendulum as long as the radius of the Earth. Falling through a straight tunnel through the center would take the square root of the radius = 42.2 minutes (with even density inside the Earth and no air).
+- The adjustment only works at one latitude because gravity runs from 9.780 to 9.832. The pi leaves the gravity formulas because the meter swallowed pi squared while other numbers get messier: the speed of light would read 301716994 new meters per second. e shows up in none of the clean gravity formulas which fits the pattern where pi belongs to swinging and turning while e belongs to growth and decay. Unit-free numbers such as the bead ratio 1.6449 and the square root of 2 for doubling a pendulum stay the same under every ruler.
 
 
 ---
@@ -204374,6 +204396,7 @@ This folder holds questions and answers about the connections between the number
 
 - [connections.md](connections.md) covers where the power of 2 that makes a number matches the square root of the number (only at 4 and 16) and a list of connections between 2 and 4 in adding and primes and number systems and the physical world and why 2 pairs with 4 and not with 5 and how e sits between 2 and 4 (compound interest squeezes e between 2 and 4 then 9/4 and 27/8 and so on) and the source of the fractions that slide down toward e (losses turned upside down) and what happens with n + 2 or n + 3 in place of n + 1 (every shift still lands on e and the shift decides the side and the speed) and why e/2 sits close to the natural log of 4 and why 4 ln 2 sits close to e (both are the same fact as 2 to the power 4 = 16 sitting near e to the power e = 15.154).
 - [pi-connections.md](pi-connections.md) covers the connections between 2 and 4 and 16 and pi: circles and quarter turns and the ancient Egyptian value 256/81 that is also a fraction sliding down toward e and the quarter pi sum whose signs follow remainders after dividing by 4 (the same counting behind primes that are sums of two squares) and a product and formulas built with 4 and 16 and pi in base 16 and where pi sits on the hill shared by 2 and 4 and e (pi's swap partner is 2.3822) and chances and a pendulum.
+- [pi-squared-sixths.md](pi-squared-sixths.md) covers pi squared divided by 6: the shrinking squares with sides 1 and 1/2 and 1/3 that fill one sixth of a square with side pi and the primes behind the flipped number 6 divided by pi squared (the chance that two random numbers share no factor and the share of trees visible in an orchard) and the 6 from 1 × 2 × 3 in the sine wave and the zeta function at 3/2 and 1/2 with the mirror rule that ties pi squared divided by 6 to −1/12 and how many terms fill each sixth.
 - [powers-two-three.md](powers-two-three.md) covers powers of 2 measured against powers of 3: the Egyptian value 256/81 = 2 to the power 8 over 3 to the power 4 built from 8 and 9 (the only neighboring powers) and the first pairs of the e squeeze and fourths and fifths in music (four fourths make 256/81 and four fifths make 81/16 and the two multiply to 16) and the near misses shared by the Collatz rule and piano tuning and the prime product for pi squared over 6 that opens with a fourth and a whole tone.
 
 The checking programs sit in the folder boring-things/research-program-files/two-and-four-scripts.
@@ -204569,6 +204592,56 @@ The biggest surprise: the fraction 256/81 that slides down toward e (the third s
 ## Why do the links to pi feel different from the links to e?
 
 e ties to 2 and 4 through growth because compound interest squeezes e between 2 and 4 and the later swapping pairs. pi ties to 2 and 4 through turning because a circle splits into 2 halves and 4 quarter turns and remainders after dividing by 4 decide how dots fall inside a circle. The Egyptian fraction 256/81 is the one spot where the two families touch.
+
+
+---
+
+# FILE: 1-research-click-here-first/two-and-four/pi-squared-sixths.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/pi-squared-sixths.md
+
+# Questions about pi squared divided by 6
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program sixths_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The physics of very cold atoms is stated from memory. The page about gravity and pi in the folder mobius-strip-picture-of-physics shows pi squared divided by 6 as the pull of an endless row of equal beads. No other person has reviewed the page yet.
+
+## How does pi squared divided by 6 connect to the primes and to a square cut into six pieces?
+
+The picture of a square cut into six pieces holds exactly. Squares with sides 1 and 1/2 and 1/3 and 1/4 and so on have areas 1 and 1/4 and 1/9 and 1/16 and all of them together cover pi squared divided by 6 = 1.6449. A square with side pi has area pi squared = 9.8696 so cutting that square into 6 equal pieces gives pieces of 1.6449 each and all the shrinking squares together match one of those six pieces in area (the square shapes would not tile the piece perfectly).
+
+The primes enter through the flipped number 6 divided by pi squared:
+
+- Pick two random whole numbers. The chance that both are divisible by 2 is 1/4 so the chance that 2 does not divide both is 3/4 and for 3 the chance is 1 − 1/9 = 8/9. Every prime p gives 1 − 1/p squared and the primes act independently so the chance that no prime divides both numbers is 3/4 × 8/9 × 24/25 × 48/49 × … = 6 divided by pi squared = 60.79%. Flipping that product upside down gives the prime product for pi squared divided by 6.
+- Picture trees planted at every point of a square grid while a person stands at one corner. The person sees the tree that sits x steps across and y steps up only when x and y share no factor because a shared factor puts another tree exactly in the line of sight in front. In a 2000 by 2000 orchard the program found 60.83% of the trees visible against 6 divided by pi squared = 60.79%.
+- The same 60.79% holds for whole numbers with no repeated prime factor (30 = 2 × 3 × 5 counts while 12 = 2 × 2 × 3 does not) and the program counted 60.79% among the numbers up to one million.
+
+## Where does the 6 grow from?
+
+The sine wave stretched by pi crosses zero at every whole number so the sine wave can be written as a product with one factor (1 − x squared/n squared) for each whole number n. The sine wave also has the formula sine of y = y − y cubed/6 + … and matching the two forms makes the sum of 1/n squared equal pi squared divided by 6. The 6 is 1 × 2 × 3 (the factorial of 3 that sits under the cube term of the sine wave) and the pi squared grows from the zeros sitting at pi times each whole number. The program checked the matching at a tiny x and got 1.644934.
+
+A circle with area pi squared divided by 6 has a radius of the square root of (pi/6) = 0.7236 and a circle with area pi squared has a radius of the square root of pi = 1.7725 which also equals the total area under the bell curve e to the power (−x squared). The chatbot knows of no special meaning for the circle with area pi squared divided by 6 itself while the square cut in six and the orchard carry the prime meaning.
+
+## How do the zeta function at 3/2 and at 1/2 relate to 3/2 and to 4/3 × 9/8?
+
+The zeta function at a power s means 1 + 1/2 to the power s + 1/3 to the power s + … and at the power 2 the sum gives pi squared divided by 6.
+
+- The first two factors of the prime product at the power 2 are 4/3 (from the prime 2) and 9/8 (from the prime 3) and the two multiply to exactly 3/2 because 4 × 9 = 36 and 3 × 8 = 24. That 3/2 is the running product after the first two primes and not the zeta function at the power 3/2 so the two share the number 3/2 by small-number luck.
+- The zeta function at 3/2 is 1 + 1/2.828 + 1/5.196 + 1/8 + … = 2.6124 where 2 to the power 1.5 = 2.828 is the multiplying middle of 2 and 4. The prime product climbs slowly: 1.5469 after the prime 2 and 1.9156 after 3 and 2.1037 after 5 and 2.5933 after the primes below 1000 and 2.6120 after the primes below one million. As far as the chatbot knows 2.612 sets the point where a cloud of very cold atoms of a certain kind piles into one shared lowest energy state (2.612 atoms per cube whose side is the quantum wavelength of the atoms).
+- The plain sum at 1/2 (1 + 1/√2 + 1/√3 + …) grows forever: 5.021 after 10 terms and 18.59 after 100 terms and 198.5 after 10000 terms. The value −1.4604 for the zeta function at 1/2 grows out of the mirror rule which extends the zeta function to every power by connecting the value at s to the value at 1 − s. The mirror line sits at 1/2 because 1/2 is the only point that lands on itself and the zeros on the page half-dial-questions.md in the folder prime-richness sit on that line.
+- The mirror rule ties 3/2 to −1/2: the zeta function at −1/2 equals −(the zeta function at 3/2) divided by (4 × pi) = −0.20789 where 4 × pi is the surface of a sphere and the mirror step uses the factorial of one half = the square root of pi divided by 2 = 0.88623.
+- The mirror rule ties 2 to −1: the zeta function at −1 equals −(pi squared/6) divided by (2 × pi squared) = −1/12 so the famous −1/12 attached to 1 + 2 + 3 + … is the mirror image of pi squared divided by 6 through the line at 1/2.
+
+## How many terms of 1 + 1/4 + 1/9 + … fill each sixth?
+
+The whole sum fills only one of the six pieces of the square with side pi and fills that piece completely only after infinitely many terms. Inside that piece (area 1.6449) each sixth has area 0.2742:
+
+- The first square (area 1) fills the first three sixths at once and part of the fourth.
+- The second square (area 1/4) finishes the fourth sixth because the running total reaches 1.25 against 1.0966 needed.
+- The third and fourth squares finish the fifth sixth because the running total reaches 1.4236 against 1.3708 needed.
+- The last sixth never fills completely: the piece is 90% full after 6 terms and 99% full after 61 terms and 99.9% full after 608 terms. After n terms the empty part is about 1/n because the squares after term n add up close to the area under the curve 1/x squared from n outward which is exactly 1/n.
+
+Squares with six times the area (side 2.449/n) fill all six pieces with the same rhythm: the first square (area 6) covers 3.65 pieces and the second square finishes the fourth piece and the third and fourth squares finish the fifth piece. The sixth piece is 19.27% full after 4 terms and 65.29% after 10 terms and 96.37% after 100 terms and 99.64% after 1000 terms because the empty part is about 6/n.
+
+Squares with sides 2 and 2/3 and 2/5 and 2/7 and so on (2 divided by each odd number) with each square used twice fill the whole square with side pi exactly: 2 × (4 + 4/9 + 4/25 + …) = pi squared = 9.8696.
 
 
 ---
@@ -256764,7 +256837,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder prime-richness-scripts/heegner-scripts holds heegner_checks.py (the count of splitting patterns for every d up to 2000 and the prime runs and the near whole numbers e to the power (pi × √d) and the norms that cannot happen and the recipe (x + 1) ÷ 4 on the primes below one million and needs mpmath) with the printed results in heegner_checks_output.txt.
 - The folder random-products-scripts holds products_checks.py (products of random fractions with a coin deciding the top or the smaller number on top and the step where a computer number reaches exactly 0 and products that settle and never settle) and past_one_checks.py (one million runs of adding random numbers until the total passes 1) with the printed results beside both files.
 - The folder rounding-digits-scripts holds cutting_checks.py (cutting off against rounding and retold rounding chains and 200000 tests of rounding from cut-off digits and an index shortened after each of 600000 changes) and halves_checks.py (one million roundings with halves up and halves down and halves to even) and network_checks.py (the 16-bit number format bfloat16 copied inside an ordinary computer and needs numpy) with the printed results beside each file.
-- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt and powers_checks.py (powers of 2 against powers of 3 in 256/81 and music and the Collatz near misses and the prime product for pi squared over 6) with the printed results in powers_checks_output.txt.
+- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt and powers_checks.py (powers of 2 against powers of 3 in 256/81 and music and the Collatz near misses and the prime product for pi squared over 6) with the printed results in powers_checks_output.txt and sixths_checks.py (pi squared divided by 6 with the primes and the orchard and the zeta function at 3/2 and 1/2 and the terms that fill each sixth and needs mpmath) with the printed results in sixths_checks_output.txt.
 
 
 ---
@@ -256787,7 +256860,7 @@ These twelve small Python programs produced the computer checks mentioned in the
 - spin_rate_for_mass.py works out the loop radius and the laps each second that a ribbon moving at the speed of light would need for the energy of the motion to equal the mass of each particle.
 - longer_strip_model.py gives each stretch of strip a fixed energy and compares the lap rates of one big loop and a coiled strip for atoms from hydrogen to uranium.
 - twist_joining.py joins left-handed and right-handed Mobius strips end to end and measures the sides and edges and edge winding of the joined band and the energy freed in a simple elastic model.
-- gravity_pi_checks.py checks the numbers on the page gravity-pi-reflection.md such as the 2-second pendulum length and gravity at the equator and the poles and the shortfall of circles near the Earth and the Sun and the bending of light and the extra turn of Mercury and the unit-free gravity numbers.
+- gravity_pi_checks.py checks the numbers on the page gravity-pi-reflection.md such as the 2-second pendulum length and gravity at the equator and the poles and the shortfall of circles near the Earth and the Sun and the bending of light and the extra turn of Mercury and the unit-free gravity numbers and the gravity levels added up and the numbers with gravity set to exactly pi squared.
 - two_three_strips.py checks the numbers on the page powers-finding.md such as the sixth powers and the loops left after cutting a Mobius strip into equal lengthwise strips and the edge pieces of twisted bands and the loops formed by curves on a donut that wind a power of 2 times one way and a power of 3 times the other.
 
 The folder named shadow-test holds the programs behind the page named shadow-finding.md which counted the different shadows of a Mobius strip and six other shapes and traced the light that passes through the middle of a Mobius strip. The page named README.md inside the shadow-test folder says what each program does.
@@ -257538,8 +257611,8 @@ Most viewed pages
 - boring-things/research-program-files/mobius-strip-calculations/cut_pieces_linking.py (1823 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/cut_pieces_linking.py
 - boring-things/research-program-files/mobius-strip-calculations/dimension_followup.py (4152 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/dimension_followup.py
 - boring-things/research-program-files/mobius-strip-calculations/entangled_pair_rules.py (1681 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/entangled_pair_rules.py
-- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py (2884 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py
-- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt (1733 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt
+- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py (4629 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py
+- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt (3047 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt
 - boring-things/research-program-files/mobius-strip-calculations/half_angle_from_directions.py (3289 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/half_angle_from_directions.py
 - boring-things/research-program-files/mobius-strip-calculations/knots_from_cutting.py (5561 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/knots_from_cutting.py
 - boring-things/research-program-files/mobius-strip-calculations/longer_strip_model.py (1299 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/longer_strip_model.py
@@ -257763,6 +257836,8 @@ Most viewed pages
 - boring-things/research-program-files/two-and-four-scripts/pi_checks_output.txt (1475 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/pi_checks_output.txt
 - boring-things/research-program-files/two-and-four-scripts/powers_checks.py (2387 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks.py
 - boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt (894 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt
+- boring-things/research-program-files/two-and-four-scripts/sixths_checks.py (3724 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks.py
+- boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt (2341 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt
 - boring-things/research-program-files/unanswered-questions-scripts/arc_test.py (1154 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/arc_test.py
 - boring-things/research-program-files/unanswered-questions-scripts/audit_fs.py (1981 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/audit_fs.py
 - boring-things/research-program-files/unanswered-questions-scripts/celsius_axis.py (1137 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/celsius_axis.py
