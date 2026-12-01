@@ -48,3 +48,31 @@ zeta(-1) = -0.0833333333333333333333333333333333333333333333333333333333333  zet
 sum of 1/(across + up x i)^4 over every tree within 400 steps: 3.1512099
 zeta(4) x the same sum over visible trees only: 3.1512106
 exact value for the endless grid: 3.151212002
+== Later question: how does the leftover i in the square root of -163 shrink the leftovers?
+square root of -163 = (0.0 + 12.76714533480370466171095200978089234738j)   (12.767 x i with one leftover i)
+e to the power (2 x pi x i x the point) = (-3.80898093701e-18 + 1.5746571805e-60j)   which equals minus e^(-pi sqrt163) = -3.80898093701e-18
+196884 x e^(-pi sqrt163) = 7.49927402802e-13   measured miss = 7.49927402792e-13
+== Later question: where does 196884 come from?
+grid function starts [1, 240, 2160]   cubed starts [1, 720, 179280, 16954560]   1 over the 24th power piece starts (after 1/q) [1, 24, 324, 3200]
+179280 + 720 x 24 + 324 = 196884   cubed minus 720 x the 24th power piece starts [1, 0, 196560, 16773120]
+324 = 24 + 24 x 25 / 2: True   196884 = 196883 + 1 and 21493760 = 21296876 + 196883 + 1: True
+== Later question: is e^(pi sqrt163) the closest near miss of this kind?
+closest whole-number misses of e^(pi sqrt d) for d from 1 to 10000 that are not perfect squares:
+  d = 163   miss -7.499e-13
+  d = 652   miss 1.637e-10
+  d = 1467   miss -9.876e-09
+  d = 58   miss -1.778e-07
+  d = 2608   miss 3.085e-07
+  d = 67   miss -1.338e-06
+  d = 4075   miss -6.346e-06
+  d = 232   miss -7.828e-06
+  d = 719   miss -1.275e-05
+  d = 37   miss -2.195e-05
+  d = 1169   miss -3.920e-05
+  d = 5773   miss -8.443e-05
+closest among perfect squares: [(25, '6.59e-04'), (3600, '5.71e-03'), (484, '1.29e-02')]   e^pi = 23.14069263
+e^(pi sqrt58) = 24591257751.99999982221   396^4 - 104 = 24591257752
+== Later question: is 10 x sqrt5 close to e^pi for a reason?
+e^pi = 23.140692632779267   10 x sqrt5 = 22.360679774997898   ratio 1.0348832354664603
+21 expressions m x sqrt(n) with m up to 20 and n up to 100 land closer to e^pi; closest [(7, 11, 23.2164), (3, 60, 23.2379), (6, 15, 23.2379), (3, 59, 23.0434)]
+e^pi - pi = 19.999099979189474

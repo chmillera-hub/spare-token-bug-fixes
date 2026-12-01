@@ -3700,6 +3700,48 @@ The whole number 640320 × 640320 × 640320 + 744 grows out of a special functio
 - The square grid of trees has 8 symmetries (four quarter turns times a mirror flip) so the 12 in 1728 is not a count of the grid's symmetries. The 12 notes of a piano grow from stacking fifths and have no tie the chatbot knows of to the special function.
 
 ----------------------------------------
+How does the leftover i in the square root of −163 shrink the leftovers?
+----------------------------------------
+
+−163 = 163 × i² because i² = −1 so the square root of −163 is the square root of 163 × i = 12.767 × i with one leftover i (163 × i⁸ would just be +163 because i⁸ = 1). The special function uses e raised to the power (2 × pi × i × the point it is evaluated at) and at the point built from the square root of −163 the i in that formula meets the leftover i. i × i = −1 turns the spinning direction into a shrinking amount so the result is −e to the power (−pi × √163) = −0.0000000000000000038. The next piece of the special function is 196884 × 0.0000000000000000038 = 0.00000000000075 which matches the measured miss of e to the power (pi × √163) to ten digits.
+
+----------------------------------------
+Is e to the power (pi × √163) the closest near miss of this kind?
+----------------------------------------
+
+The program measured e to the power (pi × √d) for every d from 1 to 10000 that is not a perfect square and 163 gives the closest miss:
+
+- 163: misses a whole number by 0.00000000000075.
+- 652 = 4 × 163: misses by 0.00000000016 because e to the power (pi × √652) is e to the power (pi × √163) squared and squaring the huge number stretches the miss.
+- 1467 = 9 × 163: misses by 0.0000000099 because the value is e to the power (pi × √163) cubed.
+- 58: misses by 0.00000018 and the nearest whole number is 396⁴ − 104. The system built on the square root of −58 has exactly two ways of splitting numbers into primes and as far as the chatbot knows a related special function still gives a whole number there.
+- 2608 = 16 × 163: misses by 0.00000031 because the value is the 4th power of the 163 value.
+- 67: misses by 0.0000013 because 67 is the next special number with one-way splitting.
+- 4075 = 25 × 163 and 232 = 4 × 58: miss by 0.0000063 and 0.0000078 because each reuses the 163 or the 58 near miss.
+- 37: misses by 0.000022 and the system built on the square root of −37 also has exactly two ways of splitting.
+- 719 (0.000013) and 1169 (0.000039) sit in the range that luck alone produces among 10000 tries because random landings would put the closest chance miss near 0.00005.
+
+The miss equals 196884 times the shrinking number e to the power (−pi × √d) only when the special function gives a whole number which needs one-way splitting and 163 is the largest number with one-way splitting so no larger d can use the cleanest form. Perfect squares were skipped because the square root of −(k × k) = k × i builds the same number system as the square root of −1 and e to the power (pi × k) is just e^pi = 23.1407 multiplied by itself k times. Among the perfect squares up to 10000 the closest miss is at 25 (0.00066) which is luck-sized. At d = 1 the shrinking number e to the power −pi = 0.043 is far too big to make the leftovers vanish so e^pi = 23.1407 lands nowhere near a whole number.
+
+----------------------------------------
+What is the source of 196884?
+----------------------------------------
+
+The special function equals a grid function cubed divided by a piece raised to the 24th power.
+
+- The grid function (the sum over every tree of 1 divided by (tree position)⁴ scaled so the recipe starts at 1) starts 1 + 240q + 2160q² + … where q is the shrinking number and 240 = 2 divided by the zeta value 1/120 at −3.
+- Cubing gives 1 + 720q + 179280q² + … where 720 = 3 × 240 and 179280 = 3 × 2160 + 3 × 240 × 240.
+- Dividing by the 24th power piece works like multiplying by 1/q × (1 + 24q + 324q² + …). The 24 ties to −1/12 because 24 = 2 × 12 and 324 counts the ways to break 2 into whole-number parts with each part painted in one of 24 colors: "2" alone gives 24 ways and "1 + 1" gives 24 × 25 ÷ 2 = 300 ways.
+- Collecting the pieces gives 1/q + (720 + 24) + (179280 + 720 × 24 + 324) × q = 1/q + 744 + 196884q.
+- As far as the chatbot knows 179280 + 17280 = 196560 is the number of balls that touch one ball in the densest packing of balls in 24 dimensions so 196884 = 196560 + 324. Also as far as the chatbot knows 196884 = 196883 + 1 where 196883 is the smallest number of dimensions in which the largest unusual symmetry group (nicknamed the Monster) can act and the next number in the recipe 21493760 = 21296876 + 196883 + 1. People noticed the match in 1978 and proved the link in 1992.
+
+----------------------------------------
+Is 10 × √5 close to e^pi for a reason?
+----------------------------------------
+
+As far as the chatbot can tell no. 10 × √5 = 22.3607 and e^pi = 23.1407 so e^pi sits 3.5% higher. Among the numbers m × √n for whole numbers m up to 20 and n up to 100 (skipping perfect squares) the program found 21 expressions that land closer to e^pi (a few share the same value) such as 3 × √59 = 23.0434 and 7 × √11 = 23.2164. A much closer lookalike is e^pi − pi = 19.99909998 which sits within 0.0009 of 20 and as far as the chatbot knows has no known source.
+
+----------------------------------------
 How does one-way splitting work with base 10?
 ----------------------------------------
 

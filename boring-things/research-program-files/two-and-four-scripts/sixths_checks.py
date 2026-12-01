@@ -107,3 +107,54 @@ print('power-sum fractions', [str(Bn[k]) for k in (2, 4, 6, 8, 10)])
 for k, b in enumerate([Bn[2], Bn[4], Bn[6]], start=1):
     print('size x (2 pi)^%d / (2 x %d!) =' % (2 * k, 2 * k), round(abs(float(b)) * (2 * pi) ** (2 * k) / (2 * math.factorial(2 * k)), 7))
 print('-1/12 = -(1/6)/2 =', -(1 / 6) / 2)
+
+print('== Later question: how are the zeta function at -3 and at 3 related?')
+mp.mp.dps = 25
+def mirror(s):
+    # the mirror rule: zeta(1 - s) = 2 x (2 pi)^(-s) x cos(pi s / 2) x (factorial of s - 1) x zeta(s)
+    return 2 * (2 * mp.pi) ** (-s) * mp.cos(mp.pi * s / 2) * mp.gamma(s) * mp.zeta(s)
+for s in [2, 3, 4, 5, 6]:
+    w = int(round(float(mp.cos(mp.pi * s / 2))))
+    print('s =', s, ' zeta(s) =', mp.nstr(mp.zeta(s), 10), '  wave factor', w, '  mirror gives zeta(1 - s) =', mp.nstr(mirror(s), 10, min_fixed=-30, max_fixed=30) if w else 0, '  direct zeta(1 - s) =', mp.nstr(mp.zeta(1 - s), 10))
+print('1/zeta(3) =', mp.nstr(1 / mp.zeta(3), 8), ' (share of trees seen from a tree spot in a cube-shaped grid)   zeta(3)/pi^3 =', mp.nstr(mp.zeta(3) / mp.pi ** 3, 10))
+
+print('== Later question: do the odd zeta steps follow the cycle of i?')
+for k in range(1, 9):
+    print('i to the power', k, '=', complex(1j ** k), '  wave factor (part with no i) =', round((1j ** k).real))
+import numpy as np
+Ng = 300
+c = np.arange(-Ng, Ng + 1)
+X, Y = np.meshgrid(c, c)
+keep = (X != 0) | (Y != 0)
+Zs = (X + 1j * Y)[keep].astype(complex)
+for k in [3, 4, 5, 6, 8, 10, 12]:
+    print('square grid within', Ng, 'steps: sum of 1/(tree position)^%d =' % k, np.round(np.sum(1 / Zs ** k), 7))
+w6 = np.exp(1j * np.pi / 3)
+Zt = (X + w6 * Y)[keep].astype(complex)
+for k in [4, 6, 12]:
+    print('triangle grid within', Ng, 'steps: sum of 1/(tree position)^%d =' % k, np.round(np.sum(1 / Zt ** k), 6))
+
+print('== Later question: can the zeros be pulled apart into something minus something?')
+Z = (X + 1j * Y).astype(complex)
+ew = keep & (np.abs(X) > np.abs(Y))
+ns = keep & (np.abs(Y) > np.abs(X))
+dg = keep & (np.abs(X) == np.abs(Y))
+print('6th powers: east and west wedges', np.round(np.sum(1 / Z[ew] ** 6), 9), '  north and south wedges', np.round(np.sum(1 / Z[ns] ** 6), 9), '  diagonals', np.round(np.sum(1 / Z[dg] ** 6), 9))
+print('nearest four trees:', [complex(1 / z ** 6) for z in [1, -1, 1j, -1j]], '  diagonal four:', [complex(np.round(1 / z ** 6, 4)) for z in [1 + 1j, -1 + 1j, 1 - 1j, -1 - 1j]])
+vals = (1 / Z[ew & ~((np.abs(X) == 1) & (Y == 0))] ** 6).real
+print('east and west wedges without the two nearest trees: positive pieces', round(vals[vals > 0].sum(), 6), '  negative pieces', round(vals[vals < 0].sum(), 6))
+for N2 in [50, 1000]:
+    c2 = np.arange(-N2, N2 + 1)
+    X2, Y2 = np.meshgrid(c2, c2)
+    Z2 = (X2 + 1j * Y2).astype(complex)
+    e2 = ((X2 != 0) | (Y2 != 0)) & (np.abs(X2) > np.abs(Y2))
+    print('east and west wedges within', N2, 'steps:', round(np.sum(1 / Z2[e2] ** 6).real, 9))
+for p, denom in [(1, 1 - 4), (2, 1 - 8), (3, 1 - 16)]:
+    for x in [0.99, 0.999]:
+        n = np.arange(1, 200000, dtype=float)
+        wts = n ** p * x ** n
+        odd = wts[0::2].sum()
+        even = wts[1::2].sum()
+        print('power', p, ' damping', x, '  odd pile', round(odd, 4), '  even pile', round(even, 4), '  odd minus even', round(odd - even, 6))
+    print('   settled odd minus even divided by', denom, 'gives zeta(-%d) =' % p, mp.nstr(mp.zeta(-p), 10))
+print('squares: exact odd minus even with damping x is x(1 - x)/(1 + x)^3 which is about (1 - x)/8 near x = 1:', [round(x * (1 - x) / (1 + x) ** 3, 8) for x in [0.99, 0.999, 0.9999]])

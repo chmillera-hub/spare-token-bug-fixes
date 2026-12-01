@@ -144,3 +144,49 @@ viss = np.sum(1 / Z[vis].astype(complex) ** 4).real
 print('sum of 1/(across + up x i)^4 over every tree within', Ng, 'steps:', round(alls, 7))
 print('zeta(4) x the same sum over visible trees only:', round(float(mpmath.zeta(4)) * viss, 7))
 print('exact value for the endless grid:', mpmath.nstr(mpmath.gamma(0.25) ** 8 / (960 * mpmath.pi ** 2), 10))
+
+print('== Later question: how does the leftover i in the square root of -163 shrink the leftovers?')
+mpmath.mp.dps = 40
+print('square root of -163 =', mpmath.sqrt(mpmath.mpc(-163, 0)), '  (12.767 x i with one leftover i)')
+tau = mpmath.mpc(0.5, mpmath.sqrt(163) / 2)
+q = mpmath.exp(2j * mpmath.pi * tau)
+print('e to the power (2 x pi x i x the point) =', mpmath.nstr(q, 12), '  which equals minus e^(-pi sqrt163) =', mpmath.nstr(-mpmath.exp(-mpmath.pi * mpmath.sqrt(163)), 12))
+print('196884 x e^(-pi sqrt163) =', mpmath.nstr(196884 * mpmath.exp(-mpmath.pi * mpmath.sqrt(163)), 12), '  measured miss =', mpmath.nstr(mpmath.nint(mpmath.exp(mpmath.pi * mpmath.sqrt(163))) - mpmath.exp(mpmath.pi * mpmath.sqrt(163)), 12))
+
+print('== Later question: where does 196884 come from?')
+M = 5
+E4 = [1] + [240 * sigma(n, 3) for n in range(1, M)]
+E43 = mul(mul(E4, E4), E4)
+D = [1] + [0] * (M - 1)
+for n in range(1, M):
+    f = [0] * M; f[0] = 1; f[n] = -1
+    for _ in range(24):
+        D = mul(D, f)
+inv = [0] * M; inv[0] = 1
+for i in range(1, M):
+    inv[i] = -sum(D[jj] * inv[i - jj] for jj in range(1, i + 1))
+print('grid function starts', E4[:3], '  cubed starts', E43[:4], '  1 over the 24th power piece starts (after 1/q)', inv[:4])
+print('179280 + 720 x 24 + 324 =', 179280 + 720 * 24 + 324, '  cubed minus 720 x the 24th power piece starts', [a - 720 * b for a, b in zip(E43, [0] + D[:M - 1])][:4])
+print('324 = 24 + 24 x 25 / 2:', 324 == 24 + 24 * 25 // 2, '  196884 = 196883 + 1 and 21493760 = 21296876 + 196883 + 1:', 21493760 == 21296876 + 196883 + 1)
+
+print('== Later question: is e^(pi sqrt163) the closest near miss of this kind?')
+mpmath.mp.dps = 200
+res = []
+for d in range(1, 10001):
+    v = mpmath.exp(mpmath.pi * mpmath.sqrt(d))
+    res.append((float(abs(v - mpmath.nint(v))), d, float(v - mpmath.nint(v))))
+nonsq = sorted(r for r in res if math.isqrt(r[1]) ** 2 != r[1])
+sq = sorted(r for r in res if math.isqrt(r[1]) ** 2 == r[1])
+print('closest whole-number misses of e^(pi sqrt d) for d from 1 to 10000 that are not perfect squares:')
+for a, d, mi in nonsq[:12]:
+    print('  d =', d, '  miss %.3e' % mi)
+print('closest among perfect squares:', [(d, '%.2e' % a) for a, d, mi in sq[:3]], '  e^pi =', mpmath.nstr(mpmath.exp(mpmath.pi), 10))
+print('e^(pi sqrt58) =', mpmath.nstr(mpmath.exp(mpmath.pi * mpmath.sqrt(58)), 22), '  396^4 - 104 =', 396 ** 4 - 104)
+mpmath.mp.dps = 30
+
+print('== Later question: is 10 x sqrt5 close to e^pi for a reason?')
+ep = math.exp(math.pi)
+print('e^pi =', ep, '  10 x sqrt5 =', 10 * math.sqrt(5), '  ratio', ep / (10 * math.sqrt(5)))
+closer = sorted((abs(m * math.sqrt(n) - ep), m, n) for m in range(1, 21) for n in range(2, 101) if math.isqrt(n) ** 2 != n and abs(m * math.sqrt(n) - ep) < ep - 10 * math.sqrt(5))
+print(len(closer), 'expressions m x sqrt(n) with m up to 20 and n up to 100 land closer to e^pi; closest', [(m, n, round(m * math.sqrt(n), 4)) for _, m, n in closer[:4]])
+print('e^pi - pi =', ep - math.pi)

@@ -165,12 +165,13 @@ function drawBest() {
   const c = (N - 1) / 2;
   const right = gridPicture(N, c, c, [[c, c]], '#378add');
   document.getElementById('gMid').innerHTML = right.h;
-  document.getElementById('tBest').innerHTML = 'Best spot: <b>' + left.vis + '</b> trees';
-  document.getElementById('tMid').innerHTML = 'Middle: <b>' + right.vis + '</b> trees';
+  const pct = r => (100 * r.vis / r.tot).toFixed(1) + '%';
+  document.getElementById('tBest').innerHTML = 'Best spot<br><b>' + left.vis + ' of ' + left.tot + '</b> = <b>' + pct(left) + '</b>';
+  document.getElementById('tMid').innerHTML = 'Middle<br><b>' + right.vis + ' of ' + right.tot + '</b> = <b>' + pct(right) + '</b>';
   const midWhere = (N % 2) ? 'on the middle tree spot (that tree removed)' : 'between the four middle trees';
   strip.innerHTML = 'Mode: <b>Best spot finder</b> · Grid: <b>' + N + ' by ' + N + '</b> · <b>' + (N * N) + '</b> trees' +
-    '<br>Left: you stand <b>' + a + ' and ' + (N - 1 - a) + '</b> steps from the side walls and <b>' + b + ' and ' + (N - 1 - b) + '</b> steps from the top and bottom walls and see <b>' + left.vis + ' of ' + left.tot + '</b> trees (best spot ' + (bestIdx + 1) + ' of ' + bestList.length + ')' +
-    '<br>Right: you stand ' + midWhere + ' and see <b>' + right.vis + ' of ' + right.tot + '</b> trees' +
+    '<br>Left: you stand <b>' + a + ' and ' + (N - 1 - a) + '</b> steps from the side walls and <b>' + b + ' and ' + (N - 1 - b) + '</b> steps from the top and bottom walls and see <b>' + left.vis + ' of ' + left.tot + ' = ' + pct(left) + '</b> of the trees (best spot ' + (bestIdx + 1) + ' of ' + bestList.length + ')' +
+    '<br>Right: you stand ' + midWhere + ' and see <b>' + right.vis + ' of ' + right.tot + ' = ' + pct(right) + '</b> of the trees' +
     '<br>All best tree spots sit at wall distances <b>' + pairs(bestList, N) + '</b> · Worst tree spot sees <b>' + counts[worstList[0][0]][worstList[0][1]] + '</b>' +
     '<br>Lamp brightness with blocking: <b>' + left.litVis.toFixed(2) + '</b> units at the best spot and <b>' + right.litVis.toFixed(2) + '</b> at the middle';
   document.getElementById('sizeLabel').textContent = 'Grid size: ' + N + ' by ' + N;
