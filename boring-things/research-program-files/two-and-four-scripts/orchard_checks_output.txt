@@ -90,13 +90,86 @@ constant pi x (2 x 0.5772 + 2 ln 2 + 3 ln pi - 4 ln gamma(1/4)) = 2.584982   gam
 2001 by 2001  visible 2433536 of 4004000   prediction 2434140   miss -604   miss share -0.015 percent
 4000 by 4000  visible 12965164 of 16000000   prediction 12969112   miss -3948   miss share -0.025 percent
 4001 by 4001  visible 9732704 of 16008000   prediction 9731697   miss 1007   miss share 0.006 percent
-== Best tree spot to stand on in a square grid (the tree at that spot removed)
-7 by 7  best 34  center 32  worst 25   best wall distances [(1, 5), (3, 3)]   all prime or 1 and a prime: True
-11 by 11  best 80  center 80  worst 65   best wall distances [(1, 9), (3, 7), (5, 5)]   all prime or 1 and a prime: False
-15 by 15  best 146  center 144  worst 129   best wall distances [(1, 13), (7, 7)]   all prime or 1 and a prime: True
-21 by 21  best 282  center 256  worst 256   best wall distances [(1, 19), (7, 13)]   all prime or 1 and a prime: True
-25 by 25  best 398  center 368  worst 361   best wall distances [(5, 19), (11, 13)]   all prime or 1 and a prime: True
-31 by 31  best 608  center 576  worst 557   best wall distances [(11, 19), (13, 17)]   all prime or 1 and a prime: True
-41 by 41  best 1050  center 1024  worst 981   best wall distances [(11, 29), (17, 23)]   all prime or 1 and a prime: True
-51 by 51  best 1626  center 1600  worst 1545   best wall distances [(19, 31)]   all prime or 1 and a prime: True
-61 by 61  best 2311  center 2224  worst 2205   best wall distances [(13, 47), (19, 41)]   all prime or 1 and a prime: True
+== Best tree spot to stand on in a square grid (the tree at that spot removed) for every size from 2 to 61
+2 by 2  best tree spot 3 of 3   middle between four trees 4 of 4  worst 3  best spots 4  wall distances [(0, 1)]  all 1 or prime: False
+3 by 3  best tree spot 8 of 8   center tree spot 8 of 8  worst 5  best spots 1  wall distances [(1, 1)]  all 1 or prime: False
+4 by 4  best tree spot 12 of 15   middle between four trees 12 of 16  worst 9  best spots 4  wall distances [(1, 2)]  all 1 or prime: True
+5 by 5  best tree spot 18 of 24   center tree spot 16 of 24  worst 13  best spots 8  wall distances [(1, 3), (2, 2)]  all 1 or prime: True
+6 by 6  best tree spot 24 of 35   middle between four trees 28 of 36  worst 21  best spots 16  wall distances [(1, 4), (2, 3)]  all 1 or prime: False
+7 by 7  best tree spot 34 of 48   center tree spot 32 of 48  worst 25  best spots 8  wall distances [(1, 5), (3, 3)]  all 1 or prime: True
+8 by 8  best tree spot 42 of 63   middle between four trees 52 of 64  worst 37  best spots 12  wall distances [(2, 5), (3, 4)]  all 1 or prime: False
+9 by 9  best tree spot 54 of 80   center tree spot 48 of 80  worst 45  best spots 16  wall distances [(1, 7), (3, 5)]  all 1 or prime: True
+10 by 10  best tree spot 64 of 99   middle between four trees 76 of 100  worst 57  best spots 36  wall distances [(1, 8), (2, 7), (4, 5)]  all 1 or prime: False
+11 by 11  best tree spot 80 of 120   center tree spot 80 of 120  worst 65  best spots 9  wall distances [(1, 9), (3, 7), (5, 5)]  all 1 or prime: False
+12 by 12  best tree spot 90 of 143   middle between four trees 116 of 144  worst 85  best spots 60  wall distances [(2, 9), (3, 8), (4, 7), (5, 6)]  all 1 or prime: False
+13 by 13  best tree spot 110 of 168   center tree spot 96 of 168  worst 93  best spots 16  wall distances [(1, 11), (5, 7)]  all 1 or prime: True
+14 by 14  best tree spot 124 of 195   middle between four trees 164 of 196  worst 117  best spots 16  wall distances [(2, 11), (5, 8)]  all 1 or prime: False
+15 by 15  best tree spot 146 of 224   center tree spot 144 of 224  worst 129  best spots 8  wall distances [(1, 13), (7, 7)]  all 1 or prime: True
+16 by 16  best tree spot 162 of 255   middle between four trees 196 of 256  worst 145  best spots 12  wall distances [(2, 13), (7, 8)]  all 1 or prime: False
+17 by 17  best tree spot 186 of 288   center tree spot 176 of 288  worst 161  best spots 12  wall distances [(3, 13), (5, 11)]  all 1 or prime: True
+18 by 18  best tree spot 202 of 323   middle between four trees 260 of 324  worst 193  best spots 12  wall distances [(4, 13), (8, 9)]  all 1 or prime: False
+19 by 19  best tree spot 232 of 360   center tree spot 224 of 360  worst 205  best spots 12  wall distances [(5, 13), (7, 11)]  all 1 or prime: True
+20 by 20  best tree spot 250 of 399   middle between four trees 332 of 400  worst 240  best spots 36  wall distances [(2, 17), (5, 14), (8, 11)]  all 1 or prime: False
+21 by 21  best tree spot 282 of 440   center tree spot 256 of 440  worst 256  best spots 16  wall distances [(1, 19), (7, 13)]  all 1 or prime: True
+22 by 22  best tree spot 304 of 483   middle between four trees 380 of 484  worst 281  best spots 16  wall distances [(2, 19), (8, 13)]  all 1 or prime: False
+23 by 23  best tree spot 336 of 528   center tree spot 336 of 528  worst 301  best spots 25  wall distances [(3, 19), (5, 17), (9, 13), (11, 11)]  all 1 or prime: False
+24 by 24  best tree spot 358 of 575   middle between four trees 468 of 576  worst 345  best spots 4  wall distances [(4, 19)]  all 1 or prime: False
+25 by 25  best tree spot 398 of 624   center tree spot 368 of 624  worst 361  best spots 16  wall distances [(5, 19), (11, 13)]  all 1 or prime: True
+26 by 26  best tree spot 421 of 675   middle between four trees 548 of 676  worst 400  best spots 8  wall distances [(5, 20), (11, 14)]  all 1 or prime: False
+27 by 27  best tree spot 464 of 728   center tree spot 464 of 728  worst 425  best spots 5  wall distances [(7, 19), (13, 13)]  all 1 or prime: True
+28 by 28  best tree spot 490 of 783   middle between four trees 620 of 784  worst 461  best spots 12  wall distances [(8, 19), (13, 14)]  all 1 or prime: False
+29 by 29  best tree spot 530 of 840   center tree spot 512 of 840  worst 485  best spots 24  wall distances [(5, 23), (9, 19), (11, 17)]  all 1 or prime: False
+30 by 30  best tree spot 552 of 899   middle between four trees 732 of 900  worst 541  best spots 64  wall distances [(9, 20), (10, 19), (11, 18), (12, 17), (13, 16)]  all 1 or prime: False
+31 by 31  best tree spot 608 of 960   center tree spot 576 of 960  worst 557  best spots 12  wall distances [(11, 19), (13, 17)]  all 1 or prime: True
+32 by 32  best tree spot 635 of 1023   middle between four trees 852 of 1024  worst 608  best spots 8  wall distances [(11, 20), (14, 17)]  all 1 or prime: False
+33 by 33  best tree spot 690 of 1088   center tree spot 640 of 1088  worst 640  best spots 4  wall distances [(13, 19)]  all 1 or prime: True
+34 by 34  best tree spot 720 of 1155   middle between four trees 932 of 1156  worst 689  best spots 4  wall distances [(14, 19)]  all 1 or prime: False
+35 by 35  best tree spot 768 of 1224   center tree spot 768 of 1224  worst 721  best spots 25  wall distances [(5, 29), (11, 23), (17, 17)]  all 1 or prime: True
+36 by 36  best tree spot 798 of 1295   middle between four trees 1028 of 1296  worst 769  best spots 16  wall distances [(3, 32), (4, 31)]  all 1 or prime: False
+37 by 37  best tree spot 862 of 1368   center tree spot 816 of 1368  worst 793  best spots 4  wall distances [(17, 19)]  all 1 or prime: True
+38 by 38  best tree spot 895 of 1443   middle between four trees 1172 of 1444  worst 860  best spots 8  wall distances [(5, 32), (14, 23)]  all 1 or prime: False
+39 by 39  best tree spot 960 of 1520   center tree spot 960 of 1520  worst 898  best spots 1  wall distances [(19, 19)]  all 1 or prime: True
+40 by 40  best tree spot 992 of 1599   middle between four trees 1268 of 1600  worst 949  best spots 20  wall distances [(7, 32), (8, 31), (19, 20)]  all 1 or prime: False
+41 by 41  best tree spot 1050 of 1680   center tree spot 1024 of 1680  worst 981  best spots 16  wall distances [(11, 29), (17, 23)]  all 1 or prime: True
+42 by 42  best tree spot 1084 of 1763   middle between four trees 1428 of 1764  worst 1061  best spots 4  wall distances [(9, 32)]  all 1 or prime: False
+43 by 43  best tree spot 1158 of 1848   center tree spot 1120 of 1848  worst 1085  best spots 20  wall distances [(11, 31), (13, 29), (19, 23)]  all 1 or prime: True
+44 by 44  best tree spot 1198 of 1935   middle between four trees 1596 of 1936  worst 1156  best spots 12  wall distances [(11, 32), (20, 23)]  all 1 or prime: False
+45 by 45  best tree spot 1266 of 2024   center tree spot 1200 of 2024  worst 1200  best spots 4  wall distances [(13, 31)]  all 1 or prime: True
+46 by 46  best tree spot 1312 of 2115   middle between four trees 1692 of 2116  worst 1257  best spots 4  wall distances [(13, 32)]  all 1 or prime: False
+47 by 47  best tree spot 1376 of 2208   center tree spot 1376 of 2208  worst 1301  best spots 9  wall distances [(17, 29), (23, 23)]  all 1 or prime: True
+48 by 48  best tree spot 1415 of 2303   middle between four trees 1876 of 2304  worst 1392  best spots 8  wall distances [(4, 43), (13, 34)]  all 1 or prime: False
+49 by 49  best tree spot 1500 of 2400   center tree spot 1440 of 2400  worst 1424  best spots 4  wall distances [(19, 29)]  all 1 or prime: True
+50 by 50  best tree spot 1546 of 2499   middle between four trees 2044 of 2500  worst 1500  best spots 4  wall distances [(17, 32)]  all 1 or prime: False
+51 by 51  best tree spot 1626 of 2600   center tree spot 1600 of 2600  worst 1545  best spots 4  wall distances [(19, 31)]  all 1 or prime: True
+52 by 52  best tree spot 1678 of 2703   middle between four trees 2172 of 2704  worst 1612  best spots 4  wall distances [(19, 32)]  all 1 or prime: False
+53 by 53  best tree spot 1746 of 2808   center tree spot 1696 of 2808  worst 1661  best spots 12  wall distances [(5, 47), (23, 29)]  all 1 or prime: True
+54 by 54  best tree spot 1792 of 2915   middle between four trees 2380 of 2916  worst 1764  best spots 4  wall distances [(19, 34)]  all 1 or prime: False
+55 by 55  best tree spot 1882 of 3024   center tree spot 1840 of 3024  worst 1800  best spots 4  wall distances [(23, 31)]  all 1 or prime: True
+56 by 56  best tree spot 1938 of 3135   middle between four trees 2540 of 3136  worst 1876  best spots 4  wall distances [(23, 32)]  all 1 or prime: False
+57 by 57  best tree spot 2020 of 3248   center tree spot 1936 of 3248  worst 1929  best spots 4  wall distances [(13, 43)]  all 1 or prime: True
+58 by 58  best tree spot 2072 of 3363   middle between four trees 2684 of 3364  worst 2001  best spots 12  wall distances [(13, 44), (19, 38)]  all 1 or prime: False
+59 by 59  best tree spot 2160 of 3480   center tree spot 2160 of 3480  worst 2057  best spots 9  wall distances [(5, 53), (11, 47), (29, 29)]  all 1 or prime: True
+60 by 60  best tree spot 2202 of 3599   middle between four trees 2916 of 3600  worst 2173  best spots 4  wall distances [(27, 32)]  all 1 or prime: False
+61 by 61  best tree spot 2311 of 3720   center tree spot 2224 of 3720  worst 2205  best spots 8  wall distances [(13, 47), (19, 41)]  all 1 or prime: True
+== Shares for large grids: the best tree spot and the center both settle toward 6/pi^2 and the middle of an even grid settles toward 8/pi^2
+6/pi^2 = 0.60793  8/pi^2 = 0.81057  2/pi^2 = 0.20264
+odd 21  best share 0.64091  center share 0.58182  gap in trees 26  gap share 0.05909
+odd 41  best share 0.625  center share 0.60952  gap in trees 26  gap share 0.01548
+odd 61  best share 0.62124  center share 0.59785  gap in trees 87  gap share 0.02339
+odd 101  best share 0.61667  center share 0.60706  gap in trees 98  gap share 0.00961
+odd 201  best share 0.61267  center share 0.60277  gap in trees 400  gap share 0.0099
+odd 401  best share 0.61052  center share 0.60856  gap in trees 316  gap share 0.00197
+odd 801  best share 0.60923  center share 0.60696  gap in trees 1456  gap share 0.00227
+odd 1001  best share 0.60906  center share 0.60771  gap in trees 1346  gap share 0.00134
+odd 1601  best share 0.6087  center share 0.60783  gap in trees 2216  gap share 0.00086
+odd 2001  best share 0.60844  center share 0.60778  gap in trees 2642  gap share 0.00066
+even 20  best tree spot share 0.62657  middle share 0.83  gap share 0.20343
+even 40  best tree spot share 0.62039  middle share 0.7925  gap share 0.17211
+even 60  best tree spot share 0.61184  middle share 0.81  gap share 0.19816
+even 100  best tree spot share 0.61256  middle share 0.8028  gap share 0.19024
+even 200  best tree spot share 0.61092  middle share 0.8151  gap share 0.20418
+even 400  best tree spot share 0.60962  middle share 0.80912  gap share 0.19951
+even 800  best tree spot share 0.60871  middle share 0.81099  gap share 0.20228
+even 1000  best tree spot share 0.60855  middle share 0.81064  gap share 0.2021
+even 1600  best tree spot share 0.60839  middle share 0.81014  gap share 0.20175
+even 2000  best tree spot share 0.60837  middle share 0.81086  gap share 0.20249

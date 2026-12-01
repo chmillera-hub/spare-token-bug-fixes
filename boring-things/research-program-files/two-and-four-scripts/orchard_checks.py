@@ -167,21 +167,43 @@ for Nn in [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 20, 21, 40, 41, 100, 101, 200, 201, 1
     pred = (8 if Nn % 2 == 0 else 6) / pi ** 2 * t
     print(Nn, 'by', Nn, ' visible', v, 'of', t, '  prediction', round(pred), '  miss', v - round(pred), '  miss share', round(100 * (v - pred) / t, 3), 'percent')
 
-print('== Best tree spot to stand on in a square grid (the tree at that spot removed)')
+print('== Best tree spot to stand on in a square grid (the tree at that spot removed) for every size from 2 to 61')
 def isprime(n):
     return n > 1 and all(n % d for d in range(2, int(n ** 0.5) + 1))
-for Nn in [7, 11, 15, 21, 25, 31, 41, 51, 61]:
-    c = np.arange(Nn)
-    X, Y = np.meshgrid(c, c, indexing='ij')
-    M = np.zeros((Nn, Nn), int)
-    for a in range(Nn):
-        for b in range(Nn):
-            U = X - a
-            V = Y - b
-            m = (U != 0) | (V != 0)
-            M[a, b] = int(np.sum((np.gcd(np.abs(U), np.abs(V)) == 1) & m))
-    best = M.max()
+def spot_counts(Nn, cop):
+    # visible trees from every tree spot of an Nn by Nn grid built from running totals of the share-no-factor table
+    c = cop[:Nn, :Nn]
+    C = c.cumsum(0).cumsum(1)
+    a = np.arange(Nn)
+    aa = a[:, None]; bb = a[None, :]; AA = (Nn - 1 - a)[:, None]; BB = (Nn - 1 - a)[None, :]
+    one = lambda Z: (Z >= 1).astype(int)
+    return C[aa, bb] + C[AA, bb] + C[aa, BB] + C[AA, BB] - one(bb) - one(BB) - one(aa) - one(AA)
+def middle_count(Nn):
+    if Nn % 2:
+        return None
+    u = np.abs(2 * np.arange(Nn) + 1 - Nn)
+    return int((np.gcd.outer(u, u) == 1).sum())
+big = np.arange(2001)
+cop = (np.gcd.outer(big, big) == 1).astype(np.int64)
+for Nn in range(2, 62):
+    M = spot_counts(Nn, cop)
+    best = int(M.max())
     w = list(zip(*np.where(M == best)))
     dist = sorted(set((int(min(t, Nn - 1 - t)), int(max(t, Nn - 1 - t))) for a, b in w for t in (a, b)))
     ok = all((d == 1 or isprime(d)) and isprime(e) for d, e in dist)
-    print(Nn, 'by', Nn, ' best', int(best), ' center', int(M[(Nn - 1) // 2, (Nn - 1) // 2]), ' worst', int(M.min()), '  best wall distances', dist, '  all prime or 1 and a prime:', ok)
+    if Nn % 2:
+        mid = 'center tree spot ' + str(int(M[Nn // 2, Nn // 2])) + ' of ' + str(Nn * Nn - 1)
+    else:
+        mid = 'middle between four trees ' + str(middle_count(Nn)) + ' of ' + str(Nn * Nn)
+    print(Nn, 'by', Nn, ' best tree spot', best, 'of', Nn * Nn - 1, ' ', mid, ' worst', int(M.min()), ' best spots', len(w), ' wall distances', dist, ' all 1 or prime:', ok)
+
+print('== Shares for large grids: the best tree spot and the center both settle toward 6/pi^2 and the middle of an even grid settles toward 8/pi^2')
+print('6/pi^2 =', round(6 / pi ** 2, 5), ' 8/pi^2 =', round(8 / pi ** 2, 5), ' 2/pi^2 =', round(2 / pi ** 2, 5))
+for Nn in [21, 41, 61, 101, 201, 401, 801, 1001, 1601, 2001]:
+    M = spot_counts(Nn, cop); T = Nn * Nn - 1
+    best = int(M.max()); cen = int(M[Nn // 2, Nn // 2])
+    print('odd', Nn, ' best share', round(best / T, 5), ' center share', round(cen / T, 5), ' gap in trees', best - cen, ' gap share', round((best - cen) / T, 5))
+for Nn in [20, 40, 60, 100, 200, 400, 800, 1000, 1600, 2000]:
+    M = spot_counts(Nn, cop); T = Nn * Nn - 1
+    best = int(M.max()); mid = middle_count(Nn)
+    print('even', Nn, ' best tree spot share', round(best / T, 5), ' middle share', round(mid / (Nn * Nn), 5), ' gap share', round(mid / (Nn * Nn) - best / T, 5))

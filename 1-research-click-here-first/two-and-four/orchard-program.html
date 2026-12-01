@@ -19,10 +19,15 @@ button.on { background:var(--on); color:var(--onfg); border-color:var(--on); }
 button.big { font-size:18px; padding:12px 20px; }
 button:disabled { opacity:0.4; }
 #g { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:10px; }
+#pair { display:flex; gap:6px; }
+.panel { flex:1 1 0; min-width:0; }
+.panel .title { font-size:14px; color:var(--dim); margin:0 0 4px; text-align:center; }
+.panel .title b { color:var(--fg); font-weight:500; }
+.panel svg { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:10px; }
 .key { font-size:14px; color:var(--dim); display:flex; gap:14px; flex-wrap:wrap; margin:8px 0; }
 .key svg { width:14px; height:14px; vertical-align:-2px; }
 p.note { font-size:14px; color:var(--dim); line-height:1.5; }
-.hide { display:none; }
+.hide { display:none !important; }
 </style>
 </head>
 <body>
@@ -31,17 +36,22 @@ p.note { font-size:14px; color:var(--dim); line-height:1.5; }
 <div class="row" id="modes"><button id="mAround">Around you</button><button id="mBest">Best spot finder</button></div>
 <div id="strip"></div>
 <svg id="g" viewBox="0 0 400 400" role="img" aria-label="Grid of trees"></svg>
+<div id="pair" class="hide">
+<div class="panel"><p class="title" id="tBest"></p><svg id="gBest" viewBox="0 0 200 200" role="img" aria-label="Grid seen from a best spot"></svg></div>
+<div class="panel"><p class="title" id="tMid"></p><svg id="gMid" viewBox="0 0 200 200" role="img" aria-label="Grid seen from the middle"></svg></div>
+</div>
 <div class="key">
 <span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="#d85a30"/></svg> you</span>
 <span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5" fill="#1d9e75"/></svg> first tree on a line of sight</span>
 <span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="2.2" fill="#888780"/></svg> hidden behind a closer tree</span>
-<span id="keyBest" class="hide"><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#ba7517" stroke-width="2"/></svg> best spot to stand</span>
+<span id="keyBest" class="hide"><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#ba7517" stroke-width="2"/></svg> best tree spot</span>
+<span id="keyMid" class="hide"><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#378add" stroke-width="2"/></svg> middle of the grid</span>
 </div>
-<div class="row"><span class="label">Grid size</span><button class="big" id="dn">− smaller</button><button class="big" id="up">+ bigger</button></div>
+<div class="row"><span class="label" id="sizeLabel">Grid size</span><button class="big" id="dn">− smaller</button><button class="big" id="up">+ bigger</button></div>
 <div class="row" id="spots"><span class="label">Where you stand</span></div>
-<div class="row hide" id="bestButtons"><span class="label">Where you stand</span><button id="bBest">Best spot</button><button id="bCenter">Center</button><button id="bWorst">Worst spot</button></div>
-<p class="note" id="noteAround">A tree hides when you and a closer tree and the tree itself sit on one straight line. The share for the endless grid uses the rule 6/pi² × (1 + 1/2² + … + 1/(d − 1)² skipping numbers that share a prime with d) ÷ (the product of 1 − 1/p² over the primes p of d) where d is the bottom number of the fraction that says where you stand. Brightness counts each lamp as 1 divided by the distance squared so 1 unit is one lamp seen from 1 step away.</p>
-<p class="note hide" id="noteBest">The best spot finder counts the visible trees from every tree spot of a square grid (with the tree at that spot removed) and rings the spots that see the most. In the grid sizes tested the best spots sit where the distances to two facing walls are two primes (or 1 and a prime) that add up to the side minus 1 apart from one tied best spot in the 11 by 11 grid at 1 and 9 steps. Tap Best spot again to step through every best spot.</p>
+<div class="row hide" id="bestButtons"><span class="label">Left picture</span><button id="bNext">Next best spot</button></div>
+<p class="note" id="noteAround">A tree hides when you and a closer tree and the tree itself sit on one straight line. The share for the endless grid uses the rule 6/pi² × (1 + 1/2² + … + 1/(d − 1)² skipping numbers that share a prime with d) ÷ (the product of 1 − 1/p² over the primes p of d) where d is the bottom number of the fraction that says where you stand. Brightness counts each lamp as 1 divided by the distance squared so 1 unit is one lamp seen from 1 step away. The grid grows one row and one column at a time.</p>
+<p class="note hide" id="noteBest">The left picture puts you on a best tree spot (the tree at that spot removed) and rings every tree spot that sees the most trees in gold. Tap Next best spot to step through them. The right picture puts you at the exact middle of the grid and rings the middle in blue. In a grid with an odd number of trees per side the middle is the middle tree spot. In a grid with an even number per side the middle sits between the four middle trees so no tree is removed and the prime 2 can never hide a tree which is why the middle sees more trees than every tree spot in every even grid from 2 by 2 to 60 by 60 apart from a tie in the 4 by 4 grid. In odd grids from 5 by 5 to 61 by 61 every best tree spot sits where the distances to each pair of facing walls are 1 or a prime apart from tied best spots at 9 steps in the 11 and 23 and 29 grids. The grid grows one row and one column at a time.</p>
 </main>
 <script>
 function gcd(a, b) { while (b) { const t = a % b; a = b; b = t; } return a; }
@@ -57,8 +67,8 @@ const svg = document.getElementById('g');
 const strip = document.getElementById('strip');
 let mode = 'around';
 
-const aroundSizes = [4, 6, 8, 12, 16, 24, 32, 48];
-let ak = 3;
+const aroundMin = 2, aroundMax = 49;
+let aN = 25;
 const spots = [
   { name: 'On a tree spot', A: 0, B: 0, d: 1 },
   { name: 'Middle of a square', A: 1, B: 1, d: 2 },
@@ -72,11 +82,12 @@ const spotRow = document.getElementById('spots');
 spots.forEach((sp, i) => { const b = document.createElement('button'); b.textContent = sp.name; b.onclick = () => { s = i; draw(); }; spotRow.appendChild(b); });
 
 function drawAround() {
-  const R = aroundSizes[ak], sp = spots[s], d = sp.d, a = sp.A / d, b = sp.B / d;
-  const step = 190 / (R + 0.5), cx = 200, cy = 200;
+  const N = aN, sp = spots[s], d = sp.d, a = sp.A / d, b = sp.B / d;
+  const lo = -Math.floor((N - 1) / 2), hi = lo + N - 1, mid = (lo + hi) / 2;
+  const step = 380 / N, cx = 200, cy = 200;
   let h = '', vis = 0, tot = 0, lit = 0, litVis = 0;
-  for (let m = -R; m <= R; m++) {
-    for (let n = -R; n <= R; n++) {
+  for (let m = lo; m <= hi; m++) {
+    for (let n = lo; n <= hi; n++) {
       const u = d * m - sp.A, v = d * n - sp.B;
       if (u === 0 && v === 0) continue;
       tot++;
@@ -84,22 +95,22 @@ function drawAround() {
       const seen = (g === 1 || g < d);
       const dx = m - a, dy = n - b, r2 = dx * dx + dy * dy;
       lit += 1 / r2;
-      const px = (cx + step * dx).toFixed(1), py = (cy - step * dy).toFixed(1);
-      if (seen) { vis++; litVis += 1 / r2; h += '<circle cx="' + px + '" cy="' + py + '" r="' + Math.max(1.2, step * 0.33).toFixed(2) + '" fill="#1d9e75"/>'; }
-      else { h += '<circle cx="' + px + '" cy="' + py + '" r="' + Math.max(0.6, step * 0.13).toFixed(2) + '" fill="#888780"/>'; }
+      const px = (cx + step * (m - mid)).toFixed(1), py = (cy - step * (n - mid)).toFixed(1);
+      if (seen) { vis++; litVis += 1 / r2; h += '<circle cx="' + px + '" cy="' + py + '" r="' + Math.max(1.2, Math.min(step * 0.33, 40)).toFixed(2) + '" fill="#1d9e75"/>'; }
+      else { h += '<circle cx="' + px + '" cy="' + py + '" r="' + Math.max(0.6, Math.min(step * 0.13, 16)).toFixed(2) + '" fill="#888780"/>'; }
     }
   }
-  h += '<circle cx="' + cx + '" cy="' + cy + '" r="' + Math.max(3, step * 0.42).toFixed(2) + '" fill="#d85a30"/>';
+  h += '<circle cx="' + (cx + step * (a - mid)).toFixed(1) + '" cy="' + (cy - step * (b - mid)).toFixed(1) + '" r="' + Math.max(3, Math.min(step * 0.42, 50)).toFixed(2) + '" fill="#d85a30"/>';
   svg.innerHTML = h;
-  const side = 2 * R + 1;
-  strip.innerHTML = 'Mode: <b>Around you</b> · Spot: <b>' + sp.name + '</b> · Grid: <b>' + side + ' by ' + side + '</b><br>Visible here: <b>' + vis + ' of ' + tot + ' = ' + (100 * vis / tot).toFixed(1) + '%</b> · Endless grid: <b>' + (100 * rule(d)).toFixed(1) + '%</b><br>Lamp brightness here: <b>' + lit.toFixed(2) + '</b> units with no blocking and <b>' + litVis.toFixed(2) + '</b> with blocking';
+  strip.innerHTML = 'Mode: <b>Around you</b> · Spot: <b>' + sp.name + '</b> · Grid: <b>' + N + ' by ' + N + '</b><br>Visible here: <b>' + vis + ' of ' + tot + ' = ' + (100 * vis / tot).toFixed(1) + '%</b> · Endless grid: <b>' + (100 * rule(d)).toFixed(1) + '%</b><br>Lamp brightness here: <b>' + lit.toFixed(2) + '</b> units with no blocking and <b>' + litVis.toFixed(2) + '</b> with blocking';
   [...spotRow.querySelectorAll('button')].forEach((bt, i) => bt.classList.toggle('on', i === s));
-  document.getElementById('dn').disabled = (ak === 0);
-  document.getElementById('up').disabled = (ak === aroundSizes.length - 1);
+  document.getElementById('sizeLabel').textContent = 'Grid size: ' + N + ' by ' + N;
+  document.getElementById('dn').disabled = (N <= aroundMin);
+  document.getElementById('up').disabled = (N >= aroundMax);
 }
 
-const bestSizes = [7, 11, 15, 21, 25, 31, 41];
-let bk = 3;
+const bestMin = 2, bestMax = 41;
+let bN = 7;
 let counts = null, bestList = [], worstList = [], bestIdx = 0, cur = null, cacheN = 0;
 function computeCounts(N) {
   const cop = [];
@@ -123,50 +134,63 @@ function computeCounts(N) {
 function pairs(list, N) {
   const seen = new Set();
   for (const [a, b] of list) for (const t of [a, b]) { const lo = Math.min(t, N - 1 - t), hi = Math.max(t, N - 1 - t); seen.add(lo + ' and ' + hi); }
-  return [...seen].slice(0, 4).join(' or ');
+  return [...seen].sort((x, y) => parseInt(x) - parseInt(y)).slice(0, 6).join(' or ');
 }
-function drawBest() {
-  const N = bestSizes[bk];
-  if (cacheN !== N) { computeCounts(N); bestIdx = 0; cur = bestList[0].slice(); }
-  const [a, b] = cur;
-  const step = 380 / N, off = 10 + step / 2;
-  let h = '', vis = 0, lit = 0, litVis = 0;
-  const bestSet = new Set(bestList.map(p => p[0] + ',' + p[1]));
+// Draws one picture of the N by N grid with the viewer at (a, b) which may sit halfway between trees.
+function gridPicture(N, a, b, ringList, ringColor) {
+  const step = 190 / N, off = 5 + step / 2;
+  const X = i => (off + step * i).toFixed(1), Y = j => (off + step * (N - 1 - j)).toFixed(1);
+  let h = '', vis = 0, tot = 0, litVis = 0;
+  const half = (a !== Math.floor(a));
   for (let i = 0; i < N; i++) {
     for (let j = 0; j < N; j++) {
-      const px = (off + step * i).toFixed(1), py = (off + step * (N - 1 - j)).toFixed(1);
-      if (bestSet.has(i + ',' + j)) h += '<circle cx="' + px + '" cy="' + py + '" r="' + (step * 0.45).toFixed(2) + '" fill="none" stroke="#ba7517" stroke-width="' + Math.max(1, step * 0.08).toFixed(2) + '"/>';
       if (i === a && j === b) continue;
+      tot++;
       const dx = i - a, dy = j - b, r2 = dx * dx + dy * dy;
-      lit += 1 / r2;
-      if (gcd(Math.abs(dx), Math.abs(dy)) === 1) { vis++; litVis += 1 / r2; h += '<circle cx="' + px + '" cy="' + py + '" r="' + (step * 0.3).toFixed(2) + '" fill="#1d9e75"/>'; }
-      else { h += '<circle cx="' + px + '" cy="' + py + '" r="' + (step * 0.12).toFixed(2) + '" fill="#888780"/>'; }
+      const g = half ? gcd(Math.abs(2 * dx), Math.abs(2 * dy)) : gcd(Math.abs(dx), Math.abs(dy));
+      if (g === 1) { vis++; litVis += 1 / r2; h += '<circle cx="' + X(i) + '" cy="' + Y(j) + '" r="' + (step * 0.3).toFixed(2) + '" fill="#1d9e75"/>'; }
+      else { h += '<circle cx="' + X(i) + '" cy="' + Y(j) + '" r="' + (step * 0.12).toFixed(2) + '" fill="#888780"/>'; }
     }
   }
-  h += '<circle cx="' + (off + step * a).toFixed(1) + '" cy="' + (off + step * (N - 1 - b)).toFixed(1) + '" r="' + (step * 0.38).toFixed(2) + '" fill="#d85a30"/>';
-  svg.innerHTML = h;
+  for (const [p, q] of ringList) h += '<circle cx="' + X(p) + '" cy="' + Y(q) + '" r="' + (step * 0.46).toFixed(2) + '" fill="none" stroke="' + ringColor + '" stroke-width="' + Math.max(0.8, Math.min(step * 0.09, 4)).toFixed(2) + '"/>';
+  h += '<circle cx="' + X(a) + '" cy="' + Y(b) + '" r="' + (step * 0.36).toFixed(2) + '" fill="#d85a30"/>';
+  return { h, vis, tot, litVis };
+}
+function drawBest() {
+  const N = bN;
+  if (cacheN !== N) { computeCounts(N); bestIdx = 0; cur = bestList[0].slice(); }
+  const [a, b] = cur;
+  const left = gridPicture(N, a, b, bestList, '#ba7517');
+  document.getElementById('gBest').innerHTML = left.h;
   const c = (N - 1) / 2;
-  const centerCount = counts[c][c];
-  strip.innerHTML = 'Mode: <b>Best spot finder</b> · Grid: <b>' + N + ' by ' + N + '</b><br>You stand <b>' + a + ' and ' + (N - 1 - a) + '</b> steps from the side walls and <b>' + b + ' and ' + (N - 1 - b) + '</b> steps from the top and bottom walls<br>Visible from here: <b>' + vis + ' of ' + (N * N - 1) + '</b> · Best: <b>' + counts[bestList[0][0]][bestList[0][1]] + '</b> at wall distances <b>' + pairs(bestList, N) + '</b> · Center: <b>' + centerCount + '</b> · Worst: <b>' + counts[worstList[0][0]][worstList[0][1]] + '</b><br>Lamp brightness here: <b>' + lit.toFixed(2) + '</b> units with no blocking and <b>' + litVis.toFixed(2) + '</b> with blocking';
-  document.getElementById('dn').disabled = (bk === 0);
-  document.getElementById('up').disabled = (bk === bestSizes.length - 1);
+  const right = gridPicture(N, c, c, [[c, c]], '#378add');
+  document.getElementById('gMid').innerHTML = right.h;
+  document.getElementById('tBest').innerHTML = 'Best spot: <b>' + left.vis + '</b> trees';
+  document.getElementById('tMid').innerHTML = 'Middle: <b>' + right.vis + '</b> trees';
+  const midWhere = (N % 2) ? 'on the middle tree spot (that tree removed)' : 'between the four middle trees';
+  strip.innerHTML = 'Mode: <b>Best spot finder</b> · Grid: <b>' + N + ' by ' + N + '</b> · <b>' + (N * N) + '</b> trees' +
+    '<br>Left: you stand <b>' + a + ' and ' + (N - 1 - a) + '</b> steps from the side walls and <b>' + b + ' and ' + (N - 1 - b) + '</b> steps from the top and bottom walls and see <b>' + left.vis + ' of ' + left.tot + '</b> trees (best spot ' + (bestIdx + 1) + ' of ' + bestList.length + ')' +
+    '<br>Right: you stand ' + midWhere + ' and see <b>' + right.vis + ' of ' + right.tot + '</b> trees' +
+    '<br>All best tree spots sit at wall distances <b>' + pairs(bestList, N) + '</b> · Worst tree spot sees <b>' + counts[worstList[0][0]][worstList[0][1]] + '</b>' +
+    '<br>Lamp brightness with blocking: <b>' + left.litVis.toFixed(2) + '</b> units at the best spot and <b>' + right.litVis.toFixed(2) + '</b> at the middle';
+  document.getElementById('sizeLabel').textContent = 'Grid size: ' + N + ' by ' + N;
+  document.getElementById('dn').disabled = (N <= bestMin);
+  document.getElementById('up').disabled = (N >= bestMax);
 }
 function draw() { if (mode === 'around') drawAround(); else drawBest(); }
 function setMode(m) {
   mode = m;
   document.getElementById('mAround').classList.toggle('on', m === 'around');
   document.getElementById('mBest').classList.toggle('on', m === 'best');
-  for (const id of ['spots', 'noteAround']) document.getElementById(id).classList.toggle('hide', m !== 'around');
-  for (const id of ['bestButtons', 'noteBest', 'keyBest']) document.getElementById(id).classList.toggle('hide', m !== 'best');
+  for (const id of ['g', 'spots', 'noteAround']) document.getElementById(id).classList.toggle('hide', m !== 'around');
+  for (const id of ['pair', 'bestButtons', 'noteBest', 'keyBest', 'keyMid']) document.getElementById(id).classList.toggle('hide', m !== 'best');
   draw();
 }
 document.getElementById('mAround').onclick = () => setMode('around');
 document.getElementById('mBest').onclick = () => setMode('best');
-document.getElementById('dn').onclick = () => { if (mode === 'around') { if (ak > 0) ak--; } else { if (bk > 0) bk--; } draw(); };
-document.getElementById('up').onclick = () => { if (mode === 'around') { if (ak < aroundSizes.length - 1) ak++; } else { if (bk < bestSizes.length - 1) bk++; } draw(); };
-document.getElementById('bBest').onclick = () => { bestIdx = (bestIdx + 1) % bestList.length; cur = bestList[bestIdx].slice(); draw(); };
-document.getElementById('bCenter').onclick = () => { const N = bestSizes[bk]; cur = [(N - 1) / 2, (N - 1) / 2]; draw(); };
-document.getElementById('bWorst').onclick = () => { cur = worstList[0].slice(); draw(); };
+document.getElementById('dn').onclick = () => { if (mode === 'around') { if (aN > aroundMin) aN--; } else { if (bN > bestMin) bN--; } draw(); };
+document.getElementById('up').onclick = () => { if (mode === 'around') { if (aN < aroundMax) aN++; } else { if (bN < bestMax) bN++; } draw(); };
+document.getElementById('bNext').onclick = () => { bestIdx = (bestIdx + 1) % bestList.length; cur = bestList[bestIdx].slice(); draw(); };
 setMode('around');
 </script>
 </body>
