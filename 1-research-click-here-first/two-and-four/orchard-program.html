@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seeing trees and lamps in a grid</title>
+<style>
+:root { --bg:#ffffff; --fg:#1f1f1d; --dim:#5f5e5a; --line:#d3d1c7; --chip:#f1efe8; --on:#0f6e56; --onfg:#ffffff; --vis:#1d9e75; --hid:#888780; --you:#d85a30; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1b1b19; --fg:#f1efe8; --dim:#b4b2a9; --line:#444441; --chip:#2c2c2a; --on:#5dcaa5; --onfg:#04342c; } }
+body { margin:0; background:var(--bg); color:var(--fg); font-family:system-ui, sans-serif; }
+main { max-width:560px; margin:0 auto; padding:12px; }
+h1 { font-size:20px; font-weight:500; margin:6px 0 10px; }
+#strip { font-size:14px; line-height:1.5; color:var(--dim); border:1px solid var(--line); border-radius:10px; padding:8px 10px; margin-bottom:10px; }
+#strip b { color:var(--fg); font-weight:500; }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; }
+.label { font-size:14px; color:var(--dim); width:100%; }
+button { font-size:16px; padding:10px 14px; border-radius:10px; border:1px solid var(--line); background:var(--chip); color:var(--fg); }
+button.on { background:var(--on); color:var(--onfg); border-color:var(--on); }
+button.big { font-size:18px; padding:12px 20px; }
+#g { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:10px; }
+.key svg { width:12px; height:12px; }
+.key { font-size:14px; color:var(--dim); display:flex; gap:16px; flex-wrap:wrap; margin:8px 0; }
+p.note { font-size:14px; color:var(--dim); line-height:1.5; }
+</style>
+</head>
+<body>
+<main>
+<h1>Seeing trees and lamps in a grid</h1>
+<div id="strip"></div>
+<svg id="g" viewBox="0 0 400 400" role="img" aria-label="Grid of trees around a viewer"></svg>
+<div class="key"><span><svg width="12" height="12" style="border:none;display:inline"><circle cx="6" cy="6" r="5" fill="#d85a30"/></svg> you</span><span><svg width="12" height="12" style="border:none;display:inline"><circle cx="6" cy="6" r="4.5" fill="#1d9e75"/></svg> first tree on a line of sight</span><span><svg width="12" height="12" style="border:none;display:inline"><circle cx="6" cy="6" r="2" fill="#888780"/></svg> hidden behind a closer tree</span></div>
+<div class="row"><span class="label">Grid size</span><button class="big" id="dn">− smaller</button><button class="big" id="up">+ bigger</button></div>
+<div class="row" id="spots"><span class="label">Where you stand</span></div>
+<p class="note">A tree hides when you and a closer tree and the tree itself sit on one straight line. The share for the endless grid uses the rule 6/pi² × (1 + 1/2² + … + 1/(d − 1)² skipping numbers that share a prime with d) ÷ (the product of 1 − 1/p² over the primes p of d) where d is the bottom number of the fraction that says where you stand. Brightness counts each lamp as 1 divided by the distance squared so 1 unit is one lamp seen from 1 step away.</p>
+</main>
+<script>
+const sizes = [4, 6, 8, 12, 16, 24, 32, 48];
+let k = 3;
+const spots = [
+  { name: 'On a tree spot', A: 0, B: 0, d: 1 },
+  { name: 'Middle of a square', A: 1, B: 1, d: 2 },
+  { name: 'A third in', A: 1, B: 1, d: 3 },
+  { name: 'A quarter in', A: 1, B: 1, d: 4 },
+  { name: 'A sixth in', A: 1, B: 1, d: 6 },
+  { name: 'Off every line', A: 409252, B: 306736, d: 1022117 }
+];
+let s = 0;
+function gcd(a, b) { while (b) { const t = a % b; a = b; b = t; } return a; }
+function primesOf(d) { const ps = []; let x = d; for (let p = 2; p * p <= x; p++) { if (x % p === 0) { ps.push(p); while (x % p === 0) x /= p; } } if (x > 1) ps.push(x); return ps; }
+function rule(d) {
+  if (d === 1) return 6 / (Math.PI * Math.PI);
+  if (d > 100000) return 1;
+  let prod = 1; for (const p of primesOf(d)) prod *= 1 - 1 / (p * p);
+  let sum = 0; for (let j = 1; j < d; j++) if (gcd(j, d) === 1) sum += 1 / (j * j);
+  return 6 / (Math.PI * Math.PI) * sum / prod;
+}
+const spotRow = document.getElementById('spots');
+spots.forEach((sp, i) => { const b = document.createElement('button'); b.textContent = sp.name; b.onclick = () => { s = i; draw(); }; spotRow.appendChild(b); });
+function draw() {
+  const R = sizes[k], sp = spots[s], d = sp.d, a = sp.A / d, b = sp.B / d;
+  const step = 190 / (R + 0.5), cx = 200, cy = 200;
+  let h = '', vis = 0, tot = 0, lit = 0, litVis = 0;
+  for (let m = -R; m <= R; m++) {
+    for (let n = -R; n <= R; n++) {
+      const u = d * m - sp.A, v = d * n - sp.B;
+      if (u === 0 && v === 0) continue;
+      tot++;
+      const g = gcd(Math.abs(u), Math.abs(v));
+      const seen = (g === 1 || g < d);
+      const dx = m - a, dy = n - b, r2 = dx * dx + dy * dy;
+      lit += 1 / r2;
+      const px = (cx + step * dx).toFixed(1), py = (cy - step * dy).toFixed(1);
+      if (seen) { vis++; litVis += 1 / r2; h += '<circle cx="' + px + '" cy="' + py + '" r="' + Math.max(1.2, step * 0.33).toFixed(2) + '" fill="#1d9e75"/>'; }
+      else { h += '<circle cx="' + px + '" cy="' + py + '" r="' + Math.max(0.6, step * 0.13).toFixed(2) + '" fill="#888780"/>'; }
+    }
+  }
+  h += '<circle cx="' + cx + '" cy="' + cy + '" r="' + Math.max(3, step * 0.42).toFixed(2) + '" fill="#d85a30"/>';
+  document.getElementById('g').innerHTML = h;
+  const side = 2 * R + 1;
+  document.getElementById('strip').innerHTML = 'Spot: <b>' + sp.name + '</b> · Grid: <b>' + side + ' by ' + side + '</b><br>Visible here: <b>' + vis + ' of ' + tot + ' = ' + (100 * vis / tot).toFixed(1) + '%</b> · Endless grid: <b>' + (100 * rule(d)).toFixed(1) + '%</b><br>Lamp brightness here: <b>' + lit.toFixed(2) + '</b> units with no blocking and <b>' + litVis.toFixed(2) + '</b> with blocking';
+  [...spotRow.querySelectorAll('button')].forEach((bt, i) => bt.classList.toggle('on', i === s));
+  document.getElementById('dn').disabled = (k === 0);
+  document.getElementById('up').disabled = (k === sizes.length - 1);
+}
+document.getElementById('dn').onclick = () => { if (k > 0) { k--; draw(); } };
+document.getElementById('up').onclick = () => { if (k < sizes.length - 1) { k++; draw(); } };
+draw();
+</script>
+</body>
+</html>

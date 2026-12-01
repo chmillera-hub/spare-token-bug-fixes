@@ -35,3 +35,23 @@ after 100 terms the sixth piece is 96.37 percent full   empty part 0.0597   6/n 
 after 1000 terms the sixth piece is 99.64 percent full   empty part 0.006   6/n = 0.006
 first square covers 3.65 pieces
 squares with sides 2 divided by each odd number used twice: 9.8696   pi^2 = 9.8696
+== pi^2/6 written as pi^2/8 x 4/3
+odd squares 1.2337  pi^2/8 1.233701   even squares 0.411233  pi^2/24 0.411234   even share 0.25
+layers of halving [1.2337, 0.3084, 0.0771, 0.0193]   odd x 4/3 = 1.644934
+right triangle with both short sides pi/2 has area 1.233701
+zigzag rebuilt from 100000 odd waves at 0.0 : 3.2e-06
+zigzag rebuilt from 100000 odd waves at 1.0 : 1.0
+squares with no factor 2 or 3 1.09662  pi^2/9 1.09662   no factor 2 or 3 or 5 1.05276  pi^2/9 x 24/25 1.05276
+== The factorials in the sine wave and the even sums
+sine of 1 built term by term [1.0, 0.833333, 0.841667, 0.841468, 0.841471, 0.841471]   sine of 1 = 0.841471
+sum of 1/n^2 = 1.6449331   pi^2/6 = 1.6449341
+sum of 1/n^4 = 1.0823232   pi^4/90 = 1.0823232
+sum of 1/n^6 = 1.0173431   pi^6/945 = 1.0173431
+sum of 1/n^8 = 1.0040774   pi^8/9450 = 1.0040774
+sum of 1/n^10 = 1.0009946   pi^10/93555 = 1.0009946
+pairs identity (pi^2/6)^2 - 2 pi^4/120 = 1.0823232   1/36 - 1/60 = 1/90
+power-sum fractions ['1/6', '-1/30', '1/42', '-1/30', '5/66']
+size x (2 pi)^2 / (2 x 2!) = 1.6449341
+size x (2 pi)^4 / (2 x 4!) = 1.0823232
+size x (2 pi)^6 / (2 x 6!) = 1.0173431
+-1/12 = -(1/6)/2 = -0.08333333333333333

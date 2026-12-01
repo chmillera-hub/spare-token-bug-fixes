@@ -38,3 +38,6 @@ pendulum length 2.4674 new meters swings in 3.1416 seconds
 pendulum length 1.8473 new meters swings in 2.7183 seconds
 Earth radius in new meters 6411899   low orbit 2 x square root(radius) = 5064 seconds = 84.4 minutes   tunnel 42.2 minutes
 fall in the first second pi^2/2 = 4.9348 new meters   speed of light 301716994 new meters per second
+== The tunnel through the Earth under both meters
+today meter 2532.2 s = 42.2 min   pendulum meter square root of radius 2532.2 s   gravity truly 9.8696 2524.1 s = 42.07 min   difference 8.1 s
+top speed at the center: today 7904 m/s   new units 7955 new m/s

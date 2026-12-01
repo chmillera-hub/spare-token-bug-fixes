@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 901 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 902 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -435,6 +435,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/three-needs/what-blocks-dinner.md
 - 1-research-click-here-first/two-and-four/README.md
 - 1-research-click-here-first/two-and-four/connections.md
+- 1-research-click-here-first/two-and-four/orchard-findings.md
 - 1-research-click-here-first/two-and-four/pi-connections.md
 - 1-research-click-here-first/two-and-four/pi-squared-sixths.md
 - 1-research-click-here-first/two-and-four/powers-two-three.md
@@ -954,7 +955,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [Three needs](1-research-click-here-first/three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
-- [Two and four](1-research-click-here-first/two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi (2 to the power 4 = 4 to the power 2 = 16 and compound interest squeezes e between 2 and 4 and pi ties to 2 and 4 through quarter turns and powers of 2 measured against powers of 3).
+- [Two and four](1-research-click-here-first/two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi (2 to the power 4 = 4 to the power 2 = 16 and compound interest squeezes e between 2 and 4 and pi ties to 2 and 4 through quarter turns and powers of 2 measured against powers of 3 and which trees and lamps a person sees from spots in a grid).
 - [Unanswered questions](1-research-click-here-first/unanswered-questions) holds experiments where the chatbot hunted for public questions that nobody had answered and then tried to answer the questions (a mistake found in a published number list and a partial answer about an old Turkish coin and sixty-four more).
 - [Voynich manuscript](1-research-click-here-first/voynich-manuscript) holds three pages about an unreadable book from the early 1400s which cover who probably made the book and where the book was probably made and a second run of the spelling-pattern tests.
 - [Word evolution](1-research-click-here-first/word-evolution) holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive and the folder includes a live program with sliders.
@@ -1033,7 +1034,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
-- [two-and-four](two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi: where the power of 2 that makes a number matches the square root of the number and why 2 pairs with 4 and not with 5 and how compound interest squeezes e between 2 and 4 and the source of the fractions that slide down toward e and how pi ties to 2 and 4 through quarter turns and the ancient Egyptian value 256/81 and how powers of 2 measured against powers of 3 shape that value and musical scales and the Collatz near misses.
+- [two-and-four](two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi: where the power of 2 that makes a number matches the square root of the number and why 2 pairs with 4 and not with 5 and how compound interest squeezes e between 2 and 4 and the source of the fractions that slide down toward e and how pi ties to 2 and 4 through quarter turns and the ancient Egyptian value 256/81 and how powers of 2 measured against powers of 3 shape that value and musical scales and the Collatz near misses and which trees and lamps a person sees from different spots in a grid.
 - [unanswered-questions](unanswered-questions) holds experiments where the chatbot hunted for public questions that nobody had answered and then tried to answer the questions (a mistake found in a published number list and a partial answer about an old Turkish coin and sixty-four more).
 - [voynich-manuscript](voynich-manuscript) holds three pages about an unreadable book from the early 1400s which cover who probably made the book and where the book was probably made and a second run of the spelling-pattern tests.
 - [word-evolution](word-evolution) holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive and the folder includes a live program with sliders.
@@ -1059,6 +1060,8 @@ A door maze program with seven shapes of room runs in a web browser at this addr
 A block stacking program runs in a web browser at this address and shows a stack of blocks holding or tipping when a weight rests on the top block: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html
 
 A spinning shapes program runs in a web browser at this address and spins flat shapes into solid shapes or leaves outline copies on flat paper: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/spin-program.html
+
+A grid of trees program runs in a web browser at this address and shows which trees a person sees from different spots in a grid and how bright the grid would be if the trees were lamps: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/orchard-program.html
 
 A prime richness checker runs in a web browser at this address and reports how many primes the outputs of a typed equation contain compared with the number line: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-richness/checker.html
 
@@ -56166,6 +56169,7 @@ Shrinking the meter by 0.64% to the length of the 2-second pendulum (0.993621 of
 - A length of 2 swings in 2.8284 seconds which is the multiplying middle of 2 and 4 and doubling any pendulum multiplies the swing time by the square root of 2 = 1.41421 (that echo holds in any units because swing time grows with the square root of length). A pendulum that swings in pi seconds is pi squared/4 = 2.4674 new meters long and one that swings in e seconds is e squared/4 = 1.8473 new meters long.
 - A dropped object falls pi squared/2 = 4.9348 new meters in the first second.
 - The radius of the Earth is 6411899 new meters so a satellite skimming the surface circles once in 2 × the square root of the radius = 5064 seconds = 84.4 minutes which is the formula of a pendulum as long as the radius of the Earth. Falling through a straight tunnel through the center would take the square root of the radius = 42.2 minutes (with even density inside the Earth and no air).
+- The fall through the tunnel still takes 2532.2 seconds = 42.2 minutes under the pendulum meter because the second keeps its length and only distances get written with numbers 0.64% bigger (the top speed at the center reads 7904 meters per second today and 7955 new meters per second). The pi outside the formula pi × the square root of (radius ÷ gravity) cancels the pi squared inside so the time becomes just the square root of the radius in new meters. A real change of the pull to 9.8696 meters per second squared on an Earth of the same size would shorten the fall to 2524.1 seconds = 42.07 minutes (8.1 seconds faster) because the fall time shrinks with the square root of gravity. The 42.2 minutes assumes even density inside the Earth and no air and under that assumption any straight tunnel between two points on the surface takes the same time. As far as the chatbot knows a model with the dense core of the real Earth shortens the fall through the center to about 38 minutes.
 - The adjustment only works at one latitude because gravity runs from 9.780 to 9.832. The pi leaves the gravity formulas because the meter swallowed pi squared while other numbers get messier: the speed of light would read 301716994 new meters per second. e shows up in none of the clean gravity formulas which fits the pattern where pi belongs to swinging and turning while e belongs to growth and decay. Unit-free numbers such as the bead ratio 1.6449 and the square root of 2 for doubling a pendulum stay the same under every ruler.
 
 
@@ -204395,9 +204399,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 This folder holds questions and answers about the connections between the numbers 2 and 4 and 16 and e and pi. The author of this repository asked the questions and an AI model (Claude) ran the checks and wrote the pages on 1 December 2026 and no other person has rechecked the pages.
 
 - [connections.md](connections.md) covers where the power of 2 that makes a number matches the square root of the number (only at 4 and 16) and a list of connections between 2 and 4 in adding and primes and number systems and the physical world and why 2 pairs with 4 and not with 5 and how e sits between 2 and 4 (compound interest squeezes e between 2 and 4 then 9/4 and 27/8 and so on) and the source of the fractions that slide down toward e (losses turned upside down) and what happens with n + 2 or n + 3 in place of n + 1 (every shift still lands on e and the shift decides the side and the speed) and why e/2 sits close to the natural log of 4 and why 4 ln 2 sits close to e (both are the same fact as 2 to the power 4 = 16 sitting near e to the power e = 15.154).
+- [orchard-findings.md](orchard-findings.md) covers trees and lamps at every point of a grid: which tree is the first on each line of sight (not usually a prime while the reason a tree hides is always a shared prime and rows at prime distances are the clearest) and the pattern seen from the center and where to stand to see the most trees (60.8% from a tree spot and 81.1% from the middle of a square and every tree from a spot off every line) with a rule built from pi that gives each share and the total brightness if the trees were lamps (growing forever like 2 × pi × the natural log of the reach) for many grid sizes and how 1 + 1/2 + 1/3 + … hides in the grid of lamps.
+- [orchard-program.html](orchard-program.html) draws the grid of trees around a person and lets a visitor pick where to stand and how big the grid is with big buttons and shows the visible share and the lamp brightness (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/orchard-program.html).
 - [pi-connections.md](pi-connections.md) covers the connections between 2 and 4 and 16 and pi: circles and quarter turns and the ancient Egyptian value 256/81 that is also a fraction sliding down toward e and the quarter pi sum whose signs follow remainders after dividing by 4 (the same counting behind primes that are sums of two squares) and a product and formulas built with 4 and 16 and pi in base 16 and where pi sits on the hill shared by 2 and 4 and e (pi's swap partner is 2.3822) and chances and a pendulum.
-- [pi-squared-sixths.md](pi-squared-sixths.md) covers pi squared divided by 6: the shrinking squares with sides 1 and 1/2 and 1/3 that fill one sixth of a square with side pi and the primes behind the flipped number 6 divided by pi squared (the chance that two random numbers share no factor and the share of trees visible in an orchard) and the 6 from 1 × 2 × 3 in the sine wave and the zeta function at 3/2 and 1/2 with the mirror rule that ties pi squared divided by 6 to −1/12 and how many terms fill each sixth.
-- [powers-two-three.md](powers-two-three.md) covers powers of 2 measured against powers of 3: the Egyptian value 256/81 = 2 to the power 8 over 3 to the power 4 built from 8 and 9 (the only neighboring powers) and the first pairs of the e squeeze and fourths and fifths in music (four fourths make 256/81 and four fifths make 81/16 and the two multiply to 16) and the near misses shared by the Collatz rule and piano tuning and the prime product for pi squared over 6 that opens with a fourth and a whole tone.
+- [pi-squared-sixths.md](pi-squared-sixths.md) covers pi squared divided by 6: the shrinking squares with sides 1 and 1/2 and 1/3 that fill one sixth of a square with side pi and the primes behind the flipped number 6 divided by pi squared (the chance that two random numbers share no factor and the share of trees visible in an orchard) and the 6 from 1 × 2 × 3 in the sine wave and the zeta function at 3/2 and 1/2 with the mirror rule that ties pi squared divided by 6 to −1/12 and how many terms fill each sixth and pi squared over 8 × 4/3 as the odd squares times the halving layers and the gear picture of pi meshing with the primes and the factorials of the sine wave that set pi⁴/90 and pi⁶/945.
+- [powers-two-three.md](powers-two-three.md) covers powers of 2 measured against powers of 3: the Egyptian value 256/81 = 2 to the power 8 over 3 to the power 4 built from 8 and 9 (the only neighboring powers) and the first pairs of the e squeeze and fourths and fifths in music (four fourths make 256/81 and four fifths make 81/16 and the two multiply to 16) and the near misses shared by the Collatz rule and piano tuning and the prime product for pi squared over 6 that opens with a fourth and a whole tone and which other pairs of numbers have powers that meet (only pairs built from one shared smaller number) with the near misses for 2 and 5 and 2 and 7 and 3 and 5 and 3 and 7.
 
 The checking programs sit in the folder boring-things/research-program-files/two-and-four-scripts.
 
@@ -204546,6 +204552,117 @@ The same closeness shows up in other forms because each form is the same compari
 
 ---
 
+# FILE: 1-research-click-here-first/two-and-four/orchard-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-findings.md
+
+# Questions about seeing trees and lamps in a grid
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program orchard_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The rule for the share of visible trees from a spot that sits a fraction of the way between trees was worked out in the chat and checked against measurements and the chatbot did not search for whether the rule is already published. The facts about real tree trunks and about the dark night sky are stated from memory. The last part (1 + 1/2 + 1/3 + … as lamps) answers a later question from the same day. [orchard-program.html](orchard-program.html) in this folder draws the grid and lets a visitor pick a spot and a grid size. No other person has reviewed the page yet.
+
+Picture a tree (or a lamp) at every whole-number point of a flat grid and a person standing somewhere in the grid. A tree hides when the person and a closer tree and the tree itself sit on one straight line.
+
+## Is the closest tree on each line of sight a prime?
+
+The closest tree on a line of sight usually does not sit at a prime. Seen from a tree spot the first tree on a line is the tree whose two counts share no factor so the tree 4 across and 9 up is visible even though neither 4 nor 9 is prime (4 = 2 × 2 and 9 = 3 × 3 share no prime). Primes show up in two other places:
+
+- The reason a tree hides is always a prime that divides both counts. The tree 2 across and 3 up blocks the tree 4 across and 6 up (both counts divisible by 2) and the tree 6 across and 9 up (both counts divisible by 3). To find the tree that blocks a hidden tree divide both counts by the biggest factor that the counts share: the tree 12 across and 18 up shares the factor 6 so the tree 2 across and 3 up blocks it and 5 trees stand in front of it on that line.
+- Rows at prime distances are the clearest rows. In a row at a prime height every tree is visible apart from the trees at multiples of that prime across: row 7 shows 6 of its first 7 trees (86%) and row 11 shows 10 of its first 11 (91%). Rows built from many small primes are the most blocked: row 6 shows 2 of 6 (33%) and row 30 shows 8 of 30 (27%) and row 210 shows 48 of 210 (23%) and row 2310 shows 480 of 2310 (21%).
+
+## What does the pattern look like from the center of the grid?
+
+- A plus sign and an X through the person stay empty apart from the nearest tree in each of the eight directions because every tree farther out on a straight row or a diagonal hides behind the nearest one.
+- Along any simple slope such as 1 up for every 2 across the first tree is visible and every later tree on that line is hidden so the hidden trees line up into faint streets that all point back at the person.
+- Rows at a prime distance from the person look almost full while rows at 6 or 12 look lacy.
+- The pattern repeats eight times around the person because flipping left for right or up for down or swapping across for up never changes whether two counts share a factor.
+- In a 25 by 25 grid the person sees 368 of 624 trees (59.0%) and the share settles toward 6/pi² = 60.8% as the grid grows.
+
+## Where should a person stand to see the most trees?
+
+Standing exactly on a tree spot (with that tree removed) is the worst place and a spot off every line through two trees sees every tree. The program measured these shares within 300 steps of each spot:
+
+- On a tree spot: 60.8% which is 6/pi².
+- In the middle of a square or in the middle of the gap between two neighboring trees: 81.1% which is 8/pi².
+- A third of the way in: 85.5%.
+- A quarter of the way in on both sides: 90.1%.
+- Fifths: 90.2%.
+- A sixth of the way in on both sides: 94.8%.
+- Sevenths: 92.6% and tenths: 96.6% and twelfths: 97.5% and thirtieths: 99.2%.
+- A spot whose offsets have huge prime bottom numbers (such as 1/1009 across and 2/1013 up): 100% of the trees within 150 steps.
+
+From the middle of a square every tree sits a half-odd number of steps away in each direction (doubling the distances gives two odd numbers) so the prime 2 can never hide anything and only the odd primes hide trees. The visible share becomes 6/pi² ÷ 3/4 = 8/pi² which is the flipped form of the sum of the odd squares 1 + 1/9 + 1/25 + … = pi²/8.
+
+A tree hides behind another only when the person and both trees sit on one straight line. Every line through two trees has a slope that is a simple fraction such as 2/3 so a person standing at offsets that no fraction slope can join to a tree spot (for example the square root of 2 across and the square root of 3 up) has no line through two trees and sees every tree. Almost every spot in the grid is such a spot. Real trunks have width and as far as the chatbot knows an endless orchard of trunks with radius r blocks every line of sight within a distance of roughly 1 divided by r so with real trees the view ends at a finite distance from any spot.
+
+## What is the source of each percentage?
+
+- On a tree spot a tree hides exactly when some prime divides both counts. The chance that a prime p divides both counts is 1/p² so the chance that no prime does is (1 − 1/4) × (1 − 1/9) × (1 − 1/25) × … = 6/pi². Another way to see the same number: every tree is a visible tree stretched by a whole number k and stretching by k spreads the trees k² times thinner so all the trees equal the visible trees × (1 + 1/4 + 1/9 + …) which forces the visible share to be 1 ÷ (pi²/6).
+- From a spot that sits a fraction with bottom number d of the way between trees the grid points on each line of sight sit at evenly spaced steps and only some steps land on a real tree so the first real tree on a line can sit at the 1st or 2nd step or any step up to d − 1. A tree whose shared factor is smaller than d still counts as first on its line.
+- The rule: visible share = 6/pi² × (1 + 1/2² + … + 1/(d − 1)² skipping any number that shares a prime with d) ÷ (the product of (1 − 1/p²) over the primes p that divide d). Halves give 6/pi² × 1 ÷ 3/4 = 8/pi² = 81.06% and thirds give 6/pi² × (1 + 1/4) ÷ 8/9 = 135/(16 × pi²) = 85.49% and quarters give 6/pi² × (1 + 1/9) ÷ 3/4 = 80/(9 × pi²) = 90.06% and sixths give 6/pi² × (1 + 1/25) ÷ (3/4 × 8/9) = 234/(25 × pi²) = 94.84%. The program matched the rule to within 0.0001 for every spot it measured.
+- Every percentage is a fraction times 1/pi² and no e appears because nothing grows by compounding. As d grows the starting piece of the squares sum approaches pi²/6 and cancels the 6/pi² in front so the share climbs toward 100%.
+- A spot at sixths (94.8%) beats a spot at sevenths (92.6%) even though 7 is bigger than 6 because the primes 2 and 3 can never hide anything from a sixths spot while from a sevenths spot the primes 2 and 3 still hide trees. This mirrors the rows: prime rows are the clearest rows while the primes inside the position of the person lose their power to block.
+
+## What is the total brightness if the trees are lamps?
+
+Count each lamp as 1 divided by the distance squared so 1 unit is the brightness of one lamp seen from 1 step away.
+
+- In an endless grid the total has no limit. The number of lamps in a thin ring around the person grows with the circumference of the ring (2 × pi × the distance) while the light of each lamp fades with the distance squared so each ring adds 2 × pi ÷ distance for each step of width and the total grows like 2 × pi × the natural log of the reach. Every doubling of the reach adds the same 2 × pi × ln 2 = 4.355 units.
+- On a lamp spot (with that lamp switched off) the lamps within 10 steps give 17.08 units and within 100 steps 31.52 and within 1000 steps 45.99 and within 3000 steps 52.89. Each total equals 2 × pi × ln(reach) + 2.585 and the 2.585 matches the constant pi × (2 × 0.5772 + 2 × ln 2 + 3 × ln pi − 4 × ln 3.6256) = 2.58498 where 0.5772 is how far 1 + 1/2 + … + 1/N sits above the natural log of N and 3.6256 is the value of the smooth factorial curve at 1/4 (the program computed the constant from that formula).
+- The middle of a square is exactly 2 × pi × ln 2 = 4.355 units brighter than a switched-off lamp spot at every reach (2 × pi × ln(reach) + 6.940) because the half-odd points seen from the middle of a square can be rebuilt from two copies of the plain grid (one shrunk and turned 45 degrees and one scaled) which leaves exactly one extra doubling ring.
+- Close to a lamp the nearest lamp dominates because 1 ÷ distance² grows fast: standing 0.1 steps from a lamp gives 100 units from that lamp alone (146.05 in total with a reach of 1000). Among spots where no lamp stands the middle of a square is the dimmest (50.34 against 54.70 for a spot a quarter of the way in on both sides with a reach of 1000).
+- If lamps block each other the way trees block sight the total from a lamp spot becomes (12 ÷ pi) × ln(reach) + 3.749 and each doubling adds 2.648 units which is 60.8% of 4.355 (the 6/pi² share again).
+- With lamps filling space in three directions each shell around the person adds about 4 × pi for each step of thickness so the total grows in step with the reach itself. As far as the chatbot knows that is the core of the old puzzle about why the night sky is dark if stars fill endless space and the usual answer is that the universe has a finite age so light from very far away has not arrived yet.
+
+## How does the brightness change with the size of a square grid of lamps?
+
+A grid with an even number of lamps per side puts the person in the middle of the center square between four lamps. A grid with an odd number per side puts the person on the center lamp spot with that lamp switched off. The first number is the total with no blocking and the second number is the total when only the first lamp on each line shines on the person.
+
+Middle of the center square (even sides):
+
+- 2 by 2: 8.00 and 8.00
+- 4 by 4: 12.09 and 11.20
+- 6 by 6: 14.58 and 13.37
+- 8 by 8: 16.37 and 15.00
+- 10 by 10: 17.76 and 15.93
+- 20 by 20: 22.10 and 19.71
+- 40 by 40: 26.46 and 23.11
+- 100 by 100: 32.21 and 27.81
+- 200 by 200: 36.57 and 31.38
+- 1000 by 1000: 46.68 and 39.56
+- 2000 by 2000: 51.03 and 43.09
+
+Center lamp spot with that lamp switched off (odd sides):
+
+- 3 by 3: 6.00 and 6.00
+- 5 by 5: 9.10 and 7.60
+- 7 by 7: 11.18 and 9.02
+- 9 by 9: 12.75 and 9.81
+- 11 by 11: 14.00 and 10.82
+- 21 by 21: 18.05 and 13.05
+- 41 by 41: 22.26 and 15.71
+- 101 by 101: 27.92 and 19.15
+- 201 by 201: 32.24 and 21.76
+- 1001 by 1001: 42.33 and 27.91
+- 2001 by 2001: 46.68 and 30.56
+
+The even-sided totals settle onto 2 × pi × ln(side) + 3.276 and the odd-sided totals settle onto 2 × pi × ln(side) − 1.079 so the gap between the two spots is 4.355 = 2 × pi × ln 2. Going from 4 lamps to four million lamps raises the total only from 8 to 51 because every lamp added far away is very dim.
+
+The 2 by 2 grid beats the 3 by 3 grid even with fewer lamps because closeness wins. In the 2 by 2 grid the middle sits 0.707 steps from each of the four lamps (half the diagonal of a 1 by 1 square) so each lamp gives 1 ÷ 0.5 = 2 units and four lamps give 8. In the 3 by 3 grid the four lamps straight across sit 1 step away and give 1 unit each and the four corner lamps sit 1.414 steps away and give 0.5 each which adds up to 6.
+
+Blocking takes less light from the middle of a square because the four nearest lamps and most of the close ones stay visible: at 1000 by 1000 the person keeps 85% of the light while 81% of the lamps stay visible. From a lamp spot blocking takes more light because every straight row and diagonal beyond the first lamp goes dark: at 1001 by 1001 the person keeps 66% of the light while 61% of the lamps stay visible. The share of light kept beats the share of lamps kept because the blocked lamps sit farther away and give less light.
+
+## Could 1/2 + 1/3 + 1/4 + … hide squares of square roots with a picture in geometry?
+
+1/n = 1/(the square root of n) squared so 1 + 1/2 + 1/3 + 1/4 + … is the total brightness of lamps placed at distances 1 and the square root of 2 and the square root of 3 and so on.
+
+- The square-root spiral glues right triangles one after another with an outer side of 1: the first triangle has short sides 1 and 1 so the long side is the square root of 2 and the next triangle uses the square root of 2 and 1 so the long side is the square root of 3 and so on around. A lamp on each corner of the spiral sits exactly the square root of n from the center so the brightness of those lamps adds up to 1 + 1/2 + 1/3 + … which grows forever like the natural log of the count plus 0.5772 (1 + 1/2 + … + 1/1000000 = 14.3927). 16 triangles turn the spiral 351.2 degrees and reach the square root of 17 = 4.1231.
+- The grid of lamps hides the same sum. A lamp a steps across and b steps up sits at the square root of (a squared + b squared) so the brightness of that lamp is 1/n with n = a squared + b squared and the total of the grid equals (the number of ways to write n as a sum of two squares) × 1/n added over every n. 5 can be written as a sum of two squares 8 ways (1 and 2 with plus and minus signs in either order) so 1/5 counts 8 times while 3 cannot be written that way so 1/3 is missing.
+- On average a number can be written pi ways (the program found 3.1416 for the numbers up to 10000) so the total of the grid is close to pi × (1 + 1/2 + … + 1/reach squared) which is why lamp brightness grows like 2 × pi × the natural log of the reach. With a reach of 100 the total of the grid is 31.5202 which equals the sum of ways divided by n exactly while pi × (1 + 1/2 + … + 1/10000) = 30.7487.
+- A straight row of lamps at distances 1 and 2 and 3 gives the squares sum pi squared over 6 = 1.6449 which settles on a final value while lamps on the square-root spiral give 1 + 1/2 + 1/3 + … which grows forever and the full grid gives the same growing sum weighted by the sum-of-two-squares counts. Those counts equal 4 × (the divisors with remainder 1 − the divisors with remainder 3 after dividing by 4) so the primes that leave remainder 1 after dividing by 4 decide how many lamps sit at each distance.
+
+
+---
+
 # FILE: 1-research-click-here-first/two-and-four/pi-connections.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/pi-connections.md
@@ -204602,7 +204719,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Questions about pi squared divided by 6
 
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program sixths_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The physics of very cold atoms is stated from memory. The page about gravity and pi in the folder mobius-strip-picture-of-physics shows pi squared divided by 6 as the pull of an endless row of equal beads. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program sixths_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The physics of very cold atoms and the 1978 result about the sum over cubes are stated from memory. The last three parts (pi squared over 8 times 4/3 and the gear picture and the factorials of the sine wave) answer later questions from the same day. The page about gravity and pi in the folder mobius-strip-picture-of-physics shows pi squared divided by 6 as the pull of an endless row of equal beads. No other person has reviewed the page yet.
 
 ## How does pi squared divided by 6 connect to the primes and to a square cut into six pieces?
 
@@ -204643,6 +204760,35 @@ Squares with six times the area (side 2.449/n) fill all six pieces with the same
 
 Squares with sides 2 and 2/3 and 2/5 and 2/7 and so on (2 divided by each odd number) with each square used twice fill the whole square with side pi exactly: 2 × (4 + 4/9 + 4/25 + …) = pi squared = 9.8696.
 
+## What does writing pi squared over 6 as pi squared over 8 × 4/3 say?
+
+The rewrite splits every square into an odd family and an even family. The squares with odd sides 1 and 1/3 and 1/5 and so on fill pi squared over 8 = 1.2337. Every even square is an odd square shrunk by halving the side one or more times and each halving quarters the area so the whole collection equals the odd total × (1 + 1/4 + 1/16 + …) = the odd total × 4/3 and that 4/3 is the factor for the prime 2 in the prime product.
+
+- pi squared over 8 × 4/3 = pi squared over 8 + pi squared over 24 so the added piece is a third of pi squared over 8 and not a second full pi squared over 8. That third is all the even squares together (sides 1/2 and 1/4 and 1/6 and so on) and the even squares make up exactly one quarter of the whole (the program measured 0.24999985 with one million terms).
+- The layers go 1.2337 for the odd squares and then 0.3084 for the squares with sides 1/2 and 1/6 and 1/10 and then 0.0771 for sides 1/4 and 1/12 and 1/20 and then 0.0193. Each layer holds one quarter of the layer before and no square is counted twice because every whole number splits in one way into an odd part times a power of 2 (12 = 3 × 4 so the square with side 1/12 is the square with side 1/3 halved twice).
+- pi squared over 8 is the area of a right triangle whose two short sides each measure pi/2 (a quarter turn) because (pi/2) × (pi/2) ÷ 2 = pi squared over 8.
+- The odd squares are the recipe for a zigzag. A V shape repeating back and forth can be built from smooth waves turning at the odd speeds 1 and 3 and 5 with strengths 1 and 1/9 and 1/25 (times 4/pi) and at the bottom point of the V every wave lines up so the strengths have to add up to pi squared over 8. The program rebuilt the zigzag from 100000 waves and got 0.0000032 at the bottom point and 1.0000000 one unit away.
+- Peeling off more primes lands on 8 and 9: all the squares give pi squared over 6 and removing the squares whose sides involve the prime 2 leaves pi squared over 8 and removing the prime 3 as well leaves pi squared over 9 = 1.0966 (the squares with sides 1 and 1/5 and 1/7 and 1/11 and so on). 6 = 2 × 3 while 8 = 2 cubed and 9 = 3 squared and 8 and 9 are the only two neighboring powers. The chatbot guesses the echo is a coincidence of small numbers. Peeling the prime 5 as well gives pi squared over 9 × 24/25 = 1.0528 with no clean bottom number. pi squared over 9 is the area of a square whose side is pi/3 (a sixth of a full turn).
+
+## How do pi and the primes mesh like gears?
+
+A written passage the author shared described the whole numbers as a circle unfolded to infinity and 6/pi² as the slice of a grid seen past the primes and called pi in the primes a hidden geometric gear. The gear picture can be made precise as two gear trains locked together by one axle.
+
+- The first gear is a rolling circle. A wheel with a circumference of 1 rolling along the number line touches down with a chalk mark at 0 and 1 and 2 and every whole number so the whole numbers are the footprints of a turning circle. The sine wave records that turning and crosses zero at the footprints so the wave can be written as a product of factors (1 − x squared/n squared) and matching that product against the wave formula forces 1 + 1/4 + 1/9 + … to equal pi squared over 6. The pi is the wheel and the 6 is 1 × 2 × 3 from the cube term of the wave.
+- The second gear train is the primes. The prime p acts as a gear with p teeth where a whole number lands on tooth 0 when p divides it and two random numbers both land on tooth 0 with a chance of 1/p². Gears whose tooth counts share no factor run through every combination of teeth before lining up again (a 2-tooth gear and a 3-tooth gear only both sit at tooth 0 again after 6 turns) so the prime gears act independently and the chances of not blocking multiply to 3/4 × 8/9 × 24/25 × … This never-sharing-a-factor idea is the same one that keeps a curve on a donut winding a power of 2 one way and a power of 3 the other as one single strand.
+- The axle is the one-way splitting of every whole number into primes which makes the sum over the footprints of the rolling circle equal the product over the prime gears: pi squared over 6 = 1 ÷ (3/4 × 8/9 × 24/25 × …). Flipping gives 6/pi² as the chance that no prime gear blocks a pair of numbers.
+- The orchard shows the same mesh: every tree is a visible tree stretched by a whole number and stretching by k spreads trees k² times thinner so the visible share is 6/pi². The program measured 60.793% on a grid 200000 trees wide and counted 1909776 visible trees inside a circle of radius 1000 against 6 × 1000² ÷ pi = 1909859.
+- The gears mesh cleanly only in even dimensions. A flat orchard shows 6/pi² = 60.79% of the trees and an orchard filling a cube grid shows 83.19% which is 1 ÷ (1 + 1/8 + 1/27 + …) where 1 + 1/8 + 1/27 + … = 1.2020569 has no known formula with pi (as far as the chatbot knows a 1978 proof showed that the number is not a fraction while a link to pi is still unknown). A four-dimensional orchard shows 90/pi⁴ = 92.39% so pi returns. The footprints of the rolling circle sit in pairs at +n and −n so the sine product holds only x squared and x to the fourth and so on which lets the gear reach the sums over even powers and leaves the odd powers out of reach.
+
+## Why does the cube term of the sine wave carry 1 × 2 × 3 and do the factorials go higher?
+
+The factorials go higher: the sine wave is y − y³/(1 × 2 × 3) + y⁵/(1 × 2 × 3 × 4 × 5) − y⁷/(1 × 2 × … × 7) + … and every odd power gets its own factorial.
+
+- The sine wave starts at 0 with a slope of 1 and the slope of the slope starts at 0 and the third slope (the slope of the slope of the slope) starts at −1 as the curve bends back down. Taking slopes of y³ three times turns y³ into 3y² and then 6y and then 6 = 1 × 2 × 3 because each slope step pulls the power down in front as a multiplier. So the cube term has to be −y³/6 to match the third slope of −1 and five slope steps build 1 × 2 × 3 × 4 × 5 = 120 for the fifth power term y⁵/120. The program added the terms at y = 1 and got 1 and then 0.833333 and 0.841667 and 0.841468 and 0.841471 which lands on the sine of 1 = 0.841471.
+- Each factorial sets one even sum. The x squared spot uses the factorial of 3 and gives 1 + 1/4 + 1/9 + … = pi squared over 6 = 1.6449. The x to the fourth spot uses the factorial of 5 = 120 and gives 1 + 1/16 + 1/81 + … = (pi squared over 6) squared − 2 × pi⁴/120 = pi⁴/36 − pi⁴/60 = pi⁴/90 = 1.0823. The factorial of 7 = 5040 leads to the sum over sixth powers = pi⁶/945 = 1.0173 and the pattern continues with pi⁸/9450 = 1.0041 and pi¹⁰/93555 = 1.0010. The program confirmed all five with one million terms.
+- The fractions 1/6 and −1/30 and 1/42 and −1/30 and 5/66 that sit inside the formulas for adding up powers such as 1² + 2² + 3² + … build these sums: each even sum equals the size of the matching fraction × (2 × pi) to the power of the even number ÷ (2 × the factorial of that even number). (1/6) × (2pi)² ÷ (2 × 2) = pi squared over 6 and (1/30) × (2pi)⁴ ÷ (2 × 24) = pi⁴/90 and (1/42) × (2pi)⁶ ÷ (2 × 720) = pi⁶/945. So the 6 in pi squared over 6 is the same 6 that sits under the formulas for adding powers and the famous −1/12 equals −(1/6) ÷ 2.
+- The zeros of the wave sit in pairs at +n and −n so the product holds only even powers of x and each factorial lands on an even sum. The sum over the cubes 1 + 1/8 + 1/27 + … = 1.2020569 gets no factorial match and no known formula with pi.
+
 
 ---
 
@@ -204652,7 +204798,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Powers of 2 against powers of 3 in pi and e and music
 
-> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The question is the author's question and the answers are the chatbot's answers shortened. The numbers are measurements from the program powers_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The history (the 2002 proof and the old tunings) is stated from memory. The companion pages [connections.md](connections.md) and [pi-connections.md](pi-connections.md) in this folder cover 2 and 4 and 16 with e and with pi. No other person has reviewed the page yet.
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The question is the author's question and the answers are the chatbot's answers shortened. The numbers are measurements from the program powers_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The history (the 2002 proof and the old tunings) is stated from memory. The last part (other pairs of numbers) answers a later question from the same day. The companion pages [connections.md](connections.md) and [pi-connections.md](pi-connections.md) in this folder cover 2 and 4 and 16 with e and with pi. No other person has reviewed the page yet.
 
 ## How do powers of 2 and powers of 3 relate to 256/81 and e and pi and 2 and 4 and 16?
 
@@ -204690,6 +204836,16 @@ The sum 1 + 1/4 + 1/9 + 1/16 + … = pi squared over 6 also equals a product wit
 ## Why do 2 and 3 keep showing up?
 
 2 and 3 are the two smallest primes so every fraction built from them alone sits on a grid where the powers never meet and the interesting spots are the near misses: 8 next to 9 and 256 next to 243 and 2 to the power 19 next to 3 to the power 12. Those near misses decide the Egyptian pi and the musical commas and the Collatz near loops.
+
+## Do the powers of other pairs of numbers ever meet?
+
+The powers of any two different primes never meet so 2 and 7 never meet and neither do 2 and 5 or 3 and 5 because a power of 2 holds only 2s and a power of 7 holds only 7s and the one-way splitting into primes never lets the two lists match. The general rule: the powers of two whole numbers meet exactly when both numbers are powers of one shared smaller number.
+
+- Some numbers built from more than one prime never meet either: 6 and 12 never meet because a power of 6 holds as many 2s as 3s while a power of 12 holds twice as many 2s as 3s.
+- Among the numbers from 2 to 30 the program found these meetings: 2 meets 4 and 8 and 16 and 3 meets 9 and 27 and 4 and 8 meet at 64 and 5 meets 25 and 8 and 16 meet at 4096 and 9 and 27 meet at 729. Every one of these pairs is built from one shared smaller number and the program confirmed the rule for every pair up to 30.
+- Every pair that never meets has its own endless ladder of near misses grown from the best fractions for the power that turns one number into the other. For 2 and 5: 2 to the power 7 = 128 against 5 to the power 3 = 125 (1.024 which is also why 2 to the power 10 = 1024 sits close to 1000 and why three pure musical major thirds of 5/4 fall short of an octave by exactly 128/125) and then 2 to the power 65 against 5 to the power 28 (0.99035) and 2 to the power 137 against 5 to the power 59 (1.00434). For 2 and 7: 2 to the power 14 = 16384 against 7 to the power 5 = 16807 (0.97483) and then 2 to the power 73 against 7 to the power 26 (1.00610) and 2 to the power 306 against 7 to the power 109 (0.99883). For 3 and 5: 27 against 25 (1.08) and then 3 to the power 63 against 5 to the power 43 (1.00677). For 3 and 7: 3 to the power 62 against 7 to the power 35 (1.00713) and 3 to the power 271 against 7 to the power 153 (0.99968).
+- In plain gaps 8 and 9 sit 1 apart (the only neighboring powers) and 25 and 27 sit 2 apart and 125 and 128 sit 3 apart.
+- A curve on a donut that winds a power of 2 times one way and a power of 7 times the other also closes as one single strand because the two counts share no factor while a curve winding 4 times one way and 8 times the other splits into 4 separate loops because 4 and 8 share the factor 4. So any two primes give the same endless family of one-strand knots as 2 and 3.
 
 
 ---
@@ -256837,7 +256993,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder prime-richness-scripts/heegner-scripts holds heegner_checks.py (the count of splitting patterns for every d up to 2000 and the prime runs and the near whole numbers e to the power (pi × √d) and the norms that cannot happen and the recipe (x + 1) ÷ 4 on the primes below one million and needs mpmath) with the printed results in heegner_checks_output.txt.
 - The folder random-products-scripts holds products_checks.py (products of random fractions with a coin deciding the top or the smaller number on top and the step where a computer number reaches exactly 0 and products that settle and never settle) and past_one_checks.py (one million runs of adding random numbers until the total passes 1) with the printed results beside both files.
 - The folder rounding-digits-scripts holds cutting_checks.py (cutting off against rounding and retold rounding chains and 200000 tests of rounding from cut-off digits and an index shortened after each of 600000 changes) and halves_checks.py (one million roundings with halves up and halves down and halves to even) and network_checks.py (the 16-bit number format bfloat16 copied inside an ordinary computer and needs numpy) with the printed results beside each file.
-- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt and powers_checks.py (powers of 2 against powers of 3 in 256/81 and music and the Collatz near misses and the prime product for pi squared over 6) with the printed results in powers_checks_output.txt and sixths_checks.py (pi squared divided by 6 with the primes and the orchard and the zeta function at 3/2 and 1/2 and the terms that fill each sixth and needs mpmath) with the printed results in sixths_checks_output.txt.
+- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt and powers_checks.py (powers of 2 against powers of 3 in 256/81 and music and the Collatz near misses and the prime product for pi squared over 6) with the printed results in powers_checks_output.txt and sixths_checks.py (pi squared divided by 6 with the primes and the orchard and the zeta function at 3/2 and 1/2 and the terms that fill each sixth and needs mpmath) with the printed results in sixths_checks_output.txt and orchard_checks.py (the trees seen from different spots in a grid and the rule for each share and the lamp brightness for many reaches and grid sizes and the hidden 1 + 1/2 + 1/3 + … in the grid of lamps and needs numpy) with the printed results in orchard_checks_output.txt.
 
 
 ---
@@ -257171,6 +257327,7 @@ Most viewed pages
 - 1-research-click-here-first/spinning-shapes/spin-program.html (70962 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spinning-shapes/spin-program.html
 - 1-research-click-here-first/spiritual-reflections/where-were-you-comic.jpg (210202 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/where-were-you-comic.jpg
 - 1-research-click-here-first/squad-rush-game/play.html (80282 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/squad-rush-game/play.html
+- 1-research-click-here-first/two-and-four/orchard-program.html (6075 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-program.html
 - 1-research-click-here-first/unanswered-questions/arc-pygame-ce.png (1743 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/arc-pygame-ce.png
 - 1-research-click-here-first/unanswered-questions/arc-pygame.png (2105 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/arc-pygame.png
 - 1-research-click-here-first/unanswered-questions/crypt-example.png (19353 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/crypt-example.png
@@ -257611,8 +257768,8 @@ Most viewed pages
 - boring-things/research-program-files/mobius-strip-calculations/cut_pieces_linking.py (1823 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/cut_pieces_linking.py
 - boring-things/research-program-files/mobius-strip-calculations/dimension_followup.py (4152 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/dimension_followup.py
 - boring-things/research-program-files/mobius-strip-calculations/entangled_pair_rules.py (1681 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/entangled_pair_rules.py
-- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py (4629 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py
-- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt (3047 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt
+- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py (5195 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py
+- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt (3305 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt
 - boring-things/research-program-files/mobius-strip-calculations/half_angle_from_directions.py (3289 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/half_angle_from_directions.py
 - boring-things/research-program-files/mobius-strip-calculations/knots_from_cutting.py (5561 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/knots_from_cutting.py
 - boring-things/research-program-files/mobius-strip-calculations/longer_strip_model.py (1299 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/longer_strip_model.py
@@ -257832,12 +257989,14 @@ Most viewed pages
 - boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt (1611 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt
 - boring-things/research-program-files/two-and-four-scripts/connection_checks.py (7087 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks.py
 - boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt (8442 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt
+- boring-things/research-program-files/two-and-four-scripts/orchard_checks.py (6858 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks.py
+- boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt (4325 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt
 - boring-things/research-program-files/two-and-four-scripts/pi_checks.py (3726 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/pi_checks.py
 - boring-things/research-program-files/two-and-four-scripts/pi_checks_output.txt (1475 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/pi_checks_output.txt
-- boring-things/research-program-files/two-and-four-scripts/powers_checks.py (2387 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks.py
-- boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt (894 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt
-- boring-things/research-program-files/two-and-four-scripts/sixths_checks.py (3724 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks.py
-- boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt (2341 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt
+- boring-things/research-program-files/two-and-four-scripts/powers_checks.py (3669 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks.py
+- boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt (1805 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt
+- boring-things/research-program-files/two-and-four-scripts/sixths_checks.py (5818 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks.py
+- boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt (3513 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt
 - boring-things/research-program-files/unanswered-questions-scripts/arc_test.py (1154 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/arc_test.py
 - boring-things/research-program-files/unanswered-questions-scripts/audit_fs.py (1981 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/audit_fs.py
 - boring-things/research-program-files/unanswered-questions-scripts/celsius_axis.py (1137 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/celsius_axis.py

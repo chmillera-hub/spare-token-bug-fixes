@@ -75,3 +75,35 @@ for Nn in [4, 10, 100, 1000]:
     print('after', Nn, 'terms the sixth piece is', round(100 * (1 - (pi ** 2 - T) / P), 2), 'percent full   empty part', round(pi ** 2 - T, 4), '  6/n =', round(6 / Nn, 4))
 print('first square covers', round(6 / P, 2), 'pieces')
 print('squares with sides 2 divided by each odd number used twice:', round(2 * sum((2 / (2 * k + 1)) ** 2 for k in range(10 ** 6)), 5), '  pi^2 =', round(pi ** 2, 5))
+
+print('== pi^2/6 written as pi^2/8 x 4/3')
+odd = sum(1 / n ** 2 for n in range(1, M, 2))
+even = sum(1 / n ** 2 for n in range(2, M, 2))
+print('odd squares', round(odd, 6), ' pi^2/8', round(pi ** 2 / 8, 6), '  even squares', round(even, 6), ' pi^2/24', round(pi ** 2 / 24, 6), '  even share', round(even / (odd + even), 6))
+print('layers of halving', [round(pi ** 2 / 8 / 4 ** k, 4) for k in range(4)], '  odd x 4/3 =', round(pi ** 2 / 8 * 4 / 3, 6))
+print('right triangle with both short sides pi/2 has area', round((pi / 2) ** 2 / 2, 6))
+for x0 in (0.0, 1.0):
+    v = pi / 2 - (4 / pi) * sum(math.cos(n * x0) / n ** 2 for n in range(1, 200001, 2))
+    print('zigzag rebuilt from 100000 odd waves at', x0, ':', round(v, 7))
+no23 = sum(1 / n ** 2 for n in range(1, M) if n % 2 and n % 3)
+no235 = sum(1 / n ** 2 for n in range(1, M) if n % 2 and n % 3 and n % 5)
+print('squares with no factor 2 or 3', round(no23, 5), ' pi^2/9', round(pi ** 2 / 9, 5), '  no factor 2 or 3 or 5', round(no235, 5), ' pi^2/9 x 24/25', round(pi ** 2 / 9 * 24 / 25, 5))
+
+print('== The factorials in the sine wave and the even sums')
+s = 0.0
+parts = []
+for k in range(6):
+    s += (-1) ** k / math.factorial(2 * k + 1)
+    parts.append(round(s, 6))
+print('sine of 1 built term by term', parts, '  sine of 1 =', round(math.sin(1), 6))
+for p, d in [(2, 6), (4, 90), (6, 945), (8, 9450), (10, 93555)]:
+    print('sum of 1/n^%d =' % p, round(sum(1 / n ** p for n in range(1, M)), 7), '  pi^%d/%d =' % (p, d), round(pi ** p / d, 7))
+print('pairs identity (pi^2/6)^2 - 2 pi^4/120 =', round((pi ** 2 / 6) ** 2 - 2 * pi ** 4 / 120, 7), '  1/36 - 1/60 = 1/90')
+from fractions import Fraction
+Bn = [Fraction(1)]
+for mm in range(1, 11):
+    Bn.append(-sum(math.comb(mm + 1, k) * Bn[k] for k in range(mm)) / Fraction(mm + 1))
+print('power-sum fractions', [str(Bn[k]) for k in (2, 4, 6, 8, 10)])
+for k, b in enumerate([Bn[2], Bn[4], Bn[6]], start=1):
+    print('size x (2 pi)^%d / (2 x %d!) =' % (2 * k, 2 * k), round(abs(float(b)) * (2 * pi) ** (2 * k) / (2 * math.factorial(2 * k)), 7))
+print('-1/12 = -(1/6)/2 =', -(1 / 6) / 2)

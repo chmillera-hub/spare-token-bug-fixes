@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
- "file_count": 1746,
- "total_bytes": 106470393,
+ "file_count": 1750,
+ "total_bytes": 106521743,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 14728,
+   "bytes": 15103,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -1432,7 +1432,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md",
    "title": "Reflection on gravity and pi and the ribbon picture",
-   "bytes": 11468,
+   "bytes": 12458,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md",
@@ -4366,7 +4366,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/README.md",
    "title": "Two and four",
-   "bytes": 2725,
+   "bytes": 4121,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/README.md",
@@ -4382,6 +4382,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/connections.md"
   },
   {
+   "path": "1-research-click-here-first/two-and-four/orchard-findings.md",
+   "title": "Questions about seeing trees and lamps in a grid",
+   "bytes": 14401,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/orchard-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/two-and-four/orchard-program.html",
+   "title": "orchard-program.html",
+   "bytes": 6075,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-program.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/orchard-program.html"
+  },
+  {
    "path": "1-research-click-here-first/two-and-four/pi-connections.md",
    "title": "Connections between 2 and 4 and 16 and pi",
    "bytes": 5632,
@@ -4393,7 +4411,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/pi-squared-sixths.md",
    "title": "Questions about pi squared divided by 6",
-   "bytes": 7134,
+   "bytes": 15006,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/pi-squared-sixths.md",
@@ -4402,7 +4420,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/powers-two-three.md",
    "title": "Powers of 2 against powers of 3 in pi and e and music",
-   "bytes": 5047,
+   "bytes": 7481,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/powers-two-three.md",
@@ -5248,7 +5266,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 15342,
+   "bytes": 15403,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -12079,7 +12097,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 24606,
+   "bytes": 24886,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -12574,7 +12592,7 @@
   {
    "path": "boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py",
    "title": "gravity_pi_checks.py",
-   "bytes": 4629,
+   "bytes": 5195,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py",
@@ -12583,7 +12601,7 @@
   {
    "path": "boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt",
    "title": "gravity_pi_checks_output.txt",
-   "bytes": 3047,
+   "bytes": 3305,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt",
@@ -14597,6 +14615,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt"
   },
   {
+   "path": "boring-things/research-program-files/two-and-four-scripts/orchard_checks.py",
+   "title": "orchard_checks.py",
+   "bytes": 6858,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt",
+   "title": "orchard_checks_output.txt",
+   "bytes": 4325,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks_output.txt"
+  },
+  {
    "path": "boring-things/research-program-files/two-and-four-scripts/pi_checks.py",
    "title": "pi_checks.py",
    "bytes": 3726,
@@ -14617,7 +14653,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/powers_checks.py",
    "title": "powers_checks.py",
-   "bytes": 2387,
+   "bytes": 3669,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks.py",
@@ -14626,7 +14662,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt",
    "title": "powers_checks_output.txt",
-   "bytes": 894,
+   "bytes": 1805,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt",
@@ -14635,7 +14671,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/sixths_checks.py",
    "title": "sixths_checks.py",
-   "bytes": 3724,
+   "bytes": 5818,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks.py",
@@ -14644,7 +14680,7 @@
   {
    "path": "boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt",
    "title": "sixths_checks_output.txt",
-   "bytes": 2341,
+   "bytes": 3513,
    "type": "txt",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt",

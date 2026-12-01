@@ -57,3 +57,39 @@ for i, p in enumerate(primes):
     if i < 3:
         first.append(round(prod, 5))
 print('first factors 4/3 and 9/8 multiply to', F(4, 3) * F(9, 8), '  running product', first, '  all primes below 200000', round(prod, 6), '  pi^2/6', round(math.pi ** 2 / 6, 6))
+
+print('== Other pairs of numbers: when do their powers meet?')
+def meet(a, b, lim=10 ** 80):
+    A = set()
+    v = a
+    while v <= lim:
+        A.add(v)
+        v *= a
+    v = b
+    while v <= lim:
+        if v in A:
+            return v
+        v *= b
+    return None
+def smallest_root(n):
+    for c in range(2, n + 1):
+        k = n
+        while k % c == 0:
+            k //= c
+        if k == 1:
+            return c
+pairs = [(a, b, meet(a, b)) for a in range(2, 31) for b in range(a + 1, 31)]
+print('pairs up to 30 whose powers meet', [(a, b, m) for a, b, m in pairs if m])
+print('meet exactly when both are powers of one shared smaller number:', all((m is not None) == (smallest_root(a) == smallest_root(b)) for a, b, m in pairs))
+for a, b in [(2, 5), (2, 7), (3, 5), (3, 7)]:
+    best = None
+    rec = []
+    for y in range(1, 200):
+        x = round(y * math.log(b) / math.log(a))
+        r = a ** x / b ** y
+        gap = abs(math.log(r))
+        if best is None or gap < best:
+            best = gap
+            rec.append('%d^%d / %d^%d = %.5f' % (a, x, b, y, r))
+    print('near misses for', a, 'and', b, ':', rec[1:6])
+print('gaps: 9 - 8 =', 9 - 8, ' 27 - 25 =', 27 - 25, ' 128 - 125 =', 128 - 125, '  three thirds (5/4)^3 =', (5 / 4) ** 3, '  128/125 =', 128 / 125)

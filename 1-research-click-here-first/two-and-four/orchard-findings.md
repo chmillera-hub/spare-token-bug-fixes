@@ -1,0 +1,103 @@
+# Questions about seeing trees and lamps in a grid
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program orchard_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The rule for the share of visible trees from a spot that sits a fraction of the way between trees was worked out in the chat and checked against measurements and the chatbot did not search for whether the rule is already published. The facts about real tree trunks and about the dark night sky are stated from memory. The last part (1 + 1/2 + 1/3 + … as lamps) answers a later question from the same day. [orchard-program.html](orchard-program.html) in this folder draws the grid and lets a visitor pick a spot and a grid size. No other person has reviewed the page yet.
+
+Picture a tree (or a lamp) at every whole-number point of a flat grid and a person standing somewhere in the grid. A tree hides when the person and a closer tree and the tree itself sit on one straight line.
+
+## Is the closest tree on each line of sight a prime?
+
+The closest tree on a line of sight usually does not sit at a prime. Seen from a tree spot the first tree on a line is the tree whose two counts share no factor so the tree 4 across and 9 up is visible even though neither 4 nor 9 is prime (4 = 2 × 2 and 9 = 3 × 3 share no prime). Primes show up in two other places:
+
+- The reason a tree hides is always a prime that divides both counts. The tree 2 across and 3 up blocks the tree 4 across and 6 up (both counts divisible by 2) and the tree 6 across and 9 up (both counts divisible by 3). To find the tree that blocks a hidden tree divide both counts by the biggest factor that the counts share: the tree 12 across and 18 up shares the factor 6 so the tree 2 across and 3 up blocks it and 5 trees stand in front of it on that line.
+- Rows at prime distances are the clearest rows. In a row at a prime height every tree is visible apart from the trees at multiples of that prime across: row 7 shows 6 of its first 7 trees (86%) and row 11 shows 10 of its first 11 (91%). Rows built from many small primes are the most blocked: row 6 shows 2 of 6 (33%) and row 30 shows 8 of 30 (27%) and row 210 shows 48 of 210 (23%) and row 2310 shows 480 of 2310 (21%).
+
+## What does the pattern look like from the center of the grid?
+
+- A plus sign and an X through the person stay empty apart from the nearest tree in each of the eight directions because every tree farther out on a straight row or a diagonal hides behind the nearest one.
+- Along any simple slope such as 1 up for every 2 across the first tree is visible and every later tree on that line is hidden so the hidden trees line up into faint streets that all point back at the person.
+- Rows at a prime distance from the person look almost full while rows at 6 or 12 look lacy.
+- The pattern repeats eight times around the person because flipping left for right or up for down or swapping across for up never changes whether two counts share a factor.
+- In a 25 by 25 grid the person sees 368 of 624 trees (59.0%) and the share settles toward 6/pi² = 60.8% as the grid grows.
+
+## Where should a person stand to see the most trees?
+
+Standing exactly on a tree spot (with that tree removed) is the worst place and a spot off every line through two trees sees every tree. The program measured these shares within 300 steps of each spot:
+
+- On a tree spot: 60.8% which is 6/pi².
+- In the middle of a square or in the middle of the gap between two neighboring trees: 81.1% which is 8/pi².
+- A third of the way in: 85.5%.
+- A quarter of the way in on both sides: 90.1%.
+- Fifths: 90.2%.
+- A sixth of the way in on both sides: 94.8%.
+- Sevenths: 92.6% and tenths: 96.6% and twelfths: 97.5% and thirtieths: 99.2%.
+- A spot whose offsets have huge prime bottom numbers (such as 1/1009 across and 2/1013 up): 100% of the trees within 150 steps.
+
+From the middle of a square every tree sits a half-odd number of steps away in each direction (doubling the distances gives two odd numbers) so the prime 2 can never hide anything and only the odd primes hide trees. The visible share becomes 6/pi² ÷ 3/4 = 8/pi² which is the flipped form of the sum of the odd squares 1 + 1/9 + 1/25 + … = pi²/8.
+
+A tree hides behind another only when the person and both trees sit on one straight line. Every line through two trees has a slope that is a simple fraction such as 2/3 so a person standing at offsets that no fraction slope can join to a tree spot (for example the square root of 2 across and the square root of 3 up) has no line through two trees and sees every tree. Almost every spot in the grid is such a spot. Real trunks have width and as far as the chatbot knows an endless orchard of trunks with radius r blocks every line of sight within a distance of roughly 1 divided by r so with real trees the view ends at a finite distance from any spot.
+
+## What is the source of each percentage?
+
+- On a tree spot a tree hides exactly when some prime divides both counts. The chance that a prime p divides both counts is 1/p² so the chance that no prime does is (1 − 1/4) × (1 − 1/9) × (1 − 1/25) × … = 6/pi². Another way to see the same number: every tree is a visible tree stretched by a whole number k and stretching by k spreads the trees k² times thinner so all the trees equal the visible trees × (1 + 1/4 + 1/9 + …) which forces the visible share to be 1 ÷ (pi²/6).
+- From a spot that sits a fraction with bottom number d of the way between trees the grid points on each line of sight sit at evenly spaced steps and only some steps land on a real tree so the first real tree on a line can sit at the 1st or 2nd step or any step up to d − 1. A tree whose shared factor is smaller than d still counts as first on its line.
+- The rule: visible share = 6/pi² × (1 + 1/2² + … + 1/(d − 1)² skipping any number that shares a prime with d) ÷ (the product of (1 − 1/p²) over the primes p that divide d). Halves give 6/pi² × 1 ÷ 3/4 = 8/pi² = 81.06% and thirds give 6/pi² × (1 + 1/4) ÷ 8/9 = 135/(16 × pi²) = 85.49% and quarters give 6/pi² × (1 + 1/9) ÷ 3/4 = 80/(9 × pi²) = 90.06% and sixths give 6/pi² × (1 + 1/25) ÷ (3/4 × 8/9) = 234/(25 × pi²) = 94.84%. The program matched the rule to within 0.0001 for every spot it measured.
+- Every percentage is a fraction times 1/pi² and no e appears because nothing grows by compounding. As d grows the starting piece of the squares sum approaches pi²/6 and cancels the 6/pi² in front so the share climbs toward 100%.
+- A spot at sixths (94.8%) beats a spot at sevenths (92.6%) even though 7 is bigger than 6 because the primes 2 and 3 can never hide anything from a sixths spot while from a sevenths spot the primes 2 and 3 still hide trees. This mirrors the rows: prime rows are the clearest rows while the primes inside the position of the person lose their power to block.
+
+## What is the total brightness if the trees are lamps?
+
+Count each lamp as 1 divided by the distance squared so 1 unit is the brightness of one lamp seen from 1 step away.
+
+- In an endless grid the total has no limit. The number of lamps in a thin ring around the person grows with the circumference of the ring (2 × pi × the distance) while the light of each lamp fades with the distance squared so each ring adds 2 × pi ÷ distance for each step of width and the total grows like 2 × pi × the natural log of the reach. Every doubling of the reach adds the same 2 × pi × ln 2 = 4.355 units.
+- On a lamp spot (with that lamp switched off) the lamps within 10 steps give 17.08 units and within 100 steps 31.52 and within 1000 steps 45.99 and within 3000 steps 52.89. Each total equals 2 × pi × ln(reach) + 2.585 and the 2.585 matches the constant pi × (2 × 0.5772 + 2 × ln 2 + 3 × ln pi − 4 × ln 3.6256) = 2.58498 where 0.5772 is how far 1 + 1/2 + … + 1/N sits above the natural log of N and 3.6256 is the value of the smooth factorial curve at 1/4 (the program computed the constant from that formula).
+- The middle of a square is exactly 2 × pi × ln 2 = 4.355 units brighter than a switched-off lamp spot at every reach (2 × pi × ln(reach) + 6.940) because the half-odd points seen from the middle of a square can be rebuilt from two copies of the plain grid (one shrunk and turned 45 degrees and one scaled) which leaves exactly one extra doubling ring.
+- Close to a lamp the nearest lamp dominates because 1 ÷ distance² grows fast: standing 0.1 steps from a lamp gives 100 units from that lamp alone (146.05 in total with a reach of 1000). Among spots where no lamp stands the middle of a square is the dimmest (50.34 against 54.70 for a spot a quarter of the way in on both sides with a reach of 1000).
+- If lamps block each other the way trees block sight the total from a lamp spot becomes (12 ÷ pi) × ln(reach) + 3.749 and each doubling adds 2.648 units which is 60.8% of 4.355 (the 6/pi² share again).
+- With lamps filling space in three directions each shell around the person adds about 4 × pi for each step of thickness so the total grows in step with the reach itself. As far as the chatbot knows that is the core of the old puzzle about why the night sky is dark if stars fill endless space and the usual answer is that the universe has a finite age so light from very far away has not arrived yet.
+
+## How does the brightness change with the size of a square grid of lamps?
+
+A grid with an even number of lamps per side puts the person in the middle of the center square between four lamps. A grid with an odd number per side puts the person on the center lamp spot with that lamp switched off. The first number is the total with no blocking and the second number is the total when only the first lamp on each line shines on the person.
+
+Middle of the center square (even sides):
+
+- 2 by 2: 8.00 and 8.00
+- 4 by 4: 12.09 and 11.20
+- 6 by 6: 14.58 and 13.37
+- 8 by 8: 16.37 and 15.00
+- 10 by 10: 17.76 and 15.93
+- 20 by 20: 22.10 and 19.71
+- 40 by 40: 26.46 and 23.11
+- 100 by 100: 32.21 and 27.81
+- 200 by 200: 36.57 and 31.38
+- 1000 by 1000: 46.68 and 39.56
+- 2000 by 2000: 51.03 and 43.09
+
+Center lamp spot with that lamp switched off (odd sides):
+
+- 3 by 3: 6.00 and 6.00
+- 5 by 5: 9.10 and 7.60
+- 7 by 7: 11.18 and 9.02
+- 9 by 9: 12.75 and 9.81
+- 11 by 11: 14.00 and 10.82
+- 21 by 21: 18.05 and 13.05
+- 41 by 41: 22.26 and 15.71
+- 101 by 101: 27.92 and 19.15
+- 201 by 201: 32.24 and 21.76
+- 1001 by 1001: 42.33 and 27.91
+- 2001 by 2001: 46.68 and 30.56
+
+The even-sided totals settle onto 2 × pi × ln(side) + 3.276 and the odd-sided totals settle onto 2 × pi × ln(side) − 1.079 so the gap between the two spots is 4.355 = 2 × pi × ln 2. Going from 4 lamps to four million lamps raises the total only from 8 to 51 because every lamp added far away is very dim.
+
+The 2 by 2 grid beats the 3 by 3 grid even with fewer lamps because closeness wins. In the 2 by 2 grid the middle sits 0.707 steps from each of the four lamps (half the diagonal of a 1 by 1 square) so each lamp gives 1 ÷ 0.5 = 2 units and four lamps give 8. In the 3 by 3 grid the four lamps straight across sit 1 step away and give 1 unit each and the four corner lamps sit 1.414 steps away and give 0.5 each which adds up to 6.
+
+Blocking takes less light from the middle of a square because the four nearest lamps and most of the close ones stay visible: at 1000 by 1000 the person keeps 85% of the light while 81% of the lamps stay visible. From a lamp spot blocking takes more light because every straight row and diagonal beyond the first lamp goes dark: at 1001 by 1001 the person keeps 66% of the light while 61% of the lamps stay visible. The share of light kept beats the share of lamps kept because the blocked lamps sit farther away and give less light.
+
+## Could 1/2 + 1/3 + 1/4 + … hide squares of square roots with a picture in geometry?
+
+1/n = 1/(the square root of n) squared so 1 + 1/2 + 1/3 + 1/4 + … is the total brightness of lamps placed at distances 1 and the square root of 2 and the square root of 3 and so on.
+
+- The square-root spiral glues right triangles one after another with an outer side of 1: the first triangle has short sides 1 and 1 so the long side is the square root of 2 and the next triangle uses the square root of 2 and 1 so the long side is the square root of 3 and so on around. A lamp on each corner of the spiral sits exactly the square root of n from the center so the brightness of those lamps adds up to 1 + 1/2 + 1/3 + … which grows forever like the natural log of the count plus 0.5772 (1 + 1/2 + … + 1/1000000 = 14.3927). 16 triangles turn the spiral 351.2 degrees and reach the square root of 17 = 4.1231.
+- The grid of lamps hides the same sum. A lamp a steps across and b steps up sits at the square root of (a squared + b squared) so the brightness of that lamp is 1/n with n = a squared + b squared and the total of the grid equals (the number of ways to write n as a sum of two squares) × 1/n added over every n. 5 can be written as a sum of two squares 8 ways (1 and 2 with plus and minus signs in either order) so 1/5 counts 8 times while 3 cannot be written that way so 1/3 is missing.
+- On average a number can be written pi ways (the program found 3.1416 for the numbers up to 10000) so the total of the grid is close to pi × (1 + 1/2 + … + 1/reach squared) which is why lamp brightness grows like 2 × pi × the natural log of the reach. With a reach of 100 the total of the grid is 31.5202 which equals the sum of ways divided by n exactly while pi × (1 + 1/2 + … + 1/10000) = 30.7487.
+- A straight row of lamps at distances 1 and 2 and 3 gives the squares sum pi squared over 6 = 1.6449 which settles on a final value while lamps on the square-root spiral give 1 + 1/2 + 1/3 + … which grows forever and the full grid gives the same growing sum weighted by the sum-of-two-squares counts. Those counts equal 4 × (the divisors with remainder 1 − the divisors with remainder 3 after dividing by 4) so the primes that leave remainder 1 after dividing by 4 decide how many lamps sit at each distance.

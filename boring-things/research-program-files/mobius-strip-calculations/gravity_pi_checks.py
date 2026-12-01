@@ -68,3 +68,10 @@ for L in [1, 2, 4, 16, pi ** 2 / 4, math.e ** 2 / 4]:
 Rn = Re / newm
 print('Earth radius in new meters', round(Rn), '  low orbit 2 x square root(radius) =', round(2 * math.sqrt(Rn)), 'seconds =', round(2 * math.sqrt(Rn) / 60, 1), 'minutes   tunnel', round(math.sqrt(Rn) / 60, 1), 'minutes')
 print('fall in the first second pi^2/2 =', round(pi ** 2 / 2, 4), 'new meters   speed of light', round(c / newm), 'new meters per second')
+
+print('== The tunnel through the Earth under both meters')
+t_today = pi * math.sqrt(Re / g)
+t_new = math.sqrt(Re / newm)
+t_strong = pi * math.sqrt(Re / pi ** 2)
+print('today meter', round(t_today, 1), 's =', round(t_today / 60, 2), 'min   pendulum meter square root of radius', round(t_new, 1), 's   gravity truly 9.8696', round(t_strong, 1), 's =', round(t_strong / 60, 2), 'min   difference', round(t_today - t_strong, 1), 's')
+print('top speed at the center: today', round(math.sqrt(g * Re)), 'm/s   new units', round(math.sqrt(pi ** 2 * Re / newm)), 'new m/s')
