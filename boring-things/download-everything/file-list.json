@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
  "file_count": 1727,
- "total_bytes": 106368896,
+ "total_bytes": 106370884,
  "files": [
   {
    "path": ".gitignore",
@@ -2395,7 +2395,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 48800,
+   "bytes": 48799,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2917,7 +2917,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 39985,
+   "bytes": 39984,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3447,8 +3447,8 @@
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/loving-enemies-under-attack.md",
-   "title": "Loving the people who are attacking you: five reflections on staying kind to a crowd that wants you gone",
-   "bytes": 11538,
+   "title": "Loving the people who are attacking you: six reflections on staying kind to a crowd that wants you gone",
+   "bytes": 13528,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/loving-enemies-under-attack.md",
