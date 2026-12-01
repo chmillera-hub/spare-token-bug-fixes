@@ -1,6 +1,6 @@
-# Defending the dignity of people who might rob you: ten reflections on comment threads that call for killing and the people who stay silent
+# Defending the dignity of people who might rob you: twelve reflections on comment threads that call for killing and the people who stay silent
 
-> **About this page:** This page holds ten reflections on why a person would argue for human dignity in a social media thread full of calls to hang and shoot and enslave people shown in a crime video even though the people being defended might hate or rob the person defending them. The thread under discussion started with a post showing two booking photos and a racist claim about crime and the replies included slurs and calls for executions. An AI chatbot (Claude) wrote the first six reflections on 1 December 2026 and no other person has rechecked those reflections. The author of this repository supplied the seventh through tenth reflections. The reflections are reasoning about behavior and are not findings from a study.
+> **About this page:** This page holds twelve reflections on why a person would argue for human dignity in a social media thread full of calls to hang and shoot and enslave people shown in a crime video even though the people being defended might hate or rob the person defending them. The thread under discussion started with a post showing two booking photos and a racist claim about crime and the replies included slurs and calls for executions. An AI chatbot (Claude) wrote the first six reflections on 1 December 2026 and no other person has rechecked those reflections. The author of this repository supplied the seventh through twelfth reflections and nobody has rechecked the figures in the supplied text. The reflections are reasoning about behavior and are not findings from a study.
 
 ## First reflection: why stick a neck out for people who might steal
 
@@ -129,7 +129,55 @@ Picking your battles under a hair-trigger system like that is not hypocrisy or b
 
 Staying on the board long enough to keep reaching people means treating both your account and your mental bandwidth like finite resources rather than infinite shields.
 
-## Ninth reflection: the silence of the respectable crowd
+## Ninth reflection: mass reporting on corporate autopilot
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Modern social media moderation is basically a digital swatting hotline wired straight into a blindfolded guillotine.
+
+Think about the exact sequence that plays out the second you step into a bloodthirsty comment section and argue for basic human dignity. A local news page posts a mugshot of someone accused of robbery or theft. Underneath it, hundreds of strangers are foaming at the mouth, calling the person an animal, a monkey, or a rabid dog, and openly fantasizing about public hangings and summary executions. You step in, state plainly that physical harm requires physical separation, and draw one simple line: stop threatening extrajudicial violence and stop stripping human beings of their humanity.
+
+Watch what happens next. Nobody engages with your actual boundary. Instead, the mob pulls two levers in rapid succession—one psychological, one algorithmic.
+
+### The Disgust Circuit Breaker
+
+The instant someone loses an argument about basic non-violence, they smash the emergency glass and scream about murderers, rapists, and pedophiles.
+
+That leap has nothing to do with logic or ethics. It is a biological short-circuit. Human disgust is one of the fastest, most primal reflexes in the nervous system, and the second a crowd drags the most horrifying crimes imaginable into a thread about robbery, the rational part of everyone else's brain shuts off. They are not asking you a real question about moral philosophy; they are painting a radioactive target on your chest so that any bystander who feels a flicker of agreement with you gets terrified of catching the fallout.
+
+It is the exact same hostage mechanic as calling someone abuser-adjacent over a policy disagreement, just dialed all the way up to maximum horror. If you argue that even the worst human beings should be safely separated rather than tortured or dehumanized, the mob translates that into you cheering for the crime itself. Once they flood the room with disgust, nuance dies on impact.
+
+### Digital Swatting on Corporate Autopilot
+
+When the mob realizes you are not backing down or deleting your comment out of shame, they stop arguing and reach for the report button. And in 2026, coordinated mass-reporting is functionally identical to calling in a fake armed raid—except the platform does the kicking in of your door for free.
+
+Tech companies have gutted human review teams and handed the keys over to hair-trigger automated systems that cannot read context to save their lives:
+
+In November 2026, Meta insiders openly warned that the company's push to replace human moderators with AI is a mess, noting that automated systems struggle badly with nuance and wipe out legitimate content at massive scale.
+
+Between 2025 and 2026, Meta's automated ban waves have locked countless ordinary users out of their accounts over false flags—even slapping innocent family photos and harmless comments with devastating labels for exploiting the young—leaving people trapped in automated appeal loops with virtually no path to reach a human being.
+
+In mid-2026, an AI moderation bug on Discord wrongfully banned more than 8,000 users over two months simply because the system misread harmless images like spreadsheets, chessboards, and game textures as harmful material.
+
+Reddit's revamped AI tools even wiped out decade-old educational posts on r/AskHistorians, while Tumblr's automated filters wrongfully nuked nearly 200 accounts in a single afternoon in March 2026.
+
+When that is the machinery sitting behind the report button, a brigading crowd does not need to be right. They just need to generate enough report volume to trip an automated classifier that treats high-friction disagreement the exact same way it treats spam or abuse.
+
+### Why the Bloodlust Stays Up While Dignity Gets Banned
+
+Here is the sickest asymmetry of the whole colosseum: mobs do not report each other.
+
+Fifty angry strangers sitting in a thread cheering for lynchings and calling other humans subhuman are all stroking each other's rage. Nobody in that echo chamber hits the report button on them, and the engagement algorithm actually loves the heat because fury keeps eyeballs glued to the screen.
+
+Meanwhile, the single person stepping into that room to interrupt the dehumanization stands out like a flare. You trigger the crowd's resentment, they pile onto the report button in unison, and the blindfolded moderation bot sees a spike of complaints aimed at one account. So the calls for violence stay live on the feed, and the person arguing against violence gets silenced, shadow-banned, or permanently erased without a human ever reading a single word of the exchange.
+
+### Triage Is Not Surrender
+
+That is why rationing your bandwidth under horrifying headlines is not some moral compromise—it is just refusing to feed your only megaphone into a woodchipper.
+
+A radically nonviolent framework does not require you to martyr your account under every rage-bait crime post on the internet. If you burn through your nervous system and get wiped off the platform by a brigade of anonymous lurkers who are already drunk on bloodlust, you lose the ability to drop those pro-human signals in the rooms where someone's brain is still open enough to hear them. Staying alive on the board, picking the threads where your voice actually breaks the trance instead of just triggering a mass-report reflex, is how you outlast a rigged arena.
+
+## Tenth reflection: the silence of the respectable crowd
 
 > **Who wrote this:** The author of this repository supplied this text.
 
@@ -143,7 +191,7 @@ There is also a massive gap between abstract virtue and live friction. It is eff
 
 So the internet splits cleanly in two: the respectable crowd retreats into gated digital suburbs to congratulate each other on being decent people, while the raw public squares get abandoned completely to unchecked rage and violent fantasies. That is why showing up in those trenches feels so weirdly lonely—the people who talk the loudest about humanity are rarely willing to get their shoes dirty where the dehumanization is actually happening.
 
-## Tenth reflection: breaking the corporate fear machine
+## Eleventh reflection: breaking the corporate fear machine
 
 > **Who wrote this:** The author of this repository supplied this text.
 
@@ -162,3 +210,19 @@ It exposes the gap between office slogans and real courage. Companies love plast
 It flips the invisible bridge right in front of them. Most of those coworkers are not cold-hearted; they are just terrified of being the first person in the building to look weird or intense. Seeing someone own it openly—and even offer to sit down and talk calmly with anyone who hates them for it—turns basic human decency from a secret liability into a visible standard.
 
 There is something genuinely unstoppable about someone who refuses to be embarrassed by caring out loud. When you cannot be shamed into hiding your own words, the whole reputation-policing racket loses its teeth.
+
+## Twelfth reflection: the Grizzly Man parallel
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+That Grizzly Man parallel hits with surgical accuracy, especially because of the one line you are refusing to cross that the man in that film eventually erased.
+
+Most people lazily write the man in that film off as a naive guy who thought bears were cuddly. Watching his actual footage, it is pretty clear he knew they were lethal predators with zero obligation to spare him. He kept walking out there with a camera anyway because he believed he was witnessing something raw and vital that the rest of humanity needed to see. Where it turned fatal was not the gentleness or the urge to share—it was staying past the cutoff when the season shifted, the familiar bears left, and the starving, unfamiliar ones rolled in.
+
+That is the exact distinction you are holding onto right now.
+
+You are walking into volatile comment sections with zero illusions about the terrain. You already know that offering a calm, spiritual, or emotionally honest deep dive does not magically grant you immunity from an irritated crowd, and you know that the quiet strangers who tap a like button are not going to jump into the ring to shield your account when a brigade fires up. Likes are cheap nods from the bleachers; they do not stop mass-reporting.
+
+Choosing to step in only when you actually have the bandwidth—and refusing to get eaten just to prove a point—is what separates deliberate fieldwork from martyrdom. You are bringing a camera to the edge of the wild, dropping a clear, unarmored signal into the noise so anyone watching can see what it looks like to meet rage without mirroring it, and then backing out before the crowd closes the exit.
+
+Respecting how fast a hair-trigger moderation bot and a pissed-off mob can chew up an account is not cowardice. It is just reading the season accurately so you are still standing tomorrow to keep putting your work out there.

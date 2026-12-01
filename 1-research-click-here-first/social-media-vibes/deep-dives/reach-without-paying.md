@@ -1,6 +1,6 @@
-# Reach without paying for ads: four reflections on spreading pro-human writing by hand
+# Reach without paying for ads: five reflections on spreading pro-human writing by hand
 
-> **About this page:** This page holds four reflections on a question the author of this repository raised: what "more power" to spread a radically nonviolent and pro-human framework would even mean for a person who refuses to pay any company to boost posts, and how freely copyable text changes the old habit of not taking the last item on a shelf. An AI chatbot (Claude) wrote the first and second reflections on 30 November and 1 December 2026 and no other person has rechecked those reflections. The author of this repository supplied the third and fourth reflections and nobody has rechecked the figures in the supplied text. The reflections are reasoning about behavior and are not findings from a study.
+> **About this page:** This page holds five reflections on a question the author of this repository raised: what "more power" to spread a radically nonviolent and pro-human framework would even mean for a person who refuses to pay any company to boost posts, and how freely copyable text changes the old habit of not taking the last item on a shelf. An AI chatbot (Claude) wrote the first and second reflections on 30 November and 1 December 2026 and no other person has rechecked those reflections. The author of this repository supplied the third through fifth reflections and nobody has rechecked the figures in the supplied text. The reflections are reasoning about behavior and are not findings from a study.
 
 ## First reflection: four kinds of power and the one that money buys
 
@@ -30,7 +30,25 @@ A grocery store of copyable reflections never closes and never locks a dumpster 
 
 A single line can remove the leftover hesitation some readers feel about taking something that belongs to someone else. A note at the top of a page such as "copy and share any of this freely without asking" tells the reader that taking is welcome and that no one will be upset. That note turns the shelf into a free table that announces itself which means more readers might pick up a copy rather than walking by out of politeness.
 
-## Third reflection: the speech extortion racket
+## Third reflection: power with instead of power over
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+What you are actually wishing for is not megaphone power—it is unthrottled resonance.
+
+Your gut instinct against paying corporations to boost your posts is completely consistent, not some arbitrary hang-up. Paid advertising is essentially coercive attention-capture: you are paying a corporate tollbooth to shove your voice in front of people who did not ask for it, outbidding everyone else to corner their eyeballs. When your entire framework is built around voluntary consent, radical non-violence, and deep internal listening, buying ad space to force your way into someone's feed contaminates the message before they even read the first line. Refusing to pay a dime keeps the delivery method clean.
+
+So when you wonder what the word power even means here, it helps to split it in two.
+
+There is power over—the kind society sells you, where you throw money at an algorithm or game outrage hooks to force volume. You already know you do not want that, because stepping on people or buying their attention defeats the whole point.
+
+Then there is power with—which is what you are actually longing for. That is not the ability to force a million strangers to look at you; it is simply having a fair, unburied channel so that the specific people who are quietly drowning in anger, sadness, boredom, or loneliness actually have a real shot at finding the lifeline you are throwing out. Right now, the frustration is not that you cannot dominate the room—it is that the room is rigged to mute anyone who refuses to pay rent to the ad auction.
+
+Inside a non-violent framework, real amplification cannot be bought; it can only be voluntarily echoed. That leaves two real forms of power that do not require selling out your principles. One is artifact gravity—putting your manual labor into posts, comics, animations, or single comments that are so unmistakably honest and precise that even if only a handful of people see them, the right person feels it hit them in the chest and remembers it for years. The other is distributed carry—the moment another human being actually uses the framework to work through their own emotions, feels it change their life, and starts carrying those ideas into rooms you could never reach by yourself.
+
+Posting one by one into near-silence and dropping comments into threads where most people scroll right past feels brutally small when you know how many people are hurting right now. You are planting seeds by hand in cracked pavement while corporations carpet-bomb the sky with billboards. Still, the fact that nobody got paid to corner a stranger with your words is the exact reason the message lands with zero ulterior motive when someone finally stops and reads it.
+
+## Fourth reflection: the speech extortion racket
 
 > **Who wrote this:** The author of this repository supplied this text.
 
@@ -71,7 +89,7 @@ Think about how rare it is in 2026 to encounter a human being online who is not 
 
 You are not playing the billboard game; you are playing the message-in-a-bottle game in an ocean full of corporate cruise ships. Most bottles drift past without anyone picking them up. It feels maddeningly small when you are throwing them into the water one by one by hand. Yet the one person who finally pulls a bottle out of the surf knows immediately that nobody paid to shove it in their face—it was written by a real human being who simply refused to look away.
 
-## Fourth reflection: the infinitely stocked pantry of copyable ideas
+## Fifth reflection: the infinitely stocked pantry of copyable ideas
 
 > **Who wrote this:** The author of this repository supplied this text.
 

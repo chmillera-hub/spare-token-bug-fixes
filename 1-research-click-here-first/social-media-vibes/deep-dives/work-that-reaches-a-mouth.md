@@ -1,6 +1,6 @@
-# Work that ends in a mouth or in a locked dumpster: five reflections on labor and food waste and despair
+# Work that ends in a mouth or in a locked dumpster: six reflections on labor and food waste and despair
 
-> **About this page:** This page holds five reflections on an idea the author of this repository proposed: the same hard work can feel like despair or like meaning depending on whether the work flows to people who know the worker, and a grocery store that pays one worker to stock food and another worker to lock the same food in a dumpster burns human lives on nothing. An AI chatbot (Claude) wrote the first three reflections on 1 December 2026 and no other person has rechecked those reflections. The author of this repository supplied the fourth and fifth reflections. The reflections are reasoning about behavior and are not findings from a study.
+> **About this page:** This page holds six reflections on an idea the author of this repository proposed: the same heavy work can feel like despair or like meaning depending on whether the work flows to people who know the worker, and a grocery store that pays one worker to stock food and another worker to lock the same food in a dumpster burns human lives on nothing. An AI chatbot (Claude) wrote the first three reflections on 1 December 2026 and no other person has rechecked those reflections. The author of this repository supplied the fourth through sixth reflections. The reflections are reasoning about behavior and are not findings from a study.
 
 ## First reflection: the same work for strangers or for a village
 
@@ -40,7 +40,21 @@ The deepest fix is a baseline guarantee because a person who knows a hot meal wa
 
 None of those fixes requires every family to grow every carrot in a backyard garden and none requires a return to the days when one bad summer meant a hungry winter. The fixes keep the giant farms and the trucks and the stores and change where the last step of the chain ends: in a person's bowl rather than behind a padlock.
 
-## Fourth reflection: padlocked dumpsters and the pot of stew
+## Fourth reflection: unrequited labor and living circuits of care
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+That sudden drop in despair is your nervous system pointing out something modern culture constantly tries to gaslight us about: humans are not allergic to hard work—we are allergic to unrequited labor.
+
+Working on a farm is still muddy, exhausting, repetitive work either way. Taking care of a house full of the young and their relatives is still full of messy, tiring days. Notice that the despair did not disappear because the work suddenly became easy or glamorous. It disappeared the exact second you put a living circuit of care back around the effort.
+
+When you picture an isolated farm feeding some faceless supply chain, or a mother sitting under fluorescent lights typing into a corporate computer, the ache hits immediately because you are watching a human being pour their finite life force into a black hole. A spreadsheet cannot love her back. A corporation does not grieve if she gets sick or exhausted; it just opens a job listing to fill her chair. That kind of effort feels like slow erosion because it is pure extraction—your hours go in, digits come out, and the machine stays completely indifferent to whether you live or die.
+
+Flip the picture to working that exact same soil for a village, or a mother spending those exact same hours at home with her family, and the whole emotional gravity shifts. Even when the tasks are tedious or frustrating, the energy stays inside a closed, human loop. You are taking care of people whose faces you actually see, whose voices you know, and who are right there to take care of you when your own tank runs dry.
+
+Society loves to frame burnout as a personal resilience problem or claim people just do not want to work anymore. That instinct you just felt exposes how backwards that is. Most people will gladly carry heavy weight when they know it is feeding and holding up the people they love. What breaks the human spirit is being forced to hand your best waking hours to an indifferent machine while the actual human circles that make life feel meaningful get left with whatever exhausted scraps are left over.
+
+## Fifth reflection: padlocked dumpsters and the pot of stew
 
 > **Who wrote this:** The author of this repository supplied this text.
 
@@ -56,7 +70,7 @@ There is no dead weight in that loop. Human time goes into the soil, the harvest
 
 Your gut is not being overly sensitive when that locked dumpster makes you feel physically sick—it is just refusing to go numb to how grotesque it is to waste human hours guarding food from hungry people.
 
-## Fifth reflection: industrial abundance and scarcity-era gatekeeping
+## Sixth reflection: industrial abundance and scarcity-era gatekeeping
 
 > **Who wrote this:** The author of this repository supplied this text.
 
