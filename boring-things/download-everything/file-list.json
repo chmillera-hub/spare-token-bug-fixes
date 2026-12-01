@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
- "file_count": 1734,
- "total_bytes": 106415227,
+ "file_count": 1743,
+ "total_bytes": 106448274,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 14615,
+   "bytes": 14728,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -1414,7 +1414,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
    "title": "The Mobius Strip Picture of Physics",
-   "bytes": 135543,
+   "bytes": 136279,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
@@ -1428,6 +1428,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md",
+   "title": "Reflection on gravity and pi and the ribbon picture",
+   "bytes": 6766,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md"
   },
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md",
@@ -1491,6 +1500,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md",
+   "title": "Powers of 2 and powers of 3 inside twisted ribbons",
+   "bytes": 5150,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md"
   },
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/shadow-all-mobius.png",
@@ -4348,7 +4366,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/README.md",
    "title": "Two and four",
-   "bytes": 1693,
+   "bytes": 2204,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/README.md",
@@ -4371,6 +4389,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/pi-connections.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/pi-connections.md"
+  },
+  {
+   "path": "1-research-click-here-first/two-and-four/powers-two-three.md",
+   "title": "Powers of 2 against powers of 3 in pi and e and music",
+   "bytes": 5047,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/powers-two-three.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/powers-two-three.md"
   },
   {
    "path": "1-research-click-here-first/unanswered-questions/README.md",
@@ -5212,7 +5239,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 15297,
+   "bytes": 15342,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -12043,7 +12070,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 24185,
+   "bytes": 24385,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -12502,7 +12529,7 @@
   {
    "path": "boring-things/research-program-files/mobius-strip-calculations/README.md",
    "title": "Calculations behind the Mobius strip document",
-   "bytes": 2300,
+   "bytes": 2929,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/README.md",
@@ -12534,6 +12561,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/entangled_pair_rules.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/entangled_pair_rules.py"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py",
+   "title": "gravity_pi_checks.py",
+   "bytes": 2884,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt",
+   "title": "gravity_pi_checks_output.txt",
+   "bytes": 1733,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/mobius-strip-calculations/half_angle_from_directions.py",
@@ -12804,6 +12849,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/twist_joining.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/twist_joining.py"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/two_three_strips.py",
+   "title": "two_three_strips.py",
+   "bytes": 3254,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips.py"
+  },
+  {
+   "path": "boring-things/research-program-files/mobius-strip-calculations/two_three_strips_output.txt",
+   "title": "two_three_strips_output.txt",
+   "bytes": 2698,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips_output.txt"
   },
   {
    "path": "boring-things/research-program-files/page-splitting-scripts/split_test.py",
@@ -14541,6 +14604,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/pi_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/pi_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/two-and-four-scripts/powers_checks.py",
+   "title": "powers_checks.py",
+   "bytes": 2387,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/powers_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt",
+   "title": "powers_checks_output.txt",
+   "bytes": 894,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/unanswered-questions-scripts/arc_test.py",

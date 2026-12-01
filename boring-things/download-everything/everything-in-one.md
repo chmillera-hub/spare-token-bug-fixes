@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 897 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 900 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -154,12 +154,14 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/lean-math-proofs/oeis-a396060.lean
 - 1-research-click-here-first/mobius-strip-picture-of-physics/README.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/half-angle-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.txt
 - 1-research-click-here-first/mobius-strip-picture-of-physics/notebook-physics-ideas.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/packing-test.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
@@ -434,6 +436,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/two-and-four/README.md
 - 1-research-click-here-first/two-and-four/connections.md
 - 1-research-click-here-first/two-and-four/pi-connections.md
+- 1-research-click-here-first/two-and-four/powers-two-three.md
 - 1-research-click-here-first/unanswered-questions/README.md
 - 1-research-click-here-first/unanswered-questions/animation-y-limit.md
 - 1-research-click-here-first/unanswered-questions/asyncio-condition.md
@@ -950,7 +953,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [Three needs](1-research-click-here-first/three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
-- [Two and four](1-research-click-here-first/two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi (2 to the power 4 = 4 to the power 2 = 16 and compound interest squeezes e between 2 and 4 and pi ties to 2 and 4 through quarter turns).
+- [Two and four](1-research-click-here-first/two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi (2 to the power 4 = 4 to the power 2 = 16 and compound interest squeezes e between 2 and 4 and pi ties to 2 and 4 through quarter turns and powers of 2 measured against powers of 3).
 - [Unanswered questions](1-research-click-here-first/unanswered-questions) holds experiments where the chatbot hunted for public questions that nobody had answered and then tried to answer the questions (a mistake found in a published number list and a partial answer about an old Turkish coin and sixty-four more).
 - [Voynich manuscript](1-research-click-here-first/voynich-manuscript) holds three pages about an unreadable book from the early 1400s which cover who probably made the book and where the book was probably made and a second run of the spelling-pattern tests.
 - [Word evolution](1-research-click-here-first/word-evolution) holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive and the folder includes a live program with sliders.
@@ -1029,7 +1032,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
 - [three-needs](three-needs) holds research about meeting three basic human needs without force (food and shelter and deep meaningful emotionally and spiritually resonant human connection) which means a page of actions a social media user can take and a page of tested nonviolent replacements for six uses of force such as armed police and eviction.
-- [two-and-four](two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi: where the power of 2 that makes a number matches the square root of the number and why 2 pairs with 4 and not with 5 and how compound interest squeezes e between 2 and 4 and the source of the fractions that slide down toward e and how pi ties to 2 and 4 through quarter turns and the ancient Egyptian value 256/81.
+- [two-and-four](two-and-four) holds questions and answers about the connections between 2 and 4 and 16 and e and pi: where the power of 2 that makes a number matches the square root of the number and why 2 pairs with 4 and not with 5 and how compound interest squeezes e between 2 and 4 and the source of the fractions that slide down toward e and how pi ties to 2 and 4 through quarter turns and the ancient Egyptian value 256/81 and how powers of 2 measured against powers of 3 shape that value and musical scales and the Collatz near misses.
 - [unanswered-questions](unanswered-questions) holds experiments where the chatbot hunted for public questions that nobody had answered and then tried to answer the questions (a mistake found in a published number list and a partial answer about an old Turkish coin and sixty-four more).
 - [voynich-manuscript](voynich-manuscript) holds three pages about an unreadable book from the early 1400s which cover who probably made the book and where the book was probably made and a second run of the spelling-pattern tests.
 - [word-evolution](word-evolution) holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive and the folder includes a live program with sliders.
@@ -55538,7 +55541,7 @@ November 11 2026 and updated November 15 2026 and November 16 2026 and November 
 
 ## Pages in this folder
 
-This page is the main document and the folder also holds eleven shorter pages and two copies of the main document for downloading.
+This page is the main document and the folder also holds thirteen shorter pages and two copies of the main document for downloading.
 
 - [half-angle-finding.md](half-angle-finding.md) shows that the half-angle rate for entangled pairs comes out of evenly random directions in three dimensions and fails in two dimensions and overshoots in four or more dimensions.
 - [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
@@ -55551,6 +55554,8 @@ This page is the main document and the folder also holds eleven shorter pages an
 - [twist-joining-finding.md](twist-joining-finding.md) reports a computer test that joined Mobius strips end to end and found that a left-handed strip and a right-handed strip cancel into a plain loop while two left-handed strips add into one locked full twist which matches the way electric charge adds.
 - [notebook-physics-ideas.md](notebook-physics-ideas.md) gathers physics ideas from an earlier notebook such as time as the equal sign between two snapshots of the universe and forces as density of context and black holes that throw out simple strips from the top and the bottom.
 - [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
+- [gravity-pi-reflection.md](gravity-pi-reflection.md) is a reflection on why gravity of 9.81 sits close to pi squared (a choice of measuring units and not a property of ribbons) and where pi really sits inside gravity such as the 4 × pi of a pull spreading over spheres and circles near a mass falling short of flat-space pi and how an inward flow of strips would produce the 4 × pi on its own.
+- [powers-finding.md](powers-finding.md) explores the idea that powers of 2 act like the flat side of a Mobius strip and powers of 3 like the side in three dimensions and finds that a curve winding a power of 2 times one way and a power of 3 times the other always closes as one strand which gives an endless family of different knots.
 - [mobius-physics.txt](mobius-physics.txt) is a plain text copy of this document for copying into another program.
 - [mobius-physics.docx](mobius-physics.docx) is a word processor copy of this document.
 
@@ -56093,6 +56098,53 @@ A strip of paper with a half twist joined end to end is called a Mobius strip. A
 
 - A Mobius strip is a strip of paper with a half twist joined end to end and the unbroken path along a Mobius strip is a picture for a feeling that runs without a break through inner experience and facial movement and body language and tone of voice and words.
 - The words "I'm fine" said with a flat voice and lowered eyes carry a different message from the same words said with a smile because the channels shape each other.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/gravity-pi-reflection.md
+
+# Reflection on gravity and pi and the ribbon picture
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program gravity_pi_checks.py in the folder boring-things/research-program-files/mobius-strip-calculations and the printed results sit beside the program. The physics is standard and the page claims no new result. The history of the meter and the belt fact are stated from memory. The links to the ribbon picture of this folder are offered as ways of imagining and not as tested physics. No other person has reviewed the page yet.
+
+## Why does gravity of 9.81 sit close to pi squared?
+
+The closeness of 9.81 to pi squared = 9.8696 traces to how people defined the meter and the second so the 0.063 gap traces to human measuring choices and to the spin and shape of the Earth and not to a missing piece of a ribbon.
+
+- A pendulum takes 2 × pi × the square root of (length ÷ gravity) for a full back-and-forth swing so a pendulum whose swing takes exactly 2 seconds (1 second each way) has a length of gravity ÷ pi squared.
+- In the 1790s people seriously considered defining the meter as the length of that 2-second pendulum and gravity would then have equaled exactly pi squared in meters per second squared because the meter would have been built from gravity and pi.
+- People set the meter at one ten-millionth of the distance from the North Pole to the equator instead. That meter came out 0.64% longer than the 2-second pendulum (0.9936 meters) so gravity reads 0.9936 × pi squared = 9.807 and the gap of 0.063 is exactly the mismatch between a meter built from the size of the Earth and a meter built from the pendulum.
+- In feet per second squared gravity reads 32.17 and pi squared vanishes from the picture. A number that changes when the ruler changes cannot carry a message from the particles themselves because the particles do not know which ruler people picked.
+- Gravity at sea level runs from 9.7803 at the equator to 9.8322 at the poles because the spin of the Earth flings things outward at the equator and the bulge puts the equator farther from the center. That spread of 0.052 is almost as big as the 0.063 gap and nowhere on the surface of the Earth does gravity reach 9.8696.
+
+## Where does pi really sit inside gravity?
+
+Pi lives in the shape of space and not in the number 9.81.
+
+- Gravity weakens with the square of distance because the pull spreads over the surface of a sphere and a sphere surface is 4 × pi × the radius squared. The flow form of the classic gravity law says the total gravity flowing through any closed surface equals 4 × pi × G × the mass inside. The same 4 × pi sits inside the electric force for the same sphere reason and the unit-free strength of electricity is 1 ÷ 137.036.
+- The number of space dimensions decides the pi: in two dimensions a pull spreads around a circle of 2 × pi × r and weakens like 1/r and in three dimensions the pull spreads over 4 × pi × r squared and weakens like 1/r squared and in four dimensions the pull spreads over 2 × pi squared × r cubed and weakens like 1/r cubed.
+- In the theory of gravity as curved space and time circles near a mass fall short of flat-space pi. In flat space a step of one meter outward from a circle grows the circumference by 2 × pi meters while near a mass the circumference grows a little less for each measured meter. The shortfall is 7 parts in 10 billion at the surface of the Earth and about 2 parts in a million at the surface of the Sun and it reaches 100% at the edge of a black hole where the circumference stops growing at all. The main equation of that theory reads curvature = 8 × pi × G ÷ (the speed of light to the power 4) × the mass and energy present and the 8 × pi equals 2 × 4 × pi which ties the theory back to the sphere spreading of the classic law.
+- Light grazing the Sun bends by 4 × G × M ÷ (c squared × the radius of the Sun) = 1.751 arcseconds which is twice what the older law alone predicts and astronomers have measured that bend.
+- The orbit of Mercury turns an extra 6 × pi × G × M ÷ (c squared × the size of the orbit × (1 − the stretch of the orbit squared)) each lap which adds up to 42.98 arcseconds per century and matches measurements.
+- A black hole with the mass of the Sun would have an edge radius of 2 × G × M ÷ c squared = 2953 meters and an edge area of 16 × pi × G squared × M squared ÷ c to the power 4 = 110 million square meters. The theory predicts a faint glow with 8 × pi in the bottom of the formula at about 0.00000006 kelvin for that mass but nobody has measured that glow.
+
+## How could the ribbon picture meet pi in gravity?
+
+- The picture of gravity as flat strips flowing inward toward matter produces the 4 × pi on its own because an inward flow toward a planet has to cross every sphere drawn around the planet so the same flow spreads over 4 times the surface at double the distance and the pull drops to a quarter.
+- A walk along a Mobius strip lands on what looked like the other side after one lap and needs two laps to return. Electrons and protons behave the same way: after one full turn of 360 degrees (2 × pi) the quantum state flips sign and only after two full turns of 720 degrees (4 × pi) does the state return. As far as the chatbot knows a belt held at both ends shows the same thing because a twist of two full turns can be undone without letting go while a twist of one full turn cannot. So the Mobius signature is a clean factor of 2 (4 × pi against 2 × pi) and not a small leftover like 0.06 which means a ribbon property would show up as a doubling or a halving in physics.
+- Quantum waves repeat every full turn which is why the quantum constant appears as h ÷ (2 × pi) all over physics. Nobody has a tested theory of how quantum particles produce gravity so the particle-level story of gravity is still open.
+
+## Which numbers could test the ribbon picture against gravity?
+
+Unit-free numbers stay the same in meters or in feet so unit-free numbers are where a missing or extra piece of a ribbon would show up if one exists:
+
+- The electric push between a proton and an electron is 2.27 × 10 to the power 39 times stronger than the gravity pull between them.
+- The unit-free gravity strength between two protons (G × the proton mass squared ÷ (the reduced quantum constant × the speed of light)) is 5.9 × 10 to the power −39.
+
+A ribbon model that explains gravity would need to produce numbers like these from the length and twist and spin rate of the strips.
 
 
 ---
@@ -57195,6 +57247,51 @@ A program placed pieces at random spots and random angles in a box and stopped w
 ## How to rerun the tests
 
 The programs sit in the folder named packing-test inside the mobius-strip-calculations folder inside the boring-things folder of this repository. The page named README.md in that folder says what each program does.
+
+
+---
+
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md
+
+# Powers of 2 and powers of 3 inside twisted ribbons
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The author proposed the idea that powers of 2 could act like the flat side of a Mobius strip and powers of 3 like the side that lives in three dimensions and that because the two never meet there could be endless varieties of Mobius strips. The numbers are measurements from the program two_three_strips.py in the folder boring-things/research-program-files/mobius-strip-calculations and the printed results sit beside the program. The knot names and the crossing formula and the quark facts are standard results stated from memory. The links to the ribbon picture are offered as ways of imagining and not as tested physics. No other person has reviewed the page yet.
+
+## Where does the idea hold exactly?
+
+The edge of a twisted band always runs 2 laps along the band while the twisting happens in three-dimensional space. When the number of half twists is a power of 3 the 2 and the 3s never share a factor so the edge always closes as one single strand which gives an endless family of different knots.
+
+## Two ways to read flat against solid
+
+- Squares against cubes: when a shape grows the flat area grows by squares and the solid volume grows by cubes. Those two do meet at every sixth power because 64 = 8 × 8 = 4 × 4 × 4 and 729 = 27 × 27 = 9 × 9 × 9 so a flat sheet and a solid block can match exactly at 64 and 729 and 4096 and so on.
+- Powers of 2 against powers of 3: these never meet because powers of 2 are even and powers of 3 are odd and the program found no shared value up to 2 to the power 200.
+- The two readings cross at 8 and 9: 8 = 2 × 2 × 2 is a solid cube with sides of 2 and 9 = 3 × 3 is a flat square with sides of 3 and the two sit one apart as the only neighboring powers.
+
+## Where does 2 live in a Mobius strip?
+
+- A walker needs 2 laps to return to the start and the edge is twice as long as the centerline.
+- After one lap a strip near one edge lands near the opposite edge so equal lengthwise strips pair up across the middle when the band gets cut. Halves make one loop 2 laps long. Thirds make one Mobius strip 1 lap long linked with one loop 2 laps long. Quarters make two loops 2 laps long and fifths make one Mobius strip plus two loops 2 laps long. An odd count keeps a middle strip that lands back on itself so cutting into thirds keeps a Mobius strip alive while cutting into halves leaves only doubled loops.
+
+## Where does the twisting in space live?
+
+- The edge of a band with n half twists is one piece when n is odd and two pieces when n is even (the program checked n = 1 to 9).
+- The edge winds 2 times along the band and n half turns around the band which makes the knot called the (2, n) torus knot. One half twist (the Mobius strip) gives a plain unknotted edge and three half twists give the trefoil which is the same knot as on the page knots-from-cutting.md and nine half twists give a knot with 9 crossings.
+
+## How does never meeting keep one strand?
+
+- A curve drawn on a donut that winds p times around the hole and q times around the tube splits into as many separate loops as the biggest factor that p and q share: 4 and 6 give 2 loops and 6 and 9 give 3 loops.
+- Powers of 2 and powers of 3 never share a factor so every curve winding 2 to the power a times one way and 3 to the power b times the other closes as one single strand (the program checked every pair up to 2 to the power 8 and 3 to the power 6). The fewest crossings run 3 for 2 and 3 (the trefoil) and 8 for 4 and 3 and 9 for 2 and 9 and 16 for 8 and 3 and 27 for 4 and 9 and 189 for 8 and 27. Each is a different knot so the family never ends.
+- Sharing a factor splits a curve into separate pieces like the two edges of a two-sided band while never sharing a factor keeps one piece like the single edge of a Mobius strip. So the idea of 2 and 3 never meeting matches what keeps a Mobius strip one-sided: bands with 1 or 3 or 9 or 27 or 81 half twists all stay one-sided with one edge that grows more knotted.
+
+## What do the near misses look like as leftovers?
+
+If a ribbon world needed a 2-fold closing rule and a 3-fold closing rule at the same time the ribbon could never close exactly. The best near closings leave leftovers of 1.0535 (2 to the power 8 against 3 to the power 5) and then 0.98654 and 1.0115 and 0.99791 and 1.00102 (2 to the power 485 against 3 to the power 306). Each closer fit needs a much longer ribbon which gives an endless ladder of nearly closed varieties. This part is the chatbot's speculation for the ribbon picture and not tested physics.
+
+## Do real particles carry both 2s and 3s?
+
+Electrons and protons need two full turns to return to the starting state which is the 2 side. Quarks carry electric charges in thirds (+2/3 and −1/3) and one of 3 color charges and a proton is built from 3 quarks with charges adding to 2/3 + 2/3 − 1/3 = 1. Whether the ribbon picture explains the halves and the thirds together is open and the family of edge knots is one concrete place to look.
 
 
 ---
@@ -204277,6 +204374,7 @@ This folder holds questions and answers about the connections between the number
 
 - [connections.md](connections.md) covers where the power of 2 that makes a number matches the square root of the number (only at 4 and 16) and a list of connections between 2 and 4 in adding and primes and number systems and the physical world and why 2 pairs with 4 and not with 5 and how e sits between 2 and 4 (compound interest squeezes e between 2 and 4 then 9/4 and 27/8 and so on) and the source of the fractions that slide down toward e (losses turned upside down) and what happens with n + 2 or n + 3 in place of n + 1 (every shift still lands on e and the shift decides the side and the speed) and why e/2 sits close to the natural log of 4 and why 4 ln 2 sits close to e (both are the same fact as 2 to the power 4 = 16 sitting near e to the power e = 15.154).
 - [pi-connections.md](pi-connections.md) covers the connections between 2 and 4 and 16 and pi: circles and quarter turns and the ancient Egyptian value 256/81 that is also a fraction sliding down toward e and the quarter pi sum whose signs follow remainders after dividing by 4 (the same counting behind primes that are sums of two squares) and a product and formulas built with 4 and 16 and pi in base 16 and where pi sits on the hill shared by 2 and 4 and e (pi's swap partner is 2.3822) and chances and a pendulum.
+- [powers-two-three.md](powers-two-three.md) covers powers of 2 measured against powers of 3: the Egyptian value 256/81 = 2 to the power 8 over 3 to the power 4 built from 8 and 9 (the only neighboring powers) and the first pairs of the e squeeze and fourths and fifths in music (four fourths make 256/81 and four fifths make 81/16 and the two multiply to 16) and the near misses shared by the Collatz rule and piano tuning and the prime product for pi squared over 6 that opens with a fourth and a whole tone.
 
 The checking programs sit in the folder boring-things/research-program-files/two-and-four-scripts.
 
@@ -204471,6 +204569,54 @@ The biggest surprise: the fraction 256/81 that slides down toward e (the third s
 ## Why do the links to pi feel different from the links to e?
 
 e ties to 2 and 4 through growth because compound interest squeezes e between 2 and 4 and the later swapping pairs. pi ties to 2 and 4 through turning because a circle splits into 2 halves and 4 quarter turns and remainders after dividing by 4 decide how dots fall inside a circle. The Egyptian fraction 256/81 is the one spot where the two families touch.
+
+
+---
+
+# FILE: 1-research-click-here-first/two-and-four/powers-two-three.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/powers-two-three.md
+
+# Powers of 2 against powers of 3 in pi and e and music
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The question is the author's question and the answers are the chatbot's answers shortened. The numbers are measurements from the program powers_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The mathematics is standard and the page claims no new result. The history (the 2002 proof and the old tunings) is stated from memory. The companion pages [connections.md](connections.md) and [pi-connections.md](pi-connections.md) in this folder cover 2 and 4 and 16 with e and with pi. No other person has reviewed the page yet.
+
+## How do powers of 2 and powers of 3 relate to 256/81 and e and pi and 2 and 4 and 16?
+
+256/81 is a power of 2 over a power of 3 (2 to the power 8 over 3 to the power 4) and powers of 2 measured against powers of 3 tie together the Egyptian value of pi and the e squeeze and the Collatz loops and musical scales and the start of a famous pi formula.
+
+## The Egyptian value is built from the only neighboring powers
+
+- 256/81 = 2 to the power 8 over 3 to the power 4 = (4/3) to the power 4 = (16/9) squared so 256 is at once 2 to the power 8 and 4 to the power 4 and 16 squared while 81 is 3 to the power 4 and 9 squared.
+- The Egyptian rule matched a square with sides of 8 = 2 cubed to a circle 9 = 3 squared units wide so the Egyptian value of pi is 4 × (8/9) squared.
+- 8 and 9 are the only two perfect powers above 1 (squares and cubes and higher powers of whole numbers) that sit right next to each other. A proof of that fact was finished in 2002 and the program found no other neighboring pair up to one trillion.
+
+## The e squeeze uses only 2 and 3 at the start
+
+- The pairs that squeeze e for n = 2 and n = 3 are 9/4 and 27/8 and then 64/27 and 256/81 which use only 2 and 3 because n and n + 1 there are 2 and 3 or 3 and 4 = 2 × 2. The pair for n = 1 is 2 and 4 which uses only 2 and from n = 4 onward the prime 5 enters through 5/4.
+- 3 sits just to the right of e on the hill made by the x-th root of x and the swap partner of 3 is 2.4781 because 2.4781 to the power 3 = 3 to the power 2.4781 = 15.2171. So the shared values line up in order: e to the power e = 15.1543 and then 3 at 15.2171 and then pi at 15.2862 and then 2 and 4 at 16.
+
+## Music builds the same fractions from fourths and fifths
+
+- A perfect fifth is the ratio 3/2 and a perfect fourth is 4/3 and a fifth stacked on a fourth makes an octave because 3/2 × 4/3 = 2.
+- Stacking four fourths gives (4/3) to the power 4 = 256/81 which is the Egyptian value of pi.
+- Stacking four fifths gives (3/2) to the power 4 = 81/16 = 5.0625 which is also the step for n = 2 of (1 + 1/n) to the power (n + 2) on the page connections.md.
+- 256/81 × 81/16 = 16 because four fourths plus four fifths make four octaves and four octaves multiply the frequency of a note by 2 to the power 4 = 16.
+
+## Powers of 2 chasing powers of 3 in the Collatz rule and in piano tuning
+
+- A power of 2 never equals a power of 3 apart from 1 because powers of 2 are even and powers of 3 are odd which is the one-way splitting of whole numbers into primes.
+- 2 to the power 8 over 3 to the power 5 = 256/243 = 1.0535 is the first record close pair on the page about Collatz loops (a loop needs a power of 2 just above a power of 3) and the same fraction is the small half step in the old tuning built from pure fifths.
+- Twelve pure fifths overshoot seven octaves by 3 to the power 12 over 2 to the power 19 = 1.01364 so a piano tuned with pure fifths cannot close the circle of notes and tuners spread that 1.36% across the 12 notes.
+- Both problems use the best fractions for the power of 2 that makes 3 (1.58496): 3/2 and then 8/5 and then 19/12 and then 65/41 and then 84/53 and then 485/306. The 12 notes of the piano octave grow out of 19/12 and the Collatz records 2 to the power 65 over 3 to the power 41 and 2 to the power 485 over 3 to the power 306 grow out of 65/41 and 485/306.
+
+## pi squared over 6 opens with a fourth and a whole tone
+
+The sum 1 + 1/4 + 1/9 + 1/16 + … = pi squared over 6 also equals a product with one factor for each prime: (4/3) × (9/8) × (25/24) × (49/48) × … The prime 2 gives 4/3 which is a perfect fourth and the prime 3 gives 9/8 which is a whole tone and together 4/3 × 9/8 = 3/2 which is a perfect fifth. The running product goes 1.33333 and then 1.5 and then 1.5625 and every prime below 200000 brings the product to 1.644933 against pi squared over 6 = 1.644934.
+
+## Why do 2 and 3 keep showing up?
+
+2 and 3 are the two smallest primes so every fraction built from them alone sits on a grid where the powers never meet and the interesting spots are the near misses: 8 next to 9 and 256 next to 243 and 2 to the power 19 next to 3 to the power 12. Those near misses decide the Egyptian pi and the musical commas and the Collatz near loops.
 
 
 ---
@@ -256618,7 +256764,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder prime-richness-scripts/heegner-scripts holds heegner_checks.py (the count of splitting patterns for every d up to 2000 and the prime runs and the near whole numbers e to the power (pi × √d) and the norms that cannot happen and the recipe (x + 1) ÷ 4 on the primes below one million and needs mpmath) with the printed results in heegner_checks_output.txt.
 - The folder random-products-scripts holds products_checks.py (products of random fractions with a coin deciding the top or the smaller number on top and the step where a computer number reaches exactly 0 and products that settle and never settle) and past_one_checks.py (one million runs of adding random numbers until the total passes 1) with the printed results beside both files.
 - The folder rounding-digits-scripts holds cutting_checks.py (cutting off against rounding and retold rounding chains and 200000 tests of rounding from cut-off digits and an index shortened after each of 600000 changes) and halves_checks.py (one million roundings with halves up and halves down and halves to even) and network_checks.py (the 16-bit number format bfloat16 copied inside an ordinary computer and needs numpy) with the printed results beside each file.
-- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt.
+- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt and powers_checks.py (powers of 2 against powers of 3 in 256/81 and music and the Collatz near misses and the prime product for pi squared over 6) with the printed results in powers_checks_output.txt.
 
 
 ---
@@ -256629,7 +256775,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Calculations behind the Mobius strip document
 
-These ten small Python programs produced the computer checks mentioned in the document and in the four finding pages beside the document. Each program needs only Python with the numpy package.
+These twelve small Python programs produced the computer checks mentioned in the document and in the four finding pages beside the document. Each program needs only Python with the numpy package.
 
 - cut_pieces_linking.py builds a band with a chosen number of half twists and slices the band lengthwise into equal strips and counts how many times each pair of resulting loops winds through each other.
 - pinch_off_handedness.py checks that a plain loop hiding one right half twist and one left half twist splits crosswise into two Mobius strips of opposite handedness.
@@ -256641,6 +256787,8 @@ These ten small Python programs produced the computer checks mentioned in the do
 - spin_rate_for_mass.py works out the loop radius and the laps each second that a ribbon moving at the speed of light would need for the energy of the motion to equal the mass of each particle.
 - longer_strip_model.py gives each stretch of strip a fixed energy and compares the lap rates of one big loop and a coiled strip for atoms from hydrogen to uranium.
 - twist_joining.py joins left-handed and right-handed Mobius strips end to end and measures the sides and edges and edge winding of the joined band and the energy freed in a simple elastic model.
+- gravity_pi_checks.py checks the numbers on the page gravity-pi-reflection.md such as the 2-second pendulum length and gravity at the equator and the poles and the shortfall of circles near the Earth and the Sun and the bending of light and the extra turn of Mercury and the unit-free gravity numbers.
+- two_three_strips.py checks the numbers on the page powers-finding.md such as the sixth powers and the loops left after cutting a Mobius strip into equal lengthwise strips and the edge pieces of twisted bands and the loops formed by curves on a donut that wind a power of 2 times one way and a power of 3 times the other.
 
 The folder named shadow-test holds the programs behind the page named shadow-finding.md which counted the different shadows of a Mobius strip and six other shapes and traced the light that passes through the middle of a Mobius strip. The page named README.md inside the shadow-test folder says what each program does.
 
@@ -257390,6 +257538,8 @@ Most viewed pages
 - boring-things/research-program-files/mobius-strip-calculations/cut_pieces_linking.py (1823 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/cut_pieces_linking.py
 - boring-things/research-program-files/mobius-strip-calculations/dimension_followup.py (4152 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/dimension_followup.py
 - boring-things/research-program-files/mobius-strip-calculations/entangled_pair_rules.py (1681 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/entangled_pair_rules.py
+- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py (2884 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks.py
+- boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt (1733 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/gravity_pi_checks_output.txt
 - boring-things/research-program-files/mobius-strip-calculations/half_angle_from_directions.py (3289 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/half_angle_from_directions.py
 - boring-things/research-program-files/mobius-strip-calculations/knots_from_cutting.py (5561 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/knots_from_cutting.py
 - boring-things/research-program-files/mobius-strip-calculations/longer_strip_model.py (1299 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/longer_strip_model.py
@@ -257418,6 +257568,8 @@ Most viewed pages
 - boring-things/research-program-files/mobius-strip-calculations/smallest_paper_strip.py (2526 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/smallest_paper_strip.py
 - boring-things/research-program-files/mobius-strip-calculations/spin_rate_for_mass.py (1740 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/spin_rate_for_mass.py
 - boring-things/research-program-files/mobius-strip-calculations/twist_joining.py (5222 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/twist_joining.py
+- boring-things/research-program-files/mobius-strip-calculations/two_three_strips.py (3254 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips.py
+- boring-things/research-program-files/mobius-strip-calculations/two_three_strips_output.txt (2698 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips_output.txt
 - boring-things/research-program-files/page-splitting-scripts/split_test.py (3604 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/page-splitting-scripts/split_test.py
 - boring-things/research-program-files/prime-mazes-scripts/door_grid.py (5521 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/door_grid.py
 - boring-things/research-program-files/prime-mazes-scripts/door_grid_results.json (6950 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/door_grid_results.json
@@ -257609,6 +257761,8 @@ Most viewed pages
 - boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt (8442 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt
 - boring-things/research-program-files/two-and-four-scripts/pi_checks.py (3726 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/pi_checks.py
 - boring-things/research-program-files/two-and-four-scripts/pi_checks_output.txt (1475 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/pi_checks_output.txt
+- boring-things/research-program-files/two-and-four-scripts/powers_checks.py (2387 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks.py
+- boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt (894 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/powers_checks_output.txt
 - boring-things/research-program-files/unanswered-questions-scripts/arc_test.py (1154 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/arc_test.py
 - boring-things/research-program-files/unanswered-questions-scripts/audit_fs.py (1981 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/audit_fs.py
 - boring-things/research-program-files/unanswered-questions-scripts/celsius_axis.py (1137 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/unanswered-questions-scripts/celsius_axis.py

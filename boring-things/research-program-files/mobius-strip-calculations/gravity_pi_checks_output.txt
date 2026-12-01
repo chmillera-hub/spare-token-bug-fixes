@@ -1,0 +1,23 @@
+== Gravity against pi squared
+pi squared 9.8696   standard gravity 9.80665   gap 0.06295   gap share 0.00638
+length of a pendulum whose full swing takes 2 seconds = gravity / pi squared = 0.9936 meters
+full swing of a 1 meter pendulum = 2 pi x square root(1/gravity) = 2.0064 seconds
+sea level gravity at latitude 0 = 9.7803   2-second pendulum length 0.991
+sea level gravity at latitude 45 = 9.8062   2-second pendulum length 0.9936
+sea level gravity at latitude 90 = 9.8322   2-second pendulum length 0.9962
+standard gravity in feet per second squared 32.17
+== Unit-free gravity numbers
+gravity strength between two protons G mp^2 / (hbar c) = 5.905883918608284e-39
+electric push over gravity pull for a proton and an electron = 2.2687634221445942e+39
+1 / (electric strength q^2 / (4 pi eps0 hbar c)) = 137.036
+== Spreading over spheres in 2 and 3 and 4 dimensions
+circle 2 pi = 6.28319   sphere surface 4 pi = 12.56637   surface of the round shape in 4 dimensions 2 pi^2 = 19.73921
+== Circles falling short of flat space pi
+Earth surface   2GM/(R c^2) = 1.392254917318371e-09   shortfall of circumference growth per measured step = 6.961274889860647e-10
+Sun surface   2GM/(R c^2) = 4.24500514086647e-06   shortfall of circumference growth per measured step = 2.1225048228989962e-06
+at the edge of a black hole 2GM/(R c^2) = 1 so the shortfall is 1 - square root(0) = 1
+== Measured and predicted effects
+light bending at the edge of the Sun 4GM/(c^2 R) = 1.751 arcseconds
+extra turn of Mercury per century = 42.98 arcseconds
+black hole with the mass of the Sun: edge radius 2953.3 m  edge area 4 pi r^2 = 109599939   16 pi G^2 M^2 / c^4 = 109599939
+predicted glow temperature hbar c^3 / (8 pi G M k) = 6.170260406347456e-08 kelvin
