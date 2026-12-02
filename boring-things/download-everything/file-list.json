@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
- "file_count": 1779,
- "total_bytes": 106903580,
+ "file_count": 1782,
+ "total_bytes": 106957609,
  "files": [
   {
    "path": ".gitignore",
@@ -1421,6 +1421,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md"
   },
   {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html",
+   "title": "dividing-animation.html",
+   "bytes": 18033,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md",
+   "title": "Mobius strips that divide and join",
+   "bytes": 6835,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md"
+  },
+  {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md",
    "title": "What if emotional expression is a continuum with several channels working at once?",
    "bytes": 2110,
@@ -1455,6 +1473,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html",
+   "title": "joining-animation.html",
+   "bytes": 19302,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html"
   },
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/knots-from-cutting.md",
@@ -4375,7 +4402,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/README.md",
    "title": "Two and four",
-   "bytes": 6826,
+   "bytes": 7650,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/README.md",
@@ -4384,7 +4411,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/ball-findings.md",
    "title": "Questions about balls and circles inside boxes",
-   "bytes": 6748,
+   "bytes": 8702,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/ball-findings.md",
@@ -4411,7 +4438,7 @@
   {
    "path": "1-research-click-here-first/two-and-four/orchard-findings.md",
    "title": "Questions about seeing trees and lamps in a grid",
-   "bytes": 26142,
+   "bytes": 32710,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/orchard-findings.md",
@@ -12160,7 +12187,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 25714,
+   "bytes": 26227,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",

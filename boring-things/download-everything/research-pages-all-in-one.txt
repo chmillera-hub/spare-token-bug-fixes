@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-01 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 423 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 424 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -57032,6 +57032,59 @@ Four shorter pages were added on November 12 2026 and each page tests one senten
 - [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
 
 ================================================================================
+FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/division-finding.md
+================================================================================
+
+# Mobius strips that divide and join
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from questions the author of this repository asked in a chat and from two animations Claude built while answering. The animations sit in this folder as dividing-animation.html and joining-animation.html. No other person has reviewed the page yet.
+
+## What happens to the half twist when a Mobius strip pinches in two like a bacterium?
+
+The question pictures a Mobius strip that stretches longer and longer and wobbles until two flat stretches of the strip touch face to face in the middle. The strip then reconnects at the touching spot into two separate loops the way a dividing bacterium pinches in two.
+
+- The half twist travels whole into one of the two new loops and the other new loop is a plain ring with no twist because a closed strip can only hold whole half turns: the edges of a strip only line up again where the strip meets itself after zero or one or two or more half turns and a quarter turn would leave the strip meeting itself crooked.
+- Odd and even get passed down without fail because going once around the parent loop is the same trip as going once around each new loop one after the other (the short bridge at the reconnection spot gets crossed once in each direction so the bridge cancels out). An odd parent with one half twist therefore always makes one odd loop and one even loop.
+- In a simple springy model where twist energy grows with the square of the half twists packed into one loop the split into one half twist and zero half twists costs 1 unit while a split into two same-handed half twists and one opposite-handed half twist (which still adds up to one) costs 5 units so the plain split is the cheapest.
+- After a second round of dividing the four loops in the cheapest case are one Mobius strip still holding the original half twist and three plain rings. The count of one-sided loops among the four always stays odd (one or three) because the odd and even rule holds at every division.
+- A plain ring could also split into a left-handed Mobius strip and a right-handed Mobius strip because a left half twist and a right half twist add up to zero. That split stores extra twist energy and resembles the way a real electron and a real positron can appear together only when energy is supplied (a possible reading in the ribbon picture of this folder where a left-handed twist could be an electron and a right-handed twist a positron).
+
+## What changes when the half twist is spread out along the strip?
+
+- A half twist spread over much of the strip makes the two stretches that are about to touch lean at an angle because the twist runs through them and two leaning stretches cannot press their flat faces together.
+- Before touching each stretch could turn the shortest way until it stands straight up. That turning pushes twist out of one half of the strip and gathers the whole half twist into the other half.
+- The half that wins is the half holding the middle of the twist (the spot where the strip lies flattest). In the animation with the twist spread evenly over the whole strip the back stretch turns 30° and the front stretch turns 60° while a twist spread over half the strip needs one stretch to turn 30° and a twist spread over a tenth or a quarter of the strip needs no turning because the twist already sits inside one half.
+- If the middle of the twist sat exactly on a touching spot the two choices would cost the same turning and tiny wobbles would decide which loop gets the half twist.
+- The winning loop keeps the twist spread out: with an evenly spread twist the winning loop ends up with its half twist spread evenly around its whole length.
+
+## What happens when two Mobius strips join into one?
+
+Joining runs the division backward. Two Mobius strips drift together until the ends that face each other press their flat faces together and then reconnect into one loop with a narrow waist that opens into a ring.
+
+- Two Mobius strips always join into a ring with two sides because each strip brings an odd number of half twists and two odd numbers add up to an even number.
+- Two right-handed strips or two left-handed strips join into a ring with one full twist because same-handed half twists add up. The full twist cannot leave the ring without cutting the strip but a stretchy ring could trade the full twist for one loop of coiling in space.
+- A right-handed strip and a left-handed strip join into a plain ring because the two half twists turn opposite ways and undo each other once they slide together. The earlier computer test on the page named twist-joining-finding.md found the same adding and cancelling for strips joined end to end.
+- In the ribbon picture a left-handed and a right-handed half twist cancelling could resemble a real electron and a real positron meeting and leaving nothing twisted behind (a possible reading only because the energy accounting has not been checked).
+
+## How do the animations show one side and two sides?
+
+- The joining animation paints each strip with rainbow paint. A plain ring carries the rainbow on one face and gray on the other face while a Mobius strip carries the rainbow on both faces as one unbroken run because traveling along a Mobius strip carries a traveler from one face onto the other face.
+- The joining animation starts with two plain rings and a plus button that cuts each ring and turns one cut end half a turn and joins the ends again so the gray face fills in with rainbow as each ring turns one-sided.
+- A finger held on the joining picture and dragged turns the view so a visitor can look at each twist from every angle.
+- The dividing animation has buttons for how much of the strip the half twist is spread over (10% and 25% and 50% and 75% and 100%). The joining animation has buttons for two right-handed strips or two left-handed strips or one of each and for how much of each strip the half twist is spread over (25% and 50% and 100%).
+
+Play the dividing animation at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
+
+Play the joining animation at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html
+
+## What has not been checked?
+
+- The energy numbers were worked out by hand in a simple springy model and no full simulation of a real stretchy ribbon has tested them.
+- The rule that each touching stretch turns the shortest way is an assumption built into the dividing animation.
+- A real ribbon can trade twist for coiling in space so the signed count of left and right half twists could shift into coiling while the odd and even rule for one side or two sides holds no matter how the ribbon coils.
+
+================================================================================
 FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/expression-continuum-reflection.md
 ================================================================================
@@ -91007,15 +91060,16 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds questions and answers about the connections between the numbers 2 and 4 and 16 and e and pi. The author of this repository asked the questions and an AI model (Claude) ran the checks and wrote the pages on 1 December 2026 and no other person has rechecked the pages.
 
-- [ball-findings.md](ball-findings.md) covers balls and circles inside boxes: the share a ball fills in each dimension (pi/4 and pi/6 and pi²/32 and pi²/60) and the rule pi ÷ (2 × the dimension) that climbs two dimensions at a time and the best packings of equal circles and balls and what happens when the gaps around a ball are filled with the biggest sphere or the biggest cube that fits each time and how the staircase leftover 0.5772 differs from a ball in a cube.
+- [ball-findings.md](ball-findings.md) covers balls and circles inside boxes: the share a ball fills in each dimension (pi/4 and pi/6 and pi²/32 and pi²/60) and the rule pi ÷ (2 × the dimension) that climbs two dimensions at a time and the best ball stacking squared which equals pi²/18 and the best packings of equal circles and balls and what happens when the gaps around a ball are filled with the biggest sphere or the biggest cube that fits each time and how the staircase leftover 0.5772 differs from a ball in a cube.
 - [connections.md](connections.md) covers where the power of 2 that makes a number matches the square root of the number (only at 4 and 16) and a list of connections between 2 and 4 in adding and primes and number systems and the physical world and why 2 pairs with 4 and not with 5 and how e sits between 2 and 4 (compound interest squeezes e between 2 and 4 then 9/4 and 27/8 and so on) and the source of the fractions that slide down toward e (losses turned upside down) and what happens with n + 2 or n + 3 in place of n + 1 (every shift still lands on e and the shift decides the side and the speed) and why e/2 sits close to the natural log of 4 and why 4 ln 2 sits close to e (both are the same fact as 2 to the power 4 = 16 sitting near e to the power e = 15.154).
 - [lamp-copies-animation.html](lamp-copies-animation.html) steps through why every hidden lamp is a copy of a lamp in view that adds 1/4 and 1/9 and 1/16 of its light and how doubling the reach of a grid of lamps closes in on pi² (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/lamp-copies-animation.html).
-- [orchard-findings.md](orchard-findings.md) covers trees and lamps at every point of a grid: which tree is the first on each line of sight (not usually a prime while the reason a tree hides is always a shared prime and rows at prime distances are the clearest) and the pattern seen from the center and how the count of visible trees grows with the grid and which tree spot in a square grid sees the most trees and how the gap between the best spot and the center shrinks toward 0 in odd grids and settles at 2/pi² of the trees in even grids and where to stand to see the most trees (60.8% from a tree spot and 81.1% from the middle of a square and every tree from a spot off every line) with a rule built from pi that gives each share and the total brightness if the trees were lamps (growing forever like 2 × pi × the natural log of the reach) for many grid sizes and how 1 + 1/2 + 1/3 + … hides in the grid of lamps and how sums over the grid of trees sit inside the near whole number 640320³ + 744 and where pi² hides in the lamp light (a ladder of estimates reaching 9.8684) and which tree spot gets the most light and creative pictures of gravity equal to pi² and how the lamps match sand patterns on a vibrating drum skin.
+- [orchard-findings.md](orchard-findings.md) covers trees and lamps at every point of a grid: which tree is the first on each line of sight (not usually a prime while the reason a tree hides is always a shared prime and rows at prime distances are the clearest) and the pattern seen from the center and how the count of visible trees grows with the grid and which tree spot in a square grid sees the most trees and how the gap between the best spot and the center shrinks toward 0 in odd grids and settles at 2/pi² of the trees in even grids and where to stand to see the most trees (60.8% from a tree spot and 81.1% from the middle of a square and every tree from a spot off every line) with a rule built from pi that gives each share and the total brightness if the trees were lamps (growing forever like 2 × pi × the natural log of the reach) for many grid sizes and how 1 + 1/2 + 1/3 + … hides in the grid of lamps and how sums over the grid of trees sit inside the near whole number 640320³ + 744 and where pi² hides in the lamp light (a ladder of estimates reaching 9.8684) and which tree spot gets the most light and creative pictures of gravity equal to pi² and how the lamps match sand patterns on a vibrating drum skin and a seed equation that puts every thin lamp in view (the golden angle spiral) and a row of lamps whose light adds up to exactly the golden ratio and why the golden angle of 137.5 degrees has no known link to the 137 of physics.
 - [orchard-program.html](orchard-program.html) draws the grid of trees around a person and lets a visitor pick where to stand and how big the grid is with big buttons and shows the visible share and the lamp brightness and has a Best spot finder mode that shows a best tree spot and the middle of the grid side by side for every square grid from 2 by 2 to 41 by 41 with the share of trees seen and the light each spot receives and a light map and a ladder of estimates that reaches pi² from the light of all lamps against the light of lamps in view (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/orchard-program.html).
 - [pi-connections.md](pi-connections.md) covers the connections between 2 and 4 and 16 and pi: circles and quarter turns and the ancient Egyptian value 256/81 that is also a fraction sliding down toward e and the quarter pi sum whose signs follow remainders after dividing by 4 (the same counting behind primes that are sums of two squares) and a product and formulas built with 4 and 16 and pi in base 16 and where pi sits on the hill shared by 2 and 4 and e (pi's swap partner is 2.3822) and chances and a pendulum.
 - [pi-squared-sixths.md](pi-squared-sixths.md) covers pi squared divided by 6: the shrinking squares with sides 1 and 1/2 and 1/3 that fill one sixth of a square with side pi and the primes behind the flipped number 6 divided by pi squared (the chance that two random numbers share no factor and the share of trees visible in an orchard) and the 6 from 1 × 2 × 3 in the sine wave and the zeta function at 3/2 and 1/2 with the mirror rule that ties pi squared divided by 6 to −1/12 and how many terms fill each sixth and pi squared over 8 × 4/3 as the odd squares times the halving layers and the gear picture of pi meshing with the primes and the factorials of the sine wave that set pi⁴/90 and pi⁶/945 and how the zeta function at −3 and at 3 relate through the mirror rule and the cycle of i and how the zeros split into equal piles that cancel and how the pull of a circle builds the 1 × 2 × 3 in the sine wave and where pi/6 shows up (the 30 degree angle and a fast sum built from Pascal's triangle) and a spectrum from pi²/6 to pi² in a row of lamps.
 - [powers-two-three.md](powers-two-three.md) covers powers of 2 measured against powers of 3: the Egyptian value 256/81 = 2 to the power 8 over 3 to the power 4 built from 8 and 9 (the only neighboring powers) and the first pairs of the e squeeze and fourths and fifths in music (four fourths make 256/81 and four fifths make 81/16 and the two multiply to 16) and the near misses shared by the Collatz rule and piano tuning and the prime product for pi squared over 6 that opens with a fourth and a whole tone and which other pairs of numbers have powers that meet (only pairs built from one shared smaller number) with the near misses for 2 and 5 and 2 and 7 and 3 and 5 and 3 and 7 and whether 3 to the power 12 over 2 to the power 19 ever gets that close again (closer at 41 and 53 and 665 fifths) and why the 41 in piano tuning and the 41 in n × n + n + 41 look like a coincidence and how the Egyptian pi gap compares with the gap between pi squared and gravity.
 - [sine-six-animation.html](sine-six-animation.html) steps through why the sine wave sags below a straight line by x³ ÷ (1 × 2 × 3) and how that 6 ends up under pi² in 1 + 1/4 + 1/9 + … = pi²/6 (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/sine-six-animation.html).
+- [turn-findings.md](turn-findings.md) covers turns of the arrow of i: why 30 degrees times 60 degrees gives i when the arrows multiply (the angles add) but gives the area pi²/18 when the angle amounts multiply and why pi²/18 is not i and how pi/2 − 1 joins a crowd of four numbers near 0.577 and the hidden near miss pi² close to 9 × ln 3 behind e^(−pi²/18) sitting next to 1/√3 and what happens when pi is isolated from i = e^(i × pi/2) (pi plus any number of 4 × pi steps and infinitely many answers to x = e^(x × pi/2)).
 
 The checking programs sit in the folder boring-things/research-program-files/two-and-four-scripts.
 
@@ -91075,6 +91129,16 @@ The constant 0.5772 is the leftover between a staircase and a smooth curve. The 
 A ball inside a cube compares one smooth shape with another smooth shape so no steps are being compared against a curve and the closeness of 52.36% to 57.72% looks like a lookalike. Filling the gaps around the ball with ever smaller pieces does the opposite of the staircase because the leftover shrinks to nothing when the volume is finite while the staircase keeps a fixed gap because 1 + 1/2 + 1/3 + … grows forever.
 
 The grid of lamps has its own two dimensional version of the constant. The light from every lamp within a circle of reach R minus the smooth curve 2 × pi × ln R settled at 2.5851 for a reach of 100 and 2.5849 for 1000 and 2.5850 for 3000. That 2.585 equals pi × (2 × 0.5772 + 2 × ln 2 + 3 × ln pi − 4 × ln 3.6256) where 3.6256 is the factorial-style function at 1/4 (the page [orchard-findings.md](orchard-findings.md) has the lamp numbers).
+
+## Is the best ball stacking squared the same number as the sum pi²/18?
+
+Yes because (pi ÷ (3 × √2))² = pi²/18 = 0.548311 which is exactly the Pascal triangle sum 1/(1 × 2) + 1/(4 × 6) + 1/(9 × 20) + … (each piece is 1 divided by a square times the middle number of a row of Pascal's triangle). Both equal 2 × (pi/6)². The program turn_checks.py in the same scripts folder checked the match to every printed digit.
+
+- The best stacking of equal balls fills pi ÷ (3 × √2) = √2 × pi/6 = 74.05% so the best stacking holds exactly √2 times as much as the straight grid of balls (pi/6 = 52.36%). Each layer settles into the dips of the layer below so neighboring balls touch along the diagonals of the cube faces which are √2 times as long as the sides and each ball gets √2 times less room.
+- Flat circles do something similar because the honeycomb fills pi ÷ (2 × √3) = √3 × pi/6 = 90.69% so both best packings are pi/6 times a square root.
+- The exact match still looks like a lookalike because the two pi/6's mean different things (the share of a cube filled by its ball against the 30 degree angle whose sine is 1/2) and the two 2's have different sources (√2 squared from the face diagonals against the formula that turns the square of the 30 degree angle into a sum).
+- Squaring any packing share gives pi² divided by a whole number and small whole numbers under pi² are crowded with famous sums so matches are expected: pi²/6 = 1 + 1/4 + 1/9 + … and pi²/8 = 1 + 1/9 + 1/25 + … (the odd squares) and pi²/12 = 1 − 1/4 + 1/9 − 1/16 + … (signs flipping and also the honeycomb share squared) and pi²/18 (the Pascal sum and the best ball stacking squared) and pi²/24 = 1/4 + 1/16 + 1/36 + … (the even squares).
+- Squaring the best stacking share also has a plain meaning: two points dropped independently into a huge stacking of oranges both land inside oranges 74.05% × 74.05% = 54.83% of the time.
 
 ================================================================================
 FILE: 1-research-click-here-first/two-and-four/connections.md
@@ -91397,6 +91461,38 @@ The lamp at m across and n up matches the vibration of a square drum skin clampe
 - A string pulled up at its middle and let go rings each odd overtone k at 1/k² the strength of the base note and each even overtone at zero because the middle is a still point for the even overtones. The odd overtones add up to exactly the height of the pull because 1 + 1/9 + 1/25 + … = pi²/8 (the program got 1.233699 against 1.233701) which is the same pi²/8 as the middle of a square in the grid of trees.
 - Lamps at the same distance vibrate at the same pitch so the drum can ring them together. 1 and 2 with 2 and 1 share the square root of 5 and mixing them turns two crossing sand lines into one diagonal line. 1 and 7 with 5 and 5 with 7 and 1 share the square root of 50 while 1 and 8 with 4 and 7 with 7 and 4 with 8 and 1 share the square root of 65. How many lamps share a distance depends on the primes that leave remainder 1 after dividing by 4.
 - As far as the chatbot knows the classic sand demo uses a stiff metal plate with free edges which follows a messier equation so real plate figures only roughly match these drum skin patterns.
+
+## Which seed equation places lamps so the most light reaches the observer?
+
+A fair contest needs two limits or else the best answer would be to pile every lamp right next to the observer. The program lamp_layout_checks.py (in the scripts folder) held every layout to 1 lamp per unit of area with no lamp closer than 1 step to the observer and built each layout out to a reach of 30 steps (about 2800 lamps). The middle of a square in the square grid breaks the second limit because its four nearest lamps sit only 0.707 away.
+
+With very thin lamps that block only lamps on exactly the same line of sight:
+
+- Square grid seen from a tree spot: 60.4% of lamps in view and 16.72 units of light from lamps in view.
+- Triangle grid seen from a lamp spot: 60.9% in view and 16.64 units.
+- Spiral turning 120 degrees for each new lamp: 0.1% in view and 1.88 units because the lamps fall into 3 straight spokes and each spoke hides behind its first lamp.
+- Spiral turning 137.5 degrees for each new lamp: 5.1% in view and 11.63 units because 137.5 degrees is exactly 55/144 of a full turn so the lamps fall into 144 spokes.
+- Spiral turning by the golden angle 137.508 degrees: 100% in view and 20.90 units because no two lamps ever share a direction.
+- Random scatter: also 100% in view (23.46 units) but a random layout is not a seed equation and leaves clumps and empty patches.
+
+The seed equation places lamp number n at distance √(1 + n ÷ pi) from the observer and at angle n × 137.508 degrees. The square root keeps the crowding even at 1 lamp per unit of area and the golden angle keeps every lamp on its own line of sight. The golden angle is 360 degrees × (1 − 1 ÷ 1.618) and the golden ratio 1.618 is the number that is the most stubborn to approximate with a fraction so no two turns ever line up. Any fraction of a turn makes spokes and an angle close to a fraction makes near-spokes which is the same near miss idea behind the big 23 in the chain of whole numbers for the power of 2 that makes 3. As far as I know sunflower seeds and pinecone scales follow the same turning angle because the angle spreads each new seed into the biggest open gap.
+
+Lamps with real width change the picture because a wide lamp also blocks lamps that sit almost behind it the same way tree trunks end the view in a real forest. With lamps 0.05 wide the golden spiral still sends 67% of its own total light from lamps in view against 63% for the square grid and 59% for the random scatter. The square grid then delivers more light in view in total (15.20 units against 14.02 for the golden spiral) because the square grid sets four lamps at a distance of exactly 1 while the first lamp of the spiral sits at 1.15. So the big win of the golden angle (100% in view against about 60%) holds only for very thin lamps.
+
+## How would a row of lamps add up to the golden ratio?
+
+The chain of whole numbers is a recipe that peels a number apart one whole number at a time: write down the whole number part and flip the leftover piece upside down (divide 1 by it) and repeat with the new number. For the golden ratio 1.61803 the whole number part is 1 and the leftover 0.61803 flips to 1.61803 again so the chain reads 1 1 1 1 1 forever. For the power of 2 that makes 3 (1.58496) the chain wanders: 1 then 1 then 1 then 2 then 2 then 3 then 1 then 5 then 2 then 23. A big whole number in the chain marks a fraction that lands unusually close which means a near miss while a chain of all 1s means no fraction ever lands unusually close.
+
+- A row of lamps on one side of the observer at distances 1 then 1.618 then 2.618 then 4.236 then 6.854 (each lamp 1.618 times farther than the lamp before) gives a total light of exactly 1.618 which is the golden ratio itself. Each lamp sends 1/1.618² = 0.382 of the light of the lamp before (1 then 0.382 then 0.146 then 0.056) and a list where each piece is 0.382 times the piece before adds up to 1 ÷ (1 − 0.382) = 1 ÷ 0.618 = 1.618 because the golden ratio has the property 1.618 × 1.618 = 1.618 + 1. The program added 200 lamps and got 1.618033988749895 which matches the golden ratio to every printed digit.
+- In the endless row with lamps one step apart a spot a fraction of the way between two lamps receives pi² ÷ (the sine of pi × that fraction)². A tenth of the way between two lamps the light is (2 × pi × 1.618)² = 103.36 because the sine of 18 degrees is exactly 1 ÷ (2 × 1.618). Three tenths of the way between two lamps the light is (2 × pi ÷ 1.618)² = 15.08 because the sine of 54 degrees is exactly 1.618 ÷ 2. The 18 degree and 54 degree angles belong to the five-pointed star which is why the golden ratio shows up at exactly those two spots.
+
+## Does the golden angle of about 137.5 degrees match the 137 of physics?
+
+As far as I know there is no link. The golden angle is 137.508 degrees and the physics number is 1 ÷ 0.0072974 = 137.036 so the two differ by 0.47 (about a third of a percent).
+
+- The golden angle changes with the units because the golden angle is 0.381966 of a full turn and that share becomes 137.508 in degrees (360 to a turn which is a choice handed down from ancient astronomers) and 2.39996 in radians (2 × pi to a turn) and 152.786 in gradians (400 to a turn which some surveyors use). So the 137 in the golden angle is a units accident the same way gravity close to pi² only works with meters and seconds.
+- The physics number does not change with units because 1 ÷ 137.036 is a pure number that sets how strongly electrons and light pull on each other. In the simplest old picture of a hydrogen atom the electron circles the center at about 1/137 of the speed of light. The number is measured to about ten digits (137.035999…) and as far as I know nobody has a formula that predicts the number from simpler numbers. Golden ratio formulas have been proposed but none has been accepted because the proposals match only three or four digits while the measurement holds ten.
+- A creative guess labeled as a guess: the job of the golden angle is to never line up so each new seed lands in the biggest open gap while 1/137 is small so an electron couples to light only weakly. A picture could ask whether a weak coupling keeps an orbiting electron from locking into repeating patterns with the light around the electron the way a golden turn keeps seeds from forming spokes. No evidence supports that picture so the shared 137 looks like a coincidence of the 360 degree circle unless someone finds a version of the golden angle that works out to 137.036 with no units involved.
 
 ================================================================================
 FILE: 1-research-click-here-first/two-and-four/pi-connections.md
@@ -96702,6 +96798,12 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 
 1-research-click-here-first/lean-math-proofs/oeis-a396060.lean (948 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/lean-math-proofs/oeis-a396060.lean
+
+1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html (18033 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
+
+1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html (19302 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html
 
 1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx (52640 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx
