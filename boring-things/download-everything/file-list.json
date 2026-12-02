@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
  "file_count": 1800,
- "total_bytes": 126746598,
+ "total_bytes": 126747458,
  "files": [
   {
    "path": ".gitignore",
@@ -1693,7 +1693,7 @@
   {
    "path": "1-research-click-here-first/phonetic-rhyming-sandbox/README.md",
    "title": "Phonetic rhyming sandbox",
-   "bytes": 5181,
+   "bytes": 5248,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md",
@@ -1720,7 +1720,7 @@
   {
    "path": "1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md",
    "title": "Sound cards for the phonetic spelling game",
-   "bytes": 5153,
+   "bytes": 5946,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md",
