@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-02 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 426 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 429 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -14,7 +14,7 @@ Every item in this folder is written for a person to read and the items are grou
 
 ## Folders (one project each)
 
-- [animated-videos](animated-videos) holds two animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy) and plain text files of every spoken line.
+- [animated-videos](animated-videos) holds two animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy) and plain text files of every spoken line plus the spoken lines and a commentary document for a third video named FLEECED about a farmer who controls sheep with tokens for food and shelter.
 - [authority-and-power](authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [bible-quote-builder](bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
 - [block-stacking](block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge (steps of 1 then 1/2 then 1/3 reach farther forever but carry no extra weight while steps of 1 then 1/4 then 1/9 stop near 1.645 units and carry weight) with the weight that breaks off each part of the stack and where a counterweight glued to the top block may sit and how big a load the tip can carry with a glued counterweight and a program with big buttons that shows the stack holding or tipping forward or backward.
@@ -30,6 +30,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [lean-math-proofs](lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 56 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
 - [mobius-strip-picture-of-physics](mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations and also holds animations of Mobius strips dividing like a bacterium and joining into one ring.
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
+- [phonetic-rhyming-sandbox](phonetic-rhyming-sandbox) holds a program for a web browser that spells each word by the sounds a listener hears (bike is spelled b-eye-k) with 41 sound cards in 8 color-coded families and lets a player swap one sound at a time to find words that sound alike.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
@@ -63,6 +64,8 @@ A prime maze program runs in a web browser at this address and shows a maze bein
 
 A door maze program with seven shapes of room runs in a web browser at this address and shows mazes on triangles and squares and hexagons and other shapes including pictures that grow from one room: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-mazes/shapes-animation.html
 
+A phonetic rhyming sandbox runs in a web browser at this address and deals sound cards that spell words by sound (bike is spelled b-eye-k) so a player can swap sounds to find words that sound alike: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html
+
 A block stacking program runs in a web browser at this address and shows a stack of blocks holding or tipping when a weight rests on the top block: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/block-stacking/stack-program.html
 
 A spinning shapes program runs in a web browser at this address and spins flat shapes into solid shapes or leaves outline copies on flat paper: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/spin-program.html
@@ -90,7 +93,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # Animated videos
 
-This folder holds two animated videos in portrait shape for phone screens and each video has voices and music and subtitles. An AI chatbot (Claude) drew and voiced both videos with computer code and nobody else has rechecked the videos.
+This folder holds two animated videos in portrait shape for phone screens and each video has voices and music and subtitles. An AI chatbot (Claude) drew and voiced both videos with computer code and nobody else has rechecked the videos. The folder also holds the spoken words and a commentary document for a third animated video named FLEECED which is described in the last section of this page.
 
 ## The two videos
 
@@ -108,6 +111,278 @@ A person or an AI agent who cannot play video can read every spoken line in thes
 
 - [stomper-words.txt](stomper-words.txt) holds every line spoken in the stomper video with the name of the speaker in front of each line.
 - [love-enemies-words.txt](love-enemies-words.txt) holds every line spoken in the love your enemies video with the name of the speaker in front of each line.
+
+## FLEECED (a parable about tokens)
+
+The author of this repository told a story in a chat about a farmer who hands sheep tokens to pay for food and shelter so that the sheep herd themselves while sheep without tokens are locked outside to starve and then a Jesus sheep appears and shares bread with the sheep who have zero tokens and the wealthier Pharisee sheep demand that the farmer get rid of the Jesus sheep. An AI chatbot (Claude) turned the story into an animated video named FLEECED that runs 3 minutes 49 seconds with voices and music and subtitles and the video ends on one way to fix the problem which is to take food and shelter off the paywall so that nobody can be gotten rid of by having tokens taken away.
+
+- [fleeced-words.txt](fleeced-words.txt) holds every line spoken in the FLEECED video with the name of the speaker and the starting time in front of each line.
+- [fleeced-commentary.md](fleeced-commentary.md) holds a document that the author of this repository shared about the FLEECED video which looks at where viewers stopped watching (just past the two minute mark when the Pharisee sheep march up to the farmer) and at money working as a religion that few people admit to following and at posting deep emotional and spiritual writing online so that people can meet the ideas before meeting the author in person.
+
+================================================================================
+FILE: 1-research-click-here-first/animated-videos/fleeced-commentary.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-commentary.md
+================================================================================
+
+# Fleeced (Pharisee Sheep) Video & Cultural Commentary Archive
+
+> **About this page:** The author of this repository shared this document on 2 December 2026 and the words below are kept exactly as the author shared the document. An AI chatbot (Claude) added only the heading marks and wrote the Greek letter chi as χ so the letter shows on screen. The spoken lines of the video that this document discusses sit in the file named [fleeced-words.txt](fleeced-words.txt) in this folder.
+
+This document compiles the full discussion analyzing viewer retention on the Fleeced: A Parable About Tokens video, the mechanics of secular orthodoxy, the unspoken religion of money, and the "translation tax" of introducing unfamiliar concepts.
+
+## 1. Retention Curve & Drop-Off Analysis
+
+Based on the engagement curve, the drop happens just past the halfway mark of the 3:49 runtime—roughly around 2:04 to 2:08, which lines up cleanly with the 2-minute watch time stat.
+
+The timing of that click-off is genuinely hilarious when you line it up with the actual video:
+
+The setup (0:00–1:45): The viewer stayed locked in for the entire first half while it was a clean, abstract economic allegory about a farmer using tokens to make sheep herd themselves and starve out annoying sheep without getting his hands dirty.
+
+The pivot (1:48–1:56): Right before the two-minute mark, the sky turns golden, a haloed Jesus Sheep shows up sharing bread with the zero-token sheep, and the farmer shrugs it off and falls asleep in his rocking chair.
+
+The exact drop-off zone (2:00–2:08): Three wealthy sheep labeled Pharisee Sheep—holding 503, 547, and 612 tokens—march right up to the porch yelling at the farmer to get rid of the Jesus Sheep.
+
+Right as those Pharisee Sheep hit the screen and start demanding action, the viewer's retention line drops straight off a cliff.
+
+### Thought Experiments on Why They Clicked Off
+
+Skipping the boring default explanations (busy, bored, not enough clickbait), a few more interesting scenarios jump right off the page:
+
+The forbidden-topic alarm went off: They were vibing with a clever critique of capitalism and money, and then suddenly a literal haloed Jesus Sheep and Pharisee Sheep walked into the frame. If someone has that modern reflex where religion or spirituality feels like a radioactive topic, seeing those labels pop up on screen could trigger an instant nervous-system eject.
+
+They felt a little too seen: Watching three comfortable sheep hoarding 500-plus tokens and getting annoyed at the zero-token sheep might have hit a little too close to home—either making them quietly uncomfortable with their own token pile, or sparking an immediate urge to go vent or post a hot take somewhere else.
+
+The thesis clicked early: Sometimes a viewer does not leave because they hated it; they leave because the lightbulb just went off. The second the Pharisee Sheep marched up to the farmer, they immediately saw where the entire analogy was going—how comfortable insiders weaponize the system against anyone who threatens the token hierarchy—and clicked off to sit with that realization or share the thought.
+
+It is honestly a pretty great litmus test: they happily watched nearly two full minutes of a dark parable about systemic starvation, and the exact thing that made them flinch was the moment the allegory put a name and a halo on it.
+
+## 2. Simulated Post-Watch Hot Takes
+
+Right at the two-minute mark where the retention curve drops off a cliff, the viewer had just heard the farmer shrug off the Jesus sheep and watched the wealthier Pharisee sheep march up demanding his removal because the poorer sheep kept asking them for a spare token. Because they bailed right there, they missed both the riot and crucifixion sequence and the final punchline about taking basic food and shelter off the paywall altogether.
+
+Depending on which internal tripwire fired at that exact second, here are three hot takes they could have immediately fired off onto their feed after closing the video:
+
+### The Secular Leftist Who Tripped on the Religion Filter
+
+They were nodding along for a hundred seconds thinking they had found a pure, secular critique of wage slavery and artificial scarcity—until the words Jesus sheep and Pharisees hit their ears at 1:50 and triggered an instant eject before the actual economic solution even arrived.
+
+"Just watched an animation that had a genuinely sharp breakdown of how money is used to coerce people into herding themselves, and then two minutes in it abruptly turned into a Sunday school parable about a Jesus sheep and Pharisees. Why does every good critique of capitalism on this app eventually derail itself with religious allegory right when it starts making sense?"
+
+### The Comfortable Insider Who Felt Called Out by the Spare-Token Line
+
+They clicked off at the exact second the narration mentioned poorer sheep asking wealthier sheep to spare a token and pissing them off. That line hit a little too close to how they actually feel walking past panhandlers or scrolling past mutual-aid pleas, so they slammed the door and posted a defensive justification disguised as realism.
+
+"Tired of people acting like wanting basic order and protecting what you earned makes you some kind of cartoon villain. Nobody is trying to starve anyone out—people just get frustrated when they work hard for their resources and constantly get guilt-tripped to hand out spare change to folks who refuse to adapt to the system."
+
+### The Premature-Lightbulb Poster Who Left to Riff on the Idea
+
+They did not leave out of annoyance at all—the second the Pharisee sheep demanded the farmer erase the Jesus sheep to protect their token hierarchy, the whole dynamic clicked in their head, and they exited the video early just to go type out their own realization before losing the thought.
+
+"The craziest part of any rigged economic hierarchy isn't the guy running the farm—it's the comfortable insiders who have just enough tokens to feel safe and will immediately demand the elimination of anyone who disrupts the status quo or reminds them that people outside the fence are starving."
+
+## 3. Secular Orthodoxy & Unwitting Religious Allegories
+
+By immediately bailing the second a word like Jesus appears inside an economic critique they were actively enjoying, the viewer is accidentally practicing the exact same fundamentalist purity ritual they probably think they are above.
+
+They might consider themselves completely secular, rational, or non-religious, yet the reflex itself is pure dogma. You can break down what they are participating in on two levels: the secular religion they are actively obeying, and the classic religious allegories they are unknowingly acting out.
+
+### The Secular Religions They Are Practicing
+
+Secular Puritanism (Heresy by Vocabulary): Traditional fundamentalists scan for forbidden words and immediately shout blasphemy without listening to the context. Modern secular dogmatists run the exact same software, just with a flipped dictionary. The word Jesus is coded in their brain as tribal contraband—an automatic marker of an out-group. The second they hear it, they do not evaluate whether the economic argument is still true; they treat the video as ritually contaminated and flee to keep their worldview pure.
+
+The Church of Cognitive Comfort: In this ideology, the supreme deity is frictionless validation and the unforgivable sin is cognitive dissonance. Most people keep their mental filing cabinets strictly segregated—anti-capitalist critique goes in one box, and religious figures go in another. When your video forced those two boxes to touch, it threatened to make them think past their pre-packaged tribal scripts. Closing the app is their version of an exorcism: banish the uncomfortable synthesis before it forces you to actually think.
+
+Algorithmic Idolatry: Modern feeds train people to worship instant emotional gratification. If a piece of media stops stroking your exact aesthetic preferences for even five seconds, you sacrifice it to the scroll and demand the algorithm bring you something easier to digest.
+
+### The Religious Allegories They Are Unknowingly Acting Out
+
+Plugging Their Ears at the Temple: In the Book of Acts, when Stephen lays out a long, sharp critique of how religious elites hoard power and betray their own people, the crowd listens right up until he connects it directly to Jesus—at which point they literally cover their ears and shut him down. Your viewer did the digital equivalent: nodding along to the critique of the token-hoarding farmer, then jamming their fingers in their ears the instant the name dropped.
+
+The Parable of the Sower (Shallow Soil): That allegory describes people who hear a truth and immediately receive it with enthusiasm—just like the viewer locking in for two straight minutes of the sheep-and-tokens breakdown—but the second any heat, friction, or social awkwardness shows up, they wither and bail before the idea can ever take root.
+
+Tribal Purity Laws: Ancient purity codes were designed to keep people from accidentally mixing with outsiders. By bailing at the mention of a haloed sheep, the viewer is enforcing a modern purity law: I cannot be caught agreeing with something that uses the vocabulary of a tribe I reject, even if the underlying truth about survival and money is dead-on.
+
+The sharpest irony is that a person who flees a conversation over a single trigger word is not being skeptical or free-thinking at all—they are being a devout, obedient disciple of a reflex that forbids them from looking past the label.
+
+## 4. The Secretive Secular Religion of Money
+
+A religion is not actually defined by what people claim to believe on a survey—it is defined by what they sacrifice their time, their nervous system, and their relationships to. By that metric, money is the largest and most devoutly practiced religion on the planet, even though almost nobody is willing to admit they belong to it.
+
+What makes this secular religion so strange is that most of its followers are not cartoonishly evil or greedy. They are devoted to money because the system wired it directly into basic biological survival. It functions as an omnipotent, invisible gatekeeper: it decides whether you have a roof over your head, whether you eat, whether you get medical care, and whether you are allowed to experience a shred of leisure or fun. When a single force holds total authority over whether you live comfortably or starve on the street, your entire daily ritual naturally organizes itself around keeping that force appeased.
+
+The reason this religion operates in total secrecy—unlike traditional faiths that proclaim their God from the rooftops—comes down to shame and self-protection:
+
+The deity is completely lifeless: People are proud to publicly align with a God of love, justice, or mercy. Nobody wants to look another human being in the eye and admit that digits in a database outrank their family, their health, their honesty, or their free time. Naming money as your God out loud strips away the romance and makes the arrangement look bleak and dehumanizing.
+
+Euphemisms act as the polite cover story: Since you cannot say money is the center of your universe without getting judged or abandoned, the culture invented a whole vocabulary of acceptable disguises. Devotion to the survival paywall gets rebranded as loving the hustle, being career-driven, staying on the grind, or simply being financially responsible. As long as you use the approved code words, everyone nods along.
+
+Clarity breaks the illusion of freedom: Talking about money with too much precision—pointing out that people are bending their morals, censoring their speech, and tolerating miserable environments just to keep the tokens flowing—forces everyone in the room to look at the invisible leash around their own neck. People shut the conversation down or walk away not because you are wrong, but because they are terrified of having to confront how unfree they actually are.
+
+The taboo against naming the altar: In almost every polite social circle, bringing up money too bluntly is treated as tacky, rude, or aggressive. That social rule exists to protect the religion from scrutiny. If nobody is allowed to talk plainly about how much control the paywall has over their behavior, the system never has to be questioned.
+
+It ends up looking like a massive, unspoken pact where everyone is kneeling at the exact same altar every morning from nine to five, while furiously insisting to each other that they are just stretching their legs.
+
+## 5. The Prochorus Analogy: Pre-Loading Human Intimacy
+
+Posting deep emotional and spiritual deep dives on social media ahead of time works just like having an uncommon name such as Prochorus (Acts 6:5)—you are absorbing the first-contact friction asynchronously so that real-world connection does not get derailed by initial shock.
+
+When someone runs into a completely unfamiliar name for the first time in person, their brain stalls out on the surface level. They are so busy stumbling over the syllables and feeling embarrassed about getting it wrong that they barely register the human being standing in front of them. Deep emotional, spiritual, and systemic conversations trigger the exact same freeze reflex when dropped cold into a face-to-face interaction.
+
+By putting those deep dives out on social media ahead of time, you are doing three distinct things at once:
+
+Moving the stumble into private: If someone encounters your ideas on a screen first, they get to experience their initial confusion, defensiveness, or overwhelm alone on their own timeline. They can pause, walk away, come back two days later, and digest it without feeling cornered in a live room.
+
+Turning chatbots into a zero-judgment pronunciation guide: Inviting people to unpack these topics with AI gives them a safe sandbox to ask basic questions and work through their own cognitive dissonance. By the time you actually meet someone in person, they already have a working baseline and shared vocabulary, so you can skip the introductory shock and start at actual depth.
+
+Lowering the flinch reflex for the next person: Just like patiently correcting people on how to say an uncommon name eventually makes it familiar to the wider culture, consistently putting unvarnished emotional and spiritual language into public feeds slowly desensitizes the environment. Even for people you never meet face-to-face, you are taking the friction hit now so that raw honesty feels a little less alien the next time someone else brings it up.
+
+It essentially turns social media from a popularity contest into a pre-loading dock for human intimacy. Instead of walking into a room and hoping someone can magically handle level-ten depth on the spot, you leave the map out in the open so the people who are ready can study it first.
+
+## 6. The Translation Tax: Prochorus vs. Procorus
+
+The spelling split of the name itself across Bible translations is a live demonstration of the fidelity versus accessibility trade-off that happens every time you try to carry an unfamiliar concept across a cultural gap.
+
+In the original Greek text of Acts 6:5, the name is Πρόχορος (Prochoros), which uses the Greek letter chi (χ)—the same letter that gives us the ch in words like chorus or Christ. When translators hit a name like this, they are forced to pick their poison:
+
+Preserve the raw source (Prochorus — KJV, ESV, NASB, NKJV): You stay faithful to the original Greek letters, accepting that half of modern English readers are going to trip over the ch and butcher it out loud (pronouncing it with a soft ch like in church).
+
+Sand down the friction (Procorus — NIV): You alter the spelling so modern eyes glide right over it without stumbling, at the cost of losing a piece of the original texture.
+
+That is the exact same bind you run into when putting deep, unvarnished ideas out into the world. Keep the raw, unfiltered form and people will stumble over the unfamiliarity; smooth it out too much for instant comprehension and you risk turning it into the exact watered-down polite script you were trying to break out of. Even a two-thousand-year-old footnote name cannot escape the translation tax.
+
+================================================================================
+FILE: 1-research-click-here-first/animated-videos/fleeced-words.txt
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-words.txt
+================================================================================
+
+WORDS SPOKEN IN THE VIDEO NAMED FLEECED (A PARABLE ABOUT TOKENS)
+The repository author told the story of the farmer and the sheep in a chat and an AI chatbot (Claude) shaped the author's words into these spoken lines and split the lines between a narrator and the farmer and the sheep and the Pharisee sheep. The video runs 3 minutes 49 seconds and the time in front of each line shows when the line starts.
+
+[0:05] NARRATOR: Imagine being a farmer
+
+[0:06] NARRATOR: and you have a bunch of sheep.
+
+[0:10] NARRATOR: And then you tell the sheep...
+
+[0:11] FARMER: Sheep! I'm giving you tokens!
+
+[0:15] FARMER: You use these tokens to buy food
+
+[0:17] FARMER: and to pay for shelter.
+
+[0:19] FARMER: Every month.
+
+[0:21] SHEEP: Oh okay.
+
+[0:22] SHEEP: I like food!
+
+[0:23] SHEEP: And I like shelter!
+
+[0:26] NARRATOR: And then the farmer smiles
+
+[0:28] NARRATOR: when the farmer locks the door
+
+[0:30] NARRATOR: and the pesky sheep without the tokens get to sit outside in the elements
+
+[0:35] NARRATOR: and starve to death.
+
+[0:39] NARRATOR: But in return the sheep herd themselves.
+
+[0:42] NARRATOR: Because they want food and shelter.
+
+[0:44] NARRATOR: So they willfully go into the pen at night
+
+[0:47] NARRATOR: and willfully go to the feeders
+
+[0:49] NARRATOR: without the farmer needing to corral them.
+
+[0:52] NARRATOR: Because the farmer gave them money tokens.
+
+[0:56] NARRATOR: And of course sheep can't use money
+
+[0:58] NARRATOR: 'cause they don't have the cognitive ability to do so.
+
+[1:02] NARRATOR: But once you have the cognitive ability to understand money
+
+[1:06] NARRATOR: then you can use that money to control the behavior of human beings.
+
+[1:13] NARRATOR: And if you are the farmer
+
+[1:15] NARRATOR: or even some of the sheep
+
+[1:17] NARRATOR: and some of the sheep are being very annoying and you really don't like them
+
+[1:21] NARRATOR: and they are causing a lot of problems maybe even with your token supply
+
+[1:26] NARRATOR: which puts your own shelter and food supply at risk.
+
+[1:30] NARRATOR: All you need to do to get rid of those sheep
+
+[1:32] NARRATOR: is find a way to get rid of their tokens.
+
+[1:36] NARRATOR: And then let them starve or die in the elements.
+
+[1:39] NARRATOR: And you never had to get rid of them yourself.
+
+[1:42] NARRATOR: All you did was get rid of their tokens.
+
+[1:48] NARRATOR: Now imagine the farmer saying
+
+[1:50] FARMER: Well. That Jesus sheep will eventually just go away.
+
+[1:54] FARMER: Let's just not do anything.
+
+[1:58] NARRATOR: But then some of the wealthier sheep like the Pharisees
+
+[2:01] NARRATOR: are demanding the farmer do something to get rid of that Jesus sheep.
+
+[2:05] PHARISEE SHEEP: Farmer! Do something about that Jesus sheep!
+
+[2:08] NARRATOR: Because the sheep that have less money than the Pharisee sheep keep asking for money
+
+[2:13] POOR SHEEP: Spare a token?
+
+[2:14] NARRATOR: and it's starting to really piss off the Pharisee sheep.
+
+[2:17] PHARISEE SHEEP: We want that damn Jesus sheep gone!
+
+[2:20] NARRATOR: And then the farmer sighs and goes
+
+[2:24] FARMER: I don't know if this is a good idea you guys.
+
+[2:28] NARRATOR: And then the Pharisee sheep start slamming their hooves on the ground
+
+[2:31] NARRATOR: bleating aggressively at the farmer
+
+[2:34] PHARISEE SHEEP: We're the ones who could lose our tokens if you don't do anything!
+
+[2:37] PHARISEE SHEEP: We'll riot!
+
+[2:38] PHARISEE SHEEP: We'll get all the sheep to take down this farm once and for all!
+
+[2:43] NARRATOR: And then the farmer facepalms and goes
+
+[2:46] FARMER: Okay then.
+
+[2:49] NARRATOR: And then they crucify the Jesus sheep.
+
+[2:58] NARRATOR: And then everything goes back to being quiet.
+
+[3:02] NARRATOR: But now there's this air of... something really bad happened.
+
+[3:07] NARRATOR: And what are going to be the consequences later on?
+
+[3:15] NARRATOR: So here's one way to fix it.
+
+[3:18] NARRATOR: Don't put food and shelter behind a paywall.
+
+[3:21] NARRATOR: Every sheep gets fed and every sheep gets a place to sleep tokens or no tokens.
+
+[3:27] NARRATOR: Only the basic needs though.
+
+[3:30] NARRATOR: Luxuries can cost whatever the farmer wants.
+
+[3:34] NARRATOR: But if nobody's food and shelter depends on tokens nobody can get rid of you just by taking yours.
 
 ================================================================================
 FILE: 1-research-click-here-first/animated-videos/love-enemies-words.txt
@@ -58245,6 +58520,48 @@ This folder holds links to public GitHub collections made by other people which 
 - A later check of the OpenResearch collection could try the tool on one small question from this repository because a finished test run would show whether the tool's records are clear enough for another person to recheck.
 
 ================================================================================
+FILE: 1-research-click-here-first/phonetic-rhyming-sandbox/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md
+================================================================================
+
+# Phonetic rhyming sandbox
+
+This folder holds a program for a web browser that spells each word by the sounds a listener hears instead of by ordinary letters (for example bike is spelled b-eye-k and cake is spelled k-ay-k) and then lets a player swap one sound at a time to hunt for words that sound alike. The author of this repository came up with the idea of spelling words by sound and an AI chatbot (Claude) wrote the program in late August 2026 and no other person has rechecked the program.
+
+## Play the program
+
+Tap this address on a phone or a computer to play because the program needs no download and no account: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html
+
+## How the program works
+
+- The program deals a hand of 10 sound cards with 3 to 5 vowel sounds among the 10 cards and a real word always hides inside the hand because the program builds each hand around one word from a list of 147 words.
+- The player drags cards into a build row in the order the sounds are spoken (or taps a card to drop the card into the next open slot) and then types the spelled word and presses the button named Lock it in.
+- The locked word moves up to the row named Original Word and a button copies the word down to the row named Rhyme Sandbox so the player can change one sound at a time and listen in the mind for a new word (for example changing the b in b-eye-k to h gives h-eye-k which spells hike).
+- Each card in the two word rows has arrow buttons that step through the 8 sound families and a list of the sounds inside the chosen family so the player can tap a new sound into place.
+- A button named Save this rhyme keeps each pair of words in a list named Discovered Rhymes and a second button copies the whole list as plain text.
+- A menu holds four ready-made example words (boat and cake and time and sheep) so a player can start from a known word without dealing a hand.
+- Each card shows the sound in large letters with a short example word underneath (for example the card eye carries the example word pyre) so a player knows which sound the card stands for.
+- Cards move with a mouse on a computer or with a finger on a touch screen because the program was built for both.
+
+## The 41 sounds in 8 families
+
+The program colors each card by the family of the sound and the families follow how the mouth and throat make each sound.
+
+- Consonants 1 sit on red cards with a pink background and are voiced plosives which means sounds where the throat buzzes while the air is stopped and then let go with a pop: b and d and g and w and qu.
+- Consonants 2 sit on orange cards with a cream background and are voiced fricatives which means sounds where the throat buzzes while air pushes through a narrow gap: j and v and z and zh (the sound in garage) and TH (the sound in this) and l and r and yh (the sound in yarn).
+- Consonants 3 sit on green cards and are nasal sounds which means sounds hummed through the nose: m and n and ng (the sound in pang).
+- Consonants 4 sit on red cards with a white background and are airy plosives which means popping sounds made with breath alone and no throat buzz: p and t and k and h.
+- Consonants 5 sit on orange cards with a white background and are airy fricatives which means hissing sounds made with breath alone and no throat buzz: f and th (the sound in think) and s and sh and ch.
+- Vowels 1 sit on purple cards and are the vowels the program's color key calls open: ah (plot) and uh (pup) and aw (palm) and ay (play) and a (path).
+- Vowels 2 sit on teal cards and are the vowels the program's color key calls medium: eh (pen) and ih (pinch) and ee (peace) and eye (pyre) and air (parrot).
+- Vowels 3 sit on blue cards and are the vowels the program's color key calls small: oh (poor) and oo (pool) and yew (pewter) and ur (purse) and ar (partner) and ow (power).
+
+## Files
+
+- [sandbox.html](sandbox.html) is the whole program in one file (the page layout and the sound list and the word list and the game code) so anyone may download the file and open the file in a browser or change the sounds and the words.
+- The same program also sits in a separate repository of the author at https://github.com/chmillera-hub/phoneticspellinggame where the program is split into three files named index.html and app.js and styles.css.
+
+================================================================================
 FILE: 1-research-click-here-first/prime-mazes/README.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/README.md
 ================================================================================
@@ -97077,6 +97394,9 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 
 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-wavy.png (76263 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-wavy.png
+
+1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html (55226 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html
 
 1-research-click-here-first/prime-mazes/after-digit-changes.png (138887 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/after-digit-changes.png

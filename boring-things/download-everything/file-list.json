@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
- "file_count": 1788,
- "total_bytes": 107010941,
+ "file_count": 1792,
+ "total_bytes": 107093785,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 16537,
+   "bytes": 17293,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -28,11 +28,29 @@
   {
    "path": "1-research-click-here-first/animated-videos/README.md",
    "title": "Animated videos",
-   "bytes": 1900,
+   "bytes": 3400,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/animated-videos/fleeced-commentary.md",
+   "title": "Fleeced (Pharisee Sheep) Video & Cultural Commentary Archive",
+   "bytes": 16303,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-commentary.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/fleeced-commentary.md"
+  },
+  {
+   "path": "1-research-click-here-first/animated-videos/fleeced-words.txt",
+   "title": "fleeced-words.txt",
+   "bytes": 4248,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-words.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/fleeced-words.txt"
   },
   {
    "path": "1-research-click-here-first/animated-videos/love-enemies-video.mp4",
@@ -1626,6 +1644,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/other-collections/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/other-collections/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/phonetic-rhyming-sandbox/README.md",
+   "title": "Phonetic rhyming sandbox",
+   "bytes": 4347,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html",
+   "title": "sandbox.html",
+   "bytes": 55226,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html"
   },
   {
    "path": "1-research-click-here-first/prime-mazes/README.md",
@@ -5374,7 +5410,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 15877,
+   "bytes": 16341,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",

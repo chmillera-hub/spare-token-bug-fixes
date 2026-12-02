@@ -1,6 +1,6 @@
 # Animated videos
 
-This folder holds two animated videos in portrait shape for phone screens and each video has voices and music and subtitles. An AI chatbot (Claude) drew and voiced both videos with computer code and nobody else has rechecked the videos.
+This folder holds two animated videos in portrait shape for phone screens and each video has voices and music and subtitles. An AI chatbot (Claude) drew and voiced both videos with computer code and nobody else has rechecked the videos. The folder also holds the spoken words and a commentary document for a third animated video named FLEECED which is described in the last section of this page.
 
 ## The two videos
 
@@ -18,3 +18,10 @@ A person or an AI agent who cannot play video can read every spoken line in thes
 
 - [stomper-words.txt](stomper-words.txt) holds every line spoken in the stomper video with the name of the speaker in front of each line.
 - [love-enemies-words.txt](love-enemies-words.txt) holds every line spoken in the love your enemies video with the name of the speaker in front of each line.
+
+## FLEECED (a parable about tokens)
+
+The author of this repository told a story in a chat about a farmer who hands sheep tokens to pay for food and shelter so that the sheep herd themselves while sheep without tokens are locked outside to starve and then a Jesus sheep appears and shares bread with the sheep who have zero tokens and the wealthier Pharisee sheep demand that the farmer get rid of the Jesus sheep. An AI chatbot (Claude) turned the story into an animated video named FLEECED that runs 3 minutes 49 seconds with voices and music and subtitles and the video ends on one way to fix the problem which is to take food and shelter off the paywall so that nobody can be gotten rid of by having tokens taken away.
+
+- [fleeced-words.txt](fleeced-words.txt) holds every line spoken in the FLEECED video with the name of the speaker and the starting time in front of each line.
+- [fleeced-commentary.md](fleeced-commentary.md) holds a document that the author of this repository shared about the FLEECED video which looks at where viewers stopped watching (just past the two minute mark when the Pharisee sheep march up to the farmer) and at money working as a religion that few people admit to following and at posting deep emotional and spiritual writing online so that people can meet the ideas before meeting the author in person.
