@@ -4,6 +4,7 @@ Every item in this folder is written for a person to read and the items are grou
 
 ## Folders (one project each)
 
+- [ai-comment-reflections](ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections.
 - [animated-videos](animated-videos) holds three animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy and a parable named FLEECED about a farmer who controls sheep with tokens for food and shelter) and plain text files of every spoken line plus a commentary document about the FLEECED video and a chat page about where one viewer stopped watching the FLEECED video and the deep talk that followed.
 - [authority-and-power](authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [bible-quote-builder](bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
