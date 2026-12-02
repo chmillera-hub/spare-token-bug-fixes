@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
  "file_count": 1788,
- "total_bytes": 107009982,
+ "total_bytes": 107010941,
  "files": [
   {
    "path": ".gitignore",
@@ -2440,7 +2440,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 49232,
+   "bytes": 49712,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -2962,7 +2962,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 40406,
+   "bytes": 40875,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3025,7 +3025,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/answering-violence-without-feeding-it.md",
    "title": "Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response",
-   "bytes": 31138,
+   "bytes": 31148,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/answering-violence-without-feeding-it.md",
