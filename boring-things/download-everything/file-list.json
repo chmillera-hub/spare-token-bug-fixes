@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
- "file_count": 1793,
- "total_bytes": 126372492,
+ "file_count": 1797,
+ "total_bytes": 126696163,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 17294,
+   "bytes": 17400,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -28,11 +28,20 @@
   {
    "path": "1-research-click-here-first/animated-videos/README.md",
    "title": "Animated videos",
-   "bytes": 3777,
+   "bytes": 4841,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/animated-videos/fleeced-chat.md",
+   "title": "A chat about where one viewer stopped watching FLEECED and the deep talk that followed",
+   "bytes": 27605,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-chat.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/fleeced-chat.md"
   },
   {
    "path": "1-research-click-here-first/animated-videos/fleeced-commentary.md",
@@ -42,6 +51,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-commentary.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/fleeced-commentary.md"
+  },
+  {
+   "path": "1-research-click-here-first/animated-videos/fleeced-frame-2m04.jpg",
+   "title": "fleeced-frame-2m04.jpg",
+   "bytes": 131761,
+   "type": "jpg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-frame-2m04.jpg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/fleeced-frame-2m04.jpg"
+  },
+  {
+   "path": "1-research-click-here-first/animated-videos/fleeced-frame-2m06.jpg",
+   "title": "fleeced-frame-2m06.jpg",
+   "bytes": 117228,
+   "type": "jpg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-frame-2m06.jpg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/fleeced-frame-2m06.jpg"
+  },
+  {
+   "path": "1-research-click-here-first/animated-videos/fleeced-stats.jpg",
+   "title": "fleeced-stats.jpg",
+   "bytes": 45800,
+   "type": "jpg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-stats.jpg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/animated-videos/fleeced-stats.jpg"
   },
   {
    "path": "1-research-click-here-first/animated-videos/fleeced-video.mp4",
@@ -5419,7 +5455,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 16342,
+   "bytes": 16448,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -12232,7 +12268,7 @@
   {
    "path": "boring-things/download-everything/README.md",
    "title": "Download everything",
-   "bytes": 3999,
+   "bytes": 4000,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/README.md",
