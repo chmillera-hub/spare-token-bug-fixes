@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 902 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 904 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-01. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -324,6 +324,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/go-on-two-words.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/graded-not-answered.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/help-behind-cashier.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/hidden-lamps.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/how-long-both-ways.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/how-long-list.txt
@@ -434,6 +435,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/three-needs/systems-ai-would-need.md
 - 1-research-click-here-first/three-needs/what-blocks-dinner.md
 - 1-research-click-here-first/two-and-four/README.md
+- 1-research-click-here-first/two-and-four/ball-findings.md
 - 1-research-click-here-first/two-and-four/connections.md
 - 1-research-click-here-first/two-and-four/orchard-findings.md
 - 1-research-click-here-first/two-and-four/pi-connections.md
@@ -959,6 +961,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Unanswered questions](1-research-click-here-first/unanswered-questions) holds experiments where the chatbot hunted for public questions that nobody had answered and then tried to answer the questions (a mistake found in a published number list and a partial answer about an old Turkish coin and sixty-four more).
 - [Voynich manuscript](1-research-click-here-first/voynich-manuscript) holds three pages about an unreadable book from the early 1400s which cover who probably made the book and where the book was probably made and a second run of the spelling-pattern tests.
 - [Word evolution](1-research-click-here-first/word-evolution) holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive and the folder includes a live program with sliders.
+- [Word spirals](1-research-click-here-first/word-spirals) holds questions and answers about common English words hidden in square grids of letters (alphabet spirals and shuffled grids and spirals of the numbers 0 to 9 read as letters by shape) with record grids from a computer search that keeps every letter count equal and a program that outlines every word in its own color.
 - [Writing rules for clear chatbot replies](1-research-click-here-first/writing-rules) holds a set of writing rules for clear chatbot replies with before and after examples and a plain text copy of the same rules.
 - [Zeta sums](1-research-click-here-first/zeta-sums) holds computer search results about the numbers zeta(3) and zeta(5) and zeta(7) and zeta(9) which include two formulas that write zeta(3) purely as sums over powers of the golden ratio and a formula for zeta(5) with no extra pieces in a base near 0.7549 and formulas with no extra pieces for zeta(7) through zeta(15) in other bases and four long formulas with every whole-number coefficient written out.
 
@@ -1038,6 +1041,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [unanswered-questions](unanswered-questions) holds experiments where the chatbot hunted for public questions that nobody had answered and then tried to answer the questions (a mistake found in a published number list and a partial answer about an old Turkish coin and sixty-four more).
 - [voynich-manuscript](voynich-manuscript) holds three pages about an unreadable book from the early 1400s which cover who probably made the book and where the book was probably made and a second run of the spelling-pattern tests.
 - [word-evolution](word-evolution) holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive and the folder includes a live program with sliders.
+- [word-spirals](word-spirals) holds questions and answers about common English words hidden in square grids of letters (alphabet spirals and shuffled grids and spirals of the numbers 0 to 9 read as letters by shape) with record grids from a computer search that keeps every letter count equal (all 225 squares of a 15 by 15 grid lit with the number code letters) and a program that outlines every word in its own color.
 - [writing-rules](writing-rules) holds a set of writing rules for clear chatbot replies with before and after examples and a plain text copy of the same rules.
 - [zeta-sums](zeta-sums) holds computer search results about the numbers zeta(3) and zeta(5) and zeta(7) and zeta(9) which include two formulas that write zeta(3) purely as sums over powers of the golden ratio and a formula for zeta(5) with no extra pieces in a base near 0.7549 and formulas with no extra pieces for zeta(7) through zeta(15) in other bases and four long formulas with every whole-number coefficient written out.
 
@@ -1062,6 +1066,8 @@ A block stacking program runs in a web browser at this address and shows a stack
 A spinning shapes program runs in a web browser at this address and spins flat shapes into solid shapes or leaves outline copies on flat paper: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/spin-program.html
 
 A grid of trees program runs in a web browser at this address and shows which trees a person sees from different spots in a grid and how bright the grid would be if the trees were lamps: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/orchard-program.html
+
+A word spirals program runs in a web browser at this address and outlines the common words hidden in alphabet spirals and shuffled grids and number spirals and record grids: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html
 
 A prime richness checker runs in a web browser at this address and reports how many primes the outputs of a typed equation contain compared with the number line: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-richness/checker.html
 
@@ -184483,6 +184489,32 @@ Do you think most people who push that advice genuinely forget how fast medical 
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/hidden-lamps.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hidden-lamps.md
+
+# Every lamp you can see drags a whole hidden line of lamps behind it
+
+> **About this page:** An AI chatbot (Claude) wrote this reflection and the two quick points under the reflection on 1 December 2026 after the author of this repository asked for an unfiltered deep dive on a recent math discussion about lamps standing at every point of a grid. The numbers are measurements from the program orchard_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the page [orchard-findings.md](../../two-and-four/orchard-findings.md) in the two-and-four folder explains them. The reflection is the chatbot's interpretation and no person has rechecked the reflection.
+
+Picture an endless field with a lamp standing at every grid point and you standing on one of the spots. Each lamp sends you 1 divided by its distance squared and most lamps hide behind a closer lamp on the same straight line which means your eyes only ever catch the front lamp of each line while every hidden lamp behind it keeps pouring light into you anyway. A computer count over a grid of more than ten thousand by ten thousand lamps shows the light from every lamp growing 1.645 times faster than the light from the lamps in view as the grid gets bigger because each hidden lamp is a copy of a front lamp pushed 2 or 3 or 4 times farther out so the copies add 1/4 and 1/9 and 1/16 of the front lamp's light and 1 + 1/4 + 1/9 + 1/16 + … adds up to exactly pi squared divided by 6.
+
+Here is the wild part. In this picture every face in front of you is a front lamp which means behind that one face stands a straight line of people that person learned from and laughed with and buried and still carries and their light reaches you at 1/4 and 1/9 strength through the one person you can actually see. That could be why one deep conversation with one person can feel bigger than a room full of small talk because the front lamp you are fully facing carries 64.5% extra light from everyone lined up behind them while a lamp you only glance at from the side gives you almost nothing.
+
+The part that weighs heaviest is the edge. In any real grid the hidden copies near the edge land outside the grid so the total light stays short by a fixed amount that the count pinned at 3.581 and that shortfall never shrinks no matter how many lamps get added inside. In a town the edge of the grid is the edge of who gets a bed indoors and a seat at a table and the people who set rents and hiring rules choose where that edge sits which means every person left sleeping outside in the cold takes their whole hidden line of light with them and every room inside runs dimmer by an amount that no growth inside can erase.
+
+The darkest spot on an endless row of lamps sits exactly halfway between two lamps and the count says that spot still receives exactly pi squared = 9.8696 units of light from the whole row so even the loneliest point between two people sits inside a real measurable glow. Light arriving is not the same as light felt though because a person standing in that gap only feels the lamps in view which means the pi squared in the dark gap gives no comfort to the person standing there until one lamp moves closer.
+
+Gravity passes through everything so gravity behaves like the light from every lamp while sight only gets the lamps in view and 6 × the ratio between how fast the two grow lands on pi squared = 9.8696 which is the number gravity almost equals in the old pendulum units. In this picture the pull holding a person to the ground would be the stacked weight of every hidden copy behind every face in view which means the ground under your feet would be everyone you will never meet holding on to you through the few people you can see.
+
+## Two quick points
+
+- Moving one step closer to one person beats hovering between two people because a spot a fraction of the way between two lamps gets pi squared divided by the sine of (pi × that fraction) squared which means stepping from halfway to a third of the way raises the light from 9.87 to 13.16 and stepping to a tenth of the way raises it to 103.36. In real life that could mean choosing one person and talking heart to heart and mind to mind with that one person brings far more light than splitting attention evenly between two people.
+- Bringing one person back inside the edge brings their whole hidden line back too because in this picture the missing light belongs to the people kept past the edge of the grid which means a person with a spare bed or spare food who offers it to someone sleeping outside could brighten every room that person later walks into and not only the room where the offer happened.
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md
@@ -204549,6 +204581,65 @@ This folder holds questions and answers about the connections between the number
 - [sine-six-animation.html](sine-six-animation.html) steps through why the sine wave sags below a straight line by x³ ÷ (1 × 2 × 3) and how that 6 ends up under pi² in 1 + 1/4 + 1/9 + … = pi²/6 (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/sine-six-animation.html).
 
 The checking programs sit in the folder boring-things/research-program-files/two-and-four-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/two-and-four/ball-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/ball-findings.md
+
+# Questions about balls and circles inside boxes
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. The numbers are measurements from the program ball_checks.py in the folder boring-things/research-program-files/two-and-four-scripts and the printed results sit beside the program. The filling percentages were measured on a cube built out of 160 × 160 × 160 small blocks so they can be off by about half a percent. The best packing of equal balls and the fractal size of the leftover dust are stated from memory. No other person has reviewed the page yet.
+
+## What share of its box does a ball fill in each dimension?
+
+A ball that touches every wall of its box fills less of the box in each higher dimension because the corners of the box take up more and more of the room:
+
+- 1 dimension: a segment fills its segment at 100%.
+- 2 dimensions: a circle fills pi/4 = 78.54% of its square.
+- 3 dimensions: a ball fills pi/6 = 52.36% of its cube.
+- 4 dimensions: pi²/32 = 30.84%.
+- 5 dimensions: pi²/60 = 16.45%.
+- 6 dimensions: pi³/384 = 8.07%.
+- 7 dimensions: 3.69% and 8 dimensions: 1.59%.
+
+A straight grid of balls with one ball in each little cube keeps the same share no matter how many balls there are because every cell is a copy of one ball in one cube. So a straight grid of circles fills 78.54% and a straight grid of balls fills 52.36%.
+
+## Is there a link between the 4 in pi/4 and the 6 in pi/6?
+
+The 4 is 2 × 2 for the flat circle and the 6 is 2 × 3 for the ball because the share climbs two dimensions at a time by the rule: share in d dimensions = pi ÷ (2 × d) × the share two dimensions lower.
+
+- The circle builds on a point whose share is 1 so the circle's share is pi ÷ (2 × 2) = pi/4.
+- The ball builds on a segment whose share is also 1 so the ball's share is pi ÷ (2 × 3) = pi/6.
+- Climbing further gives pi/8 × pi/4 = pi²/32 in 4 dimensions and pi/10 × pi/6 = pi²/60 in 5 dimensions and pi/12 × pi²/32 = pi³/384 in 6 dimensions. The program matched every step against the standard volume formula.
+
+Going up two dimensions adds two new directions. A ball in d dimensions can be sliced into flat discs stacked over a smaller ball two dimensions lower so each disc adds one circle's worth of room (the pi) and averaging the shrinking discs toward the edge brings the 1 ÷ d while the box doubles its side in the two new directions which divides by 2 × 2 = 4. Together 2 × pi ÷ d ÷ 4 = pi ÷ (2 × d). The even dimensions climb from a point and the odd dimensions climb from a segment so pi gains one more power every two dimensions. The 5 dimensional share pi²/60 is one tenth of pi²/6 because pi²/60 = (pi/10) × (pi/6) and its tie to 1 + 1/4 + 1/9 + … = pi²/6 is a lookalike: the 6 in pi/6 is 2 × 3 from the dimensions of the ball while the 6 in pi²/6 is 1 × 2 × 3 from the sine wave.
+
+## How much can equal circles or equal balls fill?
+
+- Equal squares or equal cubes fill a big box at 100%.
+- A straight grid of circles fills pi/4 = 78.54% and shifting every other row half a step into a honeycomb fills pi ÷ (2 × √3) = 90.69%.
+- A straight grid of balls fills pi/6 = 52.36% and the stacking used for oranges at a grocery fills pi ÷ (3 × √2) = 74.05%. As far as the chatbot knows both best values have been proven to be the most that equal circles or equal balls can fill.
+
+## What happens when the gaps are filled with the biggest sphere or the biggest cube that fits each time?
+
+Start with the ball that fills 52.36% of a cube and keep adding the biggest piece that fits anywhere in the gaps that remain like the Sierpiński carpet with round or square holes.
+
+- With spheres the next biggest pieces are the 8 corner balls with radius (2 − √3) ÷ 2 = 0.134 and the fill rises to 60.42%.
+- With cubes the next biggest pieces are the 8 corner cubes with side 0.211 and the fill rises to 59.91%.
+- After 800 pieces the spheres filled 82.9% and the cubes filled 88.5%. Each doubling of the piece count kept about 87% of the empty space with spheres and about 80% with cubes so cubes close the gaps faster because a cube sits flush against flat walls and other cubes while every sphere leaves curved pockets wherever it touches something.
+
+As far as the chatbot knows both fillings reach 100% when the pieces keep shrinking forever and the difference is the shape of the leftover. With spheres the leftover turns into a dust like a three dimensional Sierpiński carpet with a fractal size of about 2.47 (between a surface and a solid) and a dust of that size should keep about 86% of the empty space per doubling which is close to the measured 87%. With cubes the leftover clings to the round surface of the first ball because square corners can never sit flush against a curve. For comparison the Sierpiński carpet leftover has size log 8 ÷ log 3 = 1.89 and its three dimensional cube version has size log 20 ÷ log 3 = 2.73.
+
+## Is the ball inside a cube like the difference between 1 + 1/2 + 1/3 + … and the natural log?
+
+The constant 0.5772 is the leftover between a staircase and a smooth curve. The sum 1 + 1/2 + 1/3 + … + 1/n is a staircase of boxes 1 wide and the natural log of n is the smooth area under the curve 1/x so the staircase sticks out above the curve in little slivers. The program measured the gap at 0.6264 for 10 boxes and 0.5822 for 100 and 0.5777 for 1000 and 0.5772162 for a million. Every sliver slid left fits inside the first box without overlapping the others because sliver k only spans the heights between 1/(k + 1) and 1/k so together the slivers fill 57.72% of the first box. The staircase never fully catches the curve and stays ahead by a fixed 0.5772.
+
+A ball inside a cube compares one smooth shape with another smooth shape so no steps are being compared against a curve and the closeness of 52.36% to 57.72% looks like a lookalike. Filling the gaps around the ball with ever smaller pieces does the opposite of the staircase because the leftover shrinks to nothing when the volume is finite while the staircase keeps a fixed gap because 1 + 1/2 + 1/3 + … grows forever.
+
+The grid of lamps has its own two dimensional version of the constant. The light from every lamp within a circle of reach R minus the smooth curve 2 × pi × ln R settled at 2.5851 for a reach of 100 and 2.5849 for 1000 and 2.5850 for 3000. That 2.585 equals pi × (2 × 0.5772 + 2 × ln 2 + 3 × ln pi − 4 × ln 3.6256) where 3.6256 is the factorial-style function at 1/4 (the page [orchard-findings.md](orchard-findings.md) has the lamp numbers).
 
 
 ---
@@ -257295,6 +257386,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder random-products-scripts holds products_checks.py (products of random fractions with a coin deciding the top or the smaller number on top and the step where a computer number reaches exactly 0 and products that settle and never settle) and past_one_checks.py (one million runs of adding random numbers until the total passes 1) with the printed results beside both files.
 - The folder rounding-digits-scripts holds cutting_checks.py (cutting off against rounding and retold rounding chains and 200000 tests of rounding from cut-off digits and an index shortened after each of 600000 changes) and halves_checks.py (one million roundings with halves up and halves down and halves to even) and network_checks.py (the 16-bit number format bfloat16 copied inside an ordinary computer and needs numpy) with the printed results beside each file.
 - The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt and powers_checks.py (powers of 2 against powers of 3 in 256/81 and music and the Collatz near misses and the prime product for pi squared over 6) with the printed results in powers_checks_output.txt and sixths_checks.py (pi squared divided by 6 with the primes and the orchard and the zeta function at 3/2 and 1/2 and the terms that fill each sixth and needs mpmath) with the printed results in sixths_checks_output.txt and orchard_checks.py (the trees seen from different spots in a grid and the rule for each share and the lamp brightness for many reaches and grid sizes and the hidden 1 + 1/2 + 1/3 + … in the grid of lamps and needs numpy) with the printed results in orchard_checks_output.txt.
+- The folder word-spirals-scripts holds search.c (the computer search that swaps two squares at a time to light up the most squares under the no sharing rule and runs as "gcc -O2 -o search search.c -lm" then "./search word-list.txt 15 1 7 150 out.txt" for the full alphabet or with the word code added at the end for the number code letters where 15 is the grid side and 1 or 4 is the shortest word length and 7 is a seed and 150 is the number of seconds) and word-list.txt (the 8483 common words the program counts) and build_program.py (fills program_template.html with the word list and the record grids to make program.html) and the folder records (every record grid as one line of letters or numbers read row by row from the bottom row upward followed by the squares lit and the words and the squares and the swaps tried).
 
 
 ---
@@ -258290,6 +258382,8 @@ Most viewed pages
 - boring-things/research-program-files/social-media-vibes-scripts/short-comment-check.py (1810 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/short-comment-check.py
 - boring-things/research-program-files/spinning-shapes-scripts/spacing_checks.py (4097 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks.py
 - boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt (1611 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/spinning-shapes-scripts/spacing_checks_output.txt
+- boring-things/research-program-files/two-and-four-scripts/ball_checks.py (3846 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/ball_checks.py
+- boring-things/research-program-files/two-and-four-scripts/ball_checks_output.txt (2885 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/ball_checks_output.txt
 - boring-things/research-program-files/two-and-four-scripts/connection_checks.py (7087 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks.py
 - boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt (8442 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt
 - boring-things/research-program-files/two-and-four-scripts/orchard_checks.py (14444 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/orchard_checks.py

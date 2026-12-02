@@ -33,6 +33,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [unanswered-questions](unanswered-questions) holds experiments where the chatbot hunted for public questions that nobody had answered and then tried to answer the questions (a mistake found in a published number list and a partial answer about an old Turkish coin and sixty-four more).
 - [voynich-manuscript](voynich-manuscript) holds three pages about an unreadable book from the early 1400s which cover who probably made the book and where the book was probably made and a second run of the spelling-pattern tests.
 - [word-evolution](word-evolution) holds an experiment where text is copied with small mistakes over and over while a reader picks which copies survive and the folder includes a live program with sliders.
+- [word-spirals](word-spirals) holds questions and answers about common English words hidden in square grids of letters (alphabet spirals and shuffled grids and spirals of the numbers 0 to 9 read as letters by shape) with record grids from a computer search that keeps every letter count equal (all 225 squares of a 15 by 15 grid lit with the number code letters) and a program that outlines every word in its own color.
 - [writing-rules](writing-rules) holds a set of writing rules for clear chatbot replies with before and after examples and a plain text copy of the same rules.
 - [zeta-sums](zeta-sums) holds computer search results about the numbers zeta(3) and zeta(5) and zeta(7) and zeta(9) which include two formulas that write zeta(3) purely as sums over powers of the golden ratio and a formula for zeta(5) with no extra pieces in a base near 0.7549 and formulas with no extra pieces for zeta(7) through zeta(15) in other bases and four long formulas with every whole-number coefficient written out.
 
@@ -57,6 +58,8 @@ A block stacking program runs in a web browser at this address and shows a stack
 A spinning shapes program runs in a web browser at this address and spins flat shapes into solid shapes or leaves outline copies on flat paper: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/spinning-shapes/spin-program.html
 
 A grid of trees program runs in a web browser at this address and shows which trees a person sees from different spots in a grid and how bright the grid would be if the trees were lamps: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/orchard-program.html
+
+A word spirals program runs in a web browser at this address and outlines the common words hidden in alphabet spirals and shuffled grids and number spirals and record grids: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html
 
 A prime richness checker runs in a web browser at this address and reports how many primes the outputs of a typed equation contain compared with the number line: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-richness/checker.html
 
