@@ -1,6 +1,6 @@
 # Reflections on word pronunciation and the missing book noise
 
-> **Who wrote this:** The author of this repository wrote the questions on this page in a chat on 2 December 2026 and an AI chatbot (Claude) wrote the replies. The chat starts with rhymes for orange in the sound cards of [sandbox.html](sandbox.html) and then tests the cards against pronunciations from different countries and then chases the vowel in book which no card in the game can spell. The counts of how many English words the cards can spell came from the program card_coverage.py in the folder boring-things/research-program-files/phonetic-rhyming-scripts. The latest list of cards with every proposed card (including w\* for the book noise) sits in [sound-cards.md](sound-cards.md).
+> **Who wrote this:** The author of this repository wrote the questions on this page in a chat on 2 December 2026 and an AI chatbot (Claude) wrote the replies. The chat starts with rhymes for orange in the sound cards of [sandbox.html](sandbox.html) and then tests the cards against pronunciations from different countries and then chases the vowel in book which no card in the game can spell. The counts of how many English words the cards can spell came from the program card_coverage.py in the folder boring-things/research-program-files/phonetic-rhyming-scripts. The latest list of cards with every proposed card (including w! for the book noise) sits in [sound-cards.md](sound-cards.md). The chat first spells the book noise card as w\* and then switches to w! in the last section because an exclamation point survives copy and paste into posts while asterisks can turn text into italics.
 
 ## 1. Words near orange
 
@@ -361,19 +361,55 @@ The magic feeling has a real source too. A sound without letters can only travel
 
 An asterisk fits the book noise in a way you might enjoy. People who study the history of languages mark a rebuilt old word with an asterisk when the word was never written down. So the asterisk already means "a sound people spoke but never wrote" which matches the book noise exactly and gives your w\* that meaning along with the pause-and-reflect signal you want.
 
-To your question about whether w\* ever starts a word: almost never. I checked the same American pronunciation dictionary:
+To your question about whether the vowel w ever starts a word: almost never. I checked the same American pronunciation dictionary:
 - Only 14 of its roughly 126 thousand words start with the book noise and nearly all of those are German family names.
 - Only 5 words end with the book noise and all 5 are borrowed French words or names like milieu.
 
-So in everyday English the book noise lives almost entirely in the middle of words. That gives players a built-in clue because a w at the start of a word will nearly always be the consonant w in wonder and wood while a w\* will nearly always sit in the middle like in w-w\*-d for wood.
+So in everyday English the book noise lives almost entirely in the middle of words. That gives players a built-in clue because a w at the start of a word will nearly always be the consonant w in wonder and wood while the vowel w will nearly always sit in the middle like in w-w!-d for wood.
 
-The exceptions might be a few exclamations since some speakers say oops and oomph with a short book noise even though the dictionary lists the pool sound. The word "oof" might be one of those for some people which would make oof w\*-f.
+The exceptions might be a few exclamations since some speakers say oops and oomph with a short book noise even though the dictionary lists the pool sound. The word "oof" might be one of those for some people which would make oof w!-f.
 
 One risk to plan for is that many apps treat a pair of asterisks as italics markers. So "b-w\*-k and g-w\*-d" pasted into a post or a markdown file could show the text between the two asterisks in italics and swallow both asterisks. Inside the game program the asterisk stays safe because the program draws each card's text itself. For posts one w\* per line or a quick check of the preview before posting would keep the asterisks visible. In markdown files a backslash before each asterisk (typed as `w\*`) keeps the asterisk from turning into italics.
 
-Common words with the w\* card:
-- book as b-w\*-k
-- would and wood both as w-w\*-d
-- woman as w-w\*-m-uh-n
-- put as p-w\*-t
-- good as g-w\*-d
+Common words with the book noise card (spelled w! after the switch in the next section):
+- book as b-w!-k
+- would and wood both as w-w!-d
+- woman as w-w!-m-uh-n
+- put as p-w!-t
+- good as g-w!-d
+
+## 11. An exclamation point in place of the asterisk
+
+**The author asked:**
+
+> What about an exclamation point instead of an asterisk would that mess things up
+
+**The reply:**
+
+An exclamation point would avoid the biggest problem with the asterisk. Most apps and markdown files treat an exclamation point as special only when a square bracket follows the exclamation point to make an image link. So b-w!-k and g-w!-d would paste into a post or a markdown file and stay exactly as typed with no italics and no vanishing symbols.
+
+The exclamation point has a few smaller costs:
+- **Tone:** readers usually hear an exclamation point as excitement or shouting so a player might feel the w! asks for a louder sound when the card asks for a softer rounder vowel.
+- **Click sound:** some southern African languages use the exclamation point as a letter for a popping click sound. So a reader who knows those languages or the international phonetic alphabet might read w! as a w followed by a click. That reader is probably rare among players of the game.
+- **Small screens:** in some phone fonts a small exclamation point can blur toward an i or an l so b-w!-k might read as b-wi-k at a quick glance.
+
+The asterisk carries the meaning of "a sound people spoke but never wrote" while the exclamation point carries a "stop and notice" meaning which still fits the pause-and-reflect signal. So both symbols fit the card's purpose and the exclamation point wins on surviving copy and paste. My guess is that w! would be the easier card to share on social media because posts are where the asterisk's italics trap would bite most often.
+
+**The author asked:**
+
+> Yeah change the cards and the reflections to w! I've had bad experiences with the asterisk bug in posting on Reddit so it would be nice to avoid that for others where it seems like random parts of the text are italicized because you decided to use asterisks in your writing
+
+**The reply:**
+
+The proposed book noise card now reads w! in [sound-cards.md](sound-cards.md) and on this page because a w! card keeps posts free of the italics trap for anyone who copies the spellings. Common words with the w! card:
+- book as b-w!-k
+- good as g-w!-d
+- could as k-w!-d
+- should as sh-w!-d
+- would and wood both as w-w!-d
+- put as p-w!-t
+- push as p-w!-sh
+- look as l-w!-k
+- full as f-w!-l
+- woman as w-w!-m-uh-n
+- the Northern sun as s-w!-n and the Northern cup as k-w!-p

@@ -79,7 +79,7 @@ These are hissing sounds made with breath alone and no throat buzz.
 
 - oh as in poke (proposed new example word in place of poor)
 - oo as in pool
-- w\* as in push (proposed new card for the book noise in book and put and good and could)
+- w! as in push (proposed new card for the book noise in book and put and good and could)
 - yew as in pewter
 - ur as in purse
 - ar as in partner
@@ -91,7 +91,7 @@ These are hissing sounds made with breath alone and no throat buzz.
 - ' (the glottal stop) has no card in the original 41 cards even though London speakers say butter as b-uh-'-uh and many American speakers say button and mountain with the same catch where the t would be.
 - x (the throat scrape) has no card in the original 41 cards so the Scottish loch collapses into lock without the card.
 - au (the law vowel) gives British and Australian players a fourth card because those players use four different vowels in lot and palm and law and goat while the original cards offer only ah and aw and oh.
-- w\* (the book noise) fills a gap because b-oo-k reads as boo-k and b-uh-k reads as buck while book needs a sound between the two cards. The w borrows the Welsh habit of writing this vowel with w (the Welsh word cwtch rhymes with butch) and the asterisk marks the w as a vowel so the card never gets mixed up with the consonant w in water. Wood and would both spell as w-w\*-d with the consonant w first and the vowel w\* second.
+- w! (the book noise) fills a gap because b-oo-k reads as boo-k and b-uh-k reads as buck while book needs a sound between the two cards. The w borrows the Welsh habit of writing this vowel with w (the Welsh word cwtch rhymes with butch) and the exclamation point marks the w as a vowel so the card never gets mixed up with the consonant w in water. The exclamation point also survives copy and paste into posts because many apps turn text between two asterisks into italics while an exclamation point stays as typed. Wood and would both spell as w-w!-d with the consonant w first and the vowel w! second.
 - oy (the coin glide) fills a gap because every English accent uses the oy glide and building toy from two cards as t-oh-ee reads closer to toe-ee.
 
 ## Why each example word was swapped
