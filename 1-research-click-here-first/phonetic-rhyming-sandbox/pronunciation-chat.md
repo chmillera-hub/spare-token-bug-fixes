@@ -1,6 +1,6 @@
 # Reflections on word pronunciation and the missing book noise
 
-> **Who wrote this:** The author of this repository wrote the questions on this page in a chat on 2 December 2026 and an AI chatbot (Claude) wrote the replies. The chat starts with rhymes for orange in the sound cards of [sandbox.html](sandbox.html) and then tests the cards against pronunciations from different countries and then chases the vowel in book which no card in the game can spell. The counts of how many English words the cards can spell came from the program card_coverage.py in the folder boring-things/research-program-files/phonetic-rhyming-scripts. The latest list of cards with every proposed card (including w! for the book noise) sits in [sound-cards.md](sound-cards.md). The chat first spells the book noise card as w\* and then switches to w! in the last section because an exclamation point survives copy and paste into posts while asterisks can turn text into italics.
+> **Who wrote this:** The author of this repository wrote the questions on this page in a chat on 2 December 2026 and an AI chatbot (Claude) wrote the replies. The chat starts with rhymes for orange in the sound cards of [sandbox.html](sandbox.html) and then tests the cards against pronunciations from different countries and then chases the vowel in book which no card in the game can spell. The counts of how many English words the cards can spell came from the program card_coverage.py in the folder boring-things/research-program-files/phonetic-rhyming-scripts. The latest list of cards with every proposed card (including w! for the book noise) sits in [sound-cards.md](sound-cards.md). The chat first spells the book noise card as w\* and then switches to w! in section 11 because an exclamation point survives copy and paste into posts while asterisks can turn text into italics. The later sections cover censored swears and the asterisk bug and three poems built on the cards and where the w! card sits in the card list.
 
 ## 1. Words near orange
 
@@ -413,3 +413,124 @@ The proposed book noise card now reads w! in [sound-cards.md](sound-cards.md) an
 - full as f-w!-l
 - woman as w-w!-m-uh-n
 - the Northern sun as s-w!-n and the Northern cup as k-w!-p
+
+## 12. Censored swears and the asterisk bug
+
+**The author asked:**
+
+> I really despise that asterisk thing making italics because anytime you use a lot of voice to text and you swear then your swears are covered up with asterisks and then when you copy and paste your text into like Reddit or something now random parts of your post are covered up because you used some words that came out with asterisks because of the voice to text thing
+
+**The reply:**
+
+The voice-to-text censor and the formatting rules on Reddit stack on top of each other in an ugly way because the Google keyboard swaps the middle letters of a swear for asterisks while Reddit reads asterisks as formatting marks. When an asterisk sits right next to letters on both sides like in `f***ing` Reddit can treat those asterisks as the start or the end of italics. So two censored words in the same paragraph can turn everything between them into italics and swallow the asterisks which leaves the post looking scrambled for reasons the person never chose.
+
+**Turning the censor off on a Pixel phone:**
+- **Keyboard suggestions:** one Android 14 guide gives the path Settings then System then Keyboard then On-screen keyboard then Gboard then Text correction where a switch named Block offensive words sits.
+- **Voice typing:** one user on an Android forum found that the switch under Text correction and a second offensive words switch under Google voice typing both need to be off. Older guides put that second switch under Settings then Language and input then Gboard then Voice typing so the exact spot might differ by phone version.
+- **If swears still come out censored:** a member of a phone community forum suggested adding each swear to the personal dictionary by tapping the swear in the suggestion bar right after typing the swear.
+
+The settings fix carries one hidden cost because turning the filter off also lets swears appear in the keyboard's word suggestions while typing which some people find distracting in calm conversations.
+
+**When the censor stays on:** a backslash typed right before each asterisk tells Reddit to show the asterisk as a plain symbol so `f\*\*\*ing` shows up as typed. That fix only helps when the asterisks get caught before posting.
+
+The two chat pages in this repository also hold censored swears from voice-to-text so both pages went through a markdown renderer. The FLEECED chat page shows `s***` and `f******` exactly as spoken with no stray italics anywhere because those two swears end with asterisks followed by a space and markdown cannot start italics from that position. This pronunciation page has zero italics and every w! shows exactly as typed.
+
+Sources for the phone settings:
+- [Android: Enable or Disable Offensive Word Blocking in Gboard](https://www.techbone.net/android/block-offensive-words)
+- [Google voice to text blocking offensive words after toggling off](https://forums.androidcentral.com/threads/google-voice-to-text-blocking-offensive-words-after-toggling-off.938418/post-6451124)
+- [How to unblock swearwords](https://forums.androidcentral.com/ask-question/816013-how-unblock-swearwords.html)
+- [Swear words are being censored when feature is not enabled](https://us.community.samsung.com/t5/Galaxy-Note-Phones/Swear-words-are-being-censored-when-feature-is-not-enabled/m-p/2593342)
+
+## 13. Three poems built on the cards
+
+**The author asked:**
+
+> Okay now can you come up with a couple poems using the word cards so you can create some interesting rhyming patterns
+
+**The reply:**
+
+Here are three poems built on the cards and each poem shows a different kind of rhyme that card spelling makes easy to see.
+
+### The Sound Between
+
+I cannot stand alone because I fade when held too long  
+so I live tucked between the b and k inside of book  
+you say me every day in would and could and good and should  
+yet no one gave me letters so you never stop to look  
+
+Your jaw drops straight down for the uh in mud  
+your lips push round and tight for the oo in food  
+I live on the slant between them in the word for good  
+a sound most people say but few have understood  
+
+I almost never end a word since I need someone near  
+a b to lean against and then a k to catch my fall  
+so every time you hear me you are hearing two friends here  
+who hold me up between them in the could the would the full  
+
+So write me as a w! with its little upright mark  
+a w to round the lips the way they round inside of push  
+and then the point to say stop here and notice in the dark  
+the sound that lived unwritten in the could the would the bush  
+
+The second stanza walks a vowel ladder because the line endings mud (m-uh-d) and food (f-oo-d) and good (g-w!-d) all keep the same closing d card while the vowel changes. So the ear hears the jaw travel from straight down to pushed forward and then settle on the slant. The third stanza pairs fall (f-aw-l) with full (f-w!-l) which keep the same frame f-l with only the middle card swapped. The last stanza closes on push (p-w!-sh) and bush (b-w!-sh) which differ only in the first card.
+
+### No Rhyme for Orange
+
+They told me nothing rhymes with orange  
+so I knocked upon a creaking door hinge  
+the hinge said try the length of four inch  
+but four inch ends in breath where orange ends in buzz  
+
+I searched the foreign hills for any kin  
+and found a Welsh hill standing as Blorenge  
+who held each card of orange tucked within  
+and leaned a b and l against the fringe  
+
+So every rhyme I chased was orange in a new arrangement  
+the same few cards reshuffled on the table of my tongue  
+the j slipped past the n and orange turned to origin  
+which means the word with no rhyme was where rhyming had begun  
+
+The first stanza climbs the near rhymes for orange from the five-card spelling oh-r-ih-n-j. Door hinge (d-oh-r-h-ih-n-j) keeps all five cards while four inch (f-oh-r-ih-n-ch) swaps the buzzing j for the breathy ch which is why the fourth line talks about breath and buzz. In the second stanza Blorenge (b-l-oh-r-ih-n-j) rhymes with fringe (f-r-ih-n-j) since fringe sits one card swap away from orange. The last stanza pairs tongue (t-uh-ng) with begun (b-ih-g-uh-n) which share the uh vowel and end on two cards from the same nose-hum family as ng and n. Origin (oh-r-ih-j-ih-n) uses the cards of orange with the j and n trading places which gives the poem its turn.
+
+### From Book to Sheep
+
+I drifted off inside a book  
+and dreamed I met a gentle buck  
+who turned into a paddling duck  
+and floated to an empty dock  
+where someone left a single sock  
+beside a heavy flour sack  
+I asked the sack for goodness sake  
+why does this dream begin to shake  
+the clouds above took woolly shape  
+and drifted down as counting sheep  
+
+This poem is a card ladder because each line ends one card away from the line before which means the poem plays the same move a player makes in the rhyme sandbox:
+- book (b-w!-k) to buck (b-uh-k) swaps the vowel
+- buck to duck (d-uh-k) swaps the first card
+- duck to dock (d-ah-k) swaps the vowel
+- dock to sock (s-ah-k) swaps the first card
+- sock to sack (s-a-k) swaps the vowel
+- sack to sake (s-ay-k) swaps the vowel
+- sake to shake (sh-ay-k) swaps the first card
+- shake to shape (sh-ay-p) swaps the last card
+- shape to sheep (sh-ee-p) swaps the vowel
+
+So the dream travels from a book to sleep in nine single-card steps.
+
+## 14. Where the w! card sits
+
+**The author asked:**
+
+> Can you output the markdown with the latest cards with the w! Put into the best card for its phrasing
+
+**The reply:**
+
+The w! card now sits in the small vowels right before oo because the book noise is the loosened partner of the pool sound. The medium vowels already hold the same kind of pair with ih for pinch sitting right before ee for peace since the pinch vowel is the peace vowel with the tongue relaxed. So ordering the small vowels as w! then oo mirrors that pair which means a player who feels the difference between pinch and peace can feel the difference between push and pool the same way.
+
+The w! card line also carries the author's jaw description of "the jaw drops partway and pushes slightly forward with loosely rounded lips" because that description gives a player a physical way to find the sound before the letters make sense. The example word stays push because every vowel example in the game starts with p and many accents say push with the book noise.
+
+The card list in [sound-cards.md](sound-cards.md) now also holds a section on why w! sits just before oo and a list of common words spelled with w! such as b-w!-k for book and k-w!-d for could and p-w!-l for pull.
+

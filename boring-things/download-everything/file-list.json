@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
  "file_count": 1800,
- "total_bytes": 126747458,
+ "total_bytes": 126756258,
  "files": [
   {
    "path": ".gitignore",
@@ -1693,7 +1693,7 @@
   {
    "path": "1-research-click-here-first/phonetic-rhyming-sandbox/README.md",
    "title": "Phonetic rhyming sandbox",
-   "bytes": 5248,
+   "bytes": 5311,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md",
@@ -1702,7 +1702,7 @@
   {
    "path": "1-research-click-here-first/phonetic-rhyming-sandbox/pronunciation-chat.md",
    "title": "Reflections on word pronunciation and the missing book noise",
-   "bytes": 40955,
+   "bytes": 49692,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/pronunciation-chat.md",
