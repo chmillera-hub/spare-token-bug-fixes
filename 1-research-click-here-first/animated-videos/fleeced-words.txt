@@ -1,4 +1,4 @@
-WORDS SPOKEN IN THE VIDEO NAMED FLEECED (A PARABLE ABOUT TOKENS)
+WORDS SPOKEN IN THE VIDEO NAMED fleeced-video.mp4 (FLEECED: A PARABLE ABOUT TOKENS)
 The repository author told the story of the farmer and the sheep in a chat and an AI chatbot (Claude) shaped the author's words into these spoken lines and split the lines between a narrator and the farmer and the sheep and the Pharisee sheep. The video runs 3 minutes 49 seconds and the time in front of each line shows when the line starts.
 
 [0:05] NARRATOR: Imagine being a farmer

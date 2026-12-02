@@ -1,6 +1,6 @@
 # Fleeced (Pharisee Sheep) Video & Cultural Commentary Archive
 
-> **About this page:** The author of this repository shared this document on 2 December 2026 and the words below are kept exactly as the author shared the document. An AI chatbot (Claude) added only the heading marks and wrote the Greek letter chi as χ so the letter shows on screen. The spoken lines of the video that this document discusses sit in the file named [fleeced-words.txt](fleeced-words.txt) in this folder.
+> **About this page:** The author of this repository shared this document on 2 December 2026 and the words below are kept exactly as the author shared the document. An AI chatbot (Claude) added only the heading marks and wrote the Greek letter chi as χ so the letter shows on screen. The video that this document discusses is the file named [fleeced-video.mp4](fleeced-video.mp4) in this folder and the spoken lines of the video sit in the file named [fleeced-words.txt](fleeced-words.txt).
 
 This document compiles the full discussion analyzing viewer retention on the Fleeced: A Parable About Tokens video, the mechanics of secular orthodoxy, the unspoken religion of money, and the "translation tax" of introducing unfamiliar concepts.
 

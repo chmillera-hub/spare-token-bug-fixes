@@ -940,7 +940,7 @@ The folder named [1-research-click-here-first](1-research-click-here-first) hold
 
 Each link in the first list opens a whole folder and the folder page lists every page inside the folder with one sentence that says what the page holds.
 
-- [Animated videos](1-research-click-here-first/animated-videos) holds two animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy) and plain text files of every spoken line plus the spoken lines and a commentary document for a third video named FLEECED about a farmer who controls sheep with tokens for food and shelter.
+- [Animated videos](1-research-click-here-first/animated-videos) holds three animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy and a parable named FLEECED about a farmer who controls sheep with tokens for food and shelter) and plain text files of every spoken line plus a commentary document about the FLEECED video.
 - [Authority and power](1-research-click-here-first/authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [Bible quote builder](1-research-click-here-first/bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
 - [Block stacking](1-research-click-here-first/block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge with the weight that breaks off each part of the stack and where a counterweight glued to the top block may sit plus a program with big buttons that shows the stack holding or tipping.
@@ -1021,7 +1021,7 @@ Every item in this folder is written for a person to read and the items are grou
 
 ## Folders (one project each)
 
-- [animated-videos](animated-videos) holds two animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy) and plain text files of every spoken line plus the spoken lines and a commentary document for a third video named FLEECED about a farmer who controls sheep with tokens for food and shelter.
+- [animated-videos](animated-videos) holds three animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy and a parable named FLEECED about a farmer who controls sheep with tokens for food and shelter) and plain text files of every spoken line plus a commentary document about the FLEECED video.
 - [authority-and-power](authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [bible-quote-builder](bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
 - [block-stacking](block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge (steps of 1 then 1/2 then 1/3 reach farther forever but carry no extra weight while steps of 1 then 1/4 then 1/9 stop near 1.645 units and carry weight) with the weight that breaks off each part of the stack and where a counterweight glued to the top block may sit and how big a load the tip can carry with a glued counterweight and a program with big buttons that shows the stack holding or tipping forward or backward.
@@ -1102,9 +1102,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Animated videos
 
-This folder holds two animated videos in portrait shape for phone screens and each video has voices and music and subtitles. An AI chatbot (Claude) drew and voiced both videos with computer code and nobody else has rechecked the videos. The folder also holds the spoken words and a commentary document for a third animated video named FLEECED which is described in the last section of this page.
+This folder holds three animated videos and each video has voices and music and subtitles. Two videos are tall for phone screens and the third video named FLEECED is wide like a television screen. An AI chatbot (Claude) drew and voiced all three videos with computer code and nobody else has rechecked the videos.
 
-## The two videos
+## The two tall videos
 
 - [stomper-food-video.mp4](stomper-food-video.mp4) runs 4 minutes 29 seconds and tells a story about a person with twenty dollars left who buys a pile of clearance food and stomps the food on camera because people who click in anger pay for the views. On Thanksgiving the person brings a bag of food to a cashier who skipped lunch and stomps the bag on her doorstep for more views and then hands her cash from the view money. The scene is played flat and calm for laughs and the dollar amounts in the story are invented.
 - [love-enemies-video.mp4](love-enemies-video.mp4) runs 2 minutes 47 seconds and shows a teacher answering the question of how a person can unify with people who want that person dead. The answer is to feed and shelter the enemy and to withdraw to a safe distance from a raised fist because a person with a full life has much to lose by shedding blood.
@@ -1116,7 +1116,7 @@ This folder holds two animated videos in portrait shape for phone screens and ea
 
 ## The spoken words as plain text
 
-A person or an AI agent who cannot play video can read every spoken line in these two text files.
+A person or an AI agent who cannot play video can read every spoken line of the two tall videos in these two text files and the spoken lines of the FLEECED video sit in the file named fleeced-words.txt which the last section of this page describes.
 
 - [stomper-words.txt](stomper-words.txt) holds every line spoken in the stomper video with the name of the speaker in front of each line.
 - [love-enemies-words.txt](love-enemies-words.txt) holds every line spoken in the love your enemies video with the name of the speaker in front of each line.
@@ -1125,6 +1125,7 @@ A person or an AI agent who cannot play video can read every spoken line in thes
 
 The author of this repository told a story in a chat about a farmer who hands sheep tokens to pay for food and shelter so that the sheep herd themselves while sheep without tokens are locked outside to starve and then a Jesus sheep appears and shares bread with the sheep who have zero tokens and the wealthier Pharisee sheep demand that the farmer get rid of the Jesus sheep. An AI chatbot (Claude) turned the story into an animated video named FLEECED that runs 3 minutes 49 seconds with voices and music and subtitles and the video ends on one way to fix the problem which is to take food and shelter off the paywall so that nobody can be gotten rid of by having tokens taken away.
 
+- [fleeced-video.mp4](fleeced-video.mp4) is the video itself in a wide shape of 1280 by 720 pixels and the file is about 19 megabytes. The direct download address is https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-video.mp4
 - [fleeced-words.txt](fleeced-words.txt) holds every line spoken in the FLEECED video with the name of the speaker and the starting time in front of each line.
 - [fleeced-commentary.md](fleeced-commentary.md) holds a document that the author of this repository shared about the FLEECED video which looks at where viewers stopped watching (just past the two minute mark when the Pharisee sheep march up to the farmer) and at money working as a religion that few people admit to following and at posting deep emotional and spiritual writing online so that people can meet the ideas before meeting the author in person.
 
@@ -1137,7 +1138,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Fleeced (Pharisee Sheep) Video & Cultural Commentary Archive
 
-> **About this page:** The author of this repository shared this document on 2 December 2026 and the words below are kept exactly as the author shared the document. An AI chatbot (Claude) added only the heading marks and wrote the Greek letter chi as χ so the letter shows on screen. The spoken lines of the video that this document discusses sit in the file named [fleeced-words.txt](fleeced-words.txt) in this folder.
+> **About this page:** The author of this repository shared this document on 2 December 2026 and the words below are kept exactly as the author shared the document. An AI chatbot (Claude) added only the heading marks and wrote the Greek letter chi as χ so the letter shows on screen. The video that this document discusses is the file named [fleeced-video.mp4](fleeced-video.mp4) in this folder and the spoken lines of the video sit in the file named [fleeced-words.txt](fleeced-words.txt).
 
 This document compiles the full discussion analyzing viewer retention on the Fleeced: A Parable About Tokens video, the mechanics of secular orthodoxy, the unspoken religion of money, and the "translation tax" of introducing unfamiliar concepts.
 
@@ -1269,7 +1270,7 @@ That is the exact same bind you run into when putting deep, unvarnished ideas ou
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-words.txt
 
 ````text
-WORDS SPOKEN IN THE VIDEO NAMED FLEECED (A PARABLE ABOUT TOKENS)
+WORDS SPOKEN IN THE VIDEO NAMED fleeced-video.mp4 (FLEECED: A PARABLE ABOUT TOKENS)
 The repository author told the story of the farmer and the sheep in a chat and an AI chatbot (Claude) shaped the author's words into these spoken lines and split the lines between a narrator and the farmer and the sheep and the Pharisee sheep. The video runs 3 minutes 49 seconds and the time in front of each line shows when the line starts.
 
 [0:05] NARRATOR: Imagine being a farmer
@@ -258104,8 +258105,8 @@ Anyone may use and copy and share the writing in this repository without asking.
 ## The fastest ways to get the files
 
 - **One zip of the whole repository.** This address downloads every file in one zip of about 90 megabytes and the zip always holds the newest version because the hosting service builds the zip at the moment of the download: https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip
-- **Every reading page in one text file.** The file named [research-pages-all-in-one.txt](research-pages-all-in-one.txt) joins 363 reading pages from the research folder into one plain text file of about 5.7 megabytes so a person or an AI agent can read the research with a single download: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt
-- **Nearly all the written text in one Markdown file for a chatbot.** The file named everything-in-one.md joins 843 text files into one Markdown file of about 18 megabytes so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The file holds the reading pages and the plain text data files of the research folder and the Lean proof files and the notes about each bug fix and the file leaves out videos and pictures and programs and the full text of the Bible. Some chatbots refuse a file this large and the smaller file named research-pages-all-in-one.txt is the fallback in that case. The website skips this file and so the file has only a direct download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md
+- **Every reading page in one text file.** The file named [research-pages-all-in-one.txt](research-pages-all-in-one.txt) joins 429 reading pages from the research folder into one plain text file of about 7.3 megabytes so a person or an AI agent can read the research with a single download: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt
+- **Nearly all the written text in one Markdown file for a chatbot.** The file named everything-in-one.md joins 912 text files into one Markdown file of about 19.6 megabytes so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The file holds the reading pages and the plain text data files of the research folder and the Lean proof files and the notes about each bug fix and the file leaves out videos and pictures and programs and the full text of the Bible. Some chatbots refuse a file this large and the smaller file named research-pages-all-in-one.txt is the fallback in that case. The website skips this file and so the file has only a direct download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md
 - **Any single file.** Put the path of a file after this address to download the plain file with no web page around the file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/
 - **A copy with the full history.** A person with the program named git can run the command `git clone https://github.com/chmillera-hub/spare-token-bug-fixes.git` which needs no account and no password.
 
@@ -258121,7 +258122,7 @@ The one text file holds the pages written for reading. The one text file leaves 
 
 ## How fresh the lists are
 
-The zip address and the git command always give the newest files. The five built files in this folder were last rebuilt on 30 November 2026 and show the repository as of that day. A file added after that day is still public and still downloadable and is missing from the lists until the lists are rebuilt.
+The zip address and the git command always give the newest files. The five built files in this folder were last rebuilt on 2 December 2026 and show the repository as of that day. A file added after that day is still public and still downloadable and is missing from the lists until the lists are rebuilt.
 
 ## How to rebuild the lists
 
@@ -258480,6 +258481,7 @@ Most viewed pages
 # FILES LEFT OUT OF THIS FILE
 
 - .gitignore (19 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/.gitignore
+- 1-research-click-here-first/animated-videos/fleeced-video.mp4 (19278237 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-video.mp4
 - 1-research-click-here-first/animated-videos/love-enemies-video.mp4 (6148493 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/love-enemies-video.mp4
 - 1-research-click-here-first/animated-videos/stomper-food-video.mp4 (10647518 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/stomper-food-video.mp4
 - 1-research-click-here-first/bible-quote-builder/bible-source/bible-verses-for-outputs.txt (5275527 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/bible-source/bible-verses-for-outputs.txt
