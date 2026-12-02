@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-01",
- "file_count": 1756,
- "total_bytes": 106678206,
+ "file_count": 1779,
+ "total_bytes": 106903580,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 15807,
+   "bytes": 16537,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -1414,7 +1414,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
    "title": "The Mobius Strip Picture of Physics",
-   "bytes": 136543,
+   "bytes": 137511,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
@@ -5210,6 +5210,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/word-evolution/try-the-program.md"
   },
   {
+   "path": "1-research-click-here-first/word-spirals/README.md",
+   "title": "Word spirals",
+   "bytes": 1806,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/word-spirals/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/word-spirals/findings.md",
+   "title": "Words hidden in spirals and shuffled grids",
+   "bytes": 11474,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/word-spirals/findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/word-spirals/program.html",
+   "title": "program.html",
+   "bytes": 102286,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/program.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/word-spirals/program.html"
+  },
+  {
    "path": "1-research-click-here-first/writing-rules/README.md",
    "title": "Writing rules",
    "bytes": 503,
@@ -5302,7 +5329,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 15782,
+   "bytes": 15877,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -15729,6 +15756,186 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-evolution-scripts/words_of_jesus_builder.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-evolution-scripts/words_of_jesus_builder.py"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/build_program.py",
+   "title": "build_program.py",
+   "bytes": 1043,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/build_program.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/build_program.py"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/program_template.html",
+   "title": "program_template.html",
+   "bytes": 21614,
+   "type": "html",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/program_template.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/program_template.html"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/letters_15_1.txt",
+   "title": "letters_15_1.txt",
+   "bytes": 245,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/letters_15_1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/letters_15_1.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/letters_15_4.txt",
+   "title": "letters_15_4.txt",
+   "bytes": 246,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/letters_15_4.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/letters_15_4.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/letters_21_1.txt",
+   "title": "letters_21_1.txt",
+   "bytes": 462,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/letters_21_1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/letters_21_1.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/letters_21_4.txt",
+   "title": "letters_21_4.txt",
+   "bytes": 461,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/letters_21_4.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/letters_21_4.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/letters_31_1.txt",
+   "title": "letters_31_1.txt",
+   "bytes": 982,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/letters_31_1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/letters_31_1.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/letters_31_4.txt",
+   "title": "letters_31_4.txt",
+   "bytes": 982,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/letters_31_4.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/letters_31_4.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/letters_41_1.txt",
+   "title": "letters_41_1.txt",
+   "bytes": 1704,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/letters_41_1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/letters_41_1.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/letters_41_4.txt",
+   "title": "letters_41_4.txt",
+   "bytes": 1704,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/letters_41_4.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/letters_41_4.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/numbers_15_1.txt",
+   "title": "numbers_15_1.txt",
+   "bytes": 245,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_15_1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_15_1.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/numbers_15_4.txt",
+   "title": "numbers_15_4.txt",
+   "bytes": 245,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_15_4.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_15_4.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/numbers_21_1.txt",
+   "title": "numbers_21_1.txt",
+   "bytes": 462,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_21_1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_21_1.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/numbers_21_4.txt",
+   "title": "numbers_21_4.txt",
+   "bytes": 461,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_21_4.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_21_4.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/numbers_31_1.txt",
+   "title": "numbers_31_1.txt",
+   "bytes": 981,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_31_1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_31_1.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/numbers_31_4.txt",
+   "title": "numbers_31_4.txt",
+   "bytes": 982,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_31_4.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_31_4.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/numbers_41_1.txt",
+   "title": "numbers_41_1.txt",
+   "bytes": 1703,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_41_1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_41_1.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/records/numbers_41_4.txt",
+   "title": "numbers_41_4.txt",
+   "bytes": 1704,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_41_4.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/records/numbers_41_4.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/search.c",
+   "title": "search.c",
+   "bytes": 4511,
+   "type": "c",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/search.c",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/search.c"
+  },
+  {
+   "path": "boring-things/research-program-files/word-spirals-scripts/word-list.txt",
+   "title": "word-list.txt",
+   "bytes": 67278,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-spirals-scripts/word-list.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/word-spirals-scripts/word-list.txt"
   },
   {
    "path": "boring-things/research-program-files/zeta-sums-scripts/bases.py",

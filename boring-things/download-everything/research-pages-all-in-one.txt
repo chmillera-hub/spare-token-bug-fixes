@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-01 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 421 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 423 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -28,7 +28,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [emotional-framework](emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling.
 - [factorial-powers](factorial-powers) holds computer searches about factorials and perfect powers which include the all-twos equation 2! + 2 = 2² and the nearest perfect power to every factorial from 0! to 25! and each factorial written as two or three powers added together and the 38 whole numbers up to 100 million that cannot be written as three or fewer different powers.
 - [lean-math-proofs](lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 56 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
-- [mobius-strip-picture-of-physics](mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations.
+- [mobius-strip-picture-of-physics](mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations and also holds animations of Mobius strips dividing like a bacterium and joining into one ring.
 - [other-collections](other-collections) holds links to four public GitHub collections made by other people (about 200 math results written by a person and an AI model and a paper about the Navier-Stokes fluid equations and a short animated film and a tool that lets AI coding programs work as research helpers) with one sentence on what each collection says about itself and ideas for a later check.
 - [prime-mazes](prime-mazes) holds experiments that turn the digits of prime numbers into mazes which means a maze test where each digit opens one door of a room (80279 primes with 9 digits make one hallway through all 9 rooms when 1 opens north and 91720 when 0 opens north) and a ranking of primes by maze score under each version of the rule and hallway walks and primes that draw neat shapes and a search of random numbers for the highest scores and a list of patterns scored on nine grid sizes and a ranking of sequences by how many grid sizes they max out and an equation search and sequences with equal digits and a master challenge that scores sequences on the circle test and the maze test together and a summary of the patterns and a program that builds a maze one room at a time.
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
@@ -70,6 +70,10 @@ A spinning shapes program runs in a web browser at this address and spins flat s
 A grid of trees program runs in a web browser at this address and shows which trees a person sees from different spots in a grid and how bright the grid would be if the trees were lamps: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/two-and-four/orchard-program.html
 
 A word spirals program runs in a web browser at this address and outlines the common words hidden in alphabet spirals and shuffled grids and number spirals and record grids: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html
+
+A Mobius strip dividing animation runs in a web browser at this address and shows a Mobius strip pinching in two like a bacterium while the half twist travels whole into one new loop: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
+
+A Mobius strip joining animation runs in a web browser at this address and shows two Mobius strips joining into one ring with rainbow paint that shows one side or two sides: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html
 
 A prime richness checker runs in a web browser at this address and reports how many primes the outputs of a typed equation contain compared with the number line: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-richness/checker.html
 
@@ -56482,21 +56486,24 @@ November 11 2026 and updated November 15 2026 and November 16 2026 and November 
 
 ## Pages in this folder
 
-This page is the main document and the folder also holds thirteen shorter pages and two copies of the main document for downloading.
+This page is the main document and the folder also holds fourteen shorter pages and two animations and two copies of the main document for downloading.
 
-- [half-angle-finding.md](half-angle-finding.md) shows that the half-angle rate for entangled pairs comes out of evenly random directions in three dimensions and fails in two dimensions and overshoots in four or more dimensions.
-- [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
-- [three-dimensions-check.md](three-dimensions-check.md) compares the half-angle result with published research and adds three new tests which include a test where two dimensions and four or more dimensions could allow faster-than-light messages.
-- [knots-from-cutting.md](knots-from-cutting.md) shows that a ribbon with three half twists becomes a trefoil knot when the ribbon splits down the middle which could give the ribbon picture a road to knots with no tying.
+- [dividing-animation.html](dividing-animation.html) is an animation where a Mobius strip stretches and wobbles and pinches in two and then both loops divide again with buttons for how much of the strip the half twist is spread over.
+- [division-finding.md](division-finding.md) shows what happens to the half twist when a Mobius strip pinches in two like a bacterium (the half twist travels whole into one new loop and the other loop turns into a plain ring) and what happens when the twist is spread out and when two Mobius strips join into one (two same-handed strips make one full twist and a left-handed and a right-handed strip cancel into a plain ring).
 - [expression-continuum-reflection.md](expression-continuum-reflection.md) is a short reflection that uses the unbroken path along a Mobius strip as a picture for a feeling that runs through inner experience and facial movement and body language and tone of voice and words at the same moment.
-- [hilbert-space-reflection.md](hilbert-space-reflection.md) is a reflection on how Hilbert space could be expressed in the ribbon picture such as the arrow of a state as the whole ripple pattern on a ribbon and a measurement as a shadow and the two-lap rule as the sign flip and a list of the whole-number labels and the sliding quantities a Mobius strip holds and the page names where the ribbon picture falls short for many particles.
-- [packing-test.md](packing-test.md) reports computer tests that poured flat strips and plain loops and Mobius strips into bins such as a result where flat pieces packed tightest and the Mobius strip and the untwisted loop packed about the same away from the walls of the bin.
-- [spin-rate-finding.md](spin-rate-finding.md) gives rough numbers for how many laps each second a ribbon loop would need for each particle mass and shows that a longer strip coiled into more turns lets atoms from hydrogen to uranium share one spin rate at the speed of light.
-- [twist-joining-finding.md](twist-joining-finding.md) reports a computer test that joined Mobius strips end to end and found that a left-handed strip and a right-handed strip cancel into a plain loop while two left-handed strips add into one locked full twist which matches the way electric charge adds.
-- [notebook-physics-ideas.md](notebook-physics-ideas.md) gathers physics ideas from an earlier notebook such as time as the equal sign between two snapshots of the universe and forces as density of context and black holes that throw out simple strips from the top and the bottom.
-- [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
 - [gravity-pi-reflection.md](gravity-pi-reflection.md) is a reflection on why gravity of 9.81 sits close to pi squared (a choice of measuring units and not a property of ribbons) and where pi really sits inside gravity such as the 4 × pi of a pull spreading over spheres and circles near a mass falling short of flat-space pi and how an inward flow of strips would produce the 4 × pi on its own and what the gravity levels at whole-number distances add up to (pi squared/6 times surface gravity like an endless row of equal beads) and what changes if the meter were redefined so gravity equals exactly pi squared (a pendulum 4 units long swings in 4 seconds).
+- [half-angle-finding.md](half-angle-finding.md) shows that the half-angle rate for entangled pairs comes out of evenly random directions in three dimensions and fails in two dimensions and overshoots in four or more dimensions.
+- [hilbert-space-reflection.md](hilbert-space-reflection.md) is a reflection on how Hilbert space could be expressed in the ribbon picture such as the arrow of a state as the whole ripple pattern on a ribbon and a measurement as a shadow and the two-lap rule as the sign flip and a list of the whole-number labels and the sliding quantities a Mobius strip holds and the page names where the ribbon picture falls short for many particles.
+- [joining-animation.html](joining-animation.html) is an animation where two plain rings get a half twist each and then join into one ring with rainbow paint that shows one side or two sides and with buttons for the handedness of each twist and a drag on the picture that turns the view.
+- [knots-from-cutting.md](knots-from-cutting.md) shows that a ribbon with three half twists becomes a trefoil knot when the ribbon splits down the middle which could give the ribbon picture a road to knots with no tying.
+- [notebook-physics-ideas.md](notebook-physics-ideas.md) gathers physics ideas from an earlier notebook such as time as the equal sign between two snapshots of the universe and forces as density of context and black holes that throw out simple strips from the top and the bottom.
+- [packing-test.md](packing-test.md) reports computer tests that poured flat strips and plain loops and Mobius strips into bins such as a result where flat pieces packed tightest and the Mobius strip and the untwisted loop packed about the same away from the walls of the bin.
 - [powers-finding.md](powers-finding.md) explores the idea that powers of 2 act like the flat side of a Mobius strip and powers of 3 like the side in three dimensions and finds that a curve winding a power of 2 times one way and a power of 3 times the other always closes as one strand which gives an endless family of different knots.
+- [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
+- [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
+- [spin-rate-finding.md](spin-rate-finding.md) gives rough numbers for how many laps each second a ribbon loop would need for each particle mass and shows that a longer strip coiled into more turns lets atoms from hydrogen to uranium share one spin rate at the speed of light.
+- [three-dimensions-check.md](three-dimensions-check.md) compares the half-angle result with published research and adds three new tests which include a test where two dimensions and four or more dimensions could allow faster-than-light messages.
+- [twist-joining-finding.md](twist-joining-finding.md) reports a computer test that joined Mobius strips end to end and found that a left-handed strip and a right-handed strip cancel into a plain loop while two left-handed strips add into one locked full twist which matches the way electric charge adds.
 - [mobius-physics.txt](mobius-physics.txt) is a plain text copy of this document for copying into another program.
 - [mobius-physics.docx](mobius-physics.docx) is a word processor copy of this document.
 
@@ -95307,6 +95314,123 @@ Each link opens a live program where ten agents copy and paste short Bible phras
 - A link opens for a visitor only if the repository author has turned on sharing for that page in the Claude app and a visitor who sees an access message can use the program file in this folder named program-3-key-phrases.html.
 
 ================================================================================
+FILE: 1-research-click-here-first/word-spirals/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/README.md
+================================================================================
+
+# Word spirals
+
+> **About this folder:** One AI model (Claude) ran the counts and the searches and wrote these pages on 1 December 2026 from questions the author of this repository asked in a chat. No other person has rechecked the pages yet.
+
+This folder holds questions and answers about common English words hidden in square grids of letters: alphabet spirals and shuffled grids and spirals of the numbers 0 to 9 read as letters by shape and grids where a computer search placed the letters to light up the most squares.
+
+- [findings.md](findings.md) covers how the grids are built and which words count (8483 common words with names and places and brands and abbreviations left out) and whether two words may share a square and how shuffled grids beat alphabet spirals as the grid grows (far from the center only navy fits the lines of a spiral) and the record grids found by a computer search that keeps every letter count equal (203 of 225 squares lit with the full alphabet and all 225 of 225 squares lit with the number code letters on the 15 by 15 grid) and why the records drop on bigger grids (the word list runs short of words with Q and Z and J).
+- [program.html](program.html) draws two copies of a grid side by side (words of any length and words of 4 or more letters) with a colored outline around every word and big buttons for the kind of grid (alphabet spiral or shuffled letters or number code spiral or shuffled numbers or the record grids) and the center letter or number and the grid size and whether words may share squares (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html).
+
+The search program and the record grids and the word list sit in the folder boring-things/research-program-files/word-spirals-scripts.
+
+================================================================================
+FILE: 1-research-click-here-first/word-spirals/findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/findings.md
+================================================================================
+
+# Words hidden in spirals and shuffled grids
+
+> **About this page:** One AI model (Claude) wrote this page on 1 December 2026 from a back and forth chat with the author of this repository. The questions are the author's questions with the wording tidied and the answers are the chatbot's answers shortened. Every count on this page was measured with the final word list with the program in this folder (program.html) or with the search program in the folder boring-things/research-program-files/word-spirals-scripts and the record grids and the final word list sit beside the search program. The names that were left out of the word list were picked by hand after a check against two public dictionary lists so a different reviewer could draw a few lines differently. No other person has reviewed the page yet.
+
+## How are the grids built?
+
+Every grid is a square of letters with an odd side (15 by 15 and 21 by 21 and 31 by 31 and 41 by 41) and words are read in straight lines in all 8 directions.
+
+- An alphabet spiral puts a chosen letter in the center square and runs the alphabet outward in a square spiral (right then up then left then down with longer and longer runs) and starts over at A after Z.
+- A shuffled letter grid uses exactly the same letters as the alphabet spiral that starts at A and mixes them into random squares so every letter keeps the same count (every letter from A to Z appears the same number of times give or take one because the number of squares does not split evenly by 26).
+- A number code spiral runs the numbers 0 through 9 outward in the same square spiral and reads each number as a letter by the shape of the number: 0 is O and 1 is I or L and 2 is N and 3 is M and 4 is A or R and 5 is S and 6 is G and 7 is T and 8 is B and 9 is P.
+- A shuffled number grid uses exactly the same numbers as the number code spiral that starts at 0 and mixes them into random squares.
+
+## Which words count?
+
+A word counts when the word sits among the 10000 most common English words in the free word frequency list called wordfreq and passes every filter below which leaves 8483 words (8139 of them with 4 or more letters).
+
+- Crude words and sexual words and the names of specific medications and numbing substances are left out so the program suits general audiences.
+- Three-letter words must sit in a public dictionary word list printed in 1934 so short forms such as abc and omg are left out.
+- Words of 4 or more letters were checked against that same list and a second public dictionary list and every word missing from both lists or found only with a capital letter was reviewed by hand.
+- One-letter and two-letter words are taken only from a short list of everyday words (a and i and am and an and as and at and be and by and do and go and he and hi and if and in and is and it and me and my and no and of and oh and on and or and ox and so and to and up and us and we).
+- Names of people and places and brands and abbreviations (such as asap and nasa and aka) and words written without their apostrophe (such as dont and cant) are left out so the list works like a Scrabble dictionary limited to common words. The common word list holds those entries because the list counts how often each string of letters gets written and the count cannot tell a full word apart from a name or an abbreviation (asap showed up on the center row of a number spiral and led to this filter).
+
+The number code can write 634 of the 8483 words and those 634 words make 624 different strings of numbers because some strings spell more than one word (such as print and paint).
+
+## Can two words share a square?
+
+The program offers both rules and opens with "No sharing" because words piled on the same squares made the pictures too crowded to read.
+
+- With sharing allowed every word lights up once at the copy closest to the center square.
+- With no sharing every square can belong to only one word: the program picks the longest words first (because long words are the rarest) and among words of the same length the copy closest to the center square and then the most common word and a word whose closest copy runs into a taken square moves to the next closest copy that is still free.
+- Shuffled letters number 1 at 41 by 41 holds 207 words on 436 squares with sharing allowed and 130 words on 387 squares with no sharing so the no sharing rule drops 77 words (about 37%) while the lit area shrinks by only 49 squares because most of the dropped words were sitting on squares that other words already covered.
+- Sharing lets one line hold many words at once: in the number code spiral with 0 in the center square at 15 by 15 one diagonal of five squares (5 9 1 1 7) spells split and lips and lip and lit and it and i because each 1 can read as I or L.
+- Searching all 8 directions turns many lines into two words read forward and backward on the same squares (top and pot and tip and pit and tap and pat and on and no in that same spiral).
+
+## How do the spirals compare with shuffled grids?
+
+Shuffled grids light up more squares than any alphabet spiral and the gap grows with the grid. Each line below gives the squares lit with no sharing for words of any length and then for words of 4 or more letters (shuffle averages over 20 shuffles at 15 and 21 and over 5 shuffles at 31 and 41 and the best spiral out of all 26 center letters).
+
+- 15 by 15: shuffles averaged 77 and 9 squares while the best spirals lit 73 (Y in the center) and 16 (T in the center).
+- 21 by 21: shuffles averaged 142 and 21 squares while the best spirals lit 108 and 20.
+- 31 by 31: shuffles averaged 261 and 55 squares while the best spirals lit 133 and 24.
+- 41 by 41: shuffles averaged 400 and 84 squares while the best spirals lit 140 and 24.
+
+The spirals stop gaining words as the grid grows because far from the center a long line that crosses the rings of the spiral steps through the alphabet by jumps that grow by 8 from one ring to the next and among the common words of 4 or more letters only navy fits that pattern (N to A is a jump of 13 and A to V is a jump of 21 and V to Y is a jump of 3 and 13 then 21 then 29 match after removing full runs of 26). A shuffled grid keeps gaining words as it grows because every new line is a fresh random string of letters.
+
+In the number code spiral at 15 by 15 the center number 4 lights the most squares for words of any length (83) and the center number 9 lights the most for words of 4 or more letters (14) while shuffled number grids averaged 123 and 44 squares. The number code letters pack much tighter than the full alphabet because only 12 letters are used and two of the numbers can each read as two letters.
+
+## What are the records when a computer search may place the letters anywhere?
+
+The search keeps the letter counts equal (exactly the letters of a shuffled grid) and moves the letters around to light up as many squares as possible under the no sharing rule. Each record below is the best grid the search reached in its time limit so a longer search could beat any of these numbers and each one is a record found so far and not a proven maximum.
+
+Records with the full alphabet for words of any length:
+
+- 15 by 15: 203 of 225 squares lit (90.2%) with 53 words against a shuffle average of 77.
+- 21 by 21: 382 of 441 squares lit (86.6%) with 100 words against a shuffle average of 142.
+- 31 by 31: 789 of 961 squares lit (82.1%) with 200 words against a shuffle average of 261.
+- 41 by 41: 1306 of 1681 squares lit (77.7%) with 337 words against a shuffle average of 400.
+
+Records with the full alphabet for words of 4 or more letters:
+
+- 15 by 15: 193 of 225 squares lit (85.8%) with 42 words against a shuffle average of 9.
+- 21 by 21: 360 of 441 squares lit (81.6%) with 78 words against a shuffle average of 21.
+- 31 by 31: 738 of 961 squares lit (76.8%) with 158 words against a shuffle average of 55.
+- 41 by 41: 1201 of 1681 squares lit (71.4%) with 259 words against a shuffle average of 84.
+
+Records with the number code letters for words of any length:
+
+- 15 by 15: all 225 squares lit (100%) with 63 words against a shuffle average of 123 so every square of the grid belongs to a word.
+- 21 by 21: 405 of 441 squares lit (91.8%) with 108 words against a shuffle average of 211.
+- 31 by 31: 782 of 961 squares lit (81.4%) with 194 words against a shuffle average of 392.
+- 41 by 41: 1206 of 1681 squares lit (71.7%) with 283 words against a shuffle average of 568.
+
+Records with the number code letters for words of 4 or more letters:
+
+- 15 by 15: 215 of 225 squares lit (95.6%) with 44 words against a shuffle average of 44.
+- 21 by 21: 386 of 441 squares lit (87.5%) with 81 words against a shuffle average of 85.
+- 31 by 31: 738 of 961 squares lit (76.8%) with 152 words against a shuffle average of 192.
+- 41 by 41: 1168 of 1681 squares lit (69.5%) with 233 words against a shuffle average of 327.
+
+## Why do the records drop as the grids grow?
+
+- Each word lights up only once so a big grid runs short of words for its rare letters: in the 41 by 41 grid every letter appears 64 or 65 times while the word list holds only 65 words with a Z and 85 words with a Q and 99 words with a J and 177 words with an X so many squares holding those letters stay dark.
+- The number code letters run short even sooner because only 624 different strings of numbers spell words and the 41 by 41 record already uses 283 of those strings.
+- The search had less time for each square in the bigger grids: the full alphabet search tried about 4.4 million swaps on the 15 by 15 grid for words of any length and about 1.4 million swaps on the 41 by 41 grid which holds over seven times as many squares.
+
+## How does the search work?
+
+The search starts from a random shuffle and swaps two squares at a time and keeps a swap whenever the count of lit squares goes up and sometimes keeps a swap that lowers the count (more often early on and less often near the end) so the search can climb out of dead ends. Most swaps pick a dark square first because a dark square is where a new word could go. The search scores every grid with exactly the same rule as the program (longest words first and then the copy closest to the center and then the most common word) and the program's own count matched the search's count on every record grid. The full alphabet searches ran for 150 and 240 and 420 and 600 seconds on the four grid sizes and the number code searches ran for 150 and 240 and 300 and 420 seconds.
+
+## What can a visitor do in the program?
+
+The program draws two copies of the same grid side by side (words of any length on the left and words of 4 or more letters on the right) and every word gets its own colored outline with a matching colored dot on its word button. Tapping a word button shows that word alone. The panel titles show the count of words and squares lit and the percent of the grid. The spiral kinds draw a faint line along the order the spiral was filled and switch between a plain and a gray background each time the spiral starts over (at every A in the alphabet spiral and at every 0 in the number code spiral). The number grids open with the letter forms showing and a square inside a word shows the letter that word needs while a square outside every word shows I for 1 and A for 4. The kinds "Best arrangement" and "Best number arrangement" show the record grids above.
+
+Play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/word-spirals/program.html
+
+================================================================================
 FILE: 1-research-click-here-first/writing-rules/README.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/writing-rules/README.md
 ================================================================================
@@ -96842,4 +96966,7 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 
 1-research-click-here-first/word-evolution/live-program.html (222983 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/live-program.html
+
+1-research-click-here-first/word-spirals/program.html (102286 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/program.html
 
