@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
- "file_count": 1797,
- "total_bytes": 126696163,
+ "file_count": 1800,
+ "total_bytes": 126743747,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 17400,
+   "bytes": 17555,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -1693,11 +1693,20 @@
   {
    "path": "1-research-click-here-first/phonetic-rhyming-sandbox/README.md",
    "title": "Phonetic rhyming sandbox",
-   "bytes": 4347,
+   "bytes": 5183,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/phonetic-rhyming-sandbox/pronunciation-chat.md",
+   "title": "Reflections on word pronunciation and the missing book noise",
+   "bytes": 38275,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/pronunciation-chat.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/phonetic-rhyming-sandbox/pronunciation-chat.md"
   },
   {
    "path": "1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html",
@@ -1707,6 +1716,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html"
+  },
+  {
+   "path": "1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md",
+   "title": "Sound cards for the phonetic spelling game",
+   "bytes": 4980,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md"
   },
   {
    "path": "1-research-click-here-first/prime-mazes/README.md",
@@ -5455,7 +5473,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 16448,
+   "bytes": 16603,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -12286,7 +12304,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 26227,
+   "bytes": 26543,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -13092,6 +13110,15 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/page-splitting-scripts/split_test.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/page-splitting-scripts/split_test.py"
+  },
+  {
+   "path": "boring-things/research-program-files/phonetic-rhyming-scripts/card_coverage.py",
+   "title": "card_coverage.py",
+   "bytes": 2867,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/phonetic-rhyming-scripts/card_coverage.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/phonetic-rhyming-scripts/card_coverage.py"
   },
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/door_grid.py",
