@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-01",
- "file_count": 1782,
- "total_bytes": 106957609,
+ "built_on": "2026-12-02",
+ "file_count": 1788,
+ "total_bytes": 107009982,
  "files": [
   {
    "path": ".gitignore",
@@ -3023,6 +3023,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/alone-proverbs.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/answering-violence-without-feeding-it.md",
+   "title": "Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response",
+   "bytes": 31138,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/answering-violence-without-feeding-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/answering-violence-without-feeding-it.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/asking-a-feeling.md",
    "title": "What changes when a person asks a feeling a question and stops fighting the feeling?",
    "bytes": 3039,
@@ -4488,6 +4497,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/sine-six-animation.html",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/sine-six-animation.html"
+  },
+  {
+   "path": "1-research-click-here-first/two-and-four/turn-findings.md",
+   "title": "Questions about turns of the arrow of i and the numbers near 0.577",
+   "bytes": 8276,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/two-and-four/turn-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/two-and-four/turn-findings.md"
   },
   {
    "path": "1-research-click-here-first/unanswered-questions/README.md",
@@ -14723,6 +14741,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/connection_checks_output.txt"
   },
   {
+   "path": "boring-things/research-program-files/two-and-four-scripts/lamp_layout_checks.py",
+   "title": "lamp_layout_checks.py",
+   "bytes": 2578,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/lamp_layout_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/lamp_layout_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/two-and-four-scripts/lamp_layout_checks_output.txt",
+   "title": "lamp_layout_checks_output.txt",
+   "bytes": 2110,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/lamp_layout_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/lamp_layout_checks_output.txt"
+  },
+  {
    "path": "boring-things/research-program-files/two-and-four-scripts/orchard_checks.py",
    "title": "orchard_checks.py",
    "bytes": 14444,
@@ -14793,6 +14829,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/sixths_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/two-and-four-scripts/turn_checks.py",
+   "title": "turn_checks.py",
+   "bytes": 4695,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/turn_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/turn_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/two-and-four-scripts/turn_checks_output.txt",
+   "title": "turn_checks_output.txt",
+   "bytes": 3576,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/two-and-four-scripts/turn_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/two-and-four-scripts/turn_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/unanswered-questions-scripts/arc_test.py",
