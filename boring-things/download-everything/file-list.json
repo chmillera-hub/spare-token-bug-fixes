@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
  "file_count": 1807,
- "total_bytes": 127119179,
+ "total_bytes": 127119181,
  "files": [
   {
    "path": ".gitignore",
@@ -2575,7 +2575,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/ai-prompt-replies-findings.md",
    "title": "AI replies called up by a public prompt: examples and findings and imagined impact numbers",
-   "bytes": 16026,
+   "bytes": 16028,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ai-prompt-replies-findings.md",
