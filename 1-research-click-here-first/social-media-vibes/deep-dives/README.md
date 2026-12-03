@@ -1,10 +1,10 @@
 # Deep dives
 
-This folder holds the 116 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 117 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 116 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 117 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 116 reflections sorted by title
+## The 117 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -23,6 +23,7 @@ The same 116 reflections are also listed on the [social media vibes page](../REA
 - [A comment that a program could have written](program-could-write.md) explains why a comment such as "lol" that fits under any post gives the receiver no way to tell warmth from automation and ends with five quick points.
 - [Consent and the wording of immigration arrests: six reflections on what the phrase "going home" leaves out](consent-and-arrest-wording.md) holds six reflections on vague words such as "going home" for immigration arrests and on the reasoning "they would refuse so nobody will ask" and explains that a description which leaves out the agents and the handcuffs and the cell asks listeners to agree without looking.
 - [Counting what a comment asks for shows more than counting happy and sad words](behavior-count-not-mood.md) explains why counting the behavior that each comment asks for such as removing a person shows more than counting positive and negative words and ends with five quick points.
+- [A cradle inside a trap: a reflection on building a family while cages and paycheck-locked roofs remain](cradle-inside-a-trap.md) looks at why a private family pod stays fragile while food and roofs depend on paychecks and armed officers cage people and lists steps that lower the danger for a family of any size and describes a path that works on the root causes without forcing anyone.
 - [A crowd that watches and asks nobody to do anything](watching-crowd.md) reports that 118 of 171 comments about a famous executive asked nobody to do anything while living people who could answer were in the same thread and ends with five quick points.
 - [A cup of water left on the wall of a covered well](cup-on-the-well.md) uses a village well with a paid cover as a picture of knowledge that already exists and cannot be reached by a person with no money and follows one villager who leaves a cup of stream water on the wall with a truthful sign and ends with two quick points.
 - [Cynicism that makes its own evidence: three reflections on adding to the mess and then blaming human nature](cynicism-makes-its-own-evidence.md) describes a loop in which a person treats others badly or stays silent and then points at the damage as proof that people are rotten and offers naming the act and doing the opposite act as the way out.
