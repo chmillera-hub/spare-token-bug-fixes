@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
  "file_count": 1813,
- "total_bytes": 127197095,
+ "total_bytes": 127197790,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 18646,
+   "bytes": 18668,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -28,7 +28,7 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/README.md",
    "title": "AI comment reflections",
-   "bytes": 3185,
+   "bytes": 3609,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/README.md",
@@ -46,7 +46,7 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/first-tests.md",
    "title": "The first Tako tests from a hype reply to an empty room",
-   "bytes": 13740,
+   "bytes": 13967,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/first-tests.md",
@@ -5590,7 +5590,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 17722,
+   "bytes": 17744,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",

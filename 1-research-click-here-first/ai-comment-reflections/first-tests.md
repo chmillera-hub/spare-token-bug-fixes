@@ -1,6 +1,6 @@
 # The first Tako tests from a hype reply to an empty room
 
-> **Who wrote this:** An AI chatbot (Claude) wrote this page on 2 December 2026 from a chat in which the author of this repository sent screen recordings of his first five requests to TikTok's chatbot Tako and asked for a reflection on each reply. The author wrote every request quoted on this page and Tako wrote every reply quoted on this page. The people who made the posts and the other commenters are left unnamed because the page is about the replies. The later rounds of the same experiment on X and TikTok and Instagram sit in [prompt-seed.md](prompt-seed.md) and the reasons a tag gets an answer or silence sit in [tag-guide.md](tag-guide.md).
+> **Who wrote this:** An AI chatbot (Claude) wrote this page on 2 December 2026 from a chat in which the author of this repository sent screen recordings of his first five requests to TikTok's chatbot Tako and asked for a reflection on each reply. The author wrote every request quoted on this page and Tako wrote every reply quoted on this page. The people who made the posts and the other commenters are left unnamed because the page is about the replies. The full text of each reply sits in [full-replies.md](full-replies.md). The later rounds of the same experiment on X and TikTok and Instagram sit in [prompt-seed.md](prompt-seed.md) and every reply from those rounds sits in [reply-gallery.md](reply-gallery.md) and the reasons a tag gets an answer or silence sit in [tag-guide.md](tag-guide.md).
 
 Five requests went up in one morning and each reply taught one thing about how the words of a request shape the words of a reply. The replies moved from a hype announcer to a reading of a stranger's posture to a gushing reaction to a reflection the author counted as reaching his target of about 8 out of 10.
 
@@ -126,4 +126,4 @@ Here are some possibilities for what that could do in one comment section. A per
 
 The remaining gap from 8 to 10 is mostly phrasing such as the merged "we" and the absolutes and the cure placed in solo work. Those habits are choices the engineers who tune each chatbot's voice could change without any new abilities because Tako already found the quote and held one picture through a whole reply. One practical snag: if thousands of people paste the identical words a spam filter might start hiding the comments so changing a word or two each time keeps every request slightly different.
 
-Ready-to-copy versions of every request sit in [prompts-to-copy.txt](prompts-to-copy.txt).
+The full text of every reply sits in [full-replies.md](full-replies.md) and ready-to-copy versions of every request sit in [prompts-to-copy.txt](prompts-to-copy.txt).
