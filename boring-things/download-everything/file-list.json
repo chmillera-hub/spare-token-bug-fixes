@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
- "file_count": 1813,
- "total_bytes": 127197790,
+ "file_count": 1814,
+ "total_bytes": 127206472,
  "files": [
   {
    "path": ".gitignore",
@@ -53,6 +53,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/first-tests.md"
   },
   {
+   "path": "1-research-click-here-first/ai-comment-reflections/full-replies.md",
+   "title": "Full Tako replies from the first tests",
+   "bytes": 7122,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/full-replies.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/full-replies.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-comment-reflections/prompt-seed.md",
    "title": "A prompt as a seed for pro-human comment sections",
    "bytes": 18572,
@@ -73,7 +82,7 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/reply-gallery.md",
    "title": "Every chatbot reply from one afternoon with a reflection on each reply",
-   "bytes": 36065,
+   "bytes": 37625,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/reply-gallery.md",

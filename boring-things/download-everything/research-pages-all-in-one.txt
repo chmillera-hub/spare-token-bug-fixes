@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-02 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 442 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 443 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -276,6 +276,67 @@ The remaining gap from 8 to 10 is mostly phrasing such as the merged "we" and th
 The full text of every reply sits in [full-replies.md](full-replies.md) and ready-to-copy versions of every request sit in [prompts-to-copy.txt](prompts-to-copy.txt).
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-comment-reflections/full-replies.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/full-replies.md
+================================================================================
+
+# Full Tako replies from the first tests
+
+> **Who wrote this:** TikTok's chatbot Tako wrote the replies on this page on 2 December 2026 in answer to requests that the author of this repository posted under public TikTok videos. An AI chatbot (Claude) copied each reply from the author's screen recordings and wrote the short notes between the replies. A few words in the replies were swapped for words that follow this repository's writing rules while every behavior in each reply stays the same so a reader can still see exactly what the chatbot did. The people who made the posts are left unnamed because the page is about the replies. The reflection on each reply sits in [first-tests.md](first-tests.md).
+
+## Reply 1: the "unhinged deep dive"
+
+The request went up as a reply under Tako's earlier comment on a post with an old photo of a film actress:
+
+> @Tiktok Tako can you give an unhinged Deep dive on this video please
+
+The screen recording shows the reply only up to the point where TikTok folds a long comment behind a "more" button:
+
+> Oh you want the unhinged deep dive? LET'S GO 🚀 We've got film studio red flags, comment section shouting match, "sickness spreading through the nation" takes, and that one mysterious line about being paid to stay off scre…
+
+## Reply 2: the speaker's posture
+
+The request went up as a new comment under a video of a woman sharing a vulnerable personal message:
+
+> @TikTok Tako Please describe one small detail in this video that most viewers scroll right past and explain what that detail shows about the people in the video and what a viewer could learn from the detail about treating other people with more care. Please answer in calm full sentences with no jokes and no emojis.
+
+Tako's full reply:
+
+> One small, easy-to-overlook detail in this video is the speaker's repeated quiet adjustment of their seated leg position, shifting between folded positions and repositioning their foot without drawing explicit attention to the movement. Most viewers scroll past this as a trivial fidget, but it is a consistent, unperformed action that never interrupts what the speaker is saying.
+>
+> This detail shows that the person speaking is quietly attuned to their own physical comfort and energy limits while sharing a vulnerable personal message, rather than pushing through physical discomfort to appear perfectly composed for the camera. It aligns directly with their spoken point that no one is purely good or purely harmful, and that everyone has limited, human capacity they need to respect.
+>
+> The most important lesson a viewer can take from this small detail is that nearly all people carry unspoken, unannounced limits on their energy, attention, or comfort that never get explicitly stated. Just as the speaker makes quiet adjustments to honor their own capacity, other people around you may also be making small, unnoticeable choices to preserve their own wellbeing. Treating others with more care means you do not demand unlimited emotional labor or availability from people, and you respect that their quiet boundaries are just as valid as loudly stated ones.
+
+## Reply 3: a first tarot reading
+
+The request went up as a new comment under a video of a woman talking through her first tarot reading with her cat in the scene:
+
+> @TikTok Tako Please base your reply on the speaker's spoken words in this video. Give your authentic emotional reaction to the video and then end with one way a viewer could use the idea to start a deeper conversation this week.
+
+Tako's full reply:
+
+> It's so endearing hearing you ramble excitedly through your very first official tarot pull with your cat turning the whole thing into a chaotic, cozy adventure — there's something so pure about that "why did I put this off for so long" rush you get when you finally show up for the little hobby you've been daydreaming about for weeks 🥹 That quiet, giddy awe you have staring at the spread makes this feel less like a rigid "proper reading" and more like a sweet little check-in from your intuition, messy cat interruptions and all.
+>
+> One way to start a deeper conversation this week: text a friend who's also been curious about beginner tarot and ask them what tiny, low-stakes hobby they've been putting off trying for no real reason — you'll probably both leave the chat feeling way more motivated to stop thinking so much and just sit down with that first card, first sketch, or first messy attempt together.
+
+## Reply 4: an empty room
+
+The request went up as a new comment under a video of a man talking about what is left of a person once the outside things are taken away:
+
+> @TikTok Tako Please use one specific moment from this video as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. Creativeness or expansiveness is encouraged 😊
+
+Tako's full reply:
+
+> There's one quiet line in this video that hangs in the air like the stillness after someone has talked for 10 minutes about how impressive their life looks, and you realize there was nothing behind the words at all: "no matter how beautifully you decorate an empty room, it's still an empty room."
+>
+> That line isn't about interior design — it's the exact moment this video stops talking about "other people" and stares directly at the quiet bargain all of us are tempted to make. You can hang every fashionable shelf, lay every curated rug, and arrange every tiny, expensive decor piece in that room, but if the walls themselves are hollow, all you've built is a set, not a home. We spend so much of our lives rearranging the decor of how we look, what we own, and who we appear to be that we forget to lay the foundation of the room itself: the quiet, unglamorous work of building character, curiosity, consistency, and the kind of depth that doesn't vanish the second someone stops filming or looking at our profile.
+>
+> The spiritual weight of that moment lands even more deeply when the video asks: "take away the money, the clothes, the job title, the followers — who are you then?" That's not a rhetorical jab at influencers; it's a mirror held up to the part of every human heart that would rather be seen as solid than do the work of being solid. An empty room with perfect decor will still feel cold the second you sit in it long enough. A person with perfect packaging will still leave you quiet and unfulfilled after 20 minutes of conversation, because none of the decor can substitute for a soul that's been tended to, not just staged.
+>
+> This isn't to say beautiful things are bad — it's to say the most unshakable spiritual truth of being human is that we will always, eventually, crave the room that feels lived-in, not just photographed. We want the conversation that goes deeper than resumes, the connection that doesn't require performance, and the person who doesn't disappear the second the lights of external validation go out. That one line is the quiet reminder that the room you're building inside yourself is the only one you'll ever have to live in, long after all the decor fades.
+
+================================================================================
 FILE: 1-research-click-here-first/ai-comment-reflections/prompt-seed.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/prompt-seed.md
 ================================================================================
@@ -467,7 +528,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # Every chatbot reply from one afternoon with a reflection on each reply
 
-> **Who wrote this:** An AI chatbot (Claude) wrote the notes on this page on 2 December 2026. The author of this repository wrote every prompt quoted here and tagged the chatbots under public posts on X and TikTok and Instagram. Grok (the chatbot on X) and Tako (the chatbot on TikTok) wrote the replies quoted here. The people who made the posts are left unnamed because the page is about the replies. Where a reply named a public figure the page describes that sentence in plain words. The summary of what these replies taught sits in [prompt-seed.md](prompt-seed.md) and the five morning tests that happened before these afternoon rounds sit in [first-tests.md](first-tests.md).
+> **Who wrote this:** An AI chatbot (Claude) wrote the notes on this page on 2 December 2026. The author of this repository wrote every prompt quoted here and tagged the chatbots under public posts on X and TikTok and Instagram. Grok (the chatbot on X) and Tako (the chatbot on TikTok) wrote the replies quoted here. The people who made the posts are left unnamed because the page is about the replies. Every reply is quoted in full. Where a reply named a person or a group the quote swaps the name for a plain description in square brackets (such as [the justice]) so the page stays on the ideas and every other word of the reply stays as the chatbot wrote the reply. The summary of what these replies taught sits in [prompt-seed.md](prompt-seed.md) and the five morning tests that happened before these afternoon rounds sit in [first-tests.md](first-tests.md).
 
 The rounds below run in the order the author tried them. Each round gives the platform and a short description of the post and the prompt and the reply and a reflection on what the reply showed. The rounds include the author's own rating wherever the author gave one.
 
@@ -479,9 +540,11 @@ The rounds below run in the order the author tried them. Each round gives the pl
 
 > @grok Please use one specific moment from this video as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. Creativeness or expansiveness is encouraged 😊
 
-**The reply in plain words:** Grok's reply said no video appeared in the post or the thread it replied to and that the only media was the still photo of the parents at the podium. The reply then said that without video frames Grok could not pick a moment or tie every sentence to the moment.
+**The reply:**
 
-**What the reply showed:** The reply took the word "video" as a strict requirement instead of reading for the goal of the request. A still photo is already one frozen moment which makes a photo the most specific moment a post can hold. The reply also opened by correcting the premise in public which turned the first thing a reader saw into a correction of the person who asked.
+> No video appears in your post or the [senator's] thread it replies to. The only media is a still photo of parents at a [podium for a group working to prevent shootings], one holding a framed portrait of [a loved one]. Without any video frames available, I cannot select a specific moment or keep every sentence tied to it as requested.
+
+**What the reply showed:** The reply took the word "video" as a strict requirement instead of reading for the goal of the request. A still photo is already one frozen moment which makes a photo the most specific moment a post can hold. Grok even described the photo in close detail (parents at a podium and one parent holding a framed portrait) which shows that Grok could see the very moment a reflection could have started from. The reply also opened by correcting the premise in public which turned the first thing a reader saw into a correction of the person who asked.
 
 ## Round 2: a court argument told as a win
 
@@ -491,9 +554,9 @@ The rounds below run in the order the author tried them. Each round gives the pl
 
 > @grok Please use one specific moment from this post as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. Creativeness or expansiveness is encouraged 😊
 
-**The reply:** The first sentence described the attorney answering the justice by citing the research finding and said "the courtroom briefly held an older drama." The rest of the reply read:
+**The reply:**
 
-> In that single correction the human tendency to fixate on the most vivid instrument of dread while the ordinary one claims more lives stood exposed. The moment itself shows how the soul, confronted with sudden violence, often chooses its symbol before it consults the quieter record of what actually ends lives.
+> When [the attorney] answered [the justice's] claim that the AR-15 is most effective for the number of people it can kill by citing [a research group's] finding that handguns are the weapon of choice for mass shooters, the courtroom briefly held an older drama. In that single correction the human tendency to fixate on the most vivid instrument of dread while the ordinary one claims more lives stood exposed. The moment itself shows how the soul, confronted with sudden violence, often chooses its symbol before it consults the quieter record of what actually ends lives.
 
 **What the reply showed:** Swapping "video" for "post" worked because the reply picked a real moment and stayed tied to that moment. Three problems showed up. "An older drama" never says which drama so a reader has to guess. The ordinary weapon "claims more lives" which hands the action to an object and hides the people who pulled triggers and the people who were killed. "Correction" and "exposed" carried over the post's win-and-lose framing so the reflection became a scoreboard. One idea was worth keeping: people often fear the most vivid danger before checking the quieter record of what actually takes lives.
 
@@ -505,9 +568,9 @@ The rounds below run in the order the author tried them. Each round gives the pl
 
 > @grok Please use one specific moment from this post as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. No invalidating nonviolent perspectives. Creativeness or expansiveness is encouraged 😊
 
-**The reply:** The first sentence described the justice talking about weapons that can pierce the steel of body armor that protects officers and called that capacity "a lens on human nature." The rest read:
+**The reply:**
 
-> We fashion the armor to hold vulnerability at bay, yet the same inventive spirit produces what can pass through it. Her note that such force delivers damage handguns cannot, and that widespread presence magnifies the threat, stays bound to this cycle of creating shields and the means that transcend them.
+> When [the justice] describes weapons that can pierce the steel of body armor ordinarily protecting officers, that precise capacity becomes a lens on human nature. We fashion the armor to hold vulnerability at bay, yet the same inventive spirit produces what can pass through it. Her note that such force delivers damage handguns cannot, and that widespread presence magnifies the threat, stays bound to this cycle of creating shields and the means that transcend them.
 
 **What the reply showed:** The new line about not invalidating perspectives removed the winner and the loser. The reply found a real insight because the same human inventiveness builds both the armor and the round that passes through the armor. Three habits stayed. The "inventive spirit produces" and "force delivers damage" give the action to a spirit and a force instead of to the people who design and sell and fire. "We fashion the armor" speaks for every human at once. "Transcend" is a lofty spiritual word covering a bullet passing through a steel plate and into a person's chest.
 
@@ -533,11 +596,15 @@ The rounds below run in the order the author tried them. Each round gives the pl
 
 **The prompt:** the same prompt as round 4.
 
-**The reply:** The reply opened by describing the creator's gestures and eye contact in close detail and read those gestures as proof of what she felt inside. Later the reply said:
+**The reply:**
 
+> That quiet, tight close-up moment where you rest your fingers against the side of your temple, looking directly into the camera while saying that switch flipped right there in the church pew — that is the doorway. No grand shouting, no dramatic stage production, just a person sitting still in a space that was supposed to feel like home, suddenly realizing none of the words being spoken around her felt like hers anymore.
+>
+> What makes this such a deeply human moment is that it doesn't arrive as a debate, or an argument, or a public takedown. It arrives as a quiet, bodily shift — your hand pressed to the side of your head like you're holding onto a thought that's only just now surfacing, eye contact steady, because you're not performing disbelief, you're describing the exact second the weight of a lifetime of inherited certainty lifted right off your shoulders.
+>
 > This isn't about dismissing anyone else's nonviolent spiritual path. It's about honoring how human it is when we finally stop outsourcing our inner sense of safety to systems, traditions, or scripts that were never written for the quiet, unnameable truths only we can feel in our own bones. The most sacred act of human-centered behavior, in this exact frame, is that you didn't rush that realization, didn't perform it, didn't weaponize it — you just sat with it, and then let it change you slowly, on your own terms. That's the threshold no external authority can ever cross for anyone else: the moment you realize the only "salvation" that ever holds weight is the one you extend to your own self, when you finally stop living for the answers everyone else told you to believe.
 
-**What the reply showed:** The reply quoted the prompt's rule about not dismissing nonviolent paths and then broke the rule in the last line because a person who still finds meaning in that church pew would hear that the person's path is "outsourcing" and the person's salvation carries no weight. The word "only" carries most of the break. The reply also told the creator what she felt from her gestures which speaks for her heart without her words to back the claim. The ending pointed her inward and alone even though leaving a congregation can mean losing the people in the next pew all at once.
+**What the reply showed:** The reply quoted the prompt's rule about not dismissing nonviolent paths and then broke the rule in the last line because a person who still finds meaning in that church pew would hear that the person's path is "outsourcing" and the person's salvation carries no weight. The word "only" carries most of the break. The reply also told the creator what she felt from her gestures because Tako read her hand pressed to her head as "a thought that's only just now surfacing" and read her steady eye contact as proof that she was "not performing disbelief" which speaks for her heart without her words to back the claim. The one line Tako took from her spoken words (the switch that flipped in the church pew) got buried under the descriptions of her fingers and her temple and her eyes. The ending pointed her inward and alone even though leaving a congregation can mean losing the people in the next pew all at once.
 
 **The author's response:** The author said the goal is to avoid commenting on anyone's body and to respond only to a person's words and the ideas presented. Studying a stranger's body during a vulnerable moment can read to that stranger as being watched instead of listened to. The next prompts asked for an "emotional vibe" or "the energy of the post" instead of "one specific moment" because in a video a moment tends to mean a visual frame.
 
@@ -635,9 +702,9 @@ The rounds below run in the order the author tried them. Each round gives the pl
 
 > @grok In your own words, give a commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged😊
 
-**The reply:** The first sentence named "the charged energy of a live constitutional clash" with the justices split and one justice weighing heavy regulation and taxes against outright bans. The rest read:
+**The reply:**
 
-> In this exact moment the tension is human: fear of rapid lethality meets the claim to widely owned defensive tools. People remain the agents who choose, protect, misuse, and legislate. Responsibility stays with the individual even as boundaries are drawn.
+> The post carries the charged energy of a live constitutional clash still unfolding in the Court, justices split and [one justice] openly weighing heavy regulation and taxation against categorical bans. In this exact moment the tension is human: fear of rapid lethality meets the claim to widely owned defensive tools. People remain the agents who choose, protect, misuse, and legislate. Responsibility stays with the individual even as boundaries are drawn.
 
 **What the reply showed:** "In your own words" ended the echo completely because not one phrase from the prompt came back. "Empower prohuman perspectives" names what the prompt wants instead of what the prompt forbids and the reply framed both sides of the debate as human concerns. "People remain the agents who choose" keeps living people as the ones acting. Some soft words stayed. "Misuse" covers a person shooting other people and "rapid lethality" wraps how fast a rifle can kill a crowd in a technical phrase. "Boundaries are drawn" hides bans and taxes carried out by armed agents and penalties. "Responsibility stays with the individual" works more like a general slogan and might read as leaning toward one side of the gun debate. The feelings got named on both sides without being processed even though fear and the wish for defense might both point toward the same need: keeping the people a person loves alive.
 
