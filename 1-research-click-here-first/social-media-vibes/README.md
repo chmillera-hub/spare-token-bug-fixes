@@ -146,6 +146,11 @@ Fourth thread (a person who said in a video that the person is angry with God):
 - [Tappable bar graph](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/angry-thread-bar-graph.html) opens a live page with four graphs such as how many of 458 comments said "I feel this too" and how many comments pointed the speaker toward God.
 - [Word graphs](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/social-media-vibes/angry-thread-word-graphs.html) opens a live page with three graphs of the most common ideas and words and two-word phrases in the same thread.
 
+AI replies called up by a public prompt:
+
+- [ai-prompt-replies-findings.md](ai-prompt-replies-findings.md) holds the prompt the author posts under other people's videos so that a platform's AI assistant writes a reflection in the replies plus an example AI reply and reflections on why a creator might delete such a reply and a comparison of posting prompts against pasting saved reflections with imagined numbers.
+- [ai-prompt-reply-charts](ai-prompt-reply-charts) holds three chart images of the imagined impact over ten hours and thirteen weeks and three years.
+
 The deep dives folder:
 
 - [deep-dives](deep-dives) is the folder that holds every reflection listed at the top of this page plus ten plain text lists that support some of the reflections.
