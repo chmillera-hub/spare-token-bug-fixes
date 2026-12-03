@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-03",
- "file_count": 1821,
- "total_bytes": 127271967,
+ "file_count": 1824,
+ "total_bytes": 127313897,
  "files": [
   {
    "path": ".gitignore",
@@ -28,11 +28,20 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/README.md",
    "title": "AI comment reflections",
-   "bytes": 3621,
+   "bytes": 4367,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-comment-reflections/blanket-and-lantern.md",
+   "title": "A warm blanket and a lantern: a private chatbot reply and public comment replies side by side",
+   "bytes": 12535,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/blanket-and-lantern.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/blanket-and-lantern.md"
   },
   {
    "path": "1-research-click-here-first/ai-comment-reflections/candle-post.md",
@@ -78,6 +87,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-comment-reflections/replies-on-3-december.md",
+   "title": "Chatbot replies from 3 December: labels and objectivity and quiet people and a gym meme",
+   "bytes": 16574,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/replies-on-3-december.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/replies-on-3-december.md"
   },
   {
    "path": "1-research-click-here-first/ai-comment-reflections/reply-gallery.md",
@@ -2629,7 +2647,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 52346,
+   "bytes": 52730,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3187,7 +3205,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 42877,
+   "bytes": 43250,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4254,6 +4272,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/why-not-money.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/why-not-money.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/withdrawal-at-home.md",
+   "title": "A room with the door closed: a reflection on long withdrawal at home and the help people get offered",
+   "bytes": 11318,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/withdrawal-at-home.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/withdrawal-at-home.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/word-manipulation.md",
