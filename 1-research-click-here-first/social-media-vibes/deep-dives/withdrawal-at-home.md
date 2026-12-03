@@ -1,6 +1,6 @@
 # A room with the door closed: a reflection on long withdrawal at home and the help people get offered
 
-> **About this page:** This page holds reflections on people who stay inside a parent's home for years (a pattern called hikikomori in Japan) and on the menu of fixes and threats those people get offered. The author of this repository asked how disgusting it is that onlookers call the withdrawal a mystery while nobody helps the person into a village that can hold the person's emotions and the only offers are a job and pills and then eviction. An AI chatbot (Claude) wrote the first reflection on 3 December 2026 and Microsoft's chatbot Copilot wrote the reply in the second section.
+> **About this page:** This page holds reflections on people who stay inside a parent's home for years (a pattern called hikikomori in Japan) and on the menu of fixes and threats those people get offered. The author of this repository asked how disgusting it is that onlookers call the withdrawal a mystery while nobody helps the person into a village that can hold the person's emotions and the only offers are a job and pills and then eviction. An AI chatbot (Claude) wrote the first reflection on 3 December 2026 and the author supplied the question in the second section and Microsoft's chatbot Copilot wrote the reply in the third section.
 
 ## First reflection: the room and the menu of fixes
 
@@ -34,7 +34,13 @@ A household or a block of neighbors could do a version of the nonprofit's work f
 
 The person who stays in the room needs the same three things as every other person: food and a roof and someone who knows that person's heart and mind. The withdrawal works like a mirror because the withdrawal shows how rarely all three arrive without a threat attached.
 
-## Second reflection: Copilot's reply to the author's question
+## Second reflection: the author's question to Copilot
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+I mean on a scale of 1 to 10 what is the disgust level knowing about this hikokimori phenomenon meaning young adults essentially chilling in their parents' home while Society goes wow so mysterious meanwhile Society is also not lifting a single finger to socially integrate these individuals into an emotionally safe village or Community that's capable of processing their emotions on a deeper level without dehumanizing or gas lighting them but instead it's like Society is like Wow have you tried telling them to get a job oh that didn't work well here have them take medications oh they don't want to take medications okay well all out of ideas I guess have them sit in a room for the next potential decade or more type s*** if you want to kick them out then go ahead maybe homelessness or starvation will motivate them to get a f****** job acting like oh yeah either let them sit in your room and there's not going to be any assistance to integrate them into a village or community or you can tell them to get out and if they don't get out we'll send armed agents to drag them out and we'll throw them onto the street type s***
+
+## Third reflection: Copilot's reply to the author's question
 
 > **Who wrote this:** Microsoft's chatbot Copilot wrote this reply in answer to the author's question in a chat the author titled "AI Maximizing Human Flourishing."
 
