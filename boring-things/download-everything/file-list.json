@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-02",
- "file_count": 1815,
- "total_bytes": 127218354,
+ "built_on": "2026-12-03",
+ "file_count": 1821,
+ "total_bytes": 127267630,
  "files": [
   {
    "path": ".gitignore",
@@ -2629,7 +2629,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 50278,
+   "bytes": 52343,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3187,7 +3187,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 40875,
+   "bytes": 42874,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3291,6 +3291,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/audit-of-love.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/audit-of-love.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md",
+   "title": "Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher",
+   "bytes": 10939,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/baby-food-test-or-form.md",
@@ -3462,6 +3471,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dinner-table-unsaid.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/dinner-table-unsaid.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md",
+   "title": "Emotions as quick nerve signals: notes on the difference between a feeling and chemical damage",
+   "bytes": 1854,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/empty-chair-at-the-table.md",
+   "title": "An empty chair at the holiday table: a reflection on grief and a scheduled execution",
+   "bytes": 6385,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/empty-chair-at-the-table.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/empty-chair-at-the-table.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/enemy-dreams.md",
@@ -3860,6 +3887,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/one-word-agreement-then-a-block.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md",
+   "title": "A paycheck as proof of worth: a reflection on money and deep connection",
+   "bytes": 5215,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/persistence-against-odds.md",
    "title": "Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher",
    "bytes": 13096,
@@ -3894,6 +3930,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md",
+   "title": "Life without prison cages: a reflection on fast feedback from neighbors and the risks that remain",
+   "bytes": 8447,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/program-could-write.md",
@@ -3984,6 +4029,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/request-love-enemy.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/request-love-enemy.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md",
+   "title": "Research conclusions that name no one: four reflections on soft endings and the people who pay for studies",
+   "bytes": 12372,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md",

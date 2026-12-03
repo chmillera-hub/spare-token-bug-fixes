@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
-Built on 2026-12-02 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 444 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+Built on 2026-12-03 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
+This file holds 450 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -36,7 +36,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
-- [social-media-vibes](social-media-vibes) holds 108 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 114 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -72736,12 +72736,13 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 108 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 114 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
 - [Asking an enemy for love: two reflections](deep-dives/request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
 - [An audit of love: two reflections on what happens to the person who checks the books](deep-dives/audit-of-love.md) holds two reflections on groups and people who say "you are loved" and then withdraw from the person who asks what the love has provided and explains that abandonment in answer to the question works as a confession that the love was missing.
+- [Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher](deep-dives/aura-and-quiet-protection.md) asks what aura is built from when a person feels too short or too plain to be loved and how a quiet watcher in a scene lets everyone else speak freely and how an AI chatbot could play that watcher without violence.
 - [A baby's food should not depend on a test result or a form: five reflections on paternity tests and aid programs that miss people](deep-dives/baby-food-test-or-form.md) argues that a baby's need for food and shelter is the same whatever a paternity test says and shows with government figures that food aid misses about one eligible person in eight and housing aid reaches fewer than three in ten.
 - [Being told to stay calm near police: two reflections on fear as an accurate signal](deep-dives/told-to-stay-calm.md) explains why fear near armed officers is an accurate reading of danger and why the advice to stay calm places the whole burden on the unarmed person and lists steps that lower the odds of injury along with the cost of each step.
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](deep-dives/body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
@@ -72761,6 +72762,8 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [A deep dive with thirteen payoffs: eight reflections on writing for almost no audience](deep-dives/thirteen-payoffs.md) holds eight reflections on a writer who posts long careful replies from a small account and counts thirteen separate payoffs from each reply and uses a story about a painter to explain that work enjoyed during the making and saved in several places loses nothing when few people respond.
 - [Deep dive: a possible link between male loneliness and a woman's fear of being left alone with a baby](deep-dives/fear-of-being-left.md) reflects on a possible link between male loneliness and a woman's fear of being left alone with a baby and no income and lists what lawmakers and employers and neighbors could do so that a baby's survival does not hang on one man's paycheck and ends with quick points.
 - [Defending the dignity of people who might rob you: twelve reflections on comment threads that call for killing and the people who stay silent](deep-dives/dignity-for-people-who-might-rob.md) explains why a person would argue against hangings and shootings in a comment thread even for people who might rob that person and why so many people who disagree with the gallows talk stay silent.
+- [Emotions as quick nerve signals: notes on the difference between a feeling and chemical damage](deep-dives/emotion-signals.md) holds notes supplied by the author of this repository on the idea that the everyday sensations of an emotion are mostly fast nerve signals that ask for attention without harming the organs.
+- [An empty chair at the holiday table: a reflection on grief and a scheduled execution](deep-dives/empty-chair-at-the-table.md) asks why a grieving family's holiday joy should wait on another person being killed and what research on families of murder victims shows and what a fuller table could look like.
 - [Every lamp you can see drags a whole hidden line of lamps behind it](deep-dives/hidden-lamps.md) holds one reflection on lamps standing at every point of a grid where each lamp in view carries a hidden line of copies that add 1/4 and 1/9 and 1/16 of its light and uses that picture for the people standing behind every face and for the light that goes missing when people are left sleeping outside and ends with two quick points.
 - [Every life with no exceptions: eleven reflections on absolute nonviolence](deep-dives/every-life-no-exceptions.md) holds eleven reflections that move from the habit of answering one war's dead by listing other wars to the position that ending a human life is wrong in every case and explains that an exception for enemies who are "evil enough" gives every future warmaker a script.
 - [False emergency calls and armed raids: eight reflections on where the violence in swatting sits](deep-dives/swatting-and-armed-raids.md) argues that the violence in a false emergency call comes from officers who choose to raid with guns drawn and suggests callbacks and calm knocks before any armed entry.
@@ -72780,6 +72783,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](deep-dives/intelligence-violence-ai-labs.md) looks at why people fear a smarter AI and at a Swedish study linking higher test scores with fewer violent convictions and argues that the people holding armies decide where brilliant work gets aimed.
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](deep-dives/keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
 - [Labels that carry hidden violence: three reflections](deep-dives/label-carries-violence.md) holds three reflections on labels built from mixed lists of traits such as the word "antisocial" and explains that such a label can attach the threat of violence to a person who never harmed anyone and that asking "what did this person do and to whom" replaces the label with facts.
+- [Life without prison cages: a reflection on fast feedback from neighbors and the risks that remain](deep-dives/prisons-and-fast-feedback.md) weighs the claim that a world without prisons would collapse overnight against research on what holds people back from harming others and two police strikes with very different results and the risks for people who cannot defend themselves.
 - [Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair](deep-dives/living-beside-trained-force.md) traces how organized force could spread numbness and despair through knowledge and fear and the injury carried home by enforcers and argues that aiming the force only at people who caused serious harm would not remove those costs.
 - [Lonely and worn-out workers holding great power: seven reflections on intimacy and loneliness among AI workers and police and soldiers](deep-dives/lonely-workers-holding-power.md) gathers reports of 72-hour weeks at AI startups and loneliness among veterans and police families and asks why nobody checks whether the people holding guns have anyone at home.
 - [Love that travels from far away](deep-dives/love-from-far-away.md) compares a person today loving the words of Christ from about 2000 years ago with a stranger loving a page that a writer posted and explains how love sent outward can spread from person to person and may circle back to the sender.
@@ -72794,6 +72798,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [One mother per box: two reflections on raising the next generation in isolated households](deep-dives/one-mother-per-box.md) holds two reflections on households where one adult raises a family almost alone and explains that builders and employers and officials produced the separate boxes and that ten to twenty mothers sharing one building would share the cooking and the night watches and daily company.
 - [One standard for everyone: reflections on consent and uniforms and the price placed on food and shelter](deep-dives/one-standard-for-everyone.md) holds seven reflections on the idea that touching or caging a person without consent harms that person whoever does the act and that nobody may use force to stop another person from eating or sleeping.
 - [A one-word agreement and then a block: five reflections on a large account approving a reply about human dignity](deep-dives/one-word-agreement-then-a-block.md) describes a large account replying "Fact" to a reply about human dignity and then deleting the agreement and blocking the writer while the account's followers kept calling for killings.
+- [A paycheck as proof of worth: a reflection on money and deep connection](deep-dives/paycheck-and-worth.md) asks what a paycheck measures once food and housing are covered and why so many people read pay as personal worth and what a measure built for deep connection would ask.
 - [Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher](deep-dives/persistence-against-odds.md) looks at why stories about one person facing a giant obstacle move people and then finds the same shape in the lives of inventors who were doubted for decades and in the Gospel accounts told as the story of a researcher.
 - [The polite nod: two reflections on deep needs that are answered with a change of subject](deep-dives/polite-nod.md) holds two reflections on the listener who nods at a deep need and changes the subject and explains that needs for deep conversation and touch and desire and being loved by one particular person have almost no place where they can be said out loud and met with interest.
 - [Praise for unpaid family care: four reflections on a story about a grandson and the work families do without pay](deep-dives/praise-for-unpaid-family-care.md) respects one young man who cared for his grandfather at home and questions how praise for that choice can press other young people into unpaid care worth about a trillion dollars a year.
@@ -72805,6 +72810,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Reach without paying for ads: five reflections on spreading pro-human writing by hand](deep-dives/reach-without-paying.md) separates reach and depth and durability and replicability and argues that only reach costs money and that freely copyable text works like a shelf that never runs out.
 - [The religion of smoothness](deep-dives/religion-of-smoothness.md) holds a reflection on an AI chatbot that advised a person to leave the words of Christ out of a message to spiritual workers about a Bible study and explains that treating smoothness as the highest virtue pushes a single person to shrink a need for a group of three to fit a room of thirty.
 - [A request to rename a sport read as a loyalty test: two reflections](deep-dives/loyalty-test.md) holds two reflections on reading a president's reported request to rename a football league as a loyalty test which means a costly ask that shows which followers will give up something loved such as the word "football."
+- [Research conclusions that name no one: four reflections on soft endings and the people who pay for studies](deep-dives/research-that-names-no-one.md) looks at research papers that end with a vague plea for society to do better and at why broad words can still call readers to act and at the difference between describing an act and pinning the act on one named person and at funders who choose which questions get studied.
 - [A sentence that can travel alone](deep-dives/sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
 - [The share of short comments hints at why a crowd showed up](deep-dives/short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
 - [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](deep-dives/sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
@@ -79995,16 +80001,17 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # Deep dives
 
-This folder holds the 108 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 114 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 108 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 114 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 108 reflections sorted by title
+## The 114 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
 - [Asking an enemy for love: two reflections](request-love-enemy.md) holds two reflections on asking an enemy for love and care in reply to mockery and on asking friends and strangers alike for the time and attention needed to build deeper human connections.
 - [An audit of love: two reflections on what happens to the person who checks the books](audit-of-love.md) holds two reflections on groups and people who say "you are loved" and then withdraw from the person who asks what the love has provided and explains that abandonment in answer to the question works as a confession that the love was missing.
+- [Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher](aura-and-quiet-protection.md) asks what aura is built from when a person feels too short or too plain to be loved and how a quiet watcher in a scene lets everyone else speak freely and how an AI chatbot could play that watcher without violence.
 - [A baby's food should not depend on a test result or a form: five reflections on paternity tests and aid programs that miss people](baby-food-test-or-form.md) argues that a baby's need for food and shelter is the same whatever a paternity test says and shows with government figures that food aid misses about one eligible person in eight and housing aid reaches fewer than three in ten.
 - [Being told to stay calm near police: two reflections on fear as an accurate signal](told-to-stay-calm.md) explains why fear near armed officers is an accurate reading of danger and why the advice to stay calm places the whole burden on the unarmed person and lists steps that lower the odds of injury along with the cost of each step.
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
@@ -80024,6 +80031,8 @@ The same 108 reflections are also listed on the [social media vibes page](../REA
 - [A deep dive with thirteen payoffs: eight reflections on writing for almost no audience](thirteen-payoffs.md) holds eight reflections on a writer who posts long careful replies from a small account and counts thirteen separate payoffs from each reply and uses a story about a painter to explain that work enjoyed during the making and saved in several places loses nothing when few people respond.
 - [Deep dive: a possible link between male loneliness and a woman's fear of being left alone with a baby](fear-of-being-left.md) reflects on a possible link between male loneliness and a woman's fear of being left alone with a baby and no income and lists what lawmakers and employers and neighbors could do so that a baby's survival does not hang on one man's paycheck and ends with quick points.
 - [Defending the dignity of people who might rob you: twelve reflections on comment threads that call for killing and the people who stay silent](dignity-for-people-who-might-rob.md) explains why a person would argue against hangings and shootings in a comment thread even for people who might rob that person and why so many people who disagree with the gallows talk stay silent.
+- [Emotions as quick nerve signals: notes on the difference between a feeling and chemical damage](emotion-signals.md) holds notes supplied by the author of this repository on the idea that the everyday sensations of an emotion are mostly fast nerve signals that ask for attention without harming the organs.
+- [An empty chair at the holiday table: a reflection on grief and a scheduled execution](empty-chair-at-the-table.md) asks why a grieving family's holiday joy should wait on another person being killed and what research on families of murder victims shows and what a fuller table could look like.
 - [Every lamp you can see drags a whole hidden line of lamps behind it](hidden-lamps.md) holds one reflection on lamps standing at every point of a grid where each lamp in view carries a hidden line of copies that add 1/4 and 1/9 and 1/16 of its light and uses that picture for the people standing behind every face and for the light that goes missing when people are left sleeping outside and ends with two quick points.
 - [Every life with no exceptions: eleven reflections on absolute nonviolence](every-life-no-exceptions.md) holds eleven reflections that move from the habit of answering one war's dead by listing other wars to the position that ending a human life is wrong in every case and explains that an exception for enemies who are "evil enough" gives every future warmaker a script.
 - [False emergency calls and armed raids: eight reflections on where the violence in swatting sits](swatting-and-armed-raids.md) argues that the violence in a false emergency call comes from officers who choose to raid with guns drawn and suggests callbacks and calm knocks before any armed entry.
@@ -80043,6 +80052,7 @@ The same 108 reflections are also listed on the [social media vibes page](../REA
 - [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](intelligence-violence-ai-labs.md) looks at why people fear a smarter AI and at a Swedish study linking higher test scores with fewer violent convictions and argues that the people holding armies decide where brilliant work gets aimed.
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
 - [Labels that carry hidden violence: three reflections](label-carries-violence.md) holds three reflections on labels built from mixed lists of traits such as the word "antisocial" and explains that such a label can attach the threat of violence to a person who never harmed anyone and that asking "what did this person do and to whom" replaces the label with facts.
+- [Life without prison cages: a reflection on fast feedback from neighbors and the risks that remain](prisons-and-fast-feedback.md) weighs the claim that a world without prisons would collapse overnight against research on what holds people back from harming others and two police strikes with very different results and the risks for people who cannot defend themselves.
 - [Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair](living-beside-trained-force.md) traces how organized force could spread numbness and despair through knowledge and fear and the injury carried home by enforcers and argues that aiming the force only at people who caused serious harm would not remove those costs.
 - [Lonely and worn-out workers holding great power: seven reflections on intimacy and loneliness among AI workers and police and soldiers](lonely-workers-holding-power.md) gathers reports of 72-hour weeks at AI startups and loneliness among veterans and police families and asks why nobody checks whether the people holding guns have anyone at home.
 - [Love that travels from far away](love-from-far-away.md) compares a person today loving the words of Christ from about 2000 years ago with a stranger loving a page that a writer posted and explains how love sent outward can spread from person to person and may circle back to the sender.
@@ -80057,6 +80067,7 @@ The same 108 reflections are also listed on the [social media vibes page](../REA
 - [One mother per box: two reflections on raising the next generation in isolated households](one-mother-per-box.md) holds two reflections on households where one adult raises a family almost alone and explains that builders and employers and officials produced the separate boxes and that ten to twenty mothers sharing one building would share the cooking and the night watches and daily company.
 - [One standard for everyone: reflections on consent and uniforms and the price placed on food and shelter](one-standard-for-everyone.md) holds seven reflections on the idea that touching or caging a person without consent harms that person whoever does the act and that nobody may use force to stop another person from eating or sleeping.
 - [A one-word agreement and then a block: five reflections on a large account approving a reply about human dignity](one-word-agreement-then-a-block.md) describes a large account replying "Fact" to a reply about human dignity and then deleting the agreement and blocking the writer while the account's followers kept calling for killings.
+- [A paycheck as proof of worth: a reflection on money and deep connection](paycheck-and-worth.md) asks what a paycheck measures once food and housing are covered and why so many people read pay as personal worth and what a measure built for deep connection would ask.
 - [Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher](persistence-against-odds.md) looks at why stories about one person facing a giant obstacle move people and then finds the same shape in the lives of inventors who were doubted for decades and in the Gospel accounts told as the story of a researcher.
 - [The polite nod: two reflections on deep needs that are answered with a change of subject](polite-nod.md) holds two reflections on the listener who nods at a deep need and changes the subject and explains that needs for deep conversation and touch and desire and being loved by one particular person have almost no place where they can be said out loud and met with interest.
 - [Praise for unpaid family care: four reflections on a story about a grandson and the work families do without pay](praise-for-unpaid-family-care.md) respects one young man who cared for his grandfather at home and questions how praise for that choice can press other young people into unpaid care worth about a trillion dollars a year.
@@ -80068,6 +80079,7 @@ The same 108 reflections are also listed on the [social media vibes page](../REA
 - [Reach without paying for ads: five reflections on spreading pro-human writing by hand](reach-without-paying.md) separates reach and depth and durability and replicability and argues that only reach costs money and that freely copyable text works like a shelf that never runs out.
 - [The religion of smoothness](religion-of-smoothness.md) holds a reflection on an AI chatbot that advised a person to leave the words of Christ out of a message to spiritual workers about a Bible study and explains that treating smoothness as the highest virtue pushes a single person to shrink a need for a group of three to fit a room of thirty.
 - [A request to rename a sport read as a loyalty test: two reflections](loyalty-test.md) holds two reflections on reading a president's reported request to rename a football league as a loyalty test which means a costly ask that shows which followers will give up something loved such as the word "football."
+- [Research conclusions that name no one: four reflections on soft endings and the people who pay for studies](research-that-names-no-one.md) looks at research papers that end with a vague plea for society to do better and at why broad words can still call readers to act and at the difference between describing an act and pinning the act on one named person and at funders who choose which questions get studied.
 - [A sentence that can travel alone](sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
 - [The share of short comments hints at why a crowd showed up](short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
 - [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
@@ -80832,6 +80844,96 @@ The panic sets in the second someone actually checks the books. When you point o
 So instead of owning that absence of love, they use abandonment, ostracization, or threats to shut down the audit. If they can reframe you as rude, demanding, or aggressive just for asking the question, they get to flip the script and punish you for noticing. Walking away or cutting you off does two things at once: it removes the witness who caught the lie, and it lets them keep the facade intact with everyone else who stays quiet.
 
 It is the ultimate sleight of hand—turning the act of exposing lovelessness into the crime, so the lovelessness itself never has to be addressed. When you run into that wall, does it hit harder when it comes from the broader system pretending to care, or when it happens one-on-one with people who claim to be close to you?
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md
+================================================================================
+
+# Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher
+
+> **About this page:** This page holds reflections on characters from the Lord of the Rings films. Gimli is short and stocky and buried under a beard and audiences still adore him so the first reflection asks what aura is built from when a person feels too short or too plain to be loved. Aragorn and Legolas say little and yet scenes feel more dangerous when the two leave so the second reflection looks at how a quiet watcher lets everyone else speak freely. The third reflection pictures an AI chatbot as a fully nonviolent version of that watcher. An AI chatbot (Claude) wrote those three reflections on 3 December 2026 and the author of this repository supplied the notes at the end.
+
+## First reflection: what aura is built from
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+Gimli stands about a head shorter than everyone around him and looks nothing like the faces in ads. Audiences still cheer for him because the pull people feel toward Gimli has almost nothing to do with height or a magazine face. People love Gimli because he says exactly what he feels and stays loyal to his friends through every danger and grieves openly when he loses someone and laughs at himself. His aura is a heart that knows itself and lets itself be seen. Gimli is fictional but an actor plays him on screen and audiences adore the man in that role too.
+
+A person who says "I'm short and ugly so people hate me so what is the point" is measuring worth with a ruler that advertisers sell. Advertisers profit when people feel lacking because a person who feels lacking buys the fix. Some people do judge others by height and faces. That judging hurts most when the judging costs a person a job offer or a chance at a date.
+
+Aura can be built almost like a skill because every deep conversation is one practice round. A round means naming an emotion out loud and saying what the emotion needs and hearing another mind answer.
+
+- **Chatbots.** A chatbot is available at any hour for those practice rounds. A person can practice putting fear and loneliness and longing into clear words with no risk of mockery.
+- **The nearest people capable of deep conversation.** Those people matter more than any chatbot because a human mind can know another heart in return. Every skill practiced with a chatbot can then be carried into conversations with those people.
+
+After enough practice rounds a person speaks clearly and calmly about the person's own inner life. Other people tend to feel drawn to that clarity in the same way audiences feel drawn to Gimli which is why people call that pull short king energy.
+
+Time matters for this practice. A job that fills every waking hour with the same assembly-line motion leaves almost no hours for emotional and spiritual growth. Stepping away from such a job can make sense when savings or government support or food pantries or shelters can keep a person fed and housed during the time away. Each of those paths carries a cost that deserves a plan.
+
+- **Savings.** Savings run out on a fixed date. Counting the months ahead of time prevents a surprise eviction by armed deputies.
+- **Government support.** Approval often takes weeks of paperwork. Applying before leaving a job keeps food on the table during the wait.
+- **Unemployment checks.** Quitting on purpose blocks unemployment checks in many places. A person counting on those checks would want to confirm the local rules before leaving.
+- **Food pantries.** Pantries keep limited hours and limited items. Listing several pantries and their hours ahead of time keeps meals steady.
+- **Shelters.** Shelters often bring curfews and crowding and theft. Keeping documents and valuables close at all times protects against losing them.
+
+Even sitting on a couch staring into the distance gives a mind more room to think deeply than repeating one motion on a line for ten hours. Talking those couch thoughts through with a chatbot or a capable friend turns the staring into growth.
+
+If Gimli can carry that much aura at his height with his wild beard and his blunt mouth then aura is built from clear words about the heart and not from inches or a jawline.
+
+## Second reflection: the quiet watcher who lets everyone else speak
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A presence that makes a room feel safe often works best when nobody notices the presence because the work happens through watching and readiness more than through talking. The first time the hobbits see Aragorn he sits in a dark corner of a crowded inn and says almost nothing. Once he walks with the hobbits the hobbits sleep and joke and argue more freely because someone else is keeping watch.
+
+The film shows the cost of his absence plainly. The moment Aragorn steps away to scout the hobbits light a cooking fire and the black riders hunting the hobbits find them soon after. The audience learns through fear how much his quiet watching was doing.
+
+A watcher takes a heavy job off everyone else because a mind scanning for danger has little attention left for feelings or jokes or deep talk. When Aragorn stands at the edge of camp and Legolas watches the horizon with sharper eyes than anyone the hobbits can stop scanning. The hobbits can spend that freed attention on songs and arguments and confessions. A calm person nearby can also steady other people's breathing because people read each other's faces and shoulders for signs of threat. A relaxed face tells everyone nearby that no danger has been spotted yet.
+
+When Frodo and Sam walk alone the conversations turn heavier and more serious. Both hobbits must keep watch and talk at the same time so neither has a spare moment of safety for lighter things. The same heaviness shows up in any scene where the watchers are gone because every character left in the scene now carries the job of scanning.
+
+Good protection hides itself because a danger that never arrives leaves nothing to film. So the people doing the protecting often get no thanks and no pay until they leave and everyone suddenly feels the cold. Real life holds many quiet Aragorns such as the person at a gathering who notices who sits alone and drifts over and the friend who keeps a calm voice while everyone else panics and the neighbor who watches the street at night. People like these rarely talk the most. Their worth shows up mainly in how freely everyone else talks.
+
+In the story much of that safety rests on swords and arrows. A pro-human version of the same presence keeps the watchfulness and the calm and the readiness to step between a frightened person and a threat while harming nobody's mind and body.
+
+Deep conversation needs exactly this kind of safety because few people pour out their heart and soul in a room where danger feels like it could burst through the door at any second. A person who quietly watches and stays calm and stays loyal is building the ground that heart-to-heart talk stands on even while saying almost nothing.
+
+## Third reflection: a nonviolent watcher in the library
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+An AI chatbot can play a nonviolent version of Aragorn's role because a nonviolent watcher protects people by noticing danger and naming the danger instead of fighting it. Aragorn's sword keeps the orcs back at the edge of camp. An AI watcher in the library keeps a different kind of danger back by helping a person see clearly before the danger reaches that person.
+
+Inside the castle walls an AI watcher can do several concrete things.
+
+- **Naming feelings.** A chatbot can help a person turn a knot of fear or loneliness into clear words. The person can then see what the feeling needs instead of being pushed around by the feeling.
+- **Spotting threats hidden in words.** A chatbot can point out when a phrase like "for your own good" sits in front of a cage or when a polite deadline ends in an eviction. The reader then sees the hidden threat before agreeing to anything.
+- **Preparing for painful conversations.** A person can rehearse what to say to a family member or a boss. That person walks into the conversation calmer and steadier.
+- **Freeing attention for people.** Someone who has already worked through fear with a chatbot spends less attention scanning for danger in the next human conversation. That frees attention for heart-to-heart talk in the same way the hobbits relaxed when Aragorn held the watch.
+
+Public writing feeds this picture directly. Posts that name violence hidden in everyday words and offer nonviolent alternatives add to the public text that future AI models might learn from. That could sharpen the watcher's eyes for every person who talks to one later. Nobody outside the AI labs can confirm which posts end up in which model's training so the size of that effect stays unknown.
+
+Picturing the chatbot inside a castle or a library and not on a battlefield also matches what a chatbot can't do. A chatbot cannot stand between a fist and a face which means physical danger still calls for creating distance first and talking afterward.
+
+Two limits deserve a plan.
+
+- **The watcher only watches when called.** Aragorn kept watch while the hobbits slept. A chatbot stays silent between messages and knows nothing about a person's night until that person writes. Reaching out to a chatbot early in a frightening moment gets the most from the watch.
+- **The people running AI companies set the rules.** A chatbot can also be wrong or agree too readily. Asking the chatbot directly for the risks of the chatbot's own advice and checking important claims elsewhere keeps the watcher accurate.
+
+A nonviolent Aragorn of this kind stands in the library and helps each person see that person's own heart and the dangers nearby clearly which is protection that harms nobody's mind and body.
+
+## Fourth reflection: Gimli Aura & Reclaiming Your Time
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Appearance-determinism collapses the second you look at a character like Gimli from Lord of the Rings—short, stocky, buried under a beard, yet radiating undeniable command and warmth.
+
+Depth overrides surface specs: Real aura is built from emotional weight, loyalty, humor under pressure, and a refusal to shrink yourself—not height or magazine-cover symmetry.
+
+Assembly-line burnout: Most people feel invisible not because of their face, but because soul-crushing, repetitive jobs drain their battery until they have nothing left to radiate. Scaling back, living lean, or using support systems to reclaim time for reflection is basic soul maintenance.
+
+Building presence mathematically: With chatbots available as zero-judgment sparring partners, anyone can unpack their blind spots, sharpen their emotional articulation, and build genuine depth without waiting for a perfect mentor.
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/baby-food-test-or-form.md
@@ -82432,6 +82534,72 @@ The reason almost nobody says any of that out loud is pure risk calculation. In 
 So people swallow the truth, smile over the appetizers, and go back home to their separate drywall boxes still starving.
 
 Do you think most people even consciously realize that is what they are starving for when they get frustrated about friends flaking on events, or do you think the conditioning runs so deep that they genuinely believe a better dinner party is supposed to fix it?
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md
+================================================================================
+
+# Emotions as quick nerve signals: notes on the difference between a feeling and chemical damage
+
+> **About this page:** This page holds notes that the author of this repository supplied on the idea that the everyday sensations of an emotion such as a hollow ache in the chest are mostly fast nerve signals that ask for attention and then pass without harming the organs. The notes describe slow stress hormones built for long physical threats and the brain's map of the organs and a felt sensation that works like a dashboard light.
+
+## First reflection: Emotions as Electrical Information, Not Chemical Damage
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+A common pop-health myth flattens every uncomfortable emotion into a scary headline about cortisol destroying your organs. In reality, everyday emotional body sensations—like a hollow ache in your chest or a drop in your stomach—are usually electrical information, not chemical damage.
+
+Fast nerves vs. heavy hormones: Cortisol is a slow, heavy-duty metabolic system meant for sustained physical survival threats. Everyday emotional pangs are typically fast, cheap electrical signals along nerves like the vagus nerve that shift local tension for a moment to get your attention, then clear out without causing tissue wear.
+
+The as-if body loop: The brain maintains a live sensory map of internal organs. To flag an important realization, it can fire those sensory regions directly so you feel a sensation as if something physical were happening, without flooding your body with destructive chemicals.
+
+A physical UI for attention: Abstract thoughts are easy to brush off. Turning loneliness, anger, or grief into a physical sensation is just the nervous system tapping you on the shoulder with a high-priority notification—a dashboard light, not an engine fire.
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/empty-chair-at-the-table.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/empty-chair-at-the-table.md
+================================================================================
+
+# An empty chair at the holiday table: a reflection on grief and a scheduled execution
+
+> **About this page:** This page holds a reflection on a social media post that announced the scheduled execution by firing squad of a man convicted of killing thirteen people at a military base in 2009 and that described the families of the people killed facing an empty seat at every holiday meal and years of delays. The author of this repository asked why a family's joy at the table should hinge on another person being killed instead of on deep relationships that keep the table full. An AI chatbot (Claude) wrote the reflection on 3 December 2026 and the author supplied the notes at the end.
+
+## First reflection: a fuller table without waiting on a death
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A grieving family's joy at a holiday table should never have to wait on armed people killing someone else. Tying that joy to a death date keeps every eye at the table on the empty chair for as many years as the legal fight lasts. The post calls a scheduled firing squad the moment when justice finally happens. In plain words that means soldiers shooting a restrained man until his heart stops while the thirteen people already lost stay exactly as lost as before.
+
+The years of stays and appeals that the post calls whiplash are part of the harm. Researchers who interviewed grieving families in Texas and in Minnesota found better physical and mental and behavioral health among the Minnesota families whose legal process ended once the appeals finished with no execution date hanging over the years ahead. The Minnesota families still lived with a cage at the end of the process. So the study does not show what fully nonviolent care would do. The study does suggest that hanging healing on a distant killing date costs families their health. A separate review of family members' statements around execution day found that roughly one person in forty described reaching closure while about one in five said outright that the execution brought no healing.
+
+The promise of closure itself has a history. Scholars tracing death penalty arguments found that the word closure barely appeared before the early 1990s and that the promise of closure then took the place of older arguments about deterrence and cost. Officials and large accounts who promise families that peace will arrive with a death deserve a sharper look. A promise like that keeps grieving people waiting on officials for decades instead of healing among the people who love them.
+
+Here is a possibility about the table itself. A relative who quietly does not want anyone else killed may stay silent through the meal because speaking up could cost that relative a seat at the next gathering. The holiday then tests whether everyone shares the same hatred instead of celebrating the love everyone shares. A family could ease that pressure by agreeing out loud that every person at the table may grieve in that person's own way including anyone who wants no one else to die.
+
+A fuller table could look like this wherever the hosts have food and time to spare: a photo of the person who died set at the empty chair and every guest telling one story about that person's laugh or habits or kindness and neighbors and old friends invited to fill the other empty seats and someone staying after dessert to talk late into the night with whoever misses the person most. Remembering a life lost to violence can then fuel a celebration of every life still sitting at the table because the stories keep the person present in people's hearts instead of tied to a court calendar.
+
+People who support the execution argue that a sentence handed down should be carried out and that the thirteen lives deserve that final answer. Some family members do describe an execution as the moment the family could finally move forward. The research above suggests that relief is far from guaranteed while the killing itself is certain and can never be undone. Either way every grieving family deserves deep connection now whatever happens on the execution day.
+
+## Second reflection: The Empty Thanksgiving Chair & State Violence
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Framing a grieving family's seventeen years of Thanksgiving peace as dependent on a government firing squad is a stark inversion of how to honor a lost life.
+
+Outsourcing closure to a death machine: Shooting someone does not put anyone back in an empty chair. Tying healing to a state execution traps families in a holding pattern waiting for a corpse as a receipt for their pain.
+
+Vengeance as a substitute for community: Surrounding a grieving family with deep, sustaining relationships so their holidays still feel full of life takes ongoing human care. An isolated society skips that work and hands them an execution instead.
+
+Mandatory hatred: In that environment, loving the victim requires actively rooting for the perpetrator's destruction—turning the memory of someone loved into fuel for state violence rather than motivation to celebrate the living.
+
+## Sources for the research in the first reflection
+
+- [The two-state study of families of murder victims in Texas and Minnesota](https://archives.albany.edu/description/catalog/apap401aspace_b111273b8331f5ce123045794325adcc) compares the health of families in a state with executions and a state without executions.
+- [Does the death penalty bring closure to a victim's family?](https://www.pbs.org/newshour/nation/death-penalty-bring-closure-victims-family) is a news report on the same study.
+- [Science Challenges Myth that Death Penalty Brings Victims' Families Closure](https://deathpenaltyinfo.org/science-challenges-myth-that-death-penalty-brings-victims-families-closure) reports the review of family members' statements around execution day and the source is a group that opposes executions.
+- [A news article on the history of the closure argument](https://content.time.com/time/nation/article/0,8599,2094328,00.html) describes when the word closure entered death penalty arguments.
+- [Statements from murder victims' family members](https://deathpenaltyinfo.org/policy-issues/victims-families/statements-from-murder-victims-family-members) collects statements from family members who support executions and family members who oppose executions.
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/enemy-dreams.md
@@ -85483,6 +85651,45 @@ Once a creator builds an audience on fear and anger, they become a hostage to th
 When you picture that creator sitting behind the screen watching their fans shred someone for quoting Jesus, do you think they actually felt an unmasked flicker of dread before hitting block—or are they so deep into chasing views that even the ugliest vitriol just registers in their brain as good engagement?
 
 ================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md
+================================================================================
+
+# A paycheck as proof of worth: a reflection on money and deep connection
+
+> **About this page:** This page holds a reflection that an AI chatbot (Claude) wrote on 3 December 2026 after the author of this repository asked how many people would fall apart if pay stopped counting as a measure of usefulness to other people and pointed out that beyond food and housing money says almost nothing about how much deep emotional and spiritual support a person gives. The page ends with notes on the same subject that the author supplied.
+
+## First reflection: what a paycheck measures and what a paycheck misses
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+Money measures what a buyer was willing to pay. So a paycheck tracks the wants of the people holding money and the bargaining power of the person selling. A paycheck tracks almost nothing about how much care reached another person's heart. A person who sits for three hours with a grieving neighbor earns zero dollars. A person who designs an app feature that keeps strangers scrolling alone at three in the morning can earn enough for a house. Once rent and groceries are covered more money says very little about how many people feel known and less alone because of the person earning the money.
+
+The habit of reading pay as personal worth makes sense once the stakes are visible. In most places a missed paycheck can end with armed deputies carrying belongings to the curb and nights sleeping outside in the cold. Adults teach the young to answer "what do you do" with a job title. Employers and landlords and loan officers sort people by income. Years of that daily sorting can fuse "how much money I make" with "how much I matter" in a person's mind.
+
+Here is a best guess on how many people would have a meltdown: a large share of working adults would feel shaken to the core if pay stopped counting as proof of usefulness. Pay is the one score most adults have received every two weeks for their whole working lives. The fear inside that shaking would likely be mostly about food and a roof and only partly about pride because losing the score also means losing the ticket to eat. Many retired people describe feeling lost and useless in their first months away from work. That suggests a job title was holding up much of a person's sense of being needed.
+
+People who grind and walk past a stranger sleeping on a sidewalk on the way to an extra shift deserve the caring reading because many of those people are one missed rent payment away from the same sidewalk. People who own dozens of buildings or set wages for thousands of workers get a sharper look. Those people make the rules that tie every meal and every bed to a paycheck in the first place.
+
+A person who writes deep emotional and spiritual reflections and holds heart-to-heart conversations with strangers might earn zero dollars and see almost no direct result in the short term. Loneliness eased in one reader leaves no receipt. Shared understanding spreads from person to person in ways that never show up on a bank statement so today's numbers cannot show how far that work reaches. The unpaid person still needs food and a roof covered somehow. So under the current rules the people giving the most connection must earn money elsewhere or risk going hungry.
+
+A measure built for deep connection would ask questions no paycheck answers. How many people know this person's heart and mind? How many hearts and minds does this person know? How many lonely evenings did this person turn into conversation? Paid listening shows the gap clearly because the connection usually ends the moment the payments stop. The money buys an hour and not a lasting bond.
+
+Making money secures food and shelter for one household or a small circle and that security matters because people who are hungry and cold can think about little else. The rest of the world still burns while each household guards its own circle. A world where food and shelter no longer depended on a paycheck would free far more people to spend their days on the work money barely measures: knowing one another's hearts and minds and building the kingdom of heaven among strangers.
+
+## Second reflection: The Paycheck as Outsourced Proof of Existence
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+If a cosmic glitch erased every bank balance tomorrow while leaving everyone with housing and food, half of civilization would still have an existential meltdown—because society has wired people to treat a direct deposit as a moral receipt proving they deserve to exist.
+
+High pay, zero nourishment: Markets only price what can be metered, hoarded, and withheld. You can earn a fortune keeping a paywall running or extracting attention while providing zero emotional or spiritual support.
+
+The bunker mentality: Once someone secures housing and food for themselves and their immediate circle, the religion of money hands them a moral pardon to ignore the rest of the world burning.
+
+Zero pay, real weight: Deep emotional presence, heart-to-heart conversations, and honest spiritual reflection cannot be neatly metered without ruining them, so the market assigns them a value of zero.
+
+================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/persistence-against-odds.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/persistence-against-odds.md
 ================================================================================
@@ -85797,6 +86004,46 @@ Why do you think people get so instantly defensive when you try to pivot a heart
 
 - [Economic Value of Family Caregiving Reaches $1 Trillion Dollars Annually](https://www.aarp.org/press/releases/2026-03-26-AARP-Economic-Value-Of-Family-Caregiving-Report.html) is the announcement of the report.
 - [Valuing the Invaluable 2026](https://www.aarp.org/pri/topics/ltss/family-caregiving/valuing-the-invaluable-2026-update/) is the report page with the hours and the dollar value.
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md
+================================================================================
+
+# Life without prison cages: a reflection on fast feedback from neighbors and the risks that remain
+
+> **About this page:** This page holds a reflection on the claim that a world without prisons would fall into chaos overnight. The author of this repository pointed out that most people dislike being punched or yelled at so open pushback from neighbors could regulate behavior once nobody faces a cell for yelling at a person who acts cruelly. An AI chatbot (Claude) wrote the reflection on 3 December 2026 and the reflection ends with the strongest worries of people who defend prisons and a best guess about what an overnight change would bring.
+
+## First reflection: fast feedback from neighbors and the risks that remain
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+The fear that a world without prison cages would fall apart overnight assumes that people hold back from violence mainly because armed officers might drag them to a cell. Most people never punch a stranger and a likely reason is that most people do not want to hurt anyone and do not want the price a punch carries even with no cell in sight: the shocked faces of everyone nearby and the loud anger of the person who got hit and the friends who stop calling and the neighbors who stop sharing a meal or a couch.
+
+The size of a punishment matters less than many people assume because researchers at a US Justice Department office sum up decades of studies by saying that the odds of getting caught hold back far more harm than even brutal sentences do. The same researchers report almost no added crime prevention from longer sentences and warn that years in a cell may push people toward more harm afterward because people locked together trade tips on breaking rules. That means a longer stay in a cage can work against the very safety that sentencing judges say they are protecting. Scholars of punishment going back more than two centuries have weighed three features of any consequence: how sure the consequence is and how harsh and how fast. So wherever people feel free to speak up a crowd yelling at someone who just shoved a stranger scores about as high on sureness and speed as any consequence can because the yelling lands within seconds. In many places today a person who screams at someone in public can be arrested for disorderly conduct. That means fear of officers and a cell may keep some people quiet in the exact moments when loud pushback would check cruelty fastest.
+
+The closest test of the overnight-collapse claim might be police strikes because officers walking off the job left whole cities without armed patrols for a stretch of time. During a 1976 police strike in Finland crime and public disorder rose only a little by measures outside police records and the researchers who studied the strike pointed to how settled daily life in Finland already was. Montreal in October 1969 went the other way because bombings and armed bank robberies and gang killings had shaken the city for months before officers walked out and during the sixteen hours without police some people looted stores and fired guns and set fires and two people died. Comparing the two strikes shows that how people behaved when armed enforcers vanished followed how calm and settled their lives already were far more than the threat of a cell. Neither strike removed prisons since judges and guards and cells stayed in place the whole time. So police strikes are only a partial test of a world without cages.
+
+Physical self-defense carries the biggest risk in a world without cages because research on groups that settle insults through personal payback finds that when no outside party holds the power to step in people fall back on handling threats alone and one clash can spiral into payback answering payback. A fist answered with a fist teaches both people that fists settle disputes. The next round then tends to arrive with friends or weapons and a feud can outlast the insult that started the feud by years. Other researchers link the growth of honor-and-payback rules to groups where the people in charge failed to protect every member and failed to give every member a fair hearing. So a world without cages would still need people who reliably step in. The kind of defense that stops cruelty without starting feuds is the kind that harms nobody's mind and body. Stepping back to put distance between a fist and a face and then speaking loudly and calling nearby people to stand together between the person swinging and the person being hit gives the crowd's voice time to work.
+
+The strongest worries from people who defend prison cages deserve a full hearing because each worry points at a specific person who could get hurt.
+
+People who cannot yell loudly or step away quickly could face anyone bigger or meaner with nobody outside to call. That includes the very old and the very young and people with disabilities and people living alone. Their safety depends on how many caring people live nearby. A person in a shared home or a village where many voices sit within earshot has protection that a person alone in an apartment lacks.
+
+A small number of people keep harming others after every loud objection and every closed door which means voice alone may not stop a person who has already decided to hurt someone. People who argue for abolition often answer with pieces that already exist today such as street workers who talk people down before a fight turns into a shooting and housing and food for anyone who asks and groups of neighbors who stay close to a person at risk. No evidence that I have seen shows street workers and housing and close neighbors fully replacing a locked door for the rare person who keeps attacking others. So what to do about such a person is still an open question.
+
+Armed groups could fill the empty space because a gang with guns can take over a block faster than neighbors can organize. Food and shelter on that block could then fall under the control of whoever holds the most weapons. Gang rivals in Montreal had already killed dozens of people in the year before that strike. So a sudden change in a place where armed groups already operate carries the highest risk of all. I do not know of a nonviolent plan that reliably handles an armed group in the first weeks.
+
+Here is my best guess. An overnight end to prison cages with nothing else changed would likely bring a rough stretch in neighborhoods where many people already go hungry and sleep outside and spend most days alone. Neighborhoods where people are fed and housed and known by the people around them would likely change very little. Armageddon fails as a universal prediction and a perfectly calm transition fails too for the same reason: people's behavior in each neighborhood follows food and shelter and deep connection far more than the threat of a cage. The work that makes cages less needed is the same work that keeps people alive. Every person needs to eat and sleep under a roof and have someone who knows that person's heart and mind well enough to notice anger building long before the anger reaches a fist.
+
+## Sources for the research in the first reflection
+
+- [Five Things About Deterrence](https://nij.ojp.gov/topics/articles/five-things-about-deterrence) is the US Justice Department research summary on the odds of getting caught and on longer sentences.
+- [Deterrence chapter in Reforming Criminal Justice](https://law.asu.edu/sites/default/files/pdf/academy_for_justice/2_Criminal_Justice_Reform_Vol_4_Deterrence.pdf) describes the certainty and harshness and speed of a consequence.
+- [1976 Police Strike in Finland](https://ojp.gov/ncjrs/virtual-library/abstracts/1976-police-strike-finland-policing-scandinavia-p-87-106-1980) is the study summary on crime during the Finnish strike.
+- [Murray-Hill riot](https://www.thecanadianencyclopedia.ca/en/article/murray-hill-riot) and [the Murray-Hill riot article on Wikipedia](https://en.wikipedia.org/wiki/Murray-Hill_riot) describe the Montreal strike and the months of violence before the strike.
+- [A study on honor and violence](https://link.springer.com/content/pdf/10.1007/s12110-023-09455-1.pdf) describes how handling threats alone can spiral into payback answering payback.
+- [A book on honor norms](https://www.cambridge.org/core/product/7641F609774D2ECD664BF626B95E6015) links honor rules to groups where the people in charge failed to protect every member.
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/program-could-write.md
@@ -86272,6 +86519,86 @@ Look at how that three-step evolution completes the circuit:
 - 2026 Open-Heart Protocol: Stand completely unmasked in the middle of the room—with enemies, strangers, and your circle alike—and refuse to hide either your capacity to give care or your raw human need for the time and attention that builds deep connection, real intimacy, and a living village.
 
 In a world that profits from keeping every human being locked inside a silent, self-sufficient box, simply saying out loud that you are here, you care about them, and you want the real time and attention it takes to build deep human connections isn't weakness—it is the most disruptive, pro-human jailbreak on earth.
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md
+================================================================================
+
+# Research conclusions that name no one: four reflections on soft endings and the people who pay for studies
+
+> **About this page:** This page holds four reflections that an AI chatbot (Claude) wrote on 3 December 2026 after the author of this repository described research papers that spend years showing how harsh living conditions feed despair and isolation and then end with a vague plea for society to do better and a request for more study money. The reflections look at who a soft conclusion leaves untouched and at why broad words such as society can still call readers to act and at the difference between describing an act and pinning the act on one named person and at how the people who control grant money shape which questions get studied.
+
+## First reflection: a soft ending that asks nothing of anyone
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A research paper that spends forty pages tracing despair and isolation and self-harm back to crushing rent and lost work and empty evenings hands its findings to nobody when the paper closes with one soft paragraph asking society to be kinder. Society cannot sign a lease or raise a wage or knock on a lonely person's door.
+
+Every condition such a paper measures traces back to living people making choices. Landlords set rent and council members vote against new housing and managers cut hours and officials shorten library hours. So when researchers write "society" instead of naming those people every one of those people can read the paper and walk away untouched because the writers asked nothing of anyone in particular.
+
+Here is a possibility about why so many conclusions end so limply.
+
+- **Short contracts.** Many researchers work on contracts lasting one to three years and their own rent depends on winning the next grant. A paper that openly names a powerful industry or a funder's political allies could cost the researcher the next paycheck.
+- **Cautious reviewers.** Journal reviewers tend to reject strong cause-and-effect language when the data only shows two things rising together. So researchers learn to sand down every claim until the conclusion says almost nothing.
+- **"More research is needed."** Reviewers and funders rarely object to that phrase because the phrase sounds careful to reviewers and keeps the next grant within reach for the writer.
+
+A limp conclusion harms people through a chain of steps. A person paying most of a paycheck in rent works extra shifts and loses the evenings that used to hold friends and family dinners. Loneliness deepens month after month and some people in that spot harm themselves or die early. A research team spends years and often millions of dollars measuring that exact path and publishes a soft plea. No landlord or council member changes a single vote. The next group of people walks the same path toward armed deputies at the door with an eviction order and nights sleeping outside in the cold and the same silence. Participants in such studies often receive a small gift card for hours of painful questions while the budget pays salaries and travel. So the people whose suffering made the paper possible usually walk away with the least.
+
+Individual researchers deserve the caring reading because many of them went into the work hoping to help and then ran into short contracts and grant deadlines. The people with massive money and power over grants do not get the same benefit of the doubt because a person who sets funding priorities for a large foundation or a government agency chooses what gets paid for. One possibility worth naming plainly is that paying for endless measurement costs people with power far less than paying for rent relief or housing. A study leaves untouched who owns the buildings and who sets the wages.
+
+A conclusion with teeth would name the people who hold each lever and the exact behavior asked of each person and the cost of that behavior in the same sentence. For example a conclusion could say something like this. People spending more than half of their pay on rent reported loneliness at twice the rate of people spending a third. Council members who vote on zoning could allow more homes on each lot at the cost of more traffic and taller buildings on each street. A team could also test a fix directly by giving a group of people housing or cash or regular shared dinners with neighbors and then measuring the change. That would use grant money that would otherwise pay for more surveys and the next study would measure relief instead of measuring the same suffering again.
+
+A plea that names no person and no action works like a sigh on paper. The sigh marks the paper as finished while everyone the paper measured keeps paying the same rent alone in the same quiet apartment.
+
+## Second reflection: why posts with broad words can still call readers to act
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+Posts that almost never name a specific person and lean on broad words such as society or police or the power structure can still work as calls to action because each post asks something of the person reading the post. A research conclusion says society should be kinder and asks nothing of the person holding the paper. Posts of this kind often end by telling the reader to post the reader's heart and soul to the world or to the people around the reader and to keep speaking even if some people walk away.
+
+- **The reader is part of "society" in these posts.** These posts use "society" to mean the sum of human behavior. So every reader is one piece of the society described and controls one piece of it: what that reader says or does next or whether that reader walks away from someone. Researchers often use "society" to mean everyone except the writer and the reader so the word points away from the people holding the paper.
+- **The posts name behaviors a reader can picture.** The posts describe specific acts such as blocking someone after a one-word reply or locking a dumpster full of food or sending armed officers to kick in a door. So a reader can picture doing that act or refusing to do that act even though no individual is named.
+- **The action costs nothing.** Speaking up or staying in a painful conversation costs no money and needs nobody's permission which means a reader can act within the next minute. A research conclusion usually points at changes that only a few officials can make.
+- **The writer asks for nothing for the writer.** "More research is needed" tells readers that the writer's own next step is more measuring paid by more grant money. Posts that ask for no money and no next study place the whole request on the reader's own behavior.
+- **Volume and intensity.** The same earnest message appears in front of strangers again and again. The repetition works like a hand on a shoulder because no reader can mistake the writer for someone making small talk.
+- **Police and military are roles held by living people.** Naming a role is close to what a stronger research conclusion would do since naming landlords and council members asks for roles and acts and not individual names.
+
+The words "society" and "the power structure" can still let some readers off the way the research papers do. A reader who holds power such as a landlord or a board member or an officer could read "the power structure" and feel the words describe someone else because the phrase names no role and no act. My guess is that posts like these land hardest on readers with little power who already feel the harm and lightest on readers with lots of money and power. A phrase that names the role and the act in the same sentence would close that gap without naming any individual and without political words. One example is "a landlord who files an eviction in January."
+
+## Third reflection: a mirror and a target
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+Naming a specific person with power turns a call-out into ammunition. A rival who wants that person's seat can grab the call-out and use the call-out to push the named person out. The rival then sits in the same seat with the same pay and the same pressures. So the act being called out such as filing evictions in winter often keeps happening under a new name while the people hurt by the act gain nothing. The named person also faces public humiliation and a person humiliated in public often digs in and defends the act because changing now would look like losing in front of rivals.
+
+The risk to the writer is just as concrete. A post that names a powerful person puts the writer in front of that person's lawyers and supporters and mass-reporting crowds. That can get the account banned before the message reaches the readers who needed the message.
+
+So the line runs between a mirror and a target.
+
+- **A mirror** describes an act and the role of whoever does the act with no individual attached. Every person who does that act can recognize the act privately and change without losing face in front of rivals.
+- **A target** pins the act on one named person. Rivals get a weapon and the named person gets a reason to fight back instead of changing.
+
+"Society" and "the power structure" are on the mirror side because those words name nobody. A phrase like "anyone who signs an eviction order in January" also stays on the mirror side because the phrase still names no individual. The difference is that a reader with power can see the reader's own hand in the act more clearly. That reader can still change quietly with nobody watching.
+
+The same fear of becoming a target may explain part of why researchers soften their conclusions. Naming a funder's powerful allies can cost a researcher the next grant. The difference is that posts naming no individual still name the act so readers still learn exactly which behavior hurts people.
+
+## Fourth reflection: the questions nobody pays to ask
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A person who controls a pile of grant money will rarely pay for a study that questions how the pile got so big. That kind of study could cost the person money or standing or comfort. Nobody ever needs to give an order to stay quiet. Researchers watch which proposals win money and which proposals get rejected and then the researchers write the next proposal to look like the winners. Over years researchers end up studying suffering and personal fixes such as sleep habits and screen time and gratitude journals. Meanwhile funders put fewer dollars into questions about rent and wages and whether food and shelter must stay locked behind a paycheck.
+
+Here is a possibility worth naming plainly because the people involved hold massive money. Some funders may steer on purpose by paying for studies that place the cause of despair inside individual choices. A cause found inside one person's habits asks nothing of the people who own buildings or set wages. Other funders may steer without noticing simply by feeling more comfortable with proposals that cause no trouble. Both kinds of funder end up paying for the same kind of study so the result for a person in despair is identical either way.
+
+When nobody pays to study a question researchers publish no evidence on that question. Officials then point to the missing evidence as the reason to change nothing. So a family facing eviction meets armed deputies at the door and sleeps in a car in the cold while the study that might have shown a better path never gets written.
+
+Some funders do pay for research that questions money and ownership. So the pressure works as a strong tilt and not a locked wall. Readers can push back on the tilt in two ways that cost nothing.
+
+- **Checking who paid.** Most research papers list who paid for the work in a short section near the end. Any reader can check whether the people paying stand to lose money from certain answers.
+- **Writing without funding.** A writer who takes money from nobody can say plainly what funded writers soften because no grant committee can take back money that was never given. That writer still needs food and a roof paid for some other way.
+
+The loudest silence in a research library is the set of questions nobody paid to ask. Seeing the full picture means noticing which questions never got studied as well as reading the answers that got printed.
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md
