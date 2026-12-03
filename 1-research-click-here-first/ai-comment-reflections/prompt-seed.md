@@ -55,6 +55,7 @@ The same paragraph behaved differently on each platform because different people
 
 - **Grok on X** wrote short plain replies and dropped the echo of the prompt as soon as the prompt asked for the chatbot's own words.
 - **Tako on TikTok** wrote long ornate replies and kept handing the prompt's rules back even after the prompt asked for its own words. The author decided that an echo is fine when the echoed words agree with the post because a reader who never saw the prompt would still find those words true to the post.
+- **The author's ratings of the two chatbots:** the author rated many of Tako's replies about 7 to 8 out of 10 and Grok's replies about 6 to 7 because Tako's longer replies carry more meat and more detail. A longer reply has room to build one picture and walk around inside the picture while a short reply states the picture and stops.
 - **Tako stayed silent** under a video by a person who wrote about five years without a home and having no friends. The prompt went up twice and no reply arrived.
 - **Meta AI on Instagram** showed the words "Meta AI can't reply to comments on this post" under a video about peer support over clinical hierarchies in mental health.
 
@@ -118,6 +119,10 @@ A human answering a human under a chatbot's reply turns the reply section into a
 Here is the latest prompt for X:
 
 > @grok Your words only, give a metaphorical commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged😊
+
+The author uses the same paragraph on TikTok with @TikTok Tako in place of @grok and rated many of Tako's replies to the paragraph about 7 to 8 out of 10:
+
+> @TikTok Tako Your words only, give a metaphorical commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged😊
 
 Here is a version tuned for Tako on TikTok which asks Tako to quote the post so the poster's own words such as a mention of Christ stay in the reflection and which caps the length so the adjective piles have less room:
 

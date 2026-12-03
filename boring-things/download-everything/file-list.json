@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
  "file_count": 1814,
- "total_bytes": 127208680,
+ "total_bytes": 127213166,
  "files": [
   {
    "path": ".gitignore",
@@ -28,7 +28,7 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/README.md",
    "title": "AI comment reflections",
-   "bytes": 3609,
+   "bytes": 3621,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/README.md",
@@ -64,7 +64,7 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/prompt-seed.md",
    "title": "A prompt as a seed for pro-human comment sections",
-   "bytes": 18572,
+   "bytes": 19368,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/prompt-seed.md",
@@ -73,7 +73,7 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt",
    "title": "prompts-to-copy.txt",
-   "bytes": 3011,
+   "bytes": 3497,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt",
@@ -82,7 +82,7 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/reply-gallery.md",
    "title": "Every chatbot reply from one afternoon with a reflection on each reply",
-   "bytes": 37625,
+   "bytes": 40817,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/reply-gallery.md",
