@@ -1,6 +1,6 @@
-# Life without prison cages: a reflection on fast feedback from neighbors and the risks that remain
+# Life without prison cages: two reflections on fast feedback from neighbors and the risks that remain
 
-> **About this page:** This page holds a reflection on the claim that a world without prisons would fall into chaos overnight. The author of this repository pointed out that most people dislike being punched or yelled at so open pushback from neighbors could regulate behavior once nobody faces a cell for yelling at a person who acts cruelly. An AI chatbot (Claude) wrote the reflection on 3 December 2026 and the reflection ends with the strongest worries of people who defend prisons and a best guess about what an overnight change would bring.
+> **About this page:** This page holds two reflections on the claim that a world without prisons would fall into chaos overnight. The author of this repository pointed out that most people dislike being punched or yelled at so open pushback from neighbors could regulate behavior once nobody faces a cell for yelling at a person who acts cruelly. An AI chatbot (Claude) wrote the first reflection on 3 December 2026 and the first reflection ends with the strongest worries of people who defend prisons and a best guess about what an overnight change would bring. The author of this repository supplied the second reflection.
 
 ## First reflection: fast feedback from neighbors and the risks that remain
 
@@ -23,6 +23,18 @@ A small number of people keep harming others after every loud objection and ever
 Armed groups could fill the empty space because a gang with guns can take over a block faster than neighbors can organize. Food and shelter on that block could then fall under the control of whoever holds the most weapons. Gang rivals in Montreal had already killed dozens of people in the year before that strike. So a sudden change in a place where armed groups already operate carries the highest risk of all. I do not know of a nonviolent plan that reliably handles an armed group in the first weeks.
 
 Here is my best guess. An overnight end to prison cages with nothing else changed would likely bring a rough stretch in neighborhoods where many people already go hungry and sleep outside and spend most days alone. Neighborhoods where people are fed and housed and known by the people around them would likely change very little. Armageddon fails as a universal prediction and a perfectly calm transition fails too for the same reason: people's behavior in each neighborhood follows food and shelter and deep connection far more than the threat of a cage. The work that makes cages less needed is the same work that keeps people alive. Every person needs to eat and sleep under a roof and have someone who knows that person's heart and mind well enough to notice anger building long before the anger reaches a fist.
+
+## Second reflection: Abolishing Prisons & Immediate Social Feedback
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+The "instant-Armageddon" argument assumes that a concrete cage is the only thing keeping every human from turning into a monster. That ignores how human behavior is actually regulated:
+
+Prisons insulate a**holes: The legal system creates a buffer where people can be relentlessly obnoxious or invasive, banking on the fact that others will not push back physically or scream them out of a room for fear of catching a charge.
+
+Fast feedback beats slow bureaucracy: A court date six months away is abstract. Getting immediately yelled at by neighbors, shunned, or stopped in self-defense provides instant, undeniable feedback that most people are wired to avoid.
+
+The real edge case: Everyday friction regulates itself through reputation and direct pushback. The actual design puzzle in a post-prison world is collective defense and clear perimeters for the rare outliers who do not care at all about immediate pushback.
 
 ## Sources for the research in the first reflection
 

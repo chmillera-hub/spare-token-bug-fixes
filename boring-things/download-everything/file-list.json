@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-03",
  "file_count": 1821,
- "total_bytes": 127267630,
+ "total_bytes": 127271967,
  "files": [
   {
    "path": ".gitignore",
@@ -2629,7 +2629,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 52343,
+   "bytes": 52346,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3187,7 +3187,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 42874,
+   "bytes": 42877,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3295,7 +3295,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md",
    "title": "Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher",
-   "bytes": 10939,
+   "bytes": 11901,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md",
@@ -3933,8 +3933,8 @@
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md",
-   "title": "Life without prison cages: a reflection on fast feedback from neighbors and the risks that remain",
-   "bytes": 8447,
+   "title": "Life without prison cages: two reflections on fast feedback from neighbors and the risks that remain",
+   "bytes": 9590,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md",
@@ -4032,8 +4032,8 @@
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md",
-   "title": "Research conclusions that name no one: four reflections on soft endings and the people who pay for studies",
-   "bytes": 12372,
+   "title": "Research conclusions that name no one: five reflections on soft endings and the people who pay for studies",
+   "bytes": 13471,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md",
@@ -4447,7 +4447,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/README.md",
    "title": "Spiritual reflections",
-   "bytes": 5482,
+   "bytes": 5484,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/README.md",
@@ -4546,7 +4546,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/praying-for-enemies.md",
    "title": "Praying for an enemy without handing over the keys: two reflections",
-   "bytes": 4558,
+   "bytes": 5683,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/praying-for-enemies.md",

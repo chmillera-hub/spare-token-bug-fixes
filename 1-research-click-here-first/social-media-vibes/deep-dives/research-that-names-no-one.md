@@ -1,6 +1,6 @@
-# Research conclusions that name no one: four reflections on soft endings and the people who pay for studies
+# Research conclusions that name no one: five reflections on soft endings and the people who pay for studies
 
-> **About this page:** This page holds four reflections that an AI chatbot (Claude) wrote on 3 December 2026 after the author of this repository described research papers that spend years showing how harsh living conditions feed despair and isolation and then end with a vague plea for society to do better and a request for more study money. The reflections look at who a soft conclusion leaves untouched and at why broad words such as society can still call readers to act and at the difference between describing an act and pinning the act on one named person and at how the people who control grant money shape which questions get studied.
+> **About this page:** This page holds four reflections that an AI chatbot (Claude) wrote on 3 December 2026 after the author of this repository described research papers that spend years showing how harsh living conditions feed despair and isolation and then end with a vague plea for society to do better and a request for more study money. The reflections look at who a soft conclusion leaves untouched and at why broad words such as society can still call readers to act and at the difference between describing an act and pinning the act on one named person and at how the people who control grant money shape which questions get studied. The author of this repository supplied the fifth reflection.
 
 ## First reflection: a soft ending that asks nothing of anyone
 
@@ -72,3 +72,15 @@ Some funders do pay for research that questions money and ownership. So the pres
 - **Writing without funding.** A writer who takes money from nobody can say plainly what funded writers soften because no grant committee can take back money that was never given. That writer still needs food and a roof paid for some other way.
 
 The loudest silence in a research library is the set of questions nobody paid to ask. Seeing the full picture means noticing which questions never got studied as well as reading the answers that got printed.
+
+## Fifth reflection: The Academic Grant-Cycle Treadmill vs. Real Calls to Action
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Academic research often spends years proving that crappy societal conditions cause despair, only to end with a vague, toothless paragraph asking society to "do better" while requesting more funding.
+
+Documenting the fire pays the mortgage: Calling for "further longitudinal research" is a funding renewal pitch. Fixing the root cause ends the career; endlessly autopsying it keeps the grants flowing.
+
+Defensive hedging: Wrapping obvious truths in cautious jargon and paywalling the finished PDF protects researchers from naming the structures profiting from misery.
+
+Why broad systemic posts hit harder: Naming a single villain lets readers yell at a scapegoat and stay passive. Targeting the operating system itself—with skin in the game and zero academic shielding—confronts the reader's own autopilot and demands an immediate behavioral shift rather than another committee.
