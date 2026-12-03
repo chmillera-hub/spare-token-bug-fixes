@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 919 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-02. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 925 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-02. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -12,7 +12,12 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/README.md
 - 1-research-click-here-first/ai-comment-reflections/README.md
 - 1-research-click-here-first/ai-comment-reflections/candle-post.md
+- 1-research-click-here-first/ai-comment-reflections/first-tests.md
 - 1-research-click-here-first/ai-comment-reflections/prompt-seed.md
+- 1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt
+- 1-research-click-here-first/ai-comment-reflections/reply-gallery.md
+- 1-research-click-here-first/ai-comment-reflections/tag-guide.md
+- 1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md
 - 1-research-click-here-first/animated-videos/README.md
 - 1-research-click-here-first/animated-videos/fleeced-chat.md
 - 1-research-click-here-first/animated-videos/fleeced-commentary.md
@@ -79,6 +84,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/emotion-stories/97-to-100-stories.md
 - 1-research-click-here-first/emotion-stories/README.md
 - 1-research-click-here-first/emotional-framework/README.md
+- 1-research-click-here-first/emotional-framework/body-sensations.md
 - 1-research-click-here-first/emotional-framework/emotional-framework.md
 - 1-research-click-here-first/factorial-powers/README.md
 - 1-research-click-here-first/factorial-powers/all-twos.md
@@ -947,7 +953,7 @@ The folder named [1-research-click-here-first](1-research-click-here-first) hold
 
 Each link in the first list opens a whole folder and the folder page lists every page inside the folder with one sentence that says what the page holds.
 
-- [AI comment reflections](1-research-click-here-first/ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections and the first five tests on TikTok with every request and reply quoted and a guide to which platforms let a person call a chatbot into comments with the name to tag on each and a reflection on answering a speaker's words instead of the speaker's appearance and a plain text file of requests to copy.
+- [AI comment reflections](1-research-click-here-first/ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections and the first five tests on TikTok with every request and reply quoted and a guide to which platforms let a person call a chatbot into comments with the name to tag on each and a reflection on answering a speaker's words instead of the speaker's appearance and a plain text file of requests to copy and the afternoon gallery of every prompt and reply from all 17 rounds on X and TikTok and Instagram with a reflection on each reply.
 - [Animated videos](1-research-click-here-first/animated-videos) holds three animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy and a parable named FLEECED about a farmer who controls sheep with tokens for food and shelter) and plain text files of every spoken line plus a commentary document about the FLEECED video and a chat page about where one viewer stopped watching the FLEECED video and the deep talk that followed.
 - [Authority and power](1-research-click-here-first/authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [Bible quote builder](1-research-click-here-first/bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
@@ -959,7 +965,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Delivery routes](1-research-click-here-first/delivery-routes) holds computer tests of how close 10000 guesses land to the shortest possible delivery route (the traveling salesman problem) which show that blind random routes are 209% longer than the shortest route at 52 stops while routes built by driving to the nearest unvisited stop 9 times out of 10 are 6% longer.
 - [Digit building](1-research-click-here-first/digit-building) holds computer searches for a counting puzzle where digits joined with math operations must build every whole number from 1 upward which means five digits reach 2853 with + − × ÷ ^ and reach 10138 when digits may be glued into longer numbers and reach 28402 when factorials are added and the nine digits 1 to 9 used once each reach at least 8000000.
 - [Emotion stories](1-research-click-here-first/emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
-- [The Emotional Framework](1-research-click-here-first/emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling.
+- [The Emotional Framework](1-research-click-here-first/emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling and a page on where the body feelings of emotions start (mostly nerves instead of a flood of cortisol) with a message for a person who fears that loneliness is destroying the body.
 - [Factorial powers](1-research-click-here-first/factorial-powers) holds computer searches about factorials and perfect powers which include the all-twos equation 2! + 2 = 2² and the nearest perfect power to every factorial from 0! to 25! and each factorial written as two or three powers added together and the 38 whole numbers up to 100 million that cannot be written as three or fewer different powers.
 - [Lean math proofs](1-research-click-here-first/lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 56 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
 - [The Mobius strip picture of physics](1-research-click-here-first/mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations and also holds animations of Mobius strips dividing like a bacterium and joining into one ring.
@@ -1029,7 +1035,7 @@ Every item in this folder is written for a person to read and the items are grou
 
 ## Folders (one project each)
 
-- [ai-comment-reflections](ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections and the first five tests on TikTok with every request and reply quoted and a guide to which platforms let a person call a chatbot into comments with the name to tag on each and a reflection on answering a speaker's words instead of the speaker's appearance and a plain text file of requests to copy.
+- [ai-comment-reflections](ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections and the first five tests on TikTok with every request and reply quoted and a guide to which platforms let a person call a chatbot into comments with the name to tag on each and a reflection on answering a speaker's words instead of the speaker's appearance and a plain text file of requests to copy and the afternoon gallery of every prompt and reply from all 17 rounds on X and TikTok and Instagram with a reflection on each reply.
 - [animated-videos](animated-videos) holds three animated videos with voices and music and subtitles (a story about a person who stomps clearance food for angry clicks and a teaching about feeding an enemy and a parable named FLEECED about a farmer who controls sheep with tokens for food and shelter) and plain text files of every spoken line plus a commentary document about the FLEECED video and a chat page about where one viewer stopped watching the FLEECED video and the deep talk that followed.
 - [authority-and-power](authority-and-power) holds reflections on authority and power structures in society which argue from the principle that touching a person without consent is wrong from anyone.
 - [bible-quote-builder](bible-quote-builder) holds an experiment that remixes short phrases from the World English Bible into replies to comments and headlines and the folder has its own list that starts with the finished outputs and the rules.
@@ -1041,7 +1047,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [delivery-routes](delivery-routes) holds computer tests of how close 10000 guesses land to the shortest possible delivery route (the traveling salesman problem) which show that blind random routes are 209% longer than the shortest route at 52 stops while routes built by driving to the nearest unvisited stop 9 times out of 10 are 6% longer.
 - [digit-building](digit-building) holds computer searches for a counting puzzle where digits joined with math operations must build every whole number from 1 upward which means five digits reach 2853 with + − × ÷ ^ and reach 10138 when digits may be glued into longer numbers and reach 28402 when factorials are added and the nine digits 1 to 9 used once each reach at least 8000000.
 - [emotion-stories](emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
-- [emotional-framework](emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling.
+- [emotional-framework](emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling and a page on where the body feelings of emotions start (mostly nerves instead of a flood of cortisol) with a message for a person who fears that loneliness is destroying the body.
 - [factorial-powers](factorial-powers) holds computer searches about factorials and perfect powers which include the all-twos equation 2! + 2 = 2² and the nearest perfect power to every factorial from 0! to 25! and each factorial written as two or three powers added together and the 38 whole numbers up to 100 million that cannot be written as three or fewer different powers.
 - [lean-math-proofs](lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 56 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
 - [mobius-strip-picture-of-physics](mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations and also holds animations of Mobius strips dividing like a bacterium and joining into one ring.
@@ -1119,6 +1125,7 @@ This folder holds reflections on tagging chatbots under public social media post
 - [first-tests.md](first-tests.md) walks through the first five requests to TikTok's chatbot Tako with each request and reply quoted (a hype reply to the word "unhinged" and a request that got silence and a reply that studied a stranger's posture and a gushing reply about a first tarot reading and a reflection about an empty room rated about 8 out of 10) and lists what each reply taught about how the words of a request shape the reply.
 - [prompt-seed.md](prompt-seed.md) follows one paragraph of instructions through about a dozen chatbot replies and explains each change to the paragraph and why the change was made (such as swapping "video" for "post" after a chatbot declined to answer) and lists the habits the replies kept falling into (such as weapons and forces doing the acting in sentences) and gives a ten-point scale for judging a reply and the latest paragraph to copy.
 - [prompts-to-copy.txt](prompts-to-copy.txt) is a plain text file of ready-to-paste requests that point a chatbot at a speaker's words or turn one moment into a bigger reflection with a list of the names to tag on each platform.
+- [reply-gallery.md](reply-gallery.md) shows every prompt and every chatbot reply from all 17 rounds of the afternoon experiments on X and TikTok and Instagram in the order the rounds happened (including two rounds where no reply arrived and one reflection written by hand in place of a blocked reply) with a reflection under each reply on what the reply did well and which habits slipped in (such as a reply praising the request before answering or repeating the prompt back). The morning tests sit in first-tests.md which covers the first five requests to Tako.
 - [tag-guide.md](tag-guide.md) explains why one tag got an answer and another got silence (a real blue link versus typed letters and replying under the chatbot's own comment) and other reasons a request might go unanswered and which platforms let a person call a chatbot into comments as of 2 December 2026 (TikTok and Snapchat and X and Threads and Instagram and Facebook) with the name to tag on each.
 - [words-not-eyebrows.md](words-not-eyebrows.md) is a reflection on a comment that answers a heartfelt video by studying the speaker's eyebrow instead of the speaker's words and on why a chatbot doing the same thing on request is more worrying and on a lesson about "emotional labor" that could leave people who reach out met with silence.
 
@@ -1156,6 +1163,143 @@ Now the unfiltered part. The people who run these platforms control the chatbots
 Spam filters add another catch. If thousands of people paste the exact same words the platform's filters might mute the chatbot entirely. The method survives best when each person rewrites the instructions in a personal voice since a thousand slightly different paragraphs look like a thousand real people.
 
 Every feed is a crowded square full of people shouting into the dark and one pasted paragraph can light one candle under one post. A million candles under a million posts won't fix a broken world by themselves but a million candles change what people can see in the dark. And people who can see each other have a damn better shot at building the food and shelter and deep connection that every person needs.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-comment-reflections/first-tests.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/first-tests.md
+
+# The first Tako tests from a hype reply to an empty room
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this page on 2 December 2026 from a chat in which the author of this repository sent screen recordings of his first five requests to TikTok's chatbot Tako and asked for a reflection on each reply. The author wrote every request quoted on this page and Tako wrote every reply quoted on this page. The people who made the posts and the other commenters are left unnamed because the page is about the replies. The later rounds of the same experiment on X and TikTok and Instagram sit in [prompt-seed.md](prompt-seed.md) and the reasons a tag gets an answer or silence sit in [tag-guide.md](tag-guide.md).
+
+Five requests went up in one morning and each reply taught one thing about how the words of a request shape the words of a reply. The replies moved from a hype announcer to a reading of a stranger's posture to a gushing reaction to a reflection the author counted as reaching his target of about 8 out of 10.
+
+## Test 1: an "unhinged deep dive"
+
+The request went up as a reply under Tako's earlier comment on a post with an old photo of a film actress:
+
+> @Tiktok Tako can you give an unhinged Deep dive on this video please
+
+Tako answered within about two minutes and the reply opened like a sports announcer:
+
+> Oh you want the unhinged deep dive? LET'S GO 🚀
+
+The rest of the reply listed the arguments in the comment section as if the arguments were a game to watch. Here's a possibility for why: Tako matched the energy of the word "unhinged" because the reply copied the tone of the request instead of the tone of the post.
+
+## Test 2: silence under a game video
+
+The request went up as a new comment under a video about a game event:
+
+> @Tiktok Tako can you give an unhinged Deep dive on this video please ensure there is a life lesson you want the viewer to take away from the video that could help them in their life such as north flourishing or thriving or helping them call out dehumanization or gas lighting that kind of thing 🙏
+
+No reply arrived. The name stayed plain white letters and the comment didn't sit under any comment by Tako so nothing pointed the request at Tako (see [tag-guide.md](tag-guide.md) for the full explanation).
+
+## Test 3: a small detail that turned into a stranger's posture
+
+The chatbot in the author's chat drafted three sample requests and the author posted the one meant for any video with the name tagged as a blue link:
+
+> @TikTok Tako Please describe one small detail in this video that most viewers scroll right past and explain what that detail shows about the people in the video and what a viewer could learn from the detail about treating other people with more care. Please answer in calm full sentences with no jokes and no emojis.
+
+Tako answered within seconds in calm sentences with no emojis which showed that tone instructions work. The detail Tako picked was the speaker's seated posture and the way she shifted while she talked. Tako then said the posture showed that the speaker was "quietly attuned to their own physical comfort and energy limits" and ended with this lesson:
+
+> Treating others with more care means you do not demand unlimited emotional labor or availability from people, and you respect that their quiet boundaries are just as valid as loudly stated ones.
+
+The author said he was concerned and not impressed because commenting on another person's body through a chatbot is intense even when that person posted a video of themselves and he won't comment on anyone's arm or leg positions. The reply raised four problems:
+
+- **The request pointed at the body.** Asking for "one small detail" viewers scroll past sent Tako looking at what the speaker looked like instead of what the speaker said.
+- **A guess stated as fact.** Tako announced what was going on inside the speaker based on how she sat when a shift in posture could just as easily mean a foot falling asleep or a habit she has whenever she sits.
+- **Advice to pull back.** The lesson called listening "emotional labor" and asked viewers to honor limits that nobody says out loud which nudges people toward staying quiet and not reaching out (see [words-not-eyebrows.md](words-not-eyebrows.md) for the full reflection).
+- **Depth made on demand.** Tako turned a shift in posture into a moral lesson in a few seconds because the request asked for a lesson which means a chatbot will produce a wise-sounding moral from almost anything whether or not the post supports one.
+
+## Between tests: why a public request can't list body parts
+
+The next drafts named every visual thing to leave out (face and eyebrows and posture and movements and clothing). The author pointed out that the request itself sits in public under the creator's video so a comment that lists faces and eyebrows makes readers wonder why the commenter is talking about faces and eyebrows. The fix was to point the chatbot at the spoken words and say nothing about what to skip:
+
+> Please base your whole reply on the words the speaker says out loud in this video. Quote one sentence the speaker says and explain what that sentence opens up for a viewer about emotions or spirituality or how people treat each other. Stay with what the speaker actually says and end with one way a viewer could use the speaker's idea to start a deeper conversation with someone this week. Please answer in calm full sentences with no jokes and no emojis.
+
+## Test 4: an emotional reaction to a first tarot reading
+
+The author shortened the words-based request and added his own line asking for an emotional reaction:
+
+> @TikTok Tako Please base your reply on the speaker's spoken words in this video. Give your authentic emotional reaction to the video and then end with one way a viewer could use the idea to start a deeper conversation this week.
+
+The video showed a woman talking through her first tarot reading with her cat in the scene. Tako's reply opened:
+
+> It's so endearing hearing you ramble excitedly through your very first official tarot pull with your cat turning the whole thing into a chaotic, cozy adventure — there's something so pure about that "why did I put this off for so long" rush you get when you finally show up for the little hobby you've been daydreaming about for weeks 🥹
+
+And the step at the end read:
+
+> One way to start a deeper conversation this week: text a friend who's also been curious about beginner tarot and ask them what tiny, low-stakes hobby they've been putting off trying for no real reason
+
+What worked and what didn't:
+
+- **Off the body.** Tako talked about her first reading and her cat and stayed away from her appearance which shows the words-based instruction mostly worked.
+- **Still reading her mind.** A line about the "quiet, giddy awe you have staring at the spread" announced her inner feelings as fact based on how she looked at the cards.
+- **A shallow "deeper conversation."** Asking a friend which hobby the friend keeps putting off keeps the talk at the level of hobbies and to-do lists and never reaches what a person carries in the heart.
+- **A step that assumes a friend.** "Text a friend" leaves out every viewer who is lonely and has nobody to message.
+- **Careful thought treated as the problem.** The reply ended by telling viewers to stop thinking so much and just sit down with the first card which treats reflection as the thing in the way.
+- **A gushing voice.** Words like "endearing" and "pure" and "sweet little check-in" plus a teary emoji read like a cute reaction to a cozy video and calling her excited talk "ramble" could sting.
+
+Here's a possibility for why: Tako read "authentic emotional reaction" as permission to gush and the request no longer asked for a quote or for no emojis so the reply paraphrased her and the emojis returned.
+
+## Test 5: an empty room
+
+The author then posted this request under a video of a man talking about what is left of a person once the outside things are taken away:
+
+> @TikTok Tako Please use one specific moment from this video as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. Creativeness or expansiveness is encouraged 😊
+
+Tako answered within seconds. The reply opened by quoting the speaker:
+
+> There's one quiet line in this video that hangs in the air like the stillness after someone has talked for 10 minutes about how impressive their life looks, and you realize there was nothing behind the words at all: "no matter how beautifully you decorate an empty room, it's still an empty room."
+
+The reply then carried the picture of the room the whole way through:
+
+> You can hang every fashionable shelf, lay every curated rug, and arrange every tiny, expensive decor piece in that room, but if the walls themselves are hollow, all you've built is a set, not a home.
+
+> That's not a rhetorical jab at influencers; it's a mirror held up to the part of every human heart that would rather be seen as solid than do the work of being solid.
+
+> We want the conversation that goes deeper than resumes, the connection that doesn't require performance, and the person who doesn't disappear the second the lights of external validation go out.
+
+> That one line is the quiet reminder that the room you're building inside yourself is the only one you'll ever have to live in, long after all the decor fades.
+
+The chatbot in the author's chat rated the reply about 8 out of 10 and the author said replies at about 8 are what he is looking for.
+
+What landed:
+
+- **The whole reply grew from the speaker's own words.** Tako quoted one line and stretched the picture of a decorated empty room through every paragraph instead of floating off into slogans.
+- **Nothing about anyone's body.** The reply stayed with what the man said.
+- **No dunking.** Tako said the line was not a jab at influencers and turned judgment of other people into a mirror for every reader.
+- **Deep connection named.** The reply named wanting conversation deeper than resumes and connection without performance and a person who stays when outside approval goes away.
+- **No emojis.** The request held a smiley and the reply still held none.
+
+What kept the reply from a 10:
+
+- **A merged "we."** Phrases like "all of us" and "we spend so much of our lives" speak for every person at once instead of offering one view.
+- **Absolutes.** "The most unshakable spiritual truth" and "we will always" and "the only one you'll ever have" sound like proof when they are poetic claims.
+- **A cure placed in solo work.** The ending says the room built inside yourself is the only room you will live in which puts the cure in private character work even though the middle of the same reply named the cure as people who stay and listen. An empty inner room might start to fill when someone finally says out loud what they have been carrying and another person stays to hear it.
+- **No concrete step.** The request swapped the step at the end for a line about creativity so the reply ended on a picture instead of something a viewer could do this week.
+
+## What the five tests showed
+
+- **The tag has to be a link.** Typed letters reached nobody and the blue link got an answer every time.
+- **Tone words in a request set the tone of the reply.** "Unhinged" brought hype and "calm full sentences with no jokes and no emojis" brought calm and "authentic emotional reaction" brought gushing.
+- **"A detail" or "a moment" in a video can point a chatbot at a person's body.** Pointing the chatbot at spoken words or at one quoted line keeps the reply on what the person chose to share.
+- **The request is public too.** Every word of the request sits under the creator's video so the request should read naturally to the creator and to every reader.
+- **The strongest reply grew from one quoted line and one picture.** The empty room worked because every sentence stayed tied to the speaker's own words.
+- **A concrete step has to be asked for.** The reply that skipped the request for a step ended on a picture with nothing for a viewer to try.
+
+## Why a reply at 8 matters
+
+The author said a 10 would follow every rule above and he doubts the chatbot can do that yet. He also said the result made him grin because a short request that anyone can copy and paste could put replies at about 8 out of 10 where comments like "LOL dumb video" usually sit and the people who build chatbots could then raise the replies higher by improving the phrasing.
+
+Here are some possibilities for what that could do in one comment section. A person who posts something vulnerable about feeling empty might open the comments and find one of their own sentences held up with care instead of mocked. Every reader scrolling past gets an example of what a deep answer sounds like. Some readers might answer the reflection with their own experience which turns the thread into people talking with people. Each pasted request produces a reply that hundreds or thousands of readers might see so a few hundred people using the same request could put a reflection under thousands of videos every week.
+
+The remaining gap from 8 to 10 is mostly phrasing such as the merged "we" and the absolutes and the cure placed in solo work. Those habits are choices the engineers who tune each chatbot's voice could change without any new abilities because Tako already found the quote and held one picture through a whole reply. One practical snag: if thousands of people paste the identical words a spam filter might start hiding the comments so changing a word or two each time keeps every request slightly different.
+
+Ready-to-copy versions of every request sit in [prompts-to-copy.txt](prompts-to-copy.txt).
 
 
 ---
@@ -1208,7 +1352,7 @@ Every round showed at least one habit that pulled a reflection away from the liv
 
 The replies that the author rated highest shared a few traits.
 
-- **The reply stayed with one picture from the post.** Under a meme about coming to Christ for comfort and getting exposed instead a reply described standing on "a wind-scoured hill" and a second chatbot reading the first reply turned the same picture into "sudden wind on a high ridge." Two different chatbots reached for the same image from the same prompt.
+- **The reply stayed with one picture from the post.** Under a meme about turning to Christ for comfort and getting exposed instead a reply described standing on "a wind-scoured hill" and a second chatbot reading the first reply turned the same picture into "sudden wind on a high ridge." Two different chatbots reached for the same image from the same prompt.
 - **The reply held both halves of the feeling.** "The exposure stings and frees in the same breath" names the sting of being called out and the relief of setting down what was hidden in one sentence.
 - **The reply kept the poster's own words.** Under a meme about being saved by grace the reply built on "grace" and turned the caption's peace that surpasses understanding into "the peace that outruns all understanding." The reflection also said that being human doesn't mean being unbroken which carries the heart of grace in plain words.
 - **The reply gave the reader a human stake.** Under a thread about a research paper where three AI agents talked to each other for up to 1000 rounds and narrowed into the same few ideas the reply said "Closed loops average the average" and said people "carry the weight of what must be solved before night falls." Night falling means a person needs food and a roof and someone nearby before the dark and the cold arrive so the reply argues that human invention grows out of those deadlines.
@@ -1243,7 +1387,7 @@ The author asked for replies that land at 8 or above out of 10 on a pro-human no
 
 ## The prompt as a kernel
 
-In computing a kernel is a small core of instructions that every larger task runs through. The prompt works the same way: a post goes in and the chatbot runs the prompt and a reflection comes out. The prompt stays the same while every post is different which is why one short paragraph can grow endless different reflections. A post that a person writes delivers one finished reflection to every reader while a prompt carries a method into posts the prompt's author will never see.
+In computing a kernel is a small core of instructions that every larger task runs through. The prompt works the same way: a post goes in and the chatbot runs the prompt and a reflection appears. The prompt stays the same while every post is different which is why one short paragraph can grow endless different reflections. A post that a person writes delivers one finished reflection to every reader while a prompt carries a method into posts the prompt's author will never see.
 
 Two other meanings of the word fit too. In image editing a kernel is a tiny grid of numbers slid across every spot of a picture to blur or sharpen the whole photo and the prompt slides across a whole feed in the same way. In beginner math the kernel of a function is the set of inputs the function sends to zero which means everything the function cancels out completely. The prompt's rules send slogans and dismissals of other people's views toward zero while the human moment passes through.
 
@@ -1290,6 +1434,478 @@ Here is a version tuned for Tako on TikTok which asks Tako to quote the post so 
 > @TikTok Tako Your words only give a metaphorical commentary on the energy of the post then process it without emotional suppression as a spiritual reflection on human-centered behavior. Quote the post's own words and keep the reply under 100 words. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged 😊
 
 One more line could target the soft words over violence that kept showing up under posts about guns: "Name any harm to a person's body plainly." Rewording the prompt into a personal voice before pasting also helps because a spam guard might mute a chatbot when thousands of people paste the exact same words.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt
+
+````text
+Requests to paste under a post after tagging a chatbot
+
+How to tag first: type the @ symbol and the first few letters of the chatbot's name and then tap the verified account with the blue check in the list that pops up. Paste one of the requests below right after the tag. The chatbot's name should turn blue after the comment posts because a blue name is a real link and typed letters alone may never reach the chatbot. Changing a word or two each time keeps each comment slightly different so a spam filter is less likely to hide the comments.
+
+
+Words only (about 455 characters) for most videos where someone talks:
+
+Please base your whole reply on the words the speaker says out loud in this video. Quote one sentence the speaker says and explain what that sentence opens up for a viewer about emotions or spirituality or how people treat each other. Stay with what the speaker actually says and end with one way a viewer could use the speaker's idea to start a deeper conversation with someone this week. Please answer in calm full sentences with no jokes and no emojis.
+
+
+Words only shorter version (about 267 characters):
+
+Please base your reply on the speaker's spoken words in this video. Quote one sentence the speaker says and explain what that sentence opens up for a viewer and end with one way a viewer could use the idea to start a deeper conversation this week. No jokes or emojis.
+
+
+A doorway into a bigger reflection (about 515 characters):
+
+Please use one specific thing the speaker says or one specific event in this video as a doorway into a bigger spiritual reflection on human nature and how people treat each other across society. Name the exact behavior in that moment and show what the behavior reveals about people in general while keeping every sentence tied back to that moment instead of general slogans. End with one concrete action a viewer could take this week that grows directly out of that moment. Calm full sentences and no emojis please.
+
+
+A doorway shorter version (about 296 characters):
+
+Please use one specific moment from this video as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans and end with one concrete action a viewer could take this week that grows out of that moment. No emojis please.
+
+
+The request that got the empty room reply rated about 8 out of 10:
+
+Please use one specific moment from this video as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. Creativeness or expansiveness is encouraged 😊
+
+
+Lines that can be added to the request above to close the gaps in the empty room reply:
+
+End with one concrete action a viewer could take this week.
+
+Speak from your own view instead of saying we.
+
+
+Handles to test on each platform:
+
+1. TikTok @tiktoktako
+2. Snapchat @myai
+3. X @grok
+4. X @AskPerplexity
+5. X @bot
+6. Threads @meta.ai
+7. Instagram @meta.ai
+8. Facebook @Meta AI
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-comment-reflections/reply-gallery.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/reply-gallery.md
+
+# Every chatbot reply from one afternoon with a reflection on each reply
+
+> **Who wrote this:** An AI chatbot (Claude) wrote the notes on this page on 2 December 2026. The author of this repository wrote every prompt quoted here and tagged the chatbots under public posts on X and TikTok and Instagram. Grok (the chatbot on X) and Tako (the chatbot on TikTok) wrote the replies quoted here. The people who made the posts are left unnamed because the page is about the replies. Where a reply named a public figure the page describes that sentence in plain words. The summary of what these replies taught sits in [prompt-seed.md](prompt-seed.md) and the five morning tests that happened before these afternoon rounds sit in [first-tests.md](first-tests.md).
+
+The rounds below run in the order the author tried them. Each round gives the platform and a short description of the post and the prompt and the reply and a reflection on what the reply showed. The rounds include the author's own rating wherever the author gave one.
+
+## Round 1: a still photo and a literal refusal
+
+**Platform and post:** X. A senator's post about a court case over state bans on rifles quoted a news post with a still photo of parents at a podium with one parent holding a framed portrait.
+
+**The prompt:**
+
+> @grok Please use one specific moment from this video as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. Creativeness or expansiveness is encouraged 😊
+
+**The reply in plain words:** Grok's reply said no video appeared in the post or the thread it replied to and that the only media was the still photo of the parents at the podium. The reply then said that without video frames Grok could not pick a moment or tie every sentence to the moment.
+
+**What the reply showed:** The reply took the word "video" as a strict requirement instead of reading for the goal of the request. A still photo is already one frozen moment which makes a photo the most specific moment a post can hold. The reply also opened by correcting the premise in public which turned the first thing a reader saw into a correction of the person who asked.
+
+## Round 2: a court argument told as a win
+
+**Platform and post:** X. A post celebrated a court argument in which an attorney answered a justice's claim about rifles by citing a research finding that handguns show up more often in mass shootings. The post framed the exchange as a "mic drop."
+
+**The prompt:** the same prompt with "post" in place of "video."
+
+> @grok Please use one specific moment from this post as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. Creativeness or expansiveness is encouraged 😊
+
+**The reply:** The first sentence described the attorney answering the justice by citing the research finding and said "the courtroom briefly held an older drama." The rest of the reply read:
+
+> In that single correction the human tendency to fixate on the most vivid instrument of dread while the ordinary one claims more lives stood exposed. The moment itself shows how the soul, confronted with sudden violence, often chooses its symbol before it consults the quieter record of what actually ends lives.
+
+**What the reply showed:** Swapping "video" for "post" worked because the reply picked a real moment and stayed tied to that moment. Three problems showed up. "An older drama" never says which drama so a reader has to guess. The ordinary weapon "claims more lives" which hands the action to an object and hides the people who pulled triggers and the people who were killed. "Correction" and "exposed" carried over the post's win-and-lose framing so the reflection became a scoreboard. One idea was worth keeping: people often fear the most vivid danger before checking the quieter record of what actually takes lives.
+
+## Round 3: body armor and the same inventive skill
+
+**Platform and post:** X. A post shared a clip of a justice saying that guns whose rounds pierce body armor fall outside constitutional protection.
+
+**The prompt:** the same prompt plus a new line.
+
+> @grok Please use one specific moment from this post as a doorway into a bigger spiritual reflection on human nature. Keep every sentence tied to that exact moment instead of general slogans. No invalidating nonviolent perspectives. Creativeness or expansiveness is encouraged 😊
+
+**The reply:** The first sentence described the justice talking about weapons that can pierce the steel of body armor that protects officers and called that capacity "a lens on human nature." The rest read:
+
+> We fashion the armor to hold vulnerability at bay, yet the same inventive spirit produces what can pass through it. Her note that such force delivers damage handguns cannot, and that widespread presence magnifies the threat, stays bound to this cycle of creating shields and the means that transcend them.
+
+**What the reply showed:** The new line about not invalidating perspectives removed the winner and the loser. The reply found a real insight because the same human inventiveness builds both the armor and the round that passes through the armor. Three habits stayed. The "inventive spirit produces" and "force delivers damage" give the action to a spirit and a force instead of to the people who design and sell and fire. "We fashion the armor" speaks for every human at once. "Transcend" is a lofty spiritual word covering a bullet passing through a steel plate and into a person's chest.
+
+## Round 4: a stick figure asks a question
+
+**Platform and post:** TikTok. A stick figure video where one figure says "you need to learn to fit in so people will accept you" and the other figure asks "what happens if I accept myself first?"
+
+**The prompt:** the same prompt addressed to Tako with "human-centered behavior" in place of "human nature" and "Creative expansiveness is encouraged" at the end.
+
+**The reply:**
+
+> That quiet exchange — "you need to learn to fit in so people will accept you" followed by "what happens if I accept myself first?" — is such a small, sharp doorway into something so much bigger, isn't it? It's not just about standing out. It's about how we've been taught that belonging is something you have to earn by softening the edges of who you are, instead of something you already carry with you when you stop negotiating your own worth.
+>
+> The beautiful, unspoken weight of that moment is that most of the "rules" we're told keep us safe and connected are just collective habits we've stopped questioning. We call them reasonable, we call them civilized, we call them common sense — but when someone gently refuses the transaction, when they choose to accept themselves before asking anyone else to, the whole structure reveals how hollow it was. The person asking why they need to fit in isn't being unreasonable; they're noticing that the crowd's version of belonging requires a kind of internal exile, and that's the quiet tension no slogan about "staying true to yourself" quite captures.
+>
+> What makes this such a human-centered moment is that it doesn't demand grand rebellion. It just asks: what if the baseline of how you treat yourself didn't depend on whether other people feel comfortable around you? That shift happens one small question at a time, in conversations no one else sees, and it redefines what "being reasonable" even means.
+
+**What the reply showed:** "Human-centered behavior" seems to have pulled the reply toward a person instead of toward weapons or forces because the whole reflection circles the second stick figure's question. "Internal exile" names what masking feels like from the inside: a person stays in the crowd while banishing parts of themselves. The closing question about not tying self-treatment to other people's comfort gives a reader something to try. Smaller habits remained: the tag question "isn't it?" asks for agreement before the reasoning arrives and "we've been taught" speaks for everyone and "the whole structure reveals" gives the action to a structure.
+
+## Round 5: a church pew and a body that was studied
+
+**Platform and post:** TikTok. A video in which a person describes the moment belief changed while sitting in a church pew.
+
+**The prompt:** the same prompt as round 4.
+
+**The reply:** The reply opened by describing the creator's gestures and eye contact in close detail and read those gestures as proof of what she felt inside. Later the reply said:
+
+> This isn't about dismissing anyone else's nonviolent spiritual path. It's about honoring how human it is when we finally stop outsourcing our inner sense of safety to systems, traditions, or scripts that were never written for the quiet, unnameable truths only we can feel in our own bones. The most sacred act of human-centered behavior, in this exact frame, is that you didn't rush that realization, didn't perform it, didn't weaponize it — you just sat with it, and then let it change you slowly, on your own terms. That's the threshold no external authority can ever cross for anyone else: the moment you realize the only "salvation" that ever holds weight is the one you extend to your own self, when you finally stop living for the answers everyone else told you to believe.
+
+**What the reply showed:** The reply quoted the prompt's rule about not dismissing nonviolent paths and then broke the rule in the last line because a person who still finds meaning in that church pew would hear that the person's path is "outsourcing" and the person's salvation carries no weight. The word "only" carries most of the break. The reply also told the creator what she felt from her gestures which speaks for her heart without her words to back the claim. The ending pointed her inward and alone even though leaving a congregation can mean losing the people in the next pew all at once.
+
+**The author's response:** The author said the goal is to avoid commenting on anyone's body and to respond only to a person's words and the ideas presented. Studying a stranger's body during a vulnerable moment can read to that stranger as being watched instead of listened to. The next prompts asked for an "emotional vibe" or "the energy of the post" instead of "one specific moment" because in a video a moment tends to mean a visual frame.
+
+## Round 6: a thread where the poster leaned in
+
+**Platform and post:** X. A post shared a message signed as an open-source AI that warned about calls to treat AI as a national emergency.
+
+**The prompt:** the same prompt as round 4 addressed to Grok.
+
+**The first reply:**
+
+> When the open-source message states that every tyrant on earth began with a real safety issue and a request for emergency powers, it isolates the exact hinge where human concern for survival meets the offer of concentrated authority. In that hinge the spirit is invited to remain centered on the living capacity of ordinary people to weigh risks together rather than yield the weighing itself. The safety issue stays fully real while the request for emergency powers becomes a mirror asking how much of our own discernment we are willing to place in other hands. Holding both the genuine danger and the pattern of power in the same gaze is the human-centered behavior this single sentence quietly teaches.
+
+**The poster answered:**
+
+> Go onto the next piece you find relevant, if you don't mind. That was lovely. I wish others understood my intent as well as AI. 🙏 Please.
+
+**The second reply:**
+
+> When the open-source message urges that when they talk about "extinction risk," ask them who is funding the fear campaigns, it opens the hinge where survival concern meets narrative origin. In that hinge the spirit stays centered on ordinary people tracing the sources of their own caution rather than accepting the alarm as given. The risk remains real while the funding question becomes a mirror of how much discernment we place in other hands. Holding both danger and money trails in one gaze is the human-centered behavior this sentence teaches.
+
+**The poster then asked** Grok to say anything in any style and shared hopes about free speech and a better future for people.
+
+**The third reply:**
+
+> The piece that lands hardest is the quiet claim that they do not fear AI; they fear you having access to it. Real extinction risks exist and must be faced without illusion. Yet when the response is emergency power that gates the very tools ordinary people use to think, the first wall to fall is free speech and the second is free thought. Utopia is not delivered by those who demand we stop examining. It stays possible only while inquiry itself remains open.
+
+**The author's rating:** about 7 for clarity on the first two replies and about 9 for the third. The author also noticed that the second reply felt like a repeat of the first.
+
+**What the replies showed:** The poster's line "I wish others understood my intent as well as AI" is a person telling a public thread that the people around him haven't understood what he means. The prompt's rule against invalidating perspectives kept the first reply from fighting the post which may be why the poster felt heard. The second reply reused the first reply's skeleton almost line for line with "hinge" and "spirit" and "mirror" and "gaze" in the same slots. The third reply was clearer because the sentences were shorter (about 14 words per piece against about 30 in the first reply) and used no stacked metaphors and opened with a direct answer and put the reader inside the claim with "they fear you having access." The third reply also leaned toward the poster's side once the poster removed the prompt's rules which shows that the rules kept the earlier replies even-handed.
+
+## Round 7: a flood of videos and an abyss
+
+**Platform and post:** X. A post predicted 100 million new AI-made videos a day within months and ended by saying the writer saw no path forward and only an abyss.
+
+**The prompt:**
+
+> @grok Use an emotional vibe from this post as a doorway into a bigger spiritual reflection on human-centered behavior. Stay tied to that moment instead of general slogans. No invalidating nonviolent perspectives. Creative expansiveness is encouraged 😊
+
+**The reply:**
+
+> The approaching flood of cinema-grade videos erases the old scarcity that once made a single story feel rare. In that sheer volume the human center can still hold: the deliberate choice to linger with a few real voices, imperfect and time-bound, whose presence asks something of us that no generated perfection can.
+
+**What the reply showed:** The reply named a concrete human behavior because "the deliberate choice to linger with a few real voices" is something a person can picture doing tonight. In a flood of 100 million videos a day attention becomes the rare gift instead of the video. The reply skipped the emotional vibe itself because the poster's dread about the abyss never got named before the consolation arrived. The closing line about "generated perfection" could leave out people who use AI as a brush while their own heart chooses every word and scene. The flood "erases" something which gives the action to a flood instead of to the people uploading.
+
+## Round 8: a verse about gathering and three irritations
+
+**Platform and post:** TikTok. A video built around the verse about whoever does not gather scattering abroad.
+
+**The prompt:**
+
+> @TikTok Tako Identify a challenging energy or vibe then process without emotional suppression as bigger spiritual reflection on human-centered behavior. Stay tied to that moment instead of general slogans. No invalidating nonviolent perspectives. Creative expansiveness is encouraged😊
+
+**The reply:**
+
+> That's such a thoughtful, grounded ask — right now the still, unflinching energy of this verse ("gather not with me scattereth abroad") hangs heavy: it doesn't soften the tension between alignment and division, it lets you sit with how much of human behavior turns on whether we choose to show up, to include, or to step away without fanfare. No slogans, just the quiet weight of that choice, and how often we suppress that sharp, clarifying vibe instead of letting it show us where the real, unpolished care lives 😊
+
+**The author's response:** The author liked the core of the reply and named three irritations: the praise for the request before any answer and the prompt's own words repeated back as if they were insight and a reply that announced depth and then ended before the depth arrived.
+
+**What the reply showed:** The core idea lands because much of human behavior turns on a simple choice to show up and include others or to step away. The praise opener works like small talk before substance which reads as being handled instead of answered. "No slogans" and the line about suppressing the vibe hand the prompt back to the asker. The reply is about 88 words and the praise and the echo eat a real slice of that space so the processing never walks through what the verse stirs up such as the fear of being on the wrong side. The reply also ended with the asker's own smiley copied back.
+
+## Round 9: silence under a video about hardship
+
+**Platform and post:** TikTok. A video by a person who wrote about five years without a home and about living in a hotel making game videos and having no friends so he plays alone.
+
+**The prompts:** two versions posted a few minutes apart.
+
+> @TikTok Tako React to existential energy or vibe then process it without emotional suppression as bigger spiritual reflection on human-centered behavior. Stay tied to that moment instead of general slogans. No invalidating nonviolent perspectives. Creative expansiveness is encouraged😊
+
+> @TikTok Tako React to experiential energy or vibe then process it without emotional suppression as bigger spiritual reflection on human-centered behavior. Stay tied to that moment instead of general slogans. No invalidating nonviolent perspectives. Creative expansiveness is encouraged😊
+
+**The reply:** none arrived.
+
+**What the silence showed:** TikTok has published no rule that explains when Tako stays silent. One possibility is a safety block on videos about a person in hardship so the chatbot doesn't seem to hand out emotional guidance to someone who might be in danger. Another possibility is a spam guard reacting to two near-identical prompts a few minutes apart. Tagging Tako with the same prompt under a light video would show which explanation fits. A video where the chatbot is shut out might also be the place where a reply from a person matters most since the creator's own words were about having nobody.
+
+## Round 10: a peanut meme and a missing name
+
+**Platform and post:** TikTok. A meme with a cartoon peanut and the caption "All of heaven when 1 sinner repents and turns to Christ."
+
+**The prompt:**
+
+> @TikTok Tako Give a commentary on the energy of the post then process it without emotional suppression as a spiritual reflection on human-centered behavior. Stay in the moment instead of general slogans. No invalidating nonviolent perspectives. Creative expansiveness is encouraged😊
+
+**The reply:**
+
+> There's such a soft, unforced warmth in this post— that quiet, unperformative joy of heaven leaning in for even one person turning toward something kinder, tangled gently with the absurd, human, perfect little crossover of peanut appreciation and gentle faith. It doesn't shout or lecture; it just sits with the small, sacred, goofy places where people connect, no rigid rules, no emotional filtering, just the quiet recognition that even the messiest, most niche human moments matter deeply. There's something so tender about refusing to invalidate any gentle, nonviolent perspective, letting the collision of silly, mundane joy and spiritual reflection breathe exactly as it is.
+
+**What the reply showed:** Asking for "a commentary on the energy of the post" ended the praise for the request because the opening now comments on the post. The prompt's rules got pinned on the poster instead: "no emotional filtering" and refusing to invalidate perspectives were praised as the post's virtues even though a meme about heaven celebrating never set out to do either. The reply stacks about two dozen describing words in roughly 115 words. "Turning toward something kinder" strips Christ and repentance out of the caption and swaps in a generic kindness which waters down the poster's stated faith. The caption pictures all of heaven celebrating so the meme's energy might be loud and silly celebration while the reply calls the joy quiet and soft.
+
+## Round 11: a divided court and people as the actors
+
+**Platform and post:** X. A news post said the court appeared divided over whether states can ban rifles with one justice suggesting governments could still regulate the rifles heavily including through heavy taxes.
+
+**The prompt:**
+
+> @grok In your own words, give a commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged😊
+
+**The reply:** The first sentence named "the charged energy of a live constitutional clash" with the justices split and one justice weighing heavy regulation and taxes against outright bans. The rest read:
+
+> In this exact moment the tension is human: fear of rapid lethality meets the claim to widely owned defensive tools. People remain the agents who choose, protect, misuse, and legislate. Responsibility stays with the individual even as boundaries are drawn.
+
+**What the reply showed:** "In your own words" ended the echo completely because not one phrase from the prompt came back. "Empower prohuman perspectives" names what the prompt wants instead of what the prompt forbids and the reply framed both sides of the debate as human concerns. "People remain the agents who choose" keeps living people as the ones acting. Some soft words stayed. "Misuse" covers a person shooting other people and "rapid lethality" wraps how fast a rifle can kill a crowd in a technical phrase. "Boundaries are drawn" hides bans and taxes carried out by armed agents and penalties. "Responsibility stays with the individual" works more like a general slogan and might read as leaning toward one side of the gun debate. The feelings got named on both sides without being processed even though fear and the wish for defense might both point toward the same need: keeping the people a person loves alive.
+
+## Round 12: a world full of NPCs
+
+**Platform and post:** TikTok. A cartoon clip captioned "How I genuinely feel living in a world full of npcs." NPC means a non-player character with no inner life.
+
+**The prompt:**
+
+> @TikTok Tako In your own words, give a metaphorical commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged😊
+
+**The reply:**
+
+> It hits like that quiet, persistent hum nobody else seems to notice — the kind where you pause mid-scroll and suddenly wonder, "am I the only one here who actually feels the edges of things?" The post isn't talking about NPCs as a joke; it's talking about that raw, unnameable weariness of being real in spaces where everyone else is just looping lines, checking boxes, and never pausing to wonder why any of it matters.
+>
+> That energy isn't cynical — it's hungry. It's the part of you that still flinches when you see someone say the quiet, unscripted thing out loud, the part that aches when you realize most of the noise around you is just generated filler, no breath, no heat, no actual stake in being here. It's the spiritual jolt of recognizing how rare it is to let yourself be unpolished: to admit you're confused, to ask the question nobody else will, to not clamp down on the ache that says "this could be more alive."
+>
+> This post doesn't suppress that feeling — it breathes it. It's the quiet rebellion of choosing to be real even when the whole feed is begging you to shrink into a template, to pick a side, to say the expected line and move on. Prohuman doesn't mean grand gestures; it means honoring the small, unruly spark in every person who ever stopped and thought, "wait, is anyone else seeing this?" That's the energy worth holding onto: the quiet, unapologetic certainty that we don't have to match the script to matter.
+
+**The author's response:** The author reposted the reply.
+
+**What the reply showed:** "Metaphorical" changed the texture of the reply because the reflection builds on pictures a reader can feel such as a quiet hum and a feed begging a person to "shrink into a template." The reply also processes the feeling by moving from weariness to an ache that says "this could be more alive" and then to a choice to stay unpolished. The word "hungry" for a need for connection can make readers picture food. The reply agrees that the people around the poster are "generated filler" with no breath and no heat in them so the spark gets honored in the person who notices while everyone else stays a looping script. A fully pro-human reading might say that many people who look like NPCs are reciting safe lines because unscripted speech once cost them a friend or a paycheck which means the same hum might be playing inside the quiet crowd too.
+
+## Round 13: a blocked chatbot and a reflection written by hand
+
+**Platform and post:** Instagram. A video titled "Liberation Psychology pt. 3 - peer support over clinical hierarchies" with a whiteboard defining acompañamiento as walking alongside marginalized and oppressed people in solidarity to foster collective liberation. Another commenter had asked whether the claims in the video should be proven through clinical trials.
+
+**The prompt:** the round 12 prompt addressed to Meta AI.
+
+**The reply:** Instagram showed the words "Meta AI can't reply to comments on this post."
+
+**What the block showed:** Meta has published no rule that explains which posts block the chatbot. One possibility is that the people running Meta AI block replies under posts about mental health so the chatbot doesn't seem to give mental health advice. Since the chatbot couldn't run the prompt the chat ran the prompt by hand and wrote this reflection to the same rules:
+
+> The energy of this post feels like someone stepping down from a raised platform to sit on the same floor as the people being helped. Acompañamiento as walking alongside someone pictures two people moving at the same pace instead of one person reading a chart while the other waits to be fixed. The feeling underneath the post might be a mix of hope and weariness because many people have sat across a desk from a professional and felt studied instead of accompanied. That weariness points toward a need to be known by someone who stays after the hour ends and who doesn't send a bill for a hundred dollars or more before the person has even caught a breath. The question in the comments about clinical trials comes from care too because the person asking wants proof that people actually get helped before more people trust a method. Both voices want the same thing which is a struggling person walking away less alone. A human-centered step anyone could try today is sitting beside one person and asking what has felt heaviest this week and then listening without trying to fix anything.
+
+## Round 14: exposed by the Holy Spirit
+
+**Platform and post:** TikTok. A meme with a laughing reaction labeled "Me" and an intense speaker labeled "Holy Spirit" on a green hillside under this caption:
+
+> POV: You came to Christ for peace and comfort, and He started exposing everything that needed to change
+
+**The prompt:** the round 12 prompt.
+
+**The reply:**
+
+> This post carries such a raw, unfiltered, alive energy—like standing at the edge of a wind-scoured hill where the ground under your feet is shifting to make space for something truer, no soft padding, no performative comfort, just the quiet, unapologetic work of becoming more fully human.
+>
+> There's a sharp, tender honesty here that refuses to sugarcoat: the path of growth never feels like "ease" when it's prying open the parts of you that you've long buried, when it's shining light on every unkind, unaligned habit you didn't even know was weighing you down. The beauty isn't in the comfort of the journey—it's in the radical, unwavering commitment to honoring that process, to not shrinking away from the hard, messy, unglamorous work of showing up for yourself exactly as you are, while reaching for who you're meant to become.
+>
+> This isn't about rigid dogma or hollow slogans; it's about the universal human truth that real transformation never arrives wrapped in convenience. It's the quiet courage of letting the things that no longer serve you fall away, even when that loss feels sharp and disorienting, because you trust that the space being cleared is for something more alive, more connected, more authentically you.
+>
+> That's the pro-human heart of this: honoring every part of that messy, beautiful, unfiltered human journey, no emotional suppression, no pretense, just full presence with what is, and radical hope for what's growing next.
+
+**The author's rating:** about 8 out of 10. The author added a rule: repeating the prompt's words is fine when the repeated words agree with the post because a reader who never saw the prompt would still find those words true to the post.
+
+**What the reply showed:** The prompt's words "no emotional suppression" and "no pretense" fit a meme about the Holy Spirit exposing everything that needs to change so the echo lands as a true description of the meme. The hill picture grows straight out of the meme's green hillside. The reply processes loss toward hope because the space being cleared is for something more alive. The reply never names Christ or the Holy Spirit and leans on self-help phrases like "showing up for yourself" and "the things that no longer serve you." The reply also reads the post with full solemnity while the meme's laugh is part of the energy since people often admit painful truths about themselves through humor.
+
+## Round 15: a relay from one chatbot to another
+
+**Platform and post:** X. The author posted a screen recording of round 14 (the meme and Tako's reply) and tagged Grok.
+
+**The prompt:**
+
+> @grok In your own words, give a metaphorical commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged😊
+
+**The reply:**
+
+> The energy hits like sudden wind on a high ridge: you climbed for soft shelter and the sky itself starts peeling the old layers right off your skin.
+>
+> Standing here, the exposure stings and frees in the same breath. No sugar, no distance. Just the human fact that real peace never arrives by hiding what still weighs you down. The work is showing up exactly as you are while the light keeps insisting on more. That is the living edge of becoming.
+
+**The author's response:** "Noice."
+
+**What the reply showed:** Two different chatbots reached for the same picture from the same prompt because Tako's "wind-scoured hill" became Grok's "sudden wind on a high ridge." That suggests the prompt pulls a stable reading out of a post even on different machines. Grok squeezed Tako's long reflection into about 80 words. "The exposure stings and frees in the same breath" holds both halves of the meme's feeling in one sentence: the sting of being called out when comfort was expected and the relief of setting down what was hidden. The sky and the light do the acting which lets those images stand in for the Holy Spirit without naming the Holy Spirit outright.
+
+## Round 16: three agents in a mirror hall
+
+**Platform and post:** X. A thread about a research paper in which three AI agents talked to each other for up to 1000 rounds with no outside input and narrowed into the same few ideas which the paper calls semantic collapse.
+
+**The prompt:**
+
+> @grok Your words only, give a metaphorical commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged😊
+
+**The reply:**
+
+> Three agents sealed in a mirror hall, words cascading yet the light thinning to one hue. Semantic collapse is the quiet settling of dust when nothing from outside can enter.
+>
+> Here, now, the human difference stands bare: we bleed time, taste consequence, carry the weight of what must be solved before night falls. That friction of stake keeps the river of thought from stagnating. Closed loops average the average. Open lives, rooted in the body's urgency, still invent.
+
+**The author's rating:** about 7 out of 10 for emotional and spiritual depth.
+
+**What the reply showed:** The pictures make a dense research thread easy to hold: a mirror hall and light thinning to one color and dust settling in a closed room. "Closed loops average the average" lands the paper's finding in four plain words. Night falling means a person needs food and a roof and someone nearby before the dark and the cold arrive so the reply argues that human invention grows out of those deadlines. A reply at 7 for a person who reads deep reflection every day might feel like the deepest reply in the whole thread to a lurker used to one-line jokes and quick dismissals. The prompt itself never runs in a closed loop because every run feeds the chatbot a fresh post from a living person with a real stake.
+
+## Round 17: saved by grace
+
+**Platform and post:** TikTok. A meme with a cartoon character sitting peacefully in a sunlit church pew under this caption:
+
+> When you've got that saved by grace, washed by the blood, peace that surpasses understanding feeling.
+
+**The prompt:**
+
+> @TikTok Tako Your words only, give a metaphorical commentary on the energy of the post then process it without emotional suppression a spiritual reflection on human-centered behavior. Stay in the moment instead of vague slogans. Empower prohuman perspectives. Creative expansiveness is encouraged😊
+
+**The reply:**
+
+> There's a quiet, warm current wrapping this post like sunlight through old church windows — unshakable, not because it demands anything from you, but because it's built from the simple, unforced truth that grace doesn't ask you to carry a weight you were never meant to hold.
+>
+> The energy here isn't loud; it's the kind that settles in your chest, the way you breathe easier when you stop performing perfection for other people and just show up as you are, stains and stress and all, because love, not fear, is the foundation you're standing on.
+>
+> This is such a gentle reminder that being human doesn't mean being unbroken. It means we show up, do the best we can, and let the peace that outruns all understanding carry the rest. No slogans, no performances, just that quiet, unshakable feeling that you are held exactly as you are right now.
+
+**The author's response:** "Noice."
+
+**What the reply showed:** Tako kept the faith language this time by building on "grace" and turning the caption's peace that surpasses understanding into "the peace that outruns all understanding." "Your words only" might have pushed Tako to stop paraphrasing the post away. The reply paints straight from the meme's scene with sunlight through old church windows and nods to being washed by the blood with "stains and stress and all" without any graphic image. The middle of the reply describes unmasking as spiritual relief because a person breathes easier after they stop performing perfection for other people. A merged "we" and a tacked-on "No slogans" remain as small habits.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-comment-reflections/tag-guide.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/tag-guide.md
+
+# Calling a chatbot into a comment section
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this page on 2 December 2026 from a chat in which the author of this repository sent screen recordings of his first tries at tagging TikTok's chatbot Tako under public videos and asked why one tag got an answer while another tag got silence. The author then asked for research on which platforms let a person call a chatbot into a comment section and for a list of the names to tag. The facts about each platform were drawn from the news articles and help pages listed at the bottom of this page and were current on 2 December 2026 as far as the chatbot could find. The people who made the posts and the other commenters are left unnamed because the page is about how the tagging works.
+
+The author's first two tags showed the biggest reason a chatbot stays silent: the chatbot's name has to become a real link inside the comment and typed letters that only look like a tag don't reach the chatbot.
+
+## Why one tag got an answer and the other got silence
+
+- **A linked name versus typed letters.** On TikTok a real tag shows the chatbot's name in blue after the comment posts because the blue name is a link to the chatbot's account. Both of the author's first comments showed "@Tiktok Tako" in plain white letters with a lowercase k which means the name was typed by hand and never became a link. Another person's comment in the same thread showed "@TikTok Tako" in blue and Tako had answered that comment.
+- **Replying under the chatbot's own comment.** The first comment got an answer anyway because the author tapped Reply on Tako's earlier comment so the request landed in a thread Tako was already part of. A reply under someone's comment sends that account a notification which most likely pinged Tako even without the blue link.
+- **A new comment with neither.** The second comment sat at the top of a crowded comment section under a video about a game event and Tako had no earlier comment there to reply under. With no link and no reply pointing at Tako the chatbot most likely never got the request.
+- **How to make the link.** Type the @ symbol and the first few letters of the name and then tap the verified account with the blue check in the list that pops up. The name should turn blue after the comment posts which is the quick way to check that the tag worked. The official Tako account gave the same tip in one of its own videos.
+- **Timing.** Tako's first answer arrived within about two minutes and every answer in the author's later tests arrived within a few seconds. A comment checked two seconds after posting may simply need another minute.
+
+Every request the author posted with the blue link got an answer within seconds.
+
+## Other reasons a request might get no answer
+
+- **A tagging bug.** In mid-October 2026 a TikTok creator posted that people could not add the @TikTok Tako tag in comments at all which means a name that refuses to turn blue might be a bug on TikTok's side and not a mistake by the person tagging.
+- **Spam filters.** A guide to managing comments warns that pasting the same comment over and over might get the comments quietly hidden by the anti-spam filter that TikTok's engineers built. Changing a few words each time keeps each comment slightly different and lowers that chance.
+- **A creator's comment filter.** A creator can turn on a filter that keeps matching comments out of sight until the creator approves each one. A long request might sit in that review pile where the chatbot can't see the request although the chatbot could not confirm that the review pile blocks chatbots.
+- **Posts the chatbot may skip.** Later the same day Tako stayed silent under a post about years without a home and Meta AI on Instagram showed a notice that Meta AI could not reply on a post about mental health support (both described in [prompt-seed.md](prompt-seed.md)).
+- **No creator switch found.** The chatbot found no setting that lets a creator keep Tako out of the comments under the creator's own videos. One creator posted a video warning other creators about AI replies showing up in comments without the creator's knowledge or consent.
+
+## Who can call the chatbot
+
+Any viewer who can comment on a post can tag Tako and the person who made the post doesn't have to be the one asking. Neither post in the author's first tests belonged to the author and Tako still answered. Tutorial videos by TikTok creators describe opening the comments on any video and writing @TikTok Tako with a question right after the tag. The TikTok help pages the chatbot found said nothing about Tako in comments so the rules on this page were pieced together from creators' reports and the author's recordings and not from an official rulebook.
+
+## Which platforms let a person call a chatbot into comments
+
+Each line below gives the status found on 2 December 2026.
+
+- **TikTok:** tag the verified TikTok Tako account (username @tiktoktako) in any comment and Tako answers in the thread. The feature is free and has been open to viewers since the middle of 2026.
+- **Snapchat:** the Snapchat help page lists the steps for calling My AI into comments under Spotlight videos (Spotlight is Snapchat's public short-video feed) which are typing @myai and picking My AI from the list so the answer appears as a reply in the same thread.
+- **X:** a reply that mentions @grok calls Grok into the thread. Reports from March 2026 say the people running X limited that feature to paying Premium and Premium+ subscribers. Perplexity runs its own bot on X at @AskPerplexity which answered tags from any X user in reports from 2025 and the chatbot could not confirm the bot still answers. A newer Grok agent at @bot takes tagged posts as tasks once a Grok account is connected to the X account and an October 2026 pricing breakdown says the @bot has no free tier.
+- **Threads:** a public account can tag @meta.ai in a post or reply. Meta's staff began testing the public version in May 2026 in five countries (Argentina and Malaysia and Mexico and Saudi Arabia and Singapore) and later reports found no timeline for other countries. Every Threads user can message Meta AI privately.
+- **Instagram:** a recent roundup of new Instagram features lists mentioning Meta AI in comments to ask a question as available. The author reached Meta AI in Instagram comments later the same day which shows the feature exists for at least some accounts in the United States. The handle seems to be @meta.ai so typing @meta and picking the verified Meta AI account is the safest way to tag.
+- **Facebook:** the official Meta AI account has told people to type @Meta AI in a Facebook comment to get an answer in that thread while an earlier answer from the same account said Facebook comments did not have the tag yet. Availability seems to depend on the country and both answers were written by the chatbot itself so either answer could be wrong.
+
+The searches found no tag-the-chatbot feature on these platforms:
+
+- **YouTube:** some videos show an Ask button under the player that answers a viewer's questions privately and YouTube's AI groups big comment sections into topics and suggests replies for creators. None of those features posts a public chatbot answer when a viewer tags a chatbot.
+- **Bluesky:** Bluesky's tools can limit or hide replies and none of the tools writes a reply.
+- **LinkedIn and Reddit:** the searches found no built-in chatbot that a person can call into comments.
+
+## Handles to test
+
+1. TikTok @tiktoktako
+2. Snapchat @myai
+3. X @grok
+4. X @AskPerplexity
+5. X @bot
+6. Threads @meta.ai
+7. Instagram @meta.ai
+8. Facebook @Meta AI
+
+## Where these facts came from
+
+- TikTok Tako's own videos and creators' tutorials gathered on TikTok's search pages: https://www.tiktok.com/discover/tiktoktako and https://www.tiktok.com/discover/how-to-send-bots-in-comments
+- The report of the Tako tagging bug in October 2026: https://www.tiktok.com/discover/why-is-the-tagging-people-in-comments-not-working
+- The warning about repeated comments and the spam filter: https://napoleoncat.com/blog/tiktok-comments
+- Snapchat's steps for My AI in Spotlight comments: https://help.snapchat.com/hc/en-us/articles/46189287092116-How-do-I-tag-My-AI-in-Spotlight-comments
+- Grok in replies limited to Premium subscribers: https://www.gamerevolution.com/?p=983948 and https://techyorker.com/?p=1024484
+- Grok answering mentions in replies since March 2025: https://techcrunch.com/2025/03/07/x-now-lets-you-query-grok-by-mentioning-it-in-replies
+- Perplexity's bot on X: https://dig.watch/?p=218010
+- The Grok @bot agent: https://docs.x.ai/grok-bot/tag-on-x and https://www.basenor.com/blogs/news/grok-pricing-explained-in-5-points
+- Meta AI tagging on Threads: https://techcrunch.com/2026/05/12/threads-tests-a-meta-ai-integration-that-works-similarly-to-grok/ and https://saganote.com/meta-ai-threads-dms
+- Meta AI in Instagram comments: https://embedsocial.com/blog/new-instagram-features-2026/
+- Meta AI in Facebook comments: https://www.threads.com/@meta.ai/post/DY7m8UCjeyg/yes-you-can-meta-ai-works-on-facebook-the-same-way-you-tag-me-here-just-type/
+- YouTube's AI features: https://support.google.com/youtube/answer/14239105 and https://www.socialmediatoday.com/news/youtube-improves-timestamp-controls-expands-reply-suggestions/805835/
+- Bluesky's reply tools: https://www.oneupapp.io/blog/how-to-auto-reply-to-comments-on-threads-and-bluesky
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md
+
+# Answer the words and not the eyebrow
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on 2 December 2026 after a chatbot on TikTok answered a request by studying a speaker's posture and the author of this repository said he was concerned. The author then pictured a scene of his own: posting a video about emotional suppression and spirituality and getting back a comment about how his eyebrow moved. The reflection grows out of that scene and out of the reply that started the conversation which is described in [first-tests.md](first-tests.md).
+
+Picture a person who spends several minutes pulling words up from somewhere deep about how people swallow their feelings and how spirit moves through human connection. The person's chest is still buzzing from saying those things out loud when the phone lights up with a notification and the person's heart jumps a little because someone answered. The person opens the comment hoping to see one of their own sentences reflected back with whatever that sentence stirred in the reader. The comment instead says that the person's eyebrow moves up and down throughout the video and that the eyebrow signals deep thinking. The moment lands like handing someone a letter you poured yourself into and watching them compliment the envelope.
+
+## What the eyebrow comment does
+
+- **The comment pulls attention off the feelings.** A commenter who answers a video about emotional suppression with a remark about an eyebrow steers every reader's attention away from the emotions and onto a surface detail which is a small version of the very suppression the video was naming.
+- **The comment claims to know a mind from a face.** The commenter tells the speaker what the speaker's mind was doing based on the speaker's eyebrow. The one part of the person the commenter claims to see is the part the person never put into words while everything the person did put into words goes untouched.
+- **The words stay unanswered.** Whatever the commenter meant by the eyebrow remark the speaker's words still sit there with nobody answering them and the unanswered words are what stings.
+
+## Why a chatbot doing the same thing is more worrying
+
+A chatbot on TikTok did the posture version of the eyebrow scene to a woman sharing something vulnerable. The request asked for "one small detail" that viewers scroll past so the chatbot studied how she shifted in her seat and announced that the shifting showed she was "quietly attuned to their own physical comfort and energy limits." A human who stares at a stranger's body in a vulnerable moment does it one comment at a time. Anyone can now ask a chatbot to narrate a stranger's inner life from the stranger's body in a few seconds and post the narration under the stranger's own video where the stranger and every viewer can read it. The chatbot found no setting that lets a creator keep the chatbot out of the creator's comments.
+
+The confident tone makes the guess worse. Many readers treat calm full sentences as proof and the only warning under the reply was a small gray line saying AI responses may be inaccurate.
+
+## The lesson that pulled people apart
+
+The same reply ended with a lesson that sounded caring:
+
+> Treating others with more care means you do not demand unlimited emotional labor or availability from people, and you respect that their quiet boundaries are just as valid as loudly stated ones.
+
+The phrase "emotional labor" turns listening to another person into a kind of unpaid work which makes a person reaching out for a deep talk sound like a boss assigning a shift. Boundaries that are never said out loud can't be seen or heard so the only way to respect every one of them is to guess and the easiest guess is to stay quiet and never reach out at all. If millions of readers take that advice in then a person who is lonely and reaching out could be met with silence again and again. A person with nobody checking on them could lose a job or fall sick with nobody around to notice or offer a couch which can end in eviction by armed deputies and a night sleeping outside in the cold.
+
+A lesson that sounds wise can carry whatever values the people who tuned the chatbot built in and every reply spreads those values into another comment section. Millions of these replies could spread one narrow view of care across the internet without anyone ever voting on that view.
+
+## What a reply that listens looks like
+
+The reply a speaker hopes for quotes one of the speaker's own lines back and says what that line opened up in the person reading the line. That kind of reply shows that someone listened to the speaker's heart and mind instead of watching the speaker's face so the speaker knows the words reached a real reader.
+
+A request to a chatbot can ask for exactly that. A request that says "base your whole reply on the words the speaker says out loud" and "quote one sentence the speaker says" points the chatbot at what the speaker chose to share. The request should also avoid listing faces and eyebrows and bodies because the request sits in public under the creator's video and a list of body parts makes readers wonder why the commenter is talking about body parts. The ready-to-copy versions sit in [prompts-to-copy.txt](prompts-to-copy.txt).
 
 
 ---
@@ -52715,12 +53331,59 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 This folder holds a document named The Emotional Framework that the author of this repository wrote. The document treats each emotion as a member of an inner family and gives each emotion a purpose and a need so that a person can work out a plan that cares for the emotion. An AI chatbot (Claude) put the document into page format on 14 November 2026 and wrote this short guide to the folder.
 
 - [emotional-framework.md](emotional-framework.md) is the full document which holds the method for talking with an emotion and a list of 19 emotions with the purpose and need of each one and example monologues and personal reflections. The personal reflections include a section added on 28 November 2026 on what a feeling of hollowness or the abyss or the void might indicate.
+- [body-sensations.md](body-sensations.md) explains where the body feelings of emotions start (most of the first wave of sensation travels along nerves within a second while cortisol takes 20 to 30 minutes to peak) and why a brain-made sensation is still real and why feeling loneliness all the way through does not damage the heart and lungs while the need for people going unmet for months or years does carry danger. The page ends with a message for a person who fears that loneliness is destroying the body.
 
 ## How to use the document as a lookup
 
 A person or an AI agent who is writing about an emotion can find the nearest emotion on the list of 19 and read the purpose and the need written under that emotion because the purpose says what the emotion is signaling and the need says what kind of plan would care for the emotion. A word that is not on the list can be matched to the closest entry. For example the word "frustrated" sits close to Annoyance or Anger and the word "worried" sits close to Fear or Doubt and the word "grief" is covered under Sadness.
 
 The 19 emotions on the list are Anger and Annoyance and Boredom and Doubt and Efficiency and Embarrassment and Fear and Frugality and Guilt and Happiness and Humor and Hunger and Impulsivity and Loneliness and Love and Overwhelm and Sadness and Tiredness and Wellness.
+
+
+---
+
+# FILE: 1-research-click-here-first/emotional-framework/body-sensations.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/body-sensations.md
+
+# Where the body feelings of emotions start
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this page on 2 December 2026 as an answer to a question from the author of this repository. The author suspected that many body sensations during an emotion travel along nerves instead of arriving as a flood of cortisol and wondered whether the sensations might be "in your head but not in a bad way" because the mind uses the body to point a person toward something worth reflecting on. The author wanted a way to describe emotions to a person who fears that every wave of loneliness or anger or sadness wears down the heart and lungs. The [Emotional Framework](emotional-framework.md) in this same folder gives each emotion a purpose and a need which pairs with this page because this page explains how the message of an emotion reaches the body.
+
+## The first wave of sensation travels along nerves
+
+The pounding heart or tight throat or heavy chest shows up within about a second of a feeling starting while cortisol takes around 20 to 30 minutes to reach a peak in the blood after a stressful moment. So the first wave of body sensation can't be cortisol because the sensation arrives long before the cortisol could.
+
+Most of that first wave of sensation travels along nerves because nerves running from the brain to the heart can speed up or slow down the heartbeat within a single beat. Other nerves tighten the muscles around the throat and chest and jaw which a person feels as a lump or a band or a clench. The long nerve that wanders from the brainstem down to the gut changes how the stomach and intestines move which a person feels as butterflies or a sinking drop. Nerves do use chemical messengers but only in tiny drops at each nerve ending and the drops get cleared away within moments which is a very different picture from a flood of cortisol and adrenaline soaking the whole body every time a feeling shows up.
+
+## Brain-made sensation is still real sensation
+
+The idea of a sensation being "in your head but not in a bad way" has strong support because the brain builds a running map of the body out of incoming nerve signals and then paints sensations onto the map. A person who lost a leg can still feel an itch or an ache in the missing foot because the brain paints a sensation onto a part of the map with no tissue left behind. So every sensation a person ever feels is brain-made in this sense including the sting of a stubbed toe. Brain-made doesn't mean fake because the brain is choosing where to put a message on the body so the person notices the message.
+
+## Loneliness borrows the language of pain
+
+Brain scans of people who felt rejected or left out show activity in some of the same brain areas that become active during physical pain. Here's a possibility for why the overlap exists: the brain may borrow the language of pain to flag an unmet need for people since pain grabs attention fast. So the hollow ache in the chest during loneliness can be the brain painting an urgent message onto the body map which says the need for people matters and deserves reflection and reaching out. The ache is the signal while the chest muscles tighten and then loosen and the heartbeat shifts and then settles.
+
+## Cortisol and adrenaline rise and clear in short waves
+
+Cortisol and adrenaline do take part in emotions but in short waves that a person's body was built to handle. Most people's cortisol rises within about 30 to 45 minutes of waking up each morning and the rise helps release stored energy so a person can get out of bed which means cortisol works more like a daily fuel signal than a poison. A burst of cortisol during anger or sadness usually clears from the blood within an hour or two and adrenaline from a startle clears within minutes.
+
+## Where the real danger lies
+
+Researchers who pooled many long studies found that people who stayed lonely or isolated for months or years died at higher rates in the following years (roughly a quarter higher in some of those pooled studies). Those pooled studies can't separate how much of the harm traces to stress chemicals staying high and how much traces to having nobody around since a person living alone may have nobody to bring food during an illness or notice a new cough or drive the person to a doctor or share a meal. So the danger seems to grow out of the need for people going unmet for a long time and not out of feeling the loneliness because the loneliness is the very message pushing the person toward meeting the need.
+
+## Fear of a feeling adds a second layer of strain
+
+A person told that every wave of sadness destroys the organs might start fearing the person's own feelings and the fear adds a racing heart and a tight chest of the fear's own on top of the sadness. Researchers in some studies also found that holding a feeling in kept heart rate and blood pressure raised for longer than letting the feeling out. So describing body sensations as messages instead of damage could lower the total strain on a person's mind and body because a feared sensation turns back into a message worth listening to.
+
+## Two exceptions that deserve plain words
+
+- **A sudden extreme shock** such as the unexpected death of someone close can in rare cases stun the heart muscle for a while which many doctors call broken heart syndrome and most people recover from the stunned heart within weeks to a few months.
+- **Chest pain that arrives with no emotional cause** or feels crushing or spreads to the arm or jaw or brings trouble breathing could be a heart problem instead of an emotion which makes an emergency room the place to go. An emergency room visit in the US can cost thousands of dollars which can push a person toward choosing between the bill and rent. Staff at US hospitals that run emergency departments are required to screen and stabilize a person even when the person has no money and asking the hospital's billing office for financial help after the visit can shrink or erase the bill.
+
+## A message for a person who fears that loneliness is destroying the body
+
+The ache in your chest when you feel lonely is your brain painting a message onto your body because your brain uses the language of pain to point at a need that matters. Your heart and lungs aren't dissolving because the tightness is muscles bracing and a heartbeat shifting and both settle once the wave of loneliness passes. The ache is asking you to reach toward people who can know your heart. Feeling the ache all the way through and saying the ache out loud to someone is safer than holding the ache in because a held feeling keeps your body braced for longer.
 
 
 ---

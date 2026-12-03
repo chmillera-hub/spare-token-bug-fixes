@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-02",
- "file_count": 1807,
- "total_bytes": 127121207,
+ "file_count": 1813,
+ "total_bytes": 127197095,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 18333,
+   "bytes": 18646,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -28,7 +28,7 @@
   {
    "path": "1-research-click-here-first/ai-comment-reflections/README.md",
    "title": "AI comment reflections",
-   "bytes": 2621,
+   "bytes": 3185,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/README.md",
@@ -44,13 +44,58 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/candle-post.md"
   },
   {
+   "path": "1-research-click-here-first/ai-comment-reflections/first-tests.md",
+   "title": "The first Tako tests from a hype reply to an empty room",
+   "bytes": 13740,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/first-tests.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/first-tests.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-comment-reflections/prompt-seed.md",
    "title": "A prompt as a seed for pro-human comment sections",
-   "bytes": 18573,
+   "bytes": 18572,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/prompt-seed.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/prompt-seed.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt",
+   "title": "prompts-to-copy.txt",
+   "bytes": 3011,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/prompts-to-copy.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-comment-reflections/reply-gallery.md",
+   "title": "Every chatbot reply from one afternoon with a reflection on each reply",
+   "bytes": 36065,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/reply-gallery.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/reply-gallery.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-comment-reflections/tag-guide.md",
+   "title": "Calling a chatbot into a comment section",
+   "bytes": 9453,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/tag-guide.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/tag-guide.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md",
+   "title": "Answer the words and not the eyebrow",
+   "bytes": 5276,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md"
   },
   {
    "path": "1-research-click-here-first/animated-videos/README.md",
@@ -784,11 +829,20 @@
   {
    "path": "1-research-click-here-first/emotional-framework/README.md",
    "title": "Emotional framework",
-   "bytes": 1622,
+   "bytes": 2134,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/emotional-framework/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/emotional-framework/body-sensations.md",
+   "title": "Where the body feelings of emotions start",
+   "bytes": 6642,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/body-sensations.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/emotional-framework/body-sensations.md"
   },
   {
    "path": "1-research-click-here-first/emotional-framework/emotional-framework.md",
@@ -5536,7 +5590,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 17409,
+   "bytes": 17722,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",

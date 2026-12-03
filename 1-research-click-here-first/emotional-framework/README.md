@@ -3,6 +3,7 @@
 This folder holds a document named The Emotional Framework that the author of this repository wrote. The document treats each emotion as a member of an inner family and gives each emotion a purpose and a need so that a person can work out a plan that cares for the emotion. An AI chatbot (Claude) put the document into page format on 14 November 2026 and wrote this short guide to the folder.
 
 - [emotional-framework.md](emotional-framework.md) is the full document which holds the method for talking with an emotion and a list of 19 emotions with the purpose and need of each one and example monologues and personal reflections. The personal reflections include a section added on 28 November 2026 on what a feeling of hollowness or the abyss or the void might indicate.
+- [body-sensations.md](body-sensations.md) explains where the body feelings of emotions start (most of the first wave of sensation travels along nerves within a second while cortisol takes 20 to 30 minutes to peak) and why a brain-made sensation is still real and why feeling loneliness all the way through does not damage the heart and lungs while the need for people going unmet for months or years does carry danger. The page ends with a message for a person who fears that loneliness is destroying the body.
 
 ## How to use the document as a lookup
 

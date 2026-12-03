@@ -42,7 +42,7 @@ Every round showed at least one habit that pulled a reflection away from the liv
 
 The replies that the author rated highest shared a few traits.
 
-- **The reply stayed with one picture from the post.** Under a meme about coming to Christ for comfort and getting exposed instead a reply described standing on "a wind-scoured hill" and a second chatbot reading the first reply turned the same picture into "sudden wind on a high ridge." Two different chatbots reached for the same image from the same prompt.
+- **The reply stayed with one picture from the post.** Under a meme about turning to Christ for comfort and getting exposed instead a reply described standing on "a wind-scoured hill" and a second chatbot reading the first reply turned the same picture into "sudden wind on a high ridge." Two different chatbots reached for the same image from the same prompt.
 - **The reply held both halves of the feeling.** "The exposure stings and frees in the same breath" names the sting of being called out and the relief of setting down what was hidden in one sentence.
 - **The reply kept the poster's own words.** Under a meme about being saved by grace the reply built on "grace" and turned the caption's peace that surpasses understanding into "the peace that outruns all understanding." The reflection also said that being human doesn't mean being unbroken which carries the heart of grace in plain words.
 - **The reply gave the reader a human stake.** Under a thread about a research paper where three AI agents talked to each other for up to 1000 rounds and narrowed into the same few ideas the reply said "Closed loops average the average" and said people "carry the weight of what must be solved before night falls." Night falling means a person needs food and a roof and someone nearby before the dark and the cold arrive so the reply argues that human invention grows out of those deadlines.
@@ -77,7 +77,7 @@ The author asked for replies that land at 8 or above out of 10 on a pro-human no
 
 ## The prompt as a kernel
 
-In computing a kernel is a small core of instructions that every larger task runs through. The prompt works the same way: a post goes in and the chatbot runs the prompt and a reflection comes out. The prompt stays the same while every post is different which is why one short paragraph can grow endless different reflections. A post that a person writes delivers one finished reflection to every reader while a prompt carries a method into posts the prompt's author will never see.
+In computing a kernel is a small core of instructions that every larger task runs through. The prompt works the same way: a post goes in and the chatbot runs the prompt and a reflection appears. The prompt stays the same while every post is different which is why one short paragraph can grow endless different reflections. A post that a person writes delivers one finished reflection to every reader while a prompt carries a method into posts the prompt's author will never see.
 
 Two other meanings of the word fit too. In image editing a kernel is a tiny grid of numbers slid across every spot of a picture to blur or sharpen the whole photo and the prompt slides across a whole feed in the same way. In beginner math the kernel of a function is the set of inputs the function sends to zero which means everything the function cancels out completely. The prompt's rules send slogans and dismissals of other people's views toward zero while the human moment passes through.
 
