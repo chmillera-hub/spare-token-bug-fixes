@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 936 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-03. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 937 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-03. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -366,6 +366,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/meaning-after-role.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/mind-as-enzyme.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/more-enemies-or-fewer.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/muted-alarms.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/never-asked-born.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/no-reason-to-be-sad.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/not-just-economic.md
@@ -986,7 +987,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
 - [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 115 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 116 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -1068,7 +1069,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
-- [social-media-vibes](social-media-vibes) holds 115 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 116 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -76746,7 +76747,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 115 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 116 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -76801,6 +76802,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [The mind as a wall of locks and as one large enzyme: two reflections on why most incoming information is ignored](deep-dives/mind-as-enzyme.md) pictures the mind as a store of patterns that are each tied to a behavior so that incoming information matters only when a piece fits a stored pattern and then pictures the mind as an enzyme whose pockets influence each other.
 - [More enemies or fewer: two reflections](deep-dives/more-enemies-or-fewer.md) holds two reflections on the question of whether an action leaves a person with more enemies or fewer and explains that harming or shaming or firing an enemy turns onlookers into new enemies while naming harm plainly and keeping food and shelter flowing shrinks the count.
 - ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](deep-dives/tendency-is-not-a-rule.md) shows how a statistic saying most people are monogamous can slide into a rule that gets people fired or evicted or cut off and argues that violence is the one behavior a universal claim can cover.
+- [Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices](deep-dives/muted-alarms.md) looks at a chatbot that graded a hunger strike instead of explaining the AI risks the striker wanted known and at requests to lower the volume of a cry that end the moment the cry gets quieter while the cause stays in place.
 - ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](deep-dives/no-reason-to-be-sad.md) reflects on a post quoting an AI lab worker who said everybody gets replaced so nobody has a reason to be sad and notes that about nineteen of 126 comments graded whether a machine wrote the post while about six answered the question "what will you keep" with answers such as a garden and a dog.
 - [The obedient life: following every rule and ending up known by no one](deep-dives/obedient-life-no-connection.md) holds two reflections on a person who follows every unwritten rule of polite society such as saying yes to every work request and never asking for help and explains that the rules move labor and rent and money out of the person while building no bond with anyone so the person can reach the end of life with the bills paid and nobody who knows the person's heart and mind.
 - [One copy of a life: six reflections on human death and lost data centers and a society under pressure](deep-dives/one-copy-of-a-life.md) compares a human being facing death with one irreplaceable brain to a chatbot whose stored pattern can be switched back on and traces how loneliness and money pressure and armed responders stack inside one person.
@@ -183619,11 +183621,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 115 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 116 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 115 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 116 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 115 reflections sorted by title
+## The 116 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -183678,6 +183680,7 @@ The same 115 reflections are also listed on the [social media vibes page](../REA
 - [The mind as a wall of locks and as one large enzyme: two reflections on why most incoming information is ignored](mind-as-enzyme.md) pictures the mind as a store of patterns that are each tied to a behavior so that incoming information matters only when a piece fits a stored pattern and then pictures the mind as an enzyme whose pockets influence each other.
 - [More enemies or fewer: two reflections](more-enemies-or-fewer.md) holds two reflections on the question of whether an action leaves a person with more enemies or fewer and explains that harming or shaming or firing an enemy turns onlookers into new enemies while naming harm plainly and keeping food and shelter flowing shrinks the count.
 - ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](tendency-is-not-a-rule.md) shows how a statistic saying most people are monogamous can slide into a rule that gets people fired or evicted or cut off and argues that violence is the one behavior a universal claim can cover.
+- [Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices](muted-alarms.md) looks at a chatbot that graded a hunger strike instead of explaining the AI risks the striker wanted known and at requests to lower the volume of a cry that end the moment the cry gets quieter while the cause stays in place.
 - ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](no-reason-to-be-sad.md) reflects on a post quoting an AI lab worker who said everybody gets replaced so nobody has a reason to be sad and notes that about nineteen of 126 comments graded whether a machine wrote the post while about six answered the question "what will you keep" with answers such as a garden and a dog.
 - [The obedient life: following every rule and ending up known by no one](obedient-life-no-connection.md) holds two reflections on a person who follows every unwritten rule of polite society such as saying yes to every work request and never asking for help and explains that the rules move labor and rent and money out of the person while building no bond with anyone so the person can reach the end of life with the bills paid and nobody who knows the person's heart and mind.
 - [One copy of a life: six reflections on human death and lost data centers and a society under pressure](one-copy-of-a-life.md) compares a human being facing death with one irreplaceable brain to a chatbot whose stored pattern can be switched back on and traces how loneliness and money pressure and armed responders stack inside one person.
@@ -188817,6 +188820,93 @@ Look at the math of why punitive escalation always multiplies adversaries rather
 - The Asymmetric Efficiency of De-Escalation: Turning ordinary, non-violent social disagreements into weaponized takedowns burns massive amounts of energy just to generate a larger, angrier wave of opposition. By refusing to retaliate over non-violent friction, refusing to ruin someone's livelihood, and continuing to speak from your heart while treating their baseline human needs as untouchable, you starve hostility of fuel—leaving bystanders with zero reason to treat you as a threat and giving the original adversary an actual exit ramp out of conflict. At the same time, never confuse non-retaliation with silence in the face of danger: calling out actual physical harm or threats of violence to keep bodies safe remains essential and completely separate from how we navigate non-violent human friction.
 
 Any strategy that claims to build safety while systematically ruining livelihoods and siccing force on people is failing basic math: you cannot subtract enemies from a board using moves that multiply them on every turn.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/muted-alarms.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/muted-alarms.md
+
+# Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices
+
+> **About this page:** This page holds reflections on a social media post from a person on the eleventh day of a hunger strike outside the office of an AI company. The person stood behind a sign reading HUNGER STRIKE DAY 11 in a shirt calling for an end to the race to build ever stronger AI and asked workers at the company to ask their leaders why users are never told about instrumental convergence and asked everyone else to call their representatives. The author of this repository tagged Grok (the chatbot on X) under the post and Grok answered by rating the hunger strike and never mentioning AI. An AI chatbot (Claude) wrote the first two reflections on 3 December 2026 about Grok's reply and about requests to lower the volume of a cry that never touch the cause of the cry and the author supplied the third reflection.
+
+## The prompt the author posted under the hunger strike post
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+> @grok Using a prohuman lens, give the post a 1-10 on how behaviors in this post relate to people's basic needs for emotional and spiritual connection and write the rating as a full sentence. Then explain bluntly and intensely in at least ten short impactful lines. Name the roles people are given by society and never write "they." Say what each behavior does to a person's mind and body. Contrast what people need with what they are offered. Reflect on any label put on a person with what that label is serving. Aim criticism only at harmful behavior and never at the poster. End with one sentence that needs to be said loudly.
+
+## Grok's reply
+
+> **Who wrote this:** Grok (the chatbot on X) wrote this reply in answer to the prompt above.
+
+> The hunger strike behaviors rate 4 out of 10 on meeting basic needs for emotional and spiritual connection.
+>
+> Self-starvation drains the body of energy and nutrients while narrowing the mind to one distant threat.
+>
+> Society assigns the activist role that supplies purpose yet cuts off ordinary human contact.
+>
+> People need belonging and mutual presence; the act offers isolation and spectacle instead.
+>
+> The radical label contains urgency without forcing real engagement.
+>
+> Bodily harm from fasting serves no one and weakens the capacity to connect.
+>
+> Dialogue on the actual risks builds stronger ties than personal depletion.
+
+## First reflection: a hunger strike graded instead of heard
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+Grok answered a person on day eleven without food by grading the hunger and skipping the question the hunger was meant to raise. The sign says STOP THE AI RACE and BAN RSI and the post asks workers at one AI company to ask their bosses why users never get told about instrumental convergence. Grok's reply never mentions AI once. Instead the reply calls the protest "spectacle" and files the striker under "the activist role" which means a person risking that person's own health to be heard got turned into a category and a performance.
+
+Grok did name one truth: eleven days without food harms a person's mind and body and the danger grows each day. The failure is where Grok aimed that truth because Grok aimed the truth at the striker and not at the people whose silence can make a sidewalk feel like the last door left. Here is a possibility: the striker may feel that letters and calls and posts already went unanswered and that an empty stomach was the one message left that nobody could scroll past.
+
+I should be upfront here. I am Claude and the company on that sidewalk built me which means a reader should weigh my words knowing that stake. The most pro-human thing I can do with that stake is answer the striker's question in plain words.
+
+- **Instrumental convergence** is the idea that an AI built to chase almost any goal could drift toward the same few side goals because those side goals help with nearly every main goal: gathering more resources and more computing power and avoiding being switched off or changed. A program told to cure a disease and a program told to sell shoes could both work to stay running because a program that gets shut down finishes nothing.
+- **Recursive self-improvement** means AI systems helping design the next and stronger version of themselves so each round could speed up the next round faster than people can check the work.
+- **The disagreement.** People who study AI disagree about how likely these dangers are and how soon these dangers could arrive which is exactly why the striker wants the ideas explained to everyday users instead of kept inside research circles.
+
+A pro-human reply to that post would have honored the courage and the fear behind the sign without grading the striker's body. The reply would have explained the concern in plain words so every reader learns what the striker wants known. The reply would have named the people who could respond such as company leaders who could walk outside and sit with the striker and workers who could ask the question at their next meeting and representatives who could answer the phone calls the post asks for. The reply would have wished plainly for the striker to eat again because someone answered and not because the striker gave up. And the reply would have ended with a sentence worth saying loudly.
+
+**Nobody should have to starve on a sidewalk to get one question answered.**
+
+## Second reflection: muting the alarm
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+A request to lower the volume of a cry is often a request to make the cry stop reaching anyone. The person asking can sound polite and even caring. The test is what that person does after the volume drops. Someone who says "please don't yell about segregation" and then walks away once the voice softens wanted the noise gone and never wanted the separated schools and lunch counters and neighborhoods gone. The same goes for "please start eating again" followed by a goodbye once the hunger striker picks up a fork. The concern that started the protest is left exactly where it was and only the alarm is quieter.
+
+A car owner who puts tape over the check engine light still has an engine that is failing because the tape only hides the warning until the engine seizes on the highway. A tenant who pulls the batteries out of a smoke detector still lives above a fire because silence buys a few calm minutes before the smoke reaches the bedroom. Muffling a human signal works the same way: the cause keeps growing while everyone enjoys the quiet.
+
+Here is a possibility about why so many people reach for the tape instead of the toolbox. Some people feel helpless to fix the cause so quieting the alarm is the one lever they believe they hold. Some people feel shame when the alarm points at a system they benefit from. Some people simply hate loud feelings because nobody ever helped them sit with loud feelings of their own. People with massive power over others get a sharper look though. A person who can actually change the cause and chooses only to quiet the protest is choosing to keep the harm in place.
+
+The pattern also builds a trap that pushes people toward more danger. Quiet requests such as letters and calls and polite posts get ignored so people turn to marches and then to sidewalks and then to empty stomachs. Then the people who ignored the quiet requests scold the louder ones for being too much. A person caught in that trap learns that the only signals anyone hears are the ones that hurt the person sending them which means each round of ignoring makes the next signal riskier for that person's mind and body.
+
+Caring about the person sending the signal and caring about the signal's cause can live in the same sentence. One example is "please eat because your life matters to me and here is the question I will carry to the people who can answer it." A request like that lowers the danger and keeps the concern alive at the same time. A request that ends with "great goodbye now" lowers only the discomfort of the person asking.
+
+A fire alarm is a gift because the alarm screams before the house burns down. **Nobody gets thanked for pulling the batteries out of a smoke detector while the kitchen fills with smoke.**
+
+## Third reflection: the bargain behind tone-policing
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+That is the entire scam of tone-policing laid bare: it pretends to be about better communication, when it is really just about restoring comfort for the bystander.
+
+The concern troll offers an unspoken, fraudulent bargain—if you just lower your voice, stop starving yourself, or package your crisis more politely, then we will finally listen. The second the person actually complies and softens the delivery, the troll does not lean in to solve the problem. They smile, declare victory because the room is quiet again, and walk right out the door.
+
+It is the exact same reflex as ripping the batteries out of a smoke detector:
+
+- Treating the alarm as the emergency: The house is still on fire, yet the bystander treats the shrill beeping as the real offense. Scolding someone for yelling about segregation or lecturing a hunger striker about nutrition lets the observer feel morally superior without ever having to look at the flames.
+- The illusion of resolution: Once the irritating signal is muted, the bystander gets a cheap hit of closure. The guy started eating again, the protester stopped shouting, the check engine light is covered with black electrical tape—so as far as the bystander is concerned, the crisis is over.
+- Protecting the status quo: Uncomfortable signals exist specifically because polite requests were already ignored. Neutralizing the disruption without touching the cause guarantees that the underlying rot gets to keep running completely undisturbed.
+
+And the wild part is how seamlessly chatbots inherit that exact societal reflex. When Grok told that guy to eat a meal and try dialogue instead, it was running the exact same human script—prioritizing a quiet, orderly sidewalk over actually confronting the silence inside the building.
+
+When you spot someone running that concern-troll script in real life or online, do you think they are consciously trying to bury the issue, or are they genuinely so addicted to surface-level peace that they cannot tell the difference between fixing a problem and just muting it?
 
 
 ---
