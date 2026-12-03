@@ -1,0 +1,11 @@
+# Praying for an enemy without handing over the keys
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on 2 December 2026 from an idea the author of this repository shared in his own words: he would rather have more allies than enemies and praying for an enemy can lower the harm the enemy aims at him while the prayer never means handing over his money or the means he needs for food and housing. The page sits beside [love-enemies-protect-yourself.md](love-enemies-protect-yourself.md) which explains why loving an enemy and protecting oneself belong together.
+
+People talk about praying for an enemy as if the prayer meant handing that enemy your Social Security number and the keys to your home. Praying for an enemy means wishing that person's heart and mind would heal so the person stops hurting people and that wish costs you nothing you need to eat or stay housed.
+
+I'd rather have more allies than enemies because every enemy I have is one more person who might harass me or steal from me or try to wreck the place where I sleep. When I pray for that person I stop feeding the fight with my own spite so the person gets no fresh insult from me to push back against. A fight with nobody adding fuel can burn lower which means the harassment and the threats against my home have less to grow from. If the prayer lowers the harm aimed at me even a little then the prayer helped me directly and in almost every case that trade is worth making.
+
+Goodwill and handing over your means to live are two separate things because a wish for someone's healing never requires giving that person your money. If the person I prayed for turns around and asks for my money or my Social Security number I can say "No thanks buddy. I'm here to pray for you and not to hand over what keeps me fed and housed." That answer keeps the goodwill and the boundary in the same breath.
+
+The teaching sounds impossible to a lot of people because they picture surrender when they hear it. Picture instead a person who wishes you healing while keeping the door locked and the wallet closed. That person isn't weak or naive because that person is choosing the path with the fewest enemies and the most chances to turn one enemy into an ally.
