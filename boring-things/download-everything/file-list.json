@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-04",
  "file_count": 1832,
- "total_bytes": 127404720,
+ "total_bytes": 127410219,
  "files": [
   {
    "path": ".gitignore",
@@ -2647,7 +2647,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 56100,
+   "bytes": 56178,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3205,7 +3205,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 46532,
+   "bytes": 46610,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3403,7 +3403,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/consciousness-survival-alarm.md",
    "title": "Consciousness as a survival alarm and what consciousness might mean for a machine",
-   "bytes": 10275,
+   "bytes": 15618,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/consciousness-survival-alarm.md",
