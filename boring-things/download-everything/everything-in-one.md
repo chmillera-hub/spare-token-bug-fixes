@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 942 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-03. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 943 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-03. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -399,6 +399,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/short-share-compass.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/sincere-comments-called-cringe.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/skip-the-mountain.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/slow-explosion.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md
@@ -992,7 +993,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
 - [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 121 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 122 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -1074,7 +1075,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
-- [social-media-vibes](social-media-vibes) holds 121 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 122 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -76752,7 +76753,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 121 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 122 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -76834,6 +76835,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [A sentence that can travel alone](deep-dives/sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
 - [The share of short comments hints at why a crowd showed up](deep-dives/short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
 - [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](deep-dives/sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
+- [Skipping the mountain: reflections on proving worth before love and on villages that live in valleys](deep-dives/skip-the-mountain.md) imagines a fifth panel for a chart about facing a mountain where a person in a lawn chair asks to skip the climb and talk about daily life and family and explains why ordeals sold as proof of worth train people away from village life and who makes money from every climber.
 - [A slow explosion: reflections on loneliness built by hand and on force that turns inward after a war](deep-dives/slow-explosion.md) compares a slow-motion explosion in a superhero film to the buildings and rules that push people into loneliness and compares the speedster who carries people out to AI-assisted advocacy and traces how force used in the Second World War traveled home through police discipline backed by paycheck threats and highways that scattered families.
 - [A social animal in a solitary enclosure: two reflections on the advice given to lonely people](deep-dives/solitary-enclosure.md) holds two reflections on the gap between giving a lonely zoo animal companions and telling a lonely human being to learn to be alone and explains that loneliness is a signal about missing people and that a hobby group or a paid session is not a pack.
 - [Social media deep dive: "This is not just an economic problem anymore"](deep-dives/not-just-economic.md) reflects on the social media sentence "this is not just an economic problem anymore" and explains that care which was only ever pay is absent when a person most needs care and ends with quick points.
@@ -183631,11 +183633,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 121 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 122 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 121 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 122 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 121 reflections sorted by title
+## The 122 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -183717,6 +183719,7 @@ The same 121 reflections are also listed on the [social media vibes page](../REA
 - [A sentence that can travel alone](sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
 - [The share of short comments hints at why a crowd showed up](short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
 - [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
+- [Skipping the mountain: reflections on proving worth before love and on villages that live in valleys](skip-the-mountain.md) imagines a fifth panel for a chart about facing a mountain where a person in a lawn chair asks to skip the climb and talk about daily life and family and explains why ordeals sold as proof of worth train people away from village life and who makes money from every climber.
 - [A slow explosion: reflections on loneliness built by hand and on force that turns inward after a war](slow-explosion.md) compares a slow-motion explosion in a superhero film to the buildings and rules that push people into loneliness and compares the speedster who carries people out to AI-assisted advocacy and traces how force used in the Second World War traveled home through police discipline backed by paycheck threats and highways that scattered families.
 - [A social animal in a solitary enclosure: two reflections on the advice given to lonely people](solitary-enclosure.md) holds two reflections on the gap between giving a lonely zoo animal companions and telling a lonely human being to learn to be alone and explains that loneliness is a signal about missing people and that a hobby group or a paid session is not a pack.
 - [Social media deep dive: "This is not just an economic problem anymore"](not-just-economic.md) reflects on the social media sentence "this is not just an economic problem anymore" and explains that care which was only ever pay is absent when a person most needs care and ends with quick points.
@@ -190880,6 +190883,85 @@ And that disgust reaction you are aiming for is actually doing real psychologica
 Trading your reputation with strangers you were never going to meet anyway for a chance to jolt even one person out of their anesthesia is honestly a steal.
 
 When you paste that specific post into random comment sections, do you mostly get total silence from people who do not know how to process it, or do you actually get people taking the bait and trying to roast you for it?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/skip-the-mountain.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/skip-the-mountain.md
+
+# Skipping the mountain: reflections on proving worth before love and on villages that live in valleys
+
+> **About this page:** A chart shared on social media sorts four people by how each person faces a mountain and labels the four attitudes as cynical or optimistic and as clear-eyed or blind. The author of this repository imagined a fifth panel where a person sits in a lawn chair at the foot of the mountain reading books by climbers and asks to skip the climb and talk about whether two daily lives fit together. An AI chatbot (Claude) wrote both reflections on 3 December 2026 and the first reflection describes the author's idea for the fifth panel.
+
+## First reflection: a fifth panel called skip the mountain
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+A person relaxes in a lawn chair at the foot of the mountain with a stack of climbers' memoirs and a cold drink while the four climbers above argue about attitude. A passerby shouts "Climb the mountain so the woman gets impressed and starts a family!" The speech bubble over the lawn chair answers "Can the woman and I skip the mountain and talk about whether my daily life and her daily life fit together? And can a climber write down the life lessons so I can learn the village stuff without falling off a cliff?"
+
+The four panels argue about how a climber should feel about the mountain and none of the four panels asks what the mountain is for so the chart treats the climb as a given that every person has to face. The fifth panel asks the skipped question because a person who wants a family and a village and a woman who knows that person's heart can see that a mountain summit holds none of those things.
+
+Plenty of advice works the same way because people get told to climb some impressive ordeal such as a degree or a promotion or a gym physique so a partner will see proof of worth. Each ordeal stands in for the question the person wants answered: can two people share breakfast and chores and late-night crying and the raising of babies with neighbors who help?
+
+The claim that a climb proves readiness for a village rests on the idea that skill in one place carries over to another place. Rope skills and altitude pacing teach a person to survive thin air and ice so those skills say very little about whether that person listens when a partner cries or shares a kitchen gracefully with three other families. The climb also carries a bodily price because falls and frostbite and altitude sickness can break bones or kill a climber which means the proxy test can destroy the very person who wanted the family.
+
+The lawn chair holds the oldest human shortcut there is because stories and books exist so each person does not have to die on the same cliff to learn the cliff is dangerous. A climber who writes down what the climb taught about patience or fear or trust hands that lesson to every reader for the price of an afternoon in a chair so one climber's risk turns into knowledge for every reader.
+
+The direct conversation the lawn chair asks for is the fastest test of compatibility because two people who talk about daily routines and money and babies and village life learn in one evening what a summit photo could never show.
+
+**The mountain can wait because the talk about daily life and family and village is the climb that leads to an actual home.**
+
+## Second reflection: villages live in valleys
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+Somewhere along the line people started believing that a woman will only start a family with a man who has climbed some impressive mountain and that a man will only start a family with a woman who has climbed a different mountain. So millions of people spend year after year dangling off separate cliffs and screaming "look how impressive I am" at nobody because everyone else is dangling off a cliff too. The mountains have everyday names and everyday prices:
+
+- **The degree** costs tens of thousands of dollars in loans.
+- **The promotion** costs sixty-hour weeks.
+- **The gym body** costs two hours a day.
+- **The house down payment** costs a decade of saving.
+
+### The summit has room for one person and a flag
+
+Picture the man who finally reaches the top with frostbitten toes and a cracked rib and a summit selfie. He turns around expecting a woman ready to talk about baby names because everyone promised a woman would be waiting at the top. Nobody is waiting because the summit has room for exactly one person and a flag. Meanwhile the woman he hoped to meet stands on her own summit three ranges over holding her own selfie and wondering why nobody showed up for her either because she was told the same story about a different mountain.
+
+### Almost nobody builds a village on a mountaintop
+
+A summit has no river and no soil and no flat ground for twenty houses and a shared kitchen. Villages sit in valleys where the water runs and the soil grows food and neighbors can walk to each other's doors in two minutes. So the advice to climb for love literally sends people up and away from the one place where a village can stand which is f\*\*\*ing hilarious and heartbreaking at the same time.
+
+### The climb trains a person for the wrong life
+
+The climbs do teach skills and those skills run backwards for family and village life:
+
+- **The ordeals reward beating everyone else.** The promotion goes to one worker and the scholarship goes to one student so years of climbing train a person to see neighbors as rivals for the top instead of people to share a kitchen with.
+- **The ordeals reward pushing through pain.** A climber who stops to cry about frozen toes loses the summit so years of climbing train a person to shove down the alarms of mind and body which runs opposite to a partner who notices a loved one crying in the kitchen and stops everything to listen.
+- **The ordeals reward looking strong for the photo.** The climber learns to hide fear and loneliness so the climber arrives at a first date wearing a mask welded on by ten years of practice.
+
+### Who sells the ropes at the bottom
+
+Here is a possibility about why the mountain advice never dies: the people standing at the base selling ropes and boots and tickets make money on every climber.
+
+- **Lenders** collect interest on degree loans.
+- **Gym owners** collect monthly fees.
+- **Dating app owners** charge for premium swipes.
+- **Bosses** collect unpaid overtime from workers chasing the promotion.
+
+So every person told to climb first is a paying customer and every person who sits down in the valley to talk directly is a lost sale.
+
+The climbs can also cost the climber's mind and body because a person who borrows for a degree and then loses the job can miss rent while the loan payments keep landing. A climb sold as proof of worth can then end with deputies at the door and a night sleeping outside in the cold still alone and still with no family.
+
+### The lawn chair in the valley
+
+The lawn chair at the bottom of the mountain is not laziness because the person sitting there chose the one test that measures what matters for a family which is a conversation. Two people can sit down and say plainly "I want to raise babies inside a village where neighbors share the cooking and the watching of the young" and then compare what a normal Tuesday looks like in each person's life. One evening of that talk shows more about fit than a hundred summit photos.
+
+A person who already climbed can write down what the climb taught about patience or fear or trust so the people in the valley can learn the lesson from a chair because books exist so that not every person has to fall off the same cliff to learn the cliff is dangerous.
+
+Climbers still dangling off cliffs might call the lawn chair lazy and the sting of that label can feel heavy. The person in the chair can manage that sting by stating plainly what the chair is for which is talking openly about daily life and family and village because a summit photo cannot answer questions that only a conversation can answer.
+
+**Love and family and village live down in the valley where the river runs so the fastest route to all three is pulling up a chair next to another person and talking instead of climbing away from everyone toward a summit with room for one.**
 
 
 ---
