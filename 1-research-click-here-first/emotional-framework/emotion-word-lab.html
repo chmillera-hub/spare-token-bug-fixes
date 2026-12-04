@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emotion Word Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday tool with a tender subject about an inner emotional family
+   IDEA a word lab where each emotion is a family member with two poles and words act as levers
+   PICTURE the live sentence card with charged words lit in the emotion's color
+   COLOUR white ground and warm ink with one color per emotion
+   TYPE Atkinson Hyperlegible 700 for titles and 400 for text
+   LAYOUT one column up to 720px: title then tabs then the working card then controls then notes */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131315);--ink:light-dark(#1b1b1f,#efeef2);--muted:light-dark(#5d5d66,#b4b3bd);--panel:light-dark(#f4f3f0,#1f1f23);--line:light-dark(#dcdad4,#36363c);--accent:#d6452f}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+button,textarea,input{font-family:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:720px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+h1{font-weight:700;font-size:clamp(32px,8vw,44px);line-height:1.05;letter-spacing:-.02em;margin:6px 0 8px;text-wrap:balance}
+.lede{color:var(--muted);margin:0 0 16px}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 18px}
+.tab{min-height:48px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700;font-size:15px;cursor:pointer;padding:6px}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn{min-height:48px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-weight:700;font-size:15px;cursor:pointer;padding:6px 14px}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,.tab:focus-visible,.pill:focus-visible,.num:focus-visible{outline:3px solid #3a6fd8;outline-offset:2px}
+h2{font-size:22px;line-height:1.2;margin:0 0 10px}
+h3{font-size:17px;margin:18px 0 8px}
+.muted{color:var(--muted)}
+.note{color:var(--muted);font-size:14px;margin:10px 0 0}
+</style>
+<main class="wrap">
+<h1>Emotion Word Lab</h1>
+<p class="lede">Each emotion in the emotional family of the author of this repository has two poles and the author's word groups work like levers that push a sentence toward one pole or the other so this lab lets a reader build and test those pushes.</p>
+<div class="tabs" role="tablist" aria-label="Lab sections">
+<button class="tab" role="tab" id="tab-build" aria-selected="true" type="button">Build</button>
+<button class="tab" role="tab" id="tab-scan" aria-selected="false" type="button">Scan</button>
+<button class="tab" role="tab" id="tab-humor" aria-selected="false" type="button">Humor math</button>
+</div>
+
+<style>
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.pill{min-height:44px;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700;font-size:15px;padding:6px 14px;cursor:pointer}
+.pill[aria-pressed=true]{border-color:var(--c,var(--ink));background:color-mix(in srgb,var(--c,var(--ink)) 18%,transparent)}
+.card{border-radius:16px;padding:20px;margin:6px 0 14px;background:color-mix(in srgb,var(--c,#888) 12%,var(--bg));border:2px solid color-mix(in srgb,var(--c,#888) 45%,transparent)}
+.card .tag{font-size:14px;font-weight:700;color:color-mix(in srgb,var(--c,#888) 70%,var(--ink))}
+.say{font-size:clamp(20px,5.2vw,26px);line-height:1.35;font-weight:700;margin:8px 0 0}
+.say mark{background:color-mix(in srgb,var(--c,#888) 30%,transparent);color:inherit;border-radius:6px;padding:0 3px}
+.rate{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:8px 0}
+.num{min-height:44px;border-radius:10px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:700;font-size:16px;cursor:pointer}
+.num[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stat{font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.chip{font-size:14px;border-radius:999px;padding:4px 10px;background:var(--panel);border:1px solid var(--line)}
+.chip.one{border-color:color-mix(in srgb,var(--c,#888) 60%,transparent)}
+</style>
+<section id="sec-build" aria-labelledby="tab-build">
+<h2>Pick an emotion and a pole and a strength:</h2>
+<div class="pills" id="emoPills" aria-label="Emotion"></div>
+<div class="pills" id="polePills" aria-label="Pole"></div>
+<div class="pills" id="levelPills" aria-label="Strength"></div>
+<div class="card" id="buildCard">
+<div class="tag" id="buildTag"></div>
+<p class="say" id="buildSay"></p>
+</div>
+<h3 id="rateQ">How strongly did this sentence lean toward that pole for you:</h3>
+<div class="rate" id="rateRow" aria-label="Your rating from 0 to 10"></div>
+<div class="row"><span class="stat" id="gapStat"></span></div>
+<div class="row" style="margin-top:10px">
+<button class="btn" id="copyLog" type="button">Copy my ratings</button>
+<button class="btn" id="clearLog" type="button">Clear my ratings</button>
+<span class="muted" id="copyMsg" aria-live="polite"></span>
+</div>
+<h3>Words for this emotion:</h3>
+<p class="muted" id="chipsLabelA"></p>
+<div class="chips" id="chipsA"></div>
+<p class="muted" id="chipsLabelB"></p>
+<div class="chips" id="chipsB"></div>
+<p class="note">The strength labels are an AI chatbot's guesses at how strongly each sample sentence leans so a reader's ratings are the real test of whether a sentence lands where it aims.</p>
+</section>
+
+<style>
+textarea{width:100%;min-height:120px;font-size:16px;line-height:1.5;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+.bars{display:grid;gap:10px;margin-top:14px}
+.bar{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:10px;align-items:center}
+.bar .nm{font-weight:700;font-size:15px}
+.track{position:relative;height:26px;border-radius:8px;background:var(--panel);overflow:hidden}
+.track .mid{position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line)}
+.track .fill{position:absolute;top:0;bottom:0;border-radius:6px}
+.bar .sub{grid-column:2;font-size:13px;color:var(--muted);margin-top:-6px}
+</style>
+<section id="sec-scan" aria-labelledby="tab-scan" hidden>
+<h2>Paste any sentence to see which emotions it leans on:</h2>
+<label for="scanIn" class="muted">Your sentence or comment:</label>
+<textarea id="scanIn">This deep dive feels like a treasure so let me zero in on the meaning and clarify that part gently together.</textarea>
+<div class="row" style="margin-top:10px"><button class="btn primary" id="scanBtn" type="button">Scan the sentence</button><button class="btn" id="scanClear" type="button">Clear</button></div>
+<div class="card" id="scanCard" style="--c:#6b6b78"><div class="tag">Charged words found:</div><p class="say" id="scanSay"></p></div>
+<div class="bars" id="scanBars"></div>
+<p class="note">Each bar points left toward the first pole and right toward the second pole and the bar grows with every charged word so a sentence can lean on several emotions at once the way a swear word does.</p>
+</section>
+
+<style>
+.beats{display:grid;gap:8px;margin:8px 0 12px}
+.beat{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:48px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);font-size:15px;text-align:left;padding:8px 12px;cursor:pointer}
+.beat b{white-space:nowrap}
+.seq{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.meter{position:relative;height:34px;border-radius:10px;background:var(--panel);margin:10px 0;overflow:hidden}
+.meter .key{position:absolute;top:0;bottom:0;background:color-mix(in srgb,#3f9c4a 30%,transparent)}
+.meter .zero{position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line)}
+.meter .dot{position:absolute;top:5px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--ink);transition:left .35s ease}
+.total{font-size:clamp(28px,7vw,40px);font-weight:700;line-height:1}
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0}
+input[type=text]{width:100%;font-size:16px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+</style>
+<section id="sec-humor" aria-labelledby="tab-humor" hidden>
+<h2>Humor math from the author's notes:</h2>
+<p class="muted">The author's model says a moment turns funny when the target emotion swings about 30 to 40 points so tap beats in order and watch the total land below or inside or past that keyhole.</p>
+<div class="pills" id="scenePills" aria-label="Scenario"></div>
+<div class="card" id="humorCard" style="--c:#3f9c4a">
+<div class="tag" id="humorTarget"></div>
+<div class="row" style="justify-content:space-between"><span class="total" id="humorTotal">0</span><span class="stat" id="humorZone"></span></div>
+<div class="meter" aria-hidden="true"><div class="key" style="left:14%;width:9%"></div><div class="key" style="left:77%;width:9%"></div><div class="zero"></div><div class="dot" id="humorDot" style="left:50%"></div></div>
+<div class="seq" id="humorSeq"></div>
+</div>
+<h3>Tap a beat to add it:</h3>
+<div class="beats" id="humorBeats"></div>
+<h3>How many people are watching:</h3>
+<p class="muted">The author's notes say embarrassment doubles with two people and triples with three or more so this setting multiplies any beat that runs through embarrassment.</p>
+<div class="pills" id="crowdPills"></div>
+<h3>Add your own beat:</h3>
+<label for="beatName" class="muted">What happens in the beat:</label>
+<input type="text" id="beatName" value="They take a dramatic bow">
+<div class="vals" id="beatVals"></div>
+<div class="row"><button class="btn" id="undoBeat" type="button">Undo last beat</button><button class="btn" id="resetBeats" type="button">Start over</button></div>
+</section>
+
+<section style="margin-top:28px;border-top:1px solid var(--line);padding-top:14px">
+<h3>About the word lists:</h3>
+<p class="muted">An AI chatbot (Claude) drew the words from the author's emotion word groups and left out names of real people and war and weapon words so the sample sentences never cheer harm toward anyone. A reader's progress and ratings stay saved in that reader's own browser so the page can be closed and picked up later.</p>
+</section>
+</main>
+
+<script>
+{
+const E=[
+{n:"Anger",c:"#d6452f",p:["guardian","pushover"],a:["absolute","determined","duty","gravitas","honor","intense","justice","liberty","protection","purposeful","serious","vigilance","guards","finally","sharpen"],b:["absurdity","awkward run","big red shoes","clown","dunno","falling down","gleeful","glitter","goofy","honking","kinda","penguin walk","red nose","squeaking","banana"],s:[["I care about doing this right so I want a little protection for everyone involved.","This is serious and I am absolutely determined to stand guard for justice because protecting every person here is my duty."],["I dunno so let's laugh about the goofy part and keep going.","A clown in big red shoes does a squeaking penguin walk while glitter falls everywhere and he slips on a banana and lands with a honk."]]},
+{n:"Annoyance",c:"#e08a1e",p:["seeking clarity","digging into vagueness"],a:["clarify that","define that","explain that","good point","my bad","I'm guessing here","what did you mean by","appreciate","lived experience","which emotion is speaking","thank you"],b:["whatever","just do it","suck it up","smile more","stop being so","you should","of course","so anyway","typical","push through","eye roll","sigh"],s:[["Good point and I'm guessing here so could you explain that part a little more?","My bad for assuming so what did you mean by that because I appreciate your lived experience and I want to clarify every word before I answer."],["So anyway you should probably smile more.","Whatever just suck it up and push through because of course this is typical and you should stop being so sensitive so anyway."]]},
+{n:"Boredom",c:"#7a5cc7",p:["sacred","copy-paste"],a:["awe-inspiring","cosmic","deep dive","depth","discovery","extraordinary","genuine","jaw-dropping","treasure","universe","revolutionary","found"],b:["beep-boop","cold","copy-paste","corporate","detached","empty","factory","generic","lame","sterile","worker bee","robotic"],s:[["I found something genuine in this talk and I want to go a little deeper.","This deep dive just cracked open a jaw-dropping cosmic treasure and every discovery feels extraordinary and sacred."],["The reply felt a little generic like a pasted answer.","Cold corporate copy-paste from a sterile factory of robotic worker bees saying beep-boop into an empty room."]]},
+{n:"Doubt",c:"#2f7fb8",p:["deep","shallow"],a:["clarity","comprehension","detective","logic","meaning","purpose","truth","zero in","interrogate","philosophy","reality","mental clarity"],b:["confusion","fake news","gossip","rambling","small talk","muddy the waters","trolling","refuse to elaborate","second-guessing","woo-woo","can't hear you"],s:[["Let me zero in on the meaning of that one word so I get some clarity.","Like a detective I want to interrogate every claim with logic until the truth and its purpose stand in full mental clarity."],["That sounded a little like gossip and I'm second-guessing it.","Rambling small talk and fake news muddy the waters while someone trolls and refuses to elaborate so everything turns into confusion."]]},
+{n:"Efficiency",c:"#2a9d8f",p:["on track","wasted"],a:["alright","cool","oh boy","sweet","hot diggity dog","quick","clicked"],b:["broken","canceled","delay","disaster","suspended","waste"],s:[["Alright that step worked so the next one should be quick.","Hot diggity dog everything clicked into place so sweet and fast that we finished early!"],["There's a small delay on the next step.","The trip got canceled and the meeting got suspended and the whole broken plan turned into a disaster and a waste of a week."]]},
+{n:"Embarrassment",c:"#d4568a",p:["social bonding","social breaking"],a:["eye contact","friend","grin","group","head high","humble","humanity","dignity","integrity","walk straight towards","confident","up close"],b:["alone","backing away","breaking eye contact","darting glances","hiding","looking at the ground","running away","standing far away","sweatshirt strings","wide-eyed"],s:[["I made eye contact with a friend and we both shared a little grin.","I walked straight towards the group with my head high and full dignity and we all locked eyes and laughed together like one humble family of humanity."],["I kept looking at the ground for a second and pulled at my sweatshirt strings.","I kept breaking eye contact with darting glances and backing away until I was hiding alone and standing far away from everyone."]]},
+{n:"Fear",c:"#4a5a6a",p:["safety","danger"],a:["care","carefully","comfort","gently","safety","together","tiny","puppies","smile","laughter","slowly"],b:["alone","danger","darkness","precipice","on the edge","sudden","snakes","spiders","tigers","wide-eyed","hesitate"],s:[["We can take the next step slowly and gently together.","Wrapped in comfort and total safety we sat together with tiny puppies and gentle laughter and every smile said nobody here will be left alone."],["There's a small sudden noise and I hesitate.","Alone in total darkness on the edge of a precipice I froze wide-eyed as snakes and spiders moved closer."]]},
+{n:"Frugality",c:"#9a7b12",p:["wealth","absence"],a:["balling","executive","money","rich","success","yacht","millionaire","player","paid"],b:["destitute","poor","strapped","unpaid","evict"],s:[["A little extra money landed in my account this week.","Balling like a millionaire on a yacht with so much money and success that every bill is paid for years."],["Money is a little strapped this month.","Destitute and poor with zero dollars left so the rent goes unpaid and armed deputies could evict me into the cold."]]},
+{n:"Hunger",c:"#c0702a",p:["yummy","gross"],a:["candy","coffee","hot dog","savory","sweet","fresh"],b:["bitter","bland","salad","spinach","soggy"],s:[["A cup of coffee and something sweet sounds nice.","A savory hot dog next to sweet candy and fresh hot coffee is calling my name right now!"],["The salad was a little bland.","A bitter bland pile of soggy spinach salad with no dressing sat on the plate staring back at me."]]},
+{n:"Overwhelm",c:"#5b6bd6",p:["rest","overburdened"],a:["rest","relaxation","massage","spa","calm","quiet","chill","vacation","hobby","relaxing"],b:["too much","oof","ouch","overburdened","ugh","wound up","responsibilities","work","piling up"],s:[["A quiet evening with my hobby would help me chill.","A calm spa day with a massage and total quiet and a long relaxing vacation with nothing to do but rest."],["Oof there's a bit too much on my list today.","Ugh I'm so wound up and overburdened with work and responsibilities piling up that it's all too much and every new task feels like an ouch."]]},
+{n:"Wellness",c:"#3f9c4a",p:["body safety","body danger"],a:["care","careful","clear","cushion","feather","friend helped","gently","light","soft","softly","tickle","tink","wink"],b:["bleeding","broken","disgusting","dramatic","injured","scary","screamed","sharp","slipped","somersaulting","vomit","scraped"],s:[["I landed softly on the cushion and a friend helped me up.","Light as a feather I floated down gently onto a soft cushion with a tiny tink while a friend helped me up with a wink and careful care."],["I slipped and scraped my hand a little.","I slipped on something sharp and went somersaulting into the air and landed injured and bleeding while people screamed."]]}
+];
+const LV=[{t:"Gentle",v:3},{t:"Strong",v:8}];
+const SC=[
+{n:"Banana peel",target:"Wellness",c:"#3f9c4a",beats:[["Slips on a banana peel",-10],["Somersaults dramatically into the air doing flips",-20],["Scary music of impending doom starts",-20],["Slows down suddenly and lands gently on the butt with a tink",40],["Screams like seriously injured while grabbing a leg",-40],["Winks and smirks at the audience as a friend rushes over",30],["The friend notices the wink and gives side-eye",-10,1]]},
+{n:"Clown in the fortress",target:"Anger",c:"#d6452f",beats:[["A clown walks into the fortress",-40],["The clown stays deadly serious",10],["The clown turns violent",30],["A swear word lands on top",5]]},
+{n:"Self-deprecating joke",target:"Embarrassment",c:"#d4568a",beats:[["A light joke at their own expense",-30,1],["An insult at themselves that sounds true",-50,1],["Flipping the insult into a compliment for everyone",40,1]]}
+];
+const CROWD=[{t:"Alone or one friend",m:1},{t:"Two people",m:2},{t:"Three or more",m:3}];
+const KEY="emotion-word-lab-v1";
+const $=id=>document.getElementById(id);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+let S={tab:"build",e:0,p:0,l:1,log:[],sc:0,seq:[],crowd:0,scan:""};
+try{const d=(window.claude&&window.claude.hot&&window.claude.hot.data)||JSON.parse(localStorage.getItem(KEY)||"null");if(d&&typeof d==="object")S=Object.assign(S,d);}catch(e){}
+if(!(S.e>=0&&S.e<E.length))S.e=0;if(!(S.sc>=0&&S.sc<SC.length))S.sc=0;if(!Array.isArray(S.log))S.log=[];if(!Array.isArray(S.seq))S.seq=[];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(()=>S);
+
+function highlight(target,text,words,color){
+  target.replaceChildren();
+  const lower=text.toLowerCase();const hits=[];
+  words.slice().sort((x,y)=>y.length-x.length).forEach(w=>{
+    const re=new RegExp("(^|[^a-z'-])("+w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")(?=$|[^a-z'-])","g");let m;
+    while((m=re.exec(lower))){const s=m.index+m[1].length,en=s+m[2].length;if(!hits.some(h=>s<h[1]&&en>h[0]))hits.push([s,en]);}
+  });
+  hits.sort((x,y)=>x[0]-y[0]);let i=0;
+  hits.forEach(h=>{if(h[0]>i)target.appendChild(document.createTextNode(text.slice(i,h[0])));const mk=el("mark",null,text.slice(h[0],h[1]));target.appendChild(mk);i=h[1];});
+  if(i<text.length)target.appendChild(document.createTextNode(text.slice(i)));
+  return hits.length;
+}
+function pills(box,items,isOn,onTap,colorOf){
+  box.replaceChildren();
+  items.forEach((it,i)=>{const b=el("button","pill",it);b.type="button";b.setAttribute("aria-pressed",String(isOn(i)));if(colorOf)b.style.setProperty("--c",colorOf(i));b.addEventListener("click",()=>onTap(i));box.appendChild(b);});
+}
+function renderTabs(){
+  ["build","scan","humor"].forEach(t=>{$("tab-"+t).setAttribute("aria-selected",String(S.tab===t));$("sec-"+t).hidden=S.tab!==t;});
+}
+function renderBuild(){
+  const em=E[S.e];
+  pills($("emoPills"),E.map(x=>x.n),i=>i===S.e,i=>{S.e=i;save();renderBuild();},i=>E[i].c);
+  pills($("polePills"),em.p.map(x=>"Lean "+x),i=>i===S.p,i=>{S.p=i;save();renderBuild();},()=>em.c);
+  pills($("levelPills"),LV.map(x=>x.t+" "+x.v+" out of 10"),i=>i===S.l,i=>{S.l=i;save();renderBuild();},()=>em.c);
+  const card=$("buildCard");card.style.setProperty("--c",em.c);
+  $("buildTag").textContent=em.n+" leaning "+em.p[S.p]+" at about "+LV[S.l].v+" out of 10:";
+  highlight($("buildSay"),em.s[S.p][S.l],S.p===0?em.a:em.b,em.c);
+  $("rateQ").textContent="How strongly did this sentence lean toward "+em.p[S.p]+" for you:";
+  const row=$("rateRow");row.replaceChildren();
+  const last=S.log.filter(r=>r.e===em.n&&r.p===em.p[S.p]&&r.l===LV[S.l].v).slice(-1)[0];
+  for(let v=0;v<=10;v++){const b=el("button","num",String(v));b.type="button";b.setAttribute("aria-pressed",String(!!last&&last.r===v));b.setAttribute("aria-label","Rate "+v+" out of 10");b.addEventListener("click",()=>{S.log.push({e:em.n,p:em.p[S.p],l:LV[S.l].v,r:v,t:new Date().toLocaleString()});save();renderBuild();});row.appendChild(b);}
+  if(S.log.length){const gap=S.log.reduce((s,r)=>s+Math.abs(r.r-r.l),0)/S.log.length;$("gapStat").textContent=S.log.length+" ratings saved so far and your ratings land "+gap.toFixed(1)+" points from the aimed strength on average.";}
+  else $("gapStat").textContent="No ratings saved yet so tap a number above after reading the sentence.";
+  $("chipsLabelA").textContent="Words that lean "+em.p[0]+":";$("chipsLabelB").textContent="Words that lean "+em.p[1]+":";
+  [["chipsA",em.a,0],["chipsB",em.b,1]].forEach(([id,list,k])=>{const box=$(id);box.replaceChildren();box.style.setProperty("--c",em.c);list.forEach(w=>box.appendChild(el("span","chip"+(k===S.p?" one":""),w)));});
+}
+function scan(){
+  const text=$("scanIn").value;S.scan=text;save();
+  const all=[];E.forEach(em=>{all.push(...em.a,...em.b);});
+  const n=highlight($("scanSay"),text||"Nothing to scan yet.",text?all:[],"#6b6b78");
+  if(text&&!n)$("scanSay").textContent="No charged words found so the sentence might lean on tone or context instead of single words.";
+  const bars=$("scanBars");bars.replaceChildren();
+  const lower=" "+text.toLowerCase()+" ";
+  const count=list=>list.reduce((s,w)=>{const re=new RegExp("(^|[^a-z'-])"+w.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?=$|[^a-z'-])","g");return s+((lower.match(re)||[]).length);},0);
+  E.forEach(em=>{
+    const a=count(em.a),b=count(em.b);if(!a&&!b)return;
+    const r=el("div","bar");r.appendChild(el("div","nm",em.n));
+    const tr=el("div","track");tr.appendChild(el("div","mid"));
+    const net=b-a;const w=Math.min(50,Math.abs(net)*12+(net===0?6:0));
+    const f=el("div","fill");f.style.background=em.c;f.style.width=w+"%";f.style.left=(net<=0?50-w:50)+"%";tr.appendChild(f);r.appendChild(tr);
+    r.appendChild(el("div","sub",a+" toward "+em.p[0]+" and "+b+" toward "+em.p[1]));
+    bars.appendChild(r);
+  });
+  if(!bars.children.length&&text)bars.appendChild(el("p","muted","No emotion bars yet because the scan found none of the listed words."));
+}
+function zone(t){const a=Math.abs(t);if(a<30)return"Below the keyhole so the moment might miss the mark and earn a side-eye or a tired chuckle.";if(a<=40)return"Inside the humor keyhole so the author's model predicts laughter.";return"Past the keyhole so the moment might feel too real or too on the nose and earn an eye-roll.";}
+function renderHumor(){
+  const sc=SC[S.sc];const m=CROWD[S.crowd].m;
+  pills($("scenePills"),SC.map(x=>x.n),i=>i===S.sc,i=>{S.sc=i;S.seq=[];save();renderHumor();},i=>SC[i].c);
+  pills($("crowdPills"),CROWD.map(x=>x.t),i=>i===S.crowd,i=>{S.crowd=i;save();renderHumor();});
+  $("humorCard").style.setProperty("--c",sc.c);
+  $("humorTarget").textContent="Target emotion: "+sc.target+":";
+  const vals=S.seq.map(b=>b[1]*(b[2]?m:1));const total=vals.reduce((s,v)=>s+v,0);
+  $("humorTotal").textContent=(total>0?"+":"")+total;$("humorZone").textContent=S.seq.length?zone(total):"Tap beats below to start the scene.";
+  $("humorDot").style.left=(50+Math.max(-48,Math.min(48,total*0.9)))+"%";
+  const seq=$("humorSeq");seq.replaceChildren();
+  S.seq.forEach((b,i)=>seq.appendChild(el("span","chip",(i+1)+". "+b[0]+" "+(vals[i]>0?"+":"")+vals[i])));
+  const box=$("humorBeats");box.replaceChildren();
+  sc.beats.forEach(bt=>{const b=el("button","beat");b.type="button";b.appendChild(el("span",null,bt[0]+(bt[2]?" (runs through embarrassment)":"")));b.appendChild(el("b",null,(bt[1]>0?"+":"")+bt[1]));b.addEventListener("click",()=>{S.seq.push(bt);save();renderHumor();});box.appendChild(b);});
+  const vb=$("beatVals");vb.replaceChildren();
+  [-40,-30,-20,-10,10,20,30,40].forEach(v=>{const b=el("button","num",(v>0?"+":"")+v);b.type="button";b.setAttribute("aria-label","Add your beat at "+v);b.addEventListener("click",()=>{const name=$("beatName").value.trim()||"Your beat";S.seq.push([name,v]);save();renderHumor();});vb.appendChild(b);});
+}
+["build","scan","humor"].forEach(t=>$("tab-"+t).addEventListener("click",()=>{S.tab=t;save();renderTabs();}));
+$("copyLog").addEventListener("click",()=>{
+  const txt=S.log.map(r=>r.t+" | "+r.e+" leaning "+r.p+" | aimed "+r.l+" | felt "+r.r).join("\n")||"No ratings yet";
+  const done=()=>{$("copyMsg").textContent="Copied.";setTimeout(()=>{$("copyMsg").textContent="";},2000);};
+  try{navigator.clipboard.writeText(txt).then(done,()=>{$("copyMsg").textContent="Copy was blocked here.";});}catch(e){$("copyMsg").textContent="Copy was blocked here.";}
+});
+$("clearLog").addEventListener("click",()=>{S.log=[];save();renderBuild();});
+$("scanBtn").addEventListener("click",scan);
+$("scanClear").addEventListener("click",()=>{$("scanIn").value="";scan();});
+$("undoBeat").addEventListener("click",()=>{S.seq.pop();save();renderHumor();});
+$("resetBeats").addEventListener("click",()=>{S.seq=[];save();renderHumor();});
+function start(){if(S.scan)$("scanIn").value=S.scan;renderTabs();renderBuild();scan();renderHumor();}
+if(window.claude&&window.claude.hot&&window.claude.hot.ready)window.claude.hot.ready(start);else start();
+}
+</script>
+</body>
+</html>
