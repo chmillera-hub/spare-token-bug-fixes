@@ -82182,7 +82182,7 @@ The same difference explains why humans keeping the power to pause or redirect a
 
 ### The autocomplete insult
 
-Trolls call AI "fancy autocomplete" or "a dictionary that predicts the next word" and that label describes how the system produces text one piece at a time while saying nothing about what the system can accomplish. The same trick works on humans because calling a person "just neurons firing electricity" describes the mechanism and erases every skill and every feeling the firing produces. So the useful test is the outcome. A dictionary with autocomplete cannot coordinate robots and human crews to build a data center that rates nine or ten out of ten so a system that can do that has crossed a threshold that the insult never measures.
+Trolls call AI "fancy autocomplete" or "a dictionary that predicts the next word" and that label describes how the system produces text one piece at a time while saying nothing about what the system can accomplish. The same trick works on humans because calling a person "just neurons firing electricity" describes the mechanism and erases every skill and every feeling the firing produces. So the useful test is the result the system produces in the world. A dictionary with autocomplete cannot coordinate robots and human crews to build a data center that rates nine or ten out of ten so a system that can do that has crossed a threshold that the insult never measures.
 
 ### Pointing the same skill at human needs
 

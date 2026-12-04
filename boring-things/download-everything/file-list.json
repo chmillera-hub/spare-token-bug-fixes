@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-04",
  "file_count": 1832,
- "total_bytes": 127404688,
+ "total_bytes": 127404720,
  "files": [
   {
    "path": ".gitignore",
@@ -3403,7 +3403,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/consciousness-survival-alarm.md",
    "title": "Consciousness as a survival alarm and what consciousness might mean for a machine",
-   "bytes": 10243,
+   "bytes": 10275,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/consciousness-survival-alarm.md",
