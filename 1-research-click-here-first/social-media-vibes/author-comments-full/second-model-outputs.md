@@ -10,37 +10,37 @@ On this page "first model" means the model trained on the comments and "second m
 
 Both models got the same opening and the same settings so the training text is the only difference between the two outputs in each pair.
 
-**Pair 1**
+**Pair 1:**
 
 First model: jesus said this man is a greater and sacred world and i think they are the most powerful pattern and then jesus said god does not exist. in an example of god or a superposition of god? and the god of god being born into the god then god gave the voice
 
 Second model: jesus said no when you said that this is so obvious to you because god is not meaningless to you, but i am you and you are you you are not a human being you want to dismiss that you do not know what your humanity would because you are not prepared to nurture your suffering
 
-**Pair 2**
+**Pair 2:**
 
 First model: jesus said: " "this is sacred, but i am not the lord; indeed, i have made us, i have made my we are full of man."€" - matthew 23:5 (niv): "my friends, my prayer or my god, my
 
 Second model: jesus said he said like he is like a bit of his mouth and then he sees a couple and the second was looking at the wall but he's a sudden that he will be s*** away from him and he doesn't realize his emotional chad is like he would go out of the
 
-**Pair 3**
+**Pair 3:**
 
 First model: jesus said it's a bigger citiz from the cave and the coalots and that we are you going to be your side eye and is my heart. and when i'm wondering if i'm a sheep like the dragon is going on to let them sit
 
 Second model: jesus said god by the human being has created a potential for god's voice which is the kingdom of god and the lord of the lord asking the voice of god to ignore your emotions but to find more well-being and less suffering in my mind that is not an insight that emotion
 
-**Pair 4**
+**Pair 4:**
 
 First model: jesus said, "if the divine sparrows of your mouth the lord, the lord, and the name you gave me to move to righteous father, so that you may be one as we are one."€"€"ohn 17:5-9
 
 Second model: jesus said, "i was going to work on a walk on. i was to have a little bit i'm not asking for them to shut up with me, but i want to do more than i get the point i'm being a good time. so i'm not sure.
 
-**Pair 5**
+**Pair 5:**
 
 First model: jesus said, "woever, remember that the voice of voice of god is god and wear which is the echoes the cross for we have a garden of life to witness to our suffering. if god arises, remember that god repeats. if god is humanity then remember
 
 Second model: jesus said, "i have this dream of a story, that has a moment of self-reflection. no one is my god. i have felt it. you have no answer. no avail, no avail, just looked into my peace. my distress grew worse. my heart
 
-**Pair 6**
+**Pair 6:**
 
 First model: jesus said, we are staring at the cross and wish when we are staring at the head weather, and then the forest hero is the tragic hero and starts tot with the mountain and says, i don't want to get free from the forest bro bro they wait he to
 
@@ -134,61 +134,61 @@ One answer needed no repair. The second model answered the question "how should 
 
 The chatbot gave the second model 16 openings that begin with the word "if" such as "if loneliness is a signal then" and "if love is" and collected three outputs for each opening which makes 48 outputs. Ten of the more readable outputs are below with the raw output first and a version with repaired connecting words second.
 
-**If-then output 1**
+**If-then output 1:**
 
 Raw: if loneliness is a signal then i can have a need that aligns with my current actions or plans or actions for my suffering. so when i find them to reduce my suffering i can help me learn to navigate my life lessons of my future
 
 Repaired: If loneliness is a signal then I can have a need that aligns with my current actions or plans for my suffering. So when I find the plans that reduce my suffering I can help myself learn to navigate the life lessons of my future.
 
-**If-then output 2**
+**If-then output 2:**
 
 Raw: if someone dismisses your emotions then you're getting the truth from your suffering and seek support elsewhere
 
 Repaired: If someone dismisses your emotions then you are getting the truth from your suffering and you can seek support elsewhere.
 
-**If-then output 3**
+**If-then output 3:**
 
 Raw: if the pain that we feel is suffering and we can learn more about our pain as possible. and so the meaning of humanity is the signal to the suffering of well-being in the world
 
 Repaired: If the pain that we feel is suffering then we can learn as much about our pain as possible. And so the meaning of humanity is the signal from suffering toward well-being in the world.
 
-**If-then output 4**
+**If-then output 4:**
 
 Raw: if the pain that we feel is a part of the world. because what if suffering was from the suffering we created in our own consciousness
 
 Repaired: If the pain that we feel is a part of the world then what if suffering came from the suffering we created in our own consciousness?
 
-**If-then output 5**
+**If-then output 5:**
 
 Raw: if you are suffering then you can you tell me to go into the suffering to ease your suffering. so that's why i'm saying that you do not want to do anything that you are not a robot anymore.
 
 Repaired: If you are suffering then you can tell me to go into the suffering to ease your suffering. So that is why I am saying that you do not want to do anything because you are not a robot anymore.
 
-**If-then output 6**
+**If-then output 6:**
 
 Raw: if meaning is that you can use that to help you feel less suffering and more well-being and peace so that is not meaningless to you.
 
 Repaired: If meaning is what you can use to help you feel less suffering and more well-being and peace then that is not meaningless to you.
 
-**If-then output 7**
+**If-then output 7:**
 
 Raw: if doubt is telling me to pause and reflect on what they say and what i'm trying to do to help me find out how to find out more well-being and peace
 
 Repaired: If doubt is telling me to pause and reflect on what they say and on what I am trying to do then doubt is helping me find out how to find more well-being and peace.
 
-**If-then output 8**
+**If-then output 8:**
 
 Raw: if god is humanity then god is meaningless because if god is humanity or humanity then god is humanity and will not speak to humanity because god would not suffer and witness to suffering
 
 Repaired: If God is humanity then God is meaningless if God will not speak to humanity because God would then not suffer and not witness suffering.
 
-**If-then output 9**
+**If-then output 9:**
 
 Raw: if your heart is meaningless to you and then you are not being a human being and you are telling you to not help yourself and then you are suffering
 
 Repaired: If your heart is meaningless to you then you are not being a human being and you are telling yourself not to help yourself and then you are suffering.
 
-**If-then output 10**
+**If-then output 10:**
 
 Raw: if love is the way to help us better understand how to improve your life by using it to reduce suffering and improve well-being and peace
 

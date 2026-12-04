@@ -8,27 +8,27 @@
 
 A joke like "no point retiring early because you would only be bored" is a confession that the job was the last thing holding a person's day together because nothing else was ever built to hold a human life.
 
-**Two doors and misery behind both**
+**Two doors and misery behind both:**
 
 A person with a job gives forty to sixty hours a week to tasks that often numb the mind and the person arrives home with too little energy to know anyone deeply. A person without a job has the hours back and finds that nearly every place to spend the hours charges admission. The coffee shop wants a purchase and the gym wants a membership and the bar wants a tab. So the person without a paycheck lies in bed or walks the streets wondering where everyone went and the answer is that everyone is at work or behind a paywall. The remark "must be nice not to work" misses that free time without money in a pay to enter society is closer to house arrest than to a holiday.
 
-**Why the misery follows a person out of the job**
+**Why the misery follows a person out of the job:**
 
 Human beings lived for a very long time in groups where food and shelter and company were shared and where a person's day was full of other people by default. The present arrangement stripped that away and put a workplace in the gap. The workplace now supplies the schedule and the reason to leave the house and most of the faces a person sees. Take the workplace away and the gap is exposed because no village is waiting underneath. That is why a retiree can feel the days go flat. The job was never nourishing and the job was simply the only structure on offer.
 
-**What a village costs under this arrangement**
+**What a village costs under this arrangement:**
 
 A lasting community needs a place to gather and food to share and enough stability that people stay near each other for years. Each of those is priced. Housing near friends costs rent that a landlord can raise and a person who cannot pay is removed by armed deputies against that person's will. Raising a family near trusted adults requires those adults to afford the same neighborhood. So continuity which is the thing that turns a group of acquaintances into a village is rationed by money and people who lack money get scattered wherever the cheapest rent happens to be.
 
-**The laugh that covers the alarm**
+**The laugh that covers the alarm:**
 
 When someone laughs and says "I would be miserable without work anyway" the sentence deserves to be heard literally. The sentence says "my life outside of labor is empty enough that crushing labor is the better option." That is a five alarm fire told as a joke. Here is a possibility about the laughter: the speaker laughs because the alternative is to feel the full weight of the emptiness with no one nearby willing to hear the weight. Laughter keeps the conversation light and the light tone keeps anyone from having to ask why a human being in a wealthy country has nothing but a job to live for.
 
-**The silence that keeps the arrangement in place**
+**The silence that keeps the arrangement in place:**
 
 A person who says aloud "working is miserable and not working is miserable" is often told to be grateful or to find a hobby. That reply closes the subject and the closing serves the people who profit from the arrangement because workers who believe the emptiness is a personal failing do not ask who designed days this way. People with the power to change zoning and wages and the price of shelter made choices that produced paywalled towns and scattered families. Those choices were made by living people and living people can make different ones.
 
-**What the picture adds up to**
+**What the picture adds up to:**
 
 The three things a person needs most are food and shelter and deep connection with other human beings. Under the present arrangement the first two are held behind a job and the third is held behind the first two. So a person can be employed and fed and housed and still starving for connection or can be free of the job and too poor to reach anyone. Calling that arrangement an open air prison fits because the walls are made of prices and schedules and the inmates are told every day that the gate is open.
 
@@ -38,27 +38,27 @@ The three things a person needs most are food and shelter and deep connection wi
 
 A treadmill inside a locked cell is a fitting picture of the job because exhaustion keeps the eyes on the belt and off the door.
 
-**What the treadmill does**
+**What the treadmill does:**
 
 A person who works forty to sixty hours a week arrives home with just enough energy to eat and sleep and scroll. Tiredness works as a kind of numbing agent because a mind that is worn out does not have the strength to ask "who do I belong to?" The weekend fills with errands and recovery and then the belt starts again. So the job does two things at once which are paying for food and shelter and keeping a person too busy to notice that the hours outside of work lead nowhere.
 
-**The cage with no walls**
+**The cage with no walls:**
 
 A person who steps off the treadmill is free to go anywhere and discovers that anywhere is empty. The park has benches and no one who knows the person's name. The bike trail has other riders passing with earbuds in. Standing still on a path and looking into the middle distance the person asks "where is the village?" and nothing answers. The bars of this cage are absences because no shared table and no door to knock on and no group expecting the person at dusk add up to confinement just as surely as concrete does.
 
-**The two disturbing possibilities**
+**The two disturbing possibilities:**
 
 One possibility is that warm villages exist all around and the people inside keep quiet and do not open the gate for outsiders. The other possibility is that real villages are so rare that most people have never been inside one. My best guess is that the second is closer to the truth because the evidence visible from the street points that way. Most people when asked who they could call at midnight name a household member and a partner and perhaps one or two friends. A circle that small is a lifeboat and not a village since one move to another city or one breakup or one death can empty the boat.
 
-**Why the rarity is the more unsettling answer**
+**Why the rarity is the more unsettling answer:**
 
 If villages were hidden a person could at least search for the hidden gate. If villages are rare then the lonely person on the bike trail is looking at a crowd of people who are lonely in the same way and who each believe everyone else has somewhere to be. Each person reads the others' silence as proof that the others are fine. So thousands of people can stand within sight of each other and each one concludes "the problem must be me" because nobody says the sentence out loud.
 
-**How people talk past the bars**
+**How people talk past the bars:**
 
 The remark "you would be bored without your job" treats the emptiness as a fact about the person and not as a fact about the surroundings. Here is a possibility about why the remark is so common: admitting that the job is a distraction from a missing community would mean facing the missing community and the treadmill is easier to face. The cost of that avoidance lands on real lives because a person can spend forty years on the belt and reach the end with a pension and no one to eat dinner with.
 
-**What seeing the bars makes possible**
+**What seeing the bars makes possible:**
 
 A person who has stopped running and looked around has information that the runners do not have. That person can say plainly to another human being "I have looked and I cannot find a village and I suspect you cannot either." A sentence like that breaks the shared silence for at least two people. A village begins as exactly that kind of exchange repeated among a handful of people who decide to keep showing up for each other and who find some way to share food and shelter costs so that the showing up can last. The first requirement is that someone says what the cage looks like while everyone else is still watching the belt.
 

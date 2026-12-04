@@ -14,7 +14,7 @@ Each of the 32 sequences ran once in true order with 3600 numbers and then 10 ti
 
 A gauge for luck: one run of random digits scored 3086 while shuffled copies of the same digits averaged 2886 with a spread of 218. So a gap of about one spread happens by luck alone. An earlier run of the same gauge showed a gap of about 3 spreads so the page treats only gaps well beyond 3 spreads as a finding.
 
-**Sequences where the true order scores far above the shuffled order on ten sided rooms**
+**Sequences where the true order scores far above the shuffled order on ten sided rooms:**
 
 - Collatz step counts: 4642 against 2669 shuffled which is 10.5 spreads above. The cause is the runs of neighbors with equal step counts.
 - Running totals of the primes: 4241 against 2746 shuffled which is 9.3 spreads above.
@@ -22,19 +22,19 @@ A gauge for luck: one run of random digits scored 3086 while shuffled copies of 
 - x cubed plus x: 10802 against 9675 shuffled because the true order never steps back.
 - Doubling numbers: 9002 against 7137 shuffled.
 
-**Sequences where the order makes little or no measurable difference**
+**Sequences where the order makes little or no measurable difference:**
 
 - Digits of pi: 3003 against 2870 shuffled.
 - Digits of the golden ratio: 3326 against 3038 shuffled.
 - Digits of e and the square root of 2 and the prime gaps and the partition numbers all sit within 2 spreads of their shuffled scores.
 - Factorials: 10796 against 10798 shuffled because nearly every factorial picks door 0.
 
-**Sequences where the true order scores a little below the shuffled order**
+**Sequences where the true order scores a little below the shuffled order:**
 
 - Whole primes: 6718 against 6934 shuffled. The gap is only 3% of the score and is 5.6 spreads because the shuffled scores barely vary. A likely cause is that two primes in a row avoid sharing a last digit so a prime that ends in 3 is followed by a prime that ends in 7 more often than chance gives and that pair is a step followed by its exact reverse.
 - Divisor counts: 6362 against 6546 shuffled which is also about 3% lower.
 
-**Sequences where the true order scores far below the shuffled order**
+**Sequences where the true order scores far below the shuffled order:**
 
 - Every closed loop: the counting numbers (26 against 2754 shuffled) and the square numbers (13 against 2018) and the Fibonacci numbers (101 against 2590) and five more. The same doors in shuffled order wander like random digits. So a freeze is caused by the order and not by which doors are used.
 - The Recaman sequence (871 against 2777) and the whole part of n times the natural logarithm of n (595 against 2713). Both keep walking back over old rooms because neighbors in these sequences have related last digits.

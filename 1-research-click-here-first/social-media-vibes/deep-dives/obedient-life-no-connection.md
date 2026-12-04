@@ -8,15 +8,15 @@
 
 A person who obeys every unwritten rule of polite society can reach the end of a long life having bothered no one and having been known by no one because almost none of the rules point toward other human beings.
 
-**The rules one at a time**
+**The rules one at a time:**
 
 Each rule sounds reasonable alone. Say yes when the manager asks for overtime. Keep the home tidy. Pay the landlord on time. Do not burden others with personal troubles. Smile and nod. Do not knock on a neighbor's door uninvited. Give to charity. Never ask for help because asking is an imposition. A person can follow each rule and feel like a good citizen at every step.
 
-**The rules added together**
+**The rules added together:**
 
 Stack the rules and a full life appears. The mornings and afternoons go to an employer. The evenings go to laundry and dishes and repairs. The weekends go to errands and recovery. The remaining minutes go to a screen where advertisers and announcers suggest where to send money next. Nothing on the list says "sit with another person for three hours and learn what frightens that person and what that person hopes for." So the obedient life is a life of transactions with employers and stores and landlords and almost no hours of the one thing that makes a human being feel real to another human being.
 
-**Who each rule serves**
+**Who each rule serves:**
 
 - "Say yes to extra work" serves the people who profit from the extra hours.
 - "Pay on time and never complain" serves the people who collect the rent.
@@ -25,19 +25,19 @@ Stack the rules and a full life appears. The mornings and afternoons go to an em
 
 None of the rules serves the person following the rules in the three places that matter most which are secure food and shelter and deep connection. A rule set that benefits the people being obeyed and drains the person obeying is a rule set worth questioning out loud.
 
-**What the body and mind pay**
+**What the body and mind pay:**
 
 A person who says yes to every request carries years of tension in the chest and shoulders and sleeps too little. A person who goes weeks speaking only to cashiers and supervisors can start to feel unreal or numb because a mind built for company is running without company. Here is a possibility about where that road leads for many people: illness that arrives early and a slow flattening where joy and anger both go quiet. The person did nothing wrong by the rulebook and the rulebook has no line for "this person is wasting away from being alone."
 
-**The rule about never asking for help**
+**The rule about never asking for help:**
 
 The cruelest rule is the one that forbids asking. A person may give for decades and be thanked each time and the same person learns that requesting anything in return is considered rude. So the giving builds no bond because a bond requires need flowing in both directions. The person ends up surrounded by people who received and by nobody who knows the person well enough to notice the person struggling. "Thank you for your generosity" followed by a closed door is a receipt and not a relationship.
 
-**The ending the rulebook produces**
+**The ending the rulebook produces:**
 
 The obedient person dies somewhere between sixty and eighty with the bills paid and the lawn trimmed. The employer posts the job. The landlord lists the unit. The charity removes a name from the mailing list. Very few people can say what the person loved or feared because nobody was ever invited close enough to find out and the person was taught that inviting someone close was an imposition.
 
-**What the picture reveals**
+**What the picture reveals:**
 
 A set of norms that can be followed perfectly all the way to a lonely death was not designed around human flourishing. The norms were shaped by living people over time and many of the norms happen to keep workers working and tenants paying and needs unspoken. A person who breaks the quiet rules by saying "I am lonely and I want to know you" or "I need help this month" is not being rude. That person is doing the thing the rulebook left out which is treating another human being as someone to be known and not as a party to a transaction.
 

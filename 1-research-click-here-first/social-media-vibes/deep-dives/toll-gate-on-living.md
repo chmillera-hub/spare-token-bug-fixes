@@ -8,27 +8,27 @@
 
 The energy is a toll gate placed in front of being alive because a person who only wants to eat and sleep somewhere warm is told that both must first be earned by obeying people who hold the food and the beds.
 
-**The picture from the film**
+**The picture from the film:**
 
 The animated film about Egypt opens with a mother who wants one thing which is to keep and care for her baby. A ruler's order makes that simple wish impossible so she sets the baby adrift in a basket and sings while her heart breaks. The scene lands because her wish is so small and so natural. The suffering arrives from a decision made by a man on a throne and the film shows the throne clearly.
 
-**Who is making a simple life so difficult**
+**Who is making a simple life so difficult:**
 
 The answer is specific living people because food and shelter exist in plenty and are held behind prices. Landlords set the rent. Employers set the wage and the list of tasks. Lawmakers decide that a person with no money may be removed from a doorway by armed officers. So "I just want to chill and be good" runs into a set of human decisions that say "pay first" and paying requires hours of work chosen by someone else.
 
-**The terms of the deal stated plainly**
+**The terms of the deal stated plainly:**
 
 The deal reads "do the tasks or lose the paycheck." Losing the paycheck means missed rent and missed rent can end with armed deputies carrying a household's belongings to the curb. After the curb the person sleeps outside in cold and rain and eats irregularly. Nobody at the company says those words in the hiring interview. The words are still the force underneath every "can you stay late tonight?"
 
-**The care that vanishes**
+**The care that vanishes:**
 
 An employer's warmth often lasts exactly as long as the worker is useful. A worker who is injured or worn out or who refuses a task can be replaced within a week and the manager who praised the worker in spring may not remember the worker's name by autumn. So the worker learns that the kindness was attached to the output and the learning feels like being discarded.
 
-**The rule against saying "this hurts"**
+**The rule against saying "this hurts":**
 
 The final lock on the gate is the ban on complaint. A person who says "this arrangement is crushing me" gets called a whiner and the penalty is distance because friends go quiet and forums ban and bosses mark the person as a problem. The ban protects the arrangement since pain that is never spoken cannot spread and cannot be recognized as shared. A complaint is a report about conditions and punishing the report leaves the conditions in place.
 
-**What the small wish reveals**
+**What the small wish reveals:**
 
 Wanting a meal and a pillow and a blanket is the baseline of an animal body and no creature should have to audition for the baseline. The mother in the film kept singing to her baby as the basket floated away because the song was the one act of care still in her power. Speech that names who set the toll and what the toll costs is the same kind of act because each person who hears the description learns that the ache is common and that the gate was built by hands.
 

@@ -126,7 +126,7 @@ The conversion factors are 2.3026 and 0.4343 (for base 10) and 0.693 and 1.4427 
 
 ## A numbered list of the numbers that keep reappearing
 
-**The lamp family**
+**The lamp family:**
 
 1. 0.6366 is 2 divided by pi which is the distance to the single lamp across the first small circle.
 2. 2.4674 is pi × pi / 4 which is the brightness of that lamp and of the odd lamps on both sides.
@@ -137,14 +137,14 @@ The conversion factors are 2.3026 and 0.4343 (for base 10) and 0.693 and 1.4427 
 7. 0.4522 is the brightness of a lamp at every prime (1/4 + 1/9 + 1/25 + …).
 8. 0.780 and 1.245 and 1.487 are the distances where one lamp matches rows 5 and 6 and 7.
 
-**The square sieve family**
+**The square sieve family:**
 
 9. 60.79% is 6 / (pi × pi) which is 1 / 1.6449 and is the share of numbers with no repeated prime piece.
 10. 63.6% is 1/e to the power 0.4522 which is the smooth estimate of 60.79%.
 11. 54.8% is 1 minus 0.4522 which is the estimate that double counts overlaps.
 12. 0.0455 is the total chunk miss that brings 63.6% down to 60.79%.
 
-**The e family**
+**The e family:**
 
 13. 2.718 is e and 0.3679 is 1 / e.
 14. 0.6065 is half a division by e and the bell curve height at one typical wobble.
@@ -152,7 +152,7 @@ The conversion factors are 2.3026 and 0.4343 (for base 10) and 0.693 and 1.4427 
 16. 2.3026 is the natural logarithm of 10.
 17. 0.5820 is 1/e + 1/e² + 1/e³ + … which breaks apart as 1 − 1/2 + 1/12 − 1/720 and so on.
 
-**The neighbors near 0.56 to 0.58**
+**The neighbors near 0.56 to 0.58:**
 
 18. 0.5615 is the sieve constant which is 1/e to the power 0.5772.
 19. 0.5642 is 1 divided by the square root of pi.
@@ -161,26 +161,26 @@ The conversion factors are 2.3026 and 0.4343 (for base 10) and 0.693 and 1.4427 
 22. 0.5772 is the gap between 1 + 1/2 + 1/3 + … and the natural logarithm.
 23. 0.5774 is 1 divided by the square root of 3 (a neighbor with no known link).
 
-**The prime sum family**
+**The prime sum family:**
 
 24. 0.2615 is the gap between the sum of 1 over each prime and the double logarithm which equals 0.5772 minus 0.3157.
 25. 0.3157 is the total chunk miss of the ordinary sieve.
 26. 1.123 is 2 × 0.5615 which is the 12.3% overshoot of the sieve estimate.
 27. 1.78 is 1 / 0.5615 which is the gain from blocking small primes.
 
-**The leftover constants and pi**
+**The leftover constants and pi:**
 
 28. −1/2 and −1/12 and 1/120 are the leftovers under 1 + 1 + 1 and 1 + 2 + 3 and the sum of cubes.
 29. 12 is 2 × pi × pi / 1.6449 which ties −1/12 to row 5.
 30. 6.283 is 2 × pi (the lap length of sideways growth) and 39.48 is that number squared.
 
-**The critical line family**
+**The critical line family:**
 
 31. 1/2 is the dial setting which means square root sized ripples.
 32. 14.13 and 21.02 and 25.01 are the first three pitches.
 33. −1.4604 is the leftover constant at the dial setting 1/2.
 
-**The stick family**
+**The stick family:**
 
 34. 62.4% and 21% are the average shares of a number held by its largest and second largest prime piece.
 35. 69.3% is the share of numbers with a prime piece above their square root which is row 15 again.

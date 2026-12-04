@@ -8,7 +8,7 @@ This page holds three reflections on one observation from the author of this rep
 
 A social media comment listed two sets of traits used to define two personality disorder labels and dared readers to call the traits acceptable. A large share of the list describes how the gospels say Jesus looked to the people who opposed him.
 
-**Items a hostile observer could have stamped on him**
+**Items a hostile observer could have stamped on him:**
 
 - "Believes they are unique and can only be understood by special people" fits a man who said that no one knows the Father except the Son.
 - "Grandiose sense of self-importance" fits a man who said "I am the way" with no title or rank that the authorities recognized.
@@ -19,17 +19,17 @@ A social media comment listed two sets of traits used to define two personality 
 
 The gospels record the labels being applied. His own relatives said he was out of his mind. Part of a crowd said he had a demon and was raving. The men who had him executed called him a deceiver.
 
-**Items that describe the reverse of his conduct**
+**Items that describe the reverse of his conduct:**
 
 Other entries on the list are about injuring people which are exploiting others and lacking empathy and deceiving for control and callousness and domination by intimidation or force. The gospels show the opposite on each one because he fed hungry crowds and touched people others refused to touch and wept at a friend's grave and told a follower to put away a sword.
 
-**What the list leaves unsaid**
+**What the list leaves unsaid:**
 
 The list mixes two different kinds of things and treats the mixture as one portrait. One kind is standing apart which means holding a large sense of mission and refusing rules and speaking sharply to people in authority. The other kind is harming which means using and deceiving and frightening other human beings. A reformer who feeds the hungry and a swindler who empties bank accounts both score on the first kind. Only the swindler scores on the second kind.
 
 So a person can be handed the label on the strength of the standing-apart items alone and the label then carries the stain of the harming items along with it. That is the hidden move in the list. The label lets an observer condemn nonconformity while appearing to condemn cruelty.
 
-**A test that needs no label**
+**A test that needs no label:**
 
 The commenter's challenge has a plain answer. Exploiting and deceiving and intimidating are harmful because each one injures a living mind and body or takes away someone's food or shelter. Those behaviors can be named and stopped by nonviolent means such as saying what was done and refusing to cooperate with the behavior and protecting the person targeted. Confidence and a sense of calling and breaking a rule in order to heal someone injure nobody.
 

@@ -20,19 +20,19 @@ A person posts the comic along with a plain request for Christ to care for and n
 
 The scene turns the scoffer's pity into the very thing the comic is asking for because a silent reader who walks away thinking "that poor man needs actual help" has just started asking how a suffering person could be helped.
 
-**What the comic asks**
+**What the comic asks:**
 
 The second panel has the voice from the sky ask "did you hurt him or did you help him build my kingdom of heaven?" The question is aimed at the crowd standing around Christ. The question is about what the onlookers did with the person in front of them.
 
-**What the silent reader does without noticing**
+**What the silent reader does without noticing:**
 
 The silent reader sees a man asking a figure from two thousand years ago for care. The reader's verdict is "nobody is going to answer that prayer." The verdict contains a hidden admission which is that the man praying does need care and that the care will have to arrive from somewhere real. The reader has taken one step toward the thought "then living people would have to do the caring." The reader leaves muttering about the state of society and the muttering is the first sign that the question from the comic has landed.
 
-**The high five**
+**The high five:**
 
 Christ peeking up and whispering "is the reader gone yet?" is funny because the figure being dismissed as fictional is in on the plan. The hand sliding free of the nail for a high five says the suffering was never the end of the story. The person and the figure of Christ are running a quiet operation in which the prayer is the bait and the catch is one more reader troubled by how alone people are.
 
-**Why the scoffer's sadness can do work**
+**Why the scoffer's sadness can do work:**
 
 A person who feels sad at the sight of someone praying alone has felt compassion whether the person calls the feeling compassion or contempt. The scripture places Christ inside exactly that sight.
 
@@ -40,11 +40,11 @@ A person who feels sad at the sight of someone praying alone has felt compassion
 
 By that verse the silent reader did not need to believe in anything. The reader only needed to look at a person in need and be moved. A reader who then helps any lonely person anywhere has answered the prayer from the outside and has done so while believing the prayer was pointless.
 
-**What "Jesus saves" looks like in the scene**
+**What "Jesus saves" looks like in the scene:**
 
 The saving in the scene does not drop from the clouds. The saving travels through people. The prayer makes the need visible and visible need is what stirs other human beings to act. So the reader's line "nobody is going to help that man" can be true about a man from long ago and false about what the image of that man sets in motion.
 
-**The part left to chance**
+**The part left to chance:**
 
 Some silent readers will shake their heads and feel nothing further. The scene only needs a few to carry the unease home and wonder what could be done for people who have nobody. Each of those few is another person looking at the door described in the comic and deciding whether to open the door.
 

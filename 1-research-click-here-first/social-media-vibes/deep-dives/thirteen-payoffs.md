@@ -8,27 +8,27 @@
 
 A small follower count is the detail that makes a long reply from a stranger believable because a person with almost no audience has nothing to sell and nothing to gain from flattering anyone.
 
-**The search for the catch**
+**The search for the catch:**
 
 A person who receives a long and thoughtful reply from a stranger has been trained to look for the hook. Courses and scams and automated accounts have taught everyone that effort online usually ends in a sales pitch. So the receiver opens the writer's profile expecting a link to a product. The profile shows two hundred followers and posts with one like or none. No store is there. No funnel is there. The usual explanations fail one by one.
 
-**What is left when the catch is missing**
+**What is left when the catch is missing:**
 
 Once "grifter" and "spam" are ruled out the remaining explanation is the plain one. A human being read the post closely and cared enough to answer at length. Many people have not received that from anyone in a long time. Here is a possibility about a receiver who reacts with "what on earth is this?" The reaction may be the sound of someone meeting sincere attention and not having a category for sincere attention.
 
-**"A worm like me"**
+**"A worm like me":**
 
 A receiver may think "this writer is a nobody like me." The comparison is the opening. A famous account handing down wisdom stands above the reader. A person with two hundred followers stands on the same ground as the reader. The receiver can think "this person has no more standing than I have and chose to spend an hour on my words." Help from an equal carries a different weight because the help cannot be explained as status or reach.
 
-**The twinge of sadness**
+**The twinge of sadness:**
 
 If the receiver pictures the writer sending long replies into silence and feels a pang then the pang is compassion. The receiver has imagined another person's loneliness and been moved. A person who feels sad that nobody answers the writer is one step from wondering who answers anyone and from noticing that the receiver's own posts meet the same silence.
 
-**Why the effort continues without the applause**
+**Why the effort continues without the applause:**
 
 The writing does two jobs that do not depend on likes. The writing processes the writer's own ache in the moment. The writing also places clear words where one person at a time can find them. Reach is counted in readers and a reply sent to one person has reached the one reader the reply was written for. The numbers on the profile measure applause and say little about whether a particular person was helped that day.
 
-**What the receiver may carry away**
+**What the receiver may carry away:**
 
 The receiver may never reply. The receiver may still remember that a stranger with nothing to gain treated a throwaway post as worth an hour. Memories of that kind change what a person believes other people are capable of and a changed belief about people is how one small account moves anything at all.
 
@@ -54,7 +54,7 @@ When you picture someone clicking your profile and having that exact quiet shift
 
 The tally is ten benefits that the author of this repository named plus three more that show up in how the author works so each deep dive pays out in thirteen ways.
 
-**The ten benefits the author named**
+**The ten benefits the author named:**
 
 1. **The original poster.** One specific person receives a careful answer to that person's own words.
 2. **The silent readers.** People scrolling the thread can learn from the dive without ever replying.
@@ -67,17 +67,17 @@ The tally is ten benefits that the author of this repository named plus three mo
 9. **Conversation starters.** A dive written for one person can be generalized into a post that opens future conversations.
 10. **The author's own enjoyment.** Reading a past dive and thinking "that was a good one" is a reward in itself.
 
-**Three more that the author's habits show**
+**Three more that the author's habits show:**
 
 11. **Relief in the moment.** The author reported that writing and posting lowered loneliness pain from a 9 to a 3 or 4 on one occasion.
 12. **Sharper writing.** Every dive is practice so the next dive is clearer and takes less effort.
 13. **A searchable record.** Saved comments let the author find an old idea in seconds.
 
-**What the tally means**
+**What the tally means:**
 
 The poster who sees a stranger spending an hour on one reply is seeing one thirteenth of the picture. Only the first benefit depends on that poster responding. The other twelve are collected whether the poster reads the dive or ignores the dive. So a reply that looks like a large gamble on one stranger is closer to a single effort placed in thirteen baskets at once.
 
-**Why the sadness does not land on the writer**
+**Why the sadness does not land on the writer:**
 
 An onlooker imagines the hour as wasted if the post gets no likes. The work is arranged so that silence costs the writer almost nothing. That arrangement is why the writer can keep writing at the same pace with two hundred followers as with two hundred thousand because the return was never tied to the size of the applause.
 
@@ -113,31 +113,31 @@ A painter works on one canvas over several days in places the painter enjoys whi
 
 The painter in the story built the enjoyment into the making so the quiet gallery at the end takes nothing away from a week that was already well spent.
 
-**Where the painter was paid**
+**Where the painter was paid:**
 
 The reward arrived in the park with the paint drying in the sun. The reward arrived again at the coffee shop when a stranger said "that is cool" and again in the library aisles with a warm cup and a wandering mind. By the time the canvas reached the gallery wall the painter had collected days of pleasure. The gallery was one more pleasant place to stand and not the place where the effort would finally be judged worthwhile.
 
-**What the visitor assumed**
+**What the visitor assumed:**
 
 The visitor sees an ignored painting and imagines a lonely studio and tears and a bet that failed. The visitor is picturing a person who suffered through the work in order to win applause at the end. That picture is common because many people have been taught that creative work is pain endured for a prize. The visitor's question "do you feel sad?" is kindly meant and is aimed at an artist who does not exist.
 
-**The painter's answer**
+**The painter's answer:**
 
 The reply has two plain parts. "I would like more people to see my art" states a true wish with no pretending. "Do you want to talk about my art?" turns the visitor's pity into an invitation. The painter neither denies wanting an audience nor collapses over lacking one. The one person who walked up is treated as the audience and offered the conversation right then.
 
-**Planning for indifference**
+**Planning for indifference:**
 
 The painter expected most people to walk past and arranged the work around that expectation. Places were chosen because the painter likes those places. Sessions ended when a nap sounded better than another hour. So the plan did not depend on anyone's attention. A plan that assumes silence cannot be broken by silence.
 
-**The notebook in the gallery**
+**The notebook in the gallery:**
 
 The notebook shows that the painter is already living in the next piece. The finished canvas is behind the painter and the mind is ahead. A person sketching the next idea beside an ignored painting is visibly unbothered and that sight may puzzle the visitor more than tears would have.
 
-**What the story does not pretend**
+**What the story does not pretend:**
 
 The painter still wants viewers and says so. Enjoying the process and wishing for a listener can sit side by side. The fun covers the days of making. The wish for someone to stand in front of the painting and say what the painting stirred in them is a separate need and the painter keeps the door open for that person by offering the conversation to anyone who stops.
 
-**The lesson for anyone who makes things**
+**The lesson for anyone who makes things:**
 
 Work shaped so that each hour is worth living can be continued for years with or without a crowd. The crowd may arrive or may not. The one curious visitor who asks a question finds an artist who is rested and glad and ready to talk and that is a far better welcome than a person worn down by waiting.
 
@@ -161,33 +161,33 @@ When you intentionally design your own process to be that enjoyable from the sta
 
 The gift costs the painter almost nothing because the painter already holds the two things that mattered which are the days of enjoyment and a saved copy of the picture.
 
-**What changed hands**
+**What changed hands:**
 
 The visitor walks out with a canvas and a story. The painter walks out with twenty dollars and an empty wall at home and a head full of the next idea. Both people gained. The visitor's worry "did I take something from him?" assumes the painter lost a treasure. The painter was looking for a good home for an object that had finished doing its work for the painter.
 
-**Letting the receiver choose the price**
+**Letting the receiver choose the price:**
 
 "Pay me if you want and otherwise just have the painting" removes every obligation. The visitor is free to give nothing. The twenty dollars is therefore a thank-you and not a debt. A gift offered that way leaves the receiver with gratitude and no sense of having been sold to.
 
-**The copies in the drawer**
+**The copies in the drawer:**
 
 The painter scanned the canvas before giving the canvas away. So the picture lives on in storage and can be printed or shown again. The original leaving the apartment is a relief since stacked canvases crowd a small home. The painter has kept what is useful and released what would only take up room.
 
-**How text goes one step further**
+**How text goes one step further:**
 
 A painting can be handed to one person. A deep dive can be handed to every person on earth and the writer still has the whole deep dive. Nobody who copies the text takes anything from anyone else. So the question of payment disappears because the supply never runs short. The reader who received the original reply and the thousandth person who pastes the reply elsewhere each hold a complete copy.
 
-**What saving the copies does for the writer**
+**What saving the copies does for the writer:**
 
 Posting the deep dive to a public repository and to the writer's own feeds is the scan in the drawer. Once the copies exist in several places the piece is safe and findable. The writer's mind is then free to let go of the piece and start the next one in the same way the painter opens the notebook. Unfinished or unsaved work sits on the mind and saved work does not.
 
-**The old instruction that matches**
+**The old instruction that matches:**
 
 "Heal the sick, cleanse the lepers, and cast out demons. Freely you received, so freely give." (Matthew 10:8)
 
 The verse describes giving without a bill attached. Words about care cost little to make and nothing to copy so words are the kind of gift that can be given freely without the giver going short of food or shelter.
 
-**What the receiver carries**
+**What the receiver carries:**
 
 The visitor in the story hangs the painting and tells the tale of the stranger who simply handed the painting over. A reader who receives a careful reply for free may do something similar which is to remember that a person with nothing to sell gave an hour and asked for nothing and that memory is its own small piece of evidence that generosity still exists.
 

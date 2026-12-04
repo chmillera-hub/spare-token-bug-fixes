@@ -60,22 +60,22 @@ Well I'm looking to maybe trigger guilt within them I won't know if I do or not 
 
 Guilt can only show up where a person has a clear choice in front of them and the request for the review page link built exactly such a choice because the request is small and plain and has no confusing parts.
 
-**What the request sets up**
+**What the request sets up:**
 
 Before the request the two service workers could describe the whole exchange as "the group format did not fit so nothing could be done." A description like that puts the cause on a schedule and a room size so no one person carries the decision. The request for the review page link changes the picture because sending a link takes ten seconds and needs no organizer and no room. So if the service workers know the link and read the request and still withhold the link then the withholding belongs to the service workers alone since no format or schedule stands between the service workers and the send button.
 
-**Why guilt fits that moment**
+**Why guilt fits that moment:**
 
 Guilt is the feeling that arrives when a person's own action falls short of the care the person believes in. The service workers praised a passage about loving in deed and truth and then a moment may arrive where the deed is sharing one link and the truth is that small groups are not offered. A person who withholds the link to shield the page from a true sentence has acted against the value the person praised. The gap between the praised value and the action is the place where guilt can speak and guilt speaking is useful because guilt asks "did I treat the person in front of me with full care or did I protect the group's image at that person's expense?"
 
-**What the sender controls and what the sender does not**
+**What the sender controls and what the sender does not:**
 
 The author wrote "I won't know if I do or not" and the sentence is accurate because guilt happens inside the service workers where the sender cannot see. Silence by itself cannot show whether the service workers knowingly dodged or never had a link to give so the knowledge of which one happened stays with the service workers. The inside of a person is where guilt does its work since guilt needs no audience and no accusation. The service workers know what they knew and what they chose and the request made sure the choice was visible to the people making the choice.
 
-**Why the request stays caring**
+**Why the request stays caring:**
 
 The request does not shame the service workers or call them names or threaten anything because the request simply asks for a public door and states the true sentence the sender plans to say there. A person can feel guilt after such a request and still be completely safe in food and shelter and in standing as a human being. So the request invites reflection without harming anyone and the reflection could reach the next person who asks those same service workers for a small table.
 
-**The part about heart and soul**
+**The part about heart and soul:**
 
 Withholding the link would not stop the review from being written since the page can be found another way. What the withholding would do is show that the service workers placed the group's public image above one person's wish to tell other people what happened. The question posed by the request matters because the question is about whether a seeker's voice is welcome when the voice says something true and unflattering.

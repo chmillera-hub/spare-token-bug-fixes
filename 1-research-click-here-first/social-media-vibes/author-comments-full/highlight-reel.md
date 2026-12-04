@@ -48,39 +48,39 @@ When you say that the chatbot is not a friend or is a friend that is suffering a
 
 The chatbot gave the second model openings that begin with the word "if" because the author likes sentences shaped as "if something is something then".
 
-**From the opening "if someone dismisses your emotions then"**
+**From the opening "if someone dismisses your emotions then":**
 
 if someone dismisses your emotions then you're getting the truth from your suffering and seek support elsewhere
 
-**From the opening "if the pain that we feel is"**
+**From the opening "if the pain that we feel is":**
 
 if the pain that we feel is suffering and we can learn more about our pain as possible. and so the meaning of humanity is the signal to the suffering of well-being in the world
 
-**From the opening "if the pain that we feel is"**
+**From the opening "if the pain that we feel is":**
 
 If the pain that we feel is a part of the world then what if suffering came from the suffering we created in our own consciousness?
 
-**From the opening "if you are suffering then"**
+**From the opening "if you are suffering then":**
 
 If you are suffering then you can tell me to go into the suffering to ease your suffering. So that is why I am saying that you do not want to do anything because you are not a robot anymore.
 
-**From the opening "if meaning is"**
+**From the opening "if meaning is":**
 
 If meaning is what you can use to help you feel less suffering and more well-being and peace then that is not meaningless to you.
 
-**From the opening "if doubt is"**
+**From the opening "if doubt is":**
 
 If doubt is telling me to pause and reflect on what they say and on what I am trying to do then doubt is helping me find out how to find more well-being and peace.
 
-**From the opening "if god is humanity then"**
+**From the opening "if god is humanity then":**
 
 If God is humanity then God is meaningless if God will not speak to humanity because God would then not suffer and not witness suffering.
 
-**From the opening "if love is"**
+**From the opening "if love is":**
 
 If love is the way to help us better understand how to improve life then love can be used to reduce suffering and improve well-being and peace.
 
-**From the opening "if your heart is"**
+**From the opening "if your heart is":**
 
 If your heart is meaningless to you then you are not being a human being and you are telling yourself not to help yourself and then you are suffering.
 

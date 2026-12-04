@@ -8,30 +8,30 @@
 
 The polite nod followed by "anyway" is one of the most common ways a person's deepest needs get turned away because the listener appears kind while closing the subject.
 
-**What the nod does**
+**What the nod does:**
 
 A person gathers the nerve to say something true such as "I am lonely" or "I want to be held" or "I want to share my whole heart with someone." The listener nods and waits for the sentence to end and then asks about work. Nothing cruel was said. The speaker still learns that the true sentence was an interruption to be endured. After a few rounds of that lesson most people stop offering true sentences at all.
 
-**The four needs with nowhere to go**
+**The four needs with nowhere to go:**
 
 - **Deep emotional and spiritual conversation.** Most settings such as workplaces and parties and family dinners run on an unwritten rule that talk stays light. A person who goes deeper is called intense.
 - **Physical intimacy.** The wish to be touched and held is a need of a living body. Saying so outside a narrow set of approved situations can get a person labeled a creep or reported.
 - **Plain desire.** Feeling aroused is ordinary biology. A person who mentions the feeling is treated as crude or dangerous so the feeling is carried in silence and often in shame.
 - **Being loved by one particular person.** Wanting to be chosen and cherished by a specific human being is called "desperate" when spoken by someone who is alone.
 
-**Where the score comes from**
+**Where the score comes from:**
 
 A fair score would count the places where a person can say those four things and be met with interest. Schools teach almost nothing about how to voice such needs. Workplaces punish the voicing. Many congregations wrap the body in shame. Friendship apps ban the subject. Paid counseling allows the words and forbids the connection. So the count of welcoming places is close to zero and in several settings the response is active punishment which is how a score can fall below zero.
 
-**Who keeps the rule in place**
+**Who keeps the rule in place:**
 
 No law forbids saying "I want to be loved." The rule is kept by ordinary listeners one nod at a time. Here is a possibility. Many of those listeners carry the same four needs and were hushed in the same way so hearing the needs spoken aloud stirs their own buried ache and the quick change of subject protects them from feeling the ache.
 
-**What the silence costs**
+**What the silence costs:**
 
 A need that cannot be spoken cannot be met except by luck. Two people who each long for depth can sit across a table and never find out. The body's wish for touch gets pushed into secrecy where shame grows. A whole population ends up fed and housed and starving for the third necessity which is another human being who knows the heart and stays.
 
-**What the opposite of the nod looks like**
+**What the opposite of the nod looks like:**
 
 The opposite is a listener who hears "I want to share my heart and soul with someone" and answers "tell me what that would look like for you" and then listens to the whole answer. That response costs a few minutes and tells the speaker that the need is a normal part of being human and is welcome in the room.
 

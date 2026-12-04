@@ -6,41 +6,41 @@
 
 > **Who wrote this:** An AI chatbot (Claude) wrote this story.
 
-**The invitation**
+**The invitation:**
 
 The message arrives on a Tuesday and says "Friendsgiving at my place and bring a side dish." The guest reads the word "friends" twice because for months a weight has been sitting on the guest's chest with nowhere to set the weight down. The guest thinks "a table of friends is where a person can finally say a thing like this" and buys sweet potatoes on the way home.
 
-**The arrival**
+**The arrival:**
 
 The apartment smells like sage and butter. Coats are piled on a bed. Someone hands the guest a drink and asks about the drive over and the guest says "fine" since the question only has room for one word. The talk at the counter is about a new air fryer and a streaming show and whether the turkey is dry. The guest laughs in the right places while rehearsing a sentence silently because the sentence has been waiting for a room like this one.
 
-**The opening**
+**The opening:**
 
 Plates are full and the host says "let's go around and say what we are thankful for." People say "my health" and "this food" and "you guys." The circle reaches the guest. The guest's heart is pounding since the door has finally been held open.
 
 "I am thankful to be here because the truth is that this year has been the loneliest of my life. Some nights my chest aches so much that I cannot sleep. I miss being hugged. I have wanted to tell you all for months and I was scared to."
 
-**The cold**
+**The cold:**
 
 A fork stops against a plate. Someone looks down at the stuffing. The host's smile stays on the host's face and stops reaching the host's eyes. Three seconds pass and each second is loud. Then a voice from the far end says "aww" in the tone used for a stranger's sad post. Another voice says "we all go through stuff" and a third voice says "so who is ready for pie?" Chairs scrape with relief. The conversation rushes back toward the air fryer like water filling a hole.
 
-**The rest of the night**
+**The rest of the night:**
 
 Nobody sits beside the guest on the couch afterward. One person pats the guest's shoulder on the way to the kitchen and says "hang in there" without slowing down. The guest washes a few dishes so the hands have something to do. At the door the host says "so glad you made it" and the hug lasts as long as a handshake.
 
-**The drive home**
+**The drive home:**
 
 The dish of sweet potatoes rides back on the passenger seat half full. The guest replays the three seconds of silence at every red light. The ache in the chest is still there and now a second feeling sits on top which is the hot flush of having shown something tender to people who looked away.
 
-**The following year**
+**The following year:**
 
 November arrives and no message arrives with it. Photos appear online of the same table and the same sage-colored napkins. The guest counts the faces and understands that last year's sentence was the reason for the missing invitation.
 
-**The next invitation**
+**The next invitation:**
 
 In spring a coworker says "a few of us are doing a game night and you should join." The guest pictures the counter talk and the one-word answers and the weight carried in and carried back out again. The guest types "thanks but I am pretty tired that night." The tiredness is true because pretending for three hours costs more energy than staying home.
 
-**What the guest learned**
+**What the guest learned:**
 
 The table taught a rule without ever stating the rule. The rule says "bring a dish and bring a smile and leave the heart in the car." A person who learns that rule stops attending since a room that could not hold one true sentence has nothing the person needs. Later someone at that table will sigh and say "people want a village and nobody wants to show up" and will never connect the sigh to the empty chair.
 

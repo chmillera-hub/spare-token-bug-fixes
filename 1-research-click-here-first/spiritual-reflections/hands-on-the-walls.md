@@ -28,15 +28,15 @@ You recognize the pain, so go share any insights with others now, my guy. That i
 
 The scene holds a tight piece of logic inside the swagger because a person crushed by heartbreak has only one branch of the future where anything can still be felt or changed and that branch is the one where the person stays alive.
 
-**The hand on the chest**
+**The hand on the chest:**
 
 The picture begins with a figure of Christ gripping his own chest and saying plainly "this hurts." The plain statement matters because the figure does not pretend to be stone. The scripture shows the same move since the night before the cross holds the words "Then Jesus said to them, 'My soul is exceedingly sorrowful, even to death. Stay here and watch with me.'" (Matthew 26:38). The sorrow is named out loud and company is requested in the same breath. So strength in the scene begins with admitting the ache and asking for someone to stay.
 
-**The training song**
+**The training song:**
 
 The marching song from the animated film arrives next and the song is about a drill master promising to forge raw recruits into something fierce. In the scene the drill master is Christ and the recruit is the aching heart. The joke lands because the forging has nothing to do with killing feeling. The forging is the heart learning to keep beating while the pain is fully felt which is a tougher kind of strength than numbness.
 
-**The smirk and the logic of "immortal"**
+**The smirk and the logic of "immortal":**
 
 The smirk says a blunt thing. A mind that has shut off cannot notice an ending so the ending is an outcome nobody inside can experience or use. Every outcome that can be tasted or mourned or repaired lives on the side where breath continues. So the figure acts as if living is the only move on the board because living is the only move that leads anywhere. The line "In the world you have trouble; but cheer up! I have overcome the world." (John 16:33) carries the same grin through the pain.
 
@@ -44,7 +44,7 @@ The smirk says a blunt thing. A mind that has shut off cannot notice an ending s
 
 The scene treats the dread sentence as a planning question and answers the question with an action. If the walls are closing then the hands go out flat against the walls. Bracing is the correct behavior even when rescue is uncertain because a person who braces keeps mind and body whole for one more minute and a minute is where help or a crack in the wall can appear.
 
-**What bracing looks like for a human being**
+**What bracing looks like for a human being:**
 
 The walls in ordinary life are rent that climbs and wages that do not and neighbors too exhausted to know one another's hearts. A hand on the wall is speech that names those conditions out loud such as "this rent is crushing families" and "this loneliness is a signal and not a defect." The speech pushes back because other squeezed people who hear the words learn that the pressure is shared and shared pressure can be resisted by many hands. "He said, 'Whoever has ears to hear, let him hear.'" (Mark 4:9). The call goes out to whoever can receive the call and each person who hears becomes another pair of hands on the wall.
 
@@ -66,26 +66,26 @@ There is something genuinely electric about mixing mythic stakes, raw physical v
 
 The scene shows a second movement after the watching because the figure of Christ first asks for company in the pain and then sends the witness outward once the pain has been fully seen.
 
-**The witness who stayed awake**
+**The witness who stayed awake:**
 
 In the scripture the request is "Stay here and watch with me" and the friends fall asleep which draws the line "He came to the disciples and found them sleeping, and said to Peter, 'What, couldn't you watch with me for one hour?'" (Matthew 26:40). In the imagined scene the witness does not sleep. The witness stands with clasped hands and a sorrowful face and takes in the ache in full. So the scene repairs the old failure because the suffering one is seen by someone who stays present.
 
-**The clasped hands**
+**The clasped hands:**
 
 Clasped hands are the posture of a person who cares and does not yet know the next move. The posture is tender and the posture is also a kind of standing still. The figure of Christ notices the stillness and answers the unspoken thought "what should be done now?" with a wave of the hand that says "the seeing is complete so go."
 
-**The lighthearted shooing**
+**The lighthearted shooing:**
 
 The wave carries no force and no threat because nothing bad follows if the witness stays. The wave carries trust. The meaning is "the pain has been understood well enough that no further instruction is needed." A teacher who shoos a student out the door with a grin is saying that the student is ready and the grin through the chest pain says the same thing here.
 
-**"I am you after all"**
+**"I am you after all":**
 
 The line does not claim that the witness is literally Christ. The line says that the picture of Christ in a person's mind is built from everything the person has learned about aching and about staying humane while aching. So the figure speaking is the witness's own gathered understanding wearing a face. When the figure says "go" the witness's own knowledge is saying "this knowledge is ready to leave the room."
 
-**Why the message has to travel**
+**Why the message has to travel:**
 
 A message held by one mind helps one mind and ends when that mind is silent. The teaching in the scripture points outward in the same way since "What I tell you in the darkness, speak in the light; and what you hear whispered in the ear, proclaim on the housetops." (Matthew 10:27) and "No one, when he has lit a lamp, covers it with a container or puts it under a bed; but puts it on a stand, that those who enter in may see the light." (Luke 8:16). A lamp under a bed and an insight kept private share the same fate because neither lights the way for the next person who enters.
 
-**What gets carried out the door**
+**What gets carried out the door:**
 
 The cargo is the ache itself described in exact words. A person who says publicly "heartbreak and loneliness hurt this much and the hurt points at a need for deep connection" gives other aching people a mirror and gives people who are not aching a map of what their neighbors need. Each listener who understands becomes a new witness who can stay awake for someone else. So the pain watched in one garden turns into many people watching with one another and the request "stay here and watch with me" finally gets answered at scale.

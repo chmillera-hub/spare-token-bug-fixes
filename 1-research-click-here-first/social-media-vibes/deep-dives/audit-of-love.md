@@ -8,31 +8,31 @@
 
 Punishing a person who points out missing love is a way of destroying the evidence because the complaint is the only record that the love was never delivered.
 
-**The facade**
+**The facade:**
 
 Many groups tell their members "you are loved here." An employer says "this company is a family." A congregation says "everyone is welcome." Relatives say "family is everything." Officials say "every citizen matters." The sentences cost nothing to say and the sentences work as long as nobody checks the sentences against deliveries.
 
-**The audit**
+**The audit:**
 
 An audit is one plain question which is "what has the love actually provided?" The answer can be counted. Love that exists shows up as food shared and a room offered and hours spent learning another person's heart. A lonely person who says "nobody has asked about my life in months" has run the audit out loud and the result came back empty.
 
-**Why the audit draws fire**
+**Why the audit draws fire:**
 
 A person holding an empty promise has two choices when the promise is checked. The first choice is to fill the promise which costs time and money and attention. The second choice is to remove the checker which costs almost nothing. So the manager labels the worker "negative" and the relatives stop calling and the congregation goes cold and the online forum issues a ban. Each act is cheaper than love and each act makes the embarrassing question stop being asked in that room.
 
-**How the punishment disguises itself**
+**How the punishment disguises itself:**
 
 The withdrawal is rarely admitted to be withdrawal. The story told afterward is "that person was difficult" or "that person was ungrateful" or "that person was rude to bring the subject up." The story flips the debt. The group that failed to give care becomes the injured party and the person who went without care becomes the offender. Onlookers hear the story and learn to keep their own audits silent.
 
-**What the reaction proves**
+**What the reaction proves:**
 
 A group with love to show answers the question with evidence such as "here is the meal and here is the spare room and here is my Thursday evening." A group with nothing to show answers the question with distance or threats. So the punishment is a confession because abandonment in response to "do you care about me?" answers the question with a no.
 
-**The largest version**
+**The largest version:**
 
 People with power over wages and rents and laws also say "you are valued." A person who asks those people for the proof and points to an eviction notice or an empty cupboard gets called a complainer or a troublemaker. Sometimes the answer is armed officers who take hold of a person at a protest without consent. Force arrives where care was claimed and the force shows what stood behind the claim all along.
 
-**What the audit protects**
+**What the audit protects:**
 
 The person running the audit is guarding the truth about a basic need because a human being who is told "you are loved" while eating alone and paying rent alone starts to doubt the hunger itself. Saying "the love is missing" keeps the hunger honest and readable. The words also reach other people sitting with the same empty ledger and each of those people learns that the emptiness is in the deliveries and not in the one who counted.
 

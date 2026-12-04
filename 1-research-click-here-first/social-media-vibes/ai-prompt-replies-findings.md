@@ -66,7 +66,7 @@ Replies like that can also teach. A person who reads a dozen crafted replies und
 
 The author compared two ways of spending posting time. One way is pasting a saved written reflection from the phone's clipboard under a post, which takes about one minute per post. The other way is posting the prompt so the platform's AI writes a reflection, which takes about five minutes per post because the AI needs time to write and the author reads every AI answer before deciding whether to delete the answer. The author rated the saved reflections at about 9 out of 10 in quality and the AI answers at about 7 out of 10.
 
-**What each way does well**
+**What each way does well:**
 
 - Pasted reflections give about five times as many posts per hour and every word has already been read and approved by the author.
 - Pasted reflections fit some threads closely and others loosely because the same saved text lands on many different posts.
@@ -75,7 +75,7 @@ The author compared two ways of spending posting time. One way is pasting a save
 - The visible prompt is a tool anyone can copy which means one copier who uses the prompt fifty times spreads the approach fifty times without any more of the author's time.
 - Posting prompts on three or four videos in a row and then reading all the AI answers together overlaps the AI's writing time with the author's posting time and could bring the pace closer to one post every two or three minutes.
 
-**The imagined numbers**
+**The imagined numbers:**
 
 The impact score counts people who read a reply closely multiplied by the reply's quality on a scale from 0 to 1. The guesses behind the numbers:
 
@@ -101,7 +101,7 @@ Over thirteen weeks the pasted reflections reach about 39,700 and an account ban
 
 Over three years with profile reposts included the pasted reflections reach about 504,000 when no learners are counted and about 2.17 million when slow learners are counted. AI prompts reach about 277,000 with moderate copying and about 2.51 million when the prompt goes viral and then levels off.
 
-**What the numbers suggest**
+**What the numbers suggest:**
 
 - Under ordinary conditions pasted reflections deliver about two to five times the impact of AI prompts because of faster posting and higher quality and fewer deletions.
 - AI prompts win only if copying catches on, and if copying ever passes about one new use per prompt post the prompt path starts multiplying on its own.

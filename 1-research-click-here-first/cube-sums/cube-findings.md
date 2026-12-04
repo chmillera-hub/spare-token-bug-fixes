@@ -117,7 +117,7 @@ A box with every side at least 2 needs the total to break into at least three pr
 
 The score of a box is the longest side divided by the shortest side so a perfect cube would score exactly 1. For each pair the program picks the box with the lowest score and on a tie the box with less outside surface. Here are the 435 pairs with different sides from 1 to 30.
 
-**Top 15**
+**Top 15:**
 
 1. Sides 9 and 27 make 27 by 27 by 28 with score 1.037.
 2. Sides 18 and 24 make 26 by 27 by 28 with score 1.077.
@@ -135,7 +135,7 @@ The score of a box is the longest side divided by the shortest side so a perfect
 14. Sides 6 and 18 make 16 by 18 by 21 with score 1.312.
 15. Sides 6 and 30 make 27 by 28 by 36 with score 1.333.
 
-**Bottom 10**
+**Bottom 10:**
 
 426. Sides 9 and 28 make 1 by 37 by 613 with score 613.
 427. Sides 19 and 28 make 1 by 47 by 613 with score 613.
@@ -154,7 +154,7 @@ No pair ever falls to a single row 1 by 1 by N because a + b always divides the 
 
 Yes and the scores keep creeping toward 1 without ever reaching 1. The program cube_boxes.c checked all 12497500 pairs with different sides up to 5000.
 
-**Closest boxes overall**
+**Closest boxes overall:**
 
 - Sides 3738 and 4578 make 5291 by 5292 by 5292 with score 1.000189.
 - Sides 289 and 4913 make 4913 by 4913 by 4914 with score 1.000204.
@@ -163,11 +163,11 @@ Yes and the scores keep creeping toward 1 without ever reaching 1. The program c
 - Sides 1988 and 3304 make 3528 by 3528 by 3529 with score 1.000283.
 - Sides 2375 and 2755 make 3249 by 3249 by 3250 with score 1.000308.
 
-**A family that gets as close as anyone wants**
+**A family that gets as close as anyone wants:**
 
 When the small cube has side t × t and the big cube has side t × t × t the small cube holds exactly enough pieces to cover one face of the big cube in a single layer. So the two cubes make a box one layer taller than a cube: 4 and 8 make 8 by 8 by 9 and 25 and 125 make 125 by 125 by 126 and 289 and 4913 make 4913 by 4913 by 4914. The score of that box is 1 + 1 divided by t × t × t so bigger t always gets closer to 1. A score of exactly 1 would be a true cube which the theorem rules out.
 
-**Pairs whose sides share no common factor**
+**Pairs whose sides share no common factor:**
 
 Many of the closest boxes come from scaled copies of smaller pairs (doubling both sides doubles every side of the box and keeps the score). The pairs whose two sides share no common factor are the ones that are new each time.
 
@@ -177,11 +177,11 @@ Many of the closest boxes come from scaled copies of smaller pairs (doubling bot
 - Sides 1099 and 3125 make 3168 by 3169 by 3172 with score 1.001263.
 - Sides 361 and 2285 make 2286 by 2289 by 2289 with score 1.001312.
 
-**Boxes whose sides differ by at most 1 or 2**
+**Boxes whose sides differ by at most 1 or 2:**
 
 A box whose longest and shortest sides differ by 1 is as close to a cube as a box can be without being a cube. Up to side 5000 the program found 35 pairs that make such a box. Sixteen of them come from the family above and only one pair has sides with no common factor: 1391 and 1681 make 1952 by 1952 by 1953. A box whose sides differ by exactly 2 came from 53 more pairs and apart from the tiny pair 1 and 2 (1 by 3 by 3) the pairs with no common factor are sides 11 and 37 (36 by 38 by 38) and 61 and 179 (180 by 182 by 182) and 103 and 347 (349 by 350 by 351) and 166 and 197 (229 by 231 by 231) and 649 and 1847 (1872 by 1874 by 1874) and 3397 and 3923 (4634 by 4635 by 4636).
 
-**How the scores spread out**
+**How the scores spread out:**
 
 Of the 12497500 pairs up to side 5000:
 

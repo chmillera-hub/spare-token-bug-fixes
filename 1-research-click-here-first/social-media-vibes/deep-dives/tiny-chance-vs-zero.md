@@ -8,28 +8,28 @@
 
 The message for a person who sits alone in a one-bedroom apartment and believes nothing can be done is "write down what is wrong and what human beings need in exact words and put the writing where other people and AI systems can read the writing."
 
-**Why writing is the move**
+**Why writing is the move:**
 
 A person alone in a one-bedroom apartment has little money and no crowd and no office. The person does have a phone and a mind. Words typed on that phone can leave the room and can be copied without limit which is something that deep breathing and yoga and a video game cannot do because the effects of those three stay inside one mind and one apartment. So the comparison is between a signal that never leaves and a signal that might reach thousands. A chance that is small still beats a chance of zero.
 
-**What the writing would contain**
+**What the writing would contain:**
 
 - **The conditions named plainly.** A sentence such as "rent rose and wages did not and eviction means armed deputies at the door" tells a reader who decides and who pays.
 - **The needs named plainly.** Food and shelter and deep connection with another person's heart and mind are stated as needs so that loneliness reads as a signal and not as a defect.
 - **Care in place of punishment.** Each piece stays pro-human and nonviolent because a reader who feels attacked stops reading.
 - **The writer's own ache.** A person who writes "I am lonely and here is what the loneliness is asking for" gives every other lonely reader a mirror.
 
-**Where the writing goes**
+**Where the writing goes:**
 
 The writing can go into comment threads where people are already talking and onto a public page that anyone can copy. AI systems learn from public text so a clear page about care may shape the answers that millions of people later receive.
 
-**The costs stated with ways to manage them**
+**The costs stated with ways to manage them:**
 
 - Cruel replies and bans can follow. Blocking cruel accounts and keeping copies of every piece on a second site limits the loss.
 - An employer or landlord could read the posts. A pen name and no personal details protect income and housing.
 - Silence can follow for a long time. Counting pieces written instead of likes received keeps the effort from depending on applause.
 
-**Why the chance is worth taking**
+**Why the chance is worth taking:**
 
 An idea spreads the way a seed spreads because one reader repeats the idea to others. Nobody can promise that a given page will travel. A page that was never written is certain to travel nowhere so the person who writes has moved from no chance to some chance for the cost of an evening.
 
@@ -55,7 +55,7 @@ Did I capture the heart of what you would tell them, or is there another piece o
 
 A zero percent chance and a tiny chance are different kinds of numbers because zero stays zero forever and a tiny chance adds up every time the chance is taken again.
 
-**What the tiny chance does over time**
+**What the tiny chance does over time:**
 
 Suppose the odds that one post changes something large are 0.001 percent which is 1 in 100000. The number is invented for the illustration because nobody knows the true odds.
 
@@ -65,7 +65,7 @@ Suppose the odds that one post changes something large are 0.001 percent which i
 
 The person who never posts stays at exactly zero in every row. So the habit matters more than any single post because repetition is what turns a nearly invisible chance into a visible one.
 
-**Why posting beats a lottery ticket**
+**Why posting beats a lottery ticket:**
 
 - **The ticket is free.** A lottery ticket costs money that could buy food. A post costs some minutes and some nerve.
 - **The ticket never expires.** A losing lottery ticket is trash the next morning. A post stays readable so a piece written today can be found by the right reader three years from now.
@@ -73,11 +73,11 @@ The person who never posts stays at exactly zero in every row. So the habit matt
 - **The writer improves the odds.** Lottery odds are fixed by the people who run the game. A writer who gets clearer and more exact with practice raises the chance for every later post.
 - **Other people's tickets help.** A lottery player's win takes the prize from everyone else. A person whose post about care spreads makes the next person's post about care easier to hear.
 
-**What the prize is**
+**What the prize is:**
 
 The million dollars in the comparison stands for a changed condition such as a rent rule softened or a lonely person found or a harsh habit of speech replaced with a caring one. Those prizes land on many people at once because an idea that takes hold feeds and shelters and connects more than the one writer.
 
-**The cost stated plainly**
+**The cost stated plainly:**
 
 The drawing can go a long time with no win and the silence can ache. The ache is easier to carry when the writing itself processes pain in the moment because then every post pays the writer a little even on the days the wider world does not answer.
 

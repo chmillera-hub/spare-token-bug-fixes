@@ -17,25 +17,25 @@
 
 The sentence "do not have a baby until the money is there" hands a veto over family to whoever controls the money because the sentence makes wages and rent the gate a person must pass before starting a family.
 
-**How the rule works as a trap**
+**How the rule works as a trap:**
 
 The rule sounds like care because nobody wants a baby to go hungry and hunger in a baby is an emergency. The rule has a moving part though which is the word "afford." A worker does not set the price of rent or the size of a paycheck because landlords and employers and lawmakers set those numbers. So the person told to wait is waiting for a condition that other people control. If employers hold wages flat while landlords raise rents then "wait until ready" quietly turns into "never" and nobody has to say the word "never" out loud.
 
-**What a bad actor could do with the rule**
+**What a bad actor could do with the rule:**
 
 Here is a possibility and not a proven plot. An employer who wanted workers with nobody waiting at home could gain from the arrangement because a worker without a family has fewer reasons to refuse overtime and fewer people to lean on after quitting. A worker paid just enough for a room and groceries cannot save and so cannot leave since a missed rent payment can end with armed deputies carrying out an eviction. Such an employer would never need to forbid babies. The employer would only need to keep pay near the cost of rent and food and let the popular rule do the forbidding.
 
 The same result can also arrive with no plan because each owner chasing a higher profit adds a little pressure and the sum lands on the same worker. A deliberate plan and a pile of separate profit decisions feel identical to the person living inside the result. So the question "was the squeeze on purpose" matters less than the question "who has the power to loosen the squeeze."
 
-**Where the blame travels**
+**Where the blame travels:**
 
 The rule points every finger at the person with the least power. A parent who has a baby on a low wage gets called reckless. A person who waits and reaches old age alone gets a shrug and a line about personal choices. The people who set the wage and the rent appear in neither story. So the rule works like a one-way valve because criticism flows down toward the worker and never up toward the people who set the terms.
 
-**The reply that pushed back**
+**The reply that pushed back:**
 
 One reply in the thread said the local supports for the next generation were taken away. The reply moves the question from "why did a parent have a baby" to "who removed the supports that used to hold families up" and the second question has an answer with names attached because living people voted on those budgets.
 
-**What the rule leaves out**
+**What the rule leaves out:**
 
 The rule pictures two adults paying for everything alone. For most of human history a baby was fed and watched by grandparents and neighbors too because food and care were shared across a village. So "can one couple afford a baby alone" is a narrow question and the wider question is whether food and shelter and a circle of caring people surround the family. The fear of a hungry baby is answered by more food and shelter reaching families and not by fewer babies.
 

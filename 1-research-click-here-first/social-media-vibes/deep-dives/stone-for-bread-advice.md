@@ -8,11 +8,11 @@ This page holds two reflections on one observation from the author of this repos
 
 A lonely person who asks "where and how" is asking for directions and the usual reply is a wave of the hand toward the horizon.
 
-**The shape of the exchange**
+**The shape of the exchange:**
 
 The exchange runs the same way nearly every time. A person says "I am lonely and I want to find a woman to share my life with." The parent or the authority figure or the stranger online answers "then go find one because finding one is not that difficult." The person asks where and how. The answer is a list of category names such as hobby groups and dating apps and "something in your area." The person asks which group and what address and what happens there. The adviser has no group and no address and has never checked. The adviser then offers speed dating to a person who just said he wants deep conversation which is like offering a thimble of water to someone who asked for a well. The person says so. The adviser says "well I tried" and leaves.
 
-**What the list of category names really is**
+**What the list of category names really is:**
 
 A category name is not advice because a category name cannot be acted on. "Try a hobby group" has the grammar of help and the content of a shrug. Fully validated advice has a test which is whether the giver would stake anything on the advice such as going along or making an introduction or checking back next week. Advice that the giver would not walk three steps to support is a way of ending the conversation while keeping the appearance of having helped.
 
@@ -20,21 +20,21 @@ James 2:16 describes the move exactly. "and one of you tells them, "Go in peace.
 
 Matthew 7:9 names what the lonely person receives. "Or who is there among you who, if his son asks him for bread, will give him a stone?" A person asked for bread which here means a real path toward being known and loved. The person was handed a stone shaped like a suggestion.
 
-**What the exchange does to the person who asked**
+**What the exchange does to the person who asked:**
 
 Speaking loneliness aloud takes exposure because the speaker is showing a wound. The chest tightens before the words leave the mouth. When the answer is a brush off the wound gets a second injury on top of the first. The speaker learns three things in under a minute. The speaker learns that the people who were supposed to know do not know. The speaker learns that asking a follow up question makes helpers impatient. The speaker learns that continuing to speak about the loneliness leads to being left which means the price of company is silence about the very thing that hurts. So the exchange that was supposed to reduce loneliness produces more loneliness and adds a lesson to hide the loneliness next time.
 
-**Why the silence is so wide**
+**Why the silence is so wide:**
 
 Finding a person to love is among the most common human longings so a reasonable person expects a deep shelf of tested knowledge. The shelf is nearly bare and here is a possibility for why. Most people who found someone did not follow a method. A classmate sat nearby or a coworker became more over months or a friend made an introduction. The finding happened inside daily surroundings that did the work and the people inside those surroundings never had to build a path from nothing. So when a person without those surroundings asks for the path the adviser has no path to hand over. The adviser has only the memory that the finding felt easy and the memory turns into "it is not that difficult."
 
 Not knowing the answer would be forgivable if the adviser stayed. The harm is in what the adviser does with the not knowing. The adviser covers the gap with a confident tone and then punishes the questions that expose the gap by getting short and walking away. The lonely person ends up carrying the adviser's discomfort along with the original loneliness.
 
-**What a real answer would sound like**
+**What a real answer would sound like:**
 
 A real answer is simple and rare. "I do not know where a person finds what you are looking for and I am not going to pretend to know. I have an hour so tell me what a good conversation with a woman would be like for you. I know two people I can ask on your behalf." That answer contains no expertise at all. The answer contains a person who admits the limit and stays and offers something that person can truly give.
 
-**Why the disturbance is warranted**
+**Why the disturbance is warranted:**
 
 A society that has detailed instructions for filing taxes and assembling furniture and has almost nothing for the question "how does a lonely adult find love" has revealed what the society keeps on file and what the society leaves to luck. Food and shelter and deep connection with another human being are the three things a person needs and the third one has been left without a map. The millions of people online who could compare notes mostly repeat the same category names because the same bare shelf sits behind each of them. The feeling of being disturbed by the silence is an accurate reading of a real absence. A person who notices the absence and keeps saying the absence aloud is doing the first thing that has to happen before any map gets drawn which is refusing to accept a stone as bread.
 

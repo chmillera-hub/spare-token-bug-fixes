@@ -8,31 +8,31 @@
 
 People accept that a wolf or an elephant kept alone will suffer and then tell a lonely human being to get better at being alone because the animal's need is treated as biology and the human's need is treated as a character flaw.
 
-**What keepers know about social animals**
+**What keepers know about social animals:**
 
 A social animal housed alone tends to pace and stop eating well and pull out fur or feathers. Keepers respond by bringing in companions because the distress is understood as a sign that the enclosure is wrong. Nobody tells the elephant to work on self-love. Nobody says the wolf must become comfortable in an empty pen before earning a pack. The animal is assumed to be fine and the conditions are assumed to be the problem.
 
-**What the human hears**
+**What the human hears:**
 
 A lonely person who says "I have nobody" often hears three replies. The first is "learn to be alone." The second is "love yourself before anyone else can love you." The third is "try a hobby group or therapy." Each reply moves the problem inside the person. The person's empty apartment is the wrong enclosure and the replies treat the pacing as the thing to fix.
 
-**Why "love yourself first" does not hold up**
+**Why "love yourself first" does not hold up:**
 
 Human beings learn that they are lovable by being loved. A baby is held before the baby can do anything and the holding teaches the baby that existing is welcome. So the order in the slogan runs backward because warmth from others is where warmth toward the self usually begins. Telling a person with no pack to produce self-love from nothing is like telling a hungry person to feel full before being allowed to eat.
 
-**What the advice does for the advice-giver**
+**What the advice does for the advice-giver:**
 
 Here is a possibility. Many people who say "learn to be alone" have little time or energy left after work and rent and their own worries. The slogan lets a tired person end the conversation without saying "I cannot be your pack." The slogan also sounds wise so the speaker leaves feeling helpful. The lonely person leaves with homework and still has zero people.
 
-**The referrals examined**
+**The referrals examined:**
 
 A hobby group places people side by side around an activity and can leave every heart in the room unknown. Therapy costs money each hour and the therapist is barred from being a friend outside the session. Both suggestions can be worth trying for some people. Neither one is a pack because a pack is people who share food and time and who know one another's inner lives.
 
-**The plain comparison**
+**The plain comparison:**
 
 Humans are among the most social animals on earth since a human baby cannot survive without years of care and adults in every era lived in bands and villages. A person alone in a one-bedroom apartment is a social animal in a solitary enclosure. The pacing and the ache and the trouble sleeping are the same signals a keeper would act on.
 
-**What a caring reply sounds like**
+**What a caring reply sounds like:**
 
 A reply that fits the need says what the speaker can offer such as "I can talk on Thursday evenings" or says plainly "I have no time to give and your need is still real." Both replies keep the truth intact because both agree that the loneliness is a signal about missing people and not a defect in the one who feels the signal.
 

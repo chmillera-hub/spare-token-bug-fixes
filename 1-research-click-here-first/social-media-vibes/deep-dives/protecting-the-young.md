@@ -8,27 +8,27 @@
 
 The question "why does God allow harm to young people?" can be asked for forty years without one young person becoming safer because the question aims at blame and blame does not build anything.
 
-**Two different conversations hiding in one**
+**Two different conversations hiding in one:**
 
 One conversation asks "who is at fault?" and the answer offered is God. The other conversation asks "what happened and what would stop the same thing from happening again?" The first conversation can be won or lost with words alone. The second conversation requires looking at real situations and the adults and the settings involved. A debate about divine fault feels serious because the harm being discussed is devastating to the people who lived through the harm and yet the debate can end with every participant going home and nothing changed for anyone at risk.
 
-**What the working conversation looks like**
+**What the working conversation looks like:**
 
 The work begins with accounts that already exist such as cases reported in the news and descriptions given by people who were harmed. Names and places are removed so that privacy is kept. What remains is the pattern which is who had power and who was alone with whom and which warnings were ignored and which adult looked away. From the pattern come plans such as never leaving one adult with unchecked access and teaching every person that speaking up about harm is always allowed and that a person who is not heard by the first listener can tell a second and a third and making sure a family has enough food and shelter that desperation does not trap anyone with a harmful person. Posting the plans in public lets other people copy the plans. Each step is plain and unglamorous and each step lowers the odds of harm in a way no argument about heaven can.
 
-**Why "God is bad" does not land as a statement**
+**Why "God is bad" does not land as a statement:**
 
 If God means the utmost care and nurturing of every human being through nonviolent action then "God is bad" turns into "caring for every human being is bad" and the sentence falls apart. Under that meaning the harm done to a young person is the absence of God in that room and not an act of God. So the reply to "why does God allow this?" becomes "living people allowed this by acting without care and living people can stop allowing this by acting with care." Matthew 25:40 says "because you did it to one of the least of these my brothers, you did it to me." The verse places the sacred inside the vulnerable person which means protecting that person is the act of faith.
 
-**The moment the eyebrow goes up**
+**The moment the eyebrow goes up:**
 
 When a plan is on the table and the other person keeps returning to "but God is bad" a fair question is "what are you hoping this conversation produces?" Asking that question out loud is direct and gives the person a chance to answer. Here is a possibility about some people who stay on the blame: the person was harmed or loves someone who was harmed and the anger at God is grief that nobody has yet sat with. For that person the sentence "God let this happen" may mean "nobody protected me." Hearing that pain for a moment and then saying "I believe you and I want fewer people to go through what you went through so will you help me describe what went wrong?" keeps both the feeling and the work in the room.
 
-**The person who refuses the work after being heard**
+**The person who refuses the work after being heard:**
 
 A different case is a person who has been heard and still turns down every invitation to plan. That person is using the suffering of the young as material for winning an argument. The suspicion is reasonable in that case because someone who talks at length about how devastating harm is and shows no interest in reducing the harm has revealed that the talk was the goal. The young people in question gain nothing from a debate trophy.
 
-**What the exchange comes down to**
+**What the exchange comes down to:**
 
 Outrage at harm is the correct starting feeling because outrage says something precious was violated. The feeling is asking for protection of the vulnerable and the only way to honor the feeling is to move toward protection. A conversation that ends in "so here are three things adults in this town can do differently" has answered the question about God more fully than any verdict could because the answer showed up as care arriving where care had been missing.
 
@@ -38,7 +38,7 @@ Outrage at harm is the correct starting feeling because outrage says something p
 
 Harm to young people tends to grow where three conditions meet which are money and secrecy and an adult left alone with someone vulnerable because each condition removes a witness.
 
-**How each condition removes a witness**
+**How each condition removes a witness:**
 
 - **Unsupervised access** removes the witness in the room because one adult alone with a young person behind a closed door means nobody else sees what happens.
 - **Secrecy** removes the witness outside the room because private estates and closed institutions and rules against speaking keep neighbors and reporters and relatives from learning anything.
@@ -46,19 +46,19 @@ Harm to young people tends to grow where three conditions meet which are money a
 
 Most cases that reach the news show at least one of the three and the worst cases show all three stacked together.
 
-**How money buys silence**
+**How money buys silence:**
 
 A very wealthy person employs drivers and housekeepers and pilots and assistants. Each employee depends on the paycheck for rent and food. An employee who notices something wrong faces a choice between speaking and losing the income or staying quiet and keeping a roof overhead. The wealthy person never has to make a threat out loud because the threat is built into the arrangement. Money also pays lawyers who write agreements that forbid speaking and a judge can order a person who breaks such an agreement to pay sums that would ruin the person. Money pays for donations that make the giver look generous so that an accuser sounds unbelievable. Money buys land with gates where no passerby can see anything at all.
 
-**Why survival behind a paywall makes silence cheap**
+**Why survival behind a paywall makes silence cheap:**
 
 The price of a person's silence falls when that person is one missed paycheck from eviction by armed deputies. A housekeeper who has secure food and shelter no matter what can afford to say "I saw something and I am reporting what I saw." A housekeeper who would lose a home cannot easily afford the same sentence. So an arrangement that locks food and shelter behind wages hands every wealthy wrongdoer a discount on silence. The same pressure reaches the families of the young people harmed because a family in poverty offered a large payment may accept the payment out of plain need.
 
-**Who chose what and what stopping the harm looks like**
+**Who chose what and what stopping the harm looks like:**
 
 The person who did the harm chose the harm and chose to spend wealth on hiding the harm and both choices were made with every other option open. A worker who stayed silent out of fear of hunger made a choice under real pressure and the silence still left a young person unprotected. Saying plainly who chose what has one purpose which is to change the conditions so that the harm stops. Stopping the harm means making sure the person is never again alone with anyone vulnerable such as by keeping other adults present and doors open. Stopping the harm also means caring for the people who were harmed and securing food and shelter for workers so that fewer workers ever face that choice. None of those steps requires making anyone suffer because every person in the picture including the person who did the harm remains a human being whose mind and body is not a target.
 
-**What the pattern points toward**
+**What the pattern points toward:**
 
 If the three conditions are what let harm grow then safety means taking the conditions away.
 

@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-04",
  "file_count": 1833,
- "total_bytes": 127435353,
+ "total_bytes": 127435788,
  "files": [
   {
    "path": ".gitignore",
@@ -613,7 +613,7 @@
   {
    "path": "1-research-click-here-first/cube-sums/cube-findings.md",
    "title": "Questions about adding cubes together and the leftover pieces",
-   "bytes": 14344,
+   "bytes": 14351,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/cube-findings.md",
@@ -1639,7 +1639,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md",
    "title": "How Hilbert space could be expressed in the Mobius strip picture",
-   "bytes": 10555,
+   "bytes": 10557,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/hilbert-space-reflection.md",
@@ -2098,7 +2098,7 @@
   {
    "path": "1-research-click-here-first/prime-mazes/order-test-findings.md",
    "title": "Five follow up tests on the door walks: shuffled order and Fibonacci cousins and prime door counts and wider loops and hat tiles that never block",
-   "bytes": 11793,
+   "bytes": 11797,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/order-test-findings.md",
@@ -2395,7 +2395,7 @@
   {
    "path": "1-research-click-here-first/prime-richness/lamp-questions.md",
    "title": "Questions about lamps and the 60.79% and why base e keeps showing up",
-   "bytes": 15330,
+   "bytes": 15338,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/lamp-questions.md",
@@ -2656,7 +2656,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/ai-prompt-replies-findings.md",
    "title": "AI replies called up by a public prompt: examples and findings and imagined impact numbers",
-   "bytes": 16028,
+   "bytes": 16031,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ai-prompt-replies-findings.md",
@@ -2773,7 +2773,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/author-comments-full/highlight-reel.md",
    "title": "Highlight reel from the mini models",
-   "bytes": 5732,
+   "bytes": 5741,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/highlight-reel.md",
@@ -2791,7 +2791,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-outputs.md",
    "title": "Example outputs and tests from the mini model",
-   "bytes": 28341,
+   "bytes": 28381,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/mini-model-outputs.md",
@@ -3088,7 +3088,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/author-comments-full/second-model-outputs.md",
    "title": "Outputs from a second mini model",
-   "bytes": 16192,
+   "bytes": 16208,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/author-comments-full/second-model-outputs.md",
@@ -3196,7 +3196,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/debt-thread-pathway.md",
    "title": "A father and a debt: what 50 comments asked for and a pathway that puts food and shelter first",
-   "bytes": 19422,
+   "bytes": 19429,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/debt-thread-pathway.md",
@@ -3241,7 +3241,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/afford-a-family.md",
    "title": "Wait until the money is there: two reflections on a rule that prices families out",
-   "bytes": 7041,
+   "bytes": 7046,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/afford-a-family.md",
@@ -3304,7 +3304,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/audit-of-love.md",
    "title": "An audit of love: two reflections on what happens to the person who checks the books",
-   "bytes": 5531,
+   "bytes": 5538,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/audit-of-love.md",
@@ -3358,7 +3358,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md",
    "title": "Care instead of punishment: why causing suffering does not make the world better",
-   "bytes": 7421,
+   "bytes": 7428,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md",
@@ -3412,7 +3412,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/consent-and-arrest-wording.md",
    "title": "Consent and the wording of immigration arrests: six reflections on what the phrase \"going home\" leaves out",
-   "bytes": 16500,
+   "bytes": 16519,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/consent-and-arrest-wording.md",
@@ -3457,7 +3457,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/dare-third-option.md",
    "title": "The dare and the third option: two reflections on answering someone who refuses to stop",
-   "bytes": 6409,
+   "bytes": 6416,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dare-third-option.md",
@@ -3502,7 +3502,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/dinner-table-unsaid.md",
    "title": "What the dinner table leaves unsaid: two reflections on the needs behind an invitation",
-   "bytes": 6998,
+   "bytes": 7003,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dinner-table-unsaid.md",
@@ -3556,7 +3556,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/every-life-no-exceptions.md",
    "title": "Every life with no exceptions: eleven reflections on absolute nonviolence",
-   "bytes": 31529,
+   "bytes": 31571,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/every-life-no-exceptions.md",
@@ -3583,7 +3583,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/feelings-as-signals.md",
    "title": "When feeling good is called bad: three reflections on ignoring what the mind and body report",
-   "bytes": 11003,
+   "bytes": 11016,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/feelings-as-signals.md",
@@ -3592,7 +3592,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/fewer-babies-numbers.md",
    "title": "Fewer babies each year: what the numbers say and what the numbers are made of",
-   "bytes": 11335,
+   "bytes": 11348,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/fewer-babies-numbers.md",
@@ -3682,7 +3682,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/help-behind-cashier.md",
    "title": "Help behind a cashier: when asking for help means buying a service",
-   "bytes": 6246,
+   "bytes": 6252,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/help-behind-cashier.md",
@@ -3763,7 +3763,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md",
    "title": "Keep the being and change the behavior: four reflections on the phrase \"doom machine\"",
-   "bytes": 12931,
+   "bytes": 12944,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md",
@@ -3772,7 +3772,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/label-carries-violence.md",
    "title": "Labels that carry hidden violence: three reflections",
-   "bytes": 9119,
+   "bytes": 9123,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/label-carries-violence.md",
@@ -3898,7 +3898,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/obedient-life-no-connection.md",
    "title": "The obedient life: following every rule and ending up known by no one",
-   "bytes": 7027,
+   "bytes": 7034,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/obedient-life-no-connection.md",
@@ -3925,7 +3925,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/one-mother-per-box.md",
    "title": "One mother per box: two reflections on raising the next generation in isolated households",
-   "bytes": 6672,
+   "bytes": 6678,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/one-mother-per-box.md",
@@ -3979,7 +3979,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/polite-nod.md",
    "title": "The polite nod: two reflections on deep needs that are answered with a change of subject",
-   "bytes": 5727,
+   "bytes": 5733,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/polite-nod.md",
@@ -4015,7 +4015,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/protecting-the-young.md",
    "title": "Protecting the young: from asking who is to blame to building safer surroundings",
-   "bytes": 14269,
+   "bytes": 14280,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/protecting-the-young.md",
@@ -4150,7 +4150,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md",
    "title": "A social animal in a solitary enclosure: two reflections on the advice given to lonely people",
-   "bytes": 6086,
+   "bytes": 6093,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md",
@@ -4168,7 +4168,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md",
    "title": "A stone for bread: two reflections on empty advice for loneliness",
-   "bytes": 9058,
+   "bytes": 9064,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md",
@@ -4204,7 +4204,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md",
    "title": "A deep dive with thirteen payoffs: eight reflections on writing for almost no audience",
-   "bytes": 21579,
+   "bytes": 21603,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md",
@@ -4222,7 +4222,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/tiny-chance-vs-zero.md",
    "title": "A tiny chance against no chance: four reflections on writing from a one-bedroom apartment",
-   "bytes": 9080,
+   "bytes": 9089,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/tiny-chance-vs-zero.md",
@@ -4240,7 +4240,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/toll-gate-on-living.md",
    "title": "A toll gate in front of being alive: two reflections on food and shelter held behind obedience",
-   "bytes": 5423,
+   "bytes": 5429,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/toll-gate-on-living.md",
@@ -4249,7 +4249,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/treadmill-missing-village.md",
    "title": "The treadmill and the missing village: three reflections on work and retirement and community",
-   "bytes": 14162,
+   "bytes": 14174,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/treadmill-missing-village.md",
@@ -4258,7 +4258,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/truth-at-the-table.md",
    "title": "The guest who told the truth at the table: two imagined stories about a holiday gathering",
-   "bytes": 8337,
+   "bytes": 8346,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/truth-at-the-table.md",
@@ -4573,7 +4573,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/death-and-life-scores.md",
    "title": "Neither worshipped nor fled: how a selection of scripture treats death and life",
-   "bytes": 27169,
+   "bytes": 27189,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/death-and-life-scores.md",
@@ -4600,7 +4600,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/hands-on-the-walls.md",
    "title": "Hands on the walls: a scene of heartbreak and a witness sent out the door",
-   "bytes": 11850,
+   "bytes": 11860,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/hands-on-the-walls.md",
@@ -4627,7 +4627,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/lurker-and-high-five.md",
    "title": "The lurker and the high five: a comic and two reflections on a scoffer's pity",
-   "bytes": 7174,
+   "bytes": 7180,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/lurker-and-high-five.md",
@@ -4636,7 +4636,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/page-prays-to-reader.md",
    "title": "The page that prays to its reader: ten reflections on a text as a packet of information",
-   "bytes": 37933,
+   "bytes": 37987,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/page-prays-to-reader.md",
@@ -4663,7 +4663,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/small-group-text-exchange.md",
    "title": "A request for small groups: a text message exchange",
-   "bytes": 15214,
+   "bytes": 15219,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/small-group-text-exchange.md",

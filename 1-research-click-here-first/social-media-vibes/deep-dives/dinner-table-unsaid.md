@@ -8,7 +8,7 @@
 
 Here is a best guess. The need most people are afraid to say out loud is "I want someone to know what is actually inside me and to stay after knowing" and the guess rests on how often loneliness and shame show up in the threads and posts examined on this website.
 
-**The needs that hide behind "come to my dinner party"**
+**The needs that hide behind "come to my dinner party":**
 
 - **To be known.** A person wants another human being to learn the fears and hopes and odd private thoughts and to respond with interest. Sports talk and renovation talk let two people sit together for years without either one being known.
 - **To be chosen.** A person wants to hear "I want you here specifically" and not "the more the merrier." An invitation sent to twenty people can feel like a head count.
@@ -19,19 +19,19 @@ Here is a best guess. The need most people are afraid to say out loud is "I want
 - **To share daily life.** Eating most meals with others and having people nearby at night is the old village pattern. Wanting that as an adult is treated as a failure to be independent.
 - **To talk about meaning.** Death and purpose and God and what a life is for are on many minds and are rarely welcome at a gathering.
 
-**Why the needs stay unspoken**
+**Why the needs stay unspoken:**
 
 Each sentence above carries a risk. A person who says "I am lonely and I want to be held" may be avoided or mocked or reported. A person who says so at work may be marked as unstable and a lost job can end in eviction by armed deputies. So people learn to ask for the safe substitute which is "want to grab food sometime?"
 
-**What the empty chairs may be saying**
+**What the empty chairs may be saying:**
 
 Here is a possibility about the guests who do not show up. A person who senses that an evening will hold the two-minute topics for three hours may decide that staying home hurts less than sitting unknown in a full room. The absence can be a quiet vote that the event does not offer what the person is starving for.
 
-**Where the video stops short**
+**Where the video stops short:**
 
 The speaker names "infrastructures of care" and blames "the state" and "empire." Those phrases point in a direction and leave out the concrete thing. Care that can hold a person through life is built from specific sentences between specific people such as "I need company on Thursdays" and "I can sit with you after the funeral." Someone has to go first with a sentence that plain.
 
-**The single line underneath the list**
+**The single line underneath the list:**
 
 Most people at the table want to say "please see me and please do not leave" and the fear of what happens after saying those words keeps the talk on kitchen cabinets.
 

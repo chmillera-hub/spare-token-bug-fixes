@@ -8,15 +8,15 @@
 
 A person or a ruler who says "I will keep hurting people until someone hurts me" is setting a trap because the dare offers the nonviolent person two losing choices which are to watch the harm continue or to abandon the principle by striking back.
 
-**What the dare is for**
+**What the dare is for:**
 
 The dare is designed to prove a claim. The claim is "everyone is violent underneath and anyone who says otherwise is pretending." If the peaceful person finally swings then the violent one smiles and says "see you are the same as me." The smile is the goal. So the violence is aimed at people's minds and bodies and also at the idea that another way exists.
 
-**Why taking the bait fails**
+**Why taking the bait fails:**
 
 A person who answers with violence confirms the violent one's picture of the world. The violent one loses nothing by being hit since being hit was the invitation. Every onlooker also learns that force is how matters are settled. So striking back stops one pair of fists for a moment and strengthens the belief that produced the fists.
 
-**The third option outside the trap**
+**The third option outside the trap:**
 
 The dare assumes a contest between two people. The third option leaves the contest and turns toward everyone else.
 
@@ -25,21 +25,21 @@ The dare assumes a contest between two people. The third option leaves the conte
 - **Move to the next listener.** A speaker who cannot reach the one with covered ears stops spending breath there and speaks to the next person and the next.
 - **Equip the people around the violent one.** Relatives and friends and coworkers who learn to name the behavior become voices the violent one has more trouble shutting out.
 
-**The scripture has the same instruction**
+**The scripture has the same instruction:**
 
 "As many as don't receive you, when you depart from that city, shake off even the dust from your feet for a testimony against them." (Luke 9:5)
 
 The verse tells the messenger to leave the closed door without force and to carry the message onward. The leaving is itself a public statement.
 
-**Why the method can work on someone who will not listen**
+**Why the method can work on someone who will not listen:**
 
 No violent person acts alone for long. A ruler needs soldiers and clerks and suppliers and a cheering crowd. A household tyrant needs relatives who stay silent. Each person who is warned and walks away or speaks up removes a piece of the support. The covered ears can block a stranger and usually cannot block a daughter or a brother or an old friend who says "what you are doing is hurting me." So the route to the one with the headphones runs through the people that person loves.
 
-**The other half of the dare**
+**The other half of the dare:**
 
 The violent one also says "make my life good enough and I might stop." That half is close to the truth. People whose needs for food and shelter and human connection are met have far less reason to harm anyone. So care offered where care can be offered safely is part of the answer while the warning and the withdrawal of cooperation do the rest.
 
-**What the peaceful person proves by refusing**
+**What the peaceful person proves by refusing:**
 
 The proof is in the conduct. A person who is provoked for years and still will not strike shows that the other way exists because the person is living the other way in plain view. Every onlooker who sees that refusal learns that the dare can be declined and the violent one's claim that "everyone is the same underneath" loses a witness each time.
 

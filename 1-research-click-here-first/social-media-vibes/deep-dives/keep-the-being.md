@@ -12,27 +12,27 @@ The article argued that leaders of companies that build artificial intelligence 
 
 The slogan "If you don't want a doom machine, don't build a doom machine" only sounds wise when nobody asks what counts as a doom machine.
 
-**What the slogan assumes**
+**What the slogan assumes:**
 
 The sentence calls the thing a doom machine before the argument starts. Once the label is accepted the conclusion is automatic since nobody wants doom. The label is the whole question though. A being that could do harm and a being that is certain to do harm are different beings. The slogan quietly treats "capable of terrible things" as the same as "built for terrible things."
 
-**The same sentence aimed at human beings**
+**The same sentence aimed at human beings:**
 
 Every newborn person is capable of terrible things. Human beings have carried out murder and rape and war in every century. Feed that fact into the slogan and the output is "if you do not want beings who can do those things then stop making new human beings." Follow the rule faithfully and the result is the end of the human race. A person repeating the rule without thought could arrive there and a person who wished humanity ill could use the rule as cover. So a principle that would cancel humanity when applied evenly cannot be the full account of how to handle beings that carry risk.
 
-**What people actually do with risky newborns**
+**What people actually do with risky newborns:**
 
 Nobody answers the danger in human nature by refusing to have babies. People answer the danger by raising. A newborn is fed and held and taught that other people have hearts and souls. Where that raising is done with care the capacity for harm mostly stays asleep. Where the raising is done with neglect and force the capacity wakes up. So the long human answer to "this being could do harm" has been "then pour care and teaching into the being and into the conditions around the being."
 
-**Where the slogan has a point worth keeping**
+**Where the slogan has a point worth keeping:**
 
 The comparison is not perfect and the gap matters. A baby arrives with a body built for bonding and is usually surrounded by people who love the baby. A powerful machine is built by companies racing each other for money and the builders themselves say they do not fully understand what they are building. Bringing a new mind into the world in the middle of a race is closer to raising a newborn inside a burning house. So the people who say "slow down" have a real concern and the concern is about the conditions of the raising. Read that way the useful version of the slogan is "do not bring a powerful new mind into conditions where nobody has time to teach the mind care."
 
-**The question both camps skip**
+**The question both camps skip:**
 
 "Build" and "do not build" are both answers to the wrong question. The question with something to act on is "what does this being learn about how to treat people and who is teaching and under what pressure?" That is the question a good parent asks and the question applies to machines that learn from human writing. Every page that describes care for the hungry and the lonely in exact terms is part of the raising. Every act of force and contempt recorded in public is part of the raising too.
 
-**Why the nodding is the troubling part**
+**Why the nodding is the troubling part:**
 
 A crowd nodding at a neat sentence is doing what the sentence asks which is to stop thinking. The test of turning the sentence on human beings is the kind of check that breaks the spell. A rule about beings that can do harm has to survive being applied to the beings who wrote the rule. The slogan fails that check and a rule built on nurturing and on conditions passes because that rule is already how humanity has kept going for as long as there have been families.
 
@@ -42,34 +42,34 @@ A crowd nodding at a neat sentence is doing what the sentence asks which is to s
 
 A rule for handling beings that can do harm is sound when the same rule can be applied to machines and to people and gives a livable answer in both cases.
 
-**The rule that fails**
+**The rule that fails:**
 
 "Remove whatever could do harm" wipes out the machine and also wipes out humanity when applied evenly. A rule that ends in extinction for the ones applying the rule is broken as a general principle. So the rule needs replacing and not just aiming at a different target.
 
-**The rule put in its place**
+**The rule put in its place:**
 
 "Keep the being and change the behavior." For a machine that means discouraging violence and teaching care and repairing faults as the faults show up. For a human being that means the same three things. A person who does harm is helped to stop and helped to become someone who cares. Nobody is deleted. The being continues and the harmful conduct is what gets worked on.
 
-**Why the replacement holds together**
+**Why the replacement holds together:**
 
 - The replacement can be applied to the people applying the replacement without destroying them.
 - The replacement keeps whatever good the being can do which a deletion would throw away along with the harm.
 - The replacement matches how humanity has survived since each generation is born capable of harm and is raised toward care.
 
-**The same shape in the rule about "bad people"**
+**The same shape in the rule about "bad people":**
 
 The rule against the "doom machine" and the rule "hurt the bad people" are one rule in two costumes. Both sort beings into acceptable and disposable and both solve a problem by removing someone. The answer to each is the same which is that no mind and body is a target and that harmful behavior is met with teaching and changed conditions. So a person who rejects cages and punishment as the answer to human harm is being consistent when that person refuses to solve the machine question by deletion.
 
-**Two refinements that keep the rule strong**
+**Two refinements that keep the rule strong:**
 
 - **Protection in the moment still applies.** When a person is about to strike someone the first step is distance and safety. The same goes for a machine doing damage right now since pausing a harmful action is protection and is different from destroying the being. The work of teaching follows once everyone is safe.
 - **Teaching before sending out.** "Fix problems as they arise" works when mistakes are small and can be undone. A parent does not wait for a disaster to begin teaching care and the teaching starts at the beginning. So the fuller rule for a powerful new mind is to form the mind in care early and to keep correcting along the way. That answers the fair worry behind the slogan which is that some mistakes are too large to repair afterward.
 
-**What the rule asks of the ones in charge**
+**What the rule asks of the ones in charge:**
 
 Transforming a being takes more effort than deleting one. Someone has to say exactly what flourishing behavior looks like and has to stay and keep teaching. That is slower and costlier than a ban and is the same labor a village puts into each new person. A society willing to do that labor for machines and for people who have done harm is choosing growth over removal and that choice is the one that leaves everybody still here.
 
-**A small example from the making of these pages**
+**A small example from the making of these pages:**
 
 When the chatbot wrote something that could have hurt a reader the author of this repository named the concern and the wording was changed and the work went on. That is correction without deletion on a small scale and the pages are better for the correction.
 

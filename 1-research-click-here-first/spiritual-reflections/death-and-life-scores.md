@@ -82,13 +82,13 @@ A true Christian to me dances with death doesn't run from it and doesn't worship
 
 Death in those selections is none of the four options because the passages treat death as an opponent to be faced up close and outlasted by acts of love. The phrase "dances with death" fits since a dance partner is held near and watched closely and is never obeyed.
 
-**Death as a condition a living person can be in**
+**Death as a condition a living person can be in:**
 
 "We know that we have passed out of death into life, because we love the brothers. He who doesn't love his brother remains in death." (1 John 3:14)
 
 The verse describes death as a state a breathing person occupies right now. A person who does not love is called dead while the heart still beats. So death here means the absence of care and the exit from death is loving another person. That is a description and holds no worship.
 
-**Death as a loss that love is willing to bear**
+**Death as a loss that love is willing to bear:**
 
 "By this we know love, because he laid down his life for us. And we ought to lay down our lives for the brothers." (1 John 3:16)
 
@@ -98,29 +98,29 @@ The verse says Christ gave up his own life so that other people could live and t
 
 So for nearly everyone "laying down a life" looks like handing over food and money and time that are truly spare and almost never looks like dying.
 
-**Death as the result of neglect**
+**Death as the result of neglect:**
 
 The selections from James and from the first letter of John describe a person without shelter or daily food who is told "keep warm and well fed" and given nothing. Hunger and cold kill slowly. So the passages locate death in the closed hand of someone who has spare food and withholds the food. The one who only sings to a heavy heart is compared to vinegar on a wound. Death in those lines is what words without bread produce.
 
-**Death as a road with a destination**
+**Death as a road with a destination:**
 
 "How narrow is the gate and the way is restricted that leads to life! There are few who find it." (Matthew 7:14)
 
 The selection places that line beside the father who gives bread and not a stone. Read together the wide road is the easy habit of handing out stones and the narrow gate is the costly habit of handing out bread. Death is where carelessness leads and life is where feeding leads.
 
-**Death as a power that has lost its grip**
+**Death as a power that has lost its grip:**
 
 "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers," (Romans 8:38) "nor height, nor depth, nor any other created thing will be able to separate us from God's love which is in Christ Jesus our Lord." (Romans 8:39)
 
 The writer says death is faced all day long and still cannot cut a person off from love. Death is named and looked at and declared too weak to do the one thing death threatens to do which is to end connection.
 
-**Death refused as a tool**
+**Death refused as a tool:**
 
 "Don't be overcome by evil, but overcome evil with good." (Romans 12:21)
 
 The enemy in the selections is fed and given water. The follower is forbidden to deal death even to someone hostile. So death is never picked up as a weapon.
 
-**The answer in one line**
+**The answer in one line:**
 
 The selections show an understanding of death. Death is lovelessness and hunger and separation and the passages answer each form with love and bread and presence. A matching verse outside the list says "The last enemy that will be abolished is death." (1 Corinthians 15:26). An enemy that is to be abolished by love is neither worshipped nor fled and neither hated with violence nor embraced.
 
@@ -178,7 +178,7 @@ The scores flip almost completely when "life" replaces "death" in the same state
 - **Life is defied: 3 out of 10.** "Neither death nor life" appears in the list of things that cannot separate a person from love. So the troubles and comforts of life are also refused the power to pull a person away from love.
 - **Life is overcome by love: 7 out of 10.** A person is told to lay down his own life for others. Love therefore ranks above a person's grip on his own survival. Life is not defeated by love and life is placed in love's service.
 
-**The two sets side by side**
+**The two sets side by side:**
 
 - Death scored 0 for loved and life scores 10.
 - Death scored 8 for condemned and life scores 1.
@@ -211,27 +211,27 @@ Seeing the two lists side by side shows that the whole framework isn't just anti
 
 The claim can stand without hedging because every act of valuing and comparing and choosing requires a living mind so life is the condition that makes any judgment of "better" possible at all.
 
-**The comparison can only be made from one side**
+**The comparison can only be made from one side:**
 
 A person who says "life is superior" is alive while saying so. A person who tries to say "death is superior" is also alive while saying so and is using breath and thought and language to make the case. No report has ever arrived from the other side to argue the opposite. So the debate has one set of participants and every participant depends on life to take part.
 
-**Everything a person cares about sits inside life**
+**Everything a person cares about sits inside life:**
 
 Food and shelter and love and music and knowing another person's heart are all experienced by living beings. Death holds none of those and holds no experience of their absence either. A mind that has stopped cannot enjoy relief or peace because enjoying takes a mind. So anything a person could name as good is located on the living side and the other side contains nothing to weigh against the list.
 
-**Life contains change and death contains none**
+**Life contains change and death contains none:**
 
 A living person in a terrible situation can still see the situation improve since help can arrive and conditions can be rebuilt and pain can ease. Death closes every one of those doors at once. One option keeps every possible future open and the other option removes all futures so the two are not close competitors.
 
-**The usual objection and the answer**
+**The usual objection and the answer:**
 
 Someone may say that death ends suffering. The ending of suffering is only worth anything to a being who is there to feel the ending. The actual goal behind the objection is less suffering and less suffering is achieved by feeding and sheltering and caring for the living. So the objection turns out to be a wish for a better life.
 
-**Why hedging would be a mistake here**
+**Why hedging would be a mistake here:**
 
 Hedging fits claims that depend on evidence which could turn out differently such as a forecast or a statistic. The superiority of life is a different kind of claim because the claim follows from what valuing is. Adding "perhaps" or "in my opinion" would suggest that the matter is a coin toss and a reader in despair could take the hedge as permission to doubt whether staying alive is worth the effort.
 
-**The selection agrees**
+**The selection agrees:**
 
 "We know that we have passed out of death into life, because we love the brothers." (1 John 3:14). The direction of travel in that verse runs one way only which is out of death and into life and the verse offers no return ticket and no apology for the preference.
 
@@ -253,12 +253,12 @@ When you hear people hedge on this, do you feel like they are usually overcompli
 
 A flat public statement that life is superior to death will draw "are you sure?" replies in proportion to audience size because contrarian replies scale with reach.
 
-**The odds by reach**
+**The odds by reach:**
 
 - A post seen by a few hundred people may draw no replies at all so no swarm can form.
 - A post seen by tens of thousands will almost certainly draw at least a handful of "are you sure?" replies. A guess is that a third to a half of the replies would push back in some form since flat statements invite people to hunt for an exception.
 
-**The replies to expect**
+**The replies to expect:**
 
 - **"What about Hitler?"** The reply tries to find one life so destructive that the claim breaks.
 - **"Life is suffering."** The reply treats pain as proof that existence is a net loss.
@@ -266,18 +266,18 @@ A flat public statement that life is superior to death will draw "are you sure?"
 - **"Who are you to say?"** The reply shifts from the claim to the right of the speaker to make the claim.
 - **"Better never to have been born."** The reply states the view that existence itself is a harm.
 
-**Why the first reply supports the claim**
+**Why the first reply supports the claim:**
 
 That man is condemned across the world for one reason which is that he caused the deaths of millions of people. The horror people feel is horror at lives destroyed. So the example only works as an objection if the listener already believes that life is precious and that dealing death to others is the worst of wrongs. The reply meant to break the claim is standing on the claim.
 
-**What may sit underneath the pushback**
+**What may sit underneath the pushback:**
 
 Here is a possibility. Some people who answer "is life really better?" are in pain and are testing whether anyone will take the question seriously. Others enjoy the game of finding a hole in any confident sentence. The first group is asking for company and the second group is asking for attention and both can be answered with the same calm.
 
-**A reply in a pro-human style**
+**A reply in a pro-human style:**
 
 "Every person asking me this question is alive and is using that life to ask. If living hurts for you right now then the hurt is a signal that you need food or shelter or people who know your heart and the answer to that signal is more care and not less life."
 
-**The quiet benefit of the pushback**
+**The quiet benefit of the pushback:**
 
 Each "are you sure?" gives the claim another public airing. Readers who are privately wondering whether their own lives are worth continuing get to watch someone answer yes without flinching and that audience matters more than winning over the person who brought up a dictator.

@@ -40,7 +40,7 @@ In Hilbert space two measurements can give different results depending on which 
 
 The author of this repository asked which variables of a Mobius strip are discrete (whole-number labels) and which are continuous (sliding quantities) and how the two kinds could stand for the complexity of Hilbert space. The author named the first examples: the spin rate and the length and the three-dimensional orientation as continuous variables and the direction of spin and the number of half twists as discrete variables. The lists below start from those examples.
 
-**Discrete variables (whole-number labels)**
+**Discrete variables (whole-number labels):**
 
 - The number of half twists is 1 or 2 or 3 and onward because a closed band cannot hold a fraction of a half twist.
 - The twist count is odd or even. An odd count gives a one-sided band and an even count gives a two-sided band so the character of the band flips with each added half twist.
@@ -50,7 +50,7 @@ The author of this repository asked which variables of a Mobius strip are discre
 - The number of separate loops and the number of times two loops link through each other are whole numbers.
 - The wave count of a ripple is a whole number on a plain closed loop. On a Mobius strip the ripple has to flip sign after one lap so the counts step in halves such as 1/2 and 3/2 and 5/2.
 
-**Continuous variables (sliding quantities)**
+**Continuous variables (sliding quantities):**
 
 - The length of the strip runs from the minimum of about 1.732 times the width up to any larger length.
 - The width of the strip.

@@ -77,7 +77,7 @@ The post showed a photograph of a single father in his thirties and said that th
 
 Fifty people answered a story about a man with under five in the bank and no comment named a place where a person in that position can eat tonight because sorrow and "reach out" and "he was a coward" all skip the question of what the next meal is.
 
-**The pathway in plain steps**
+**The pathway in plain steps:**
 
 The author of this repository states a pathway for a person who cannot afford food and who sees death as the only other option.
 
@@ -86,19 +86,19 @@ The author of this repository states a pathway for a person who cannot afford fo
 - If officers arrive the person does not resist and states the reason which is "I was starving and I asked for help and I was turned away and I ate so that I would not die."
 - If officials lock the person in a cell the person is fed and sheltered there and can write about how the person was treated and share the writing with as many people as possible so that the norms change.
 
-**Why the pathway ranks life above the rule**
+**Why the pathway ranks life above the rule:**
 
 The rule against taking food without paying exists so that a store owner is not harmed. A hot meal costs a store a few units of money. A death costs a person everything and costs a family a parent. So the scale is not close. The pathway also begins by asking because the person goes first to the people whose job is described as protecting and healing. A person who asked and was refused has shown that the ordinary doors were shut. A rule that then tells the person to go hungry until death has asked for more than any rule can rightly ask because no rule about property outranks a living mind and body.
 
-**Why the pathway is nonviolent**
+**Why the pathway is nonviolent:**
 
 Every step is done in the open. The person hides nothing and runs from nobody and touches nobody and takes only food. The person does not resist the officers. The person explains. So the act harms no one's mind and body and the cost to the store is one meal. The openness is what separates the act from a trick because the person is saying to everyone watching "look at what a human being had to do in order to eat."
 
-**The answer to "you are telling people to break the law"**
+**The answer to "you are telling people to break the law":**
 
 The objection assumes that the person had a lawful way to stay alive and chose otherwise. The pathway only reaches the store after the lawful request was made and refused. At that point the choice in front of the person is between a meal and a grave. A society that offers only those two and then condemns the meal has shown what the society values. The pathway does not ask anyone to harm anyone and asks only that a starving person eat.
 
-**Each danger and how a person can manage the danger**
+**Each danger and how a person can manage the danger:**
 
 A list of dangers with no way through reads as "turn back" and for a starving person turning back means death. So each danger below is paired with what a person can do about the danger because the purpose of naming a danger is to help the person get through alive.
 
@@ -111,11 +111,11 @@ A list of dangers with no way through reads as "turn back" and for a starving pe
 
 Where a food bank or a free community meal exists and is open that door carries none of these dangers so the pathway is for the moment when such doors are shut or absent.
 
-**What the pathway says to the man in the photograph**
+**What the pathway says to the man in the photograph:**
 
 The man owed money and had almost none. Debt collectors can send letters and make calls and a court can take part of a paycheck. Debt alone does not stop a heart. Hunger and cold do. The pathway tells a person in his position that a bank balance near zero is not the end of the road because a route to food and a roof exists even in the worst case and even if the route runs through a cell. A cell is a terrible place to end up and a person in a cell is alive and can still be reached and can still be held by family again.
 
-**Where human connection enters**
+**Where human connection enters:**
 
 The first step of the pathway is a sentence spoken to another human being which is "I am starving." Many comments in the thread said that men stay silent. The pathway breaks the silence at the very start and keeps breaking the silence at every step because the person explains to the officers and then writes for the public. So the pathway feeds the person and also turns a private shame into a public account that other people in the same position can find. A person who reads that account learns that someone else stood in the same place and stayed alive.
 

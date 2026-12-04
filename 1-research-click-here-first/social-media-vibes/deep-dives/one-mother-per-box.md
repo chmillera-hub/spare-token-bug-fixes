@@ -8,11 +8,11 @@
 
 Raising the next generation inside separate boxes with one exhausted adult per box is a recent arrangement because for most of human history a mother was surrounded by sisters and grandmothers and neighbors who shared the feeding and the watching.
 
-**What one mother in one box is asked to do**
+**What one mother in one box is asked to do:**
 
 A mother alone with a baby is on duty every hour of the day and night. She cooks and cleans and soothes and teaches and has no one to hand the baby to when she is sick or has not slept. If a second adult exists that adult is often gone for forty to sixty hours a week earning the rent. So the work that a whole band of adults once shared now lands on one person and the person is told that struggling means she is doing motherhood badly.
 
-**How the arrangement got built**
+**How the arrangement got built:**
 
 Living people made the choices that produced the boxes.
 
@@ -23,19 +23,19 @@ Living people made the choices that produced the boxes.
 
 Here is a possibility about people with large fortunes. Isolated households buy more and bargain less so the arrangement profits those who sell goods and those who pay wages. Whether the outcome was planned or simply rewarded the result for a mother is the same empty room.
 
-**How people were persuaded that the box is normal**
+**How people were persuaded that the box is normal:**
 
 A person raised in a box and shown boxes on every screen has no picture of anything else. Needing help gets labeled as weakness. Wanting to live with other adults gets labeled as failure to grow up. So the mother who is drowning blames herself and the father who is absent blames himself and neither looks at the floor plan of the society around them.
 
-**What happens when something goes wrong in a box**
+**What happens when something goes wrong in a box:**
 
 When officials decide a mother is not coping the common response is for case workers backed by armed officers to take the young person out of that home and place the young person in another separate home with another isolated adult. The shortage of adult hands that caused the trouble is not repaired. The young person loses a mother and the mother loses her family and the new household has the same structure that failed.
 
-**The alternative in plain terms**
+**The alternative in plain terms:**
 
 Picture ten to twenty mothers and their families in one building with a shared kitchen and shared rooms for the young. One mother who has been awake all night sleeps while three others watch the babies. Meals are cooked in large pots. A mother who is ill is covered without a crisis. The young grow up with many trusted adults and many playmates. The mothers have other adults to talk with about their hearts and minds every day so the loneliness of the box is gone along with the exhaustion.
 
-**Why the alternative also serves fathers and everyone else**
+**Why the alternative also serves fathers and everyone else:**
 
 A father in such a setting returns to a household that is not at a breaking point and can be part of a wider circle of adults himself. Elders have a place and a purpose. A person with no family of their own has babies to hold and people to eat with. Food and shelter cost less when shared and deep human connection becomes part of the building itself.
 
