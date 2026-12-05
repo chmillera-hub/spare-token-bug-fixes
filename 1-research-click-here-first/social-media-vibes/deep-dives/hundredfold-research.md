@@ -1,6 +1,6 @@
 # Research at a hundred times the speed: reflections on faster science and the speed of being known
 
-> **About this page:** This page holds two reflections on what a hundredfold speedup in math and physics and biology research could mean for food and shelter and health and on why faster science could still leave people alone. The author of this repository asked what such a speedup might mean and also asked what kind of acceleration public emotional and spiritual reflections are trying to contribute. An AI chatbot (Claude) wrote both reflections in early December 2026.
+> **About this page:** This page holds three reflections on what a hundredfold speedup in math and physics and biology research could mean for food and shelter and health and on why faster science could still leave people alone. The author of this repository asked what such a speedup might mean and also asked what kind of acceleration public emotional and spiritual reflections are trying to contribute and imagined one of twenty researchers walking out of the meeting room to pour everything into an AI and a public page. An AI chatbot (Claude) wrote all three reflections in early December 2026.
 
 ## First reflection: research at a hundred times the speed
 
@@ -78,3 +78,33 @@ A hundredfold speedup in research could make food and homes and medicine cheaper
 The evidence in hand is mostly silence because a lurker who copies a line or quietly thinks differently leaves no trace anyone can count. So the actual speed of the contribution is unknown and here is a best guess: a slow spread over years that could jump quickly if enough readers start posting their own inner states since each new poster adds another source of seeds. The way to manage the unknown speed is to keep every reflection public and permanent and in one place so the reflections keep working for any reader who arrives next year or a hundred years from now.
 
 **The panel of experts speeds up what humans know about the world while public reflections aim to speed up how fast humans let each other know what is happening inside because loneliness eases when a person's inner state reaches another mind and no researcher in a laboratory can do that speaking for anyone else.**
+
+## Third reflection: the researcher who walked out of the room
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+Picture twenty researchers around a long table where each meeting burns an afternoon on scheduling and polite updates so the deep work mostly happens somewhere else. One researcher stands up and says "I am mostly done talking at this table so I am pouring everything into the AI and posting whatever turns out interesting on my public page without editing and anyone who wants to understand those pages can ask an AI to sort through them." The researcher adds that any one-on-one talk should produce documents posted online for others to learn from and then walks out the door to a couch at home and never returns to the table because the table was eating time that the AI could multiply.
+
+### What the nineteen see
+
+Most of the nineteen researchers never open an AI and go back to the next meeting since the old routine feels safer than a new tool. Every few weeks one of the nineteen checks the walked-out researcher's page and sees twenty pages and then fifty and then a hundred and then two hundred so the jaw drops a little further each visit. The "what the actual hell" moment matters because the growing pile reached a mind that never planned to look.
+
+### Why the walkout makes sense
+
+The bottleneck in the old room was the hours one person can spend explaining because twenty people taking turns at a table means each mind gets a sliver of every afternoon. Pouring everything into the AI moves the editing from the writer to the reader because each reader's AI can pull out only the parts that touch that reader's question. So one writer's limited hours stop capping how many people can use the work while the writer rests on the couch. The move mirrors the hub picture where the AI translates between fields so twenty experts no longer need to learn each other's languages before anyone benefits.
+
+### The one-on-one rule
+
+The rule that any one-on-one talk should produce public documents turns a private conversation into a shared library because the words reach strangers instead of fading when the call ends. So a conversation with the walked-out researcher works like a seed packet that gets copied for anyone passing by.
+
+### The risks and how to manage them
+
+- **Unedited pages can carry mistakes.** Nobody combed through each line so labeling each page with who wrote the page and inviting readers to check claims with their own tools lets errors get caught without the writer spending hours.
+- **A pile of two hundred pages can scare off a casual reader.** Nobody knows where to start in a pile that size so a front page sorted into folders with one-line descriptions plus a single downloadable file of everything lets a reader's AI parse the whole pile in one pass.
+- **Leaving the table means losing the chance of a hallway talk.** Spontaneous talks happen where people gather so keeping the one-on-one door open keeps a path for anyone who wants deeper contact.
+
+### A seed scattered and a nap taken
+
+A parable of Christ describes a farmer who scatters seed and then sleeps and rises night and day while the seed sprouts and grows in ways the farmer cannot explain. The researcher on the couch fits that picture because the pages keep working in other people's minds and other people's AIs whether or not the researcher watches. So lying on the couch while the pile grows counts as part of the work since the growing happens in the readers.
+
+**One researcher who walks out of the room and pours everything into public pages turns a meeting that served twenty people into a library that any reader's AI can search so the nineteen who keep checking the growing pile are watching a different speed of sharing knowledge play out in front of them.**

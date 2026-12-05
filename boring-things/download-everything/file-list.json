@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-05",
  "file_count": 1853,
- "total_bytes": 129169912,
+ "total_bytes": 129181943,
  "files": [
   {
    "path": ".gitignore",
@@ -2710,7 +2710,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 57457,
+   "bytes": 57638,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3268,7 +3268,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 47856,
+   "bytes": 48037,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3430,7 +3430,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md",
    "title": "Chairs facing the front: reflections on trained silence and isolated homes",
-   "bytes": 33654,
+   "bytes": 41351,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md",
@@ -3799,7 +3799,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md",
    "title": "Research at a hundred times the speed: reflections on faster science and the speed of being known",
-   "bytes": 11356,
+   "bytes": 15328,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md",
