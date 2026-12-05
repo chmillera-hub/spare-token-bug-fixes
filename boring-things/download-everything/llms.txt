@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 462 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 1833 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 469 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 1853 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
 
@@ -52,6 +52,10 @@
 - [Christ voice](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/README.md)
 - [Christ talks with Vegeta in the shape that hits hard](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/hits-hard-vegeta.md)
 - [Christ talks with Vegeta](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/vegeta-scripts.md)
+- [Connections puzzles:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/README.md)
+- [Questions about AI training and word puzzles:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/ai-training-questions.md)
+- [Hidden patterns in the Connections puzzle archive:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/findings.md)
+- [The Son of God plays Connections:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/jesus-plays-connections.md)
 - [Cooperation games](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cooperation-games/README.md)
 - [Love your enemies as a game: how exits and sample games and previews and visible records change whether kindness survives](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cooperation-games/love-your-enemies-report.md)
 - [Cube sums](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/README.md)
@@ -85,6 +89,7 @@
 - [Emotional framework](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/README.md)
 - [Where the body feelings of emotions start](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/body-sensations.md)
 - [The Emotional Framework](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotional-framework.md)
+- [Building sentences from emotion word groups:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/word-lab-notes.md)
 - [Factorial powers](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/README.md)
 - [Two factorial plus two equals two squared](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/all-twos.md)
 - [Whole numbers that cannot be written as three powers or fewer](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/factorial-powers/gaps-in-trios.md)
@@ -202,6 +207,7 @@
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md)
 - [A breakthrough posted twice: two reflections on how rules against spam can bury new ideas](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md)
 - [Care instead of punishment: why causing suffering does not make the world better](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md)
+- [Chairs facing the front: reflections on trained silence and isolated homes](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md)
 - [Changing the subject to food: three reflections on a common way of ending talk about human suffering](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/changing-the-subject-to-food.md)
 - [The checklist before a family: two reflections](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/checklist-before-family.md)
 - [What the ready-made condolence phrases in a 1919 phrase book offer a grieving person](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases.md)
@@ -237,6 +243,7 @@
 - [Every lamp you can see drags a whole hidden line of lamps behind it](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hidden-lamps.md)
 - [Hollowness at a celebration: six reflections on knowing about suffering and not being allowed to say so](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md)
 - [The question "How long?" travels in both directions in the Bible](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/how-long-both-ways.md)
+- [Research at a hundred times the speed: reflections on faster science and the speed of being known](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md)
 - [Hunger said out loud at work or at a hobby group: why bystanders freeze or answer "go see a therapist"](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hunger-said-out-loud.md)
 - [The "I'm fine" signal: when the outside report says all is well and the inside report says every door closed](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md)
 - [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md)

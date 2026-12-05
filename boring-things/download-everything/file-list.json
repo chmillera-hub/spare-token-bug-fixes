@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-04",
- "file_count": 1833,
- "total_bytes": 127435788,
+ "built_on": "2026-12-05",
+ "file_count": 1853,
+ "total_bytes": 129169912,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 18916,
+   "bytes": 19698,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -584,6 +584,51 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/christ-voice/vegeta-scripts.md"
   },
   {
+   "path": "1-research-click-here-first/connections-puzzles/README.md",
+   "title": "Connections puzzles:",
+   "bytes": 2782,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/connections-puzzles/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/connections-puzzles/ai-training-questions.md",
+   "title": "Questions about AI training and word puzzles:",
+   "bytes": 14871,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/ai-training-questions.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/connections-puzzles/ai-training-questions.md"
+  },
+  {
+   "path": "1-research-click-here-first/connections-puzzles/findings.md",
+   "title": "Hidden patterns in the Connections puzzle archive:",
+   "bytes": 8291,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/connections-puzzles/findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/connections-puzzles/heart-connections.html",
+   "title": "heart-connections.html",
+   "bytes": 18487,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/heart-connections.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/connections-puzzles/heart-connections.html"
+  },
+  {
+   "path": "1-research-click-here-first/connections-puzzles/jesus-plays-connections.md",
+   "title": "The Son of God plays Connections:",
+   "bytes": 7504,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/jesus-plays-connections.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/connections-puzzles/jesus-plays-connections.md"
+  },
+  {
    "path": "1-research-click-here-first/cooperation-games/README.md",
    "title": "Cooperation games",
    "bytes": 886,
@@ -856,7 +901,7 @@
   {
    "path": "1-research-click-here-first/emotional-framework/README.md",
    "title": "Emotional framework",
-   "bytes": 2134,
+   "bytes": 3036,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/README.md",
@@ -872,6 +917,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/emotional-framework/body-sensations.md"
   },
   {
+   "path": "1-research-click-here-first/emotional-framework/emotion-word-lab.html",
+   "title": "emotion-word-lab.html",
+   "bytes": 27515,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotion-word-lab.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/emotional-framework/emotion-word-lab.html"
+  },
+  {
    "path": "1-research-click-here-first/emotional-framework/emotional-framework.md",
    "title": "The Emotional Framework",
    "bytes": 53590,
@@ -879,6 +933,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotional-framework.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/emotional-framework/emotional-framework.md"
+  },
+  {
+   "path": "1-research-click-here-first/emotional-framework/word-lab-notes.md",
+   "title": "Building sentences from emotion word groups:",
+   "bytes": 7228,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/word-lab-notes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/emotional-framework/word-lab-notes.md"
   },
   {
    "path": "1-research-click-here-first/factorial-powers/README.md",
@@ -2647,7 +2710,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 56636,
+   "bytes": 57457,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3205,7 +3268,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 47057,
+   "bytes": 47856,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3363,6 +3426,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md",
+   "title": "Chairs facing the front: reflections on trained silence and isolated homes",
+   "bytes": 33654,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/changing-the-subject-to-food.md",
@@ -3723,6 +3795,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/how-long-list.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/how-long-list.txt"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md",
+   "title": "Research at a hundred times the speed: reflections on faster science and the speed of being known",
+   "bytes": 11356,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/hunger-said-out-loud.md",
@@ -5770,7 +5851,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 17992,
+   "bytes": 18802,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -12601,7 +12682,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 26543,
+   "bytes": 26913,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -12642,6 +12723,105 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/README.md",
+   "title": "Connections scripts and archive:",
+   "bytes": 1744,
+   "type": "md",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/README.md"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/build_datasets.py",
+   "title": "build_datasets.py",
+   "bytes": 10987,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/build_datasets.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/build_datasets.py"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/connections.json",
+   "title": "connections.json",
+   "bytes": 1480423,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/connections.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/connections.json"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/datasets/colors.json",
+   "title": "colors.json",
+   "bytes": 13080,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/colors.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/datasets/colors.json"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/datasets/facts.json",
+   "title": "facts.json",
+   "bytes": 11864,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/facts.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/datasets/facts.json"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/datasets/multiword.json",
+   "title": "multiword.json",
+   "bytes": 12016,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/multiword.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/datasets/multiword.json"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/datasets/purple_mix.json",
+   "title": "purple_mix.json",
+   "bytes": 13333,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/purple_mix.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/datasets/purple_mix.json"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/datasets/recycling.json",
+   "title": "recycling.json",
+   "bytes": 14508,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/recycling.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/datasets/recycling.json"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/datasets/shapeshifters.json",
+   "title": "shapeshifters.json",
+   "bytes": 13521,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/shapeshifters.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/datasets/shapeshifters.json"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/datasets/split_pairs.json",
+   "title": "split_pairs.json",
+   "bytes": 13932,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/split_pairs.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/datasets/split_pairs.json"
+  },
+  {
+   "path": "boring-things/research-program-files/connections-scripts/datasets/weekday.json",
+   "title": "weekday.json",
+   "bytes": 12544,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/weekday.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/datasets/weekday.json"
   },
   {
    "path": "boring-things/research-program-files/cooperation-games-scripts/1_exit.py",

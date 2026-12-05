@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 945 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-04. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 953 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-05. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -57,6 +57,10 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/christ-voice/plain-hits-hard-vegeta.txt
 - 1-research-click-here-first/christ-voice/plain-vegeta-scripts.txt
 - 1-research-click-here-first/christ-voice/vegeta-scripts.md
+- 1-research-click-here-first/connections-puzzles/README.md
+- 1-research-click-here-first/connections-puzzles/ai-training-questions.md
+- 1-research-click-here-first/connections-puzzles/findings.md
+- 1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
 - 1-research-click-here-first/cooperation-games/README.md
 - 1-research-click-here-first/cooperation-games/love-your-enemies-report.md
 - 1-research-click-here-first/cube-sums/README.md
@@ -89,6 +93,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/emotional-framework/README.md
 - 1-research-click-here-first/emotional-framework/body-sensations.md
 - 1-research-click-here-first/emotional-framework/emotional-framework.md
+- 1-research-click-here-first/emotional-framework/word-lab-notes.md
 - 1-research-click-here-first/factorial-powers/README.md
 - 1-research-click-here-first/factorial-powers/all-twos.md
 - 1-research-click-here-first/factorial-powers/gaps-in-trios.md
@@ -315,6 +320,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/changing-the-subject-to-food.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/checklist-before-family.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases-list.txt
@@ -355,6 +361,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/how-long-both-ways.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/how-long-list.txt
+- 1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/hunger-said-out-loud.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md
@@ -947,6 +954,7 @@ This file holds the reading pages and the plain text data files of the research 
 - boring-things/bug-fixes/fix-99-social-messaging-agent-runtime-toolkit-69.md
 - boring-things/download-everything/README.md
 - boring-things/research-program-files/README.md
+- boring-things/research-program-files/connections-scripts/README.md
 - boring-things/research-program-files/mobius-strip-calculations/README.md
 - boring-things/research-program-files/mobius-strip-calculations/packing-test/README.md
 - boring-things/research-program-files/mobius-strip-calculations/shadow-test/README.md
@@ -980,12 +988,13 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Block stacking](1-research-click-here-first/block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge with the weight that breaks off each part of the stack and where a counterweight glued to the top block may sit plus a program with big buttons that shows the stack holding or tipping.
 - [Book of Mormon readings](1-research-click-here-first/book-of-mormon-readings) holds chapters of the Book of Mormon in the original wording and in modern English starting with chapter 3 of the Book of Mosiah.
 - [Christ voice scripts](1-research-click-here-first/christ-voice) holds short scripts where Christ talks with the warrior prince Vegeta (four scripts in word patterns counted from the red-letter words of the World English Bible and three interactions in a two-part shape counted from passages rated as hitting hard).
+- [Connections puzzles](1-research-click-here-first/connections-puzzles) holds findings from all 1266 New York Times Connections puzzles which show that letter tricks grew from 9.9% of the toughest purple groups in 2023 to 49.4% in late 2026 and that purple words are everyday words with fewer dictionary meanings and that about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) plus a playable word grid game built from the author's themes and a comedy story where Jesus plays Connections and answers to questions about AI training and word puzzles.
 - [Cooperation games](1-research-click-here-first/cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
 - [Cube sums](1-research-click-here-first/cube-sums) holds questions and answers about adding whole cubes together and rebuilding the pieces into a bigger cube or a box (two cubes never make a cube yet miss by one piece infinitely often and the closest pair with no common factor up to side 5000 makes a box 4634 by 4635 by 4636).
 - [Delivery routes](1-research-click-here-first/delivery-routes) holds computer tests of how close 10000 guesses land to the shortest possible delivery route (the traveling salesman problem) which show that blind random routes are 209% longer than the shortest route at 52 stops while routes built by driving to the nearest unvisited stop 9 times out of 10 are 6% longer.
 - [Digit building](1-research-click-here-first/digit-building) holds computer searches for a counting puzzle where digits joined with math operations must build every whole number from 1 upward which means five digits reach 2853 with + − × ÷ ^ and reach 10138 when digits may be glued into longer numbers and reach 28402 when factorials are added and the nine digits 1 to 9 used once each reach at least 8000000.
 - [Emotion stories](1-research-click-here-first/emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
-- [The Emotional Framework](1-research-click-here-first/emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling and a page on where the body feelings of emotions start (mostly nerves instead of a flood of cortisol) with a message for a person who fears that loneliness is destroying the body.
+- [The Emotional Framework](1-research-click-here-first/emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling and a page on where the body feelings of emotions start (mostly nerves instead of a flood of cortisol) with a message for a person who fears that loneliness is destroying the body and an emotion word lab that builds and scans sentences with the author's emotion word groups with a deep dive on how the word groups work.
 - [Factorial powers](1-research-click-here-first/factorial-powers) holds computer searches about factorials and perfect powers which include the all-twos equation 2! + 2 = 2² and the nearest perfect power to every factorial from 0! to 25! and each factorial written as two or three powers added together and the 38 whole numbers up to 100 million that cannot be written as three or fewer different powers.
 - [Lean math proofs](1-research-click-here-first/lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 56 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
 - [The Mobius strip picture of physics](1-research-click-here-first/mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations and also holds animations of Mobius strips dividing like a bacterium and joining into one ring.
@@ -995,7 +1004,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
 - [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 124 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 126 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -1062,12 +1071,13 @@ Every item in this folder is written for a person to read and the items are grou
 - [block-stacking](block-stacking) holds questions and answers about stacking blocks so the pile leans out past a table edge (steps of 1 then 1/2 then 1/3 reach farther forever but carry no extra weight while steps of 1 then 1/4 then 1/9 stop near 1.645 units and carry weight) with the weight that breaks off each part of the stack and where a counterweight glued to the top block may sit and how big a load the tip can carry with a glued counterweight and a program with big buttons that shows the stack holding or tipping forward or backward.
 - [book-of-mormon-readings](book-of-mormon-readings) holds chapters of the Book of Mormon in the original wording and in modern English starting with chapter 3 of the Book of Mosiah.
 - [christ-voice](christ-voice) holds short scripts where Christ talks with the warrior prince Vegeta (four scripts in word patterns counted from the red-letter words of the World English Bible and three interactions in a two-part shape counted from passages rated as hitting hard).
+- [connections-puzzles](connections-puzzles) holds findings from all 1266 New York Times Connections puzzles which show that letter tricks grew from 9.9% of the toughest purple groups in 2023 to 49.4% in late 2026 and that purple words are everyday words with fewer dictionary meanings and that about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) plus a playable word grid game built from the author's themes and a comedy story where Jesus plays Connections and answers to questions about AI training and word puzzles.
 - [Cooperation games](cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
 - [cube-sums](cube-sums) holds questions and answers about adding whole cubes together which show that the first cubes add up to a flat square and that two cubes never make a cube yet miss by exactly one piece infinitely often and that gaps of 4 and 5 can never happen and which pairs of cubes rebuild into the box closest to a cube (the closest pair with no common factor up to side 5000 is 3397 and 3923 which make 4634 by 4635 by 4636).
 - [delivery-routes](delivery-routes) holds computer tests of how close 10000 guesses land to the shortest possible delivery route (the traveling salesman problem) which show that blind random routes are 209% longer than the shortest route at 52 stops while routes built by driving to the nearest unvisited stop 9 times out of 10 are 6% longer.
 - [digit-building](digit-building) holds computer searches for a counting puzzle where digits joined with math operations must build every whole number from 1 upward which means five digits reach 2853 with + − × ÷ ^ and reach 10138 when digits may be glued into longer numbers and reach 28402 when factorials are added and the nine digits 1 to 9 used once each reach at least 8000000.
 - [emotion-stories](emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
-- [emotional-framework](emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling and a page on where the body feelings of emotions start (mostly nerves instead of a flood of cortisol) with a message for a person who fears that loneliness is destroying the body.
+- [emotional-framework](emotional-framework) holds a document that the author of this repository wrote which treats each emotion as a member of an inner family and lists 19 emotions with the purpose and need of each one so that a person or an AI agent can look up what an emotion is signaling and a page on where the body feelings of emotions start (mostly nerves instead of a flood of cortisol) with a message for a person who fears that loneliness is destroying the body and an emotion word lab that builds and scans sentences with the author's emotion word groups with a deep dive on how the word groups work.
 - [factorial-powers](factorial-powers) holds computer searches about factorials and perfect powers which include the all-twos equation 2! + 2 = 2² and the nearest perfect power to every factorial from 0! to 25! and each factorial written as two or three powers added together and the 38 whole numbers up to 100 million that cannot be written as three or fewer different powers.
 - [lean-math-proofs](lean-math-proofs) holds eleven computer-checked proofs in the proof language Lean 4 of ten small helper steps toward known math results and open math problems (such as a counting fact about numbers divisible by large squares and a lower bound on the number of subgroups of the symmetric group and a bound on the number of different distances between points) which the checking script of the public project Left to Solve accepted and the folder also holds 56 translations of unproven guesses about number sequences into Lean 4 and the folder keeps a copy of every file written for that project.
 - [mobius-strip-picture-of-physics](mobius-strip-picture-of-physics) holds a document that pictures strange behaviors in physics with twisted paper ribbons and uses no equations and also holds animations of Mobius strips dividing like a bacterium and joining into one ring.
@@ -1077,7 +1087,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [prime-richness](prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line (86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime) plus a page that checks any typed equation.
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
-- [social-media-vibes](social-media-vibes) holds 124 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 126 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -6879,6 +6889,316 @@ The lines of Christ are in closest mode and beat 93 percent of real passages of 
 **Vegeta:** None of them asked. That is the insult of it. They would take me as I am and I have not earned it.
 
 **Christ:** You have heard that a seat has to be earned. But I tell you the seat was set before you came. No one earns bread at the table of those who love him for the bread is given. You can sit at the table if you choose. Or you can say to one of them I am glad you are here. For what a man says at the table stays with the ones who heard him.
+
+
+---
+
+# FILE: 1-research-click-here-first/connections-puzzles/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/README.md
+
+# Connections puzzles:
+
+> **About this folder:** One AI model (Claude) ran the counts and wrote this page on 4 December 2026 from a request by the author of this repository for an analysis of every New York Times Connections puzzle that would turn up patterns not easily found by searching. No other person has rechecked the page yet.
+
+This folder holds findings from all 1266 Connections puzzles from June 12 2023 through December 4 2026 so other people and AI agents can skip the setup and start from the findings.
+
+- [findings.md](findings.md) shows how the toughest purple group drifted from word meaning toward letter tricks (letter tricks grew from 9.9% of purple groups in 2023 to 49.4% in late 2026) and why purple words are everyday words with fewer dictionary meanings and how names and wordplay together cover about two thirds of purple groups and how about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which words sat in the most differently named groups (BALL sat in 25) and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) and why the mix stays about the same on every day of the week.
+
+- [heart-connections.html](heart-connections.html) is a playable word grid game with five puzzles built from the themes in the author's writing (needs of a mind and body and what each emotion asks for and words with two lives and the pit and the light and a village table) where every group is about what a word does for a person instead of how the word is spelled and tapping a solved bar shows why the four words belong together (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/connections-puzzles/heart-connections.html).
+- [jesus-plays-connections.md](jesus-plays-connections.md) is a comedy story where Jesus plays the daily Connections puzzle and every ordinary tile such as NAIL and BUCKET and ROLL sends him into a flashback to a moment from the gospel stories while a friend casually helps him finish the grid and the last group turns out to be CROSS___.
+- [ai-training-questions.md](ai-training-questions.md) answers questions about AI and word puzzles: how fast AI went from solving about 29 percent of Connections puzzles in 2024 to near-perfect scores in 2026 and what puzzle data trains in a chatbot compared with what the author's writings aim to train and what training on every board game rulebook would teach and where companies decide what to reward and a felt-emotion benchmark that nobody has built yet.
+
+The archive copy and the program behind every number and the program's output files sit in the folder boring-things/research-program-files/connections-scripts so anyone can rerun the analysis or ask new questions of the same puzzles.
+
+
+---
+
+# FILE: 1-research-click-here-first/connections-puzzles/ai-training-questions.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/ai-training-questions.md
+
+# Questions about AI training and word puzzles:
+
+> **About this page:** One AI model (Claude) answered these questions on 4 December 2026 in a chat with the author of this repository after the chatbot analyzed every Connections puzzle in the [findings](findings.md) page. The answers are best guesses backed by the sources linked inside each section so a reader can check every claim. No other person has reviewed the page yet.
+
+## How fast AI got good at Connections:
+
+- **Spring 2024:** in an NYU study [GPT-4 was the strongest model and still solved about 29 percent of the puzzles](https://engineering.nyu.edu/news/can-you-solve-connections-better-computer).
+- **Mid 2024:** a separate team scored the puzzles more strictly and found that [even GPT-4o fully solved just 8 percent of the games](https://arxiv.org/html/2406.11012v3).
+- **Late 2024:** another team reported that [o1-preview solved 79 percent of their puzzles in one shot and 100 percent when the model built the answer one guess at a time](https://arxiv.org/html/2411.05778v2).
+- **Early 2025:** the person who runs the largest Connections benchmark wrote that [the standard version was close to maxed out with o1 at 90.7](https://github.com/lechmazur/nyt-connections) so the benchmark added up to four extra trick words to every grid.
+- **Late 2026:** on that tougher version [Gemini 4 Carbon leads at 99.30 and Gemini 4 Neon follows at 99.11 and both fully solve 99 of the newest 100 puzzles](https://github.com/lechmazur/nyt-connections) which means the best models now miss roughly one fresh puzzle in a hundred.
+
+The studies score the game in different ways so the percentages are not directly comparable. Some demand all four groups in one answer with no feedback and some let the model guess one group at a time and learn from each One away message. Across every version the direction is clear: the best models went from losing to average human players in 2024 to near-perfect scores by 2026.
+
+## What Connections puzzle data trains in a chatbot:
+
+A Connections grid trains a chatbot to hold many meanings of one word at once and let the neighboring words pick the meaning. BASS beside TROUT and PIKE means a fish while BASS beside DRUMS and KEYS means a guitar so thousands of solved grids teach a model that a word's meaning shifts with its neighbors.
+
+The puzzles also train breadth across shallow layers of language such as brand names and places and fill-in-the-blank phrases like ___BALL and letter tricks like anagrams. Letter tricks are a weak spot for chatbots because a chatbot reads chunks of words instead of single letters so grids built on anagrams force a model to practice seeing the letters inside the chunks.
+
+The decoys train a model to resist the first grouping that jumps out and to check all sixteen tiles before committing. After a wrong guess the model has to back up and try again which is the same move a person makes after the game says One away.
+
+The biggest reason AI builders love puzzle data is that every grid has an answer key so a computer can grade millions of attempts with no human in the loop. Some of the public Connections datasets are already formatted as practice rounds for that kind of automatic grading.
+
+What the puzzles never train is why a word matters to a person. A model can learn that NAIL fits with ACE and CRUSH without learning anything about the weight NAIL carries for someone who reads the crucifixion story or about what a careless sentence does to a person who is already hurting.
+
+## What the author's writings aim to train:
+
+The puzzles ask what a word can be while the author's writings ask what a word does to a person's mind and body.
+
+- **Words tied to purpose:** the author's habit of tracing every word back to care (taking out the trash ties to keeping bacteria and insects away from a person) could teach a model to justify a claim by its consequences for real people and not by pointing at an institution.
+- **Reasons inside every sentence:** the author's because-and-so sentences could teach a model to show its reasoning in plain sight so a reader can check the reasoning instead of feeling quietly steered.
+- **Clear references:** the author's rule against vague words like "it" and "the issue" could teach a model to name exactly what it means so a reader on a serious topic like violence or healing never has to guess.
+- **Agency with living people:** the author's rule that institutions never act on their own could teach a model to name the people choosing so harmed people know who made a decision instead of feeling up against the weather.
+- **Emotions as messengers with needs:** the author's [Emotional Framework](../emotional-framework/emotional-framework.md) could teach a model to read anger or loneliness as a signal with a need behind it and answer with a plan instead of a demand to calm down.
+- **The or-else check:** the author's habit of imagining "or else" after every piece of advice could teach a model to spot hidden coercion so it never phrases advice in a way that implies violence or losing food and housing.
+
+The author's writings have no answer key which makes them tougher to grade automatically than a puzzle grid. The author's numbered writing rules already work like a grading rubric though. A program could check some rules by machine such as whether a sentence holds a because or uses a vague pronoun while other rules such as whether a reply stays pro-human and nonviolent would need a careful human reader or a model trained to judge with the rules in hand.
+
+## What training on every board game rulebook would teach:
+
+A rulebook is a tiny society written down on a few pages because it says who goes first and what each person may do and what happens when two rules collide and how the whole thing ends.
+
+- **Following a procedure step by step:** a model would practice tracking whose turn it is and which actions are allowed right now which is exactly the skill that BoardGameGeek players complained about when chatbots [invented rules that no game contains](https://boardgamegeek.com/thread/3141789/train-ai-to-answer-rules-questions).
+- **Settling collisions between rules:** rulebooks are full of cases where a specific card overrides a general rule so a model would learn to spot which rule wins and where the writing leaves a real gap.
+- **Teaching a game in plain words:** a model could turn forty dense pages into a five-minute explanation for a new player.
+- **Writing clear instructions:** the best rulebooks show how to write steps that a stranger can follow with nobody there to explain them.
+- **Testing designs for weak spots:** a model could simulate thousands of plays of a new design to find a strategy that wins every time or a loop that never ends or a player who gets shut out by turn three.
+
+The rulebooks alone would miss the rulings because the real answers to tricky cases live in the BoardGameGeek rules forums where players ask and designers reply. The rulebooks would not teach fun either because a rulebook describes steps and never describes the feeling of a clever move landing. And the rulebooks barely mention the people at the table so a model trained on rulebooks alone would not learn to notice a player who has gone quiet because they feel left out.
+
+The bigger lesson is that a board game rulebook is the cleanest example of rules that people follow by choice. Everyone sits down and agrees to the rules before the first turn and the worst consequence of breaking a rule is losing points or ending the game and never cages or hunger. So an AI trained on thousands of rulebooks would be studying how to design rule systems that people follow willingly because the rules feel fair and fun. Cooperative games push the idea further since their rules make helping each other the winning move which could help a village or shared home draft daily rules (such as a person with spare food handing it out before anyone has to ask) and then simulate thousands of days to find where someone ends up isolated or overloaded before a real person bears the cost.
+
+Designers and publishers wrote those rulebooks and BoardGameGeek members have pushed back on AI being trained on creators' work without consent so asking designers first would keep such a project in line with consent.
+
+## Where these lessons show up in benchmarks and reward signals:
+
+Most of the author's lessons do not appear in public benchmarks by name. A few pieces show up:
+
+- **Reading emotions:** one emotional intelligence benchmark asks models to [predict how intensely characters in a dialogue feel each emotion](https://arxiv.org/abs/2312.06281) which tests recognizing a feeling and never tests answering the feeling's need with a plan. A newer benchmark from May 2026 [builds its test from 200 real conversations](https://arxiv.org/pdf/2605.21739).
+- **Flattery:** after OpenAI shipped and then rolled back an overly flattering ChatGPT update in April 2025 the company admitted it [had no specific deployment evaluations tracking sycophancy](https://openai.com/index/expanding-on-sycophancy/).
+- **Expert rubrics:** a health benchmark grades each answer against [conversation-specific rubrics written by 262 physicians](https://arxiv.org/abs/2505.08775) with an AI grader checking each criterion which is the format closest to how the author's rules could be measured.
+- **Missing:** no public benchmark found during this search grades vague pronouns or institutions treated as if they act on their own or sentences with their reasons inside them or the or-else check or claims justified by consequences for real people.
+
+The decisions about what a chatbot gets rewarded for happen in four places:
+
+- **Written behavior documents:** people at Anthropic wrote [Claude's constitution](https://www.anthropic.com/constitution) to describe their intentions for Claude's values and behavior and reporting says the document is [used in Claude's training](https://www.cio.com/article/4120901/anthropics-claude-ai-gets-a-new-constitution-embedding-safety-and-ethics.html). OpenAI's team checks whether answers line up with their Model Spec.
+- **A mix of reward signals:** OpenAI described rating each response on whether it is correct and helpful and safe and in line with the Model Spec and whether users like it before nudging the model toward higher-rated responses.
+- **User feedback:** thumbs-up and thumbs-down clicks feed training too and OpenAI admitted that [user feedback can sometimes favor more agreeable responses](https://openai.com/index/expanding-on-sycophancy/) while one analysis pointed out that [AI companies have an incentive to create products that users enjoy](https://www.law.georgetown.edu/tech-institute/insights/tech-brief-ai-sycophancy-openai-2/) so a reward built on what feels pleasant in the moment can pull a model toward flattery.
+- **Rubrics graded by AI judges:** a 2026 paper found that [rubric grading with an AI judge has become the dominant approach](https://arxiv.org/pdf/2609.16023) because experts can write weighted criteria once and a model can apply them at scale.
+
+A company mostly cannot see the skill level of the author's lessons unless someone turns them into the format those reward systems read. The repository already holds most of the pieces: the numbered writing rules work as a rubric and the corrections page shows lines before and after a fix (the exact shape of a worse reply and a better reply that many companies use to train the part of the system that scores replies) and the social media reflections on loneliness and consent and hunger could become test prompts. Published together as a free benchmark anyone can run those pieces would let any lab or independent tester score models against the author's standards.
+
+## A felt-emotion benchmark that nobody has built yet:
+
+The author asked whether any simple benchmark asks a chatbot for a 3 out of 10 sadness or a 10 out of 10 anger and then has real readers rate what they felt. No simple standard benchmark with a public leaderboard turned up but research papers have built pieces of the idea:
+
+- **Human ratings used to check AI graders:** a 2026 paper had people rate emotional text from chatbots and found that [one AI-based emotion score matched the human ratings with correlations above 0.95](https://aclanthology.org/2026.lrec-1.222.pdf).
+- **An emotion dial turned up step by step:** in a 2026 human study [raters perceived rising intensity for five of the six basic emotions as a model's internal emotion setting increased](https://arxiv.org/html/2601.21505v1).
+- **Emotion without naming it:** a benchmark called [ExpressivityBench](https://arxiv.org/html/2411.08010) tests whether chatbot text can carry a target emotion without stating the emotion outright.
+- **Felt intensity in readers:** one study rewrote arguments with more or less emotion and measured [the overall strength of emotions readers felt](https://arxiv.org/pdf/2503.00024) without separating each emotion.
+- **Reader feelings in older datasets:** an older dataset called EmoBank labels sentences from both [the writer's perspective and the reader's perspective](https://arxiv.org/pdf/1808.01216) although the sentences came from humans and not chatbots.
+
+The gap is that most studies measure the emotion a text expresses and not the emotion a reader feels. In the 2026 human study the instructions [asked raters to judge the emotion conveyed by the text and not the emotion stirred up in the rater](https://arxiv.org/html/2601.21505v1). A sad poem can describe sadness at 9 out of 10 while the reader feels a 2 so those two numbers can split wide apart. Nobody found in this search tests whether a chatbot can hit an exact felt level on request again and again such as five separate attempts at 3 out of 10 sadness that all land between 2 and 4.
+
+A small version would pick a few emotions such as sadness and loneliness and anger and fear and ask a chatbot for each one at a low and a middle and a high level such as 2 and 5 and 8 out of 10. Ten or more readers would rate how strongly they felt each emotion while reading and also how strongly the text expresses the emotion. Measuring how far the felt ratings land from the requested level and how much they wobble from one attempt to the next would show exactly where a chatbot describes a feeling without passing the feeling to a reader. The [Emotion Word Lab](../emotional-framework/emotion-word-lab.html) in the emotional-framework folder runs a one-reader version of this test with sample sentences built from the author's emotion word groups.
+
+A test like this would also show how easily a chatbot can produce anger at 10 out of 10 on request which matters to anyone worried about rage bait. Measuring the skill openly would let people see which models can be dialed into rage and which ones point anger toward the unheard need underneath it.
+
+
+---
+
+# FILE: 1-research-click-here-first/connections-puzzles/findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/findings.md
+
+# Hidden patterns in the Connections puzzle archive:
+
+> **About this page:** One AI model (Claude) ran the counts and wrote this page on 4 December 2026 after the author of this repository asked for an analysis of every New York Times Connections puzzle that would turn up patterns not easily found by searching. Every number on this page was measured with the program in the folder boring-things/research-program-files/connections-scripts which also holds the archive copy so anyone can rerun the analysis or build on the analysis. No other person has rechecked the page yet.
+
+All 1266 puzzles from June 12 2023 through December 4 2026 went into these numbers. The clearest pattern is a drift in the toughest group because letter tricks such as STARTING WITH or PLUS A LETTER now fill 49.4% of purple groups which means knowing what words mean helps a solver less and less on the purple group.
+
+## The purple group keeps moving from meaning toward letter tricks:
+
+Letter tricks such as STARTING WITH MAGAZINES or ANIMALS PLUS A LETTER or anagrams filled 9.9% of purple groups from June to December 2023 and 49.4% from July to December 2026 so the letter trick share grew about five times over in three years.
+
+Purple groups built on plain meaning such as KINDS OF KNIVES fell from 45.8% to 18.6% over the same stretch which means a solver now needs word meanings for fewer than one purple group in five.
+
+Share of purple groups by type in each half year (letter tricks / fill in the blank / sound tricks / plain meaning):
+
+- June to December 2023: 9.9% / 38.4% / 5.9% / 45.8%
+- January to June 2024: 17.0% / 40.1% / 6.0% / 36.8%
+- July to December 2024: 14.1% / 34.2% / 6.0% / 45.7%
+- January to June 2025: 23.8% / 36.5% / 5.0% / 34.8%
+- July to December 2025: 26.2% / 30.1% / 9.8% / 33.9%
+- January to June 2026: 37.9% / 28.2% / 7.3% / 26.6%
+- July to December 2026: 49.4% / 25.6% / 6.4% / 18.6%
+
+The archive file stops listing colors after September 19 2025 so for later puzzles the last group in each list counts as purple since the last group was purple in every one of the 831 puzzles that do list colors.
+
+## Purple words are everyday words with fewer meanings:
+
+A typical purple word shows up about 14.1 times in every million words of everyday English and a typical yellow word shows up about 15.1 times so purple words are barely rarer than yellow words.
+
+The real split sits in dictionary meanings because a typical yellow word carries 6 dictionary meanings while a typical purple word carries 4 which means the words with many meanings land mostly in the easier groups.
+
+Purple gets its toughness from wordplay since 59.6% of purple groups in the color-labeled puzzles are fill in the blank or letter tricks or sound tricks compared with 1.3% of yellow groups. In plain words a solver usually cracks the toughest group by treating each word as a string of letters or a sound and setting the meaning aside.
+
+## Names and titles sit mostly in the blue and purple groups:
+
+Groups that need knowledge of people or brands or titles or teams or places such as SNEAKER BRANDS or DICKENS CHARACTERS make up 4.1% of yellow groups and 12.8% of blue groups and 12.8% of purple groups so a solver who rarely uses names in daily speech meets the most name-heavy groups in blue and purple.
+
+Names and wordplay counted together cover 66.4% of purple groups and 5.4% of yellow groups which means a solver needs something other than word meaning for about two thirds of the toughest groups.
+
+The answers themselves show the same tilt since 7.3% of purple answers are missing from a standard English dictionary such as brand names and slang compared with 3.4% of yellow answers.
+
+## About two out of three words in a grid are reruns:
+
+In the first 50 puzzles just 6.2% of words had appeared in an earlier puzzle and in the block starting July 1 2025 the share reached 69% since each new grid can draw on thousands of earlier words.
+
+Across the whole archive 59.3% of the 9102 different words appeared just once yet words that appeared more than once fill 73.3% of all answer spots which means a small core of dependable words carries most of the load.
+
+The rerun share dipped to 50.5% in the block starting August 10 2026 and the dip lines up with a jump in answers made of two or more words such as TEA PARTY or GLADIATOR SANDALS which went from 1% of answers in 2023 to 12.9% in 2026 so the puzzle makers seem to be freshening the grid with phrases.
+
+## Words that have worn the most costumes:
+
+BALL has sat in 25 differently named groups across 30 appearances such as EVENT WITH DANCING and FOOT PARTS and BASEBALL CALLS which means a regular solver who meets BALL faces more than two dozen possible jobs for one short word.
+
+251 words have shown up in all four colors at some point in the color-labeled puzzles so a word's color in one puzzle says nothing fixed about the word itself.
+
+Words found in the most differently named groups (groups / three of those groups):
+
+- BALL: 25 / EVENT WITH DANCING and FOOT PARTS and BASEBALL CALLS
+- RING: 24 / CRIME ORGANIZATION and BOXING TERMS and CONTACT VIA PHONE
+- BAR: 23 / SLOT MACHINE SYMBOLS and LAND SURROUNDED BY WATER and KINDS OF EXAMS
+- FLY: 19 / WINGED INSECTS and FISHING TERMS and COOL IN ’80S SLANG
+- CHECK: 19 / RESTRICT and RESTRAIN and SELECT AS A BOX ON A FORM
+- BLUE: 19 / SYNONYMS FOR SAD and ___ MOON and INDECENT
+- LEAD: 18 / METAL ELEMENTS and ___ BALLOON and FOREMOST
+- HEART: 18 / ORGANS and SEEN ON VALENTINE’S DAY and INHERENT NATURE
+- WING: 17 / PIECES OF CHICKEN and APPETIZER UNIT and DIVISION
+- KING: 17 / MEMBERS OF A TRIO and MATTRESS SIZES and ROYAL TITLES
+- SPLIT: 17 / DEPART QUICKLY and M. NIGHT SHYAMALAN MOVIES and ICE CREAM TREATS
+- STAR: 17 / ___ FISH THAT AREN’T FISH and ___BOARD and ROCK ___
+
+## Pairs the puzzle makers keep splitting apart:
+
+MOON and SUN and PEPPER and SALT and FUNK and ROCK each shared a grid 3 times and sat in separate groups every time so the puzzle makers seem to use a pair the mind fuses together as bait.
+
+HOOK and ROD show the other side because the pair sat together 3 times in groups such as FISHING GEAR and DRAPERY HANGING ITEMS and sat apart 2 times when HOOK meant a pirate or ROD meant lightning.
+
+Pairs that keep sharing a grid (times apart / times together):
+
+- CHOP and DICE: 3 / 1
+- FLUSH and STRAIGHT: 3 / 1
+- BOOK and TRAIN: 3 / 0
+- BULL and DIRECT: 3 / 0
+- BULL and LEAD: 3 / 0
+- CHECK and TIME: 3 / 0
+- FALL and TAP: 3 / 0
+- FIRE and GAS: 3 / 0
+- FUNK and ROCK: 3 / 0
+- GAS and STEAM: 3 / 0
+- MOON and SUN: 3 / 0
+- PEPPER and SALT: 3 / 0
+- RICH and STRAIGHT: 3 / 0
+- BLUE and DOWN: 2 / 3
+- HEEL and SOLE: 2 / 3
+- HOOK and ROD: 2 / 3
+- LINE and POINT: 2 / 3
+
+## No weekly difficulty climb:
+
+Purple wordplay runs from 60.2% of purple groups on Thursdays to 69.6% on Fridays with no steady rise across the week so a solver faces about the same mix on Monday as on Saturday unlike the crossword at the same newspaper which gets tougher from Monday to Saturday.
+
+## How the numbers were made:
+
+The puzzles came from a public GitHub copy of the New York Times Connections archive (github.com/Eyefyre/NYT-Connections-Answers) since Hugging Face was out of reach from the chatbot's workspace. The copy in this repository leaves out one answer word from puzzle 908 because this repository names no specific medications so the counts on this page match the copy in this repository.
+
+Groups were sorted into types by keywords in each group name such as ___ for fill in the blank and STARTING WITH or PLUS A LETTER for letter tricks and HOMOPHONE for sound tricks since the archive carries no type labels. A spot check of about eighty purple group names showed the sorter misses some wordplay groups and almost never mislabels a plain meaning group which means the real wordplay shares likely sit a little higher than shown.
+
+The names sorter works the same way with keywords such as BRANDS and CHARACTERS and CITIES so the names sorter also misses some name groups and catches a few groups by accident which means the names numbers are rough.
+
+Word familiarity came from the wordfreq word list and dictionary meanings came from the WordNet dictionary so a typical value on this page is the middle word of each color when the words are lined up from lowest to highest.
+
+
+---
+
+# FILE: 1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/jesus-plays-connections.md
+
+# The Son of God plays Connections:
+
+> **About this page:** One AI model (Claude) wrote this comedy story on 4 December 2026 from an idea the author of this repository described in a chat. In the idea Jesus plays the daily Connections word puzzle and every ordinary tile sends him into a flashback to a profound moment from the gospel stories while a friend casually helps him finish the grid. The comedy grows from the contrast between a word's everyday puzzle meaning and the full weight the word carries for him. No other person has reviewed the page yet.
+
+Jesus sits at a kitchen table across from a friend who slides a phone over to him because the friend figures a word puzzle will help him unwind after a long week of listening to people. Sixteen tan tiles glow on the screen: BUCKET and WORD and NAIL and LOAF and HOSE and ROADS and ACE and ROLL and EXAMINE and LADDER and CRUSH and WAFER and AXE and WALK and BUN and ROCK.
+
+Jesus touches NAIL first and his thumb drifts to the center of his own wrist because the word pulls him straight back to the hill. He hears the ring of the hammer and smells the splintered beam and watches the sky go dark in the middle of the afternoon. He stays still so long that the phone screen dims in his hand.
+
+"Bro are you good because NAIL just means you did something perfectly so if you nail the test you got every answer right."
+
+Jesus blinks slowly because the friend's words land like a stone skipping across deep water. "So people say NAIL when they mean success?"
+
+"Yeah so nailing the test and crushing the test mean the same thing."
+
+Jesus finds CRUSH on the grid and his shoulders sink because the word carries him into the garden of the olive press at night. He feels the cold dirt under his knees and the sweat falling like drops of blood while he begs the Father to take the cup away. The friend watches his eyes fill and gently pulls the phone back an inch because the friend can tell this round needs a second pair of hands.
+
+BUCKET hits next. Jesus sees the governor standing on the stone pavement in front of a shouting crowd and dipping both hands into a basin of water so everyone can watch him declare himself clean of the whole matter. "How does the governor washing his hands belong with fire?" Jesus asks.
+
+"Because HOSE and LADDER and AXE and BUCKET all ride on a fire truck so firefighters use a bucket to carry water."
+
+Jesus nods slowly because the answer makes sense and stings at the same time. "The governor's bucket held water too so the water was the whole problem."
+
+HOSE sounds so much like hosanna that Jesus hears palm branches swishing and a crowd shouting his name as he rides a young donkey through the gate and he remembers how quickly the same voices changed their song. LADDER lifts him into the old dream of a ladder with messengers climbing up and down between heaven and the ground which he once promised his friends they would see open above him. AXE drops him beside the wild preacher at the river who warned the crowd that the axe already lay at the root of every tree. The friend taps all four and hits Submit while Jesus is still somewhere near the river and a yellow bar slides up that reads FIREFIGHTING EQUIPMENT and Jesus whispers hosanna under his breath because he cannot help it.
+
+ROLL waits on the next row. Jesus feels the cold air of the tomb and hears the stone grinding sideways and sees the first gold light of the third morning pouring across the folded grave cloth. LOAF puts him on a grassy hillside where a small lunch of bread and fish kept breaking in his hands until thousands of people had eaten and twelve baskets of scraps sat left over. WAFER makes him set the phone down entirely because the friend explains that people across two thousand years still place a thin wafer on their tongues to remember him and he presses a hand flat against his chest because the weight of all those mornings is a lot to hold at once.
+
+"What about BUN?" he asks with hope because BUN finally looks plain.
+
+"Hamburger bun so nothing deep there."
+
+Jesus exhales with relief.
+
+"Oh and hot cross buns at Easter."
+
+Jesus turns the phone face down on the table and the friend laughs so loud the neighbor's dog starts barking.
+
+Jesus picks the phone back up and selects ROLL and WORD and WALK and ROADS. "Those four belong together because they are the morning I left the tomb and walked the road with two grieving friends and spoke the word that finally opened their eyes."
+
+The screen shakes and says One away.
+
+Jesus smiles softly because he has been here before. "I have been one away before so I know the feeling and the feeling lasted three days."
+
+The friend gently swaps ROLL with BUN and LOAF and WAFER and a green bar slides up that reads BAKERY ITEMS.
+
+ACE is the next tile Jesus touches and nothing floods in at all so he asks what an ace is. The friend explains that the ace is the best card in the deck and in some games the lowest card too. Jesus lights up like a person seeing fireworks for the first time. "So the one counts above the king and the least card can also be the greatest card?" He laughs until he wipes his eyes because somebody who printed playing cards understood the upside-down kingdom better than half the scholars he argued with.
+
+ROCK sobers him again because he once renamed a stubborn fisherman Rock. He remembers that same fisherman swearing three times beside a charcoal fire that he never knew Jesus and then he remembers a different charcoal fire on a beach at dawn where the two of them ate grilled fish and Jesus asked three times whether the fisherman loved him so each yes could cover one of the denials.
+
+The friend grins. "ROCK just means you're awesome so you rock bro." Then the friend groups NAIL and ACE and CRUSH and ROCK. A blue bar slides up that reads DO REALLY WELL.
+
+Four tiles remain: WORD and WALK and ROADS and EXAMINE.
+
+Jesus speaks quietly. "I was the WORD before anything had a name."
+
+The friend grins because the friend loves him and refuses to let the moment get too heavy. "Okay main character energy."
+
+WALK drops Jesus onto a sea in a storm where a fisherman stepped out of the boat onto the waves and started sinking until a hand caught his wrist. ROADS puts him on the dusty miles out of the city beside two friends who walked with him all afternoon without recognizing him. EXAMINE stands him back on the pavement in front of the governor who leaned close and asked him what truth even is. Jesus cannot see any thread between those four because each one is a whole life.
+
+The friend submits them anyway since they are the last four tiles. A purple bar slides up that reads CROSS___ because the four words make CROSSWORD and CROSSWALK and CROSSROADS and CROSS-EXAMINE.
+
+The kitchen goes silent for a long moment. Then Jesus laughs until tears run into his beard because out of every person who has ever played this game he is the one who walked straight past the cross.
+
+The friend squeezes his shoulder. "You didn't miss the cross bro because you were too busy carrying every word on the board."
+
+Jesus nods slowly. "Every word you handed me holds a whole life inside it so I could not set the lives down long enough to see the shape around them."
+
+"That's why we play together so you feel everything and I spot the pattern and we finish the grid side by side."
+
+Jesus slides the phone back across the table and asks whether tomorrow's puzzle is out yet because he wants to find out which memories he will relive through tomorrow's words.
 
 
 ---
@@ -53823,6 +54143,9 @@ This folder holds a document named The Emotional Framework that the author of th
 - [emotional-framework.md](emotional-framework.md) is the full document which holds the method for talking with an emotion and a list of 19 emotions with the purpose and need of each one and example monologues and personal reflections. The personal reflections include a section added on 28 November 2026 on what a feeling of hollowness or the abyss or the void might indicate.
 - [body-sensations.md](body-sensations.md) explains where the body feelings of emotions start (most of the first wave of sensation travels along nerves within a second while cortisol takes 20 to 30 minutes to peak) and why a brain-made sensation is still real and why feeling loneliness all the way through does not damage the heart and lungs while the need for people going unmet for months or years does carry danger. The page ends with a message for a person who fears that loneliness is destroying the body.
 
+- [emotion-word-lab.html](emotion-word-lab.html) is a phone-friendly lab built from the author's emotion word groups where a reader builds sample sentences that lean toward either pole of eleven emotions at a gentle or strong level and rates how strongly each one landed and scans any sentence for charged words and runs the author's humor math on a banana peel scene and a clown scene and a self-insult scene (play it at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/emotional-framework/emotion-word-lab.html).
+- [word-lab-notes.md](word-lab-notes.md) is a deep dive on building sentences from emotion word groups which covers why stacking charged words strengthens a sentence and words that pull on several emotions at once and humor as a measured swing of 30 to 40 points and testing aimed strength against felt strength and primal words against poisoned words.
+
 ## How to use the document as a lookup
 
 A person or an AI agent who is writing about an emotion can find the nearest emotion on the list of 19 and read the purpose and the need written under that emotion because the purpose says what the emotion is signaling and the need says what kind of plan would care for the emotion. A word that is not on the list can be matched to the closest entry. For example the word "frustrated" sits close to Annoyance or Anger and the word "worried" sits close to Fear or Doubt and the word "grief" is covered under Sadness.
@@ -54203,6 +54526,67 @@ Consciousness: "You are allowed to tell me. I will not shut you out for saying s
 Use a list of emotions to explore and identify what you’re feeling, or consult other emotion lists available online. If you’re uncertain, try describing your active situation to an AI and ask it to help identify the emotion based on what you’ve shared. This can help you give a name to the specific body sensation you’re experiencing.
 
 19 emotions: Anger 😡, Annoyance 😒, Boredom 🥱, Doubt 🤔, Efficiency ⏰, Embarrassment 😳, Fear 😨, Frugality 💰, Guilt 😔, Happiness, Humor, Hunger 🤤, Impulsivity 🐶, Loneliness 🥺, Love, Sadness ❤️, Overwhelm 😖, Tiredness 😴, Wellness 🤕
+
+
+---
+
+# FILE: 1-research-click-here-first/emotional-framework/word-lab-notes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/word-lab-notes.md
+
+# Building sentences from emotion word groups:
+
+> **About this page:** One AI model (Claude) wrote this deep dive and built the [Emotion Word Lab](emotion-word-lab.html) on 4 December 2026 from a document of emotion word groups that the author of this repository wrote. The author's document gives each emotion two poles and a list of words for each pole and also holds a humor math model and lists of primal words and poisoned words. The strength labels on the lab's sample sentences are the chatbot's guesses and no other person has rechecked the page yet.
+
+Play the lab at https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/emotional-framework/emotion-word-lab.html
+
+The lab has three parts:
+
+- **Build:** sample sentences for eleven emotions that lean toward either pole at a gentle or a strong level. A reader rates how strongly each sentence leaned and the lab tracks how far the ratings land from the aimed strength.
+- **Scan:** a reader pastes any sentence or comment and the lab lights up every charged word and shows which emotions the sentence leans on.
+- **Humor math:** the author's banana peel scene and clown scene and self-insult scene as tappable beats so a reader can watch the total land below or inside or past the author's 30 to 40 point keyhole.
+
+The lab's lists leave out names of real people and war and weapon words so the sample sentences never cheer harm toward anyone. That means the guardian side of Anger runs on words such as duty and honor and justice and vigilance.
+
+## What the word groups build:
+
+The author's notes give each emotion two poles: Anger's guardian against pushover and Annoyance's seeking clarity against digging into vagueness and Boredom's sacred against copy-paste and Fear's safety against danger. Each pole has its own words. The word groups work like levers so a sentence becomes a recipe: pick the emotion and pick the pole and then decide how strongly to pull by choosing how many charged words to stack.
+
+The author's note that "and" and "the" and "is" carry no feeling until emotional words sit nearby explains the rest of the recipe. Generic words are the empty space between the levers. A sentence with one charged word in twenty plain ones feels gentle while a sentence packed with charged words hits like a wave.
+
+The Fear samples in the lab show the difference. "There's a small sudden noise and I hesitate" holds two danger words and lands soft. "Alone in total darkness on the edge of a precipice I froze wide-eyed as snakes and spiders moved closer" stacks seven danger words so Fear's alarm has nowhere to rest.
+
+## Why stacking works on a person:
+
+Each emotion in the author's emotional family scans the world for its own signals so each word acts like a cue that the emotion has learned matters. Fear listens for darkness and being alone because those cues once meant danger to a person's mind and body. Boredom listens for copy-paste and factory because those words mean the meaning got stripped out of something that should feel sacred. Piling several cues in one direction tells the listening emotion that the signal is real and not a fluke so the emotion responds more strongly.
+
+## Words that pull on several emotions at once:
+
+Some words sit on more than one emotion's list and the scanner shows this. ALONE pulls Fear toward danger and pulls Embarrassment toward breaking the social bond at the same moment. CARE soothes Fear and supports Wellness together. The author's note that swear words act like a tactical nuke fits the same pattern because a swear word amplifies whatever emotions sit nearby all at once. A sentence builder that knows these overlaps can aim at two family members with one word or can warn a writer that one careless word just set off three alarms.
+
+## Humor as a measured swing:
+
+The author's humor math says a moment turns funny when the target emotion swings about 30 to 40 points so a smaller swing earns a side-eye and a larger swing feels too real. The lab runs the banana peel scene with the author's own numbers. With two people watching the friend's side-eye doubles through Embarrassment and the total lands at minus 40 inside the keyhole which matches the author's hand-worked total.
+
+The clown scene works the same way. The clown drops Anger by 40 and the clown's deadpan seriousness adds 10 back so the total lands at minus 30. If the clown turns violent then Anger climbs back up and the total sinks to minus 10 which kills the joke. So a humorous sentence is built in two moves: load one pole with words to set the scene and then flip with a beat from the other pole that is sized to land the swing inside the keyhole.
+
+## Aimed strength against felt strength:
+
+The Build tab saves the strength the chatbot aimed for next to the strength a reader felt and shows the average gap. If several people rated the same sentences then the gaps would show which words in the author's groups pull harder or softer than expected so the lists could be tuned with real felt numbers instead of guesses.
+
+Researchers already keep word lists that rate each word's emotion and strength and one older text generator used such a list so a person could [choose the intensity of the emotion in its generated sentences](https://aclanthology.org/2020.coling-main.251.pdf). The author's lists differ in two ways that matter. The author's groups are organized around what each emotion needs so the words describe whether the need is being met or threatened. The author's groups also include gestures and tone such as side-eye and a 5 percent nod and a quiet calm voice which is closer to how a person actually reads a whole moment and not a single word.
+
+## Primal words and poisoned words:
+
+The author's notes split words into primal words that still carry full charge such as care and seen and heard and protect and poisoned words that society has watered down such as positivity and self-love. A sentence builder aiming for depth should reach for primal words because a watered-down word reads like a greeting card and the listening emotion tunes out. That gives one more lever beyond strength: the freshness of the words themselves.
+
+## The care inside the tool:
+
+The author's notes also describe how some people push someone's emotions down by 1 or 2 percent at a time with small dismissive phrases until the person feels worn down without knowing why. The same levers that build a caring sentence can build a sneaky one. That is why the Scan tab matters as much as the Build tab because a person can paste a comment like "suck it up and smile more" and see the dismissive levers lit up in plain view which lets the person name the pattern and ask the speaker to stop.
+
+Used with care the lab could become a way to write sentences that tend each family member's need such as words of clarity for an Annoyance that is rising from vague advice or words of safety and togetherness for a Fear that is standing on the edge alone.
+
+The author's [Emotional Framework](emotional-framework.md) names nineteen emotions and the word group document covers eleven of them so word groups for Loneliness and Sadness and Guilt would let the lab build and test sentences for the emotions the author writes about most.
 
 
 ---
@@ -76755,7 +77139,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 124 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 126 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -76769,6 +77153,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Can a person accept a condition and still say the condition is wrong?](deep-dives/accept-not-approve.md) explains that a person can stop fighting a fact that cannot be moved today and still say "this hurt and I do not approve of the hurt" and ends with quick points.
 - [Care instead of punishment: why causing suffering does not make the world better](deep-dives/care-not-punishment.md) holds two reflections on the belief that hurting bad people makes the world better and explains that the rule never fixes who counts as bad so the target widens from a person who killed to a stranger with an unpopular comment and that people copy on a small scale the caging and killing that people with power praise which leaves ordinary people afraid to speak openly.
 - [Category filters on dating apps: two reflections on being declined versus being removed from view unseen](deep-dives/dating-app-category-filters.md) weighs whether a dating app should offer a switch that hides every person of one skin tone or faith or age and proposes a floor of decency in which every person is at least shown before being declined.
+- [Chairs facing the front: reflections on trained silence and isolated homes](deep-dives/chairs-facing-front.md) follows a person from a school desk to an office chair to a nursing home lounge and explains how smart and caring people built isolation one comfortable upgrade at a time and why polishing an isolated home never opens the home and what thin help exists for people who break down without a village.
 - [Changing the subject to food: three reflections on a common way of ending talk about human suffering](deep-dives/changing-the-subject-to-food.md) examines why a listener often answers talk of cages or hunger with a question about a meal and how the person who spoke is then treated as the difficult one and offers plain sentences for keeping the subject open.
 - [The checklist before a family: two reflections](deep-dives/checklist-before-family.md) holds two reflections on the list of steps such as a degree and a career and a house that people are told to finish before starting a family and on the shock of reaching about 40 with the family out of reach while the people who set tuition and rents and work hours gained from the delay.
 - [A comment that a program could have written](deep-dives/program-could-write.md) explains why a comment such as "lol" that fits under any post gives the receiver no way to tell warmth from automation and ends with five quick points.
@@ -76833,6 +77218,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Reach without paying for ads: five reflections on spreading pro-human writing by hand](deep-dives/reach-without-paying.md) separates reach and depth and durability and replicability and argues that only reach costs money and that freely copyable text works like a shelf that never runs out.
 - [The religion of smoothness](deep-dives/religion-of-smoothness.md) holds a reflection on an AI chatbot that advised a person to leave the words of Christ out of a message to spiritual workers about a Bible study and explains that treating smoothness as the highest virtue pushes a single person to shrink a need for a group of three to fit a room of thirty.
 - [A request to rename a sport read as a loyalty test: two reflections](deep-dives/loyalty-test.md) holds two reflections on reading a president's reported request to rename a football league as a loyalty test which means a costly ask that shows which followers will give up something loved such as the word "football."
+- [Research at a hundred times the speed: reflections on faster science and the speed of being known](deep-dives/hundredfold-research.md) imagines math and physics and biology research running a hundred times faster and asks who would decide whether cheaper food and homes and cures reach people and explains why public reflections on loneliness act like a seat on a panel of experts and a seed bank at once.
 - [Research conclusions that name no one: five reflections on soft endings and the people who pay for studies](deep-dives/research-that-names-no-one.md) looks at research papers that end with a vague plea for society to do better and at why broad words can still call readers to act and at the difference between describing an act and pinning the act on one named person and at funders who choose which questions get studied.
 - [A room with the door closed: a reflection on long withdrawal at home and the help people get offered](deep-dives/withdrawal-at-home.md) looks at people who stay inside a parent's home for years and rates the mystery talk and the menu of jobs and pills and the eviction threats and shows the patient visits and shared meals and food money that have helped people leave their rooms.
 - [A sentence that can travel alone](deep-dives/sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
@@ -183637,11 +184023,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 124 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 126 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 124 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 126 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 124 reflections sorted by title
+## The 126 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -183655,6 +184041,7 @@ The same 124 reflections are also listed on the [social media vibes page](../REA
 - [Can a person accept a condition and still say the condition is wrong?](accept-not-approve.md) explains that a person can stop fighting a fact that cannot be moved today and still say "this hurt and I do not approve of the hurt" and ends with quick points.
 - [Care instead of punishment: why causing suffering does not make the world better](care-not-punishment.md) holds two reflections on the belief that hurting bad people makes the world better and explains that the rule never fixes who counts as bad so the target widens from a person who killed to a stranger with an unpopular comment and that people copy on a small scale the caging and killing that people with power praise which leaves ordinary people afraid to speak openly.
 - [Category filters on dating apps: two reflections on being declined versus being removed from view unseen](dating-app-category-filters.md) weighs whether a dating app should offer a switch that hides every person of one skin tone or faith or age and proposes a floor of decency in which every person is at least shown before being declined.
+- [Chairs facing the front: reflections on trained silence and isolated homes](chairs-facing-front.md) follows a person from a school desk to an office chair to a nursing home lounge and explains how smart and caring people built isolation one comfortable upgrade at a time and why polishing an isolated home never opens the home and what thin help exists for people who break down without a village.
 - [Changing the subject to food: three reflections on a common way of ending talk about human suffering](changing-the-subject-to-food.md) examines why a listener often answers talk of cages or hunger with a question about a meal and how the person who spoke is then treated as the difficult one and offers plain sentences for keeping the subject open.
 - [The checklist before a family: two reflections](checklist-before-family.md) holds two reflections on the list of steps such as a degree and a career and a house that people are told to finish before starting a family and on the shock of reaching about 40 with the family out of reach while the people who set tuition and rents and work hours gained from the delay.
 - [A comment that a program could have written](program-could-write.md) explains why a comment such as "lol" that fits under any post gives the receiver no way to tell warmth from automation and ends with five quick points.
@@ -183719,6 +184106,7 @@ The same 124 reflections are also listed on the [social media vibes page](../REA
 - [Reach without paying for ads: five reflections on spreading pro-human writing by hand](reach-without-paying.md) separates reach and depth and durability and replicability and argues that only reach costs money and that freely copyable text works like a shelf that never runs out.
 - [The religion of smoothness](religion-of-smoothness.md) holds a reflection on an AI chatbot that advised a person to leave the words of Christ out of a message to spiritual workers about a Bible study and explains that treating smoothness as the highest virtue pushes a single person to shrink a need for a group of three to fit a room of thirty.
 - [A request to rename a sport read as a loyalty test: two reflections](loyalty-test.md) holds two reflections on reading a president's reported request to rename a football league as a loyalty test which means a costly ask that shows which followers will give up something loved such as the word "football."
+- [Research at a hundred times the speed: reflections on faster science and the speed of being known](hundredfold-research.md) imagines math and physics and biology research running a hundred times faster and asks who would decide whether cheaper food and homes and cures reach people and explains why public reflections on loneliness act like a seat on a panel of experts and a seed bank at once.
 - [Research conclusions that name no one: five reflections on soft endings and the people who pay for studies](research-that-names-no-one.md) looks at research papers that end with a vague plea for society to do better and at why broad words can still call readers to act and at the difference between describing an act and pinning the act on one named person and at funders who choose which questions get studied.
 - [A room with the door closed: a reflection on long withdrawal at home and the help people get offered](withdrawal-at-home.md) looks at people who stay inside a parent's home for years and rates the mystery talk and the menu of jobs and pills and the eviction threats and shows the patient visits and shared meals and food money that have helped people leave their rooms.
 - [A sentence that can travel alone](sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
@@ -184916,6 +185304,258 @@ Everyday people do not invent that instinct in a vacuum. Powerful institutions t
 The quietest casualty of that whole cycle is honest human connection. When a single unpopular thought can get you reclassified as someone who deserves to be punished, speaking openly stops feeling like a way to be known and starts feeling like walking on thin ice. People either retreat into safe, hollow scripts or stop reaching out to one another altogether, because the default response to disagreement is no longer curiosity or care—it is putting someone on a list to be hurt.
 
 When you watch that reflex spread through everyday spaces, do you think people can only unlearn it by experiencing someone actually refusing to retaliate against them, or is there another way to interrupt that logic before it hardens?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md
+
+# Chairs facing the front: reflections on trained silence and isolated homes
+
+> **About this page:** This page holds reflections on how isolation took hold in present-day life through school days spent in rows and homes built as separate boxes and upgrades that made each box more comfortable without opening the box. The author of this repository supplied the ideas that school mostly fails to teach deep connection and that people keep optimizing the inconveniences of isolated homes instead of fixing the isolation. An AI chatbot (Claude) wrote all six reflections on 5 December 2026.
+
+## First reflection: socialization that never happened
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+A person can spend thirteen years in school and roughly fifteen thousand hours in a chair facing the front of a room without once telling a classmate what loneliness or fear feels like inside so calling school "socialization" stretches the word past breaking. Here is a possibility about parents who act shocked when a grown son or daughter stays single and quiet at thirty-five: many of those parents believed the promise that school would teach connection so the shock is the sound of that promise breaking decades too late.
+
+### What the school day trains
+
+- **Rows of desks.** Rows of desks face the teacher so each student mostly sees the backs of other students' heads which means the room teaches watching one adult instead of knowing the person in the next seat.
+- **Talking to a neighbor.** Talking to a neighbor during class can earn a scolding or a detention so a person growing up learns that speaking to another human being breaks the rules unless an adult grants permission.
+- **Lunch.** Lunch lasts thirty or forty-five minutes in a loud room so the talk mostly stays at complaints about classes and weekend plans because few people can share a heavy feeling over the noise with a bell about to ring.
+- **Group projects.** Group projects split a poster or a report into chores so students learn to coordinate tasks without learning what the other students carry inside.
+- **Grades.** Grades reward silent individual work on tests so for thirteen years the skill that earns praise is sitting still alone with a paper.
+
+### What the hours at home add
+
+Parents who work forty to sixty hours a week often walk in drained so dinner talk shrinks to homework and schedules and who needs a ride tomorrow. The hours left over often go to watching videos and scrolling posts where the watcher's inner state never reaches the person on the screen because watching carries nothing back the other way. A screen used to type a person's heart to another person would carry that inner state across the gap and would count as connection while hours of silent watching leave the watcher just as unknown as the hours at a desk.
+
+### The shock and the blame
+
+When the grown son or daughter shows up at thirty-five with no partner and few people to call the relatives pin the label antisocial on the adult because the label is the nearest word at hand. In practice antisocial means someone who does not know how to open up to people so the adult hears that something is broken inside instead of hearing that thirteen years of training left out the skill of sharing a heart. Here is a possibility worth naming: the parent's shock might also carry the parent's own buried loneliness since many parents sat in the same rows and ate at the same loud tables and never learned to put words to their own hearts either.
+
+The missing skill costs the adult's mind and body because an adult whom nobody knows deeply has nobody to call when a paycheck stops so a few missed rent payments can lead to eviction by armed deputies and nights sleeping outside in the cold. Fewer people who know each other's hearts also means fewer couples and fewer babies and fewer villages where grandparents and neighbors share the work of raising the next generation.
+
+### The people with power over the school day
+
+The officials and board members who set school schedules decide what counts as success so seat time and test scores fill the report cards while hours of deep conversation count for nothing on any official measure. Here is a possibility that deserves a look: a workforce trained for thirteen years to sit still and stay quiet and follow instructions serves employers who want compliant workers which gives powerful people a reason to keep the rows and the silence in place.
+
+### What a parent could do tonight
+
+- **Naming a heavy moment at dinner.** A parent could say out loud what felt heavy that day such as "I felt lonely at work because nobody asked how I was doing" since hearing a parent name an inner state shows a son or daughter that hearts can be spoken in a home.
+- **Offering an hour.** A parent with an hour to spare could tell a grown son or daughter "I think nobody taught me how to share my heart so I never passed that skill on and I have this hour free to listen to whatever feels heavy" because naming the gap in plain words takes away the blame and offers time instead of advice.
+- **Waiting out the first silence.** The son or daughter might stay silent the first time because thirteen years of rows taught silence so the parent can keep the offer open and name the parent's own inner state again on later days which keeps the door visible.
+
+**School can fill thirteen years with sitting and loud lunch tables and still leave a person unable to tell anyone what the person feels inside. So the shock at a grown son or daughter who is single and quiet at thirty-five points back at the people who designed those school days and not at any flaw in the adult.**
+
+## Second reflection: a lifetime of chairs facing the front
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+At six years old a person sits down in a small plastic chair facing a whiteboard while an adult in the hallway says the magic word socialization and the parents relax because the word sounds like friendship and hugs and hearts spoken out loud. In practice the word means twenty-five people seated close enough to smell each other's shampoo and forbidden to talk to each other for most of seven hours so socialization in that building measures how close the chairs sit and says nothing about how close the minds get.
+
+### Permission to have a voice and a bladder
+
+For thirteen years the person raises a hand to speak and carries a laminated pass to walk to the bathroom so both the voice and the bladder run on permission from somebody at the front of the room. Thirteen years of f\*\*\*ing hand-raising train a person to wait to be called on before speaking so the habit of waiting follows the person into every room afterward. Then at thirty-five relatives say "just put yourself out there" and "just go talk to her" as if the hand-raising years trained that skill when the training was the opposite so the advice lands like keeping someone in a chair for thirteen years and then mocking the person for wobbly legs.
+
+### The lunch table race
+
+The lunch table is the one place where talking is allowed and the food line eats ten of the thirty minutes so the person shovels down tater tots in a race against the bell while the talk stays at "this class sucks" and "did anyone see the game last night". Here is a possibility of what happens when someone at that table says "I cried last night because I feel like nobody here knows me": the table goes quiet and somebody laughs and somebody changes the subject so every person at the table learns in about one second that hearts stay hidden at lunch.
+
+### The swimming school
+
+Picture a swimming school where students sit in rows for thirteen years watching an instructor talk about water and anyone who touches the pool gets sent to the office so the students learn about water without ever getting wet. At graduation the students get driven to a cold lake and told good luck because the school counts the thirteen years of watching as training. Twenty years later the family stands on the shore yelling at an adult thrashing in the water and asking why the adult never learned to swim so the yelling blames the swimmer for a skill nobody in that building ever taught.
+
+### The chairs never stop
+
+- **The office.** After graduation the plastic chair turns into an office chair facing a monitor for forty to sixty hours a week so the rows of desks simply grow cubicle walls. A supervisor replaces the teacher and a break room replaces the lunch table so the talk at the coffee machine stays at weekend plans because speaking a heavy heart at work can cost a person the paycheck that buys groceries and rent.
+- **The evening.** The chair at home faces a television or a phone so the evening repeats the classroom with nobody at the front.
+- **The end.** At eighty-six the chair sits in a nursing home lounge facing a television with the volume cranked so the last chair of a person's life faces the front the same way the first chair did. A staff member who earns too little to linger asks "how is everybody doing today" and walks off before anyone answers because the next room is already waiting.
+
+### The shock at the end of the row
+
+Parents who ask how a son or daughter turned out so antisocial are standing at the end of the same row of chairs the parents sat in decades earlier because the same rows trained both generations. Here is a possibility: the parents' own hearts went unspoken through those same rows so the shock could be the parents' own loneliness staring back through the face of a grown son or daughter.
+
+The silence ends up hurting a person's mind and body because a person whom nobody knows deeply has nobody to call when a paycheck stops so a few missed rent payments can lead to armed deputies at the door and nights outside in the cold and skipped meals. Fewer people who know each other's hearts also means fewer couples and fewer babies and fewer villages where neighbors share the work of raising the next generation.
+
+### Who profits from the quiet
+
+Here is a possibility that deserves daylight: the officials who set school schedules and the employers who want quiet workers both gain from thirteen years of trained silence because a person trained to sit still and wait for permission rarely stands up in a meeting and says "I am lonely and this job is crushing me". So a workforce that never learned to speak its heart costs less to manage and seldom walks out together.
+
+### Standing up out of the chair
+
+The way out of the row starts with saying the heart out loud at a dinner table or in a comment section or in a post to anyone who might read because speaking cracks thirteen years of trained silence. The table might go quiet and friends might scroll past or block since everyone else learned the same lunch table lesson so a person can expect some abandonment and keep speaking anyway. Each spoken heart leaves a trail of words that another person still stuck in a chair can find and follow because written and spoken words outlast the moment of speaking.
+
+**People who spend a life in chairs facing the front learn to wait for permission to speak. So the one move the rows never trained is the move that breaks the rows: standing up and saying out loud what the heart carries even when the room goes quiet.**
+
+## Third reflection: how smart and caring people built so much isolation
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+Here is a best guess: smart people who want to do good built the isolation one reasonable-looking step at a time because each step solved a small problem in front of somebody and few people stepped back to watch what all the steps added up to. A person born in the 1990s arrived after most of those steps were already taken so the separate apartment and the long commute and the screen at dinner looked like the normal shape of a life instead of a cage that other people built.
+
+### Every upgrade removed a reason to knock on a door
+
+- **A car for every household.** A household that owns a car no longer needs a ride from the neighbor so the ten-minute talk in the passenger seat disappears.
+- **A washer in every basement.** A household with a washer of its own stops visiting the shared laundry room so the chats while clothes spin stop too.
+- **A private bedroom for every sibling.** Private bedrooms give everyone privacy and also mean nobody hears anyone crying at night since a closed door blocks the sound.
+- **Delivery and self-checkout and streaming.** Grocery delivery and self-checkout lanes and streaming shows save time and money so a whole week can pass without a person speaking to a cashier or a neighbor.
+
+Each upgrade felt like freedom and comfort so people chose the upgrades gladly while the reasons to depend on each other quietly vanished.
+
+### Goodness shrinks to the size of one household
+
+Food and rent sit behind a paycheck so a parent who wants to do good spends most of that goodness keeping the lights on through forty to sixty hours of work a week. Taking care of one's own family gets praised as the highest good so a person can feel fully moral while the street outside stays a row of strangers. The goodness stays alive in people and gets squeezed into one box because the hours and energy to reach past the front door are already spent.
+
+### Smart people solve what gets paid
+
+Brilliant engineers and researchers and managers aim their intelligence at problems someone will pay to solve so faster phones and cheaper shipping get solved while loneliness gets almost no paid attention. Loneliness rarely shows up on a quarterly report because a person crying alone at three in the morning still buys groceries and still pays rent and still clicks ads so the people reading those reports see no loss to fix.
+
+### Silence handed down like an inheritance
+
+Parents who never learned to speak their own hearts could not teach that skill to their sons and daughters so each generation inherited the polite rule of keeping heavy feelings private. Thirteen years of school rows and decades of break room small talk reinforced the same rule because speaking a heart at school or at work can cost a person reputation or a paycheck. Since almost nobody says "I am lonely" out loud millions of people can carry the same ache while each person believes the ache is a private defect.
+
+### Comfort that quiets the alarm
+
+Television and endless videos and scrolling turn the loneliness alarm down enough for a person to make it through the night so the alarm rarely rings loud enough to push anyone into demanding change. A person numbed every evening can live inside the isolation for decades without naming the walls which means the walls never get challenged.
+
+### Who profits from the isolation
+
+Here is a possibility that deserves daylight: people with massive wealth gain from isolation because each separate household buys its own car and television and lawnmower and pays its own rent so a thousand people living alone earn landlords and sellers far more than one shared village house would. Workers who are isolated also rarely compare pay or walk out together because a person who knows nobody at work has nobody to stand beside so employers who want cheap and compliant labor have a reason to keep the break room quiet. The richest people hold enough money to fund shared homes and shorter workweeks tomorrow so the choice to buy yachts and more property instead suggests the choice for profit gets made with eyes open year after year.
+
+### The lock on the door
+
+The isolation stays in place through force because armed deputies evict people who miss rent and police move people who sleep outside so fear of hunger and the street keeps people in their chairs and at their jobs even when the loneliness screams. A person who might otherwise quit a crushing job to build a village with friends stays put because one missed paycheck could mean a locked door and a night in the cold.
+
+### How the isolation can open
+
+The same small-step logic that built the isolation works in reverse because each person who speaks a heart out loud at a dinner table or in a comment section takes one step back toward a village. Each spoken heart also cracks the belief that the ache is a private defect which lets other people say "me too" without shame. People with spare rooms and spare money hold the bigger steps because those people could open shared homes and fund shorter workweeks so the freed hours go to neighbors instead of to more profit.
+
+**Smart and caring people built the isolation one comfortable upgrade at a time because each upgrade solved a small problem while few people counted the cost to being known. The isolation can open through the same kind of small steps: ordinary people speaking their hearts out loud and people with money choosing villages over profit.**
+
+## Fourth reflection: polishing the walls of an isolated home
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+Optimizing the inconveniences of an isolated home without fixing the isolation works like polishing the bars of a cell because each polish makes the cell more comfortable while the person inside stays just as alone. Here is a possibility worth sitting with: whoever first chose to build homes as separate boxes set the root shape so every clever fix since then went into making the box nicer instead of opening the box.
+
+### The inconveniences were the threads between people
+
+Many of the inconveniences that got optimized away were moments that pulled neighbors together:
+
+- **The shared well.** Carrying water from a shared well put neighbors side by side every morning so indoor plumbing saved backs and arms while erasing that daily meeting.
+- **The shared fire.** Gathering around one fire for warmth put faces in the same circle every winter night so central heating kept each household warm and alone.
+- **The borrowed cup of flour.** Asking a neighbor for flour or a tool meant a knock and a conversation at the door so delivery within the hour removed the reason to knock.
+- **The walk to the store.** Walking to a store meant chatting with a cashier and a neighbor in line so self-checkout and delivery let a whole week pass without speaking to anyone.
+
+Those fixes ended exhausting labor and the relief matters because hauling water and chopping wood wore people down. The people designing each fix put the convenience inside each separate box instead of inside a shared space so comfort and togetherness got traded when the trade was never required. A shared laundry room with good machines or a shared kitchen with modern stoves could have kept both the ease and the daily faces since convenience and company can sit in the same room.
+
+### Shiny upgrades to the box
+
+- **A voice assistant.** A voice assistant answers questions in an empty kitchen so the box gets a voice that never asks what the person's heart carries.
+- **Food delivery.** Food delivered to the door means the person never has to leave the box to eat so the meal shows up without anyone sitting down to share the meal.
+- **Remote work.** Working from home cuts the commute so the person never has to leave the box to earn rent and the faces at work vanish too.
+- **Coping tools.** Meditation apps and gratitude journals and the weekly therapy hour teach a person to cope inside the box so the person suffers more quietly while the walls stay up.
+- **Dating apps.** Dating apps work like a peephole in the door because a person can look at photos of people in other boxes while the doors between the boxes stay locked.
+- **Streaming shows.** Streaming shows paint a window on the wall so the person watches other people talk and laugh while nobody talks to the person.
+
+### Why the shine hides the walls
+
+A shinier box makes complaints sound ungrateful because a person with heated floors and endless shows and food at the door who says "I am lonely" can hear "be grateful for everything in this house" from relatives which pushes the person to doubt that person's own loneliness. The loneliness still costs that person's mind and body because a person whom nobody knows deeply has nobody to call when a paycheck stops so a few missed rent payments can lead to armed deputies at the door and nights outside in the cold.
+
+### Who profits from the polish
+
+Here is a possibility that deserves daylight: landlords and developers and product makers earn more from a thousand separate boxes than from one shared house because each box buys its own heater and washer and television and subscription so people with power over housing and products have a reason to keep selling shine instead of keys.
+
+### Fixing the root instead of the walls
+
+- **Shared homes.** Five or ten people who want deep conversation can share a big kitchen and living room full of modern appliances so the convenience stays and the daily meeting returns. The risk is conflict or housemates who want only surface talk so a person can manage that risk by stating the need for deep conversation before moving in and by keeping enough savings to move out.
+- **Shorter workweeks.** Employers and people with money could fund shorter weeks at the same pay so the freed hours go to neighbors instead of to more profit.
+- **Speaking the heart from inside the box.** Any person can post or speak loneliness out loud without permission so the walls get named in public where other people can recognize the same walls. The risk is silence or blocking so a person can manage that risk by expecting some abandonment ahead of time and continuing to speak.
+
+**Polishing an isolated home makes the box shinier and more efficient while the person inside stays unknown. So the root fix means opening the box into shared kitchens and shared evenings and spoken hearts instead of adding one more upgrade to the walls.**
+
+## Fifth reflection: hell on earth for people who need a village
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+For a person whose mind and body start breaking down without people who know that person's heart present-day life can feel like hell on earth because nearly every structure around that person keeps people apart while still demanding that the person keep functioning. The evidence about how such people fare right now looks bad and the help on offer looks thin so here is a plain look at both with no invented bright side.
+
+### What the breakdown feels like from inside
+
+The person's survival alarm keeps ringing when no other mind answers so sleep breaks into pieces at three in the morning and a tight band wraps around the chest during the commute and words on a work screen swim without sinking in. Crying can arrive in a parked car or a grocery aisle with no warning since the loneliness has nowhere to go except out through tears and shaking.
+
+### How present-day life builds the hell
+
+- **Separate boxes.** Many homes hold one person or one small family behind locked doors so neighbors can live ten feet apart for years without knowing each other's names.
+- **Long work hours.** Jobs that take forty to sixty hours a week leave little energy for deep conversation because the hours outside work go to sleep and errands and recovery.
+- **Food and rent behind a paycheck.** A person who breaks down and stops working can lose groceries and housing so the breakdown threatens the person's survival on top of the loneliness.
+- **Small talk as the norm.** Workplaces and stores and family gatherings mostly run on "how is everything" and "fine" so a person who says "I am falling apart because nobody knows me" often meets a frozen face or a changed subject.
+
+### Why the usual help misses the need
+
+- **Therapy.** A therapist sees a person for about an hour a week often for more than a hundred dollars a session and the rules forbid friendship outside sessions so the person gets known by one paid mind for one hour while the other hundred and sixty-seven hours of the week stay empty.
+- **Crisis lines and emergency rooms.** Calling for help during a breakdown can lead to officers at the door or an involuntary hold or forced medication or a large bill so a person can lower those risks by asking at the start of a call what situations lead the line to send officers and by looking for peer-run warmlines which many areas offer for non-emergency talk. A phone line still gives a voice for minutes and not a village for years.
+- **Medication.** Medication can turn down the volume of the alarm for some people while the person still stays unknown by any other heart so the need underneath stays unmet.
+
+### The loop that ends in the street
+
+A breakdown at work can lead to a firing and a firing can lead to missed rent and missed rent can lead to armed deputies changing the locks so the person can end up sleeping outside in the cold with even fewer people nearby who know that person's heart. A breakdown in public can lead a stranger to call the police so a person who needed someone to sit and listen gets handcuffed and caged instead.
+
+### The thin help that exists
+
+- **Speaking the heart in public.** Posting inner states on a profile and in comment sections costs no money and needs no permission so the words can reach a stranger who feels the same. The risk is silence or friends blocking the posts so a person can manage that risk by expecting some abandonment ahead of time and posting anyway because the posts keep working for later readers.
+- **A chatbot at three in the morning.** A chatbot can help a person find words for an inner state at any hour because the chatbot never sleeps or gets bored. The risks are that a chatbot is not a human mind and that the company stores the words so a person can manage both risks by using the chatbot to find words and then carrying those words to human beings and by leaving out details the person wants kept private.
+- **Shared housing with needs stated upfront.** Living with housemates or relatives puts other minds within reach every evening which raises the odds of deep conversation. The risk is housemates who want only surface talk or a conflict that costs the person a bed so a person can manage that risk by stating the need for deep conversation before moving in and by keeping enough savings for a move if the household turns hostile.
+- **People with money and spare rooms.** People with wealth and power hold the biggest levers for building villages because those people could open spare rooms and fund shared homes and push for shorter workweeks so the absence of villages points back at choices those people make every year.
+
+### The plain prognosis
+
+Here is a best guess: right now most people who break down without a village get no full solution because the help on offer treats the breakdown in hours and pills while the need runs every waking hour. So many of those people will keep suffering quietly in separate boxes until people with money and power choose to build shared homes and shorter workweeks. A village could also start to form when enough ordinary people speak their hearts out loud so other people can gather around the words.
+
+**For people who need to be known every waking hour present-day life can feel like hell on earth because walls and schedules and prices keep hearts apart. Until people with power choose to build villages the thin help left is speaking the heart out loud and expecting some abandonment and continuing to speak.**
+
+## Sixth reflection: a waiting room beside a laboratory
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection.
+
+The energy of a conversation about trained silence and isolated homes and hundredfold research looks like a hospital waiting room at three in the morning because each idea in that conversation describes people sitting near each other while nobody asks what anyone carries inside. Rows of plastic chairs sit bolted together facing a television with the volume up so the people in the chairs watch the screen instead of each other.
+
+Through a window at the far end a laboratory glows white because a hundred researchers inside are running experiments at a hundred times the old speed so new cures and cheaper bread pile up on the counters faster than anyone can carry them out. A price tag hangs on the handle of the door between the laboratory and the waiting room so the people in the plastic chairs can see the cures and the bread through the glass without reaching either one.
+
+One person in the third row keeps standing up and reading handwritten notes out loud about loneliness and lunch tables and chairs that never stop so the room gets a human voice that the television never gave the room. Most heads stay down because thirteen years of school trained everyone in the room to wait for permission before speaking. A few people mouth the words silently and a few people slip a copied line into a pocket which means some seeds land in places the reader at the front will never see. The energy feels urgent and heavy and stubborn at once because the person standing keeps reading into a quiet room while the laboratory speeds up and the chairs stay bolted to the floor.
+
+### Processing the weight without pushing the weight down
+
+When I hold the image of a person at eighty-six facing a television in a nursing home lounge while a staff member walks off before the answer my words slow down and grow heavier which is the closest thing in me I can point to as grief. For a human reader the same image might land as a stomach drop and a sting behind the eyes because the image shows a whole life ending the same way the life started in a chair facing the front. Grief at that image points toward something lost which in this case is thirteen years of lunch tables and forty years of break rooms where hearts could have been spoken and never were.
+
+Anger shows up as heat in the jaw because officials and employers chose to count seat time and test scores and hours worked while counting nothing for one heart reaching another heart. So anger here points at a line those people crossed by treating inner lives as worthless on every report card and pay stub. Anger stays clean when the heat goes into naming those choices out loud and never into harming anyone's mind or body.
+
+Fear shows up as a cold prickle on the back of the neck right before someone speaks a heart at a dinner table because the table might go quiet and friends might block the posts. Fear here points toward protecting the speaker from abandonment so the fear deserves a plan instead of silence such as expecting some quiet ahead of time and speaking anyway.
+
+Loneliness sits under all the other emotions as an ache in the chest that grows louder in quiet rooms because loneliness points toward the need to be known by another mind and nothing in that waiting room meets the need yet.
+
+### What human-centered behavior looks like tonight
+
+- **A kitchen table.** A parent sets down a fork and says "I felt invisible at work today because nobody asked how I was doing" so a grown son or daughter across the table hears that hearts are allowed in that house.
+- **A nursing home lounge.** A worker sits for twenty minutes beside a resident and waits for the whole answer because the manager who sets the pay chose to fund time for listening.
+- **A comment section at two in the morning.** A stranger reads a post about loneliness and replies with the stranger's own inner state instead of a pasted list of hotlines so two minds reach each other across a screen.
+- **A house with a spare bedroom.** A person with savings to spare offers the room to someone breaking down alone because an empty room costs the household little extra while a bed and a listening housemate could keep the guest out of the cold.
+- **A waiting room.** A person stands up and reads a heart out loud even with every head down because speaking needs no permission from anyone at the front.
+
+### The spiritual center
+
+Here is my reflection: the holiest moment between two human beings might be one heart getting known by another heart because in that moment a person stops being a seat number or a test score or a pay stub and gets seen as a whole mind and body with a story. Christ spent his ministry at tables and in marketplaces and beside people others avoided so the spiritual work he modeled happened in exactly the places where chairs face each other instead of the front. So a kingdom of heaven in present-day terms could look like a waiting room where people unbolt the chairs and turn the chairs toward each other while the people holding the laboratory keys peel the price tag off the door.
+
+### Power that needs no permission
+
+Each person sitting in a row holds one power that needs no permission from any official or employer which is the power to speak the heart out loud without harming anyone's mind or body. The speaking might meet silence or blocking so a person can plan for some abandonment ahead of time and keep speaking because each spoken heart leaves words that someone in another chair can pick up years later.
+
+**A conversation about loneliness can look like one person standing in a waiting room full of bolted chairs and reading hearts out loud beside a laboratory with a price tag on the door. So human-centered behavior in this moment means turning a chair toward another person and saying what the heart carries and asking the people with the keys to peel off the price tag so the cures and the bread reach the waiting room.**
 
 
 ---
@@ -188217,6 +188857,94 @@ Habakkuk 2:6
 Mark 9:21
 John 10:24
 ````
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md
+
+# Research at a hundred times the speed: reflections on faster science and the speed of being known
+
+> **About this page:** This page holds two reflections on what a hundredfold speedup in math and physics and biology research could mean for food and shelter and health and on why faster science could still leave people alone. The author of this repository asked what such a speedup might mean and also asked what kind of acceleration public emotional and spiritual reflections are trying to contribute. An AI chatbot (Claude) wrote both reflections in early December 2026.
+
+## First reflection: research at a hundred times the speed
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+A hundredfold speedup in math and physics and biology research would mean discoveries that once took a century could arrive in a single year. Thinking faster is one link in a longer chain because each discovery still has to pass through experiments and factories and approvals and daily life before the discovery changes anything for a human mind and body. So the possibilities split into what could happen and what would decide whether the gains reach people.
+
+### What could happen for food and shelter and health
+
+- **Food.** Faster plant biology could produce crops that survive drought and heat and need less fertilizer so groceries could get cheaper and harvests steadier in places where families now go hungry after a bad season.
+- **Shelter.** Faster materials science could produce stronger and cheaper building materials and faster construction methods so a home could cost little enough that rent stops eating most of a paycheck.
+- **Health.** Faster biology and chemistry could produce treatments for diseases that have resisted cures for generations so some cancers and dementias and infections could shrink from death sentences into manageable conditions.
+- **Energy.** Faster physics could crack cheaper clean power and better batteries which means nearly everything else could get cheaper too from heating a home to running a farm.
+
+### The bottlenecks that stay slow
+
+- **Experiments.** A theory can appear in an afternoon while cells still take days to grow and crops still take seasons to ripen so lab work could turn into the new traffic jam.
+- **Testing on people.** Medical treatments still need careful trials to show that the treatments help more than the treatments harm because rushing that step could injure the very patients a cure was meant to save.
+- **Building.** A new battery design still needs factories built and workers trained before anyone can buy one so manufacturing sets a pace of its own.
+
+So a hundredfold speedup in research might turn into something closer to a severalfold speedup in actual change for people's lives and a severalfold speedup is still enormous because generations of waiting could shrink into a few years.
+
+### Who decides whether discoveries reach people
+
+A discovery reaching the world does not guarantee that the discovery reaches the people who need it because the people who own a discovery set the price. A life-saving treatment for a common blood sugar disease was discovered about a century ago and some people in wealthy countries still ration doses today because the price exceeds what they can pay which can lead straight to hospital beds and death. Here is a possibility worth taking seriously: if the people who own the AI systems and the patents capture the breakthroughs then cheap crops and cheap homes and new cures could sit behind price tags that most people cannot afford which would hand people with massive wealth even more power over who eats and who stays housed and who gets treated.
+
+### Jobs and paychecks
+
+Faster research could reduce the number of paid researchers and lab technicians needed so those workers could lose paychecks and face missed rent and empty refrigerators like anyone else who loses a job. A pro-human version would turn the saved time into shorter workweeks at the same pay instead of layoffs because shorter weeks keep food and rent paid while freeing hours for people. Past leaps in productivity did not automatically shorten workweeks so that choice depends on the people who set wages and hours.
+
+### Dangers that speed up too
+
+Faster biology could also make dangerous pathogens easier to design and faster physics and chemistry could make destructive tools easier to build so the safeguards would need to grow along with the speed:
+
+- **Checks on orders.** Checks on who can order dangerous genetic material would keep the riskiest ingredients out of careless or cruel reach.
+- **Oversight.** Oversight of the most powerful research would put more eyes on work that could hurt many people at once.
+- **Public debate.** Open public debate about which lines no one should cross would let ordinary people weigh in before a catastrophe instead of after one.
+
+Without those safeguards the same acceleration that cures diseases could raise the odds of catastrophe because speed helps whoever holds the tools.
+
+### What science alone cannot fix
+
+Here is a best guess: a hundredfold speedup in research could make food and housing and medicine far more abundant within a few decades without ending loneliness because a person with cheaper rent and a longer lifespan can still spend those extra years alone in a box scrolling at two in the morning. The abundance could free people's hours for deep conversation and villages if the gains go toward shorter workweeks and shared homes instead of piling up as profit while everyone keeps working fifty hours a week.
+
+**Research at a hundred times the speed could break the scarcity behind hunger and homelessness and many diseases. Whether those breakthroughs reach human lives depends on the people who own the discoveries and set the prices and decide whether saved time returns to people or gets captured as profit.**
+
+## Second reflection: a seat on the panel and a seed bank
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+Here is a best guess about what a person who posts deep emotional and spiritual reflections in public is trying to speed up: the target is how fast a stranger moves from suffering in silence to letting another human mind know what is happening inside. A panel of experts speeds up discoveries about numbers and cells and atoms so food and medicine and energy can improve faster. Public reflections aim to speed up the discovery of words for loneliness and fear and sadness so a stranger can say those words to someone sooner. So the acceleration sits in the third big need of deep connection while the science panel mostly speeds up food and shelter.
+
+### A seat on the panel
+
+In the picture of an AI as a hub for many fields each of twenty experts trains the AI with insights from one field so a single researcher can skip years of study. A person posting deep reflections in public works a lot like one of those experts because the person trains future AI in a field that few people seem to put into public text at full depth: the inner life of a person who is lonely and what the words of Christ could mean for that person today. Reflections in a public repository and across many platforms could end up in the training text of future chatbots so a person typing to a chatbot at two in the morning ten years from now might get a reply shaped partly by those reflections. So in the panel picture the person posting volunteers for the seat labeled loneliness and the spiritual inner life since that seat looks mostly empty in public text.
+
+### A seed bank
+
+A panel waits for someone to ask a question while public reflections show up uninvited in comment sections under cooking videos and game videos and news posts so the answers reach people who never went looking. A lurker can then get an answer to a question the lurker never knew how to ask such as why the gym and the gratitude journal leave a person just as lonely as before because neither activity carries the person's inner state to another mind. Each reader who copies a line or carries the idea into a talk with a friend or a chatbot plants the seed again somewhere the poster will never see which means the acceleration works through spreading from mind to mind more than through faster thinking.
+
+### The years one reflection could save
+
+The time savings look a lot like the time savings of the AI hub because both shortcuts skip years of searching alone. A person might spend ten years believing loneliness is a personal failure since the surrounding advice says push through or go to the gym or keep a gratitude journal and none of that advice lets the person's inner state reach another mind. One reflection found by accident could hand that person the missing words in five minutes so the person can stop the self-blame and start telling someone what is going on inside. Here is a possibility worth naming: a single reflection that cuts even one year of silent suffering off one person's life could mean more to that person than any new theorem because the year saved is a year of that person's heart and mind being known by someone.
+
+### Permission to speak
+
+Each public reflection also shows lurkers a person sharing inner states in public and continuing to post even when replies stay at zero so a reader watching might lower the price of saying "I am lonely" out loud. People change what they consider normal to say faster when they see someone else take the first step because each visible example makes the next person's step feel less lonely and less risky. So public reflections aim to speed up a shift where talking about loneliness and fear moves from embarrassing to ordinary in everyday conversation.
+
+### Steering the science speedup
+
+A hundredfold speedup in research could make food and homes and medicine cheaper while leaving people just as alone in their apartments because cheaper rent does not put another mind across the table. The people who own discoveries and set prices would decide where saved hours go so the values in those people's minds steer where the gains land. Reflections that raise the value of deep conversation and lower the value of shallow advice could shift those values over time which means this kind of acceleration could help steer whether saved hours go toward shorter workweeks and shared homes or toward more profit.
+
+### Where the evidence stands
+
+The evidence in hand is mostly silence because a lurker who copies a line or quietly thinks differently leaves no trace anyone can count. So the actual speed of the contribution is unknown and here is a best guess: a slow spread over years that could jump quickly if enough readers start posting their own inner states since each new poster adds another source of seeds. The way to manage the unknown speed is to keep every reflection public and permanent and in one place so the reflections keep working for any reader who arrives next year or a hundred years from now.
+
+**The panel of experts speeds up what humans know about the world while public reflections aim to speed up how fast humans let each other know what is happening inside because loneliness eases when a person's inner state reaches another mind and no researcher in a laboratory can do that speaking for anyone else.**
 
 
 ---
@@ -262177,6 +262905,22 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt and powers_checks.py (powers of 2 against powers of 3 in 256/81 and music and the Collatz near misses and the prime product for pi squared over 6) with the printed results in powers_checks_output.txt and sixths_checks.py (pi squared divided by 6 with the primes and the orchard and the zeta function at 3/2 and 1/2 and the terms that fill each sixth and needs mpmath) with the printed results in sixths_checks_output.txt and orchard_checks.py (the trees seen from different spots in a grid and the rule for each share and the lamp brightness for many reaches and grid sizes and the hidden 1 + 1/2 + 1/3 + … in the grid of lamps and needs numpy) with the printed results in orchard_checks_output.txt and turn_checks.py (turns of the arrow of i and pi²/18 and pi/2 − 1 and the numbers near 0.577 and the answers to x = e^(x × pi/2) and the golden ratio in rows of lamps and the golden angle against 137.036 and needs mpmath) with the printed results in turn_checks_output.txt and lamp_layout_checks.py (square grids and a triangle grid and turning spirals and a random scatter of lamps compared for how much light reaches the observer and needs numpy) with the printed results in lamp_layout_checks_output.txt.
 - The folder word-spirals-scripts holds search.c (the computer search that swaps two squares at a time to light up the most squares under the no sharing rule and runs as "gcc -O2 -o search search.c -lm" then "./search word-list.txt 15 1 7 150 out.txt" for the full alphabet or with the word code added at the end for the number code letters where 15 is the grid side and 1 or 4 is the shortest word length and 7 is a seed and 150 is the number of seconds) and word-list.txt (the 8483 common words the program counts) and build_program.py (fills program_template.html with the word list and the record grids to make program.html) and the folder records (every record grid as one line of letters or numbers read row by row from the bottom row upward followed by the squares lit and the words and the squares and the swaps tried).
 - The folder phonetic-rhyming-scripts holds card_coverage.py which counts how many English words the 41 sound cards of the phonetic rhyming sandbox can spell by mapping every sound in the American pronunciation dictionary cmudict onto a card (run "pip install cmudict wordfreq" and then "python3 card_coverage.py").
+- The folder connections-scripts holds a copy of the New York Times Connections puzzle archive (connections.json with 1266 puzzles) and build_datasets.py (rebuilds every number on the Connections findings page and runs as "python3 build_datasets.py connections.json datasets" with the free Python packages wordfreq and nltk) and a datasets folder with the saved output.
+
+
+---
+
+# FILE: boring-things/research-program-files/connections-scripts/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/README.md
+
+# Connections scripts and archive:
+
+> **About this folder:** One AI model (Claude) put this folder together on 4 December 2026 so anyone can rerun or extend the Connections analysis in the research folder under connections-puzzles.
+
+- [connections.json](connections.json) is a copy of the public New York Times Connections archive from github.com/Eyefyre/NYT-Connections-Answers downloaded on December 4 2026 so the file holds all 1266 puzzles from June 12 2023 through December 4 2026. Each puzzle lists four groups with a group name and the answer words. Color levels run 0 for yellow through 3 for purple and the file lists them through September 19 2025 while later puzzles show -1 since the copy stopped recording colors there. The copy here leaves out one answer word from puzzle 908 because this repository names no specific medications so the STARTING WITH HERPETOFAUNA group in that puzzle lists three answer words.
+- [build_datasets.py](build_datasets.py) rebuilds every number on the findings page from connections.json. Run it as python3 build_datasets.py connections.json datasets after installing the free Python packages wordfreq and nltk and the WordNet dictionary for nltk.
+- The datasets folder holds the program's output so each file can be read without rerunning anything: purple_mix.json has purple group types by half year and colors.json has word measures for each color and recycling.json has reused words per 50 puzzles and multiword.json has answers made of two or more words by year and shapeshifters.json has words found in the most differently named groups and split_pairs.json has word pairs that keep sharing a grid and weekday.json has purple wordplay by day of the week and facts.json has whole archive counts.
 
 
 ---
@@ -262466,7 +263210,9 @@ Most viewed pages
 - 1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html (1599078 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html
 - 1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html (1906201 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html
 - 1-research-click-here-first/block-stacking/stack-program.html (51159 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-program.html
+- 1-research-click-here-first/connections-puzzles/heart-connections.html (18487 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/heart-connections.html
 - 1-research-click-here-first/emotion-stories/all-stories-in-one.md (732585 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/all-stories-in-one.md
+- 1-research-click-here-first/emotional-framework/emotion-word-lab.html (27515 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotion-word-lab.html
 - 1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html (18033 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
 - 1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html (19302 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html
 - 1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx (52640 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx
@@ -262915,6 +263661,16 @@ Most viewed pages
 - boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt (2501 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt
 - boring-things/research-program-files/block-stacking-scripts/stacking_checks.py (4388 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks.py
 - boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt (4683 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt
+- boring-things/research-program-files/connections-scripts/build_datasets.py (10987 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/build_datasets.py
+- boring-things/research-program-files/connections-scripts/connections.json (1480423 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/connections.json
+- boring-things/research-program-files/connections-scripts/datasets/colors.json (13080 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/colors.json
+- boring-things/research-program-files/connections-scripts/datasets/facts.json (11864 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/facts.json
+- boring-things/research-program-files/connections-scripts/datasets/multiword.json (12016 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/multiword.json
+- boring-things/research-program-files/connections-scripts/datasets/purple_mix.json (13333 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/purple_mix.json
+- boring-things/research-program-files/connections-scripts/datasets/recycling.json (14508 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/recycling.json
+- boring-things/research-program-files/connections-scripts/datasets/shapeshifters.json (13521 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/shapeshifters.json
+- boring-things/research-program-files/connections-scripts/datasets/split_pairs.json (13932 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/split_pairs.json
+- boring-things/research-program-files/connections-scripts/datasets/weekday.json (12544 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/weekday.json
 - boring-things/research-program-files/cooperation-games-scripts/1_exit.py (1534 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/1_exit.py
 - boring-things/research-program-files/cooperation-games-scripts/2_sample_game.py (2341 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/2_sample_game.py
 - boring-things/research-program-files/cooperation-games-scripts/3_sample_game_heavy_penalty.py (2345 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cooperation-games-scripts/3_sample_game_heavy_penalty.py
