@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-06",
  "file_count": 1912,
- "total_bytes": 129574975,
+ "total_bytes": 129585248,
  "files": [
   {
    "path": ".gitignore",
@@ -2863,7 +2863,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 61630,
+   "bytes": 61840,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3421,7 +3421,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 51941,
+   "bytes": 52151,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4069,7 +4069,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/love-only-grown.md",
    "title": "Love that can only be grown: reflections on emotional rigor and cherished minds and remembered help",
-   "bytes": 23730,
+   "bytes": 27522,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/love-only-grown.md",
@@ -4231,7 +4231,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/panning-the-feed.md",
    "title": "Panning the feed: reflections on rating sources for AI agents and refining short videos into lessons",
-   "bytes": 30828,
+   "bytes": 36889,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/panning-the-feed.md",
