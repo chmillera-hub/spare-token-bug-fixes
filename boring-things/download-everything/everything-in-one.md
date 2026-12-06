@@ -193561,7 +193561,7 @@ One of the biggest uses of AI might be what researchers call taste which in plai
 
 ### A worked example of skipping the slow road
 
-Protein structures show what this kind of shortcut can do. According to the makers of one prediction system working out the 3D shape of just one protein could take years and hundreds of thousands of dollars while their system released in 2020 learned to predict those shapes in minutes with remarkable accuracy. The system has since predicted more than 200 million protein structures covering nearly every protein known to science and its makers estimate that the free database has saved hundreds of millions of years of research time. For comparison labs had solved about 190,000 structures by experiment when the expanded database went public. Some predictions still need checking in the lab yet researchers can now spend lab time on the proteins where a prediction looks shaky instead of grinding through every protein from scratch.
+Protein structures show what this kind of shortcut can do. According to the makers of one prediction system working out the 3D shape of just one protein could take years and hundreds of thousands of dollars while their system released in 2020 learned to predict those shapes in minutes with remarkable accuracy. The system has since predicted more than 200 million protein structures covering nearly every protein known to science and its makers estimate that the free database has saved hundreds of millions of years of research time. For comparison labs had solved about 190 thousand structures by experiment when the expanded database went public. Some predictions still need checking in the lab yet researchers can now spend lab time on the proteins where a prediction looks shaky instead of grinding through every protein from scratch.
 
 ### Why taste is its own kind of intelligence
 
@@ -193580,7 +193580,7 @@ An AI with good taste could flag each of those as an experiment whose result is 
 ### Risks and how to manage them
 
 - **Marking something settled too soon.** Some settled results got overturned by one strange measurement nobody expected so a small budget for rechecking old results keeps the door open for those surprises.
-- **Thin evidence dressed up as settled.** A result tested on a handful of cases can look settled while resting on almost nothing so an AI with good taste can show the sample size and the odds that luck produced the result and readers can see how solid the settled label really is.
+- **Thin evidence dressed up as settled.** A result tested on a handful of cases can look settled while resting on almost nothing so an AI with good taste can show the sample size and the odds that luck produced the result and readers can see how solid the settled label actually is.
 - **People with power using the settled label to shut down questions.** Some people with power might call a question settled because the answer threatens their profits so requiring every settled label to show its evidence trail lets anyone check whether the label is earned.
 
 **An AI with good taste could spare people from rerunning experiments whose answers are already known whether the experiment is a protein shape or a cage that never produced peace. That would free time and energy for the questions that still need answers such as how to feed and house people and help them be known.**

@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-06",
  "file_count": 1911,
- "total_bytes": 129543091,
+ "total_bytes": 129543098,
  "files": [
   {
    "path": ".gitignore",
@@ -4384,7 +4384,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/research-taste.md",
    "title": "Where the energy goes: reflections on research taste and messages that fit any video",
-   "bytes": 12405,
+   "bytes": 12412,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-taste.md",
