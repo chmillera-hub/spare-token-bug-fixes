@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 486 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 1899 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 490 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 1910 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
 
@@ -58,6 +58,7 @@
 - [Circles and diamonds](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/README.md)
 - [Circles and diamonds packed on the number line](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/packing-findings.md)
 - [Pascal's triangle and the circle fractions](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/pascal-links.md)
+- [Polygons packed on the number line](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/polygon-findings.md)
 - [Adding and multiplying the stage fractions](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/stage-numbers.md)
 - [Connections puzzles:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/README.md)
 - [Questions about AI training and word puzzles:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/ai-training-questions.md)
@@ -217,6 +218,7 @@
 - [Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md)
 - [A baby's food should not depend on a test result or a form: five reflections on paternity tests and aid programs that miss people](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/baby-food-test-or-form.md)
 - [Counting what a comment asks for shows more than counting happy and sad words](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md)
+- [Blame or build: reflections on group dislike and helping strangers and what calms conflict](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md)
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md)
 - [A breakthrough posted twice: two reflections on how rules against spam can bury new ideas](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md)
 - [Care instead of punishment: why causing suffering does not make the world better](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md)
@@ -256,6 +258,7 @@
 - [Help behind a cashier: when asking for help means buying a service](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/help-behind-cashier.md)
 - [Every lamp you can see drags a whole hidden line of lamps behind it](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hidden-lamps.md)
 - [Hollowness at a celebration: six reflections on knowing about suffering and not being allowed to say so](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md)
+- [Checking where the hours sit: reflections on auditing a life and tending other minds](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hours-audit.md)
 - [The question "How long?" travels in both directions in the Bible](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/how-long-both-ways.md)
 - [Research at a hundred times the speed: reflections on faster science and the speed of being known](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md)
 - [Hunger said out loud at work or at a hobby group: why bystanders freeze or answer "go see a therapist"](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hunger-said-out-loud.md)
@@ -279,6 +282,7 @@
 - ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/no-reason-to-be-sad.md)
 - [Social media deep dive: "This is not just an economic problem anymore"](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/not-just-economic.md)
 - [The obedient life: following every rule and ending up known by no one](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/obedient-life-no-connection.md)
+- [The olive grove retold: reflections on a frightened teacher and a compounding one percent](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/olive-grove-retold.md)
 - [One copy of a life: six reflections on human death and lost data centers and a society under pressure](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/one-copy-of-a-life.md)
 - [One less enemy and one more ally: two reflections](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/one-less-enemy.md)
 - [One mother per box: two reflections on raising the next generation in isolated households](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/one-mother-per-box.md)

@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-05",
- "file_count": 1899,
- "total_bytes": 129420108,
+ "built_on": "2026-12-06",
+ "file_count": 1910,
+ "total_bytes": 129529869,
  "files": [
   {
    "path": ".gitignore",
@@ -620,6 +620,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/README.md"
   },
   {
+   "path": "1-research-click-here-first/circles-and-diamonds/microscope.html",
+   "title": "microscope.html",
+   "bytes": 18947,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/microscope.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/microscope.html"
+  },
+  {
    "path": "1-research-click-here-first/circles-and-diamonds/packing-findings.md",
    "title": "Circles and diamonds packed on the number line",
    "bytes": 5636,
@@ -645,6 +654,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/picture.svg",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/picture.svg"
+  },
+  {
+   "path": "1-research-click-here-first/circles-and-diamonds/polygon-findings.md",
+   "title": "Polygons packed on the number line",
+   "bytes": 5480,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/polygon-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/polygon-findings.md"
   },
   {
    "path": "1-research-click-here-first/circles-and-diamonds/stage-numbers.md",
@@ -2845,7 +2863,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 59202,
+   "bytes": 60686,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3403,7 +3421,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 49568,
+   "bytes": 51019,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3534,6 +3552,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md",
+   "title": "Blame or build: reflections on group dislike and helping strangers and what calms conflict",
+   "bytes": 24084,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md",
@@ -3923,6 +3950,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/hours-audit.md",
+   "title": "Checking where the hours sit: reflections on auditing a life and tending other minds",
+   "bytes": 25175,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hours-audit.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/hours-audit.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/how-long-both-ways.md",
    "title": "The question \"How long?\" travels in both directions in the Bible",
    "bytes": 6567,
@@ -4137,6 +4173,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/obedient-life-no-connection.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/obedient-life-no-connection.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/olive-grove-retold.md",
+   "title": "The olive grove retold: reflections on a frightened teacher and a compounding one percent",
+   "bytes": 21507,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/olive-grove-retold.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/olive-grove-retold.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/one-copy-of-a-life.md",
@@ -12930,6 +12975,60 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py",
+   "title": "polygon_coverage.py",
+   "bytes": 2425,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py"
+  },
+  {
+   "path": "boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage_output.txt",
+   "title": "polygon_coverage_output.txt",
+   "bytes": 1556,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/circles-diamonds-scripts/polygon_exact_forms.py",
+   "title": "polygon_exact_forms.py",
+   "bytes": 1085,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_exact_forms.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_exact_forms.py"
+  },
+  {
+   "path": "boring-things/research-program-files/circles-diamonds-scripts/polygon_exact_forms_output.txt",
+   "title": "polygon_exact_forms_output.txt",
+   "bytes": 1471,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_exact_forms_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_exact_forms_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/circles-diamonds-scripts/polygons.py",
+   "title": "polygons.py",
+   "bytes": 2868,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygons.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/polygons.py"
+  },
+  {
+   "path": "boring-things/research-program-files/circles-diamonds-scripts/polygons_output.txt",
+   "title": "polygons_output.txt",
+   "bytes": 2228,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygons_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/polygons_output.txt"
   },
   {
    "path": "boring-things/research-program-files/connections-scripts/README.md",
