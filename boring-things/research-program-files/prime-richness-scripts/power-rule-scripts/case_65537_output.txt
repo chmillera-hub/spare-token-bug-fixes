@@ -1,0 +1,1 @@
+small factor found: 16267 after 0.0 s

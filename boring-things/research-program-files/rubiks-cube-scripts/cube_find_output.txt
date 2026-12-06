@@ -1,0 +1,9 @@
+positions at each distance 0..5: [1, 18, 243, 3240, 43239, 574908] known: 1 18 243 3240 43239 574908 1.5 s
+distance 3: 3240 positions  look-as-scrambled-as-random (matching<=8 and pairs<=12): 0  best matching=16 best pairs=36
+distance 4: 43239 positions  look-as-scrambled-as-random (matching<=8 and pairs<=12): 0  best matching=8 best pairs=24
+distance 5: 574908 positions  look-as-scrambled-as-random (matching<=8 and pairs<=12): 696  best matching=4 best pairs=12
+6-move scrambles sampled 200000: exactly-6 positions as scrambled-looking as random: 1216 (0.61%)
+example (0, 0, "F B' R2 L2 U' D")
+example (0, 12, "B U2 R' L D2 B2")
+example (1, 12, "F' L U R D2 F2")
+distance-5 example stats 4 12 solution: U F2 B2 R L'

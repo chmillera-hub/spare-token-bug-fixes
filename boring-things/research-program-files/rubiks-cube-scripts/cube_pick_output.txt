@@ -1,0 +1,8 @@
+positions at each distance 0..5: [1, 18, 243, 3240, 43239, 574908] known: 1 18 243 3240 43239 574908 1.4 s
+random cubes: matching 8.01 sd 2.85; neighbor pairs 12.05 sd 3.37
+share of random cubes inside the typical band: 0.472
+distance 4: 0 of 43239 positions sit inside the typical random band (0.00%)
+distance 5: 2472 of 574908 positions sit inside the typical random band (0.43%)
+random cubes: average repeated rows or columns 0.15 share with zero 0.867
+distance-5 in-band positions: 2472 with zero repeated rows or columns: 288
+chosen: matching 8 pairs 14 repeats 0 scramble: R D U L R solve: R' L' U' D' R' reproduces: True

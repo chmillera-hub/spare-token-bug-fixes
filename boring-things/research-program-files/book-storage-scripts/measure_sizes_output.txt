@@ -1,0 +1,15 @@
+Output of measure_sizes.sh run on 5 December 2026 on five Project Gutenberg books cloned from the GITenberg repositories on GitHub.
+md = bytes of the markdown copy (the plain text file renamed)
+mdzip = bytes of the markdown copy zipped at the highest setting
+pdf = bytes of a plain typeset PDF made with LibreOffice (no pictures)
+pdfzip = bytes of that PDF zipped
+
+2701-0 md=1276201 words=215828 bytes_per_word=5.91 mdzip=511320 pdf=5013927 pages=349 pdfzip=1389395
+76-0 md=616320 words=114203 bytes_per_word=5.4 mdzip=225870 pdf=2821961 pages=193 pdfzip=775052
+1041 md=122808 words=20705 bytes_per_word=5.93 mdzip=47638 pdf=639651 pages=48 pdfzip=169840
+64317-0 md=306029 words=51185 bytes_per_word=5.98 mdzip=116528 pdf=1435738 pages=106 pdfzip=378267
+1184-0 md=2783701 words=464214 bytes_per_word=6.0 mdzip=1009260 pdf=13298446 pages=956 pdfzip=3241997
+
+PDF size divided by markdown size: 3.93 4.58 5.21 4.69 4.78
+zipped markdown divided by markdown: 0.40 0.37 0.39 0.38 0.36
+Whole repository folder sizes on disk: Count of Monte Cristo 1.1G (mostly scanned illustrations) and Moby Dick 21M and Huckleberry Finn 94M and Great Gatsby 2.5M and Sonnets 732K

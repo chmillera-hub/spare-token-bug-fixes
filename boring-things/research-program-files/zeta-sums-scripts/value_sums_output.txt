@@ -1,0 +1,22 @@
+n = 2  zeta(n) = 1.64493406685  running total of leftovers = 0.644934066848
+n = 3  zeta(n) = 1.20205690316  running total of leftovers = 0.846990970008
+n = 4  zeta(n) = 1.08232323371  running total of leftovers = 0.929314203719
+n = 5  zeta(n) = 1.03692775514  running total of leftovers = 0.966241958862
+n = 6  zeta(n) = 1.01734306198  running total of leftovers = 0.983585020847
+n = 7  zeta(n) = 1.00834927738  running total of leftovers = 0.991934298229
+n = 8  zeta(n) = 1.0040773562  running total of leftovers = 0.996011654427
+n = 9  zeta(n) = 1.00200839283  running total of leftovers = 0.998020047253
+n = 10  zeta(n) = 1.00099457513  running total of leftovers = 0.999014622381
+n = 11  zeta(n) = 1.0004941886  running total of leftovers = 0.999508810985
+all leftovers: 1.0
+even leftovers: 0.75
+odd leftovers: 0.25
+alternating signs: 0.5
+each leftover divided by n: 0.42278433509846713939  compare 1 - 0.5772...: 0.42278433509846713939
+zeta(2) through zeta( 10 ) added plainly: 9.999014622
+zeta(2) through zeta( 100 ) added plainly: 100.0
+zeta(2) through zeta( 1000 ) added plainly: 1000.0
+column for 2 adds to 0.5  1/(k-1) - 1/k = 0.5
+column for 3 adds to 0.166666666666667  1/(k-1) - 1/k = 0.166666666666667
+column for 4 adds to 0.0833333333333333  1/(k-1) - 1/k = 0.0833333333333333
+column for 5 adds to 0.05  1/(k-1) - 1/k = 0.05
