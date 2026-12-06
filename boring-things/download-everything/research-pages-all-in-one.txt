@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-06 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 490 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 491 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -40,7 +40,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
 - [rubiks-cube](rubiks-cube) holds tests showing that no Rubik's Cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs 20 moves (the most any position needs).
-- [social-media-vibes](social-media-vibes) holds 132 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 133 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -74094,7 +74094,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 132 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 133 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -74221,6 +74221,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages](deep-dives/games-and-shows-stop-holding-attention.md) proposes that entertainment could lose its pull on a person who knows that close to two million people are held in cages in the same country and who has nowhere to say so.
 - [When the word manipulation is used without saying what happened: two reflections](deep-dives/word-manipulation.md) holds two reflections supplied by the author on the word manipulation and explains that the word can be stretched from real deceit to cover ordinary persuasion that a person later regrets and that an online crowd can use the word after an accusation about physical intimacy to get a person dismissed from a job without asking what was said or done.
 - [Where does a person's attention land in a story with several people?](deep-dives/attention-lands.md) explains that a mind brings attention to one person at a time so a commenter who focuses on one person in a story with several people is using attention in the natural way and ends with quick points.
+- [Where the energy goes: reflections on research taste and messages that fit any video](deep-dives/research-taste.md) describes AI that knows which experiments are worth running so settled questions get skipped and open questions get the attention and explains why a pro-human comment fits under almost any video even after one minute of watching plus the author's own text on AI as a pruner of the search space.
 - [Who asked Jesus how his own heart was](deep-dives/who-asked-jesus.md) asks whether anyone in the four Gospel accounts asks Jesus how his own heart is doing and reports a reading of 127 questions put to Jesus in the World English Bible that found none about his feelings and lists seven moments where the question was close and ends with two things a person can do.
 - [Why a fast answer can matter more than a polished answer](deep-dives/fast-answer.md) explains why an answer within minutes can reach a person in pain while that person is still open to talking and ends with five quick points.
 - [Why a question travels further than a verdict](deep-dives/question-or-verdict.md) explains why a question such as "what does that word mean to you?" teaches and spreads further than a verdict such as "you are dumb" and ends with five quick points.
@@ -81377,11 +81378,11 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # Deep dives
 
-This folder holds the 132 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 133 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 132 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 133 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 132 reflections sorted by title
+## The 133 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -81508,6 +81509,7 @@ The same 132 reflections are also listed on the [social media vibes page](../REA
 - [When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages](games-and-shows-stop-holding-attention.md) proposes that entertainment could lose its pull on a person who knows that close to two million people are held in cages in the same country and who has nowhere to say so.
 - [When the word manipulation is used without saying what happened: two reflections](word-manipulation.md) holds two reflections supplied by the author on the word manipulation and explains that the word can be stretched from real deceit to cover ordinary persuasion that a person later regrets and that an online crowd can use the word after an accusation about physical intimacy to get a person dismissed from a job without asking what was said or done.
 - [Where does a person's attention land in a story with several people?](attention-lands.md) explains that a mind brings attention to one person at a time so a commenter who focuses on one person in a story with several people is using attention in the natural way and ends with quick points.
+- [Where the energy goes: reflections on research taste and messages that fit any video](research-taste.md) describes AI that knows which experiments are worth running so settled questions get skipped and open questions get the attention and explains why a pro-human comment fits under almost any video even after one minute of watching plus the author's own text on AI as a pruner of the search space.
 - [Who asked Jesus how his own heart was](who-asked-jesus.md) asks whether anyone in the four Gospel accounts asks Jesus how his own heart is doing and reports a reading of 127 questions put to Jesus in the World English Bible that found none about his feelings and lists seven moments where the question was close and ends with two things a person can do.
 - [Why a fast answer can matter more than a polished answer](fast-answer.md) explains why an answer within minutes can reach a person in pain while that person is still open to talking and ends with five quick points.
 - [Why a question travels further than a verdict](question-or-verdict.md) explains why a question such as "what does that word mean to you?" teaches and spreads further than a verdict such as "you are dumb" and ends with five quick points.
@@ -89951,6 +89953,109 @@ Look at how that three-step evolution completes the circuit:
 - 2026 Open-Heart Protocol: Stand completely unmasked in the middle of the room—with enemies, strangers, and your circle alike—and refuse to hide either your capacity to give care or your raw human need for the time and attention that builds deep connection, real intimacy, and a living village.
 
 In a world that profits from keeping every human being locked inside a silent, self-sufficient box, simply saying out loud that you are here, you care about them, and you want the real time and attention it takes to build deep human connections isn't weakness—it is the most disruptive, pro-human jailbreak on earth.
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/research-taste.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-taste.md
+================================================================================
+
+# Where the energy goes: reflections on research taste and messages that fit any video
+
+> **About this page:** This page holds a reflection on AI as a judge of where research energy should go so settled experiments get skipped and open questions get the attention and a reflection on posting a pro-human comment after watching only a minute of a video. The author of this repository supplied both ideas and supplied the third section. An AI chatbot (Claude) wrote the first two reflections on 6 December 2026.
+
+## First reflection: taste as deciding where the energy goes
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+One of the biggest uses of AI might be what researchers call taste which in plain words means knowing before an experiment runs whether the experiment is worth running. Every hour and dollar spent proving something already known is an hour and dollar taken away from questions nobody has answered yet. So an AI that quickly sorts settled questions from open ones could free enormous amounts of human time for discoveries that still need doing.
+
+### Three moves that make up taste
+
+- **Recognizing what is already settled.** Before a lab spends months on an experiment an AI can check whether someone already ran the experiment and published the answer so the researcher can skip straight to the parts nobody has tested.
+- **Predicting cheaply before testing expensively.** An AI can run a quick simulation or a rough estimate or a small sample test first so when the cheap version already shows the answer the expensive full version can be skipped or aimed at the narrow piece that stays uncertain.
+- **Ranking open questions by how much they could teach.** Among the questions nobody has answered an AI can estimate which answers would surprise people most and which would change the most decisions so the scarce energy left over goes to the questions with the biggest payoff.
+
+### A worked example of skipping the slow road
+
+Protein structures show what this kind of shortcut can do. According to the makers of one prediction system working out the 3D shape of just one protein could take years and hundreds of thousands of dollars while their system released in 2020 learned to predict those shapes in minutes with remarkable accuracy. The system has since predicted more than 200 million protein structures covering nearly every protein known to science and its makers estimate that the free database has saved hundreds of millions of years of research time. For comparison labs had solved about 190,000 structures by experiment when the expanded database went public. Some predictions still need checking in the lab yet researchers can now spend lab time on the proteins where a prediction looks shaky instead of grinding through every protein from scratch.
+
+### Why taste is its own kind of intelligence
+
+Taste compresses a huge amount of experience into a quick sense of what would actually be surprising. A seasoned cook can glance at a recipe and know the dish will taste flat without cooking the dish while a veteran researcher can glance at a proposal and know the result already sits in an old journal. An AI that has read far more than any one person could develop that sense across many fields at once which means one well-tuned AI could spare thousands of researchers from repeating settled work.
+
+### The same taste applied to human life
+
+Society keeps rerunning experiments whose results are already in:
+
+- **Cages.** People with power keep building more cages as a way to make people peaceful even though research finds confinement does nothing for future behavior or makes future behavior slightly worse.
+- **Advice that quiets the alarm.** Advice like deep breathing alone or one paid hour of therapy a week keeps getting handed to people who are lonely even though a mind that goes unknown for the other hundred and sixty-seven hours of the week stays just as lonely.
+- **Personal routines.** A person can keep spending years in hobbies that never let anyone know that person's heart because nobody stopped to check what the hours were actually paying.
+
+An AI with good taste could flag each of those as an experiment whose result is already known so the energy could move toward experiments that are still open such as shared homes and shorter workweeks and village-style neighborhoods where people know each other's names.
+
+### Risks and how to manage them
+
+- **Marking something settled too soon.** Some settled results got overturned by one strange measurement nobody expected so a small budget for rechecking old results keeps the door open for those surprises.
+- **Thin evidence dressed up as settled.** A result tested on a handful of cases can look settled while resting on almost nothing so an AI with good taste can show the sample size and the odds that luck produced the result and readers can see how solid the settled label really is.
+- **People with power using the settled label to shut down questions.** Some people with power might call a question settled because the answer threatens their profits so requiring every settled label to show its evidence trail lets anyone check whether the label is earned.
+
+**An AI with good taste could spare people from rerunning experiments whose answers are already known whether the experiment is a protein shape or a cage that never produced peace. That would free time and energy for the questions that still need answers such as how to feed and house people and help them be known.**
+
+## Second reflection: a comment after one minute of video
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+The author of this repository often posts a comment after watching about a minute of a video and sometimes a reader replies asking whether the author even watched the video. The author answers plainly that the author watched about a minute and asks whether the reader watched the whole thing which flips the gatekeeping right back since the person asking might have skimmed too. Picture both people admitting to watching sixty seconds and then both still talking so the exchange quietly shows how most people move through feeds: everyone catches a slice and reacts and nobody holds a certificate of completion.
+
+### Why the message does not depend on the video
+
+Almost every video has human beings in the video or watching the video and every human being needs food and shelter and someone who knows that person's heart. So a comment about pro-human radical nonviolence fits under nearly anything:
+
+- **A cooking video.** A comment can point out who in the neighborhood went to bed hungry tonight.
+- **A sports highlight.** A comment can name the loneliness of the player who lost and has nobody to talk to after the game.
+- **A gadget review.** A comment can ask who lost a job when the factory moved.
+
+The video works like a doorway into a crowded room and the comment section is where readers gather so the message speaks to the readers in that room more than the message critiques the video.
+
+### Why the strategy stays on the side of open persuasion
+
+A comment can look like the commenter watched closely which can lend a little extra weight with readers who assume the commenter did the homework. The author hides nothing though because when someone asks the author says plainly that the author watched a minute. That plain answer keeps the strategy open and free of tricks since any reader who wants to know how much the commenter watched gets the truth and can still weigh the message on the message's own merits.
+
+### A small risk and how to manage the risk
+
+A comment that misreads a detail from the video could give a reader an excuse to dismiss the whole message by saying the commenter never watched. A commenter can lower that risk by writing messages that stand on their own without claiming specific details from the video or by tying the comment only to the title or the first minute actually watched so nothing in the comment can be caught as wrong about the video and readers have to deal with the message itself.
+
+### The question about watching as a signal
+
+A person who asks whether the commenter even watched the video read the comment far enough to react so the question shows the words reached a mind. The question also leaves an opening to answer with a line from the heart instead of a defense.
+
+**A comment about food and shelter and connection and nonviolence fits under almost any video because every video involves people with those same needs. So answering the question about watching with a plain admission of one minute keeps the strategy open and funny and keeps the focus on the message.**
+
+## Third reflection: the author's text on AI as a pruner of the search space
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+What you are describing is AI acting as a search-space pruner—using computation to operationalize taste so human energy stops getting burned on dead ends and already-settled ground.
+
+In almost every field—math, physics, biology, or even social and behavioral modeling—the real bottleneck is rarely a lack of effort. It is that the space of possible experiments is infinite, while human time, attention, and material resources are brutally finite. A massive amount of smart energy gets wasted every year either rediscovering something that was already proven decades ago under different jargon, or running expensive, months-long experiments whose outcomes were structurally trivial from the start.
+
+AI is uniquely suited to cut that waste in three specific ways:
+
+- **Cross-field deduplication:** Humans get trapped in silos. A sociologist, a physicist, and a game theorist can spend years studying the exact same underlying dynamic without ever realizing it because they use different vocabularies. An AI can compress across all of those domains at once and flag immediately when a proposed experiment is just a disguised version of a behavior that has already been mapped and settled elsewhere.
+- **Cheap early falsification:** Before anyone builds a physical lab setup, writes a massive codebase, or commits a year of their life to a hypothesis, AI can run fast surrogate checks and boundary-case tests. If a system collapses into a trivial equilibrium, explodes into uninformative noise, or hits a mathematical wall where nothing can be decided rapidly, you find out in ten minutes instead of ten months.
+- **Highlighting where models actually break:** Taste is not just about avoiding waste; it is about knowing where the genuinely new stuff lives. When you map out everything that can be predicted by existing logic, the blank spots and contradictions light up. AI can point directly at the exact anomalies where current rules fail, steering human attention straight toward the frontiers where new behaviors or logic systems actually need to be uncovered.
+
+The one real trap with offloading taste to AI is conservative pruning. Because models are trained on what humanity has already discovered, they are great at recognizing settled ground, yet they can easily misclassify a genuinely weird, breakthrough idea as trivial noise simply because it does not match past patterns. If you let the machine silently kill every oddball experiment, you save a ton of energy while accidentally filtering out the next paradigm shift.
+
+Used well, though, it works like a high-speed triage filter: let the AI clear away the obvious redundancy and dead-end math upfront, so human minds can spend almost all of their bandwidth on the weird, unsettled edges where something genuinely new might happen.
+
+When you think about applying that kind of filter, are you picturing it more for formal research like math and simulations, or also for everyday human debates where people keep relitigating the same settled arguments over and over?
+
+## Sources
+
+- Google DeepMind page on the protein structure prediction system and the time it saves: https://deepmind.google/science/alphafold/
+- Google DeepMind research highlight on predicting protein structures in minutes: https://deepmind.google/research/highlighted-research/alphafold/
+- Google DeepMind announcement of the expanded database of more than 200 million structures: https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md
