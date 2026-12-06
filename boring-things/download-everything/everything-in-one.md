@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 956 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-05. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 970 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-05. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -51,12 +51,19 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/book-of-mormon-readings/README.md
 - 1-research-click-here-first/book-of-mormon-readings/modern-mosiah-3.md
 - 1-research-click-here-first/book-of-mormon-readings/mosiah-3.md
+- 1-research-click-here-first/book-storage/README.md
+- 1-research-click-here-first/book-storage/size-findings.md
+- 1-research-click-here-first/book-storage/training-books.md
 - 1-research-click-here-first/chat-record.md
 - 1-research-click-here-first/christ-voice/README.md
 - 1-research-click-here-first/christ-voice/hits-hard-vegeta.md
 - 1-research-click-here-first/christ-voice/plain-hits-hard-vegeta.txt
 - 1-research-click-here-first/christ-voice/plain-vegeta-scripts.txt
 - 1-research-click-here-first/christ-voice/vegeta-scripts.md
+- 1-research-click-here-first/circles-and-diamonds/README.md
+- 1-research-click-here-first/circles-and-diamonds/packing-findings.md
+- 1-research-click-here-first/circles-and-diamonds/pascal-links.md
+- 1-research-click-here-first/circles-and-diamonds/stage-numbers.md
 - 1-research-click-here-first/connections-puzzles/README.md
 - 1-research-click-here-first/connections-puzzles/ai-training-questions.md
 - 1-research-click-here-first/connections-puzzles/findings.md
@@ -65,6 +72,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/cooperation-games/love-your-enemies-report.md
 - 1-research-click-here-first/cube-sums/README.md
 - 1-research-click-here-first/cube-sums/cube-findings.md
+- 1-research-click-here-first/cube-sums/layers-findings.md
 - 1-research-click-here-first/delivery-routes/README.md
 - 1-research-click-here-first/delivery-routes/known-answer-findings.md
 - 1-research-click-here-first/delivery-routes/route-guessing-findings.md
@@ -186,6 +194,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md
+- 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
 - 1-research-click-here-first/other-collections/README.md
@@ -230,6 +239,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/prime-richness/log-questions.md
 - 1-research-click-here-first/prime-richness/new-findings.md
 - 1-research-click-here-first/prime-richness/pi-ripples-questions.md
+- 1-research-click-here-first/prime-richness/power-rule-findings.md
 - 1-research-click-here-first/prime-richness/prime-pieces-questions.md
 - 1-research-click-here-first/prime-richness/random-questions.md
 - 1-research-click-here-first/prime-richness/rank-questions.md
@@ -243,6 +253,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/prime-richness/takes-on-circle-tests.md
 - 1-research-click-here-first/prime-richness/term-questions.md
 - 1-research-click-here-first/prime-richness/two-prime-sums.md
+- 1-research-click-here-first/prime-richness/zeros-to-primes.md
 - 1-research-click-here-first/random-products/README.md
 - 1-research-click-here-first/random-products/past-one-findings.md
 - 1-research-click-here-first/random-products/products-findings.md
@@ -250,6 +261,8 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/rounding-digits/cutting-findings.md
 - 1-research-click-here-first/rounding-digits/halves-findings.md
 - 1-research-click-here-first/rounding-digits/network-findings.md
+- 1-research-click-here-first/rubiks-cube/README.md
+- 1-research-click-here-first/rubiks-cube/random-look-findings.md
 - 1-research-click-here-first/scattered-pages-reflection.md
 - 1-research-click-here-first/social-media-vibes/README.md
 - 1-research-click-here-first/social-media-vibes/ai-prompt-replies-findings.md
@@ -580,6 +593,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/zeta-sums/other-bases.md
 - 1-research-click-here-first/zeta-sums/salem-bases.md
 - 1-research-click-here-first/zeta-sums/salem-formulas.txt
+- 1-research-click-here-first/zeta-sums/value-sums.md
 - 1-research-click-here-first/zeta-sums/zeta3-golden.md
 - boring-things/README.md
 - boring-things/bug-fixes/HANDOFF.md
@@ -1075,7 +1089,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [book-of-mormon-readings](book-of-mormon-readings) holds chapters of the Book of Mormon in the original wording and in modern English starting with chapter 3 of the Book of Mosiah.
 - [book-storage](book-storage) holds measurements and notes about storing and sharing free public domain books (markdown takes about a fifth of the space of a plain PDF so the whole Gutenberg library fits in about 11 to 12 GB zipped) and a list of well-known public domain works on emotion and spirit that may have helped train language models.
 - [christ-voice](christ-voice) holds short scripts where Christ talks with the warrior prince Vegeta (four scripts in word patterns counted from the red-letter words of the World English Bible and three interactions in a two-part shape counted from passages rated as hitting hard).
-- [circles-and-diamonds](circles-and-diamonds) holds questions and answers about packing circles and diamonds along the number line which show that circles reach every fraction while diamonds only reach fractions made by halving and that Pascal's triangle generates every circle fraction and that multiplying the fractions of each stage settles on 1/e for diamonds and 0.45275 for circles.
+- [circles-and-diamonds](circles-and-diamonds) holds questions and answers about packing circles and diamonds along the number line which show that circles reach every fraction while diamonds only reach fractions made by halving and that Pascal's triangle generates every circle fraction and that multiplying the fractions of each stage settles on 1/e for diamonds and 0.45275 for circles and the folder also tries triangles and pentagons and hexagons and polygons with more sides (triangles land on halves while pentagons land on golden ratio numbers) and holds a program for zooming in on where each shape lands.
 - [connections-puzzles](connections-puzzles) holds findings from all 1266 New York Times Connections puzzles which show that letter tricks grew from 9.9% of the toughest purple groups in 2023 to 49.4% in late 2026 and that purple words are everyday words with fewer dictionary meanings and that about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) plus a playable word grid game built from the author's themes and a comedy story where Jesus plays Connections and answers to questions about AI training and word puzzles.
 - [Cooperation games](cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
 - [cube-sums](cube-sums) holds questions and answers about adding whole cubes together which show that the first cubes add up to a flat square and that two cubes never make a cube yet miss by exactly one piece infinitely often and that gaps of 4 and 5 can never happen and which pairs of cubes rebuild into the box closest to a cube (the closest pair with no common factor up to side 5000 is 3397 and 3923 which make 4634 by 4635 by 4636) and the folder also counts the layers of cubes built around one cube (26 then 98 then 218 for full shells and 6 then 18 then 38 when cubes only touch face to face).
@@ -6409,6 +6423,120 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 ---
 
+# FILE: 1-research-click-here-first/book-storage/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/README.md
+
+# Book storage
+
+This folder holds measurements and notes about storing and sharing free public domain books. The author of this repository asked the questions and an AI model (Claude) wrote the pages on 5 December 2026 and no other person has rechecked the pages.
+
+- [size-findings.md](size-findings.md) measures five books as markdown and as PDF (the PDF was 3.9 to 5.2 times bigger) and estimates the whole Gutenberg library at about 11 to 12 GB zipped and compares how GitHub and Gutenberg and the arXiv paper server let people download everything.
+- [training-books.md](training-books.md) lists well-known public domain works on emotion and spirit (such as The Theory of Moral Sentiments and The Varieties of Religious Experience and older scripture translations) and two open collections that bring public domain books into language model training.
+
+The measuring script sits in the folder boring-things/research-program-files/book-storage-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/book-storage/size-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/size-findings.md
+
+# How much space the free public domain library needs
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether storing the Project Gutenberg books as markdown instead of PDF files would save space and how much storage the whole library would need. The author also asked how common it is to keep papers and books on GitHub where anyone can download everything within a minute or two. The size measurements were made with the script measure_sizes.sh in the folder boring-things/research-program-files/book-storage-scripts with the printed results beside it and the other numbers were taken from the sources linked at the bottom. No other person has reviewed the page.
+
+## The short answer
+
+Markdown takes about a fifth of the space of a plain PDF and about a twelfth once the markdown is zipped. The whole Gutenberg library of 79737 books would fit in roughly 11 to 12 GB zipped which is small enough for a cheap flash drive or a phone.
+
+## What was measured
+
+Five public domain books were downloaded from GitHub and each got a markdown copy and a plain typeset PDF with no pictures.
+
+- **Moby Dick:** 1.3 MB as markdown and 0.5 MB zipped and 5.0 MB as a PDF.
+- **Huckleberry Finn:** 0.6 MB as markdown and 0.2 MB zipped and 2.8 MB as a PDF.
+- **The Great Gatsby:** 0.3 MB as markdown and 0.1 MB zipped and 1.4 MB as a PDF.
+- **Shakespeare's Sonnets:** 0.12 MB as markdown and 0.05 MB zipped and 0.64 MB as a PDF.
+- **The Count of Monte Cristo:** 2.8 MB as markdown and 1.0 MB zipped and 13.3 MB as a PDF.
+- **The pattern:** across the five books the PDF was 3.9 to 5.2 times bigger than the markdown and zipping shrank the markdown to about 38% of its size. The words averaged 5.3 to 6.0 bytes each (letters plus the space and punctuation around each word).
+- **What the plain PDFs leave out:** PDFs with illustrations or scanned page images would be much bigger and those were not measured.
+
+## The whole library estimated
+
+- **Average book size:** a Gutenberg collection of older books used for training language models averaged about 399 KB of plain text per book.
+- **The total:** 79737 books times about 350 to 400 KB gives roughly 28 to 32 GB as markdown and 11 to 12 GB zipped and about 130 to 150 GB as plain PDFs. Markdown therefore saves roughly 4 of every 5 bytes compared with PDF.
+- **Gutenberg already has a small version:** Gutenberg offers each book as plain text and HTML and EPUB and Kindle files. The plain text is almost exactly the size of markdown so the saving is against PDF and not against the Gutenberg plain text files.
+- **Pictures are the real space hog:** the GitHub copy of The Count of Monte Cristo took 1.1 GB on disk while the text was only 2.8 MB because the folder holds the scanned illustrations of the book. A full Gutenberg mirror with every format and picture runs to hundreds of GB for that reason.
+
+## Keeping papers and books where anyone can download everything
+
+- **GitHub downloads are one click:** the green Code button on any public repository has a Download ZIP option that packs every file into one file with no account and no fee.
+- **GitHub keeps collections small:** GitHub blocks single files larger than 100 MB and recommends keeping a repository under 1 GB (strongly under 5 GB). Text collections fit easily while a whole library with pictures does not.
+- **Every Gutenberg book in its own repository:** a volunteer project called GITenberg loaded almost 57000 Gutenberg texts into GitHub with one repository per book (and rebuilt EPUB and PDF and Kindle files for nearly all of them). One repository per book keeps each repository small but grabbing the whole library then takes a script instead of one button.
+- **Polished editions on GitHub:** a volunteer project called Standard Ebooks keeps the source of each of its carefully formatted public domain editions on GitHub and dedicates its own formatting work to the public domain.
+- **Gutenberg invites full copies:** Gutenberg welcomes anyone setting up a full copy of the collection with a syncing tool called rsync and asks automated downloaders to pause between files.
+- **The arXiv paper server works the other way:** a single arXiv paper is free to read but the complete set of arXiv PDFs is offered through cloud storage where the downloader pays the bandwidth bill. One estimate put the full PDF download at about 1.1 TB and about 100 dollars.
+- **GitHub beside papers:** in 2021 one in five arXiv papers linked to GitHub and those repositories mostly hold code and data and the files needed to repeat an experiment while the paper itself stays on arXiv or in a journal.
+- **Copyright differs by country:** the Gutenberg and Standard Ebooks texts are public domain in the United States and copyright terms differ in other countries.
+
+## Sources
+
+- [Gutenberg book count](https://www.gutenberg.org/)
+- [The Gutenberg collection inside a training dataset](https://github.com/EleutherAI/the-pile)
+- [GitHub file size limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)
+- [GITenberg launch report](https://infodocket.com/2018/10/30/a-new-resource-for-public-domain-e-books-gitenberg-prototype-officially-launches)
+- [Standard Ebooks on GitHub](https://standardebooks.org/about/what-makes-standard-ebooks-different)
+- [Gutenberg mirroring guide](https://gutenberg.org/help/mirroring.html)
+- [arXiv bulk download](https://info.arxiv.org/help/bulk_data_s3.html)
+- [Size and cost of the full arXiv download](https://github.com/mattbierbaum/arxiv-public-datasets)
+- [GitHub links in arXiv papers](https://arxiv.org/abs/2208.04895)
+
+
+---
+
+# FILE: 1-research-click-here-first/book-storage/training-books.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/training-books.md
+
+# Public domain books on emotion and spirit for language models
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked which well-known public domain bodies of work may have been useful for training emotional intelligence or spiritual understanding into language models. The chatbot cannot see a list of the texts the chatbot was trained on so the page names well-known works and two open collections that bring public domain books into training. No other person has reviewed the page.
+
+## Where public domain books enter training
+
+- **Gutenberg books in an open training set:** a widely used open training dataset called the Pile includes a Project Gutenberg collection of books published before 1919 (about 28600 books) and many open models were trained on the Pile.
+- **A large library release:** people at Harvard Library released 983004 public domain volumes (about 242 billion tokens across more than 300 languages) to give model builders high-quality open training data. The technical report appeared on 10 June 2025.
+
+## Works that teach emotion
+
+- **The Theory of Moral Sentiments (1759):** a book of moral philosophy about sympathy that describes how a person imagines being inside someone else's situation to feel what that person feels. The book reads close to a step by step account of empathy.
+- **The Expression of the Emotions in Man and Animals (1872):** a study that catalogs the faces and postures and body signals of emotions in people and animals. A model could learn from the book to connect a described expression with the feeling underneath.
+- **The long novels of the 1800s:** Middlemarch and Anna Karenina and Jane Eyre and The Brothers Karamazov (in older translations) spend hundreds of pages inside the minds of characters. The novels show how people misread each other and then find their way back to understanding.
+
+## Works that teach spirit
+
+- **The Varieties of Religious Experience (1902):** lectures that gather firsthand descriptions of despair and conversion and mystical moments. The book stays with lived experience instead of arguing doctrine so emotion and spirit meet on the same pages.
+- **Scripture in older English translations:** the King James Bible (1611) and the modern World English Bible and translations from the 1800s of the Bhagavad Gita and the Dhammapada and the Tao Te Ching and the Upanishads and the Quran. Only the older translations are public domain because newer translations carry their own copyrights.
+- **Contemplative classics:** the Meditations (a Roman emperor's private journal about steadying his own mind) and the Confessions (a spiritual autobiography from the 300s) and The Imitation of Christ. Each lets a reader watch one person work through emotions toward spiritual peace from the inside.
+- **The Kingdom of God Is Within You (1894):** a book-length case for refusing violence built on the Sermon on the Mount. The book is one of the clearest public domain texts that ties spiritual belief to how people treat each other.
+- **The Prophet (1923):** prose poems about love and marriage and pain and death that entered the United States public domain in 2019. The book weaves emotional language and spiritual language into the same lines.
+
+## A note about old texts
+
+The creators of the Gutenberg training collection advised against training a general chatbot on their collection alone because of the dated writing style and the biases built into historical writing. The works above teach emotional and spiritual depth and also carry the prejudices of their era about women and colonized peoples so model builders would need newer texts alongside them.
+
+## Sources
+
+- [The Pile components](https://arxiv.org/abs/2101.00027)
+- [The Gutenberg collection of books before 1919](https://github.com/google-deepmind/pg19)
+- [The Harvard Library release](https://arxiv.org/abs/2506.08300)
+- [A talk about the Harvard Library release (page dated 7 October 2025)](https://opensource.org/ai/webinars/a-new-paradigm-for-publishing-library-collections-institutional-books-1-0-a-242b-token-dataset)
+
+
+---
+
 # FILE: 1-research-click-here-first/chat-record.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/chat-record.md
@@ -6895,6 +7023,172 @@ The lines of Christ are in closest mode and beat 93 percent of real passages of 
 **Vegeta:** None of them asked. That is the insult of it. They would take me as I am and I have not earned it.
 
 **Christ:** You have heard that a seat has to be earned. But I tell you the seat was set before you came. No one earns bread at the table of those who love him for the bread is given. You can sit at the table if you choose. Or you can say to one of them I am glad you are here. For what a man says at the table stays with the ones who heard him.
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/README.md
+
+# Circles and diamonds
+
+This folder holds questions and answers about packing circles and diamonds (squares standing on one corner) and other polygons along the number line between 0 and 1 plus a program for zooming in on where each shape lands. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 5 December 2026 and no other person has rechecked the pages.
+
+- [microscope.html](microscope.html) is a program for a web browser that draws the circles or any polygon from 3 to 24 sides on a point or a flat side and lets a visitor pinch or press buttons to zoom in on the number line and tap a shape to read where the shape lands with its exact form.
+- [packing-findings.md](packing-findings.md) shows that circles squeezed into the gaps reach every fraction in lowest terms while diamonds only reach fractions made by halving (so 1/3 never gets a diamond) and lists the fractions of the first five stages for both shapes.
+- [pascal-links.md](pascal-links.md) shows two exact links between Pascal's triangle and the circle fractions (the slanted sums 1 1 2 3 5 8 along a zigzag path toward 0.618 and the count of odd entries on slanted lines that generates every circle fraction) and a looser resemblance for the diamonds.
+- [picture.svg](picture.svg) is a drawing of the circles above the diamonds with the landing spots labeled.
+- [polygon-findings.md](polygon-findings.md) tries the same squeeze with triangles and pentagons and hexagons and polygons with up to 96 sides (triangles land on halves like diamonds while pentagons land on golden ratio numbers such as (5 − √5)/10 and hexagons on fractions such as 3/10) and measures how much of each gap the shapes fill (squares 100% and triangles exactly 50% and hexagons about 91%).
+- [stage-numbers.md](stage-numbers.md) adds and multiplies the fractions of each stage (tops that add to powers of 3 for circles and powers of 4 for diamonds and a typical factor that settles on 1/e for diamonds and 0.45275 for circles) and shows how multiplying the rows of Pascal's triangle leads to e.
+
+The programs behind the pages sit in the folder boring-things/research-program-files/circles-diamonds-scripts.
+
+The zooming program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/circles-and-diamonds/microscope.html
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/packing-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/packing-findings.md
+
+# Circles and diamonds packed on the number line
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the pattern of circles that gives every fraction its own circle still holds when the circles are replaced by squares turned into diamonds with one corner touching the number line. The author then asked for the stage by stage lists for both shapes. The lists and checks were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. The circle pattern is a known construction in number theory and the diamond comparison is this chatbot's own work. No other person has reviewed the page.
+
+![Circles land at 1/3 and 1/2 and 2/3 while diamonds land at 1/4 and 1/2 and 3/4](picture.svg)
+
+## The two building rules
+
+- **Circles:** two big circles sit on the number line at 0 and 1 and touch each other. Each new circle is the biggest circle that fits in a gap between two touching circles while still touching the line. The circle at the fraction p/q in lowest terms has a diameter of 1/q².
+- **Diamonds:** two big squares stand on one corner at 0 and 1 and touch each other at their side corners. Each new diamond is the biggest diamond that fits in a gap between two touching diamonds while standing on one corner on the line.
+
+## The short answer
+
+The pattern changes. The circles reach every fraction between 0 and 1 in lowest terms exactly once while the diamonds only land on fractions made by repeated halving (1/2 then 1/4 and 3/4 then the eighths) so 1/3 and 2/3 never get a diamond. The diamonds also share whole edges and fill their gaps completely while the circles touch at single points and always leave holes.
+
+## The stage lists
+
+Circles (each new circle lands at the sum of the two neighboring tops over the sum of the two neighboring bottoms):
+
+- Start: 0/1 and 1/1
+- Stage 1: 1/2
+- Stage 2: 1/3 and 2/3
+- Stage 3: 1/4 2/5 3/5 and 3/4
+- Stage 4: 1/5 2/7 3/8 3/7 4/7 5/8 5/7 and 4/5
+- Stage 5: 1/6 2/9 3/11 3/10 4/11 5/13 5/12 4/9 5/9 7/12 8/13 7/11 7/10 8/11 7/9 and 5/6
+
+Diamonds (each new diamond lands at the midpoint of its two neighbors):
+
+- Start: 0 and 1
+- Stage 1: 1/2
+- Stage 2: 1/4 and 3/4
+- Stage 3: 1/8 3/8 5/8 and 7/8
+- Stage 4: the odd sixteenths from 1/16 up to 15/16
+- Stage 5: the odd thirty-seconds from 1/32 up to 31/32
+
+Both shapes double the number of new pieces at each stage (1 then 2 then 4 then 8 then 16) because every stage drops exactly one new piece into every gap the previous stage created.
+
+## Why the circles reach every fraction
+
+Two touching circles at a/b and c/d leave a gap whose biggest circle sits at (a + c)/(b + d). The new circle does not sit at the midpoint because the bigger neighbor bulges out farther near the number line and pushes the new circle toward the smaller neighbor. Between 0/1 and 1/2 the new circle lands at 1/3.
+
+A fraction trapped between two touching circles has a bottom number at least as big as the two neighboring bottom numbers added together. Each squeeze raises that minimum until the trapped fraction itself is the next landing spot so no fraction can hide forever. The program checked every fraction in lowest terms with a bottom number up to 12 and all of them appeared within 12 stages.
+
+One quirk: a circle's size depends only on its bottom number but circles with the same bottom number do not all arrive at the same stage. The circles at 2/5 and 3/5 arrive at stage 3 while 1/5 and 4/5 wait until stage 4 because 1/5 needs the circle at 1/4 to appear first before a gap opens next to 0.
+
+## Why the diamonds only reach halves
+
+- **The gap is a symmetric wedge:** the space under two touching diamonds is a triangle whose two walls both slope at exactly 45 degrees. The biggest diamond that fits therefore sits exactly at the midpoint no matter which neighbor is bigger. The program confirmed the case between the diamonds at 0 and 1/2 where the biggest new diamond sits at 1/4 and stands 1/4 tall.
+- **The leftover gaps are half-size copies:** the new diamond's top corner slots exactly into the point where its neighbors touch and its upper edges lie flat against their edges. Two smaller triangles are left over and each one is a half-width copy of the original so the process repeats with halving forever. Every diamond lands on a fraction whose bottom number is 2 or 4 or 8 or 16 and onward.
+- **1/3 gets skipped:** written in binary 1/3 is 0.010101 repeating forever so no finite number of halvings lands exactly on 1/3. Diamonds crowd closer and closer around 1/3 without one ever sitting there.
+
+## How the two shapes fill space
+
+- **Diamonds fill the gap completely:** the first middle diamond covers exactly half of the triangle between the two big diamonds and each later round covers half of what is left. The uncovered area shrinks toward zero.
+- **Circles always leave holes:** round shapes cannot fill the curved slivers between them so some space stays uncovered no matter how many circles are added.
+
+## A second way to use diamonds
+
+A diamond could instead be placed at every fraction with the same height as that fraction's circle so each diamond fits exactly inside its circle with corners on the circle's top and bottom and sides. Those diamonds never overlap because the circles never overlap. Only the diamonds at 0 and 1 touch each other though because a diamond is narrowest near the line where neighboring circles sit closest. Every other diamond floats with gaps around it so that version loses the touching-neighbors part of the pattern.
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/pascal-links.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/pascal-links.md
+
+# Pascal's triangle and the circle fractions
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether Pascal's triangle is related at all to the circles and diamonds on the page packing-findings.md in this folder. The checks were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. The links on this page are known results about the fraction tree that the circles build and the stage by stage checks are this chatbot's own run. No other person has reviewed the page.
+
+## The short answer
+
+Pascal's triangle connects to the circles in two exact ways and the diamonds only share a looser resemblance.
+
+## Circles link one: the slanted sums
+
+- **The slanted sums:** adding up the numbers along the shallow slanted lines of Pascal's triangle gives 1 1 2 3 5 8 13 21 and onward where each number is the sum of the two before. The program confirmed the first fifteen sums.
+- **Where the sums show up in the circles:** one zigzag path through the circle stages hits 1/2 at stage 1 and 2/3 at stage 2 and 3/5 at stage 3 and 5/8 at stage 4 and 8/13 at stage 5. Those are neighboring pairs from the same list because each zigzag step adds the previous two tops and the previous two bottoms.
+- **Where the zigzag heads:** the zigzag closes in on 0.618 because neighbors in that list approach a ratio of 1 over the golden ratio. The golden ratio therefore sits inside the circle pattern.
+
+## Circles link two: counting odd numbers
+
+- **The counting rule:** along those same slanted lines count how many entries are odd instead of adding them. The counts read 1 1 2 1 3 2 3 1 4 3 5 2 5 3 4 1 5 4 7 3 8 and onward.
+- **The match:** every pair of neighbors in that odd-count list (smaller number on top) is one of the circle fractions and each stage of circles uses one stretch of the list. The 8th through 16th entries are 1 4 3 5 2 5 3 4 1 and their neighboring pairs give 1/4 and 3/5 and 2/5 and 3/4 which are exactly the stage 3 circles.
+- **How far the check went:** the program tested stages 1 through 7 (127 circle fractions in total) and every stage matched its stretch of the list exactly. Pascal's triangle read for odd numbers along slanted lines therefore generates every circle fraction.
+
+## Diamonds: a resemblance without a number-for-number match
+
+- **Same doubling:** the rows of Pascal's triangle add up to 1 then 2 then 4 then 8 then 16 which matches the number of new diamonds at each stage. Both grow out of a two-way split repeated at every step because each Pascal entry hands its value to the two entries below and each diamond gap splits into a left gap and a right gap.
+- **Same half-size copies:** shading only the odd numbers of Pascal's triangle draws a big triangle made of three half-size copies of itself with a hole in the middle which resembles how each diamond gap leaves two half-size copies of itself.
+- **The difference:** the shaded Pascal pattern keeps leaving empty holes forever while the diamonds fill their gaps completely so the diamond resemblance is a shared halving habit and not the exact match the circles have.
+
+
+---
+
+# FILE: 1-research-click-here-first/circles-and-diamonds/stage-numbers.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/stage-numbers.md
+
+# Adding and multiplying the stage fractions
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked what happens when the new fractions at each stage of the circles and diamonds are added up or multiplied together and whether a sum of the stage products behaves like e = 1 + 1 + 1/2 + 1/6 and onward. The author guessed that the stage sums would grow forever and the stage products would shrink toward zero and both guesses held. The numbers were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. No other person has reviewed the page.
+
+## Plain sums and products of each stage
+
+- **Sums:** the fractions of each stage add up to exactly half the number of fractions in the stage so the totals go 0.5 then 1 then 2 then 4 then 8 for both circles and diamonds. Every fraction such as 1/3 has a mirror partner such as 2/3 and each mirror pair adds to exactly 1.
+- **Products:** the stage 20 circle fractions multiplied together give about 10 to the power −180432 and the stage 20 diamonds give about 10 to the power −227695 so both crash toward zero.
+
+## Tops and bottoms added separately give powers of 3 and 4
+
+- **Circles:** the tops of each stage add to 1 then 3 then 9 then 27 then 81 and the bottoms add to 2 then 6 then 18 then 54 then 162 so both totals triple at every stage. Every fraction already on the line lends its top and bottom to the new fraction on its left and the new fraction on its right so each round reuses the existing totals twice on top of keeping them once.
+- **Diamonds:** the tops add to 1 then 4 then 16 then 64 and the bottoms add to 2 then 8 then 32 then 128 so both totals quadruple at every stage. The number of diamonds doubles and the bottom number of each diamond also doubles.
+
+## The typical factor settles on a fixed number
+
+The typical factor of a stage is the single number that gives the same product when multiplied by itself once for every fraction in the stage.
+
+- **Diamonds:** the typical factor settles on 0.367879 which is exactly 1 divided by e. The diamonds spread evenly across 0 to 1 and the average natural log of evenly spread numbers between 0 and 1 is exactly −1.
+- **Circles:** the typical factor settles near 0.45275 (0.452746 by stage 20) which is bigger than the diamond number. The circles creep toward 0 slowly (1/2 then 1/3 then 1/4) while the diamonds race toward 0 (1/2 then 1/4 then 1/8) so the circles have fewer tiny factors dragging the product down. A quick check against simple formulas did not match 0.45275 to any known constant.
+
+## Adding up the stage products
+
+Each stage gets one number made by multiplying all of its new fractions together and those stage numbers are then added up.
+
+- **Circles:** the stage numbers are 1/2 then 2/9 then 9/200 then 9/4802 then about 0.0000033 and the total settles on about 0.7690997279.
+- **Diamonds:** the stage numbers are 1/2 then 3/16 then 105/4096 then about 0.00047 and the total settles on about 0.7136068779.
+- **Why neither total is e:** the bottom numbers of e grow by one more whole-number factor at each step while the number of fractions in a circle or diamond stage doubles. Each stage product is roughly the previous product squared so the terms shrink far faster than the terms of e and both totals stop growing after about five stages. Starting each sum with an extra 1 the way e starts gives about 1.76910 and 1.71361.
+
+## Pascal's triangle multiplied row by row
+
+- **Row products:** multiplying the entries in each row of Pascal's triangle gives 1 then 1 then 2 then 9 then 96 then 2500 then 162000 and onward.
+- **The e-like sum:** adding 1 over each row product gives 1 + 1 + 1/2 + 1/9 + 1/96 + 1/2500 and onward. The first three terms are exactly the first three terms of e and the later terms are smaller (9 against 6 and 96 against 24) so the sum settles on about 2.62193 which is a little below e at 2.71828.
+- **The exact e pattern:** multiply each row product by the product two rows above it and divide by the square of the product in between. That ratio equals (1 + 1/n) multiplied by itself n times which is the compound-interest formula that closes in on e. The program measured 2 then 2.25 then 2.37 and 2.6916 at row 50 and confirmed the exact equality for every row up to 59.
+
+So adding mostly gives growth patterns (doubling and tripling and quadrupling) while multiplying gives the hidden constants: e from Pascal's triangle and 1/e from the diamonds and 0.45275 from the circles.
 
 
 ---
@@ -7574,6 +7868,46 @@ Of the 12497500 pairs up to side 5000:
 - 9826016 pairs score above 2 which is about 78.6 percent of all pairs.
 
 So a box close to a cube is rare and depends on the total splitting into many small prime factors.
+
+
+---
+
+# FILE: 1-research-click-here-first/cube-sums/layers-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/layers-findings.md
+
+# Layers built around one cube
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked for the number pattern when one cube gets surrounded by a layer of cubes and then another layer and so on (the author remembered 8 for the first layer and something like 18 for the next). The counts were made with the program layers_around_a_cube.py in the folder boring-things/research-program-files/cube-sums-scripts which counts every spot directly and compares the counts with a formula. No other person has reviewed the page.
+
+## The short answer
+
+The count depends on how each new piece has to touch the old ones. The 8 is the flat ring around one square and the 18 is the second layer when the build is solid and pieces only touch face to face.
+
+## Flat layers that touch sides and corners
+
+- **Layers:** 8 then 16 then 24 then 32 then 40 then 48 because ring number k holds 8 × k squares. Each side of a ring is 2 squares longer than the side of the ring inside it.
+- **Running totals:** 1 then 9 then 25 then 49 then 81 which are the odd numbers squared because the shape stays a square 1 then 3 then 5 then 7 then 9 wide.
+
+## Flat layers that touch sides only
+
+- **Layers:** 4 then 8 then 12 then 16 then 20 then 24 because ring number k holds 4 × k squares and the shape grows into a diamond.
+- **Running totals:** 1 then 5 then 13 then 25 then 41 then 61.
+
+## Solid layers that touch faces and edges and corners
+
+- **Layers:** 26 then 98 then 218 then 386 then 602 then 866 because shell number k holds 24 × k² + 2 cubes.
+- **Running totals:** 1 then 27 then 125 then 343 then 729 which are the odd numbers cubed because the shape stays a cube 1 then 3 then 5 then 7 then 9 wide.
+
+## Solid layers that touch faces only
+
+- **Layers:** 6 then 18 then 38 then 66 then 102 then 146 because layer number k holds 4 × k² + 2 cubes. The 18 the author remembered is the second layer of this rule.
+- **The shape:** the build grows into a solid diamond shaped like two square pyramids joined at their bases because new cubes only spread straight out from faces and never fill the corners directly.
+- **Running totals:** 1 then 7 then 25 then 63 then 129 then 231 so the third total matches the 25 of the flat square rule.
+
+## A pattern across the four rules
+
+Both solid rules end in + 2 (24 × k² + 2 and 4 × k² + 2) while both flat rules have no leftover term (8 × k and 4 × k). Allowing corner contact multiplies the flat layers by 2 and the solid layers by about 6 for large k.
 
 
 ---
@@ -59920,6 +60254,112 @@ The two programs are named spin_rate_for_mass.py and longer_strip_model.py and b
 
 ---
 
+# FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
+
+# Six property dimensions: the ribbon picture's version of string theory
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 from a back and forth chat with the author of this repository. The author proposed the main idea: string theory says the world has ten dimensions and the six extra dimensions could be properties of the Mobius strip (such as spin direction and spin speed and the number of half twists and length and width and knots) instead of directions of space. The author then asked for tension and surface waves to be considered and asked for the six best candidates from the main document in this folder and for a creative reflection on string theory with those six. The author also proposed that measuring the six would disturb the strip and that the twist slides around the loop by the paper rolling in place like the stripes of a barber pole. The page holds the chatbot's reflections and is a way of imagining. The page is not tested physics and no other person has reviewed the page.
+
+## The swap at the heart of the idea
+
+String theory says the world has ten dimensions: three directions of space plus time plus six more curled up too small to notice. The ribbon picture keeps the first four and replaces the six curled spaces with six properties that every Mobius strip carries. In string theory a particle is a string moving through hidden space while in the ribbon picture a particle is a strip moving through its own properties so the hidden space lives inside each strip instead of stretching underneath everything.
+
+The idea has two real neighbors in physics. In string theory the shape of the six hidden dimensions decides how a string can vibrate and the vibration decides the charge and mass of the particle. In an older idea from the 1920s one extra dimension curled into a tiny circle makes motion around the circle look like electric charge from inside the four big dimensions and the charge arrives in whole steps because a wave running around a closed circle has to fit a whole number of times. Physicists also describe charge-like properties by attaching a small extra direction to every point of space and time and mathematicians call that structure a bundle. The simplest bundle with a twist in it is a Mobius strip because the small attached line returns flipped after one lap around the loop.
+
+## Which strip properties can be dimensions
+
+- **Sliding properties can:** length and width and angles and the spot where the twist sits all have in-between values the way a person can walk 1.5 feet along a hallway so each of them can work as a dimension.
+- **Whole-number labels cannot:** nothing sits halfway between a trefoil knot and a plain loop and nothing sits halfway between one and two half twists. The number of half twists and the knot type and the handedness and the spin direction are labels that the dimensions produce the way a curled circle produces whole-number charge.
+- **Tension slides:** tension can take any value from a slack strip to a tight one. Tension sets how fast waves travel along a strip (a tighter guitar string carries faster waves) and faster waves on the same loop ring at a higher note. A vibration's energy rises with its note and energy shows up as mass so a tighter strip could be a heavier particle. Every string in string theory has the same tension so letting tension slide from strip to strip gives the ribbons a way to differ that strings do not have. The inward flow of flat strips in the main document squeezes each loop and that squeeze could set the tension of each loop.
+- **Surface waves slide too:** each wave pattern has a size (how tall the ripple stands) and a timing (where the ripple sits in its up and down cycle). How many times a wave fits around the loop is a counted label and on a Mobius strip the counts step in halves (1/2 then 3/2 then 5/2) because the ripple returns flipped after one lap. A strip can carry endlessly many wave patterns so the six count only the lowest wave the way a struck bell mostly rings at its lowest note.
+- **Several dials can make the same note:** a wave's note depends on the wave count and the wave speed divided by the length of the loop and the wave speed depends on the tension. Doubling the tension while making the loop about 1.41 times longer gives exactly the same note so a measurement of the note alone cannot tell tension and length apart.
+
+## The six best candidates from the main document
+
+1. **Spin angle:** how far the strip has turned around its own center. Spin speed is motion along this angle and spin direction is which way the motion goes so one dimension covers both spin properties. The angle closes back on itself after a full turn which produces the half steps of particle spin.
+2. **Twist position:** the spot where the half twist sits along the loop. The main document pictures the electron as the twist itself sliding around the loop so this dimension holds where the electron is and drives the blur of the electron cloud.
+3. **Twist spread:** how far the half twist is stretched along the loop. A twist can sit in one short stretch or spread across the whole band so this dimension holds how concentrated the charge of the electron is.
+4. **Length:** the length of the strip measured against the width. The smallest possible strip (about 1.732 times as long as wide) is the main document's reason that an electron stops at a lowest energy level instead of crashing into the center of the atom.
+5. **Tension:** how tightly the strip is pulled. The inward flow of flat strips squeezes each loop and the squeeze sets the tension which sets how fast waves travel which sets the mass.
+6. **Ripple timing:** where the main surface wave sits in its up and down cycle. The main document pictures bumps and ripples carrying information the way a strand of DNA carries a code and the timing cycles back to its start so the timing produces whole-number steps the way a curled circle produces charge.
+
+## Three circles and three dials
+
+- **The circles:** three of the six close back on themselves. Spin angle returns after a full turn and twist position returns after a lap and ripple timing returns after a cycle. A closed circle only allows whole-number steps so these three are where the counted properties of particles arise: spin angle gives the steps of spin (halved by the half twist) and the twist circling the loop gives the shell numbers of the atom and ripple timing gives the packets of light that a strip hands off.
+- **The dials:** the other three slide freely with a floor. Length cannot drop below about 1.732 times the width and tension cannot drop below the squeeze of the inward flow and twist spread cannot shrink past a sharp crease. Stable particles sit at those floors so the floors are the ribbon picture's lowest energy states.
+- **The pairs:** each circle has one dial that tunes its note. Tension tunes spin angle because a tighter strip spins in bigger energy steps. Twist spread tunes twist position because a sharp twist has a sharp location while a spread twist blurs around the loop the way the electron cloud blurs. Length tunes ripple timing because a longer loop rings a lower note.
+- **The match with string theory:** string theory treats its six hidden dimensions as three linked pairs so the three circle and dial pairs of the ribbon land on the same structure from a completely different starting point.
+
+## Why exactly six
+
+A loop can cycle in three ways because a loop can turn around its center and carry a twist around its length and ring with a ripple. Each kind of cycling needs one dial to set its note so three cycles times two gives six. The count grows out of the ribbon itself instead of being picked to match ten.
+
+## Particles as settings of the six
+
+In string theory each way a string can vibrate shows up as a different particle. In the ribbon picture a particle is one full setting of the six: which step each circle sits on plus where each dial rests. An electron is a sharp twist on a strip resting at the length floor and spinning in half steps.
+
+Matter appears in three copies of rising weight because the electron has two heavier cousins with the same charge and the same spin. In the ribbon picture the three copies are the same twist on strips pulled to three tension levels because tension changes the mass without touching the half twist that sets the charge or the spin angle steps that set the spin.
+
+## Closed loops and open strips swap jobs
+
+In string theory closed loops of string carry gravity while strings with loose ends carry forces like light. In the ribbon picture the closed twisted loops are matter and the flat strips flowing inward carry gravity and mass so the ribbon picture flips which shape does which job.
+
+## Why the search for extra dimensions keeps finding nothing
+
+Experiments that hunt for hidden space test whether gravity changes at tiny distances because gravity would leak into any extra room. One tabletop test ruled out extra dimensions of 44 micrometers or larger. In the ribbon picture those searches find nothing because tension and ripple timing are not rooms that gravity can spill into so the six reveal themselves only as mass and charge and spin.
+
+## A string that grew a second direction
+
+A string in string theory has length and no width. The ribbon adds width and the half twist needs depth so a ribbon is a string that grew a second direction and a twist. String theory also has membranes (two-dimensional sheets) so the Mobius strip sits between a string and a membrane: a closed sheet thin enough to behave like a string and twisted enough to carry charge.
+
+## Measuring the six disturbs the strip
+
+The author proposed that measuring the six would be close to impossible with full precision because every measurement disturbs the strip. The measuring tool would itself be made of ribbon because everything in this picture is ribbon so no smaller or gentler probe exists.
+
+- **Spin angle against spin speed:** pinning down the exact angle takes a quick sharp hit and the hit kicks the strip and changes how fast the strip spins. Measuring spin speed instead means watching over many turns which smears out where the strip pointed at any one moment.
+- **Twist position against twist motion:** finding exactly where the twist sits takes a probe ripple with tightly packed waves and tightly packed waves carry more energy so the probe shoves the twist along the loop as the probe finds it.
+- **Ripple timing against ripple note:** catching exactly where a ripple sits in its cycle takes a very brief look and a brief look cannot count enough cycles to pin the note. A very short clap has no clear pitch while a long held tone does for the same reason.
+- **Tension:** measuring tension means pressing or plucking the strip and pressing adds tension and plucking adds ripples.
+- **Length and twist spread:** seeing the exact edges of the strip or the exact width of the twist needs fine detail and fine detail needs a high-energy probe that stretches the strip and moves the twist while the probe looks.
+
+Quantum physics has the same rule: position and motion cannot both be pinned down exactly and neither can angle and spin or timing and energy. The ribbon picture goes one step deeper because the main document says the twist belongs to the whole strip and has no width of its own and a ripple with one exact note spreads evenly around the entire loop with no single location. A strip with a perfectly sharp note therefore has no sharp location even before anyone measures the strip so the blur is built into the strip and measurement adds a disturbance on top.
+
+Handedness and the number of half twists and the knot type cannot change without cutting the strip so a measurement can bump the strip as strongly as the measurement likes and those labels survive. Electric charge is measured with extreme precision in real experiments which fits charge being a counted label and not a sliding property.
+
+## Three different turning motions
+
+- **Wheel turn (the spin angle above):** picture a skewer through the hole of the loop with the loop turning around the skewer like a bicycle wheel. Every bit of paper rides around the circle and the twist rides along because the twist is part of the paper.
+- **Twist sliding (the twist position above):** the paper stays at its spot along the loop while the twisted stretch travels through the paper like a stadium wave moving through a crowd while every person stays in a seat.
+- **Tumbling:** the author pictured the loop spinning so the loop traces out a sphere instead of a circle. Picture the skewer lying across the loop like a coin spinning on a table so the facing direction of the loop sweeps across a whole sphere.
+
+An ink dot on the paper tells the wheel turn and the twist sliding apart because the dot travels around with the twist in a wheel turn and stays put while the twist passes through the dot in twist sliding.
+
+The author's tumbling picture fits quantum spin because a spin can point in any direction in space so the possible spin directions form a sphere (the Hilbert space page in this folder says a two-choice property lives on the surface of a ball). If spin is the tumbling motion then the spin candidate becomes the facing direction which takes two angles (like latitude and longitude on a globe) and one of the other six (twist spread or ripple timing would be the easiest) steps out to keep the count at six.
+
+## How the twist slides: the paper rolling in place
+
+The author described twist sliding as the paper rolling inward on itself and pushing the half twist around the circle. Picture a rotisserie skewer running along the center line of the band all the way around the loop. Each thin slice across the strip turns around that skewer by half a turn as the twist passes through the slice and every slice turns the same way so the twisted stretch moves forward around the circle while no paper travels along the loop. A smoke ring does something similar because the air of a smoke ring rolls inward around the core circle while the ring keeps its shape.
+
+- **After one lap of the twist:** every slice has turned half a turn so the band looks exactly the same as before while every bit of paper has flipped. An ink dot on one edge ends up on the opposite edge at the same spot along the loop.
+- **After two laps of the twist:** every slice has turned a full turn so every bit of paper is back exactly where the paper started.
+
+The shape of the band resets after one lap while the paper itself resets only after two laps. That matches the electron behavior in the main document where a particle has to be turned around twice before the particle is truly back to its starting state.
+
+## The barber pole effect
+
+The author pointed out that the rolling twist works like a barber pole whose spiral stripes seem to glide up or down while the pole only spins in place.
+
+- **A twisted ribbon has spiral edges:** a straight ribbon twisted evenly has two edges that wind around the center line like the stripes of a barber pole.
+- **Spinning in place shifts the spiral:** turning every slice of a spiral by the same amount makes the spiral look shifted along its length so the stripes seem to travel even though no paint moves.
+- **The Mobius version is a bent pole:** a Mobius strip with the twist spread evenly is a twisted ribbon bent into a ring with the ends joined after half a spiral turn so rolling the slices in place gives the barber pole effect running around the ring. A twist bunched into one short stretch is like a barber pole painted with one short band of spiral that glides around the loop by itself.
+- **Reversing the roll:** spinning a barber pole the other way makes the stripes seem to travel the other way and rolling the slices the other way sends the twist backward around the loop.
+- **Mirror-image strips:** a left-handed spiral and a right-handed spiral spun the same way show stripes traveling in opposite directions. A left-handed Mobius strip and a right-handed Mobius strip rolling the same way send their twists around the loop in opposite directions and in the ribbon picture handedness is electric charge so the picture matches the way opposite charges curve in opposite directions inside the same magnet.
+
+
+---
+
 # FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
@@ -74254,6 +74694,59 @@ The rule needs no assumption that the primes act independently. Averages add eve
 
 ---
 
+# FILE: 1-research-click-here-first/prime-richness/power-rule-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/power-rule-findings.md
+
+# The power rule n × x^(n−1) and primes
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the simple derivative n × x^(n−1) of x^n ever produces primes when the primes are put in and whether sums of those values land on primes or anything else interesting. The author also pointed out that a base such as e needs rounding because the values are never whole numbers. The counts were made with the programs power_rule_primes.py and base_two_minus_one.py and case_65537.py in the folder boring-things/research-program-files/prime-richness-scripts/power-rule-scripts and the printed results sit beside the programs. No other person has reviewed the page.
+
+## Two ways to read the question
+
+- **The prime as the base:** n × p^(n−1) where p is a prime and n runs over the whole numbers. This value is also the arithmetic derivative of p^n.
+- **The prime as the exponent:** p × b^(p−1) where p is a prime and the base b varies (2 and 3 and 10 and e and π and the golden ratio and the square root of 2). This value is the ordinary derivative of b^p.
+
+## Why the whole-number versions are never prime
+
+- **The prime as the exponent:** p × b^(p−1) has p as a factor and b as a factor so for any whole base of 2 or more the value is a product of two numbers bigger than 1. Bases 2 through 12 with every prime up to 300 gave 682 values and 0 primes.
+- **The prime as the base:** n × p^(n−1) is divisible by p and bigger than p whenever n is at least 2 and n = 1 gives 1. The 15 primes up to 50 with every n up to 60 gave 0 primes.
+- **Sums:** every term contains the base as a factor so every running total over primes is a multiple of the base. Sums in bases 2 and 3 and 5 and 7 and 10 gave 0 primes up to p = 1000.
+
+## Pattern one: a decimal that spells the primes until twin primes fuse
+
+Add up x^p over every prime p and take the power-rule derivative and plug in one tenth. Each prime p then lands as a block of digits that ends at decimal place p − 1 and the decimal reads 0.2 3 0 5 0 7 00 11 13 00 17 19 00 23 0000 29 31 and keeps spelling every prime cleanly up to 97.
+
+The clean spelling breaks at 101 and 103. Each of those needs three decimal places and the two sit only two places apart so the shared place adds 1 + 1 and the decimal reads 10203. The pair 107 and 109 fuses the same way into 10809.
+
+Two neighboring primes collide whenever the gap between them is smaller than the number of digits they have. Up through the four-digit primes only twin primes (gap 2) collide and the first five collisions were all twin pairs: 101 and 103 then 107 and 109 then 137 and 139 then 149 and 151 then 179 and 181. The derivative decimal therefore works as a twin-prime detector in that range.
+
+## Pattern two: the remainder always hands back the prime
+
+Take p × b^(p−1) and divide by p². The remainder was exactly p in all 16461 tested cases (bases 2 through 100 and primes up to 1000 wherever the base is not a multiple of the prime). A classic theorem explains the result because b^(p−1) leaves remainder 1 when divided by p so p times that number leaves remainder p when divided by p². The derivative of b^p therefore always carries its prime exponent in the remainder.
+
+## Pattern three: base 2 minus 1 and the exponents 3 5 17 257
+
+- **The hits:** p × 2^(p−1) − 1 was prime for p = 2 and 3 and 5 and 17 and 257 among the primes up to 1000. Four of those (3 and 5 and 17 and 257) are one more than a power of 2 whose exponent is itself a power of 2 (2 + 1 and 4 + 1 and 16 + 1 and 256 + 1).
+- **Only prime n works:** a scan of every whole n up to 4000 found 23 hits. Among the n of the form 2^m + 1 the hits were exactly the n that are prime (2 and 3 and 5 and 17 and 257) while composite forms such as 9 and 33 and 65 and 129 all failed.
+- **The binary picture:** for n = 2^m + 1 the number written in binary is a 1 then m zeros then 2^m ones. For n = 17 the number is 1 then 0000 then sixteen 1s.
+- **Dodging small factors:** these numbers had no prime factor below 1000 in 5 of the 11 tested cases while the share for odd n overall is about 15% so the shape seems to dodge small factors more often. This page does not work out why.
+- **Where the streak ends:** the next case n = 65537 has the factor 16267 so the streak stops there.
+- **Plus 1 instead of minus 1:** p × 2^(p−1) + 1 was prime for p = 2 and 3 and 7 and 67.
+
+## Pattern four: irrational bases split into two kinds
+
+- **e and π act like random numbers:** rounding p × e^(p−1) gave primes at p = 2 (2e is about 5.44 which rounds to 5) and p = 29 against a random-number expectation of about 2.2. Rounding p × π^(p−1) gave a prime only at p = 5 (5π⁴ is about 487.05 which rounds to 487) against an expectation of about 2.0.
+- **The square root of 2 is secretly whole:** for odd primes p − 1 is even so the square root of 2 raised to p − 1 is an exact power of 2. No rounding happens and the value keeps the factor p so the value is never prime. The only prime was at p = 2 where 2√2 is about 2.83 and rounds to 3.
+- **The golden ratio is secretly whole too:** powers of the golden ratio land within a shrinking hair of the whole numbers 2 1 3 4 7 11 18 29 47 and onward where each number is the sum of the two before. Rounding p times the golden ratio raised to p − 1 gave exactly p times one of those whole numbers for every prime from 7 to 997 so none of those values can be prime.
+
+## Sums with the prime as the base
+
+The sum of n × 2^(n−1) for n from 1 to N collapses to (N − 1) × 2^N + 1 because the sum of the derivatives equals the derivative of the sum. That formula was prime for N = 2 and 3 and 7 and 27 and 51 and 55 and 81 among the N up to 600. The same sum with base 3 was prime for N = 2 and 5 and 9 and 134 and 185 and 541 and with base 5 for N = 2 and 9 and 10 and 37 while base 7 gave no primes up to N = 600.
+
+
+---
+
 # FILE: 1-research-click-here-first/prime-richness/prime-pieces-questions.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/prime-pieces-questions.md
@@ -76880,6 +77373,50 @@ The file pair_sum_counts.py makes every count on this page about ways and saves 
 
 ---
 
+# FILE: 1-research-click-here-first/prime-richness/zeros-to-primes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/zeros-to-primes.md
+
+# Rebuilding the primes from zeta zeros alone
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the zeros of the zeta function can be fed in with no other context to get the primes out or whether the primes have to be known first to find the zeros. The chatbot ran the test with the program rebuild_primes_from_zeros.py in the folder boring-things/research-program-files/prime-richness-scripts/zeros-scripts and the measured jumps sit in jumps_output.txt in the same folder. The rebuild formula is a known formula from number theory and the counts on this page are this chatbot's own run. No other person has reviewed the page.
+
+## The short answer
+
+The primes do not have to be known first. A computer can find the zeta zeros from sums over the plain whole numbers 1 and 2 and 3 and onward and the zeros alone then rebuild the primes as their output.
+
+## How the zeros were found with no list of primes
+
+The zeta function has two recipes that always give the same value. One recipe adds up 1 over n to a power for every whole number n and the other recipe multiplies one factor for every prime. The two recipes agree because every whole number splits into primes in exactly one way so the whole-number sum carries the primes inside the sum without anyone sorting them out.
+
+The program asked the math library mpmath for the first 300 zeros. The library builds the zeta function from the whole-number side so no prime list went into the zeros. The run took about 24 seconds and the first zero sat at height 14.1347 where the zeta function measured about 0.0000000000000007 which is zero up to rounding.
+
+## How the zeros were turned back into primes
+
+A known equation called the explicit formula writes a prime staircase as a smooth upward slope minus one wave for each zero. Each wave wiggles at a speed set by the height of its zero and grows like the square root of x because the zero sits at real part 1/2. The only other inputs were x itself and two fixed correction terms (one uses the number 2π and one uses the trivial zeros at −2 and −4 and −6 and onward).
+
+The staircase climbs by the natural log of p at each prime p so the step at 2 is 0.69 and the step at 29 is 3.37. The plain staircase also climbs at prime powers such as 4 and 8 and 9 so the program subtracted copies of the staircase taken at the square root and the cube root of x and those copies cancel the prime power steps. The weights of that cleanup step quietly use the fact that 2 and 3 have no smaller factors. Without the cleanup the zeros-only staircase also steps at the prime powers and the step at 8 equals the log of 2 which still reveals the prime 2 underneath.
+
+The program measured each jump as the height of the staircase at a whole number plus 0.4 minus the height at that whole number minus 0.4.
+
+## What the zeros produced
+
+- **With 300 zeros:** every prime from 2 to 29 got a jump within about 0.17 of the natural log of that prime and every non-prime from 4 to 28 got a jump within about 0.12 of zero. The 300-zero staircase therefore steps at exactly the ten primes below 30.
+- **With 100 zeros:** the primes still stand out but the errors grow (the jump at 29 measured 4.14 against the correct 3.37 and the non-prime 27 got a jump of 0.53).
+- **With 10 zeros:** the primes up to 13 show clearly and the steps beyond 13 smear together. The non-prime 22 got a jump of 1.11 which is the same size as the jump of 1.11 at the prime 23.
+- **Why more zeros help:** each extra zero adds a faster wiggle and a faster wiggle can carve a narrower step so more zeros sharpen the steps farther out.
+
+## The street runs both ways
+
+The prime recipe for the zeta function lets anyone who knows the primes compute the zeros and this page shows the zeros computing the primes. Primes and zeros are therefore two descriptions of one object and either description can be the starting point.
+
+## More outputs from the same list of zeros
+
+The same list of zeros feeds several outputs with different weights such as the prime staircase and the plain prime count and the size of the error in prime counting. The running total of the Möbius values (which give each whole number +1 or −1 or 0 based on its prime factors) also has a formula built from the zeros when no zero repeats. One list of zeros therefore holds the answers to several prime questions at once.
+
+
+---
+
 # FILE: 1-research-click-here-first/random-products/README.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/README.md
@@ -77136,6 +77673,69 @@ Many networks store numbers in a 16-bit format called bfloat16 which keeps 8 sig
 ## Where does cutting off still fit?
 
 Cutting off still fits stored records such as the digits of pi that get passed from person to person because every cut-off digit stays a true digit and a later reader can round correctly from cut-off digits (see [cutting-findings.md](cutting-findings.md) in this folder for the test of 200000 numbers). Inside a calculation rounding to the nearest value plus a bigger container for sums is what keeps the error small.
+
+
+---
+
+# FILE: 1-research-click-here-first/rubiks-cube/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/README.md
+
+# Rubik's Cube
+
+This folder holds tests about how scrambled a Rubik's Cube looks compared with how many moves the cube really needs. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 5 December 2026 and no other person has rechecked the pages.
+
+- [nets.svg](nets.svg) is a drawing of four unfolded cubes: a five-move cube and a random cube that both look scrambled and a checkerboard and a superflip that both look orderly.
+- [random-look-findings.md](random-look-findings.md) shows that no cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs the most moves of any position and adds a short background on how solving time grows for bigger cubes.
+
+The programs sit in the folder boring-things/research-program-files/rubiks-cube-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/rubiks-cube/random-look-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/random-look-findings.md
+
+# Cubes that look random but sit close to solved
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether any Rubik's Cube patterns look random but need among the smallest numbers of moves to solve. The chatbot wrote a cube simulator and ran the tests with the programs in the folder boring-things/research-program-files/rubiks-cube-scripts and the printed results sit beside the programs. No other person has reviewed the page.
+
+![Four unfolded cubes: a five-move cube and a random cube that both look scrambled and a checkerboard and a superflip that both look orderly](nets.svg)
+
+## The short answer
+
+Yes. Some cubes only 5 moves from solved look as scrambled as a fully random cube and the reverse also happens because the superflip looks neat and orderly yet needs 20 moves which is the most any position needs.
+
+## How the test worked
+
+- **Checking the simulator:** the program counted every position within 5 moves of solved and got 1 then 18 then 243 then 3240 then 43239 then 574908 positions at distances 0 through 5. Those counts match the published counts exactly so the moves are modeled correctly. A half turn counts as one move here which is the usual counting rule.
+- **Measuring how scrambled a cube looks:** the program measured two things the eye picks up. The first is how many stickers still match the center color of their own face (a random cube averages 8 of 48). The second is how many side by side sticker pairs share a color (a random cube averages 12 of 72). A cube counts as typical-looking when both numbers sit within one usual spread of the random averages (2.85 stickers and 3.37 pairs).
+
+## What the test found
+
+- **4 moves is too few:** not one of the 43239 positions exactly 4 moves away looks as scrambled as a typical random cube on both measures because four turns leave too many same-colored clumps.
+- **5 moves can be enough:** 2472 of the 574908 positions exactly 5 moves away (0.43%) sit in the typical random range on both measures. Of those 288 also have no repeated rows or columns on any face. The first cube in the drawing is one of them. The moves R D U L R make the cube from solved and the moves R′ L′ U′ D′ R′ solve the cube and the table of distances confirms that no shorter solution exists.
+- **Short scrambles usually still look tidier:** after 7 random moves the average cube still had about 11.5 stickers matching their centers and 22.5 matching neighbor pairs compared with 8 and 12 for a random cube. Random-looking short positions exist but are rare.
+- **A random cube is much farther away:** a randomly scrambled cube most likely needs 18 moves (about 67% of the time) or 17 moves (about 27% of the time).
+
+## The reverse surprise
+
+The checkerboard pattern and the superflip both scored 24 matching stickers and 0 matching neighbor pairs so the two look equally orderly by these measures. The checkerboard sits 6 moves from solved while the superflip sits 20 moves away and the superflip was the first position proven to need 20 moves.
+
+## Why the look does not match the distance
+
+A single face turn moves 20 of the 54 stickers so five well-chosen turns can disturb almost every sticker and make a cube look random. The number of moves needed depends on how the pieces are tied together underneath and not on how messy the colors look. Checking the true distance of a cube therefore takes an exhaustive search and not a glance.
+
+## Background: how solving time grows with bigger cubes
+
+The author also asked how the time to solve grows for bigger and bigger cubes. Published results give the picture below.
+
+- **Finding some solution grows gently:** the reduction method (solve the big center patches and pair up the edge strips and then finish like a 3x3) works on cubes of any size. The worst-case number of moves for a cube with n layers grows like n² divided by log n so doubling the layers roughly quadruples the moves.
+- **Computers handle gigantic cubes:** a software engineer's program solved a virtual cube with 32768 layers on each side and about 6.4 billion stickers in about 2706 hours.
+- **Finding the shortest solution explodes:** proving that every standard 3x3 position needs 20 moves or fewer took about 35 years of donated computer time and optimally solving a cube with n layers was proven to belong to a family of problems (NP-complete) where checking an answer is quick but no quick way to find the best answer is known.
+
+Sources for the background section: [worst-case moves for n layers](https://arxiv.org/abs/1106.5736) and [the 32768-layer virtual cube](https://vice.com/en/article/watch-a-computer-solve-a-virtual-rubiks-cube-the-size-of-a-skyscraper) and [twenty moves for the 3x3](https://cube20.org/).
 
 
 ---
@@ -216270,6 +216870,40 @@ zeta(15) with no leftover terms in the base near 0.8501 that solves x^10 + x^9 -
 
 ---
 
+# FILE: 1-research-click-here-first/zeta-sums/value-sums.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/value-sums.md
+
+# Adding up all the zeta values
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked what value is reached by adding up all of the Riemann zeta function values. The identities on this page are known results in number theory and the numbers were rechecked with the program value_sums.py in the folder boring-things/research-program-files/zeta-sums-scripts with the printed results in value_sums_output.txt beside it. No other person has reviewed the page.
+
+## The short answer
+
+Adding the values themselves (zeta(2) + zeta(3) + zeta(4) and onward) grows forever because every value is a little more than 1. Subtracting 1 from each value first leaves pieces that add up to exactly 1.
+
+## What the computer measured
+
+- **The leftovers:** zeta(2) is about 1.645 and zeta(3) is about 1.202 so the leftovers start at about 0.645 and 0.202. The running total of the leftovers reached 0.999 by zeta(10) and the whole infinite sum came out to 1.0 to twenty digits.
+- **The plain values:** adding zeta(2) through zeta(100) gave 100.0 and adding zeta(2) through zeta(1000) gave 1000.0. Adding zeta(2) through zeta(N) means N − 1 ones plus leftovers that total nearly 1 so the plain sum lands almost exactly on N.
+- **Why the list starts at 2:** zeta(1) is the sum 1 + 1/2 + 1/3 + 1/4 and onward which grows without end so zeta(1) has no finite value to add.
+
+## Why the leftovers add to exactly 1
+
+- **Writing out the leftovers:** each leftover zeta(n) − 1 equals 1/2ⁿ + 1/3ⁿ + 1/4ⁿ and onward. Picture all of the leftover rows stacked on top of each other.
+- **Adding down the columns:** the column for 2 holds 1/4 + 1/8 + 1/16 and onward which adds to 1/2. The column for 3 holds 1/9 + 1/27 + 1/81 and onward which adds to 1/6. The column for any whole number k adds to 1/(k − 1) − 1/k.
+- **Everything cancels:** the column totals become (1 − 1/2) + (1/2 − 1/3) + (1/3 − 1/4) and onward so every fraction cancels the next one and only the very first 1 is left. Mathematicians call this kind of sum telescoping because the sum collapses like a folding telescope.
+
+## Related sums that land on clean numbers
+
+- **Even and odd:** the leftovers of the even values zeta(2) + zeta(4) + zeta(6) add to exactly 3/4 and the leftovers of the odd values zeta(3) + zeta(5) + zeta(7) add to exactly 1/4 which together make the full 1.
+- **Alternating signs:** flipping the sign of every other leftover gives exactly 1/2.
+- **Dividing by n:** dividing each leftover by its own n before adding gives 1 − 0.5772 where 0.5772 is the constant that measures how far the sum 1 + 1/2 + 1/3 drifts from the natural log.
+- **The first value:** zeta(2) equals π²/6 which is the flipped version of 6/π². The number 6/π² measures how often two random whole numbers share no common factor.
+
+
+---
+
 # FILE: 1-research-click-here-first/zeta-sums/zeta3-golden.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/zeta3-golden.md
@@ -263691,6 +264325,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder prime-richness-scripts/zeros-scripts holds rebuild_primes_from_zeros.py (rebuilds the prime staircase from the first 300 zeta zeros) and jumps_output.txt (the measured jump at each whole number) for the page prime-richness/zeros-to-primes.md.
 - The folder rubiks-cube-scripts holds a cube simulator and four test programs (cube_look.py and cube_find.py and cube_band.py and cube_pick.py) with their printed outputs for the page rubiks-cube/random-look-findings.md.
 - The file value_sums.py in zeta-sums-scripts adds up the zeta values and their leftovers for the page zeta-sums/value-sums.md and its printed output sits beside it.
+- The folder circles-diamonds-scripts also holds polygons.py (packs any regular polygon on a point or a flat side by the squeeze rule) and polygon_coverage.py (measures how much of each gap the polygons fill) and polygon_exact_forms.py (finds exact forms such as (5 − √5)/10 and checks every pair of shapes for overlaps) with their printed outputs for the page circles-and-diamonds/polygon-findings.md.
 
 
 ---
@@ -263995,6 +264630,7 @@ Most viewed pages
 - 1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html (1599078 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html
 - 1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html (1906201 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html
 - 1-research-click-here-first/block-stacking/stack-program.html (51159 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-program.html
+- 1-research-click-here-first/circles-and-diamonds/picture.svg (8593 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/picture.svg
 - 1-research-click-here-first/connections-puzzles/heart-connections.html (18487 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/heart-connections.html
 - 1-research-click-here-first/emotion-stories/all-stories-in-one.md (732585 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/all-stories-in-one.md
 - 1-research-click-here-first/emotional-framework/emotion-word-lab.html (27515 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotion-word-lab.html
@@ -264037,6 +264673,7 @@ Most viewed pages
 - 1-research-click-here-first/prime-richness/checker.html (21845 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/checker.html
 - 1-research-click-here-first/prime-richness/lamp-diagram.svg (5623 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/lamp-diagram.svg
 - 1-research-click-here-first/prime-richness/spin-animation.html (440648 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/spin-animation.html
+- 1-research-click-here-first/rubiks-cube/nets.svg (22929 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/nets.svg
 - 1-research-click-here-first/social-media-vibes/ai-prompt-reply-charts/ten-hours.png (105092 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ai-prompt-reply-charts/ten-hours.png
 - 1-research-click-here-first/social-media-vibes/ai-prompt-reply-charts/thirteen-weeks.png (112762 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ai-prompt-reply-charts/thirteen-weeks.png
 - 1-research-click-here-first/social-media-vibes/ai-prompt-reply-charts/three-years.png (101952 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ai-prompt-reply-charts/three-years.png
@@ -264446,6 +265083,10 @@ Most viewed pages
 - boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt (2501 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/counterweight_checks_output.txt
 - boring-things/research-program-files/block-stacking-scripts/stacking_checks.py (4388 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks.py
 - boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt (4683 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt
+- boring-things/research-program-files/book-storage-scripts/measure_sizes.sh (1000 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh
+- boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt (1158 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt
+- boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py (4943 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py
+- boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt (3116 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt
 - boring-things/research-program-files/connections-scripts/build_datasets.py (10987 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/build_datasets.py
 - boring-things/research-program-files/connections-scripts/connections.json (1480423 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/connections.json
 - boring-things/research-program-files/connections-scripts/datasets/colors.json (13080 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/datasets/colors.json
@@ -264466,6 +265107,8 @@ Most viewed pages
 - boring-things/research-program-files/cube-sums-scripts/cube_boxes_output_5000.txt (7423 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/cube_boxes_output_5000.txt
 - boring-things/research-program-files/cube-sums-scripts/cube_checks.py (3397 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/cube_checks.py
 - boring-things/research-program-files/cube-sums-scripts/cube_checks_output.txt (15443 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/cube_checks_output.txt
+- boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube.py (1250 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube.py
+- boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt (483 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt
 - boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp (3483 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp
 - boring-things/research-program-files/delivery-routes-scripts/benchmark-data/berlin52.tsp (916 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/benchmark-data/berlin52.tsp
 - boring-things/research-program-files/delivery-routes-scripts/benchmark-data/ch150.tsp (5070 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/benchmark-data/ch150.tsp
@@ -264666,6 +265309,12 @@ Most viewed pages
 - boring-things/research-program-files/prime-richness-scripts/pair-scripts/prime_timing.py (1538 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/pair-scripts/prime_timing.py
 - boring-things/research-program-files/prime-richness-scripts/pair-scripts/prime_timing_results.json (597 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/pair-scripts/prime_timing_results.json
 - boring-things/research-program-files/prime-richness-scripts/pi_ripples_questions_check.py (5976 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/pi_ripples_questions_check.py
+- boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one.py (907 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one.py
+- boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one_output.txt (658 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one_output.txt
+- boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537.py (552 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537.py
+- boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537_output.txt (38 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537_output.txt
+- boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes.py (4785 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes.py
+- boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes_output.txt (2991 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes_output.txt
 - boring-things/research-program-files/prime-richness-scripts/prime_pieces_questions_check.py (4301 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/prime_pieces_questions_check.py
 - boring-things/research-program-files/prime-richness-scripts/primorial_form.py (752 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/primorial_form.py
 - boring-things/research-program-files/prime-richness-scripts/primorial_line.py (1071 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/primorial_line.py
@@ -264701,6 +265350,8 @@ Most viewed pages
 - boring-things/research-program-files/prime-richness-scripts/weird_results.json (11196 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/weird_results.json
 - boring-things/research-program-files/prime-richness-scripts/wild_batch.py (6279 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/wild_batch.py
 - boring-things/research-program-files/prime-richness-scripts/wild_batch_results.json (15768 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/wild_batch_results.json
+- boring-things/research-program-files/prime-richness-scripts/zeros-scripts/jumps_output.txt (631 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/zeros-scripts/jumps_output.txt
+- boring-things/research-program-files/prime-richness-scripts/zeros-scripts/rebuild_primes_from_zeros.py (1974 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/zeros-scripts/rebuild_primes_from_zeros.py
 - boring-things/research-program-files/prime-richness-scripts/zeta_digits.py (1643 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/zeta_digits.py
 - boring-things/research-program-files/random-products-scripts/past_one_checks.py (1014 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/past_one_checks.py
 - boring-things/research-program-files/random-products-scripts/past_one_checks_output.txt (1001 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/random-products-scripts/past_one_checks_output.txt
@@ -264712,6 +265363,17 @@ Most viewed pages
 - boring-things/research-program-files/rounding-digits-scripts/halves_checks_output.txt (1175 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/halves_checks_output.txt
 - boring-things/research-program-files/rounding-digits-scripts/network_checks.py (2756 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/network_checks.py
 - boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt (954 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt
+- boring-things/research-program-files/rubiks-cube-scripts/cube_band.py (2376 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_band.py
+- boring-things/research-program-files/rubiks-cube-scripts/cube_band_output.txt (545 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_band_output.txt
+- boring-things/research-program-files/rubiks-cube-scripts/cube_examples.json (413 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_examples.json
+- boring-things/research-program-files/rubiks-cube-scripts/cube_find.py (1922 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_find.py
+- boring-things/research-program-files/rubiks-cube-scripts/cube_find_output.txt (721 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_find_output.txt
+- boring-things/research-program-files/rubiks-cube-scripts/cube_look.json (387 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look.json
+- boring-things/research-program-files/rubiks-cube-scripts/cube_look.py (4104 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look.py
+- boring-things/research-program-files/rubiks-cube-scripts/cube_look_output.txt (1769 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look_output.txt
+- boring-things/research-program-files/rubiks-cube-scripts/cube_pick.py (1972 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_pick.py
+- boring-things/research-program-files/rubiks-cube-scripts/cube_pick_output.txt (628 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_pick_output.txt
+- boring-things/research-program-files/rubiks-cube-scripts/nets.json (2188 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/nets.json
 - boring-things/research-program-files/social-media-vibes-scripts/count-sentences.py (1090 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/count-sentences.py
 - boring-things/research-program-files/social-media-vibes-scripts/count-themes.py (2605 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/count-themes.py
 - boring-things/research-program-files/social-media-vibes-scripts/count-words-phrases.py (3367 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/count-words-phrases.py
@@ -264879,3 +265541,5 @@ Most viewed pages
 - boring-things/research-program-files/zeta-sums-scripts/search.py (2259 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/zeta-sums-scripts/search.py
 - boring-things/research-program-files/zeta-sums-scripts/short-formulas.py (1862 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/zeta-sums-scripts/short-formulas.py
 - boring-things/research-program-files/zeta-sums-scripts/term-by-term-check.py (2519 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/zeta-sums-scripts/term-by-term-check.py
+- boring-things/research-program-files/zeta-sums-scripts/value_sums.py (1274 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/zeta-sums-scripts/value_sums.py
+- boring-things/research-program-files/zeta-sums-scripts/value_sums_output.txt (1339 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/zeta-sums-scripts/value_sums_output.txt

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Number line microscope</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a precise lab instrument. IDEA: a microscope slide laid over a ruler.
+   PICTURE: the packing itself, large, zoomable to any depth.
+   COLOUR and TYPE: black and white plus one mint field; stage hues only on the shapes; Space Grotesk + Inter.
+   LAYOUT: modest title then the controls strip then the slide then the readout. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0c0d);--ink:light-dark(#0b0c0d,#f2f4f3);--mute:light-dark(#5b605e,#a3aaa7);--mint:light-dark(#b8f5d0,#123a28);--mintInk:light-dark(#0b3d24,#b8f5d0);--line:light-dark(#0b0c0d,#f2f4f3);--card:light-dark(#f4f6f5,#16181a);--edge:light-dark(#d9dedc,#2a2e30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1{font:700 clamp(26px,5vw,40px)/1.05 "Space Grotesk",system-ui,sans-serif;margin:0;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:18px max(4vw,14px) 8px}
+header p{margin:6px 0 0;color:var(--mute);max-width:62ch}
+.strip{padding:10px max(4vw,14px);background:var(--mint);color:var(--mintInk);display:grid;gap:8px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.lab{font:600 14px Inter,sans-serif;margin-inline:2px 0}
+.grp{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+button{font:600 15px Inter,sans-serif;min-height:44px;min-width:44px;padding:0 9px;border-radius:10px;border:2px solid var(--mintInk);background:transparent;color:var(--mintInk);cursor:pointer}
+button[aria-pressed=true]{background:var(--mintInk);color:var(--mint)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.count{font:700 18px "Space Grotesk",sans-serif;min-width:2ch;text-align:center}
+</style>
+<header>
+<h1>Number line microscope</h1>
+<p>Each new shape is the biggest copy that fits in a gap while touching the line. Drag or pinch to explore and tap a shape to read where the shape lands.</p>
+</header>
+<div class="strip" id="strip">
+  <div class="row" id="shapeRow"><span class="lab">Shape</span></div>
+  <div class="row"><button id="oCorner" aria-pressed="true">Point down</button><button id="oSide" aria-pressed="false">Flat side down</button><span class="grp"><span class="lab">Stages</span><button id="stMinus" aria-label="Fewer stages">−</button><span class="count" id="stN">6</span><button id="stPlus" aria-label="More stages">+</button></span></div>
+  <div class="row"><button id="zIn">Zoom in</button><button id="zOut">Zoom out</button><button id="zSel">To tapped</button><button id="zReset">Reset</button></div>
+</div>
+<style>
+.fig{position:relative;height:clamp(340px,58vh,640px);border-bottom:1px solid var(--edge);touch-action:none;cursor:grab}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.view{position:absolute;left:10px;top:8px;font:600 13px Inter,sans-serif;color:var(--mute);background:var(--bg);padding:2px 8px;border-radius:6px;pointer-events:none}
+.note{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);max-width:30ch;text-align:center;font:600 16px Inter,sans-serif;background:var(--card);border:1px solid var(--edge);padding:12px 14px;border-radius:12px;display:none}
+</style>
+<div class="fig" id="fig"><canvas id="cv"></canvas><div class="view" id="viewTxt"></div><div class="note" id="note">Nothing fits: two of these shapes resting on a flat side meet right on the line so no gap ever opens.</div></div>
+<style>
+.read{padding:14px max(4vw,14px) 28px;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.card{background:var(--card);border:1px solid var(--edge);border-radius:14px;padding:14px 16px}
+.card h2{font:700 19px "Space Grotesk",sans-serif;margin:0 0 6px}
+.big{font:700 clamp(22px,4.6vw,30px)/1.15 "Space Grotesk",sans-serif;overflow-wrap:anywhere}
+.mute{color:var(--mute);font-size:15px}
+ul{list-style:none;margin:0;padding:0;max-height:330px;overflow-y:auto}
+li button{width:100%;display:flex;gap:10px;align-items:center;justify-content:flex-start;border:0;border-bottom:1px solid var(--edge);border-radius:0;color:var(--ink);font:400 16px Inter,sans-serif;text-align:left;padding:6px 2px}
+.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.val{font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>
+<section class="read">
+  <div class="card"><h2>Tapped shape</h2><div class="big" id="selVal">Tap any shape</div><div class="mute" id="selInfo">The landing spot and its exact form show here.</div></div>
+  <div class="card"><h2>Landing spots in view</h2><div class="mute" id="listInfo"></div><ul id="list"></ul></div>
+</section>
+<style>.about{padding:0 max(4vw,14px) 32px;color:var(--mute);font-size:15px;max-width:72ch}</style>
+<p class="about"><b>About this page:</b> One AI model (Claude) wrote this program on 5 December 2026 after the author of this repository asked for a way to zoom in on the circles and diamonds and the other polygons and see where each shape lands on the number line. The findings sit on the pages packing-findings.md and polygon-findings.md in the same folder. No other person has reviewed the program.</p>
+<script>
+{
+const $ = id => document.getElementById(id);
+const SHAPES = [["Circle",0],["3",3],["4",4],["5",5],["6",6],["7",7],["8",8],["9",9],["10",10],["12",12],["24",24]];
+const PAL = ["#8a8f8d","#e4572e","#2e86de","#17a673","#f2a900","#9b59b6","#e84393","#00a8b5","#6c7a00","#c0392b","#3d5afe","#8e6c00","#00897b"];
+let n = 0, orient = "corner", stages = 6, shapes = [], degenerate = false, sel = -1;
+let cx = 0.5, s = 300, W = 0, H = 0, base = 0;
+const cv = $("cv"), ctx = cv.getContext("2d"), fig = $("fig");
+
+// ---------- geometry ----------
+function unitShape(k, o){
+  const a0 = o === "corner" ? -Math.PI/2 : -Math.PI/2 + Math.PI/k;
+  const cy = o === "corner" ? 1 : Math.cos(Math.PI/k);
+  const v = [];
+  for (let i = 0; i < k; i++){ const a = a0 + 2*Math.PI*i/k; v.push([Math.cos(a), cy + Math.sin(a)]); }
+  return v;
+}
+let S = [], AX = [], unitW = 2, unitH = 2;
+function prepAxes(){
+  S = unitShape(n, orient); AX = [];
+  for (let i = 0; i < n; i++){
+    const [x1,y1] = S[i], [x2,y2] = S[(i+1)%n];
+    let ux = y2-y1, uy = x1-x2; const L = Math.hypot(ux,uy); ux/=L; uy/=L;
+    let mn = Infinity, mx = -Infinity;
+    for (const [px,py] of S){ const d = px*ux+py*uy; if (d<mn) mn=d; if (d>mx) mx=d; }
+    AX.push([ux,uy,mn,mx]);
+  }
+  const xs = S.map(p=>p[0]), ys = S.map(p=>p[1]);
+  unitW = Math.max(...xs)-Math.min(...xs); unitH = Math.max(...ys);
+}
+function maxR(x, q){
+  let best = 0;
+  for (const [ux,,mn,mx] of AX){
+    const a = x*ux, qmin = q.x*ux + q.r*mn, qmax = q.x*ux + q.r*mx;
+    const b1 = mx > 1e-12 ? (qmin-a)/mx : (a <= qmin+1e-15 ? Infinity : -Infinity);
+    const b2 = -mn > 1e-12 ? (a-qmax)/(-mn) : (a >= qmax-1e-15 ? Infinity : -Infinity);
+    if (b1 > best) best = b1; if (b2 > best) best = b2;
+  }
+  return best;
+}
+function fillGap(A, B){
+  let lo = A.x, hi = B.x;
+  for (let i = 0; i < 64; i++){ const m = (lo+hi)/2; if (maxR(m,A) < maxR(m,B)) lo = m; else hi = m; }
+  const x = (lo+hi)/2; return {x, r: Math.max(0, Math.min(maxR(x,A), maxR(x,B), B.x-A.x))};
+}
+function build(){
+  shapes = []; degenerate = false; sel = -1;
+  if (n === 0){
+    let row = [{x:0,r:0.5,p:0,q:1,st:0},{x:1,r:0.5,p:1,q:1,st:0}]; shapes.push(...row);
+    for (let st = 1; st <= stages; st++){
+      const nr = [row[0]];
+      for (let i = 0; i+1 < row.length; i++){
+        const a = row[i], b = row[i+1], p = a.p+b.p, q = a.q+b.q;
+        const c = {x:p/q, r:1/(2*q*q), p, q, st}; shapes.push(c); nr.push(c, b);
+      }
+      row = nr;
+    }
+  } else {
+    prepAxes();
+    let r0 = 0; for (const [ux,,mn,mx] of AX){ const v = Math.abs(ux)/(mx-mn); if (v > r0) r0 = v; }
+    let row = [{x:0,r:r0,st:0},{x:1,r:r0,st:0}]; shapes.push(...row);
+    for (let st = 1; st <= stages; st++){
+      const nr = [row[0]];
+      for (let i = 0; i+1 < row.length; i++){
+        const g = fillGap(row[i], row[i+1]);
+        if (g.r < 1e-9){ degenerate = true; break; }
+        const c = {x:g.x, r:g.r, st}; shapes.push(c); nr.push(c, row[i+1]);
+      }
+      if (degenerate) break;
+      row = nr;
+    }
+  }
+  $("note").style.display = degenerate ? "block" : "none";
+  draw(); updateSel();
+}
+
+// ---------- exact forms ----------
+function asFraction(x){
+  let h0=0,h1=1,k0=1,k1=0,v=x;
+  for (let i=0;i<40;i++){
+    const a=Math.floor(v), h2=a*h1+h0, k2=a*k1+k0;
+    if (k2>20000) break;
+    h0=h1;h1=h2;k0=k1;k1=k2;
+    if (Math.abs(x-h1/k1)<1e-11) return [h1,k1];
+    const f=v-a; if (f<1e-15) break; v=1/f;
+  }
+  return null;
+}
+function exactForm(sh){
+  if (sh.q) return sh.p+"/"+sh.q;
+  if (sh.ex !== undefined) return sh.ex;
+  let out = "";
+  const f = asFraction(sh.x);
+  if (f) out = f[0]+"/"+f[1];
+  else {
+    outer: for (const k of [5,3,2]){
+      const rt = Math.sqrt(k);
+      for (let q = 1; q <= 80; q++) for (let b = -160; b <= 160; b++){
+        if (!b) continue;
+        const a = Math.round(sh.x*q - b*rt);
+        if (Math.abs(sh.x - (a + b*rt)/q) < 1e-11){
+          const g = gcd(gcd(Math.abs(a),Math.abs(b)),q);
+          const A = a/g, Bc = b/g, Q = q/g;
+          const rad = (Math.abs(Bc)===1?"":Math.abs(Bc))+"√"+k;
+          const top = A===0 ? (Bc<0?"−":"")+rad : (A<0 && Bc>0) ? rad+" − "+(-A) : (A<0 ? "−"+(-A) : A)+" "+(Bc<0?"−":"+")+" "+rad;
+          out = Q===1 ? top : "("+top+")/"+Q; break outer;
+        }
+      }
+    }
+  }
+  sh.ex = out; return out;
+}
+function gcd(a,b){ while(b){ [a,b]=[b,a%b]; } return a||1; }
+function digits(){ return Math.min(14, Math.max(4, Math.ceil(Math.log10(s))+2)); }
+function fmt(x){ return x.toFixed(digits()); }
+
+// ---------- drawing ----------
+const sx = x => (x-cx)*s + W/2;
+function clipPoly(P, L, R, B, T){
+  const edges = [[p=>p[0]>=L,(a,b)=>{const t=(L-a[0])/(b[0]-a[0]);return [L,a[1]+t*(b[1]-a[1])];}],
+                 [p=>p[0]<=R,(a,b)=>{const t=(R-a[0])/(b[0]-a[0]);return [R,a[1]+t*(b[1]-a[1])];}],
+                 [p=>p[1]>=B,(a,b)=>{const t=(B-a[1])/(b[1]-a[1]);return [a[0]+t*(b[0]-a[0]),B];}],
+                 [p=>p[1]<=T,(a,b)=>{const t=(T-a[1])/(b[1]-a[1]);return [a[0]+t*(b[0]-a[0]),T];}]];
+  for (const [inside, cut] of edges){
+    const out = [];
+    for (let i = 0; i < P.length; i++){
+      const a = P[i], b = P[(i+1)%P.length], ia = inside(a), ib = inside(b);
+      if (ia){ out.push(a); if (!ib) out.push(cut(a,b)); } else if (ib) out.push(cut(a,b));
+    }
+    P = out; if (!P.length) break;
+  }
+  return P;
+}
+function shapePath(sh){
+  ctx.beginPath();
+  const rs = sh.r*s;
+  if (rs < 3000){
+    if (n === 0){ ctx.arc(sx(sh.x), base - rs, Math.max(rs,0.3), 0, 2*Math.PI); return; }
+    for (let i = 0; i < S.length; i++){
+      const X = sx(sh.x + S[i][0]*sh.r), Y = base - S[i][1]*rs;
+      i ? ctx.lineTo(X,Y) : ctx.moveTo(X,Y);
+    }
+    ctx.closePath(); return;
+  }
+  // very large on screen: build the shape near the view only (relative to the view centre for precision)
+  const half = W/2/s + 4/s, top = base/s + 4/s;
+  let P;
+  if (n === 0){
+    P = []; const r = sh.r, x0 = sh.x - cx, N = 400;
+    const lo = Math.max(-half, x0 - r), hi = Math.min(half, x0 + r);
+    if (lo >= hi) return;
+    for (let i = 0; i <= N; i++){ const d = lo + (hi-lo)*i/N - x0, w = Math.sqrt(Math.max(0, r*r - d*d)); P.push([x0 + d, d*d/(r + w)]); }
+    for (let i = N; i >= 0; i--){ const d = lo + (hi-lo)*i/N - x0, w = Math.sqrt(Math.max(0, r*r - d*d)); P.push([x0 + d, Math.min(top, r + w)]); }
+    P = clipPoly(P, -half, half, -4/s, top);
+  } else {
+    P = clipPoly(S.map(([u,v]) => [sh.x - cx + u*sh.r, v*sh.r]), -half, half, -4/s, top);
+  }
+  P.forEach(([x,y], i) => { const X = x*s + W/2, Y = base - y*s; i ? ctx.lineTo(X,Y) : ctx.moveTo(X,Y); });
+  ctx.closePath();
+}
+function halfW(sh){ return n === 0 ? sh.r : sh.r*unitW/2; }
+function visible(){ const L = cx - W/2/s, R = cx + W/2/s; return shapes.filter(sh => sh.x + halfW(sh) >= L && sh.x - halfW(sh) <= R && 2*halfW(sh)*s >= 0.5); }
+function draw(){
+  const dpr = window.devicePixelRatio || 1;
+  W = fig.clientWidth; H = fig.clientHeight; base = H - 78;
+  cv.width = Math.round(W*dpr); cv.height = Math.round(H*dpr); ctx.setTransform(dpr,0,0,dpr,0,0);
+  const cs = getComputedStyle(document.body), ink = cs.color, mute = cs.getPropertyValue("--mute");
+  ctx.clearRect(0,0,W,H);
+  const vis = visible();
+  ctx.save(); ctx.beginPath(); ctx.rect(0,0,W,base+0.5); ctx.clip();
+  for (const sh of vis){
+    shapePath(sh); const c = PAL[sh.st % PAL.length];
+    ctx.fillStyle = c + "33"; ctx.fill(); ctx.lineWidth = 1.2; ctx.strokeStyle = c; ctx.stroke();
+  }
+  if (sel >= 0 && shapes[sel]){ shapePath(shapes[sel]); ctx.lineWidth = 3.5; ctx.strokeStyle = ink; ctx.stroke(); }
+  ctx.restore();
+  ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(0,base); ctx.lineTo(W,base); ctx.stroke();
+  // landing labels in three rows below the line
+  ctx.font = "600 13px Inter, sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "top";
+  const rows = [[],[],[]], big = vis.filter(sh => 2*halfW(sh)*s >= 26).sort((a,b) => b.r - a.r);
+  for (const sh of big){
+    const X = sx(sh.x), txt = exactForm(sh) || fmt(sh.x), w = ctx.measureText(txt).width + 10;
+    for (let k = 0; k < 3; k++){
+      if (rows[k].every(([a,b]) => X + w/2 < a || X - w/2 > b)){
+        rows[k].push([X - w/2, X + w/2]);
+        const y = base + 8 + k*22, c = PAL[sh.st % PAL.length];
+        ctx.strokeStyle = c; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(X, base); ctx.lineTo(X, y); ctx.stroke();
+        ctx.fillStyle = sh === shapes[sel] ? ink : c; ctx.fillText(txt, X, y + 1); break;
+      }
+    }
+  }
+  const L = cx - W/2/s, R = cx + W/2/s;
+  $("viewTxt").textContent = "Showing " + fmt(L) + " to " + fmt(R);
+  ctx.fillStyle = mute;
+  list(vis);
+}
+function list(vis){
+  const top = vis.filter(sh => sh.st > 0).sort((a,b) => b.r - a.r).slice(0, 40).sort((a,b) => a.x - b.x);
+  $("listInfo").textContent = vis.length + " shapes in view · the 40 biggest are listed left to right";
+  $("list").innerHTML = top.map(sh => {
+    const i = shapes.indexOf(sh), ex = exactForm(sh);
+    return '<li><button data-i="'+i+'"><span class="dot" style="background:'+PAL[sh.st%PAL.length]+'"></span><span class="val">'+fmt(sh.x)+'</span><span class="mute">'+(ex ? "= "+ex : "")+' · stage '+sh.st+'</span></button></li>';
+  }).join("");
+}
+function updateSel(){
+  if (sel < 0 || !shapes[sel]){ $("selVal").textContent = "Tap any shape"; $("selInfo").textContent = "The landing spot and its exact form show here."; return; }
+  const sh = shapes[sel], ex = exactForm(sh);
+  $("selVal").textContent = sh.x.toFixed(12) + (ex ? "  =  " + ex : "");
+  const name = n === 0 ? "circle" : n + "-sided shape";
+  $("selInfo").textContent = "Stage " + sh.st + " " + name + " · " + (n === 0 ? "diameter " : "height ") + (n === 0 ? 2*sh.r : sh.r*unitH).toPrecision(6) + (ex ? "" : " · no simple exact form found");
+}
+
+// ---------- controls ----------
+for (const [label, k] of SHAPES){
+  const b = document.createElement("button"); b.textContent = label; b.setAttribute("aria-pressed", k === n);
+  b.onclick = () => { n = k; for (const x of $("shapeRow").querySelectorAll("button")) x.setAttribute("aria-pressed", x === b); build(); };
+  $("shapeRow").appendChild(b);
+}
+function setO(o){ orient = o; $("oCorner").setAttribute("aria-pressed", o==="corner"); $("oSide").setAttribute("aria-pressed", o==="side"); build(); }
+$("oCorner").onclick = () => setO("corner"); $("oSide").onclick = () => setO("side");
+$("stMinus").onclick = () => { stages = Math.max(1, stages-1); $("stN").textContent = stages; build(); };
+$("stPlus").onclick = () => { stages = Math.min(12, stages+1); $("stN").textContent = stages; build(); };
+const SMIN = () => W/1.6, SMAX = 1e12;
+function zoomAt(f, X){ const x = cx + (X - W/2)/s; s = Math.min(SMAX, Math.max(SMIN(), s*f)); cx = x - (X - W/2)/s; clampCx(); draw(); }
+function clampCx(){ cx = Math.min(1.5, Math.max(-0.5, cx)); }
+$("zIn").onclick = () => zoomAt(2.5, W/2); $("zOut").onclick = () => zoomAt(0.4, W/2);
+$("zReset").onclick = () => { cx = 0.5; s = W/1.25; draw(); };
+$("zSel").onclick = () => { if (sel < 0) return; const sh = shapes[sel]; cx = sh.x; s = Math.min(SMAX, Math.min(0.45*W/(2*halfW(sh)), 0.7*base/(n===0?2*sh.r:sh.r*unitH))); draw(); };
+$("list").onclick = e => { const b = e.target.closest("button"); if (!b) return; sel = +b.dataset.i; updateSel(); $("zSel").onclick(); };
+fig.addEventListener("wheel", e => { e.preventDefault(); const r = fig.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY*0.0015), e.clientX - r.left); }, {passive:false});
+const ptrs = new Map(); let down = null, pinch = null;
+fig.addEventListener("pointerdown", e => { fig.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, {x:e.clientX, y:e.clientY}); if (ptrs.size === 1) down = {x:e.clientX, y:e.clientY, t:performance.now(), moved:false}; if (ptrs.size === 2){ const [a,b] = [...ptrs.values()]; pinch = {d:Math.hypot(a.x-b.x,a.y-b.y)}; if (down) down.moved = true; } });
+fig.addEventListener("pointermove", e => {
+  if (!ptrs.has(e.pointerId)) return; const prev = ptrs.get(e.pointerId); ptrs.set(e.pointerId, {x:e.clientX, y:e.clientY});
+  if (ptrs.size === 2 && pinch){ const [a,b] = [...ptrs.values()], d = Math.hypot(a.x-b.x,a.y-b.y), r = fig.getBoundingClientRect(); zoomAt(d/pinch.d, (a.x+b.x)/2 - r.left); pinch.d = d; }
+  else if (ptrs.size === 1){ const dx = e.clientX - prev.x; if (down && Math.hypot(e.clientX-down.x, e.clientY-down.y) > 6) down.moved = true; cx -= dx/s; clampCx(); draw(); }
+});
+function up(e){
+  if (down && !down.moved && ptrs.size === 1 && performance.now() - down.t < 500){ const r = fig.getBoundingClientRect(); pick(e.clientX - r.left, e.clientY - r.top); }
+  ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = null; if (!ptrs.size) down = null;
+}
+fig.addEventListener("pointerup", up); fig.addEventListener("pointercancel", up);
+function pick(X, Y){
+  let best = -1;
+  shapes.forEach((sh, i) => { shapePath(sh); if (ctx.isPointInPath(X*(window.devicePixelRatio||1), Y*(window.devicePixelRatio||1)) && (best < 0 || sh.r < shapes[best].r)) best = i; });
+  if (best < 0){ let d = 24; shapes.forEach((sh, i) => { const dd = Math.abs(sx(sh.x) - X); if (Y > base - 4 && dd < d && 2*halfW(sh)*s > 2){ d = dd; best = i; } }); }
+  sel = best; updateSel(); draw();
+}
+new ResizeObserver(() => draw()).observe(fig);
+W = fig.clientWidth; s = W/1.25;
+build();
+}
+</script>
+</body>
+</html>

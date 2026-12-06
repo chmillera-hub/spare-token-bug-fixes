@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-05 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 472 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 486 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -22,7 +22,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [book-of-mormon-readings](book-of-mormon-readings) holds chapters of the Book of Mormon in the original wording and in modern English starting with chapter 3 of the Book of Mosiah.
 - [book-storage](book-storage) holds measurements and notes about storing and sharing free public domain books (markdown takes about a fifth of the space of a plain PDF so the whole Gutenberg library fits in about 11 to 12 GB zipped) and a list of well-known public domain works on emotion and spirit that may have helped train language models.
 - [christ-voice](christ-voice) holds short scripts where Christ talks with the warrior prince Vegeta (four scripts in word patterns counted from the red-letter words of the World English Bible and three interactions in a two-part shape counted from passages rated as hitting hard).
-- [circles-and-diamonds](circles-and-diamonds) holds questions and answers about packing circles and diamonds along the number line which show that circles reach every fraction while diamonds only reach fractions made by halving and that Pascal's triangle generates every circle fraction and that multiplying the fractions of each stage settles on 1/e for diamonds and 0.45275 for circles.
+- [circles-and-diamonds](circles-and-diamonds) holds questions and answers about packing circles and diamonds along the number line which show that circles reach every fraction while diamonds only reach fractions made by halving and that Pascal's triangle generates every circle fraction and that multiplying the fractions of each stage settles on 1/e for diamonds and 0.45275 for circles and the folder also tries triangles and pentagons and hexagons and polygons with more sides (triangles land on halves while pentagons land on golden ratio numbers) and holds a program for zooming in on where each shape lands.
 - [connections-puzzles](connections-puzzles) holds findings from all 1266 New York Times Connections puzzles which show that letter tricks grew from 9.9% of the toughest purple groups in 2023 to 49.4% in late 2026 and that purple words are everyday words with fewer dictionary meanings and that about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) plus a playable word grid game built from the author's themes and a comedy story where Jesus plays Connections and answers to questions about AI training and word puzzles.
 - [Cooperation games](cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
 - [cube-sums](cube-sums) holds questions and answers about adding whole cubes together which show that the first cubes add up to a flat square and that two cubes never make a cube yet miss by exactly one piece infinitely often and that gaps of 4 and 5 can never happen and which pairs of cubes rebuild into the box closest to a cube (the closest pair with no common factor up to side 5000 is 3397 and 3923 which make 4634 by 4635 by 4636) and the folder also counts the layers of cubes built around one cube (26 then 98 then 218 for full shells and 6 then 18 then 38 when cubes only touch face to face).
@@ -5260,6 +5260,114 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 27 And their torment is as a lake of fire and brimstone, whose flames are unquenchable, and whose smoke ascendeth up forever and ever. Thus hath the Lord commanded me. Amen.
 
 ================================================================================
+FILE: 1-research-click-here-first/book-storage/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/README.md
+================================================================================
+
+# Book storage
+
+This folder holds measurements and notes about storing and sharing free public domain books. The author of this repository asked the questions and an AI model (Claude) wrote the pages on 5 December 2026 and no other person has rechecked the pages.
+
+- [size-findings.md](size-findings.md) measures five books as markdown and as PDF (the PDF was 3.9 to 5.2 times bigger) and estimates the whole Gutenberg library at about 11 to 12 GB zipped and compares how GitHub and Gutenberg and the arXiv paper server let people download everything.
+- [training-books.md](training-books.md) lists well-known public domain works on emotion and spirit (such as The Theory of Moral Sentiments and The Varieties of Religious Experience and older scripture translations) and two open collections that bring public domain books into language model training.
+
+The measuring script sits in the folder boring-things/research-program-files/book-storage-scripts.
+
+================================================================================
+FILE: 1-research-click-here-first/book-storage/size-findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/size-findings.md
+================================================================================
+
+# How much space the free public domain library needs
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether storing the Project Gutenberg books as markdown instead of PDF files would save space and how much storage the whole library would need. The author also asked how common it is to keep papers and books on GitHub where anyone can download everything within a minute or two. The size measurements were made with the script measure_sizes.sh in the folder boring-things/research-program-files/book-storage-scripts with the printed results beside it and the other numbers were taken from the sources linked at the bottom. No other person has reviewed the page.
+
+## The short answer
+
+Markdown takes about a fifth of the space of a plain PDF and about a twelfth once the markdown is zipped. The whole Gutenberg library of 79737 books would fit in roughly 11 to 12 GB zipped which is small enough for a cheap flash drive or a phone.
+
+## What was measured
+
+Five public domain books were downloaded from GitHub and each got a markdown copy and a plain typeset PDF with no pictures.
+
+- **Moby Dick:** 1.3 MB as markdown and 0.5 MB zipped and 5.0 MB as a PDF.
+- **Huckleberry Finn:** 0.6 MB as markdown and 0.2 MB zipped and 2.8 MB as a PDF.
+- **The Great Gatsby:** 0.3 MB as markdown and 0.1 MB zipped and 1.4 MB as a PDF.
+- **Shakespeare's Sonnets:** 0.12 MB as markdown and 0.05 MB zipped and 0.64 MB as a PDF.
+- **The Count of Monte Cristo:** 2.8 MB as markdown and 1.0 MB zipped and 13.3 MB as a PDF.
+- **The pattern:** across the five books the PDF was 3.9 to 5.2 times bigger than the markdown and zipping shrank the markdown to about 38% of its size. The words averaged 5.3 to 6.0 bytes each (letters plus the space and punctuation around each word).
+- **What the plain PDFs leave out:** PDFs with illustrations or scanned page images would be much bigger and those were not measured.
+
+## The whole library estimated
+
+- **Average book size:** a Gutenberg collection of older books used for training language models averaged about 399 KB of plain text per book.
+- **The total:** 79737 books times about 350 to 400 KB gives roughly 28 to 32 GB as markdown and 11 to 12 GB zipped and about 130 to 150 GB as plain PDFs. Markdown therefore saves roughly 4 of every 5 bytes compared with PDF.
+- **Gutenberg already has a small version:** Gutenberg offers each book as plain text and HTML and EPUB and Kindle files. The plain text is almost exactly the size of markdown so the saving is against PDF and not against the Gutenberg plain text files.
+- **Pictures are the real space hog:** the GitHub copy of The Count of Monte Cristo took 1.1 GB on disk while the text was only 2.8 MB because the folder holds the scanned illustrations of the book. A full Gutenberg mirror with every format and picture runs to hundreds of GB for that reason.
+
+## Keeping papers and books where anyone can download everything
+
+- **GitHub downloads are one click:** the green Code button on any public repository has a Download ZIP option that packs every file into one file with no account and no fee.
+- **GitHub keeps collections small:** GitHub blocks single files larger than 100 MB and recommends keeping a repository under 1 GB (strongly under 5 GB). Text collections fit easily while a whole library with pictures does not.
+- **Every Gutenberg book in its own repository:** a volunteer project called GITenberg loaded almost 57000 Gutenberg texts into GitHub with one repository per book (and rebuilt EPUB and PDF and Kindle files for nearly all of them). One repository per book keeps each repository small but grabbing the whole library then takes a script instead of one button.
+- **Polished editions on GitHub:** a volunteer project called Standard Ebooks keeps the source of each of its carefully formatted public domain editions on GitHub and dedicates its own formatting work to the public domain.
+- **Gutenberg invites full copies:** Gutenberg welcomes anyone setting up a full copy of the collection with a syncing tool called rsync and asks automated downloaders to pause between files.
+- **The arXiv paper server works the other way:** a single arXiv paper is free to read but the complete set of arXiv PDFs is offered through cloud storage where the downloader pays the bandwidth bill. One estimate put the full PDF download at about 1.1 TB and about 100 dollars.
+- **GitHub beside papers:** in 2021 one in five arXiv papers linked to GitHub and those repositories mostly hold code and data and the files needed to repeat an experiment while the paper itself stays on arXiv or in a journal.
+- **Copyright differs by country:** the Gutenberg and Standard Ebooks texts are public domain in the United States and copyright terms differ in other countries.
+
+## Sources
+
+- [Gutenberg book count](https://www.gutenberg.org/)
+- [The Gutenberg collection inside a training dataset](https://github.com/EleutherAI/the-pile)
+- [GitHub file size limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)
+- [GITenberg launch report](https://infodocket.com/2018/10/30/a-new-resource-for-public-domain-e-books-gitenberg-prototype-officially-launches)
+- [Standard Ebooks on GitHub](https://standardebooks.org/about/what-makes-standard-ebooks-different)
+- [Gutenberg mirroring guide](https://gutenberg.org/help/mirroring.html)
+- [arXiv bulk download](https://info.arxiv.org/help/bulk_data_s3.html)
+- [Size and cost of the full arXiv download](https://github.com/mattbierbaum/arxiv-public-datasets)
+- [GitHub links in arXiv papers](https://arxiv.org/abs/2208.04895)
+
+================================================================================
+FILE: 1-research-click-here-first/book-storage/training-books.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/training-books.md
+================================================================================
+
+# Public domain books on emotion and spirit for language models
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked which well-known public domain bodies of work may have been useful for training emotional intelligence or spiritual understanding into language models. The chatbot cannot see a list of the texts the chatbot was trained on so the page names well-known works and two open collections that bring public domain books into training. No other person has reviewed the page.
+
+## Where public domain books enter training
+
+- **Gutenberg books in an open training set:** a widely used open training dataset called the Pile includes a Project Gutenberg collection of books published before 1919 (about 28600 books) and many open models were trained on the Pile.
+- **A large library release:** people at Harvard Library released 983004 public domain volumes (about 242 billion tokens across more than 300 languages) to give model builders high-quality open training data. The technical report appeared on 10 June 2025.
+
+## Works that teach emotion
+
+- **The Theory of Moral Sentiments (1759):** a book of moral philosophy about sympathy that describes how a person imagines being inside someone else's situation to feel what that person feels. The book reads close to a step by step account of empathy.
+- **The Expression of the Emotions in Man and Animals (1872):** a study that catalogs the faces and postures and body signals of emotions in people and animals. A model could learn from the book to connect a described expression with the feeling underneath.
+- **The long novels of the 1800s:** Middlemarch and Anna Karenina and Jane Eyre and The Brothers Karamazov (in older translations) spend hundreds of pages inside the minds of characters. The novels show how people misread each other and then find their way back to understanding.
+
+## Works that teach spirit
+
+- **The Varieties of Religious Experience (1902):** lectures that gather firsthand descriptions of despair and conversion and mystical moments. The book stays with lived experience instead of arguing doctrine so emotion and spirit meet on the same pages.
+- **Scripture in older English translations:** the King James Bible (1611) and the modern World English Bible and translations from the 1800s of the Bhagavad Gita and the Dhammapada and the Tao Te Ching and the Upanishads and the Quran. Only the older translations are public domain because newer translations carry their own copyrights.
+- **Contemplative classics:** the Meditations (a Roman emperor's private journal about steadying his own mind) and the Confessions (a spiritual autobiography from the 300s) and The Imitation of Christ. Each lets a reader watch one person work through emotions toward spiritual peace from the inside.
+- **The Kingdom of God Is Within You (1894):** a book-length case for refusing violence built on the Sermon on the Mount. The book is one of the clearest public domain texts that ties spiritual belief to how people treat each other.
+- **The Prophet (1923):** prose poems about love and marriage and pain and death that entered the United States public domain in 2019. The book weaves emotional language and spiritual language into the same lines.
+
+## A note about old texts
+
+The creators of the Gutenberg training collection advised against training a general chatbot on their collection alone because of the dated writing style and the biases built into historical writing. The works above teach emotional and spiritual depth and also carry the prejudices of their era about women and colonized peoples so model builders would need newer texts alongside them.
+
+## Sources
+
+- [The Pile components](https://arxiv.org/abs/2101.00027)
+- [The Gutenberg collection of books before 1919](https://github.com/google-deepmind/pg19)
+- [The Harvard Library release](https://arxiv.org/abs/2506.08300)
+- [A talk about the Harvard Library release (page dated 7 October 2025)](https://opensource.org/ai/webinars/a-new-paradigm-for-publishing-library-collections-institutional-books-1-0-a-242b-token-dataset)
+
+================================================================================
 FILE: 1-research-click-here-first/chat-record.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/chat-record.md
 ================================================================================
@@ -5732,6 +5840,164 @@ The lines of Christ are in closest mode and beat 93 percent of real passages of 
 **Vegeta:** None of them asked. That is the insult of it. They would take me as I am and I have not earned it.
 
 **Christ:** You have heard that a seat has to be earned. But I tell you the seat was set before you came. No one earns bread at the table of those who love him for the bread is given. You can sit at the table if you choose. Or you can say to one of them I am glad you are here. For what a man says at the table stays with the ones who heard him.
+
+================================================================================
+FILE: 1-research-click-here-first/circles-and-diamonds/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/README.md
+================================================================================
+
+# Circles and diamonds
+
+This folder holds questions and answers about packing circles and diamonds (squares standing on one corner) and other polygons along the number line between 0 and 1 plus a program for zooming in on where each shape lands. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 5 December 2026 and no other person has rechecked the pages.
+
+- [microscope.html](microscope.html) is a program for a web browser that draws the circles or any polygon from 3 to 24 sides on a point or a flat side and lets a visitor pinch or press buttons to zoom in on the number line and tap a shape to read where the shape lands with its exact form.
+- [packing-findings.md](packing-findings.md) shows that circles squeezed into the gaps reach every fraction in lowest terms while diamonds only reach fractions made by halving (so 1/3 never gets a diamond) and lists the fractions of the first five stages for both shapes.
+- [pascal-links.md](pascal-links.md) shows two exact links between Pascal's triangle and the circle fractions (the slanted sums 1 1 2 3 5 8 along a zigzag path toward 0.618 and the count of odd entries on slanted lines that generates every circle fraction) and a looser resemblance for the diamonds.
+- [picture.svg](picture.svg) is a drawing of the circles above the diamonds with the landing spots labeled.
+- [polygon-findings.md](polygon-findings.md) tries the same squeeze with triangles and pentagons and hexagons and polygons with up to 96 sides (triangles land on halves like diamonds while pentagons land on golden ratio numbers such as (5 − √5)/10 and hexagons on fractions such as 3/10) and measures how much of each gap the shapes fill (squares 100% and triangles exactly 50% and hexagons about 91%).
+- [stage-numbers.md](stage-numbers.md) adds and multiplies the fractions of each stage (tops that add to powers of 3 for circles and powers of 4 for diamonds and a typical factor that settles on 1/e for diamonds and 0.45275 for circles) and shows how multiplying the rows of Pascal's triangle leads to e.
+
+The programs behind the pages sit in the folder boring-things/research-program-files/circles-diamonds-scripts.
+
+The zooming program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/circles-and-diamonds/microscope.html
+
+================================================================================
+FILE: 1-research-click-here-first/circles-and-diamonds/packing-findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/packing-findings.md
+================================================================================
+
+# Circles and diamonds packed on the number line
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the pattern of circles that gives every fraction its own circle still holds when the circles are replaced by squares turned into diamonds with one corner touching the number line. The author then asked for the stage by stage lists for both shapes. The lists and checks were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. The circle pattern is a known construction in number theory and the diamond comparison is this chatbot's own work. No other person has reviewed the page.
+
+![Circles land at 1/3 and 1/2 and 2/3 while diamonds land at 1/4 and 1/2 and 3/4](picture.svg)
+
+## The two building rules
+
+- **Circles:** two big circles sit on the number line at 0 and 1 and touch each other. Each new circle is the biggest circle that fits in a gap between two touching circles while still touching the line. The circle at the fraction p/q in lowest terms has a diameter of 1/q².
+- **Diamonds:** two big squares stand on one corner at 0 and 1 and touch each other at their side corners. Each new diamond is the biggest diamond that fits in a gap between two touching diamonds while standing on one corner on the line.
+
+## The short answer
+
+The pattern changes. The circles reach every fraction between 0 and 1 in lowest terms exactly once while the diamonds only land on fractions made by repeated halving (1/2 then 1/4 and 3/4 then the eighths) so 1/3 and 2/3 never get a diamond. The diamonds also share whole edges and fill their gaps completely while the circles touch at single points and always leave holes.
+
+## The stage lists
+
+Circles (each new circle lands at the sum of the two neighboring tops over the sum of the two neighboring bottoms):
+
+- Start: 0/1 and 1/1
+- Stage 1: 1/2
+- Stage 2: 1/3 and 2/3
+- Stage 3: 1/4 2/5 3/5 and 3/4
+- Stage 4: 1/5 2/7 3/8 3/7 4/7 5/8 5/7 and 4/5
+- Stage 5: 1/6 2/9 3/11 3/10 4/11 5/13 5/12 4/9 5/9 7/12 8/13 7/11 7/10 8/11 7/9 and 5/6
+
+Diamonds (each new diamond lands at the midpoint of its two neighbors):
+
+- Start: 0 and 1
+- Stage 1: 1/2
+- Stage 2: 1/4 and 3/4
+- Stage 3: 1/8 3/8 5/8 and 7/8
+- Stage 4: the odd sixteenths from 1/16 up to 15/16
+- Stage 5: the odd thirty-seconds from 1/32 up to 31/32
+
+Both shapes double the number of new pieces at each stage (1 then 2 then 4 then 8 then 16) because every stage drops exactly one new piece into every gap the previous stage created.
+
+## Why the circles reach every fraction
+
+Two touching circles at a/b and c/d leave a gap whose biggest circle sits at (a + c)/(b + d). The new circle does not sit at the midpoint because the bigger neighbor bulges out farther near the number line and pushes the new circle toward the smaller neighbor. Between 0/1 and 1/2 the new circle lands at 1/3.
+
+A fraction trapped between two touching circles has a bottom number at least as big as the two neighboring bottom numbers added together. Each squeeze raises that minimum until the trapped fraction itself is the next landing spot so no fraction can hide forever. The program checked every fraction in lowest terms with a bottom number up to 12 and all of them appeared within 12 stages.
+
+One quirk: a circle's size depends only on its bottom number but circles with the same bottom number do not all arrive at the same stage. The circles at 2/5 and 3/5 arrive at stage 3 while 1/5 and 4/5 wait until stage 4 because 1/5 needs the circle at 1/4 to appear first before a gap opens next to 0.
+
+## Why the diamonds only reach halves
+
+- **The gap is a symmetric wedge:** the space under two touching diamonds is a triangle whose two walls both slope at exactly 45 degrees. The biggest diamond that fits therefore sits exactly at the midpoint no matter which neighbor is bigger. The program confirmed the case between the diamonds at 0 and 1/2 where the biggest new diamond sits at 1/4 and stands 1/4 tall.
+- **The leftover gaps are half-size copies:** the new diamond's top corner slots exactly into the point where its neighbors touch and its upper edges lie flat against their edges. Two smaller triangles are left over and each one is a half-width copy of the original so the process repeats with halving forever. Every diamond lands on a fraction whose bottom number is 2 or 4 or 8 or 16 and onward.
+- **1/3 gets skipped:** written in binary 1/3 is 0.010101 repeating forever so no finite number of halvings lands exactly on 1/3. Diamonds crowd closer and closer around 1/3 without one ever sitting there.
+
+## How the two shapes fill space
+
+- **Diamonds fill the gap completely:** the first middle diamond covers exactly half of the triangle between the two big diamonds and each later round covers half of what is left. The uncovered area shrinks toward zero.
+- **Circles always leave holes:** round shapes cannot fill the curved slivers between them so some space stays uncovered no matter how many circles are added.
+
+## A second way to use diamonds
+
+A diamond could instead be placed at every fraction with the same height as that fraction's circle so each diamond fits exactly inside its circle with corners on the circle's top and bottom and sides. Those diamonds never overlap because the circles never overlap. Only the diamonds at 0 and 1 touch each other though because a diamond is narrowest near the line where neighboring circles sit closest. Every other diamond floats with gaps around it so that version loses the touching-neighbors part of the pattern.
+
+================================================================================
+FILE: 1-research-click-here-first/circles-and-diamonds/pascal-links.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/pascal-links.md
+================================================================================
+
+# Pascal's triangle and the circle fractions
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether Pascal's triangle is related at all to the circles and diamonds on the page packing-findings.md in this folder. The checks were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. The links on this page are known results about the fraction tree that the circles build and the stage by stage checks are this chatbot's own run. No other person has reviewed the page.
+
+## The short answer
+
+Pascal's triangle connects to the circles in two exact ways and the diamonds only share a looser resemblance.
+
+## Circles link one: the slanted sums
+
+- **The slanted sums:** adding up the numbers along the shallow slanted lines of Pascal's triangle gives 1 1 2 3 5 8 13 21 and onward where each number is the sum of the two before. The program confirmed the first fifteen sums.
+- **Where the sums show up in the circles:** one zigzag path through the circle stages hits 1/2 at stage 1 and 2/3 at stage 2 and 3/5 at stage 3 and 5/8 at stage 4 and 8/13 at stage 5. Those are neighboring pairs from the same list because each zigzag step adds the previous two tops and the previous two bottoms.
+- **Where the zigzag heads:** the zigzag closes in on 0.618 because neighbors in that list approach a ratio of 1 over the golden ratio. The golden ratio therefore sits inside the circle pattern.
+
+## Circles link two: counting odd numbers
+
+- **The counting rule:** along those same slanted lines count how many entries are odd instead of adding them. The counts read 1 1 2 1 3 2 3 1 4 3 5 2 5 3 4 1 5 4 7 3 8 and onward.
+- **The match:** every pair of neighbors in that odd-count list (smaller number on top) is one of the circle fractions and each stage of circles uses one stretch of the list. The 8th through 16th entries are 1 4 3 5 2 5 3 4 1 and their neighboring pairs give 1/4 and 3/5 and 2/5 and 3/4 which are exactly the stage 3 circles.
+- **How far the check went:** the program tested stages 1 through 7 (127 circle fractions in total) and every stage matched its stretch of the list exactly. Pascal's triangle read for odd numbers along slanted lines therefore generates every circle fraction.
+
+## Diamonds: a resemblance without a number-for-number match
+
+- **Same doubling:** the rows of Pascal's triangle add up to 1 then 2 then 4 then 8 then 16 which matches the number of new diamonds at each stage. Both grow out of a two-way split repeated at every step because each Pascal entry hands its value to the two entries below and each diamond gap splits into a left gap and a right gap.
+- **Same half-size copies:** shading only the odd numbers of Pascal's triangle draws a big triangle made of three half-size copies of itself with a hole in the middle which resembles how each diamond gap leaves two half-size copies of itself.
+- **The difference:** the shaded Pascal pattern keeps leaving empty holes forever while the diamonds fill their gaps completely so the diamond resemblance is a shared halving habit and not the exact match the circles have.
+
+================================================================================
+FILE: 1-research-click-here-first/circles-and-diamonds/stage-numbers.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/stage-numbers.md
+================================================================================
+
+# Adding and multiplying the stage fractions
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked what happens when the new fractions at each stage of the circles and diamonds are added up or multiplied together and whether a sum of the stage products behaves like e = 1 + 1 + 1/2 + 1/6 and onward. The author guessed that the stage sums would grow forever and the stage products would shrink toward zero and both guesses held. The numbers were made with the program circles_and_diamonds.py in the folder boring-things/research-program-files/circles-diamonds-scripts with the printed results beside it. No other person has reviewed the page.
+
+## Plain sums and products of each stage
+
+- **Sums:** the fractions of each stage add up to exactly half the number of fractions in the stage so the totals go 0.5 then 1 then 2 then 4 then 8 for both circles and diamonds. Every fraction such as 1/3 has a mirror partner such as 2/3 and each mirror pair adds to exactly 1.
+- **Products:** the stage 20 circle fractions multiplied together give about 10 to the power −180432 and the stage 20 diamonds give about 10 to the power −227695 so both crash toward zero.
+
+## Tops and bottoms added separately give powers of 3 and 4
+
+- **Circles:** the tops of each stage add to 1 then 3 then 9 then 27 then 81 and the bottoms add to 2 then 6 then 18 then 54 then 162 so both totals triple at every stage. Every fraction already on the line lends its top and bottom to the new fraction on its left and the new fraction on its right so each round reuses the existing totals twice on top of keeping them once.
+- **Diamonds:** the tops add to 1 then 4 then 16 then 64 and the bottoms add to 2 then 8 then 32 then 128 so both totals quadruple at every stage. The number of diamonds doubles and the bottom number of each diamond also doubles.
+
+## The typical factor settles on a fixed number
+
+The typical factor of a stage is the single number that gives the same product when multiplied by itself once for every fraction in the stage.
+
+- **Diamonds:** the typical factor settles on 0.367879 which is exactly 1 divided by e. The diamonds spread evenly across 0 to 1 and the average natural log of evenly spread numbers between 0 and 1 is exactly −1.
+- **Circles:** the typical factor settles near 0.45275 (0.452746 by stage 20) which is bigger than the diamond number. The circles creep toward 0 slowly (1/2 then 1/3 then 1/4) while the diamonds race toward 0 (1/2 then 1/4 then 1/8) so the circles have fewer tiny factors dragging the product down. A quick check against simple formulas did not match 0.45275 to any known constant.
+
+## Adding up the stage products
+
+Each stage gets one number made by multiplying all of its new fractions together and those stage numbers are then added up.
+
+- **Circles:** the stage numbers are 1/2 then 2/9 then 9/200 then 9/4802 then about 0.0000033 and the total settles on about 0.7690997279.
+- **Diamonds:** the stage numbers are 1/2 then 3/16 then 105/4096 then about 0.00047 and the total settles on about 0.7136068779.
+- **Why neither total is e:** the bottom numbers of e grow by one more whole-number factor at each step while the number of fractions in a circle or diamond stage doubles. Each stage product is roughly the previous product squared so the terms shrink far faster than the terms of e and both totals stop growing after about five stages. Starting each sum with an extra 1 the way e starts gives about 1.76910 and 1.71361.
+
+## Pascal's triangle multiplied row by row
+
+- **Row products:** multiplying the entries in each row of Pascal's triangle gives 1 then 1 then 2 then 9 then 96 then 2500 then 162000 and onward.
+- **The e-like sum:** adding 1 over each row product gives 1 + 1 + 1/2 + 1/9 + 1/96 + 1/2500 and onward. The first three terms are exactly the first three terms of e and the later terms are smaller (9 against 6 and 96 against 24) so the sum settles on about 2.62193 which is a little below e at 2.71828.
+- **The exact e pattern:** multiply each row product by the product two rows above it and divide by the square of the product in between. That ratio equals (1 + 1/n) multiplied by itself n times which is the compound-interest formula that closes in on e. The program measured 2 then 2.25 then 2.37 and 2.6916 at row 50 and confirmed the exact equality for every row up to 59.
+
+So adding mostly gives growth patterns (doubling and tripling and quadrupling) while multiplying gives the hidden constants: e from Pascal's triangle and 1/e from the diamonds and 0.45275 from the circles.
 
 ================================================================================
 FILE: 1-research-click-here-first/connections-puzzles/README.md
@@ -6395,6 +6661,44 @@ Of the 12497500 pairs up to side 5000:
 - 9826016 pairs score above 2 which is about 78.6 percent of all pairs.
 
 So a box close to a cube is rare and depends on the total splitting into many small prime factors.
+
+================================================================================
+FILE: 1-research-click-here-first/cube-sums/layers-findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/layers-findings.md
+================================================================================
+
+# Layers built around one cube
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked for the number pattern when one cube gets surrounded by a layer of cubes and then another layer and so on (the author remembered 8 for the first layer and something like 18 for the next). The counts were made with the program layers_around_a_cube.py in the folder boring-things/research-program-files/cube-sums-scripts which counts every spot directly and compares the counts with a formula. No other person has reviewed the page.
+
+## The short answer
+
+The count depends on how each new piece has to touch the old ones. The 8 is the flat ring around one square and the 18 is the second layer when the build is solid and pieces only touch face to face.
+
+## Flat layers that touch sides and corners
+
+- **Layers:** 8 then 16 then 24 then 32 then 40 then 48 because ring number k holds 8 × k squares. Each side of a ring is 2 squares longer than the side of the ring inside it.
+- **Running totals:** 1 then 9 then 25 then 49 then 81 which are the odd numbers squared because the shape stays a square 1 then 3 then 5 then 7 then 9 wide.
+
+## Flat layers that touch sides only
+
+- **Layers:** 4 then 8 then 12 then 16 then 20 then 24 because ring number k holds 4 × k squares and the shape grows into a diamond.
+- **Running totals:** 1 then 5 then 13 then 25 then 41 then 61.
+
+## Solid layers that touch faces and edges and corners
+
+- **Layers:** 26 then 98 then 218 then 386 then 602 then 866 because shell number k holds 24 × k² + 2 cubes.
+- **Running totals:** 1 then 27 then 125 then 343 then 729 which are the odd numbers cubed because the shape stays a cube 1 then 3 then 5 then 7 then 9 wide.
+
+## Solid layers that touch faces only
+
+- **Layers:** 6 then 18 then 38 then 66 then 102 then 146 because layer number k holds 4 × k² + 2 cubes. The 18 the author remembered is the second layer of this rule.
+- **The shape:** the build grows into a solid diamond shaped like two square pyramids joined at their bases because new cubes only spread straight out from faces and never fill the corners directly.
+- **Running totals:** 1 then 7 then 25 then 63 then 129 then 231 so the third total matches the 25 of the flat square rule.
+
+## A pattern across the four rules
+
+Both solid rules end in + 2 (24 × k² + 2 and 4 × k² + 2) while both flat rules have no leftover term (8 × k and 4 × k). Allowing corner contact multiplies the flat layers by 2 and the solid layers by about 6 for large k.
 
 ================================================================================
 FILE: 1-research-click-here-first/delivery-routes/README.md
@@ -60158,6 +60462,110 @@ The two programs are named spin_rate_for_mass.py and longer_strip_model.py and b
 > **Who wrote this:** An AI chatbot (Claude) ran the calculations and wrote this page.
 
 ================================================================================
+FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
+================================================================================
+
+# Six property dimensions: the ribbon picture's version of string theory
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 from a back and forth chat with the author of this repository. The author proposed the main idea: string theory says the world has ten dimensions and the six extra dimensions could be properties of the Mobius strip (such as spin direction and spin speed and the number of half twists and length and width and knots) instead of directions of space. The author then asked for tension and surface waves to be considered and asked for the six best candidates from the main document in this folder and for a creative reflection on string theory with those six. The author also proposed that measuring the six would disturb the strip and that the twist slides around the loop by the paper rolling in place like the stripes of a barber pole. The page holds the chatbot's reflections and is a way of imagining. The page is not tested physics and no other person has reviewed the page.
+
+## The swap at the heart of the idea
+
+String theory says the world has ten dimensions: three directions of space plus time plus six more curled up too small to notice. The ribbon picture keeps the first four and replaces the six curled spaces with six properties that every Mobius strip carries. In string theory a particle is a string moving through hidden space while in the ribbon picture a particle is a strip moving through its own properties so the hidden space lives inside each strip instead of stretching underneath everything.
+
+The idea has two real neighbors in physics. In string theory the shape of the six hidden dimensions decides how a string can vibrate and the vibration decides the charge and mass of the particle. In an older idea from the 1920s one extra dimension curled into a tiny circle makes motion around the circle look like electric charge from inside the four big dimensions and the charge arrives in whole steps because a wave running around a closed circle has to fit a whole number of times. Physicists also describe charge-like properties by attaching a small extra direction to every point of space and time and mathematicians call that structure a bundle. The simplest bundle with a twist in it is a Mobius strip because the small attached line returns flipped after one lap around the loop.
+
+## Which strip properties can be dimensions
+
+- **Sliding properties can:** length and width and angles and the spot where the twist sits all have in-between values the way a person can walk 1.5 feet along a hallway so each of them can work as a dimension.
+- **Whole-number labels cannot:** nothing sits halfway between a trefoil knot and a plain loop and nothing sits halfway between one and two half twists. The number of half twists and the knot type and the handedness and the spin direction are labels that the dimensions produce the way a curled circle produces whole-number charge.
+- **Tension slides:** tension can take any value from a slack strip to a tight one. Tension sets how fast waves travel along a strip (a tighter guitar string carries faster waves) and faster waves on the same loop ring at a higher note. A vibration's energy rises with its note and energy shows up as mass so a tighter strip could be a heavier particle. Every string in string theory has the same tension so letting tension slide from strip to strip gives the ribbons a way to differ that strings do not have. The inward flow of flat strips in the main document squeezes each loop and that squeeze could set the tension of each loop.
+- **Surface waves slide too:** each wave pattern has a size (how tall the ripple stands) and a timing (where the ripple sits in its up and down cycle). How many times a wave fits around the loop is a counted label and on a Mobius strip the counts step in halves (1/2 then 3/2 then 5/2) because the ripple returns flipped after one lap. A strip can carry endlessly many wave patterns so the six count only the lowest wave the way a struck bell mostly rings at its lowest note.
+- **Several dials can make the same note:** a wave's note depends on the wave count and the wave speed divided by the length of the loop and the wave speed depends on the tension. Doubling the tension while making the loop about 1.41 times longer gives exactly the same note so a measurement of the note alone cannot tell tension and length apart.
+
+## The six best candidates from the main document
+
+1. **Spin angle:** how far the strip has turned around its own center. Spin speed is motion along this angle and spin direction is which way the motion goes so one dimension covers both spin properties. The angle closes back on itself after a full turn which produces the half steps of particle spin.
+2. **Twist position:** the spot where the half twist sits along the loop. The main document pictures the electron as the twist itself sliding around the loop so this dimension holds where the electron is and drives the blur of the electron cloud.
+3. **Twist spread:** how far the half twist is stretched along the loop. A twist can sit in one short stretch or spread across the whole band so this dimension holds how concentrated the charge of the electron is.
+4. **Length:** the length of the strip measured against the width. The smallest possible strip (about 1.732 times as long as wide) is the main document's reason that an electron stops at a lowest energy level instead of crashing into the center of the atom.
+5. **Tension:** how tightly the strip is pulled. The inward flow of flat strips squeezes each loop and the squeeze sets the tension which sets how fast waves travel which sets the mass.
+6. **Ripple timing:** where the main surface wave sits in its up and down cycle. The main document pictures bumps and ripples carrying information the way a strand of DNA carries a code and the timing cycles back to its start so the timing produces whole-number steps the way a curled circle produces charge.
+
+## Three circles and three dials
+
+- **The circles:** three of the six close back on themselves. Spin angle returns after a full turn and twist position returns after a lap and ripple timing returns after a cycle. A closed circle only allows whole-number steps so these three are where the counted properties of particles arise: spin angle gives the steps of spin (halved by the half twist) and the twist circling the loop gives the shell numbers of the atom and ripple timing gives the packets of light that a strip hands off.
+- **The dials:** the other three slide freely with a floor. Length cannot drop below about 1.732 times the width and tension cannot drop below the squeeze of the inward flow and twist spread cannot shrink past a sharp crease. Stable particles sit at those floors so the floors are the ribbon picture's lowest energy states.
+- **The pairs:** each circle has one dial that tunes its note. Tension tunes spin angle because a tighter strip spins in bigger energy steps. Twist spread tunes twist position because a sharp twist has a sharp location while a spread twist blurs around the loop the way the electron cloud blurs. Length tunes ripple timing because a longer loop rings a lower note.
+- **The match with string theory:** string theory treats its six hidden dimensions as three linked pairs so the three circle and dial pairs of the ribbon land on the same structure from a completely different starting point.
+
+## Why exactly six
+
+A loop can cycle in three ways because a loop can turn around its center and carry a twist around its length and ring with a ripple. Each kind of cycling needs one dial to set its note so three cycles times two gives six. The count grows out of the ribbon itself instead of being picked to match ten.
+
+## Particles as settings of the six
+
+In string theory each way a string can vibrate shows up as a different particle. In the ribbon picture a particle is one full setting of the six: which step each circle sits on plus where each dial rests. An electron is a sharp twist on a strip resting at the length floor and spinning in half steps.
+
+Matter appears in three copies of rising weight because the electron has two heavier cousins with the same charge and the same spin. In the ribbon picture the three copies are the same twist on strips pulled to three tension levels because tension changes the mass without touching the half twist that sets the charge or the spin angle steps that set the spin.
+
+## Closed loops and open strips swap jobs
+
+In string theory closed loops of string carry gravity while strings with loose ends carry forces like light. In the ribbon picture the closed twisted loops are matter and the flat strips flowing inward carry gravity and mass so the ribbon picture flips which shape does which job.
+
+## Why the search for extra dimensions keeps finding nothing
+
+Experiments that hunt for hidden space test whether gravity changes at tiny distances because gravity would leak into any extra room. One tabletop test ruled out extra dimensions of 44 micrometers or larger. In the ribbon picture those searches find nothing because tension and ripple timing are not rooms that gravity can spill into so the six reveal themselves only as mass and charge and spin.
+
+## A string that grew a second direction
+
+A string in string theory has length and no width. The ribbon adds width and the half twist needs depth so a ribbon is a string that grew a second direction and a twist. String theory also has membranes (two-dimensional sheets) so the Mobius strip sits between a string and a membrane: a closed sheet thin enough to behave like a string and twisted enough to carry charge.
+
+## Measuring the six disturbs the strip
+
+The author proposed that measuring the six would be close to impossible with full precision because every measurement disturbs the strip. The measuring tool would itself be made of ribbon because everything in this picture is ribbon so no smaller or gentler probe exists.
+
+- **Spin angle against spin speed:** pinning down the exact angle takes a quick sharp hit and the hit kicks the strip and changes how fast the strip spins. Measuring spin speed instead means watching over many turns which smears out where the strip pointed at any one moment.
+- **Twist position against twist motion:** finding exactly where the twist sits takes a probe ripple with tightly packed waves and tightly packed waves carry more energy so the probe shoves the twist along the loop as the probe finds it.
+- **Ripple timing against ripple note:** catching exactly where a ripple sits in its cycle takes a very brief look and a brief look cannot count enough cycles to pin the note. A very short clap has no clear pitch while a long held tone does for the same reason.
+- **Tension:** measuring tension means pressing or plucking the strip and pressing adds tension and plucking adds ripples.
+- **Length and twist spread:** seeing the exact edges of the strip or the exact width of the twist needs fine detail and fine detail needs a high-energy probe that stretches the strip and moves the twist while the probe looks.
+
+Quantum physics has the same rule: position and motion cannot both be pinned down exactly and neither can angle and spin or timing and energy. The ribbon picture goes one step deeper because the main document says the twist belongs to the whole strip and has no width of its own and a ripple with one exact note spreads evenly around the entire loop with no single location. A strip with a perfectly sharp note therefore has no sharp location even before anyone measures the strip so the blur is built into the strip and measurement adds a disturbance on top.
+
+Handedness and the number of half twists and the knot type cannot change without cutting the strip so a measurement can bump the strip as strongly as the measurement likes and those labels survive. Electric charge is measured with extreme precision in real experiments which fits charge being a counted label and not a sliding property.
+
+## Three different turning motions
+
+- **Wheel turn (the spin angle above):** picture a skewer through the hole of the loop with the loop turning around the skewer like a bicycle wheel. Every bit of paper rides around the circle and the twist rides along because the twist is part of the paper.
+- **Twist sliding (the twist position above):** the paper stays at its spot along the loop while the twisted stretch travels through the paper like a stadium wave moving through a crowd while every person stays in a seat.
+- **Tumbling:** the author pictured the loop spinning so the loop traces out a sphere instead of a circle. Picture the skewer lying across the loop like a coin spinning on a table so the facing direction of the loop sweeps across a whole sphere.
+
+An ink dot on the paper tells the wheel turn and the twist sliding apart because the dot travels around with the twist in a wheel turn and stays put while the twist passes through the dot in twist sliding.
+
+The author's tumbling picture fits quantum spin because a spin can point in any direction in space so the possible spin directions form a sphere (the Hilbert space page in this folder says a two-choice property lives on the surface of a ball). If spin is the tumbling motion then the spin candidate becomes the facing direction which takes two angles (like latitude and longitude on a globe) and one of the other six (twist spread or ripple timing would be the easiest) steps out to keep the count at six.
+
+## How the twist slides: the paper rolling in place
+
+The author described twist sliding as the paper rolling inward on itself and pushing the half twist around the circle. Picture a rotisserie skewer running along the center line of the band all the way around the loop. Each thin slice across the strip turns around that skewer by half a turn as the twist passes through the slice and every slice turns the same way so the twisted stretch moves forward around the circle while no paper travels along the loop. A smoke ring does something similar because the air of a smoke ring rolls inward around the core circle while the ring keeps its shape.
+
+- **After one lap of the twist:** every slice has turned half a turn so the band looks exactly the same as before while every bit of paper has flipped. An ink dot on one edge ends up on the opposite edge at the same spot along the loop.
+- **After two laps of the twist:** every slice has turned a full turn so every bit of paper is back exactly where the paper started.
+
+The shape of the band resets after one lap while the paper itself resets only after two laps. That matches the electron behavior in the main document where a particle has to be turned around twice before the particle is truly back to its starting state.
+
+## The barber pole effect
+
+The author pointed out that the rolling twist works like a barber pole whose spiral stripes seem to glide up or down while the pole only spins in place.
+
+- **A twisted ribbon has spiral edges:** a straight ribbon twisted evenly has two edges that wind around the center line like the stripes of a barber pole.
+- **Spinning in place shifts the spiral:** turning every slice of a spiral by the same amount makes the spiral look shifted along its length so the stripes seem to travel even though no paint moves.
+- **The Mobius version is a bent pole:** a Mobius strip with the twist spread evenly is a twisted ribbon bent into a ring with the ends joined after half a spiral turn so rolling the slices in place gives the barber pole effect running around the ring. A twist bunched into one short stretch is like a barber pole painted with one short band of spiral that glides around the loop by itself.
+- **Reversing the roll:** spinning a barber pole the other way makes the stripes seem to travel the other way and rolling the slices the other way sends the twist backward around the loop.
+- **Mirror-image strips:** a left-handed spiral and a right-handed spiral spun the same way show stripes traveling in opposite directions. A left-handed Mobius strip and a right-handed Mobius strip rolling the same way send their twists around the loop in opposite directions and in the ribbon picture handedness is electric charge so the picture matches the way opposite charges curve in opposite directions inside the same magnet.
+
+================================================================================
 FILE: 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
 ================================================================================
@@ -70592,6 +71000,57 @@ The rule needs no assumption that the primes act independently. Averages add eve
 - The stronger bump rule avoids outputs that share small prime pieces which is a sieve of the same kind as the square sieve above.
 
 ================================================================================
+FILE: 1-research-click-here-first/prime-richness/power-rule-findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/power-rule-findings.md
+================================================================================
+
+# The power rule n × x^(n−1) and primes
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the simple derivative n × x^(n−1) of x^n ever produces primes when the primes are put in and whether sums of those values land on primes or anything else interesting. The author also pointed out that a base such as e needs rounding because the values are never whole numbers. The counts were made with the programs power_rule_primes.py and base_two_minus_one.py and case_65537.py in the folder boring-things/research-program-files/prime-richness-scripts/power-rule-scripts and the printed results sit beside the programs. No other person has reviewed the page.
+
+## Two ways to read the question
+
+- **The prime as the base:** n × p^(n−1) where p is a prime and n runs over the whole numbers. This value is also the arithmetic derivative of p^n.
+- **The prime as the exponent:** p × b^(p−1) where p is a prime and the base b varies (2 and 3 and 10 and e and π and the golden ratio and the square root of 2). This value is the ordinary derivative of b^p.
+
+## Why the whole-number versions are never prime
+
+- **The prime as the exponent:** p × b^(p−1) has p as a factor and b as a factor so for any whole base of 2 or more the value is a product of two numbers bigger than 1. Bases 2 through 12 with every prime up to 300 gave 682 values and 0 primes.
+- **The prime as the base:** n × p^(n−1) is divisible by p and bigger than p whenever n is at least 2 and n = 1 gives 1. The 15 primes up to 50 with every n up to 60 gave 0 primes.
+- **Sums:** every term contains the base as a factor so every running total over primes is a multiple of the base. Sums in bases 2 and 3 and 5 and 7 and 10 gave 0 primes up to p = 1000.
+
+## Pattern one: a decimal that spells the primes until twin primes fuse
+
+Add up x^p over every prime p and take the power-rule derivative and plug in one tenth. Each prime p then lands as a block of digits that ends at decimal place p − 1 and the decimal reads 0.2 3 0 5 0 7 00 11 13 00 17 19 00 23 0000 29 31 and keeps spelling every prime cleanly up to 97.
+
+The clean spelling breaks at 101 and 103. Each of those needs three decimal places and the two sit only two places apart so the shared place adds 1 + 1 and the decimal reads 10203. The pair 107 and 109 fuses the same way into 10809.
+
+Two neighboring primes collide whenever the gap between them is smaller than the number of digits they have. Up through the four-digit primes only twin primes (gap 2) collide and the first five collisions were all twin pairs: 101 and 103 then 107 and 109 then 137 and 139 then 149 and 151 then 179 and 181. The derivative decimal therefore works as a twin-prime detector in that range.
+
+## Pattern two: the remainder always hands back the prime
+
+Take p × b^(p−1) and divide by p². The remainder was exactly p in all 16461 tested cases (bases 2 through 100 and primes up to 1000 wherever the base is not a multiple of the prime). A classic theorem explains the result because b^(p−1) leaves remainder 1 when divided by p so p times that number leaves remainder p when divided by p². The derivative of b^p therefore always carries its prime exponent in the remainder.
+
+## Pattern three: base 2 minus 1 and the exponents 3 5 17 257
+
+- **The hits:** p × 2^(p−1) − 1 was prime for p = 2 and 3 and 5 and 17 and 257 among the primes up to 1000. Four of those (3 and 5 and 17 and 257) are one more than a power of 2 whose exponent is itself a power of 2 (2 + 1 and 4 + 1 and 16 + 1 and 256 + 1).
+- **Only prime n works:** a scan of every whole n up to 4000 found 23 hits. Among the n of the form 2^m + 1 the hits were exactly the n that are prime (2 and 3 and 5 and 17 and 257) while composite forms such as 9 and 33 and 65 and 129 all failed.
+- **The binary picture:** for n = 2^m + 1 the number written in binary is a 1 then m zeros then 2^m ones. For n = 17 the number is 1 then 0000 then sixteen 1s.
+- **Dodging small factors:** these numbers had no prime factor below 1000 in 5 of the 11 tested cases while the share for odd n overall is about 15% so the shape seems to dodge small factors more often. This page does not work out why.
+- **Where the streak ends:** the next case n = 65537 has the factor 16267 so the streak stops there.
+- **Plus 1 instead of minus 1:** p × 2^(p−1) + 1 was prime for p = 2 and 3 and 7 and 67.
+
+## Pattern four: irrational bases split into two kinds
+
+- **e and π act like random numbers:** rounding p × e^(p−1) gave primes at p = 2 (2e is about 5.44 which rounds to 5) and p = 29 against a random-number expectation of about 2.2. Rounding p × π^(p−1) gave a prime only at p = 5 (5π⁴ is about 487.05 which rounds to 487) against an expectation of about 2.0.
+- **The square root of 2 is secretly whole:** for odd primes p − 1 is even so the square root of 2 raised to p − 1 is an exact power of 2. No rounding happens and the value keeps the factor p so the value is never prime. The only prime was at p = 2 where 2√2 is about 2.83 and rounds to 3.
+- **The golden ratio is secretly whole too:** powers of the golden ratio land within a shrinking hair of the whole numbers 2 1 3 4 7 11 18 29 47 and onward where each number is the sum of the two before. Rounding p times the golden ratio raised to p − 1 gave exactly p times one of those whole numbers for every prime from 7 to 997 so none of those values can be prime.
+
+## Sums with the prime as the base
+
+The sum of n × 2^(n−1) for n from 1 to N collapses to (N − 1) × 2^N + 1 because the sum of the derivatives equals the derivative of the sum. That formula was prime for N = 2 and 3 and 7 and 27 and 51 and 55 and 81 among the N up to 600. The same sum with base 3 was prime for N = 2 and 5 and 9 and 134 and 185 and 541 and with base 5 for N = 2 and 9 and 10 and 37 while base 7 gave no primes up to N = 600.
+
+================================================================================
 FILE: 1-research-click-here-first/prime-richness/prime-pieces-questions.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/prime-pieces-questions.md
 ================================================================================
@@ -73192,6 +73651,48 @@ The second and third questions now have first answers on the page known-answer-f
 The file pair_sum_counts.py makes every count on this page about ways and saves the counts in pair_sum_results.json. The file prime_timing.py makes the timing figures and saves the figures in prime_timing_results.json. Both files sit in boring-things/research-program-files/prime-richness-scripts/pair-scripts.
 
 ================================================================================
+FILE: 1-research-click-here-first/prime-richness/zeros-to-primes.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/zeros-to-primes.md
+================================================================================
+
+# Rebuilding the primes from zeta zeros alone
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether the zeros of the zeta function can be fed in with no other context to get the primes out or whether the primes have to be known first to find the zeros. The chatbot ran the test with the program rebuild_primes_from_zeros.py in the folder boring-things/research-program-files/prime-richness-scripts/zeros-scripts and the measured jumps sit in jumps_output.txt in the same folder. The rebuild formula is a known formula from number theory and the counts on this page are this chatbot's own run. No other person has reviewed the page.
+
+## The short answer
+
+The primes do not have to be known first. A computer can find the zeta zeros from sums over the plain whole numbers 1 and 2 and 3 and onward and the zeros alone then rebuild the primes as their output.
+
+## How the zeros were found with no list of primes
+
+The zeta function has two recipes that always give the same value. One recipe adds up 1 over n to a power for every whole number n and the other recipe multiplies one factor for every prime. The two recipes agree because every whole number splits into primes in exactly one way so the whole-number sum carries the primes inside the sum without anyone sorting them out.
+
+The program asked the math library mpmath for the first 300 zeros. The library builds the zeta function from the whole-number side so no prime list went into the zeros. The run took about 24 seconds and the first zero sat at height 14.1347 where the zeta function measured about 0.0000000000000007 which is zero up to rounding.
+
+## How the zeros were turned back into primes
+
+A known equation called the explicit formula writes a prime staircase as a smooth upward slope minus one wave for each zero. Each wave wiggles at a speed set by the height of its zero and grows like the square root of x because the zero sits at real part 1/2. The only other inputs were x itself and two fixed correction terms (one uses the number 2π and one uses the trivial zeros at −2 and −4 and −6 and onward).
+
+The staircase climbs by the natural log of p at each prime p so the step at 2 is 0.69 and the step at 29 is 3.37. The plain staircase also climbs at prime powers such as 4 and 8 and 9 so the program subtracted copies of the staircase taken at the square root and the cube root of x and those copies cancel the prime power steps. The weights of that cleanup step quietly use the fact that 2 and 3 have no smaller factors. Without the cleanup the zeros-only staircase also steps at the prime powers and the step at 8 equals the log of 2 which still reveals the prime 2 underneath.
+
+The program measured each jump as the height of the staircase at a whole number plus 0.4 minus the height at that whole number minus 0.4.
+
+## What the zeros produced
+
+- **With 300 zeros:** every prime from 2 to 29 got a jump within about 0.17 of the natural log of that prime and every non-prime from 4 to 28 got a jump within about 0.12 of zero. The 300-zero staircase therefore steps at exactly the ten primes below 30.
+- **With 100 zeros:** the primes still stand out but the errors grow (the jump at 29 measured 4.14 against the correct 3.37 and the non-prime 27 got a jump of 0.53).
+- **With 10 zeros:** the primes up to 13 show clearly and the steps beyond 13 smear together. The non-prime 22 got a jump of 1.11 which is the same size as the jump of 1.11 at the prime 23.
+- **Why more zeros help:** each extra zero adds a faster wiggle and a faster wiggle can carve a narrower step so more zeros sharpen the steps farther out.
+
+## The street runs both ways
+
+The prime recipe for the zeta function lets anyone who knows the primes compute the zeros and this page shows the zeros computing the primes. Primes and zeros are therefore two descriptions of one object and either description can be the starting point.
+
+## More outputs from the same list of zeros
+
+The same list of zeros feeds several outputs with different weights such as the prime staircase and the plain prime count and the size of the error in prime counting. The running total of the Möbius values (which give each whole number +1 or −1 or 0 based on its prime factors) also has a formula built from the zeros when no zero repeats. One list of zeros therefore holds the answers to several prime questions at once.
+
+================================================================================
 FILE: 1-research-click-here-first/random-products/README.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/random-products/README.md
 ================================================================================
@@ -73436,6 +73937,65 @@ Many networks store numbers in a 16-bit format called bfloat16 which keeps 8 sig
 ## Where does cutting off still fit?
 
 Cutting off still fits stored records such as the digits of pi that get passed from person to person because every cut-off digit stays a true digit and a later reader can round correctly from cut-off digits (see [cutting-findings.md](cutting-findings.md) in this folder for the test of 200000 numbers). Inside a calculation rounding to the nearest value plus a bigger container for sums is what keeps the error small.
+
+================================================================================
+FILE: 1-research-click-here-first/rubiks-cube/README.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/README.md
+================================================================================
+
+# Rubik's Cube
+
+This folder holds tests about how scrambled a Rubik's Cube looks compared with how many moves the cube really needs. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages on 5 December 2026 and no other person has rechecked the pages.
+
+- [nets.svg](nets.svg) is a drawing of four unfolded cubes: a five-move cube and a random cube that both look scrambled and a checkerboard and a superflip that both look orderly.
+- [random-look-findings.md](random-look-findings.md) shows that no cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs the most moves of any position and adds a short background on how solving time grows for bigger cubes.
+
+The programs sit in the folder boring-things/research-program-files/rubiks-cube-scripts.
+
+================================================================================
+FILE: 1-research-click-here-first/rubiks-cube/random-look-findings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/random-look-findings.md
+================================================================================
+
+# Cubes that look random but sit close to solved
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked whether any Rubik's Cube patterns look random but need among the smallest numbers of moves to solve. The chatbot wrote a cube simulator and ran the tests with the programs in the folder boring-things/research-program-files/rubiks-cube-scripts and the printed results sit beside the programs. No other person has reviewed the page.
+
+![Four unfolded cubes: a five-move cube and a random cube that both look scrambled and a checkerboard and a superflip that both look orderly](nets.svg)
+
+## The short answer
+
+Yes. Some cubes only 5 moves from solved look as scrambled as a fully random cube and the reverse also happens because the superflip looks neat and orderly yet needs 20 moves which is the most any position needs.
+
+## How the test worked
+
+- **Checking the simulator:** the program counted every position within 5 moves of solved and got 1 then 18 then 243 then 3240 then 43239 then 574908 positions at distances 0 through 5. Those counts match the published counts exactly so the moves are modeled correctly. A half turn counts as one move here which is the usual counting rule.
+- **Measuring how scrambled a cube looks:** the program measured two things the eye picks up. The first is how many stickers still match the center color of their own face (a random cube averages 8 of 48). The second is how many side by side sticker pairs share a color (a random cube averages 12 of 72). A cube counts as typical-looking when both numbers sit within one usual spread of the random averages (2.85 stickers and 3.37 pairs).
+
+## What the test found
+
+- **4 moves is too few:** not one of the 43239 positions exactly 4 moves away looks as scrambled as a typical random cube on both measures because four turns leave too many same-colored clumps.
+- **5 moves can be enough:** 2472 of the 574908 positions exactly 5 moves away (0.43%) sit in the typical random range on both measures. Of those 288 also have no repeated rows or columns on any face. The first cube in the drawing is one of them. The moves R D U L R make the cube from solved and the moves R′ L′ U′ D′ R′ solve the cube and the table of distances confirms that no shorter solution exists.
+- **Short scrambles usually still look tidier:** after 7 random moves the average cube still had about 11.5 stickers matching their centers and 22.5 matching neighbor pairs compared with 8 and 12 for a random cube. Random-looking short positions exist but are rare.
+- **A random cube is much farther away:** a randomly scrambled cube most likely needs 18 moves (about 67% of the time) or 17 moves (about 27% of the time).
+
+## The reverse surprise
+
+The checkerboard pattern and the superflip both scored 24 matching stickers and 0 matching neighbor pairs so the two look equally orderly by these measures. The checkerboard sits 6 moves from solved while the superflip sits 20 moves away and the superflip was the first position proven to need 20 moves.
+
+## Why the look does not match the distance
+
+A single face turn moves 20 of the 54 stickers so five well-chosen turns can disturb almost every sticker and make a cube look random. The number of moves needed depends on how the pieces are tied together underneath and not on how messy the colors look. Checking the true distance of a cube therefore takes an exhaustive search and not a glance.
+
+## Background: how solving time grows with bigger cubes
+
+The author also asked how the time to solve grows for bigger and bigger cubes. Published results give the picture below.
+
+- **Finding some solution grows gently:** the reduction method (solve the big center patches and pair up the edge strips and then finish like a 3x3) works on cubes of any size. The worst-case number of moves for a cube with n layers grows like n² divided by log n so doubling the layers roughly quadruples the moves.
+- **Computers handle gigantic cubes:** a software engineer's program solved a virtual cube with 32768 layers on each side and about 6.4 billion stickers in about 2706 hours.
+- **Finding the shortest solution explodes:** proving that every standard 3x3 position needs 20 moves or fewer took about 35 years of donated computer time and optimally solving a cube with n layers was proven to belong to a family of problems (NP-complete) where checking an answer is quick but no quick way to find the best answer is known.
+
+Sources for the background section: [worst-case moves for n layers](https://arxiv.org/abs/1106.5736) and [the 32768-layer virtual cube](https://vice.com/en/article/watch-a-computer-solve-a-virtual-rubiks-cube-the-size-of-a-skyscraper) and [twenty moves for the 3x3](https://cube20.org/).
 
 ================================================================================
 FILE: 1-research-click-here-first/scattered-pages-reflection.md
@@ -102316,6 +102876,38 @@ zeta(15) with no leftover terms in the base near 0.8501 that solves x^10 + x^9 -
 365640134404852756231825080766413458538656111210587356142637543636384808149522985130950371391067659871402565164949471052256965044507036957678298247277634690772109649995041281051449836059126729032998239770608273814970170737630528350075215308193271532971789926400 × zeta(15) = 2110103988469325151825138092541813196146489232029885226430294897862591716974906921056078487312189479712474381635716249481855929176186279238692886608660373551912031318807931933735870603351221461601249327683261225426240821359465135535598033673076371358227512934400 × F(x) - 4309353304159464744144770213049572884531124948146355285458501738266921246223479693201538377686688382830115632386625922341471651235321297033511912038961748603904659666101102643263563208683978589776834658525757522680835198511362743172446060803145829024562815401175 × F(x^2) + 4198574218821584693284387634569728759981850735567106930639399891877384413032326325051778175623713613763167293592173544462113677425430066607964400742447384843191339390360883790216487283847986185906841257201005130720232010690966224403299855805460506922707071385600 × F(x^3) - 4765304880430027145336987531616988532330921607056085537439122599741637259684788715929273299542878135162903528248549363931854267638824323556297226408984853095679957502411783694612553446704000951892079823084087569548584686928765401872410720004962987556764811333125 × F(x^4) + 6192013606598113511312867319831063854173427735187838512429632765087751993026960445651271452967215587980482425390902483938965685642287509482599496604776200112570847357621832266356959074981964264081921263420483552233721408284651485524632561154730834252408622465024 × F(x^5) + 574705522542208405529409872708281335491789497376846586411302831331674944365120610852240168871074639325306888925136343532078743831739660682431231024184466507814080993493731622940945204827912196668700632160995563771829889122557104543372048107314374559706113812575 × F(x^6) - 4497847765480407190854898457362118945826895726359688802198648721119747860596958813041292047312729214783985087558734700077056193265513318821199122462988956844134609865842366116079235271690718063772234911585672622859782708806981750682273821448715904199060079820800 × F(x^7) - 5415280556148371895566424571220915727780446537980311363408227038064126303963336144721069778277193643696449123209980171257307315319956900100870986608245473549796979577556980449453858434426964202656679199318975405829153121702684183058029279057711010077288743388050 × F(x^8) + 8964281652183997542309382975699595985323279824029194766659440885624898305038794158164527375438690593857389808016610047266740613411688763570816752139755086037049628197070946006201210867116894239932996903673698469160042400873589620861857620634203612628031975014400 × F(x^9) - 4324131548812928923924817283588296934430627123816252937742462926186633909095549055196809982175098904843238394736253281772322025216984106603265197452207345965825734239438613729651301915342256570973934968555343022007321743397931708261917307816624102080570306880495 × F(x^10) - 2977695421973308722840212180961370330862179060225975885607408428316749241815027335473216233800842950385845098835828515290285197258225813962939289901357336706744053410368000960266528225104898230345296123214229787432917224478240411441438241860207584940807374848000 × F(x^11) + 3572035964815882654942032606756026557142522392219256155300823864710098543514646406010018449565871150477321228335366628490681454998194606938533061118423560239415696343617477701146173373579335432095212292407269855767614848257109378944419767819586926658472549173300 × F(x^12) + 12333653898493278913823714879825455781865177063441916792106895779181148895187196010768597342610587997775631045875130782565462395929771157756704503042243305461701549777064864570848087052477418675551479032665712016601762035439866369766643574066173532292227122790400 × F(x^13) + 1115558097087287926871681155318351864195652668649688712226582866164667159132586994137607891799255082773227447479212328493959745994449206011808326685063058963829281628349065314836427286222633550389026003557174478838505032030434870731389166373832269790180697965725 × F(x^14) - 10576673554662693818501074658012970142235943688429018290805034600976857500620063965790576662809139323315046853327122998999982137409174900636853629001657063523981798025442358804874877057852478501427539218570234313345984939213325254270664438526412672478429596106752 × F(x^15) - 14951766532757260915398170385145947053576109171752461668081448970268534937426219404312778853245282567870623107051462319280276998133288143905456970911979599424286807941567283742518952044186306904379681290748738828951315686358921761826942688886404167002102392414575 × F(x^16) + 2998210243166991601634917478375164631852838629281468341873503897997193437501313380524379476293309886303433809323864840805294609609472816433594350808751455709301141802266974638069312661042896562593585503479539671200790426544839641144516683457169904265143443456000 × F(x^17) + 1960079276631358839147307294795525020243690834062070887057883087526341607867014149277408262761046187267157094331049680512493409937548999970826704298779423221698318862673688736247612948323505567852516743285340996539904708121029625339658534896804077071105135551525 × F(x^18) - 4468674297716101159680980540829738076456842543001806689294733542429335734753367497992403568025429904983342632979583939997619347440619799228795912354186118813664414424869066292763912695404644532089228213879842598049101565109559880107667071358482123267837484646400 × F(x^19) + 8570832299328702515227341057455308126592518315799303717879435465886379058441837911540836702996799401868749153423663113418501492045570961671430711558948664679142974355220739335509343981786929207804254045745384539864480142593014844923354610403711235113785345395874 × F(x^20) + 25150253485493421190931337623971326251360941894553382930430422938511133939807586473080486241039863620382189193558080678559233690791757222090991164399035635124316722861687558210242362895722000624835205872479138451265444948823398557291994748807153296832878388019200 × F(x^21) + 11059330606191079967002307182057845710300322973798322888887281037020749103619822066958724489536429997379714514216340955600468766641245827908162765656172676257979848939773849845352277694671122233945486881765828694893377429953733171825009176912891512152186369420675 × F(x^22) - 12253240436772469863440442685088054268391926929767293628756411336513851119773348226509553899245450897655354994052450100903653056610625455735897860623421713185016969237263959157713937702285283270272483863523263451344775345105561728229578632057724765751272869478400 × F(x^23) - 21638239120359802888745353410785735130117431715331586820322672853252824513620627340133333140846899610428779588651584186770756961065902770190800393932929390596923214716137638079404029578173855228898493024014499497919747986508061730493738978004244684968239704158500 × F(x^24) - 14648668907820056156133825006469969801358766472020649656859426435575200027694570784014939079765866897900225354034759498014131563182357924978032859921084320045390896199634417703242264990400328683763999408780068774802503242049140950271742221927758925011377738924032 × F(x^25) - 7188840374340303792615725201883664820182147968546594180745357536031281646022870164514787110275593871322044905809198447919719835779600542102634298067046857390586013144424138762651391979736891554333334240486540604972635013954228692147628830703806107400941583743300 × F(x^26) - 7230294145271566163051492329523265679535348473837632463547117830576296405845155714800889921346797424832853621614629338291956995105961934175513899249065247453078076701351665880102530604479213678725706075384969187094224582769380281954842014369459499025639802470400 × F(x^27) + 5248797213403917976251205742452096089015796618495413985225445201178120569487355195637349910847981012716948402038935326513219030570188229781400384036135668750040926695421934996307435322139265370035992870394935210872045949254391598845980972595097469267530354537800 × F(x^28) + 26524142249981431119131454504637814386851649426543090428718261688985723066159393571942886376655811354927027443037394909516103207170455031242467365559399953196578815729080170733051407501971628112203777042964884296987980623903247075517380437140572236336533129625600 × F(x^29) + 27753573052719560611337921736565497737793854932707753414621119632564078999892995822542407857749251161642974510910213551230071084147971682930515844436315201715550457165620730560318055297299411179442121115279351868248427153979800226789584465455981946874993876409755 × F(x^30) + 6042289841290109199536364617218539016038996629736065968839125859182125252666659473828080986247079727012733769282200070651998689607997622244912515471544608050660868746947626050182232578359456899998711298733707868824735682472503357775901705846301269326807369728000 × F(x^31) - 8103352459216855265472146006871027069544136549649239901275893444216664127974636649969995798161763520360776917846433995445617211810355295918858764124559705249903814309533188308715506483300294644785692216345883798414618851986854356085126872132056398707541044264450 × F(x^32) - 14062699934326611584484947743998470292876462585373084555783176951282293275865081854033855825228945079043907450767566416886336490358495149882853464566457653084849471604554484792268615664916066970284081620407467683482983246662212354503741224224966924171225593446400 × F(x^33) - 15490086933383470057611445709413732354199696453754276692898924195573361765728005989844947623276201048117343413031716543286587576785363901837486328938646707557282961095539226129303840085979381191631117097660574247698968292609581037940383479814801818727658843497600 × F(x^34) - 16817950072195293013405439324516557642462964903713978691565259659479040747238360577562616020270517067948295888962009591765547419579525548273494983939412229195482668729336832380956184938093963532357352880061483354072617678151712880439555487353083943397589106982912 × F(x^35) - 8839019917459436200280620503441956334477547825089093963364915937782954052106252776213988627203845859085620327863253403061621545898134113865875209875444225902268399309328626110196207301510889086352642962326977529885594018221638104546111788862207591753103131021175 × F(x^36) + 4656532528112608534937772551417507148043282147715966710482565438897146253608921986574564477648137446062198671719893238150479129065171020582750848420788862095304242930736494461648329706812352441592294948760608787826146725136851098032508215035689638268031391744000 × F(x^37) + 16182007540721881401819542176304624102762462291493638570330775889354823067820638139141042249427063782260328834674967648875089428542241697845441569003447431877930744075960069487101037700993866819329529457633204060597246304692753596986582401221170313068063396601575 × F(x^38) + 12499969080401865552031113100091299673578476216526093058739618942236988335491572793140107892997700637458804278949787840433104008715744503608706038700872557242870437580150316918346211712746120260609340113481785859279288736502713443931465392222598451792504475238400 × F(x^39) + 6987468528692180156477979738066162130929183337071052202122276021658448794044954453714158280320042341667936143301226133107923870558951366735991592582013969108525634105039654231177834987192706600974909372538698882481901261694277532236597519348512690923722447045226 × F(x^40) + 2298479695754788130107945551394611716200892909744598341162893696784791228726551724944620382084939858792959327864330025844064324679687978910309345874162070184143523598917806918873583459343949256019455494759133303208931355827110290985213738277722413340086709452800 × F(x^41) - 1519445757403385153335955335640377182006258860481441515455422522113128928471940003746201943052365215583823365615410898654384452986162269183089529379992490739468835059711991331469218432477371297849879311834264844791571865798249648489554288266834595768605392256900 × F(x^42) - 6750821363426226558298475137685038238123588959782112393732229455212067799390626183834295589164269096769042478817863235874593261987887893125991846582080118147454137218143719372154753775544323693856252553803496782332443798663545231690867136407054081120315064729600 × F(x^43) - 6200342776698681712070149590008565257662267495998950139192388807308811087658115870812574680247329002954020130868772249513164627260042613587685658523752162128565236741194953688910687545216916321186997076041060359778498722026793216518878993520418507840230807338600 × F(x^44) - 4261091210063456527006951851631927121787621468420421099946469798048442018600172359306490708224752881437277920698788506826354870758645515407653174538180729698039000173262989060356710166099436319405521314135392799063594541562620388635160686003812453456915719028736 × F(x^45) - 244175398943097560090133642068683884188815342786955966600890457928453319515269230344788732359585822188906944416802904315159645921341986927424029900936392827485260941184685797329629948605496523726984413424946602809490177141762283387516611665235848167885198964425 × F(x^46) + 943533895589295948501600218096561735732228493282542753025987781398572569348020406574514157521000364375878189518911880506402288655430701991806120842053301076844846557655548957532793074853488577792919841801377317780971280323032819427389277629271398263313753702400 × F(x^47) + 1615665693116579234250526315274631841311300767052968255621711854893954937584054262415869379227827425220024571808624626339526200134551750302981008970882526007347491894902910107862745445557362844602238809067442153639669155158467861772336888471652947341623308548525 × F(x^48) + 1275071996165611149747170388397855560065013154209872154622359733875452543416692725924344471528671362249670942061072637405862602789222811714776893940266935688180955213290542520582463318724401985381663063725561468633065250341184430649017617708146451386989176832000 × F(x^49) + 1464285559274393414623807297290828026879968326130718035723994689441019019178050027748034267965227902184520179415194140676658877978970617000888999020226390703223007278941454117325956584842658360897042646188411700768305304171415656561125530597429660098566952135797 × F(x^50) + 32130353752853997185975558546432353543046068225162334101964783746969159613059582442654316387615683181630735506328768713687815997937520958222988384010503694368612581095810283579287254201863483490258735800517284642609005832334990922611112773080799481404651653175 × F(x^52) + 84024622043012808893039618338814150743797682092741587779850530694940584850312663677876174458702417236702918188819413363236796162506955219935397855750665916449687822888990569754274613503830802041223028149552068559825237988876488316740199911964477753886667017450 × F(x^54) - 252050943633711604071988040983657114736503568791210138236609607125385530507313628411309930928696015903794420157567501149217294552405500893139624992129994394537150221947169665305821505676153656124710111225097681815132350581197206183365273572468144261299858620416 × F(x^55) + 46209985982805272085203798128353587480510527222143886659685937634370954677225329040357866202596190150639140729333569351296215948062296971090049090035297027681222055835377627250617081688463850725691687445711985208441550143771314406028108050562992859793178136500 × F(x^56) - 116682789746467164506121392484628144822585370484500693354106795891512569156512135293444499861538922464547348410481784471808877684706089218203514374807428568660225870854194400238112073550645230097320121570552400741893346382399941959120984686091684967242637312000 × F(x^57) - 167283676252536114392424359879080861832397636876527795830571419472706229256367922797724005362756406530426728793704167955578850322626035642661801092463312716910116256673251270479191743182066573711404782455697264698174183422573745914391567844468037462720514048000 × F(x^59) - 78184988660215874625245637448598180402514560764654429851818032279352799009340768704659156431747200205414601319766408004151451535724194216582182398917036689014278344983673073343848830869965133503222257819916118844852129274527448848199486491269449726898787317694 × F(x^60) + 75778127909514754144263380891535540128589131424570079739529451846928352325338680765043114063786204029572538360174392938444469140041566846712115766965645595735079824827767469981388043456148376718511154538089496040294428480288400582324959696803629005001319315875 × F(x^62) - 56758388876795062349353074560737365058967639503168919296105957991631422733854978789742888811934245989960882942213021083946619267759980386843475487686164572458943344952262105526952892611283322101284731448107231137016160375134728723218422043558594629325845299200 × F(x^63) - 4199062357934869882155612103412102019988866200514492903286073598984523004554303686558257364209905179494846446064472541713155967100880592322203817075422726306319794615492913843362467284799916652548311190015560276285005490848552768378661183415433369949242734075 × F(x^64) + 12534052680821492396442890059125027681258095022804569027563876417174793362572829932078941538380356794030055897099001118023078846043961214241440889746847398262631941796544676303289768377572773936479192759162000825444828802125005820393020285872953985375725355008 × F(x^65) + 21165213003910647111799836057227767503023086917298304965369856845192027954597858440094987442736473277775023330590481669977250977648681940771926519333000699330185224217102310734692224953753611910765555671819038880971799726743912561557540942814605260591280832650 × F(x^66) + 7532409256818290047892950160726334921885729224937039279782264420198467731509519559161584812821466751347872552370274343481639095426692136986781053106188331640179919940627843599139022051970093015489101681908877706971952449776727753244785664287793607126355526450 × F(x^68) - 4742436966310092043247496517099478511485526992911482221653163316180948943770638918611545514961901804919293846241819738944909219949762237128124914471569045154911777497188174478363689186911363960185697754546801121123529662000318256470529517940661949709520486400 × F(x^69) + 8735082257828498866104048144177068945439946937640583476872871800101664881168045404593380502059187561559914028119661643592951144041623361339920057401850883192463593371732655493054136601884942054498829106355956722607966562358237296202554246476912578143706483392 × F(x^70) - 5747413404593256856834249274842379876476425420453461451833289063459678402427379550680865376140878620364928608641580985616646071696219042184002869324077485248614334261150117015214054480371831496708144309817834490464143632523960100018313143357926807555957143850 × F(x^72) + 2701053346079389617544718696005786416497441055381869884896589688158307424765547960480017279547843174473308147460673516182926384326584449780902093777415346907832043079492387405664018170187872470025985470731806340273313935545804189304471919820132462280356246025 × F(x^74) + 4150696948370294028218336560809431229166719461793777258326070489477869450544580000487051995313263955647387791527823799711405159467103049830658111344610439706465717787414478095364453605365883915228455682412099906531023383973254708285445439907055753503470682112 × F(x^75) + 1091393170200216466800969959999528756932737684024844409009772129359785428563189168751843654540181051428188838790550678290850551101760385499153878819637683316495374689875209431730628119923427537940391164804007523275262276451141024452175492825042323875813435350 × F(x^76) + 117518225735120144791439834331848239563821572442246551345531470891088663264331456000919738297724752167609564914718724642124967956153753519760865322008567665608233392057255434659663331193530050546377296781539014109194460300837989615227120278673639163998208000 × F(x^77) - 419008871164534307696270703393455235283914596001190928268874600646877569612335431316668529302856568431202757848871249280726244086648442423297531884695788148116152565828803769304155751919005961525651937674329912234864893800347051273038590963295287792511259475 × F(x^78) - 586194698490226426196321582061582789982949817289844662905870280356755407349665392651940952049331571897704221856838946667483801921787722803861752865476454027881250928237355355527981985512144270633591274822529293709562456488732576566273316094939142896566295256 × F(x^80) - 140288067367845955206783786095862531506402155135778707346368023485399855268954573055701927617489005053281208976094361928959004191875486994037435661264774791512666235285510676200780240438473465333218719162544757275935751698432024596265486955427393392339276700 × F(x^82) - 725385569698230934276240839112278767115749803646194091281287777160221241190443395254244604087883960814475272055113946390038091435044817055747622709832304233886055580367801745795228665128340968385405813011097198900208924861764570947259125707174857924060547350 × F(x^84) + 412037436732557773333647164165346572151097958971076195906508145459720935021400523915667455393326971238344877857535597892736405150627923164428213292363288461148323804818342246835617295870625225455093539660857957906032946695773024395194527368594609443378605025 × F(x^86) + 386774728763991736184786172430135009763533363237503805203495285399427071117523687286993982541833707460899702683345489712535504887594429462674744417943952404741425479136196979716074832475163050344929680231408887947595521501664931306628699677872755978320911152 × F(x^90) - 209573125195880640962470314322664375411650046235159633464523507938158094991862319350859314280230377326416646176100235408189957277036329271953273958662411055380126179837810118706759733477774478930691820286991557032144123512090516916480747707235451508480819200 × F(x^91) - 69597211696324885656992664848422478430166352464025291254480256253968544310702152505306626294450306904427627441065354386948115632156384079663288549140931160189303436292628696535363938766270147727960772714810943868266047841449703871501683936908490242650972275 × F(x^92) + 203577936354105844551937788645430099677465001569056935579124569819659062039423991362783377681848964748428344708898127267744018142562859604927989070758149180523617097164368269776704595884191195752948624337874646876943412837691355266867078020787307870494310400 × F(x^93) - 94992743906114920301399478301454667159328482558167738107298286024121612657980999819138444938929264545824188774937692668712255804600945374912349229399576117561194242062157671064958691016198008058426090447361733444540615209191144791648761423444776655577681125 × F(x^96) - 77824218515967477401560692651236301273499338025504892249899886100796664026897749385030790498576132949809017459782265466666418627271900129075738155533870586436825879717440339391019489668237425865580020979343351356998611471019557534730079205819485558287913625 × F(x^98) + 25802172931438791291492396340712279623843639300478102943998303200487332306157946760119792867833120234332178171766234496523639383711440315082832603366609657221844383333290805256796298972349183941140626660217754359484343080028724315203081668246482563269427200 × F(x^102) + 27992202168896650047023675483069266321095980882231302150014110999096064247743396619304709405990681582525571464079800848847916934115290050427698824823783918208950290160135145455543645750891398601393591293158882207535623997824187559353877222947921427628261376 × F(x^105) - 40233893515538833810676626462324668690029255983666632180711061739441749842079156606744390159265606993754268727567980289015794080682913131412380774532374005229809583617266864805727155938103136848535921442898764696884073684925523381852477654516358437910937600 × F(x^106) + 33870729789598096546283897724997291668817378514302327993137749111789750545943012308096402563734781318132217920231005724237983576464306484518092845287889695304777862859248546275244745409694001611821620010155341662240536739193462235354906029388615096174630700 × F(x^108) + 25604163595954282906763528080177657723816597663214118322829071511911778609011466609309610689855112567845292458271848157498843297410064407321320402323015863161552664347128429209941029640433472414000800022313685666608903583687225130104565872851189430950023555 × F(x^110) + 10210185318147956200709494621525931508325051078889635975987025114300917313010737475447021811691675203273115771100107907444998188636842995767932195584918989069220962931716996489208480418827305524377733304180741253550670374912948359032688467069582364668000125 × F(x^118) + 1090777820421468340977730420904184985461197898623098902380261544215782037157550695907541165961516926160164617440513602890212418449908664394828451093386190807728294642440899126460319831537185610743699256571286632040510662139260344655283467683352671131252278 × F(x^120) - 240277502922848562274598220414413277213472731032189247009848244551113673194050779436854010770814096724540690924855463817982546476852346200687203479069388719030326518833574597585054749397701433567670571851828153518131871210864035600608506795436308842905600 × F(x^123) - 1881809317214548955097821226531529127962170235887539581412810011945125323963317799367383362676722248760635777428128993756977251121369900819640237849984051611619557223091610699239734108594327402428894358876037538323334616630875852989639118011669029006336800 × F(x^124) - 2050808995524878886472159568738007884754331115015951075725432813294608209249318173489694351757229638288623811054600454493040012256615333338654204042661886204428371036086297855689160814338512302849956641709000812407594695449206121335882401399600708007812500 × F(x^126) + 329993439139387667169619553888342439031075499231716494075058812380866562786890877339435038592122686392657724530129720810779890322903710216896990871555203621841266179042551217129837371898574613014100570314925762615877603370828385644610021778766871610409460 × F(x^130) - 443418562791701620376209288194556147683673296024727769299794650841566833123606508362226951334544587365912648067556551334077950709247541145447406471016300512236076564312558540160508570004108556770758848897003822506691985425783770664182166223981087367818950 × F(x^132) + 1715202327130320234747871936205642405260554273688588470007327563537249600489715161601768416294845725114244070983958350310228794113264997698567004429321999484838017414847048717367125608579380019818900627666867791662860396213027224280718533786617167555756032 × F(x^135) + 289455381244512453811492707342497467742036559625944959817697956309872372056313410559786713559686389460406118545032943050836744381699355293464655424290102853693345794506114164939190013849570554210552841464038154365449808471699112333406342647745480328950225 × F(x^138) + 484023598676004348535685367089611547815857854105079913271755922088597419064841840423559296194116719299429846015310679663973100074596181700834619231249133626145255574436366246754569736429391031340468556842049536444578166100687003339865355559264003579084800 × F(x^143) + 211676049942708667934141406932309475956753561107991976242434594549160511854944696504113598438221280754353091406349448987977850127216998558732008494984923207239490822028796783482618100881136600461863964115439089344287161841194733971077665309835880397248275 × F(x^144) - 7172743269965829149868153950918471653065281521133212362398161065129923294942105468806136370710739268042575983564375283332822751230087495102591877563999491309096276370682094400614216991792605624168536180513855841625638446096068702101264665446389109130750 × F(x^154) + 87039695169045846041194341341791065619403229310424789777783406443968268633329348276139667178206398954976135651465906271822144145042237361262590391825260025690225867497728459167213252753574412203678007648991334599322686357592359489727462846946141255681255 × F(x^160) - 35009148652730838747318998530405200077714818415693260057638236945666394706453301394096162992879558367989182342339759898766593308959559293905707622092114230199219068891348139381595892415925830986209401804713713207547012270816367479753252360265296173858816 × F(x^165) - 32311537694067540880094882352604093262559052950121927404599281956706992869522110899038236195293493208945092967326671875820184353941301487581028795592714115332784211347842202169462908240407775812275309054474042973841038110938458580340831410063294490902528 × F(x^175) - 6118484251476974827981785265055579600423743591720848759170254614977635045932187827813082505236863055931014225479363335603250220543459290001921397368182201393640576207350760648175978188395345035066732143371857379886049524365009597296659438291369488449536 × F(x^180) + 12791328442131386777494526020670433069558718642282692472199921138803594665030659140067096818861717366114297251959242883800656572084736894040116818766016299766853404531116340253098128264024321223797108171813449525887702851079743464140670636427945038359425 × F(x^182) - 12425411154425405551265734170253301982267150974673885228218052357156925173304686972826133891714414352321065961236457963119141732334158911433593082932015941194068426340598649278363317619884716537655555684684731865047815724956747757987492554979694083892475 × F(x^186) - 923226560142071472903850212670329503528848502889280453014712727181483415136349239123609306546126621946999323746939910916945547362319797935374217429322426650482342943393578346425044807402311940009665948323932500332259297931727233986396343153454031929344 × F(x^195) - 1574839656459887163787377706342302223134987750273321712890521435576619403452023117683092826405830092427501109116591460969460411603481464543629919639075296461294212849932300125536883482199046871407508951429306296355245549318159443066594340102934726762050 × F(x^204) - 803549663274322693550150334900409207565151300719143198778277696108208040508211371617307025729939446646022204697478044158043840051856276216500187926997113175843517348749200913901791626116780838965244253686846087718530317754203664626463876181184249756010 × F(x^210) + 2455681977266774524577430814350870891725418456034340343060977889370223989384714148360863657181738708114884565891600359436999150432306709680931443758079468092639745093827323291365182857550240286165522549005051556206303325495942589224394388093039455438900 × F(x^212) - 175594629017963678071634272871582907839325885602050754000984127394766870941208828554885334819941770180953458961740806116462433218903215580754240329424800000382065968825101672092718967570648879160928954901975056155651528745860707295703031984824997911656 × F(x^240) + 14665374934255893693517957788965654126798872743663894470815932894965434154910325893362671555835821333284954280081510242796786283987569958538037321720543745058003327565525793309634689294293300388651768301503183198128165967459963110388702807338641897150 × F(x^246) - 104687642036762709640373042981301416336703752056188261108845676485427832061139841406357935564870954901992435973141989154677050421952209332187927516438110320119507898855410688315864600133018800037774696512870348612235131604799024919477449571937082980698 × F(x^270) - 29542455973877218538555015081153048572745230353093256425278071416540369815969350611789507824347944293178091187457927225584295658849864605763831740188545753548904759181907119552891219264489198690214145315066500027134897833293884481192953830521484593450 × F(x^286) - 2752549239413114116174631925694752455378121604171476371430235440170505084955920707948966073072881696253608961664497569498232222581750630106768218442544934385529194992045089101218710387271449441885691053486921261915015699680443850093944607910384271360 × F(x^315) + 373442642302061451903185135806614965846175756330618210398575110777443545283947010974919586501273379878601942473105672339065565218716997680781335288585339440529820325155686074717772106225301820987959725547598717034060639914856542803751186419150969754 × F(x^360) + 168002272913398078379799311871017605919074804942106712123427456065094304501704144772275761295952251968604062601592869232069837804061928107102552395174861717866772155276189520338056053910610927849468448088801346552430157451198965459835486322655290 × F(x^630)
 
 ================================================================================
+FILE: 1-research-click-here-first/zeta-sums/value-sums.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/value-sums.md
+================================================================================
+
+# Adding up all the zeta values
+
+> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked what value is reached by adding up all of the Riemann zeta function values. The identities on this page are known results in number theory and the numbers were rechecked with the program value_sums.py in the folder boring-things/research-program-files/zeta-sums-scripts with the printed results in value_sums_output.txt beside it. No other person has reviewed the page.
+
+## The short answer
+
+Adding the values themselves (zeta(2) + zeta(3) + zeta(4) and onward) grows forever because every value is a little more than 1. Subtracting 1 from each value first leaves pieces that add up to exactly 1.
+
+## What the computer measured
+
+- **The leftovers:** zeta(2) is about 1.645 and zeta(3) is about 1.202 so the leftovers start at about 0.645 and 0.202. The running total of the leftovers reached 0.999 by zeta(10) and the whole infinite sum came out to 1.0 to twenty digits.
+- **The plain values:** adding zeta(2) through zeta(100) gave 100.0 and adding zeta(2) through zeta(1000) gave 1000.0. Adding zeta(2) through zeta(N) means N − 1 ones plus leftovers that total nearly 1 so the plain sum lands almost exactly on N.
+- **Why the list starts at 2:** zeta(1) is the sum 1 + 1/2 + 1/3 + 1/4 and onward which grows without end so zeta(1) has no finite value to add.
+
+## Why the leftovers add to exactly 1
+
+- **Writing out the leftovers:** each leftover zeta(n) − 1 equals 1/2ⁿ + 1/3ⁿ + 1/4ⁿ and onward. Picture all of the leftover rows stacked on top of each other.
+- **Adding down the columns:** the column for 2 holds 1/4 + 1/8 + 1/16 and onward which adds to 1/2. The column for 3 holds 1/9 + 1/27 + 1/81 and onward which adds to 1/6. The column for any whole number k adds to 1/(k − 1) − 1/k.
+- **Everything cancels:** the column totals become (1 − 1/2) + (1/2 − 1/3) + (1/3 − 1/4) and onward so every fraction cancels the next one and only the very first 1 is left. Mathematicians call this kind of sum telescoping because the sum collapses like a folding telescope.
+
+## Related sums that land on clean numbers
+
+- **Even and odd:** the leftovers of the even values zeta(2) + zeta(4) + zeta(6) add to exactly 3/4 and the leftovers of the odd values zeta(3) + zeta(5) + zeta(7) add to exactly 1/4 which together make the full 1.
+- **Alternating signs:** flipping the sign of every other leftover gives exactly 1/2.
+- **Dividing by n:** dividing each leftover by its own n before adding gives 1 − 0.5772 where 0.5772 is the constant that measures how far the sum 1 + 1/2 + 1/3 drifts from the natural log.
+- **The first value:** zeta(2) equals π²/6 which is the flipped version of 6/π². The number 6/π² measures how often two random whole numbers share no common factor.
+
+================================================================================
 FILE: 1-research-click-here-first/zeta-sums/zeta3-golden.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/zeta3-golden.md
 ================================================================================
@@ -102494,6 +103086,9 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 
 1-research-click-here-first/block-stacking/stack-program.html (51159 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/block-stacking/stack-program.html
+
+1-research-click-here-first/circles-and-diamonds/picture.svg (8593 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/picture.svg
 
 1-research-click-here-first/connections-puzzles/heart-connections.html (18487 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/heart-connections.html
@@ -102824,6 +103419,9 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 
 1-research-click-here-first/prime-richness/spin-animation.html (440648 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/spin-animation.html
+
+1-research-click-here-first/rubiks-cube/nets.svg (22929 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/nets.svg
 
 1-research-click-here-first/social-media-vibes/ai-prompt-reply-charts/ten-hours.png (105092 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/ai-prompt-reply-charts/ten-hours.png

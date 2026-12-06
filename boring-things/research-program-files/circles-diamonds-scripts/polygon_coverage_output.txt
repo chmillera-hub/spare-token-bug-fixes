@@ -1,0 +1,7 @@
+corner 3 gap height 0.8659 s1:filled=0.250,holes=0.250,open=0.500 s2:filled=0.375,holes=0.375,open=0.250 s3:filled=0.438,holes=0.437,open=0.125 s4:filled=0.469,holes=0.468,open=0.062 s5:filled=0.485,holes=0.484,open=0.031
+corner 4 gap height 0.4999 s1:filled=0.501,holes=0.000,open=0.499 s2:filled=0.751,holes=0.000,open=0.249 s3:filled=0.876,holes=0.000,open=0.124 s4:filled=0.938,holes=0.000,open=0.062 s5:filled=0.969,holes=0.000,open=0.031
+corner 5 gap height 0.3633 s1:filled=0.346,holes=0.036,open=0.618 s2:filled=0.557,holes=0.146,open=0.298 s3:filled=0.658,holes=0.191,open=0.152 s4:filled=0.709,holes=0.215,open=0.076 s5:filled=0.735,holes=0.227,open=0.038
+corner 6 gap height 0.5776 s1:filled=0.375,holes=0.000,open=0.625 s2:filled=0.645,holes=0.045,open=0.310 s3:filled=0.772,holes=0.066,open=0.162 s4:filled=0.840,holes=0.077,open=0.083 s5:filled=0.874,holes=0.083,open=0.043
+corner 8 gap height 0.4999 s1:filled=0.414,holes=0.146,open=0.439 s2:filled=0.584,holes=0.155,open=0.260 s3:filled=0.682,holes=0.171,open=0.146 s4:filled=0.738,holes=0.181,open=0.081 s5:filled=0.769,holes=0.187,open=0.045
+corner 12 gap height 0.4999 s1:filled=0.431,holes=0.124,open=0.445 s2:filled=0.605,holes=0.171,open=0.224 s3:filled=0.679,holes=0.182,open=0.139 s4:filled=0.723,holes=0.191,open=0.086 s5:filled=0.751,holes=0.196,open=0.054
+corner 48 gap height 0.4999 s1:filled=0.453,holes=0.116,open=0.431 s2:filled=0.632,holes=0.158,open=0.210 s3:filled=0.713,holes=0.176,open=0.111 s4:filled=0.752,holes=0.184,open=0.064 s5:filled=0.773,holes=0.189,open=0.038

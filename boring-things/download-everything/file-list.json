@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-05",
- "file_count": 1856,
- "total_bytes": 129279508,
+ "file_count": 1899,
+ "total_bytes": 129420108,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 20835,
+   "bytes": 21060,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -530,6 +530,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/book-of-mormon-readings/mosiah-3.md"
   },
   {
+   "path": "1-research-click-here-first/book-storage/README.md",
+   "title": "Book storage",
+   "bytes": 954,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/book-storage/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/book-storage/size-findings.md",
+   "title": "How much space the free public domain library needs",
+   "bytes": 5678,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/size-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/book-storage/size-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/book-storage/training-books.md",
+   "title": "Public domain books on emotion and spirit for language models",
+   "bytes": 4129,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-storage/training-books.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/book-storage/training-books.md"
+  },
+  {
    "path": "1-research-click-here-first/chat-record.md",
    "title": "Record of the chat behind the research pages",
    "bytes": 23613,
@@ -582,6 +609,51 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/christ-voice/vegeta-scripts.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/christ-voice/vegeta-scripts.md"
+  },
+  {
+   "path": "1-research-click-here-first/circles-and-diamonds/README.md",
+   "title": "Circles and diamonds",
+   "bytes": 2392,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/circles-and-diamonds/packing-findings.md",
+   "title": "Circles and diamonds packed on the number line",
+   "bytes": 5636,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/packing-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/packing-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/circles-and-diamonds/pascal-links.md",
+   "title": "Pascal's triangle and the circle fractions",
+   "bytes": 3227,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/pascal-links.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/pascal-links.md"
+  },
+  {
+   "path": "1-research-click-here-first/circles-and-diamonds/picture.svg",
+   "title": "picture.svg",
+   "bytes": 8593,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/picture.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/picture.svg"
+  },
+  {
+   "path": "1-research-click-here-first/circles-and-diamonds/stage-numbers.md",
+   "title": "Adding and multiplying the stage fractions",
+   "bytes": 4614,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/circles-and-diamonds/stage-numbers.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/circles-and-diamonds/stage-numbers.md"
   },
   {
    "path": "1-research-click-here-first/connections-puzzles/README.md",
@@ -663,6 +735,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/cube-findings.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cube-sums/cube-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/cube-sums/layers-findings.md",
+   "title": "Layers built around one cube",
+   "bytes": 2547,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/cube-sums/layers-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cube-sums/layers-findings.md"
   },
   {
    "path": "1-research-click-here-first/delivery-routes/README.md",
@@ -1835,6 +1916,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/spin-rate-finding.md"
   },
   {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md",
+   "title": "Six property dimensions: the ribbon picture's version of string theory",
+   "bytes": 16281,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md"
+  },
+  {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md",
    "title": "Checking the three-dimensions result against published research and three new tests",
    "bytes": 9799,
@@ -2510,6 +2600,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/pi-ripples-questions.md"
   },
   {
+   "path": "1-research-click-here-first/prime-richness/power-rule-findings.md",
+   "title": "The power rule n × x^(n−1) and primes",
+   "bytes": 5931,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/power-rule-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/power-rule-findings.md"
+  },
+  {
    "path": "1-research-click-here-first/prime-richness/prime-pieces-questions.md",
    "title": "Questions about how few prime pieces a number has",
    "bytes": 12582,
@@ -2636,6 +2735,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/two-prime-sums.md"
   },
   {
+   "path": "1-research-click-here-first/prime-richness/zeros-to-primes.md",
+   "title": "Rebuilding the primes from zeta zeros alone",
+   "bytes": 4424,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/zeros-to-primes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/zeros-to-primes.md"
+  },
+  {
    "path": "1-research-click-here-first/random-products/README.md",
    "title": "Random products",
    "bytes": 1174,
@@ -2697,6 +2805,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rounding-digits/network-findings.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/rounding-digits/network-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/rubiks-cube/README.md",
+   "title": "Rubik's Cube",
+   "bytes": 878,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/rubiks-cube/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/rubiks-cube/nets.svg",
+   "title": "nets.svg",
+   "bytes": 22929,
+   "type": "svg",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/nets.svg",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/rubiks-cube/nets.svg"
+  },
+  {
+   "path": "1-research-click-here-first/rubiks-cube/random-look-findings.md",
+   "title": "Cubes that look random but sit close to solved",
+   "bytes": 4779,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/rubiks-cube/random-look-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/rubiks-cube/random-look-findings.md"
   },
   {
    "path": "1-research-click-here-first/scattered-pages-reflection.md",
@@ -5865,6 +6000,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/salem-formulas.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/zeta-sums/salem-formulas.txt"
+  },
+  {
+   "path": "1-research-click-here-first/zeta-sums/value-sums.md",
+   "title": "Adding up all the zeta values",
+   "bytes": 2852,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/value-sums.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/zeta-sums/value-sums.md"
   },
   {
    "path": "1-research-click-here-first/zeta-sums/zeta3-golden.md",
@@ -12709,7 +12853,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 28462,
+   "bytes": 28869,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -12750,6 +12894,42 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/block-stacking-scripts/stacking_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/book-storage-scripts/measure_sizes.sh",
+   "title": "measure_sizes.sh",
+   "bytes": 1000,
+   "type": "sh",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh"
+  },
+  {
+   "path": "boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt",
+   "title": "measure_sizes_output.txt",
+   "bytes": 1158,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py",
+   "title": "circles_and_diamonds.py",
+   "bytes": 4943,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py"
+  },
+  {
+   "path": "boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt",
+   "title": "circles_and_diamonds_output.txt",
+   "bytes": 3116,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt"
   },
   {
    "path": "boring-things/research-program-files/connections-scripts/README.md",
@@ -12939,6 +13119,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/cube_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cube-sums-scripts/cube_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube.py",
+   "title": "layers_around_a_cube.py",
+   "bytes": 1250,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube.py"
+  },
+  {
+   "path": "boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt",
+   "title": "layers_around_a_cube_output.txt",
+   "bytes": 483,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt"
   },
   {
    "path": "boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp",
@@ -14777,6 +14975,60 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/pi_ripples_questions_check.py"
   },
   {
+   "path": "boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one.py",
+   "title": "base_two_minus_one.py",
+   "bytes": 907,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one_output.txt",
+   "title": "base_two_minus_one_output.txt",
+   "bytes": 658,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/base_two_minus_one_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537.py",
+   "title": "case_65537.py",
+   "bytes": 552,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537_output.txt",
+   "title": "case_65537_output.txt",
+   "bytes": 38,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/case_65537_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes.py",
+   "title": "power_rule_primes.py",
+   "bytes": 4785,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes_output.txt",
+   "title": "power_rule_primes_output.txt",
+   "bytes": 2991,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/power-rule-scripts/power_rule_primes_output.txt"
+  },
+  {
    "path": "boring-things/research-program-files/prime-richness-scripts/prime_pieces_questions_check.py",
    "title": "prime_pieces_questions_check.py",
    "bytes": 4301,
@@ -15092,6 +15344,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/wild_batch_results.json"
   },
   {
+   "path": "boring-things/research-program-files/prime-richness-scripts/zeros-scripts/jumps_output.txt",
+   "title": "jumps_output.txt",
+   "bytes": 631,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/zeros-scripts/jumps_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/zeros-scripts/jumps_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/zeros-scripts/rebuild_primes_from_zeros.py",
+   "title": "rebuild_primes_from_zeros.py",
+   "bytes": 1974,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/zeros-scripts/rebuild_primes_from_zeros.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/zeros-scripts/rebuild_primes_from_zeros.py"
+  },
+  {
    "path": "boring-things/research-program-files/prime-richness-scripts/zeta_digits.py",
    "title": "zeta_digits.py",
    "bytes": 1643,
@@ -15189,6 +15459,105 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rounding-digits-scripts/network_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_band.py",
+   "title": "cube_band.py",
+   "bytes": 2376,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_band.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_band.py"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_band_output.txt",
+   "title": "cube_band_output.txt",
+   "bytes": 545,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_band_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_band_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_examples.json",
+   "title": "cube_examples.json",
+   "bytes": 413,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_examples.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_examples.json"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_find.py",
+   "title": "cube_find.py",
+   "bytes": 1922,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_find.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_find.py"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_find_output.txt",
+   "title": "cube_find_output.txt",
+   "bytes": 721,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_find_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_find_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_look.json",
+   "title": "cube_look.json",
+   "bytes": 387,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look.json"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_look.py",
+   "title": "cube_look.py",
+   "bytes": 4104,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look.py"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_look_output.txt",
+   "title": "cube_look_output.txt",
+   "bytes": 1769,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_look_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_pick.py",
+   "title": "cube_pick.py",
+   "bytes": 1972,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_pick.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_pick.py"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/cube_pick_output.txt",
+   "title": "cube_pick_output.txt",
+   "bytes": 628,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/cube_pick_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/cube_pick_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/rubiks-cube-scripts/nets.json",
+   "title": "nets.json",
+   "bytes": 2188,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/rubiks-cube-scripts/nets.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/rubiks-cube-scripts/nets.json"
   },
   {
    "path": "boring-things/research-program-files/social-media-vibes-scripts/count-sentences.py",
@@ -16701,6 +17070,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/zeta-sums-scripts/term-by-term-check.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/zeta-sums-scripts/term-by-term-check.py"
+  },
+  {
+   "path": "boring-things/research-program-files/zeta-sums-scripts/value_sums.py",
+   "title": "value_sums.py",
+   "bytes": 1274,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/zeta-sums-scripts/value_sums.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/zeta-sums-scripts/value_sums.py"
+  },
+  {
+   "path": "boring-things/research-program-files/zeta-sums-scripts/value_sums_output.txt",
+   "title": "value_sums_output.txt",
+   "bytes": 1339,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/zeta-sums-scripts/value_sums_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/zeta-sums-scripts/value_sums_output.txt"
   },
   {
    "path": "boring-things/traffic-log.md",
