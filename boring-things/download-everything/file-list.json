@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-06",
- "file_count": 1913,
- "total_bytes": 129632860,
+ "file_count": 1922,
+ "total_bytes": 129655083,
  "files": [
   {
    "path": ".gitignore",
@@ -2517,6 +2517,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/equation-list.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/equation-list.md"
+  },
+  {
+   "path": "1-research-click-here-first/prime-richness/gap-triangle-findings.md",
+   "title": "The gaps between the gaps of the primes",
+   "bytes": 10431,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/gap-triangle-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-richness/gap-triangle-findings.md"
   },
   {
    "path": "1-research-click-here-first/prime-richness/grouped-list.md",
@@ -14757,6 +14766,78 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/fib_prime_sum.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/fib_prime_sum.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_large.py",
+   "title": "breaking_gap_large.py",
+   "bytes": 1168,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_large.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_large.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_large_output.txt",
+   "title": "breaking_gap_large_output.txt",
+   "bytes": 589,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_large_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_large_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_small.py",
+   "title": "breaking_gap_small.py",
+   "bytes": 2366,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_small.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_small.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_small_output.txt",
+   "title": "breaking_gap_small_output.txt",
+   "bytes": 2769,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_small_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/breaking_gap_small_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/gap_triangle.py",
+   "title": "gap_triangle.py",
+   "bytes": 2518,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/gap_triangle.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/gap_triangle.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/gap_triangle_output.txt",
+   "title": "gap_triangle_output.txt",
+   "bytes": 1697,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/gap_triangle_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/gap_triangle_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/settle_rows.py",
+   "title": "settle_rows.py",
+   "bytes": 532,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/settle_rows.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/settle_rows.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/settle_rows_output.txt",
+   "title": "settle_rows_output.txt",
+   "bytes": 153,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/settle_rows_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-richness-scripts/gap-triangle-scripts/settle_rows_output.txt"
   },
   {
    "path": "boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md",

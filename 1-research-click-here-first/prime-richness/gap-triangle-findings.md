@@ -62,7 +62,7 @@ In every case every even gap below the breaking gap kept the bottom at 1 and eve
 
 The 13 would need to be 23 or bigger (a gap of 12 after 11 in place of the real gap of 2).
 
-Every number in the triangle except the right edge comes only from 2 3 5 7 11 so those numbers stay fixed when the 13 changes. The right edge of the triangle for 2 3 5 7 11 reads 11 then 4 then 2 then 2 then 1 going down. A new last number 11 + g travels past that edge one row at a time:
+Every number in the triangle except the right edge is built only from 2 3 5 7 11 so those numbers stay fixed when the 13 changes. The right edge of the triangle for 2 3 5 7 11 reads 11 then 4 then 2 then 2 then 1 going down. A new last number 11 + g travels past that edge one row at a time:
 
 - the row of gaps holds g
 - the next row holds g minus 4 (ignoring the sign)
