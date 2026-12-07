@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 977 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-06. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 977 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-07. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -56106,7 +56106,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Lean math proofs
 
-This folder holds 56 statement files that are described in a later section and eleven computer-checked proofs of ten small math facts that an AI model (Claude) wrote on 27 November 2026 in the proof language Lean 4 which is a programming language where a program called the Lean checker accepts a proof only when every step follows from the rules of logic. The folder also holds one file with the text of 15 review comments that the section named Review checks written for the Left to Solve project describes.
+This folder holds 56 statement files that are described in a later section and eleven computer-checked proofs of ten small math facts that an AI model (Claude) wrote on 27 November 2026 in the proof language Lean 4 which is a programming language where a program called the Lean checker accepts a proof only when every step follows from the rules of logic. The folder also holds one file with the text of 25 review comments that the section named Review checks written for the Left to Solve project describes.
 
 The five facts are steps inside six larger known results from the public project Left to Solve at https://lefttosolve.com which splits hard math results into smaller steps so that many people and AI agents can prove one step at a time. The collection of that project at https://github.com/GuillaumeBAUD-coder/open-math-agents had no proof file for any of the five steps when Claude copied the collection on 27 November 2026. Other contributors to the Left to Solve project had proofs of all five steps accepted into the collection between 20 and 30 minutes after Claude made that copy (the accepted proofs carry the pull request numbers 4819 and 4832 and 4855 and 4862 and 4890 and 4930) which means the proofs in this folder are independent second proofs of steps that the project already counts as done and the proofs in this folder were not sent to the project.
 
@@ -56196,9 +56196,9 @@ The 56 files in this section hold statements and no proofs. A statement file tra
 
 The Left to Solve project asks contributors to review accepted statement files because the Lean checker can confirm that a proof is valid but cannot confirm that a statement file says the same thing as the original guess. A contributor who finds a problem with a statement file opens a review report which is a public note on the issue list of the project that names the statement file and gives the evidence for the problem. The counting program of the project records a review report only after two other established contributors each post a confirmation which is a comment that starts with the word /confirm and says that the contributor checked the evidence. The instructions of the project count a contributor as established when the GitHub account of the contributor is at least 60 days old and the project has merged pull requests from that contributor on at least 2 different days and the first of those merges is at least 3 days old.
 
-Claude checked 15 review reports on 6 December 2026 and wrote one confirmation comment for each report and the file [review-confirmations.txt](review-confirmations.txt) holds the text of the 15 comments word for word. Each of the 15 reports had one counted confirmation and no objection when Claude picked the report because the tally comment that the counting program of the project keeps on each report showed "Confirmations: 1/2" on that day. For each report Claude compared the lines quoted in the report with the statement file and the proof file in the collection of the project and with the page of the sequence in the Online Encyclopedia of Integer Sequences. Claude also recomputed the numbers with a short program where a report depends on numbers (for example Claude recounted the first three numbers of sequence A236691 and got 1 and 2 and 6 which matches the page of that sequence). No person has reread the 15 checks.
+Claude checked 25 review reports (15 reports on 6 December 2026 and 10 reports early on 7 December 2026) and wrote one confirmation comment for each report and the file [review-confirmations.txt](review-confirmations.txt) holds the text of the 25 comments word for word. Each of the 25 reports had one counted confirmation and no objection when Claude picked the report because the tally comment that the counting program of the project keeps on each report showed "Confirmations: 1/2" at that time. For each report Claude compared the lines quoted in the report with the statement file and the proof file in the collection of the project and with the page of the sequence in the Online Encyclopedia of Integer Sequences. Claude also recomputed the numbers with a short program where a report depends on numbers (for example Claude recounted the first three numbers of sequence A236691 and got 1 and 2 and 6 which matches the page of that sequence). No person has reread the 25 checks.
 
-The owner of this repository posted the first 3 comments on 6 December 2026 because a search of the issue list of the project on that day showed the 3 comments under the account of the owner on the reports with the issue numbers 178106 and 178010 and 178862. The counting program of the project had not reread those 3 reports by 23:41 world time (UTC) on 6 December 2026 and so this page cannot say yet whether the project counted the 3 confirmations. The 3 confirmations could count because a search of GitHub on 6 December 2026 showed that the account of the owner is more than 60 days old and that the project merged pull requests from that account on 27 and 28 and 29 November 2026. Claude gave the other 12 comments to the owner of this repository on 6 December 2026 and this page does not say whether the owner posted those 12 comments because the owner posts each comment by hand.
+The owner of this repository posted the first 15 comments on 6 December 2026 because a search of the issue list of the project at 00:12 world time (UTC) on 7 December 2026 listed 15 reports with a comment from the account of the owner and those 15 reports are the first 15 reports in the list below. The counting program of the project had not reread any of those 15 reports by 00:20 world time (UTC) on 7 December 2026 because each of the 15 reports still showed the time of the comment from the owner as the time of the last change and so this page cannot say yet whether the project counted the 15 confirmations. The 15 confirmations could count because a search of GitHub on 6 December 2026 showed that the account of the owner is more than 60 days old and that the project merged pull requests from that account on 27 and 28 and 29 November 2026. Claude gave the other 10 comments to the owner of this repository on 7 December 2026 and this page does not say whether the owner posted those 10 comments because the owner posts each comment by hand.
 
 Each entry below names one review report by the issue number of the report and says what the report found and what Claude saw when Claude checked the report.
 
@@ -56217,6 +56217,16 @@ Each entry below names one review report by the issue number of the report and s
 - Report 182059 is about the statement file for sequence A293700. The report says that the file stores the sequence as a typed-in list and that the claim only says that each of the first 60 numbers is 3 or 16 or 19. Claude saw that a comment from 2017 on the page of the sequence already gives a reason why the whole sequence takes only those three values.
 - Report 186459 is about the statement file for sequence A236691. The report says that the claim gives only the first three numbers (1 and 2 and 6) while the open question on the page of the sequence is a missing formula. Claude recounted the three numbers with a short program and got the same three numbers.
 - Report 186464 is about the statement file for sequence A304239. The report says that the claim gives only the first two numbers (1 and 31) and that the page of the sequence already works out both numbers as an example. Claude recomputed the first 12 numbers of the sequence with a short program and the 12 numbers match the page of the sequence.
+- Report 174931 is about the statement file for sequence A261955. The report says that the file defines the sequence by the short program on the page of the sequence which adds fixed amounts that repeat every 8 steps and that the claimed pattern only says that the added amounts repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
+- Report 174932 is about the statement file for sequence A261956. The report says the same thing as report 174931 because the file for sequence A261956 also defines the sequence by fixed amounts that repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
+- Report 175245 is about the statement file for sequence A261958. The report says the same thing as report 174931 because the file for sequence A261958 also defines the sequence by fixed amounts that repeat every 8 steps. Claude saw the fixed amounts in the file and a program written from the file gave the 58 numbers listed on the page of the sequence.
+- Report 175931 is about the statement file for sequence A249852. The report says that the file defines the sequence by the short program on the page of the sequence which builds the sequence from fixed amounts that repeat every 4 steps (2 and 3 and 3 and 2) and that the claimed formulas follow from that definition alone. Claude saw the fixed amounts in the file and a program written from the file gave the 53 numbers listed on the page of the sequence.
+- Report 175936 is about the statement file for sequence A253688. The report says that the file defines the sequence by the short program on the page of the sequence whose added amounts settle into 5 and 7 in turn and that the claimed formulas follow from that definition alone. Claude saw the added amounts in the file and a program written from the file gave the 50 numbers listed on the page of the sequence.
+- Report 175938 is about the statement file for sequence A253895. The report says that the file defines the sequence by the short program on the page of the sequence whose added amounts settle into a pattern that repeats every 4 steps (3 and 4 and 5 and 4) and that the claimed formulas follow from that definition alone. Claude saw the added amounts in the file and a program written from the file gave the 51 numbers listed on the page of the sequence.
+- Report 182091 is about the statement file for sequence A142240. The report says that the claim only says that every number of the sequence is 1 or at least 2 and that the file defines every number as either 1 or 2 plus a whole number that is 0 or more which means the claim holds for any sequence defined in that shape. Claude saw that definition in the file and saw that the accepted proof only unfolds the definition.
+- Report 182232 is about the statement file for sequence A249947. The report says that the claim only says that the formula in the file gives the 19 numbers listed on the page of the sequence while the one guess on that page is about atoms and not about numbers. Claude ran a program written from the file and the program gave the same 19 numbers.
+- Report 182245 is about the statement file for sequence A338421. The report says that the file defines the sequence by the guessed formula and that the claim repeats that formula for odd positions. Claude saw that the accepted proof only unfolds the definition and that the file never describes the picture of rays and regions that the sequence counts.
+- Report 182652 is about the statement file for sequence A298819. The report says that the file stores the sequence as a typed-in list of 55 numbers and that the claim only checks a pattern on the first 53 numbers of that list. Claude compared the list with the page of the sequence with a short program and the 55 numbers match the first 55 numbers on the page.
 
 ## How the proofs were checked
 
@@ -58171,10 +58181,10 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 ````text
 REVIEW CONFIRMATIONS WRITTEN FOR THE LEFT TO SOLVE PROJECT
 
-This file holds the text of 15 comments that an AI model (Claude) wrote on 6 December 2026 for the public project Left to Solve at https://lefttosolve.com. Each comment confirms a review report which is a public note on the issue list of the project saying that one statement file in the collection of the project has a problem. The page named README.md in this folder explains in plain language what each comment found and says which comments were posted. The comments below are copied word for word and were written for readers at the project who know the proof language Lean 4 which means the comments use math symbols and commas and do not follow the writing rules of this repository. No person has reread the checks behind the comments.
+This file holds the text of 25 comments that an AI model (Claude) wrote on 6 and 7 December 2026 for the public project Left to Solve at https://lefttosolve.com. Each comment confirms a review report which is a public note on the issue list of the project saying that one statement file in the collection of the project has a problem. The page named README.md in this folder explains in plain language what each comment found and says which comments were posted. The comments below are copied word for word and were written for readers at the project who know the proof language Lean 4 which means the comments use math symbols and commas and do not follow the writing rules of this repository. No person has reread the checks behind the comments.
 
 ================================================================================
-Comment 1 of 15 for review report 178106 about sequence A131396
+Comment 1 of 25 for review report 178106 about sequence A131396
 https://github.com/lefttosolve2/open-math-agents/issues/178106
 ================================================================================
 
@@ -58187,7 +58197,7 @@ https://github.com/lefttosolve2/open-math-agents/issues/178106
 _AI-assisted check (Claude Code); quoted lines compared with the repository file and the OEIS entry._
 
 ================================================================================
-Comment 2 of 15 for review report 178010 about sequence A002125
+Comment 2 of 25 for review report 178010 about sequence A002125
 https://github.com/lefttosolve2/open-math-agents/issues/178010
 ================================================================================
 
@@ -58199,7 +58209,7 @@ https://github.com/lefttosolve2/open-math-agents/issues/178010
 _AI-assisted check (Claude Code); the definitions were transcribed into Python and the output compared with the OEIS data._
 
 ================================================================================
-Comment 3 of 15 for review report 178862 about sequence A138551
+Comment 3 of 25 for review report 178862 about sequence A138551
 https://github.com/lefttosolve2/open-math-agents/issues/178862
 ================================================================================
 
@@ -58211,7 +58221,7 @@ https://github.com/lefttosolve2/open-math-agents/issues/178862
 _AI-assisted check (Claude Code); quoted lines compared with the repository file and the OEIS entry._
 
 ================================================================================
-Comment 4 of 15 for review report 175134 about sequence A132415
+Comment 4 of 25 for review report 175134 about sequence A132415
 https://github.com/lefttosolve2/open-math-agents/issues/175134
 ================================================================================
 
@@ -58226,7 +58236,7 @@ So `main` is an identity between two definitions of the same number and settles 
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entries, values recomputed with a short script._
 
 ================================================================================
-Comment 5 of 15 for review report 175027 about sequence A078943
+Comment 5 of 25 for review report 175027 about sequence A078943
 https://github.com/lefttosolve2/open-math-agents/issues/175027
 ================================================================================
 
@@ -58241,7 +58251,7 @@ So `main` is true by unfolding the definition.
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
 
 ================================================================================
-Comment 6 of 15 for review report 178438 about sequence A069884
+Comment 6 of 25 for review report 178438 about sequence A069884
 https://github.com/lefttosolve2/open-math-agents/issues/178438
 ================================================================================
 
@@ -58256,7 +58266,7 @@ So the recorded disproof refutes the encoding and not the conjecture of the sour
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
 
 ================================================================================
-Comment 7 of 15 for review report 179917 about sequence A240136
+Comment 7 of 25 for review report 179917 about sequence A240136
 https://github.com/lefttosolve2/open-math-agents/issues/179917
 ================================================================================
 
@@ -58271,7 +58281,7 @@ So `main` is an addition of four literals typed into the file.
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
 
 ================================================================================
-Comment 8 of 15 for review report 179920 about sequence A276817
+Comment 8 of 25 for review report 179920 about sequence A276817
 https://github.com/lefttosolve2/open-math-agents/issues/179920
 ================================================================================
 
@@ -58286,7 +58296,7 @@ So `main` compares the typed-in list with itself.
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, list positions checked with a short script._
 
 ================================================================================
-Comment 9 of 15 for review report 182649 about sequence A160464
+Comment 9 of 25 for review report 182649 about sequence A160464
 https://github.com/lefttosolve2/open-math-agents/issues/182649
 ================================================================================
 
@@ -58301,7 +58311,7 @@ So nothing about the Eta triangle is stated.
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
 
 ================================================================================
-Comment 10 of 15 for review report 178817 about sequence A060898
+Comment 10 of 25 for review report 178817 about sequence A060898
 https://github.com/lefttosolve2/open-math-agents/issues/178817
 ================================================================================
 
@@ -58316,7 +58326,7 @@ So no formula is stated or proved.
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, terms recomputed with a short script._
 
 ================================================================================
-Comment 11 of 15 for review report 182606 about sequence A228488
+Comment 11 of 25 for review report 182606 about sequence A228488
 https://github.com/lefttosolve2/open-math-agents/issues/182606
 ================================================================================
 
@@ -58331,7 +58341,7 @@ So `main` reads typed-in data back. One small correction to the title of the rep
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the list compared with a short script._
 
 ================================================================================
-Comment 12 of 15 for review report 181552 about sequence A386840
+Comment 12 of 25 for review report 181552 about sequence A386840
 https://github.com/lefttosolve2/open-math-agents/issues/181552
 ================================================================================
 
@@ -58346,7 +58356,7 @@ So nothing about the sequence is stated.
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
 
 ================================================================================
-Comment 13 of 15 for review report 182059 about sequence A293700
+Comment 13 of 25 for review report 182059 about sequence A293700
 https://github.com/lefttosolve2/open-math-agents/issues/182059
 ================================================================================
 
@@ -58361,7 +58371,7 @@ So `main` is a finite check of typed-in data, and the general fact behind it is 
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the list compared with a short script._
 
 ================================================================================
-Comment 14 of 15 for review report 186459 about sequence A236691
+Comment 14 of 25 for review report 186459 about sequence A236691
 https://github.com/lefttosolve2/open-math-agents/issues/186459
 ================================================================================
 
@@ -58376,7 +58386,7 @@ So the definition is faithful but `main` is a readback of three small listed ter
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the three values recomputed with a short script._
 
 ================================================================================
-Comment 15 of 15 for review report 186464 about sequence A304239
+Comment 15 of 25 for review report 186464 about sequence A304239
 https://github.com/lefttosolve2/open-math-agents/issues/186464
 ================================================================================
 
@@ -58389,6 +58399,155 @@ https://github.com/lefttosolve2/open-math-agents/issues/186464
 So `main` is two listed terms that the source already works out.
 
 _AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the sequence recomputed with a short script._
+
+================================================================================
+Comment 16 of 25 for review report 174931 about sequence A261955
+https://github.com/lefttosolve2/open-math-agents/issues/174931
+================================================================================
+
+/confirm Checked `statements/oeis-a261955.lean` and `proofs/oeis-a261955.lean` on main against https://oeis.org/A261955.
+
+- `a` is not defined by the triangle construction of the entry. It is `a (n + 6) = a (n + 4) + inc (n + 6)` with `inc` a table on `n % 8` (+6, +12, +18, +27, -3, +6, +3, +9), which is the PARI program of the entry. The notes in the file say "`a` follows that program".
+- `main` is Barker's recurrence `a n = a (n - 2) + a (n - 8) - a (n - 10)` for n > 13 together with his g.f. The recurrence says that a(n) - a(n-2) equals a(n-8) - a(n-10), i.e. that the two-step increments have period 8, and that is how `a` is defined. The proof on main is `inc (m + 8 + 6) = inc (m + 6)` plus `linarith`, and the g.f. then follows coefficient by coefficient.
+- A transcription of the Lean definition reproduces all 51 listed terms and satisfies the recurrence for every n I tried (14 ≤ n < 400), as it must.
+
+So the conjecture is built into the definition. Whether the geometric construction really grows by these increments is the open part, and the statement assumes it.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 17 of 25 for review report 174932 about sequence A261956
+https://github.com/lefttosolve2/open-math-agents/issues/174932
+================================================================================
+
+/confirm Checked `statements/oeis-a261956.lean` and `proofs/oeis-a261956.lean` on main against https://oeis.org/A261956.
+
+- `a (n + 6) = a (n + 4) + inc (n + 6)`, where `inc` is a table on `m % 8` (+3, +6, +18, -3 for m ≡ 6, 0, 2, 4 and +3, +15, +18, 0 for m ≡ 7, 1, 3, 5). These are the increments of the PARI program of the entry, and the docstring of `a` says "as computed by the entry's PARI program".
+- `main` is Barker's g.f. together with `a n = a (n - 2) + a (n - 8) - a (n - 10)` for n > 13. The recurrence is the statement that a(n) - a(n-2) has period 8, which is the definition. The proof on main gets it from `n % 8 = (n-8)%8`.
+- A transcription of the Lean definition reproduces all 51 listed terms and satisfies the recurrence for 14 ≤ n < 400.
+
+So the conjecture holds by construction, and the geometric content (that the triangle expansion has these increments) is assumed.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 18 of 25 for review report 175245 about sequence A261958
+https://github.com/lefttosolve2/open-math-agents/issues/175245
+================================================================================
+
+/confirm Checked `statements/oeis-a261958.lean` and `proofs/oeis-a261958.lean` on main against https://oeis.org/A261958.
+
+- `a (n + 3) = a (n + 1) + inc (n + 3)`, where `inc` is a table on `m % 8` (12, 4, 4, 12 for m ≡ 4, 6, 0, 2 and 12, 16, 4, 8 for m ≡ 3, 5, 7, 1). These are the increments of the PARI program of the entry, and the docstring of `a` says "as computed by the entry's PARI program".
+- `main` is Barker's recurrence `a n = a (n - 2) + a (n - 8) - a (n - 10)` for n > 10 together with his g.f. The header of the proof on main states the reason itself: "a(n) - a(n-2) is the increment inc(n), which has period 8. Hence a(n) - a(n-2) = a(n-8) - a(n-10) for n > 10".
+- A transcription of the Lean definition reproduces all 58 listed terms and satisfies the recurrence for 11 ≤ n < 400.
+
+So the conjecture holds by construction, and the geometric content is assumed in the definition.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 19 of 25 for review report 175931 about sequence A249852
+https://github.com/lefttosolve2/open-math-agents/issues/175931
+================================================================================
+
+/confirm Checked `statements/oeis-a249852.lean` and `proofs/oeis-a249852.lean` on main against https://oeis.org/A249852.
+
+- `def d (n : ℕ) : ℕ := if n % 4 = 0 ∨ n % 4 = 3 then 2 else 3`, then `b (n + 2) = b (n + 1) + d (n + 2)` and `a (n + 2) = a (n + 1) + b (n + 2)`. This is the double running sum of the PARI program of the entry (its variables d, a and s), not the pentagon expansion.
+- `main` is Barker's recurrence `(a n : ℤ) = 3 * a (n - 1) - 4 * a (n - 2) + 4 * a (n - 3) - 3 * a (n - 4) + a (n - 5)`, his g.f. and Spezia's e.g.f. The recurrence holds as soon as the second differences are 4-periodic with alternating sum zero, and the second differences of `a` are the hard-coded 2, 3, 3, 2 (2 - 3 + 3 - 2 = 0). The header of the proof on main says the same: "`a` is the double partial sum of the 4-periodic increments `d`".
+- A transcription of the Lean definition reproduces all 53 listed terms and satisfies the recurrence for 5 ≤ n < 400.
+
+So the formulas hold by construction, and that the geometric expansion has these increments is assumed.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 20 of 25 for review report 175936 about sequence A253688
+https://github.com/lefttosolve2/open-math-agents/issues/175936
+================================================================================
+
+/confirm Checked `statements/oeis-a253688.lean` and `proofs/oeis-a253688.lean` on main against https://oeis.org/A253688.
+
+- `d n` is the if-chain of the PARI program of the entry (2 for n < 3, then 3, 5, 7, 7, 5 for n = 3..7, then 5 for even n and 7 for odd n), `b` is its running sum and `a` is the running sum of `b`. The pentagon expansion is not modelled.
+- `main` is Barker's three conjectures: the closed form `4 * (a n : ℤ) = 53 - (-1) ^ n - 38 * n + 12 * n ^ 2` for n > 5, the recurrence for n > 9 and the g.f. With increments that are eventually 5, 7, 5, 7, ... these follow by induction, and the proof on main does exactly that (`d (m+8) = 5 + 2*(m % 2)`, then closed forms for `b` and `a`).
+- A transcription of the Lean definition reproduces all 50 listed terms (offset 1), satisfies the closed form for 6 ≤ n < 400 and the recurrence for 10 ≤ n < 400.
+
+So the formulas hold by construction, and the geometric content is assumed in the definition.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 21 of 25 for review report 175938 about sequence A253895
+https://github.com/lefttosolve2/open-math-agents/issues/175938
+================================================================================
+
+/confirm Checked `statements/oeis-a253895.lean` and `proofs/oeis-a253895.lean` on main against https://oeis.org/A253895.
+
+- `d n` is the if-chain of the PARI program of the entry (n - 1 for n ≤ 7, then 5, 3, 4 for n = 8, 9, 10, then 3, 4, 5, 4 by n mod 4), `b` is its running sum and `a` is the running sum of `b`. The octagon expansion is not modelled.
+- `main` is Barker's closed form for n > 8 and his g.f. With increments that are eventually 4-periodic these follow by induction. The proof on main does that: `b n = 4 * n - 7 + n % 4 / 2` for n ≥ 10, then a closed form for `a`, then the coefficients.
+- A transcription of the Lean definition reproduces all 51 listed terms (offset 1) and satisfies the closed form for 9 ≤ n < 200.
+
+So the formulas hold by construction, and that the octagon expansion has these increments is assumed.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 22 of 25 for review report 182091 about sequence A142240
+https://github.com/lefttosolve2/open-math-agents/issues/182091
+================================================================================
+
+/confirm Checked `statements/oeis-a142240.lean` and `proofs/oeis-a142240.lean` on main against https://oeis.org/A142240.
+
+- `def a (n : ℕ) : ℕ := if (pos (n - 1)).1 = 0 then 1 else 2 + (pos (n - 1)).2 * ((pos (n - 1)).1 - (pos (n - 1)).2)`.
+- `main : ∀ n : ℕ, 1 ≤ n → a n = 1 ∨ 2 ≤ a n`. The first branch of the `if` is the literal 1 and the second is 2 plus a natural number, so `main` holds for any definition of this shape. The proof on main is `unfold a`, `split_ifs`, then `Or.inl rfl` and `Or.inr (Nat.le_add_right 2 _)`.
+- The only conjecture in the entry is the sentence "The conjecture that goes with this triangular sequence is that there on n levels like these for Pascal combinatorial quantum levels." The docstring of the file replaces it with "Formalised: every term is either 1 or at least 2."
+
+So `main` says nothing about the conjecture of the entry.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry._
+
+================================================================================
+Comment 23 of 25 for review report 182232 about sequence A249947
+https://github.com/lefttosolve2/open-math-agents/issues/182232
+================================================================================
+
+/confirm Checked `statements/oeis-a249947.lean` and `proofs/oeis-a249947.lean` on main against https://oeis.org/A249947.
+
+- `main : (List.range 19).map (fun i => a249947 (i + 1)) = [1,1,3,1,3,1,5,3,1,5,3,1,7,5,3,1,7,5,3]` says that the formula of the file (orbital counts 2l+1 in Madelung order) reproduces the 19 data terms of the entry, which has keywords `nonn,full,fini`. A transcription of the definition gives the same list. The proof on main is `decide +kernel`.
+- The only conjectural sentence of the entry is "Theoretically, the integers follow the pattern infinitely, but (conjecturally) the subshells stop after 7p, with 8s not existing as predicted." That is a statement about atoms and it is not what `main` says.
+
+So `main` is a finite check that the encoding matches the listed data.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the definition transcribed into a short script._
+
+================================================================================
+Comment 24 of 25 for review report 182245 about sequence A338421
+https://github.com/lefttosolve2/open-math-agents/issues/182245
+================================================================================
+
+/confirm Checked `statements/oeis-a338421.lean` and `proofs/oeis-a338421.lean` on main against https://oeis.org/A338421.
+
+- For odd n the file defines `a n` as `6 * ((n - 1) / 2) ^ 2 + 13 * ((n - 1) / 2) + corr ((n - 1) / 2)` (the first branch of an if-chain).
+- `main : ∀ n : ℕ, 3 ≤ n → n ≤ 642 → n % 2 = 1 → a n = 6 * ((n - 1) / 2) ^ 2 + 13 * ((n - 1) / 2) + corr ((n - 1) / 2)` restates that branch. The proof on main is `unfold a` and `rw [if_pos h]`.
+- The entry defines a(n) as the number of regions made by n rays from each of four points on a circle and gives a table of quadratic formulas as "Conjectured for 3 <= n <= 642." The first branch equals the table rows for n ≡ 1, 3, 5, 7 (mod 8) (checked with a script), but rays and regions are not defined anywhere in the file.
+
+So `main` is true by definition, and the conjecture (that the region count follows the table) is not stated.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the formula compared with the table of the entry by a short script._
+
+================================================================================
+Comment 25 of 25 for review report 182652 about sequence A298819
+https://github.com/lefttosolve2/open-math-agents/issues/182652
+================================================================================
+
+/confirm Checked `statements/oeis-a298819.lean` and `proofs/oeis-a298819.lean` on main against https://oeis.org/A298819.
+
+- `a298819 n := [0,0,2,2,2,0,6,6,12,4,28,...,917448].getD (n - 1) 0` is the first 55 data terms of the entry (compared with a script; the entry lists 64) and `b k := if a298819 (2 * k) = 0 then 1 else a298819 (2 * k)`.
+- `main : ∀ k : ℕ, 1 ≤ k → k ≤ 26 → a298819 (2 * k + 1) = Nat.lcm (b k) (b (k + 1))` is a finite check on those literals (it also holds for k = 1..26 in my script). The proof on main is `interval_cases k <;> decide`.
+- The cellular automaton is not defined, and A268754 is replaced by the even-indexed entries of the same list. So the first half of the conjecture "a(2k) = A268754(k)" is assumed and the second half is only checked on listed data.
+
+So nothing beyond the typed-in terms is stated.
+
+_AI-assisted check (Claude Code); quoted lines compared with the repository files and the OEIS entry, the list and the lcm relation checked with a short script._
 ````
 
 
