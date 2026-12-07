@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-07",
  "file_count": 1928,
- "total_bytes": 129765888,
+ "total_bytes": 129771478,
  "files": [
   {
    "path": ".gitignore",
@@ -2881,7 +2881,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 64049,
+   "bytes": 64133,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3439,7 +3439,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 54294,
+   "bytes": 54378,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4474,7 +4474,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md",
    "title": "Rules dressed up as laws of physics: reflections on forced contradictions and freedom and how much needs rethinking",
-   "bytes": 16898,
+   "bytes": 22320,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md",
