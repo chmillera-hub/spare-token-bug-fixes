@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-06",
  "file_count": 1925,
- "total_bytes": 129700318,
+ "total_bytes": 129706017,
  "files": [
   {
    "path": ".gitignore",
@@ -2881,7 +2881,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 62855,
+   "bytes": 63035,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3439,7 +3439,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 53133,
+   "bytes": 53313,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3574,7 +3574,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md",
    "title": "Best friend and parent: reflections on two words that lost their full meaning",
-   "bytes": 14330,
+   "bytes": 18008,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md",
@@ -4114,7 +4114,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/love-only-grown.md",
    "title": "Love that can only be grown: reflections on emotional rigor and cherished minds and remembered help",
-   "bytes": 27522,
+   "bytes": 29183,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/love-only-grown.md",
