@@ -12,7 +12,7 @@ Counting each word in a dictionary once gives a different order because a rare l
 
 E A R I O T N S L C U D P M H G B F Y W K V X Z J Q
 
-Both orders appear on many websites so the orders themselves are easy to look up. The comparisons below are the oddities a search does not turn up.
+Both orders appear on many websites so the orders themselves are easy to look up. The comparisons below are the results a search does not turn up.
 
 ## How far each letter moves from ABC order
 
@@ -96,4 +96,4 @@ The best guess is that each big shift traces back to a handful of short words th
 - **R climbs 6 spots in the dictionary count:** Thousands of different words carry endings such as "-er" and "-or" or starts such as "re-" and "pre-" so R spreads across the whole vocabulary even though no single short R word repeats as often as "the."
 - **P climbs 6 spots in the dictionary count:** Starts such as "pro-" and "pre-" and "per-" show up across a huge number of longer words so P gains when every word counts equally.
 
-The program that checks every number on this page sits in the folder boring-things/research-program-files/data-oddities-scripts.
+The program that checks every number on this page sits in the folder boring-things/research-program-files/data-experiments-scripts.

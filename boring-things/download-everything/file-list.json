@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-07",
  "file_count": 1938,
- "total_bytes": 129875206,
+ "total_bytes": 129875851,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 21684,
+   "bytes": 21797,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -764,22 +764,22 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/cube-sums/layers-findings.md"
   },
   {
-   "path": "1-research-click-here-first/data-oddities/README.md",
-   "title": "Data oddities",
-   "bytes": 826,
+   "path": "1-research-click-here-first/data-experiments/README.md",
+   "title": "Data experiments",
+   "bytes": 1025,
    "type": "md",
    "area": "research",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-oddities/README.md",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-oddities/README.md"
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/README.md"
   },
   {
-   "path": "1-research-click-here-first/data-oddities/letter-frequency.md",
+   "path": "1-research-click-here-first/data-experiments/letter-frequency.md",
    "title": "Letter frequency compared with ABC order",
-   "bytes": 7233,
+   "bytes": 7235,
    "type": "md",
    "area": "research",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-oddities/letter-frequency.md",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-oddities/letter-frequency.md"
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/letter-frequency.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/letter-frequency.md"
   },
   {
    "path": "1-research-click-here-first/delivery-routes/README.md",
@@ -2899,7 +2899,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 66676,
+   "bytes": 66684,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3457,7 +3457,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 56855,
+   "bytes": 56863,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3943,7 +3943,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md",
    "title": "What belongs in a free library: reflections on open recipes for behavior and on choosing a license",
-   "bytes": 7369,
+   "bytes": 7571,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md",
@@ -6238,7 +6238,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 20222,
+   "bytes": 20335,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
@@ -13409,13 +13409,13 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt"
   },
   {
-   "path": "boring-things/research-program-files/data-oddities-scripts/letter_shift.py",
+   "path": "boring-things/research-program-files/data-experiments-scripts/letter_shift.py",
    "title": "letter_shift.py",
    "bytes": 1687,
    "type": "py",
    "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-oddities-scripts/letter_shift.py",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-oddities-scripts/letter_shift.py"
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py"
   },
   {
    "path": "boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp",

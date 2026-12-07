@@ -1,6 +1,6 @@
 # What belongs in a free library: reflections on open recipes for behavior and on choosing a license
 
-> **About this page:** This page holds two reflections for anyone building a public archive of writing. The first explains the difference between a closed recipe such as a brownie recipe that ends when the pan cools and an open recipe for behavior that uses scenes and stories to widen the options a reader has for caring for themselves and others plus a test for which fun facts deserve a place. The second walks through the human reasons and costs behind each choice of license from no license to a full public domain dedication. The author of this repository supplied the idea that a reflection works like a recipe for behavior and an AI chatbot (Claude) wrote both reflections on 7 December 2026.
+> **About this page:** This page holds two reflections for anyone building a public archive of writing. The first explains the difference between a closed recipe such as a brownie recipe that ends when the pan cools and an open recipe for behavior that uses scenes and stories to widen the options a reader has for caring for themselves and others plus a test for which small experiments deserve a place. The second walks through the human reasons and costs behind each choice of license from no license to a full public domain dedication. The author of this repository supplied the idea that a reflection works like a recipe for behavior and an AI chatbot (Claude) wrote both reflections on 7 December 2026.
 
 ## First reflection: open recipes and closed recipes
 
@@ -24,11 +24,11 @@ The sharpest test is one question: after reading does a person have more options
 
 A brownie recipe can cross the line when the brownies serve as a doorway rather than the destination. Picture a page about baking a pan for the neighbor down the hall and knocking with a plain offer: "I made extra and I'd love to hear how your week went." That page uses the brownies to open a conversation about loneliness and connection. So the same chocolate and flour turn into a recipe for behavior once the page shows how the dish might change the way two people treat each other.
 
-### A place for oddities a search cannot find
+### A place for small experiments a search cannot find
 
-Some pages are neither reflections nor easy facts. A ranking of the most common letters in English is easy to look up but a count showing the letters sit 182 spots from ABC order with B and T trading places exactly is something a search does not turn up. So a second test can sit beside the first one: could someone find this with one search? A fact anyone can find in ten seconds such as the weather or a concert schedule or a standard brownie recipe adds nothing a search engine lacks. A computed oddity or an unusual recipe nobody has posted adds something new and can earn a shelf of its own as a fun fact.
+Some pages are neither reflections nor easy facts. A ranking of the most common letters in English is easy to look up but a count showing the letters sit 182 spots from ABC order with B and T trading places exactly is something a search does not turn up. So a second test can sit beside the first one: could someone find this with one search? A fact anyone can find in ten seconds such as the weather or a concert schedule or a standard brownie recipe adds nothing a search engine lacks. A small number experiment or an unusual recipe nobody has posted adds something new and can earn a shelf of its own. The results of an experiment might look meaningful or might turn out to be random chance but either way the page saves the next curious person a few minutes of running the same experiment.
 
-**A reflection hands a reader scenes and stories that widen their options for caring for themselves and others while a closed recipe hands a reader one fixed result and then goes quiet. So the line between the two depends on whether the page keeps giving new ideas to each new life that reads the page and a computed oddity can join the library whenever nobody could find the oddity elsewhere.**
+**A reflection hands a reader scenes and stories that widen their options for caring for themselves and others while a closed recipe hands a reader one fixed result and then goes quiet. So the line between the two depends on whether the page keeps giving new ideas to each new life that reads the page and a small experiment can join the library whenever nobody could find the results elsewhere.**
 
 ## Second reflection: choosing a license with the human reasons behind each option
 
