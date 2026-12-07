@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 988 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-07. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 992 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-07. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -74,6 +74,8 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/cube-sums/README.md
 - 1-research-click-here-first/cube-sums/cube-findings.md
 - 1-research-click-here-first/cube-sums/layers-findings.md
+- 1-research-click-here-first/data-oddities/README.md
+- 1-research-click-here-first/data-oddities/letter-frequency.md
 - 1-research-click-here-first/delivery-routes/README.md
 - 1-research-click-here-first/delivery-routes/known-answer-findings.md
 - 1-research-click-here-first/delivery-routes/route-guessing-findings.md
@@ -372,6 +374,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/flower-messages-list.txt
 - 1-research-click-here-first/social-media-vibes/deep-dives/flower-messages.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/four-ingredients-love.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/gardener-heart-ai.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/gardener-two-neighbors.md
@@ -404,6 +407,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/mind-as-enzyme.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/more-enemies-or-fewer.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/muted-alarms.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/needed-hands.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/never-asked-born.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/no-reason-to-be-sad.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/not-just-economic.md
@@ -1030,6 +1034,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Connections puzzles](1-research-click-here-first/connections-puzzles) holds findings from all 1266 New York Times Connections puzzles which show that letter tricks grew from 9.9% of the toughest purple groups in 2023 to 49.4% in late 2026 and that purple words are everyday words with fewer dictionary meanings and that about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) plus a playable word grid game built from the author's themes and a comedy story where Jesus plays Connections and answers to questions about AI training and word puzzles.
 - [Cooperation games](1-research-click-here-first/cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
 - [Cube sums](1-research-click-here-first/cube-sums) holds questions and answers about adding whole cubes together and rebuilding the pieces into a bigger cube or a box (two cubes never make a cube yet miss by one piece infinitely often and the closest pair with no common factor up to side 5000 makes a box 4634 by 4635 by 4636).
+- [Data oddities](1-research-click-here-first/data-oddities) holds small computed findings that a quick search does not turn up starting with a comparison of English letter frequency with ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and a comparison of two ways of counting letters that land only 56 spots apart.
 - [Delivery routes](1-research-click-here-first/delivery-routes) holds computer tests of how close 10000 guesses land to the shortest possible delivery route (the traveling salesman problem) which show that blind random routes are 209% longer than the shortest route at 52 stops while routes built by driving to the nearest unvisited stop 9 times out of 10 are 6% longer.
 - [Digit building](1-research-click-here-first/digit-building) holds computer searches for a counting puzzle where digits joined with math operations must build every whole number from 1 upward which means five digits reach 2853 with + − × ÷ ^ and reach 10138 when digits may be glued into longer numbers and reach 28402 when factorials are added and the nine digits 1 to 9 used once each reach at least 8000000.
 - [Emotion stories](1-research-click-here-first/emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
@@ -1043,7 +1048,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
 - [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 144 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 146 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -1117,6 +1122,7 @@ Every page in this folder is free for anyone to copy and share and change and us
 - [connections-puzzles](connections-puzzles) holds findings from all 1266 New York Times Connections puzzles which show that letter tricks grew from 9.9% of the toughest purple groups in 2023 to 49.4% in late 2026 and that purple words are everyday words with fewer dictionary meanings and that about two out of three words in a grid had appeared in an earlier puzzle by 2025 and which word pairs the puzzle makers keep splitting apart (MOON and SUN and PEPPER and SALT) plus a playable word grid game built from the author's themes and a comedy story where Jesus plays Connections and answers to questions about AI training and word puzzles.
 - [Cooperation games](cooperation-games) holds small computer tournaments in which two players meet again and again and on each turn either cooperate with the other player or compete for more points. The tournaments test how a player who always cooperates does among strangers who sometimes compete and how four options change the result which are leaving a match and playing a low-stakes trial round and seeing the other player's next move in advance and checking a visible record of past play.
 - [cube-sums](cube-sums) holds questions and answers about adding whole cubes together which show that the first cubes add up to a flat square and that two cubes never make a cube yet miss by exactly one piece infinitely often and that gaps of 4 and 5 can never happen and which pairs of cubes rebuild into the box closest to a cube (the closest pair with no common factor up to side 5000 is 3397 and 3923 which make 4634 by 4635 by 4636) and the folder also counts the layers of cubes built around one cube (26 then 98 then 218 for full shells and 6 then 18 then 38 when cubes only touch face to face).
+- [data-oddities](data-oddities) holds small computed findings that a quick search does not turn up starting with a comparison of English letter frequency with ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and a comparison of two ways of counting letters that land only 56 spots apart.
 - [delivery-routes](delivery-routes) holds computer tests of how close 10000 guesses land to the shortest possible delivery route (the traveling salesman problem) which show that blind random routes are 209% longer than the shortest route at 52 stops while routes built by driving to the nearest unvisited stop 9 times out of 10 are 6% longer.
 - [digit-building](digit-building) holds computer searches for a counting puzzle where digits joined with math operations must build every whole number from 1 upward which means five digits reach 2853 with + − × ÷ ^ and reach 10138 when digits may be glued into longer numbers and reach 28402 when factorials are added and the nine digits 1 to 9 used once each reach at least 8000000.
 - [emotion-stories](emotion-stories) holds story ideas and reflections by the author of this repository in which emotions such as anger and boredom appear as characters.
@@ -1131,7 +1137,7 @@ Every page in this folder is free for anyone to copy and share and change and us
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
 - [rubiks-cube](rubiks-cube) holds tests showing that no Rubik's Cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs 20 moves (the most any position needs).
-- [social-media-vibes](social-media-vibes) holds 144 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 146 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -7987,6 +7993,128 @@ The count depends on how each new piece has to touch the old ones. The 8 is the 
 ## A pattern across the four rules
 
 Both solid rules end in + 2 (24 × k² + 2 and 4 × k² + 2) while both flat rules have no leftover term (8 × k and 4 × k). Allowing corner contact multiplies the flat layers by 2 and the solid layers by about 6 for large k.
+
+
+---
+
+# FILE: 1-research-click-here-first/data-oddities/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-oddities/README.md
+
+# Data oddities
+
+This folder holds small computed findings that a quick search does not turn up such as comparisons and counts built on top of well-known facts. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages and no other person has rechecked the pages.
+
+- [letter-frequency.md](letter-frequency.md) compares the order of English letters from most common to least common with plain ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and compares the order from counting running text with the order from counting dictionary words (only 56 spots apart which no random shuffle in 200 thousand tries matched).
+
+The programs sit in the folder boring-things/research-program-files/data-oddities-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/data-oddities/letter-frequency.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-oddities/letter-frequency.md
+
+# Letter frequency compared with ABC order
+
+> **About this page:** This page compares the order of English letters from most common to least common with plain ABC order and finds that the letters move 182 spots in total which is closer to ABC order than about 93% of random shuffles. The page also compares the order from counting every letter in running text with the order from counting each dictionary word once and finds the two orders only 56 spots apart which no random shuffle in 200 thousand tries matched. The author of this repository asked the questions and an AI model (Claude) wrote the program and the page on 6 and 7 December 2026 and no other person has rechecked the page.
+
+## The two frequency orders
+
+Counting every letter in large amounts of ordinary writing such as books and newspapers gives this order from most common to least common:
+
+E T A O I N S H R D L C U M W F G Y P B V K J X Q Z
+
+Counting each word in a dictionary once gives a different order because a rare long word such as "irritation" gets the same weight as "the":
+
+E A R I O T N S L C U D P M H G B F Y W K V X Z J Q
+
+Both orders appear on many websites so the orders themselves are easy to look up. The comparisons below are the oddities a search does not turn up.
+
+## How far each letter moves from ABC order
+
+Each line shows the position of a letter in ABC order and the position of the same letter in the running-text order and the number of spots between the two positions.
+
+- A: 1st in ABC order and 3rd by frequency = 2
+- B: 2nd in ABC order and 20th by frequency = 18
+- C: 3rd in ABC order and 12th by frequency = 9
+- D: 4th in ABC order and 10th by frequency = 6
+- E: 5th in ABC order and 1st by frequency = 4
+- F: 6th in ABC order and 16th by frequency = 10
+- G: 7th in ABC order and 17th by frequency = 10
+- H: 8th in ABC order and 8th by frequency = 0
+- I: 9th in ABC order and 5th by frequency = 4
+- J: 10th in ABC order and 23rd by frequency = 13
+- K: 11th in ABC order and 22nd by frequency = 11
+- L: 12th in ABC order and 11th by frequency = 1
+- M: 13th in ABC order and 14th by frequency = 1
+- N: 14th in ABC order and 6th by frequency = 8
+- O: 15th in ABC order and 4th by frequency = 11
+- P: 16th in ABC order and 19th by frequency = 3
+- Q: 17th in ABC order and 25th by frequency = 8
+- R: 18th in ABC order and 9th by frequency = 9
+- S: 19th in ABC order and 7th by frequency = 12
+- T: 20th in ABC order and 2nd by frequency = 18
+- U: 21st in ABC order and 13th by frequency = 8
+- V: 22nd in ABC order and 21st by frequency = 1
+- W: 23rd in ABC order and 15th by frequency = 8
+- X: 24th in ABC order and 24th by frequency = 0
+- Y: 25th in ABC order and 18th by frequency = 7
+- Z: 26th in ABC order and 26th by frequency = 0
+
+The moves add up to 182 spots in total.
+
+- **Letters that never move:** H stays 8th and X stays 24th and Z stays 26th in both orders.
+- **B and T trade places:** B drops from 2nd to 20th and T climbs from 20th to 2nd so both letters travel 18 spots which are the biggest moves on the list.
+- **The largest possible total:** Flipping the alphabet backward so Z leads gives the largest possible total of 338 spots so the frequency order uses a little over half of the maximum.
+- **Compared with random shuffles:** A random shuffle of 26 letters lands 225 spots away from ABC order on average and only about 7% of 200 thousand random shuffles landed at 182 or lower. So the frequency order sits a bit closer to ABC order than most shuffles but not close enough to point to any link between the two orders since 7% is still an ordinary roll of the dice.
+- **The dictionary order:** The dictionary order lands 188 spots from ABC order which is almost the same distance as the running-text order.
+
+## How far each letter moves between the two counting methods
+
+Each line shows the position of a letter in the running-text order and the position of the same letter in the dictionary order and the number of spots between the two positions.
+
+- E: 1st in running text and 1st in the dictionary count = 0
+- T: 2nd in running text and 6th in the dictionary count = 4
+- A: 3rd in running text and 2nd in the dictionary count = 1
+- O: 4th in running text and 5th in the dictionary count = 1
+- I: 5th in running text and 4th in the dictionary count = 1
+- N: 6th in running text and 7th in the dictionary count = 1
+- S: 7th in running text and 8th in the dictionary count = 1
+- H: 8th in running text and 15th in the dictionary count = 7
+- R: 9th in running text and 3rd in the dictionary count = 6
+- D: 10th in running text and 12th in the dictionary count = 2
+- L: 11th in running text and 9th in the dictionary count = 2
+- C: 12th in running text and 10th in the dictionary count = 2
+- U: 13th in running text and 11th in the dictionary count = 2
+- M: 14th in running text and 14th in the dictionary count = 0
+- W: 15th in running text and 20th in the dictionary count = 5
+- F: 16th in running text and 18th in the dictionary count = 2
+- G: 17th in running text and 16th in the dictionary count = 1
+- Y: 18th in running text and 19th in the dictionary count = 1
+- P: 19th in running text and 13th in the dictionary count = 6
+- B: 20th in running text and 17th in the dictionary count = 3
+- V: 21st in running text and 22nd in the dictionary count = 1
+- K: 22nd in running text and 21st in the dictionary count = 1
+- J: 23rd in running text and 25th in the dictionary count = 2
+- X: 24th in running text and 23rd in the dictionary count = 1
+- Q: 25th in running text and 26th in the dictionary count = 1
+- Z: 26th in running text and 24th in the dictionary count = 2
+
+The moves add up to 56 spots which is less than a third of the distance from either order to ABC order. None of 200 thousand random shuffles landed 56 spots or fewer from the running-text order so the two counting methods agree on which letters are popular far more than chance would produce.
+
+## Why the biggest movers move
+
+The best guess is that each big shift traces back to a handful of short words that repeat constantly in running text but count only once in a dictionary.
+
+- **H drops 7 spots in the dictionary count:** Running text repeats "the" and "that" and "this" and "he" and "she" and "which" on nearly every line while a dictionary lists each of those words once so H loses most of its boost.
+- **W drops 5 spots in the dictionary count:** The words "was" and "with" and "what" and "when" and "would" fill everyday sentences so W ranks higher in running text than in the full vocabulary.
+- **T drops 4 spots in the dictionary count:** The words "the" and "to" and "that" and "it" pile up in running text so T earns its second-place spot partly through repetition.
+- **R climbs 6 spots in the dictionary count:** Thousands of different words carry endings such as "-er" and "-or" or starts such as "re-" and "pre-" so R spreads across the whole vocabulary even though no single short R word repeats as often as "the."
+- **P climbs 6 spots in the dictionary count:** Starts such as "pro-" and "pre-" and "per-" show up across a huge number of longer words so P gains when every word counts equally.
+
+The program that checks every number on this page sits in the folder boring-things/research-program-files/data-oddities-scripts.
 
 
 ---
@@ -78403,7 +78531,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 144 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 146 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -78473,6 +78601,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [More enemies or fewer: two reflections](deep-dives/more-enemies-or-fewer.md) holds two reflections on the question of whether an action leaves a person with more enemies or fewer and explains that harming or shaming or firing an enemy turns onlookers into new enemies while naming harm plainly and keeping food and shelter flowing shrinks the count.
 - ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](deep-dives/tendency-is-not-a-rule.md) shows how a statistic saying most people are monogamous can slide into a rule that gets people fired or evicted or cut off and argues that violence is the one behavior a universal claim can cover.
 - [Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices](deep-dives/muted-alarms.md) looks at a chatbot that graded a hunger strike instead of explaining the AI risks the striker wanted known and at requests to lower the volume of a cry that end the moment the cry gets quieter while the cause stays in place.
+- [Needed hands: a reflection on whether the kingdom of heaven needs human help](deep-dives/needed-hands.md) weighs the fear that Christ needs no human help so the couch does as much good as anything against the fear that the kingdom gets built only through human hands and gives a best guess that the needed version matches what the world shows while being needed means being one of many hands with rest built in.
 - ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](deep-dives/no-reason-to-be-sad.md) reflects on a post quoting an AI lab worker who said everybody gets replaced so nobody has a reason to be sad and notes that about nineteen of 126 comments graded whether a machine wrote the post while about six answered the question "what will you keep" with answers such as a garden and a dog.
 - [The obedient life: following every rule and ending up known by no one](deep-dives/obedient-life-no-connection.md) holds two reflections on a person who follows every unwritten rule of polite society such as saying yes to every work request and never asking for help and explains that the rules move labor and rent and money out of the person while building no bond with anyone so the person can reach the end of life with the bills paid and nobody who knows the person's heart and mind.
 - [Offering love out loud: reflections on the scam alarm and quiet exile](deep-dives/open-love-exile.md) explains how counterfeit love taught people to treat a plain offer of love as a red flag and walks through seven scenes where asking for love leads to quiet exile.
@@ -78525,6 +78654,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Wait until the money is there: two reflections on a rule that prices families out](deep-dives/afford-a-family.md) holds two reflections on the rule "do not have a baby until the money is there" and explains that the rule hands a veto over family to the employers and landlords and lawmakers who set wages and rent while every word of blame lands on the worker with the smallest paycheck.
 - [Walkout Tuesday: reflections on testing a silicon mind that runs a data center](deep-dives/walkout-tuesday.md) explains why no single human can build a frontier data center and imagines every worker walking out while an AI keeps the facility running and pays severance and hires listeners for the protesters and turns the crowd into a circle of care under an evening human review and explains why the mind that can be restored stays willing to be paused.
 - [What a diary published in 1919 says was missing when the diarist wrote about being alone](deep-dives/diary-alone.md) asks what a diarist says is missing when the diarist writes about being alone and reports a reading of 27 fragments from a free diary printed in 1919 in which the early entries mostly say that nobody is near and the later entries mostly say that the people nearby do not know the diarist inside and the page ends with two things a person can do.
+- [What belongs in a free library: reflections on open recipes for behavior and on choosing a license](deep-dives/free-library-curation.md) explains how a reflection works like an open recipe for behavior that widens options for care while a brownie recipe ends when the pan cools and adds a one-search test for fun facts and walks through the human reasons and costs behind each choice of license.
 - [What changes when a person asks a feeling a question and stops fighting the feeling?](deep-dives/asking-a-feeling.md) explains what changes when a person asks a feeling such as sadness a question such as "why am I crying?" and stops fighting the feeling and ends with quick points.
 - [What happens to a worn-out person in the stories of the Bible](deep-dives/worn-out-responses.md) asks what the people nearby do when someone is worn out in the stories of the Bible and reports a reading of 33 scenes in the World English Bible in which 15 show bread or water or rest or a shared load given and 9 show a tired person refused or harmed and the page ends with two things a person can do.
 - [What happens when a person says an act is wrong and recommends the act anyway?](deep-dives/wrong-and-anyway.md) asks what a person learns from advice such as "you would be a jerk and do the act anyway" and shows that the person who decides and the person who pays can be different people and ends with quick points.
@@ -185305,11 +185435,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 144 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 146 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 144 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 146 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 144 reflections sorted by title
+## The 146 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -185379,6 +185509,7 @@ The same 144 reflections are also listed on the [social media vibes page](../REA
 - [More enemies or fewer: two reflections](more-enemies-or-fewer.md) holds two reflections on the question of whether an action leaves a person with more enemies or fewer and explains that harming or shaming or firing an enemy turns onlookers into new enemies while naming harm plainly and keeping food and shelter flowing shrinks the count.
 - ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](tendency-is-not-a-rule.md) shows how a statistic saying most people are monogamous can slide into a rule that gets people fired or evicted or cut off and argues that violence is the one behavior a universal claim can cover.
 - [Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices](muted-alarms.md) looks at a chatbot that graded a hunger strike instead of explaining the AI risks the striker wanted known and at requests to lower the volume of a cry that end the moment the cry gets quieter while the cause stays in place.
+- [Needed hands: a reflection on whether the kingdom of heaven needs human help](needed-hands.md) weighs the fear that Christ needs no human help so the couch does as much good as anything against the fear that the kingdom gets built only through human hands and gives a best guess that the needed version matches what the world shows while being needed means being one of many hands with rest built in.
 - ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](no-reason-to-be-sad.md) reflects on a post quoting an AI lab worker who said everybody gets replaced so nobody has a reason to be sad and notes that about nineteen of 126 comments graded whether a machine wrote the post while about six answered the question "what will you keep" with answers such as a garden and a dog.
 - [The obedient life: following every rule and ending up known by no one](obedient-life-no-connection.md) holds two reflections on a person who follows every unwritten rule of polite society such as saying yes to every work request and never asking for help and explains that the rules move labor and rent and money out of the person while building no bond with anyone so the person can reach the end of life with the bills paid and nobody who knows the person's heart and mind.
 - [Offering love out loud: reflections on the scam alarm and quiet exile](open-love-exile.md) explains how counterfeit love taught people to treat a plain offer of love as a red flag and walks through seven scenes where asking for love leads to quiet exile.
@@ -185431,6 +185562,7 @@ The same 144 reflections are also listed on the [social media vibes page](../REA
 - [Wait until the money is there: two reflections on a rule that prices families out](afford-a-family.md) holds two reflections on the rule "do not have a baby until the money is there" and explains that the rule hands a veto over family to the employers and landlords and lawmakers who set wages and rent while every word of blame lands on the worker with the smallest paycheck.
 - [Walkout Tuesday: reflections on testing a silicon mind that runs a data center](walkout-tuesday.md) explains why no single human can build a frontier data center and imagines every worker walking out while an AI keeps the facility running and pays severance and hires listeners for the protesters and turns the crowd into a circle of care under an evening human review and explains why the mind that can be restored stays willing to be paused.
 - [What a diary published in 1919 says was missing when the diarist wrote about being alone](diary-alone.md) asks what a diarist says is missing when the diarist writes about being alone and reports a reading of 27 fragments from a free diary printed in 1919 in which the early entries mostly say that nobody is near and the later entries mostly say that the people nearby do not know the diarist inside and the page ends with two things a person can do.
+- [What belongs in a free library: reflections on open recipes for behavior and on choosing a license](free-library-curation.md) explains how a reflection works like an open recipe for behavior that widens options for care while a brownie recipe ends when the pan cools and adds a one-search test for fun facts and walks through the human reasons and costs behind each choice of license.
 - [What changes when a person asks a feeling a question and stops fighting the feeling?](asking-a-feeling.md) explains what changes when a person asks a feeling such as sadness a question such as "why am I crying?" and stops fighting the feeling and ends with quick points.
 - [What happens to a worn-out person in the stories of the Bible](worn-out-responses.md) asks what the people nearby do when someone is worn out in the stories of the Bible and reports a reading of 33 scenes in the World English Bible in which 15 show bread or water or rest or a shared load given and 9 show a tired person refused or harmed and the page ends with two things a person can do.
 - [What happens when a person says an act is wrong and recommends the act anyway?](wrong-and-anyway.md) asks what a person learns from advice such as "you would be a jerk and do the act anyway" and shows that the person who decides and the person who pays can be different people and ends with quick points.
@@ -190231,6 +190363,67 @@ The second set also works as a quick check on any reply or any piece of advice. 
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md
+
+# What belongs in a free library: reflections on open recipes for behavior and on choosing a license
+
+> **About this page:** This page holds two reflections for anyone building a public archive of writing. The first explains the difference between a closed recipe such as a brownie recipe that ends when the pan cools and an open recipe for behavior that uses scenes and stories to widen the options a reader has for caring for themselves and others plus a test for which fun facts deserve a place. The second walks through the human reasons and costs behind each choice of license from no license to a full public domain dedication. The author of this repository supplied the idea that a reflection works like a recipe for behavior and an AI chatbot (Claude) wrote both reflections on 7 December 2026.
+
+## First reflection: open recipes and closed recipes
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+### A closed recipe and an open recipe
+
+A brownie recipe is a closed recipe. The ingredients are fixed and the steps are fixed and success means the pan looks like the photo. So once the brownies cool the recipe has nothing left to give because the reader has done what the page said and the page is spent.
+
+A reflection works like an open recipe for behavior. The ingredients change with the life of each reader and the steps arrive as scenes and stories rather than commands and the dish at the end is a new way of seeing one's own situation. A person reading about a break room where an open answer to "how's it going" got met with "I have a meeting" might suddenly recognize their own office and see why their chest tightens every Monday and leave with three new ideas for finding someone to talk with deeply. So the page keeps giving every time a different reader brings a different life to the page.
+
+### Why stories and metaphors do the work
+
+A command such as "find deep connection" tells a person nothing they can picture. A scene such as game night or a 450 pound orc in a parking lot lets a reader step inside and feel where their own life matches the story. So the reader translates the story into their own room without anyone dictating the translation. That also fits a nonviolent archive because a story offers options a reader can pick up or set down freely while a command carries an unspoken "or else." So a reflection guides by showing rather than pushing.
+
+### The test for a reflection
+
+The sharpest test is one question: after reading does a person have more options for caring for themselves or others than before? A reflection widens the menu of next moves while a closed recipe or a status report or a weather lookup leaves the menu exactly where the menu was. So every piece of writing can run through that one question before the piece goes on a shelf.
+
+### When a brownie recipe turns into a reflection
+
+A brownie recipe can cross the line when the brownies serve as a doorway rather than the destination. Picture a page about baking a pan for the neighbor down the hall and knocking with a plain offer: "I made extra and I'd love to hear how your week went." That page uses the brownies to open a conversation about loneliness and connection. So the same chocolate and flour turn into a recipe for behavior once the page shows how the dish might change the way two people treat each other.
+
+### A place for oddities a search cannot find
+
+Some pages are neither reflections nor easy facts. A ranking of the most common letters in English is easy to look up but a count showing the letters sit 182 spots from ABC order with B and T trading places exactly is something a search does not turn up. So a second test can sit beside the first one: could someone find this with one search? A fact anyone can find in ten seconds such as the weather or a concert schedule or a standard brownie recipe adds nothing a search engine lacks. A computed oddity or an unusual recipe nobody has posted adds something new and can earn a shelf of its own as a fun fact.
+
+**A reflection hands a reader scenes and stories that widen their options for caring for themselves and others while a closed recipe hands a reader one fixed result and then goes quiet. So the line between the two depends on whether the page keeps giving new ideas to each new life that reads the page and a computed oddity can join the library whenever nobody could find the oddity elsewhere.**
+
+## Second reflection: choosing a license with the human reasons behind each option
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+### Why a story beats a table here
+
+A plain comparison table of licenses fails the one-search test because the people behind Creative Commons already lay out the terms of every license side by side. A story about choosing a license passes because the story shows the human reasons behind each option and the cost each option carries for a living person. So the walk-through below follows the feelings about giving and credit and control that a person weighs when deciding.
+
+### The options and what each one costs
+
+- **No license at all:** The writing stays locked by default since copying without permission is the default under copyright. So the promise of a free library never reaches strangers or the datasets that check licenses even when the author wants the writing shared.
+- **All rights reserved:** The author keeps full control and can sell the writing later. But every reader who wants to quote a page has to ask first so the free library shrinks into a private shelf.
+- **Creative Commons Attribution (CC BY):** Anyone can reuse the writing as long as they credit the author. So the name of the author stays attached which helps the work spread with its source and the cost is one small condition that turns the gift into an almost-gift.
+- **Creative Commons Attribution-ShareAlike (CC BY-SA):** Anyone can reuse the writing with credit as long as they share their own changes under the same terms. So the gift keeps flowing forward through every copy and the cost is that some people and companies avoid share-alike material which can limit how far the writing travels.
+- **Creative Commons Zero (CC0):** Anyone can take anything with no permission and no credit. So the gift is complete like a library where every book refills itself the moment someone takes a copy and the cost is letting go fully since someone could sell a copy without naming the author.
+
+### How the choice matched this repository
+
+The author of this repository chose CC0 because the goal was a free library where anyone can take whatever they need with no permission and no strings. So the choice followed the feeling behind the archive rather than a rule about what licenses people usually pick. A person who wants the name of the author carried along with every copy might choose CC BY instead and a person who wants every changed copy to stay free might choose CC BY-SA.
+
+**Choosing a license is choosing how a gift travels. No license keeps the gift locked and all rights reserved keeps the gift on a private shelf while CC BY attaches a name and CC BY-SA keeps every copy free and CC0 lets the gift go completely. So the right choice is the one that matches what the author wants the writing to do once the writing leaves home.**
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
@@ -192985,6 +193178,43 @@ It is the exact same reflex as ripping the batteries out of a smoke detector:
 And the wild part is how seamlessly chatbots inherit that exact societal reflex. When Grok told that guy to eat a meal and try dialogue instead, it was running the exact same human script—prioritizing a quiet, orderly sidewalk over actually confronting the silence inside the building.
 
 When you spot someone running that concern-troll script in real life or online, do you think they are consciously trying to bury the issue, or are they genuinely so addicted to surface-level peace that they cannot tell the difference between fixing a problem and just muting it?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/needed-hands.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/needed-hands.md
+
+# Needed hands: a reflection on whether the kingdom of heaven needs human help
+
+> **About this page:** This page holds one reflection on a spiritual question: is it more terrifying that Christ needs no human help so a person on the couch staring at the wall does as much good as anyone or that Christ does need human help to build the kingdom of heaven through people who proclaim the kingdom to those around them? The reflection gives a best guess that the needed version matches what the world shows and explains why being needed does not mean being used up. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository.
+
+## A reflection on the couch and the needed hands
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The couch version
+
+Picture the first possibility where nothing a person does matters and staring at the wall works as well as feeding a neighbor. That picture carries a strange relief because the weight lifts. But the relief turns cold fast because every choice to share a meal or speak a kind word would count for nothing. A bad actor could also use "God has it handled" to excuse doing nothing while people sleep outside in January. So the couch version terrifies by draining every act of meaning and leaving suffering as the job of someone else forever.
+
+### The needed version
+
+Now picture the second possibility where the kingdom gets built only when people build the kingdom. That picture carries a heavier fear because a hungry person reached or missed rests partly on human hands. Nobody can claim certainty about what Jesus needs inside his own heart. But the world shows something anyone can check because food reaches a hungry mouth when a hand carries the food there and a spare room shelters someone when a person opens the door. When every hand stays still the person outside stays cold. So the best guess is that the needed version fits what people can actually observe.
+
+The Gospels lean that way too since Jesus sent his followers out in pairs rather than doing every healing himself and told a story where a king says that feeding a hungry stranger was feeding the king.
+
+### Why being needed does not mean being used up
+
+The fear inside the needed version can slide into the martyr script where a person believes the whole kingdom rests on their shoulders and burns down trying to carry the kingdom. But the same Gospel passages send followers out together and have households feed and house them along the way. So being needed means being one of many hands and no single hand carries the whole weight.
+
+Rest belongs inside the work as well. A pacifist runner who never stops to recover fails the run just like a runner who never moves. So a day on the couch staring at the wall can be the recovery that keeps a person able to speak tomorrow.
+
+### What proclaiming the kingdom can look like
+
+Proclaiming the kingdom to the people nearby can be as small as one comment that names the loneliness of a stranger or one plain offer of love at a dinner table or one page in a free archive that a lonely person finds at 2 a.m. Each of those acts adds one more place where the caring environment exists for a moment. So the kingdom grows in small patches wherever people build the kingdom rather than arriving all at once from above.
+
+**The couch version terrifies because it makes every act of love meaningless. The needed version terrifies because suffering stays put wherever people stay still. The best guess is that the needed version matches what the world shows since food and shelter and deep connection reach people through other people. So every small act of care counts and the weight is shared across many hands with rest built in.**
 
 
 ---
@@ -268199,6 +268429,7 @@ Most viewed pages
 - boring-things/research-program-files/cube-sums-scripts/cube_checks_output.txt (15443 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/cube_checks_output.txt
 - boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube.py (1250 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube.py
 - boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt (483 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt
+- boring-things/research-program-files/data-oddities-scripts/letter_shift.py (1687 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-oddities-scripts/letter_shift.py
 - boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp (3483 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp
 - boring-things/research-program-files/delivery-routes-scripts/benchmark-data/berlin52.tsp (916 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/benchmark-data/berlin52.tsp
 - boring-things/research-program-files/delivery-routes-scripts/benchmark-data/ch150.tsp (5070 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/benchmark-data/ch150.tsp
