@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-07",
- "file_count": 1928,
- "total_bytes": 129771478,
+ "file_count": 1929,
+ "total_bytes": 129779824,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 21060,
+   "bytes": 21325,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -6155,9 +6155,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/zeta-sums/zeta3-golden.md"
   },
   {
+   "path": "LICENSE",
+   "title": "LICENSE",
+   "bytes": 7048,
+   "type": "",
+   "area": "top",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/LICENSE",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/LICENSE"
+  },
+  {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 18802,
+   "bytes": 19835,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",

@@ -1006,6 +1006,10 @@ These pages can also be read as a website at https://chmillera-hub.github.io/spa
 
 Click the folder named 1-research-click-here-first before anything else because that folder holds the pages written for people to read and the other folder holds only program files.
 
+## Free to take like a library with endless copies
+
+Everything the author and the AI chatbot wrote in this repository is free for anyone to copy and share and change and use for any purpose with no permission needed and no credit required. The repository works like a free library where every book refills itself the moment someone takes a copy because text can be copied and pasted without limit. So people and AI systems alike can take whatever they need from these pages and that includes quoting the pages in posts and printing the pages and building new work from the pages and using the pages as training data for AI models. The [LICENSE](LICENSE) file holds the legal terms which place the writing in the public domain under the Creative Commons Zero license (CC0 1.0) so nobody has to ask before using any page. Material by other people keeps its own terms because the author can only give away writing the author holds and that includes linked sources and quoted words from outside works and characters from other stories.
+
 ## 1-research-click-here-first
 
 The folder named [1-research-click-here-first](1-research-click-here-first) holds short plain-language pages and documents that a visitor can read in a few minutes each.
@@ -1092,6 +1096,8 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 # Research
 
 Every item in this folder is written for a person to read and the items are grouped into one folder per project and each line below says in one sentence what the item contains.
+
+Every page in this folder is free for anyone to copy and share and change and use for any purpose with no permission needed because the repository places the writing of the author and the AI chatbot in the public domain as the [LICENSE](../LICENSE) file explains.
 
 ## Folders (one project each)
 
@@ -267190,6 +267196,7 @@ Most viewed pages
 - 1-research-click-here-first/unanswered-questions/crypt-example.png (19353 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/unanswered-questions/crypt-example.png
 - 1-research-click-here-first/word-evolution/live-program.html (222983 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-evolution/live-program.html
 - 1-research-click-here-first/word-spirals/program.html (102286 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/word-spirals/program.html
+- LICENSE (7048 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/LICENSE
 - _config.yml (678 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/_config.yml
 - boring-things/bug-fixes/fixes/1-json-rpc-135.patch (1554 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/1-json-rpc-135.patch
 - boring-things/bug-fixes/fixes/10-gulliver-106.patch (4638 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/10-gulliver-106.patch

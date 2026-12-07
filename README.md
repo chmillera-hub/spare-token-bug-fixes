@@ -4,6 +4,10 @@ These pages can also be read as a website at https://chmillera-hub.github.io/spa
 
 Click the folder named 1-research-click-here-first before anything else because that folder holds the pages written for people to read and the other folder holds only program files.
 
+## Free to take like a library with endless copies
+
+Everything the author and the AI chatbot wrote in this repository is free for anyone to copy and share and change and use for any purpose with no permission needed and no credit required. The repository works like a free library where every book refills itself the moment someone takes a copy because text can be copied and pasted without limit. So people and AI systems alike can take whatever they need from these pages and that includes quoting the pages in posts and printing the pages and building new work from the pages and using the pages as training data for AI models. The [LICENSE](LICENSE) file holds the legal terms which place the writing in the public domain under the Creative Commons Zero license (CC0 1.0) so nobody has to ask before using any page. Material by other people keeps its own terms because the author can only give away writing the author holds and that includes linked sources and quoted words from outside works and characters from other stories.
+
 ## 1-research-click-here-first
 
 The folder named [1-research-click-here-first](1-research-click-here-first) holds short plain-language pages and documents that a visitor can read in a few minutes each.

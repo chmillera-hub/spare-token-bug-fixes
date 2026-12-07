@@ -12,6 +12,8 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 Every item in this folder is written for a person to read and the items are grouped into one folder per project and each line below says in one sentence what the item contains.
 
+Every page in this folder is free for anyone to copy and share and change and use for any purpose with no permission needed because the repository places the writing of the author and the AI chatbot in the public domain as the [LICENSE](../LICENSE) file explains.
+
 ## Folders (one project each)
 
 - [ai-comment-reflections](ai-comment-reflections) holds reflections on tagging chatbots under public social media posts with a short paragraph of instructions so the chatbot leaves a reply that names the feeling in the post and treats every person in the thread as human which includes how the paragraph changed over about a dozen replies and a ten-point scale for judging a reply and a piece written to be posted about the power and the limits of chatbots in comment sections and the first five tests on TikTok with every request quoted and the full text of each reply and a guide to which platforms let a person call a chatbot into comments with the name to tag on each and a reflection on answering a speaker's words instead of the speaker's appearance and a plain text file of requests to copy and the afternoon gallery of every prompt and reply from all 17 rounds on X and TikTok and Instagram with a reflection on each reply.
