@@ -1,0 +1,67 @@
+==== part 1: whole primes ====
+all one voice best (melody share,distinct notes,offset): [(0.4080267558528428, 4, 58), (0.4080267558528428, 4, 57), (0.4080267558528428, 4, 56), (0.4080267558528428, 4, 55), (0.4080267558528428, 4, 54)]
+all notes used by offset 0: [1, 5, 7, 11]
+all 2 voices count 840 top [(1.0, 0.408, 4, (1, 4)), (1.0, 0.408, 4, (1, 5)), (1.0, 0.408, 4, (1, 6)), (1.0, 0.408, 4, (1, 8)), (1.0, 0.408, 4, (1, 9)), (1.0, 0.408, 4, (1, 10))]
+all 3 voices count 3540 top [(1.0, 0.408, 4, (1, 4, 8)), (1.0, 0.408, 4, (1, 4, 9)), (1.0, 0.408, 4, (1, 4, 13)), (1.0, 0.408, 4, (1, 4, 16)), (1.0, 0.408, 4, (1, 4, 20)), (1.0, 0.408, 4, (1, 4, 21))]
+all 4 voices count 6480 top [(1.0, 0.408, 4, (1, 4, 8, 13)), (1.0, 0.408, 4, (1, 4, 8, 16)), (1.0, 0.408, 4, (1, 4, 8, 20)), (1.0, 0.408, 4, (1, 4, 8, 25)), (1.0, 0.408, 4, (1, 4, 9, 13)), (1.0, 0.408, 4, (1, 4, 9, 16))]
+all current plus prime before [(0.827, 0.408, 58, 57), (0.827, 0.408, 58, 45), (0.827, 0.408, 58, 33), (0.827, 0.408, 58, 21), (0.827, 0.408, 58, 9), (0.827, 0.408, 57, 56)]
+white one voice best (melody share,distinct notes,offset): [(0.20066889632107024, 7, 26), (0.20066889632107024, 7, 21), (0.20066889632107024, 7, 20), (0.20066889632107024, 7, 19), (0.20066889632107024, 7, 15)]
+white notes used by offset 0: [0, 2, 3, 5, 7, 8, 10]
+white 2 voices count 230 top [(1.0, 0.201, 7, (8, 10)), (1.0, 0.201, 7, (8, 13)), (1.0, 0.201, 7, (8, 15)), (1.0, 0.201, 7, (8, 17)), (1.0, 0.201, 7, (8, 20)), (1.0, 0.201, 7, (8, 22))]
+white 3 voices count 495 top [(1.0, 0.201, 7, (8, 10, 15)), (1.0, 0.201, 7, (8, 10, 17)), (1.0, 0.201, 7, (8, 10, 22)), (1.0, 0.201, 7, (8, 13, 15)), (1.0, 0.201, 7, (8, 13, 20)), (1.0, 0.201, 7, (8, 13, 22))]
+white 4 voices count 860 top [(1.0, 0.201, 7, (8, 10, 15, 17)), (1.0, 0.201, 7, (8, 10, 15, 22)), (1.0, 0.201, 7, (8, 10, 17, 22)), (1.0, 0.201, 7, (8, 13, 15, 20)), (1.0, 0.201, 7, (8, 13, 15, 22)), (1.0, 0.201, 7, (8, 13, 20, 22))]
+white current plus prime before [(0.877, 0.201, 15, 28), (0.877, 0.201, 15, 21), (0.877, 0.201, 15, 14), (0.877, 0.201, 15, 7), (0.877, 0.201, 15, 0), (0.877, 0.201, 8, 28)]
+penta one voice best (melody share,distinct notes,offset): [(0.1939799331103679, 4, 10), (0.1939799331103679, 4, 9), (0.19063545150501673, 4, 20), (0.19063545150501673, 4, 19), (0.19063545150501673, 4, 16)]
+penta notes used by offset 0: [3, 5, 7, 10]
+penta 2 voices count 200 top [(1.0, 0.194, 4, (9, 11)), (1.0, 0.194, 4, (9, 12)), (1.0, 0.194, 4, (9, 14)), (1.0, 0.194, 4, (9, 16)), (1.0, 0.194, 4, (9, 17)), (1.0, 0.194, 4, (9, 19))]
+penta 3 voices count 475 top [(1.0, 0.194, 4, (9, 11, 14)), (1.0, 0.194, 4, (9, 11, 16)), (1.0, 0.194, 4, (9, 11, 19)), (1.0, 0.194, 4, (9, 11, 21)), (1.0, 0.194, 4, (9, 12, 14)), (1.0, 0.194, 4, (9, 12, 17))]
+penta 4 voices count 500 top [(1.0, 0.194, 4, (9, 11, 14, 16)), (1.0, 0.194, 4, (9, 11, 14, 19)), (1.0, 0.194, 4, (9, 11, 14, 21)), (1.0, 0.194, 4, (9, 11, 16, 19)), (1.0, 0.194, 4, (9, 11, 16, 21)), (1.0, 0.194, 4, (9, 11, 19, 21))]
+penta current plus prime before [(0.883, 0.187, 23, 22), (0.883, 0.187, 23, 17), (0.883, 0.187, 23, 12), (0.883, 0.187, 23, 7), (0.883, 0.187, 23, 2), (0.883, 0.187, 13, 22)]
+==== part 2: halved primes ====
+all divide by 1 smooth share 0.378 jumps over an octave 0.147 distinct notes 4
+all divide by 2 smooth share 0.826 jumps over an octave 0.057 distinct notes 8
+all divide by 3 smooth share 0.936 jumps over an octave 0.037 distinct notes 12
+all divide by 4 smooth share 0.967 jumps over an octave 0.027 distinct notes 12
+white divide by 1 smooth share 0.194 jumps over an octave 0.421 distinct notes 7
+white divide by 2 smooth share 0.592 jumps over an octave 0.127 distinct notes 7
+white divide by 3 smooth share 0.789 jumps over an octave 0.067 distinct notes 7
+white divide by 4 smooth share 0.9 jumps over an octave 0.05 distinct notes 7
+penta divide by 1 smooth share 0.187 jumps over an octave 0.635 distinct notes 4
+penta divide by 2 smooth share 0.368 jumps over an octave 0.231 distinct notes 4
+penta divide by 3 smooth share 0.629 jumps over an octave 0.11 distinct notes 5
+penta divide by 4 smooth share 0.773 jumps over an octave 0.074 distinct notes 5
+---- chords on (p-1)//2 ----
+all 2 [(1.0, (0, 3)), (1.0, (1, 4)), (1.0, (2, 5)), (1.0, (3, 6)), (1.0, (4, 7))]
+all 3 [(1.0, (0, 3, 7)), (1.0, (1, 4, 8)), (1.0, (2, 5, 9)), (1.0, (3, 6, 10)), (1.0, (4, 7, 11))]
+all 4 [(1.0, (0, 3, 7, 12)), (1.0, (1, 4, 8, 13)), (1.0, (2, 5, 9, 14)), (1.0, (3, 6, 10, 15)), (1.0, (4, 7, 11, 16))]
+white 2 [(1.0, (0, 2)), (1.0, (1, 3)), (1.0, (2, 4)), (1.0, (3, 5)), (1.0, (4, 6))]
+white 3 [(1.0, (0, 2, 7)), (1.0, (1, 3, 8)), (1.0, (2, 4, 9)), (1.0, (3, 5, 10)), (1.0, (4, 6, 11))]
+white 4 [(1.0, (0, 2, 7, 9)), (1.0, (1, 3, 8, 10)), (1.0, (2, 4, 9, 11)), (1.0, (3, 5, 10, 12)), (1.0, (4, 6, 11, 13))]
+penta 2 [(1.0, (0, 2)), (1.0, (1, 3)), (1.0, (2, 4)), (1.0, (3, 5)), (1.0, (4, 6))]
+penta 3 [(1.0, (0, 2, 5)), (1.0, (1, 3, 6)), (1.0, (2, 4, 7)), (1.0, (3, 5, 8)), (1.0, (4, 6, 9))]
+penta 4 [(1.0, (0, 2, 5, 7)), (1.0, (1, 3, 6, 8)), (1.0, (2, 4, 7, 9)), (1.0, (3, 5, 8, 10)), (1.0, (4, 6, 9, 11))]
+---- (p-1)//2 with the prime before ----
+all [(0.877, 59, 57), (0.877, 59, 45), (0.877, 59, 33), (0.877, 59, 21), (0.877, 59, 9)]
+white [(0.827, 33, 32), (0.827, 33, 25), (0.827, 33, 18), (0.827, 33, 11), (0.827, 33, 4)]
+penta [(0.883, 20, 20), (0.883, 20, 15), (0.883, 20, 10), (0.883, 20, 5), (0.883, 20, 0)]
+==== part 3: chosen settings ====
+one note halves                    all    sweet 1.000 smooth 0.813 notes [0, 2, 3, 5, 6, 8, 9, 11]
+one note halves                    white  sweet 1.000 smooth 0.569 notes [0, 2, 3, 5, 7, 8, 10]
+one note halves                    penta  sweet 1.000 smooth 0.368 notes [0, 3, 7, 10]
+two thirds                         white  sweet 1.000 smooth 0.569 notes [0, 2, 3, 5, 7, 8, 10]
+two thirds                         penta  sweet 1.000 smooth 0.368 notes [0, 3, 7, 10]
+two minor thirds                   all    sweet 1.000 smooth 0.813 notes [0, 2, 3, 5, 6, 8, 9, 11]
+three root third octave            white  sweet 1.000 smooth 0.569 notes [0, 2, 3, 5, 7, 8, 10]
+three triad                        white  sweet 0.942 smooth 0.569 notes [0, 2, 3, 5, 7, 8, 10]
+three minor triad                  all    sweet 1.000 smooth 0.813 notes [0, 2, 3, 5, 6, 8, 9, 11]
+three penta                        penta  sweet 1.000 smooth 0.368 notes [0, 3, 7, 10]
+four triad plus bass               white  sweet 0.942 smooth 0.595 notes [0, 2, 3, 5, 7, 8, 10]
+four root third octave tenth       white  sweet 1.000 smooth 0.569 notes [0, 2, 3, 5, 7, 8, 10]
+four minor triad octave            all    sweet 1.000 smooth 0.813 notes [0, 2, 3, 5, 6, 8, 9, 11]
+four penta                         penta  sweet 1.000 smooth 0.378 notes [0, 3, 7, 10]
+echo canon                         white  sweet 0.657 smooth 0.569 notes [0, 2, 3, 5, 7, 8, 10]
+echo canon three                   white  sweet 0.654 smooth 0.569 notes [0, 2, 3, 5, 7, 8, 10]
+echo canon                         penta  sweet 0.883 smooth 0.368 notes [0, 3, 7, 10]
+echo canon three                   penta  sweet 0.877 smooth 0.368 notes [0, 3, 7, 10]
+echo canon                         all    sweet 0.513 smooth 0.813 notes [0, 2, 3, 5, 6, 8, 9, 11]
+echo canon three                   all    sweet 0.576 smooth 0.813 notes [0, 2, 3, 5, 6, 8, 9, 11]

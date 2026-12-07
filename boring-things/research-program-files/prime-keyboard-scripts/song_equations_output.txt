@@ -1,0 +1,13 @@
+pop four chords 5x + 11 with -x + 21: ['C3 E3 G3', 'G3 B3 D4', 'A3 C4 E4', 'F3 A3 C4']
+sad pop -5x + 26 with x + 18: ['A3 C4 E4', 'F3 A3 C4', 'C3 E3 G3', 'G3 B3 D4']
+fifties doo-wop 3x + 13 with -x + 22: ['C3 E3 G3', 'A3 C4 E4', 'F3 A3 C4', 'G3 B3 D4']
+drum and bass pads 2x + 12 with x + 11: ['A2 C3 E3', 'F2 A2 C3', 'C3 E3 G3', 'G2 B2 D3']
+Pachelbel staircase -2x + 18 with -2x + 15: ['C3 E3 G3', 'G2 B2 D3', 'A2 C3 E3', 'E2 G2 B2', 'F2 A2 C3', 'C2 E2 G2', 'D2 F2 A2', 'A1 C2 E2']
+Spanish descent -x + 15 loop 4: ['A2 C3 E3', 'G2 B2 D3', 'F2 A2 C3', 'E2 G2 B2']
+jazz two five one 3x + 14 loop 3 with sevenths 3x + 20: ['D3 F3 A3 + C4', 'G3 B3 D4 + F4', 'C4 E4 G4 + B4']
+house 3x + 11 with sevenths 3x + 17: ['A2 C3 E3 + G3', 'D3 F3 A3 + C4']
+boom bap 2x + 15 with 18: ['D3 F3 A3', 'F3 A3 C4'] E3 G3 B3
+prime riff beats inside each 32 beats: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]
+prime riff notes x / 2 + 18 (sad pop): ['F3', 'F3', 'G3', 'A3', 'C4', 'D4', 'F4', 'G4', 'B4', 'E5', 'F5']
+prime riff notes x / 2 + 14 (trap): ['B2', 'B2', 'C3', 'D3', 'F3', 'G3', 'B3', 'C4', 'E4', 'A4', 'B4']
+arpeggio 2x + 21 loop 4: ['C4', 'E4', 'G4', 'B4']
