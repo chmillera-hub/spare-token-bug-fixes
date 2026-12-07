@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-06",
- "file_count": 1925,
- "total_bytes": 129706017,
+ "built_on": "2026-12-07",
+ "file_count": 1928,
+ "total_bytes": 129765888,
  "files": [
   {
    "path": ".gitignore",
@@ -2881,7 +2881,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 63035,
+   "bytes": 64049,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3439,7 +3439,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 53313,
+   "bytes": 54294,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3977,6 +3977,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/help-behind-cashier.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/hidden-contracts-dating.md",
+   "title": "Hidden contracts in dating: reflections on pay-first scripts and touch and safety",
+   "bytes": 30320,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hidden-contracts-dating.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/hidden-contracts-dating.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/hidden-lamps.md",
    "title": "Every lamp you can see drags a whole hidden line of lamps behind it",
    "bytes": 4677,
@@ -4274,6 +4283,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/one-word-agreement-then-a-block.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/open-love-exile.md",
+   "title": "Offering love out loud: reflections on the scam alarm and quiet exile",
+   "bytes": 10658,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/open-love-exile.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/open-love-exile.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/panning-the-feed.md",
    "title": "Panning the feed: reflections on rating sources for AI agents and refining short videos into lessons",
    "bytes": 36889,
@@ -4452,6 +4470,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md",
+   "title": "Rules dressed up as laws of physics: reflections on forced contradictions and freedom and how much needs rethinking",
+   "bytes": 16898,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md",
