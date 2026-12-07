@@ -1,0 +1,10 @@
+Output of breaking_gap_large.py (6 December 2026 run that reached 30000 primes in about 9 minutes)
+Each line: number of primes n then the real last prime then the real last gap then the smallest even gap that breaks the bottom 1 then whether every even gap from there up to 6n+400 also breaks then the bottom number at the smallest breaking gap
+(10, 29, 6, 12, True, 3)
+(30, 113, 4, 30, True, 3)
+(100, 541, 18, 110, True, 3)
+(300, 1987, 8, 304, True, 3)
+(1000, 7919, 12, 1052, True, 3)
+(3000, 27449, 12, 3028, True, 3)
+(10000, 104729, 6, 9970, True, 3)
+(30000, 350377, 26, 30332, True, 3)

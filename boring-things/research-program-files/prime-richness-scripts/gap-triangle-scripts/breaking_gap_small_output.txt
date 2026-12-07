@@ -1,0 +1,38 @@
+n  last_prime  actual_gap  smallest_breaking_even_gap  bottom_at_that_gap  bottom_at_actual_gap  odd_gaps_all_break  map_of_even_gaps_2_to_80
+2 3 1 2 2 1 False xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+3 5 2 4 3 1 True .xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+4 7 2 6 3 1 True ..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+5 11 4 6 3 1 True ..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+6 13 2 12 3 1 True .....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+7 17 4 10 3 1 True ....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+8 19 2 12 3 1 True .....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+9 23 4 10 3 1 True ....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+10 29 6 12 3 1 True .....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+11 31 2 14 3 1 True ......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+12 37 6 22 3 1 True ..........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+13 41 4 20 3 1 True .........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+14 43 2 18 3 1 True ........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+15 47 4 12 3 1 True .....xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+16 53 6 18 3 1 True ........xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+17 59 6 16 3 1 True .......xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+18 61 2 32 3 1 True ...............xxxxxxxxxxxxxxxxxxxxxxxxx
+19 67 6 26 3 1 True ............xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+20 71 4 30 3 1 True ..............xxxxxxxxxxxxxxxxxxxxxxxxxx
+21 73 2 36 3 1 True .................xxxxxxxxxxxxxxxxxxxxxxx
+22 79 6 26 3 1 True ............xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+23 83 4 32 3 1 True ...............xxxxxxxxxxxxxxxxxxxxxxxxx
+24 89 6 24 3 1 True ...........xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+25 97 8 34 3 1 True ................xxxxxxxxxxxxxxxxxxxxxxxx
+26 101 4 34 3 1 True ................xxxxxxxxxxxxxxxxxxxxxxxx
+27 103 2 38 3 1 True ..................xxxxxxxxxxxxxxxxxxxxxx
+28 107 4 28 3 1 True .............xxxxxxxxxxxxxxxxxxxxxxxxxxx
+29 109 2 30 3 1 True ..............xxxxxxxxxxxxxxxxxxxxxxxxxx
+30 113 4 30 3 1 True ..............xxxxxxxxxxxxxxxxxxxxxxxxxx
+31 127 14 44 3 1 True .....................xxxxxxxxxxxxxxxxxxx
+...
+how often each smallest breaking gap appears (n from 2 to 1500 ): [(2, 1), (4, 1), (6, 2), (10, 2), (12, 4), (14, 1), (16, 1), (18, 2), (20, 1), (22, 1), (24, 1), (26, 2), (28, 1), (30, 3), (32, 2), (34, 2), (36, 1), (38, 1), (42, 2), (44, 1)]
+any actual gap that breaks: False
+all odd gaps break: False
+cases where the breaking gap is at most 2 above the actual gap: 3 [(2, 3, 1, 2, 2, 1, np.False_, 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'), (3, 5, 2, 4, 3, 1, np.True_, '.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'), (5, 11, 4, 6, 3, 1, np.True_, '..xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')]
+cases where a smaller gap than the actual one would break: 0 []
+largest smallest-breaking gaps: [(603, 4441, 18, 600), (565, 4099, 6, 598), (594, 4349, 10, 598), (601, 4421, 12, 598), (615, 4523, 4, 596)]
