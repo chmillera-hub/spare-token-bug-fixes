@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-06",
  "file_count": 1922,
- "total_bytes": 129655083,
+ "total_bytes": 129655093,
  "files": [
   {
    "path": ".gitignore",
@@ -2521,7 +2521,7 @@
   {
    "path": "1-research-click-here-first/prime-richness/gap-triangle-findings.md",
    "title": "The gaps between the gaps of the primes",
-   "bytes": 10431,
+   "bytes": 10441,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-richness/gap-triangle-findings.md",
