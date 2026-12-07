@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-07",
- "file_count": 1929,
- "total_bytes": 129779824,
+ "file_count": 1933,
+ "total_bytes": 129851934,
  "files": [
   {
    "path": ".gitignore",
@@ -2881,7 +2881,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 64133,
+   "bytes": 65862,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3439,7 +3439,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 54378,
+   "bytes": 56063,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3588,6 +3588,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/blockade-and-loop.md",
+   "title": "The blockade and the loop: reflections on scarcity by design or by accident and on how loneliness feeds hoarding",
+   "bytes": 11929,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blockade-and-loop.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/blockade-and-loop.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md",
@@ -4049,6 +4058,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/hunger-said-out-loud.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/idea-in-limbo.md",
+   "title": "Getting a laughed-at idea heard: reflections on a physicist in limbo and the open frontier of actionable writing",
+   "bytes": 19252,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/idea-in-limbo.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/idea-in-limbo.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md",
    "title": "The \"I'm fine\" signal: when the outside report says all is well and the inside report says every door closed",
    "bytes": 2662,
@@ -4292,6 +4310,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/open-love-exile.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/pacifist-run.md",
+   "title": "A pacifist run through a hostile game: reflections on a no-hit challenge of human connection",
+   "bytes": 14427,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/pacifist-run.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/pacifist-run.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/panning-the-feed.md",
    "title": "Panning the feed: reflections on rating sources for AI agents and refining short videos into lessons",
    "bytes": 36889,
@@ -4380,6 +4407,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/protecting-the-young.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/protecting-the-young.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/public-archive-training.md",
+   "title": "A free library for people and machines: reflections on public archives and AI training data",
+   "bytes": 23088,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/public-archive-training.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/public-archive-training.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/public-conversation-habits.md",
