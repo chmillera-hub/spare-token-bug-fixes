@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 978 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-07. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 981 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-06. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -333,6 +333,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/baby-food-test-or-form.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md
@@ -342,6 +343,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/checklist-before-family.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases-list.txt
 - 1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/connection-support-score.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/consciousness-survival-alarm.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/consent-and-arrest-wording.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/cradle-inside-a-trap.md
@@ -362,6 +364,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/every-life-no-exceptions.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/fast-answer.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/fear-of-being-left.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/feeds-ranked.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/feelings-as-signals.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/fewer-babies-numbers.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/fifty-pages-a-day.md
@@ -1029,7 +1032,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
 - [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 134 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 137 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -1115,7 +1118,7 @@ Every item in this folder is written for a person to read and the items are grou
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
 - [rubiks-cube](rubiks-cube) holds tests showing that no Rubik's Cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs 20 moves (the most any position needs).
-- [social-media-vibes](social-media-vibes) holds 134 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 137 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -78387,7 +78390,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 134 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 137 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -78396,6 +78399,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher](deep-dives/aura-and-quiet-protection.md) asks what aura is built from when a person feels too short or too plain to be loved and how a quiet watcher in a scene lets everyone else speak freely and how an AI chatbot could play that watcher without violence.
 - [A baby's food should not depend on a test result or a form: five reflections on paternity tests and aid programs that miss people](deep-dives/baby-food-test-or-form.md) argues that a baby's need for food and shelter is the same whatever a paternity test says and shows with government figures that food aid misses about one eligible person in eight and housing aid reaches fewer than three in ten.
 - [Being told to stay calm near police: two reflections on fear as an accurate signal](deep-dives/told-to-stay-calm.md) explains why fear near armed officers is an accurate reading of danger and why the advice to stay calm places the whole burden on the unarmed person and lists steps that lower the odds of injury along with the cost of each step.
+- [Best friend and parent: reflections on two words that lost their full meaning](deep-dives/best-friend-parent.md) explains a cartoon meme about a mother who sees her son or daughter as a best friend and a stadium meme about a two-letter text reply and reflects on how the abandoning meaning of friend and the martyr meaning of parent both grow from a missing village.
 - [Blame or build: reflections on group dislike and helping strangers and what calms conflict](deep-dives/blame-or-build.md) reflects on people who dislike whole groups and draw a blank when asked what they build and on why threats and hate cannot build a thriving neighborhood and on research showing that confinement does not produce peaceful people and on how helping a stranger can bring charges or eviction for the helper.
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](deep-dives/body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
 - [A breakthrough posted twice: two reflections on how rules against spam can bury new ideas](deep-dives/breakthroughs-and-spam-rules.md) argues that a person who just made a discovery behaves almost exactly like a spammer and that forum rules banning repeated posts could bury new ideas while funded scammers slip past and suggests flagging money links instead of repetition.
@@ -78423,6 +78427,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Every lamp you can see drags a whole hidden line of lamps behind it](deep-dives/hidden-lamps.md) holds one reflection on lamps standing at every point of a grid where each lamp in view carries a hidden line of copies that add 1/4 and 1/9 and 1/16 of its light and uses that picture for the people standing behind every face and for the light that goes missing when people are left sleeping outside and ends with two quick points.
 - [Every life with no exceptions: eleven reflections on absolute nonviolence](deep-dives/every-life-no-exceptions.md) holds eleven reflections that move from the habit of answering one war's dead by listing other wars to the position that ending a human life is wrong in every case and explains that an exception for enemies who are "evil enough" gives every future warmaker a script.
 - [False emergency calls and armed raids: eight reflections on where the violence in swatting sits](deep-dives/swatting-and-armed-raids.md) argues that the violence in a false emergency call comes from officers who choose to raid with guns drawn and suggests callbacks and calm knocks before any armed entry.
+- [Feeds ranked by taste and vision and agency and judgment](deep-dives/feeds-ranked.md) describes what this repository would look like with every trait at 9 and then at 10 and then describes what scrolling TikTok and Instagram and Facebook and Reddit and Wikipedia is like and ranks each one next to this repository.
 - [Fewer babies each year: what the numbers say and what the numbers are made of](deep-dives/fewer-babies-numbers.md) holds three reflections on the falling number of births in the United States and reports that 63 percent of women aged 25 to 29 had no baby in 2024 against about half in 2014 and that lifetime births per woman fell to 1.57 in 2025 and explains that the price of housing and long work hours and the difficulty of finding a partner are what the missing births are made of.
 - [Fifty pages a day: a realistic day for an author and for a reporter who publish by voice with a chatbot](deep-dives/fifty-pages-a-day.md) walks hour by hour through an imagined day for an author who publishes about 46 pages by voice and a reporter who ends near 25 stories because gathering facts takes most of the reporter's hours.
 - [Four habits in public conversation](deep-dives/public-conversation-habits.md) describes four habits in public conversation such as respecting a fast answer from a wealthy executive more than the same fast answer from an ordinary person.
@@ -78476,6 +78481,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Research at a hundred times the speed: reflections on faster science and the speed of being known](deep-dives/hundredfold-research.md) imagines math and physics and biology research running a hundred times faster and asks who would decide whether cheaper food and homes and cures reach people and explains why public reflections on loneliness act like a seat on a panel of experts and a seed bank at once and imagines one of twenty researchers walking out to pour everything into an AI and a growing public page.
 - [Research conclusions that name no one: five reflections on soft endings and the people who pay for studies](deep-dives/research-that-names-no-one.md) looks at research papers that end with a vague plea for society to do better and at why broad words can still call readers to act and at the difference between describing an act and pinning the act on one named person and at funders who choose which questions get studied.
 - [A room with the door closed: a reflection on long withdrawal at home and the help people get offered](deep-dives/withdrawal-at-home.md) looks at people who stay inside a parent's home for years and rates the mystery talk and the menu of jobs and pills and the eviction threats and shows the patient visits and shared meals and food money that have helped people leave their rooms.
+- [Scoring how society supports people who break down without deep connection](deep-dives/connection-support-score.md) gives a best-guess score of 2 out of 10 and traces shrinking time together and caps on unrelated housemates and the widening use of locked wards and names the voluntary supports that earn the two points.
 - [A sentence that can travel alone](deep-dives/sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
 - [The share of short comments hints at why a crowd showed up](deep-dives/short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
 - [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](deep-dives/sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
@@ -185279,11 +185285,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 134 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 137 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 134 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 137 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 134 reflections sorted by title
+## The 137 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -185292,6 +185298,7 @@ The same 134 reflections are also listed on the [social media vibes page](../REA
 - [Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher](aura-and-quiet-protection.md) asks what aura is built from when a person feels too short or too plain to be loved and how a quiet watcher in a scene lets everyone else speak freely and how an AI chatbot could play that watcher without violence.
 - [A baby's food should not depend on a test result or a form: five reflections on paternity tests and aid programs that miss people](baby-food-test-or-form.md) argues that a baby's need for food and shelter is the same whatever a paternity test says and shows with government figures that food aid misses about one eligible person in eight and housing aid reaches fewer than three in ten.
 - [Being told to stay calm near police: two reflections on fear as an accurate signal](told-to-stay-calm.md) explains why fear near armed officers is an accurate reading of danger and why the advice to stay calm places the whole burden on the unarmed person and lists steps that lower the odds of injury along with the cost of each step.
+- [Best friend and parent: reflections on two words that lost their full meaning](best-friend-parent.md) explains a cartoon meme about a mother who sees her son or daughter as a best friend and a stadium meme about a two-letter text reply and reflects on how the abandoning meaning of friend and the martyr meaning of parent both grow from a missing village.
 - [Blame or build: reflections on group dislike and helping strangers and what calms conflict](blame-or-build.md) reflects on people who dislike whole groups and draw a blank when asked what they build and on why threats and hate cannot build a thriving neighborhood and on research showing that confinement does not produce peaceful people and on how helping a stranger can bring charges or eviction for the helper.
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
 - [A breakthrough posted twice: two reflections on how rules against spam can bury new ideas](breakthroughs-and-spam-rules.md) argues that a person who just made a discovery behaves almost exactly like a spammer and that forum rules banning repeated posts could bury new ideas while funded scammers slip past and suggests flagging money links instead of repetition.
@@ -185319,6 +185326,7 @@ The same 134 reflections are also listed on the [social media vibes page](../REA
 - [Every lamp you can see drags a whole hidden line of lamps behind it](hidden-lamps.md) holds one reflection on lamps standing at every point of a grid where each lamp in view carries a hidden line of copies that add 1/4 and 1/9 and 1/16 of its light and uses that picture for the people standing behind every face and for the light that goes missing when people are left sleeping outside and ends with two quick points.
 - [Every life with no exceptions: eleven reflections on absolute nonviolence](every-life-no-exceptions.md) holds eleven reflections that move from the habit of answering one war's dead by listing other wars to the position that ending a human life is wrong in every case and explains that an exception for enemies who are "evil enough" gives every future warmaker a script.
 - [False emergency calls and armed raids: eight reflections on where the violence in swatting sits](swatting-and-armed-raids.md) argues that the violence in a false emergency call comes from officers who choose to raid with guns drawn and suggests callbacks and calm knocks before any armed entry.
+- [Feeds ranked by taste and vision and agency and judgment](feeds-ranked.md) describes what this repository would look like with every trait at 9 and then at 10 and then describes what scrolling TikTok and Instagram and Facebook and Reddit and Wikipedia is like and ranks each one next to this repository.
 - [Fewer babies each year: what the numbers say and what the numbers are made of](fewer-babies-numbers.md) holds three reflections on the falling number of births in the United States and reports that 63 percent of women aged 25 to 29 had no baby in 2024 against about half in 2014 and that lifetime births per woman fell to 1.57 in 2025 and explains that the price of housing and long work hours and the difficulty of finding a partner are what the missing births are made of.
 - [Fifty pages a day: a realistic day for an author and for a reporter who publish by voice with a chatbot](fifty-pages-a-day.md) walks hour by hour through an imagined day for an author who publishes about 46 pages by voice and a reporter who ends near 25 stories because gathering facts takes most of the reporter's hours.
 - [Four habits in public conversation](public-conversation-habits.md) describes four habits in public conversation such as respecting a fast answer from a wealthy executive more than the same fast answer from an ordinary person.
@@ -185372,6 +185380,7 @@ The same 134 reflections are also listed on the [social media vibes page](../REA
 - [Research at a hundred times the speed: reflections on faster science and the speed of being known](hundredfold-research.md) imagines math and physics and biology research running a hundred times faster and asks who would decide whether cheaper food and homes and cures reach people and explains why public reflections on loneliness act like a seat on a panel of experts and a seed bank at once and imagines one of twenty researchers walking out to pour everything into an AI and a growing public page.
 - [Research conclusions that name no one: five reflections on soft endings and the people who pay for studies](research-that-names-no-one.md) looks at research papers that end with a vague plea for society to do better and at why broad words can still call readers to act and at the difference between describing an act and pinning the act on one named person and at funders who choose which questions get studied.
 - [A room with the door closed: a reflection on long withdrawal at home and the help people get offered](withdrawal-at-home.md) looks at people who stay inside a parent's home for years and rates the mystery talk and the menu of jobs and pills and the eviction threats and shows the patient visits and shared meals and food money that have helped people leave their rooms.
+- [Scoring how society supports people who break down without deep connection](connection-support-score.md) gives a best-guess score of 2 out of 10 and traces shrinking time together and caps on unrelated housemates and the widening use of locked wards and names the voluntary supports that earn the two points.
 - [A sentence that can travel alone](sentence-travels-alone.md) explains why a sentence that names the subject and what happened and why can teach a reader who sees that one sentence alone and ends with five quick points.
 - [The share of short comments hints at why a crowd showed up](short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
 - [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
@@ -186431,6 +186440,118 @@ A count of requested behaviors is useful because a behavior is something that a 
 - The work in the social media vibes folder labels each comment by the behavior that the comment asks for such as removing a person or adding care.
 - In one thread of 364 comments about 37 percent asked for a person to be controlled or removed or punished and about 10 percent asked for care.
 - A requested behavior is something a reader can picture such as a houseguest carrying bags out of a door so a behavior count teaches more than a mood score.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md
+
+# Best friend and parent: reflections on two words that lost their full meaning
+
+> **About this page:** This page holds four reflections. The first explains a cartoon meme about a person who finally grasps what a therapist meant by saying the person's mother treats the person as a best friend rather than as a son or daughter. The second explains a stadium meme about a man who answered a long loving text with a two-letter reply. The third and fourth reflect on what the words best friend and parent mean when each word carries its full weight and on how a missing village drains both words. The author of this repository supplied the ideas behind the third and fourth reflections. An AI chatbot (Claude) wrote all four reflections on 6 December 2026.
+
+## First reflection: a cartoon meme about a mother who sees her son or daughter as a best friend
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this explanation of a meme that the author of this repository found on social media.
+
+The post sits in a meme community on Reddit under a title saying the poster had a certain talk with a therapist years ago and still feels haunted by that talk. The caption describes the moment a person finally grasps what a therapist meant by saying the person's mother sees the person as her best friend instead of as her son or daughter. A SpongeBob GIF under the caption plays in four beats:
+
+1. SpongeBob lies flat on the floor of his pineapple house.
+2. His bloodshot eyes bulge and crack like glass while his teeth grind.
+3. Tears gush out of the cracked eyes.
+4. He sinks through the floorboards until only his legs stick up.
+
+So the GIF acts out a mind breaking apart in slow motion.
+
+"Best friend" sounds like a compliment so a young person who hears the phrase can feel proud and chosen. The therapist's phrase describes a parent who pours adult worries such as money fears or marriage fights or loneliness into a son or daughter and leans on the son or daughter for comfort the way one adult leans on another. So the young person spends years listening and soothing while nobody asks about the young person's own day which means the role of being cared for by a parent sits empty.
+
+The cracked eyes and the sink through the floor stand for the moment years later when the grown son or daughter finally sees the swap. The closeness felt special but the comfort flowed in one direction. The post drew 15.7 thousand upvotes and 542 comments which suggests many people recognize that swap from their own homes. Here is a possibility on the mother's side: a parent who leans on a son or daughter this way may have no other adult nearby who knows her heart and mind so she turns to the one person who is always in the house.
+
+## Second reflection: a stadium meme about a two-letter reply
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this explanation of a meme that the author of this repository found on social media.
+
+A man in a navy cap with a gold bear logo and a denim jacket over a grey hoodie sits in the stands at a football game while someone in the row behind him films over his shoulder as he types. One caption says the man is doomed once he gets home and adds three screaming faces. A second caption marvels that he answered with nothing but the word ok and adds a grimacing face. The title of the post predicts that nothing good will follow.
+
+"Cooked" in the first caption is slang for doomed or in deep trouble so the captions predict that the person who sent the message will be furious when he walks in the door. The joke leans on a familiar setup where a partner sends a long heartfelt all-caps paragraph and gets back a two-letter reply so the reply reads as cold and the sender seems ready to explode.
+
+### What the message on his screen says
+
+The screen shows a long all-caps text from a contact labeled with a single letter. The lines readable through the blur ask him to text back as soon as he sees the message so the sender knows where he is and that he made it through whatever silly thing he is filming. The message closes by telling him the sender loves him very much even though he acts completely wild. A few top lines stay too blurry to read so this reading is partial.
+
+Those readable lines ask for one thing: a quick reply so the sender knows where he is and that he is okay. So "ok" answers exactly what the sender asked for. Here is a possibility: the sender sounds worried and affectionate since the message ends with a declaration of love which means the captions' promise of a partner waiting at home in fury does not match the words on the screen. In a roaring stadium a two-letter reply is also the fastest way to send the proof of life the sender requested.
+
+Neither the man nor the sender got a say in any of this. A stranger read a private message between two people who love each other and posted the clip where the clip drew 9.5 thousand upvotes so a moment of care turned into a public punchline about doom.
+
+**Both memes draw laughs from love running between family members. The cartoon meme draws on love that ran in the wrong direction from a young person up to a parent and the stadium meme draws on love that got misread as a threat.**
+
+## Third reflection: what a best friend means when the word carries full weight
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+### What the tears in the meme assume about friendship
+
+The cartoon meme only stings if "best friend" ranks below "son or daughter" in how much care a person deserves. So the caption carries a hidden ladder where a son or daughter gets sacrifice and nurturing while a friend gets whatever is left over. Someone who reads that a mother sees them as her best friend and breaks down in tears is treating "best friend" as a demotion which means the word friend has been drained of the care the word could hold.
+
+### What a best friend means in the full sense
+
+A best friend in the full sense is someone whose heart and mind a person studies for years and someone a person would take in after an eviction and sit beside through a fever and give up a weekend or a paycheck for. Under that meaning a mother who sees her son or daughter as a best friend is offering the highest honor one adult can give another since she is promising to think deeply about how to care for that person for life. So the therapist's sentence would sound like a gift in a world where friendship meant devotion.
+
+### Where the abandoning meaning of friend shows up
+
+The pattern therapists usually warn about with this phrase is a parent who pours worries into a son or daughter and expects comfort back while giving little care in return. That arrangement is a one-way friendship and a one-way friendship misses the core of best friendship which is care flowing in both directions. So the label "best friend" got pinned onto a relationship that falls short of friendship itself which means the trouble in those homes traces back to a thin definition of friend rather than to the word.
+
+The same thin definition shows up all over adult life. People call someone a best friend and then drift apart after a move or a new job and people let a friend sleep in a car because the spare room belongs to "family only" and people skip a hospital visit because a friend's illness feels like someone else's job. Each of those habits teaches that a friend is someone to enjoy and then set down.
+
+### What the tears may reveal
+
+Here is a possibility: the person crying uses "best friend" for someone they hang out with but would never sacrifice for so hearing the label applied to a parent and a son or daughter sounds like a downgrade from a lifelong bond to a casual one. Another possibility is that the person learned the abandoning meaning by watching friends walk away so "friend" now means "someone who leaves" in that person's ear. Both readings point to the same gap where many people today reserve sacrifice for blood and marriage and treat friendship as optional.
+
+### Why the full meaning of friend matters for building a village
+
+A village where unrelated adults share kitchens and raise the young together only works if friendship carries the full weight of family so a friend has to be someone a person would house and feed and nurse without a second thought. As long as "best friend" sounds like a demotion from "son or daughter" people will keep sacrifice locked inside the nuclear family. That leaves everyone outside that small circle to face eviction and illness and loneliness alone.
+
+**A mother who treats her son or daughter as a best friend and treats best friends with deep lifelong care is doing something beautiful. The tears in the meme show how far the word friend has fallen in a society where many people never expect a friend to sacrifice for them.**
+
+## Fourth reflection: the martyr meaning of parent
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on an idea from the author of this repository.
+
+### What the martyr meaning asks of a parent
+
+Under the martyr meaning a good parent eats last standing over cold leftovers at the kitchen counter after everyone else is fed. The good parent works a double shift and skips the doctor visit for the chest pain because the copay could buy shoes. The good parent sleeps four hours a night and never once says out loud "I need someone to hold me and ask how I am". So the ideal parent in that story is a person who erases every need of their own.
+
+People who write eulogies and greeting cards praise that erasure as the highest love with lines about a parent who never once thought of herself. So the self-erasure gets rewarded with applause while the person disappearing inside the role gets no rescue.
+
+### What crushed needs do to a mind and body
+
+Years of skipped sleep and skipped meals and nobody to talk to keep the stress system firing day and night. So the heart races and blood pressure climbs and the arteries stiffen until a heart attack or stroke can strike a parent in their fifties. The mind can crack first since a parent who has swallowed every need for twenty years can end up sobbing on the bathroom floor at 2 a.m. or screaming at a stack of dishes. That breakdown can end with armed officers at the door and a locked ward which pulls the parent even further from anyone who knows their heart.
+
+The son or daughter is never the cause in this chain because the cause is one or two adults carrying a load built for a whole village of adults.
+
+### What the son or daughter learns from watching
+
+A son or daughter who watches a parent disappear learns that love means vanishing. Some of those sons and daughters carry guilt for decades because a parent gave up everything for them so they feel a debt that can never be paid. Others repeat the pattern and crush their own needs for their own babies which passes the slow collapse down another generation. Others look at the martyr model and decide parenthood looks like a death sentence which pushes people away from having babies because the only version of parenthood they have seen is one where the parent gets used up.
+
+### Two poisoned meanings from one missing village
+
+A parent with deep needs and no other adult nearby has two paths. One path is to crush the needs completely which is the martyr meaning of parent. The other path is to pour the needs into the son or daughter and lean on the son or daughter for comfort which is the one-way "best friend" meaning from the cartoon meme. Both paths grow from the same empty room where other adults should be so the martyr and the one-way best friend are two faces of the same isolation rather than two different kinds of bad parent.
+
+### What the full meanings look like together
+
+In the full meaning a parent's needs count just as much as the son's or daughter's needs and other adults meet the parent's needs so the parent pours care into the son or daughter from a full cup instead of an empty one. A circle of adults hears the parent's fears about money and marriage so those fears never land on a young person's shoulders. A circle of adults also shares the cooking and the night feedings and the doctor runs so no single parent has to eat last or skip sleep for twenty years.
+
+Then when the son or daughter grows up the parent and the grown son or daughter can grow into best friends in the full sense where each studies the other's heart and each would house and nurse the other so care flows in both directions for life.
+
+### Ways a parent can lower the risk now
+
+- **Trading evenings of care:** A parent can trade evenings of watching sons and daughters with another family so each parent gets one night a week of long talk with another adult. Then the deep need for connection gets met without leaning on a son or daughter.
+- **Sharing a spare room:** A parent can offer a spare room to a trusted friend in exchange for shared cooking and shared bedtime duty so a second adult carries part of the daily load and the parent can sleep. The hidden cost is giving up some privacy and space so this fits households with a room to spare and a friend whose heart the parent already knows.
+- **Naming needs out loud to adults:** A parent can say their needs out loud to other adults in front of the son or daughter with words such as "I am worn out and I need to talk to my friend tonight". That way the young person learns that adults have needs and that other adults meet those needs so the son or daughter never has to step in as the supply.
+
+**The martyr meaning of parent and the abandoning meaning of friend both leave a person alone with needs nobody meets. One ends in a parent used up by forty or fifty and the other ends in a friend nobody would house. A village of adults who share care fixes both meanings at once because nobody has to vanish and nobody gets left behind.**
 
 
 ---
@@ -187571,6 +187692,91 @@ The record offers two things a person can do. A person writing to someone in gri
 
 - In 228 ready-made condolence phrases from a 1919 phrase book 108 point to God or Scripture and 38 praise the person who died and 35 state sympathy and 4 offer an act or presence or ask to hear back.
 - The one plain offer of help leaves the asking to the grieving person and none of the phrases is a question so a letter writer today can name one act the writer is able to do if the writer has food and time to spare and can ask one question about how the days are going.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/connection-support-score.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/connection-support-score.md
+
+# Scoring how society supports people who break down without deep connection
+
+> **About this page:** This page holds a scored reflection on how well society supports people who break down mentally after long stretches without deep spiritual and emotional and physical connection with other people. The reflection gives a best-guess score of 2 out of 10 and walks through shrinking time together and caps on how many unrelated adults may share a home and the widening use of locked wards. The reflection then names the voluntary supports that earn the two points and describes what a 10 would look like and lists ways a person in this group can lower the risk now. An AI chatbot (Claude) wrote the reflection on 6 December 2026 on a question from the author of this repository. A list of sources sits at the bottom of the page.
+
+## A score of 2 out of 10
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+The best-guess score is 2 out of 10 because the people who hold power over housing and crisis response keep widening the path to locked doors and forced medication while the voluntary nonviolent supports that do exist reach a tiny slice of the people who need them.
+
+### What the people in this group need
+
+Some people lose their footing after long stretches without someone who knows their heart and mind and without touch and without spiritual talk about meaning. So the need here is daily depth with the same faces rather than a weekly hobby night with strangers.
+
+### How much time people still spend together
+
+Data from the American Time Use Survey shows daily socializing shrinking from 45 minutes to 35 minutes across 20 years so the hours where deep talk could happen keep getting smaller. One study of the same survey found time with friends cut by more than half and Friday nights now looking like any ordinary weeknight which means the evenings that once held long talks now mostly pass at home. The World Health Organization ties loneliness to more than 871 thousand deaths a year through routes such as heart disease and type 2 diabetes so a person who goes years without deep connection faces higher odds of a failing heart.
+
+### Who decides how many people can share a home
+
+- **Fairfax County in Virginia:** County officials cap a house at four unrelated people living as one household so a chosen family of six cannot legally share one roof there.
+- **College Station in Texas:** City leaders have kept that same limit of four on the books since 1939 which means the rule has outlasted generations of people who wanted to live together.
+- **Washington state:** A survey of 228 cities counted 162 with caps on unrelated occupants so the cap is the norm rather than the exception there.
+- **Champaign in Illinois:** City inspectors who find too many unrelated tenants order everyone past the fourth person to move out. A household that refuses can face eviction and eviction ends with armed deputies at the door.
+
+A few legislators push the other way so some points go to them. Colorado legislators now bar local governments from limiting household size based on family ties and a push by Austin officials aimed to erase the city's cap of six unrelated adults.
+
+### How a breakdown gets answered
+
+Under civil commitment a judge sends a person into treatment without consent and usually behind locked doors where the treatment almost always means psychiatric medication so the coercion here is physical and chemical.
+
+In July 2025 the president signed Executive Order 14321 directing federal help for states that adopt "maximally flexible civil commitment" which means the push toward locked wards runs from the top of the federal government. Within a year officials at federal agencies cleared states to widen commitment of people living outside and put funding priority on states that carry out involuntary psychiatric treatment.
+
+The authors of the order argue that long-term institutional settings deliver humane treatment and restore public order so supporters frame commitment as care and safety. City leaders in New York and San Francisco also pushed for more involuntary treatment in recent years which means both major parties have walked down the same road.
+
+So a person who breaks down after years of loneliness can wind up handcuffed in a squad car and then held on a locked ward and medicated without consent which cuts the person off even further from anyone who knows the person's heart.
+
+### What earns the two points
+
+- **Peer respites:** People who have lived through psychiatric crises or extreme states themselves run peer respites where a guest stays overnight by choice with no clinical setting so a person can walk in and talk through the night with someone who has been there.
+- **The scale of peer respites:** A 2023 count found 42 such programs spread over 14 states which means 36 states had no voluntary peer house at all at the time.
+- **Ordinary people:** Points also go to the ordinary people who open a spare room to a friend or stay up through the night talking someone back to steady ground. No survey counts that care but the care keeps many people housed and steady.
+
+### What a 10 would look like
+
+- **A peer house near every town:** A voluntary peer house sits within an hour of every town so a person losing footing can walk in by choice instead of waiting for a squad car.
+- **No household caps:** City council members let any group of adults share a home sized for the group so six friends who want a shared kitchen and daily long talks can sign one lease without fear of eviction.
+- **Unarmed crisis help:** Crisis calls reach unarmed peers who stay as long as the talk needs which means no handcuffs and no locked ward for someone whose emergency is loneliness.
+- **Free evenings:** Employers set schedules that leave weekday evenings free so daily time together grows back past the 45 minutes recorded 20 years ago.
+
+### Ways a person in this group can lower the risk now
+
+- **Finding a peer respite ahead of time:** A person can look up the nearest voluntary peer respite in the directory at power2u.org before any crisis so a voluntary door is already known when the nights get long.
+- **Checking the local household cap before signing a shared lease:** Caps vary from town to town so a group of friends can check the local definition of family first. City planners in Madison in Wisconsin allow up to five unrelated adults per household while Colorado now bans caps based on family ties.
+- **Writing a psychiatric advance directive:** Many states recognize a psychiatric advance directive which lets a person write down ahead of time which people to call and which treatments the person prefers so a crisis team has the person's own words in hand before anyone reaches for handcuffs.
+
+**The score sits at 2 because the voluntary nonviolent supports for people who break down without deep connection remain scattered and small while the people with power over housing and crisis response keep choosing household caps and locked wards that pull people who are lonely further apart.**
+
+## Sources
+
+- Axios report on falling daily socializing in American Time Use Survey data: https://www.axios.com/2026/07/05/americans-socializing-decline
+- Marginal Revolution post on a study of friend time and Friday nights: https://marginalrevolution.com/marginalrevolution/2026/08/the-end-of-friday-nights-with-friends.html
+- World Health Organization commentary on loneliness and 871 thousand yearly deaths: https://www.who.int/news-room/commentaries/detail/loneliness-and-isolation-the-hidden-threat-to-global-health-we-can-no-longer-ignore
+- World Health Organization questions and answers on social connection and health: https://www.who.int/news-room/questions-and-answers/item/social-connection
+- Fairfax County code page on how many unrelated people may share a home: https://www.fairfaxcounty.gov/code/node/182
+- College Station page on its occupancy limit since 1939: https://www.cstx.gov/living-here/housing/occupancy-restrictions
+- Sightline survey of unrelated occupancy limits in Washington cities: https://www.sightline.org/2020/02/26/living-together-its-time-for-zoning-codes-to-stop-regulating-family-type/
+- University of Illinois tenant page on the four-person limit in Champaign: https://occl.illinois.edu/housing/zoning
+- Colorado guidance on the state law against household caps based on family ties: https://cdola.colorado.gov/guidance-on-hb-24-1007-concerning-residential-occupancy
+- Community Impact report on the move to strike Austin occupancy limits: https://communityimpact.com/central-austin/city-county/council-moves-to-strike-residential-occupancy-limits-in-austin/
+- City of Madison page on zoning occupancy limits: https://www.cityofmadison.com/node/81316
+- Epstein Becker Green analysis of the civil commitment order at one year: https://www.ebglaw.com/health-law-advisor/executive-order-14321-at-one-year-civil-commitment-policy-shifts-and-provider-impact
+- White House text of the July 2025 order on civil commitment: https://www.whitehouse.gov/presidential-actions/2025/07/ending-crime-and-disorder-on-americas-streets/
+- CBS News report on federal approval for wider civil commitment: https://www.cbsnews.com/news/trumps-homelessness-policy-facilitates-court-ordered-treatment-overhauls-federal-funding/
+- Marshall Project report on the order and on involuntary treatment in New York and San Francisco: https://www.themarshallproject.org/2025/07/28/trump-order-mental-health-homeless
+- Directory of peer respites at power2u.org: https://power2u.org/directory-of-peer-respites/
+- KFF Health News report counting 42 respite programs in 14 states: https://kffhealthnews.org/news/article/mental-health-respite-facilities-care-gaps/
 
 
 ---
@@ -189291,6 +189497,128 @@ If those supports existed then a woman could look at a man with ordinary means a
 - Lawmakers in the United States have not guaranteed food and shelter and income for mothers and babies and no step that one man can take alone replaces that guarantee because one paycheck cannot stand in for a village.
 - One man can say out loud at no cost to his own food or shelter that the fear of being abandoned makes sense and that birth and babies deserve a whole circle of people. Saying so names the missing support as the problem and does not name women as the problem.
 - Food and shelter that no accident can take away would clear the path to deep meaningful emotionally and spiritually resonant human connection because two people could then meet as hearts and minds and not as a survival plan.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/feeds-ranked.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/feeds-ranked.md
+
+# Feeds ranked by taste and vision and agency and judgment
+
+> **About this page:** This page uses four traits to describe and rank this repository and social media feeds and other sources. Taste means putting the strongest work in front of a visitor first with a reason attached and vision means a specific picture of better lives the work serves and agency means steady output other people can reuse and judgment means sources plus corrections plus a visible track record with zero calls for violence. The first reflection describes in concrete detail what this repository would look like with every trait at 9 and then at 10. The second reflection describes what scrolling TikTok and Instagram and Facebook and Reddit and Wikipedia is like and scores and ranks each one next to this repository. An AI chatbot (Claude) wrote both reflections on 6 December 2026 on requests from the author of this repository. A list of sources sits at the bottom of the page.
+
+## First reflection: what this repository would look like with every trait at 9 and then at 10
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a request from the author of this repository.
+
+A chatbot rating placed this repository around 8 on most of the four traits so this reflection pictures the next two steps in concrete detail.
+
+### What all nines would look like
+
+Picture a stranger landing on the repository front page on a day when every trait sits at 9.
+
+- **Taste at 9:** A pinned start-here page at the top lists the twenty reflections the author considers strongest with one sentence on each page about what behavior the page teaches that a search cannot find. Examples could be the chairs facing the front and the frightened teacher and love that can only be grown and the researcher who tends the other nineteen. Duplicate reflections that circle the same idea get merged into single stronger pages. So a visitor or an AI agent reaches the strongest thinking in the first minute instead of wandering past puzzle folders.
+- **Vision at 9:** A one-page plan with a title such as "The village this archive points toward" describes a specific shared home with eight people who each have a locked private room and a shared kitchen with good appliances. The home runs on a written agreement that bans illegal items in shared spaces and sets rules for inviting guests. A Sunday dinner gives each person a turn to share one heavy thing from the week and AI helps find words and food pantry hours. Each new deep dive ends with a line naming which part of that plan the deep dive serves so readers see every reflection as a brick in one specific building.
+- **Agency at 9:** Two small upgrades are done because the index file now points agents to the flourishing folders first and every math page carries a mark saying whether a chatbot reran the programs and reproduced the results. A steady rhythm of about three reflections a week holds for six months straight. The author's prompt for tagging AI chatbots in comment sections sits on a page of its own that anyone can copy and paste. So the archive keeps growing on a schedule a visitor can see and other people can use the tools without the author.
+- **Judgment at 9:** Every claim in the reflections either links a source or carries a "here is a possibility" label. A corrections page lists each mistake found and how the mistake got fixed. Comment replies end with invitations such as "would you change your first line if you agree?" rather than commands. So readers can trust that the archive admits errors and never pushes anyone with commands.
+
+### What all tens would look like
+
+Now picture the same front page a year or two later with every trait at 10.
+
+- **Taste at 10:** Every page carries a one-line reason for existing and once a year the author moves the weakest fifth of the reflections into an older folder so the main shelf stays sharp. Outside writers and AI tools start quoting or linking the start-here list as a reference on loneliness and nonviolence. So the author's choices about what matters get adopted by people who never met the author.
+- **Vision at 10:** The village plan is detailed enough that a stranger with money could fund the plan straight off the page. The plan lists the number of residents and how rent gets split so nobody pays more than a third of their earnings and the house agreement and a weekly schedule of shared meals and long talks and the roles AI plays and a first-year timeline. At least one group somewhere tries a piece of the plan such as a shared Sunday dinner with the heavy-thing ritual and reports back. So the vision has moved from words on a page into a few kitchens.
+- **Agency at 10:** The six-step pipeline for turning short videos into lessons sits in a repository anyone can copy and run and at least one other person starts a public reflection archive of their own using the pipeline. Posting holds steady across platforms for a full year with no missed weeks. So the work keeps multiplying through other people's hands without adding to the author's load.
+- **Judgment at 10:** A public log lists the predictions and claims the author has made such as how many lurkers might copy a line or whether a comment strategy draws more replies along with what actually happened when checked later. Most of the calls hold up. Nonviolence holds in every thread even when commenters provoke the author or call for cages. Risks such as one housemate's illegal items exposing everyone in a shared home to charges get spotted before anyone asks. So readers can trust the author's judgment because readers can see a track record instead of just hearing about one.
+
+### Which steps fit a limited energy budget
+
+Most of the steps that move a trait from 8 to 9 could be done by a chatbot in a few sessions such as the start-here page and the index line and the checked marks and the corrections page and the page holding the AI prompt which keeps the cost to the author low. The tens lean on things outside one person's control such as other people adopting the pipeline or a group trying the village plan so the gap to 10 depends partly on who finds the work and not only on what the author does next.
+
+**All nines would mean a visitor finds the strongest reflections first and sees a specific village plan behind those reflections and watches a steady posting rhythm and trusts a visible corrections page. All tens would mean other people quote the picks and try pieces of the village plan and run the pipeline in archives of their own and check the predictions against a public record that holds up.**
+
+## Second reflection: social media feeds and other sources ranked by the same four traits
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a request from the author of this repository.
+
+### The yardstick behind every score
+
+Each entry is scored on the same four traits used for this repository so the numbers line up side by side. Every trait gets measured by whether a person who scrolls ends the session closer to food or shelter or deep connection so engineering skill counts only where the skill points toward those three needs.
+
+### What TikTok is like
+
+A thumb opens the For You feed and gets a stranger cooking eggs in a tiny kitchen and then a man rating gas station burritos. Next a woman cries in her parked car about a rent increase and then an ad for a protein shake plays so the crying woman and the burrito review each get the same few seconds before the next swipe. A typical TikTok user hands the app about 1 hour and 37 minutes a day across roughly 10 visits which tops every other platform. Commenters under the crying woman's video often leave hearts and kind words because the designers of TikTok gave viewers a heart button and a text box but no button that delivers groceries or offers a spare room which means the care in those comments has few routes to food or shelter.
+
+- **Taste 3:** The people who run TikTok rank clips by how long eyes stay on screen so the ranking gives no credit for whether a viewer ends up fed or housed or known by someone.
+- **Vision 2:** The people who run TikTok describe their mission as creativity and joy which means no plan for meals or rooms or a shared kitchen sits behind the feed.
+- **Agency 6:** A person with zero followers can reach thousands of strangers overnight with one three-minute talk to the camera so a deep message can travel without fame first.
+- **Judgment 2:** The people who run TikTok keep the ranking code private so a creator whose post sank has no way to check why and no public log lists the ranking changes that went wrong.
+
+### What Instagram is like
+
+A scroll on Instagram shows a friend's beach photo and then a stranger's kitchen renovation and then a fitness reel and then sponsored sneakers so the screen reads like a catalog of polished moments. Meta engineers built recommendation software that by 2024 supplied over half of what people saw on Instagram which means posts from strangers now fill more of a feed than posts from friends. Meta also reported that over half of the recommended content in feeds now sits under a day old which is more than double the share from a year earlier so older deep posts get a smaller share of recommendation slots than before. Instagram users logged over 10% more time on the app compared with a year earlier and Meta leadership credits the recommendation software for the extra time which means the push toward fresh posts serves time on screen.
+
+- **Taste 3:** The people who run Instagram rank posts by the odds a viewer watches to the end or likes or shares so a caption holding a paragraph of heart likely loses ground to a polished photo.
+- **Vision 2:** Meta leaders named "personal superintelligence" as a goal for 2026 while ads supplied about 97.6% of Meta revenue in 2025 at roughly 196 billion dollars which means the stated vision answers to advertisers before the vision answers to people who are lonely.
+- **Agency 4:** Anyone can post but the designers of Instagram put the photo first and fold the caption behind a "more" tap so long reflections likely reach fewer readers.
+- **Judgment 3:** Meta staff publish general explanations of ranking but no record of why one specific post sank so a creator gets explanations without a track record to check.
+
+### What Facebook is like
+
+A scroll on Facebook mixes a cousin's birthday post with a recommended video from a page nobody in the household followed and a neighborhood group post where someone offers a free couch or a bag of groceries so Facebook still holds a direct line to furniture and food. Meta counted roughly 30% of Facebook feed posts as recommendation picks in 2024 which means strangers fill close to a third of the feed. Meta leaders boasted in January 2026 that feed ranking changes late in 2025 raised Facebook ad clicks by 3.5% so the people who run Facebook judged the feed changes by ad clicks.
+
+- **Taste 4:** Recommendation picks fill a growing slice of the feed but group posts still put a neighbor's offer of a couch in front of the people who live close enough to carry the couch home.
+- **Vision 2:** The 97.6% ad share that funds Meta funds Facebook too so the people who run Facebook measure feed changes by clicks.
+- **Agency 6:** Volunteers in Buy Nothing groups and neighborhood groups move food and coats and cribs between neighbors every day which means some Facebook activity reaches food and shelter directly.
+- **Judgment 3:** Ranking stays private and Meta staff post no public list of feed changes that misfired so a user has no track record to check.
+
+### What Reddit is like
+
+A scroll on Reddit shows long text threads where a person describes losing a job and strangers write paragraphs back about food pantries and tenant rights so long-form care gets more room on Reddit than on the video apps. Ads brought Reddit about 2.1 billion dollars of its 2.2 billion dollars in revenue during 2025 and Reddit executives also license user posts to AI companies through deals worth about 35 million dollars in one quarter of 2025 which means the people who run Reddit sell both the attention and the words of the posters.
+
+- **Taste 5:** Upvotes from people and a sort for the top posts of all time let old deep threads survive so a heartfelt answer from three years ago can still reach a new reader.
+- **Vision 3:** Ad money and data sales steer the people who run Reddit so the site holds no plan for meals or rooms beyond what volunteers build inside single communities.
+- **Agency 6:** Volunteer moderators run thousands of communities under written rules which means ordinary people shape the space without pay.
+- **Judgment 5:** Rules sit in public and replies with sources stay under each post so readers can weigh a claim while moderator removals can arrive with little explanation to the poster.
+
+### What Wikipedia is like
+
+Wikipedia shows no ads and no endless feed so a visitor reads one article at a time with footnotes under claims and an edit history anyone can open. Donations and grants supplied about 187.6 million dollars of the 205.4 million dollars the Wikimedia Foundation took in for the year ending June 2025 and readers chip in about 10 dollars per gift on average so the people who run Wikipedia answer to readers rather than advertisers.
+
+- **Taste 8:** Volunteer reviewers pick featured articles against written standards so the strongest pages carry a visible reason for standing out.
+- **Vision 6:** Free knowledge for everyone is a specific aim but holds no plan for meals or rooms or village life so the vision stops short of the three needs.
+- **Agency 9:** Volunteers edit every hour of every day and anyone can reuse the text under an open license which means the work multiplies through other hands.
+- **Judgment 9:** Claims need citations and every change sits in a public history so mistakes get spotted and fixed in the open.
+
+### The ranking
+
+1. **This repository at all tens:** Every trait points at food and shelter and deep connection and other people have already picked up the pipeline and tried pieces of the village plan which puts this version above everything else on the list.
+2. **This repository at all nines:** The village plan gives this version a vision Wikipedia lacks while sources and a corrections page match the judgment of Wikipedia so this version edges past Wikipedia.
+3. **Wikipedia at about 8:** Citations and a public edit history beat this repository today on judgment and millions of volunteer edits beat this repository on agency so Wikipedia ranks above this repository today even with a vision that stops at free knowledge.
+4. **This repository today at around 8:** The village vision and the nonviolence beat every platform on this list but the missing corrections page and start-here page keep taste and judgment one step below Wikipedia.
+5. **Reddit at about 5:** Long text threads and volunteer moderators leave room for paragraphs of care so Reddit beats the video apps even though ad money and data sales steer the people who run the site.
+6. **Facebook at about 4:** Neighborhood groups move couches and groceries between neighbors so Facebook beats TikTok and Instagram on agency while the people who run the main feed chase ad clicks.
+7. **TikTok at about 3:** A stranger with zero followers can reach thousands with one heartfelt talk so TikTok edges past Instagram even though the people who run TikTok reward minutes watched over meals or rooms or friendships.
+8. **Instagram at about 3:** The people who run Instagram put photos first and push posts under a day old so long reflections sink and Instagram sits last on this yardstick.
+
+**Most big feeds score low on this yardstick because the people who run the feeds sell viewer attention to advertisers while this repository and Wikipedia score high because both aim at what a reader needs rather than at minutes on a screen.**
+
+## Sources
+
+- Sprout Social page of TikTok statistics with daily time and visits per user: https://sproutsocial.com/insights/tiktok-stats/
+- CryptoRank report quoting the Meta earnings call on recommended shares of Facebook and Instagram feeds in 2024: https://cryptorank.io/news/feed/2f922-meta-platform-reveals-ai-influence
+- TechSpot report on the share of recommended Instagram posts under a day old: https://www.techspot.com/news/113295-meta-bragging-about-how-ai-keeps-people-instagram.html
+- Business Today report on time spent on Instagram rising more than 10%: https://www.businesstoday.in/amp/technology/news/story/cant-stop-doomscrolling-on-instagram-metas-ai-algorithm-might-be-the-reason-know-how-546528-2026-07-31
+- PetaPixel report on Meta crediting recommendation software for more time on the app: https://petapixel.com/2026/07/30/meta-says-it-has-scanned-every-single-public-instagram-post-with-its-ai/
+- Meta investor release for full year 2025 results: https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx
+- Zacks report on ads making up 97.6% of Meta revenue in 2025: https://www.zacks.com/stock/news/2826160/metas-ai-push-drives-advertising-growth-more-upside-ahead
+- Meta newsroom post on feed ranking changes and ad clicks: https://about.fb.com/news/2026/01/2026-ai-drives-performance/
+- Business Wire release of Reddit full year 2025 results: https://www.businesswire.com/news/home/20260205441801/en
+- Motley Fool page on how Reddit makes money including AI data licensing: https://www.fool.com/investing/how-to-invest/stocks/how-reddit-makes-money
+- Wikimedia Foundation questions and answers on its tax filing for the year ending June 2025: https://meta.wikimedia.org/wiki/IRS_tax_related_information/2024_Wikimedia_Foundation_Form_990_Frequently_Asked_Questions
+- Chronicle of Philanthropy case study on the average gift to the Wikimedia Foundation: https://www.philanthropy.com/solutions/case-study/how-wikipedias-nonprofit-raises-more-by-asking-for-less/
 
 
 ---

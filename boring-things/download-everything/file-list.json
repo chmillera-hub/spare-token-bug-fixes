@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-07",
- "file_count": 1922,
- "total_bytes": 129656224,
+ "built_on": "2026-12-06",
+ "file_count": 1925,
+ "total_bytes": 129699825,
  "files": [
   {
    "path": ".gitignore",
@@ -2881,7 +2881,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 61840,
+   "bytes": 62851,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3439,7 +3439,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 52151,
+   "bytes": 53129,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3572,6 +3572,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md",
+   "title": "Best friend and parent: reflections on two words that lost their full meaning",
+   "bytes": 13845,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md",
    "title": "Blame or build: reflections on group dislike and helping strangers and what calms conflict",
    "bytes": 24084,
@@ -3651,6 +3660,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/connection-support-score.md",
+   "title": "Scoring how society supports people who break down without deep connection",
+   "bytes": 9785,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/connection-support-score.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/connection-support-score.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/consciousness-survival-alarm.md",
@@ -3831,6 +3849,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/fear-of-being-left.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/fear-of-being-left.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/feeds-ranked.md",
+   "title": "Feeds ranked by taste and vision and agency and judgment",
+   "bytes": 17982,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/feeds-ranked.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/feeds-ranked.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/feelings-as-signals.md",
