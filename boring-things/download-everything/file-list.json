@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-07",
  "file_count": 1938,
- "total_bytes": 129875851,
+ "total_bytes": 129883600,
  "files": [
   {
    "path": ".gitignore",
@@ -2899,7 +2899,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 66684,
+   "bytes": 66916,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3457,7 +3457,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 56863,
+   "bytes": 57095,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3943,7 +3943,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md",
    "title": "What belongs in a free library: reflections on open recipes for behavior and on choosing a license",
-   "bytes": 7571,
+   "bytes": 12330,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md",
@@ -4240,7 +4240,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/needed-hands.md",
    "title": "Needed hands: a reflection on whether the kingdom of heaven needs human help",
-   "bytes": 3805,
+   "bytes": 6331,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/needed-hands.md",
