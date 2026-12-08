@@ -1,6 +1,6 @@
 # Known by the fruit: a reflection on answering "what about the other gods" with a test of deeper connection
 
-> **About this page:** This page holds one reflection on how a person who follows the teachings of Jesus as a pro-human radically nonviolent framework could answer someone who asks about Allah or the Roman gods or the Norse gods. The reflection proposes judging any faith by its fruit such as introductions to people who want deep conversation and shared meals and scripture read side by side and explains why low bandwidth is triage rather than a closed door. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository.
+> **About this page:** This page holds one reflection and a text from the author on how a person who follows the teachings of Jesus as a pro-human radically nonviolent framework could answer someone who asks about Allah or the Roman gods or the Norse gods. The reflection proposes judging any faith by its fruit such as introductions to people who want deep conversation and shared meals and scripture read side by side and explains why low bandwidth is triage rather than a closed door. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository. The author supplied the second section which describes the other-gods question as a pull toward a tribal scoreboard and answers it with finite bandwidth and a demand for proof of works and an open invitation to read scripture together.
 
 ## A reflection on the fruit test
 
@@ -32,6 +32,17 @@ The fruit test is not aimed at any one faith because a church that offers pews a
 ### One risk and a way to manage it
 
 Walking into a new faith community could bring pressure to convert fast or a cold shoulder once tough questions surface. A new visitor can manage that risk by stating intentions upfront such as "I'm here for deep conversation about suffering and connection and I'm reading your scripture with an open mind" so nobody expects a quick conversion and the people who enjoy questions can find the new visitor.
+
+## Second section: the author's text on disarming the other-gods question
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+When people challenge a pro-human, radically non-violent Jesus framework by asking, "Well, what about Allah, the Norse gods, or the Roman gods?", they are usually trying to pull the conversation into a tribal debate over a metaphysical scoreboard. Shifting to a practical, relational filter flips the dynamic completely:
+
+- **Finite bandwidth is not tribalism:** Focusing on Jesus and the Old and New Testaments simply because that is the symbolic language you currently have the bandwidth to explore is just respecting human limits—not claiming exclusive hostility toward people who find well-being in other traditions.
+- **Raw power is a terrible sales pitch:** Telling someone to believe in a deity simply because it is "all-powerful" is cosmic authoritarianism. It does nothing to help a living person process suffering, navigate loneliness, or build a healthier environment. Asking for proof of works—how a framework actually translates into care, clarity, and deeper human connection—cuts straight through dogma.
+- **Calling the bluff on community:** Responding with openness—"Show me the people in your community who want deep, emotionally honest conversations; let's sit down and break down scenes from the Quran together to see how it resonates"—acts as an immediate litmus test. It separates people who actually have a warm, reflective village to share from those who are only trying to win an internet argument or score a conversion.
+- **Judging by fruit, not marketing:** Any spiritual framework is worth exploring if its texts and community help metabolize pain and spark deep human connection; if it is just a demand for blind obedience or a rhetorical trap, it isn't worth the energy.
 
 ## Sources
 

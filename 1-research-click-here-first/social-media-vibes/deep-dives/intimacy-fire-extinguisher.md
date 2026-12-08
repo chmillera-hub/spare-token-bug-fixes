@@ -1,6 +1,6 @@
 # The fire extinguisher nobody thinks they need: a reflection on the claim that lack of intimacy won't kill anyone
 
-> **About this page:** This page holds one reflection on the claim that a marriage does not need physical intimacy because nobody drops dead without it. The reflection compares wanted touch to a fire extinguisher that a house can stand without until the night a fire starts and traces how months without touch can smolder into distance and a split and an eviction and then lists ways two people can tend the need without pressure on anyone. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository.
+> **About this page:** This page holds one reflection and a text from the author on the claim that a marriage does not need physical intimacy because nobody drops dead without it. The reflection compares wanted touch to a fire extinguisher that a house can stand without until the night a fire starts and traces how months without touch can smolder into distance and a split and an eviction and then lists ways two people can tend the need without pressure on anyone. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository. The author supplied the second section which calls the survival bar for intimacy a bare-minimum fallacy and describes touch starvation as a slow structural stressor that can wreck a marriage or a person.
 
 ## A reflection on the fire extinguisher nobody thinks they need
 
@@ -34,3 +34,14 @@ Measuring a need by whether someone drops dead within a week would also cross ou
 - **Wider circles of wanted touch:** People living alone or in marriages without touch can seek hugs from friends and family members who enjoy hugs since caring touch from many people can ease touch starvation and not only touch from one spouse.
 
 A home with an extinguisher under the sink still hopes never to use the extinguisher and a relationship that treats physical intimacy as a need worth tending still hopes never to face the fire so the preparation is where the love shows.
+
+## Second section: the author's text on intimacy as a structural fire extinguisher
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Dismissing physical and emotional intimacy because "a lack of it won't kill you" sets the bar for human well-being at bare biological survival—confusing "not dropping dead by Friday" with actually keeping a life or relationship standing.
+
+- **The fire extinguisher analogy:** Technically, the laws of physics do not require a fire extinguisher, smoke detectors, or insulation for four walls and a roof to stand on day one. Yet nobody with common sense calls an uninsulated tinderbox a safe home—and acting surprised when it burns down is absurd.
+- **The bare-minimum fallacy:** Treating physical intimacy as an optional luxury because you won't drop dead from lacking it within a week is technicality-based gaslighting. Humans are not just biological engines needing calories and oxygen; we are nervous systems built for co-regulation, warmth, and closeness.
+- **Slow erosion still wrecks the structure:** Touch starvation and chronic isolation act as slow-burning structural stressors—quietly driving emotional burnout, resentment, depression, and measurable health decline until the whole system catches fire.
+- **Fake surprise at a predictable collapse:** Stripping away a core preventative buffer, insisting it isn't strictly required, and then acting shocked when a marriage implodes or a person spirals ignores the obvious cause and effect.

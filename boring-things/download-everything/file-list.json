@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
  "file_count": 1983,
- "total_bytes": 130261249,
+ "total_bytes": 130265387,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 79339,
+   "bytes": 79476,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 69199,
+   "bytes": 69336,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4060,7 +4060,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md",
    "title": "Known by the fruit: a reflection on answering \"what about the other gods\" with a test of deeper connection",
-   "bytes": 4789,
+   "bytes": 6911,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md",
@@ -4258,7 +4258,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md",
    "title": "The fire extinguisher nobody thinks they need: a reflection on the claim that lack of intimacy won't kill anyone",
-   "bytes": 5018,
+   "bytes": 6760,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md",
