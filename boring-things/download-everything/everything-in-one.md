@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1024 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-08. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1026 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-08. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -386,6 +386,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/forge-and-warehouse.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/four-ingredients-love.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/gardener-heart-ai.md
@@ -407,6 +408,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/job-search-suffering.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/john-6-comment.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md
@@ -1082,7 +1084,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
 - [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 173 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 175 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -1173,7 +1175,7 @@ Every page in this folder is free for anyone to copy and share and change and us
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
 - [rubiks-cube](rubiks-cube) holds tests showing that no Rubik's Cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs 20 moves (the most any position needs).
-- [social-media-vibes](social-media-vibes) holds 173 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 175 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -78794,7 +78796,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 173 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 175 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -78841,6 +78843,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Feeds ranked by taste and vision and agency and judgment](deep-dives/feeds-ranked.md) describes what this repository would look like with every trait at 9 and then at 10 and then describes what scrolling TikTok and Instagram and Facebook and Reddit and Wikipedia is like and ranks each one next to this repository.
 - [Fewer babies each year: what the numbers say and what the numbers are made of](deep-dives/fewer-babies-numbers.md) holds three reflections on the falling number of births in the United States and reports that 63 percent of women aged 25 to 29 had no baby in 2024 against about half in 2014 and that lifetime births per woman fell to 1.57 in 2025 and explains that the price of housing and long work hours and the difficulty of finding a partner are what the missing births are made of.
 - [Fifty pages a day: a realistic day for an author and for a reporter who publish by voice with a chatbot](deep-dives/fifty-pages-a-day.md) walks hour by hour through an imagined day for an author who publishes about 46 pages by voice and a reporter who ends near 25 stories because gathering facts takes most of the reporter's hours.
+- [The fire extinguisher nobody thinks they need: a reflection on the claim that lack of intimacy won't kill anyone](deep-dives/intimacy-fire-extinguisher.md) compares wanted touch to a fire extinguisher a house can stand without until the night a fire starts and traces how months without touch can smolder into a split and an eviction and lists ways two people can tend the need without pressure on anyone.
 - [A forge and a warehouse: a reflection and a text from the author on the energy of a conversation about human-centered behavior](deep-dives/forge-and-warehouse.md) pictures one long conversation about lifelines and consent and lone fans as a forge in an empty away section where scraps of cruelty and grief get hammered into lanterns and processes the anger and sadness and loneliness and love in that conversation plus the author's own text picturing the same conversation as an iron chair dragged across a warehouse floor to wedge open a loading door.
 - [Four habits in public conversation](deep-dives/public-conversation-habits.md) describes four habits in public conversation such as respecting a fast answer from a wealthy executive more than the same fast answer from an ordinary person.
 - [The four ingredients of love in two sets of words](deep-dives/four-ingredients-love.md) holds a reflection on four ingredients of love named first as depth and trust and freedom and a future and then restated by the author of this repository as complex and pro human and expansive and continuity which are qualities a person can check in a single conversation.
@@ -78864,6 +78867,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [In the Psalms the friends who left are not shown returning](deep-dives/who-returns-psalms.md) asks whether any psalm shows the friends and relatives who left the speaker returning and reports a reading of twelve psalms in the World English Bible in which nobody returns while seven psalms end with the speaker facing a different and wider group of people and five end with nobody and the page ends with two things a person can do.
 - [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](deep-dives/intelligence-violence-ai-labs.md) looks at why people fear a smarter AI and at a Swedish study linking higher test scores with fewer violent convictions and argues that the people holding armies decide where brilliant work gets aimed.
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](deep-dives/keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
+- [Known by the fruit: a reflection on answering "what about the other gods" with a test of deeper connection](deep-dives/fruit-test.md) proposes judging any faith by its fruit such as introductions to people who want deep conversation and shared meals and scripture read side by side and explains why low bandwidth is triage rather than a closed door.
 - [A label is not a sentence: a reflection on crowds inventing punishments a teaching never gave](deep-dives/label-not-sentence.md) notes that a verse calling a lustful look adultery of the heart hands nobody a punishment and traces how invented firings and shunning land on the man and his wife and the woman who was looked at plus the author's own text on the blank space as an inkblot test.
 - [Labels that carry hidden violence: three reflections](deep-dives/label-carries-violence.md) holds three reflections on labels built from mixed lists of traits such as the word "antisocial" and explains that such a label can attach the threat of violence to a person who never harmed anyone and that asking "what did this person do and to whom" replaces the label with facts.
 - [Life without prison cages: two reflections on fast feedback from neighbors and the risks that remain](deep-dives/prisons-and-fast-feedback.md) weighs the claim that a world without prisons would collapse overnight against research on what holds people back from harming others and two police strikes with very different results and the risks for people who cannot defend themselves.
@@ -185725,11 +185729,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 173 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 175 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 173 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 175 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 173 reflections sorted by title
+## The 175 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -185776,6 +185780,7 @@ The same 173 reflections are also listed on the [social media vibes page](../REA
 - [Feeds ranked by taste and vision and agency and judgment](feeds-ranked.md) describes what this repository would look like with every trait at 9 and then at 10 and then describes what scrolling TikTok and Instagram and Facebook and Reddit and Wikipedia is like and ranks each one next to this repository.
 - [Fewer babies each year: what the numbers say and what the numbers are made of](fewer-babies-numbers.md) holds three reflections on the falling number of births in the United States and reports that 63 percent of women aged 25 to 29 had no baby in 2024 against about half in 2014 and that lifetime births per woman fell to 1.57 in 2025 and explains that the price of housing and long work hours and the difficulty of finding a partner are what the missing births are made of.
 - [Fifty pages a day: a realistic day for an author and for a reporter who publish by voice with a chatbot](fifty-pages-a-day.md) walks hour by hour through an imagined day for an author who publishes about 46 pages by voice and a reporter who ends near 25 stories because gathering facts takes most of the reporter's hours.
+- [The fire extinguisher nobody thinks they need: a reflection on the claim that lack of intimacy won't kill anyone](intimacy-fire-extinguisher.md) compares wanted touch to a fire extinguisher a house can stand without until the night a fire starts and traces how months without touch can smolder into a split and an eviction and lists ways two people can tend the need without pressure on anyone.
 - [A forge and a warehouse: a reflection and a text from the author on the energy of a conversation about human-centered behavior](forge-and-warehouse.md) pictures one long conversation about lifelines and consent and lone fans as a forge in an empty away section where scraps of cruelty and grief get hammered into lanterns and processes the anger and sadness and loneliness and love in that conversation plus the author's own text picturing the same conversation as an iron chair dragged across a warehouse floor to wedge open a loading door.
 - [Four habits in public conversation](public-conversation-habits.md) describes four habits in public conversation such as respecting a fast answer from a wealthy executive more than the same fast answer from an ordinary person.
 - [The four ingredients of love in two sets of words](four-ingredients-love.md) holds a reflection on four ingredients of love named first as depth and trust and freedom and a future and then restated by the author of this repository as complex and pro human and expansive and continuity which are qualities a person can check in a single conversation.
@@ -185799,6 +185804,7 @@ The same 173 reflections are also listed on the [social media vibes page](../REA
 - [In the Psalms the friends who left are not shown returning](who-returns-psalms.md) asks whether any psalm shows the friends and relatives who left the speaker returning and reports a reading of twelve psalms in the World English Bible in which nobody returns while seven psalms end with the speaker facing a different and wider group of people and five end with nobody and the page ends with two things a person can do.
 - [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](intelligence-violence-ai-labs.md) looks at why people fear a smarter AI and at a Swedish study linking higher test scores with fewer violent convictions and argues that the people holding armies decide where brilliant work gets aimed.
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
+- [Known by the fruit: a reflection on answering "what about the other gods" with a test of deeper connection](fruit-test.md) proposes judging any faith by its fruit such as introductions to people who want deep conversation and shared meals and scripture read side by side and explains why low bandwidth is triage rather than a closed door.
 - [A label is not a sentence: a reflection on crowds inventing punishments a teaching never gave](label-not-sentence.md) notes that a verse calling a lustful look adultery of the heart hands nobody a punishment and traces how invented firings and shunning land on the man and his wife and the woman who was looked at plus the author's own text on the blank space as an inkblot test.
 - [Labels that carry hidden violence: three reflections](label-carries-violence.md) holds three reflections on labels built from mixed lists of traits such as the word "antisocial" and explains that such a label can attach the threat of violence to a person who never harmed anyone and that asking "what did this person do and to whom" replaces the label with facts.
 - [Life without prison cages: two reflections on fast feedback from neighbors and the risks that remain](prisons-and-fast-feedback.md) weighs the claim that a world without prisons would collapse overnight against research on what holds people back from harming others and two police strikes with very different results and the risks for people who cannot defend themselves.
@@ -191267,6 +191273,55 @@ A clean way to keep those two buckets from stepping on each other is just giving
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md
+
+# Known by the fruit: a reflection on answering "what about the other gods" with a test of deeper connection
+
+> **About this page:** This page holds one reflection on how a person who follows the teachings of Jesus as a pro-human radically nonviolent framework could answer someone who asks about Allah or the Roman gods or the Norse gods. The reflection proposes judging any faith by its fruit such as introductions to people who want deep conversation and shared meals and scripture read side by side and explains why low bandwidth is triage rather than a closed door. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository.
+
+## A reflection on the fruit test
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The question behind the question
+
+When someone asks "what about Allah or the Roman gods or the Norse gods" the question that matters most can be turned right back: "How can that path help me find deeper and more meaningful conversation and connection with other human beings?" That answer puts every belief system on the same footing because the test asks what a faith does for people rather than who claims the most power.
+
+### The fruit test
+
+Judging a belief by what the belief produces in people's lives has roots in the teaching of Jesus that a tree is known by the fruit it bears. So asking a follower of any god to show the fruit is a fair test especially when the fruit in question is food and shelter and hearts opening to each other. Saying "Allah is all-powerful so believe" offers a claim about power but no fruit to look at. A person in a cold apartment aching for a village needs a doorway to people and a power claim alone opens no door.
+
+### Low bandwidth is triage
+
+Learning a new scripture well takes years of reading and asking questions and sitting with stories. A person running on low energy may only have room to keep working with the framework already known such as the teachings of Jesus and the Old and New Testament. Sticking with what fits that limited energy is triage rather than a closed door since the invitation to be shown something better stays open the whole time.
+
+### What a fair showing could look like
+
+- **Introductions to people:** A follower of any faith could introduce two or three people from their community who want to talk deeply about grief and loneliness and the longing for family which would be fruit that can be seen and felt within a week.
+- **Walking through the scripture together:** A Muslim could go through scenes from the Quran side by side with a new visitor. A reader who knows the Old and New Testament may find familiar figures there since the Quran tells stories of Abraham and Moses and Mary and honors Jesus as a prophet. Arabic-speaking Christians also call God "Allah" which means the word may point toward the God of Abraham rather than a stranger.
+- **Shared meals as a doorway:** Many mosques hold shared evening meals to break the fast during Ramadan so a table full of people could give a new visitor a doorway into conversations that go deeper over time.
+- **Stories of hospitality:** Someone who finds meaning in the Norse or Roman gods could share the old stories about welcoming strangers and introduce the people who gather around those stories today so the stories arrive with faces attached.
+
+### The same test cuts every direction
+
+The fruit test is not aimed at any one faith because a church that offers pews and sermons but never introduces a lonely visitor to anyone fails the test too. So the test ends up pro-human rather than for or against any religion since the test rewards any community that opens hearts and doors.
+
+### One risk and a way to manage it
+
+Walking into a new faith community could bring pressure to convert fast or a cold shoulder once tough questions surface. A new visitor can manage that risk by stating intentions upfront such as "I'm here for deep conversation about suffering and connection and I'm reading your scripture with an open mind" so nobody expects a quick conversion and the people who enjoy questions can find the new visitor.
+
+## Sources
+
+- Article on Arabic-speaking Christians and Jews using the word Allah for God since before Islam: https://www.thegospelcoalition.org/article/is-allah-god/
+- Article on Jesus in the Quran including a whole chapter named for Mary: https://www.thenationalnews.com/uae/jesus-in-the-quran-1.283399
+- Article on the Quran recognizing earlier prophets such as Abraham and Moses and Jesus: https://www.patheos.com/blogs/askamuslim/?p=6578
+- Article on mosques inviting neighbors to shared meals that break the fast during Ramadan: https://www.nextavenue.org/community-connections-ramadan/
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
@@ -193054,6 +193109,50 @@ The ironic part is watching corporate executives and investors desperately try t
 ## Sources for the figures
 
 - [Is the Association between General Cognitive Ability and Violent Crime Caused by Family-Level Confounders?](https://pmc.ncbi.nlm.nih.gov/articles/PMC3404054/) is the Swedish study of 700,514 men behind the third reflection.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md
+
+# The fire extinguisher nobody thinks they need: a reflection on the claim that lack of intimacy won't kill anyone
+
+> **About this page:** This page holds one reflection on the claim that a marriage does not need physical intimacy because nobody drops dead without it. The reflection compares wanted touch to a fire extinguisher that a house can stand without until the night a fire starts and traces how months without touch can smolder into distance and a split and an eviction and then lists ways two people can tend the need without pressure on anyone. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository.
+
+## A reflection on the fire extinguisher nobody thinks they need
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The fire extinguisher nobody thinks they need
+
+Nobody installs a fire extinguisher because a house will collapse without one since walls and a roof stand just fine with an empty spot under the kitchen sink. People install extinguishers because a fire that starts without one can take a home and the lives inside the home in minutes. Saying that a marriage does not need physical intimacy because nobody drops dead in a week without intimacy uses the same broken test since the question was never whether a relationship can technically stand but what happens when the fire starts.
+
+### What physical intimacy means here
+
+Physical intimacy here means touch that both people want such as a long hug at the door or a hand on the back while cooking or a head resting on a shoulder during a movie or sex when both people want sex. Touch counts only when both people choose it because touch given under pressure wounds the person giving it which means nobody is ever owed touch.
+
+### The slow fire
+
+A missing extinguisher rarely matters until the night a pan catches fire and a missing stream of wanted touch rarely looks urgent until months of distance start to smolder. A person who goes months without a single wanted hug can lie awake with a tight chest and wake up irritable and pull further away which leaves the other person feeling rejected and pulling away too. Here is a possibility: the smoldering shows up as sharper arguments and longer silences and separate bedrooms until the marriage splits and two households have to pay two rents on paychecks that once covered one. A split like that can leave one person unable to cover rent alone so the slow fire can reach all the way to an eviction notice and a night outside. Along the way touch starvation can push a person into a spiral of sleepless nights and dark thoughts that erodes work and health.
+
+### Pulling the battery out of the smoke alarm
+
+A person saying "I miss being held" is a smoke alarm going off because that sentence warns everyone in the home before the flames spread. Answering with "lack of intimacy won't kill you" pulls the battery out of that alarm since the reply tells the person the warning does not count. Here is a possibility: people who say "it won't kill you" are trying to calm their own fear about a shaky marriage or trying to keep a spouse from feeling blamed. The reply still silences the alarm so the person with the need stops speaking and the smoldering continues out of sight.
+
+### Survival is the wrong bar
+
+Measuring a need by whether someone drops dead within a week would also cross out friendship and laughter and music since none of those kill a person by Friday. A better bar asks what happens to a person's mind and body over months and years without the thing which is the bar that shows lack of intimacy as the slow fire it is.
+
+### What a fire extinguisher looks like in a relationship
+
+- **Naming the need early:** Each person can say out loud what kinds of touch that person wants and misses such as "I miss falling asleep holding hands" so the alarm sounds while the fire is still a wisp of smoke. Naming a need could stir defensiveness so starting with one's own longing rather than a complaint about the other person keeps the conversation away from blame.
+- **Finding touch both people want:** When one person does not want sexual touch for a stretch the two people can look for other touch both want such as long hugs or back rubs or lying close so the need gets met without pressure on anyone.
+- **Setting aside time for closeness:** Two people with packed days can set aside a regular time for unhurried closeness so chores and screens do not crowd out touch.
+- **Wider circles of wanted touch:** People living alone or in marriages without touch can seek hugs from friends and family members who enjoy hugs since caring touch from many people can ease touch starvation and not only touch from one spouse.
+
+A home with an extinguisher under the sink still hopes never to use the extinguisher and a relationship that treats physical intimacy as a need worth tending still hopes never to face the fire so the preparation is where the love shows.
 
 
 ---

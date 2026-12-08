@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
- "file_count": 1981,
- "total_bytes": 130249940,
+ "file_count": 1983,
+ "total_bytes": 130261249,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 78577,
+   "bytes": 79339,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 68459,
+   "bytes": 69199,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4058,6 +4058,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md",
+   "title": "Known by the fruit: a reflection on answering \"what about the other gods\" with a test of deeper connection",
+   "bytes": 4789,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md",
    "title": "Games and spreading depth: a reflection on how much emotional depth moves between human minds during play",
    "bytes": 7446,
@@ -4245,6 +4254,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md",
+   "title": "The fire extinguisher nobody thinks they need: a reflection on the claim that lack of intimacy won't kill anyone",
+   "bytes": 5018,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/job-search-suffering.md",
