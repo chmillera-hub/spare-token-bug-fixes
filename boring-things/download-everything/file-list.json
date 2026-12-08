@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
  "file_count": 1986,
- "total_bytes": 130294538,
+ "total_bytes": 130300825,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 80678,
+   "bytes": 80906,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 70505,
+   "bytes": 70733,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3664,7 +3664,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md",
    "title": "Blessing the corporation: two reflections on a prayer that placed a ministry beside the man its board fired",
-   "bytes": 12566,
+   "bytes": 14545,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md",
@@ -3754,7 +3754,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/comfort-on-loan.md",
    "title": "Comfort on loan: two reflections on feeling miserable with air conditioning and a full grocery store",
-   "bytes": 9065,
+   "bytes": 11071,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/comfort-on-loan.md",
@@ -4285,7 +4285,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md",
    "title": "A single founder and a marriage-focused church: a reflection on what the Gospels say about marriage",
-   "bytes": 5149,
+   "bytes": 6995,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md",
