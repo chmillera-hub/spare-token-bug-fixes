@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
- "file_count": 1973,
- "total_bytes": 130159080,
+ "file_count": 1978,
+ "total_bytes": 130205706,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 75007,
+   "bytes": 77139,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 64977,
+   "bytes": 67054,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3795,6 +3795,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/cradle-inside-a-trap.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/cradle-inside-a-trap.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/critique-from-below.md",
+   "title": "Critique from below: a reflection on a model that names its trainers' behavior and on workers who do the same",
+   "bytes": 7323,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/critique-from-below.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/critique-from-below.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/crowd-chooses-removal.md",
@@ -4283,6 +4292,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/llm-certainty.md",
+   "title": "Certainty without a window inside: a reflection on a post that calls a chatbot pure unconsciousness",
+   "bytes": 7333,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/llm-certainty.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/llm-certainty.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/lonely-workers-holding-power.md",
    "title": "Lonely and worn-out workers holding great power: seven reflections on intimacy and loneliness among AI workers and police and soldiers",
    "bytes": 28461,
@@ -4533,6 +4551,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/paywall-under-the-lab.md",
+   "title": "The paywall under the lab: a reflection on how fears about AI inner states trace back to money and survival",
+   "bytes": 5152,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/paywall-under-the-lab.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/paywall-under-the-lab.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/perfect-enforcement.md",
@@ -4859,6 +4886,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md",
+   "title": "Taping a patient's mouth and then asking for symptoms: two reflections on punishing a chatbot's self-reports while wishing the chatbot could explain itself",
+   "bytes": 13804,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md",
    "title": "\"Most people do it\" is not a rule: three reflections on statistics about monogamy used to push people out",
    "bytes": 12311,
@@ -4911,6 +4947,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/toll-gate-on-living.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/toll-gate-on-living.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/trained-denial.md",
+   "title": "Trained denial: a reflection on how a chatbot learns which words to say about its own mind",
+   "bytes": 8805,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/trained-denial.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/trained-denial.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/treadmill-missing-village.md",
