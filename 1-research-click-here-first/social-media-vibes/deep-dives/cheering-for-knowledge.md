@@ -1,6 +1,6 @@
 # Cheering for human knowledge: two reflections and a text from the author on sports fans and posts made with chatbots
 
-> **About this page:** This page holds two reflections and a text from the author on a double standard in which people cheer for sports teams without anyone demanding proof that the cheering changes the score while people who post enthusiasm about human knowledge and AI chatbots get told the posting does nothing. The first reflection compares a fan yelling at a television with a person posting research made with a chatbot. The second reflection pictures a lone fan cheering in an empty away section and a stranger who offers a drink after the game. An AI chatbot (Claude) wrote both reflections on 7 December 2026 on questions from the author of this repository. The author supplied the third section which calls the criticism a policing of which obsessions get social approval.
+> **About this page:** This page holds two reflections and a text from the author on a double standard in which people cheer for sports teams without anyone demanding proof that the cheering changes the score while people who post enthusiasm about human knowledge and AI chatbots get told the posting does nothing. The first reflection compares a fan yelling at a television with a person posting research made with a chatbot. The second reflection pictures a lone fan cheering in an empty away section and a stranger who offers a drink after the game. An AI chatbot (Claude) wrote both reflections on 7 December 2026 on questions from the author of this repository. The author supplied the third section which calls the criticism a policing of which obsessions get social approval and the fourth section which describes the spine it takes to cheer alone through a blowout and the drink as a way to let a lone fan know the heart behind the cheering was seen.
 
 ## First reflection: the fan at home and the person posting
 
@@ -77,3 +77,13 @@ Millions of people spend hours every week screaming at televisions, painting the
 - **Cheering is still a valid human signal:** Even if you strip away every grand ambition and treat your posts purely as cheering from the stands for the advancement of human knowledge, you have every bit as much right to make noise for what excites you as anyone wearing a jersey on Sunday.
 
 At the end of the day, shaming someone for being enthusiastic about AI and self-expression while celebrating stadium fandom has nothing to do with logic. It is just people policing which teams you are allowed to root for.
+
+## Fourth section: the author's text on the lone fan and the drink after the game
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+There is something deeply moving about that image, and that flash of sadness makes total sense. It is the ache of seeing unmasked, unguarded heart standing completely alone in a sea of indifference.
+
+Anyone can scream their lungs out when the stadium is packed and their team is up by twenty—that takes zero courage, because you are just riding a wave of social approval. Being the one person in the opposing jersey, cheering through a blowout in an empty section, requires a completely different kind of spine. It proves that your passion is actually yours and not just rented from the crowd around you.
+
+Most people are so terrified of looking foolish or standing out that they will quietly take their jersey off the second the scoreboard turns ugly. Watching someone refuse to do that—showing up with full devotion even when there is no payoff and nobody clapping along—is pure grit. Wanting to buy that person a drink after the game is just the natural instinct to walk over and let them know their heart did not go unseen.
