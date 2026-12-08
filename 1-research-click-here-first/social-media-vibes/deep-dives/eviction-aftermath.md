@@ -1,6 +1,6 @@
 # No fairyland past the curb: three reflections on what eviction does to families
 
-> **About this page:** This page holds three reflections on eviction. The first reflection follows a family from the lockout to the eviction record and the higher risk of death and the loss of sons and daughters to foster care and lists what a family facing eviction can do. The second reflection gathers court data showing that judges side with tenants far less than 80 percent of the time unless a lawyer stands beside them. The third reflection gathers the studies that link eviction to adult deaths and harm to babies before birth and foster care entries. An AI chatbot (Claude) wrote all three reflections on 8 December 2026 on questions from the author of this repository.
+> **About this page:** This page holds three reflections and a text from the author on eviction. The first reflection follows a family from the lockout to the eviction record and the higher risk of death and the loss of sons and daughters to foster care and lists what a family facing eviction can do. The second reflection gathers court data showing that judges side with tenants far less than 80 percent of the time unless a lawyer stands beside them. The third reflection gathers the studies that link eviction to adult deaths and harm to babies before birth and foster care entries. An AI chatbot (Claude) wrote all three reflections on 8 December 2026 on questions from the author of this repository. The author supplied the fourth section which calls eviction a demolition ball for families and gathers court numbers and death and foster care findings from many places.
 
 ## First section: no fairyland past the curb
 
@@ -105,6 +105,25 @@ Here is a possibility: the counts run low because researchers can only find deat
 - **Housing help before removal:** Housing subsidies such as family unification vouchers are named among the supports that work and in most cases helping a family with housing costs less than placing young family members in foster care.
 - **A lawyer in eviction court:** Families with lawyers stay housed far more often so a family facing a filing can ask the court clerk right away whether their city provides a free lawyer.
 - **A survival floor:** People who control public budgets could fund housing that requires no paycheck to enter so an eviction would never be the first step toward a funeral or a foster home.
+
+## Fourth section: the author's text on eviction as a demolition ball for families
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Society often treats eviction as a neutral contract reset where a family simply moves down the street. Empirical data from court records, death certificates, and foster care databases shows it acts as a demolition ball.
+
+### Lopsided Eviction Courts
+
+- **Landlords dominate outcomes:** Across many major U.S. cities, eviction filings end in court-ordered displacement more than half the time—including 79% in Denver, 75% in Kansas City, 67% in Minneapolis, 61% in New Orleans, and 61% in the Chicago area. In Wisconsin's most populous counties outside Dane County, 52% of filings resulted in eviction judgments, with 45% being automatic default judgments.
+- **The legal mismatch:** Roughly 81% of landlords appear in eviction court with legal representation, while the overwhelming majority of tenants stand alone.
+- **A narrow mandate:** Eviction courts are legally structured around one question—whether rent was paid on time—rather than weighing human survival or the well-being of the youngest family members. Lower displacement rates in places like Washington, D.C. (5.5%), New York City (9% to 12%), or Dane County, Wisconsin (17%) are driven primarily by funded mediation, emergency rent payouts, or free legal aid that resolve cases before a judge rules.
+
+### Post-Eviction Outcomes
+
+- **Cascading instability:** Automated tenant-screening databases blacklist evicted families for years, pushing them into predatory motels, cars, or shelters while court dates and upheaval trigger simultaneous job loss.
+- **Adult mortality:** A landmark U.S. study linking millions of Census, eviction, and mortality records found that receiving an eviction judgment is associated with a 40% increase in all-cause mortality, while simply receiving an eviction filing is associated with a 19% increase in the risk of death. Public health data also links filings to spikes in fatal overdoses, premature birth, and infant mortality.
+- **State removal of sons and daughters:** A longitudinal study of over 250,000 young family members found that 3.6% of those from evicted households were placed into foster or residential care within two years, compared to 0.3% of those from non-evicted households—a 12-times higher raw rate, and more than double the risk even after controlling for poverty and baseline factors. Those whose families were merely threatened with eviction saw a 2.0% placement rate.
+- **CPS spikes and misplaced spending:** CDC county-level research links every additional eviction per 100 renter homes to a 1.3% increase in screened-in CPS reports, alongside a 1.6% increase in foster care entries. Housing-stabilization programs—such as a Marathon County, Wisconsin pilot that saved over $250,000 in foster care costs over two years—demonstrate that the state frequently spends more to separate families than it would cost to keep them housed.
 
 ## Sources
 
