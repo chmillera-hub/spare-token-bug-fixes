@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
  "file_count": 1981,
- "total_bytes": 130241056,
+ "total_bytes": 130243373,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 77206,
+   "bytes": 78381,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 67121,
+   "bytes": 68263,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -5012,13 +5012,13 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/vending-machine-intimacy.md"
   },
   {
-   "path": "1-research-click-here-first/social-media-vibes/deep-dives/village-childhood.md",
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/village-upbringing.md",
    "title": "Growing up in a village compared to a modern classroom: a reflection on what a person aged nine to twelve would know",
    "bytes": 6050,
    "type": "md",
    "area": "research",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/village-childhood.md",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/village-childhood.md"
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/village-upbringing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/village-upbringing.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/walkout-tuesday.md",
