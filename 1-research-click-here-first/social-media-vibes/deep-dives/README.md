@@ -1,10 +1,10 @@
 # Deep dives
 
-This folder holds the 178 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 179 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 178 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 179 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 178 reflections sorted by title
+## The 179 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -182,6 +182,7 @@ The same 178 reflections are also listed on the [social media vibes page](../REA
 - [Why a question travels further than a verdict](question-or-verdict.md) explains why a question such as "what does that word mean to you?" teaches and spreads further than a verdict such as "you are dumb" and ends with five quick points.
 - [Why money is not the number being raised here](why-not-money.md) explains why the work in the social media vibes folder is not aimed at making money and lists the numbers the author seems to watch in place of money such as how hard a line lands and how far a behavior spreads.
 - [A winning strategy that nobody can weaken: two reflections](physics-no-patch.md) holds two reflections that compare life to a game with no studio to weaken a winning strategy and explain that a strategy built on physics and human nature such as sharing food and shelter keeps working while a strategy built on a human-made rule lasts only until people in power change the rule.
+- [The Word and the bottleneck: a reflection on why plain text keeps winning for sharing a heart](text-is-the-vessel.md) connects the opening of the Gospel of John to communication itself and explains why text carries the most of a person's inner life per hour and why a private journal fades while public writing stays alive and why reaching readers still depends on someone answering back.
 - [Work that ends in a mouth or in a locked dumpster: six reflections on labor and food waste and despair](work-that-reaches-a-mouth.md) argues that the same work feels like despair or like meaning depending on whether the work reaches people who know the worker and points to a 2023 law that protects stores giving food away free.
 - [The writers nobody can hear anymore: what an unreadable old book shows about being understood](writers-unheard.md) looks at the unreadable old handwritten book from the side of the scribes who wrote the book and compares the scribes with a person whose careful words reach no reader and ends with two quick points.
 

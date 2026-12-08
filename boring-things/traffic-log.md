@@ -4,6 +4,45 @@
 
 How to read the numbers: a view is one page opened in a browser. A unique visitor is one person or device and the author's own visits are counted. A clone is one full copy of the repository pulled by a program. A unique cloner is one machine and not one person because every automatic rebuild of the website and every chatbot session pulls a copy from a different machine.
 
+## 8 December 2026 (afternoon)
+
+This entry covers 24 November to 7 December.
+
+- Views: 147
+- Unique visitors: 15
+- Clones: 2067
+- Unique cloners: 539
+- Stars and forks and watchers: 0 and 0 and 0
+- Uploads recorded in the repository history from 24 November to 7 December: 263 (each upload starts one automatic website rebuild and each rebuild pulls one copy)
+
+Sites that sent visitors
+
+- Instagram: 5 views from 5 visitors
+- X (shown as t.co): 15 views from 4 visitors
+- github.com: 8 views from 4 visitors
+- Google: 1 view from 1 visitor
+- Facebook: 1 view from 1 visitor
+
+Most viewed pages
+
+- Front page: 39 views from 14 visitors
+- The activity summary page: 9 views from 2 visitors
+- Eight pages or folders inside the research folder: 9 views from 2 visitors and 6 views from 2 visitors and 5 views from 2 visitors and 4 views from 2 visitors and 3 views from 2 visitors and 3 views from 2 visitors and 3 views from 1 visitor and 2 views from 2 visitors. The recording cut off the full addresses so the exact pages were not recorded.
+
+What the daily graphs show
+
+- Views were highest near 28 November at about 52 in one day and stayed under about 10 a day through early December.
+- Unique visitors reached 4 in a single day near 28 November and again on the last day of the window.
+- Clones rose and fell between about 35 and about 290 a day with the highest day near 29 November and another high day of about 260 on the last day of the window.
+
+## What changed between 29 November and 8 December
+
+- Unique visitors fell from 21 to 15 and views fell from 180 to 147.
+- Instagram sent 5 visitors where the earlier entry had 3 and X sent 4 visitors where the earlier entry had 12 so Instagram sent the most visitors for the first time in the record.
+- The front page was opened by 14 of the 15 visitors.
+- Clones rose from 1961 to 2067 and unique cloners fell from 551 to 539. At least 263 of the clones trace to automatic website rebuilds after uploads.
+- Stars and forks and watchers stayed at 0.
+
 ## 29 November 2026 (morning)
 
 This entry covers 15 November to 28 November.
