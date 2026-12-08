@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
- "file_count": 1971,
- "total_bytes": 130145673,
+ "file_count": 1973,
+ "total_bytes": 130157621,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 74102,
+   "bytes": 74931,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 64094,
+   "bytes": 64901,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3696,6 +3696,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/caring-universe.md",
+   "title": "The caring part of the universe: a reflection on the claim that the universe does not care about anyone",
+   "bytes": 6256,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/caring-universe.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/caring-universe.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/chairs-facing-front.md",
@@ -4128,6 +4137,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/hollowness-at-a-celebration.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/holy-bathroom-break.md",
+   "title": "A holy bathroom break: a reflection on answering a harsh self-insult with the reminder that Jesus pooped too",
+   "bytes": 4056,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/holy-bathroom-break.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/holy-bathroom-break.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/hours-audit.md",
