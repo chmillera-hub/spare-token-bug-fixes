@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-07",
- "file_count": 1964,
- "total_bytes": 130080580,
+ "built_on": "2026-12-08",
+ "file_count": 1969,
+ "total_bytes": 130120054,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 71213,
+   "bytes": 73075,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 61282,
+   "bytes": 63089,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4238,6 +4238,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/label-carries-violence.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md",
+   "title": "A label is not a sentence: a reflection on crowds inventing punishments a teaching never gave",
+   "bytes": 3720,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md",
    "title": "Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair",
    "bytes": 11339,
@@ -4490,6 +4499,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/perfect-enforcement.md",
+   "title": "The hearing room: a reflection and a text from the author on AI and cameras enforcing every rule",
+   "bytes": 7345,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/perfect-enforcement.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/perfect-enforcement.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/persistence-against-odds.md",
    "title": "Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher",
    "bytes": 13096,
@@ -4679,6 +4697,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/safety-language.md",
+   "title": "Safety language that empties the room: a reflection and a text from the author on liability rules and the squeeze on intimacy and new life",
+   "bytes": 7397,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/safety-language.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/safety-language.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md",
    "title": "A sentence that can travel alone",
    "bytes": 2438,
@@ -4740,6 +4767,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/soul-as-health.md",
+   "title": "The soul as brain and body health: a reflection and a text from the author on emotions as dashboard lights",
+   "bytes": 6494,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/soul-as-health.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/soul-as-health.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md",
@@ -4866,6 +4902,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/unify-with-enemies.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/unify-with-enemies.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/vending-machine-intimacy.md",
+   "title": "Sex as a vending machine: two reflections and a text from the author on treating intimacy as payment or a spell",
+   "bytes": 10849,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/vending-machine-intimacy.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/vending-machine-intimacy.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/walkout-tuesday.md",
