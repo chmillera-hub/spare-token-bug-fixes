@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
- "file_count": 1978,
- "total_bytes": 130207199,
+ "file_count": 1981,
+ "total_bytes": 130241056,
  "files": [
   {
    "path": ".gitignore",
@@ -3950,6 +3950,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/every-life-no-exceptions.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/eviction-aftermath.md",
+   "title": "No fairyland past the curb: three reflections on what eviction does to families",
+   "bytes": 16802,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/eviction-aftermath.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/eviction-aftermath.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/fast-answer.md",
    "title": "Why a fast answer can matter more than a polished answer",
    "bytes": 2363,
@@ -4634,6 +4643,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/privacy-as-armor.md",
+   "title": "Privacy as armor: two reflections on medical privacy and on the locks people keep against each other",
+   "bytes": 11005,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/privacy-as-armor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/privacy-as-armor.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/program-could-write.md",
    "title": "A comment that a program could have written",
    "bytes": 2686,
@@ -4992,6 +5010,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/vending-machine-intimacy.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/vending-machine-intimacy.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/village-childhood.md",
+   "title": "Growing up in a village compared to a modern classroom: a reflection on what a person aged nine to twelve would know",
+   "bytes": 6050,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/village-childhood.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/village-childhood.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/walkout-tuesday.md",
