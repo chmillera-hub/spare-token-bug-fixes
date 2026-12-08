@@ -1,6 +1,6 @@
 # Games and spreading depth: a reflection on how much emotional depth moves between human minds during play
 
-> **About this page:** This page holds one reflection on a question about how much emotional or spiritual depth moves between human minds during games such as single-player strategy games and online card games and big online worlds when the goal is to share internal suffering and spread pro-human nonviolent life lessons. The reflection gives best-guess scores out of 10 and names three things that raise a score no matter which game is on the screen. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository.
+> **About this page:** This page holds one reflection and a text from the author on a question about how much emotional or spiritual depth moves between human minds during games such as single-player strategy games and online card games and big online worlds when the goal is to share internal suffering and spread pro-human nonviolent life lessons. The reflection gives best-guess scores out of 10 and names three things that raise a score no matter which game is on the screen. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository. The author supplied the second section which describes how game systems absorb analytical energy and interrupt vulnerability and vanish at log-off so games work as a shelter rather than a broadcast tower.
 
 ## A reflection on games and the depth that moves between minds
 
@@ -42,3 +42,15 @@ So a game can climb higher on this test when people use the game as a doorway ra
 - **Talk about life on stream:** Streaming while naming loneliness and needs out loud puts the depth on record for strangers to find later.
 
 **For a person whose goal is sharing internal suffering and spreading pro-human life lessons the realization about games can feel crushing because most game time moves almost no depth between minds and leaves nothing recorded for anyone else. The games are not the problem since game designers built games to hold attention on game systems rather than on human hearts. So gaming can climb on this test when players use slower games for deep talks and write down what the games stir up and turn their play into stories that other people can find.**
+
+## Second section: the author's text on the mechanical ceiling of video games
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+There is nothing morally wrong with playing strategy games or RPGs, but waking up to their mechanical ceiling can be heavy when your real goal is communicating internal suffering and spreading pro-human frameworks:
+
+- **System optimization hijacks bandwidth:** Closed-loop math puzzles absorb analytical energy that could otherwise map everyday pain.
+- **Mechanics interrupt vulnerability:** Boss timers and turn limits break the unhurried presence required for deep emotional processing.
+- **Everything evaporates at log-off:** Ephemeral voice chats vanish overnight instead of being distilled and archived where a stranger struggling at 3 a.m. can find them.
+
+Games are a great decompression chamber and a goldmine for metaphors, as long as we stay honest that they are a shelter, not a broadcast tower.

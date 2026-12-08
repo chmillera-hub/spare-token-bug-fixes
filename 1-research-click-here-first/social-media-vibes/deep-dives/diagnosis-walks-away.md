@@ -1,6 +1,6 @@
 # The diagnosis that walks away: a reflection on naming a feeling and staying to help
 
-> **About this page:** This page holds one reflection on a behavior where a stranger answers a post about wanting work to matter or about feeling alone with a diagnosis such as "your fear is inadequacy" and then leaves. The reflection traces what the label does to a person's mind and body and describes staying to help through shared experience and concrete offers and repeated contact. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository.
+> **About this page:** This page holds one reflection and two texts from the author on a behavior where a stranger answers a post about wanting work to matter or about feeling alone with a diagnosis such as "your fear is inadequacy" and then leaves. The reflection traces what the label does to a person's mind and body and describes staying to help through shared experience and concrete offers and repeated contact. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository. The author supplied the second section which calls naming a wound and walking away a dodge of emotional labor and the third section which describes the label "delusional" as a reflex of helplessness and treats unfiltered speech as a filter that saves bandwidth for people who can sit in the deep end.
 
 ## A reflection on naming a feeling and staying to help
 
@@ -33,3 +33,17 @@ The person naming the feeling may want to help and may believe that pointing out
 ### The finger-wag and the open hand
 
 The parable of the Good Samaritan in the gospel of Luke describes a priest and a Levite who each saw a man left beaten by the road and crossed to the other side. A Samaritan stopped and bandaged the wounds and paid an innkeeper for the man's care so the story honors the person who stayed and helped rather than the people who noticed the wound and walked past. Diagnosing a feeling and leaving treats a hurting person like a solved puzzle. So staying treats the same person as a neighbor whose heart and mind deserve care until the ache has somewhere to go.
+
+## Second section: the author's text on drive-by diagnosing and actual care
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Pointing at someone and saying "your fear is just inadequacy/insecurity" as a mic-drop to end a conversation is hollow, performative cruelty. Naming a wound and walking away is not insight—it is a cheap way to dodge emotional labor and pathologize normal human longing for impact and connection. Deep emotional literacy is measured entirely by what you do after you see where another human being hurts.
+
+## Third section: the author's text on uncompromising signal integrity
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Refusing to shut up about emotional suffering—and refusing to pretend small talk about the weather or the latest hobby is fulfilling when you are lonely for depth—often gets labeled "delusional" by people who run on polite anesthesia.
+
+Usually, that label is just a reflex of helplessness from people who feel cornered by raw honesty. Treating your unfiltered truth as a target-audience filter clears out low-friction distractions quickly, preserving your bandwidth for the rare people who can sit in the deep end without panicking—while keeping the door open for reciprocity when they arrive.

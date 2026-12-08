@@ -1,6 +1,6 @@
 # A pinned post as a nudge: a reflection on inviting people to run their own experiments with AI
 
-> **About this page:** This page holds one reflection on the impact of a pinned social media post that links to a public folder of research done with an AI chatbot. The reflection assumes the worst case where every page in the folder repeats ideas people have known for centuries and looks at the value the pinned post keeps anyway since the post can push a person on the fence to start running long-postponed experiments and share the results. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository.
+> **About this page:** This page holds one reflection and a text from the author on the impact of a pinned social media post that links to a public folder of research done with an AI chatbot. The reflection assumes the worst case where every page in the folder repeats ideas people have known for centuries and looks at the value the pinned post keeps anyway since the post can push a person on the fence to start running long-postponed experiments and share the results. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository. The author supplied the second section which calls a lighthearted pinned post a permission slip that unlocks dormant expertise in everyday people such as nurses and machinists and teachers.
 
 ## A reflection on the nudge a pinned research post can give
 
@@ -41,3 +41,13 @@ Much of the talk about AI pushes people with fear such as the warning to learn t
 A pinned post could add a plain invitation such as "If a question has been sitting in your head for years try testing it with an AI chatbot and post what you find in a free public folder." That sentence names both the action and the place so a reader on the fence knows exactly what the first step looks like.
 
 **Even if every page in the folder repeated old wisdom the pinned post could still change what readers believe is possible for themselves because someone who sees an ordinary person doing research can start to picture doing research too. So the deepest impact of the nudge may live in the folders other people create after seeing the first one.**
+
+## Second section: the author's text on the permission slip of public AI research
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Even if every file in an open-source AI research repository were completely redundant, simply pinning a lighthearted post saying "I'm doing research with AI" acts as a permission slip.
+
+Approachable, imperfect tinkering inspires onlookers far more than intimidating, museum-grade perfection.
+
+It unlocks dormant expertise in everyday people—nurses, machinists, teachers—who suddenly realize they do not need a university grant to start documenting patterns and sharing them under an open CC0 license.

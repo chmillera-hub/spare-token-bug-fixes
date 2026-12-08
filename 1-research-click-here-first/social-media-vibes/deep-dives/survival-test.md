@@ -1,6 +1,6 @@
 # The survival test: three reflections on "you don't need it to stay alive"
 
-> **About this page:** This page holds three reflections on a pattern in which a person declares that a longing such as sex or touch or family or a job worth having is not needed to stay alive and then treats anyone who voices the longing as a whiner who should keep quiet and obey. The first reflection follows a post claiming that men do not need sex and runs the survival test on gyms and video games and eyeglasses. The second reflection follows the survival test to the end of the line at an isolation cell. The third reflection looks at how shrinking human needs down to food and shelter hands control of a whole person to whoever holds the paycheck. An AI chatbot (Claude) wrote the three reflections on 7 December 2026 on questions from the author of this repository.
+> **About this page:** This page holds three reflections and a text from the author on a pattern in which a person declares that a longing such as sex or touch or family or a job worth having is not needed to stay alive and then treats anyone who voices the longing as a whiner who should keep quiet and obey. The first reflection follows a post claiming that men do not need sex and runs the survival test on gyms and video games and eyeglasses. The second reflection follows the survival test to the end of the line at an isolation cell. The third reflection looks at how shrinking human needs down to food and shelter hands control of a whole person to whoever holds the paycheck. An AI chatbot (Claude) wrote the three reflections on 7 December 2026 on questions from the author of this repository. The author supplied the fourth section which describes collapsing human needs down to bare maintenance as a control tactic and offers plainly expressed needs and voluntary association as the pro-human alternative.
 
 ## First reflection: not needed to survive is not the same as meaningless
 
@@ -103,6 +103,17 @@ A pro-human floor lists food and shelter and deep connection side by side becaus
 - **Pay enough to speak up:** People who set pay can set wages high enough that keeping a roof never depends on staying quiet because a worker who can afford to speak up can report a broken boundary before the broken boundary harms a body.
 
 Food and shelter keep a heart beating today and deep connection makes a beating heart worth having. So any list of needs that stops at the first two treats a person like a machine that only needs fuel and a garage.
+
+## Fourth section: the author's text on survival-floor gaslighting and policing human biology
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+One of the oldest control tactics is collapsing human needs down to bare biological maintenance—food, water, and a climate-controlled box—and dismissing everything above the bottom rung of the hierarchy of needs (belonging, touch, dignity, intimacy) as whining or entitlement.
+
+- **The Solitary-Confinement Absurdity:** Bare survival keeps a pulse going, yet solitary confinement is classified as torture because a human nervous system breaks down without connection.
+- **Livestock Management:** Shaming higher needs produces cheap obedience and protects hostile institutions from inspection.
+- **Criminalizing Biology:** Treating involuntary, non-violent biological attraction and the drive for connection as a moral defect turns normal living humans into suspects inside their own minds.
+- **The Pro-Human Alternative:** Radical honesty paired with voluntary association. Express your needs plainly as an individual; see if another consenting adult freely wants to meet them; if not, accept the mismatch without bitterness and seek support elsewhere. Stop policing consenting, non-violent adult interactions.
 
 ## Sources
 

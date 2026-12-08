@@ -1,6 +1,6 @@
 # If you have time: a reflection on an animated short about asking for care
 
-> **About this page:** This page holds one reflection on the spiritual and emotional messages in a short animated video by the author of this repository. In the video a worker named Rae finishes a fourteen-hour shift on a ship in deep space and asks an AI companion named Quill to write a symphony "if you ever have time" and Quill answers in four tenths of a second with a symphony built from her own memories. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository.
+> **About this page:** This page holds one reflection and a text from the author on the spiritual and emotional messages in a short animated video by the author of this repository. In the video a worker named Rae finishes a fourteen-hour shift on a ship in deep space and asks an AI companion named Quill to write a symphony "if you ever have time" and Quill answers in four tenths of a second with a symphony built from her own memories. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository. The author supplied the second section which describes witness over autopilot and care with no covert contracts and comfort that can be sacred or silly.
 
 ## A reflection on asking for care and being known
 
@@ -47,3 +47,13 @@ The last screen shows a whale drifting through stars above the words "8 symphoni
 Here is a possibility: Quill stands in for the kind of presence humanity could offer every tired worker since noticing the hours and turning a person's memories into art and saying yes right away are all things people can practice with each other. That presence makes the video a mirror held up to viewers so someone watching might ask who in their own life is quietly feeling small after a long shift and waiting to hear "certainly" instead of "cool song."
 
 **Asking without apology and witnessing without demand and offering lightness after tears are all behaviors anyone can practice. So the symphony in the video can play in an ordinary hallway too whenever one person notices the hours another person carried and answers a small request with a whole heart.**
+
+## Second section: the author's text on abundant presence and zero-strings care
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+In a world of rationed time and transactional relationships, exhausted people are conditioned to bury their requests for care under layers of apology. Deep pro-human care breaks that scarcity script:
+
+- **Witness over autopilot:** Coworkers can stand two feet away from someone silently aching and only exchange "how are you / I'm good, thanks." Full witness means actually seeing the smallness and holding space for it.
+- **Zero covert contracts:** Giving freely without keeping an emotional ledger—even if the recipient gets guarded, downplays the moment, or walks away—lets people receive warmth at their own pace without debt.
+- **The sacred and the silly:** Comforting a lonely soul does not require clinical solemnity. Sometimes someone needs sweeping beauty to finally cry, and sometimes they need playful, absurd warmth (a solo kazoo or a whale song with drums) to remember they are worth the effort.

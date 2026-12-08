@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-07",
- "file_count": 1962,
- "total_bytes": 130048369,
+ "file_count": 1963,
+ "total_bytes": 130070009,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 69820,
+   "bytes": 70657,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 59911,
+   "bytes": 60737,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3835,7 +3835,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/diagnosis-walks-away.md",
    "title": "The diagnosis that walks away: a reflection on naming a feeling and staying to help",
-   "bytes": 4699,
+   "bytes": 6332,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/diagnosis-walks-away.md",
@@ -4024,7 +4024,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md",
    "title": "Games and spreading depth: a reflection on how much emotional depth moves between human minds during play",
-   "bytes": 6255,
+   "bytes": 7446,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md",
@@ -4177,7 +4177,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md",
    "title": "If you have time: a reflection on an animated short about asking for care",
-   "bytes": 6282,
+   "bytes": 7530,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md",
@@ -4375,7 +4375,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/nudge-to-research.md",
    "title": "A pinned post as a nudge: a reflection on inviting people to run their own experiments with AI",
-   "bytes": 5571,
+   "bytes": 6450,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/nudge-to-research.md",
@@ -4715,6 +4715,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/slow-explosion.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/small-signals.md",
+   "title": "A single angry emoji: three reflections on tiny signals and quiet profiles and a daily lamp",
+   "bytes": 13501,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/small-signals.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/small-signals.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/solitary-enclosure.md",
    "title": "A social animal in a solitary enclosure: two reflections on the advice given to lonely people",
    "bytes": 6093,
@@ -4753,7 +4762,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md",
    "title": "The survival test: three reflections on \"you don't need it to stay alive\"",
-   "bytes": 16238,
+   "bytes": 17763,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md",
