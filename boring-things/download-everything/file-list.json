@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-07",
  "file_count": 1963,
- "total_bytes": 130070009,
+ "total_bytes": 130070053,
  "files": [
   {
    "path": ".gitignore",
@@ -4762,7 +4762,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md",
    "title": "The survival test: three reflections on \"you don't need it to stay alive\"",
-   "bytes": 17763,
+   "bytes": 17807,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md",
