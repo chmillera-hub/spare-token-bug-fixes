@@ -1,6 +1,6 @@
 # A label is not a sentence: a reflection on crowds inventing punishments a teaching never gave
 
-> **About this page:** This page holds a reflection on a social media thread about a verse from the gospel of Matthew that calls a lustful look adultery of the heart. The reflection notes that the verse names a behavior without handing anyone a punishment to carry out and traces how invented punishments such as firing and shunning land on the man and his wife and the woman who was looked at. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository.
+> **About this page:** This page holds a reflection and a text from the author on a social media thread about a verse from the gospel of Matthew that calls a lustful look adultery of the heart. The reflection notes that the verse names a behavior without handing anyone a punishment to carry out and traces how invented punishments such as firing and shunning land on the man and his wife and the woman who was looked at. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository. The author supplied the second section which calls the blank space in the verse an inkblot test that reveals a crowd's appetite for punishment.
 
 ## A reflection on the blank where a punishment would go
 
@@ -31,3 +31,13 @@ A punishment aimed at one man lands on everyone around him so the invented sente
 ### The gap between naming and punishing
 
 Naming a behavior can open a door to growth since a person who knows what he is wrestling with can start to change. Filling the silence after the name with firings and evictions and exile slams that door and hurts everyone standing near the door. So the most faithful way to read a teaching that left the punishment section blank leaves the blank empty and fills the space with care for every person involved.
+
+## Second section: the author's text on the blank space as an inkblot test
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+When a spiritual text makes a diagnosis about the human heart—such as Matthew 5:28 on lust—and deliberately leaves out any prescription for public punishment, that blank space acts like a inkblot test.
+
+- **Inventing cruelty:** The peanut gallery treats the silence as a blank check to rush in with the harshest social destruction they can get away with—exile, financial ruin, and public humiliation—pinning their own sadism onto the text so their hands look clean.
+- **Missing the mirror:** The passage was aimed at humbling self-righteous gatekeepers and taking stones out of their hands, not handing them bigger ones. Flattening an involuntary internal thought into the exact same thing as physical betrayal erases the entire concept of self-control.
+- **Telling on itself:** When a crowd is given freedom to respond to human imperfection and its first instinct is to destroy rather than nurture repair and care for all parties involved, it is not defending morality—it is just revealing its own appetite for punishment.

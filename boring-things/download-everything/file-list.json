@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
- "file_count": 1969,
- "total_bytes": 130120054,
+ "file_count": 1970,
+ "total_bytes": 130135760,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 73075,
+   "bytes": 73596,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 63089,
+   "bytes": 63599,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4220,6 +4220,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/job-search-suffering.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/john-6-comment.md",
+   "title": "A Bible verse in a hostile comment section: a reflection and two texts from the author on posting John 6 under videos that mock Christians",
+   "bytes": 13320,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/john-6-comment.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/john-6-comment.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md",
    "title": "Keep the being and change the behavior: four reflections on the phrase \"doom machine\"",
    "bytes": 12944,
@@ -4240,7 +4249,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md",
    "title": "A label is not a sentence: a reflection on crowds inventing punishments a teaching never gave",
-   "bytes": 3720,
+   "bytes": 5075,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md",
