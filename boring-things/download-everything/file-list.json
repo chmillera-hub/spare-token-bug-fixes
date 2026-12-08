@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
- "file_count": 1970,
- "total_bytes": 130135760,
+ "file_count": 1971,
+ "total_bytes": 130145673,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 73596,
+   "bytes": 74102,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 63599,
+   "bytes": 64094,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -4344,6 +4344,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/more-enemies-or-fewer.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/more-enemies-or-fewer.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/museum-and-gift-shop.md",
+   "title": "The museum plaque and the gift shop: a reflection on a paywall around survival that stays standing after its origin is exposed",
+   "bytes": 8912,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/museum-and-gift-shop.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/museum-and-gift-shop.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/muted-alarms.md",
