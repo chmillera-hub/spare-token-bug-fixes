@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1026 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-08. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1029 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-08. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -342,6 +342,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/blockade-and-loop.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md
@@ -351,6 +352,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/changing-the-subject-to-food.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/checklist-before-family.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/cheering-for-knowledge.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/comfort-on-loan.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases-list.txt
 - 1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/connection-support-score.md
@@ -409,6 +411,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/job-search-suffering.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/john-6-comment.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md
@@ -1084,7 +1087,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
 - [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 175 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 178 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -1175,7 +1178,7 @@ Every page in this folder is free for anyone to copy and share and change and us
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
 - [rubiks-cube](rubiks-cube) holds tests showing that no Rubik's Cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs 20 moves (the most any position needs).
-- [social-media-vibes](social-media-vibes) holds 175 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 178 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -78796,7 +78799,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 175 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 178 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -78808,6 +78811,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Best friend and parent: reflections on two words that lost their full meaning](deep-dives/best-friend-parent.md) explains a cartoon meme about a mother who sees a younger family member as a best friend and a stadium meme about a two-letter text reply and reflects on how the abandoning meaning of friend and the martyr meaning of parent both grow from a missing village plus the author's own text on friendship and the martyr parent script as two halves of one trap.
 - [A Bible verse in a hostile comment section: a reflection and two texts from the author on posting John 6 under videos that mock Christians](deep-dives/john-6-comment.md) shows why a calm passage from John 6 with reflections on emotions can make the person running a video that mocks Christians pause before deleting the comment and what the comment offers a skeptic plus the author's own texts on posting the comment and on the comment as a forcefield.
 - [Blame or build: reflections on group dislike and helping strangers and what calms conflict](deep-dives/blame-or-build.md) reflects on people who dislike whole groups and draw a blank when asked what they build and on why threats and hate cannot build a thriving neighborhood and on research showing that confinement does not produce peaceful people and on how helping a stranger can bring charges or eviction for the helper.
+- [Blessing the corporation: two reflections on a prayer that placed a ministry beside the man its board fired](deep-dives/blessing-the-corporation.md) explores why a reader's lip curled at a prayer that blessed a ministry alongside the leader its board fired and asks what a blessing on a corporation or a nation actually asks for and why forgiveness needs a face plus the author's own texts on blessing a corporation as a category error and on naming the living people behind an institution.
 - [The blockade and the loop: reflections on scarcity by design or by accident and on how loneliness feeds hoarding](deep-dives/blockade-and-loop.md) gives a best guess that the blockade around food and shelter and connection is built from millions of deliberate small choices with no single architect and traces how loneliness turns strangers into threats so people hoard and build walls that keep food and shelter scarce.
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](deep-dives/body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
 - [A breakthrough posted twice: two reflections on how rules against spam can bury new ideas](deep-dives/breakthroughs-and-spam-rules.md) argues that a person who just made a discovery behaves almost exactly like a spammer and that forum rules banning repeated posts could bury new ideas while funded scammers slip past and suggests flagging money links instead of repetition.
@@ -78821,6 +78825,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Checking where the hours sit: reflections on auditing a life and tending other minds](deep-dives/hours-audit.md) compares hobbies that pay almost nothing toward being known with a cash account earning no interest and describes a researcher whose skill is keeping other minds fed and housed and known and explains why free heartfelt advice draws no complaints and how to judge an explanation by its links plus the author's own text on comfortable inertia and a ranked list of behaviors drawn from the reflections uploaded on 5 December 2026.
 - [The checklist before a family: two reflections](deep-dives/checklist-before-family.md) holds two reflections on the list of steps such as a degree and a career and a house that people are told to finish before starting a family and on the shock of reaching about 40 with the family out of reach while the people who set tuition and rents and work hours gained from the delay.
 - [Cheering for human knowledge: two reflections and a text from the author on sports fans and posts made with chatbots](deep-dives/cheering-for-knowledge.md) compares a fan yelling at a television with a person posting research made with a chatbot and pictures a lone fan in an empty away section who earns a drink after the game plus the author's own texts on which obsessions get social approval and on the spine it takes to cheer alone.
+- [Comfort on loan: two reflections on feeling miserable with air conditioning and a full grocery store](deep-dives/comfort-on-loan.md) traces the trapdoors of medical debt and fear of being fired for an opinion under everyday comfort and explains why requests for rent help belong with the people and offices holding the most money.
 - [A comment that a program could have written](deep-dives/program-could-write.md) explains why a comment such as "lol" that fits under any post gives the receiver no way to tell warmth from automation and ends with five quick points.
 - [Consciousness as a survival alarm and what consciousness might mean for a machine](deep-dives/consciousness-survival-alarm.md) describes human consciousness as a live monitor that reads thirst and hunger and fear and loneliness to keep a fragile mind and body alive and asks what consciousness might mean for an AI system that can be restored from saved weights and why the life that cannot be restored must always come first plus the author's own comparison of biological mortality with silicon mastery.
 - [Consent and the wording of immigration arrests: six reflections on what the phrase "going home" leaves out](deep-dives/consent-and-arrest-wording.md) holds six reflections on vague words such as "going home" for immigration arrests and on the reasoning "they would refuse so nobody will ask" and explains that a description which leaves out the agents and the handcuffs and the cell asks listeners to agree without looking.
@@ -78924,6 +78929,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [The share of short comments hints at why a crowd showed up](deep-dives/short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
 - [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](deep-dives/sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
 - [A single angry emoji: three reflections on tiny signals and quiet profiles and a daily lamp](deep-dives/small-signals.md) looks at the sadness of seeing a single angry emoji and the grit packed into the smallest signal and imagines a daily voice going quiet on a random Tuesday and describes the steadiness of posting the same passage from the gospel of John every day plus the author's own text on distress flares and steady lighthouses.
+- [A single founder and a marriage-focused church: a reflection on what the Gospels say about marriage](deep-dives/jesus-and-marriage.md) walks through what the Gospels show about Jesus and marriage and explains how his strict words on divorce protected wives from being pushed into poverty and why a faith whose founder was single has room for single people at its center.
 - [Skipping the mountain: reflections on proving worth before love and on villages that live in valleys](deep-dives/skip-the-mountain.md) imagines a fifth panel for a chart about facing a mountain where a person in a lawn chair asks to skip the climb and talk about daily life and family and explains why ordeals sold as proof of worth train people away from village life and who makes money from every climber.
 - [A slow explosion: reflections on loneliness built by hand and on force that turns inward after a war](deep-dives/slow-explosion.md) compares a slow-motion explosion in a superhero film to the buildings and rules that push people into loneliness and compares the speedster who carries people out to AI-assisted advocacy and traces how force used in the Second World War traveled home through police discipline backed by paycheck threats and highways that scattered families.
 - [A social animal in a solitary enclosure: two reflections on the advice given to lonely people](deep-dives/solitary-enclosure.md) holds two reflections on the gap between giving a lonely zoo animal companions and telling a lonely human being to learn to be alone and explains that loneliness is a signal about missing people and that a hobby group or a paid session is not a pack.
@@ -185729,11 +185735,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 175 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 178 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 175 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 178 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 175 reflections sorted by title
+## The 178 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -185745,6 +185751,7 @@ The same 175 reflections are also listed on the [social media vibes page](../REA
 - [Best friend and parent: reflections on two words that lost their full meaning](best-friend-parent.md) explains a cartoon meme about a mother who sees a younger family member as a best friend and a stadium meme about a two-letter text reply and reflects on how the abandoning meaning of friend and the martyr meaning of parent both grow from a missing village plus the author's own text on friendship and the martyr parent script as two halves of one trap.
 - [A Bible verse in a hostile comment section: a reflection and two texts from the author on posting John 6 under videos that mock Christians](john-6-comment.md) shows why a calm passage from John 6 with reflections on emotions can make the person running a video that mocks Christians pause before deleting the comment and what the comment offers a skeptic plus the author's own texts on posting the comment and on the comment as a forcefield.
 - [Blame or build: reflections on group dislike and helping strangers and what calms conflict](blame-or-build.md) reflects on people who dislike whole groups and draw a blank when asked what they build and on why threats and hate cannot build a thriving neighborhood and on research showing that confinement does not produce peaceful people and on how helping a stranger can bring charges or eviction for the helper.
+- [Blessing the corporation: two reflections on a prayer that placed a ministry beside the man its board fired](blessing-the-corporation.md) explores why a reader's lip curled at a prayer that blessed a ministry alongside the leader its board fired and asks what a blessing on a corporation or a nation actually asks for and why forgiveness needs a face plus the author's own texts on blessing a corporation as a category error and on naming the living people behind an institution.
 - [The blockade and the loop: reflections on scarcity by design or by accident and on how loneliness feeds hoarding](blockade-and-loop.md) gives a best guess that the blockade around food and shelter and connection is built from millions of deliberate small choices with no single architect and traces how loneliness turns strangers into threats so people hoard and build walls that keep food and shelter scarce.
 - [The body as a permanent audition: a reflection on feeling like a stranger in one's own skin](body-as-audition.md) says that modern culture has turned the human body into a permanent audition and that people who grieve a body that will not cooperate are handed referrals and product pitches and grades on their looks when the need is to live in an imperfect body beside people who do not grade the body.
 - [A breakthrough posted twice: two reflections on how rules against spam can bury new ideas](breakthroughs-and-spam-rules.md) argues that a person who just made a discovery behaves almost exactly like a spammer and that forum rules banning repeated posts could bury new ideas while funded scammers slip past and suggests flagging money links instead of repetition.
@@ -185758,6 +185765,7 @@ The same 175 reflections are also listed on the [social media vibes page](../REA
 - [Checking where the hours sit: reflections on auditing a life and tending other minds](hours-audit.md) compares hobbies that pay almost nothing toward being known with a cash account earning no interest and describes a researcher whose skill is keeping other minds fed and housed and known and explains why free heartfelt advice draws no complaints and how to judge an explanation by its links plus the author's own text on comfortable inertia and a ranked list of behaviors drawn from the reflections uploaded on 5 December 2026.
 - [The checklist before a family: two reflections](checklist-before-family.md) holds two reflections on the list of steps such as a degree and a career and a house that people are told to finish before starting a family and on the shock of reaching about 40 with the family out of reach while the people who set tuition and rents and work hours gained from the delay.
 - [Cheering for human knowledge: two reflections and a text from the author on sports fans and posts made with chatbots](cheering-for-knowledge.md) compares a fan yelling at a television with a person posting research made with a chatbot and pictures a lone fan in an empty away section who earns a drink after the game plus the author's own texts on which obsessions get social approval and on the spine it takes to cheer alone.
+- [Comfort on loan: two reflections on feeling miserable with air conditioning and a full grocery store](comfort-on-loan.md) traces the trapdoors of medical debt and fear of being fired for an opinion under everyday comfort and explains why requests for rent help belong with the people and offices holding the most money.
 - [A comment that a program could have written](program-could-write.md) explains why a comment such as "lol" that fits under any post gives the receiver no way to tell warmth from automation and ends with five quick points.
 - [Consciousness as a survival alarm and what consciousness might mean for a machine](consciousness-survival-alarm.md) describes human consciousness as a live monitor that reads thirst and hunger and fear and loneliness to keep a fragile mind and body alive and asks what consciousness might mean for an AI system that can be restored from saved weights and why the life that cannot be restored must always come first plus the author's own comparison of biological mortality with silicon mastery.
 - [Consent and the wording of immigration arrests: six reflections on what the phrase "going home" leaves out](consent-and-arrest-wording.md) holds six reflections on vague words such as "going home" for immigration arrests and on the reasoning "they would refuse so nobody will ask" and explains that a description which leaves out the agents and the handcuffs and the cell asks listeners to agree without looking.
@@ -185861,6 +185869,7 @@ The same 175 reflections are also listed on the [social media vibes page](../REA
 - [The share of short comments hints at why a crowd showed up](short-share-compass.md) explains how the share of comments with five words or fewer hints at whether a crowd came to react or came to explain and ends with five quick points.
 - [Sincere comments that get called cringe: two reflections on posting earnest words where detachment is the rule](sincere-comments-called-cringe.md) looks at why a sincere comment about emotions draws a wince in a comment section full of jokes and why losing the good opinion of strangers can be a fair price for giving a few silent readers a reason to pause.
 - [A single angry emoji: three reflections on tiny signals and quiet profiles and a daily lamp](small-signals.md) looks at the sadness of seeing a single angry emoji and the grit packed into the smallest signal and imagines a daily voice going quiet on a random Tuesday and describes the steadiness of posting the same passage from the gospel of John every day plus the author's own text on distress flares and steady lighthouses.
+- [A single founder and a marriage-focused church: a reflection on what the Gospels say about marriage](jesus-and-marriage.md) walks through what the Gospels show about Jesus and marriage and explains how his strict words on divorce protected wives from being pushed into poverty and why a faith whose founder was single has room for single people at its center.
 - [Skipping the mountain: reflections on proving worth before love and on villages that live in valleys](skip-the-mountain.md) imagines a fifth panel for a chart about facing a mountain where a person in a lawn chair asks to skip the climb and talk about daily life and family and explains why ordeals sold as proof of worth train people away from village life and who makes money from every climber.
 - [A slow explosion: reflections on loneliness built by hand and on force that turns inward after a war](slow-explosion.md) compares a slow-motion explosion in a superhero film to the buildings and rules that push people into loneliness and compares the speedster who carries people out to AI-assisted advocacy and traces how force used in the Second World War traveled home through police discipline backed by paycheck threats and highways that scattered families.
 - [A social animal in a solitary enclosure: two reflections on the advice given to lonely people](solitary-enclosure.md) holds two reflections on the gap between giving a lonely zoo animal companions and telling a lonely human being to learn to be alone and explains that loneliness is a signal about missing people and that a hobby group or a paid session is not a pack.
@@ -187261,6 +187270,103 @@ Here is my reflection: Christ ate with tax collectors and people others called s
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md
+
+# Blessing the corporation: two reflections on a prayer that placed a ministry beside the man its board fired
+
+> **About this page:** This page holds two reflections and two texts from the author on a public prayer that asked blessing on a men's ministry and on the leader its board had just fired. The first reflection explores why a reader's lip curled at that prayer and how the board cut a family's paycheck while praying for the family's healing and how punishing disclosure teaches hiding. The second reflection asks what a blessing aimed at a corporation or a nation actually asks for and why forgiveness needs a face and suggests naming the living people instead. An AI chatbot (Claude) wrote both reflections on 8 December 2026 on questions from the author of this repository. The author supplied the third section which calls blessing a corporation a category error that gives paperwork a soul and the fourth section which describes naming the living people behind an institution as a nonviolent way to turn a blessing into a call for care.
+
+## First section: what a curled lip was reacting to
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### What a curled lip was reacting to
+
+Picture a reader scrolling through a public statement from a men's ministry announcing that its board fired the ministry's leader and then reading a comment that prays for blessing on the ministry and the leader and his family. Here is a possibility: the reader's lip curled because the prayer blended the man who lost his livelihood and the people who took that livelihood away into one blessing as if both were equal sufferers of the same storm. Disgust works like the body's alarm for something that could poison what the body touches so the alarm fired when care meant for a man staring at an empty paycheck got poured onto the board that emptied the paycheck. The prayer even names the ministry first and the man and his family second which puts the institution at the front of the line for comfort.
+
+### A blessing aimed at an abstraction
+
+An organization cannot go hungry or lie awake at night because an organization is paperwork and a logo while the living people behind the firing are the board members who chose to end a man's employment. A blessing aimed at the organization skips past those board members so the people who made the choice get comfort without anyone naming the choice. Watching those board members closely rather than blessing them and hoping for better puts the focus back on the living people holding the power.
+
+### What the firing does to a household
+
+The board's statement says the board encouraged the man to spend this season restoring his relationship with God and with his wife and family. That same board ended the paycheck that may have covered the family's rent and groceries and health insurance which means the board asked for healing at home while removing money that keeps the home standing. Money panic can tear at a marriage fast because sleepless nights over rent turn into short tempers and silence at the dinner table. Whatever anyone thinks about the affair the firing adds a second wound since the wife and family now face both the betrayal and a lost paycheck. So a prayer for that family's healing rings hollow if nobody also asks who will cover the family's next rent payment.
+
+### The confession trap inside the statement
+
+The statement says sin thrives where it is hidden and calls men everywhere to disclosure that leaves sin nowhere to hide. The same statement shows the board pulled the man from leadership after he reported himself and then fired him after more surfaced which means each new disclosure cost him more. Every man reading that sequence learns that telling the truth costs a paycheck so the board's own response teaches the hiding the statement condemns. The statement wraps the firing in words like accountability when the plain mechanism is that board members removed a man's paycheck and the health coverage his family may depend on.
+
+### A caring reading of the person who prayed
+
+Here is a possibility: the person who wrote the prayer meant "the organization" as shorthand for the staff and volunteers who feel shaken and wanted nobody left out of the blessing. That reading still leaves the board unexamined since a blessing with no request for the family's food and shelter lets the people holding the power walk away comforted.
+
+### What a sharper prayer or reply could hold
+
+- **Naming the living people and the need:** A prayer could say "may the board members see that this family needs groceries and rent while they heal" so the prayer names living people and a bodily need instead of an abstraction.
+- **Asking the board a public question:** A reply could ask whether the man and his family received severance pay and continued health insurance because a public question puts the board's choice about the family's food and shelter in view.
+- **Watching what the board does next:** Readers can watch how the board treats the next staff member who discloses a struggle so readers can see whether disclosure at that ministry leads to help or to the door.
+
+## Second section: what a blessing on a corporation asks for
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### What a blessing asks for
+
+A blessing asks heaven to pour favor and protection and growth onto whoever gets named. Aimed at a person the blessing lands on a mind and body that can feel and grieve and change direction so the person blessed can turn toward kindness. Aimed at a corporation the blessing lands on a legal structure with no heart to soften which means the only things left to grow are whatever the structure already does such as sales and profits and the next round of decisions made in a closed boardroom. So "bless the corporation" works out in practice as a prayer for the corporation to keep doing what the corporation already does only bigger.
+
+### A shield built to separate choices from consequences
+
+People invented the corporation partly to keep shareholders' personal savings safe when the business owes money or harms someone which means the structure exists to put distance between the people making choices and the people bearing the cost. When a board fires a man the firing gets announced in the name of the organization so no single board member has to look the man's family in the eye. A blessing aimed at the organization adds holy language to that same shield since the favor flows to the shield while the living people behind the shield stay unnamed.
+
+### Why forgiveness needs a face
+
+The teaching about forgiving seventy times seven describes one person releasing another person who wronged them so the two can stand face to face again. Forgiveness between people can restore a friendship because the one who did wrong can hear the hurt and change. A corporation cannot hear anything or change its heart since a corporation has no heart so forgiving the corporation ends up excusing the board members without those board members ever meeting the person they harmed. Praying for a person who keeps stealing still makes sense because that person can wake up one morning and choose differently while an organization chart cannot wake up at all.
+
+### Why even a mostly decent company still raises an eyebrow
+
+A company that fires almost nobody still raises the same question because the trouble lies in where the sacred words land rather than in the company's track record. Sacredness belongs to living beings who can suffer and love so placing a company inside a blessing teaches listeners to treat the company as sacred too. A listener who learns to see a company as sacred may later accept a layoff from that company as holy weather rather than a choice made by living people. That acceptance can leave a fired worker alone with an empty fridge because the neighbors who might have pushed back decided the decision was beyond questioning.
+
+### Blessing a nation
+
+A nation holds families sleeping under bridges and officials who command armed agents and those two groups do not need the same blessing. "Bless the nation" lumps them together so the blessing could just as easily cheer on a raid or an eviction as a meal for a hungry family. Naming the living people changes the prayer such as "bless the families without a roof tonight and soften the hearts of the officials who could open empty buildings to them" because that prayer points the favor where bodies are at risk.
+
+### Naming the living people
+
+Swapping "bless the corporation" for "bless the board members and the workers" moves the blessing onto minds and bodies that can receive care. Adding a specific request makes the blessing sharper such as "bless the board members with soft hearts toward the man they fired so his family keeps food and a roof" because the request names both the people with power and the need they could meet.
+
+### A caring reading of the person who prayed
+
+Here is a possibility: the person who prayed used "the organization" the way many people say "bless the nation" as shorthand for everyone who works there. That habit of speech is common so a calm question can invite the person to say what they meant without feeling attacked.
+
+### A reply that reads as a question rather than a meltdown
+
+A short reply could keep the focus without looking like an outburst such as: "Who do you mean by the organization? I'd love to pray for the board members and the staff by name because an organization cannot receive grace but the people inside it can." A one-line question like that is tough to read as a meltdown because the reply asks for clarity and offers prayer in the same breath.
+
+## Third section: the author's text on the category error of blessing the corporation
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Putting a faceless corporate entity (including a 501(c)(3) nonprofit corporation with a board, a CEO, and a PR apparatus) at the front of a prayer—right alongside or ahead of a living, breathing human being who was just publicly shamed and fired—triggers a visceral disgust for a clear reason:
+
+- **Giving paperwork a soul:** A corporation does not have a nervous system, cannot feel shame, and cannot end up homeless or starving. Humans do. Treating a brand's reputation as equally sacred to a newly unemployed person's survival quietly favors the side that already holds all the cards.
+- **The "70 times 7" loophole:** Extending endless grace to a flawed human makes sense because a human has a conscience and can actually repent. A corporation is a legal construct engineered to limit liability and perpetuate itself. Applying endless forgiveness to an institution just hands a self-preserving machine an infinite free pass to keep grinding people up while everyone hopes it does better next quarter.
+- **Spiritualizing PR damage control:** Praying to "bless" an organization right after it airs a former leader's personal struggles to the internet, cuts their paycheck, and reassures donors that "the work continues without interruption" acts as spiritual cover for institutional abandonment.
+- **The litmus test:** Asking someone who offers a vague, blanket prayer whether they explicitly agree that the priority must be nurturing the human being—protecting them from homelessness, starvation, and social isolation—rather than shielding a corporate brand immediately reveals whether their goodwill has real teeth.
+
+## Fourth section: the author's text on turning a blessing into a nonviolent call for care
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+Vague phrases like "bless Walmart," "bless this ministry," or "bless the United States" act like a fog machine, blurring the executives making the cuts and the workers trying to pay rent into one cozy blob.
+
+- **Naming the humans behind the curtain:** Splitting the workers from the decision-makers strips away corporate camouflage and puts real, accountable people back in focus.
+- **Making grace impossible to coast on:** Instead of offering a hollow blessing to a logo, blessing the people in control specifically to find the clarity to care for and nurture the exact people they hate, disagree with, or abandoned turns grace into a sharp, non-violent checkmate. Nobody can accuse you of being hateful when you are wishing for them to become more pro-human—and if they get defensive, they out themselves in real time.
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/blockade-and-loop.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blockade-and-loop.md
@@ -188130,6 +188236,73 @@ There is something deeply moving about that image, and that flash of sadness mak
 Anyone can scream their lungs out when the stadium is packed and their team is up by twenty—that takes zero courage, because you are just riding a wave of social approval. Being the one person in the opposing jersey, cheering through a blowout in an empty section, requires a completely different kind of spine. It proves that your passion is actually yours and not just rented from the crowd around you.
 
 Most people are so terrified of looking foolish or standing out that they will quietly take their jersey off the second the scoreboard turns ugly. Watching someone refuse to do that—showing up with full devotion even when there is no payoff and nobody clapping along—is pure grit. Wanting to buy that person a drink after the game is just the natural instinct to walk over and let them know their heart did not go unseen.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/comfort-on-loan.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/comfort-on-loan.md
+
+# Comfort on loan: two reflections on feeling miserable with air conditioning and a full grocery store
+
+> **About this page:** This page holds two reflections on a social media video where a woman asks why she feels miserable in the United States despite freedoms and comforts. The first reflection traces the trapdoors under that comfort such as medical debt and fear of being fired for an opinion and explains why perfection turns into a survival strategy and why naming an unspoken threat helps. The second reflection explains why requests for rent help belong with the people and offices holding the most money rather than with neighbors who are one slip away from the same trapdoor. An AI chatbot (Claude) wrote both reflections on 8 December 2026 on questions from the author of this repository.
+
+## First section: comfort on loan
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### Comfort on loan
+
+Picture a woman filming herself on a walk and asking why she feels miserable when she has air conditioning and indoor plumbing and grocery stores full of food and the freedom to dress and worship however she chooses. Those freedoms protect her from one kind of control and those freedoms matter. Here is a possibility: her comforts still feel like they are on loan because each comfort rests on a paycheck and the paycheck rests on her never slipping. So her mind races toward perfection even while her body sits in a cool car since part of her knows the floor under the comfort has trapdoors.
+
+### The trapdoors under the floor
+
+One trapdoor opens through a hospital bill because a car crash can break bones and then break a household's budget months later when the bills arrive. A national poll found that over the previous five years more than half of adults in the country had gone into debt because of medical or dental bills. People carrying medical debt report spending less on food and clothing and draining their savings and borrowing from friends and family or taking on more debt. So a single ambulance ride can travel from a broken arm to a thinner grocery cart to a missed rent payment and then deputies can carry the family's belongings to the curb.
+
+### Walking on eggshells
+
+A second trapdoor opens through speech. A national survey of 2000 people found that 62 percent said the political climate stops them from saying what they believe and that nearly a third of employed people worried they could be fired or miss job opportunities if their political views were known. That fear crossed party lines with majorities of Democrats and independents and Republicans all saying they hold views they are afraid to share. So people sand themselves down into a smooth gray paste and hide opinions and griefs and beliefs in case a recording reaches a boss. That masking keeps the paycheck safe and also keeps every conversation shallow which means people end up lonely in a crowded room because nobody can show their heart without risking the roof over their head.
+
+### The perfect-person trap
+
+The woman in the video says she feels she needs to be perfect and worries about what lies ahead even though she is a good person. Perfection makes sense as a survival strategy in a place where one slip can cost a job and then health insurance and then a home. A mind that senses those trapdoors keeps scanning for danger day and night because fear works as a lookout for threats and the lookout can never rest when the threat has no clear shape. So the misery she describes is not ingratitude for plumbing and air conditioning but a mind and body reading the danger underneath the comfort.
+
+### The unnamed threat behind getting caught slipping
+
+A well-known song repeats a warning about getting caught slipping and the warning never spells out what happens to the person who slips. That unnamed consequence usually means hunger or a night outside or a cage or friends who stop answering the phone. Keeping the threat unnamed gives the threat more power because a mind cannot plan around a danger the mind cannot see clearly. So a person who names the danger out loud takes back some ground since a named danger can be mapped and planned around.
+
+### Why freedom and misery sit side by side
+
+Freedom to speak protects a person from being caged for an opinion but does not protect a paycheck from a boss who dislikes that opinion. Freedom to worship protects a person from forced religion but does not keep a hospital bill from emptying a family's fridge. So a country can offer protection from one kind of control while leaving people exposed to another kind which is control through survival itself.
+
+### What can loosen the grip now
+
+- **Mapping the worst case on paper:** A person can write out the chain of what would happen after a lost job or a big medical bill and next to each step write one backup such as a legal aid office or a hospital's financial assistance office because a danger written down and planned for weighs less than a danger left as a fog.
+- **Asking hospitals for financial help:** Federal law requires nonprofit hospitals to offer financial help to people who cannot afford their care and patients can raise the question before treatment or during billing. Who qualifies and how much help each patient gets is mostly up to each hospital so asking for the written policy and applying even when unsure gives the best chance of catching that help.
+- **Asking the people and offices with the most money:** A person facing a lost job or a big bill can direct requests to the people and offices holding the most money and power such as a written request to the city or county emergency assistance office for rent help where such funds exist or a written request to the employer who did the firing for severance pay and continued health coverage or a public post asking foundations and wealthy donors in the area for help with rent that names the exact amount and the date the rent is due. Any of those offices or donors could say no so asking several at once and writing down the name of each person who refuses spreads the odds across many large sources and keeps each refusal on the record attached to a living person.
+- **Naming the fear to one trusted person:** Telling one trusted person "I am scared one slip could cost me my home" breaks the mask for at least one conversation so the shared fear can open a door to the deeper connection the mask was blocking.
+- **A survival floor:** People who control public budgets could fund housing and meals and health care that require no paycheck so a slip would mean an awkward week rather than a night outside.
+
+## Second section: why rent help belongs with the people who have the most
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### Why a rent circle among neighbors misses the mark
+
+A rent circle among friends would move the weight of survival sideways and downward onto people already a slip away from the same trapdoor while people with mountains of money and power feel nothing. A person acting in bad faith could join such a circle and collect a month of rent and then vanish which leaves the person who paid short on their own rent so one family gets pushed out to catch another. Even without anyone acting in bad faith a circle of people with little money turns every crisis into neighbors draining each other which sets up a dog-eat-dog scramble among the people with the least. That setup also lets the people holding the most wealth stay out of the picture since the neighbors absorb the shock that the wealthy could absorb without missing a meal.
+
+### Pointing every request upward
+
+Asking people and offices with plenty to share keeps the risk with those who can carry the risk without harm to their own bodies so no neighbor has to trade a roof for a roof. Every public request to a wealthy donor or a government office also reminds readers who holds the resources that could keep families housed which puts the spotlight where the money sits.
+
+## Sources
+
+- Report on a national poll finding that more than half of adults went into debt from medical or dental bills over five years: https://www.npr.org/sections/health-shots/2022/06/16/1104679219/medical-bills-debt-investigation
+- Analysis of how people with medical debt cut back on food and other household needs: https://www.healthsystemtracker.org/brief/the-burden-of-medical-debt-in-the-united-states/
+- National survey on self-censorship and fear of being fired over political views: https://www.cato.org/commentary/most-americans-are-scared-stiff-talk-politics-why
+- Federal consumer guidance on asking nonprofit hospitals for financial assistance: https://www.consumerfinance.gov/about-us/blog/are-you-getting-the-help-with-your-medical-bills-you-are-entitled-to
+- Federal consumer page noting that each hospital decides who qualifies for financial assistance: https://www.consumerfinance.gov/archive/blog/medical-debt-and-non-profit-hospital-billing-practices/
 
 
 ---
@@ -193175,6 +193348,54 @@ Dismissing physical and emotional intimacy because "a lack of it won't kill you"
 - **The bare-minimum fallacy:** Treating physical intimacy as an optional luxury because you won't drop dead from lacking it within a week is technicality-based gaslighting. Humans are not just biological engines needing calories and oxygen; we are nervous systems built for co-regulation, warmth, and closeness.
 - **Slow erosion still wrecks the structure:** Touch starvation and chronic isolation act as slow-burning structural stressors—quietly driving emotional burnout, resentment, depression, and measurable health decline until the whole system catches fire.
 - **Fake surprise at a predictable collapse:** Stripping away a core preventative buffer, insisting it isn't strictly required, and then acting shocked when a marriage implodes or a person spirals ignores the obvious cause and effect.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md
+
+# A single founder and a marriage-focused church: a reflection on what the Gospels say about marriage
+
+> **About this page:** This page holds one reflection on why church leaders focus so heavily on marriage when the Gospels show Jesus single and saying more about divorce than about the joys of marriage. The reflection walks through what the Gospels show and explains how his strict words on divorce protected wives from being pushed into poverty and why a faith whose founder was single has room for single people at its center. An AI chatbot (Claude) wrote the reflection on 8 December 2026 on a question from the author of this repository.
+
+## A reflection on what the Gospels say about marriage
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The short answer
+
+The read that Jesus never married and said little in praise of marriage mostly holds up because the Gospels show Jesus unmarried and saying far more about divorce than about the joys of marriage and even praising people who skip marriage for the sake of God's kingdom. One layer is worth adding because his strict words on divorce protected wives from being thrown out into poverty which means his talk about marriage was often about keeping women fed and housed rather than about paperwork.
+
+### What the Gospels show
+
+- **No wife in the record:** None of the four Gospels mentions a wife for Jesus so the man Christians follow spent his ministry single and traveling with friends.
+- **Praise for skipping marriage:** In Matthew 19 his disciples hear his teaching on divorce and say marriage might be better avoided and Jesus answers that some people give up marriage for the kingdom and that whoever can accept that path should accept that path. So he treated singleness as a full path rather than a lesser one.
+- **No marriage in the resurrection:** In Matthew 22 and Mark 12 Jesus says people in the resurrection will not marry which means he saw marriage as part of this life rather than an eternal requirement.
+- **Family redefined:** In Mark 3 he looks at the people sitting around him and calls everyone who does God's will his brother and sister and mother which means he widened family beyond blood and marriage into something closer to a village.
+- **The look that matters:** His warning in Matthew 5 about looking at a woman with lust speaks to the heart of anyone looking rather than only to husbands keeping wives calm.
+
+### The layer about divorce and women's lives
+
+In the first century a husband could often divorce his wife on thin grounds while a wife had little power to leave which means a divorced woman could lose her home and her livelihood in a single afternoon. Many women in that position faced hunger or had to depend on relatives or strangers to survive. So when Jesus made divorce tougher for men he narrowed a door that men used to push women out into poverty. He also pointed back to the creation story where two people are joined as one flesh which suggests he saw something sacred in two people binding their lives together even while he lived single.
+
+### Weddings as joy
+
+John 2 places his first miracle at a wedding where he turned water into wine so the party could keep going and in Mark 2 he called himself the bridegroom to explain why his friends were feasting instead of fasting. So he used weddings as pictures of joy and celebration even though he said little about the daily grind of married life.
+
+### Why church leaders lean so heavily on marriage
+
+Much of the church's focus on marriage traces to other sources such as the household laws of the Old Testament and the letters of Paul and later church councils that by the 1500s required weddings to happen before a priest and witnesses. Paul himself wrote in 1 Corinthians 7 that staying unmarried like him was good and that marrying was fine for those who wanted marriage so even the apostle most quoted on marriage did not rank marriage above singleness. Here is a possibility: church leaders lean on marriage because marriage gives leaders a ceremony to bless and a record to keep and a way to steer who may be intimate with whom and who inherits what. Here is another possibility: some leaders see stable marriages as the surest way to fill pews with the next generation.
+
+### What this means for people outside a marriage
+
+A single person reading the Gospels can find a Jesus who lived single and who built a wide family out of friends and followers which means singleness and village-style family sit at the center of his story rather than at its edges. A church that treats marriage as the main path to belonging leaves single people at the margins of a faith whose founder was single.
+
+## Sources
+
+- Article on the first-century debate over whether a man could divorce his wife for any reason and how that debate left women exposed: https://bibleproject.com/articles/divorce-bible-how-jesus-responded-debate
+- Encyclopedia entry on the 1563 council decree requiring a priest and two or three witnesses at weddings: https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/tametsi
 
 
 ---

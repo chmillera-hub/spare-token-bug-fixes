@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-08",
- "file_count": 1983,
- "total_bytes": 130265387,
+ "file_count": 1986,
+ "total_bytes": 130294538,
  "files": [
   {
    "path": ".gitignore",
@@ -2953,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 79476,
+   "bytes": 80678,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3511,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 69336,
+   "bytes": 70505,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3662,6 +3662,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md",
+   "title": "Blessing the corporation: two reflections on a prayer that placed a ministry beside the man its board fired",
+   "bytes": 12566,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/blockade-and-loop.md",
    "title": "The blockade and the loop: reflections on scarcity by design or by accident and on how loneliness feeds hoarding",
    "bytes": 11929,
@@ -3741,6 +3750,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/cheering-for-knowledge.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/cheering-for-knowledge.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/comfort-on-loan.md",
+   "title": "Comfort on loan: two reflections on feeling miserable with air conditioning and a full grocery store",
+   "bytes": 9065,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/comfort-on-loan.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/comfort-on-loan.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/condolence-phrases-list.txt",
@@ -4263,6 +4281,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md",
+   "title": "A single founder and a marriage-focused church: a reflection on what the Gospels say about marriage",
+   "bytes": 5149,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/job-search-suffering.md",
