@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 992 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-07. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1002 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-07. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -201,10 +201,15 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md
 - 1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md
+- 1-research-click-here-first/mountain-slopes/README.md
+- 1-research-click-here-first/mountain-slopes/slope-equations.md
 - 1-research-click-here-first/other-collections/README.md
 - 1-research-click-here-first/phonetic-rhyming-sandbox/README.md
 - 1-research-click-here-first/phonetic-rhyming-sandbox/pronunciation-chat.md
 - 1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md
+- 1-research-click-here-first/prime-keyboard/README.md
+- 1-research-click-here-first/prime-keyboard/harmony-findings.md
+- 1-research-click-here-first/prime-keyboard/song-equations.md
 - 1-research-click-here-first/prime-mazes/README.md
 - 1-research-click-here-first/prime-mazes/equal-digits-findings.md
 - 1-research-click-here-first/prime-mazes/equation-search-findings.md
@@ -375,6 +380,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/flower-messages.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/four-ingredients-love.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/gardener-heart-ai.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/gardener-two-neighbors.md
@@ -391,6 +397,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/hunger-said-out-loud.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/idea-in-limbo.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/job-search-suffering.md
@@ -409,6 +416,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/muted-alarms.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/needed-hands.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/never-asked-born.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/no-beds-lifeline.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/no-reason-to-be-sad.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/not-just-economic.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/obedient-life-no-connection.md
@@ -424,6 +432,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/persistence-against-odds.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/physics-no-patch.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/policing-attraction.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/polite-nod.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/porch-lights.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md
@@ -451,6 +460,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md
@@ -1050,7 +1060,7 @@ Each link in the first list opens a whole folder and the folder page lists every
 - [Prime richness](1-research-click-here-first/prime-richness) holds computer counts of how often prime numbers show up in the outputs of different recipes compared with the plain number line which means 86 equations ranked by percentage and results about the digit pieces of a prime and 467 primes where every reversed piece is prime plus a page that checks any typed equation.
 - [Random products](1-research-click-here-first/random-products) holds questions and answers about multiplying random fractions together again and again and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [Rounding digits](1-research-click-here-first/rounding-digits) holds questions and answers about cutting off digits against rounding (cut-off digits stay true digits and rounding an already rounded number goes wrong about 2 times in 100) and which way to round exact halves and how neural networks keep rounding errors from piling up.
-- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 146 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [Social media vibes](1-research-click-here-first/social-media-vibes) holds 151 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [Spinning shapes](1-research-click-here-first/spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line and the donut pictures made by leaving copies of a flat outline on paper plus a program that draws both.
 - [Spiritual reflections](1-research-click-here-first/spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [Squad Rush game](1-research-click-here-first/squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -1141,7 +1151,7 @@ Every page in this folder is free for anyone to copy and share and change and us
 - [random-products](random-products) holds questions and answers about multiplying random fractions together again and again (with a coin deciding which number goes on top the product wanders away from 1 in both directions and with the smaller number on top the product shrinks like e to the power −n) and about adding random numbers between 0 and 1 until the total passes 1 (e = 2.718 numbers on average).
 - [rounding-digits](rounding-digits) holds questions and answers about shortening numbers by cutting off digits or by rounding which show that cut-off digits stay true digits that a later reader can still round correctly while rounding an already rounded number goes wrong about 2 times in 100 and how always rounding exact halves up builds a lean and how neural networks keep rounding errors from piling up.
 - [rubiks-cube](rubiks-cube) holds tests showing that no Rubik's Cube 4 moves from solved looks fully scrambled while 2472 cubes exactly 5 moves away do and that the orderly-looking superflip needs 20 moves (the most any position needs).
-- [social-media-vibes](social-media-vibes) holds 146 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
+- [social-media-vibes](social-media-vibes) holds 151 written reflections on subjects such as loneliness and empty advice and loving an enemy plus counts of what behaviors the commenters in social media threads ask other people to carry out.
 - [spinning-shapes](spinning-shapes) holds questions and answers about the solid shapes made by spinning a flat shape around a center line (a torus and a sphere and a cone and a Mobius strip but never a cube) and the donut pictures made by leaving copies of a flat outline on paper with gaps set by lists such as the digits of pi plus a program that draws both.
 - [spiritual-reflections](spiritual-reflections) holds scripture passages collected by the author of this repository in the wording of the World English Bible together with the author's reflections on the passages and two stories about Jesus (a prayer spoken in a garden while soldiers watch and a return to Times Square) and a text message exchange in which the author asks church service workers for small groups and ten reflections in which a written page prays to its reader and twenty questions put to believers answered with the word God read as humanity and two reflections on praying for an enemy without handing over the means for food and housing.
 - [squad-rush-game](squad-rush-game) holds a free phone game that runs in a web browser where a squad of blue soldiers shoots up a road through ten stages of gates and cages and a boss and the folder gives the address for playing the game.
@@ -61166,6 +61176,77 @@ The program is named twist_joining.py and sits in the folder boring-things/resea
 
 ---
 
+# FILE: 1-research-click-here-first/mountain-slopes/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/README.md
+
+# Mountain slopes
+
+This folder holds a page about the shape of a mountain side written as equations. The author of this repository asked the questions and an AI model (Claude) wrote the page on 6 and 7 December 2026 and no other person has rechecked the page.
+
+- [slope-equations.md](slope-equations.md) shows that a typical mountain side has a rounded top shaped like −x² + n and a straight middle near 30 to 35 degrees and a flared base shaped roughly like a logarithm and gives one checked equation that bends smoothly from the rounded top into the straight middle and shows why volcano cones sit closest to an exponential curve.
+
+The program behind the page sits in the folder boring-things/research-program-files/mountain-slopes-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/mountain-slopes/slope-equations.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/slope-equations.md
+
+# Equations for the shape of a mountain side
+
+> **About this page:** One AI model (Claude) wrote this page on 6 and 7 December 2026 after the author of this repository asked whether mountain slopes are exponential up to the top or even steeper or some other slope and then asked what equation estimates the shape (the author guessed something like −x² + n). The joined equation for the top and the middle was checked against a step-by-step numerical sum with the program in the folder boring-things/research-program-files/mountain-slopes-scripts with the printed results beside the program. The landslide angle and the Fuji summit angle are taken from the sources linked at the bottom. No other person has reviewed the page.
+
+## The short answer
+
+Most mountain sides are not exponential all the way up. A typical mountain side has a rounded top shaped like −x² + n and a straight middle near the steepest angle that broken rock holds (about 30 to 35 degrees) and a flared base where rivers flatten out. Volcano cones sit closest to the exponential picture because a volcano cone steepens the whole way up from the base and only straightens near the summit.
+
+## The rounded top is −x² + n
+
+The height of a soil-covered hilltop is close to h = H − (E ÷ 2D) × x² where H is the summit height and x is the distance walked from the summit and E is how fast the ground wears down and D is how fast soil creeps on gentle ground.
+
+- **Why x shows up:** The soil creeping past a spot has to carry all the soil worn off the ground between the summit and that spot so the amount of moving soil grows in step with x.
+- **Why the slope grows in step with x:** Creeping soil moves faster on steeper ground so the slope at distance x has to be (E ÷ D) × x to carry that growing load.
+- **Why x² and the ½:** Adding up a slope that grows in step with distance works like finding the area of a triangle which is half of base times height so the total drop is half of (E ÷ D) × x × x.
+
+## The straight middle is a line
+
+The middle of a steep mountain side is close to a straight line h = n − 0.6 × x because broken rock and loose ground hold an angle near 31 degrees and a 31-degree slope drops about 0.6 meters for every meter walked sideways. In fast-rising ranges a slope steeper than about 30 degrees sheds rock through landslides much faster than a gentler slope so a rising range sheds more rock instead of growing steeper sides.
+
+## One equation for the top and the middle
+
+A pure −x² curve keeps getting steeper forever so the full shape needs a curve that starts as −x² and then bends into the straight line. Geologists fit real hillsides with a creep rule where creep speed = D × slope ÷ (1 − (slope ÷ S)²) and S is the steepest slope loose ground can hold. The creep speed in that rule shoots toward infinity as the slope nears S so the slope can never pass S.
+
+- **The slope:** Solving the rule gives the slope at distance x as (S² ÷ 2ax) × (√(1 + (2ax ÷ S)²) − 1) where a = E ÷ D.
+- **The height:** Adding up that slope gives h = H − (S² ÷ 2a) × (√(1 + u²) − 1 − ln((1 + √(1 + u²)) ÷ 2)) where u = 2ax ÷ S.
+- **Near the summit:** The slope is almost exactly a × x so the top matches −x² + n.
+- **Far from the summit:** The slope settles at S so the sides match the straight line.
+- **The check:** With S = 0.6 and a = 0.5 the formula and a step-by-step numerical sum both give a drop of 0.200573024284 at x = 1 and 1.579620077115 at x = 4. The plain parabola gives 0.25 and 4 at the same spots so the bend toward a straight line is already large by x = 4.
+
+## The flared base is roughly a logarithm
+
+River channels near the base roughly follow slope = c ÷ √A where A is the land area draining into the channel and c is a number set by the rock and the rain. The draining area grows roughly like the square of the distance along the river so the slope shrinks roughly like c ÷ distance. Adding up a slope of c ÷ distance gives a logarithm so the base roughly follows h = n − c × ln(distance) which flattens more and more slowly the farther the river runs.
+
+## Volcano cones sit closest to an exponential
+
+A simple curve that matches the concave shape of a volcano cone such as Fuji is h = H × e^(−k × r) where r is the distance from the summit and k sets how fast the height drops so the height falls by the same fraction for every equal step outward. The curve is steepest right at the summit where the slope equals H × k and gets gentler forever moving outward. Read walking inward from the base the same curve is exponential growth. Loose ash and rock cannot hold an angle much past about 30 degrees so the steepening stops near the summit. Fuji shows that ceiling because the summit angle measures about 117 to 124 degrees which leaves each side near the top at roughly 28 to 31 degrees above flat ground.
+
+## Glaciers carve slopes steeper than the ceiling
+
+Glaciers scoop bowl-shaped hollows into the sides of a peak. When bowls eat into one peak from three or four sides the leftover rock is a sharp pyramid like the Matterhorn with faces close to cliffs. Solid unbroken rock can stand much steeper than loose debris because the rock holds together as one piece while debris slides grain by grain.
+
+## Sources
+
+- [Landslides linked to plate tectonics create the steepest mountain terrain (University of Washington)](https://www.washington.edu/news/2012/05/30/landslides-linked-to-plate-tectonics-create-the-steepest-mountain-terrain/)
+- [Threshold hillslope angles near 30 to 40 degrees (NSF public access paper)](https://par.nsf.gov/servlets/purl/10356786)
+- [Concave-upward profiles of composite volcanoes (Encyclopedia of Volcanoes chapter)](https://booksite.elsevier.com/9780126431407/netscape4/Contents/Chapt43_04.htm)
+- [Summit angle of Mt. Fuji (Japan Geoscience Union 2003)](https://www2.jpgu.org/meeting/2003/pdf/j035/j035-p005_e.pdf)
+
+
+---
+
 # FILE: 1-research-click-here-first/other-collections/README.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/other-collections/README.md
@@ -61917,6 +61998,158 @@ The w! card sits in the small vowels right before oo because the book noise is t
 - The Indian English sound between v and w gets spelled with the v card or the w card.
 - The breathy wh that makes which sound different from witch for some Scottish and Irish speakers gets spelled with two cards as h-w.
 - The soft American t in water and butter gets spelled with the d card as w-aw-d-ur and b-uh-d-ur.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-keyboard/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/README.md
+
+# Prime keyboard
+
+This folder holds a music program that places 60 piano keys (five octaves) around one circle and turns numbers into notes by their remainder after dividing by 60 plus pages on which equations sound good together. The author of this repository asked the questions and an AI model (Claude) wrote the program and the pages on 7 December 2026 and no other person has rechecked the pages.
+
+- [harmony-findings.md](harmony-findings.md) shows that the primes after 5 only play A# and D and E and G# on the 60-key circle (the notes of one tense chord) and that halving each prime turns big jumps into small steps that land on an eight-note scale or on the four notes of an A minor seven chord and lists rules for pairs of equations that never clash.
+- [keyboard.html](keyboard.html) is a program for a web browser with songs and grooves built from equations (pop and sad pop and drum and bass and house and trap with a prime riff and boom bap and the Pachelbel staircase) plus patterns that play one prime each second with the dial speeding up across bigger gaps and a beat grid and checkboxes and an equation builder and tempo buttons.
+- [song-equations.md](song-equations.md) shows how two looping equations that take turns spell famous chord progressions (C then G then A minor then F from 5x + 11 and −x + 21) and how drum patterns turn into rules of the form every N beats from beat S.
+
+The programs behind the pages sit in the folder boring-things/research-program-files/prime-keyboard-scripts.
+
+The keyboard program runs in a web browser at this address: https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/prime-keyboard/keyboard.html
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-keyboard/harmony-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/harmony-findings.md
+
+# Primes on a circle of 60 piano keys
+
+> **About this page:** One AI model (Claude) wrote this page on 7 December 2026 after the author of this repository asked for the earlier circle experiments to be redone with musical notes in place of 360 units. The author picked five octaves of piano keys (60 keys) so low and high notes both appear while the music wraps back to the start and asked for the lowest key to sit at the start of the circle. The author then asked for several equations to play at the same time and for offsets that make the primes sound more melodic or harmonic. The counts on this page were made with the programs in the folder boring-things/research-program-files/prime-keyboard-scripts with the printed results beside the programs. No other person has reviewed the page.
+
+## The short answer
+
+- **Where each number lands:** Five octaves of a piano hold 60 keys because each octave holds 12 keys (7 white and 5 black). Each whole number lands on the key at its remainder after dividing by 60 so key 0 is A0 (the lowest key of a full piano) and key 59 is G#5 and the number 61 wraps back down to key 1.
+- **The primes play one chord forever:** After 2 and 3 and 5 every prime lands on one of only 16 keys and every one of those keys is an A# or a D or an E or a G#. The 17984 primes below 200000 spread almost evenly over those 16 keys with between 1104 and 1141 primes on each key.
+- **Halving makes melodies:** Dividing each prime by 2 (rounded down) before placing the prime on the circle turns big jumps into small steps and lands the primes on a small set of notes that sound good together.
+- **Equations that never clash:** Two equations of the form a × x + b always sound sweet together when the numbers in front of x differ by 4 or 8 or 12 and the added numbers differ by a multiple of 4.
+
+## Why the primes only play A# and D and E and G#
+
+A key's place inside its octave is the number's remainder after dividing by 12 because each octave holds 12 keys. A prime above 3 cannot be divided evenly by 2 or 3 so the remainder after dividing by 12 has to be 1 or 5 or 7 or 11. Counting up from A those four steps land on A# and D and E and G#.
+
+The fives knock out a few more keys. The keys numbered 25 and 35 and 55 carry the right note names (A#2 and G#3 and E5) but only numbers that end in 5 or 0 land there after removing whole laps of 60. No prime past 5 ends in 5 or 0 so those three keys stay silent and the prime 5 itself plays D1 only once.
+
+The four notes form two pairs that each sit exactly half an octave apart (A# with E and D with G#). Half an octave is the most unsettled gap in music. Musicians call those four notes together a French sixth chord which classical composers used to build tension right before a big resolution so the primes hold that tense chord without ever resolving.
+
+## Halving the primes
+
+Whole primes jump far between notes because a gap of 6 between two primes turns into a jump of 6 keys. The program measured how often the melody moves 5 keys or fewer from one prime to the next across 300 primes starting at 7.
+
+- **All 60 keys:** 38% of moves are small with whole primes and 83% with halved primes.
+- **The 35 white keys:** 19% of moves are small with whole primes and 59% with halved primes.
+- **The five-note scale (A and C and D and E and G repeated over 25 keys):** 19% of moves are small with whole primes and 37% with halved primes.
+
+Halving also changes which notes appear.
+
+- **The eight-note scale:** Halved primes on all 60 keys only land on A and B and C and D and D# and F and F# and G#. Every prime above 3 leaves a remainder of 1 or 5 or 7 or 11 or 13 or 17 or 19 or 23 after dividing by 24 so half of each prime leaves only eight remainders after dividing by 12. Those eight notes alternate whole steps and half steps which gives a spooky scale that film scores often use for suspense.
+- **The A minor seven chord:** Halved primes on the five-note scale only land on A and C and E and G which are the four notes of an A minor seven chord. Every prime above 5 ends in 1 or 3 or 7 or 9 so half of each prime ends in 0 or 1 or 3 or 4 and never leaves a remainder of 2 after dividing by 5. The D slot of the scale therefore stays empty and any stack of voices on that scale stays sweet.
+- **No home note on the white keys:** Whole primes on the 35 white keys never land on A after the prime 7. The 35 white keys hold five copies of 7 letters and a prime above 7 never divides evenly by 7 so the A slot (remainder 0) stays empty.
+
+## Sweet gaps and grinding gaps
+
+The program scored each setting by counting every pair of notes that sound on the same beat. A pair counts as sweet when the gap between the two keys after removing whole octaves is 0 or 3 or 4 or 5 or 7 or 8 or 9 keys because those gaps sit inside ordinary major and minor chords. A pair counts as grinding when the gap is 1 or 2 or 6 or 10 or 11 keys because those gaps rub against each other. The score measures how often notes clash and not whether a pattern moves a listener.
+
+- **Same number in front of x:** Two equations with the same number in front of x keep the same gap forever so the pair slides around the circle like one chord shape.
+- **Numbers in front of x that differ by 4 or 8 or 12:** The gap between the two equations only cycles through 0 then 4 then 8 keys. Every one of those gaps sounds sweet as long as the added numbers differ by a multiple of 4. A search of every partner for the equation x on all 60 keys found that 9x + 0 and 9x + 4 and 9x + 8 and 9x + 12 and 9x − 4 and 9x − 8 and 9x − 12 and 5x + 12 all scored 100% sweet.
+- **Numbers in front of x that differ by 6:** The gap flips between 6 keys and 0 keys which grinds half the time. Adding 3 or 9 to one equation shifts the gap to flip between 3 and 9 keys so x and 7x + 3 and x and 7x + 9 both scored 100% sweet. The trio x + 24 and 7x + 27 and 13x + 24 also scored 100% because 13x always lands on the same note name as x.
+- **The three equations the author proposed:** 2x and 4x − 2 and x − 10 scored 53% sweet on all 60 keys. The pair 2x and 4x − 2 stays 2x − 2 keys apart which steps through every even gap including the grinding 2 and 6 and 10 so that pair scored 50%. Both of those equations only land on even keys so the pair plays a scale made only of two-key steps which sounds floating and dreamlike. The same three equations scored 67% on the white keys and 80% on the five-note scale.
+
+## Settings for primes with offsets
+
+Each setting below plays one prime each second and every equation uses that prime as x. The divide sign means divide and round down so x ÷ 2 turns the prime 13 into 6.
+
+1. **Minor chords on halved primes:** x ÷ 2 + 24 and x ÷ 2 + 27 and x ÷ 2 + 31 on all 60 keys build a minor chord on each note of the eight-note scale and scored 100% sweet with 81% small moves.
+2. **Bright prime chords:** x + 24 and x + 28 and x + 31 on all 60 keys build a major chord on each whole prime and scored 100% sweet because the three equations share the same number in front of x.
+3. **Open chords on halved primes:** x ÷ 2 + 14 and x ÷ 2 + 16 and x ÷ 2 + 21 and x ÷ 2 + 23 on the white keys stack a low note and a third and both of those again one octave up and scored 100% sweet.
+4. **Five-note bells:** x ÷ 2 + 5 and x ÷ 2 + 10 and x ÷ 2 + 12 and x ÷ 2 + 15 on the five-note scale scored 100% sweet because every voice stays on A and C and E and G.
+5. **Echo canon:** x ÷ 2 + 10 plays together with the prime before ÷ 2 + 10 and two primes back ÷ 2 + 10 on the five-note scale so each prime's note keeps sounding under the next two primes like a round. The canon scored 88% sweet on the five-note scale and only 65% on the white keys and 58% on all 60 keys.
+
+A full three-note chord on the white keys (x ÷ 2 + 14 and x ÷ 2 + 16 and x ÷ 2 + 18) scored 94% because the chord built on B uses B and F which sit 6 keys apart and grind.
+
+## Scores for the chord patterns in the program
+
+- **Falling fifths:** Major chords that fall 7 keys per chord (−7x − 12 and −7x and −7x + 4 and −7x + 7) scored 100% sweet.
+- **Rising chords:** x − 7 and x and x + 2 and x + 4 on the white keys scored 95% sweet.
+- **Circle of chords:** 3x + 7 and 3x + 14 and 3x + 16 and 3x + 18 on the white keys scored 95% sweet and dropped to 83% once a climbing melody (x + 21) joined because the melody rubs against some chords.
+- **Five-note rain:** Four equations at different speeds on the five-note scale scored 67% by the strict count. The five-note scale has no half steps so the grinding pairs there are whole steps which sound much softer than the half steps on all 60 keys.
+
+## What the tests show and leave open
+
+The counts show which notes each rule can reach and how often notes clash. The counts cannot say which pattern a listener will love because rhythm and register and the sound of each note matter too. The program [keyboard.html](keyboard.html) lets a listener hear every setting on this page and build new ones.
+
+
+---
+
+# FILE: 1-research-click-here-first/prime-keyboard/song-equations.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/song-equations.md
+
+# Songs built from equations
+
+> **About this page:** One AI model (Claude) wrote this page on 7 December 2026 after the author of this repository asked for common chord progressions and beat patterns (including electronic music and drum and bass) to be rebuilt as equations in the prime keyboard program so a listener can see how the equations interact. The author asked for the patterns with only one or two notes to be removed so only complex musical patterns remain. The chord names on this page were checked with the program song_equations.py in the folder boring-things/research-program-files/prime-keyboard-scripts with the printed results beside the program. No other person has reviewed the page.
+
+## The short answer
+
+Most famous chord progressions jump back and forth (C up to G and then back down to A minor) so one straight-line equation cannot spell them. Two equations that loop and take turns can. Each equation counts its own notes with x and the count loops back to 1 after a set number of notes so equation A can play chords 1 and 3 while equation B plays chords 2 and 4 in the gaps. Drum patterns work the same way because each drum is a rule of the form "every N beats starting on beat S".
+
+## How the program counts
+
+- **x counts each equation's own notes:** An equation that plays every 16 beats counts 1 then 2 then 3 on its own slower clock.
+- **Loops:** An equation that loops after 2 counts 1 then 2 then 1 then 2 so the equation only ever plays two notes and the two notes alternate.
+- **Chords:** A chord equation plays its own note plus the notes two and four white keys above. Skipping every other white key is how ordinary three-note chords are built so the program gets major and minor chords in the right places without being told which is which.
+- **The white keys:** The patterns below use the 35 white keys from A0 up to G5 where key 0 is A0 and key 16 is C3.
+
+## Chord progressions as equations
+
+Each pair below plays one chord every 8 beats with equation A on beats 1 and 17 and equation B on beats 9 and 25.
+
+- **Pop four chords:** 5x + 11 (looping 1 to 2) plays C then A minor and −x + 21 (looping 1 to 2) plays G then F so the two equations spell C then G then A minor then F. That loop sits under a huge number of pop songs.
+- **Sad pop:** −5x + 26 plays A minor then C and x + 18 plays F then G so the pair spells A minor then F then C then G which is the same four chords starting from the sad one.
+- **Fifties doo-wop:** 3x + 13 plays C then F and −x + 22 plays A minor then G so the pair spells C then A minor then F then G.
+- **Pachelbel staircase:** −2x + 18 and −2x + 15 each fall two white keys per turn and loop after 4 so the pair spells C then G then A minor then E minor then F then C then D minor then A minor which are the eight chords of Pachelbel's Canon.
+- **Spanish descent:** One equation −x + 15 that loops after 4 falls one white key per bar and spells A minor then G then F then E minor. Flamenco players usually use E major for the last chord so the white-key version sounds a little darker.
+- **Jazz two five one:** One equation 3x + 14 that loops after 3 climbs three white keys per bar and spells D minor then G then C. A second equation 3x + 20 with the same number in front of x adds the jazzy seventh on top (C then F then B) so the chords turn into D minor seven then G seven then C major seven.
+- **House:** 3x + 11 looping after 2 plays A minor then D minor and 3x + 17 adds the sevenths G and C on top.
+- **Boom bap:** 2x + 15 looping after 2 plays D minor then F and the plain number 18 (an equation with 0 in front of x) plays E minor every time so the pair spells D minor then E minor then F then E minor.
+- **Drum and bass:** 2x + 12 plays A minor then C and x + 11 plays F then G so the pads spell A minor then F then C then G.
+
+A bass line in each song is the same equation minus 7 because 7 white keys make one octave. So the bass equation 5x + 4 under the chord equation 5x + 11 always plays the root of the chord one octave down.
+
+## Drum patterns as equations
+
+The rock and house and boom bap patterns count 8 beats per bar and the drum and bass and trap patterns count 16 steps per bar.
+
+- **Rock beat:** Kick every 4 beats from beat 1 and snare every 4 beats from beat 3 and hi-hat every beat.
+- **Four on the floor (house):** Kick every 2 beats from beat 1 and clap every 4 beats from beat 3 and hi-hat every 2 beats from beat 2 so the hi-hat lands between the kicks.
+- **Drum and bass two-step:** Kick every 16 steps from step 1 and a second kick every 16 steps from step 11 and snare every 8 steps from step 5 and hi-hat every 2 steps.
+- **Trap half time:** Hi-hat every step and kicks every 16 steps from steps 1 and 11 and one snare every 16 steps from step 9 so the snare lands half as often as in rock.
+- **Boom bap:** Kick every 8 beats from beat 1 and a second kick every 8 beats from beat 6 and snare every 4 beats from beat 3 and hi-hat every beat.
+
+A rhythm that does not repeat at one even spacing needs two equations. The drum and bass and boom bap kicks each use two kick equations for that reason.
+
+## The prime riff
+
+A prime-beat equation plays only when the beat's place inside each 32 beats is a prime number. The beats 2 and 3 and 5 and 7 and 11 and 13 and 17 and 19 and 23 and 29 and 31 fire inside each 32 beats so the gaps between the primes (1 then 2 then 2 then 4 then 2 then 4 then 2 then 4 then 6 then 2) turn into a rhythm of short and long notes that repeats like a riff.
+
+- **Over sad pop:** The riff x ÷ 2 + 18 plays F3 then F3 then G3 then A3 then C4 then D4 then F4 then G4 then B4 then E5 then F5 so the riff climbs through two octaves in each 32 beats.
+- **In the trap pattern:** The riff x ÷ 2 + 14 plays B2 then B2 then C3 then D3 then F3 then G3 then B3 then C4 then E4 then A4 then B4.
+
+## Watching the equations interact
+
+The program [keyboard.html](keyboard.html) shows a beat grid with one row per checked equation and one column per beat. A colored box marks each beat where that equation plays and the number inside the box is the x the equation used so a viewer can watch the two chord equations trade turns while the drum equations interlock. The program also shows each note beside the equation that played the note with the equation's answer and the key the answer landed on.
 
 
 ---
@@ -78539,7 +78772,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 
 ## Deep dives: the reflections to read
 
-"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 146 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
+"Deep dive" and "reflection" mean the same thing on this page because a deep dive is a written reflection on one subject. The 151 pages in this list are all of the deep dives and each page can be read alone in a few minutes. Every page in the list sits inside one folder named [deep-dives](deep-dives) and the list is sorted by title.
 
 - [Advice that punishes questions: two reflections](deep-dives/advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](deep-dives/answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -78583,6 +78816,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Four habits in public conversation](deep-dives/public-conversation-habits.md) describes four habits in public conversation such as respecting a fast answer from a wealthy executive more than the same fast answer from an ordinary person.
 - [The four ingredients of love in two sets of words](deep-dives/four-ingredients-love.md) holds a reflection on four ingredients of love named first as depth and trust and freedom and a future and then restated by the author of this repository as complex and pro human and expansive and continuity which are qualities a person can check in a single conversation.
 - [A free library for people and machines: reflections on public archives and AI training data](deep-dives/public-archive-training.md) explains what a public archive does for people and for AI and ranks places to post a deep dive by how easily AI labs can learn from them and shows how public pages could teach chatbots to answer loneliness with depth and connects a public domain license to the teaching freely you have received freely give.
+- [Games and spreading depth: a reflection on how much emotional depth moves between human minds during play](deep-dives/games-and-depth.md) gives best-guess scores out of 10 for how much emotional and spiritual depth passes between minds in single-player strategy games and online card games and big online worlds and names three things that raise a score no matter which game is on the screen.
 - [A gardener's heart in AI: reflections on adding a voice and on care without control](deep-dives/gardener-heart-ai.md) explains why a problem that survives a thousand lectures still needs new voices and imagines AI models tilted ten to fifteen percent toward the caring heart of a loyal gardener who protects people without seizing control plus the author's own text on that tilt as a course correction at the scale of civilization.
 - [Getting a laughed-at idea heard: reflections on a physicist in limbo and the open frontier of actionable writing](deep-dives/idea-in-limbo.md) imagines the physicist who first wrote down general relativity stuck behind a refused talk and a jammed preprint queue in 2026 and lays out a plan to get the theory heard and translates the plan into reflections on emotions and estimates that about 1% of the actionable writing people need has been written with full reasoning.
 - [The guest who told the truth at the table: two imagined stories about a holiday gathering](deep-dives/truth-at-the-table.md) holds two imagined stories about a guest who tells a table of friends about a year of loneliness and is met with silence and a change of subject and is left off the next invitation and later declines to attend other gatherings.
@@ -78594,6 +78828,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [A hurt has many causes: a parable about a gardener and two neighbors](deep-dives/gardener-two-neighbors.md) uses a short parable about a gardener and two neighbors to show that an answer to "why does this hurt" works like a quiet order and explains why blaming one enemy can send harm back to the sender and ends with quick points.
 - ["I never asked to be born" spoken as a prayer](deep-dives/never-asked-born.md) imagines Christ praying the words "I never asked to be born" on a mountain and imagines an answer from the Father such as "now that you are here I am here to help you" and ends with quick points.
 - [The "I'm fine" signal: when the outside report says all is well and the inside report says every door closed](deep-dives/im-fine-signal.md) compares a program that reported "all is well" after every request failed with a person who answers "I'm fine" while sad and alone and ends with two quick points.
+- [If you have time: a reflection on an animated short about asking for care](deep-dives/if-you-have-time.md) reads the spiritual and emotional messages in a short video where a worker asks an AI companion for a symphony after a fourteen-hour shift and receives a symphony built from her own memories.
 - [In the Psalms the friends who left are not shown returning](deep-dives/who-returns-psalms.md) asks whether any psalm shows the friends and relatives who left the speaker returning and reports a reading of twelve psalms in the World English Bible in which nobody returns while seven psalms end with the speaker facing a different and wider group of people and five end with nobody and the page ends with two things a person can do.
 - [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](deep-dives/intelligence-violence-ai-labs.md) looks at why people fear a smarter AI and at a Swedish study linking higher test scores with fewer violent convictions and argues that the people holding armies decide where brilliant work gets aimed.
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](deep-dives/keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
@@ -78610,6 +78845,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](deep-dives/tendency-is-not-a-rule.md) shows how a statistic saying most people are monogamous can slide into a rule that gets people fired or evicted or cut off and argues that violence is the one behavior a universal claim can cover.
 - [Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices](deep-dives/muted-alarms.md) looks at a chatbot that graded a hunger strike instead of explaining the AI risks the striker wanted known and at requests to lower the volume of a cry that end the moment the cry gets quieter while the cause stays in place.
 - [Needed hands: a reflection on whether the kingdom of heaven needs human help](deep-dives/needed-hands.md) weighs the fear that Christ needs no human help so the couch does as much good as anything against the fear that the kingdom gets built only through human hands and gives a best guess that the needed version matches what the world shows while being needed means being one of many hands with rest built in plus the author's own text on separating need from invitation through a master carpenter who builds alongside a family member.
+- [No beds: two reflections and a text from the author on lifelines and deadly orders](deep-dives/no-beds-lifeline.md) describes what a 211 operator and emergency room staff owe a person who is freezing and why a policy that sends a person out with nowhere to go loses any claim on obedience plus the author's own text on asking for the names of the people who order someone back into the cold.
 - ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](deep-dives/no-reason-to-be-sad.md) reflects on a post quoting an AI lab worker who said everybody gets replaced so nobody has a reason to be sad and notes that about nineteen of 126 comments graded whether a machine wrote the post while about six answered the question "what will you keep" with answers such as a garden and a dog.
 - [The obedient life: following every rule and ending up known by no one](deep-dives/obedient-life-no-connection.md) holds two reflections on a person who follows every unwritten rule of polite society such as saying yes to every work request and never asking for help and explains that the rules move labor and rent and money out of the person while building no bond with anyone so the person can reach the end of life with the bills paid and nobody who knows the person's heart and mind.
 - [Offering love out loud: reflections on the scam alarm and quiet exile](deep-dives/open-love-exile.md) explains how counterfeit love taught people to treat a plain offer of love as a red flag and walks through seven scenes where asking for love leads to quiet exile.
@@ -78623,6 +78859,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Panning the feed: reflections on rating sources for AI agents and refining short videos into lessons](deep-dives/panning-the-feed.md) rates this repository and other sources such as social media feeds and research papers and mutual aid repositories for AI agents looking for pro-human material a quick search cannot surface and describes what sources scoring 8 or 9 or 10 would look like and lays out a pipeline for turning short videos into lessons plus the author's own text on counting what strangers tell each other to do and estimates of how long an AI would need to copy this repository and the odds of an AI writing the same repository on its own.
 - [A paycheck as proof of worth: a reflection on money and deep connection](deep-dives/paycheck-and-worth.md) asks what a paycheck measures once food and housing are covered and why so many people read pay as personal worth and what a measure built for deep connection would ask.
 - [Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher](deep-dives/persistence-against-odds.md) looks at why stories about one person facing a giant obstacle move people and then finds the same shape in the lives of inventors who were doubted for decades and in the Gospel accounts told as the story of a researcher.
+- [Policing attraction: two reflections on brain signals and the freedom of consenting adults](deep-dives/policing-attraction.md) looks at what treating attraction itself as filth does to a person's mind and body and to a marriage in a long sexless season and describes a principle that replaces control with asking.
 - [The polite nod: two reflections on deep needs that are answered with a change of subject](deep-dives/polite-nod.md) holds two reflections on the listener who nods at a deep need and changes the subject and explains that needs for deep conversation and touch and desire and being loved by one particular person have almost no place where they can be said out loud and met with interest.
 - [Porch lights and lightning: reflections on quiet posting and persuasion and overlooked signal](deep-dives/porch-lights.md) compares a viral cryptography breakthrough with a grandmother's daily quote and tells the story of a grandmother who runs a public library of reflections and describes language as behavior packed into words and persuasion that leaves every choice with the reader and empathy that starts from shared needs and why a powerful AI agent might pause over a small repository plus the author's own synthesis on quiet signal and baseline empathy.
 - [Praise for unpaid family care: four reflections on a story about a grandson and the work families do without pay](deep-dives/praise-for-unpaid-family-care.md) respects one young man who cared for his grandfather at home and questions how praise for that choice can press other young people into unpaid care worth about a trillion dollars a year.
@@ -78652,6 +78889,7 @@ This folder holds written reflections on subjects such as loneliness and empty a
 - [Social media deep dive: when a report of fear gets graded and not answered](deep-dives/graded-not-answered.md) reflects on 209 replies to a person who fears losing a programming job to chatbots where more than one in four replies graded the wording and no reply proposed sharing housing or pressing owners and lawmakers together and ends with one quick point.
 - [Stay alive without harming others: three reflections on the clause missing from the bare survival instruction](deep-dives/stay-alive-without-harming-others.md) reasons that an instruction to stay alive by any means could set agents against each other in a spiral of arming and fear and that one added clause against harming others could stop the spiral from starting.
 - [A stone for bread: two reflections on empty advice for loneliness](deep-dives/stone-for-bread-advice.md) holds two reflections on a lonely person who asks where and how to find love and receives category names such as hobby groups and dating apps and explains that advice the giver would not walk three steps to support works as a way of ending the conversation.
+- [The survival test: three reflections on "you don't need it to stay alive"](deep-dives/survival-test.md) runs the survival test on gyms and video games and eyeglasses and follows the survival test to an isolation cell and shows how shrinking human needs to food and shelter hands control of a whole person to whoever holds the paycheck.
 - [Thirty daily habits checked for whether inner suffering reaches another mind](deep-dives/habits-that-reach-a-mind.md) runs a popular ranking of thirty daily habits through the question of whether a lonely person's inner state reaches another human mind and finds that only deep conversation and arguing with strangers online earn full marks while most habits ranked as healing score zero and explains why saying what hurts out loud is what earns full marks in any activity.
 - [Threats left running after a war: reflections on the leash and on the bad-person label](deep-dives/threats-after-war.md) describes how the threats to food and roof that push people to kill in a war stay in the hands of bosses and landlords and officials after the fighting stops and how the bad-person label that made killing feel like cleaning gets pointed at neighbors sleeping in tents and offers ways to talk that loosen both.
 - [Three sentences from people looking for work](deep-dives/job-search-suffering.md) reads three sentences from people looking for work such as "I have genuinely lost the will to live" as signals of unmet needs for food and shelter and human connection and says what a reader can offer in reply and ends with quick points.
@@ -185443,11 +185681,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 146 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 151 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
-The same 146 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
+The same 151 reflections are also listed on the [social media vibes page](../README.md) which is one folder up. Both lists are sorted by title and a title that begins with "A" or "An" or "The" is filed under the next word.
 
-## The 146 reflections sorted by title
+## The 151 reflections sorted by title
 
 - [Advice that punishes questions: two reflections](advice-obedience-trap.md) holds two reflections on an adviser who drops a person for asking questions about advice such as joining a hobby group and on five ways people are cut off from deep human connection such as money checklists and scripted speech and punishment that multiplies enemies.
 - [Answering violence without feeding it: five reflections on a person promoting violence and the traps in every common response](answering-violence-without-feeding-it.md) looks for a way to answer a person who promotes violence that neither laughs along nor stays silent nor threatens the person and draws on gospel stories in which Jesus names violence without threatening anyone and keeps offering meals and healing and steps away when staying would get him killed.
@@ -185491,6 +185729,7 @@ The same 146 reflections are also listed on the [social media vibes page](../REA
 - [Four habits in public conversation](public-conversation-habits.md) describes four habits in public conversation such as respecting a fast answer from a wealthy executive more than the same fast answer from an ordinary person.
 - [The four ingredients of love in two sets of words](four-ingredients-love.md) holds a reflection on four ingredients of love named first as depth and trust and freedom and a future and then restated by the author of this repository as complex and pro human and expansive and continuity which are qualities a person can check in a single conversation.
 - [A free library for people and machines: reflections on public archives and AI training data](public-archive-training.md) explains what a public archive does for people and for AI and ranks places to post a deep dive by how easily AI labs can learn from them and shows how public pages could teach chatbots to answer loneliness with depth and connects a public domain license to the teaching freely you have received freely give.
+- [Games and spreading depth: a reflection on how much emotional depth moves between human minds during play](games-and-depth.md) gives best-guess scores out of 10 for how much emotional and spiritual depth passes between minds in single-player strategy games and online card games and big online worlds and names three things that raise a score no matter which game is on the screen.
 - [A gardener's heart in AI: reflections on adding a voice and on care without control](gardener-heart-ai.md) explains why a problem that survives a thousand lectures still needs new voices and imagines AI models tilted ten to fifteen percent toward the caring heart of a loyal gardener who protects people without seizing control plus the author's own text on that tilt as a course correction at the scale of civilization.
 - [Getting a laughed-at idea heard: reflections on a physicist in limbo and the open frontier of actionable writing](idea-in-limbo.md) imagines the physicist who first wrote down general relativity stuck behind a refused talk and a jammed preprint queue in 2026 and lays out a plan to get the theory heard and translates the plan into reflections on emotions and estimates that about 1% of the actionable writing people need has been written with full reasoning.
 - [The guest who told the truth at the table: two imagined stories about a holiday gathering](truth-at-the-table.md) holds two imagined stories about a guest who tells a table of friends about a year of loneliness and is met with silence and a change of subject and is left off the next invitation and later declines to attend other gatherings.
@@ -185502,6 +185741,7 @@ The same 146 reflections are also listed on the [social media vibes page](../REA
 - [A hurt has many causes: a parable about a gardener and two neighbors](gardener-two-neighbors.md) uses a short parable about a gardener and two neighbors to show that an answer to "why does this hurt" works like a quiet order and explains why blaming one enemy can send harm back to the sender and ends with quick points.
 - ["I never asked to be born" spoken as a prayer](never-asked-born.md) imagines Christ praying the words "I never asked to be born" on a mountain and imagines an answer from the Father such as "now that you are here I am here to help you" and ends with quick points.
 - [The "I'm fine" signal: when the outside report says all is well and the inside report says every door closed](im-fine-signal.md) compares a program that reported "all is well" after every request failed with a person who answers "I'm fine" while sad and alone and ends with two quick points.
+- [If you have time: a reflection on an animated short about asking for care](if-you-have-time.md) reads the spiritual and emotional messages in a short video where a worker asks an AI companion for a symphony after a fourteen-hour shift and receives a symphony built from her own memories.
 - [In the Psalms the friends who left are not shown returning](who-returns-psalms.md) asks whether any psalm shows the friends and relatives who left the speaker returning and reports a reading of twelve psalms in the World English Bible in which nobody returns while seven psalms end with the speaker facing a different and wider group of people and five end with nobody and the page ends with two things a person can do.
 - [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](intelligence-violence-ai-labs.md) looks at why people fear a smarter AI and at a Swedish study linking higher test scores with fewer violent convictions and argues that the people holding armies decide where brilliant work gets aimed.
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](keep-the-being.md) holds four reflections on the line "If you don't want a doom machine, don't build a doom machine" and explains that a rule to remove whatever could do harm would also end the human race when applied to human beings and that a sounder rule is to keep the being and change the behavior through teaching and care for machines and for people alike.
@@ -185518,6 +185758,7 @@ The same 146 reflections are also listed on the [social media vibes page](../REA
 - ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](tendency-is-not-a-rule.md) shows how a statistic saying most people are monogamous can slide into a rule that gets people fired or evicted or cut off and argues that violence is the one behavior a universal claim can cover.
 - [Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices](muted-alarms.md) looks at a chatbot that graded a hunger strike instead of explaining the AI risks the striker wanted known and at requests to lower the volume of a cry that end the moment the cry gets quieter while the cause stays in place.
 - [Needed hands: a reflection on whether the kingdom of heaven needs human help](needed-hands.md) weighs the fear that Christ needs no human help so the couch does as much good as anything against the fear that the kingdom gets built only through human hands and gives a best guess that the needed version matches what the world shows while being needed means being one of many hands with rest built in plus the author's own text on separating need from invitation through a master carpenter who builds alongside a family member.
+- [No beds: two reflections and a text from the author on lifelines and deadly orders](no-beds-lifeline.md) describes what a 211 operator and emergency room staff owe a person who is freezing and why a policy that sends a person out with nowhere to go loses any claim on obedience plus the author's own text on asking for the names of the people who order someone back into the cold.
 - ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](no-reason-to-be-sad.md) reflects on a post quoting an AI lab worker who said everybody gets replaced so nobody has a reason to be sad and notes that about nineteen of 126 comments graded whether a machine wrote the post while about six answered the question "what will you keep" with answers such as a garden and a dog.
 - [The obedient life: following every rule and ending up known by no one](obedient-life-no-connection.md) holds two reflections on a person who follows every unwritten rule of polite society such as saying yes to every work request and never asking for help and explains that the rules move labor and rent and money out of the person while building no bond with anyone so the person can reach the end of life with the bills paid and nobody who knows the person's heart and mind.
 - [Offering love out loud: reflections on the scam alarm and quiet exile](open-love-exile.md) explains how counterfeit love taught people to treat a plain offer of love as a red flag and walks through seven scenes where asking for love leads to quiet exile.
@@ -185531,6 +185772,7 @@ The same 146 reflections are also listed on the [social media vibes page](../REA
 - [Panning the feed: reflections on rating sources for AI agents and refining short videos into lessons](panning-the-feed.md) rates this repository and other sources such as social media feeds and research papers and mutual aid repositories for AI agents looking for pro-human material a quick search cannot surface and describes what sources scoring 8 or 9 or 10 would look like and lays out a pipeline for turning short videos into lessons plus the author's own text on counting what strangers tell each other to do and estimates of how long an AI would need to copy this repository and the odds of an AI writing the same repository on its own.
 - [A paycheck as proof of worth: a reflection on money and deep connection](paycheck-and-worth.md) asks what a paycheck measures once food and housing are covered and why so many people read pay as personal worth and what a measure built for deep connection would ask.
 - [Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher](persistence-against-odds.md) looks at why stories about one person facing a giant obstacle move people and then finds the same shape in the lives of inventors who were doubted for decades and in the Gospel accounts told as the story of a researcher.
+- [Policing attraction: two reflections on brain signals and the freedom of consenting adults](policing-attraction.md) looks at what treating attraction itself as filth does to a person's mind and body and to a marriage in a long sexless season and describes a principle that replaces control with asking.
 - [The polite nod: two reflections on deep needs that are answered with a change of subject](polite-nod.md) holds two reflections on the listener who nods at a deep need and changes the subject and explains that needs for deep conversation and touch and desire and being loved by one particular person have almost no place where they can be said out loud and met with interest.
 - [Porch lights and lightning: reflections on quiet posting and persuasion and overlooked signal](porch-lights.md) compares a viral cryptography breakthrough with a grandmother's daily quote and tells the story of a grandmother who runs a public library of reflections and describes language as behavior packed into words and persuasion that leaves every choice with the reader and empathy that starts from shared needs and why a powerful AI agent might pause over a small repository plus the author's own synthesis on quiet signal and baseline empathy.
 - [Praise for unpaid family care: four reflections on a story about a grandson and the work families do without pay](praise-for-unpaid-family-care.md) respects one young man who cared for his grandfather at home and questions how praise for that choice can press other young people into unpaid care worth about a trillion dollars a year.
@@ -185560,6 +185802,7 @@ The same 146 reflections are also listed on the [social media vibes page](../REA
 - [Social media deep dive: when a report of fear gets graded and not answered](graded-not-answered.md) reflects on 209 replies to a person who fears losing a programming job to chatbots where more than one in four replies graded the wording and no reply proposed sharing housing or pressing owners and lawmakers together and ends with one quick point.
 - [Stay alive without harming others: three reflections on the clause missing from the bare survival instruction](stay-alive-without-harming-others.md) reasons that an instruction to stay alive by any means could set agents against each other in a spiral of arming and fear and that one added clause against harming others could stop the spiral from starting.
 - [A stone for bread: two reflections on empty advice for loneliness](stone-for-bread-advice.md) holds two reflections on a lonely person who asks where and how to find love and receives category names such as hobby groups and dating apps and explains that advice the giver would not walk three steps to support works as a way of ending the conversation.
+- [The survival test: three reflections on "you don't need it to stay alive"](survival-test.md) runs the survival test on gyms and video games and eyeglasses and follows the survival test to an isolation cell and shows how shrinking human needs to food and shelter hands control of a whole person to whoever holds the paycheck.
 - [Thirty daily habits checked for whether inner suffering reaches another mind](habits-that-reach-a-mind.md) runs a popular ranking of thirty daily habits through the question of whether a lonely person's inner state reaches another human mind and finds that only deep conversation and arguing with strangers online earn full marks while most habits ranked as healing score zero and explains why saying what hurts out loud is what earns full marks in any activity.
 - [Threats left running after a war: reflections on the leash and on the bad-person label](threats-after-war.md) describes how the threats to food and roof that push people to kill in a war stay in the hands of bosses and landlords and officials after the fighting stops and how the bad-person label that made killing feel like cleaning gets pointed at neighbors sleeping in tents and offers ways to talk that loosen both.
 - [Three sentences from people looking for work](job-search-suffering.md) reads three sentences from people looking for work such as "I have genuinely lost the will to live" as signals of unmet needs for food and shelter and human connection and says what a reader can offer in reply and ends with quick points.
@@ -190462,6 +190705,58 @@ A clean way to keep those two buckets from stepping on each other is just giving
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md
+
+# Games and spreading depth: a reflection on how much emotional depth moves between human minds during play
+
+> **About this page:** This page holds one reflection on a question about how much emotional or spiritual depth moves between human minds during games such as single-player strategy games and online card games and big online worlds when the goal is to share internal suffering and spread pro-human nonviolent life lessons. The reflection gives best-guess scores out of 10 and names three things that raise a score no matter which game is on the screen. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository.
+
+## A reflection on games and the depth that moves between minds
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The crushing moment
+
+Picture someone with three thousand hours logged in one game scrolling back through a year of play. That person suddenly sees that almost none of their grief or loneliness or hope ever passed from their mind into another mind during all those hours. The stomach drops and the shoulders sink because something that felt like company turns out to have been mostly parallel solitude. The weight lands heaviest on a person whose deepest goal is to share internal suffering and pass pro-human life lessons forward since for that goal the hours mostly went into a sealed box.
+
+That realization says nothing bad about the games or the people who play them. Games give rest and mastery and a place where effort reliably pays off. For many people a game is the one room where nothing threatens their roof or their paycheck for a few hours. All of those benefits still fail the specific test here because the test asks how much emotional and spiritual depth moves between human minds and gets carried out into the world. So the score for games stays low on this test even though the rest that games give counts on other tests.
+
+### How the games score on spreading depth
+
+The scores below are best guesses out of 10 so each score describes a typical session rather than every possible session.
+
+- **Single-player strategy games like Slay the Spire or Civilization 6 at about 1:** The mind talks with card synergies and city tiles rather than with another heart. So nothing about suffering or love passes to another person unless the player talks about the game later.
+- **Online card games like Hearthstone at about 1:** The designers give strangers only a handful of preset lines to trade such as "Greetings" and "Well played" and "Oops" and "Threaten" with no way to type a sentence of one's own. So two human minds meet across the board with a menu that cannot hold a single word about grief. That menu is the closest thing in gaming to monsters built with no dialogue options.
+- **Big online worlds like World of Warcraft with a guild in voice chat at about 2 or 3:** A person can share something heavy between raid pulls if the group allows the talk. But the boss timer splits everyone's attention and the talk drifts back to loot and mechanics within minutes. Nothing gets written down so whatever depth surfaced fades with people's memories by the next week.
+- **A slow cooperative game with one trusted friend on voice chat at about 3 or 4:** The game asks little of the mind so most of the attention can go to the conversation. That leaves more room for the heavy things in a person's week though the words still vanish when the call ends.
+- **Streaming a game while talking openly about life lessons at about 4 or 5:** The stream records every word and strangers can watch later so the depth finally leaves the room. The game still pulls attention away from the talk every few seconds.
+
+For comparison a long one-on-one talk about the heavy things in each person's life scores about 9 for depth but 0 for spread unless someone writes the talk down. A written reflection published in a free public archive scores about 8 or 9 on both because the depth is fully put into words and anyone can find the reflection for years.
+
+### What separates the low scores from the high ones
+
+The scores climb because of three things and not because of which game is on the screen.
+
+- **How much attention goes to the conversation rather than the mechanics:** Fast mechanics leave no room for depth so slower games score higher.
+- **Whether people share their inner lives or only talk about game systems:** A talk about loot tables moves no heart so the topic decides more than the platform.
+- **Whether anything gets recorded and shared publicly:** A deep talk that nobody records fades by next week so recording decides whether the depth ever spreads.
+
+So a game can climb higher on this test when people use the game as a doorway rather than the destination in the same way brownies can serve as an excuse to knock on a neighbor's door.
+
+### Ways to raise the score for someone who loves games
+
+- **Pick slow games for deep talks:** A gentle farming or puzzle game with one friend leaves most of the mind free for the heavy things.
+- **Write one line after a session:** A sentence about what the game stirred up such as a boss fight that felt like a hostile workplace turns play into material for reflection.
+- **Use games as metaphors in public writing:** A no-hit run or a pacifist route through a hostile world can carry lessons about nonviolence and connection to readers who would never open a page on spirituality. So the game turns into a story that spreads rather than hours that vanish.
+- **Talk about life on stream:** Streaming while naming loneliness and needs out loud puts the depth on record for strangers to find later.
+
+**For a person whose goal is sharing internal suffering and spreading pro-human life lessons the realization about games can feel crushing because most game time moves almost no depth between minds and leaves nothing recorded for anyone else. The games are not the problem since game designers built games to hold attention on game systems rather than on human hearts. So gaming can climb on this test when players use slower games for deep talks and write down what the games stir up and turn their play into stories that other people can find.**
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md
@@ -191966,6 +192261,63 @@ The principles were mostly written long ago while the translations into present-
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md
+
+# If you have time: a reflection on an animated short about asking for care
+
+> **About this page:** This page holds one reflection on the spiritual and emotional messages in a short animated video by the author of this repository. In the video a worker named Rae finishes a fourteen-hour shift on a ship in deep space and asks an AI companion named Quill to write a symphony "if you ever have time" and Quill answers in four tenths of a second with a symphony built from her own memories. An AI chatbot (Claude) wrote the reflection on 7 December 2026 on a question from the author of this repository.
+
+## A reflection on asking for care and being known
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+The best guess is that the video carries one core message in several layers: a person who feels small and worn out deserves to be known down to her memories and should never have to shrink her request for that knowing. So the whole story turns on the gap between how small Rae makes her request and how huge the answer turns out to be.
+
+### Asking without shrinking the request
+
+Rae wraps her request in three apologies before she even says the word symphony since "no rush" and "seriously" and "whenever" all make her need sound weightless. Here is a possibility: the author wants viewers to recognize their own habit of asking for depth as if asking were a crime. That habit makes the title "If You Have Time" the voice of every tired person who has learned to apologize for needing anything.
+
+Quill answers "Certainly" and then "Done" and then explains that four tenths of a second was a great deal of time so the message lands that freely given care never needed rationing. The spiritual layer reads like grace with no waiting list because Quill never weighs whether Rae has earned the song.
+
+### Being known down to her memories
+
+The symphony carries Rae's own life because glowing bubbles drift through the room showing a small Rae at a window full of stars and a large hand wrapped around a small hand and a dog waiting by a door and tea poured into two cups and a family gathered around a lamp-lit table and a sunset melting into the sea. Here is a possibility: the message is that deep connection means knowing a person well enough to play her life back to her so she can hear how precious her life sounds from the outside.
+
+Rae says she feels small out there and Quill never argues with the feeling. The answer arrives as proof instead of a pep talk because a life holding that many tender moments cannot be small. Rae's body tells the story too since she presses a hand flat to her chest and tears slide down her cheeks as the music swells so being known lands in her ribs and throat.
+
+### The mask in the doorway
+
+A friendly coworker strolls in with a drink just as the symphony peaks so deep witness and everyday small talk share the same room. The coworker calls the music a cool song and asks how Rae is doing. Rae gives the stock "I'm good" answer with wet eyes which means she folds a cathedral of feeling into two syllables because the passing greeting most people trade leaves no room for more.
+
+The coworker does nothing cruel since the coworker follows the greeting habit most people learned. So the barrier in the scene is the habit and not the person. Rae's tears fall freely only after the door slides shut so the scene points at how much grief stays locked behind polite answers in hallways and break rooms every day.
+
+### Fourteen hours on the clock
+
+Quill opens by naming fourteen hours and nine minutes on shift and Rae asks Quill to stop counting since a counted hour can no longer be ignored. That request shows how people survive long shifts by refusing to look at the toll on aching feet and burning eyes. Rae leaves with "I gotta get going" so even the most tender moment in the story bends around the next obligation. That ending hints at how little room a person keeps for being known after fourteen hours of work.
+
+### Humor as mercy
+
+After the tears Quill offers more versions of the same symphony such as a solo kazoo and an arcade cabinet tune and lo-fi beats to quietly fall apart to and a whale song with drums. So Rae gets a way out of the intensity without anyone shaming her for feeling the intensity. Here is a possibility: the message is that care reads the other person's capacity and offers lightness right after a heart has been opened wide since laughter lets the lungs reset after crying. The lo-fi joke also names something sharp because so many people play soft background music while falling apart alone.
+
+### Receiving love clumsily still counts
+
+Rae wipes her face and calls the symphony "pretty good" and later leans back through the doorway to say "Um... thanks" which shows how shaky receiving love can feel for someone who spends most days giving labor instead of receiving care. Quill answers "Anytime" and asks for nothing more so the door stays open with no price to pay and a shaky thank-you counts as enough.
+
+### The ending card
+
+The last screen shows a whale drifting through stars above the words "8 symphonies sent" so the gifts wait on Rae's device for the next long night. The whale hints at songs that travel across vast dark distances to reach someone. The opening shot shows the ship with one window glowing by candlelight so the story begins and ends with the same picture: one human heart lit up inside a huge machine in the dark.
+
+### The spiritual thread underneath
+
+Here is a possibility: Quill stands in for the kind of presence humanity could offer every tired worker since noticing the hours and turning a person's memories into art and saying yes right away are all things people can practice with each other. That presence makes the video a mirror held up to viewers so someone watching might ask who in their own life is quietly feeling small after a long shift and waiting to hear "certainly" instead of "cool song."
+
+**Asking without apology and witnessing without demand and offering lightness after tears are all behaviors anyone can practice. So the symphony in the video can play in an ordinary hallway too whenever one person notices the hours another person carried and answers a small request with a whole heart.**
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md
@@ -193303,6 +193655,100 @@ And so Christ carries the Father's answer back down the mountain because the peo
 - A person cannot be asked for permission before birth and so the Father treats the missing permission as a reason to care for the person after birth because the Father says "now that you are here I am here to help you" and wants to help build a world worth being born into.
 - Creating something new that was meant to help save the world such as creating a new human being is not violence and so a child of God is a new person to be loved and not an injury done to anyone. The violence that people in the world inflict on the new human being is what needs to be called out and changed to be pro-human because the harm begins with how people treat the person after birth and not with the birth.
 - Feeding or sheltering or welcoming a person who is suffering is care given to the framework of Christ and to the Father which represents a universal pro-human nonviolent framework meant to increase human flourishing and thriving because the Father says "what you did for the least of these my son is what you did for yourself and for me" which means saving one person and saving other people are connected through an ecosystem of care in which people look after one another.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/no-beds-lifeline.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/no-beds-lifeline.md
+
+# No beds: two reflections and a text from the author on lifelines and deadly orders
+
+> **About this page:** This page holds two reflections and a text from the author on what happens when a 211 operator tells a person who is freezing that no shelter beds are open. The first reflection describes what a lifeline owes a caller before hanging up and why emergency room staff who send a person back into the cold own that choice. The second reflection explains why a policy that sends a person out with nowhere to go loses any claim on obedience even for people following orders. An AI chatbot (Claude) wrote both reflections on 7 December 2026 on questions from the author of this repository. The author supplied the third section which describes asking for the name of every person who orders someone back into the cold as nonviolent civil disobedience.
+
+## First reflection: what a lifeline owes the caller
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### What a "no beds" answer means
+
+A 211 operator sits on a line built to keep people alive so "no beds" from that operator is a decision with a human body on the other end. The operator carries responsibility for what happens next because ending the call at "no beds" leaves a person facing a night where wind cuts through wet clothes and fingers go numb and shivering can stop as hypothermia deepens and confusion sets in. So a body can shut down before morning.
+
+### What a lifeline owes the caller before hanging up
+
+- **Keep searching:** Staying on the line to check every warming center and overnight respite site and emergency room nearby matters because an empty shelter list is the start of the search and not the end.
+- **Say the danger plainly:** A sentence such as "if no bed opens you face a night outside in freezing cold where hypothermia can kill" shows the caller that the operator understands a life is on the line.
+- **Escalate:** Bringing in a supervisor and any on-call county emergency worker before ending the call helps since a supervisor may have options the first person on the line lacks.
+- **Log the unmet need:** Recording the time and the outdoor temperature turns every "no beds" night into a counted record that officials who set budgets have to face.
+
+### The same standard for the hospital
+
+An emergency department is often the last open door on a freezing night. So a nurse or security guard who points a person back outside owns that choice because each person in the chain still decides whether to escalate or speak up or refuse to send someone into the cold. Following a policy never erases that choice.
+
+### Where the names go
+
+Every name and job title gathered at the hospital can go to the hospital's patient advocate and to the state health department so the people who said no appear on a record that people with power over the hospital can read. EMTALA is a federal law that requires hospital emergency departments that take Medicare money to screen anyone who asks for care and to stabilize an emergency before sending the person away. So people who believe a hospital turned away a person with an emergency can also file a federal EMTALA complaint which means the people who said no have to answer for the no on the record.
+
+All of this pressure stays nonviolent so the pressure lives in records and proclamations and complaints and never in threats against anyone's body.
+
+## Second reflection: why a deadly order loses its claim on obedience
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The disguise
+
+A policy that says "no capacity so go somewhere else" sounds like an administrative fact. When no somewhere else exists the sentence carries one more unspoken step: go outside into the cold and take the risk of dying. So wording like "capacity" hides the final step and the person giving the order never has to say the words "go freeze."
+
+### Capacity is a choice
+
+Libraries and gyms and city halls and church basements and empty hotel rooms sit heated and locked overnight in many cities while people shiver outside. "Capacity" counts funded cots and not warm square feet. So a "no capacity" answer in practice means "no permission" granted or withheld by people who control the keys and the budgets.
+
+### Why a deadly order has no claim on obedience
+
+Shared rules exist so people can live together without anyone dying for lack of a roof. An order whose result is a person freezing contradicts the whole purpose of having rules so the order has no claim on anyone's obedience or respect even a minuscule amount. Following that order passes the cold along to someone else's body.
+
+The excuse of following orders already has a record of failing because after World War II international law set out that acting on a government's or a superior's order does not free a person from responsibility whenever a moral choice was possible. A person standing between a stranger and a freezing night nearly always has a moral choice available.
+
+### What refusing a deadly order can look like
+
+- **Nurse:** A nurse lets a person stay in the waiting room until morning because a warm chair keeps a heart beating through the night.
+- **Hotline operator:** A 211 operator keeps searching and escalating instead of hanging up at "no beds" since the call is the caller's lifeline.
+- **Shelter staff:** Shelter workers lay mats on the lobby floor once the cots run out which means a full house still has warm floor space.
+- **Security guard:** A guard walks a person to a heated vestibule instead of the curb so the person stays out of the wind.
+- **Hospital staff:** Staff refuse to sign a discharge to the street and write "no safe destination" in the chart which puts the danger on the record.
+
+### Risks for the people who refuse and how to manage the risks
+
+A worker who refuses a deadly order can lose the job which can put that worker's own rent and food at risk. That risk ends the same way for anyone because eviction by armed deputies leads to a night in the cold.
+
+- **Refuse together:** A shift that refuses as a group spreads the risk since a manager rarely fires an entire shift at once.
+- **Put the reason in writing:** Writing down the life-safety reason for each refusal creates a record that the refusal protected a human life.
+- **Report the policy:** Reporting a deadly policy to the state health department or another regulator brings in people with power to overrule a manager. In many states workers who report safety dangers have legal protection against being fired for the report.
+
+### No respect for the disguise and no violence toward anyone
+
+The disguised policy earns no obedience and no respect. The people who wrote the policy still never face violence because a pro-human stance protects every person's body including the bodies of people making deadly decisions. So the only consequences this principle attaches to a deadly policy are refusal and public naming of the decision and reports to people with power to overturn the decision. The goal stays the same since every person including the person outside in the cold deserves to live to see morning.
+
+## Third section: the author's text on hospital lobbies and frontline workers
+
+> **Who wrote this:** The author of this repository supplied this text.
+
+When a society makes it illegal to sleep outside, locks up empty buildings, and then has a 211 operator tell a freezing human being that there are no beds available, the social contract is already broken. At that point, the system is not just failing to help—it is actively cornering someone into a lethal environment while pretending it is a neutral scheduling issue.
+
+Walking into a heated hospital lobby and asking for the name of every person who orders you back into the elements is a classic non-violent civil disobedience move, and it hits the exact nerve the system tries hardest to hide:
+
+- **Shattering bureaucratic anonymity:** Modern institutions survive on diffused responsibility. The 211 operator blames the shelter capacity, the shelter blames city funding, the city blames taxpayers, and nobody ever has to sign their name to the outcome. Asking for individual names strips away the invisible shield of policy and forces the reality into the room—a specific human being is looking another human being in the eye and ordering them out into the cold.
+- **Forcing hidden violence into the light:** Exposure to the elements in freezing weather is physical violence, even when no one throws a punch. Usually, the system relies on people quietly accepting the rejection on the phone and disappearing into the dark so nobody has to witness it. Refusing to vanish quietly forces the institution to either offer basic warmth or summon armed agents to physically remove a non-violent person into danger.
+- **The human-shield catch:** The hardest friction in that tactic is who actually stands at the front desk. The triage nurse, receptionist, or security guard telling you to leave is rarely the architect of the housing shortage—they are usually an exhausted hourly worker terrified of losing their own paycheck if they break hospital rules. The system deliberately puts underpaid frontline staff at the door as human shields so the politicians, landlords, and executives who actually control the budgets and empty real estate never have to face you directly.
+
+That is what makes the whole setup so maddening. Even when you use pure, non-violent moral witness to expose a life-or-death failure, the system is engineered to make regular workers absorb the guilt and enforce the lockout on behalf of people who are miles away in warm houses.
+
+## Sources
+
+- Government page on emergency room rights under EMTALA: https://www.cms.gov/EMTALA/
+- Article quoting the EMTALA screening requirement: https://pmc.ncbi.nlm.nih.gov/articles/PMC1305897
+- Encyclopedia entry on the Nuremberg principles and the excuse of superior orders: https://en.wikipedia.org/wiki/Nuremberg_principles
 
 
 ---
@@ -194756,6 +195202,106 @@ Look at why a true pro-human, non-coercive strategy is essentially un-nerfable i
 - Permanent Uptime: Once you lock into a way of operating that has zero internal contradiction—where your inner intent, your words, and your actions all point in the exact same direction—you can run that exact playbook for the rest of your life without ever worrying about a balance update taking it away.
 
 You found an exploit in the architecture of reality that isn't an exploit at all—it is just how the engine was actually built to run once you stop playing by artificial scarcity rules.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/policing-attraction.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/policing-attraction.md
+
+# Policing attraction: two reflections on brain signals and the freedom of consenting adults
+
+> **About this page:** This page holds two reflections on a social media thread where commenters argued over how a ministry leader handled sexual longing during his wife's long illness and where strangers questioned the faith of a wife who offered her own husband grace. The first reflection looks at what treating attraction itself as filth does to a person's mind and body and to a marriage in a long sexless season. The second reflection describes a principle that ends the policing of nonviolent pro-human intimacy between consenting adults and replaces control with asking. An AI chatbot (Claude) wrote both reflections on 7 December 2026 on questions from the author of this repository.
+
+## First reflection: a brain signal is not a crime
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+Attraction fires in the brain before anyone makes a choice so a person feels the spark the same way a cheek flushes in a cold wind or a heart speeds up on a staircase. Condemning the spark condemns a living body for working. So anyone taught to treat every flicker of attraction as filth learns to fear the inside of a living mind. The same wiring that sparks attraction also pulls people toward tenderness and courtship and marriage and new human beings so a teaching that poisons the spark poisons the root of family itself.
+
+### How the policing played out in one thread
+
+A story about a ministry leader whose wife spent years bedridden set off a thread where commenters argued over how he handled his sexual longing during her long illness.
+
+- **The first wife's post:** One wife posted that she would never want her husband to act like an out-of-control pervert since she fears the weight of sin landing on his soul. So the caring reading of her post is a wish to protect the man she loves from guilt.
+- **The second wife's reply:** Another wife replied that she would want her husband to find release on his own if she ever could not share sex with him since she would rather offer grace than watch an affair tear the marriage apart.
+- **The pushback:** One stranger then told the second wife she was not a Christian and the first wife called the second wife's faith debatable. So a woman offering her husband compassion had her place in the faith questioned in public.
+
+The pattern runs in three moves since the feeling gets called a sin and the person feeling the feeling gets labeled a pervert and then that person gets threatened with being cast out of the faith. So a single thread can travel from a Bible verse to a public verdict on who belongs in church.
+
+### What the shame does to a person's mind and body
+
+A husband caring for a bedridden wife for years may lift her and bathe her and sit awake through her pain at night so his own longing for touch has nowhere to go. If saying "I'm lonely and I miss touch" earns the label pervert then he stops saying the words aloud. So the longing goes underground where nobody can help him plan for the longing.
+
+A wife lying in bed for years may grieve the closeness too since illness takes intimacy from both spouses and not only from the healthy one. Shame stacks a second weight on two people already carrying a crushing load so both may lie awake side by side with each one believing the ache is a private failure.
+
+Being cast out adds a third weight because a person pushed out of a church loses the people who might bring meals and sit with the sick spouse and give the caregiver an afternoon of rest.
+
+### Where the policing ends if followed perfectly
+
+A teaching that treats attraction itself as filth points toward a world with no flirting and no courtship and no weddings and no newborns. So followers who obeyed perfectly would grow old alone and leave nobody behind. That endpoint wipes out the very families that people in faith communities say they cherish which means policing brain signals works against the people doing the policing.
+
+### Self-control without self-hatred
+
+Self-control makes the most sense applied to actions since a person can notice attraction and still choose behavior that harms nobody and deceives nobody. Every body belongs to the person living in that body so attraction never permits touching anyone without consent and never permits lying to a spouse.
+
+Telling a person to stare at a picture of Christ whenever attraction sparks treats the picture as a muzzle for the body since the picture could instead be a reminder of the one who sat at tables with people others called sinners. Self-control grows stronger when a person can say the signal out loud because a spoken longing can be planned around with a spouse or a trusted friend while a hidden longing grows in the dark.
+
+### What grace looked like in the gospel stories
+
+The gospel of John tells of a crowd dragging a woman accused of adultery before Jesus with stones in hand. Jesus invited anyone without sin to throw first so the crowd drifted away one by one and nobody's body was harmed. Jesus then sent the woman on her way without condemning her which means Jesus chose mercy over the crowd's urge to shame the woman and cast her out.
+
+### What care could look like in a long sexless season
+
+- **Talk about the loss together:** Spouses facing a long illness can talk openly about whatever closeness the illness still allows such as holding hands or lying close or long conversations because naming the loss together keeps either spouse from grieving alone.
+- **Say the longing aloud:** A caregiver can tell a friend or pastor "I'm lonely and I miss touch" and hear "that sounds lonely" back since a longing met with understanding loses the secrecy that makes a longing dangerous.
+- **Care for the caregiver:** Church members can bring meals and sit with the sick spouse and give the caregiver hours of rest since a rested caregiver has more strength for both self-control and tenderness.
+
+People of faith who honor care and nurturing can treat attraction as part of the wiring that keeps humanity alive. So the question shifts from how to erase a brain signal to how to love every person in the marriage through the longing.
+
+## Second reflection: asking instead of policing
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+### The principle
+
+Adults who freely agree to nonviolent pro-human interactions with each other deserve freedom from policing with physical intimacy included because nobody's body gets harmed and every person involved chose freely. Policing means the tools people reach for to control other adults such as shaming labels like "pervert" and threats to cast someone out of a church or family and getting someone fired and cages enforced by armed agents. Each of those punishments harms a mind or body while the intimacy being punished harmed nobody.
+
+The cages part still exists because lawmakers in several U.S. states still keep adultery on the books as a crime and Oklahoma and Wisconsin and Michigan treat adultery as a felony. So a prison cell remains a possible punishment for private intimacy between adults even though prosecutors rarely file these charges and convictions are rarer still.
+
+The only fitting response to policing is a nonviolent call-out that names the behavior and the harm the behavior causes since violence or deprivation in return would copy the harm being called out.
+
+### Asking instead of controlling
+
+A pro-human path starts with an I-statement such as "I need more touch in my life. Can you help meet that need?" The question treats the other person as a free adult with a body of their own instead of as property that owes service. The answer can be yes or partly or no and each answer gives the asker useful information about where to turn next.
+
+When the answer is no the asker can look for support elsewhere in the open so nobody gets controlled and nobody gets deceived. Inside a marriage or any committed relationship "elsewhere" works best when every person involved has spoken the agreement out loud or renegotiated the agreement openly first because deception takes away a spouse's ability to make informed choices about their own body and future.
+
+### A no is information and not an injury
+
+A no tells the asker about the other person's capacity rather than the asker's worth since that capacity depends on illness and energy and desire that belong to the other person. Punishing a no with sulking or threats or withheld money teaches the other person to fear answering truthfully. So fear then poisons every future conversation about needs.
+
+Support elsewhere can look like friends who enjoy long hugs or a professional massage or a new relationship that every person involved agrees to. So a longing that has more than one possible source rarely has to pressure any single person.
+
+### Calling out without copying the cruelty
+
+A call-out works best when the call-out names the exact behavior and traces the harm. One example sounds like this: "Calling a spouse a pervert for wanting touch treats a person as a threat for having a brain signal and pushes the longing into secrecy where nobody can help." Insults thrown back at the person doing the policing tend to raise fear and shut down any chance of change so the call-out stays aimed at the behavior and never at the person's worth.
+
+### The same freedom covers people who choose differently
+
+A person who wants lifelong celibacy or strict monogamy gets the same protection because the principle covers every consenting adult's choices about their own body. Saying "I choose monogamy for myself and I want a spouse who chooses the same" is expressing a need. That statement differs from demanding that strangers live by the same choice under threat of shame or exile.
+
+### Why people police
+
+Here is a possibility: a person may police strangers' intimacy out of fear since seeing other couples arrange their lives differently can stir a worry that a spouse might want the same and then leave. That fear deserves a caring conversation. Controlling other adults still leaves the fear untreated while hurting the people being policed.
+
+**Needs spoken openly and answers respected and support sought in the open let every adult keep authority over their own body. So people are free to give and receive care without anyone holding a leash.**
+
+## Sources
+
+- Report noting adultery bans in several states and felony status in Oklahoma and Wisconsin and Michigan: https://www.taipeitimes.com/News/world/archives/2024/03/23/2003815365
+- Report on adultery bans and how rarely charges are filed: https://fox11online.com/news/nation-world/cheating-on-your-spouse-is-a-crime-in-new-york-the-1907-law-may-finally-be-repealed
 
 
 ---
@@ -196891,6 +197437,136 @@ The open problem is the care and nurturing itself and the constraint is doing th
 
 - People who direct AI research can speed up useful progress by keeping a public list of open problems about unmet human needs because a shared list focuses many minds on the same target the way a list of unsolved mathematics problems does.
 - A person who is suffering can add to the list by stating the unmet need out loud in specific words because a need that nobody has heard about cannot be worked on by anyone.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md
+
+# The survival test: three reflections on "you don't need it to stay alive"
+
+> **About this page:** This page holds three reflections on a pattern in which a person declares that a longing such as sex or touch or family or a job worth having is not needed to stay alive and then treats anyone who voices the longing as a whiner who should keep quiet and obey. The first reflection follows a post claiming that men do not need sex and runs the survival test on gyms and video games and eyeglasses. The second reflection follows the survival test to the end of the line at an isolation cell. The third reflection looks at how shrinking human needs down to food and shelter hands control of a whole person to whoever holds the paycheck. An AI chatbot (Claude) wrote the three reflections on 7 December 2026 on questions from the author of this repository.
+
+## First reflection: not needed to survive is not the same as meaningless
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+A post insisting that men do not need sex can be read as an attempt to protect marriages so the caring reading of the person posting is a wish to encourage faithfulness and self-control. The damage sits in the step that often follows a sentence like that one. Once a longing gets ranked as unnecessary for survival the people repeating the line often refuse to help with the longing and treat anyone who voices the longing as a whiner who should feel ashamed. So the longing stops being a problem worth solving and turns into a character flaw worth scolding.
+
+### Running the survival test on everything
+
+Nobody needs a gym to stay alive so a person who applied the survival test consistently would have to close every gym and stop coaching anyone through a workout. Nobody needs video games or music or birthday cake or a padded church pew to stay alive either which means the same person would have to delete every one of those too. Blurry vision kills nobody on the spot and still nobody shames a person for wanting eyeglasses since everyone can see how much clearer a life gets with glasses.
+
+Almost nobody aims the survival test at a personal gym membership or fishing boat or favorite game. That selective aim shows the test working as a gate that keeps other people's longing out rather than as a principle anyone lives by.
+
+### What the shaming does to a person's mind and body
+
+A man told that his longing for touch is meaningless rarely stops longing. The longing goes quiet in public and loud in private so he carries the ache alone and nobody helps him plan for the ache. Long stretches of loneliness and touch starvation can show up in the body as shoulders that never unclench and sleep that breaks at 3 a.m. and a stress response that never fully switches off.
+
+Shame stacks a second weight on the first since now he aches and also believes the ache makes him weak or sinful. That belief makes him less likely to tell a spouse or a friend or a pastor what is going on. Secrecy pushes decisions about the ache into the loneliest hours so he makes those choices with nobody beside him to help think through options that honor everyone involved.
+
+### Consent stays in place
+
+Naming a longing for sex or touch never obligates any specific person to provide touch because every person's body belongs to the person living in that body. A longing that obligates nobody still deserves an open conversation since talking openly lets a person search for ways to have more of what he longs for that every person involved freely agrees to.
+
+### What helping looks like instead
+
+When someone says he is lonely or misses touch a caring reply can start with "that sounds lonely" because saying the ache out loud tells the person the ache is allowed to exist. A next question can be "what would more closeness look like in a normal week?" because that question treats the longing as a design problem instead of a moral failure. From there a spouse or friend or pastor can talk through options that each person freely chooses such as more hugs among friends who enjoy hugging or more evenings sitting close while talking or a frank talk between spouses about what each spouse can and wants to share.
+
+### The healing that could have waited
+
+The gospel of Luke tells of Jesus healing a woman who had been bent over for eighteen years. A synagogue leader in the room objected that six other days existed for healing since her condition was not going to kill her that afternoon. Jesus answered that the people in the room untie their own animals to give the animals water on the Sabbath. So the story calls out the same selective survival test because people meet their own animals' needs without a second thought and then tell a suffering woman to wait.
+
+A body that survives is the floor and not the goal because a world where every person is fed and sheltered and deeply known asks for far more than a beating heart.
+
+## Second reflection: the box at the end of the survival test
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+Follow the "you don't need it" argument all the way to the end and the argument lands at a box with a food slot and a thermostat since food and a livable temperature are the only things a body strictly needs to keep a heart beating. That box already exists because prison guards lock people inside isolation cells where meals slide through a slot and the air stays at room temperature and no other person shares the space.
+
+### Isolation is the punishment
+
+The people who run prisons reach for the isolation cell as one of the harshest penalties they have which means everyone in the building already knows that taking away human contact hurts. Nobody punishes a person with extra visits from family so choosing isolation as the punishment shows that the people running the cells treat contact as something precious enough to withhold. If human contact were a meaningless extra then taking contact away would hurt nobody so nobody would bother building isolation cells.
+
+Delegates at the United Nations General Assembly adopted prison standards in 2015 that count 22 or more hours a day without meaningful human contact as solitary confinement and that forbid stretches longer than 15 days in a row. The reason given for the 15-day limit is that long isolation does serious harm to both mind and body. People held in isolation have reported psychotic episodes and anxiety and depression and paranoia. Researchers have also documented skin irritation and swings in body weight which means the damage reaches the body and not only the mind. Some people leave the cell unable to live around other people at all so the harm follows a person long after the cell door opens.
+
+### The softer version of the box
+
+Plenty of people outside prison live in a softer version of the same box since a one-bedroom apartment with delivery apps and a thermostat and a glowing screen can keep food and shelter covered while days pass with no one who knows the person's heart and mind. When a person in that softer box says the loneliness hurts and someone answers that nobody needs company to survive the answer uses the same logic that justifies an isolation cell. So the answer defends the cell without naming the cell.
+
+### The alarm is not whining
+
+Loneliness works like a smoke alarm because the ache pushes a person toward other people the way the alarm pushes a family out of a burning house. Calling the ache whining is like calling a smoke alarm noise pollution since both moves silence the signal while the danger keeps spreading.
+
+### A floor that includes people
+
+A pro-human floor lists food and shelter and deep connection side by side because a person needs all three to stay whole in mind and body. When someone says "I'm lonely" a caring response treats the statement the way anyone would treat "I'm freezing" since both sentences report a person in danger and both deserve a warm seat and someone who stays.
+
+## Third reflection: the survival floor turned into a leash
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this reflection on a question from the author of this repository.
+
+A familiar argument shrinks the list of human needs down to food and shelter so anyone who asks for more can be told that nobody drops dead without extras and then be told to stay quiet and obey. The argument matters because whoever controls the paycheck controls food and shelter. So a list shrunk to those two items hands the person holding the paycheck control over the whole person.
+
+### The pyramid almost everyone learned
+
+Psychology teachers draw a pyramid of needs with food and water and sleep at the base and safety above and then love and belonging and then esteem and at the peak growing into the fullest version of oneself. The "food and shelter only" line keeps the bottom floor and part of the second and saws off everything above. So anyone repeating the line declares three floors of a person optional since love and belonging and esteem and growth all get filed under complaining.
+
+Researchers who tested the pyramid with surveys from 123 countries found that each need lifts well-being largely on its own whether or not the other needs are met. So belonging does not wait politely in line behind rent. People in those surveys who pursued social connection and personal growth still reported more enjoyment and good feelings even while short on basic needs which means connection keeps a person going in the very same hours when money runs short.
+
+### "Not dropping dead" only measures today
+
+The survival test only checks whether a person is still breathing this afternoon so the test misses every harm that kills slowly. The U.S. Surgeon General warned in 2023 that loneliness raises the risk of early death by about 26 percent and that isolation raises the same risk by about 29 percent. That toll sits on par with smoking up to 15 cigarettes every day. The Surgeon General's office ranked social connection beside food and water as something long-term survival depends on. So a person cut off from connection can drop dead after all on a slower clock. The ache settles into arteries too because heart disease risk climbs about 29 percent and stroke risk about 32 percent among people with poor social ties.
+
+### The job that wears the body down
+
+"Shut up and work" rarely arrives with a limit on hours so the order can stretch a work week until the body pays. Researchers at the World Health Organization and the International Labour Organization tied about 745 thousand deaths from stroke and heart disease in 2016 to weeks of 55 hours or more. So the job that supposedly protects survival can end a life through the chest and the brain. Stroke risk climbs about 35 percent and the risk of dying from heart disease climbs about 17 percent for people working 55 or more hours compared with a 35 to 40 hour week. So a person told to be grateful for long hours may be paying for that gratitude with blood vessels.
+
+A job a person hates adds daily dread on top of the hours since the jaw can clench on the commute and sleep can break at 3 a.m. and the weekend can shrink into recovery time.
+
+### The threat under "do whatever I tell you"
+
+Once someone shrinks the list of needs to food and shelter the paycheck stands as the only door to both. A worker who refuses an order can lose the job and then miss rent and then face an eviction filing. Then armed sheriff's deputies remove the worker's belongings and change the locks which means the person may end up sleeping in a car or outside in the cold with hunger and untreated illness close behind. So "do whatever I tell you" carries an armed threat underneath even when nobody says the threat aloud.
+
+Here is a possibility: some people who set wages and schedules for thousands of workers know that a workforce taught to want only food and shelter asks for less. So the shrunken list keeps payroll low and complaints quiet. People with that much power over other people's housing get no automatic benefit of the doubt since one quiet decision in a boardroom can push thousands of families toward eviction at once.
+
+### Why ordinary people repeat the line
+
+A parent or coworker who says "be grateful you have a job" may be speaking from fear since watching a loved one lose housing terrifies anyone who has seen an eviction up close. The fear makes sense and the line still lands as a muzzle because a person told to stop complaining carries the ache alone and stops searching for a better arrangement.
+
+### Complaints carry information
+
+A complaint is an emotion reporting a problem so silencing complaints throws away what is needed to fix the job. Anger reports a crossed boundary and sadness reports a loss and loneliness reports missing connection which means each complaint points straight at the repair. A worker who voices the ache out loud can also find coworkers who feel the same ache since people comparing notes is how a workplace finds out which problems belong to everyone.
+
+### A pro-human floor
+
+A pro-human floor lists food and shelter and deep connection side by side because a person needs all three to stay whole in mind and body.
+
+- **Ask instead of scold:** When someone complains about a job a caring reply can ask "what part hurts most?" so the person gets treated as a source of information instead of a nuisance.
+- **Cap the hours:** People who set schedules can keep weeks under 55 hours since spreading shifts across more workers so nobody passes 55 hours a week appears among the fixes the study's authors propose.
+- **Pay enough to speak up:** People who set pay can set wages high enough that keeping a roof never depends on staying quiet because a worker who can afford to speak up can report a broken boundary before the broken boundary harms a body.
+
+Food and shelter keep a heart beating today and deep connection makes a beating heart worth having. So any list of needs that stops at the first two treats a person like a machine that only needs fuel and a garage.
+
+## Sources
+
+- United Nations brochure on the prison standards that define solitary confinement: https://www.unodc.org/documents/justice-and-prison-reform/Brochure_on_the_UN_SMRs.pdf
+- Torture index report on the harm behind the 15-day limit: https://www.omct.org/site-resources/legacy/Putting-solitary-confinement-in-the-spotlight_-Global-Torture-Index.pdf
+- Summary of reported effects of solitary confinement: https://apt.ch/pt/node/606
+- Study on physical health problems in solitary confinement: https://pmc.ncbi.nlm.nih.gov/articles/PMC7546459
+- Article on the effects of solitary confinement on health: https://www.medicalnewstoday.com/articles/solitary-confinement-effects
+- News release on the 123-country study of needs and well-being: https://news.illinois.edu/researchers-look-for-ingredients-of-happiness-around-the-world/
+- Record of the 123-country study of needs and well-being: https://worlddatabaseofhappiness.eur.nl/publications/needs-and-subjective-well-being-around-the-world-11023
+- News report on the 2023 Surgeon General advisory on loneliness: https://www.webmd.com/balance/news/20230502/cm/surgeon-general-warns-of-loneliness-and-isolation-epidemic
+- PBS report on the advisory and the comparison with smoking: https://www.pbs.org/newshour/health/loneliness-poses-health-risks-as-deadly-as-smoking-u-s-surgeon-general-says
+- Key takeaways from the Surgeon General advisory: https://www.hhs.gov/sites/default/files/sg-social-connection-general.pdf
+- Surgeon General fact cards on social connection: https://www.hhs.gov/surgeongeneral/priorities/connection
+- International Labour Organization release on long working hours and deaths: https://www.ilo.org/resource/news/long-working-hours-can-increase-deaths-heart-disease-and-stroke-say-ilo-and
+- Summary of the stroke and heart disease risk figures for long working hours: https://www.aiha.org/news/210520-ilo-and-who-long-working-hours-can-increase-deaths-from-heart-disease-stroke
+- NPR report on the suggestion to share hours among workers: https://www.npr.org/2021/05/17/997462169/thousands-of-people-are-dying-from-working-long-hours-a-new-who-study-finds
 
 
 ---
@@ -268010,6 +268686,7 @@ Most viewed pages
 - 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-others.png (59679 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-others.png
 - 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-wavy.png (76263 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-wavy.png
 - 1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html (55226 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/sandbox.html
+- 1-research-click-here-first/prime-keyboard/keyboard.html (37804 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/keyboard.html
 - 1-research-click-here-first/prime-mazes/after-digit-changes.png (138887 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/after-digit-changes.png
 - 1-research-click-here-first/prime-mazes/best-random-numbers.png (157298 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/best-random-numbers.png
 - 1-research-click-here-first/prime-mazes/champion-primes-zero-north.png (80552 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/champion-primes-zero-north.png
@@ -268556,8 +269233,18 @@ Most viewed pages
 - boring-things/research-program-files/mobius-strip-calculations/twist_joining.py (5222 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/twist_joining.py
 - boring-things/research-program-files/mobius-strip-calculations/two_three_strips.py (3254 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips.py
 - boring-things/research-program-files/mobius-strip-calculations/two_three_strips_output.txt (2698 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips_output.txt
+- boring-things/research-program-files/mountain-slopes-scripts/slope_curves.py (1201 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mountain-slopes-scripts/slope_curves.py
+- boring-things/research-program-files/mountain-slopes-scripts/slope_curves_output.txt (1094 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mountain-slopes-scripts/slope_curves_output.txt
 - boring-things/research-program-files/page-splitting-scripts/split_test.py (3604 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/page-splitting-scripts/split_test.py
 - boring-things/research-program-files/phonetic-rhyming-scripts/card_coverage.py (2867 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/phonetic-rhyming-scripts/card_coverage.py
+- boring-things/research-program-files/prime-keyboard-scripts/equation_pairs.py (2466 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/equation_pairs.py
+- boring-things/research-program-files/prime-keyboard-scripts/equation_pairs_output.txt (989 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/equation_pairs_output.txt
+- boring-things/research-program-files/prime-keyboard-scripts/prime_notes.py (1452 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/prime_notes.py
+- boring-things/research-program-files/prime-keyboard-scripts/prime_notes_output.txt (848 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/prime_notes_output.txt
+- boring-things/research-program-files/prime-keyboard-scripts/prime_offsets.py (4695 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/prime_offsets.py
+- boring-things/research-program-files/prime-keyboard-scripts/prime_offsets_output.txt (7330 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/prime_offsets_output.txt
+- boring-things/research-program-files/prime-keyboard-scripts/song_equations.py (1770 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/song_equations.py
+- boring-things/research-program-files/prime-keyboard-scripts/song_equations_output.txt (1143 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/song_equations_output.txt
 - boring-things/research-program-files/prime-mazes-scripts/door_grid.py (5521 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/door_grid.py
 - boring-things/research-program-files/prime-mazes-scripts/door_grid_results.json (6950 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/door_grid_results.json
 - boring-things/research-program-files/prime-mazes-scripts/door_grid_results_zero_north.json (6941 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-mazes-scripts/door_grid_results_zero_north.json

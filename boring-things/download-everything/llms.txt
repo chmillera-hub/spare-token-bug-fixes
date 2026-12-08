@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 508 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 1938 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 518 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 1959 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
 
@@ -128,10 +128,15 @@
 - [Six property dimensions: the ribbon picture's version of string theory](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/string-theory-reflection.md)
 - [Checking the three-dimensions result against published research and three new tests](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/three-dimensions-check.md)
 - [Joining twists: a left-handed and a right-handed Mobius strip cancel while two left-handed strips add](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md)
+- [Mountain slopes](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/README.md)
+- [Equations for the shape of a mountain side](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/slope-equations.md)
 - [Other collections](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/other-collections/README.md)
 - [Phonetic rhyming sandbox](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/README.md)
 - [Reflections on word pronunciation and the missing book noise](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/pronunciation-chat.md)
 - [Sound cards for the phonetic spelling game](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md)
+- [Prime keyboard](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/README.md)
+- [Primes on a circle of 60 piano keys](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/harmony-findings.md)
+- [Songs built from equations](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/song-equations.md)
 - [Prime mazes](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/README.md)
 - [Equal digits: high scoring sequences that use all ten digits equally often](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/equal-digits-findings.md)
 - [Equation search: equations whose outputs score high on many grid sizes](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-mazes/equation-search-findings.md)
@@ -257,6 +262,7 @@
 - [What the flower messages in an 1884 book let a person say to another person and what the messages leave out](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/flower-messages.md)
 - [The four ingredients of love in two sets of words](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/four-ingredients-love.md)
 - [What belongs in a free library: reflections on open recipes for behavior and on choosing a license](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md)
+- [Games and spreading depth: a reflection on how much emotional depth moves between human minds during play](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md)
 - [When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md)
 - [A gardener's heart in AI: reflections on adding a voice and on care without control](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/gardener-heart-ai.md)
 - [A hurt has many causes: a parable about a gardener and two neighbors](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/gardener-two-neighbors.md)
@@ -272,6 +278,7 @@
 - [Research at a hundred times the speed: reflections on faster science and the speed of being known](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hundredfold-research.md)
 - [Hunger said out loud at work or at a hobby group: why bystanders freeze or answer "go see a therapist"](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/hunger-said-out-loud.md)
 - [Getting a laughed-at idea heard: reflections on a physicist in limbo and the open frontier of actionable writing](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/idea-in-limbo.md)
+- [If you have time: a reflection on an animated short about asking for care](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md)
 - [The "I'm fine" signal: when the outside report says all is well and the inside report says every door closed](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md)
 - [Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md)
 - [Three sentences from people looking for work](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/job-search-suffering.md)
@@ -290,6 +297,7 @@
 - [Muting the alarm: reflections on a hunger strike outside an AI company and on asking people to lower their voices](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/muted-alarms.md)
 - [Needed hands: a reflection on whether the kingdom of heaven needs human help](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/needed-hands.md)
 - ["I never asked to be born" spoken as a prayer](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/never-asked-born.md)
+- [No beds: two reflections and a text from the author on lifelines and deadly orders](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/no-beds-lifeline.md)
 - ["No reason to be sad": a reflection on a post about workers who made peace with being replaced](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/no-reason-to-be-sad.md)
 - [Social media deep dive: "This is not just an economic problem anymore"](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/not-just-economic.md)
 - [The obedient life: following every rule and ending up known by no one](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/obedient-life-no-connection.md)
@@ -305,6 +313,7 @@
 - [A paycheck as proof of worth: a reflection on money and deep connection](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/paycheck-and-worth.md)
 - [Persistence against overwhelming odds: four reflections on films and discoverers and a spiritual teacher](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/persistence-against-odds.md)
 - [A winning strategy that nobody can weaken: two reflections](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/physics-no-patch.md)
+- [Policing attraction: two reflections on brain signals and the freedom of consenting adults](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/policing-attraction.md)
 - [The polite nod: two reflections on deep needs that are answered with a change of subject](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/polite-nod.md)
 - [Porch lights and lightning: reflections on quiet posting and persuasion and overlooked signal](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/porch-lights.md)
 - [Praise for unpaid family care: four reflections on a story about a grandson and the work families do without pay](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md)
@@ -332,6 +341,7 @@
 - [Stay alive without harming others: three reflections on the clause missing from the bare survival instruction](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/stay-alive-without-harming-others.md)
 - [A stone for bread: two reflections on empty advice for loneliness](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md)
 - [Social media deep dive: open problems that are made of human suffering](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md)
+- [The survival test: three reflections on "you don't need it to stay alive"](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md)
 - [False emergency calls and armed raids: eight reflections on where the violence in swatting sits](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md)
 - ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md)
 - [A deep dive with thirteen payoffs: eight reflections on writing for almost no audience](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md)

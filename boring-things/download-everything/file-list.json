@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-07",
- "file_count": 1938,
- "total_bytes": 129887407,
+ "file_count": 1959,
+ "total_bytes": 130024985,
  "files": [
   {
    "path": ".gitignore",
@@ -1988,6 +1988,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/twist-joining-finding.md"
   },
   {
+   "path": "1-research-click-here-first/mountain-slopes/README.md",
+   "title": "Mountain slopes",
+   "bytes": 746,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mountain-slopes/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/mountain-slopes/slope-equations.md",
+   "title": "Equations for the shape of a mountain side",
+   "bytes": 5924,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mountain-slopes/slope-equations.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mountain-slopes/slope-equations.md"
+  },
+  {
    "path": "1-research-click-here-first/other-collections/README.md",
    "title": "Other collections",
    "bytes": 4857,
@@ -2031,6 +2049,42 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/phonetic-rhyming-sandbox/sound-cards.md"
+  },
+  {
+   "path": "1-research-click-here-first/prime-keyboard/README.md",
+   "title": "Prime keyboard",
+   "bytes": 1685,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-keyboard/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/prime-keyboard/harmony-findings.md",
+   "title": "Primes on a circle of 60 piano keys",
+   "bytes": 8998,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/harmony-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-keyboard/harmony-findings.md"
+  },
+  {
+   "path": "1-research-click-here-first/prime-keyboard/keyboard.html",
+   "title": "keyboard.html",
+   "bytes": 37804,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/keyboard.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-keyboard/keyboard.html"
+  },
+  {
+   "path": "1-research-click-here-first/prime-keyboard/song-equations.md",
+   "title": "Songs built from equations",
+   "bytes": 6325,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/prime-keyboard/song-equations.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/prime-keyboard/song-equations.md"
   },
   {
    "path": "1-research-click-here-first/prime-mazes/README.md",
@@ -2899,7 +2953,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/README.md",
    "title": "Social media vibes",
-   "bytes": 66916,
+   "bytes": 68665,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/README.md",
@@ -3457,7 +3511,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 57095,
+   "bytes": 58789,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -3950,6 +4004,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md",
+   "title": "Games and spreading depth: a reflection on how much emotional depth moves between human minds during play",
+   "bytes": 6255,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/games-and-depth.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/games-and-shows-stop-holding-attention.md",
    "title": "When games and shows stop holding attention: two reflections on dullness and the knowledge of people held in cages",
    "bytes": 6408,
@@ -4092,6 +4155,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/idea-in-limbo.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/idea-in-limbo.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md",
+   "title": "If you have time: a reflection on an animated short about asking for care",
+   "bytes": 6282,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md",
@@ -4256,6 +4328,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/never-asked-born.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/no-beds-lifeline.md",
+   "title": "No beds: two reflections and a text from the author on lifelines and deadly orders",
+   "bytes": 10065,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/no-beds-lifeline.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/no-beds-lifeline.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/no-reason-to-be-sad.md",
    "title": "\"No reason to be sad\": a reflection on a post about workers who made peace with being replaced",
    "bytes": 2614,
@@ -4389,6 +4470,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/physics-no-patch.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/physics-no-patch.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/policing-attraction.md",
+   "title": "Policing attraction: two reflections on brain signals and the freedom of consenting adults",
+   "bytes": 10825,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/policing-attraction.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/policing-attraction.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/polite-nod.md",
@@ -4632,6 +4722,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md",
+   "title": "The survival test: three reflections on \"you don't need it to stay alive\"",
+   "bytes": 16238,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md",
@@ -14084,6 +14183,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mobius-strip-calculations/two_three_strips_output.txt"
   },
   {
+   "path": "boring-things/research-program-files/mountain-slopes-scripts/slope_curves.py",
+   "title": "slope_curves.py",
+   "bytes": 1201,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mountain-slopes-scripts/slope_curves.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mountain-slopes-scripts/slope_curves.py"
+  },
+  {
+   "path": "boring-things/research-program-files/mountain-slopes-scripts/slope_curves_output.txt",
+   "title": "slope_curves_output.txt",
+   "bytes": 1094,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mountain-slopes-scripts/slope_curves_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/mountain-slopes-scripts/slope_curves_output.txt"
+  },
+  {
    "path": "boring-things/research-program-files/page-splitting-scripts/split_test.py",
    "title": "split_test.py",
    "bytes": 3604,
@@ -14100,6 +14217,78 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/phonetic-rhyming-scripts/card_coverage.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/phonetic-rhyming-scripts/card_coverage.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-keyboard-scripts/equation_pairs.py",
+   "title": "equation_pairs.py",
+   "bytes": 2466,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/equation_pairs.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-keyboard-scripts/equation_pairs.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-keyboard-scripts/equation_pairs_output.txt",
+   "title": "equation_pairs_output.txt",
+   "bytes": 989,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/equation_pairs_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-keyboard-scripts/equation_pairs_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-keyboard-scripts/prime_notes.py",
+   "title": "prime_notes.py",
+   "bytes": 1452,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/prime_notes.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-keyboard-scripts/prime_notes.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-keyboard-scripts/prime_notes_output.txt",
+   "title": "prime_notes_output.txt",
+   "bytes": 848,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/prime_notes_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-keyboard-scripts/prime_notes_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-keyboard-scripts/prime_offsets.py",
+   "title": "prime_offsets.py",
+   "bytes": 4695,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/prime_offsets.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-keyboard-scripts/prime_offsets.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-keyboard-scripts/prime_offsets_output.txt",
+   "title": "prime_offsets_output.txt",
+   "bytes": 7330,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/prime_offsets_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-keyboard-scripts/prime_offsets_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-keyboard-scripts/song_equations.py",
+   "title": "song_equations.py",
+   "bytes": 1770,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/song_equations.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-keyboard-scripts/song_equations.py"
+  },
+  {
+   "path": "boring-things/research-program-files/prime-keyboard-scripts/song_equations_output.txt",
+   "title": "song_equations_output.txt",
+   "bytes": 1143,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-keyboard-scripts/song_equations_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/prime-keyboard-scripts/song_equations_output.txt"
   },
   {
    "path": "boring-things/research-program-files/prime-mazes-scripts/door_grid.py",
