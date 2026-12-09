@@ -1195,11 +1195,11 @@ Sometimes, breaking the cycle of indecision with a small, low-commitment action 
 
 ## User
 
-But it's 8:30 p.m. in riverwest the city is that safe?
+But it's 8:30 p.m. in the neighborhood is that safe?
 
 ## ChatGPT (gpt-4o)
 
-Riverwest, the city, is generally considered a vibrant, artsy neighborhood with a strong community vibe, but like any urban area, safety can vary depending on the specific time, location, and circumstances. While Riverwest is known for being relatively safe during the day and in community spaces, some areas might feel less secure after dark. It's important to stay aware of your surroundings, especially if you're walking alone at night.
+The neighborhood is generally considered a vibrant, artsy neighborhood with a strong community vibe, but like any urban area, safety can vary depending on the specific time, location, and circumstances. While the neighborhood is known for being relatively safe during the day and in community spaces, some areas might feel less secure after dark. It's important to stay aware of your surroundings, especially if you're walking alone at night.
 
 To feel more comfortable, you might want to stick to well-lit, familiar streets, avoid wearing headphones or anything that could distract you, and make sure you're aware of your surroundings. If you're feeling uncertain, a quick walk or drive around to assess the environment might help you decide if you feel safe enough to take that walk. Alternatively, you could consider heading out earlier in the evening next time to minimize concerns.
 
@@ -1207,7 +1207,7 @@ If you're unsure, it's always okay to prioritize your safety and stay in if that
 
 ## User
 
-If someone is walking towards you at 9:00 p.m. on the same side of the sidewalk in the industrial side of riverwest do you Walk across the street or walk towards them and try to pass them in the middle of the night?
+If someone is walking towards you at 9:00 p.m. on the same side of the sidewalk in the industrial side of the neighborhood do you Walk across the street or walk towards them and try to pass them in the middle of the night?
 
 ## ChatGPT (gpt-4o)
 

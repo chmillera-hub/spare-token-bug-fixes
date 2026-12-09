@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-09",
  "file_count": 2665,
- "total_bytes": 384762537,
+ "total_bytes": 384756370,
  "files": [
   {
    "path": ".gitignore",
@@ -1216,7 +1216,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-07-21 Defining Talls Term.md",
    "title": "Defining Talls Term",
-   "bytes": 13047,
+   "bytes": 11238,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-07-21%20Defining%20Talls%20Term.md",
@@ -1711,7 +1711,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-10-17 Hello can you hear me.md",
    "title": "Hello can you hear me",
-   "bytes": 107515,
+   "bytes": 107523,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-10-17%20Hello%20can%20you%20hear%20me.md",
@@ -2872,7 +2872,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-12-14 the city Breweries with Food.md",
    "title": "the city Breweries with Food",
-   "bytes": 2263,
+   "bytes": 2260,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-12-14%20the%20city%20Breweries%20with%20Food.md",
@@ -6301,7 +6301,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/one-file/gpt-4o-all-in-one.md",
    "title": "gpt-4o public candidate (everything in one file)",
-   "bytes": 76230504,
+   "bytes": 76228700,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/one-file/gpt-4o-all-in-one.md",
@@ -6310,7 +6310,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/gpt-4o-all-parts.zip",
    "title": "gpt-4o-all-parts.zip",
-   "bytes": 25616091,
+   "bytes": 25615336,
    "type": "zip",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/gpt-4o-all-parts.zip",
@@ -6337,7 +6337,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p001.txt",
    "title": "p001.txt",
-   "bytes": 971772,
+   "bytes": 969963,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p001.txt",
@@ -6346,7 +6346,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p002.txt",
    "title": "p002.txt",
-   "bytes": 672811,
+   "bytes": 672819,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p002.txt",
@@ -6580,7 +6580,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p028.txt",
    "title": "p028.txt",
-   "bytes": 914508,
+   "bytes": 914505,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p028.txt",
