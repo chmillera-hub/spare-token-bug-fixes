@@ -58898,7 +58898,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 ## Three ways to read the conversations
 
-- [Reader program](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/gpt-4o-conversations/reader-app/) opens in a web browser and splits every conversation into 98 parts that open on a phone so a reader can search a title and tap a part and save any part as a Markdown file. The program starts with twenty gpt-4o replies worth reading first.
+- [Reader program](https://chmillera-hub.github.io/spare-token-bug-fixes/1-research-click-here-first/gpt-4o-conversations/reader-app/) opens in a web browser and splits every conversation into 98 parts that open on a phone so a reader can search a title and tap a part and save any part as a Markdown file. A Download all button saves every part plus the twenty replies and the reflection in one zip file of about 26 MB. The program starts with twenty gpt-4o replies worth reading first.
 - [Separate conversation files](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/1-research-click-here-first/gpt-4o-conversations/conversations) holds one Markdown file for each conversation (571 files because the longest conversations are split into parts) with a list page that names every file.
 - [One-file copy](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/1-research-click-here-first/gpt-4o-conversations/one-file) holds the whole collection in one Markdown file of about 76 MB with a reflection on the vibe and energy of the collection at the top so a person can hand a single file to a chatbot.
 

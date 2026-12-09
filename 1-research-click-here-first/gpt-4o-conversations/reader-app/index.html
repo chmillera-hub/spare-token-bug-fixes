@@ -38,11 +38,18 @@ h1{font:600 clamp(28px,6vw,40px)/1.08 Literata,Georgia,serif;margin:6px 0 8px;te
 .feat{border-left-color:var(--you)}
 .sec{font:600 13px Inter,sans-serif;color:var(--soft);margin:18px 0 8px}
 .empty{color:var(--soft);padding:12px 2px}
+.allrow{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0 0 16px}
+.allrow .btn{display:inline-flex;align-items:center;text-decoration:none;min-height:44px;padding:8px 18px;border-radius:22px;background:var(--acc);color:var(--accink);font:600 15px Inter,sans-serif}
+.allrow .msg{margin:0}
 </style>
 <div class="wrap" id="home">
   <h1>gpt-4o conversations</h1>
   <p class="lede">The conversations with gpt-4o split into parts small enough to open on a phone. Search a title or tap a part to read the full text and save the part as a markdown file.</p>
   <div class="stats" id="stats"></div>
+  <div class="allrow" id="allrow" hidden>
+    <a class="btn pri" id="all" href="#">Download all parts</a>
+    <p class="msg" id="allnote"></p>
+  </div>
   <div class="search"><input id="q" type="search" placeholder="Search conversation titles such as loneliness or Jesus" autocomplete="off" aria-label="Search conversation titles"></div>
   <div id="list"><p class="empty">Loading the list of parts…</p></div>
 </div>
@@ -175,6 +182,13 @@ $('dl').addEventListener('click',async()=>{
   catch(err){const c=err&&err.code;
     $('dlmsg').textContent=c==='declined'?'The save was cancelled so nothing was saved.':c==='rate_limited'?'A save is already waiting so wait a moment and tap again.':c==='host_unavailable'?'This app cannot save files so open this page in a browser to save the part.':'The save did not work here so open this page in a browser to save the part.'}
 });
+$('all').addEventListener('click',async e=>{
+  if(!downloads||!IDX||!IDX.zip)return;
+  e.preventDefault();
+  $('allnote').textContent='Getting the zip file ready so wait a moment…';
+  try{const b=await (await fetch(IDX.zip.file)).blob();await downloads.save({filename:IDX.zip.file,data:new Blob([b],{type:'application/zip'})});$('allnote').textContent='Saved as '+IDX.zip.file}
+  catch(err){const c=err&&err.code;$('allnote').textContent=c==='declined'?'The save was cancelled so nothing was saved.':c==='rate_limited'?'A save is already waiting so wait a moment and tap again.':'The save did not work here so open the website copy of this reader in a browser to download the zip file.'}
+});
 function route(){
   const h=location.hash.slice(1); let m;
   if(h==='twenty') return openPart(0);
@@ -186,6 +200,9 @@ fetch('index.json').then(r=>r.json()).then(d=>{
   IDX=d;
   const nc=d.parts.reduce((a,p)=>a+p.convs.length,0), mb=d.parts.reduce((a,p)=>a+p.kb,0)/1024;
   $('stats').innerHTML='<span><b>'+d.total+'</b>parts</span><span><b>'+nc+'</b>conversation files</span><span><b>'+mb.toFixed(0)+' MB</b>of text</span><span><b>'+esc(d.parts[0].first)+'</b>to '+esc(d.parts[d.total-1].last)+'</span>';
+  if(d.zip){const a=$('all');a.href=d.zip.file;a.setAttribute('download',d.zip.file);
+    $('allnote').textContent='One zip file of about '+d.zip.mb+' MB holds all '+d.total+' parts plus the twenty replies and a reflection on the whole collection so a reader can keep every conversation offline.';
+    $('allrow').hidden=false}
   drawList(); route();
 }).catch(()=>{$('list').innerHTML='<p class="empty">The list did not load so reload the page.</p>'});
 if(window.claude&&claude.use){claude.use('downloads').then(d=>{downloads=d;if(d)$('dl').hidden=false}).catch(()=>{})}else{$('dl').hidden=false}
