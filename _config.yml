@@ -7,3 +7,6 @@ plugins:
 # The file below is one very large Markdown file made for uploading to a chatbot and the website skips the file so that building the website stays fast.
 exclude:
   - boring-things/download-everything/everything-in-one.md
+# The gpt-4o conversation files are about 150 MB of Markdown so the website skips the separate files and the one-file copy and readers open the reader program or the GitHub folder instead.
+  - 1-research-click-here-first/gpt-4o-conversations/conversations
+  - 1-research-click-here-first/gpt-4o-conversations/one-file/gpt-4o-all-in-one.md

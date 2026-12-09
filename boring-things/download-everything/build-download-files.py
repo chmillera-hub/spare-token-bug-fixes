@@ -13,6 +13,8 @@ ZIP = "https://github.com/" + OWNER_REPO + "/archive/refs/heads/main.zip"
 HERE = "boring-things/download-everything/"
 RESEARCH = "1-research-click-here-first/"
 GENERATED = {HERE + n for n in ("file-list.json", "file-list.txt", "research-pages-all-in-one.txt", "llms.txt", "everything-in-one.md")}
+GPT4O = RESEARCH + "gpt-4o-conversations/"  # the gpt-4o conversations are about 230 MB of text so only the folder pages go into the joined files
+def gpt4o_bulk(p): return p.startswith(GPT4O) and not p.endswith("README.md")
 SMALL_TEXT_LIMIT = 100_000  # bytes; larger .txt files are data files and stay out of the all-in-one file
 
 def q(p): return urllib.parse.quote(p)
@@ -24,7 +26,7 @@ def title_of(path):
                 if line.startswith("# "): return line[2:].strip()
     return os.path.basename(path)
 
-paths = sorted(p for p in subprocess.run(["git", "ls-files"], capture_output=True, text=True).stdout.split("\n") if p and p not in GENERATED)
+paths = sorted(p for p in subprocess.run(["git", "-c", "core.quotePath=false", "ls-files"], capture_output=True, text=True).stdout.split("\n") if p and p not in GENERATED)
 today = datetime.date.today().isoformat()
 files = []
 for p in paths:
@@ -42,8 +44,8 @@ with open(HERE + "file-list.txt", "w", encoding="utf-8") as f:
     for x in files: f.write(x["raw_url"] + "\n")
 
 # One text file that holds every reading page in the research folder
-picked = [x for x in files if x["area"] == "research" and (x["type"] == "md" or (x["type"] == "txt" and x["bytes"] <= SMALL_TEXT_LIMIT))]
-left_out = [x for x in files if x["area"] == "research" and x not in picked]
+picked = [x for x in files if x["area"] == "research" and not gpt4o_bulk(x["path"]) and (x["type"] == "md" or (x["type"] == "txt" and x["bytes"] <= SMALL_TEXT_LIMIT))]
+left_out = [x for x in files if x["area"] == "research" and x not in picked and not gpt4o_bulk(x["path"])]
 with open(HERE + "research-pages-all-in-one.txt", "w", encoding="utf-8") as f:
     f.write("EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE\n")
     f.write("Built on " + today + " by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.\n")
@@ -67,8 +69,9 @@ with open(HERE + "llms.txt", "w", encoding="utf-8") as f:
     f.write("- Any single file: " + RAW + "<path of the file>\n\n")
     f.write("## Research pages\n\n")
     for x in files:
-        if x["area"] == "research" and x["type"] == "md":
+        if x["area"] == "research" and x["type"] == "md" and not gpt4o_bulk(x["path"]):
             f.write("- [" + x["title"] + "](" + x["raw_url"] + ")\n")
+    f.write("\n## gpt-4o conversations\n\n- [Every gpt-4o conversation in one Markdown file](" + RAW + q(GPT4O + "one-file/gpt-4o-all-in-one.md") + "): about 76 MB with a reflection at the top and then every conversation in date order\n- [List of the separate conversation files](" + RAW + q(GPT4O + "conversations/README.md") + ")\n")
     f.write("\n## Other files\n\n- [Bug fix shelf map for AI agents](" + RAW + "boring-things/bug-fixes/llms.txt)\n- [Bug fix shelf list as JSON](" + RAW + "boring-things/bug-fixes/index.json)\n")
 
 print("files listed", len(files), "| pages in all-in-one", len(picked), "| left out", len(left_out))
@@ -78,7 +81,7 @@ BIBLE = RESEARCH + "bible-quote-builder/bible-source/"
 DUPLICATE = RESEARCH + "emotion-stories/all-stories-in-one.md"
 def in_big(x):
     p, t = x["path"], x["type"]
-    if p == DUPLICATE or p.startswith(BIBLE): return False
+    if p == DUPLICATE or p.startswith(BIBLE) or gpt4o_bulk(p): return False
     if x["area"] == "top": return t == "md"
     if x["area"] == "research": return t in ("md", "txt", "lean", "py")
     return t == "md"
@@ -98,6 +101,8 @@ with open(HERE + "everything-in-one.md", "w", encoding="utf-8") as f:
         if x["type"] == "md": f.write(body + "\n")
         else: f.write("````" + ("text" if x["type"] == "txt" else x["type"]) + "\n" + body + "\n````\n")
     f.write("\n\n---\n\n# FILES LEFT OUT OF THIS FILE\n\n")
-    for x in skipped: f.write("- " + x["path"] + " (" + str(x["bytes"]) + " bytes) " + x["raw_url"] + "\n")
+    for x in skipped:
+        if not gpt4o_bulk(x["path"]): f.write("- " + x["path"] + " (" + str(x["bytes"]) + " bytes) " + x["raw_url"] + "\n")
+    f.write("- The gpt-4o conversations folder (" + GPT4O + ") holds about 230 MB of conversation text and the reader program so the folder is left out here and every file there is listed in file-list.json\n")
 print("everything-in-one.md holds", len(big), "files |", os.path.getsize(HERE + "everything-in-one.md"), "bytes")
 for n in sorted(GENERATED): print(n, os.path.getsize(n))
