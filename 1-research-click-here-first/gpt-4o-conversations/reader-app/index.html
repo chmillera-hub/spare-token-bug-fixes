@@ -186,8 +186,13 @@ $('all').addEventListener('click',async e=>{
   if(!downloads||!IDX||!IDX.zip)return;
   e.preventDefault();
   $('allnote').textContent='Getting the zip file ready so wait a moment…';
-  try{const b=await (await fetch(IDX.zip.file)).blob();await downloads.save({filename:IDX.zip.file,data:new Blob([b],{type:'application/zip'})});$('allnote').textContent='Saved as '+IDX.zip.file}
-  catch(err){const c=err&&err.code;$('allnote').textContent=c==='declined'?'The save was cancelled so nothing was saved.':c==='rate_limited'?'A save is already waiting so wait a moment and tap again.':'The save did not work here so open the website copy of this reader in a browser to download the zip file.'}
+  const zurl=IDX.zip.url||IDX.zip.file;
+  try{const r=await fetch(zurl);if(!r.ok)throw new Error('fetch');const b=await r.blob();await downloads.save({filename:IDX.zip.file,data:new Blob([b],{type:'application/zip'})});$('allnote').textContent='Saved as '+IDX.zip.file}
+  catch(err){const c=err&&err.code;
+    if(c==='declined'){$('allnote').textContent='The save was cancelled so nothing was saved.';return}
+    if(c==='rate_limited'){$('allnote').textContent='A save is already waiting so wait a moment and tap again.';return}
+    if(IDX.zip.url){window.open(IDX.zip.url,'_blank','noopener');$('allnote').textContent='The zip file opened in a new browser tab because this window could not save the file directly.'}
+    else $('allnote').textContent='The save did not work here so open this reader in a web browser to download the zip file.'}
 });
 function route(){
   const h=location.hash.slice(1); let m;
@@ -200,7 +205,7 @@ fetch('index.json').then(r=>r.json()).then(d=>{
   IDX=d;
   const nc=d.parts.reduce((a,p)=>a+p.convs.length,0), mb=d.parts.reduce((a,p)=>a+p.kb,0)/1024;
   $('stats').innerHTML='<span><b>'+d.total+'</b>parts</span><span><b>'+nc+'</b>conversation files</span><span><b>'+mb.toFixed(0)+' MB</b>of text</span><span><b>'+esc(d.parts[0].first)+'</b>to '+esc(d.parts[d.total-1].last)+'</span>';
-  if(d.zip){const a=$('all');a.href=d.zip.file;a.setAttribute('download',d.zip.file);
+  if(d.zip){const a=$('all');a.href=d.zip.url||d.zip.file;a.setAttribute('download',d.zip.file);if(d.zip.url){a.target='_blank';a.rel='noopener'}
     $('allnote').textContent='One zip file of about '+d.zip.mb+' MB holds all '+d.total+' parts plus the twenty replies and a reflection on the whole collection so a reader can keep every conversation offline.';
     $('allrow').hidden=false}
   drawList(); route();
