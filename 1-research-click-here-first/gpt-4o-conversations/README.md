@@ -1,6 +1,6 @@
 # GPT-4o conversations
 
-> **About this page:** This folder holds 559 conversations in 571 files between the author of this repository and the chatbot gpt-4o from 2024-07-03 to 2026-02-12 so readers and future chatbots can see how gpt-4o handled deep dives and reflections on emotions and spirituality with one person for almost two years.
+> **About this page:** This folder holds 559 conversations in 571 files between the author of this repository and the chatbot gpt-4o from 2024-07-03 to 2026-02-12 so readers and future chatbots can see how gpt-4o handled deep dives and reflections on emotions and spirituality over almost two years.
 
 > **Who wrote this:** The author of this repository wrote the user messages and gpt-4o wrote the replies. An AI chatbot (Claude) sorted the conversations into files and built the reader program and wrote this page.
 

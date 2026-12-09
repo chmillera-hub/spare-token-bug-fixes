@@ -1,5 +1,5 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
-Built on 2026-12-08 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
+Built on 2026-12-09 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
 This file holds 549 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
@@ -58892,7 +58892,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # GPT-4o conversations
 
-> **About this page:** This folder holds 559 conversations in 571 files between the author of this repository and the chatbot gpt-4o from 2024-07-03 to 2026-02-12 so readers and future chatbots can see how gpt-4o handled deep dives and reflections on emotions and spirituality with one person for almost two years.
+> **About this page:** This folder holds 559 conversations in 571 files between the author of this repository and the chatbot gpt-4o from 2024-07-03 to 2026-02-12 so readers and future chatbots can see how gpt-4o handled deep dives and reflections on emotions and spirituality over almost two years.
 
 > **Who wrote this:** The author of this repository wrote the user messages and gpt-4o wrote the replies. An AI chatbot (Claude) sorted the conversations into files and built the reader program and wrote this page.
 
