@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gpt-4o conversations reader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm reading room for a very large personal archive
+   IDEA: a library card catalog that opens into a reading desk
+   PICTURE: the catalog list itself with a violet spine on each card
+   COLOUR and TYPE: white paper and deep ink with one violet accent; Literata for reading and Inter for controls
+   LAYOUT: one column under 760px; sticky search; reading view with a sticky top bar */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14121f);--ink:light-dark(#1a1630,#ece9f6);--soft:light-dark(#5b5670,#b7b1cc);--line:light-dark(#e4e0ef,#2f2a44);--card:light-dark(#f6f4fb,#1d1a2c);--acc:light-dark(#6d4bd8,#a993ff);--accink:light-dark(#ffffff,#14121f);--you:light-dark(#0f7a5c,#5fd3a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+h1{font:600 clamp(28px,6vw,40px)/1.08 Literata,Georgia,serif;margin:6px 0 8px;text-wrap:balance}
+.lede{color:var(--soft);margin:0 0 16px}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--soft);margin-bottom:14px}
+.stats b{color:var(--ink);font-size:18px;display:block}
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0}
+.search input{width:100%;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+.search input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.card{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:12px;padding:12px 14px;margin:0 0 10px;cursor:pointer;min-height:56px}
+.card:focus-visible{outline:2px solid var(--acc)}
+.card .t{font-weight:600;font-size:16px}
+.card .m{font-size:13px;color:var(--soft);margin-top:2px}
+.card .p{font-size:14px;color:var(--soft);margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.feat{border-left-color:var(--you)}
+.sec{font:600 13px Inter,sans-serif;color:var(--soft);margin:18px 0 8px}
+.empty{color:var(--soft);padding:12px 2px}
+</style>
+<div class="wrap" id="home">
+  <h1>gpt-4o conversations</h1>
+  <p class="lede">The conversations with gpt-4o split into parts small enough to open on a phone. Search a title or tap a part to read the full text and save the part as a markdown file.</p>
+  <div class="stats" id="stats"></div>
+  <div class="search"><input id="q" type="search" placeholder="Search conversation titles such as loneliness or Jesus" autocomplete="off" aria-label="Search conversation titles"></div>
+  <div id="list"><p class="empty">Loading the list of parts…</p></div>
+</div>
+
+<style>
+.bar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;padding:8px 12px;flex-wrap:wrap}
+.btn{min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px}
+.btn.pri{background:var(--acc);color:var(--accink);border-color:var(--acc);font-weight:600}
+.btn:disabled{opacity:.45;cursor:default}
+.bar .name{flex:1 1 160px;font-size:14px;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.msg{font-size:14px;color:var(--soft);padding:0 2px}
+.read{max-width:760px;margin:0 auto;padding:14px 16px 90px;font:17px/1.68 Literata,Georgia,serif}
+.jump{font:14px/1.4 Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0 18px}
+.jump summary{cursor:pointer;font-weight:600;min-height:32px}
+.jump button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 2px;cursor:pointer;min-height:44px}
+.read h1{font:600 clamp(24px,5vw,32px)/1.15 Literata,serif;margin:34px 0 4px;text-wrap:balance}
+.read h2.u,.read h2.g{font:600 13px Inter,sans-serif;margin:26px 0 6px;padding:4px 10px;border-radius:20px;display:inline-block}
+.read h2.u{background:color-mix(in srgb,var(--you) 16%,transparent);color:var(--you)}
+.read h2.g{background:color-mix(in srgb,var(--acc) 16%,transparent);color:var(--acc)}
+.read h2,.read h3,.read h4,.read h5{font-family:Inter,sans-serif;line-height:1.3;margin:18px 0 6px}
+.read h2{font-size:19px}.read h3{font-size:17px}.read h4,.read h5{font-size:16px}
+.read p{margin:0 0 12px;overflow-wrap:anywhere}
+.read blockquote{margin:0 0 12px;padding:2px 0 2px 14px;border-left:3px solid var(--acc);color:var(--soft)}
+.read ul,.read ol{margin:0 0 12px;padding-left:22px}
+.read hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.read code{font:14px ui-monospace,monospace;background:var(--card);padding:1px 4px;border-radius:4px;overflow-wrap:anywhere}
+.read .meta{font:13px Inter,sans-serif;color:var(--soft);margin:0 0 8px}
+.foot{display:flex;gap:10px;justify-content:space-between;max-width:760px;margin:0 auto;padding:0 16px 40px;flex-wrap:wrap}
+</style>
+<div id="reader" hidden>
+  <div class="bar">
+    <button class="btn" id="back">Back to the list</button>
+    <span class="name" id="rname"></span>
+    <button class="btn pri" id="dl" hidden>Save this part</button>
+  </div>
+  <p class="msg" id="dlmsg" aria-live="polite"></p>
+  <div class="read" id="rbody"></div>
+  <div class="foot"><button class="btn" id="prev">Previous part</button><button class="btn" id="next">Next part</button></div>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let IDX=null, cur=null, curText='', downloads=null;
+const TWENTY={n:0,file:'twenty.txt',name:'Twenty gpt-4o replies worth reading first.md',title:'Twenty gpt-4o replies worth reading first',convs:[]};
+
+function inline(s){
+  s=s.replace(/([A-Za-z])(\*{2,})([A-Za-z]*)/g,(m,a,st,b)=>a+''.repeat(st.length)+b);
+  s=esc(s);
+  s=s.replace(/`([^`]+)`/g,'<code>$1</code>');
+  s=s.replace(/\*\*(?=\S)(.+?)\*\*/g,'<strong>$1</strong>');
+  s=s.replace(/(^|[\s(“"'>])\*(?=\S)([^*]+?)\*(?=[\s).,!?;:”"']|$)/g,'$1<em>$2</em>');
+  return s.replace(//g,'*');
+}
+function md(text){
+  const L=text.split('\n'); let h=[], para=[], list=null;
+  const flushP=()=>{if(para.length){h.push('<p>'+para.map(inline).join('<br>')+'</p>');para=[]}};
+  const flushL=()=>{if(list){h.push('<'+list.t+'>'+list.i.map(x=>'<li>'+inline(x)+'</li>').join('')+'</'+list.t+'>');list=null}};
+  for(const raw of L){
+    const l=raw.replace(/\s+$/,'');
+    let m;
+    if(!l.trim()){flushP();flushL();continue}
+    if(/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(l)){flushP();flushL();h.push('<hr>');continue}
+    if(m=l.match(/^(#{1,6})\s+(.*)$/)){flushP();flushL();
+      const lv=m[1].length, t=m[2];
+      if(lv===2&&t==='User'){h.push('<h2 class="u">User</h2>');continue}
+      if(lv===2&&/^ChatGPT \(/.test(t)){h.push('<h2 class="g">'+esc(t)+'</h2>');continue}
+      h.push('<h'+Math.min(lv,5)+'>'+inline(t)+'</h'+Math.min(lv,5)+'>');continue}
+    if(m=l.match(/^\s*>\s?(.*)$/)){flushP();flushL();h.push('<blockquote>'+inline(m[1])+'</blockquote>');continue}
+    if(m=l.match(/^\s*[-*•]\s+(.*)$/)){flushP();if(!list||list.t!=='ul'){flushL();list={t:'ul',i:[]}}list.i.push(m[1]);continue}
+    if(m=l.match(/^\s*\d+[.)]\s+(.*)$/)){flushP();if(!list||list.t!=='ol'){flushL();list={t:'ol',i:[]}}list.i.push(m[1]);continue}
+    if(/^Started \d{4}-\d{2}-\d{2}\./.test(l)){flushP();flushL();h.push('<p class="meta">'+esc(l)+'</p>');continue}
+    flushL();para.push(l);
+  }
+  flushP();flushL();return h.join('');
+}
+
+function card(p){
+  const prev=p.convs.slice(0,4).map(c=>c.t).join(' · ');
+  return '<button class="card" data-part="'+p.n+'"><div class="t">Part '+p.n+' of '+IDX.total+'</div><div class="m">'+(p.g?esc(p.g)+' · ':'')+esc(p.first)+' to '+esc(p.last)+' · '+p.convs.length+' conversations · '+p.kb+' KB</div><div class="p">'+esc(prev)+'</div></button>';
+}
+function drawList(){
+  const q=$('q').value.trim().toLowerCase();
+  let h='';
+  if(!q){
+    if(IDX.featured!==false) h+='<button class="card feat" data-part="0"><div class="t">Twenty gpt-4o replies worth reading first</div><div class="m">A hand-picked set on emotional intelligence and spiritual reflection with a little humor</div></button>';
+    h+='<div class="sec">All parts in date order</div>'+IDX.parts.map(card).join('');
+  } else {
+    const hits=[];
+    for(const p of IDX.parts) p.convs.forEach((c,i)=>{if(c.t.toLowerCase().includes(q)) hits.push([p,c,i])});
+    h+='<div class="sec">'+hits.length+' conversations with a title that holds “'+esc(q)+'”</div>';
+    h+=hits.slice(0,300).map(([p,c,i])=>'<button class="card" data-part="'+p.n+'" data-conv="'+i+'"><div class="t">'+esc(c.t)+'</div><div class="m">'+esc(c.d)+' · in part '+p.n+'</div></button>').join('')||'<p class="empty">No title holds those words so try a shorter word.</p>';
+  }
+  $('list').innerHTML=h;
+}
+$('list').addEventListener('click',e=>{const b=e.target.closest('.card');if(!b)return;const n=+b.dataset.part;location.hash=n===0?'twenty':('part-'+n+(b.dataset.conv?'-c'+b.dataset.conv:''))});
+$('q').addEventListener('input',drawList);
+
+async function openPart(n,conv){
+  const p=n===0?TWENTY:IDX.parts[n-1]; if(!p) return showHome();
+  cur=p; $('home').hidden=true; $('reader').hidden=false; $('dlmsg').textContent='';
+  $('rname').textContent=n===0?p.title:('Part '+n+' of '+IDX.total+' · '+p.first+' to '+p.last);
+  $('prev').disabled=n<=1; $('next').disabled=n===0||n>=IDX.total;
+  $('rbody').innerHTML='<p class="msg">Loading the text…</p>'; window.scrollTo(0,0);
+  let t; try{ t=await (await fetch(p.file)).text(); }catch(err){ $('rbody').innerHTML='<p class="msg">The text did not load so try again in a moment.</p>'; return }
+  if(cur!==p) return; curText=t;
+  let h='';
+  if(p.convs.length){
+    h+='<details class="jump"><summary>'+p.convs.length+' conversations in this part</summary>'+p.convs.map((c,i)=>'<button data-c="'+i+'">'+esc(c.d)+' · '+esc(c.t)+'</button>').join('')+'</details>';
+    h+='<section>'+md(t.slice(0,p.convs[0].o))+'</section>';
+    p.convs.forEach((c,i)=>{const end=i+1<p.convs.length?p.convs[i+1].o:t.length;h+='<section id="c'+i+'">'+md(t.slice(c.o,end))+'</section>'});
+  } else h+=md(t);
+  $('rbody').innerHTML=h;
+  if(conv!=null){const el=document.getElementById('c'+conv); if(el) el.scrollIntoView()}
+}
+$('rbody').addEventListener('click',e=>{const b=e.target.closest('.jump button');if(!b)return;const el=document.getElementById('c'+b.dataset.c);if(el)el.scrollIntoView()});
+function showHome(){cur=null;$('reader').hidden=true;$('home').hidden=false}
+$('back').addEventListener('click',()=>{location.hash=''});
+$('prev').addEventListener('click',()=>{if(cur&&cur.n>1)location.hash='part-'+(cur.n-1)});
+$('next').addEventListener('click',()=>{if(cur&&cur.n<IDX.total)location.hash='part-'+(cur.n+1)});
+$('dl').addEventListener('click',async()=>{
+  if(!cur||!curText)return;
+  if(!downloads){
+    // plain browser download for the website copy of the reader
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([curText],{type:'text/markdown'}));a.download=cur.name;document.body.appendChild(a);a.click();
+    setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);$('dlmsg').textContent='Saved as '+cur.name;return}
+  $('dlmsg').textContent='Asking to save the file…';
+  try{await downloads.save({filename:cur.name,data:new Blob([curText],{type:'text/markdown'})});$('dlmsg').textContent='Saved as '+cur.name}
+  catch(err){const c=err&&err.code;
+    $('dlmsg').textContent=c==='declined'?'The save was cancelled so nothing was saved.':c==='rate_limited'?'A save is already waiting so wait a moment and tap again.':c==='host_unavailable'?'This app cannot save files so open this page in a browser to save the part.':'The save did not work here so open this page in a browser to save the part.'}
+});
+function route(){
+  const h=location.hash.slice(1); let m;
+  if(h==='twenty') return openPart(0);
+  if(m=h.match(/^part-(\d+)(?:-c(\d+))?$/)) return openPart(+m[1],m[2]!=null?+m[2]:null);
+  showHome();
+}
+window.addEventListener('hashchange',route);
+fetch('index.json').then(r=>r.json()).then(d=>{
+  IDX=d;
+  const nc=d.parts.reduce((a,p)=>a+p.convs.length,0), mb=d.parts.reduce((a,p)=>a+p.kb,0)/1024;
+  $('stats').innerHTML='<span><b>'+d.total+'</b>parts</span><span><b>'+nc+'</b>conversation files</span><span><b>'+mb.toFixed(0)+' MB</b>of text</span><span><b>'+esc(d.parts[0].first)+'</b>to '+esc(d.parts[d.total-1].last)+'</span>';
+  drawList(); route();
+}).catch(()=>{$('list').innerHTML='<p class="empty">The list did not load so reload the page.</p>'});
+if(window.claude&&claude.use){claude.use('downloads').then(d=>{downloads=d;if(d)$('dl').hidden=false}).catch(()=>{})}else{$('dl').hidden=false}
+}
+</script>
+</body>
+</html>
