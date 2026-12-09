@@ -93,6 +93,8 @@ h1{font:600 clamp(28px,6vw,40px)/1.08 Literata,Georgia,serif;margin:6px 0 8px;te
 .read blockquote{margin:0 0 12px;padding:2px 0 2px 14px;border-left:3px solid var(--acc);color:var(--soft)}
 .read ul,.read ol{margin:0 0 12px;padding-left:22px}
 .read hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.totop{position:fixed;left:50%;top:84px;transform:translate(-50%,-14px);height:48px;padding:0 20px;border-radius:24px;border:0;background:var(--acc);color:#14121f;font:700 16px/48px Inter,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50;cursor:pointer;white-space:nowrap}
+.totop.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .pick h1{margin-top:12px}
 .read h2.u{scroll-margin-top:72px}
 .xjump{margin:4px 0 14px}
@@ -207,7 +209,7 @@ $('q').addEventListener('input',drawList);
 function convBox(seg,i,total){
   seg=seg.replace(/\n\s*(-{3,})\s*$/,'\n');
   const prevs=[]; const re=/\n## User\n+([^\n]*)/g; let m; while((m=re.exec(seg))) prevs.push(m[1].replace(/[*_>#`]/g,'').trim().slice(0,90)||'(no text)');
-  let j=0; let body=md(seg).replace(/<h2 class="u">User<\/h2>/g,()=>{j++;return '<h2 class="u" id="c'+i+'x'+j+'">User · exchange '+j+' of '+prevs.length+'</h2>'});
+  let j=0; let body=md(seg).replace(/<h2 class="(u|g)">([^<]*)<\/h2>/g,(m,k,lab)=>{if(k==='u'){j++;return '<h2 class="u" id="c'+i+'x'+j+'">'+lab+' · exchange '+j+' of '+prevs.length+'</h2>'} return j?'<h2 class="g">'+lab+' · exchange '+j+' of '+prevs.length+'</h2>':m});
   const jl=prevs.length>3?'<details class="jump xjump"><summary>Jump to one of the '+prevs.length+' exchanges in this conversation</summary>'+prevs.map((q,x)=>'<button data-x="c'+i+'x'+(x+1)+'"'+(x%2?' class="alt"':'')+'><span class="num">'+(x+1)+'.</span> '+esc(q)+'</button>').join('')+'</details>':'';
   if(jl){ if(/<p class="meta">/.test(body)) body=body.replace(/(<p class="meta">[^<]*<\/p>)/,'$1'+jl); else body=jl+body }
   return '<section class="pick'+(i%2?' alt':'')+'" id="c'+i+'"><div class="picknum">Conversation '+(i+1)+' of '+total+'</div>'+body+'</section>';
@@ -277,6 +279,13 @@ fetch('index.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
 }).catch(()=>{$('list').innerHTML='<p class="empty">The list did not load so reload the page.</p>'});
 if(window.claude&&claude.use){claude.use('downloads').then(d=>{downloads=d;if(d)$('dl').hidden=false}).catch(()=>{})}else{$('dl').hidden=false}
 }
+</script>
+<button class="totop" id="totop" aria-label="Back to the top">↑ Back to top</button>
+<script>
+(function(){const b=document.getElementById('totop');let last=scrollY;
+const place=()=>{const bar=[...document.querySelectorAll('.bar')].find(e=>e.offsetParent!==null);b.style.top=((bar?bar.getBoundingClientRect().bottom:0)+12)+'px'};
+addEventListener('scroll',()=>{const y=scrollY;if(y<last-4&&y>700){place();b.classList.add('show')}else if(y>last+4||y<=700)b.classList.remove('show');last=y},{passive:true});
+b.addEventListener('click',()=>{scrollTo({top:0,behavior:'smooth'});b.classList.remove('show')});})();
 </script>
 </body>
 </html>
