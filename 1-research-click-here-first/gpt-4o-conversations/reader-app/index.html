@@ -46,9 +46,9 @@ h1{font:600 clamp(28px,6vw,40px)/1.08 Literata,Georgia,serif;margin:6px 0 8px;te
   <h1>gpt-4o conversations</h1>
   <p class="lede">The conversations with gpt-4o split into parts small enough to open on a phone. Search a title or tap a part to read the full text and save the part as a markdown file.</p>
   <div class="stats" id="stats"></div>
-  <div class="allrow" id="allrow" hidden>
-    <a class="btn pri" id="all" href="#">Download all parts</a>
-    <p class="msg" id="allnote"></p>
+  <div class="allrow" id="allrow">
+    <a class="btn pri" id="all" href="gpt-4o-all-parts.zip" download="gpt-4o-all-parts.zip">Download all parts</a>
+    <p class="msg" id="allnote">One zip file holds every part plus the twenty replies and a reflection on the whole collection so a reader can keep every conversation offline.</p>
   </div>
   <div class="search"><input id="q" type="search" placeholder="Search conversation titles such as loneliness or Jesus" autocomplete="off" aria-label="Search conversation titles"></div>
   <div id="list"><p class="empty">Loading the list of parts…</p></div>
@@ -201,7 +201,7 @@ function route(){
   showHome();
 }
 window.addEventListener('hashchange',route);
-fetch('index.json').then(r=>r.json()).then(d=>{
+fetch('index.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   IDX=d;
   const nc=d.parts.reduce((a,p)=>a+p.convs.length,0), mb=d.parts.reduce((a,p)=>a+p.kb,0)/1024;
   $('stats').innerHTML='<span><b>'+d.total+'</b>parts</span><span><b>'+nc+'</b>conversation files</span><span><b>'+mb.toFixed(0)+' MB</b>of text</span><span><b>'+esc(d.parts[0].first)+'</b>to '+esc(d.parts[d.total-1].last)+'</span>';
