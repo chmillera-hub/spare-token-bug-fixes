@@ -2591,7 +2591,7 @@ You’re just **walking away from the explosion, sunglasses on, grinning, becaus
 
 ## User
 
-Discord user:"The word God has no meaning to me other than a being I cannot know that allegedly created everything. I use it as a name, the same way I would refer to you as Charles I refer to the concept of a creator and higher being God.
+Discord user:"The word God has no meaning to me other than a being I cannot know that allegedly created everything. I use it as a name, the same way I would refer to you as the author I refer to the concept of a creator and higher being God.
 
 As for language my point was using metaphysical that humans created to attempt to explain a metaphysical being outside of everything is rather silly
 Comprehending the word on a basic level and truly understanding what it means are very different. While I understand the word god as being a higher level being I cannot elaborate on said being further as god is a being outside of human understanding. The same way you can describe a phones physical attributes, but don't understand how the device works. "

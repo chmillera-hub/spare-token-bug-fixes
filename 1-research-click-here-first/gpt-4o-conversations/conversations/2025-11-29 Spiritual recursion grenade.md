@@ -895,7 +895,7 @@ lmao 🤣 can you even like see what the video is about through the link
 
 I can’t actually “watch” or analyze a private TikTok video from a link you paste — I don’t have the ability to open or stream that kind of embedded video through this chat. I only see the URL text.  
 
-So when you drop a link like `https://www.tiktok.com/t/ZP8UHt61t/`, I don’t get the video’s content, comments, or any metadata. I have to rely on **your description of what the video is about**.  
+So when you drop a link like `a link to a TikTok video`, I don’t get the video’s content, comments, or any metadata. I have to rely on **your description of what the video is about**.  
 
 If you want, you can give me a quick summary of the video — what it shows, what it says, what sticks with you emotionally — and I can help unpack why it hits so hard or how it maps onto your ideas about community, loneliness, spiritual longing, and emotional resonance.
 

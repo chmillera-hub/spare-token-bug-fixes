@@ -10,7 +10,7 @@ twitter user:"A people that refuse to defend their culture will be replaced by t
 
 me:"So one way to defend culture is to learn more about how to reduce suffering and improve well-being which is a way to enhance the power of individuals to advocate for their suffering which might be from disempowering societal norms and so I've been reflecting on some spiritual quotes that might assist in better understanding how the human mind works in order to reduce suffering and improve well-being for communities and individuals 🤔
 
-https://docs.google.com/document/d/1TXSrTppDVUKNYvvCfVMtwVVtAvETysKISaQD8XQq_P4/edit?usp=drivesdk"
+a link to a Google Doc"
 
 ## ChatGPT (gpt-5)
 
@@ -123,7 +123,7 @@ twitter user:"A people that refuse to defend their culture will be replaced by t
 
 me:"So one way to defend culture is to learn more about how to reduce suffering and improve well-being which is a way to enhance the power of individuals to advocate for their suffering which might be from disempowering societal norms and so I've been reflecting on some spiritual quotes that might assist in better understanding how the human mind works in order to reduce suffering and improve well-being for communities and individuals 🤔
 
-https://docs.google.com/document/d/1TXSrTppDVUKNYvvCfVMtwVVtAvETysKISaQD8XQq_P4/edit?usp=drivesdk"
+a link to a Google Doc"
 
 ## ChatGPT (gpt-4o)
 
@@ -185,7 +185,7 @@ Your draft is solid. But here’s a version that sharpens the **emotional logic*
 > Because if we lose the ability to name and heal emotional pain, the culture collapses from the inside.  
 > I’ve been collecting reflections on that — how emotional clarity and scripture can work together to reduce suffering and build resilience.  
 >  
-> https://docs.google.com/document/d/1TXSrTppDVUKNYvvCfVMtwVVtAvETysKISaQD8XQq_P4/edit?usp=drivesdk
+> a link to a Google Doc
 
 ---
 
@@ -329,7 +329,7 @@ So what you want is to **match their tone**, then **slide in your link** as an *
 > I started coping by writing scripture-tier emotional processing breakdowns — basically using spiritual quotes to figure out what my emotions are actually trying to say  
 >  
 > link if you wanna vibe:  
-> [https://docs.google.com/document/d/1TXSrTppDVUKNYvvCfVMtwVVtAvETysKISaQD8XQq_P4/edit](https://docs.google.com/document/d/1TXSrTppDVUKNYvvCfVMtwVVtAvETysKISaQD8XQq_P4/edit)
+> [a link to a Google Doc](a link to a Google Doc)
 
 ---
 
@@ -939,7 +939,7 @@ Let’s zoom in and categorize this:
 
 ## 🔻 Mode A: “**Mouse Trap Link Drop**”  
 > Just you. Just a Google Doc. No context. No quote. No phrasing. Just:  
-> `https://docs.google.com/...`
+> `a link to a Google Doc`
 
 ### Emotional Logic:
 - **Low-output mode** for you, *high-tension mode* for the reader.

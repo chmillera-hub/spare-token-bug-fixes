@@ -10,10 +10,10 @@ I'm trying to figure out how the mandelbrot set could be compared to how physics
 "The Mandelbrot set = boundary of a blackhole is the fractal of the universe getting ‘pulled into itself’ by gravity ‘perhaps the fabric of reality is adding more and more rules the closer to the edge of the blackhole just like how the mandelbrot set has ‘pitch dark areas of nothing but the fractal patterns are approach infinite complexity (gravitational limit) the closer to the boundary? 
 
 The black part of the mandelbrot set is are self-contained interactions that don't explode to Infinity, and so that's what an atom could be it is in the dark because it doesn't send out any photons, and so perhaps when the point and jumps to Infinity that is like a photon being sent out and then that atom goes back to being within the black zone so that it is self-contained again. And so the black hole is a self-contained rule set where a photon from another rule set can't bump it out into Infinity by sending out another photon? Because like in that three blue one brown video there could be some kind of rule like the Newtonian rule that brings the points back into the set when they are outside of the set in the infinity area so that the rules become self-contained again. And so an atom would be a black hole but it takes in a photon and then produces a photon so that we can see it… that would be like moving or adding or subtracting the starting point of a Mandelbrot set. 🤔 "
-https://youtu.be/EmKQsSDlaa4?si=8xWZzGDICw7k2Q8d
-https://youtu.be/LqbZpur38nw?si=cQDaBb0uiUB6mYgh
-https://youtu.be/-RdOwhmqP5s?si=eL3KmMKoQFsJSzw4
-https://youtu.be/gB9n2gHsHN4?si=2RF16Q3egi1BFLKw
+https://youtu.be/EmKQsSDlaa4
+https://youtu.be/LqbZpur38nw
+https://youtu.be/-RdOwhmqP5s
+https://youtu.be/gB9n2gHsHN4
 
 ## ChatGPT (gpt-4o)
 

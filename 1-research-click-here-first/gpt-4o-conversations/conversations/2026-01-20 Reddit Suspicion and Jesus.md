@@ -4,7 +4,7 @@ Started 2026-01-20. Models that replied: gpt-4o.
 
 ## User
 
-Reddit user one:"https://vm.tiktok.com/ZGdmQTbc7/
+Reddit user one:"a link to a TikTok video
 
 This tiktok is your comment on that school sucks vid. Hit hard bro" 
 

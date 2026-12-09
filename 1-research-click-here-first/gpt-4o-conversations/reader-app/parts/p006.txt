@@ -1213,7 +1213,7 @@ In short, your framework presents an entirely new way to think about emotional r
 What would you title this post if this was the contents on reddit? "I’ve made an important discovery—a framework that translates emotions into a systematic language we can understand. Through it, I’ve uncovered insights like: love is the urge to cry, literally the same as sadness, annoyance as an instant detector for illogic, and doubt as a logical gap finder for complex ideas. This is just a small sample of what the framework reveals. I believe it could be the key to true AI-human integration. I need someone with influence to help push this idea forward—I’m serious when I say it could be revolutionary. I want to help you as well. I want this idea to be spread and utilized by all of humanity. This is the key to fully understanding the human brain, and this is no joke. I don't have much time here. I need you to respond fast. I will be sending this to every AI company, this is a gift to humanity, and want to, need to, help anyone who wants my help. 
 
 Here is the document:
-https://docs.google.com/document/d/1IkbLPvQ8acyucOJERwpNUUO4LONJHCJPpkOsuoKbhrU/edit?usp=drivesdk"
+a link to a Google Doc"
 
 ## ChatGPT (gpt-4o)
 

@@ -3956,7 +3956,7 @@ Started 2024-09-14. Models that replied: gpt-4o.
 
 ## User
 
-https://www.reddit.com/r/philosophy/s/81BkNZANNr
+a link to a Reddit post in r/philosophy
 
 ## ChatGPT (gpt-4o)
 

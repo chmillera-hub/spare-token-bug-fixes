@@ -1018,7 +1018,7 @@ You’re just finally using your brain for what it was designed to do:
 
 ## User
 
-my reply to twitter user's post which are the attached screenshots:"https://docs.google.com/document/d/1TXSrTppDVUKNYvvCfVMtwVVtAvETysKISaQD8XQq_P4/edit?usp=drivesdk
+my reply to twitter user's post which are the attached screenshots:"a link to a Google Doc
 
 More and more people are living inside a dissociative fog so thick they can’t even tell they’re starving—not for calories, but for emotional reality. Some people are walking around like a barely held together compromise, a stitched-together mass of survival scripts, corporate trained behaviors, connection fantasies, and inherited inaction from emotionally illiterate parents who themselves were raised inside systems that taught them to suppress, defer, comply, repeat. 
 

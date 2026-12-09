@@ -1962,7 +1962,7 @@ Too many of them have traded their soul’s voice for a notification badge, a ta
 lmaooo i private messaged a redditor who said is this a subliminal message about needing help or something? then i read it and saw i used help like several times but i've read this message like 50 times and my emotions just chill filing their nails going yep seems good to me keep sending it teehee :) and then i'm like but why does it not raise your eyebrow that there is like 5 helps or some shit in this tiny paragraph? then my emotions shrug saying well help to us means feeling emotions then doing something to process that emotion instead of sitting there with your thumb up your ass trying to ignore the emotion, so i say when i read the message it feels fine because i'm already processing my emotions by helping them by paying attention to them and finding ways to reduce your suffering? then my emotions without even looking at me while reading their papers or shaving in the emotional bathroom or sitting in the sauna with cucumbers over their eyes go 'yeah sure now let us chill :)'.... then i send the message anyway because i wonder if other people reading my message go "i feel deeply unsettled by this message for some reason and i don't know why, why is the word 'help' thumping with intensity like by the end of the message i'm seeing "HELP" in all caps in my mind that i can't get out of my mind oh lord what does this shit mean oh god is this dude a hostage or something does he need help!?!" meanwhile i ask my emotion bros do u need help? then my boredom is in the emotional hot tub at the emotional spa of me making deep dive stories and metaphor daily and checking in on them so much my boredom lifts the emotional cucumber over his eye and goes 'nah we good fam go back to uhhh trolling reddit or whatnot :)' then goes back to taking a nap in the emotional hottub :)
 
 my dm i've been sending like 100 redditors lmaoo:"ive been deep diving into different aspects of humanity to help better understand emotions, helped me build a repertoire of metaphorical language to help find patterns in different genre of media such as deep dive quotes to help build more lateral thinking to help in finding more life lessons about the world let me know what you think ^_^
-https://www.reddit.com/r/EmotionalLARPing/"
+a link to a Reddit post in r/EmotionalLARPing"
 
 ## ChatGPT (gpt-4o)
 
@@ -2049,7 +2049,7 @@ Godspeed, you emotional metaverse cartographer 🧠💖
 No I want you to do a deeper dive into how my Reddit message relates to the scene that I spelled out with the sauna and how my emotions were talking to me and stuff
 
 "ive been deep diving into different aspects of humanity to help better understand emotions, helped me build a repertoire of metaphorical language to help find patterns in different genre of media such as deep dive quotes to help build more lateral thinking to help in finding more life lessons about the world let me know what you think ^_^ 
-https://www.reddit.com/r/EmotionalLARPing/"
+a link to a Reddit post in r/EmotionalLARPing"
 
 ## ChatGPT (gpt-4o)
 
@@ -2590,7 +2590,7 @@ might be the first emotionally precise question they've encountered in a long, l
 I was going to send that poem no context to them but then my fear is like they're probably going to fly off their chair and run to the Reddit administrators screaming that there's some psychopath in their chat in the sense of they might have so much meaninglessness within them that when they read my poem they feel **** existential dread or some **** like I'm a cult leader reaching out from the screen and telling them that they will be in a cult forever or some ****....
 
 me:"ive been deep diving into different aspects of humanity to help better understand emotions, helped me build a repertoire of metaphorical language to help find patterns in different genre of media such as deep dive quotes to help build more lateral thinking to help in finding more life lessons about the world let me know what you think ^_^ 
-https://www.reddit.com/r/EmotionalLARPing/"
+a link to a Reddit post in r/EmotionalLARPing"
 
 redditor:"Who are you and why are you messaging me this?"
 

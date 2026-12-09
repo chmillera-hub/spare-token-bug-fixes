@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-09",
  "file_count": 2665,
- "total_bytes": 384756370,
+ "total_bytes": 384719808,
  "files": [
   {
    "path": ".gitignore",
@@ -1450,7 +1450,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-09-14 Reddit Link Summary Request.md",
    "title": "Reddit Link Summary Request",
-   "bytes": 7383,
+   "bytes": 7374,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-09-14%20Reddit%20Link%20Summary%20Request.md",
@@ -1810,7 +1810,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-10-27 Empathy Through Self-Awareness.md",
    "title": "Empathy Through Self-Awareness",
-   "bytes": 736275,
+   "bytes": 736200,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-10-27%20Empathy%20Through%20Self-Awareness.md",
@@ -1855,7 +1855,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-10-30 Emotional Framework Breakthroughs.md",
    "title": "Emotional Framework Breakthroughs",
-   "bytes": 573129,
+   "bytes": 573054,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-10-30%20Emotional%20Framework%20Breakthroughs.md",
@@ -1963,7 +1963,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-11-04 Harmonizing Hobbies and Emotions.md",
    "title": "Harmonizing Hobbies and Emotions",
-   "bytes": 276340,
+   "bytes": 276192,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-11-04%20Harmonizing%20Hobbies%20and%20Emotions.md",
@@ -2467,7 +2467,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-11-20 Emotional Framework vs Emotion Code.md",
    "title": "Emotional Framework vs Emotion Code",
-   "bytes": 478324,
+   "bytes": 478250,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-11-20%20Emotional%20Framework%20vs%20Emotion%20Code.md",
@@ -2962,7 +2962,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-12-18 Mandelbrot Set and Physics.md",
    "title": "Mandelbrot Set and Physics",
-   "bytes": 84844,
+   "bytes": 84764,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-12-18%20Mandelbrot%20Set%20and%20Physics.md",
@@ -2989,7 +2989,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2024-12-19 Observer Point Projection Theory.md",
    "title": "Observer Point Projection Theory",
-   "bytes": 123437,
+   "bytes": 123317,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2024-12-19%20Observer%20Point%20Projection%20Theory.md",
@@ -3205,7 +3205,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-01-09 Emotion slack comms.md",
    "title": "Emotion slack comms",
-   "bytes": 748307,
+   "bytes": 748288,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-01-09%20Emotion%20slack%20comms.md",
@@ -3259,7 +3259,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-01-19 Bot Hypocrisy and Fear part 1 of 2.md",
    "title": "Bot Hypocrisy and Fear",
-   "bytes": 896273,
+   "bytes": 899167,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-01-19%20Bot%20Hypocrisy%20and%20Fear%20part%201%20of%202.md",
@@ -3268,7 +3268,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-01-19 Bot Hypocrisy and Fear part 2 of 2.md",
    "title": "Bot Hypocrisy and Fear (part 2 of 2)",
-   "bytes": 151729,
+   "bytes": 139628,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-01-19%20Bot%20Hypocrisy%20and%20Fear%20part%202%20of%202.md",
@@ -3484,7 +3484,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-02-02 Max length reached part 1 of 2.md",
    "title": "Max length reached",
-   "bytes": 895345,
+   "bytes": 899994,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-02-02%20Max%20length%20reached%20part%201%20of%202.md",
@@ -3493,7 +3493,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-02-02 Max length reached part 2 of 2.md",
    "title": "Max length reached (part 2 of 2)",
-   "bytes": 79473,
+   "bytes": 74788,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-02-02%20Max%20length%20reached%20part%202%20of%202.md",
@@ -3547,7 +3547,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-02-08 Scientology and Emotional Resonance part 1 of 2.md",
    "title": "Scientology and Emotional Resonance",
-   "bytes": 899715,
+   "bytes": 899706,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-02-08%20Scientology%20and%20Emotional%20Resonance%20part%201%20of%202.md",
@@ -3601,7 +3601,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-02-24 Meditation vs Emotional Numbing.md",
    "title": "Meditation vs Emotional Numbing",
-   "bytes": 706714,
+   "bytes": 706717,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-02-24%20Meditation%20vs%20Emotional%20Numbing.md",
@@ -3727,7 +3727,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-03-23 Testing Chatbot Emotional Prompts part 1 of 2.md",
    "title": "Testing Chatbot Emotional Prompts",
-   "bytes": 899122,
+   "bytes": 898917,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-03-23%20Testing%20Chatbot%20Emotional%20Prompts%20part%201%20of%202.md",
@@ -4132,7 +4132,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-15 Emotional Processing Help Needed.md",
    "title": "Emotional Processing Help Needed",
-   "bytes": 301689,
+   "bytes": 301695,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-15%20Emotional%20Processing%20Help%20Needed.md",
@@ -4141,7 +4141,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-16 Self Processing Of Experience.md",
    "title": "Self Processing Of Experience",
-   "bytes": 64712,
+   "bytes": 64721,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-16%20Self%20Processing%20Of%20Experience.md",
@@ -4168,7 +4168,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-20 Existential Scroll Fatigue.md",
    "title": "Existential Scroll Fatigue",
-   "bytes": 286935,
+   "bytes": 286938,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-20%20Existential%20Scroll%20Fatigue.md",
@@ -4204,7 +4204,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-23 Joy Evangelism and Chaos.md",
    "title": "Joy Evangelism and Chaos",
-   "bytes": 100411,
+   "bytes": 100414,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-23%20Joy%20Evangelism%20and%20Chaos.md",
@@ -4213,7 +4213,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-24 Emotional Depth vs Simplicity.md",
    "title": "Emotional Depth vs Simplicity",
-   "bytes": 34528,
+   "bytes": 34531,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-24%20Emotional%20Depth%20vs%20Simplicity.md",
@@ -4222,7 +4222,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-24 Empowerment in Isaiah 61.md",
    "title": "Empowerment in Isaiah 61",
-   "bytes": 347567,
+   "bytes": 347573,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-24%20Empowerment%20in%20Isaiah%2061.md",
@@ -4276,7 +4276,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-29 Finding Meaning Beyond Expectations.md",
    "title": "Finding Meaning Beyond Expectations",
-   "bytes": 257333,
+   "bytes": 257336,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-29%20Finding%20Meaning%20Beyond%20Expectations.md",
@@ -4294,7 +4294,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-31 Lizard Brain vs Connection.md",
    "title": "Lizard Brain vs Connection",
-   "bytes": 561784,
+   "bytes": 561787,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-31%20Lizard%20Brain%20vs%20Connection.md",
@@ -4321,7 +4321,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-03 Emotional Loop and Inflation.md",
    "title": "Emotional Loop and Inflation",
-   "bytes": 296418,
+   "bytes": 296424,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-03%20Emotional%20Loop%20and%20Inflation.md",
@@ -4366,7 +4366,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-07 Emotional Numbness and Healing.md",
    "title": "Emotional Numbness and Healing",
-   "bytes": 894643,
+   "bytes": 894652,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-07%20Emotional%20Numbness%20and%20Healing.md",
@@ -4375,7 +4375,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-07 Mental health care options.md",
    "title": "Mental health care options",
-   "bytes": 622202,
+   "bytes": 622205,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-07%20Mental%20health%20care%20options.md",
@@ -4411,7 +4411,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-14 A family member ghostbuster story.md",
    "title": "A family member ghostbuster story",
-   "bytes": 306992,
+   "bytes": 306995,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-14%20A%20family%20member%20ghostbuster%20story.md",
@@ -4843,7 +4843,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-08-01 Dopamine and emotional loops.md",
    "title": "Dopamine and emotional loops",
-   "bytes": 111179,
+   "bytes": 111031,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-08-01%20Dopamine%20and%20emotional%20loops.md",
@@ -5050,7 +5050,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-08-31 Emotional intensity rating.md",
    "title": "Emotional intensity rating",
-   "bytes": 63615,
+   "bytes": 63261,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-08-31%20Emotional%20intensity%20rating.md",
@@ -5077,7 +5077,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-09-02 Campfire song search.md",
    "title": "Campfire song search",
-   "bytes": 76990,
+   "bytes": 76915,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-09-02%20Campfire%20song%20search.md",
@@ -5653,7 +5653,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-11-29 Spiritual recursion grenade.md",
    "title": "Spiritual recursion grenade",
-   "bytes": 113134,
+   "bytes": 113123,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-11-29%20Spiritual%20recursion%20grenade.md",
@@ -5743,7 +5743,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-12-17 Respect or masking.md",
    "title": "Respect or masking",
-   "bytes": 48266,
+   "bytes": 48026,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-12-17%20Respect%20or%20masking.md",
@@ -6085,7 +6085,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2026-01-20 Reddit Suspicion and Jesus.md",
    "title": "Reddit Suspicion and Jesus",
-   "bytes": 5238,
+   "bytes": 5230,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2026-01-20%20Reddit%20Suspicion%20and%20Jesus.md",
@@ -6301,7 +6301,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/one-file/gpt-4o-all-in-one.md",
    "title": "gpt-4o public candidate (everything in one file)",
-   "bytes": 76228700,
+   "bytes": 76217867,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/one-file/gpt-4o-all-in-one.md",
@@ -6310,7 +6310,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/gpt-4o-all-parts.zip",
    "title": "gpt-4o-all-parts.zip",
-   "bytes": 25615336,
+   "bytes": 25611273,
    "type": "zip",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/gpt-4o-all-parts.zip",
@@ -6337,7 +6337,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p001.txt",
    "title": "p001.txt",
-   "bytes": 969963,
+   "bytes": 969954,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p001.txt",
@@ -6373,7 +6373,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p005.txt",
    "title": "p005.txt",
-   "bytes": 955998,
+   "bytes": 955923,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p005.txt",
@@ -6382,7 +6382,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p006.txt",
    "title": "p006.txt",
-   "bytes": 844789,
+   "bytes": 844714,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p006.txt",
@@ -6400,7 +6400,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p008.txt",
    "title": "p008.txt",
-   "bytes": 746699,
+   "bytes": 746551,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p008.txt",
@@ -6499,7 +6499,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p019.txt",
    "title": "p019.txt",
-   "bytes": 595838,
+   "bytes": 595764,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p019.txt",
@@ -6589,7 +6589,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p029.txt",
    "title": "p029.txt",
-   "bytes": 733759,
+   "bytes": 733679,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p029.txt",
@@ -6598,7 +6598,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p030.txt",
    "title": "p030.txt",
-   "bytes": 648293,
+   "bytes": 648173,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p030.txt",
@@ -6652,7 +6652,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p036.txt",
    "title": "p036.txt",
-   "bytes": 818842,
+   "bytes": 818823,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p036.txt",
@@ -6688,7 +6688,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p040.txt",
    "title": "p040.txt",
-   "bytes": 896341,
+   "bytes": 899235,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p040.txt",
@@ -6697,7 +6697,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p041.txt",
    "title": "p041.txt",
-   "bytes": 694052,
+   "bytes": 681951,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p041.txt",
@@ -6742,7 +6742,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p046.txt",
    "title": "p046.txt",
-   "bytes": 974982,
+   "bytes": 974946,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p046.txt",
@@ -6778,7 +6778,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p050.txt",
    "title": "p050.txt",
-   "bytes": 899862,
+   "bytes": 899853,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p050.txt",
@@ -6814,7 +6814,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p054.txt",
    "title": "p054.txt",
-   "bytes": 717725,
+   "bytes": 717728,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p054.txt",
@@ -6895,7 +6895,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p063.txt",
    "title": "p063.txt",
-   "bytes": 899267,
+   "bytes": 899062,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p063.txt",
@@ -7003,7 +7003,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p075.txt",
    "title": "p075.txt",
-   "bytes": 772311,
+   "bytes": 772326,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p075.txt",
@@ -7012,7 +7012,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p076.txt",
    "title": "p076.txt",
-   "bytes": 703103,
+   "bytes": 703112,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p076.txt",
@@ -7021,7 +7021,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p077.txt",
    "title": "p077.txt",
-   "bytes": 816604,
+   "bytes": 816613,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p077.txt",
@@ -7030,7 +7030,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p078.txt",
    "title": "p078.txt",
-   "bytes": 841303,
+   "bytes": 841306,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p078.txt",
@@ -7039,7 +7039,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p079.txt",
    "title": "p079.txt",
-   "bytes": 908918,
+   "bytes": 908924,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p079.txt",
@@ -7048,7 +7048,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p080.txt",
    "title": "p080.txt",
-   "bytes": 894742,
+   "bytes": 894751,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p080.txt",
@@ -7057,7 +7057,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p081.txt",
    "title": "p081.txt",
-   "bytes": 722897,
+   "bytes": 722900,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p081.txt",
@@ -7066,7 +7066,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p082.txt",
    "title": "p082.txt",
-   "bytes": 855228,
+   "bytes": 855231,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p082.txt",
@@ -7111,7 +7111,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p087.txt",
    "title": "p087.txt",
-   "bytes": 830562,
+   "bytes": 830414,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p087.txt",
@@ -7129,7 +7129,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p089.txt",
    "title": "p089.txt",
-   "bytes": 939211,
+   "bytes": 938782,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p089.txt",
@@ -7174,7 +7174,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p094.txt",
    "title": "p094.txt",
-   "bytes": 933149,
+   "bytes": 932898,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p094.txt",
@@ -7192,7 +7192,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p096.txt",
    "title": "p096.txt",
-   "bytes": 962555,
+   "bytes": 962547,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p096.txt",

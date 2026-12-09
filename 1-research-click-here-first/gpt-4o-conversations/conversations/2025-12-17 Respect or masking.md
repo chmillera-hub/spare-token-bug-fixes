@@ -174,16 +174,16 @@ Here are some Reddit threads where people are talking about **Sam Altman’s Jim
 **Reddit discussion threads:**
 
 **Reddit thread about Altman admitting he uses ChatGPT in parenting**  
-➡️ https://www.reddit.com/r/skeptic/comments/1pj6jaw/sam_altman_questions_how_you_raise_a_newborn/ — users reacting to his comment that he *“cannot imagine having gone through figuring out how to raise a newborn without ChatGPT.”* citeturn0search5
+➡️ a link to a Reddit post in r/skeptic — users reacting to his comment that he *“cannot imagine having gone through figuring out how to raise a newborn without ChatGPT.”* citeturn0search5
 
 **Reddit thread with strong criticism of the interview clip**  
-➡️ https://www.reddit.com/r/Futurology/comments/1pj20ao/sam_altman_turns_parenting_into_tech_propaganda/ — discussion focused on how the Fallon segment was framed and criticism of the idea. citeturn0search10
+➡️ a link to a Reddit post in r/Futurology — discussion focused on how the Fallon segment was framed and criticism of the idea. citeturn0search10
 
 **Another Reddit thread where people are reacting to his comments**  
-➡️ https://www.reddit.com/r/BetterOffline/comments/1pk0kd9/sam_altman_says_caring_for_a_baby_is_now/ — lots of responses about AI and parenting, with wide-ranging viewpoints. citeturn0search12
+➡️ a link to a Reddit post in r/BetterOffline — lots of responses about AI and parenting, with wide-ranging viewpoints. citeturn0search12
 
 **More Reddit context about his statements on parenting**  
-➡️ https://www.reddit.com/r/BetterOffline/comments/1pj76gk/this_man_believes_his_child_will_never_be_smarter/ — discussion connecting his parenting comments to broader reactions. citeturn0search13
+➡️ a link to a Reddit post in r/BetterOffline — discussion connecting his parenting comments to broader reactions. citeturn0search13
 
 ---
 

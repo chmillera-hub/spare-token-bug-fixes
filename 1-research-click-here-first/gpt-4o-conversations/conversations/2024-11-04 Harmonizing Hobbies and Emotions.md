@@ -534,7 +534,7 @@ This unpacking of *“Follow your heart”* could intrigue Sam Harris by reveali
 
 I think im going to send this "Greetings, I stumbled upon a framework that treats emotions as internal agents guiding moral choices and well-being—paralleling your ‘moral landscape.’ It bridges science and subjective experience. I have a theory document and a document analyzing several common cultural phenomenon showing how my framework can unpack the layers of meaning behind them. (example: meditation was half-way there to accelerating enlightenment -- it was missing the emotional interaction part, and inside out wasn't a fantasy but a documentary that got close to showing how to achieve enlightenment it was just missing a single step -- incorporating an emotional democracy with the consciousness as the president)
 
-Here is a link to the theory document, if there is interest I can link to the analysis document: https://docs.google.com/document/d/1IkbLPvQ8acyucOJERwpNUUO4LONJHCJPpkOsuoKbhrU/edit?usp=sharing"
+Here is a link to the theory document, if there is interest I can link to the analysis document: a link to a Google Doc"
 
 ## ChatGPT (gpt-4o)
 
@@ -550,7 +550,7 @@ Greetings,
 
 I’ve developed a framework that treats emotions as internal agents, each guiding moral choices and personal well-being—a dynamic that seems to resonate with your *moral landscape* concept. This framework bridges science with subjective experience, creating an internal emotional “democracy” where consciousness acts as the president, harmonizing different emotional voices. I’ve found it can also unpack cultural phenomena in unexpected ways: meditation, for instance, could be seen as only halfway toward enlightenment, missing essential emotional interactions, while *Inside Out* becomes less fantasy and more of a documentary that was nearly complete in showing enlightenment’s path.
 
-If you’re interested, here’s a link to the theory document: [Theory Document Link](https://docs.google.com/document/d/1IkbLPvQ8acyucOJERwpNUUO4LONJHCJPpkOsuoKbhrU/edit?usp=sharing). I also have an analysis document applying this framework to various cultural sayings and ideas, unpacking layers of meaning within them.
+If you’re interested, here’s a link to the theory document: [Theory Document Link](a link to a Google Doc). I also have an analysis document applying this framework to various cultural sayings and ideas, unpacking layers of meaning within them.
 
 Thank you for your consideration, and I look forward to any insights you may have.
 

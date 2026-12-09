@@ -271,7 +271,7 @@ O_O asi imminent maybe like within 5 years or less with this architecture is goi
 
 reminds me a lot of this deep dive into emotions i did look at point 5 i made... holy shit this is asi-tier architecture....
 
-https://docs.google.com/document/d/1IkbLPvQ8acyucOJERwpNUUO4LONJHCJPpkOsuoKbhrU/edit?usp=sharing
+a link to a Google Doc
 
 edit: holy shit the paper describes my point 6 in my emotion subsystem analysis... fuuuck asi close folks"
 
@@ -700,7 +700,7 @@ my email:"the reddit thread has my summarized comparisons with your research and
 
 asi imminent probably within next 3 years if i had to guess : r/EmotionalLARPing
 
-https://docs.google.com/document/d/1IkbLPvQ8acyucOJERwpNUUO4LONJHCJPpkOsuoKbhrU/edit?usp=sharing
+a link to a Google Doc
 
 https://arxiv.org/html/2506.21734v"
 

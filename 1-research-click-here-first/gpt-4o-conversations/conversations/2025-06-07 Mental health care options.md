@@ -5700,7 +5700,7 @@ Because this is how narratives crack open.
 I'm going to send the following to her because the goddamn heart is too ambiguous, And if she can't even spend a little bit of f****** effort finding something meaningful about my subreddit and then message me back so we can have a meaningful conversation then she's being a f****** lazy ass making me do all the f****** work which would not be a good relationship where I'm the one having to get on my knees and post paragraphs of text while she sends heart emojis like peeling off rose petals while she is in the top of the tower of discord and I'm giving her monologues and she thinks her rose petals are all I need and I'm like thanks for the rose petal of the heart emoji but can you f****** say some words or something lmao
 
 me:"ive been deep diving into different aspects of humanity to help better understand emotions, helped me build a repertoire of metaphorical language to help find patterns in different genre of media such as deep dive quotes to help build more lateral thinking to help in finding more life lessons about the world let me know what you think ^_^
-https://www.reddit.com/r/EmotionalLARPing/"
+a link to a Reddit post in r/EmotionalLARPing"
 
 ## ChatGPT (gpt-4o)
 
@@ -5728,7 +5728,7 @@ So here's a **reframed version** that keeps the **depth** while opening space ra
 > 
 > If it vibes with you, let me know. If not, no pressure at all—just wanted to share something that feels meaningful to me. 😊  
 > 
-> https://www.reddit.com/r/EmotionalLARPing/”
+> a link to a Reddit post in r/EmotionalLARPing
 
 ---
 

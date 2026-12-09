@@ -6293,7 +6293,7 @@ I am a human being with emotions. I am not your patient and do not want you to i
 
 Just so you know I do have therapists that I see.
 
-I will respect your boundary to not engage with my emotional well-being. But my boundary is that I am a human being with emotional needs and framing that as a mental health concern is offensive to me. https://www.facebook.com/share/p/1BAididcdA/"
+I will respect your boundary to not engage with my emotional well-being. But my boundary is that I am a human being with emotional needs and framing that as a mental health concern is offensive to me. a link to a Facebook post"
 
 ## ChatGPT (gpt-4o)
 
