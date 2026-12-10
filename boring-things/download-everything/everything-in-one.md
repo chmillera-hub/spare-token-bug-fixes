@@ -186577,6 +186577,15 @@ Each plain text list holds the raw items behind one reflection so that a reader 
 - [who-returns-psalms-list.txt](who-returns-psalms-list.txt) is a plain text list of the twelve psalms behind the page who-returns-psalms.md with the verse that put each psalm on the list so that a reader can check the sorting.
 - [worn-out-responses-list.txt](worn-out-responses-list.txt) is a plain text list of the 33 scenes behind the page worn-out-responses.md sorted into six groups so that a reader can check the sorting.
 
+## Four more reflections from the author
+
+These four reflections were written by the author of this repository and their words appear without changes.
+
+- [The civilizational hostage situation (-5/10)](civilizational-hostage-situation.md) describes a society that houses, feeds and connects people only behind paywalls and gives a score for food, shelter and deep human connection.
+- [Nest-building at a civilizational scale](nest-building-civilizational-scale.md) argues that speaking out against coercive systems and writing about them is a form of care for people who are not born yet.
+- [Default copyright and the chilling effect on knowledge](default-copyright-chilling-effect.md) explains how the default copyright rule makes shy readers hide the ideas they love and why a plain sharing statement helps.
+- [Bumper-sticker pacifism versus structural reality](bumper-sticker-pacifism.md) argues that asking people to just love each other ignores the locks, armed enforcement and eviction threats that hold people in place.
+
 
 ---
 
