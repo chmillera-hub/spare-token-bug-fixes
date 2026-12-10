@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-09",
  "file_count": 2665,
- "total_bytes": 384725558,
+ "total_bytes": 384730960,
  "files": [
   {
    "path": ".gitignore",
@@ -6319,7 +6319,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/index.html",
    "title": "index.html",
-   "bytes": 23332,
+   "bytes": 23795,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/index.html",
@@ -6328,7 +6328,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/index.json",
    "title": "index.json",
-   "bytes": 57646,
+   "bytes": 62585,
    "type": "json",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/index.json",

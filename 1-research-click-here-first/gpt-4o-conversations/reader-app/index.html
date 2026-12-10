@@ -185,9 +185,14 @@ function twentyHtml(t){
   });
   return h;
 }
+function cnt(n,w){return n+' '+w+(n===1?'':'s')}
+function xtot(p){return p.convs.reduce((a,c)=>a+(c.x||0),0)}
+function xsum(p){const t=xtot(p);return t?' · '+cnt(t,'exchange'):''}
+function xwith(p){const t=xtot(p);return t?' with '+cnt(t,'exchange'):''}
+function xone(c){return c.x!=null?' · '+cnt(c.x,'exchange'):''}
 function card(p){
   const prev=p.convs.slice(0,4).map(c=>c.t).join(' · ');
-  return '<button class="card" data-part="'+p.n+'"><div class="t">Part '+p.n+' of '+IDX.total+'</div><div class="m">'+(p.g?esc(p.g)+' · ':'')+esc(p.first)+' to '+esc(p.last)+' · '+p.convs.length+' conversations · '+p.kb+' KB</div><div class="p">'+esc(prev)+'</div></button>';
+  return '<button class="card" data-part="'+p.n+'"><div class="t">Part '+p.n+' of '+IDX.total+'</div><div class="m">'+(p.g?esc(p.g)+' · ':'')+esc(p.first)+' to '+esc(p.last)+' · '+cnt(p.convs.length,'conversation')+xsum(p)+' · '+p.kb+' KB</div><div class="p">'+esc(prev)+'</div></button>';
 }
 function drawList(){
   const q=$('q').value.trim().toLowerCase();
@@ -199,7 +204,7 @@ function drawList(){
     const hits=[];
     for(const p of IDX.parts) p.convs.forEach((c,i)=>{if(c.t.toLowerCase().includes(q)) hits.push([p,c,i])});
     h+='<div class="sec">'+hits.length+' conversations with a title that holds “'+esc(q)+'”</div>';
-    h+=hits.slice(0,300).map(([p,c,i])=>'<button class="card" data-part="'+p.n+'" data-conv="'+i+'"><div class="t">'+esc(c.t)+'</div><div class="m">'+esc(c.d)+' · in part '+p.n+'</div></button>').join('')||'<p class="empty">No title holds those words so try a shorter word.</p>';
+    h+=hits.slice(0,300).map(([p,c,i])=>'<button class="card" data-part="'+p.n+'" data-conv="'+i+'"><div class="t">'+esc(c.t)+'</div><div class="m">'+esc(c.d)+' · in part '+p.n+xone(c)+'</div></button>').join('')||'<p class="empty">No title holds those words so try a shorter word.</p>';
   }
   $('list').innerHTML=h;
 }
@@ -224,7 +229,7 @@ async function openPart(n,conv){
   if(cur!==p) return; curText=t;
   let h='';
   if(p.convs.length){
-    h+='<details class="jump"><summary>'+(p.convs.length===1?'This part holds 1 conversation':'Jump to one of the '+p.convs.length+' conversations in this part')+'</summary>'+p.convs.map((c,i)=>'<button data-c="'+i+'"'+(i%2?' class="alt"':'')+'><span class="num">'+(i+1)+'.</span> '+esc(c.d)+' · '+esc(c.t)+'</button>').join('')+'</details>';
+    h+='<details class="jump"><summary>'+(p.convs.length===1?'This part holds 1 conversation'+xwith(p):'Jump to one of the '+p.convs.length+' conversations in this part'+xsum(p))+'</summary>'+p.convs.map((c,i)=>'<button data-c="'+i+'"'+(i%2?' class="alt"':'')+'><span class="num">'+(i+1)+'.</span> '+esc(c.d)+' · '+esc(c.t)+xone(c)+'</button>').join('')+'</details>';
     h+='<section>'+md(t.slice(0,p.convs[0].o).replace(/\n\s*(-{3,})\s*$/,'\n'))+'</section>';
     p.convs.forEach((c,i)=>{const end=i+1<p.convs.length?p.convs[i+1].o:t.length;h+=convBox(t.slice(c.o,end),i,p.convs.length)});
   } else if(n===0) h+=twentyHtml(t);
@@ -272,7 +277,8 @@ window.addEventListener('hashchange',route);
 fetch('index.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   IDX=d;
   const nc=d.parts.reduce((a,p)=>a+p.convs.length,0), mb=d.parts.reduce((a,p)=>a+p.kb,0)/1024;
-  $('stats').innerHTML='<span><b>'+d.total+'</b>parts</span><span><b>'+nc+'</b>conversation files</span><span><b>'+mb.toFixed(0)+' MB</b>of text</span><span><b>'+esc(d.parts[0].first)+'</b>to '+esc(d.parts[d.total-1].last)+'</span>';
+  const xt=d.parts.reduce((a,p)=>a+xtot(p),0);
+  $('stats').innerHTML='<span><b>'+d.total+'</b>parts</span><span><b>'+nc+'</b>conversation files</span>'+(xt?'<span><b>'+xt+'</b>exchanges</span>':'')+'<span><b>'+mb.toFixed(0)+' MB</b>of text</span><span><b>'+esc(d.parts[0].first)+'</b>to '+esc(d.parts[d.total-1].last)+'</span>';
   if(d.zip){const a=$('all');a.href=d.zip.url||d.zip.file;a.setAttribute('download',d.zip.file);if(d.zip.url){a.target='_blank';a.rel='noopener'}
     $('allnote').textContent='One zip file of about '+d.zip.mb+' MB holds all '+d.total+' parts plus the twenty replies and a reflection on the whole collection so a reader can keep every conversation offline.';
     $('allrow').hidden=false}
