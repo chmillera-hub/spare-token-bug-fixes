@@ -230,10 +230,11 @@ async function openPart(n,conv){
   } else if(n===0) h+=twentyHtml(t);
   else h+=md(t);
   $('rbody').innerHTML=h;
-  if(conv!=null){const el=document.getElementById('c'+conv); if(el) el.scrollIntoView()}
+  if(conv!=null){const el=document.getElementById('c'+conv); if(el) goTo(el)}
 }
-$('rbody').addEventListener('click',e=>{const b=e.target.closest('.jump button');if(!b)return;const el=document.getElementById(b.dataset.x||('c'+b.dataset.c));if(el)el.scrollIntoView()});
-$('rbody').addEventListener('click',e=>{const b=e.target.closest('.picknav button');if(!b)return;const el=document.getElementById('pick-'+b.dataset.pick);if(el)el.scrollIntoView()});
+$('rbody').addEventListener('click',e=>{const b=e.target.closest('.jump button');if(!b)return;const el=document.getElementById(b.dataset.x||('c'+b.dataset.c));if(el)goTo(el)});
+$('rbody').addEventListener('click',e=>{const b=e.target.closest('.picknav button');if(!b)return;const el=document.getElementById('pick-'+b.dataset.pick);if(el)goTo(el)});
+function goTo(el){const bar=[...document.querySelectorAll('.bar')].find(e=>e.offsetParent!==null);const off=(bar?bar.offsetHeight:0)+14;window.jumpAt=Date.now();const t=document.getElementById('totop');if(t)t.classList.remove('show');window.scrollTo(0,Math.max(0,el.getBoundingClientRect().top+window.scrollY-off))}
 function showHome(){cur=null;$('reader').hidden=true;$('home').hidden=false}
 $('back').addEventListener('click',()=>{location.hash=''});
 $('prev').addEventListener('click',()=>{if(cur&&cur.n>1)location.hash='part-'+(cur.n-1)});
@@ -284,7 +285,7 @@ if(window.claude&&claude.use){claude.use('downloads').then(d=>{downloads=d;if(d)
 <script>
 (function(){const b=document.getElementById('totop');let last=scrollY;
 const place=()=>{const bar=[...document.querySelectorAll('.bar')].find(e=>e.offsetParent!==null);b.style.top=((bar?bar.getBoundingClientRect().bottom:0)+12)+'px'};
-addEventListener('scroll',()=>{const y=scrollY;if(y<last-4&&y>700){place();b.classList.add('show')}else if(y>last+4||y<=700)b.classList.remove('show');last=y},{passive:true});
+addEventListener('scroll',()=>{const y=scrollY;if(Date.now()-(window.jumpAt||0)<500){last=y;b.classList.remove('show');return}if(y<last-4&&y>700){place();b.classList.add('show')}else if(y>last+4||y<=700)b.classList.remove('show');last=y},{passive:true});
 b.addEventListener('click',()=>{scrollTo({top:0,behavior:'smooth'});b.classList.remove('show')});})();
 </script>
 </body>
