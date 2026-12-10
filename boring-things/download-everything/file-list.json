@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
- "file_count": 2665,
- "total_bytes": 384731133,
+ "file_count": 2664,
+ "total_bytes": 383250644,
  "files": [
   {
    "path": ".gitignore",
@@ -676,7 +676,7 @@
   {
    "path": "1-research-click-here-first/connections-puzzles/README.md",
    "title": "Connections puzzles:",
-   "bytes": 2782,
+   "bytes": 2761,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/README.md",
@@ -19522,7 +19522,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 30099,
+   "bytes": 30141,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -19656,8 +19656,8 @@
   },
   {
    "path": "boring-things/research-program-files/connections-scripts/README.md",
-   "title": "Connections scripts and archive:",
-   "bytes": 1744,
+   "title": "Connections scripts:",
+   "bytes": 1657,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/README.md",
@@ -19671,15 +19671,6 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/build_datasets.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/build_datasets.py"
-  },
-  {
-   "path": "boring-things/research-program-files/connections-scripts/connections.json",
-   "title": "connections.json",
-   "bytes": 1480423,
-   "type": "json",
-   "area": "boring-things",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/connections.json",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/connections-scripts/connections.json"
   },
   {
    "path": "boring-things/research-program-files/connections-scripts/datasets/colors.json",
