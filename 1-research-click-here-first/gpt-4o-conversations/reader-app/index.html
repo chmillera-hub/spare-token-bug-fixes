@@ -100,6 +100,8 @@ h1{font:600 clamp(28px,6vw,40px)/1.08 Literata,Georgia,serif;margin:6px 0 8px;te
 .xjump{margin:4px 0 14px}
 .jump button .num{display:inline-block;min-width:30px;font-weight:700;color:var(--acc)}
 .jump button.alt .num{color:var(--you)}
+.xl{display:block}
+.jump button .xl{padding-left:34px}
 .picknav{font:14px/1.4 Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:6px 0 18px}
 .picknav .lab{font-weight:600;margin-bottom:8px}
 .picknav .nums{display:flex;flex-wrap:wrap;gap:8px}
@@ -185,14 +187,15 @@ function twentyHtml(t){
   });
   return h;
 }
-function cnt(n,w){return n+' '+w+(n===1?'':'s')}
+function cnt(n,w){return n+'\u00a0'+w+(n===1?'':'s')}
+function xb(n){return '<span class="xl">'+cnt(n,'exchange')+'</span>'}
 function xtot(p){return p.convs.reduce((a,c)=>a+(c.x||0),0)}
-function xsum(p){const t=xtot(p);return t?' · '+cnt(t,'exchange'):''}
-function xwith(p){const t=xtot(p);return t?' with '+cnt(t,'exchange'):''}
-function xone(c){return c.x!=null?' · '+cnt(c.x,'exchange'):''}
+function xsum(p){const t=xtot(p);return t?xb(t):''}
+function xwith(p){const t=xtot(p);return t?xb(t):''}
+function xone(c){return c.x!=null?xb(c.x):''}
 function card(p){
   const prev=p.convs.slice(0,4).map(c=>c.t).join(' · ');
-  return '<button class="card" data-part="'+p.n+'"><div class="t">Part '+p.n+' of '+IDX.total+'</div><div class="m">'+(p.g?esc(p.g)+' · ':'')+esc(p.first)+' to '+esc(p.last)+' · '+cnt(p.convs.length,'conversation')+xsum(p)+' · '+p.kb+' KB</div><div class="p">'+esc(prev)+'</div></button>';
+  return '<button class="card" data-part="'+p.n+'"><div class="t">Part '+p.n+' of '+IDX.total+'</div><div class="m">'+(p.g?esc(p.g)+' · ':'')+esc(p.first)+' to '+esc(p.last)+' · '+cnt(p.convs.length,'conversation')+' · '+p.kb+' KB'+xsum(p)+'</div><div class="p">'+esc(prev)+'</div></button>';
 }
 function drawList(){
   const q=$('q').value.trim().toLowerCase();
@@ -289,9 +292,9 @@ if(window.claude&&claude.use){claude.use('downloads').then(d=>{downloads=d;if(d)
 </script>
 <button class="totop" id="totop" aria-label="Back to the top">↑ Back to top</button>
 <script>
-(function(){const b=document.getElementById('totop');let last=scrollY;
+(function(){const b=document.getElementById('totop');let last=scrollY,peak=scrollY;
 const place=()=>{const bar=[...document.querySelectorAll('.bar')].find(e=>e.offsetParent!==null);b.style.top=((bar?bar.getBoundingClientRect().bottom:0)+12)+'px'};
-addEventListener('scroll',()=>{const y=scrollY;if(Date.now()-(window.jumpAt||0)<500){last=y;b.classList.remove('show');return}if(y<last-4&&y>700){place();b.classList.add('show')}else if(y>last+4||y<=700)b.classList.remove('show');last=y},{passive:true});
+addEventListener('scroll',()=>{const y=scrollY;if(Date.now()-(window.jumpAt||0)<500){last=y;peak=y;b.classList.remove('show');return}if(y>peak)peak=y;if(y>last+4){peak=y;b.classList.remove('show')}else if(y<last&&y>700&&peak-y>=innerHeight*0.75){place();b.classList.add('show')}if(y<=700)b.classList.remove('show');last=y},{passive:true});
 b.addEventListener('click',()=>{scrollTo({top:0,behavior:'smooth'});b.classList.remove('show')});})();
 </script>
 </body>
