@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
  "file_count": 2665,
- "total_bytes": 384731559,
+ "total_bytes": 384731133,
  "files": [
   {
    "path": ".gitignore",
@@ -676,7 +676,7 @@
   {
    "path": "1-research-click-here-first/connections-puzzles/README.md",
    "title": "Connections puzzles:",
-   "bytes": 3208,
+   "bytes": 2782,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/README.md",
