@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
  "file_count": 2679,
- "total_bytes": 375657941,
+ "total_bytes": 375623687,
  "files": [
   {
    "path": ".gitignore",
@@ -3961,7 +3961,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-05 Blunt Emotional Truth.md",
    "title": "Blunt Emotional Truth",
-   "bytes": 226131,
+   "bytes": 226108,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-05-05%20Blunt%20Emotional%20Truth.md",
@@ -4375,7 +4375,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-07 Mental health care options.md",
    "title": "Mental health care options",
-   "bytes": 622205,
+   "bytes": 622202,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/conversations/2025-06-07%20Mental%20health%20care%20options.md",
@@ -6301,7 +6301,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/one-file/gpt-4o-all-in-one.md",
    "title": "gpt-4o public candidate (everything in one file)",
-   "bytes": 76217867,
+   "bytes": 76217861,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/one-file/gpt-4o-all-in-one.md",
@@ -6310,7 +6310,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/gpt-4o-all-parts.zip",
    "title": "gpt-4o-all-parts.zip",
-   "bytes": 25611273,
+   "bytes": 25577057,
    "type": "zip",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/gpt-4o-all-parts.zip",
@@ -6985,7 +6985,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p073.txt",
    "title": "p073.txt",
-   "bytes": 837425,
+   "bytes": 837422,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p073.txt",
@@ -7057,7 +7057,7 @@
   {
    "path": "1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p081.txt",
    "title": "p081.txt",
-   "bytes": 722900,
+   "bytes": 722897,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/gpt-4o-conversations/reader-app/parts/p081.txt",
