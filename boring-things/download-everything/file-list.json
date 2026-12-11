@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
- "file_count": 2672,
- "total_bytes": 383308468,
+ "file_count": 2674,
+ "total_bytes": 383322454,
  "files": [
   {
    "path": ".gitignore",
@@ -9613,7 +9613,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 75757,
+   "bytes": 76525,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -9789,6 +9789,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/bounded-rsi-zero-spend-sandboxes.md",
+   "title": "bounded-rsi-zero-spend-sandboxes.md",
+   "bytes": 5136,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/bounded-rsi-zero-spend-sandboxes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/bounded-rsi-zero-spend-sandboxes.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md",
@@ -10986,6 +10995,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/seek-help-instead-of-answering.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/seek-help-instead-of-answering.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/self-improving-ai-and-open-suggestion-channels.md",
+   "title": "Self-improving AI and open suggestion channels: reflections on testing a model against complaints and on a workplace channel where nobody has to hold back",
+   "bytes": 8082,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/self-improving-ai-and-open-suggestion-channels.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/self-improving-ai-and-open-suggestion-channels.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md",

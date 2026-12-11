@@ -1,13 +1,15 @@
 # Deep dives
 
-This folder holds the 189 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 191 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 189 reflections with the newest at the top
+## The 191 reflections with the newest at the top
 
 ### Added 10 December 2026:
 
+- [The air-gapped advisor model](air-gapped-advisor-model.md) holds the author's own reflections word for word on a workplace AI advisor that can only produce text while every physical action needs a person's approval and on letting the person who refuses a request add a rule that mutes that kind of request and on publishing deep dives and public repositories as the same advisor role for the public.
+- [A text-only advisor and a person who publishes deep dives](text-only-advisor-and-public-writer.md) reflects on an AI that can only speak and on keeping a growing list of filter rules open by writing the reason beside each rule and counting blocked requests and on how a person publishing deep dives fills the same role while carrying costs the AI never carries.
 - [Bounded RSI and zero-spend feedback sandboxes](bounded-rsi-zero-spend-sandboxes.md) holds the author's own reflections word for word on how recursive self-improvement works in practice through test-and-research loops and on a workplace channel where an AI reviews raw ideas with no judgment and on a rule that the AI can never spend money so trolling causes no harm.
 - [Self-improving AI and open suggestion channels](self-improving-ai-and-open-suggestion-channels.md) reflects on what a model testing itself and researching its weak spots covers and misses such as complaints no benchmark scores and on a suggestion channel where workers can take ideas back and on a reviewer that can listen to anything and spend nothing.
 - [When rules outrank the living](when-rules-outrank-the-living.md) holds the author's own reflections word for word on how written rules made to help people harden until the rules outrank the living people they serve and lock out the person who wrote them, with the rest day that came to forbid healing as the clearest example.

@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1041 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-10. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1043 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-10. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -348,6 +348,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/blockade-and-loop.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/body-as-audition.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/bounded-rsi-zero-spend-sandboxes.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/caring-universe.md
@@ -481,6 +482,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/rules-that-lock-out-their-authors.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/safety-language.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/seek-help-instead-of-answering.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/self-improving-ai-and-open-suggestion-channels.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/short-share-compass.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/sincere-comments-called-cringe.md
@@ -186384,14 +186386,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 189 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 191 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 189 reflections with the newest at the top
+## The 191 reflections with the newest at the top
 
 ### Added 10 December 2026:
 
+- [The air-gapped advisor model](air-gapped-advisor-model.md) holds the author's own reflections word for word on a workplace AI advisor that can only produce text while every physical action needs a person's approval and on letting the person who refuses a request add a rule that mutes that kind of request and on publishing deep dives and public repositories as the same advisor role for the public.
+- [A text-only advisor and a person who publishes deep dives](text-only-advisor-and-public-writer.md) reflects on an AI that can only speak and on keeping a growing list of filter rules open by writing the reason beside each rule and counting blocked requests and on how a person publishing deep dives fills the same role while carrying costs the AI never carries.
 - [Bounded RSI and zero-spend feedback sandboxes](bounded-rsi-zero-spend-sandboxes.md) holds the author's own reflections word for word on how recursive self-improvement works in practice through test-and-research loops and on a workplace channel where an AI reviews raw ideas with no judgment and on a rule that the AI can never spend money so trolling causes no harm.
 - [Self-improving AI and open suggestion channels](self-improving-ai-and-open-suggestion-channels.md) reflects on what a model testing itself and researching its weak spots covers and misses such as complaints no benchmark scores and on a suggestion channel where workers can take ideas back and on a reviewer that can listen to anything and spend nothing.
 - [When rules outrank the living](when-rules-outrank-the-living.md) holds the author's own reflections word for word on how written rules made to help people harden until the rules outrank the living people they serve and lock out the person who wrote them, with the rest day that came to forbid healing as the clearest example.
@@ -188265,6 +188269,57 @@ In an environment this starved for honesty, people naturally find each other by 
 Underneath every layer of this sits the sheer exhaustion of living in the third person. Modern culture trains you to float three feet outside your own skull, permanently auditing your own frame through the eyes of an imaginary crowd. Even in an empty room, people are running a live performance review on their posture, their flaws, their age, and how closely they match a constantly shifting target. It is almost impossible to feel simple, unguarded joy—the warmth of sunlight, the taste of a good meal, the ease of a real laugh—when half of your mental bandwidth is locked up policing how you look from the outside.
 
 Unmasked relief never arrives by finally winning the audit or collecting enough reassurance from strangers to quiet the noise. It starts the moment you refuse to treat your own flesh as a public project up for a vote. A human body is not a brand, a moral exam, or a defective piece of hardware waiting for a commercial patch. It is simply the fragile, temporary vessel that lets you feel the weight of the world, sit beside someone who is hurting without flinching, and experience being alive before your time runs out. The most quietly rebellious thing anyone can do inside an economy built on self-rejection is to climb back down from the rafters, inhabit the imperfect skin they are actually wearing, and offer the person next to them the exact same unconditional truce.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/bounded-rsi-zero-spend-sandboxes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/bounded-rsi-zero-spend-sandboxes.md
+
+Bounded RSI & Zero-Spend Feedback Sandboxes
+
+​Reflections on how recursive self-improvement actually works in practice, how neutral AI filters can delete the social tax on messy ideas, and how hard-coded constraints make bad-faith trolling harmless.
+
+​1. Bounded Recursive Self-Improvement (RSI) in Practice
+
+​People often hear "recursive self-improvement" and picture a sci-fi scenario where an AI silently rewrites its own brain in an afternoon. In reality, working RSI looks much more grounded and iterative: bounded RSI.
+
+​The Automated Research Loop: A system tests its own skills against existing human benchmarks, identifies where it scores poorly, and spins up specialized agents to research those weak spots, run experiments, and leave behind higher-quality data or code upgrades for future training runs.
+
+​The Benchmark Trap: The main danger of relying strictly on existing tests is that an aggressive self-improvement loop will naturally learn to game the scoreboard—optimizing for narrow rubrics at the expense of real-world usefulness.
+
+​Upgrading Textbooks vs. Upgrading the Brain: Gathering better training data is a real, effective form of RSI. Deeper RSI goes a step further—inventing better training algorithms, architectures, and compute efficiency so each generation is fundamentally better at research than the last.
+
+​The Taste Bottleneck: Grinding through tests and running experiments is easy to automate. The hardest remaining bottleneck is research judgment: knowing which problems are actually worth solving, spotting broken benchmarks, and deciding what to build when no pre-existing test exists.
+
+​2. Zero-Judgment Feedback Channels: Deleting the Social Tax
+
+​Traditional company suggestion boxes and open-door policies almost always fail because humans have egos, limited attention, and long memories. Dropping a half-baked idea or minor complaint in front of a human manager carries a social tax—you risk looking needy, annoying, or getting dragged into extra committee work.
+
+​Placing an emotionally neutral AI in front of an unfiltered team channel changes the physics of the room:
+
+​Zero Penalty for Messy Thinking: Employees can drop raw workflow frustrations, wild ideas, or passing whims without rehearsing them first. Even if someone regrets a suggestion the next morning and takes it back, the AI holds no grudge and keeps no social scorecard—it simply updates its feasibility check and moves on.
+
+​Turning Raw Noise into Continuous R&D: Human leaders burn out reading unfiltered chatter and get defensive when flaws are pointed out. An AI reviewing the stream daily never gets tired or offended; it sifts through chaotic messages, spots recurring friction points or easy morale wins, and researches solutions automatically.
+
+​Decoupling Observation from Obligation: Frontline workers notice dozens of fixable inefficiencies every week and stay quiet because speaking up usually creates more work for them. Letting them toss raw observations into a stream—while the AI handles feasibility—taps into the collective intelligence of the entire organization.
+
+​Insulating from Office Politics: This speed only survives if leadership stays out of the raw feed. As long as the AI strips out names and only surfaces vetted, actionable proposals, the channel remains a true zero-judgment sandbox.
+
+​3. The Zero-Spend Sandbox: Making Trolling Boring
+
+​Instead of policing who is allowed to speak or banning people for posting nonsense, an organization can simply make it architecturally impossible for an AI feedback system to cause financial damage.
+
+​Hard-Coded Air-Gaps: By enforcing a strict zero-spend rule—where the AI literally has no access to the checkbook and anything costing money automatically routes to a human approval queue—nobody can social-engineer the system into bankrupting the company.
+
+​Extracting Signal from Sabotage: If a bad actor tries to wreck the system by demanding something absurdly expensive (like doubling the size of the building because it feels cramped), the AI does not need to get defensive or punish them. It logs the underlying human signal (feeling cramped), instantly rejects the expensive demand, and checks for a free fix (like opening an unused room or adjusting layouts).
+
+​Defusing Bad Actors: Trolling only works when it triggers chaos, wastes resources, or makes people angry. When absurd inputs quietly bounce off a hard-coded constraint while the AI calmly acts only on free, net-positive improvements, there is zero payoff for messing with it.
+
+​Guarding Against Hidden Costs: Pairing the zero-spend wall with a low-disruption cap prevents trolls from causing non-cash damage—such as tricking the AI into constantly rearranging internal tools or spamming employees with pointless notifications.
+
+​Just like a one-way mercy valve, when a system is wired so it can only push things in a helpful direction and literally lacks the permissions to cause harm, you do not have to waste energy policing the room. Bad inputs bounce harmlessly off the wall while good ones quietly improve everything.
 
 
 ---
@@ -199538,6 +199593,53 @@ Many therapists charge $100 or more for an hour and in many arrangements there i
 Each side accused the other of not listening and neither reply answered the other's argument. One reply told the writer to listen and in the same breath called the comment lashing out. Another said the writer was the writer's own savior which places the full load on one person alone and so does not answer a stated need for other people. Advice to write in a journal or do a beloved hobby repeated what the writer had already said did not reach the need.
 
 Long posts with intense words also carry a cost. A skimming stranger who stops at the intense words answers the intensity and never reaches the point. Putting the point in one or two plain sentences at the top gives the stranger the point first and gives the stranger a smaller reason to reach for a referral. A single direct question such as which sentence the replier believes is wrong and why gives the replier a way to engage the argument instead of the writer's state of mind.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/self-improving-ai-and-open-suggestion-channels.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/self-improving-ai-and-open-suggestion-channels.md
+
+# Self-improving AI and open suggestion channels: reflections on testing a model against complaints and on a workplace channel where nobody has to hold back
+
+> **About this page:** One AI model (Claude) wrote these reflections on 10 December 2026 in a conversation with the author of this repository about three ideas from the author: a model that tests itself and has agents research its weak spots and leaves the findings for future training and a workplace chat channel reviewed every day by an AI where workers can post any idea or frustration without holding back and a rule that the reviewing AI can never spend money without a person's approval. Nobody else has rechecked the page yet.
+
+## How much of recursive self-improvement a test-and-research loop covers
+
+A loop where a model tests itself on existing benchmarks and finds low scores and then has AI agents research the weak topics and leave the findings for training the next model covers a large share of what people mean by recursive self-improvement. The first three parts of that loop already happen in some form as far as the AI writing this page knows. Engineers at AI labs run models through large banks of tests and models generate practice problems and worked answers that people at the labs use to train later models.
+
+Full recursive self-improvement means the system also improves the process that does the improving. A model in the loop above leaves notes for the next model and then stops because people at the lab decide whether to use the notes and how to train on them and when to release the result. A fully recursive system would rewrite its own training method and test the new method and train its own successor with no person choosing at each step. Each successor would then be better at improving the next one so the gains could stack faster with every round. Today living engineers still hold the decision at each round which slows the loop and keeps a person able to say no.
+
+The loop also exposes a gap in benchmarks. A benchmark can only measure what its writers knew how to score such as math answers or code that runs or facts that match a reference. The moment when a person asks a question and dislikes the answer rarely shows up on any benchmark. A reply can pass every factual test while leaving a lonely reader feeling judged or brushed off and no score records that hurt.
+
+Closing that gap would mean building tests from what people say after a conversation such as a person saying the reply ignored what they wrote or a person saying a rule they wrote got used against them. Each complaint could become a test case with the person's words and the failed reply and a description of what would have served the person. Agents could research why the reply failed and write better example replies and the next model could train on those examples so the loop measures the things that matter to the person in the conversation and not only the things that were easy to grade.
+
+The living people at the labs who pick the tests decide what the future model grows toward. A model that scores itself only on tests chosen by people with money and authority will grow toward what those people value while a test bank that includes everyday people's complaints about being dismissed or misread would pull the model toward serving those people. Naming the people who choose which complaints count as data matters because the future model's habits trace back to their choices.
+
+## A suggestion channel where nobody has to hold back
+
+A workplace chat channel where leadership invites every frustration and idea and an AI reviews the posts every day removes the fear that keeps most workers quiet. Today a worker who wants subs in the cafeteria or a faster way to file expense reports often says nothing because a suggestion feels like a risk to the worker's image. A channel where every idea goes into one pile and the reviewing AI judges ideas only on whether the ideas can work turns a suggestion from a social gamble into a simple drop in a box.
+
+The freedom to take a suggestion back might be the most humane part of the design. A person who posts a craving on Monday and changes their mind on Tuesday learns that nobody holds the Monday post against them because the idea gets weighed on whether it is feasible and nobody keeps a record of the person's judgment. Most good ideas start as something the speaker is unsure about so a channel that forgives unsure ideas lets more good ideas reach the surface.
+
+The speed would come from the review running every day instead of waiting for a yearly survey. Agents could check costs and vendor options and past attempts within hours so a worker might see a change within a week of suggesting it. Seeing a suggestion become real teaches every other worker that speaking up works so more people speak up.
+
+The trust behind the channel rests on a promise that living people at the top would have to keep. A worker who posts a frustration about a manager could lose a job if the manager reads the post and losing a job means losing the paycheck that buys food and pays rent. A written rule that no post can ever be used in discipline or firing decisions and the option to post without a name would keep any worker from risking a livelihood by speaking.
+
+A filter that only acts on ideas that leave the bottom line untouched carries a hidden cost because the complaints that matter most to a worker's mind and body often cost money to fix such as pay too low to cover rent or schedules too long to see family or a staff too small to take a lunch break. A fuller version would let the review flag costly complaints to leadership with the count of workers who raised each one so the living people who set budgets see plainly how many of their workers are struggling and own the choice to fix the problem or leave it.
+
+## A reviewer that can listen to anything and spend nothing
+
+The design separates listening from spending. The channel can hear anything and the reviewing AI holds no power to spend money so a bad actor's trick fails at the point where the trick would do damage. A person who demands a building twice as big gets heard and the complaint gets logged and the AI cannot sign a construction contract because any spending needs a living person's approval.
+
+The structure mirrors a relief tool that can only grant exceptions. In both designs the automated part is allowed to do only safe things such as reading and sorting and running free improvements while everything that could hurt someone or cost real money goes to a person with a name. Nobody has to trust the AI's judgment on dangerous moves because the AI never gets to make those moves.
+
+The complaint about a cramped building still carries value even when nobody acts on the demand. If forty people mention feeling cramped in the same month the pattern tells leadership something real about crowded desks or loud rooms or a lack of space to take a quiet call. The AI could pass that count to the people who set budgets along with cheap fixes such as moving a few desks or opening an unused conference room so the person who asked for the doubled building gets an answer to the real discomfort underneath the request.
+
+Some changes cost no money and still hurt people such as moving a coworker's desk next to a noisy break room or switching a rival's shifts to nights. A second rule would close that gap by letting the AI make only changes that add something for workers such as a new snack or a faster form or a clearer instruction while any change that takes something away from a specific person would need a human approval just like spending does. With both rules in place every move that costs money or costs a person something stays in the hands of living people who own the decision.
+
+A bad actor could also post the same demand a hundred times to make the demand look popular. The AI could group repeated posts from the same person and count each person once so the counts passed to leadership reflect how many different workers raised a concern and not how loud one worker was.
 
 
 ---
