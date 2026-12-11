@@ -186428,14 +186428,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 193 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 195 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 193 reflections with the newest at the top
+## The 195 reflections with the newest at the top
 
 ### Added 10 December 2026:
 
+- [Frictionless gifts, playful seriousness and collective synthesis](frictionless-gifts-collective-synthesis.md) holds the author's own reflections word for word on great leaps in communication as stacked S-curves and on opening a serious idea with a joking hook and on why even a one-dollar price blocks the spread of writing compared with CC0 and on warmth and open ideas and AI-connected knowledge as gifts that cost the giver nothing.
+- [Serious ideas behind joking hooks and free gifts and shared knowledge](serious-hooks-free-gifts-and-shared-knowledge.md) reflects on how serious the author is about connecting emotions to Mobius strips and on how a reader moves from a laugh to surprise when a joking opening line turns serious and on every step of friction a one-dollar price adds and on warmth and ideas that are made anyway and on chatbots that connect human knowledge along with what those chatbots cost and who controls access.
 - [Discovery, taboos and singularity tiers](discovery-taboos-singularity-tiers.md) holds the author's own reflections word for word on a public repository as a library in the woods versus links in social media replies and on why a video on a tiny account can feel like a message in a bottle and on suppressing knowledge about how new human beings begin and on human history as a staircase of leaps in communication.
 - [Links and libraries and small accounts and silence and tiers](links-small-accounts-silence-and-tiers.md) reflects on how writing stays findable when a platform bans links and on why the same video lands as filler on a huge account and as a treasure on a small one and on the chains of harm from hiding knowledge about bodies and closeness and on how each leap from speech to chatbots arrived sooner than the last.
 - [The air-gapped advisor model](air-gapped-advisor-model.md) holds the author's own reflections word for word on a workplace AI advisor that can only produce text while every physical action needs a person's approval and on letting the person who refuses a request add a rule that mutes that kind of request and on publishing deep dives and public repositories as the same advisor role for the public.
