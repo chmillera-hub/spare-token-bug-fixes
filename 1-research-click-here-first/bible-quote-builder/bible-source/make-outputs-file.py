@@ -14,7 +14,7 @@ R=[('Genesis',5,1,32),('Genesis',10,1,32),('Genesis',11,10,32),('Genesis',22,20,
 ('Ezra',2,1,70),('Ezra',8,1,20),('Ezra',10,18,44),('Nehemiah',3,1,32),('Nehemiah',7,6,73),('Nehemiah',10,1,27),('Nehemiah',11,3,36),('Nehemiah',12,1,26),
 ('Matthew',1,1,17),('Luke',3,23,38)]
 def known(b,c,v): return any(b==B and c==C and a<=v<=z for B,C,a,z in R)
-SKIP=set('God Yahweh Lord LORD Jesus Christ I Israel Father Spirit Holy Son Man Good News Kingdom Behold Amen Jerusalem Judah Egypt Zion'.split())
+SKIP=set('God Lord LORD Jesus Christ I Israel Father Spirit Holy Son Man Good News Kingdom Behold Amen Jerusalem Judah Egypt Zion'.split())
 def score(t):
     w=re.findall(r"[A-Za-z’']+",t)
     if len(w)<6: return 0,0

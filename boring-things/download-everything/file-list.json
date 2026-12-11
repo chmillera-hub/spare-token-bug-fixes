@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
- "file_count": 2678,
- "total_bytes": 383349467,
+ "file_count": 2679,
+ "total_bytes": 375657941,
  "files": [
   {
    "path": ".gitignore",
@@ -307,7 +307,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/README.md",
    "title": "Bible quote builder",
-   "bytes": 6055,
+   "bytes": 6644,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/README.md",
@@ -334,7 +334,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/bible-source/bible-verses-for-outputs.txt",
    "title": "bible-verses-for-outputs.txt",
-   "bytes": 5275527,
+   "bytes": 5286731,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/bible-source/bible-verses-for-outputs.txt",
@@ -343,7 +343,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/bible-source/bible-verses.txt",
    "title": "bible-verses.txt",
-   "bytes": 5477472,
+   "bytes": 5488774,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/bible-source/bible-verses.txt",
@@ -352,7 +352,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/bible-source/make-outputs-file.py",
    "title": "make-outputs-file.py",
-   "bytes": 3173,
+   "bytes": 3166,
    "type": "py",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/bible-source/make-outputs-file.py",
@@ -370,7 +370,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/bible-source/world-english-bible.pdf",
    "title": "world-english-bible.pdf",
-   "bytes": 11714603,
+   "bytes": 3989259,
    "type": "pdf",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/bible-source/world-english-bible.pdf",
@@ -451,7 +451,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/prompt-for-new-chat.txt",
    "title": "prompt-for-new-chat.txt",
-   "bytes": 22264,
+   "bytes": 22367,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/prompt-for-new-chat.txt",
@@ -8045,6 +8045,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-wavy.png"
   },
   {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md",
+   "title": "Short descriptions of the Mobius strip picture of physics: one for any curious reader and one for readers who already know math and physics",
+   "bytes": 10596,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/short-descriptions.md"
+  },
+  {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/smallest-size-finding.md",
    "title": "The smallest paper Mobius strip is 1.732 times as long as wide",
    "bytes": 4009,
@@ -11701,7 +11710,7 @@
   {
    "path": "1-research-click-here-first/spiritual-reflections/spiritual-quotes.md",
    "title": "Spiritual quotes and reflections",
-   "bytes": 151656,
+   "bytes": 151687,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/spiritual-reflections/spiritual-quotes.md",
