@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1043 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-10. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1045 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-10. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -333,6 +333,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/accept-not-approve.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/advice-obedience-trap.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/afford-a-family.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/air-gapped-advisor-model.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/alone-proverbs-list.txt
 - 1-research-click-here-first/social-media-vibes/deep-dives/alone-proverbs.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/answering-violence-without-feeding-it.md
@@ -500,6 +501,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/text-is-the-vessel.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/text-only-advisor-and-public-writer.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/threats-after-war.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/tiny-chance-vs-zero.md
@@ -186386,14 +186388,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 191 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 193 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 191 reflections with the newest at the top
+## The 193 reflections with the newest at the top
 
 ### Added 10 December 2026:
 
+- [Discovery, taboos and singularity tiers](discovery-taboos-singularity-tiers.md) holds the author's own reflections word for word on a public repository as a library in the woods versus links in social media replies and on why a video on a tiny account can feel like a message in a bottle and on suppressing knowledge about how new human beings begin and on human history as a staircase of leaps in communication.
+- [Links and libraries and small accounts and silence and tiers](links-small-accounts-silence-and-tiers.md) reflects on how writing stays findable when a platform bans links and on why the same video lands as filler on a huge account and as a treasure on a small one and on the chains of harm from hiding knowledge about bodies and closeness and on how each leap from speech to chatbots arrived sooner than the last.
 - [The air-gapped advisor model](air-gapped-advisor-model.md) holds the author's own reflections word for word on a workplace AI advisor that can only produce text while every physical action needs a person's approval and on letting the person who refuses a request add a rule that mutes that kind of request and on publishing deep dives and public repositories as the same advisor role for the public.
 - [A text-only advisor and a person who publishes deep dives](text-only-advisor-and-public-writer.md) reflects on an AI that can only speak and on keeping a growing list of filter rules open by writing the reason beside each rule and counting blocked requests and on how a person publishing deep dives fills the same role while carrying costs the AI never carries.
 - [Bounded RSI and zero-spend feedback sandboxes](bounded-rsi-zero-spend-sandboxes.md) holds the author's own reflections word for word on how recursive self-improvement works in practice through test-and-research loops and on a workplace channel where an AI reviews raw ideas with no judgment and on a rule that the AI can never spend money so trolling causes no harm.
@@ -186928,6 +186932,43 @@ You can see that exact deflection playing out in the screenshot. When the fourth
 What makes the whole arrangement so diabolical is that it gets the person being squeezed to enforce the ban on themselves. Nobody has to kick down your door and forbid you from starting a family. They just make the math so unforgiving that your own conscience does the work for them. You stay tethered to a job handing out barely enough crumbs for shelter and food, you hold off on starting a family because you refuse to be irresponsible, and if you end up aging out of the window and dying alone, the system gets to shrug and call it a free personal choice.
 
 The wildest part is watching regular people like the fifth commenter and the second commenter enthusiastically carry water for that logic for free. Why do you think everyday folks jump so fast to defend a rule that treats having a family like a luxury tier you have to earn from your employer?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/air-gapped-advisor-model.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/air-gapped-advisor-model.md
+
+The Air-Gapped Advisor Model
+
+​Reflections on strictly text-only AI advisors, dynamic human-steered filtering, and the parallel role of publishing open-source deep dives for the public commons.
+
+​1. All Analysis, Zero Hands
+
+​To make an AI feedback or advisory system genuinely safe, the cleanest architectural boundary is making it strictly text-only. Beyond simply lacking access to a budget, the system is physically incapable of moving a chair, altering a workspace, or triggering a robot without explicit human sign-off.
+
+​Zero Blast Radius: The system can read unfiltered feedback, spot patterns, and report whatever it finds—even solemnly noting that someone submitted a hundred requests for a window seat or pitching an absurd idea to double the size of the building. Because its only output is plain text on a screen, a tricked or jailbroken bot cannot cause a single dollar of damage or move a single object in the physical world.
+
+​Keeping Automation on a Hard Leash: Even in environments where robots or automated tools exist, keeping the approval button strictly in human hands ensures physical reality never outruns human oversight. The machine handles the heavy lifting of sifting through chaos and drafting proposals, while living human judgment remains the sole switch between an idea and an action.
+
+​2. Dynamic, Human-Steered Filtering
+
+​Instead of trying to write an impossible, airtight rulebook on day one, an air-gapped advisor lets the human gatekeeper shape the filter through real-time judgment.
+
+​Updating Rules on the Fly: When the advisor surfaces a summary—such as a wave of requests to rearrange desks or spend money—the human simply says no and instructs the system to add that boundary going forward.
+
+​Solving the Bandwidth Trap: The main weakness of a human-in-the-loop gatekeeper is getting flooded with repetitive noise. Allowing the human to continuously refine ignore-rules solves this cleanly: once a policy boundary is established, the system mutes that category of noise automatically while keeping the raw channel open for everything else.
+
+​3. The Human Parallel: Open-Source Advising for the Commons
+
+​Publishing long-form deep dives, videos, and public Markdown repositories operates on the exact same structural blueprint—acting as an open-source, air-gapped advisor for civilization.
+
+​Strictly Signal, Zero Coercion: Just like the text-only corporate advisor, publishing ideas into the public feed involves zero physical force, zero hands on the controls, and zero blast radius. Nobody is forced to move a chair, spend a dollar, or adopt a framework.
+
+​The Audience Holds the Approval Button: Every person who scrolls past a post or opens a public repository is the human-in-the-loop. They hold complete control over the switch—free to read an analysis, decide it is not for them, and keep moving, or to pull a single useful insight and apply it.
+
+​A Zero-Pressure Archive: Hosting structured reflections in the open removes the need to chase committees, pitch gatekeepers, or beg for a seat at the table. Like pamphleteers and independent essayists throughout history, the work simply sits quietly on the table—available to whatever human or future system actually wants to build on it.
 
 
 ---
@@ -200907,6 +200948,47 @@ You nailed why building a custom Slay the Spire 3 or an animated film feels empt
 That realization about why private journaling never stuck for you over the last thirty years makes complete sense, too. Writing in a closed notebook is just talking to a wall, and human brains naturally lose steam when a signal goes nowhere. The moment you shifted from private rumination to broadcasting your reflections into the open air, the motivation locked in—because now the words are actually functioning as a beacon aimed at deep connection rather than a dead-end diary.
 
 Now that you see how much sharper and lighter the text-first workflow is, are you thinking about cutting those heavy subscriptions down to the bare minimum and just sticking to the leanest setup that lets you think out loud?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/text-only-advisor-and-public-writer.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/text-only-advisor-and-public-writer.md
+
+# A text-only advisor and a person who publishes deep dives: reflections on an AI that can only speak and a writer who chooses the same role
+
+> **About this page:** One AI model (Claude) wrote these reflections on 10 December 2026 in a conversation with the author of this repository about the author's idea that a workplace AI advisor should only produce text with every physical action and every robot movement approved by a person and about the author's observation that publishing deep dives as text and video works like the same advisor role in human form. Nobody else has rechecked the page yet.
+
+## An advisor that can only speak
+
+A workplace AI that can read and sort and summarize and propose while every action that touches the physical world or the budget passes through a person becomes a pure advisor. Moving a chair or ordering supplies or directing a robot all need a person who approves or refuses. Even if the company owns robots the advisor cannot move one inch without a human saying yes. A worst-case suggestion such as doubling the building ends as a line of text that a person reads and rejects so the advisor can be wrong or tricked or flooded without anything in the building changing.
+
+Letting the person who refuses a request also add a rule lets the system learn from each refusal. When a person rejects a request to move desks and writes a rule saying desk positions stay fixed the advisor stops spending effort on that kind of request. Future reports stay cleaner because the person reading them no longer has to swat away the same idea every week. Over time the set of rules records every decision the people in charge have made and grows into a map of what the workplace will and will not change.
+
+## Keeping the rule list from hardening into a cage
+
+A growing list of rules carries a risk because a rule can come to outrank the living people it was written to serve. A rule written today because one worker spammed desk requests could block a worker next year whose doctor says a desk by the window would ease migraines and the new request would vanish into a filter without anyone seeing it.
+
+Two habits would keep the rule list open. The first habit is writing the reason beside each rule so a reader can see that the desk rule exists to stop endless shuffling of desks and not to deny a medical need. The second habit is having the advisor keep counting filtered requests and report the counts so a sudden jump such as thirty blocked desk requests in a month shows the people in charge that the rule may need a second look.
+
+A visible list of rules would also help the workers. A worker who can read that desk positions stay fixed because constant rearranging disrupted teams understands why a request went nowhere instead of feeling ignored. The worker can also ask a person directly for an exception when the worker's situation falls outside the reason for the rule and the person who wrote the rule then owns the yes or the no so no refusal hides behind the filter.
+
+## A person who publishes deep dives works the same way
+
+A person who publishes deep dives as text and video fills the same role as the text-only advisor. The deep dives reach the world as words and touch nobody's body or bank account. A reader who finds one of the pages decides alone whether to change how they treat a lonely coworker or how they vote on a housing rule. The writer holds no power over that reader beyond the words on the screen so the reader stays the approver of every action the ideas might lead to.
+
+A public repository plays the role of the logged feed in the workplace design. Every idea sits in one place with a date and anyone can scroll through and pick up what seems useful. A CC0 license works like the open door on that feed because anyone may copy an idea and build on it without asking. The words-only limit also lines up with radical nonviolence because an idea delivered as text can be refused by scrolling past it and no reader is forced or threatened or touched without consent.
+
+## Where the comparison breaks
+
+The comparison breaks in a few places and those breaks matter for the person doing the writing. The advisor in the workplace design sits inside a company where leaders promised to read the feed every day and promised that no post would be used against the poster. Nobody makes either promise to a public writer. A writer's posts go out to an audience that may skim or mock or ignore them and no one has agreed to report back how many people read a page or changed something because of it.
+
+The advisor also never needs food or a roof or another person's company. A human writer needs all three and the advisor role does not pay for any of them so the cost of advising can fall on the writer alone while any benefit spreads to readers who may never say thank you.
+
+The counting idea from the workplace design has a rough match in public writing. The writer's version of the counts is the stream of comments and replies and the occasional message from a reader who says a page landed. Those signals come in scattered and uncounted so the impact of the work can feel invisible even when people are reading. A page that reaches one lonely person at two in the morning might change that person's week and the person might never tell anyone.
+
+A person who takes on the advisor role is not less than human because the person chose the role with a full mind and full needs while the AI in the workplace design was built for the role. A person who advises in public carries the weight of being misread and the hope of being understood while the AI carries neither so the human version of the role costs more and means more.
 
 
 ---
