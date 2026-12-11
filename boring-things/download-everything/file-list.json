@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-11",
- "file_count": 2685,
- "total_bytes": 375667305,
+ "file_count": 2688,
+ "total_bytes": 375684174,
  "files": [
   {
    "path": ".gitignore",
@@ -9622,7 +9622,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 80893,
+   "bytes": 82141,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -9690,6 +9690,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/alone-proverbs.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/alone-proverbs.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/anatomy-of-insufferable.md",
+   "title": "anatomy-of-insufferable.md",
+   "bytes": 4819,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/anatomy-of-insufferable.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/anatomy-of-insufferable.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/answering-violence-without-feeding-it.md",
@@ -10439,6 +10448,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/insufferable-and-the-ripple.md",
+   "title": "Insufferable and the ripple after the sneer: reflections on mocking comments under honest posts and on what the word insufferable really says",
+   "bytes": 5914,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/insufferable-and-the-ripple.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/insufferable-and-the-ripple.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md",
    "title": "Intelligence and violence and AI labs: five reflections on whether smarter minds harm less and who points the tools",
    "bytes": 14808,
@@ -11184,6 +11202,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/student-essays-as-a-library.md",
+   "title": "Student essays as a library instead of a void: reflections on publishing graded essays so other learners can read them",
+   "bytes": 4888,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/student-essays-as-a-library.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/student-essays-as-a-library.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md",
