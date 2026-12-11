@@ -1,13 +1,16 @@
 # Deep dives
 
-This folder holds the 199 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 202 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 199 reflections with the newest at the top
+## The 202 reflections with the newest at the top
 
 ### Added 11 December 2026:
 
+- [The anatomy of insufferable and the delayed ripple of cringe](anatomy-of-insufferable.md) holds the author's own reflections word for word on how a viewer who mocks an honest post about exhaustion may later reflect or comment from the heart elsewhere and on how calling someone insufferable confesses the listener's own limit while punishing people who refuse to shrink themselves.
+- [Insufferable and the ripple after the sneer](insufferable-and-the-ripple.md) reflects on what may happen inside a viewer who mocks a video about soul exhaustion and on the literal meaning of insufferable and the feelings that could drive the word and the silence the word helps enforce.
+- [Student essays as a library instead of a void](student-essays-as-a-library.md) reflects on where graded essays go now and on letting an AI remove personal details so schools can publish essays and on a combined anonymized file that could be free to read and paid for in bulk so the money funds schools.
 - [Bureaucratic honesty, empty platitudes and stacked S-curves](bureaucratic-honesty-empty-platitudes.md) holds the author's own reflections word for word on why an AI rule against ever lying turns into rulebook worship when a lie could save a life and on why "just be yourself" works as an empty eject button in conversation and on how great breakthroughs launch new S-curves that the people running old systems resist.
 - ["Just be yourself" said to someone who already is](just-be-yourself.md) reflects on why the phrase lands as empty when a person is already sharing their mind and on the hidden wish for a smaller version of the person and on what specific advice sounds like instead.
 

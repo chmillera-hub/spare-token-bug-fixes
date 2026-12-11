@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-11",
- "file_count": 2683,
- "total_bytes": 375658474,
+ "file_count": 2685,
+ "total_bytes": 375667305,
  "files": [
   {
    "path": ".gitignore",
@@ -9622,7 +9622,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 79912,
+   "bytes": 80893,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -9825,6 +9825,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/breakthroughs-and-spam-rules.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/bureaucratic-honesty-empty-platitudes.md",
+   "title": "bureaucratic-honesty-empty-platitudes.md",
+   "bytes": 4375,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/bureaucratic-honesty-empty-platitudes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/bureaucratic-honesty-empty-platitudes.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/care-not-punishment.md",
@@ -10473,6 +10482,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/john-6-comment.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/john-6-comment.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/just-be-yourself.md",
+   "title": "\"Just be yourself\" said to someone who already is: a reflection on an empty piece of advice",
+   "bytes": 3475,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/just-be-yourself.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/just-be-yourself.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md",
