@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
- "file_count": 2668,
- "total_bytes": 383279852,
+ "file_count": 2672,
+ "total_bytes": 383303246,
  "files": [
   {
    "path": ".gitignore",
@@ -9613,7 +9613,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 74088,
+   "bytes": 74175,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10086,6 +10086,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/eviction-aftermath.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/eviction-aftermath.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/exception-desk-that-only-says-yes.md",
+   "title": "An exception desk that only says yes: reflections on a public chatbot that grants relief from unfair rules",
+   "bytes": 6842,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/exception-desk-that-only-says-yes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/exception-desk-that-only-says-yes.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/fast-answer.md",
@@ -10682,6 +10691,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/one-standard-for-everyone.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/one-way-mercy-valve.md",
+   "title": "one-way-mercy-valve.md",
+   "bytes": 4221,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/one-way-mercy-valve.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/one-way-mercy-valve.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/one-word-agreement-then-a-block.md",
    "title": "A one-word agreement and then a block: five reflections on a large account approving a reply about human dignity",
    "bytes": 14944,
@@ -10941,6 +10959,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/rules-that-lock-out-their-authors.md",
+   "title": "Rules that lock out their own authors: reflections on the clerk with the binder and the rest day that banned healing",
+   "bytes": 7907,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-that-lock-out-their-authors.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-that-lock-out-their-authors.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/safety-language.md",
@@ -11247,6 +11274,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/weeping-responses.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/weeping-responses.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/when-rules-outrank-the-living.md",
+   "title": "when-rules-outrank-the-living.md",
+   "bytes": 4337,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/when-rules-outrank-the-living.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/when-rules-outrank-the-living.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/who-asked-jesus-list.txt",
