@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
- "file_count": 2664,
- "total_bytes": 383252190,
+ "file_count": 2668,
+ "total_bytes": 383279852,
  "files": [
   {
    "path": ".gitignore",
@@ -9613,7 +9613,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 72725,
+   "bytes": 74088,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -9906,6 +9906,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/consent-and-arrest-wording.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/consent-and-arrest-wording.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/copyright-and-free-sharing.md",
+   "title": "Copyright and free sharing: reflections on CC0 and the fear that keeps readers quiet",
+   "bytes": 10018,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/copyright-and-free-sharing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/copyright-and-free-sharing.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/cradle-inside-a-trap.md",
@@ -10466,6 +10475,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/lonely-workers-holding-power.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/love-each-other-and-the-cages.md",
+   "title": "\"Just love each other\" and the cages off screen: reflections on a comment that skips the locks",
+   "bytes": 3788,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/love-each-other-and-the-cages.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/love-each-other-and-the-cages.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/love-from-far-away.md",
    "title": "Love that travels from far away",
    "bytes": 3499,
@@ -10934,6 +10952,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/safety-language.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/seek-help-instead-of-answering.md",
+   "title": "\"Seek professional help\" in place of an answer: a reflection on replies that judge the speaker instead of the argument",
+   "bytes": 3397,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/seek-help-instead-of-answering.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/seek-help-instead-of-answering.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md",
    "title": "A sentence that can travel alone",
    "bytes": 2438,
@@ -11049,6 +11076,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md",
+   "title": "systemic-emotional-spiritual-deep-dives.md",
+   "bytes": 9096,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md",
