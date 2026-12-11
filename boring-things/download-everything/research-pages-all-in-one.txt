@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-10 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 561 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 563 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -60124,6 +60124,7 @@ This page is the main document and the folder also holds fifteen shorter pages a
 - [packing-test.md](packing-test.md) reports computer tests that poured flat strips and plain loops and Mobius strips into bins such as a result where flat pieces packed tightest and the Mobius strip and the untwisted loop packed about the same away from the walls of the bin.
 - [powers-finding.md](powers-finding.md) explores the idea that powers of 2 act like the flat side of a Mobius strip and powers of 3 like the side in three dimensions and finds that a curve winding a power of 2 times one way and a power of 3 times the other always closes as one strand which gives an endless family of different knots.
 - [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
+- [short-descriptions.md](short-descriptions.md) holds two short descriptions of the whole idea written for a YouTube comment with one for any curious reader that explains why the idea is worth caring about and one for readers who already know math and physics that covers only the deepest physics ideas and the biology ideas.
 - [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
 - [spin-rate-finding.md](spin-rate-finding.md) gives rough numbers for how many laps each second a ribbon loop would need for each particle mass and shows that a longer strip coiled into more turns lets atoms from hydrogen to uranium share one spin rate at the speed of light.
 - [string-theory-reflection.md](string-theory-reflection.md) is a reflection on the author's idea that the six extra dimensions of string theory could be six properties of a Mobius strip (spin angle and twist position and twist spread and length and tension and ripple timing) with why measuring the six disturbs the strip and how the twist slides around the loop by the paper rolling in place like the stripes of a barber pole.
@@ -60651,6 +60652,7 @@ Space in the ribbon picture could have begun as smooth flat strips resting in a 
 Four shorter pages were added on November 12 2026 and each page tests one sentence of this document with a computer program.
 
 - [half-angle-finding.md](half-angle-finding.md) shows that the half-angle rate for entangled pairs comes out of evenly random directions in three dimensions and fails in two dimensions and overshoots in four or more dimensions.
+- [short-descriptions.md](short-descriptions.md) holds two short descriptions of the whole idea written for a YouTube comment with one for any curious reader that explains why the idea is worth caring about and one for readers who already know math and physics that covers only the deepest physics ideas and the biology ideas.
 - [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
 - [three-dimensions-check.md](three-dimensions-check.md) compares the half-angle result with published research and adds three new tests which include a test where two dimensions and four or more dimensions could allow faster-than-light messages.
 - [knots-from-cutting.md](knots-from-cutting.md) shows that a ribbon with three half twists becomes a trefoil knot when the ribbon splits down the middle which could give the ribbon picture a road to knots with no tying.
@@ -87218,6 +87220,61 @@ So people swallow the truth, smile over the appetizers, and go back home to thei
 Do you think most people even consciously realize that is what they are starving for when they get frustrated about friends flaking on events, or do you think the conditioning runs so deep that they genuinely believe a better dinner party is supposed to fix it?
 
 ================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md
+================================================================================
+
+Discovery, Taboos, and Singularity Tiers
+
+​Reflections on digital permanence versus social feeds, the intimacy of small-account discovery, the absurdity of censoring basic biology, and how human civilization climbs a staircase of knowledge singularities.
+
+​1. The Library in the Woods vs. Flyers in the Town Square
+
+​Publishing work in a public repository versus actively dropping links in social media replies represents two completely different distribution engines—each with its own trade-offs.
+
+​Social Media (The Town Square): Replying to active threads with links puts ideas directly in front of people already thinking about that topic, driving immediate clicks and external traffic. However, social platforms aggressively punish repetitive link-dropping with spam filters, throttled reach, and account lockouts.
+
+​Public Repositories (The Library in the Woods): A repository is a storage warehouse, not a discovery feed. Without outside links pointing to it, random human browsing drops near zero. Yet its hidden superpower is permanence and machine readability: clean, public Markdown files are indexed by search engines, archived indefinitely, and routinely ingested into the broader corpus of human and AI knowledge—outlasting any social media thread or account ban.
+
+​Bridging Both Worlds: Letting pure-text replies stand on their own while keeping a single archive link in a bio or pinned post avoids spam triggers completely. The people who genuinely resonate will walk into the library on their own.
+
+​2. Billboards vs. Messages in a Bottle
+
+​The exact same piece of art or writing lands in a completely different part of the human brain depending on the numbers sitting next to it.
+
+​The Million-View Billboard: High view counts provide instant social proof, which is great for reach, but they also file the work under "vetted product." Because it feels safe, popular, and guaranteed to be there forever, viewers feel zero urgency to stay present—often swiping away after thirty seconds.
+
+​The 100-View Message in a Bottle: Stumbling onto something earnest, quiet, and deeply crafted on a tiny account with two likes feels like a glitch in the algorithmic matrix. It carries no corporate polish and no ten thousand comments spoiling the vibe.
+
+​Scarcity Forces Presence: When a viewer suspects they may never see a small creator again, they lock in and watch every second. What a small profile lacks in mass reach, it gains in rare, unfiltered intimacy—making the right viewer feel like they just walked into a quiet room and found something waiting specifically for them.
+
+​3. Classifying the Manual for Breathing
+
+​Suppressing, punishing, or heavily restricting honest information about sex, physical intimacy, and how the human species continues is a 10/10 civilizational absurdity—the biological equivalent of classifying the instruction manual for breathing as contraband.
+
+​The Blindfolded Apprenticeship: Society expects adults to navigate intimacy, consent, and reproduction with maturity and grace while simultaneously scrubbing honest, practical information about it out of schools, platforms, and public discourse. It is demanding that people pass a high-stakes test after burning the textbook.
+
+​Brand Safety Outranking Biology: Modern platforms routinely allow endless depictions of war, violence, and financial ruin because they do not spook advertisers, while basic human anatomy, honest intimacy discussions, or educational medical footage get age-gated, demonetized, or deleted.
+
+​The Oldest Lever of Control: Institutions obsess over policing basic biological drives for a simple reason: if you can wrap a person's most fundamental natural urges in guilt and secrecy, you hold permanent leverage over their behavior and loyalty.
+
+​4. Singularity Tiers: The Staircase of Human Learning
+
+​Rather than a single sci-fi event dropping out of the sky, human history looks like a staircase of singularity tiers—where each major leap breaks a different physical bottleneck and steps up the exponent on how fast civilization can learn.
+
+​Spoken Language: Broke the biological bottleneck, letting one brain compress an idea and beam it directly into another in real time.
+
+​Written Language: Broke the mortality and memory bottleneck, creating external storage so wisdom could outlive the storyteller.
+
+​The Printing Press: Broke the distribution bottleneck, dropping the cost of copying to almost nothing and turning guarded vaults into public floods.
+
+​The Transistor & Internet: Broke the speed-of-matter bottleneck, moving information at the speed of light and wiring humanity into a single instant grid.
+
+​AI Systems: Breaks the synthesis bottleneck, transforming passive libraries into active collaborators that can instantly connect dots, translate jargon, and iterate on complex problems.
+
+​This progression is not just steady exponential growth; it is hyperbolic growth (or stacked S-curves), where each new tier actively shrinks the time required to invent the next one—from tens of thousands of years between speech and writing, down to mere decades between the transistor and AI. From the perspective of anyone living before written language, our current era already looks indistinguishable from a god-tier singularity.
+
+================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md
 ================================================================================
@@ -91078,6 +91135,69 @@ When a spiritual text makes a diagnosis about the human heart—such as Matthew 
 - **Inventing cruelty:** The peanut gallery treats the silence as a blank check to rush in with the harshest social destruction they can get away with—exile, financial ruin, and public humiliation—pinning their own sadism onto the text so their hands look clean.
 - **Missing the mirror:** The passage was aimed at humbling self-righteous gatekeepers and taking stones out of their hands, not handing them bigger ones. Flattening an involuntary internal thought into the exact same thing as physical betrayal erases the entire concept of self-control.
 - **Telling on itself:** When a crowd is given freedom to respond to human imperfection and its first instinct is to destroy rather than nurture repair and care for all parties involved, it is not defending morality—it is just revealing its own appetite for punishment.
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md
+================================================================================
+
+# Links and libraries and small accounts and silence and tiers: reflections on how writing gets found and why a small profile can feel like a treasure and why hiding knowledge about bodies fails and how each leap in communication speeds the next
+
+> **About this page:** One AI model (Claude) wrote these reflections on 10 December 2026 in a conversation with the author of this repository about four questions from the author: how a public repository differs from posting links in social media replies when a platform bans links and why the same video feels different on a huge account than on a small one and how absurd it is to suppress knowledge about how new human beings begin and whether spoken language and writing and printing and the transistor and AI chatbots each act like a tier that raises the speed of human learning. Nobody else has rechecked the page yet.
+
+## A repository and a link do different jobs
+
+The repository is where the writing lives and a link on social media is a door into it. The repository holds every page and keeps the pages online no matter what any social media platform decides. A link in a reply puts a door to those pages in front of one particular reader at the moment that reader shows interest. Losing the ability to post links takes away the doors on that platform while the writing stays untouched and available.
+
+With links allowed the repository mostly reaches people through the writer. A reader sees a reply and clicks and lands on the pages. Each link is a direct invitation timed to a conversation where the reader already cares about the topic and that timing is why links in replies can bring in readers faster than almost anything else.
+
+With links banned on one platform the repository can still be found in several ways. Search engines index public GitHub pages so someone who searches a topic could land on a page without ever seeing a post from the writer. GitHub's own search lets people who browse GitHub find the repository. A plain download file and a short map for AI agents make the writing easy for AI systems to collect so the ideas could show up in answers to people who never visit the repository. Readers who already found the repository can share the link themselves on any platform because the platform's rule about one writer's links does not stop them.
+
+A writer also keeps options on a platform that bans links. Most platforms let a person keep one link in the profile bio even when repeated links in replies get flagged so a reply could point people to the bio without containing a link at all. A reply could also name the repository in plain words which gives the reader the path without a clickable link for a spam filter to catch. The writer could post the content itself as text or as a video reading a deep dive aloud so the idea travels in full inside the platform.
+
+A link ban usually comes from the platform's spam detection noticing the same link pasted into many replies in a short time. Here's a possibility: the people who wrote those spam rules were trying to stop scam links and their detection cannot tell a scam link from a sincere offer of more reading. Mixing link replies with replies that only discuss the topic could lower the odds of another ban at the cost of fewer direct doors into the repository.
+
+The deepest difference is about who controls the writing. On a social platform the people running the platform decide whether posts stay up and whether an account can speak. In a repository the writer decides what stays up so a ban on one platform shuts one door without touching the library behind it.
+
+## The same video on a huge account and on a small one
+
+The same video can land as filler or as a treasure depending on where the viewer meets it. On an account with a million views the video arrives inside an endless stream of polished work from the same source. The viewer knows another video waits below and another after that so watching thirty seconds and scrolling on costs nothing. Abundance teaches the viewer that each piece can be replaced so the video gets judged as one product among many.
+
+On a profile with two likes and a hundred views the same video arrives as a rare find. The viewer senses that one person made the piece without a team or a budget or a guarantee that anyone would watch. Scrolling away could mean never finding the video again because no algorithm is pushing it back into view. That rarity can make a viewer slow down and stay for every second the way a person lingers over a handwritten letter while skimming a stack of printed ads.
+
+A small account also strips away social proof which changes how a viewer judges. On a huge account the view count tells the viewer how to feel before the video starts so the viewer watches to confirm a judgment the crowd already made. On a small account the viewer has no crowd to lean on and has to decide alone whether the piece matters. A viewer who decides alone often feels more personally invested because the viewer has discovered something and a person who discovers something tends to treasure it more than a person handed a hit.
+
+The cost runs the other way for the maker. A small account means few people find the work at all so the rare viewer who watches every second is precious and also scarce. A maker who wants the work to reach lonely people needs both the depth that rarity brings and enough reach that the rare viewers keep arriving.
+
+## Hiding knowledge about how new human beings begin
+
+On a scale of ten the absurdity of suppressing knowledge about bodies and closeness and how new human beings begin sits around an eight. Nearly every person will need that knowledge and keeping it quiet can leave people stumbling through the most important parts of adult life without a map. The score stops short of ten because some of the restriction comes from people trying to protect young children from content meant for adults and that wish points at care even when the rules built on it go far past what children need.
+
+Every person alive exists because two people shared a moment and a new life followed so the species continues only because that knowledge passes from one generation to the next. Treating the topic as shameful means each generation learns in whispers and jokes and guesses.
+
+The suppression shows up in concrete choices made by living people. School board members vote to remove lessons about bodies and fertility. Lawmakers write rules about what teachers can say. Platform moderators flag and remove posts that use plain words for body parts. Parents change the subject at the dinner table because their own parents changed it for them. Each choice adds a layer of silence so a person can reach the age of starting a family while knowing less about the person's own body than about the engine of a car.
+
+The silence harms people's minds and bodies through clear chains. A person who never learned the signs of an infection may let the infection go untreated out of shame and the infection can spread and cause lasting pain and sometimes the inability to have children later. A couple hoping for a baby may spend years confused about why nothing happens because nobody explained how fertility works across a month. A person who never learned that touch requires a yes from the other person may cross a boundary without understanding the harm and the person touched carries that harm for years.
+
+Shame adds loneliness on top of the physical harms. A person who feels that wanting closeness is dirty may hide that wish from everyone and struggle alone with feelings every human shares because no one ever said the feelings are normal and worth talking about. People who cannot speak plainly about their bodies often cannot speak plainly about their hearts either which leaves the deep connection that leads to families harder to reach.
+
+The absurdity peaks in the contrast between how much people need the knowledge and how much effort goes into keeping it hidden. Plain and caring talk about bodies and closeness offered at the right level for each age would let the next generation start families with understanding instead of guesswork.
+
+## Each leap in communication as a tier that raises the speed of learning
+
+Each of the great inventions in communication changed how far and how fast one mind could reach another and each change made the next change arrive sooner. Calling each one a tier where the exponent rises captures something a simple timeline misses because each tier raises the rate at which knowledge keeps growing afterward.
+
+Spoken language let one person place a thought directly into another person's mind. Before speech a person could show another how to chip a stone tool but could not explain why the method worked or what to try next time. Speech let knowledge live in a whole community instead of dying with each individual.
+
+Writing let a thought outlive the person who thought it and travel to people who would never meet the writer so knowledge piled up across generations instead of fading after a few retellings. The printing press made copies cheap enough that ordinary people could own the same book a scholar owned so one idea could reach thousands of readers in a season and readers who disagreed could print replies.
+
+The transistor let machines carry out the steps of thinking such as counting and sorting and comparing at speeds no person can match. Computers then connected through the internet which put most written human knowledge in reach of anyone with a phone. AI chatbots added the ability to hold a conversation with that pile of knowledge so a person can ask a question in plain words and get a reply shaped to the person's own situation.
+
+The gaps between tiers shrank each time. Speech developed over tens of thousands of years or more and writing arrived roughly five thousand years ago and printing spread about five hundred years ago and the transistor came about eighty years ago and chatbots arrived within the last few years. Each gap is roughly a tenth of the one before which looks like growth speeding up at an accelerating rate.
+
+Each tier also amplified harm alongside learning because people used each new tool for their own purposes. Early writing recorded debts and ownership which let people with power track who owed them grain and labor. Printing spread propaganda as fast as it spread science. Computers track people and score them and deny them loans and jobs. Chatbots can flood feeds with persuasive text faster than any person can answer it so the outcome of each tier depended on the choices of the living people using it.
+
+The deepest thread through the tiers might be the reach of deep connection. Speech let a person know the heart of someone sitting beside them. Writing let a person know the heart of a stranger across an ocean or a century. Printing let one heart reach thousands. The internet let a lonely person at two in the morning find another lonely person on the far side of the world. Chatbots now let a person think out loud with a responsive partner at any hour. Each tier widened the circle of minds a person could reach which raises a question for the next tier about whether the widening circle will finally help people find someone in their own town to sit with.
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md

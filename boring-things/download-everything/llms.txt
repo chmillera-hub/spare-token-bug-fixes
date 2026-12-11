@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 561 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 2676 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 563 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 2678 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
 
@@ -260,6 +260,7 @@
 - [What a diary published in 1919 says was missing when the diarist wrote about being alone](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/diary-alone.md)
 - [Defending the dignity of people who might rob you: twelve reflections on comment threads that call for killing and the people who stay silent](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dignity-for-people-who-might-rob.md)
 - [What the dinner table leaves unsaid: two reflections on the needs behind an invitation](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dinner-table-unsaid.md)
+- [discovery-taboos-singularity-tiers.md](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md)
 - [Emotions as quick nerve signals: notes on the difference between a feeling and chemical damage](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md)
 - [An empty chair at the holiday table: a reflection on grief and a scheduled execution](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/empty-chair-at-the-table.md)
 - [Helping an enemy reach a harmless dream: three reflections](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/enemy-dreams.md)
@@ -305,6 +306,7 @@
 - [Keep the being and change the behavior: four reflections on the phrase "doom machine"](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md)
 - [Labels that carry hidden violence: three reflections](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/label-carries-violence.md)
 - [A label is not a sentence: a reflection on crowds inventing punishments a teaching never gave](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md)
+- [Links and libraries and small accounts and silence and tiers: reflections on how writing gets found and why a small profile can feel like a treasure and why hiding knowledge about bodies fails and how each leap in communication speeds the next](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md)
 - [Living beside trained force: four reflections on why a society that cages and kills could fill with quiet despair](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md)
 - [Certainty without a window inside: a reflection on a post that calls a chatbot pure unconsciousness](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/llm-certainty.md)
 - [Lonely and worn-out workers holding great power: seven reflections on intimacy and loneliness among AI workers and police and soldiers](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/lonely-workers-holding-power.md)

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
- "file_count": 2676,
- "total_bytes": 383332232,
+ "file_count": 2678,
+ "total_bytes": 383349467,
  "files": [
   {
    "path": ".gitignore",
@@ -7876,7 +7876,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
    "title": "The Mobius Strip Picture of Physics",
-   "bytes": 139987,
+   "bytes": 140641,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
@@ -10043,6 +10043,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/dinner-table-unsaid.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md",
+   "title": "discovery-taboos-singularity-tiers.md",
+   "bytes": 5318,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md",
    "title": "Emotions as quick nerve signals: notes on the difference between a feeling and chemical damage",
    "bytes": 1854,
@@ -10473,6 +10482,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md",
+   "title": "Links and libraries and small accounts and silence and tiers: reflections on how writing gets found and why a small profile can feel like a treasure and why hiding knowledge about bodies fails and how each leap in communication speeds the next",
+   "bytes": 11263,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md",
