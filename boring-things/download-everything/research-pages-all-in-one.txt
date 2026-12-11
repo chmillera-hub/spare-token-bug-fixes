@@ -87850,7 +87850,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # An exception desk that only says yes: reflections on a public chatbot that grants relief from unfair rules
 
-> **About this page:** One AI model (Claude) wrote these reflections on 10 December 2026 in a conversation with the author of this repository about an idea from the author: a public chatbot that can grant a person a specific exception to an unfair rule such as a parking ticket or an eviction or a water shutoff when the person shows enough proof. Nobody else has rechecked the page yet.
+> **About this page:** One AI model (Claude) wrote these reflections on 10 December 2026 in a conversation with the author of this repository about an idea from the author and the author's follow-up ideas: a public chatbot that can grant a person a specific exception to an unfair rule such as a parking ticket or an eviction or a water shutoff when the person shows enough proof. Nobody else has rechecked the page yet.
 
 ## A desk that never closes
 
@@ -87882,7 +87882,25 @@ Keeping arrest off the table is what holds the design together. If a request cou
 
 ## Paying the landlord during the pause
 
-An eviction extension means a landlord goes longer without rent and some landlords depend on that rent to pay their own mortgage and buy their own food. A fair version of the tool would pay the landlord the missing rent from a public fund during the extension. The family stays housed and the landlord stays paid so the mercy does not shift the threat of hunger and eviction from one person to another.
+An eviction pause means a landlord goes longer without rent and some landlords depend on that rent to pay their own mortgage and buy their own food. The author of this repository proposed that officials tell the landlord the eviction is paused and a public fund will pay 80% of the rent until the pause ends. The family stays in the home and the landlord still receives most of the income. Because a court would simply decline to issue the removal order during the pause no deputy would ever be sent to the door so the pause carries no armed enforcement against anyone.
+
+Paying 80% instead of the full rent has a reason behind it. A landlord who received the full rent with no effort might prefer a tenant on the pause over a tenant who pays so some landlords could push tenants toward the program. The missing 20% gives the landlord a reason to help the family get back on its feet and paying again while the 80% stays large enough that most landlords would rather accept the payment than fight the pause.
+
+The 20% gap carries a real risk for one kind of landlord. A person who owns one rental unit and needs nearly every dollar of that rent to cover a mortgage could fall behind if the payment drops by a fifth for several months and the lender could then take the building through foreclosure. A fair version could let a small landlord show the mortgage bill and receive the full rent during the pause while the 80% rate applies to landlords with many units who can absorb the gap.
+
+The money would come from a public fund that lawmakers set up and pay for with taxes. The cost would likely stay far below the cost of eviction because a family that loses a home often ends up in emergency shelters and emergency rooms and those costs also land on public budgets. Paying most of a month's rent to keep a family housed costs less than paying for a shelter bed and a hospital visit and a child changing schools in the middle of the year.
+
+## The landlord can ask the same tool
+
+The author of this repository also pointed out that a landlord facing foreclosure could ask the same tool before losing a home. The landlord would show the missing rent and the mortgage bill and receive a pause on the foreclosure while the public fund pays the lender most of the missing payment. The same door opens for every person in the chain who is about to lose shelter.
+
+That design means lawmakers would not have to write a separate exception for every kind of person. The tool would not ask whether someone is a tenant or a landlord or a homeowner because the tool would only ask whether a person is about to be removed from shelter and whether the person can show why. One question covers everyone so nobody falls through a gap that the rule writers forgot to plan for.
+
+The mercy would also stop moving the threat from one person to the next. Today a tenant's missed rent can turn into the landlord's missed mortgage and then into a foreclosure that puts the landlord's own family out so each person in the chain passes the fear of losing a home down to the person beneath them. A tool that any person can ask at any link breaks the chain at whichever link is about to snap so the fear stops spreading.
+
+A lender at the top of the chain usually holds the most money and the most buildings. A lender with thousands of loans can absorb a partial payment for a few months far more easily than a single landlord or a single family can. The partial payment rule therefore puts the smallest cost on the people with the largest cushion and keeps the people with the thinnest cushion housed.
+
+The pressure on everyone in between would ease too. A clerk or a landlord who knows that missing a payment leads to a pause and a call for help would not live in constant dread of the street. People who are not afraid of losing their homes have more room to treat each other with patience and that gives the wish for people to just love each other a real chance because the locks and the deputies are no longer standing between people.
 
 ## What the record of exceptions shows
 

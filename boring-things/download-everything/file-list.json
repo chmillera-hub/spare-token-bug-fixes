@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
  "file_count": 2672,
- "total_bytes": 383303246,
+ "total_bytes": 383306886,
  "files": [
   {
    "path": ".gitignore",
@@ -10090,7 +10090,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/exception-desk-that-only-says-yes.md",
    "title": "An exception desk that only says yes: reflections on a public chatbot that grants relief from unfair rules",
-   "bytes": 6842,
+   "bytes": 10482,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/exception-desk-that-only-says-yes.md",
