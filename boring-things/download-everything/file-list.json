@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-10",
- "file_count": 2679,
- "total_bytes": 375624628,
+ "file_count": 2681,
+ "total_bytes": 375641960,
  "files": [
   {
    "path": ".gitignore",
@@ -9622,7 +9622,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 78299,
+   "bytes": 79192,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10230,6 +10230,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md",
+   "title": "frictionless-gifts-collective-synthesis.md",
+   "bytes": 4844,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md",
@@ -11049,6 +11058,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/serious-hooks-free-gifts-and-shared-knowledge.md",
+   "title": "Serious ideas behind joking hooks and free gifts and shared knowledge: reflections on a writer who means it and on the friction of a one-dollar price and on warmth and ideas that are made anyway",
+   "bytes": 11595,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/serious-hooks-free-gifts-and-shared-knowledge.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/serious-hooks-free-gifts-and-shared-knowledge.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/short-share-compass.md",

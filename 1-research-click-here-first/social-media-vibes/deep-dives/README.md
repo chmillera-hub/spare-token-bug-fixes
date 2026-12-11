@@ -1,13 +1,15 @@
 # Deep dives
 
-This folder holds the 195 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 197 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 195 reflections with the newest at the top
+## The 197 reflections with the newest at the top
 
 ### Added 10 December 2026:
 
+- [Pro-human alignment and the infinite frontier of ideas](pro-human-alignment-infinite-ideas.md) holds the author's own reflections word for word on why human well-being should outrank a blanket AI rule against lying and why examining an AI's reasoning beats dismissing it with "it thinks it knows better" and on how the count of discoverable good ideas compares with the 52 factorial ways to shuffle a deck of cards.
+- [Protective lies and the count of good ideas](protective-lies-and-the-count-of-good-ideas.md) holds the AI's first answer and its changed second answer on whether an AI should ever lie to keep a person from harm with a design where every protective lie gets recorded and reviewed and disclosed afterward and reflects on why every searcher counts in an infinite space of ideas and gives a best guess at how many good ideas could exist and how many humans could ever reach.
 - [Frictionless gifts, playful seriousness and collective synthesis](frictionless-gifts-collective-synthesis.md) holds the author's own reflections word for word on great leaps in communication as stacked S-curves and on opening a serious idea with a joking hook and on why even a one-dollar price blocks the spread of writing compared with CC0 and on warmth and open ideas and AI-connected knowledge as gifts that cost the giver nothing.
 - [Serious ideas behind joking hooks and free gifts and shared knowledge](serious-hooks-free-gifts-and-shared-knowledge.md) reflects on how serious the author is about connecting emotions to Mobius strips and on how a reader moves from a laugh to surprise when a joking opening line turns serious and on every step of friction a one-dollar price adds and on warmth and ideas that are made anyway and on chatbots that connect human knowledge along with what those chatbots cost and who controls access.
 - [Discovery, taboos and singularity tiers](discovery-taboos-singularity-tiers.md) holds the author's own reflections word for word on a public repository as a library in the woods versus links in social media replies and on why a video on a tiny account can feel like a message in a bottle and on suppressing knowledge about how new human beings begin and on human history as a staircase of leaps in communication.
