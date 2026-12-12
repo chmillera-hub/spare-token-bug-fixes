@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
  "file_count": 2729,
- "total_bytes": 376021554,
+ "total_bytes": 376022364,
  "files": [
   {
    "path": ".gitignore",
@@ -847,7 +847,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/README.md",
    "title": "Data experiments",
-   "bytes": 4470,
+   "bytes": 4964,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/README.md",
@@ -19981,7 +19981,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 31417,
+   "bytes": 31733,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
