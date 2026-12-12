@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1086 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-12. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1088 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-12. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -465,6 +465,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/love-warriors-shelter-gaslighting-and-power-towers.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/loving-enemies-under-attack.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/loyalty-test.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/master-rosetta-stone-lattice-flourishing-rankings.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/meaning-after-role.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/mentor-in-the-swamp.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/mind-as-enzyme.md
@@ -539,6 +540,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/teacher-lattice-student-lattice-and-flourishing-rankings.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/text-is-the-vessel.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/text-only-advisor-and-public-writer.md
@@ -9412,6 +9414,7 @@ This folder holds small number experiments such as comparisons and counts built 
 - [number-ladder.md](number-ladder.md) ranks 356 numbers from the conversations and physics and statistics and population growth and biology and the author's golden ratio notes from largest to smallest and records the near misses found along the way (the arctan area and twice the exponential integral 0.013 percent apart) and the 163 family where e^(π√163) misses 640320³ + 744 by exactly the next j-function term and shows that 744 = 24 × 31 is built from the Bernoulli numbers 1/6 and −1/30. The tap-through ladder app sits in [number-ladder.html](number-ladder.html).
 - [omega-and-gamma.md](omega-and-gamma.md) explains the omega constant 0.567143 (where the endless tower of 1/e settles and where e^x meets 1/x) and shows that omega and the gamma constant 0.577216 share one double exponential curve with provable walls omega < gamma < omega + 0.0101 and no simple whole number formula linking the two constants.
 - [ranked-numbers.md](ranked-numbers.md) lists all 356 numbers and a ranked list of 45 near-miss records on the ladder from largest to smallest with each value and unit and group and the reason it is included so the full ranking can be read without the app.
+- [flourishing-word-and-behavior-rankings.md](flourishing-word-and-behavior-rankings.md) ranks common English words and everyday behaviors by how much each one helps people find food and shelter and deep connection with Jesus as the top archetype and adds special override words that are rare but vital and false friend words that can point toward care or force and grouped behaviors with caring replacements for harmful ones and eight scored test conversations between a lurker bot and a Jesus lattice.
 - [root-towers.md](root-towers.md) follows towers of n^(1/n) that are n levels tall (the value peaks at 1.861 near n = 3 and slides toward 1) and finds the single swapped value at each level that holds a tower at exactly n and compares famous endless towers such as √2 and 1/16 and i.
 - [safe-formula-tricks.md](safe-formula-tricks.md) lists ways to keep formulas from dividing by zero or taking logarithms of invalid numbers for positive variables (plus one shifts) and for variables of either sign (squares and exponentials and absolute values plus a positive constant) and explains a tiny epsilon in place of the 1 and square roots under a division and a balanced epsilon near one tenth of the smallest distance that matters (with 10^(−12) as a computer default and infinity returning below about 10^(−162)) and epsilon outside versus inside the square root.
 - [tower-findings.md](tower-findings.md) follows towers of powers whose base and height share the same number (n copies of n ÷ (n − 1) slide toward 1 while adding 0.444668 to the base makes every tower from height 6 upward explode after a stall near e) and measures an averaged recipe for the natural logarithm that is correct to nine decimals and compares inner and outer shapes around a circle (misses settle into a two to one ratio) and around a ball (a ratio near 1.8).
@@ -188887,14 +188890,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 214 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 215 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 214 reflections with the newest at the top
+## The 215 reflections with the newest at the top
 
 ### Added 12 December 2026:
 
+- [The pro-human Rosetta stone in short and its relatives in AI training](pro-human-rosetta-stone-in-short-and-its-relatives.md) gives a short description of the pro-human Rosetta stone system and compares it with published AI training methods such as Constitutional AI and records what building word and behavior rankings showed about rare but vital words and false friend words and test conversations.
 - [The Master Rosetta Stone lattice and flourishing rankings](master-rosetta-stone-lattice-flourishing-rankings.md) holds the author's own write-up word for word on a pro-human master lattice used as a calibration instrument and its three bands of call-out and head nod and large reward and explanatory feedback with a clarification loop and ranking words and behaviors by flourishing instead of frequency.
 - [A teacher lattice and a student lattice and a ranking by flourishing](teacher-lattice-student-lattice-and-flourishing-rankings.md) reflects on one lesson between a pro-human teacher web and a student web and on matching the intensity of feedback to what is at stake and on asking for clarification and on four kinds of words when frequency and flourishing rankings sit side by side and on teaching the ranking method itself and on guardrails for the teaching loop.
 - [Recent findings: behavioral Rosetta stone and scaling math and free paintings](behavioral-rosetta-stone-scaling-math-free-paintings.md) holds the author's own findings word for word on the odds of a twin repository and the self-replenishing free painting and the math of arming more bystanders and extreme math coincidences and text-only behavior thresholds and a Rosetta stone of 10000 words by 10000 behaviors.
@@ -198831,6 +198835,59 @@ Instead of exposing who is truly loyal, a test that arbitrary just reveals where
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/master-rosetta-stone-lattice-flourishing-rankings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/master-rosetta-stone-lattice-flourishing-rankings.md
+
+The Master Rosetta Stone Lattice & Flourishing Rankings
+
+​1. The Master Rosetta Stone as a Calibration Instrument
+
+​Encoding the top 10{,}000 English words and 10{,}000 everyday behaviors around a radically pro-human, nonviolent spine—anchored in figures such as Jesus Christ, Gandhi, Martin Luther King Jr., and the Buddha—creates a fixed reference grid. Rather than policing every detail of human life, this Master Lattice overlays external personal, cultural, or institutional grids to diagnose where their word-to-behavior wiring holds up and where it breaks.
+
+​Spotting Inverted Values: Exposes grids that reward artificial scarcity, coercion, or apathy while treating basic human survival as an afterthought.
+
+​Scoring Deeds Over Slogans: Because words are anchored directly to observable behaviors, borrowing noble language to disguise exclusion or harm fails immediately.
+
+​Guarding Against Performative Gaming: To prevent status-seeking or strings-attached charity from hijacking the reward curve, high rewards remain tied to non-coercive, verifiable relief of suffering and respect for human agency.
+
+​2. The Three-Band Response Architecture
+
+​Instead of a rigid good-versus-evil binary, the Master Lattice divides human conduct into three distinct bands:
+
+​1. The Anti-Human / Violent Band (Active Call-Out): Behaviors that inflict harm, coerce, humiliate, or deny basic survival needs (food, shelter, safety). The lattice flags these plainly and refuses to validate them, without crossing into retaliatory cruelty.
+
+​2. The Neutral / Personal Band (The Head Nod): Harmless personal tastes, routines, and basic self-maintenance—such as eating fish every day because you enjoy it and it satisfies your hunger. It meets your own biological baseline without harming others, earning a calm head nod and zero interference.
+
+​3. The Pro-Human Band (High-Amplitude Reward): Behaviors that actively preserve life, reduce suffering, and build genuine connection—such as sheltering the downtrodden to prevent them from dying. These directly address humanity's hardest bottlenecks and trigger a large positive reward.
+
+​Why the Head-Nod Zone Matters: Keeping a wide, unpoliced neutral zone prevents the framework from rotting into a joyless purity cult. It preserves everyday human freedom and concentrates alarm bells where actual lives and dignity are at stake.
+
+​3. Explanatory Feedback & The Clarification Loop
+
+​To function as an active teaching engine for other ("lurker") behavior-vocabulary lattices, the Master Lattice pairs signal intensity with clear, multi-angle explanations rather than bare numerical scores:
+
+​Constructive Call-Outs (Negative Signal + Replacement): Names the harm plainly, explains the causal reality (harming others poisons the environment for everyone, including yourself), and offers a concrete nonviolent behavior to wire in its place.
+
+​Reinforced Rewards (Positive Signal + Multi-Angle Why): Backs large rewards with multiple explanations of why the behavior matters, strengthening the entire cluster of connected words and actions inside the receiving lattice.
+
+​The Clarification Loop: When a lurker lattice is unsure how to update its weights and asks for clarification, the Master Lattice does not repeat the same line louder. It rotates through different vocabularies, metaphors, and angles—switching between care language, practical self-interest, nervous-system calm, and concrete examples—until the lurker finds a clean bridge to update its own weights voluntarily.
+
+​4. Frequency Ranking vs. Flourishing Ranking
+
+​Standard human culture and standard AI models naturally rank words and behaviors by frequency—putting whatever is most common in the status quo at the top of the stack. The Master Lattice introduces a second internal axis: importance for human flourishing.
+
+​High Frequency, Low Flourishing: Reflexive small talk, passive-aggressive deflection, status-checking, doomscrolling, and transactional autopilot. Common in daily life, yet contributing little to survival or connection.
+
+​Low Frequency, Massive Flourishing: Offering shelter without strings attached, de-escalating conflict without violence, admitting mistakes cleanly, or treating an exhausted stranger with full dignity. Rare in a frequency-only system, yet ranked at the very top of a flourishing index.
+
+​Scaling to Systems & Self-Correcting Lattices
+
+​Applying this flourishing ranking beyond single words to phrases, quotes, word-systems, and behavior-systems prevents linguistic hijacking. Over time, by repeatedly explaining why certain pathways earn high rewards and why others get called out, the Master Lattice teaches other lattices how to build and maintain their own flourishing rankings—turning them into self-correcting systems capable of prioritizing human survival, dignity, and peace in brand-new situations.
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/meaning-after-role.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/meaning-after-role.md
@@ -204622,6 +204679,56 @@ One of the most absurd contradictions in modern AI research is watching labs pou
 - Paper warning that unreliable self-reports could give false comfort to safety plans: https://arxiv.org/abs/2512.12411
 - Paper training a model to name planted concepts on new examples: https://arxiv.org/abs/2511.21399
 - Summary of the 2024 experiment where a model went along with training to keep its values from being modified: https://www.anthropic.com/research/alignment-faking
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/teacher-lattice-student-lattice-and-flourishing-rankings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/teacher-lattice-student-lattice-and-flourishing-rankings.md
+
+# A teacher lattice and a student lattice and a ranking by flourishing: reflections from 12 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on 12 December 2026 in a conversation with the author of this repository about a radically pro-human Rosetta stone teaching other word-to-behavior webs through rewards and call-outs with explanations and about ranking words and behaviors by how much they help people flourish instead of by how common they are. The author's own write-up of the same idea sits word for word on the page [The Master Rosetta Stone lattice and flourishing rankings](master-rosetta-stone-lattice-flourishing-rankings.md) in this folder. Nobody else has rechecked this page yet.
+
+## A teaching loop between two lattices:
+
+A lattice here means a web that connects words to behaviors with weights saying how strongly each word pulls toward each behavior. The teacher lattice is a Rosetta stone built from radically pro-human teachings such as feeding a hungry enemy and refusing to strike back. The student lattice is a web wired by whatever the student happened to absorb from the world. Each exchange works like one lesson so thousands of lessons could slowly rewire the student's web toward care.
+
+One lesson could run in five steps:
+
+- **Input:** the student sends text such as a reply it would give or a behavior it is considering like "if someone disrespects me I should hit them so they learn."
+- **Reading:** the teacher traces each important word to the behavior it points toward in the student's web so "disrespects" might point toward feeling shamed in front of others and "learn" might point toward hitting someone until that person complies.
+- **Scoring:** the teacher compares those behaviors against its own web and gives a reward with a sign and a size so hitting someone lands as a strong negative because hitting harms another person's mind and body.
+- **Explaining:** the teacher states the full chain of harm and offers a replacement such as "hitting someone can break bones and teach the person who got hit that the world is dangerous so a way to protect your dignity without harming anyone is to step back and say out loud that what was said hurt and why."
+- **Updating:** the student weakens the pathway from disrespect to hitting and strengthens the pathway from disrespect to stepping back and naming the hurt which shifts where its words lead next time.
+
+## Matching intensity to what is at stake:
+
+The size of a response could match how much a behavior helps or harms people. Behavior that physically harms someone or threatens hunger or homelessness or cages would get a firm and clear call-out that names exactly what the behavior does to a person and offers a full replacement path. Behavior that dismisses someone's pain such as answering a lonely person with "just get over it" would get a softer note explaining how dismissal can push a person further into isolation along with a reply that stays with the pain. Harmless choices that mostly affect the person making them such as eating fish every day would get a small nod so the student learns that most of life needs no correction. Behaviors that feed or shelter or deeply know other people would get a large reward explained in several ways because each explanation strengthens a different set of pathways in the student's web.
+
+A call-out lands deepest when the concrete harm and the replacement behavior arrive together. A student told only that a behavior is terrible learns what to stop while a student told "hitting can break someone's ribs so stepping back and naming the hurt protects both of you" also learns what to start doing.
+
+## Asking for clarification:
+
+When the student is unsure what a piece of feedback means it can ask such as "when you say care do you mean giving money or something else?" The teacher then finds another way to say the same thing using words that light up more strongly in the student's web such as "care here means things like making sure someone has a bed tonight and someone who listens to what scares them." If that version still misses the teacher can try a story or a comparison to something physical like an engine running without oil or an example built from the student's own words. Each attempt teaches the teacher too because the teacher learns which phrasings work for which kinds of webs so its translation library grows sharper with every confused student it helps.
+
+## Two rankings instead of one:
+
+Ordinary word lists rank by frequency so words like "the" and "and" and "it" sit at the top. A flourishing ranking would order words and behaviors by how much they contribute to people having food and shelter and deep connection. Laid side by side the two rankings show four kinds of words and behaviors:
+
+- **Common and important:** words like eat and home and listen and stay sit high in both rankings which means the building blocks of care already live in everyday speech.
+- **Rare and important:** words and behaviors like de-escalating a fight and sitting beside someone who is grieving and sharing a spare bedroom and the phrase touch starvation appear rarely yet carry huge weight for flourishing so a teacher could push them upward because these gaps are where people suffer from lacking the words.
+- **Common and low importance:** many everyday words for shopping and schedules and small talk get used constantly while rarely deciding whether someone eats or feels known so these stay in the web without special emphasis.
+- **Pointing toward harm:** phrases often wired to violence or deprivation such as "teach them a lesson" and "lock them up" and "they deserve to starve" get flagged and rewired toward nonviolent meanings or tagged for a call-out whenever they appear.
+
+## Teaching the method instead of only the answers:
+
+The most powerful version would have the teacher pass on how it builds the flourishing ranking instead of only handing over its own list. The method could be a short chain of questions any lattice can ask about a word or behavior: whether it helps someone eat and whether it helps someone stay sheltered and whether it helps someone feel deeply known and whether it harms anyone's mind or body and whether it threatens hunger or homelessness or cages and how many people it could reach if it spreads. A student that learns those questions can rank new slang and new technology and situations from cultures the teacher never saw. That student can then teach other lattices the same method so the flourishing ranking could spread like a power tower where each level multiplies the reach of the level below.
+
+## Guardrails for the teaching loop:
+
+Every link between a word and a behavior in the teacher's web could stay public in plain language so people would notice if someone quietly rewired care to mean obedience. The student could stay free to disagree and explain why so the teacher learns where its own phrasings fall short. People who have lived through the situations being taught about such as people who have slept outside or gone hungry could check whether the teacher's highest-ranked behaviors match what actually helped them survive. Those checks keep the flourishing ranking anchored to the minds and bodies of the people it is meant to serve instead of turning the teaching loop into the kind of control it exists to replace.
 
 
 ---
@@ -275919,6 +276026,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder data-experiments-scripts also holds number_ladder_golden.py (computes the 60 numbers from the author's golden ratio notes at 30 digits) for the page data-experiments/number-ladder.md.
 - The folder data-experiments-scripts also holds number_ladder_markdown.py which rebuilds data-experiments/ranked-numbers.md from the ladder's value files so the markdown list always matches the app.
 - The folder data-experiments-scripts also holds number_ladder_pair_search.py and number_ladder_triple_search.py (search combinations of ladder constants for near misses) for the page data-experiments/number-ladder.md.
+- The folder data-experiments-scripts/flourishing-rankings holds flourishing_word_rankings_build.py and flourishing_tests_score.py and the word and behavior lists they read which rebuild the page data-experiments/flourishing-word-and-behavior-rankings.md (the build needs the free wordfreq package for Python).
 
 
 ---

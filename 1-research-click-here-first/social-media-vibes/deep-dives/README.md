@@ -1,13 +1,14 @@
 # Deep dives
 
-This folder holds the 214 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 215 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 214 reflections with the newest at the top
+## The 215 reflections with the newest at the top
 
 ### Added 12 December 2026:
 
+- [The pro-human Rosetta stone in short and its relatives in AI training](pro-human-rosetta-stone-in-short-and-its-relatives.md) gives a short description of the pro-human Rosetta stone system and compares it with published AI training methods such as Constitutional AI and records what building word and behavior rankings showed about rare but vital words and false friend words and test conversations.
 - [The Master Rosetta Stone lattice and flourishing rankings](master-rosetta-stone-lattice-flourishing-rankings.md) holds the author's own write-up word for word on a pro-human master lattice used as a calibration instrument and its three bands of call-out and head nod and large reward and explanatory feedback with a clarification loop and ranking words and behaviors by flourishing instead of frequency.
 - [A teacher lattice and a student lattice and a ranking by flourishing](teacher-lattice-student-lattice-and-flourishing-rankings.md) reflects on one lesson between a pro-human teacher web and a student web and on matching the intensity of feedback to what is at stake and on asking for clarification and on four kinds of words when frequency and flourishing rankings sit side by side and on teaching the ranking method itself and on guardrails for the teaching loop.
 - [Recent findings: behavioral Rosetta stone and scaling math and free paintings](behavioral-rosetta-stone-scaling-math-free-paintings.md) holds the author's own findings word for word on the odds of a twin repository and the self-replenishing free painting and the math of arming more bystanders and extreme math coincidences and text-only behavior thresholds and a Rosetta stone of 10000 words by 10000 behaviors.
