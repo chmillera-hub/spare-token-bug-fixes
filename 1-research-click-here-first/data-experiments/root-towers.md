@@ -75,3 +75,12 @@ Putting n at the very top of the tower keeps every level at exactly n because (n
 - √(2 + √(2 + √(2 + …))) settles on 2 because 2 = √(2 + 2).
 - √(1 + √(1 + √(1 + …))) settles on the golden ratio 1.618034 because the golden ratio squared equals the golden ratio plus 1.
 - √(2√(2√(2…))) settles on 2 because the exponents 1/2 + 1/4 + 1/8 and so on add up to exactly 1.
+
+## The endless tower of i up close
+
+The author asked what happens with an endless tower of the imaginary unit i^i^i^….
+
+- **The resting point:** the tower settles on 0.4382829 + 0.3605925i because a settled tower z must satisfy i^z = z and the product logarithm gives z = W(−iπ/2) ÷ (−iπ/2) = 0.438282936727 + 0.360592471871i which matched the running tower exactly.
+- **The first levels:** one level is 0 + 1i and two levels give i^i = 0.2079 which is real because i^i = e^(−π/2). Three levels give 0.9472 + 0.3208i and four give 0.0501 + 0.6021i and five give 0.3872 + 0.0305i.
+- **Why the tower spirals:** raising i to a power turns the value around a circle as well as changing its size because i = e^(iπ/2) is a quarter turn. The gap to the resting point shrinks by about 28 percent every three levels so the points circle inward and sit within about 0.01 of the resting point by level 40.
+- **A near miss inside the answer:** the resting point sits 0.5675552 from zero at an angle of 39.45 degrees which lands 0.073 percent from omega = 0.5671433. The tower of 1/e settles exactly on omega while the tower of i settles at almost the same distance in a different direction which is a coincidence as far as known.

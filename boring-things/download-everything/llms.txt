@@ -84,7 +84,7 @@
 - [Family tree of math: what produces what and which ideas hold the most connections](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.md)
 - [Hidden pathways behind the webs of constants and operations](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/hidden-pathways.md)
 - [Letter frequency compared with ABC order](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/letter-frequency.md)
-- [A ladder of 354 numbers and the near misses and the 163 family found along the way](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.md)
+- [A ladder of 355 numbers and the near misses and the 163 family found along the way](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.md)
 - [The omega constant and the gamma constant: why two constants sit only 0.0101 apart](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/omega-and-gamma.md)
 - [Every number on the ladder ranked from largest to smallest](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/ranked-numbers.md)
 - [Towers built from n to the power 1/n and the values that hold a tower at exactly n](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/root-towers.md)
