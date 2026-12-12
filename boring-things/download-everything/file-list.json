@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-11",
- "file_count": 2695,
- "total_bytes": 375754835,
+ "file_count": 2696,
+ "total_bytes": 375759934,
  "files": [
   {
    "path": ".gitignore",
@@ -127,11 +127,20 @@
   {
    "path": "1-research-click-here-first/ai-video-conversations/README.md",
    "title": "AI video conversations:",
-   "bytes": 1529,
+   "bytes": 1944,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-video-conversations/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-first-video.md",
+   "title": "authors-reflections-on-the-first-video.md",
+   "bytes": 4684,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-first-video.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-first-video.md"
   },
   {
    "path": "1-research-click-here-first/ai-video-conversations/bigger-boat-transcript.md",
