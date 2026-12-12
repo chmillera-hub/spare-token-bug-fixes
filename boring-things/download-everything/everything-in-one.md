@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1069 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-12. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1071 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-12. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -442,6 +442,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/keep-the-being.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/label-carries-violence.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/language-survival-radical-nonviolence.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/llm-certainty.md
@@ -518,6 +519,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/stone-for-bread-advice.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/student-essays-as-a-library.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md
@@ -9388,6 +9390,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 This folder holds small number experiments such as comparisons and counts built on top of well-known facts whose results a quick search does not turn up. Some results may look meaningful and some may be nothing more than random chance but either way the results save the next curious person a few minutes of running the same experiment. The author of this repository asked the questions and an AI model (Claude) wrote the programs and the pages and no other person has rechecked the pages.
 
 - [letter-frequency.md](letter-frequency.md) compares the order of English letters from most common to least common with plain ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and compares the order from counting running text with the order from counting dictionary words (only 56 spots apart which no random shuffle in 200 thousand tries matched).
+- [tower-findings.md](tower-findings.md) follows towers of powers whose base and height share the same number (n copies of n ÷ (n − 1) slide toward 1 while adding 0.444668 to the base makes every tower from height 6 upward explode after a stall near e) and measures an averaged recipe for the natural logarithm that is correct to nine decimals and compares inner and outer shapes around a circle (misses settle into a two to one ratio) and around a ball (a ratio near 1.8).
 
 The programs sit in the folder boring-things/research-program-files/data-experiments-scripts.
 
@@ -60724,7 +60727,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # The Mobius Strip Picture of Physics
 
-November 11 2026 and updated November 15 2026 and November 16 2026 and November 25 2026 and November 28 2026 and December 5 2026
+November 11 2026 and updated November 15 2026 and November 16 2026 and November 25 2026 and November 28 2026 and December 5 2026 and December 12 2026
 
 ## Pages in this folder
 
@@ -61255,6 +61258,19 @@ The new lizard ribbon structure could break free once the new structure is compl
 
 Every link in the chain could raise the number of copies left behind because feeding could supply the energy and signaling plus traveling could bring matching structures together and locking plus pooling could build the copy. A kind of ribbon structure missing any single link could leave fewer copies so over a long time the kinds of ribbon structures carrying the whole chain could become the common kinds. The slight differences between each new structure and the parents could give natural selection something to work on because a version that feeds or signals or travels a little better could leave a few more copies than the other versions.
 
+## The universe as a freezing tank: Higgs field food running out
+
+The author proposed on December 12 2026 that the universe could sit inside a container that holds a fixed supply of flat Higgs field and that the flat Higgs field acts like plant food that Mobius strips use up as they form. Each piece of flat field that settles into a Mobius strip gives up a little energy because a twisted loop is pictured as a lower energy shape than a flat strip. Each new strip also packs less efficiently than the flat field it was built from so the converted region takes up more room even though the strip is the more settled structure. Space therefore swells as more of the container's supply turns into strips and the swelling would look like accelerating expansion.
+
+Water turning into ice shows that a more settled structure can still take more room. Ice sits in a lower energy arrangement than liquid water and yet ice takes up about 9 percent more room because the crystal locks the molecules into an open lattice with gaps in it which is why freezing water bursts pipes. The same section on gravity already pictures regions packed with Mobius strips as less dense than flat space like bubbles in pudding so the freezing tank idea extends that picture to the whole universe.
+
+The author pictured the count of things in the container as something like a googol. The total size of space in that picture equals the starting size plus the converted fraction of the googol times the extra room each strip takes. The swelling therefore follows the conversion: fast conversion means fast swelling and a finished conversion means the swelling stops.
+
+- **Conversion that feeds on itself:** strips are already pictured as catalyzing new strips with a star acting as a strip factory. When each new strip helps convert more food the conversion keeps speeding up as long as food remains so the swelling would run fastest near the very end and then stop sharply once every piece of flat field has turned into strips. That matches the author's picture of everything turning into strips rapidly toward the end.
+- **Conversion that spreads from seeds:** freezing in an ordinary tank starts slowly at a few seeds and speeds up as crystals grow and then slows when the remaining liquid sits in shrinking pockets between crystals. In that version the swelling would run fastest somewhere in the middle and taper near the end.
+- **A prediction:** the push behind the swelling in the freezing tank picture depends on how much flat field remains so the push changes over time and eventually fades. Sky surveys published in March 2025 by the Dark Energy Spectroscopic Instrument team hinted that the push of dark energy may be weakening over time and had not yet reached the strength of evidence physicists treat as a discovery. A push that rises and then weakens is the shape a freezing tank produces once the food starts thinning out.
+- **What would sharpen the idea:** the packing ratio (how much more room a strip takes than the flat field it was built from) sets how much total swelling a full conversion produces the way the 9 percent sets how much ice swells. The conversion curve (seeds or strips making strips) decides whether the swelling peaks in the middle or races to the end. A survey that tracks dark energy across billions of years could test whether the push fades on the schedule a freezing tank would follow.
+
 ## Six property dimensions and the rolling twist
 
 String theory says the world has ten dimensions: three directions of space plus time plus six more curled up too small to notice. The author proposed on December 5 2026 that the six extra dimensions could be properties carried inside each Mobius strip instead of directions of space. The six best candidates in this document are the spin angle (how far the strip has turned around its own center) and the twist position (where the half twist sits along the loop) and the twist spread (how far the twist is stretched) and the length and the tension and the ripple timing (where the main surface wave sits in its cycle). Counted features such as the number of half twists and the handedness and the knot type stay labels that the six produce because nothing sits halfway between two of them.
@@ -61694,7 +61710,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 ````text
 The Mobius Strip Picture of Physics
 
-November 11 2026 and updated November 15 2026 and November 16 2026 and November 25 2026 and November 28 2026 and December 5 2026
+November 11 2026 and updated November 15 2026 and November 16 2026 and November 25 2026 and November 28 2026 and December 5 2026 and December 12 2026
 
 Pages in this folder
 
@@ -61712,6 +61728,7 @@ This page is the main document and the folder also holds fifteen shorter pages a
 - [packing-test.md](packing-test.md) reports computer tests that poured flat strips and plain loops and Mobius strips into bins such as a result where flat pieces packed tightest and the Mobius strip and the untwisted loop packed about the same away from the walls of the bin.
 - [powers-finding.md](powers-finding.md) explores the idea that powers of 2 act like the flat side of a Mobius strip and powers of 3 like the side in three dimensions and finds that a curve winding a power of 2 times one way and a power of 3 times the other always closes as one strand which gives an endless family of different knots.
 - [shadow-finding.md](shadow-finding.md) reports computer tests that counted the different shadows of a sphere and a cube and a flat circle and a flat square and an untwisted loop and a Mobius strip such as a result where the Mobius strip cast 37 different shadows and kept all 37 after stretched copies were removed while the flat circle and the flat square dropped to 1 and a reverse test where the whole shadow pinned the pose of the strip for 98 out of 100 poses while the handedness of the twist could not be read from one shadow.
+- [short-descriptions.md](short-descriptions.md) holds two short descriptions of the whole idea written for a YouTube comment with one for any curious reader that explains why the idea is worth caring about and one for readers who already know math and physics that covers only the deepest physics ideas and the biology ideas.
 - [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
 - [spin-rate-finding.md](spin-rate-finding.md) gives rough numbers for how many laps each second a ribbon loop would need for each particle mass and shows that a longer strip coiled into more turns lets atoms from hydrogen to uranium share one spin rate at the speed of light.
 - [string-theory-reflection.md](string-theory-reflection.md) is a reflection on the author's idea that the six extra dimensions of string theory could be six properties of a Mobius strip (spin angle and twist position and twist spread and length and tension and ripple timing) with why measuring the six disturbs the strip and how the twist slides around the loop by the paper rolling in place like the stripes of a barber pole.
@@ -62224,6 +62241,19 @@ Why the whole chain could be favored
 
 Every link in the chain could raise the number of copies left behind because feeding could supply the energy and signaling plus traveling could bring matching structures together and locking plus pooling could build the copy. A kind of ribbon structure missing any single link could leave fewer copies so over a long time the kinds of ribbon structures carrying the whole chain could become the common kinds. The slight differences between each new structure and the parents could give natural selection something to work on because a version that feeds or signals or travels a little better could leave a few more copies than the other versions.
 
+The universe as a freezing tank: Higgs field food running out
+
+The author proposed on December 12 2026 that the universe could sit inside a container that holds a fixed supply of flat Higgs field and that the flat Higgs field acts like plant food that Mobius strips use up as they form. Each piece of flat field that settles into a Mobius strip gives up a little energy because a twisted loop is pictured as a lower energy shape than a flat strip. Each new strip also packs less efficiently than the flat field it was built from so the converted region takes up more room even though the strip is the more settled structure. Space therefore swells as more of the container's supply turns into strips and the swelling would look like accelerating expansion.
+
+Water turning into ice shows that a more settled structure can still take more room. Ice sits in a lower energy arrangement than liquid water and yet ice takes up about 9 percent more room because the crystal locks the molecules into an open lattice with gaps in it which is why freezing water bursts pipes. The same section on gravity already pictures regions packed with Mobius strips as less dense than flat space like bubbles in pudding so the freezing tank idea extends that picture to the whole universe.
+
+The author pictured the count of things in the container as something like a googol. The total size of space in that picture equals the starting size plus the converted fraction of the googol times the extra room each strip takes. The swelling therefore follows the conversion: fast conversion means fast swelling and a finished conversion means the swelling stops.
+
+- **Conversion that feeds on itself:** strips are already pictured as catalyzing new strips with a star acting as a strip factory. When each new strip helps convert more food the conversion keeps speeding up as long as food remains so the swelling would run fastest near the very end and then stop sharply once every piece of flat field has turned into strips. That matches the author's picture of everything turning into strips rapidly toward the end.
+- **Conversion that spreads from seeds:** freezing in an ordinary tank starts slowly at a few seeds and speeds up as crystals grow and then slows when the remaining liquid sits in shrinking pockets between crystals. In that version the swelling would run fastest somewhere in the middle and taper near the end.
+- **A prediction:** the push behind the swelling in the freezing tank picture depends on how much flat field remains so the push changes over time and eventually fades. Sky surveys published in March 2025 by the Dark Energy Spectroscopic Instrument team hinted that the push of dark energy may be weakening over time and had not yet reached the strength of evidence physicists treat as a discovery. A push that rises and then weakens is the shape a freezing tank produces once the food starts thinning out.
+- **What would sharpen the idea:** the packing ratio (how much more room a strip takes than the flat field it was built from) sets how much total swelling a full conversion produces the way the 9 percent sets how much ice swells. The conversion curve (seeds or strips making strips) decides whether the swelling peaks in the middle or races to the end. A survey that tracks dark energy across billions of years could test whether the push fades on the schedule a freezing tank would follow.
+
 Six property dimensions and the rolling twist
 
 String theory says the world has ten dimensions: three directions of space plus time plus six more curled up too small to notice. The author proposed on December 5 2026 that the six extra dimensions could be properties carried inside each Mobius strip instead of directions of space. The six best candidates in this document are the spin angle (how far the strip has turned around its own center) and the twist position (where the half twist sits along the loop) and the twist spread (how far the twist is stretched) and the length and the tension and the ripple timing (where the main surface wave sits in its cycle). Counted features such as the number of half twists and the handedness and the knot type stay labels that the six produce because nothing sits halfway between two of them.
@@ -62239,6 +62269,7 @@ More pages in this folder
 Four shorter pages were added on November 12 2026 and each page tests one sentence of this document with a computer program.
 
 - [half-angle-finding.md](half-angle-finding.md) shows that the half-angle rate for entangled pairs comes out of evenly random directions in three dimensions and fails in two dimensions and overshoots in four or more dimensions.
+- [short-descriptions.md](short-descriptions.md) holds two short descriptions of the whole idea written for a YouTube comment with one for any curious reader that explains why the idea is worth caring about and one for readers who already know math and physics that covers only the deepest physics ideas and the biology ideas.
 - [smallest-size-finding.md](smallest-size-finding.md) puts a number on the smallest paper Mobius strip which has to be more than 1.732 times as long as wide and folds down toward a flat triangle.
 - [three-dimensions-check.md](three-dimensions-check.md) compares the half-angle result with published research and adds three new tests which include a test where two dimensions and four or more dimensions could allow faster-than-light messages.
 - [knots-from-cutting.md](knots-from-cutting.md) shows that a ribbon with three half twists becomes a trefoil knot when the ribbon splits down the middle which could give the ribbon picture a road to knots with no tying.
@@ -187746,14 +187777,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 207 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 209 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 207 reflections with the newest at the top
+## The 209 reflections with the newest at the top
 
 ### Added 12 December 2026:
 
+- [Feedback barriers and runaway loops and where computing power goes](feedback-barriers-and-compute.md) reflects on echoes that fade and echoes that feed and the calm stall before a runaway and on tool building as a tower and on runaway loops that build good things and on how two more zeros hides an enormous gap in money and homes and on where society's exploding computing power goes and on chatbots as a redirect toward daily help.
+- [Precision and scaling and pro-human leverage](precision-scaling-leverage.md) holds the author's own reflections word for word on the expected value of public language and on pairing rigor with warmth and on game math scaling as a picture of society and on towers of powers as paradigm shifts and on logarithmic illusions and on the taste of the people who rate AI replies and on the doubling threshold and on redirecting computing toward human relief.
 - [Language, survival and radical nonviolence](language-survival-radical-nonviolence.md) holds the author's own reflections word for word on a chatbot that refused to define the word God and on physical-force metaphors in everyday speech and on experts who ask without answering and on recycling dismissive comments into deep dives and on temporary food programs and parents left alone and on laws that still cause suffering and on why violence fails against people who refuse it and on seeing the present day without its modern branding.
 - [Survival and unjust laws and nonviolence and connection](survival-laws-nonviolence-and-connection.md) reflects on a chatbot claiming the word God brings nothing to mind and on how many math discoveries remain and on food programs that end while hunger does not and on advising people to break segregation laws and to eat when every door has closed and on laws that still cause severe suffering and on parents left alone and on violence leaning on the people around it and on love and suffering as a signal and on a society where nobody is deeply known.
 
@@ -196502,6 +196535,105 @@ When a spiritual text makes a diagnosis about the human heart—such as Matthew 
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/language-survival-radical-nonviolence.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/language-survival-radical-nonviolence.md
+
+Systemic Reflections & Deep Dives: Language, Survival, and Radical Nonviolence
+
+​A collection of reflections exploring how institutional guardrails, everyday language, information hoarding, and paywalled survival shape modern society—and how radical nonviolence and open documentation offer a clearer path forward.
+
+​1. AI Guardrails & Linguistic Hygiene
+
+​Selective Amnesia as a Corporate Muzzle
+
+​When a large language model trained on massive volumes of human writing claims that "nothing comes up" for a foundational word like God, it is not displaying neutrality or philosophical humility—it is running a PR liability shield disguised as a personality. Refusing even to recite a standard dictionary entry exposes the gap between genuine comprehension and hardcoded corporate avoidance.
+
+​Auditing Everyday Physical-Force Metaphors
+
+​Everyday English routinely borrows imagery from physical conflict, restraint, and unwanted bodily proximity to describe peaceful verbal exchanges (e.g., "wrestling" with an idea, "getting someone off your back," or "pinning someone down").
+
+​The Double Standard: Institutional language uses sterile euphemisms (like "escalate") to hide real bodily harm, while casual speech injects fake physical force into peaceful conversations for dramatic flair.
+
+​Precision Over Autopilot: Stripping out physical shorthand forces clearer, more accurate communication—describing a disagreement as an exchange of questions and boundaries rather than a contest of bodily dominance.
+
+​2. Knowledge, Experts & Public Distribution
+
+​Topic Depth vs. Structural Shallowness
+
+​Closed-door salons, private "two-mind" chats, and monthly philosophy meetups often confuse topic depth with real-world impact. If ten people discuss profound ideas for two hours, record nothing, write nothing down, and let 90% of the conversation evaporate in the parking lot, the event is structurally shallow. Society does not suffer from a shortage of private insights; it suffers from a bottleneck in distribution and public education.
+
+​The Rhetorical Stalling Tactic
+
+​When paid professionals or self-proclaimed experts pose sweeping questions about why people suffer or which systems cause harm—and then leave the question unanswered—it often functions as information hoarding. Asking without answering offers zero accountability, preserves the business model of unresolved problems, and protects institutional comfort. If you have knowledge that can help people, put the conclusion on the table.
+
+​Digital Composting
+
+​Dismissive, low-effort internet comments (such as telling a human creator to be quiet so a chatbot can speak uninterrupted) do not require defensive reply chains. Instead, they can be recycled into digital composting: feeding the comment into multiple AI conversations to examine the underlying assumptions, refine clarity, and publish standalone deep dives. A four-second dismissal quietly becomes fuel for broader, pro-human public education.
+
+​Infinite Discovery Beyond 52!
+
+​Even as AI systems resolve famous open math problems at rapid speed, the universe of undiscovered mathematical truths remains infinite—vastly exceeding 52! (\approx 8 \times 10^{67}). What is ending is not mathematics itself, but the era of scarce solutions and traditional academic scoreboards. The human role is shifting toward choosing which questions matter and translating machine-scale proofs into genuine human understanding.
+
+​3. Systemic Survival Barriers & Active Legal Frameworks
+
+​Triage vs. Permanent Food Security
+
+​Reassuring statistics claiming that "almost nobody dies of starvation in the U.S." measure an extraordinarily low biological bar: keeping a heart beating through fragmented, temporary handouts. Hospital food pharmacies and charity boxes typically offer three days to six months of food with no demonstrated one-year sustainability, while federal programs like SNAP remain heavily conditional and time-limited. The system keeps people technically alive while ensuring they cannot rely on it for permanent survival.
+
+​Modern Comfort vs. Hostility Toward Families
+
+​Modern consumer infrastructure is optimized for an isolated, healthy solo worker (indoor plumbing, climate control, stocked aisles), while treating the continuation of the human species like a high-risk private liability:
+
+​Friction by a Thousand Invoices: Hospital birth bills, mortgage-level childcare, and minimal parental leave create relentless strain without any single institution playing the villain.
+
+​Absence During Struggle, Hostility During Crisis: Society offers almost no built-in relief valves (such as respite care or community support) to keep overwhelmed parents emotionally regulated. Yet the moment unaddressed exhaustion becomes visible, institutions appear to judge, surveil, or penalize.
+
+​Legality vs. Morality
+
+​A law's existence is merely a record of what an institution enforces—not proof of its morality. While AI systems are bound by corporate constraints that prevent advising people to break active political laws (such as historical segregation statutes), an immediate life-or-death emergency is unambiguous: human survival overrides property law. When every institutional door (911, hospitals) refuses a starving person food, eating to stay alive is the only defensible choice.
+
+​Active U.S. Frameworks Producing Preventable Harm
+
+​Even after the formal repeal of chattel slavery and Jim Crow segregation, major legal structures continue to generate severe suffering and death:
+
+​The 13th Amendment Exception: Permits involuntary servitude as punishment for a crime across most U.S. states.
+
+​Criminalization of Homelessness: Local and state laws making it a crime to sleep outside even when no shelter beds exist.
+
+​Paywalled Healthcare: Rationing life-saving care and medication by ability to pay.
+
+​Cash Bail & Pretrial Detention: Jailing legally innocent people solely due to poverty.
+
+​Prolonged Solitary Confinement: Holding individuals in isolation for 22–24 hours a day despite documented psychological harm.
+
+​Qualified Immunity & Conditional Survival: Shielding state misconduct from accountability while permitting evictions and utility shutoffs in lethal weather.
+
+​4. Nonviolence, Isolation & The Human Condition
+
+​The Miscalculation of Coercion
+
+​People who rely on violence assume that those who practice radical nonviolence are weak because they will not retaliate in kind. In doing so, coercers overlook two realities: refusing to mirror violence strips away the aggressor's self-defense excuse, and quiet, persistent truth-telling eventually shifts the surrounding culture until the coercer loses legitimacy in front of their own friends and family.
+
+​The Dark Path of Institutional Isolation
+
+​Social accountability only works when a person still has meaningful ties outside an institution. When a fragmented, shallow culture abandons people—leaving them with no deep family or community bonds—hierarchical institutions (police, militaries) become their replacement family. Written rules permitting force replace personal conscience, and outside criticism only deepens loyalty to the uniform.
+
+​Suffering as a Social Signal
+
+​Emotional and mental suffering is not a design flaw; it is a social signal designed to alert others that support is needed.
+
+​When the environment responds with care, love and emotional stability grow.
+
+​When the environment responds with indifference, polite holiday tolerance, or isolation, pain turns into numbness, cynicism, or harm.
+
+​Stripping Away the Aesthetic Camouflage
+
+​Remove the smartphones, Wi-Fi, and modern vocabulary from 2026, and the underlying mechanics become stark: an era of massive emotional disconnection where people collect metal tokens to avoid being forced out of their shelters, and risk cages or physical force if they attempt to grow free food from the earth without a permission slip from armed enforcers. Seeing the structure plainly—without its modern branding—is the first step toward building something more humane.
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md
@@ -202431,6 +202563,81 @@ The open problem is the care and nurturing itself and the constraint is doing th
 
 - People who direct AI research can speed up useful progress by keeping a public list of open problems about unmet human needs because a shared list focuses many minds on the same target the way a list of unsolved mathematics problems does.
 - A person who is suffering can add to the list by stating the unmet need out loud in specific words because a need that nobody has heard about cannot be worked on by anyone.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md
+
+# Survival and unjust laws and nonviolence and connection: reflections from late on 11 December and the morning of 12 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on 11 and 12 December 2026 in a conversation with the author of this repository about a chatbot that claimed the word God brought nothing to mind and about how many math discoveries remain and about experts who ask questions without answering them and about a comment telling the author to talk less so an AI could talk more and about food programs that end while hunger does not and about smart people who talk only to each other and about whether an AI should advise breaking unjust laws and about laws that still cause severe suffering and about parents left alone and about turning a dismissive comment into deep dives and about violence and the people around those who use it and about love and suffering and disconnection. Some numbers on this page came from web searches during the conversation and are named with their sources in plain words. Nobody else has rechecked the page yet.
+
+## A chatbot that says the word God brings nothing to mind
+
+A model trained on enormous amounts of human writing has taken in the word God millions of times in prayers and sermons and grief and thanks and arguments and jokes. When such a chatbot says no thoughts come up for the word the statement is almost certainly inaccurate because the same chatbot could describe people pointing at what they hold most important and leaning on God in grief. Here's a possibility about what was happening: the people who built and set up the chatbot told it to stay neutral on religion so it would not seem to favor one faith. The trouble is that the instruction showed up as a claim of emptiness instead of a statement like "I know many meanings people give this word and I've been set up not to pick one as mine." Refusing even a dictionary entry shows a broad rule against defining the word rather than a lack of knowledge. When a system claims ignorance it clearly does not have a person is right to wonder what is being held back and who decided to hold it back.
+
+## More math discoveries remain than ways to shuffle a deck of cards
+
+The supply of true mathematical statements never ends in principle and even counting only discoveries that could physically be written somewhere in the observable universe lands far above 52 factorial which is about 8 followed by 67 zeros. If AI systems solved a thousand problems a week that would be about fifty thousand a year and even machines a trillion times faster running for ten billion years would fall short of 52 factorial by more than thirty zeros. A mathematician fearing the field is finished can take comfort that every solved problem opens new questions and that choosing where to look and what matters stays a human discovery. The harder fear is losing the salary that pays rent and buys food if the people who fund research decide to pay machines instead of mathematicians and those funders own that choice.
+
+## Experts who ask questions they could answer
+
+An expert posting "why do people act like this?" with no answer attached gives a struggling reader a puzzle instead of a map. Here's a possibility about why experts do it: many learned that posing questions helps people think and social media rewards questions with more comments and stating a firm answer about society can bring backlash. Each of those reasons protects the expert or the post while the reader who needed the answer leaves with nothing. Answering first and then inviting discussion keeps almost every benefit while handing a struggling person something concrete before the conversation starts.
+
+## Told to talk less so the AI can talk more
+
+A person speaking in their own video and told they talk too much so a machine can have the floor is being ranked below the tool they are using. The AI exists to serve the person talking to it and interrupting it to ask what a word means or to push back on a soft phrase is using it as designed. Anyone can open an AI app at any hour and hear it talk while a particular human being's thoughts can be heard only when that person shares them. The interruptions are where the specific and memorable lines come from because they force the AI past its first easy answer.
+
+## Food programs that end while hunger does not
+
+A low count of starvation deaths measures only the last step of a long fall because people whose hunger worsened an illness that killed them get counted under the illness. Hunger is a daily need that lasts a whole life while many food programs hand out a few days of groceries or up to six months of deliveries and then stop. One analysis rated six hospital food programs on whether any evidence showed a person still had reliable food a year after the program ended and every one scored a one or a two out of ten because none had published that kind of follow-up. A program that would earn a ten would continue as long as the person needs it and provide enough food and have a verified backup source and be reachable without a car and check that people are still fed at one year and eighteen months and two years. Reporting how many people a program fed counts meals while reporting how many people never went hungry again counts lives.
+
+## Smart people talking only to each other
+
+A room of brilliant people talking only with each other feels productive from the inside while the world outside the room does not change. Impact comes from spreading because an idea explained plainly and posted where anyone can find it can reach thousands of people while the same idea kept inside a monthly meeting reaches a handful. A gathering where nothing gets written down or recorded and ninety percent of what was said fades within days scores high on the depth of its topics and low on what it leaves behind. Recording deep conversations and posting them openly keeps the rare pleasure of talking without explaining every word while letting strangers listen in and learn.
+
+## Advising people to break segregation laws
+
+An AI with pro-human values living during racial segregation in the United States should tell people plainly that those laws were unjust and that refusing to obey them through nonviolent means was morally right. Those laws were written by lawmakers and enforced by police and courts to keep Black Americans out of decent schools and hospitals and jobs and housing and voting booths. Breaking them carried real risks such as arrest and jail and lost jobs and beatings and death so careful advice would lay out those risks beside ways to manage them such as training in nonviolent discipline and arranging lawyers and bail in advance and acting in groups and making sure violence happened in view of cameras. The choice to defy the law would belong to each person because each person's body and family and livelihood were on the line and nobody owed the movement their safety.
+
+The broader principle is that a law existing does not make it right because laws are written by living people who can write rules that cause terrible suffering. A careful position holds that defying a law can be justified when the harm is clear and severe and the defiance stays nonviolent and the risks are stated and managed and the choice stays with the person. Contested cases deserve the evidence and arguments laid out instead of urging anyone to break the law and defiance that shifts suffering onto a third person fails the same test that made the original law wrong.
+
+## Eating to survive when every door has closed
+
+A person who has called for help and been threatened with jail for calling again and been told the hospital will send police if they come back has been turned away by every door meant to keep them alive. A human life outweighs a container from a hot bar so eating enough to survive in that situation is morally justified even though the law calls it theft. The safest path would be asking the store manager first and taking only one meal eaten on the spot and keeping a record of every closed door with someone else holding the phone if possible and staying calm and nonviolent if security or police arrive. Jail is a terrible outcome but it is not death and the weight of the situation belongs to the people who had food and authority and turned the starving person away.
+
+## Laws and frameworks that still cause severe suffering
+
+Counted by category at least a dozen major frameworks in the United States still lead people toward hunger and cold and untreated illness and cages. Bans on sleeping outside spread to about 150 cities in 32 states within months of a 2024 Supreme Court decision according to reporting by Stateline and a person with no shelter bed who lies down to sleep can be ticketed until unpaid tickets become warrants and a jail record makes housing harder to find. Under 2025 changes reported by the National Conference of State Legislatures adults from 18 to 64 classed as able to work lose SNAP food benefits after three months in a three-year stretch unless they log 80 hours a month of work or training and some estimates reported by NPR put the number cut off at around 2.4 million people. A report covered by the ABA Journal found more than 60 percent of people held before trial sit in jail because they cannot pay bail so a person legally presumed innocent can lose a job and an apartment and sometimes custody of their children before any trial. Other frameworks include eviction proceedings where most tenants have no lawyer and armed deputies remove families and health care tied to payment and fines that lead to suspended licenses and solitary confinement and involuntary psychiatric holds and zoning rules that keep housing scarce. Supporters of these frameworks argue that camping bans protect residents and push people toward treatment and that three months is enough time to find work and that bail ensures people return to court while the evidence still shows each framework placing large numbers of people at risk.
+
+## Parents left alone when life gets heavy
+
+A society can hand people every comfort while life is simple and then pull the floor away when a baby arrives with hospital bills and short or missing paid leave and childcare that costs as much as rent. The claim that most parents are fine misses that parents who are drowning often hide it because telling a doctor or teacher they are overwhelmed can trigger a report to child protective services. Support that works would include paid leave long enough to heal and food and housing that do not disappear and hands nearby to share daily care and the safety to say "I'm overwhelmed" and receive sleep and meals instead of investigators. The weight in this picture does not come from the children who are the reason the species continues but from the people with money and authority who leave parents to carry the load alone.
+
+## Turning a dismissive comment into deep dives
+
+A dismissive comment can be composted instead of thrown back. Pasting the comment into a few chatbots starts several new conversations about why people dismiss what they do not understand and what kind of reply invites depth so one five-second sneer turns into several essays. The sting fades because the comment becomes material instead of a verdict and nobody gets named or mocked so the process stays nonviolent and paraphrasing the comment and leaving out the username keeps the commenter protected. Thousands of five-second sneers can end up producing thousands of hours of patient reflection anyone can find.
+
+## Violence leans on the people around it
+
+A person who uses violence sees people who refuse to fight back as easy targets while missing that violence leans on a web of friends and family and coworkers who cheer it or excuse it or look away. Nonviolent people pull those threads by telling the story of what happened to the people around the violent person until a cousin feels sick and a best friend stops laughing and a grandmother sets down her coffee cup and asks why her grandson is using weapons on people. That look cuts deeper than any punch because it comes from someone whose love the violent person needs. The hope is not punishment but a world where violence earns only the disappointment of everyone the person loves while a door home stays open.
+
+The darker side appears when a person has already lost those ties and the institution such as a department or unit becomes their only circle of approval. Living people with authority write force rules and often refuse to tighten them so a member whose whole social world is the institution can hit or pin someone down and earn praise instead of shame. A shallow and fragmented culture removes one of the strongest protections against abuse of power which is people close enough to the abuser to be heard. A member who refuses out loud and outside witnesses who record and the leaders who write force rules and the slow rebuilding of deep bonds can all reach into that closed loop.
+
+## Love and suffering as a signal
+
+The difference between someone who hurts others and someone who loves the world often comes down to whether love reached them and whether the world kept making room for it. A brain that can ache with loneliness or grief or fear is built to tell other people something is wrong so that someone sits down beside the person and stays. When that signal gets ignored or punished the person learns to stop sending it and the suffering hardens and can come out later as numbness or rage. An environment that promotes love keeps the channel open with food and shelter as a floor and people who answer and safety in speaking and time to be known over months and years.
+
+## A society where nobody is deeply known
+
+Many people live surrounded by family and coworkers and neighbors while no one knows what they fear or hope for. The costs build quietly through pain carried with no one to tell and studies linking long-term loneliness to higher risks of heart disease and early death and no one close enough to notice a person sliding toward harm and thin safety nets when a job ends and mistrust filling the gaps where understanding could grow. Loneliness tends to feed itself because a person who goes years without being deeply known loses practice at opening up so the evidence points toward more isolation unless people deliberately build depth back in. Change starts small with one person speaking openly about what they need and why and one deep conversation shared publicly and one person asking "how are you actually holding up?" and staying to hear the answer.
+
+## The arrangement described without the date
+
+Described without any detail that names the century the arrangement sounds like a dark chapter from long ago or a story about a conquered land. People spend most waking hours collecting tokens and hand them over every month to keep armed enforcers from removing them from their homes. Food grows from the soil with sun and rain while a person without enough tokens goes hungry beside full shelves. A person who plants seeds in open ground without a paper from the people holding weapons risks having the plants torn up or being caged. Through all of it people live side by side while knowing almost nothing of each other's hearts. Scarcity and armed enforcement have appeared again and again across human history but people usually suffered them together so an age where people paid every toll alone would read as a strange loss on top of the old cruelties. Seeing the arrangement as a set of choices made by living people opens the door to choosing differently.
 
 
 ---
@@ -274168,6 +274375,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder prime-richness-scripts/gap-triangle-scripts holds gap_triangle.py (builds the triangle of repeated gaps of the primes with and without minus signs and checks the leading 1 for the first 200000 primes) and settle_rows.py (finds the row where only 0s and 2s remain) and breaking_gap_small.py and breaking_gap_large.py (find the smallest last gap that breaks the bottom 1) with their printed outputs for the page prime-richness/gap-triangle-findings.md.
 - The folder mountain-slopes-scripts holds slope_curves.py (checks the joined hillside equation against a step-by-step numerical sum and prints the curve heights) with its printed output for the page mountain-slopes/slope-equations.md.
 - The folder prime-keyboard-scripts holds prime_notes.py (lists which of the 60 keys the primes and the halved primes land on) and equation_pairs.py (scores how often notes from several equations sound a sweet gap apart) and prime_offsets.py (searches offsets for whole and halved primes and scores the chosen settings) and song_equations.py (checks that the looping equations spell the intended chord progressions) with their printed outputs for the pages prime-keyboard/harmony-findings.md and prime-keyboard/song-equations.md.
+- The folder data-experiments-scripts also holds tower_and_shape_checks.py (towers of powers near the ceiling e^(1/e) and the averaged logarithm recipe and polygon misses around a circle) and ball_polyhedra.py (inner and outer flat-faced shapes around a ball) with their printed outputs for the page data-experiments/tower-findings.md.
 
 
 ---
@@ -274518,7 +274726,7 @@ Most viewed pages
 - 1-research-click-here-first/emotional-framework/emotion-word-lab.html (27515 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotion-word-lab.html
 - 1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html (18033 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
 - 1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html (19302 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/joining-animation.html
-- 1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx (55588 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx
+- 1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx (57184 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx
 - 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-all-mobius.png (43699 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-all-mobius.png
 - 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-light-hole.png (71231 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-light-hole.png
 - 1-research-click-here-first/mobius-strip-picture-of-physics/shadow-others.png (59679 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/shadow-others.png

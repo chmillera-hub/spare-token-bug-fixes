@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2700,
- "total_bytes": 375794126,
+ "file_count": 2702,
+ "total_bytes": 375828689,
  "files": [
   {
    "path": ".gitignore",
@@ -847,7 +847,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/README.md",
    "title": "Data experiments",
-   "bytes": 1025,
+   "bytes": 1502,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/README.md",
@@ -7957,7 +7957,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
    "title": "The Mobius Strip Picture of Physics",
-   "bytes": 140641,
+   "bytes": 144065,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
@@ -8038,7 +8038,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx",
    "title": "mobius-physics.docx",
-   "bytes": 55588,
+   "bytes": 57184,
    "type": "docx",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.docx",
@@ -8047,7 +8047,7 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.txt",
    "title": "mobius-physics.txt",
-   "bytes": 139772,
+   "bytes": 143847,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/mobius-physics.txt",
@@ -9703,7 +9703,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 83266,
+   "bytes": 84158,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10637,6 +10637,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/label-not-sentence.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/language-survival-radical-nonviolence.md",
+   "title": "language-survival-radical-nonviolence.md",
+   "bytes": 8139,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/language-survival-radical-nonviolence.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/language-survival-radical-nonviolence.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md",
    "title": "Links and libraries and small accounts and silence and tiers: reflections on how writing gets found and why a small profile can feel like a treasure and why hiding knowledge about bodies fails and how each leap in communication speeds the next",
    "bytes": 11263,
@@ -11319,6 +11328,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md",
+   "title": "Survival and unjust laws and nonviolence and connection: reflections from late on 11 December and the morning of 12 December 2026",
+   "bytes": 15624,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md",
@@ -19846,7 +19864,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 30141,
+   "bytes": 30477,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",

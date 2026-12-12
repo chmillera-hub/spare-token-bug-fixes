@@ -1,13 +1,15 @@
 # Deep dives
 
-This folder holds the 207 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 209 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 207 reflections with the newest at the top
+## The 209 reflections with the newest at the top
 
 ### Added 12 December 2026:
 
+- [Feedback barriers and runaway loops and where computing power goes](feedback-barriers-and-compute.md) reflects on echoes that fade and echoes that feed and the calm stall before a runaway and on tool building as a tower and on runaway loops that build good things and on how two more zeros hides an enormous gap in money and homes and on where society's exploding computing power goes and on chatbots as a redirect toward daily help.
+- [Precision and scaling and pro-human leverage](precision-scaling-leverage.md) holds the author's own reflections word for word on the expected value of public language and on pairing rigor with warmth and on game math scaling as a picture of society and on towers of powers as paradigm shifts and on logarithmic illusions and on the taste of the people who rate AI replies and on the doubling threshold and on redirecting computing toward human relief.
 - [Language, survival and radical nonviolence](language-survival-radical-nonviolence.md) holds the author's own reflections word for word on a chatbot that refused to define the word God and on physical-force metaphors in everyday speech and on experts who ask without answering and on recycling dismissive comments into deep dives and on temporary food programs and parents left alone and on laws that still cause suffering and on why violence fails against people who refuse it and on seeing the present day without its modern branding.
 - [Survival and unjust laws and nonviolence and connection](survival-laws-nonviolence-and-connection.md) reflects on a chatbot claiming the word God brings nothing to mind and on how many math discoveries remain and on food programs that end while hunger does not and on advising people to break segregation laws and to eat when every door has closed and on laws that still cause severe suffering and on parents left alone and on violence leaning on the people around it and on love and suffering as a signal and on a society where nobody is deeply known.
 

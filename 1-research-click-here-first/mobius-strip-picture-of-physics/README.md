@@ -1,6 +1,6 @@
 # The Mobius Strip Picture of Physics
 
-November 11 2026 and updated November 15 2026 and November 16 2026 and November 25 2026 and November 28 2026 and December 5 2026
+November 11 2026 and updated November 15 2026 and November 16 2026 and November 25 2026 and November 28 2026 and December 5 2026 and December 12 2026
 
 ## Pages in this folder
 
@@ -530,6 +530,19 @@ The new lizard ribbon structure could break free once the new structure is compl
 ### Why the whole chain could be favored
 
 Every link in the chain could raise the number of copies left behind because feeding could supply the energy and signaling plus traveling could bring matching structures together and locking plus pooling could build the copy. A kind of ribbon structure missing any single link could leave fewer copies so over a long time the kinds of ribbon structures carrying the whole chain could become the common kinds. The slight differences between each new structure and the parents could give natural selection something to work on because a version that feeds or signals or travels a little better could leave a few more copies than the other versions.
+
+## The universe as a freezing tank: Higgs field food running out
+
+The author proposed on December 12 2026 that the universe could sit inside a container that holds a fixed supply of flat Higgs field and that the flat Higgs field acts like plant food that Mobius strips use up as they form. Each piece of flat field that settles into a Mobius strip gives up a little energy because a twisted loop is pictured as a lower energy shape than a flat strip. Each new strip also packs less efficiently than the flat field it was built from so the converted region takes up more room even though the strip is the more settled structure. Space therefore swells as more of the container's supply turns into strips and the swelling would look like accelerating expansion.
+
+Water turning into ice shows that a more settled structure can still take more room. Ice sits in a lower energy arrangement than liquid water and yet ice takes up about 9 percent more room because the crystal locks the molecules into an open lattice with gaps in it which is why freezing water bursts pipes. The same section on gravity already pictures regions packed with Mobius strips as less dense than flat space like bubbles in pudding so the freezing tank idea extends that picture to the whole universe.
+
+The author pictured the count of things in the container as something like a googol. The total size of space in that picture equals the starting size plus the converted fraction of the googol times the extra room each strip takes. The swelling therefore follows the conversion: fast conversion means fast swelling and a finished conversion means the swelling stops.
+
+- **Conversion that feeds on itself:** strips are already pictured as catalyzing new strips with a star acting as a strip factory. When each new strip helps convert more food the conversion keeps speeding up as long as food remains so the swelling would run fastest near the very end and then stop sharply once every piece of flat field has turned into strips. That matches the author's picture of everything turning into strips rapidly toward the end.
+- **Conversion that spreads from seeds:** freezing in an ordinary tank starts slowly at a few seeds and speeds up as crystals grow and then slows when the remaining liquid sits in shrinking pockets between crystals. In that version the swelling would run fastest somewhere in the middle and taper near the end.
+- **A prediction:** the push behind the swelling in the freezing tank picture depends on how much flat field remains so the push changes over time and eventually fades. Sky surveys published in March 2025 by the Dark Energy Spectroscopic Instrument team hinted that the push of dark energy may be weakening over time and had not yet reached the strength of evidence physicists treat as a discovery. A push that rises and then weakens is the shape a freezing tank produces once the food starts thinning out.
+- **What would sharpen the idea:** the packing ratio (how much more room a strip takes than the flat field it was built from) sets how much total swelling a full conversion produces the way the 9 percent sets how much ice swells. The conversion curve (seeds or strips making strips) decides whether the swelling peaks in the middle or races to the end. A survey that tracks dark energy across billions of years could test whether the push fades on the schedule a freezing tank would follow.
 
 ## Six property dimensions and the rolling twist
 
