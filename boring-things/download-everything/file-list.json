@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2736,
- "total_bytes": 376231388,
+ "file_count": 2737,
+ "total_bytes": 376235740,
  "files": [
   {
    "path": ".gitignore",
@@ -946,7 +946,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/ranked-numbers.md",
    "title": "Every number on the ladder ranked from largest to smallest",
-   "bytes": 54533,
+   "bytes": 54621,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/ranked-numbers.md",
@@ -20008,7 +20008,7 @@
   {
    "path": "boring-things/research-program-files/README.md",
    "title": "Program files behind the research pages",
-   "bytes": 31930,
+   "bytes": 32130,
    "type": "md",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md",
@@ -20418,6 +20418,15 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_near_miss_records.json",
+   "title": "number_ladder_near_miss_records.json",
+   "bytes": 4064,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_near_miss_records.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_near_miss_records.json"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py",

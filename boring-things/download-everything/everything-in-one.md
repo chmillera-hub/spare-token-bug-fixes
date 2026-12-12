@@ -9912,9 +9912,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Every number on the ladder ranked from largest to smallest
 
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 as a plain list of all 343 numbers in the app number-ladder.html in this folder after the author of this repository asked for the full ranking with descriptions in a markdown file. The math values were computed at 40 digits and the physics values are the 2022 recommended values (see the page number-ladder.md in this folder for the findings and the programs). No other person has reviewed the page.
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 as a plain list of all 343 numbers in the app number-ladder.html in this folder after the author of this repository asked for the full ranking with descriptions in a markdown file. The math values were computed at 30 to 40 digits and the physics values are the 2022 recommended values (see the page number-ladder.md in this folder for the findings and the programs). The program number_ladder_markdown.py rebuilds this page whenever the ladder changes. No other person has reviewed the page.
 
-Each line shows the rank and the value (with its unit for physics constants) and the name and the group in brackets and then the reason the number is on the ladder. Values with units change rank when the units change so their order is for fun rather than meaning. Biology values are typical sizes rather than exact constants.
+Each line shows the rank and the value (with its unit where one applies) and the name and the group in brackets and then the reason the number is on the ladder. Values with units change rank when the units change so their order is for fun rather than meaning. Biology values are typical sizes rather than exact constants.
 
 ## Near-miss records
 
@@ -275725,6 +275725,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder data-experiments-scripts also holds collatz_steps.c (average Collatz steps for odd primes and odd non-primes and paths of the 5x + 1 rule) and prime_sums.c (neighbors whose prime sums differ by exactly 1 or match) and prime_scramble.py (factors 3^k + 1 and the Collatz path from 27) with their printed outputs for the page data-experiments/collatz-primes.md.
 - The folder data-experiments-scripts also holds number_ladder_math.py (computes the math constants at 40 digits) and number_ladder_physics.py (reads physics constants from the 2022 recommended table) and number_ladder_values.json (every rung with its value and note) for the page data-experiments/number-ladder.md.
 - The folder data-experiments-scripts also holds number_ladder_golden.py (computes the 60 numbers from the author's golden ratio notes at 30 digits) for the page data-experiments/number-ladder.md.
+- The folder data-experiments-scripts also holds number_ladder_markdown.py which rebuilds data-experiments/ranked-numbers.md from the ladder's value files so the markdown list always matches the app.
 
 
 ---
@@ -276567,6 +276568,7 @@ Most viewed pages
 - boring-things/research-program-files/data-experiments-scripts/letter_shift.py (1687 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_golden.py (5905 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_golden.py
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py (10797 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py
+- boring-things/research-program-files/data-experiments-scripts/number_ladder_near_miss_records.json (4064 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_near_miss_records.json
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py (10179 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json (50965 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json
 - boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py (3260 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py
