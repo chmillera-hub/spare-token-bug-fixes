@@ -61,52 +61,6 @@ header p{color:var(--soft);margin:6px 0 0;max-width:62ch}
 </section>
 
 <style>
-.nav{display:flex;gap:10px;margin:0 0 12px}
-.nav button{min-height:44px;padding:0 18px;border:1.5px solid var(--line);background:var(--bg);border-radius:22px;cursor:pointer;font-weight:500}
-.focus{background:var(--card);border-radius:18px;padding:18px;border-top:6px solid var(--k)}
-.kind{font-size:13px;font-weight:600;color:var(--k)}
-.focus h2{font-size:clamp(28px,7vw,40px);margin:4px 0 8px}
-.focus .note{margin:0 0 6px;max-width:62ch}
-.grp{margin-top:16px}
-.grp h3{font-family:Inter,sans-serif;font-size:14px;font-weight:600;color:var(--soft);margin:0 0 8px}
-.chips{display:flex;flex-direction:column;gap:8px}
-.chip{display:block;width:100%;text-align:left;border:1.5px solid var(--line);border-left:6px solid var(--k);background:var(--bg);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:44px}
-.chip.dash{border-style:dashed;border-left-style:solid}
-.chip b{font-weight:600}
-.chip small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
-.empty{color:var(--soft);font-size:14px;margin:0}
-</style>
-<div class="nav"><button id="back" type="button">Back</button><button id="home" type="button">Start over</button></div>
-<section class="focus" id="focus" aria-live="polite"></section>
-
-<style>
-.block{margin-top:28px}
-.block h2{font-size:28px;margin-bottom:6px}
-.block>p{color:var(--soft);margin:0 0 12px;max-width:62ch}
-.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-.presets button,.go{min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--acc);background:var(--bg);color:var(--acc);font-weight:500;cursor:pointer}
-.go{background:var(--acc);color:var(--bg)}
-.pick{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:12px}
-@media(min-width:620px){.pick{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}}
-.pick select{min-height:48px;font-size:16px;padding:0 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);width:100%}
-.path{display:flex;flex-direction:column;gap:0}
-.step{border-left:3px solid var(--k);padding:6px 0 6px 14px}
-.step button{border:0;background:none;padding:0;font-weight:600;font-size:17px;cursor:pointer;color:var(--k);min-height:32px;text-align:left}
-.link{font-size:13px;color:var(--soft);padding:4px 0 4px 14px;border-left:3px dotted var(--line)}
-</style>
-<section class="block">
-<h2>Hidden path finder</h2>
-<p>Pick any two items and the finder traces the shortest chain of ties between them with the equation behind each tie.</p>
-<div class="presets" id="presets"></div>
-<div class="pick">
-<select id="from" aria-label="Start item"></select>
-<select id="to" aria-label="End item"></select>
-<button class="go" id="find" type="button">Find the path</button>
-</div>
-<div class="path" id="path"></div>
-</section>
-
-<style>
 .rank{display:flex;flex-direction:column;gap:6px}
 .row{display:grid;grid-template-columns:34px minmax(0,1fr) 44px;gap:8px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:4px 0;cursor:pointer;min-height:44px}
 .row .no{font-weight:600;color:var(--soft);text-align:right}
@@ -154,6 +108,52 @@ header p{color:var(--soft);margin:6px 0 0;max-width:62ch}
 <p>Each of these constants has a recipe that produces it but no known equation ties it to any other constant. Their only lines in the web are the recipes that define them or limits.</p>
 <div id="lonelist"></div>
 </div>
+</section>
+
+<style>
+.nav{display:flex;gap:10px;margin:0 0 12px}
+.nav button{min-height:44px;padding:0 18px;border:1.5px solid var(--line);background:var(--bg);border-radius:22px;cursor:pointer;font-weight:500}
+.focus{background:var(--card);border-radius:18px;padding:18px;border-top:6px solid var(--k)}
+.kind{font-size:13px;font-weight:600;color:var(--k)}
+.focus h2{font-size:clamp(28px,7vw,40px);margin:4px 0 8px}
+.focus .note{margin:0 0 6px;max-width:62ch}
+.grp{margin-top:16px}
+.grp h3{font-family:Inter,sans-serif;font-size:14px;font-weight:600;color:var(--soft);margin:0 0 8px}
+.chips{display:flex;flex-direction:column;gap:8px}
+.chip{display:block;width:100%;text-align:left;border:1.5px solid var(--line);border-left:6px solid var(--k);background:var(--bg);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:44px}
+.chip.dash{border-style:dashed;border-left-style:solid}
+.chip b{font-weight:600}
+.chip small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+.empty{color:var(--soft);font-size:14px;margin:0}
+</style>
+<div class="nav"><button id="back" type="button">Back</button><button id="home" type="button">Start over</button></div>
+<section class="focus" id="focus" aria-live="polite"></section>
+
+<style>
+.block{margin-top:28px}
+.block h2{font-size:28px;margin-bottom:6px}
+.block>p{color:var(--soft);margin:0 0 12px;max-width:62ch}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.presets button,.go{min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--acc);background:var(--bg);color:var(--acc);font-weight:500;cursor:pointer}
+.go{background:var(--acc);color:var(--bg)}
+.pick{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:12px}
+@media(min-width:620px){.pick{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}}
+.pick select{min-height:48px;font-size:16px;padding:0 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);width:100%}
+.path{display:flex;flex-direction:column;gap:0}
+.step{border-left:3px solid var(--k);padding:6px 0 6px 14px}
+.step button{border:0;background:none;padding:0;font-weight:600;font-size:17px;cursor:pointer;color:var(--k);min-height:32px;text-align:left}
+.link{font-size:13px;color:var(--soft);padding:4px 0 4px 14px;border-left:3px dotted var(--line)}
+</style>
+<section class="block">
+<h2>Hidden path finder</h2>
+<p>Pick any two items and the finder traces the shortest chain of ties between them with the equation behind each tie.</p>
+<div class="presets" id="presets"></div>
+<div class="pick">
+<select id="from" aria-label="Start item"></select>
+<select id="to" aria-label="End item"></select>
+<button class="go" id="find" type="button">Find the path</button>
+</div>
+<div class="path" id="path"></div>
 </section>
 
 <style>
