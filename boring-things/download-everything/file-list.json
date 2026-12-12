@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2729,
- "total_bytes": 376022364,
+ "file_count": 2734,
+ "total_bytes": 376126130,
  "files": [
   {
    "path": ".gitignore",
@@ -847,7 +847,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/README.md",
    "title": "Data experiments",
-   "bytes": 4964,
+   "bytes": 5180,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/README.md",
@@ -915,6 +915,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/letter-frequency.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/letter-frequency.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/number-ladder.html",
+   "title": "number-ladder.html",
+   "bytes": 42352,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/number-ladder.html"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/number-ladder.md",
+   "title": "A ladder of 225 numbers and the near misses and the 163 family found along the way",
+   "bytes": 8455,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/number-ladder.md"
   },
   {
    "path": "1-research-click-here-first/data-experiments/omega-and-gamma.md",
@@ -20373,6 +20391,33 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py",
+   "title": "number_ladder_math.py",
+   "bytes": 10797,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py",
+   "title": "number_ladder_physics.py",
+   "bytes": 10179,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json",
+   "title": "number_ladder_values.json",
+   "bytes": 31767,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py",

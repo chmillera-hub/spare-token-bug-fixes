@@ -11,7 +11,7 @@
 
 ## How the app works
 
-Open number-ladder.html in a browser. Every rung shows its value and name and a one-line reason it is included. Tapping a rung opens its full note and the next larger and next smaller rungs with the gap to each. Largest first and Smallest first flip the order and tap chips filter by group (circle turning and growth and towers and primes and zeta and geometry and repeated rules and the 163 family and four physics groups). A dot plot stacks every value between −2 and 5 on a number line and a list ranks the closest neighboring pairs among numbers without units.
+The page ranked-numbers.md in this folder lists every rung in plain text. Open number-ladder.html in a browser. Every rung shows its value and name and a one-line reason it is included. Tapping a rung opens its full note and the next larger and next smaller rungs with the gap to each. Largest first and Smallest first flip the order and tap chips filter by group (circle turning and growth and towers and primes and zeta and geometry and repeated rules and the 163 family and four physics groups). A dot plot stacks every value between −2 and 5 on a number line and a list ranks the closest neighboring pairs among numbers without units.
 
 ## Near misses found in this exploration
 
