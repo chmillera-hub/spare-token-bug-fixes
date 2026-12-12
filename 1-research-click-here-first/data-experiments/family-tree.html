@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family tree of math</title>
+<meta name="claude:search" content="An explorer that shows how famous math ideas produce each other: roots like counting and polynomial equations produce tools like e^x and the zeta function which produce constants like pi and phi and gamma. Tap any item to see what produced it and what it produces and what it relates to. A path finder traces the hidden chain between any two items. Like a family tree or mind map of mathematics.">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--soft:light-dark(#5d5a57,#a9a8b8);--line:light-dark(#e3e2ea,#262838);--card:light-dark(#f5f6fb,#161827);--acc:light-dark(#1d2bd8,#8f99ff);--root:light-dark(#14110f,#ecebf3);--tool:light-dark(#0f6e56,#5dcaa5);--bridge:light-dark(#6a3fc4,#b9a3f5);--const:light-dark(#1d2bd8,#8f99ff);--lone:light-dark(#b42318,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+button,select{font:inherit;color:inherit}
+button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+header{padding:8px 0 14px}
+header h1{font-size:clamp(32px,8vw,48px)}
+header p{color:var(--soft);margin:6px 0 0;max-width:62ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin:12px 0 0;font-size:13px;color:var(--soft)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--c);vertical-align:-1px}
+</style>
+<header>
+<h1>Family tree of math</h1>
+<p>Tap any item to see what produced it and what it produces and what it relates to. Solid ties are exact equations. Dashed ties are limits or shared rules only.</p>
+<div class="legend">
+<span style="--c:var(--root)">roots</span><span style="--c:var(--tool)">tools</span><span style="--c:var(--bridge)">number families</span><span style="--c:var(--const)">constants</span><span style="--c:var(--lone)">no known tie yet</span>
+</div>
+</header>
+
+<style>
+.web{margin:0 0 18px}
+.wbox{position:relative;background:var(--card);border-radius:18px;overflow:hidden}
+#web{display:block;width:100%;height:clamp(340px,100vw,620px);touch-action:none}
+#web line{stroke:var(--soft);stroke-opacity:.35;stroke-width:1}
+#web line.dash{stroke-dasharray:4 4}
+#web line.hot{stroke:var(--acc);stroke-opacity:1;stroke-width:2.2}
+#web circle{stroke:var(--bg);stroke-width:1.5;cursor:pointer}
+#web circle.dim,#web text.dim{opacity:.18}
+#web line.dim{stroke-opacity:.06}
+#web text{font-family:Inter,sans-serif;font-weight:600;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--card);stroke-width:3px}
+#web text.small{display:none}
+#web.close text.small{display:block}
+.wtools{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0}
+.wtools button{min-height:44px;min-width:52px;padding:0 16px;border:1.5px solid var(--line);background:var(--bg);border-radius:22px;cursor:pointer;font-weight:600;font-size:18px}
+.wtools button.txt{font-size:15px}
+.cap{margin:10px 0 0;font-size:15px;min-height:24px}
+.cap button{margin-left:8px;min-height:40px;padding:0 14px;border-radius:20px;border:1.5px solid var(--acc);background:var(--bg);color:var(--acc);font-weight:500;cursor:pointer}
+</style>
+<section class="web">
+<div class="wbox"><svg id="web" role="img" aria-label="Web of every item where bigger circles have more connections"></svg></div>
+<div class="wtools"><button id="zin" type="button" aria-label="Zoom in">+</button><button id="zout" type="button" aria-label="Zoom out">−</button><button id="zreset" class="txt" type="button">Reset view</button><button id="zclear" class="txt" type="button">Clear highlight</button></div>
+<p class="cap" id="cap">Bigger circles have more connections and the number beside each name counts them. Pinch or tap plus to zoom in and see every name. Drag to move around. Tap a circle to light up its ties.</p>
+</section>
+
+<style>
+.nav{display:flex;gap:10px;margin:0 0 12px}
+.nav button{min-height:44px;padding:0 18px;border:1.5px solid var(--line);background:var(--bg);border-radius:22px;cursor:pointer;font-weight:500}
+.focus{background:var(--card);border-radius:18px;padding:18px;border-top:6px solid var(--k)}
+.kind{font-size:13px;font-weight:600;color:var(--k)}
+.focus h2{font-size:clamp(28px,7vw,40px);margin:4px 0 8px}
+.focus .note{margin:0 0 6px;max-width:62ch}
+.grp{margin-top:16px}
+.grp h3{font-family:Inter,sans-serif;font-size:14px;font-weight:600;color:var(--soft);margin:0 0 8px}
+.chips{display:flex;flex-direction:column;gap:8px}
+.chip{display:block;width:100%;text-align:left;border:1.5px solid var(--line);border-left:6px solid var(--k);background:var(--bg);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:44px}
+.chip.dash{border-style:dashed;border-left-style:solid}
+.chip b{font-weight:600}
+.chip small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+.empty{color:var(--soft);font-size:14px;margin:0}
+</style>
+<div class="nav"><button id="back" type="button">Back</button><button id="home" type="button">Start over</button></div>
+<section class="focus" id="focus" aria-live="polite"></section>
+
+<style>
+.block{margin-top:28px}
+.block h2{font-size:28px;margin-bottom:6px}
+.block>p{color:var(--soft);margin:0 0 12px;max-width:62ch}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.presets button,.go{min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--acc);background:var(--bg);color:var(--acc);font-weight:500;cursor:pointer}
+.go{background:var(--acc);color:var(--bg)}
+.pick{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:12px}
+@media(min-width:620px){.pick{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}}
+.pick select{min-height:48px;font-size:16px;padding:0 10px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);width:100%}
+.path{display:flex;flex-direction:column;gap:0}
+.step{border-left:3px solid var(--k);padding:6px 0 6px 14px}
+.step button{border:0;background:none;padding:0;font-weight:600;font-size:17px;cursor:pointer;color:var(--k);min-height:32px;text-align:left}
+.link{font-size:13px;color:var(--soft);padding:4px 0 4px 14px;border-left:3px dotted var(--line)}
+</style>
+<section class="block">
+<h2>Hidden path finder</h2>
+<p>Pick any two items and the finder traces the shortest chain of ties between them with the equation behind each tie.</p>
+<div class="presets" id="presets"></div>
+<div class="pick">
+<select id="from" aria-label="Start item"></select>
+<select id="to" aria-label="End item"></select>
+<button class="go" id="find" type="button">Find the path</button>
+</div>
+<div class="path" id="path"></div>
+</section>
+
+<style>
+.rank{display:flex;flex-direction:column;gap:6px}
+.row{display:grid;grid-template-columns:34px minmax(0,1fr) 44px;gap:8px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:4px 0;cursor:pointer;min-height:44px}
+.row .no{font-weight:600;color:var(--soft);text-align:right}
+.row .nm{font-weight:500;font-size:15px}
+.row .bar{height:12px;border-radius:6px;background:var(--line);margin-top:4px;overflow:hidden;display:flex}
+.row .bar i{display:block;height:100%;background:var(--k)}
+.row .bar i.d{opacity:.4}
+.row .ct{font-weight:600;font-size:18px;text-align:right}
+.lonebox{margin-top:22px;border:2px dashed var(--lone);border-radius:18px;padding:16px}
+.lonebox h3{font-size:22px;color:var(--lone);margin:0 0 6px}
+.lonebox>p{margin:0 0 12px;color:var(--soft);max-width:62ch}
+.lone{border-top:1px solid var(--line);padding:10px 0}
+.lone button{border:0;background:none;padding:0;font-weight:600;font-size:17px;color:var(--lone);cursor:pointer;min-height:36px;text-align:left}
+.lone p{margin:2px 0 0;font-size:14px;color:var(--soft)}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin:0 0 10px}
+.key span::before{content:"";display:inline-block;width:18px;height:10px;border-radius:5px;background:var(--acc);margin-right:6px;vertical-align:-1px}
+.key span.d::before{opacity:.4}
+</style>
+<section class="block">
+<h2>Ranking by connections</h2>
+<p>Every item ranked from most ties to fewest. The solid part of each bar counts exact equations and the faded part counts limits or shared rules. Tap a row to open that item.</p>
+<div class="key"><span>exact equations</span><span class="d">limits or shared rules</span></div>
+<div class="rank" id="rank"></div>
+<div class="lonebox">
+<h3>Zero known ties to any other constant</h3>
+<p>Each of these constants has a recipe that produces it but no known equation ties it to any other constant. Their only lines in the web are the recipes that define them or limits.</p>
+<div id="lonelist"></div>
+</div>
+</section>
+
+<style>
+.lvl{margin-top:18px}
+.lvl h3{font-family:Inter,sans-serif;font-size:15px;font-weight:600;margin:0 0 8px;color:var(--k)}
+.grid{display:flex;flex-wrap:wrap;gap:8px}
+.pill{min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid var(--k);background:var(--bg);color:var(--ink);cursor:pointer}
+.pill.on{background:var(--k);color:var(--bg)}
+</style>
+<section class="block">
+<h2>Everything by level</h2>
+<p>Roots produce tools. Tools and number families produce constants. Outsiders are built from repeated rules and resist the smooth tools.</p>
+<div id="levels"></div>
+</section>
+
+<style>
+footer{margin:36px 0 20px;color:var(--soft);font-size:13px}
+</style>
+<footer>Built by one AI model (Claude) on 12 December 2026 from a long conversation with the author and checked with short calculations. No other person has reviewed it.</footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+const N=[
+["count","Counting","root","Whole numbers and adding 1 again and again. Counting ways to choose and line up and split things produces most number families."],
+["poly","Polynomial equations","root","Equations like ax² + bx + c = 0 solved by the quadratic formula x = (−b ± √(b² − 4ac)) ÷ 2a. The part under the root decides whether answers are real or imaginary."],
+["turn","Circle turning e^(iθ)","root","Raising e to an imaginary power turns a point around a circle at steady speed. Nearly every tie among the famous constants runs through this one idea."],
+["limit","Endless processes","root","Limits and sums and products that run forever and settle on a value. Endless sums alone never count as ties because every number is already an endless sum of its own digits."],
+["rules","Repeated rules","root","Feeding an output back into a simple rule again and again. Everything built this way resists the smooth formulas of the other roots."],
+["space","Space and shape","root","Distance and shapes in any number of dimensions. Geometry adds patterns that change as dimensions climb."],
+["exp","e^x","tool","The growth curve that equals its own slope. The center of the operations web with the most ties."],
+["ln","ln x","tool","Undoes e^x and measures the area under 1/x."],
+["trig","Sine and cosine","tool","Built from e^(ix) so every tie through cosine is really a tie through e and i."],
+["calc","Calculus","tool","Slopes (derivatives) and areas (integrals) which undo each other."],
+["sums","Infinite sums","tool","Adding terms forever. A tool for building numbers rather than a tie between them."],
+["prods","Infinite products","tool","Multiplying factors forever. Ties sine to π and the zeta function to the primes."],
+["cf","Continued fractions","tool","A number written as a + 1/(b + 1/(c + …)). Simple patterns pick out special numbers like phi (all 1s) and √2 (all 2s)."],
+["nest","Nested roots","tool","Square roots inside square roots forever. √(2 + √(2 + …)) settles on 2 and every depth equals a cosine."],
+["gam","Factorial and Γ(s)","tool","n! = 1 × 2 × … × n counts ways to line up n objects. Γ(s) is the smooth factorial that fills in the gaps between whole numbers."],
+["zeta","Zeta function ζ(s)","tool","1 + 1/2^s + 1/3^s + … for any power s. Holds zeta(2) and zeta(3) as two values of one function."],
+["poly2","Polylogarithm","tool","x + x²/2^s + x³/3^s + … which holds the zeta function at x = 1. Two lonely constants grow out of it."],
+["W","Product logarithm W","tool","Undoes x × e^x the way ln undoes e^x. Gives the resting value of every endless power tower that settles."],
+["tower","Power towers","tool","x^x^x stacked as high as you like. Towers settle only for bases between e^(−e) and e^(1/e)."],
+["agm","Averaging limit AGM","tool","Repeat the ordinary average and the square root of the product until the two meet. Computes π and ln x very fast."],
+["hyper","Hypergeometric family","tool","An umbrella family that holds e^x and ln x and sine and the polylogarithm as special cases."],
+["soft","Softened division","tool","1 ÷ √(x² + ε²) never divides by zero because it measures distance to a point floating at height ε. Epsilon near one tenth of the smallest distance that matters keeps answers within half a percent."],
+["pyth","Pythagorean distance","tool","a² + b² = c² and √(x² + y² + z² + …) in more dimensions. The diagonal of an n-dimensional cube is √n."],
+["dexp","Double exponential curve","tool","e^(−e^(−x)) describes the biggest of many random waits such as the highest flood across many years. Omega and gamma both live on this curve."],
+["primes","Primes","bridge","Whole numbers that split no further. On average primes follow smooth formulas while one by one they follow a crossing-out rule."],
+["fib","Fibonacci","bridge","1 1 2 3 5 8 13 where each term is the sum of the two before."],
+["pascal","Pascal's triangle","bridge","Each entry is the sum of the two above and counts ways to choose k things from n."],
+["bern","Bernoulli numbers","bridge","1 −1/2 1/6 0 −1/30 … the coefficients of x ÷ (e^x − 1). They give π formulas for every even power sum and nothing for odd ones."],
+["harm","Harmonic numbers","bridge","1 + 1/2 + … + 1/n. They grow like ln n plus the gamma constant."],
+["part","Partition numbers","bridge","Ways to split a number into smaller whole numbers. 4 splits five ways."],
+["catn","Catalan numbers","bridge","1 1 2 5 14 42 which count ways to pair up parentheses. A different thing from the Catalan constant despite the shared name."],
+["uniq","The nine special numbers","bridge","1 2 3 7 11 19 43 67 163: the only d where number systems built with √(−d) still split into primes in exactly one way."],
+["cube","Cube family","bridge","Square then cube then four-dimensional cube with 4 then 8 then 16 corners. Each dimension doubles the corners and the face counts come from Pascal's triangle times powers of 2."],
+["simplex","Triangle family","bridge","Triangle then triangle-based pyramid and beyond. Their corner and edge and face counts are the rows of Pascal's triangle."],
+["regs","Count of regular shapes","bridge","Endless regular polygons in two dimensions then exactly 5 regular solids in three then 6 in four then only 3 in every dimension from five upward. No known tie to the other circles."],
+["balls","Ball volumes","bridge","A ball of radius 1 in n dimensions holds π^(n/2) ÷ Γ(n/2 + 1)."],
+["pack","Ball packing","bridge","The best ways to stack equal balls. Proven in dimensions 1 2 3 8 and 24 only."],
+["vef","Shape counting","bridge","Corners − edges + faces = 2 for flat-faced solids with no holes (a cube gives 8 − 12 + 6 = 2). In four dimensions the alternating count gives 0. Touches neither e nor π."],
+["sieve","Prime sieve","out","Cross out multiples of 2 then 3 then 5 and so on. No smooth formula hands over the nth prime quickly."],
+["collatz","Collatz rule","out","Halve an even number and triple an odd number and add 1 then repeat. 27 takes 111 steps and climbs to 9232. Checked past 10^20 and still unproven."],
+["logi","Repeated maps","out","Feed a number back into x → r × x × (1 − x). As r grows the pattern doubles faster and faster and slides into chaos."],
+["cells","Cell rules","out","Rows of on and off squares updated by looking at neighbors. Some simple rules can compute anything."],
+["bb","Busy beaver","out","The longest run of a tiny rule-following machine that eventually stops. No program can compute it for every size."],
+["runaway","Runaway growth","out","Repeated operations stacked inside each other faster than any formula in the web can follow."],
+["e","e = 2.718282","const","The number whose growth curve equals its own slope. Tied to π and i by e^(iπ) = −1."],
+["pi","π = 3.141593","const","The half turn of the circle. Tied to e and i by e^(iπ) = −1."],
+["i","i","const","The square root of −1. Turning by i is a quarter turn."],
+["phi","phi = 1.618034","const","The golden ratio. phi = (1 + √5) ÷ 2 and phi² = phi + 1 and phi = 2cos(π/5)."],
+["sq2","√2 = 1.414214","const","The diagonal of a unit square and the base whose endless tower settles on 2."],
+["ln2","ln 2 = 0.693147","const","The power of e that gives 2."],
+["omega","omega = 0.567143","const","Where e^x meets 1/x and where the endless tower of 1/e settles. omega × e^omega = 1 and omega is transcendental."],
+["ii","i^i = 0.207880","const","A real number made from two imaginary pieces because i^i = e^(−π/2)."],
+["epi","e^π = 23.140693","const","Proven algebraically independent of π."],
+["z2","zeta(2) = 1.644934","const","1 + 1/4 + 1/9 + … = π² ÷ 6."],
+["quarter","The 1/4 ceiling","const","x(1 − x) = c has real answers only while c stays at or below 1/4. Past the ceiling the answers turn imaginary."],
+["hex","Hexagon arrows","const","x(1 − x) = 1 gives 1/2 ± i√3/2 which equals e^(±iπ/3): points one sixth of the way around a circle sitting on the one-half line."],
+["ceil","Tower ceiling 1.444668","const","e^(1/e): the largest base whose endless tower settles. That tower creeps toward e."],
+["tower2","Tower of √2 = 2","const","The endless tower of √2 settles on 2 because (√2)² = 2."],
+["sqpi","√π = 1.772454","const","The factorial of −1/2 and the area under the bell curve e^(−x²)."],
+["g14","Γ(1/4) = 3.625610","const","Proven algebraically independent of π and e^π."],
+["lem","Lemniscate constant 2.622058","const","Measures a figure-eight curve the way π measures a circle."],
+["agmc","Averaging constant 0.834627","const","1 ÷ the meeting point of repeatedly averaging 1 and √2 two ways."],
+["coprime","6 ÷ π² = 0.6079","const","The chance that two random whole numbers share no prime factor."],
+["n163","e^(π√163)","const","262537412640768743.99999999999925 which misses a whole number by less than a trillionth because 163 splits into primes one way."],
+["peak5","Ball volume peak 5.26379","const","The unit ball holds the most volume in five dimensions and shrinks toward zero after that."],
+["dens","Packing densities","const","0.9069 for coins on a table and 0.7405 for stacked oranges and 0.2537 in eight dimensions and 0.00193 in twenty-four."],
+["gamma","gamma = 0.577216","lone","The leftover from 1 + 1/2 + … + 1/n minus ln n. No closed tie known and not proven irrational. Sits 0.0101 above omega."],
+["z3","zeta(3) = 1.202057","lone","1 + 1/8 + 1/27 + … proven irrational with no known formula tying it to π."],
+["catg","Catalan constant 0.915966","lone","1 − 1/9 + 1/25 − 1/49 + … not proven irrational."],
+["chaos","Chaos constant 4.669202","lone","How fast doubling patterns speed up before chaos. Found in many unrelated systems with no tie to e or π."],
+["cfc","Continued fraction constant 2.685452","lone","The typical average step size in the continued fraction of a random number."],
+["fibr","Fibonacci reciprocal sum 3.359886","lone","1/1 + 1/1 + 1/2 + 1/3 + 1/5 + … proven irrational with no known closed formula."]
+];
+const E=[
+["poly","phi","p","x² − x − 1 = 0 gives phi = (1 + √5) ÷ 2"],["poly","i","p","x² + 1 = 0 gives i"],["poly","sq2","p","x² − 2 = 0 gives √2"],["poly","hex","p","x(1 − x) = 1 gives 1/2 ± i√3/2"],["poly","quarter","p","x(1 − x) = c is real only while c ≤ 1/4"],["poly","fib","p","Fibonacci grows by the answers of x² = x + 1"],
+["limit","e","l","(1 + 1/n)^n settles on e"],["limit","sums","p","adding terms forever"],["limit","prods","p","multiplying factors forever"],["limit","cf","p","fractions inside fractions forever"],["limit","nest","p","roots inside roots forever"],["limit","calc","p","slopes and areas are limits"],["limit","agm","p","averaging until two values meet"],
+["count","pascal","p","counting ways to choose"],["count","gam","p","counting ways to line up n objects gives n!"],["count","primes","p","whole numbers that split no further"],["count","part","p","ways to split a number into smaller ones"],["count","catn","p","counting pairings of parentheses"],["count","harm","p","adding 1/1 + 1/2 + … + 1/n"],["count","fib","p","counting ways to climb stairs one or two steps at a time"],
+["turn","trig","p","cos x = (e^(ix) + e^(−ix)) ÷ 2"],["turn","pi","p","a half turn: e^(iπ) = −1"],["turn","ii","p","i^i = e^(−π/2)"],["turn","epi","p","e^π = (−1)^(−i)"],["turn","i","r","a quarter turn: e^(iπ/2) = i"],
+["exp","turn","p","e^x with imaginary x turns around a circle"],["exp","e","p","e^1 = e"],["exp","ln","p","ln undoes e^x"],["exp","W","p","W undoes x × e^x"],["exp","tower","p","b^x = e^(x ln b)"],["exp","omega","p","e^x meets 1/x at omega"],["exp","bern","p","Bernoulli numbers are the coefficients of x ÷ (e^x − 1)"],["exp","dexp","p","the curve e^(−e^(−x)) is e^x applied twice"],
+["calc","exp","p","e^x is its own slope"],["calc","ln","p","the area under 1/x is ln x"],["calc","gam","p","Γ(s) is the area under x^(s−1) × e^(−x)"],
+["ln","ln2","p","e^(ln 2) = 2"],
+["sums","zeta","p","1 + 1/2^s + 1/3^s + …"],["sums","poly2","p","x + x²/2^s + x³/3^s + …"],["sums","exp","p","e^x = 1 + x + x²/2! + x³/3! + …"],
+["prods","trig","p","sin x = x(1 − x²/π²)(1 − x²/4π²)…"],["prods","zeta","p","ζ(s) = product over primes of 1 ÷ (1 − 1/p^s)"],
+["cf","phi","p","phi = 1 + 1/(1 + 1/(1 + …))"],["cf","cfc","l","the typical step size settles on 2.685452"],["cf","e","d","e follows the pattern 2; 1 2 1 1 4 1 1 6 …"],["cf","sq2","p","√2 = 1 + 1/(2 + 1/(2 + …))"],
+["nest","phi","l","√(1 + √(1 + …)) settles on phi"],["nest","trig","p","√(2 + √(2 + √2)) = 2cos(π/16)"],
+["gam","sqpi","p","Γ(1/2) = √π"],["gam","g14","p","the smooth factorial at 1/4"],["gam","gamma","l","gamma = minus the slope of Γ at 1"],["gam","balls","p","volume = π^(n/2) ÷ Γ(n/2 + 1)"],["gam","e","d","n! ≈ √(2πn) × (n ÷ e)^n"],
+["g14","lem","p","lemniscate = Γ(1/4)² ÷ (2√(2π))"],["lem","agmc","p","averaging constant = lemniscate ÷ π"],
+["agm","agmc","p","repeatedly averaging 1 and √2"],["agm","pi","p","computes π fast"],["agm","ln","p","computes ln x fast"],
+["zeta","z2","p","ζ(2)"],["zeta","z3","p","ζ(3)"],["zeta","gamma","l","ζ(s) − 1 ÷ (s − 1) settles on gamma at s = 1"],["zeta","primes","r","ζ(s) = product over primes of 1 ÷ (1 − 1/p^s)"],
+["poly2","z3","p","polylog of order 3 at 1 = zeta(3)"],["poly2","catg","p","imaginary part of the polylog of order 2 at i"],["poly2","ln","p","polylog of order 1 = −ln(1 − x)"],["poly2","zeta","p","polylog at x = 1 is the zeta function"],
+["bern","z2","p","zeta(2) = π² ÷ 6 uses the Bernoulli number 1/6"],["bern","z3","d","Bernoulli formulas stop at odd sums so zeta(3) gets none"],
+["W","omega","p","W(1) = omega"],["W","tower","p","every settling tower lands on a value of W"],
+["tower","ceil","p","the largest base that still settles"],["tower","tower2","p","(√2)² = 2"],["tower","omega","p","the tower of 1/e settles on omega"],
+["rules","tower","p","stacking powers is a repeated rule"],["rules","sieve","p","cross out again and again"],["rules","collatz","p","halve or triple and add 1 again and again"],["rules","logi","p","feed x back into a rule"],["rules","cells","p","update rows again and again"],["rules","bb","p","run a tiny machine until it stops"],["rules","runaway","p","stack repeated operations inside each other"],
+["sieve","primes","p","what survives the crossing out"],["logi","chaos","p","the doubling speed-up settles on 4.669202"],
+["collatz","bb","d","Collatz-style rules can imitate any program"],["collatz","cf","d","loops need 2^k close to 3^m so fractions near ln 3 ÷ ln 2 matter"],["cells","bb","d","some cell rules can compute anything"],
+["pascal","fib","p","shallow diagonals add to Fibonacci"],["pascal","e","l","(1 + 1/n)^n expands with Pascal rows"],["pascal","bern","p","the Bernoulli recursion uses Pascal entries"],["pascal","cube","p","face counts are Pascal entries times powers of 2"],["pascal","simplex","p","face counts are Pascal rows"],["pascal","catn","p","Catalan numbers are Pascal middles divided by n + 1"],["pascal","gam","r","entries = n! ÷ (k! × (n − k)!)"],
+["fib","phi","l","neighbor ratios settle on phi"],["fib","fibr","l","1/1 + 1/1 + 1/2 + 1/3 + 1/5 + …"],
+["primes","coprime","p","chance two numbers share no prime"],["z2","coprime","p","6 ÷ π² = 1 ÷ zeta(2)"],["primes","ln","d","about x ÷ ln x primes up to x"],["primes","calc","d","the area under 1 ÷ ln t counts primes within 0.2 percent at one million"],["primes","uniq","r","one-way prime splitting with √(−d)"],["primes","pyth","r","an odd prime is a sum of two squares when it leaves remainder 1 after division by 4"],
+["uniq","n163","p","e^(π√163) misses a whole number by less than a trillionth"],
+["harm","gamma","l","1 + … + 1/n − ln n settles on gamma"],["harm","ln","d","harmonic numbers grow like ln n"],["harm","gam","r","slope of ln Γ at n + 1 = harmonic number − gamma"],
+["part","e","d","grows like e^(π√(2n/3)) ÷ (4n√3)"],["part","pi","d","the same growth formula holds π"],
+["space","pyth","p","distance"],["space","pi","p","the circle"],["space","cube","p","squares and cubes"],["space","simplex","p","triangles and pyramids"],["space","regs","p","perfectly regular shapes"],["space","balls","p","balls in any dimension"],["space","pack","p","stacking balls"],["space","vef","p","counting corners and edges and faces"],
+["pyth","sq2","p","the diagonal of a unit square"],["pyth","trig","p","sin²x + cos²x = 1"],["pyth","soft","p","√(x² + ε²) is a distance to a floating point"],
+["balls","peak5","p","volume peaks in five dimensions"],["pack","dens","p","π ÷ √12 and π ÷ √18 and π⁴ ÷ 384 and π¹² ÷ 12!"],
+["dexp","omega","p","the curve crosses y = x at omega"],["dexp","gamma","p","the average of the spread is gamma"],
+["hyper","exp","r","special case"],["hyper","ln","r","special case"],["hyper","trig","r","special case"],["hyper","poly2","r","special case"],["hyper","agm","r","its areas are special cases"],
+["pi","phi","r","phi = 2cos(π/5)"],["pi","sq2","r","√2 = 2cos(π/4)"],["ii","epi","r","e^π = (i^i)^(−2)"],["z2","pi","r","zeta(2) = π² ÷ 6"],["e","pi","r","e^(iπ) = −1"],["e","i","r","e^(iπ) = −1"],["omega","gamma","d","both live on e^(−e^(−x)) and sit 0.0101 apart"]
+];
+const M={};N.forEach(([id,n,k,t])=>M[id]={id,n,k,t});
+const KN={root:"Root",tool:"Tool",bridge:"Number family",const:"Constant",lone:"Constant with no known tie",out:"Outsider built from repeated rules"};
+const KV={root:"--root",tool:"--tool",bridge:"--bridge",const:"--const",lone:"--lone",out:"--lone"};
+const kc=k=>`var(${KV[k]})`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let cur="poly";const hist=[];let hl=null;
+const chip=(id,label,dash)=>{const m=M[id];return `<button class="chip${dash?" dash":""}" type="button" data-go="${id}" style="--k:${kc(m.k)}"><b>${esc(m.n)}</b><small>${esc(label)}${dash?" · limit or shared rule":""}</small></button>`};
+const grp=(title,items)=>`<div class="grp"><h3>${title}</h3>${items.length?`<div class="chips">${items.join("")}</div>`:`<p class="empty">None in this map.</p>`}</div>`;
+function show(id,push){
+if(push&&cur!==id)hist.push(cur);cur=id;const m=M[id];
+const parents=E.filter(e=>e[1]===id&&(e[2]==="p"||e[2]==="l")).map(e=>chip(e[0],e[3],e[2]==="l"));
+const kids=E.filter(e=>e[0]===id&&(e[2]==="p"||e[2]==="l")).map(e=>chip(e[1],e[3],e[2]==="l"));
+const rel=E.filter(e=>(e[0]===id||e[1]===id)&&(e[2]==="r"||e[2]==="d")).map(e=>chip(e[0]===id?e[1]:e[0],e[3],e[2]==="d"));
+const f=document.getElementById("focus");f.style.setProperty("--k",kc(m.k));
+f.innerHTML=`<div class="kind">${KN[m.k]}</div><h2>${esc(m.n)}</h2><p class="note">${esc(m.t)}</p>${grp("Produced by",parents)}${grp("Produces",kids)}${grp("Related to",rel)}`;
+document.querySelectorAll(".pill").forEach(p=>p.classList.toggle("on",p.dataset.go===id));
+if(hl)hl(id);
+}
+const levels=[["root","Roots"],["tool","Tools"],["bridge","Number families and shape patterns"],["const","Constants"],["lone","Constants with no known tie yet"],["out","Outsiders built from repeated rules"]];
+document.getElementById("levels").innerHTML=levels.map(([k,t])=>`<div class="lvl" style="--k:${kc(k)}"><h3>${t}</h3><div class="grid">${N.filter(x=>x[2]===k).map(x=>`<button class="pill" type="button" data-go="${x[0]}" style="--k:${kc(k)}">${esc(x[1])}</button>`).join("")}</div></div>`).join("");
+const opts=[...N].sort((a,b)=>a[1].localeCompare(b[1])).map(x=>`<option value="${x[0]}">${esc(x[1])}</option>`).join("");
+const fromS=document.getElementById("from"),toS=document.getElementById("to");fromS.innerHTML=opts;toS.innerHTML=opts;
+const adj={};N.forEach(x=>adj[x[0]]=[]);E.forEach(e=>{adj[e[0]].push([e[1],e]);adj[e[1]].push([e[0],e])});
+function path(a,b){const prev={[a]:null};const q=[a];while(q.length){const x=q.shift();if(x===b)break;for(const [y,e] of adj[x])if(!(y in prev)){prev[y]=[x,e];q.push(y)}}if(!(b in prev))return null;const out=[];let x=b;while(prev[x]){out.unshift([x,prev[x][1]]);x=prev[x][0]}return out}
+function find(){const a=fromS.value,b=toS.value,el=document.getElementById("path");if(a===b){el.innerHTML=`<p class="empty">Pick two different items.</p>`;return}const p=path(a,b);if(!p){el.innerHTML=`<p class="empty">No chain of ties connects these two items in this map.</p>`;return}
+const st=id=>`<div class="step" style="--k:${kc(M[id].k)}"><button type="button" data-go="${id}">${esc(M[id].n)}</button></div>`;
+el.innerHTML=st(a)+p.map(([id,e])=>`<div class="link">${esc(e[3])}${e[2]==="l"||e[2]==="d"?" · limit or shared rule":""}</div>`+st(id)).join("")}
+const P=[["Quadratic formula to π","poly","pi"],["Counting to gamma","count","gamma"],["Repeated rules to primes","rules","primes"],["Pascal to phi","pascal","phi"],["Space to e^(π√163)","space","n163"],["Omega to zeta(3)","omega","z3"]];
+document.getElementById("presets").innerHTML=P.map((p,i)=>`<button type="button" data-p="${i}">${esc(p[0])}</button>`).join("");
+document.getElementById("presets").addEventListener("click",ev=>{const b=ev.target.closest("[data-p]");if(!b)return;const p=P[+b.dataset.p];fromS.value=p[1];toS.value=p[2];find()});
+document.getElementById("find").addEventListener("click",find);
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-go]");if(!b)return;show(b.dataset.go,true);document.getElementById("focus").scrollIntoView({behavior:"smooth",block:"start"})});
+document.getElementById("back").addEventListener("click",()=>{if(hist.length)show(hist.pop(),false)});
+document.getElementById("home").addEventListener("click",()=>{hist.length=0;show("poly",false)});
+fromS.value="poly";toS.value="pi";
+if(window.d3){
+const svg=d3.select("#web"),W=()=>svg.node().clientWidth,H=()=>svg.node().clientHeight;
+const deg={};N.forEach(x=>deg[x[0]]=0);E.forEach(e=>{deg[e[0]]++;deg[e[1]]++});
+const col=k=>getComputedStyle(document.documentElement).getPropertyValue(KV[k]).trim()||"#888";
+const nodes=N.map(x=>({id:x[0],n:x[1],k:x[2],d:deg[x[0]],r:3+1.7*deg[x[0]]}));
+const links=E.map(e=>({source:e[0],target:e[1],t:e[2]}));
+const sim=d3.forceSimulation(nodes).force("link",d3.forceLink(links).id(d=>d.id).distance(l=>30+l.source.r+l.target.r).strength(.5)).force("charge",d3.forceManyBody().strength(d=>-90-d.r*14)).force("collide",d3.forceCollide(d=>d.r+6)).force("x",d3.forceX(0).strength(.04)).force("y",d3.forceY(0).strength(.04)).stop();
+for(let i=0;i<500;i++)sim.tick();
+const g=svg.append("g");let fk=1;
+const L=g.append("g").selectAll("line").data(links).join("line").attr("class",d=>d.t==="l"||d.t==="d"?"dash":null).attr("x1",d=>d.source.x).attr("y1",d=>d.source.y).attr("x2",d=>d.target.x).attr("y2",d=>d.target.y);
+const C=g.append("g").selectAll("circle").data(nodes).join("circle").attr("cx",d=>d.x).attr("cy",d=>d.y).attr("r",d=>d.r).style("fill",d=>kc(d.k));
+const T=g.append("g").selectAll("text").data(nodes).join("text").attr("class",d=>d.d>=8?null:"small").attr("x",d=>d.x).attr("y",d=>d.y+d.r+12).attr("text-anchor","middle").text(d=>d.n.replace(/ = .*$/,"")+" ("+d.d+")");
+const zoom=d3.zoom().scaleExtent([.3,8]).on("zoom",ev=>{const k=ev.transform.k;g.attr("transform",ev.transform);svg.classed("close",k>fk*1.7);T.style("font-size",(12/k)+"px").style("stroke-width",(3/k)+"px").attr("y",d=>d.y+d.r+12/k);C.style("stroke-width",(1.5/k)+"px");L.style("stroke-width",null)});
+svg.call(zoom).on("dblclick.zoom",null);
+function fit(){const xs=nodes.map(d=>d.x),ys=nodes.map(d=>d.y);const x0=Math.min(...xs)-30,x1=Math.max(...xs)+30,y0=Math.min(...ys)-30,y1=Math.max(...ys)+40;const k=Math.min(W()/(x1-x0),H()/(y1-y0));fk=k;svg.call(zoom.transform,d3.zoomIdentity.translate(W()/2,H()/2).scale(k).translate(-(x0+x1)/2,-(y0+y1)/2))}
+fit();
+const nb=id=>{const s=new Set([id]);E.forEach(e=>{if(e[0]===id)s.add(e[1]);if(e[1]===id)s.add(e[0])});return s};
+hl=id=>{const s=nb(id);C.classed("dim",d=>!s.has(d.id));T.classed("dim",d=>!s.has(d.id)).style("display",d=>s.has(d.id)?"block":null);L.classed("hot",d=>d.source.id===id||d.target.id===id).classed("dim",d=>!(d.source.id===id||d.target.id===id));const m=M[id];document.getElementById("cap").innerHTML=`<b>${esc(m.n)}</b> has ${deg[id]} connections.<button type="button" id="opendet">Open details</button>`;document.getElementById("opendet").addEventListener("click",()=>document.getElementById("focus").scrollIntoView({behavior:"smooth",block:"start"}))};
+C.on("click",(ev,d)=>{ev.stopPropagation();show(d.id,true)});
+document.getElementById("zin").addEventListener("click",()=>svg.transition().duration(300).call(zoom.scaleBy,1.6));
+document.getElementById("zout").addEventListener("click",()=>svg.transition().duration(300).call(zoom.scaleBy,1/1.6));
+document.getElementById("zreset").addEventListener("click",fit);
+document.getElementById("zclear").addEventListener("click",()=>{C.classed("dim",false);T.classed("dim",false).style("display",null);L.classed("hot",false).classed("dim",false);document.getElementById("cap").textContent="Bigger circles have more connections. Tap a circle to light up its ties."});
+}
+
+{const all={},sol={};N.forEach(x=>{all[x[0]]=0;sol[x[0]]=0});E.forEach(e=>{all[e[0]]++;all[e[1]]++;if(e[2]==="p"||e[2]==="r"){sol[e[0]]++;sol[e[1]]++}});
+const list=N.filter(x=>x[2]!=="lone").sort((a,b)=>all[b[0]]-all[a[0]]||sol[b[0]]-sol[a[0]]||a[1].localeCompare(b[1]));
+const top=all[list[0][0]];let rk=0,prev=-1;
+document.getElementById("rank").innerHTML=list.map((x,i)=>{if(all[x[0]]!==prev){rk=i+1;prev=all[x[0]]}const s=sol[x[0]],d=all[x[0]]-s;return `<button class="row" type="button" data-go="${x[0]}" style="--k:${kc(x[2])}"><span class="no">${rk}</span><span><span class="nm">${esc(x[1])}</span><span class="bar"><i style="width:${s/top*100}%"></i><i class="d" style="width:${d/top*100}%"></i></span></span><span class="ct">${all[x[0]]}</span></button>`}).join("");
+document.getElementById("lonelist").innerHTML=N.filter(x=>x[2]==="lone").map(x=>{const rec=E.filter(e=>e[0]===x[0]||e[1]===x[0]).map(e=>M[e[0]===x[0]?e[1]:e[0]].n.replace(/ = .*$/,""));return `<div class="lone"><button type="button" data-go="${x[0]}">${esc(x[1])}</button><p>${esc(x[3])}</p><p>Recipes and limits only: ${esc(rec.join(" and "))}</p></div>`}).join("")}
+show("poly",false);find();
+document.getElementById("zclear")&&document.getElementById("zclear").click();
+}
+</script>
+</body>
+</html>
