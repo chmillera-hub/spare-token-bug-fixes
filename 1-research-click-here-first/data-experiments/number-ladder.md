@@ -1,4 +1,4 @@
-# A ladder of 324 numbers and the near misses and the 163 family found along the way
+# A ladder of 343 numbers and the near misses and the 163 family found along the way
 
 > **About this page:** One AI model (Claude) wrote this page and the app number-ladder.html in this folder on 12 December 2026 after the author of this repository asked for every constant from the math conversations ranked from largest to smallest with −1/12 included and then asked to add about 100 physics constants and the whole numbers behind the 163 near miss (744 and 640320 and 196883 and the nine special numbers) and asked whether the prime breakups of 744 and 720 and 240 hide a pattern. The math values were computed at 40 digits with the program number_ladder_math.py and the physics values were read from the 2022 recommended table with the program number_ladder_physics.py in the folder boring-things/research-program-files/data-experiments-scripts. No other person has reviewed the page or the app.
 
@@ -14,6 +14,8 @@
 The page ranked-numbers.md in this folder lists every rung in plain text. Open number-ladder.html in a browser. Every rung shows its value and name and a one-line reason it is included. Tapping a rung opens its full note and the next larger and next smaller rungs with the gap to each. Largest first and Smallest first flip the order and tap chips filter by group (circle turning and growth and towers and primes and zeta and geometry and repeated rules and the 163 family and four physics groups). A dot plot stacks every value between −2 and 5 on a number line and a list ranks the closest neighboring pairs among numbers without units.
 
 ## Near misses found in this exploration
+
+The page ranked-numbers.md in this folder opens with 29 near-miss records ranked from tightest to loosest. The tightest pure coincidences include π⁴ + π⁵ against e⁶ (0.0000044 percent apart) and (9² + 19²/22)^(1/4) against π (0.000000032 percent) and e^π − π against 20 (0.0045 percent). The author found π/2 − γ = 0.9935807 which lands 0.64 percent below 1 as another view of the crowd of constants near 0.57.
 
 - **zeta(2) and the 90 percent z value:** 1 + 1/4 + 1/9 + … = π²/6 = 1.644934067 and the bell curve cutoff that holds 90 percent of the area is 1.644853627 so the two differ by 0.0000804 which is 0.0049 percent. This is the closest pure-number pair on the ladder and as far as known a coincidence.
 - **The arctan area and twice the exponential integral:** π/4 − (ln 2)/2 = 0.4388245731 and 2 × E1(1) = 0.4387678688 differ by 0.0000567 which is about 1 part in 7700. E1(1) is the positive area under e^(−x) × ln x from 1 to infinity. A whole-number relation search with π and ln 2 and gamma and 1 found no formula with whole numbers up to 10000.
