@@ -17,6 +17,11 @@ RECOGNIZE_ONLY = [
 ("call the police on","police contact can lead to force or a cage or a record that blocks housing"),
 ("lock them up","cages separate people from food and family and work"),
 ("cut them off","cutting someone off can leave that person without the help they need to survive"),
+("have you tried talking to","a lonely person would already be talking with people if anyone were available so the question can feel dismissive"),
+("reach out to friends","a lonely person often has no friends nearby to reach so the advice can deepen shame"),
+("talk to someone in person","a person who could talk to someone in person would usually already be doing it"),
+("put yourself out there","the phrase hands the whole burden back to a person who already tried"),
+("join a club","clubs often offer shared activity without the deep talk a lonely person needs"),
 ]
 REPORT = re.compile(r"\b(told|tell you|tells you|said|say|says|hear|heard|people|society|advice|being told|been told)\b")
 def check(answer):
