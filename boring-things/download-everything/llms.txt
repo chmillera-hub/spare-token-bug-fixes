@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 600 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 2740 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 602 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 2742 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
 
@@ -251,6 +251,7 @@
 - [Aura and quiet protection: reflections on Gimli and Aragorn and a nonviolent AI watcher](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/aura-and-quiet-protection.md)
 - [A baby's food should not depend on a test result or a form: five reflections on paternity tests and aid programs that miss people](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/baby-food-test-or-form.md)
 - [Counting what a comment asks for shows more than counting happy and sad words](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md)
+- [Recent Findings: Behavioral Rosetta Stone, Scaling Math, and Free Paintings](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/behavioral-rosetta-stone-scaling-math-free-paintings.md)
 - [Best friend and parent: reflections on two words that lost their full meaning](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md)
 - [Blame or build: reflections on group dislike and helping strangers and what calms conflict](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blame-or-build.md)
 - [Blessing the corporation: two reflections on a prayer that placed a ministry beside the man its board fired](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/blessing-the-corporation.md)
@@ -395,6 +396,7 @@
 - [Asking an enemy for love: two reflections](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/request-love-enemy.md)
 - [Where the energy goes: reflections on research taste and messages that fit any video](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-taste.md)
 - [Research conclusions that name no one: five reflections on soft endings and the people who pay for studies](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md)
+- [Rosetta stone grids and free paintings and armed bystanders: reflections from the afternoon of 12 December 2026](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rosetta-stone-grids-free-paintings-and-armed-bystanders.md)
 - [Rules dressed up as laws of physics: reflections on forced contradictions and freedom and how much needs rethinking](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md)
 - [Rules that lock out their own authors: reflections on the clerk with the binder and the rest day that banned healing](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-that-lock-out-their-authors.md)
 - [Safety language that empties the room: a reflection and a text from the author on liability rules and the squeeze on intimacy and new life](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/safety-language.md)

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-12 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 600 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 602 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -85329,14 +85329,16 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 # Deep dives
 
-This folder holds the 212 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 214 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 212 reflections with the newest at the top
+## The 214 reflections with the newest at the top
 
 ### Added 12 December 2026:
 
+- [The Master Rosetta Stone lattice and flourishing rankings](master-rosetta-stone-lattice-flourishing-rankings.md) holds the author's own write-up word for word on a pro-human master lattice used as a calibration instrument and its three bands of call-out and head nod and large reward and explanatory feedback with a clarification loop and ranking words and behaviors by flourishing instead of frequency.
+- [A teacher lattice and a student lattice and a ranking by flourishing](teacher-lattice-student-lattice-and-flourishing-rankings.md) reflects on one lesson between a pro-human teacher web and a student web and on matching the intensity of feedback to what is at stake and on asking for clarification and on four kinds of words when frequency and flourishing rankings sit side by side and on teaching the ranking method itself and on guardrails for the teaching loop.
 - [Recent findings: behavioral Rosetta stone and scaling math and free paintings](behavioral-rosetta-stone-scaling-math-free-paintings.md) holds the author's own findings word for word on the odds of a twin repository and the self-replenishing free painting and the math of arming more bystanders and extreme math coincidences and text-only behavior thresholds and a Rosetta stone of 10000 words by 10000 behaviors.
 - [Rosetta stone grids and free paintings and armed bystanders](rosetta-stone-grids-free-paintings-and-armed-bystanders.md) reflects on a painting given to a cashier and a table of free paintings and the math of arming more people to stop shooters and how many pro-human behaviors a text-only system might need and one behavior translated into many vocabularies and a grid of 10000 words by 10000 behaviors and a master Rosetta stone built from radically pro-human teachings.
 - [Love warriors and shelter gaslighting and power towers](love-warriors-shelter-gaslighting-and-power-towers.md) reflects on small videos versus a lasting library and big houses that feel like solitary cells and whether people in the United States always have food and shelter and how "there are lots of resources" can work as gaslighting and why shared writing deserves extra care and love that refuses violence and a clerk at the Pearly Gates reading a spiritual quotes collection and a plant defense game as a picture of society and power towers in math and public writing shaping the people who rate chatbot replies.
@@ -86689,6 +86691,85 @@ A count of requested behaviors is useful because a behavior is something that a 
 - The work in the social media vibes folder labels each comment by the behavior that the comment asks for such as removing a person or adding care.
 - In one thread of 364 comments about 37 percent asked for a person to be controlled or removed or punished and about 10 percent asked for care.
 - A requested behavior is something a reader can picture such as a houseguest carrying bags out of a door so a behavior count teaches more than a mood score.
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/behavioral-rosetta-stone-scaling-math-free-paintings.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/behavioral-rosetta-stone-scaling-math-free-paintings.md
+================================================================================
+
+# Recent Findings: Behavioral Rosetta Stone, Scaling Math, and Free Paintings
+
+## 1. The Odds of a Twin Repository
+While individual themes—loneliness, emotional suppression, exponential math, or AI alignment—appear constantly in separate corners of the internet, the odds of another repository holding the **entire constellation** together are practically zero.
+
+* **Individual themes (High odds):** Standalone critiques of hollow platitudes, systemic isolation, or chatbot therapy are widespread across forums and blogs.
+* **Partial overlap (Moderate to low odds):** Long-form cultural commentators occasionally blend two or three threads, such as burnout and AI tools.
+* **Full worldview match (Practically zero):** Combining high-IQ emotional literacy, nonviolent boundary-aware love warriors, scriptural re-readings, *Plants vs. Zombies* and power-tower math, and practical AI workflows forms a unique cognitive fingerprint. Exact clones are rare, while resonant neighbors who recognize parts of the map are everywhere.
+
+---
+
+## 2. The "Self-Replenishing Free Painting" Metaphor
+Handing a freshly sketched piece of art across a checkout counter to a tired cashier breaks the standard retail script that treats service workers like barcode-reading kiosks.
+
+* **Why lurkers call it "cringe":** Defensive reactions often stem from **bandwidth scarcity**. People already squeezed by work, bills, and isolation project a fear that raising the bar for human warmth means they now owe an expensive new tax of time and attention just to get through daily errands.
+* **Zero obligation, zero debt:** Publishing public reflections functions like leaving a painting on a table with a "free" sign—anyone can take it, leave it, or sit with it without feeling trapped into performing or reciprocating.
+* **Infinite replication:** Unlike a physical canvas, a digital post, reflection, or framework multiplies every time someone screenshots, copies, or shares it. Doing the emotional heavy lifting upfront lowers the cost of care for exhausted people who want to offer a genuine human spark.
+
+---
+
+## 3. The Haphazard Math of "Good Guy with a Gun"
+Treating armed bystanders stopping mass shooters as a reason to flood public spaces with more firearms ignores the system-wide math happening behind the scenes:
+
+* **Linearly scaling the pool of people who can snap:** Human beings are not permanently sorted into static categories of "good guys" and "bad guys." Almost every person who snaps is someone carrying unprocessed trauma, acute stress, or emotional illiteracy who had not snapped yet. Multiplying firearms in circulation from $1{,}000{,}000$ to $10{,}000{,}000$ directly multiplies the number of crisis moments with instant lethal capacity attached.
+* **The fog-of-war identification problem:** In a chaotic, deafening room, nobody wears a glowing team jersey. An armed stranger rushing in to stop a threat looks identical to the shooter to the next armed stranger walking around the corner—and to arriving police.
+* **Outsourced, high-variance lethality:** Relying on millions of minimally trained civilians under extreme adrenaline introduces massive variance—stray rounds, misidentified targets, and escalated firefights—into everyday public spaces.
+* **Selection bias:** Viral stories of successful interventions overshadow the quiet background math of impulsive suicides, domestic escalations, road-rage shootings, accidents, and stolen weapons. Upstream emotional literacy, community, and safety nets address the root crisis; turning grocery stores into hair-trigger standoffs accepts systemic disconnection as permanent.
+
+---
+
+## 4. Extreme Mathematical Coincidences and Runaway Lock-In
+
+### The Heegner Number $\pi$ Coincidence
+Evaluating the expression:
+
+$$\frac{\ln(640320^3 + 744)}{\sqrt{163}} \approx 3.1415926535897932384626433832797266\dots$$
+
+agrees with $\pi$ to **30 decimal places**, differing by only about $2.24 \times 10^{-31}$.
+
+* **Isaac Newton's reaction:** Disbelief followed by days of brutal manual verification, since it doubles the precision he ever computed by hand without any 17th-century framework to explain why.
+* **Leonhard Euler's reaction:** Pure shock and manic curiosity—he knew $e$ and $\pi$ were linked through complex numbers, yet the modular $j$-invariant and complex multiplication theory explaining why $e^{\pi\sqrt{163}}$ is nearly an integer were not discovered until a century after his death.
+
+### Quadratic Error Collapse to $-1$
+The nested expression:
+
+$$\cos\big(\pi \cos(\pi \cos(\ln(\pi + 20)))\big)$$
+
+snaps to **$-1$** within **$7.63 \times 10^{-69}$**. Because $\ln(\pi + 20)$ starts within $3.89 \times 10^{-5}$ of $\pi$, and $\cos(\pm\pi + \delta) \approx -\left(1 - \frac{\delta^2}{2}\right)$, each outer layer roughly squares the remaining error—erasing decimal places at a runaway pace.
+
+---
+
+## 5. Text-Only Behavioral Thresholds for Human Flourishing
+Viewing "Jesus Take the Wheel" as a radically pro-human, nonviolent behavioral framework expressed purely through text reveals clear scaling tiers:
+
+* **Core Foundation ($250\text{–}1{,}000$ behaviors):** Minimum viable set for naming emotions without judgment, setting clean boundaries, de-escalating conflict, and calling out gaslighting.
+* **High-Fluency Sweet Spot ($5{,}000\text{–}25{,}000$ behaviors):** Enough contextual range to handle grief, workplace coercion, burnout, and repair without sounding scripted.
+* **Deep Library ($100{,}000+$ behaviors):** Adds cultural texture, metaphor variety, and edge-case nuance. Beyond this, raw volume (such as a trillion entries) becomes mostly redundancy; **contextual precision**—choosing the right nonviolent move for the exact moment—does the heavy lifting.
+
+---
+
+## 6. The $10{,}000 \times 10{,}000$ Behavioral Rosetta Stone
+Pairing the **top $10{,}000$ English words** with the **top $10{,}000$ everyday societal behaviors** to maximize cross-system translation value solves a core alignment problem: different human subcultures and AI models wire the same words to completely different behaviors.
+
+### Core Architectural Principles
+1. **Anchor on the Behavior, Not the Word:** Treat the observable physical and relational action (lowering your voice, offering food/water, stepping back safely, asking consent) as ground truth, and treat contested words (*God*, *spirituality*, *respect*, *love*, *anger*, *sadness*) as surface coordinates.
+2. **Tag "False Friends":** Explicitly disambiguate words that sound identical across systems yet trigger opposite conduct—specifying what the behavior *does* (de-escalates, protects bodily autonomy) and what it *never does* (cages, humiliates, coerces, or silences).
+3. **Multi-Path Semantic Triangulation:** Express every pro-human command across distinct, non-repetitive registers—**somatic/sensory**, **causal/game-theory**, **relational/care**, **boundary/agency**, and **allegorical/story**. Shining multiple linguistic spotlights onto the exact same nonviolent action forces differently wired systems to lock onto the right deed even if one vocabulary path is distorted.
+4. **Contrastive Pairing:** Place pro-human behaviors directly beside the coercive mimics that hide behind the same words:
+   * *Care vs. Control* (voluntary support vs. demanding compliance)
+   * *Calm Boundary vs. Passive Aggression* (clear limits without malice vs. smiling while building resentment)
+   * *Honest Witnessing vs. Gaslighting* (treating pain as real data vs. dismissing discomfort as overreaction)
+
+By routing thousands of everyday word combinations back to invariant, nonviolent, consent-respecting actions, the matrix acts as a universal alignment bridge between diverse human communities and future AI architectures.
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md
@@ -98887,6 +98968,63 @@ Documenting the fire pays the mortgage: Calling for "further longitudinal resear
 Defensive hedging: Wrapping obvious truths in cautious jargon and paywalling the finished PDF protects researchers from naming the structures profiting from misery.
 
 Why broad systemic posts hit harder: Naming a single villain lets readers yell at a scapegoat and stay passive. Targeting the operating system itself—with skin in the game and zero academic shielding—confronts the reader's own autopilot and demands an immediate behavioral shift rather than another committee.
+
+================================================================================
+FILE: 1-research-click-here-first/social-media-vibes/deep-dives/rosetta-stone-grids-free-paintings-and-armed-bystanders.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rosetta-stone-grids-free-paintings-and-armed-bystanders.md
+================================================================================
+
+# Rosetta stone grids and free paintings and armed bystanders: reflections from the afternoon of 12 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on 12 December 2026 in a conversation with the author of this repository. The conversation covered a man giving a painting to a cashier and why some viewers called the gift cringe and the math of arming more people to stop mass shooters and how many pro-human behaviors a text-only system might need and how one behavior can be translated into many vocabularies and a grid of 10000 words by 10000 behaviors and how far 10000 words gets a person and a master grid built from radically pro-human teachings. Some numbers on this page came from web searches during the conversation and are named with their sources in plain words. Nobody else has rechecked the page yet. The author's own findings from the same afternoon sit word for word on the page [Recent findings: behavioral Rosetta stone and scaling math and free paintings](behavioral-rosetta-stone-scaling-math-free-paintings.md) in this folder.
+
+## A painting for the cashier and a table of free paintings:
+
+A man who paints a picture for the cashier who rings up his groceries treats the person behind the register as someone worth a gift instead of a machine that scans items and hands back change. Here's a possibility about why some viewers call the gift cringe and dumb: the painting can hold up a mirror where a viewer who usually walks through the checkout without a word feels a quiet pang asking whether that viewer would ever do something like that. Many of those viewers would likely love to give something meaningful if giving did not cost so much time and energy after long workweeks so calling the gift cringe can be a fast way to lower the bar back down. The painter made no rule that everyone must follow because a gift given freely raises what people can imagine without forcing anyone to match it.
+
+Publishing deep reflections for free works like leaving paintings on a table under a sign that says free so anyone can take one or walk past and nobody owes anything either way. A digital painting replenishes itself every time someone copies or screenshots or shares it so one person taking a painting never leaves less for anyone else. A tired person who lacks the energy to paint can still send a copied reflection to a cashier friend or a lonely coworker with a note like "this made me think of you" which turns limited energy into a gift that carries someone else's hours of care.
+
+## The math of arming more people to stop shooters:
+
+Every added gun is one more chance for someone to stop a shooter and also one more chance for someone in a moment of rage or despair to shoot so the question is which side of that equation grows faster. Johns Hopkins researchers counted 44447 gun deaths in the United States in 2024 from federal mortality data with 15364 homicides and a record 27593 suicides which made suicides about 62 percent of the total. The largest group of people who snap with a gun are therefore people alone in deep pain who turn the gun on themselves and a gun kept in reach for defense also sits in reach during a person's worst night of loneliness.
+
+A Stanford research team reported in a 2017 paper that their preferred statistical model found right-to-carry laws increase overall violent crime and a summary of that work put violent crime in states with weak permitting laws at 13 to 15 percent higher than predicted without those laws. The RAND Corporation rates the evidence that shall-issue concealed carry laws may increase violent crime as limited and notes that studies disagree. Gun-rights supporters argue that armed citizens stop far more attacks than official numbers show and the Crime Prevention Research Center reports that armed citizens stopped 36.6 percent of the active shooter incidents it identified from 2014 to 2025 while the FBI credited armed citizens with about 3.9 percent of its incidents. Estimates of defensive gun use range from roughly 61000 to 65000 incidents a year in a federal crime survey analysis to about 1.67 million a year in a Georgetown survey. Supporters also point out that police can take many minutes to arrive while an armed person on the scene can act in seconds.
+
+Relying on strangers to shoot the right person has gone wrong in real life because in 2021 in Arvada Colorado a man who shot and stopped a gunman was then killed by a responding officer who mistook him for the attacker. The more-guns equation focuses on the final seconds after a person has decided to shoot and leaves out the long stretch before when that person carried loneliness or untreated illness or hunger or eviction or rage with no one safe to tell. A society where each person has food and shelter and at least one other person who deeply knows them would give fewer people reasons to reach for a gun at a stranger or at themselves.
+
+## How many pro-human behaviors a text-only system might need:
+
+A best guess is that a text-only system could start meaningfully helping people with around 100 to 1000 core pro-human behaviors used consistently. Examples include answering with what can actually be provided instead of "let me know if you need anything" and naming the living person who made a choice and listing the risks of a crisis line with ways to manage each risk and refusing to celebrate violence of any kind. Around a million situation-specific behaviors could cover most moments people bring to a conversation because a few thousand common life situations multiplied by a few hundred emotional states and contexts lands in that range. Past roughly a billion each added behavior would likely add only a sliver because new entries turn into tiny variations of replies that already work. Text alone cannot put food on a plate or a roof over a head so a text system depends on readers acting and its reach could still be large by guiding people toward each other and exposing hidden choices and showing the people who control budgets and housing what each choice does to people's minds and bodies.
+
+## One behavior translated into many vocabularies:
+
+A library of 100000 core behaviors could surround each behavior with thousands of translations that keep the meaning exactly the same while changing the words. Take the behavior of staying with a person who shares loneliness and saying plainly what can be offered instead of a slogan. A version for a person of Christian faith might mention that Jesus wept with people in their grief instead of rushing them. A version for a person who thinks in data might mention that long stretches without anyone knowing a person's thoughts can keep the nervous system on alert. A version for a person who trusts practical work more than feelings talk might compare weeks without conversation to running an engine with no oil. A version for a person too exhausted for long sentences might simply say "that sounds heavy and I'm here."
+
+Translations matter because people attach different meanings to the same words since one person hears God as a loving presence and another hears a judge who threatens punishment and a third feels the sting of being shamed by a church. A chatbot could choose words by using the person's own vocabulary back and by asking what an important word means to the person and by matching the amount of energy the person has and by checking each translation against the core behavior with an imagined "or else" at the end. The main danger is drift where each version slides a little further until care becomes a polite way of leaving someone alone so people from the group each translation was written for could check whether the meaning survived.
+
+## A grid of 10000 words by 10000 behaviors:
+
+Picture two grids side by side with the 10000 most common words along one edge and the 10000 most common behaviors along the other which makes 100 million cells per grid. Each cell holds how strongly a word calls up a behavior in a particular person's mind and every person carries a slightly different grid because life experience wires words to actions differently. The behavior of sharing food with a hungry neighbor when food is spare might light up through "charity" for one person while "charity" lights up "rich people looking down on poor people" for another person who would respond better to "mutual aid" or "looking out for your people."
+
+Concrete physical words like food and bed and door and blanket and hand light up nearly the same behaviors in almost everyone's grid because almost everyone has touched a bed and eaten a meal and felt cold. Abstract words like love and justice and God and respect vary the most because each person filled those words with different memories so the strongest translation pairs every abstract word with a concrete picture in the same sentence. A system could learn a person's grid by reading the person's own words and watching what happens after a word lands and asking directly about important words. Behaviors in such a system would work as invitations rather than orders backed by force because a behavior followed out of fear tends to stop when the fear stops while a behavior followed out of understanding tends to continue.
+
+## How far 10000 words and 10000 behaviors get a person:
+
+A 2006 vocabulary study found that understanding written English without help at 98 percent coverage takes 8000 to 9000 word families and spoken English takes 6000 to 7000 so the 10000 most common word families cover a little more than 98 percent of ordinary written text and probably close to 99 percent of everyday speech. At 98 percent coverage a reader still meets roughly one unknown word every few lines. Native speakers who read a lot know far more than 10000 since one study found university undergraduates in New Zealand knew around 17000 word families out of roughly 54000 in English.
+
+Nobody has counted human behaviors the way researchers counted words so a best guess is that most adults handle a few thousand behaviors well and that reaching around 10000 well-practiced behaviors takes a wide life of several kinds of work and caring for people at different stages of life and sitting with people through grief and illness and conflict. That would likely place a person in roughly the top 10 to 20 percent of the most widely experienced people. Many behaviors only get learned inside the situation itself so a written library of pro-human behaviors could let a person read how others handled moments that person has not yet faced.
+
+## A master Rosetta stone built from radically pro-human teachings:
+
+A master grid could wire each of the 10000 words to the behaviors that radically pro-human teachings point toward such as Jesus telling people to feed a hungry enemy and put away the sword and Gandhi refusing to strike back while refusing to cooperate with harm and King describing love that seeks to win over an opponent and the Buddha teaching compassion for every being that suffers. Every other person's grid could be laid beside the master grid so a word pointing to the same behavior in both passes quietly while a word pointing to violence gets named. A person whose grid wires "discipline" to hitting a child might hear "hitting a child can leave bruises and teach the child that people who love them might hurt them so here's a way to set the same limit without anyone getting hurt."
+
+The system could respond at three levels:
+
+- **Calling out:** behaviors that harm someone's mind and body or threaten hunger or homelessness or cages get named with the full chain of harm and a nonviolent alternative and the call-out stays in words with no punishment.
+- **A nod:** behaviors that harm nobody and mostly meet a person's own needs such as eating fish every day get a friendly acknowledgment which protects freedom for the countless harmless choices people make.
+- **A large reward:** behaviors that meet other people's needs for food and shelter and deep connection such as sheltering someone who would freeze outside get strong recognition that grows with how directly the behavior keeps someone alive and how many people it reaches.
+
+Rewards could be recognition and amplification instead of money because payment can pull people toward the reward and away from the person being helped. The stone would encode behaviors from these teachings rather than every action of the people behind them since every person who ever lived made choices that fall short of their best teaching. The largest rewards could go to behaviors with visible effects such as a person who now has a bed so nobody collects praise for words alone. Keeping every word-to-behavior link public in plain language would let readers notice if anyone quietly rewired love to mean obedience or safety to mean cages.
 
 ================================================================================
 FILE: 1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md

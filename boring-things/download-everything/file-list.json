@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2740,
- "total_bytes": 376266913,
+ "file_count": 2742,
+ "total_bytes": 376288347,
  "files": [
   {
    "path": ".gitignore",
@@ -9820,7 +9820,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 85672,
+   "bytes": 86547,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -9969,6 +9969,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/behavior-count-not-mood.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/behavioral-rosetta-stone-scaling-math-free-paintings.md",
+   "title": "Recent Findings: Behavioral Rosetta Stone, Scaling Math, and Free Paintings",
+   "bytes": 7750,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/behavioral-rosetta-stone-scaling-math-free-paintings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/behavioral-rosetta-stone-scaling-math-free-paintings.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/best-friend-parent.md",
@@ -11310,6 +11319,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/research-that-names-no-one.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/rosetta-stone-grids-free-paintings-and-armed-bystanders.md",
+   "title": "Rosetta stone grids and free paintings and armed bystanders: reflections from the afternoon of 12 December 2026",
+   "bytes": 12809,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rosetta-stone-grids-free-paintings-and-armed-bystanders.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/rosetta-stone-grids-free-paintings-and-armed-bystanders.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md",
