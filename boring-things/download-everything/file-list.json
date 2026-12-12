@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2719,
- "total_bytes": 375944119,
+ "file_count": 2722,
+ "total_bytes": 375999307,
  "files": [
   {
    "path": ".gitignore",
@@ -870,6 +870,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/constant-web.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/constant-web.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/family-tree.html",
+   "title": "family-tree.html",
+   "bytes": 36725,
+   "type": "html",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.html",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/family-tree.html"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/family-tree.md",
+   "title": "Family tree of math: what produces what and which ideas hold the most connections",
+   "bytes": 5130,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/family-tree.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/hidden-pathways.md",
+   "title": "Hidden pathways behind the webs of constants and operations",
+   "bytes": 13333,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/hidden-pathways.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/hidden-pathways.md"
   },
   {
    "path": "1-research-click-here-first/data-experiments/letter-frequency.md",

@@ -14,7 +14,7 @@
 
 Fifteen operations tie together through known exact identities and e^x sits at the center the same way e sits at the center of the constants web (see the page constant-web.md in this folder).
 
-- **The circle-turning and growth core:** e^x and ln x undo each other. Sine and cosine come from e^(ix). Calculus joins because e^x is its own slope and the area under 1/x is ln x.
+- **The circle-turning and growth core:** e^x and ln x undo each other. Sine and cosine grow out of e^(ix). Calculus joins because e^x is its own slope and the area under 1/x is ln x.
 - **The endless builders:** infinite sums build e^x and sine and ln x term by term. Infinite products tie to sine through sin x = x(1 − x²/π²)(1 − x²/4π²)… and to the zeta function through a product over all primes. Continued fractions tie to e and phi and √2 through their patterns. Nested roots tie to cosine because √(2 + √(2 + √2)) = 2cos(π/16).
 - **Special functions built on the core:** the factorial or gamma function Γ(s) ties to sine through Γ(s) × Γ(1 − s) = π ÷ sin(πs). The zeta function ties to Γ(s) through a mirror equation. The polylogarithm holds the zeta function at x = 1. The product logarithm W undoes x × e^x and gives every settling power tower its value. The averaging limit AGM computes π and ln x fast. The hypergeometric family holds e^x and ln x and sine and the polylogarithm as special cases.
 - **The outsiders built from repeated rules:** repeated maps such as x → r × x × (1 − x) (which produce the chaos constant) and runaway growth and the busy beaver and cell rules and the Collatz rule (halve an even number and triple an odd number and add 1). Collatz-style rules and some cell rules can imitate any computer program which ties them to the busy beaver.
