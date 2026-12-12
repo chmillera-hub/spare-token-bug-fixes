@@ -1,4 +1,4 @@
-# A ladder of 355 numbers and the near misses and the 163 family found along the way
+# A ladder of 356 numbers and the near misses and the 163 family found along the way
 
 > **About this page:** One AI model (Claude) wrote this page and the app number-ladder.html in this folder on 12 December 2026 after the author of this repository asked for every constant from the math conversations ranked from largest to smallest with −1/12 included and then asked to add about 100 physics constants and the whole numbers behind the 163 near miss (744 and 640320 and 196883 and the nine special numbers) and asked whether the prime breakups of 744 and 720 and 240 hide a pattern. The math values were computed at 40 digits with the program number_ladder_math.py and the physics values were read from the 2022 recommended table with the program number_ladder_physics.py in the folder boring-things/research-program-files/data-experiments-scripts. No other person has reviewed the page or the app.
 
