@@ -1,0 +1,57 @@
+PART ONE: towers of n^(1/n) with height n
+n=2 base=1.414214 tower=1.632527 tower_above_bottom=1.414214 bottom_needed=1.6325
+n=3 base=1.442250 tower=1.860808 tower_above_bottom=1.695805 bottom_needed=1.9114
+n=4 base=1.414214 tower=1.840911 tower_above_bottom=1.760840 bottom_needed=2.1974
+n=5 base=1.379730 tower=1.729428 tower_above_bottom=1.701807 bottom_needed=2.5747
+n=6 base=1.348006 tower=1.617369 tower_above_bottom=1.610039 bottom_needed=3.0431
+n=8 base=1.296840 tower=1.462318 tower_above_bottom=1.462018 bottom_needed=4.1467
+n=10 base=1.258925 tower=1.371285 tower_above_bottom=1.371278 bottom_needed=5.3610
+n=20 base=1.161586 tower=1.196236 tower_above_bottom=1.196236 bottom_needed=12.2350
+n=50 base=1.081383 tower=1.088933 tower_above_bottom=1.088933 bottom_needed=36.3258
+n=100 base=1.047129 tower=1.049519 tower_above_bottom=1.049519 bottom_needed=80.4701
+n=1000 base=1.006932 tower=1.006980 tower_above_bottom=1.006980 bottom_needed=953.2449
+n=10000 base=1.000921 tower=1.000922 tower_above_bottom=1.000922 bottom_needed=9915.4896
+swap values for height 4 (level 1 is the bottom)
+  level 1: tower above 1.7608 swap needed 2.1974
+  level 2: tower above 1.6325 swap needed 2.3377
+  level 3: tower above 1.4142 swap needed 2.6651
+  level 4: tower above 1.0000 swap needed 4.0000
+swap values for height 10 (level 1 is the bottom)
+  level 1: tower above 1.3713 swap needed 5.3610
+  level 2: tower above 1.3713 swap needed 5.3612
+  level 3: tower above 1.3712 swap needed 5.3617
+  level 4: tower above 1.3709 swap needed 5.3632
+  level 5: tower above 1.3702 swap needed 5.3681
+  level 6: tower above 1.3678 swap needed 5.3838
+  level 7: tower above 1.3603 swap needed 5.4343
+  level 8: tower above 1.3363 swap needed 5.6021
+  level 9: tower above 1.2589 swap needed 6.2277
+  level 10: tower above 1.0000 swap needed 10.0000
+PART TWO: famous endless towers and nested roots
+sqrt 2 2.0000000000000004
+e^(1/e) 2.7182274664197754
+3^(1/3) 2.4780526802882967
+1/e 0.567143290409784
+(1/e)^e 0.3707344136117936
+i (0.4382829367270321+0.36059247187138543j)
+1/16 flips between 0.24999999999999883 0.5000000000000017
+nested roots 2.0 1.618033988749895 1.9999999999999998
+PART THREE: omega and gamma
+omega 0.56714329040978387299996866221 gamma 0.577215664901532860606512090082 gap 0.0100723744917489876065434278721
+gamma*e^gamma 1.02806289998799298747781150933 omega*e^omega 1.0
+linear gap estimate 0.00998987119217546246065962437791
+curve at omega 0.56714329040978387299996866221 curve at gamma 0.570376001675023036957552424049
+average of the double exponential spread 0.577215664901532860606511555935
+right area 0.495877884874241721686914107691 left area 0.48580551038249273832872493511 difference 0.0100723744917489833581891725805
+relation search gamma omega 1 None
+relation search with ln 2 None
+relation search with pi None
+relation search with e None
+relation search with gamma*omega None
+lower certificate n 49 0.5671823329012775
+upper certificate n 18100 0.5772432889565486
+tower of 1/e started at gamma step 1 0.5614595
+tower of 1/e started at gamma step 2 0.570376
+tower of 1/e started at gamma step 3 0.5653128
+tower of 1/e started at gamma step 4 0.5681824
+tower of 1/e started at gamma step 5 0.5665543
