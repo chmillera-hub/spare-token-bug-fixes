@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
  "file_count": 2722,
- "total_bytes": 375999307,
+ "total_bytes": 376003684,
  "files": [
   {
    "path": ".gitignore",
@@ -874,7 +874,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/family-tree.html",
    "title": "family-tree.html",
-   "bytes": 36725,
+   "bytes": 41102,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.html",

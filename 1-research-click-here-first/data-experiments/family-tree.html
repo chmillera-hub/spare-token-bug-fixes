@@ -115,6 +115,23 @@ header p{color:var(--soft);margin:6px 0 0;max-width:62ch}
 .row .bar i{display:block;height:100%;background:var(--k)}
 .row .bar i.d{opacity:.4}
 .row .ct{font-weight:600;font-size:18px;text-align:right}
+.item{border-bottom:1px solid var(--line)}
+.item.open{background:var(--card);border-radius:12px;border-bottom-color:transparent;margin:4px 0;padding:0 8px}
+.item.linked>.row .nm::after{content:" · tied to another open item";color:var(--acc);font-size:13px;font-weight:600}
+.panel{display:none;padding:4px 0 12px 42px}
+.item.open .panel{display:block}
+.nbr{display:block;width:100%;text-align:left;border:1.5px solid var(--line);border-left:5px solid var(--k);background:var(--bg);border-radius:10px;padding:8px 10px;margin:6px 0;cursor:pointer;min-height:44px}
+.nbr b{font-weight:600}.nbr small{display:block;color:var(--soft);font-size:13px}
+.nbr.dash{border-style:dashed;border-left-style:solid}
+.nbr.direct{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.nbr.direct small{color:var(--bg)}
+.nbr.shared{outline:3px solid var(--acc);outline-offset:-1px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:10px;margin-left:6px;background:var(--bg);color:var(--acc);border:1px solid var(--acc)}
+.nbr.direct .tag{background:var(--bg);color:var(--acc)}
+.pbtn{margin-top:6px;min-height:40px;padding:0 14px;border-radius:20px;border:1.5px solid var(--acc);background:var(--bg);color:var(--acc);font-weight:500;cursor:pointer}
+.rtools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.rtools button{min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;font-weight:500}
+.openline{font-size:14px;color:var(--soft);margin:0 0 10px;min-height:20px}
 .lonebox{margin-top:22px;border:2px dashed var(--lone);border-radius:18px;padding:16px}
 .lonebox h3{font-size:22px;color:var(--lone);margin:0 0 6px}
 .lonebox>p{margin:0 0 12px;color:var(--soft);max-width:62ch}
@@ -127,8 +144,10 @@ header p{color:var(--soft);margin:6px 0 0;max-width:62ch}
 </style>
 <section class="block">
 <h2>Ranking by connections</h2>
-<p>Every item ranked from most ties to fewest. The solid part of each bar counts exact equations and the faded part counts limits or shared rules. Tap a row to open that item.</p>
+<p>Every item ranked from most ties to fewest. The solid part of each bar counts exact equations and the faded part counts limits or shared rules. Tap a row to open its connections underneath. Open several rows to compare: a tie straight between two open items fills blue and a neighbor shared by two or more open items gets a blue outline.</p>
 <div class="key"><span>exact equations</span><span class="d">limits or shared rules</span></div>
+<div class="rtools"><button id="closeall" type="button">Close all rows</button></div>
+<p class="openline" id="openline"></p>
 <div class="rank" id="rank"></div>
 <div class="lonebox">
 <h3>Zero known ties to any other constant</h3>
@@ -332,7 +351,24 @@ document.getElementById("zclear").addEventListener("click",()=>{C.classed("dim",
 {const all={},sol={};N.forEach(x=>{all[x[0]]=0;sol[x[0]]=0});E.forEach(e=>{all[e[0]]++;all[e[1]]++;if(e[2]==="p"||e[2]==="r"){sol[e[0]]++;sol[e[1]]++}});
 const list=N.filter(x=>x[2]!=="lone").sort((a,b)=>all[b[0]]-all[a[0]]||sol[b[0]]-sol[a[0]]||a[1].localeCompare(b[1]));
 const top=all[list[0][0]];let rk=0,prev=-1;
-document.getElementById("rank").innerHTML=list.map((x,i)=>{if(all[x[0]]!==prev){rk=i+1;prev=all[x[0]]}const s=sol[x[0]],d=all[x[0]]-s;return `<button class="row" type="button" data-go="${x[0]}" style="--k:${kc(x[2])}"><span class="no">${rk}</span><span><span class="nm">${esc(x[1])}</span><span class="bar"><i style="width:${s/top*100}%"></i><i class="d" style="width:${d/top*100}%"></i></span></span><span class="ct">${all[x[0]]}</span></button>`}).join("");
+document.getElementById("rank").innerHTML=list.map((x,i)=>{if(all[x[0]]!==prev){rk=i+1;prev=all[x[0]]}const s=sol[x[0]],d=all[x[0]]-s;return `<div class="item" id="it-${x[0]}"><button class="row" type="button" data-tog="${x[0]}" aria-expanded="false" style="--k:${kc(x[2])}"><span class="no">${rk}</span><span><span class="nm">${esc(x[1])}</span><span class="bar"><i style="width:${s/top*100}%"></i><i class="d" style="width:${d/top*100}%"></i></span></span><span class="ct">${all[x[0]]}</span></button><div class="panel" id="pn-${x[0]}"></div></div>`}).join("");
+const openSet=[];
+const rel=(id,e)=>e[2]==="r"||e[2]==="d"?"related to":(e[0]===id?"produces":"produced by");
+function paint(){
+const cnt={};openSet.forEach(id=>{new Set(E.filter(e=>e[0]===id||e[1]===id).map(e=>e[0]===id?e[1]:e[0])).forEach(n=>cnt[n]=(cnt[n]||0)+1)});
+openSet.forEach(id=>{const pn=document.getElementById("pn-"+id);let linked=false;
+pn.innerHTML=E.filter(e=>e[0]===id||e[1]===id).map(e=>{const o=e[0]===id?e[1]:e[0];const m=M[o];const dir=openSet.includes(o);if(dir)linked=true;const sh=!dir&&cnt[o]>=2;return `<button type="button" class="nbr${e[2]==="l"||e[2]==="d"?" dash":""}${dir?" direct":""}${sh?" shared":""}" data-nb="${o}" style="--k:${kc(m.k)}"><b>${esc(rel(id,e))} ${esc(m.n)}</b>${dir?'<span class="tag">open too</span>':""}${sh?`<span class="tag">shared by ${cnt[o]} open</span>`:""}<small>${esc(e[3])}${e[2]==="l"||e[2]==="d"?" · limit or shared rule":""}</small></button>`}).join("")+`<button type="button" class="pbtn" data-go="${id}">Open in the explorer</button>`;
+document.getElementById("it-"+id).classList.toggle("linked",linked)});
+document.querySelectorAll(".item").forEach(it=>{const id=it.id.slice(3);const on=openSet.includes(id);it.classList.toggle("open",on);if(!on)it.classList.remove("linked");it.querySelector(".row").setAttribute("aria-expanded",on)});
+const ol=document.getElementById("openline");
+if(openSet.length<2){ol.textContent=openSet.length?"Open another row to compare.":"";return}
+const pairs=E.filter(e=>openSet.includes(e[0])&&openSet.includes(e[1])).length;
+const sharedAll=Object.keys(cnt).filter(k=>cnt[k]===openSet.length&&!openSet.includes(k)).map(k=>M[k].n.replace(/ = .*$/,""));
+ol.textContent=`${openSet.length} rows open · ${pairs} direct ${pairs===1?"tie":"ties"} between them · ${sharedAll.length?"shared by all: "+sharedAll.join(" and "):"no neighbor shared by all"}`;
+}
+function tog(id){const i=openSet.indexOf(id);if(i>=0)openSet.splice(i,1);else openSet.push(id);paint()}
+document.getElementById("rank").addEventListener("click",ev=>{const t=ev.target.closest("[data-tog]");if(t){tog(t.dataset.tog);return}const n=ev.target.closest("[data-nb]");if(n){const o=n.dataset.nb;if(document.getElementById("it-"+o)){if(!openSet.includes(o))tog(o);document.getElementById("it-"+o).scrollIntoView({behavior:"smooth",block:"nearest"})}else show(o,true)}});
+document.getElementById("closeall").addEventListener("click",()=>{openSet.length=0;paint()});
 document.getElementById("lonelist").innerHTML=N.filter(x=>x[2]==="lone").map(x=>{const rec=E.filter(e=>e[0]===x[0]||e[1]===x[0]).map(e=>M[e[0]===x[0]?e[1]:e[0]].n.replace(/ = .*$/,""));return `<div class="lone"><button type="button" data-go="${x[0]}">${esc(x[1])}</button><p>${esc(x[3])}</p><p>Recipes and limits only: ${esc(rec.join(" and "))}</p></div>`}).join("")}
 show("poly",false);find();
 document.getElementById("zclear")&&document.getElementById("zclear").click();
