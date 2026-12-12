@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2755,
- "total_bytes": 376469612,
+ "file_count": 2756,
+ "total_bytes": 376476889,
  "files": [
   {
    "path": ".gitignore",
@@ -901,7 +901,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md",
    "title": "The 10000 most common English words and behaviors next to a ranking by human flourishing",
-   "bytes": 74250,
+   "bytes": 76510,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md",
@@ -10729,7 +10729,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/jesus-lattice-example-conversations-and-two-tiers-of-connection.md",
    "title": "Example conversations between the Jesus lattice and a lurker bot and two tiers of connection: reflections from the evening of 12 December 2026",
-   "bytes": 20846,
+   "bytes": 21818,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/jesus-lattice-example-conversations-and-two-tiers-of-connection.md",
@@ -20456,6 +20456,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/epsilon_checks_output.txt"
   },
   {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/checklist.py",
+   "title": "checklist.py",
+   "bytes": 3537,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/checklist.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/checklist.py"
+  },
+  {
    "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/extra.json",
    "title": "extra.json",
    "bytes": 22468,
@@ -20476,7 +20485,7 @@
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_tests_score.py",
    "title": "flourishing_tests_score.py",
-   "bytes": 3634,
+   "bytes": 4023,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_tests_score.py",
@@ -20485,7 +20494,7 @@
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py",
    "title": "flourishing_word_rankings_build.py",
-   "bytes": 11852,
+   "bytes": 11966,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py",
@@ -20521,7 +20530,7 @@
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/tests.py",
    "title": "tests.py",
-   "bytes": 5814,
+   "bytes": 5819,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/tests.py",

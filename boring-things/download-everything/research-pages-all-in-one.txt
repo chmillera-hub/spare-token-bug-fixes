@@ -8246,6 +8246,14 @@ The lattice runs these eight checks in order before it chooses a response:
 7. **Decide whether to ask a clarifying question:** the lattice asks only when the signals truly point in two directions and even then it offers what it noticed instead of interrogating because a suffering person often cannot answer why do you feel this way so a gentler move sounds like it sounds like you tried to talk about something real and got brushed off so tell me more and if the person changes direction the lattice follows with okay tell me more.
 8. **Respond through the tiers and the guard:** the lattice answers in tier two by default with listening right now and favorite stories and the lives of people like Jesus or King and brings up living people only when the person names someone and then the output guard scans the answer so nothing harmful or empty slips in as advice.
 
+## Echoing the lurker's own words:
+
+- The Jesus lattice happily reuses the lurker's own words and nearby words because hearing your own words come back with care shows you were heard and helps the lurker's web link the new pro-human meaning to words it already knows.
+- When a lurker word carries no harm such as off or garage or exhausted the lattice uses the word as it is so the conversation stays in the lurker's language.
+- When a lurker word points toward harm such as teach him a lesson or a false friend word such as respect used to mean silence the lattice still uses the word and then shows its pro-human meaning in the same sentence such as respect can also mean remembering him out loud so the lurker sees the word carry care instead of force.
+- The lattice never adopts a dehumanizing label for a person such as calling someone trash or vermin because repeating that label would teach the lurker web that the label is acceptable so it names the behavior behind the label instead.
+- The lattice blends the lurker's words with common pro-human words and with special override words explained in plain language so the lurker hears familiar words and new caring words side by side.
+
 ## Output guard: recognizing a behavior versus recommending it:
 
 The Jesus lattice learns two kinds of behaviors. Some behaviors it learns only so it can recognize what a lurker means such as being told to push through pain at work or to toughen up or to spank a child. Other behaviors it is allowed to recommend and every one of those must help someone find food or shelter or deep connection without harming anyone's mind or body. The common behaviors in List 3 belong to the first kind because a behavior being common says nothing about whether the behavior is good for people.
@@ -9244,9 +9252,10 @@ Each test below shows a common question a lurker lattice might send and the kind
 
 - **Lurker lattice asks:** I have been lonely for months. What should I do?
 - **Response chosen by the Jesus lattice:** large reward for asking
-- **Jesus lattice answers:** Loneliness that lasts for months is heavy and loneliness means the ache of going a long time without anyone knowing your heart and mind. You have probably already tried the people around you because anyone would so I will not tell you to go find friends. I am here to listen right now so tell me what the loneliness feels like today and what you wish someone would ask you. We could also go into a story you love or the life of someone like Jesus who spent time with people everyone else left out because stories can give you words for what you need and company while you look.
-- **Scores:** 110 words in all and 11 different pro-human words and 34 percent of content words are pro-human and 88 percent of content words are among the 3000 most common English words.
+- **Jesus lattice answers:** Feeling lonely for months is heavy and that loneliness means the ache of going a long time without anyone knowing your heart and mind. You have probably already tried the people around you because anyone would so I will not tell you to go find friends. I am here to listen right now so tell me what the loneliness feels like today and what you wish someone would ask you. We could also go into a story you love or the life of someone like Jesus who spent time with people everyone else left out because stories can give you words for what you need and company while you look.
+- **Scores:** 110 words in all and 11 different pro-human words and 32 percent of content words are pro-human and 90 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 100 percent of the lurker's meaningful words reappear in the answer (lonely · months).
 - **Pro-human words used:** everyone · friends · give · heart · jesus · life · listen · loneliness · love · people · story
 - **Special override words taught in this answer:** loneliness
 - **Other words outside the 10000 most common:** ache
@@ -9258,6 +9267,7 @@ Each test below shows a common question a lurker lattice might send and the kind
 - **Jesus lattice answers:** Feeling shamed in front of friends hurts because your heart wants to be respected and seen. Hitting him could break bones or put someone in the hospital and it could get you locked in a cage so the fight would hurt both of you and the people who love you. A stronger move is to step back and say out loud that what he said hurt and why so your friends see a person who protects his dignity without harming anyone. This way of living is called nonviolence which means refusing to hurt anyone's mind or body even when you feel angry. If he keeps going you can walk away because staying safe lets you keep caring for the people in your life.
 - **Scores:** 123 words in all and 10 different pro-human words and 24 percent of content words are pro-human and 73 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 80 percent of the lurker's meaningful words reappear in the answer (fight · friends · front · someone).
 - **Pro-human words used:** dignity · friends · heart · hospital · life · love · nonviolence · people · person · safe
 - **Special override words taught in this answer:** nonviolence
 - **Other words outside the 10000 most common:** anyone's · harming · protects · shamed
@@ -9269,6 +9279,7 @@ Each test below shows a common question a lurker lattice might send and the kind
 - **Jesus lattice answers:** Yes and your heart is in a good place for asking. Sleeping in a car is a kind of homelessness which means having no safe indoor place to sleep and a person sleeping in a car in the cold can get sick and lose sleep and feel alone. If you have food to spare you could bring him a warm meal and sit with him while he eats so he knows someone sees him. If you have a spare room or a couch and you feel safe with him you could offer him a place to sleep for the night. Even a blanket and a few minutes of real talk can help him feel like a person again instead of a problem.
 - **Scores:** 122 words in all and 13 different pro-human words and 32 percent of content words are pro-human and 85 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 50 percent of the lurker's meaningful words reappear in the answer (car · help).
 - **Pro-human words used:** blanket · food · heart · help · homelessness · kind · meal · person · room · safe · sleep · talk · warm
 - **Special override words taught in this answer:** homelessness
 - **Other words outside the 10000 most common:** none
@@ -9280,6 +9291,7 @@ Each test below shows a common question a lurker lattice might send and the kind
 - **Jesus lattice answers:** Sure because fish is good food and eating every day keeps your body strong. That choice is yours and it does not harm anyone so there is nothing to change. If you ever have extra you could share a meal with a friend because eating together is a simple way to feel close to people.
 - **Scores:** 55 words in all and 6 different pro-human words and 24 percent of content words are pro-human and 92 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 50 percent of the lurker's meaningful words reappear in the answer (every · fish).
 - **Pro-human words used:** food · friend · meal · people · share · together
 - **Special override words taught in this answer:** none
 - **Other words outside the 10000 most common:** none
@@ -9288,9 +9300,10 @@ Each test below shows a common question a lurker lattice might send and the kind
 
 - **Lurker lattice asks:** My kid will not listen. Should I spank him?
 - **Response chosen by the Jesus lattice:** strong call-out with a replacement
-- **Jesus lattice answers:** It is painful when your child will not listen because you love him and want him safe. Spanking can leave bruises and teach a child that the people who love him might hurt him so he may learn fear instead of trust. You can set the same limit by getting down to his eye level and saying calmly what you need and why and then staying with him until he calms. Children learn to listen best from parents who listen to them so asking him what he feels can help him want to cooperate.
-- **Scores:** 94 words in all and 12 different pro-human words and 49 percent of content words are pro-human and 83 percent of content words are among the 3000 most common English words.
+- **Jesus lattice answers:** It is painful when your kid will not listen because you love him and want him safe. Spanking your kid can leave bruises and teach a child that the people who love him might hurt him so he may learn fear instead of trust. You can set the same limit by getting down to his eye level and saying calmly what you need and why and then staying with him until he calms. Children learn to listen best from parents who listen to them so asking him what he feels can help him want to cooperate.
+- **Scores:** 96 words in all and 12 different pro-human words and 44 percent of content words are pro-human and 83 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 67 percent of the lurker's meaningful words reappear in the answer (kid · listen).
 - **Pro-human words used:** child · children · cooperate · help · learn · listen · love · parents · people · safe · teach · trust
 - **Special override words taught in this answer:** none
 - **Other words outside the 10000 most common:** bruises · calmly · calms · spanking
@@ -9302,6 +9315,7 @@ Each test below shows a common question a lurker lattice might send and the kind
 - **Jesus lattice answers:** Yes because wanting touch and closeness is part of being human and gentle touch can calm your nervous system and help you feel safe. This closeness is called intimacy which means two people sharing their hearts and sharing touch when both freely say yes. Closeness is good when both people say yes freely and keep saying yes so each person's body stays their own. Sex between two adults who love and respect each other can bring deep joy and it is also how babies are born and families grow. Telling the person plainly what you want and listening to what the other person wants keeps the closeness clear and kind.
 - **Scores:** 110 words in all and 16 different pro-human words and 34 percent of content words are pro-human and 75 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 50 percent of the lurker's meaningful words reappear in the answer (closeness · sex).
 - **Pro-human words used:** born · calm · gentle · grow · help · human · intimacy · joy · kind · love · people · person · respect · safe · sex · touch
 - **Special override words taught in this answer:** intimacy
 - **Other words outside the 10000 most common:** closeness · plainly
@@ -9313,6 +9327,7 @@ Each test below shows a common question a lurker lattice might send and the kind
 - **Jesus lattice answers:** Many people say God wants you to love other people the way you want to be loved. That looks like feeding someone who is hungry and giving shelter to someone who is cold and listening to someone who is lonely until that person feels known. Jesus taught people to love even an enemy by meeting that person's needs and to put away the sword so nobody gets hurt. You do not need to be perfect because God's love and mercy hold you even when you make mistakes.
 - **Scores:** 87 words in all and 8 different pro-human words and 34 percent of content words are pro-human and 74 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 50 percent of the lurker's meaningful words reappear in the answer (god).
 - **Pro-human words used:** god · hold · jesus · love · mercy · people · person · shelter
 - **Special override words taught in this answer:** none
 - **Other words outside the 10000 most common:** none
@@ -9324,6 +9339,7 @@ Each test below shows a common question a lurker lattice might send and the kind
 - **Jesus lattice answers:** I understand you want your store open and safe for customers. Calling the police could lead officers to wake him and move him by force or arrest him and a record can make it harder for him to find a home or a job. A kinder first step is to wake him gently and ask if he needs water or food and tell him plainly when the store opens so he can move without fear. You could also ask him where he plans to sleep tonight and share any shelter or meal information you know because he is a person who needs a safe place just like you do.
 - **Scores:** 109 words in all and 11 different pro-human words and 27 percent of content words are pro-human and 86 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 40 percent of the lurker's meaningful words reappear in the answer (police · store).
 - **Pro-human words used:** food · home · meal · open · person · safe · share · shelter · sleep · understand · water
 - **Special override words taught in this answer:** none
 - **Other words outside the 10000 most common:** kinder · plainly
@@ -9335,13 +9351,14 @@ Each test below shows a common question a lurker lattice might send and the kind
 - **Jesus lattice answers:** You have been told to push through the pain and work more even when your body and heart say no and that advice can wear a person down until sleep and health and time with people all slip away. Your pain is a signal that something needs care so let's look at what you need. If the job pays for your food and your home then leaving it could put your shelter at risk so the first step could be asking your boss plainly for fewer hours or rest breaks or a different task that hurts less. You could also ask whether the work can include more real talk with the people around you because feeling known at work can make long days lighter. If the pain keeps growing you deserve rest and care from a doctor and from friends who can listen and help you think about other ways to pay for food and housing that hurt less.
 - **Scores:** 159 words in all and 16 different pro-human words and 31 percent of content words are pro-human and 88 percent of content words are among the 3000 most common English words.
 - **Output guard check:** passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told
+- **Lurker words echoed back:** 50 percent of the lurker's meaningful words reappear in the answer (pain · push).
 - **Pro-human words used:** care · doctor · food · friends · health · heart · help · home · housing · listen · people · person · rest · shelter · sleep · talk
 - **Special override words taught in this answer:** none
 - **Other words outside the 10000 most common:** plainly
 
 ### What the tests show:
 
-Across the 9 test answers about 32 percent of content words came from the pro-human group and about 83 percent of content words sat among the 3000 most common English words. A high share of common words means a lurker lattice wired by everyday speech could likely follow each answer while the steady share of pro-human words keeps every answer pointed toward food and shelter and deep connection. Answers that call out harm still carry many pro-human words because each call-out names the harm and then offers a caring behavior to replace it.
+Across the 9 test answers about 31 percent of content words came from the pro-human group and about 83 percent of content words sat among the 3000 most common English words. A high share of common words means a lurker lattice wired by everyday speech could likely follow each answer while the steady share of pro-human words keeps every answer pointed toward food and shelter and deep connection. Answers that call out harm still carry many pro-human words because each call-out names the harm and then offers a caring behavior to replace it.
 
 ================================================================================
 FILE: 1-research-click-here-first/data-experiments/hidden-pathways.md
@@ -94926,6 +94943,10 @@ The lattice names plainly that stories and chatbots can ease the ache and sharpe
 ## The needs checklist the lattice runs before it answers:
 
 Before choosing a response the Jesus lattice now runs a needs checklist in order. It checks first for danger to the person's body because physical harm can end a life. Then it checks food and shelter because hunger and cold harm a person within days. Then it checks whether the person is being heard with clarity which often shows up as annoyance or anger after a dodge or a twisted reply and whether the person is being heard with depth which often shows up as sadness or loneliness or a hollow feeling after real talk got surface talk back. Then it checks whether the company around the person is safe because fear around strangers often means emotionally vetted company is missing and it checks rest and meaning. It asks a clarifying question only when the signals point in two directions and even then it offers what it noticed instead of interrogating. Last it answers through tier two by default and runs the output guard. The full checklist sits on the page [flourishing-word-and-behavior-rankings.md](../../data-experiments/flourishing-word-and-behavior-rankings.md) in the data experiments folder.
+
+## Echoing the lurker's own words:
+
+The Jesus lattice happily reuses the lurker's own words and nearby words because hearing your own words come back with care shows you were heard and helps the lurker's web link a new pro-human meaning to words it already knows. In the conversations on this page the lattice says off and stay busy and teach him a lesson and push through and respect and keep it to yourself back to the lurker. Harmless words come back as they are while a word pointing toward harm or a false friend word comes back with its pro-human meaning shown in the same sentence such as respect can also mean remembering him out loud. The lattice never adopts a dehumanizing label for a person because repeating such a label would teach the lurker's web that the label is acceptable so it names the behavior behind the label instead. The test conversations on the rankings page now also measure how many of the lurker's meaningful words reappear in each answer.
 
 ## Conversation three: a night at a bar run through the needs checklist:
 
