@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2737,
- "total_bytes": 376235740,
+ "file_count": 2738,
+ "total_bytes": 376253433,
  "files": [
   {
    "path": ".gitignore",
@@ -919,7 +919,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/number-ladder.html",
    "title": "number-ladder.html",
-   "bytes": 66674,
+   "bytes": 71389,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.html",
@@ -927,8 +927,8 @@
   },
   {
    "path": "1-research-click-here-first/data-experiments/number-ladder.md",
-   "title": "A ladder of 343 numbers and the near misses and the 163 family found along the way",
-   "bytes": 9431,
+   "title": "A ladder of 354 numbers and the near misses and the 163 family found along the way",
+   "bytes": 9922,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.md",
@@ -946,7 +946,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/ranked-numbers.md",
    "title": "Every number on the ladder ranked from largest to smallest",
-   "bytes": 54621,
+   "bytes": 59484,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/ranked-numbers.md",
@@ -20411,6 +20411,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_golden.py"
   },
   {
+   "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_markdown.py",
+   "title": "number_ladder_markdown.py",
+   "bytes": 2909,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_markdown.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_markdown.py"
+  },
+  {
    "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py",
    "title": "number_ladder_math.py",
    "bytes": 10797,
@@ -20422,7 +20431,7 @@
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_near_miss_records.json",
    "title": "number_ladder_near_miss_records.json",
-   "bytes": 4064,
+   "bytes": 6197,
    "type": "json",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_near_miss_records.json",
@@ -20440,7 +20449,7 @@
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json",
    "title": "number_ladder_values.json",
-   "bytes": 50965,
+   "bytes": 53547,
    "type": "json",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json",
