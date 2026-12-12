@@ -9407,9 +9407,9 @@ This folder holds small number experiments such as comparisons and counts built 
 - [family-tree.md](family-tree.md) maps what produces what across math from six roots (counting and polynomial equations and circle turning and endless processes and repeated rules and space and shape) through tools and number families to constants with e^x as the most connected item (11 ties) and six constants holding zero known ties. The tap-through app with a big web of sized circles and a ranking and a hidden path finder sits in [family-tree.html](family-tree.html).
 - [hidden-pathways.md](hidden-pathways.md) lists the connections a reader would not see just by looking at the webs such as phi = 2cos(π/5) and the quadratic formula producing phi and i and the Bernoulli numbers explaining why zeta(3) stands alone and patterns that change as dimensions climb and square roots that share the coin-flip cancellation root.
 - [letter-frequency.md](letter-frequency.md) compares the order of English letters from most common to least common with plain ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and compares the order from counting running text with the order from counting dictionary words (only 56 spots apart which no random shuffle in 200 thousand tries matched).
-- [number-ladder.md](number-ladder.md) ranks 229 numbers from the conversations and physics from largest to smallest and records the near misses found along the way (the arctan area and twice the exponential integral 0.013 percent apart) and the 163 family where e^(π√163) misses 640320³ + 744 by exactly the next j-function term and shows that 744 = 24 × 31 is built from the Bernoulli numbers 1/6 and −1/30. The tap-through ladder app sits in [number-ladder.html](number-ladder.html).
+- [number-ladder.md](number-ladder.md) ranks 264 numbers from the conversations and physics and statistics and population growth and biology from largest to smallest and records the near misses found along the way (the arctan area and twice the exponential integral 0.013 percent apart) and the 163 family where e^(π√163) misses 640320³ + 744 by exactly the next j-function term and shows that 744 = 24 × 31 is built from the Bernoulli numbers 1/6 and −1/30. The tap-through ladder app sits in [number-ladder.html](number-ladder.html).
 - [omega-and-gamma.md](omega-and-gamma.md) explains the omega constant 0.567143 (where the endless tower of 1/e settles and where e^x meets 1/x) and shows that omega and the gamma constant 0.577216 share one double exponential curve with provable walls omega < gamma < omega + 0.0101 and no simple whole number formula linking the two constants.
-- [ranked-numbers.md](ranked-numbers.md) lists all 229 numbers on the ladder from largest to smallest with each value and unit and group and the reason it is included so the full ranking can be read without the app.
+- [ranked-numbers.md](ranked-numbers.md) lists all 264 numbers on the ladder from largest to smallest with each value and unit and group and the reason it is included so the full ranking can be read without the app.
 - [root-towers.md](root-towers.md) follows towers of n^(1/n) that are n levels tall (the value peaks at 1.861 near n = 3 and slides toward 1) and finds the single swapped value at each level that holds a tower at exactly n and compares famous endless towers such as √2 and 1/16 and i.
 - [safe-formula-tricks.md](safe-formula-tricks.md) lists ways to keep formulas from dividing by zero or taking logarithms of invalid numbers for positive variables (plus one shifts) and for variables of either sign (squares and exponentials and absolute values plus a positive constant) and explains a tiny epsilon in place of the 1 and square roots under a division and a balanced epsilon near one tenth of the smallest distance that matters (with 10^(−12) as a computer default and infinity returning below about 10^(−162)) and epsilon outside versus inside the square root.
 - [tower-findings.md](tower-findings.md) follows towers of powers whose base and height share the same number (n copies of n ÷ (n − 1) slide toward 1 while adding 0.444668 to the base makes every tower from height 6 upward explode after a stall near e) and measures an averaged recipe for the natural logarithm that is correct to nine decimals and compares inner and outer shapes around a circle (misses settle into a two to one ratio) and around a ball (a ratio near 1.8).
@@ -9798,13 +9798,13 @@ The program that checks every number on this page sits in the folder boring-thin
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.md
 
-# A ladder of 229 numbers and the near misses and the 163 family found along the way
+# A ladder of 264 numbers and the near misses and the 163 family found along the way
 
 > **About this page:** One AI model (Claude) wrote this page and the app number-ladder.html in this folder on 12 December 2026 after the author of this repository asked for every constant from the math conversations ranked from largest to smallest with −1/12 included and then asked to add about 100 physics constants and the whole numbers behind the 163 near miss (744 and 640320 and 196883 and the nine special numbers) and asked whether the prime breakups of 744 and 720 and 240 hide a pattern. The math values were computed at 40 digits with the program number_ladder_math.py and the physics values were read from the 2022 recommended table with the program number_ladder_physics.py in the folder boring-things/research-program-files/data-experiments-scripts. No other person has reviewed the page or the app.
 
 ## The short answer
 
-- **The ladder holds 229 rungs:** 93 math constants and outcomes from the conversations and 103 physics constants and 33 whole numbers from the 163 family. The top rung is the Planck temperature 1.416784 × 10^32 K and the bottom rung is the electron's charge-to-mass value −1.7588 × 10^11 C/kg. Physics values with units change rank when the units change so their order is for fun rather than meaning.
+- **The ladder holds 264 rungs:** 93 math constants and outcomes from the conversations and 103 physics constants and 33 whole numbers from the 163 family and 15 statistics numbers and 7 population growth numbers and 13 biology numbers. The top rung is the Planck temperature 1.416784 × 10^32 K and the bottom rung is the electron's charge-to-mass value −1.7588 × 10^11 C/kg. Physics values with units change rank when the units change so their order is for fun rather than meaning.
 - **The closest pure-number neighbors:** the area under arctan from 0 to 1 and twice the exponential integral at 1 sit 0.013 percent apart and gamma and 1/√3 sit 0.023 percent apart.
 - **744 = 24 × 31 and the 30 inside it is not a coincidence:** 744 = 720 + 24 where 720 = 3 × 240 and 240 = 8 × 30 grows out of the Bernoulli number −1/30 while 24 = 4 ÷ (1/6) grows out of the Bernoulli number 1/6.
 - **The 163 near miss is explained to the last digit:** e^(π√163) = 640320³ + 744 − 196884 ÷ e^(π√163) + … and the term 196884 ÷ e^(π√163) = 0.0000000000007499274 matches the miss exactly.
@@ -9815,6 +9815,7 @@ The page ranked-numbers.md in this folder lists every rung in plain text. Open n
 
 ## Near misses found in this exploration
 
+- **zeta(2) and the 90 percent z value:** 1 + 1/4 + 1/9 + … = π²/6 = 1.644934067 and the bell curve cutoff that holds 90 percent of the area is 1.644853627 so the two differ by 0.0000804 which is 0.0049 percent. This is the closest pure-number pair on the ladder and as far as known a coincidence.
 - **The arctan area and twice the exponential integral:** π/4 − (ln 2)/2 = 0.4388245731 and 2 × E1(1) = 0.4387678688 differ by 0.0000567 which is about 1 part in 7700. E1(1) is the positive area under e^(−x) × ln x from 1 to infinity. A whole-number relation search with π and ln 2 and gamma and 1 found no formula with whole numbers up to 10000.
 - **gamma and 1/√3:** 0.5772157 and 0.5773503 differ by 0.000135 which means 1/gamma = 1.7324547 sits 0.0004 above √3 = 1.7320508.
 - **1/gamma and e − 1:** 1.7324547 against 1.7182818 which is a 0.82 percent miss.
@@ -9909,9 +9910,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Every number on the ladder ranked from largest to smallest
 
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 as a plain list of all 229 numbers in the app number-ladder.html in this folder after the author of this repository asked for the full ranking with descriptions in a markdown file. The math values were computed at 40 digits and the physics values are the 2022 recommended values (see the page number-ladder.md in this folder for the findings and the programs). No other person has reviewed the page.
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 as a plain list of all 264 numbers in the app number-ladder.html in this folder after the author of this repository asked for the full ranking with descriptions in a markdown file. The math values were computed at 40 digits and the physics values are the 2022 recommended values (see the page number-ladder.md in this folder for the findings and the programs). No other person has reviewed the page.
 
-Each line shows the rank and the value (with its unit for physics constants) and the name and the group in brackets and then the reason the number is on the ladder. Physics values with units change rank when the units change so their order is for fun rather than meaning.
+Each line shows the rank and the value (with its unit for physics constants) and the name and the group in brackets and then the reason the number is on the ladder. Values with units change rank when the units change so their order is for fun rather than meaning. Biology values are typical sizes rather than exact constants.
 
 ## Zero and above
 
@@ -9929,224 +9930,259 @@ Each line shows the rank and the value (with its unit for physics constants) and
 - **12. 67047785160** · Second-term top number in the π formula (the 163 and 744 family): 120 × 558731543 which is the second term's top number in the 640320 formula.
 - **13. 5.87892575765 × 10^10 Hz K⁻¹** · Wien frequency displacement law constant (physics universal): The brightest frequency of a hot object per kelvin. Exact by definition.
 - **14. 9.19263177 × 10^9 Hz** · Hyperfine transition frequency of Cs-133 (physics universal): The ticking rate of cesium atoms which defines the second. Exact by definition.
-- **15. 884736744** · 960³ + 744 (the 163 and 744 family): The whole number e^(π√43) misses by 0.00022.
-- **16. 545140134** · Step π formula number (the 163 and 744 family): The step whole number in the 640320 formula for π.
-- **17. 2.99792458 × 10^8 m s⁻¹** · Speed of light in vacuum (physics universal): The speed limit for light and every signal. Exact by definition of the meter.
-- **18. 2.6752218708 × 10^8 s⁻¹ T⁻¹** · Proton gyromagnetic ratio (physics particles): How fast a proton's spin wobbles in a magnetic field. Used in medical scanners.
-- **19. 199280893.3** · Partition growth estimate for 100 (counting): The formula e^(π√(2n/3)) ÷ (4n√3) at n = 100 against the true 190569292.
-- **20. 190569292** · Partitions of 100 (counting): The number of ways to split 100 into smaller whole numbers. The growth formula with e and π estimates about 199 million.
-- **21. 1.83247174 × 10^8 s⁻¹ T⁻¹** · Neutron gyromagnetic ratio (physics particles): How fast a neutron's spin wobbles in a magnetic field. The table lists its size.
-- **22. 9.578833143 × 10^7 C kg⁻¹** · Proton charge to mass quotient (physics particles): Charge per mass for a proton.
-- **23. 47176870** · Fifth busy beaver value (repeated rules): The longest run of a five-state rule-following machine that stops. Proven in 2024.
-- **24. 21493760** · Third j-function number (the 163 and 744 family): The j-function number after 196884.
-- **25. 13591409** · First π formula number (the 163 and 744 family): The first whole number in the 640320 formula for π.
-- **26. 1.09737315682 × 10^7 m⁻¹** · Rydberg constant (physics atoms): Sets the colors of light from hydrogen.
-- **27. 2187691.26216 m s⁻¹** · Atomic unit of velocity (physics atoms): The speed scale of an electron in hydrogen. About c times the fine-structure constant.
-- **28. 640320** · The 163 whole number (the 163 and 744 family): The whole number behind the 163 near miss. Its powers build the fastest known formula for π and 640320 = 64 × 10005.
-- **29. 426880** · Top number in the one-term π fraction (the 163 and 744 family): π ≈ 426880 × √10005 ÷ 13591409 correct to 13 decimal places.
-- **30. 273416** · 5x + 1 path from 7 after 40 steps (repeated rules): Swapping 3 for 5 in the Collatz rule lets some paths climb away.
-- **31. 196884** · Next j-function number (the 163 and 744 family): The next number in the j-function after 744. Equals 196883 + 1.
-- **32. 196883** · Monster group directions (the 163 and 744 family): The smallest number of directions needed to describe the largest exceptional symmetry pattern called the monster group. Proven linked to 196884 in 1992.
-- **33. 196560** · Kissing number in 24 dimensions (geometry): How many equal balls can touch one ball at once in twenty-four dimensions.
-- **34. 101325 Pa** · Standard atmosphere (physics universal): The agreed air pressure at sea level. Exact by definition.
-- **35. 96485.3321233 C mol⁻¹** · Faraday constant (physics universal): The charge carried by one mole of electrons. Exact by definition.
-- **36. 78628** · Area estimate of primes below one million (primes and zeta): The area under 1 ÷ ln t from 2 to one million which lands within 0.2 percent of the true count.
-- **37. 78498** · Primes below one million (primes and zeta): The true count. The area under 1 ÷ ln t estimates 78628.
-- **38. 72382.41365** · x ÷ ln x estimate of primes below one million (primes and zeta): The simpler estimate which lands about 8 percent low.
-- **39. 30031** · 2 × 3 × 5 × 7 × 11 × 13 + 1 (the 163 and 744 family): 2 × 3 × 5 × 7 × 11 × 13 + 1 = 59 × 509 which shows that adding 1 to a product of primes need not give a prime.
-- **40. 25812.8074593 ohm** · Von Klitzing constant (physics universal): The quantum of electrical resistance h ÷ e². Exact by definition.
-- **41. 10005** · The number under the root in the π fractions (the 163 and 744 family): 640320 = 64 × 10005 so √10005 is the only root in the π fractions.
-- **42. 9232** · Collatz peak from 27 (repeated rules): The highest value the Collatz path from 27 reaches before falling to 1.
-- **43. 7294.29954171** · Alpha particle-electron mass ratio (physics pure ratios): An alpha particle weighs this many electrons.
-- **44. 5280** · The 67 whole number (the 163 and 744 family): e^(π√67) ≈ 5280³ + 744. Also the feet in a mile by pure coincidence.
-- **45. 3477.23** · Tau-electron mass ratio (physics pure ratios): A tau weighs this many electrons.
-- **46. 1838.683662** · Neutron-electron mass ratio (physics pure ratios): A neutron weighs this many electrons.
-- **47. 1836.15267343** · Proton-electron mass ratio (physics pure ratios): A proton weighs this many electrons.
-- **48. 1728** · j-function value at the square point (the 163 and 744 family): 12³ and the j-function's value at the point i which marks the square symmetry.
-- **49. 960** · The 43 whole number (the 163 and 744 family): e^(π√43) ≈ 960³ + 744.
-- **50. 939.56542194 MeV** · Neutron mass energy equivalent in MeV (physics particles): The neutron's mass as energy.
-- **51. 938.27208943 MeV** · Proton mass energy equivalent in MeV (physics particles): The proton's mass as energy.
-- **52. 744** · The j-function offset (the 163 and 744 family): Built as 3 × 240 + 24 = 24 × 31 from Bernoulli-made pieces and closes the 163 near miss. The j-function's constant offset: e^(π√163) ≈ 640320³ + 744.
-- **53. 720** · Three copies of 240 (the 163 and 744 family): 3 × 240 = 24 × 30 which is the part of 744 made from the eight-dimensional touching number. Also equals 6!.
-- **54. 683 lm W⁻¹** · Luminous efficacy (physics universal): Lumens per watt for green light at 540 terahertz. Exact by definition of the candela.
-- **55. 376.730313412 ohm** · Characteristic impedance of vacuum (physics universal): The resistance empty space offers a passing light wave. Very close to 120π ohms.
-- **56. 248** · Directions of a famous symmetry pattern (the 163 and 744 family): The number of directions of a famous symmetry pattern. 744 = 3 × 248 which is a known curiosity rather than a proven link.
-- **57. 240** · Kissing number in 8 dimensions (geometry): Balls touching one ball in eight dimensions and also the 240 in the j-function's top function. 240 = 8 × 30 where 30 grows out of the Bernoulli number −1/30.
-- **58. 212** · Prime sign walk at one million (primes and zeta): Adding +1 or −1 or 0 for each whole number by its prime factors up to one million gives 212 against the 1000 a coin-flip walk would wander.
-- **59. 206.7682827** · Muon-electron mass ratio (physics pure ratios): A muon weighs this many electrons.
-- **60. 163** · Largest special number 163 (primes and zeta): The last of the nine numbers 1 2 3 7 11 19 43 67 163.
-- **61. 137.82** · Average Collatz steps for odd non-primes (repeated rules): Odd starting numbers that are not prime up to one million.
-- **62. 137.035999177** · Inverse fine-structure constant (physics pure ratios): About 137 which famously has no known formula.
-- **63. 136.41** · Average Collatz steps for odd primes (repeated rules): Odd prime starting numbers up to one million.
-- **64. 118.019168** · Factorial estimate for 5! (growth and logs): √(2πn) × (n ÷ e)^n at n = 5 against the true 120.
-- **65. 111** · Collatz steps from 27 (repeated rules): 27 takes 111 steps to reach 1 while its neighbors 26 and 28 take 10 and 18.
-- **66. 105.6583755 MeV** · Muon mass energy equivalent in MeV (physics particles): The muon's mass as energy.
-- **67. 67** · Special number 67 (the 163 and 744 family): One of the nine special numbers. e^(π√67) ≈ 5280³ + 744.
-- **68. 43** · Special number 43 (the 163 and 744 family): One of the nine special numbers. e^(π√43) ≈ 960³ + 744.
-- **69. 31** · The prime inside 744 (the 163 and 744 family): 744 = 24 × 31 and 31 = 30 + 1. Adding 1 to 30 guarantees no shared prime and 31 being prime is luck.
-- **70. 30** · The 30 inside 744 (the 163 and 744 family): Equals 2 × 3 × 5 and 1 ÷ 30 is the size of the Bernoulli number −1/30 that builds 240 = 8 × 30.
-- **71. 27.211386246 eV** · Hartree energy in eV (physics atoms): The natural unit of energy in atoms measured in electron volts.
-- **72. 24** · Kissing number in 4 dimensions (geometry): Balls touching one ball in four dimensions. The j-function's 24 = 4 ÷ (1/6) from the Bernoulli number 1/6.
-- **73. 23.14069263** · e^π (circle turning): Equals (−1)^(−i) and is proven algebraically independent of π.
-- **74. 19** · Special number 19 (the 163 and 744 family): One of the nine special numbers.
-- **75. 14.13472514** · First zeta zero height (primes and zeta): The first point where the zeta function equals zero sits at height 14.1347 on the one-half line.
-- **76. 13.605693123 eV** · Rydberg constant times hc in eV (physics atoms): The energy needed to pull the electron out of hydrogen.
-- **77. 12** · Kissing number in 3 dimensions (geometry): Twelve equal balls can touch one ball in space.
-- **78. 11** · Special number 11 (the 163 and 744 family): One of the nine special numbers.
-- **79. 9.80665 m s⁻²** · Standard acceleration of gravity (physics universal): The agreed pull of gravity at Earth's surface. Exact by definition.
-- **80. 8.88024338** · Proton-muon mass ratio (physics pure ratios): A proton weighs this many muons.
-- **81. 8.31446261815 J mol⁻¹ K⁻¹** · Molar gas constant (physics universal): The Boltzmann constant times the Avogadro constant. Exact by definition.
-- **82. 7** · Special number 7 (the 163 and 744 family): One of the nine special numbers.
-- **83. 5.5856946893** · Proton g factor (physics pure ratios): The proton's magnetism compared to a simple spinning charge.
-- **84. 5.263789014** · Ball volume peak in five dimensions (geometry): A ball of radius 1 holds the most volume in five dimensions.
-- **85. 4.669201609** · Chaos constant (no known tie): How fast doubling patterns speed up before chaos.
-- **86. 3.97259969025** · Alpha particle-proton mass ratio (physics pure ratios): An alpha particle weighs just under four protons.
-- **87. 3.625609908** · Γ(1/4) (growth and logs): The smooth factorial at 1/4. Proven algebraically independent of π and e^π.
-- **88. 3.359885666** · Fibonacci reciprocal sum (no known tie): 1/1 + 1/1 + 1/2 + 1/3 + 1/5 + … proven irrational with no closed formula.
-- **89. 3.302775638** · Bronze ratio (quadratic and algebra): The answer of x² = 3x + 1 which equals 3 + 1/(3 + 1/(3 + …)). The next sibling after gold and silver.
-- **90. 3.141592654** · π (circle turning): The half turn of the circle. e^(iπ) = −1.
-- **91. 3** · Special number 3 (the 163 and 744 family): One of the nine special numbers.
-- **92. 2.7255 K** · Cosmic microwave background temperature (physics universal): The leftover glow of the early universe measured at about 2.7255 kelvin.
-- **93. 2.718281828** · e (growth and logs): The number whose growth curve equals its own slope.
-- **94. 2.718254647** · Tower at the ceiling after 200000 levels (towers): The tower of e^(1/e) creeps toward e and still sits below e after 200000 levels.
-- **95. 2.685452001** · Continued fraction constant (no known tie): The typical average step size in the continued fraction of a random number.
-- **96. 2.622057554** · Lemniscate constant (growth and logs): Measures a figure-eight curve the way π measures a circle.
-- **97. 2.502907875** · Second chaos constant (no known tie): How fast the widths shrink in the doubling patterns before chaos.
-- **98. 2.47805268** · Tower of 3^(1/3) (towers): The endless tower of 1.44225 settles here instead of on 3.
-- **99. 2.414213562** · Silver ratio (quadratic and algebra): The answer of x² = 2x + 1 which equals 1 + √2 = 2 + 1/(2 + 1/(2 + …)). The golden ratio's sibling where each step adds 2 instead of 1. Ratios of neighboring Pell numbers (1 2 5 12 29 70) settle here and it equals tan(3π/8).
-- **100. 2.236067977** · √5 (quadratic and algebra): Lives inside phi = (1 + √5) ÷ 2.
-- **101. 2.0** · Tower of √2 (towers): The endless tower of √2 settles on 2.
-- **102. 2** · Special number 2 (the 163 and 744 family): One of the nine special numbers.
-- **103. 1.99900750127** · Deuteron-proton mass ratio (physics pure ratios): A deuteron weighs just under two protons because binding energy carries mass away.
-- **104. 1.860808049** · Tower of 3^(1/3) three levels tall (towers): The peak value among towers of n^(1/n) that are n levels tall.
-- **105. 1.781072418** · e^gamma (near misses and gaps): Sits beside 1/omega = 1.7632 because gamma sits beside omega.
-- **106. 1.772453851** · √π (growth and logs): The factorial of −1/2 and the area under the bell curve.
-- **107. 1.763222834** · 1/omega (near misses and gaps): Equals e^omega exactly. Also where e^(−x) × ln x peaks.
-- **108. 1.732454715** · 1/gamma (near misses and gaps): Sits just 0.0004 above √3.
-- **109. 1.732050808** · √3 (quadratic and algebra): Lives inside the hexagon arrows 1/2 ± i√3/2.
-- **110. 1.718281828** · e − 1 (near misses and gaps): Sits 0.0142 below 1/gamma.
-- **111. 1.644934067** · zeta(2) (primes and zeta): 1 + 1/4 + 1/9 + … = π² ÷ 6.
-- **112. 1.618033989** · phi (quadratic and algebra): The golden ratio. phi = 2cos(π/5) and phi² = phi + 1 and phi = 1 + 1/(1 + 1/(1 + …)). Its siblings are the silver ratio 1 + √2 and the bronze ratio (3 + √13) ÷ 2.
-- **113. 1.584962501** · ln 3 ÷ ln 2 (repeated rules): How close powers of 2 and 3 can get depends on fractions near this number which limits hidden Collatz loops.
-- **114. 1.465571232** · Supergolden ratio (quadratic and algebra): The real answer of x³ = x² + 1 which is the golden ratio's cubic cousin.
-- **115. 1.444667861** · Tower ceiling e^(1/e) (towers): The largest base whose endless tower settles. That tower creeps toward e.
-- **116. 1.438767869** · 1 + 2 × E1(1) (near misses and gaps): Sits 0.0059 below the tower ceiling e^(1/e).
-- **117. 1.414213562** · √2 (quadratic and algebra): The diagonal of a unit square.
-- **118. 1.324717957** · Plastic ratio (quadratic and algebra): The real answer of x³ = x + 1. The smallest number above 1 whose powers get closer and closer to whole numbers in a special way. Neighbor ratios of the sequence 1 1 1 2 2 3 4 5 7 9 12 settle here.
-- **119. 1.202056903** · zeta(3) (no known tie): 1 + 1/8 + 1/27 + … proven irrational with no formula tying it to π.
-- **120. 1.198140235** · Averaging meeting point of 1 and √2 (growth and logs): Repeatedly taking the ordinary average and the square root of the product of 1 and √2 meets here.
-- **121. 1.0280629** · gamma × e^gamma (near misses and gaps): Lands 2.8 percent above the value 1 that defines omega.
-- **122. 1.00137841946** · Neutron-proton mass ratio (physics pure ratios): A neutron weighs a little more than a proton.
-- **123. 1** · Special number 1 (the 163 and 744 family): The first of the nine special numbers.
-- **124. 0.9159655942** · Catalan constant (no known tie): 1 − 1/9 + 1/25 − 1/49 + … and the imaginary part of the polylogarithm of order 2 at i.
-- **125. 0.9068996821** · Coin packing density (geometry): Equal coins on a table cover this share of the surface.
-- **126. 0.88145** · W to Z mass ratio (physics pure ratios): The mass of the W force carrier divided by the Z force carrier.
-- **127. 0.8346268417** · Averaging constant (growth and logs): The lemniscate constant divided by π.
-- **128. 0.7853981634** · π ÷ 4 (circle turning): 1 − 1/3 + 1/5 − 1/7 + …
-- **129. 0.7404804897** · Orange stacking density (geometry): Stacked oranges fill this share of space which was proven best in 1998.
-- **130. 0.6931471806** · ln 2 (growth and logs): 1 − 1/2 + 1/3 − 1/4 + …
-- **131. 0.6180339887** · 1/phi (quadratic and algebra): phi − 1 and the ratio of smaller to larger Fibonacci neighbors.
-- **132. 0.6079271019** · 6 ÷ π² (primes and zeta): The chance two random whole numbers share no prime factor.
-- **133. 0.5963473623** · Gompertz constant (growth and logs): e × E1(1) which appears in growth curves and the lifetimes of things that wear out faster with age.
-- **134. 0.5822405265** · Polylog of order 2 at 1/2 (growth and logs): π²/12 − (ln 2)²/2.
-- **135. 0.5773502692** · 1/√3 (near misses and gaps): Sits only 0.000135 above gamma.
-- **136. 0.5772156649** · gamma (no known tie): The leftover from 1 + 1/2 + … + 1/n minus ln n. No closed tie known.
-- **137. 0.5671432904** · omega (towers): Where e^x meets 1/x and where the endless tower of 1/e settles.
-- **138. 0.51099895069 MeV** · Electron mass energy equivalent in MeV (physics particles): The electron's mass as energy.
-- **139. 0.5** · One-half (primes and zeta): The line where every known zeta zero sits and the exponent of the square root.
-- **140. 0.4388245731** · Area under arctan from 0 to 1 (circle turning): π/4 − (ln 2)/2.
-- **141. 0.4387678688** · 2 × E1(1) (near misses and gaps): Twice the positive area under e^(−x) × ln x from 1 to infinity. Sits 0.0000567 below the arctan area.
-- **142. 0.4382829367** · Real part of the tower of i (towers): The endless tower of i spirals into 0.438283 + 0.360592i.
-- **143. 0.3678794412** · 1/e (growth and logs): The base whose endless tower settles on omega.
-- **144. 0.3605924719** · Imaginary part of the tower of i (towers): The sideways part of the point the tower of i spirals into.
-- **145. 0.2536695079** · Eight-dimensional packing density (geometry): Proven best in 2016.
-- **146. 0.25** · The 1/4 ceiling (quadratic and algebra): x(1 − x) = c has real answers only while c stays at or below 1/4.
-- **147. 0.22305** · Weak mixing angle (physics pure ratios): Sets how the weak force and electromagnetism mix.
-- **148. 0.2193839344** · E1(1) (growth and logs): The positive area under e^(−x) × ln x from 1 to infinity.
-- **149. 0.2078795764** · i^i (circle turning): A real number made from two imaginary pieces.
-- **150. 0.1666666667 (1/6)** · Bernoulli number 1/6 (the 163 and 744 family): Builds the 24 in 744 as 4 ÷ (1/6) and builds zeta(2) = π²/6 and the stretched sum −1/12.
-- **151. 0.09726013123** · Peak of e^(−x) × ln x (near misses and gaps): The curve peaks at x = 1/omega with this height.
-- **152. 0.06598803585** · Tower floor base e^(−e) (towers): The smallest base whose endless tower still settles.
-- **153. 0.022413969545 m³ mol⁻¹** · Molar volume of ideal gas (273.15 K and 101.325 kPa) (physics universal): The space one mole of an ideal gas fills at freezing point and sea level pressure. Exact by definition.
-- **154. 0.014387768775 m K** · Second radiation constant (physics universal): hc ÷ k which appears in the glow formula of hot objects. Exact by definition.
-- **155. 0.01007237449** · Gap between gamma and omega (near misses and gaps): gamma − omega.
-- **156. 0.0072973525643** · Fine-structure constant (physics pure ratios): The strength of electric attraction between charged particles. About 1/137.
-- **157. 0.0048363317** · Electron-muon mass ratio (physics pure ratios): An electron weighs this share of a muon.
-- **158. 0.00289777195519 m K** · Wien wavelength displacement law constant (physics universal): The brightest color of a hot object sits at this constant divided by its temperature. Found with the product logarithm. Exact by definition.
-- **159. 0.001929574309** · 24-dimensional packing density (geometry): Proven best in 2016.
-- **160. 0.00116592062** · Muon magnetic moment anomaly (physics pure ratios): How far the muon's magnetism sits above the simple value.
-- **161. 0.00115965218046** · Electron magnetic moment anomaly (physics pure ratios): How far the electron's magnetism sits above the simple value. Matches theory to about 10 digits.
-- **162. 3.6369475467 × 10^−4 m² s⁻¹** · Quantum of circulation (physics atoms): The smallest swirl in a superfluid.
-- **163. 2.87585 × 10^−4** · Electron-tau mass ratio (physics pure ratios): An electron weighs this share of a tau.
-- **164. 0.0002225339651** · Miss of e^(π√43) (the 163 and 744 family): How far e^(π√43) falls short of a whole number.
-- **165. 8.61733326215 × 10^−5 eV K⁻¹** · Boltzmann constant in eV/K (physics universal): The energy per kelvin measured in electron volts. Exact by definition.
-- **166. 7.74809172986 × 10^−5 S** · Conductance quantum (physics universal): The smallest step of electrical conductance 2e² ÷ h. Exact by definition.
-- **167. 5.670432644e−5** · Gap between the arctan area and 2 × E1(1) (near misses and gaps): About 1 part in 7700.
-- **168. 2.56715 × 10^−5** · Proton magnetic shielding correction (physics pure ratios): The tiny shielding a water molecule gives its proton.
-- **169. 1.337545775 × 10^−6** · Miss of e^(π√67) (the 163 and 744 family): How far e^(π√67) falls short of a whole number.
-- **170. 1.25663706127 × 10^−6 N A⁻²** · Vacuum magnetic permeability (physics universal): How strongly empty space carries a magnetic field. Very close to 4π × 10^−7.
-- **171. 5.4857990962 × 10^−7 kg mol⁻¹** · Electron molar mass (physics particles): The mass of one mole of electrons.
-- **172. 5.67037441918 × 10^−8 W m⁻² K⁻⁴** · Stefan-Boltzmann constant (physics universal): Sets how much light a hot object gives off per area as the fourth power of its temperature. Exact by definition.
-- **173. 2.176434 × 10^−8 kg** · Planck mass (physics universal): The mass built from ħ and G and c. About the mass of a flea egg.
-- **174. 2.84684 × 10^−10 J** · Tau mass energy equivalent (physics particles): The heaviest cousin of the electron.
-- **175. 6.6743 × 10^−11 m³ kg⁻¹ s⁻²** · Newtonian constant of gravitation (physics universal): Sets the strength of gravity between two masses. The least precisely known basic constant.
-- **176. 5.29177210544 × 10^−11 m** · Bohr radius (physics atoms): The typical size of a hydrogen atom.
-- **177. 8.8541878188 × 10^−12 F m⁻¹** · Vacuum electric permittivity (physics universal): How strongly empty space resists an electric field.
-- **178. 2.42631023538 × 10^−12 m** · Compton wavelength (physics atoms): The wavelength at which light behaves like a particle when hitting an electron.
-- **179. 7.499274 × 10^−13** · Miss of e^(π√163) (the 163 and 744 family): Explained exactly by the next j-function term 196884 ÷ e^(π√163).
-- **180. 4.13566769692 × 10^−15 eV Hz⁻¹** · Planck constant in eV/Hz (physics universal): The Planck constant measured in electron volts per hertz. Exact by definition.
-- **181. 2.8179403205 × 10^−15 m** · Classical electron radius (physics atoms): The size an electron would have if all its mass came from its electric field.
-- **182. 2.06783384846 × 10^−15 Wb** · Magnetic flux quantum (physics universal): The smallest bundle of magnetic flux in a superconducting loop. Exact by definition.
-- **183. 1.3214098536 × 10^−15 m** · Proton Compton wavelength (physics particles): The proton's Compton wavelength.
-- **184. 1.31959090382 × 10^−15 m** · Neutron Compton wavelength (physics particles): The neutron's Compton wavelength.
-- **185. 8.4075 × 10^−16 m** · Proton rms charge radius (physics particles): The size of the proton's charge cloud.
-- **186. 3.74177185219 × 10^−16 W m²** · First radiation constant (physics universal): 2πhc² which appears in the glow formula of hot objects. Exact by definition.
-- **187. 2.41888432659 × 10^−17 s** · Atomic unit of time (physics atoms): The time scale of an electron's motion in hydrogen.
-- **188. 4.35974472221 × 10^−18 J** · Hartree energy (physics atoms): The natural unit of energy in atoms. Twice the hydrogen binding energy.
-- **189. 1.602176634 × 10^−19 C** · Elementary charge (physics universal): The charge of one proton. Exact by definition of the ampere.
-- **190. 1.602176634 × 10^−19 J** · Electron volt (physics universal): The energy one electron gains crossing one volt. Exact by definition.
-- **191. 1.380649 × 10^−23 J K⁻¹** · Boltzmann constant (physics universal): Links temperature to the energy of moving particles. Exact by definition of the kelvin.
-- **192. 9.2740100657 × 10^−24 J T⁻¹** · Bohr magneton (physics atoms): The natural unit of an electron's magnetism.
-- **193. 1.41060679545 × 10^−26 J T⁻¹** · Proton magnetic moment (physics particles): The proton's magnetism.
-- **194. 6.644657345 × 10^−27 kg** · Alpha particle mass (physics particles): Two protons and two neutrons bound together.
-- **195. 5.0507837393 × 10^−27 J T⁻¹** · Nuclear magneton (physics atoms): The natural unit of a proton's magnetism.
-- **196. 5.0073567512 × 10^−27 kg** · Triton mass (physics particles): The center of a tritium atom.
-- **197. 5.0064127862 × 10^−27 kg** · Helion mass (physics particles): The center of a helium-3 atom.
-- **198. 3.3435837768 × 10^−27 kg** · Deuteron mass (physics particles): A proton and neutron bound together.
-- **199. 1.67492750056 × 10^−27 kg** · Neutron mass (physics particles): The neutral particle in atomic centers.
-- **200. 1.67262192595 × 10^−27 kg** · Proton mass (physics particles): The positive particle in every atom's center.
-- **201. 1.66053906892 × 10^−27 kg** · Atomic mass constant (physics universal): One twelfth of the mass of a carbon-12 atom.
-- **202. 1.883531627 × 10^−28 kg** · Muon mass (physics particles): A heavier cousin of the electron.
-- **203. 6.6524587051 × 10^−29 m²** · Thomson cross section (physics atoms): How big a target a free electron is for scattering light.
-- **204. 9.1093837139 × 10^−31 kg** · Electron mass (physics particles): The lightest charged particle.
-- **205. 6.62607015 × 10^−34 J Hz⁻¹** · Planck constant (physics universal): Links a light particle's energy to its frequency. Exact by definition of the kilogram.
-- **206. 1.05457181765 × 10^−34 J s** · Reduced Planck constant (physics universal): The Planck constant divided by 2π which is the natural unit of spin. Exact by definition.
-- **207. 1.616255 × 10^−35 m** · Planck length (physics universal): The tiny length built from ħ and G and c where gravity and quantum effects would both matter.
-- **208. 5.391247 × 10^−44 s** · Planck time (physics universal): The time light takes to cross one Planck length.
-- **209. 0** · Zero (quadratic and algebra): The dividing line between positive and negative.
+- **15. 3.1 × 10^9 base pairs** · Human genome size (biology): About 3.1 billion base pairs in one copy of the human genome.
+- **16. 884736744** · 960³ + 744 (the 163 and 744 family): The whole number e^(π√43) misses by 0.00022.
+- **17. 545140134** · Step π formula number (the 163 and 744 family): The step whole number in the 640320 formula for π.
+- **18. 2.99792458 × 10^8 m s⁻¹** · Speed of light in vacuum (physics universal): The speed limit for light and every signal. Exact by definition of the meter.
+- **19. 2.6752218708 × 10^8 s⁻¹ T⁻¹** · Proton gyromagnetic ratio (physics particles): How fast a proton's spin wobbles in a magnetic field. Used in medical scanners.
+- **20. 199280893.3** · Partition growth estimate for 100 (counting): The formula e^(π√(2n/3)) ÷ (4n√3) at n = 100 against the true 190569292.
+- **21. 190569292** · Partitions of 100 (counting): The number of ways to split 100 into smaller whole numbers. The growth formula with e and π estimates about 199 million.
+- **22. 1.83247174 × 10^8 s⁻¹ T⁻¹** · Neutron gyromagnetic ratio (physics particles): How fast a neutron's spin wobbles in a magnetic field. The table lists its size.
+- **23. 9.578833143 × 10^7 C kg⁻¹** · Proton charge to mass quotient (physics particles): Charge per mass for a proton.
+- **24. 47176870** · Fifth busy beaver value (repeated rules): The longest run of a five-state rule-following machine that stops. Proven in 2024.
+- **25. 21493760** · Third j-function number (the 163 and 744 family): The j-function number after 196884.
+- **26. 13591409** · First π formula number (the 163 and 744 family): The first whole number in the 640320 formula for π.
+- **27. 1.09737315682 × 10^7 m⁻¹** · Rydberg constant (physics atoms): Sets the colors of light from hydrogen.
+- **28. 2187691.26216 m s⁻¹** · Atomic unit of velocity (physics atoms): The speed scale of an electron in hydrogen. About c times the fine-structure constant.
+- **29. 640320** · The 163 whole number (the 163 and 744 family): The whole number behind the 163 near miss. Its powers build the fastest known formula for π and 640320 = 64 × 10005.
+- **30. 426880** · Top number in the one-term π fraction (the 163 and 744 family): π ≈ 426880 × √10005 ÷ 13591409 correct to 13 decimal places.
+- **31. 273416** · 5x + 1 path from 7 after 40 steps (repeated rules): Swapping 3 for 5 in the Collatz rule lets some paths climb away.
+- **32. 196884** · Next j-function number (the 163 and 744 family): The next number in the j-function after 744. Equals 196883 + 1.
+- **33. 196883** · Monster group directions (the 163 and 744 family): The smallest number of directions needed to describe the largest exceptional symmetry pattern called the monster group. Proven linked to 196884 in 1992.
+- **34. 196560** · Kissing number in 24 dimensions (geometry): How many equal balls can touch one ball at once in twenty-four dimensions.
+- **35. 101325 Pa** · Standard atmosphere (physics universal): The agreed air pressure at sea level. Exact by definition.
+- **36. 96485.3321233 C mol⁻¹** · Faraday constant (physics universal): The charge carried by one mole of electrons. Exact by definition.
+- **37. 78628** · Area estimate of primes below one million (primes and zeta): The area under 1 ÷ ln t from 2 to one million which lands within 0.2 percent of the true count.
+- **38. 78498** · Primes below one million (primes and zeta): The true count. The area under 1 ÷ ln t estimates 78628.
+- **39. 72382.41365** · x ÷ ln x estimate of primes below one million (primes and zeta): The simpler estimate which lands about 8 percent low.
+- **40. 30031** · 2 × 3 × 5 × 7 × 11 × 13 + 1 (the 163 and 744 family): 2 × 3 × 5 × 7 × 11 × 13 + 1 = 59 × 509 which shows that adding 1 to a product of primes need not give a prime.
+- **41. 25812.8074593 ohm** · Von Klitzing constant (physics universal): The quantum of electrical resistance h ÷ e². Exact by definition.
+- **42. 10005** · The number under the root in the π fractions (the 163 and 744 family): 640320 = 64 × 10005 so √10005 is the only root in the π fractions.
+- **43. 9232** · Collatz peak from 27 (repeated rules): The highest value the Collatz path from 27 reaches before falling to 1.
+- **44. 7294.29954171** · Alpha particle-electron mass ratio (physics pure ratios): An alpha particle weighs this many electrons.
+- **45. 5280** · The 67 whole number (the 163 and 744 family): e^(π√67) ≈ 5280³ + 744. Also the feet in a mile by pure coincidence.
+- **46. 3477.23** · Tau-electron mass ratio (physics pure ratios): A tau weighs this many electrons.
+- **47. 1838.683662** · Neutron-electron mass ratio (physics pure ratios): A neutron weighs this many electrons.
+- **48. 1836.15267343** · Proton-electron mass ratio (physics pure ratios): A proton weighs this many electrons.
+- **49. 1728** · j-function value at the square point (the 163 and 744 family): 12³ and the j-function's value at the point i which marks the square symmetry.
+- **50. 960** · The 43 whole number (the 163 and 744 family): e^(π√43) ≈ 960³ + 744.
+- **51. 939.56542194 MeV** · Neutron mass energy equivalent in MeV (physics particles): The neutron's mass as energy.
+- **52. 938.27208943 MeV** · Proton mass energy equivalent in MeV (physics particles): The proton's mass as energy.
+- **53. 744** · The j-function offset (the 163 and 744 family): Built as 3 × 240 + 24 = 24 × 31 from Bernoulli-made pieces and closes the 163 near miss. The j-function's constant offset: e^(π√163) ≈ 640320³ + 744.
+- **54. 720** · Three copies of 240 (the 163 and 744 family): 3 × 240 = 24 × 30 which is the part of 744 made from the eight-dimensional touching number. Also equals 6!.
+- **55. 683 lm W⁻¹** · Luminous efficacy (physics universal): Lumens per watt for green light at 540 terahertz. Exact by definition of the candela.
+- **56. 376.730313412 ohm** · Characteristic impedance of vacuum (physics universal): The resistance empty space offers a passing light wave. Very close to 120π ohms.
+- **57. 248** · Directions of a famous symmetry pattern (the 163 and 744 family): The number of directions of a famous symmetry pattern. 744 = 3 × 248 which is a known curiosity rather than a proven link.
+- **58. 240** · Kissing number in 8 dimensions (geometry): Balls touching one ball in eight dimensions and also the 240 in the j-function's top function. 240 = 8 × 30 where 30 grows out of the Bernoulli number −1/30.
+- **59. 212** · Prime sign walk at one million (primes and zeta): Adding +1 or −1 or 0 for each whole number by its prime factors up to one million gives 212 against the 1000 a coin-flip walk would wander.
+- **60. 206.7682827** · Muon-electron mass ratio (physics pure ratios): A muon weighs this many electrons.
+- **61. 163** · Largest special number 163 (primes and zeta): The last of the nine numbers 1 2 3 7 11 19 43 67 163.
+- **62. 137.82** · Average Collatz steps for odd non-primes (repeated rules): Odd starting numbers that are not prime up to one million.
+- **63. 137.5077641 degrees** · Golden angle (biology): Many plants place each new leaf or seed this far around from the last which equals 360 ÷ phi² and packs seeds without gaps.
+- **64. 137.035999177** · Inverse fine-structure constant (physics pure ratios): About 137 which famously has no known formula.
+- **65. 136.41** · Average Collatz steps for odd primes (repeated rules): Odd prime starting numbers up to one million.
+- **66. 118.019168** · Factorial estimate for 5! (growth and logs): √(2πn) × (n ÷ e)^n at n = 5 against the true 120.
+- **67. 111** · Collatz steps from 27 (repeated rules): 27 takes 111 steps to reach 1 while its neighbors 26 and 28 take 10 and 18.
+- **68. 105.6583755 MeV** · Muon mass energy equivalent in MeV (physics particles): The muon's mass as energy.
+- **69. 72** · Rule of 72 (population growth): The money version of the rule of 70 chosen because 72 divides evenly by 2 and 3 and 4 and 6 and 8 and 9 and 12.
+- **70. 70** · Rule of 70 (population growth): A quantity growing at p percent per year doubles in about 70 ÷ p years because ln 2 ≈ 0.693.
+- **71. 67** · Special number 67 (the 163 and 744 family): One of the nine special numbers. e^(π√67) ≈ 5280³ + 744.
+- **72. 64** · Codons (biology): Three DNA letters chosen from four give 4³ = 64 three-letter words.
+- **73. 50** · Cell division limit (biology): Many ordinary human cells divide roughly 40 to 60 times in a dish before stopping.
+- **74. 46** · Human chromosomes (biology): Typical human cells hold 46 chromosomes in 23 pairs.
+- **75. 43** · Special number 43 (the 163 and 744 family): One of the nine special numbers. e^(π√43) ≈ 960³ + 744.
+- **76. 37 °C** · Body temperature (biology): Typical human body temperature.
+- **77. 31** · The prime inside 744 (the 163 and 744 family): 744 = 24 × 31 and 31 = 30 + 1. Adding 1 to 30 guarantees no shared prime and 31 being prime is luck.
+- **78. 30** · The 30 inside 744 (the 163 and 744 family): Equals 2 × 3 × 5 and 1 ÷ 30 is the size of the Bernoulli number −1/30 that builds 240 = 8 × 30.
+- **79. 27.211386246 eV** · Hartree energy in eV (physics atoms): The natural unit of energy in atoms measured in electron volts.
+- **80. 24** · Kissing number in 4 dimensions (geometry): Balls touching one ball in four dimensions. The j-function's 24 = 4 ÷ (1/6) from the Bernoulli number 1/6.
+- **81. 23.14069263** · e^π (circle turning): Equals (−1)^(−i) and is proven algebraically independent of π.
+- **82. 20** · Amino acids in the standard code (biology): The 64 codons spell 20 standard amino acids plus stop signals.
+- **83. 19** · Special number 19 (the 163 and 744 family): One of the nine special numbers.
+- **84. 14.13472514** · First zeta zero height (primes and zeta): The first point where the zeta function equals zero sits at height 14.1347 on the one-half line.
+- **85. 13.605693123 eV** · Rydberg constant times hc in eV (physics atoms): The energy needed to pull the electron out of hydrogen.
+- **86. 12** · Kissing number in 3 dimensions (geometry): Twelve equal balls can touch one ball in space.
+- **87. 11** · Special number 11 (the 163 and 744 family): One of the nine special numbers.
+- **88. 10.5** · DNA base pairs per helix turn (biology): Typical DNA twists once about every 10.5 base pairs.
+- **89. 9.80665 m s⁻²** · Standard acceleration of gravity (physics universal): The agreed pull of gravity at Earth's surface. Exact by definition.
+- **90. 8.88024338** · Proton-muon mass ratio (physics pure ratios): A proton weighs this many muons.
+- **91. 8.31446261815 J mol⁻¹ K⁻¹** · Molar gas constant (physics universal): The Boltzmann constant times the Avogadro constant. Exact by definition.
+- **92. 7.4** · Blood pH (biology): Human blood stays close to pH 7.4.
+- **93. 7** · Special number 7 (the 163 and 744 family): One of the nine special numbers.
+- **94. 5.5856946893** · Proton g factor (physics pure ratios): The proton's magnetism compared to a simple spinning charge.
+- **95. 5.263789014** · Ball volume peak in five dimensions (geometry): A ball of radius 1 holds the most volume in five dimensions.
+- **96. 4.669201609** · Chaos constant (no known tie): How fast doubling patterns speed up before chaos.
+- **97. 3.97259969025** · Alpha particle-proton mass ratio (physics pure ratios): An alpha particle weighs just under four protons.
+- **98. 3.828427125** · Logistic growth three-year window (population growth): A calm three-year cycle suddenly appears inside the chaos at r = 1 + √8.
+- **99. 3.625609908** · Γ(1/4) (growth and logs): The smooth factorial at 1/4. Proven algebraically independent of π and e^π.
+- **100. 3.569945672** · Logistic growth onset of chaos (population growth): Past this growth rate the population rule turns chaotic. The splits before it shrink by the chaos constant 4.669202.
+- **101. 3.449489743** · Logistic growth second split (population growth): The two-year cycle splits into a four-year cycle once r passes 1 + √6.
+- **102. 3.359885666** · Fibonacci reciprocal sum (no known tie): 1/1 + 1/1 + 1/2 + 1/3 + 1/5 + … proven irrational with no closed formula.
+- **103. 3.302775638** · Bronze ratio (quadratic and algebra): The answer of x² = 3x + 1 which equals 3 + 1/(3 + 1/(3 + …)). The next sibling after gold and silver.
+- **104. 3.141592654** · π (circle turning): The half turn of the circle. e^(iπ) = −1.
+- **105. 3** · Special number 3 (the 163 and 744 family): One of the nine special numbers.
+- **106. 3** · Logistic growth first split (population growth): In the population rule x → r × x × (1 − x) the steady population splits into a two-year cycle once r passes 3.
+- **107. 2.7255 K** · Cosmic microwave background temperature (physics universal): The leftover glow of the early universe measured at about 2.7255 kelvin.
+- **108. 2.718281828** · e (growth and logs): The number whose growth curve equals its own slope.
+- **109. 2.718254647** · Tower at the ceiling after 200000 levels (towers): The tower of e^(1/e) creeps toward e and still sits below e after 200000 levels.
+- **110. 2.685452001** · Continued fraction constant (no known tie): The typical average step size in the continued fraction of a random number.
+- **111. 2.622057554** · Lemniscate constant (growth and logs): Measures a figure-eight curve the way π measures a circle.
+- **112. 2.575829304** · 99 percent z value (statistics): A bell curve holds 99 percent of its area within this many spreads of the middle.
+- **113. 2.502907875** · Second chaos constant (no known tie): How fast the widths shrink in the doubling patterns before chaos.
+- **114. 2.47805268** · Tower of 3^(1/3) (towers): The endless tower of 1.44225 settles here instead of on 3.
+- **115. 2.414213562** · Silver ratio (quadratic and algebra): The answer of x² = 2x + 1 which equals 1 + √2 = 2 + 1/(2 + 1/(2 + …)). The golden ratio's sibling where each step adds 2 instead of 1. Ratios of neighboring Pell numbers (1 2 5 12 29 70) settle here and it equals tan(3π/8).
+- **116. 2.354820045** · Half-height width factor (statistics): A bell curve is this many spreads wide at half its peak height.
+- **117. 2.236067977** · √5 (quadratic and algebra): Lives inside phi = (1 + √5) ÷ 2.
+- **118. 2.0** · Tower of √2 (towers): The endless tower of √2 settles on 2.
+- **119. 2** · Special number 2 (the 163 and 744 family): One of the nine special numbers.
+- **120. 1.99900750127** · Deuteron-proton mass ratio (physics pure ratios): A deuteron weighs just under two protons because binding energy carries mass away.
+- **121. 1.959963985** · 95 percent z value (statistics): A bell curve holds 95 percent of its area within this many spreads of the middle. Used for 95 percent confidence ranges.
+- **122. 1.860808049** · Tower of 3^(1/3) three levels tall (towers): The peak value among towers of n^(1/n) that are n levels tall.
+- **123. 1.781072418** · e^gamma (near misses and gaps): Sits beside 1/omega = 1.7632 because gamma sits beside omega.
+- **124. 1.772453851** · √π (growth and logs): The factorial of −1/2 and the area under the bell curve.
+- **125. 1.763222834** · 1/omega (near misses and gaps): Equals e^omega exactly. Also where e^(−x) × ln x peaks.
+- **126. 1.732454715** · 1/gamma (near misses and gaps): Sits just 0.0004 above √3.
+- **127. 1.732050808** · √3 (quadratic and algebra): Lives inside the hexagon arrows 1/2 ± i√3/2.
+- **128. 1.718281828** · e − 1 (near misses and gaps): Sits 0.0142 below 1/gamma.
+- **129. 1.644934067** · zeta(2) (primes and zeta): 1 + 1/4 + 1/9 + … = π² ÷ 6.
+- **130. 1.644853627** · 90 percent z value (statistics): A bell curve holds 90 percent of its area within this many spreads of the middle.
+- **131. 1.618033989** · phi (quadratic and algebra): The golden ratio. phi = 2cos(π/5) and phi² = phi + 1 and phi = 1 + 1/(1 + 1/(1 + …)). Its siblings are the silver ratio 1 + √2 and the bronze ratio (3 + √13) ÷ 2.
+- **132. 1.584962501** · ln 3 ÷ ln 2 (repeated rules): How close powers of 2 and 3 can get depends on fractions near this number which limits hidden Collatz loops.
+- **133. 1.482602219** · Robust spread factor (statistics): Multiplying the median distance from the median by this gives the bell curve spread.
+- **134. 1.465571232** · Supergolden ratio (quadratic and algebra): The real answer of x³ = x² + 1 which is the golden ratio's cubic cousin.
+- **135. 1.444667861** · Tower ceiling e^(1/e) (towers): The largest base whose endless tower settles. That tower creeps toward e.
+- **136. 1.438767869** · 1 + 2 × E1(1) (near misses and gaps): Sits 0.0059 below the tower ceiling e^(1/e).
+- **137. 1.414213562** · √2 (quadratic and algebra): The diagonal of a unit square.
+- **138. 1.324717957** · Plastic ratio (quadratic and algebra): The real answer of x³ = x + 1. The smallest number above 1 whose powers get closer and closer to whole numbers in a special way. Neighbor ratios of the sequence 1 1 1 2 2 3 4 5 7 9 12 settle here.
+- **139. 1.253314137** · Spread over average distance (statistics): √(π/2) which converts an average distance into a bell curve spread.
+- **140. 1.202056903** · zeta(3) (no known tie): 1 + 1/8 + 1/27 + … proven irrational with no formula tying it to π.
+- **141. 1.198140235** · Averaging meeting point of 1 and √2 (growth and logs): Repeatedly taking the ordinary average and the square root of the product of 1 and √2 meets here.
+- **142. 1.0280629** · gamma × e^gamma (near misses and gaps): Lands 2.8 percent above the value 1 that defines omega.
+- **143. 1.00137841946** · Neutron-proton mass ratio (physics pure ratios): A neutron weighs a little more than a proton.
+- **144. 1** · Special number 1 (the 163 and 744 family): The first of the nine special numbers.
+- **145. 0.9973002039** · Share within three spreads (statistics): About 99.7 percent of a bell curve sits within three spreads of the middle.
+- **146. 0.9544997361** · Share within two spreads (statistics): About 95 percent of a bell curve sits within two spreads of the middle.
+- **147. 0.9159655942** · Catalan constant (no known tie): 1 − 1/9 + 1/25 − 1/49 + … and the imaginary part of the polylogarithm of order 2 at i.
+- **148. 0.9068996821** · Coin packing density (geometry): Equal coins on a table cover this share of the surface.
+- **149. 0.88145** · W to Z mass ratio (physics pure ratios): The mass of the W force carrier divided by the Z force carrier.
+- **150. 0.8346268417** · Averaging constant (growth and logs): The lemniscate constant divided by π.
+- **151. 0.7978845608** · Average distance over spread (statistics): For a bell curve the average distance from the middle is √(2/π) times the spread.
+- **152. 0.7853981634** · π ÷ 4 (circle turning): 1 − 1/3 + 1/5 − 1/7 + …
+- **153. 0.75** · Metabolism scaling exponent (biology): An animal's energy use grows roughly like its mass to the 3/4 power across many sizes.
+- **154. 0.7404804897** · Orange stacking density (geometry): Stacked oranges fill this share of space which was proven best in 1998.
+- **155. 0.6931471806** · ln 2 (growth and logs): 1 − 1/2 + 1/3 − 1/4 + …
+- **156. 0.6826894921** · Share within one spread (statistics): About 68 percent of a bell curve sits within one spread of the middle.
+- **157. 0.6744897502** · Middle half z value (statistics): A bell curve holds its middle half within this many spreads of the center.
+- **158. 0.6180339887** · 1/phi (quadratic and algebra): phi − 1 and the ratio of smaller to larger Fibonacci neighbors.
+- **159. 0.6079271019** · 6 ÷ π² (primes and zeta): The chance two random whole numbers share no prime factor.
+- **160. 0.5963473623** · Gompertz constant (growth and logs): e × E1(1) which appears in growth curves and the lifetimes of things that wear out faster with age.
+- **161. 0.5822405265** · Polylog of order 2 at 1/2 (growth and logs): π²/12 − (ln 2)²/2.
+- **162. 0.5773502692** · 1/√3 (near misses and gaps): Sits only 0.000135 above gamma.
+- **163. 0.5772156649** · gamma (no known tie): The leftover from 1 + 1/2 + … + 1/n minus ln n. No closed tie known.
+- **164. 0.5671432904** · omega (towers): Where e^x meets 1/x and where the endless tower of 1/e settles.
+- **165. 0.51099895069 MeV** · Electron mass energy equivalent in MeV (physics particles): The electron's mass as energy.
+- **166. 0.5072972343** · Birthday match chance with 23 people (statistics): With 23 people the chance two share a birthday first passes one half.
+- **167. 0.5** · One-half (primes and zeta): The line where every known zeta zero sits and the exponent of the square root.
+- **168. 0.5** · Fastest growth point of a logistic curve (population growth): A population growing toward a ceiling grows fastest when it reaches half the ceiling.
+- **169. 0.4388245731** · Area under arctan from 0 to 1 (circle turning): π/4 − (ln 2)/2.
+- **170. 0.4387678688** · 2 × E1(1) (near misses and gaps): Twice the positive area under e^(−x) × ln x from 1 to infinity. Sits 0.0000567 below the arctan area.
+- **171. 0.4382829367** · Real part of the tower of i (towers): The endless tower of i spirals into 0.438283 + 0.360592i.
+- **172. 0.3989422804** · Bell curve peak height (statistics): The height of the standard bell curve at its center which is 1 ÷ √(2π).
+- **173. 0.3678794412** · 1/e (growth and logs): The base whose endless tower settles on omega.
+- **174. 0.3678794412** · Best stopping share (statistics): When choosing the best of many options seen one at a time the best rule skips the first 1/e share and then takes the next option better than all before it.
+- **175. 0.3605924719** · Imaginary part of the tower of i (towers): The sideways part of the point the tower of i spirals into.
+- **176. 0.34 nm** · DNA rise per base pair (biology): Each step up the DNA ladder is about 0.34 nanometers.
+- **177. 0.3010299957** · Leading digit 1 share (statistics): In many real data sets about 30.1 percent of numbers start with 1 which equals log base 10 of 2.
+- **178. 0.2536695079** · Eight-dimensional packing density (geometry): Proven best in 2016.
+- **179. 0.25** · The 1/4 ceiling (quadratic and algebra): x(1 − x) = c has real answers only while c stays at or below 1/4.
+- **180. 0.22305** · Weak mixing angle (physics pure ratios): Sets how the weak force and electromagnetism mix.
+- **181. 0.2193839344** · E1(1) (growth and logs): The positive area under e^(−x) × ln x from 1 to infinity.
+- **182. 0.2078795764** · i^i (circle turning): A real number made from two imaginary pieces.
+- **183. 0.1666666667 (1/6)** · Bernoulli number 1/6 (the 163 and 744 family): Builds the 24 in 744 as 4 ÷ (1/6) and builds zeta(2) = π²/6 and the stretched sum −1/12.
+- **184. 0.09726013123** · Peak of e^(−x) × ln x (near misses and gaps): The curve peaks at x = 1/omega with this height.
+- **185. 0.06598803585** · Tower floor base e^(−e) (towers): The smallest base whose endless tower still settles.
+- **186. 0.022413969545 m³ mol⁻¹** · Molar volume of ideal gas (273.15 K and 101.325 kPa) (physics universal): The space one mole of an ideal gas fills at freezing point and sea level pressure. Exact by definition.
+- **187. 0.014387768775 m K** · Second radiation constant (physics universal): hc ÷ k which appears in the glow formula of hot objects. Exact by definition.
+- **188. 0.01007237449** · Gap between gamma and omega (near misses and gaps): gamma − omega.
+- **189. 0.0072973525643** · Fine-structure constant (physics pure ratios): The strength of electric attraction between charged particles. About 1/137.
+- **190. 0.0048363317** · Electron-muon mass ratio (physics pure ratios): An electron weighs this share of a muon.
+- **191. 0.00289777195519 m K** · Wien wavelength displacement law constant (physics universal): The brightest color of a hot object sits at this constant divided by its temperature. Found with the product logarithm. Exact by definition.
+- **192. 0.001929574309** · 24-dimensional packing density (geometry): Proven best in 2016.
+- **193. 0.00116592062** · Muon magnetic moment anomaly (physics pure ratios): How far the muon's magnetism sits above the simple value.
+- **194. 0.00115965218046** · Electron magnetic moment anomaly (physics pure ratios): How far the electron's magnetism sits above the simple value. Matches theory to about 10 digits.
+- **195. 3.6369475467 × 10^−4 m² s⁻¹** · Quantum of circulation (physics atoms): The smallest swirl in a superfluid.
+- **196. 2.87585 × 10^−4** · Electron-tau mass ratio (physics pure ratios): An electron weighs this share of a tau.
+- **197. 0.0002225339651** · Miss of e^(π√43) (the 163 and 744 family): How far e^(π√43) falls short of a whole number.
+- **198. 8.61733326215 × 10^−5 eV K⁻¹** · Boltzmann constant in eV/K (physics universal): The energy per kelvin measured in electron volts. Exact by definition.
+- **199. 7.74809172986 × 10^−5 S** · Conductance quantum (physics universal): The smallest step of electrical conductance 2e² ÷ h. Exact by definition.
+- **200. 5.670432644e−5** · Gap between the arctan area and 2 × E1(1) (near misses and gaps): About 1 part in 7700.
+- **201. 2.56715 × 10^−5** · Proton magnetic shielding correction (physics pure ratios): The tiny shielding a water molecule gives its proton.
+- **202. 1.337545775 × 10^−6** · Miss of e^(π√67) (the 163 and 744 family): How far e^(π√67) falls short of a whole number.
+- **203. 1.25663706127 × 10^−6 N A⁻²** · Vacuum magnetic permeability (physics universal): How strongly empty space carries a magnetic field. Very close to 4π × 10^−7.
+- **204. 5.4857990962 × 10^−7 kg mol⁻¹** · Electron molar mass (physics particles): The mass of one mole of electrons.
+- **205. 5.67037441918 × 10^−8 W m⁻² K⁻⁴** · Stefan-Boltzmann constant (physics universal): Sets how much light a hot object gives off per area as the fourth power of its temperature. Exact by definition.
+- **206. 2.176434 × 10^−8 kg** · Planck mass (physics universal): The mass built from ħ and G and c. About the mass of a flea egg.
+- **207. 2.84684 × 10^−10 J** · Tau mass energy equivalent (physics particles): The heaviest cousin of the electron.
+- **208. 6.6743 × 10^−11 m³ kg⁻¹ s⁻²** · Newtonian constant of gravitation (physics universal): Sets the strength of gravity between two masses. The least precisely known basic constant.
+- **209. 5.29177210544 × 10^−11 m** · Bohr radius (physics atoms): The typical size of a hydrogen atom.
+- **210. 8.8541878188 × 10^−12 F m⁻¹** · Vacuum electric permittivity (physics universal): How strongly empty space resists an electric field.
+- **211. 2.42631023538 × 10^−12 m** · Compton wavelength (physics atoms): The wavelength at which light behaves like a particle when hitting an electron.
+- **212. 7.499274 × 10^−13** · Miss of e^(π√163) (the 163 and 744 family): Explained exactly by the next j-function term 196884 ÷ e^(π√163).
+- **213. 4.13566769692 × 10^−15 eV Hz⁻¹** · Planck constant in eV/Hz (physics universal): The Planck constant measured in electron volts per hertz. Exact by definition.
+- **214. 2.8179403205 × 10^−15 m** · Classical electron radius (physics atoms): The size an electron would have if all its mass came from its electric field.
+- **215. 2.06783384846 × 10^−15 Wb** · Magnetic flux quantum (physics universal): The smallest bundle of magnetic flux in a superconducting loop. Exact by definition.
+- **216. 1.3214098536 × 10^−15 m** · Proton Compton wavelength (physics particles): The proton's Compton wavelength.
+- **217. 1.31959090382 × 10^−15 m** · Neutron Compton wavelength (physics particles): The neutron's Compton wavelength.
+- **218. 8.4075 × 10^−16 m** · Proton rms charge radius (physics particles): The size of the proton's charge cloud.
+- **219. 3.74177185219 × 10^−16 W m²** · First radiation constant (physics universal): 2πhc² which appears in the glow formula of hot objects. Exact by definition.
+- **220. 2.41888432659 × 10^−17 s** · Atomic unit of time (physics atoms): The time scale of an electron's motion in hydrogen.
+- **221. 4.35974472221 × 10^−18 J** · Hartree energy (physics atoms): The natural unit of energy in atoms. Twice the hydrogen binding energy.
+- **222. 1.602176634 × 10^−19 C** · Elementary charge (physics universal): The charge of one proton. Exact by definition of the ampere.
+- **223. 1.602176634 × 10^−19 J** · Electron volt (physics universal): The energy one electron gains crossing one volt. Exact by definition.
+- **224. 1.380649 × 10^−23 J K⁻¹** · Boltzmann constant (physics universal): Links temperature to the energy of moving particles. Exact by definition of the kelvin.
+- **225. 9.2740100657 × 10^−24 J T⁻¹** · Bohr magneton (physics atoms): The natural unit of an electron's magnetism.
+- **226. 1.41060679545 × 10^−26 J T⁻¹** · Proton magnetic moment (physics particles): The proton's magnetism.
+- **227. 6.644657345 × 10^−27 kg** · Alpha particle mass (physics particles): Two protons and two neutrons bound together.
+- **228. 5.0507837393 × 10^−27 J T⁻¹** · Nuclear magneton (physics atoms): The natural unit of a proton's magnetism.
+- **229. 5.0073567512 × 10^−27 kg** · Triton mass (physics particles): The center of a tritium atom.
+- **230. 5.0064127862 × 10^−27 kg** · Helion mass (physics particles): The center of a helium-3 atom.
+- **231. 3.3435837768 × 10^−27 kg** · Deuteron mass (physics particles): A proton and neutron bound together.
+- **232. 1.67492750056 × 10^−27 kg** · Neutron mass (physics particles): The neutral particle in atomic centers.
+- **233. 1.67262192595 × 10^−27 kg** · Proton mass (physics particles): The positive particle in every atom's center.
+- **234. 1.66053906892 × 10^−27 kg** · Atomic mass constant (physics universal): One twelfth of the mass of a carbon-12 atom.
+- **235. 1.883531627 × 10^−28 kg** · Muon mass (physics particles): A heavier cousin of the electron.
+- **236. 6.6524587051 × 10^−29 m²** · Thomson cross section (physics atoms): How big a target a free electron is for scattering light.
+- **237. 9.1093837139 × 10^−31 kg** · Electron mass (physics particles): The lightest charged particle.
+- **238. 6.62607015 × 10^−34 J Hz⁻¹** · Planck constant (physics universal): Links a light particle's energy to its frequency. Exact by definition of the kilogram.
+- **239. 1.05457181765 × 10^−34 J s** · Reduced Planck constant (physics universal): The Planck constant divided by 2π which is the natural unit of spin. Exact by definition.
+- **240. 1.616255 × 10^−35 m** · Planck length (physics universal): The tiny length built from ħ and G and c where gravity and quantum effects would both matter.
+- **241. 5.391247 × 10^−44 s** · Planck time (physics universal): The time light takes to cross one Planck length.
+- **242. 0** · Zero (quadratic and algebra): The dividing line between positive and negative.
 
 ## Below zero
 
-- **210. −9.6623653 × 10^−27 J T⁻¹** · Neutron magnetic moment (physics particles): Negative even though the neutron has no charge because the neutron is built from charged quarks.
-- **211. −9.2847646917 × 10^−24 J T⁻¹** · Electron magnetic moment (physics particles): The electron's magnetism. Negative because its charge is negative.
-- **212. −0.0333333333 (−1/30)** · Bernoulli number −1/30 (the 163 and 744 family): Builds the 240 in the j-function as −8 ÷ (−1/30).
-- **213. −0.0833333333 (−1/12)** · Sum of all whole numbers through zeta (primes and zeta): 1 + 2 + 3 + … has no ordinary sum but the zeta function assigns it −1/12 by stretching its formula past where the sum works.
-- **214. −0.5** · zeta(0) (primes and zeta): 1 + 1 + 1 + … gets the value −1/2 the same stretched way.
-- **215. −0.5671432904** · ln omega (towers): Equals −omega exactly.
-- **216. −0.5772156649** · Total signed area under e^(−x) × ln x (growth and logs): Equals minus gamma.
-- **217. −0.6180339887** · Other answer of x² = x + 1 (quadratic and algebra): The partner of phi which makes Fibonacci numbers whole.
-- **218. −0.68497935** · Neutron-proton magnetic moment ratio (physics pure ratios): Close to −2/3 as the simple quark picture predicts.
-- **219. −0.9189385332** · Slope of zeta at 0 (primes and zeta): Equals −ln(2π)/2.
-- **220. −1** · e^(iπ) (circle turning): A half turn lands on −1.
-- **221. −1.15170753496** · Sackur-Tetrode constant (1 K and 100 kPa) (physics universal): Sets the disorder of a simple gas. Negative at these conditions.
-- **222. −1.45989802** · Proton-neutron magnetic moment ratio (physics pure ratios): Close to −3/2 as the simple quark picture predicts.
-- **223. −2** · First trivial zeta zero (primes and zeta): The zeta function equals zero at every negative even number.
-- **224. −2.00231930436** · Electron g factor (physics pure ratios): Very close to −2. The tiny difference from −2 is one of the best checked predictions in physics.
-- **225. −2.00233184123** · Muon g factor (physics pure ratios): Very close to −2. Its tiny difference from −2 is under close study.
-- **226. −3.82608552** · Neutron g factor (physics pure ratios): Negative like the neutron's magnetism.
-- **227. −273.15 °C** · Absolute zero in degrees Celsius (physics universal): The coldest possible temperature. Exact by definition of the kelvin and Celsius scales.
-- **228. −658.21068789** · Electron-proton magnetic moment ratio (physics pure ratios): Negative because the electron and proton spin magnets point opposite ways.
-- **229. −1.75882000838 × 10^11 C kg⁻¹** · Electron charge to mass quotient (physics particles): Negative because the electron's charge is negative.
+- **243. −9.6623653 × 10^−27 J T⁻¹** · Neutron magnetic moment (physics particles): Negative even though the neutron has no charge because the neutron is built from charged quarks.
+- **244. −9.2847646917 × 10^−24 J T⁻¹** · Electron magnetic moment (physics particles): The electron's magnetism. Negative because its charge is negative.
+- **245. −0.0333333333 (−1/30)** · Bernoulli number −1/30 (the 163 and 744 family): Builds the 240 in the j-function as −8 ÷ (−1/30).
+- **246. −0.0833333333 (−1/12)** · Sum of all whole numbers through zeta (primes and zeta): 1 + 2 + 3 + … has no ordinary sum but the zeta function assigns it −1/12 by stretching its formula past where the sum works.
+- **247. −0.25** · Heart rate scaling exponent (biology): Resting heart rate falls roughly like body mass to the −1/4 power so bigger animals have slower hearts.
+- **248. −0.5** · zeta(0) (primes and zeta): 1 + 1 + 1 + … gets the value −1/2 the same stretched way.
+- **249. −0.5671432904** · ln omega (towers): Equals −omega exactly.
+- **250. −0.5772156649** · Total signed area under e^(−x) × ln x (growth and logs): Equals minus gamma.
+- **251. −0.6180339887** · Other answer of x² = x + 1 (quadratic and algebra): The partner of phi which makes Fibonacci numbers whole.
+- **252. −0.68497935** · Neutron-proton magnetic moment ratio (physics pure ratios): Close to −2/3 as the simple quark picture predicts.
+- **253. −0.9189385332** · Slope of zeta at 0 (primes and zeta): Equals −ln(2π)/2.
+- **254. −1** · e^(iπ) (circle turning): A half turn lands on −1.
+- **255. −1.15170753496** · Sackur-Tetrode constant (1 K and 100 kPa) (physics universal): Sets the disorder of a simple gas. Negative at these conditions.
+- **256. −1.45989802** · Proton-neutron magnetic moment ratio (physics pure ratios): Close to −3/2 as the simple quark picture predicts.
+- **257. −2** · First trivial zeta zero (primes and zeta): The zeta function equals zero at every negative even number.
+- **258. −2.00231930436** · Electron g factor (physics pure ratios): Very close to −2. The tiny difference from −2 is one of the best checked predictions in physics.
+- **259. −2.00233184123** · Muon g factor (physics pure ratios): Very close to −2. Its tiny difference from −2 is under close study.
+- **260. −3.82608552** · Neutron g factor (physics pure ratios): Negative like the neutron's magnetism.
+- **261. −70 mV** · Neuron resting voltage (biology): A typical resting nerve cell sits about 70 millivolts negative inside.
+- **262. −273.15 °C** · Absolute zero in degrees Celsius (physics universal): The coldest possible temperature. Exact by definition of the kelvin and Celsius scales.
+- **263. −658.21068789** · Electron-proton magnetic moment ratio (physics pure ratios): Negative because the electron and proton spin magnets point opposite ways.
+- **264. −1.75882000838 × 10^11 C kg⁻¹** · Electron charge to mass quotient (physics particles): Negative because the electron's charge is negative.
 
 
 ---
@@ -275921,7 +275957,7 @@ Most viewed pages
 - 1-research-click-here-first/connections-puzzles/heart-connections.html (18487 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/heart-connections.html
 - 1-research-click-here-first/data-experiments/constant-web.html (6985 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/constant-web.html
 - 1-research-click-here-first/data-experiments/family-tree.html (48408 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.html
-- 1-research-click-here-first/data-experiments/number-ladder.html (43350 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.html
+- 1-research-click-here-first/data-experiments/number-ladder.html (48946 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.html
 - 1-research-click-here-first/emotion-stories/all-stories-in-one.md (732585 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/all-stories-in-one.md
 - 1-research-click-here-first/emotional-framework/emotion-word-lab.html (27515 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotion-word-lab.html
 - 1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html (18033 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
@@ -276415,7 +276451,7 @@ Most viewed pages
 - boring-things/research-program-files/data-experiments-scripts/letter_shift.py (1687 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py (10797 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_math.py
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py (10179 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py
-- boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json (32765 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json
+- boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json (38029 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json
 - boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py (3260 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py
 - boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt (3211 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt
 - boring-things/research-program-files/data-experiments-scripts/prime_scramble.py (543 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_scramble.py
