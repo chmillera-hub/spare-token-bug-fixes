@@ -9399,7 +9399,7 @@ This folder holds small number experiments such as comparisons and counts built 
 - [letter-frequency.md](letter-frequency.md) compares the order of English letters from most common to least common with plain ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and compares the order from counting running text with the order from counting dictionary words (only 56 spots apart which no random shuffle in 200 thousand tries matched).
 - [omega-and-gamma.md](omega-and-gamma.md) explains the omega constant 0.567143 (where the endless tower of 1/e settles and where e^x meets 1/x) and shows that omega and the gamma constant 0.577216 share one double exponential curve with provable walls omega < gamma < omega + 0.0101 and no simple whole number formula linking the two constants.
 - [root-towers.md](root-towers.md) follows towers of n^(1/n) that are n levels tall (the value peaks at 1.861 near n = 3 and slides toward 1) and finds the single swapped value at each level that holds a tower at exactly n and compares famous endless towers such as √2 and 1/16 and i.
-- [safe-formula-tricks.md](safe-formula-tricks.md) lists ways to keep formulas from dividing by zero or taking logarithms of invalid numbers for positive variables (plus one shifts) and for variables of either sign (squares and exponentials and absolute values plus a positive constant) and explains a tiny epsilon in place of the 1 and square roots under a division.
+- [safe-formula-tricks.md](safe-formula-tricks.md) lists ways to keep formulas from dividing by zero or taking logarithms of invalid numbers for positive variables (plus one shifts) and for variables of either sign (squares and exponentials and absolute values plus a positive constant) and explains a tiny epsilon in place of the 1 and square roots under a division and a balanced epsilon near one tenth of the smallest distance that matters (with 10^(−12) as a computer default and infinity returning below about 10^(−162)) and epsilon outside versus inside the square root.
 - [tower-findings.md](tower-findings.md) follows towers of powers whose base and height share the same number (n copies of n ÷ (n − 1) slide toward 1 while adding 0.444668 to the base makes every tower from height 6 upward explode after a stall near e) and measures an averaged recipe for the natural logarithm that is correct to nine decimals and compares inner and outer shapes around a circle (misses settle into a two to one ratio) and around a ball (a ratio near 1.8).
 
 The programs sit in the folder boring-things/research-program-files/data-experiments-scripts.
@@ -9658,7 +9658,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Tricks that keep formulas from breaking when every variable stays positive
 
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked which changes keep equations away from division by zero and other undefined values such as adding 1 beneath a division or inside a natural logarithm when the variables can only be positive. The author then asked the same question for variables that can be negative as well as positive and asked about a tiny epsilon in place of the 1 and about square roots under a division such as 1 ÷ √(x² + ε²). The page lists well known techniques and needed no program. No other person has reviewed the page.
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked which changes keep equations away from division by zero and other undefined values such as adding 1 beneath a division or inside a natural logarithm when the variables can only be positive. The author then asked the same question for variables that can be negative as well as positive and asked about a tiny epsilon in place of the 1 and about square roots under a division such as 1 ÷ √(x² + ε²) and then about choosing a balanced epsilon and about graphs of the epsilon curves on both sides of zero and about placing epsilon outside the square root. The page lists well known techniques and the epsilon numbers were checked with the program epsilon_checks.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the program. No other person has reviewed the page.
 
 ## The short answer
 
@@ -9724,6 +9724,42 @@ The author asked about 1 ÷ √(1 + x) in place of 1 ÷ x.
 - **The sign:** the rounded version gives the same value for x and −x so the rounded version copies 1 ÷ |x| rather than 1 ÷ x. Multiplying by x gives x ÷ √(x² + ε²) which keeps the sign and runs smoothly between −1 and 1.
 - **Angles:** 1 ÷ √(1 + x²) equals the cosine of the angle whose tangent is x. So the rounded version with epsilon equal to 1 measures how flat a line of slope x lies.
 - **A logarithm safe for every real number:** the area under 1 ÷ √(1 + x²) from 0 to x equals ln(x + √(1 + x²)). That logarithm accepts every real x because x + √(1 + x²) stays positive even for negative x. The logarithm also keeps the sign of x and grows like ln(2x) far from zero.
+
+## Choosing a balanced epsilon
+
+The author asked where the balance sits between an epsilon small enough to leave most numbers alone and an epsilon large enough to keep the spike near zero from growing enormous. The balance depends on the size of the numbers that matter so the most useful rule ties epsilon to the smallest distance from zero that still matters (called x_min here).
+
+- **Epsilon equal to x_min:** the rounded formula 1 ÷ √(x² + ε²) misses 1 ÷ |x| by 29 percent at x_min so the formula is too blurred where the answer matters.
+- **Epsilon equal to one tenth of x_min:** the miss at x_min shrinks to 0.5 percent and the peak at zero stays only ten times bigger than 1 ÷ x_min. This is the best general rule found here.
+- **Epsilon equal to one hundredth of x_min:** the miss shrinks to 0.005 percent but the peak grows another ten times taller.
+- **A unit-free version:** dividing x by its typical size s and then using epsilon = 0.1 gives 1 ÷ √(x² + (s ÷ 10)²) which works the same in meters or millimeters because the ratio decides everything.
+- **Why a plus one often feels right:** counts and prices and ages are usually whole numbers bigger than 1 so a plus one is already a small fraction of almost every value and matches the one-tenth rule in those cases.
+
+## Epsilon sizes on a computer
+
+- **10^(−12) as a default:** on an ordinary 16-digit computer number epsilon = 10^(−12) left 1 ÷ √(x² + ε²) exactly equal to 1 ÷ x for every x of 0.0001 or bigger because ε² = 10^(−24) rounds away next to x². At x = 0.00001 the answer drifted in the 15th digit and at x = 0.00000001 the answer drifted by 5 parts in a billion. The peak at zero is 10^12 which the computer stores easily.
+- **Why 10^(−15) is usually too small:** the rounding size for numbers near 1 is about 2 × 10^(−16) so an epsilon of 10^(−15) sits close to rounding noise and the spike of 10^15 can swamp any sum the spike feeds into.
+- **Where infinity returns for the squared formula:** epsilon = 10^(−100) still gives a storable peak of 10^100 and epsilon = 10^(−154) is about the last fully safe size. At 10^(−160) the peak came out as 1.0000056 × 10^160 because ε² fell into a low-precision zone. At 10^(−162) and below ε² rounds to exactly zero so the formula divides by zero and returns infinity.
+- **Common choices:** 16-digit programs often use epsilons from 10^(−12) to 10^(−8) where 10^(−8) is about the square root of the rounding size and is the usual choice for estimating slopes. Shorter 7-digit numbers in graphics and AI programs use epsilons near 10^(−8) to 10^(−5) because their rounding size is about 10^(−7).
+
+## What the epsilon curves look like on both sides of zero
+
+The numbers below were printed by the program epsilon_checks.py which lists every curve from x = −3 to x = 3.
+
+- **The rounded version 1 ÷ √(x² + ε²):** each curve is a mirror-image hill that stays above zero on both sides with a peak of 1 ÷ ε at zero (10 for ε = 0.1 and 4 for ε = 0.25 and 2 for ε = 0.5 and 1 for ε = 1). This version copies 1 ÷ |x| and suits quantities where only the distance matters such as the pull between two stars.
+- **The sign-keeping version x ÷ (x² + ε²):** each curve stays in the top-right and bottom-left quadrants like 1 ÷ x does but passes smoothly through the center point where x is 0 and the value is 0 instead of jumping from minus infinity to plus infinity. Each curve peaks at 1 ÷ (2ε) when x = ε and dips to the matching negative value when x = −ε. This version suits quantities where direction matters such as a push left versus a push right.
+- **Faithfulness:** with ε = 0.1 both versions stay within about 1 percent of the original once x sits a full unit from zero on either side. With ε = 1 the curves still sit about 5 to 10 percent off the original at x = ±3.
+
+## Epsilon outside the square root versus inside
+
+The author asked whether epsilon belongs at the very end just before dividing which gives 1 ÷ (√(x²) + ε) = 1 ÷ (|x| + ε). Both placements avoid division by zero and both peak at 1 ÷ ε.
+
+- **Accuracy away from zero:** at x = 10ε the outside version misses 1 ÷ |x| by 9.1 percent while the inside version 1 ÷ √(x² + ε²) misses by only 0.5 percent. At x = 100ε the outside version still misses by 1 percent while the inside version misses by 0.005 percent. The inside version wins because ε² gets swamped by x² much faster than ε gets swamped by |x|.
+- **Smoothness:** the inside version makes a rounded hilltop while the outside version makes a sharp point at zero because |x| has a corner there. The sharp point matters when a later step needs the slope of the curve.
+- **Simplicity:** the outside version is easier to write and reason about because the outside version is just the size of x plus a small number.
+- **Squaring epsilon:** 1 ÷ √(x² + ε) with an unsquared epsilon also works but peaks at 1 ÷ √ε so ε = 10^(−12) unsquared behaves like ε = 10^(−6) squared. Squaring epsilon keeps epsilon on the same scale as x.
+- **Huge inputs:** squaring x overflows once x passes about 10^154 so programs use the absolute value directly for the outside version and a built-in function usually called hypot for the inside version. The check program shows hypot handling x = 10^200 while plain squaring returns infinity.
+- **Keeping the sign:** sign(x) ÷ (|x| + ε) keeps the sign but leaps from −1 ÷ ε to +1 ÷ ε at zero while x ÷ (x² + ε²) passes smoothly through zero.
 
 ## The cost of each trick
 
@@ -274950,6 +274986,7 @@ This folder holds only program files and a researcher can rerun the tests with t
 - The folder prime-keyboard-scripts holds prime_notes.py (lists which of the 60 keys the primes and the halved primes land on) and equation_pairs.py (scores how often notes from several equations sound a sweet gap apart) and prime_offsets.py (searches offsets for whole and halved primes and scores the chosen settings) and song_equations.py (checks that the looping equations spell the intended chord progressions) with their printed outputs for the pages prime-keyboard/harmony-findings.md and prime-keyboard/song-equations.md.
 - The folder data-experiments-scripts also holds tower_and_shape_checks.py (towers of powers near the ceiling e^(1/e) and the averaged logarithm recipe and polygon misses around a circle) and ball_polyhedra.py (inner and outer flat-faced shapes around a ball) with their printed outputs for the page data-experiments/tower-findings.md.
 - The folder data-experiments-scripts also holds omega_and_root_towers.py (towers of n^(1/n) and swapped levels and famous endless towers and the omega and gamma comparison with a whole number relation search) with its printed output for the pages data-experiments/root-towers.md and data-experiments/omega-and-gamma.md.
+- The folder data-experiments-scripts also holds epsilon_checks.py (compares epsilon curves on both sides of zero and tests epsilon sizes on a 16-digit computer number) with its printed output for the page data-experiments/safe-formula-tricks.md.
 
 
 ---
