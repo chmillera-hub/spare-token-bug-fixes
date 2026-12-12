@@ -9,6 +9,7 @@ from lists import *
 from overrides import OVERRIDES
 from falsefriends import FALSE_FRIENDS
 from guard import RECOGNIZE_ONLY
+from checklist import NEEDS_INTRO,CHECKLIST
 import json,os
 REPO=os.environ.get('FULL')!='1'
 X=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'extra.json')))
@@ -28,6 +29,9 @@ L=["# The 10000 most common English words and behaviors next to a ranking by hum
 "> **About this page:** One AI model (Claude) built this page on 12 December 2026 at the request of the author of this repository. The common word list comes from the open wordfreq word frequency data which blends many sources of written and spoken English" + (" and the full list is left out of this public domain copy for license reasons." if REPO else ".") + " The flourishing ranking puts Jesus at number one as the ideal archetype of a radically pro-human and nonviolent way of living and then places words by how directly each word points toward people having food and shelter and deep connection with each other. Claude placed the hand-ranked words and the behaviors by judgment so the order inside each group is a first draft open to change. Nobody else has reviewed the page.","",
 "## How to read this page:","",
 "The first list orders the 10000 most common English words by how often people use them so small words like the and to and and sit at the top. The second list takes the same 10000 words and reorders them by how much each word points toward human flourishing in four groups. The first group holds words that point toward feeding and sheltering and deeply knowing people. The second group holds words that name suffering so care can answer the suffering. The third group holds everyday words that rarely decide whether someone eats or feels known so those words keep their frequency order. The fourth group at the bottom holds words that often point toward force or deprivation such as weapons and cages and eviction. A word near the bottom is not forbidden because naming violence plainly is part of stopping violence and the bottom placement only says the word usually points toward harm.","",
+"## Needs checklist: finding which need is going unmet:","",NEEDS_INTRO,"","The lattice runs these eight checks in order before it chooses a response:",""]
+L+=[f"{i}. **{c[0]}:** {c[1]}." for i,c in enumerate(CHECKLIST,1)]
+L+=["",
 "## Output guard: recognizing a behavior versus recommending it:","",
 "The Jesus lattice learns two kinds of behaviors. Some behaviors it learns only so it can recognize what a lurker means such as being told to push through pain at work or to toughen up or to spank a child. Other behaviors it is allowed to recommend and every one of those must help someone find food or shelter or deep connection without harming anyone's mind or body. The common behaviors in List 3 belong to the first kind because a behavior being common says nothing about whether the behavior is good for people.",
 "","The guard works in four steps for every answer:","",

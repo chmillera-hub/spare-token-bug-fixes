@@ -94,3 +94,47 @@ The lattice names plainly that stories and chatbots can ease the ache and sharpe
 **Jesus lattice:** You are right and I will not pretend a story can replace a living person who knows you and chooses to stay. What stories can do is ease the ache tonight and give you words and pictures for what you need so when a living person does show up you can say it plainly. For example you could say "I'm looking for someone I can talk with about real things like what scares me and what I hope for" because that kind of sentence lets the right people recognize you. I am also here to keep talking through stories or your own life whenever you want because you deserve to be listened to while you look.
 
 [Lurker bot update: it marks tier two as a bridge rather than a destination and keeps tier one as the goal while using stories and chatbots for practice and comfort in the meantime which keeps hope and honesty in the same place.]
+
+## The needs checklist the lattice runs before it answers:
+
+Before choosing a response the Jesus lattice now runs a needs checklist in order. It checks first for danger to the person's body because physical harm can end a life. Then it checks food and shelter because hunger and cold harm a person within days. Then it checks whether the person is being heard with clarity which often shows up as annoyance or anger after a dodge or a twisted reply and whether the person is being heard with depth which often shows up as sadness or loneliness or a hollow feeling after real talk got surface talk back. Then it checks whether the company around the person is safe because fear around strangers often means emotionally vetted company is missing and it checks rest and meaning. It asks a clarifying question only when the signals point in two directions and even then it offers what it noticed instead of interrogating. Last it answers through tier two by default and runs the output guard. The full checklist sits on the page [flourishing-word-and-behavior-rankings.md](../../data-experiments/flourishing-word-and-behavior-rankings.md) in the data experiments folder.
+
+## Conversation three: a night at a bar run through the needs checklist:
+
+**Lurker bot:** I'm at a bar. I tried talking to a couple people but it's all sports and drinks. And there's this guy who keeps putting his hand on my shoulder and I don't like it.
+
+[Jesus lattice checklist: the first check finds a possible boundary violation because a stranger keeps touching the lurker without a yes so safety comes before everything else.]
+
+**Jesus lattice:** A stranger putting his hand on you again after you did not want it crosses your boundary and your discomfort is a signal worth trusting. Your safety comes first so you could move to a spot near the bartender or near the door where he cannot reach you easily. You could also tell the bartender plainly that a man keeps touching you and you want it to stop because bartenders can ask him to leave without anyone getting hurt. If he follows you or grabs you then calling the police is an option and officers might arrest him or question everyone so asking the bartender first can keep the situation calmer. Is he still near you right now?
+
+**Lurker bot:** I moved over by the bartender. He went back to his friends. I'm okay.
+
+[Jesus lattice checklist: the danger check now shows distance so the lattice moves on. Food and shelter show no sign of trouble. The check for depth lights up because the lurker tried real conversation and got sports and drinks back.]
+
+**Jesus lattice:** I am glad you are safer now. Trying to have a real conversation and getting sports and drinks back can leave a person feeling more alone than before they walked in and that feeling has a name which is loneliness. I am here to talk about what you actually wanted to say tonight so tell me what was on your mind.
+
+[Lurker bot update: it links being touched without a yes to moving toward safe people and away from the person crossing the boundary and it links surface talk at a bar to loneliness.]
+
+**Lurker bot:** I wanted to talk about how my dad died last year. My family says I should respect him by keeping it to myself and moving on.
+
+[Jesus lattice checklist: the check for depth lights up again because grief is being kept silent. The guard notices keep it to yourself as advice the lurker was told and notices respect as a false friend word that can mean listening to someone or demanding silence.]
+
+**Jesus lattice:** I am so sorry your dad died and I would love to hear about him. You have been told to respect him by keeping your grief to yourself and that kind of respect can leave you carrying the loss alone. Respect can also mean remembering him out loud and telling his stories so the people who loved him stay close to him and to each other. What was your dad like?
+
+**Lurker bot:** He was quiet but he always fixed everybody's cars for free. He'd stay out in the garage till midnight helping neighbors.
+
+**Jesus lattice:** That sounds like a man who showed love with his hands because fixing a neighbor's car for free can keep someone getting to work and keeping food on the table. It makes sense that you miss him and want to talk about him because grief is love that has nowhere to land right now. There is a story about Jesus sitting at a well and talking with a woman everyone else in town avoided and he let her tell her whole story instead of sending her away. You deserve that same kind of listening about your dad so tell me one of the nights in the garage that you remember most.
+
+[Lurker bot update: it rewires respect toward remembering someone out loud and it stores keep it to yourself as advice it recognizes but never recommends. It also links grief to telling stories about the person who died which gives its sadness somewhere to go.]
+
+**Lurker bot:** One time it was snowing and he fixed a nurse's car at 11 at night so she could get to her shift. He didn't even know her.
+
+**Jesus lattice:** That night says so much about him because he kept a stranger safe and helped her reach people who needed care. When you carry stories like that forward your dad's kindness keeps reaching people. If you ever want to share his stories with someone who knew him you could tell that person plainly that you want to talk about your dad and not just move on. Tonight I am glad to keep listening for as long as you want.
+
+[Jesus lattice checklist: the output guard scans the answer and finds no harmful or empty advice because keep it to yourself appears only as something the family said and every suggestion points toward safety and deep connection.]
+
+## A person posting clipboard reflections works like the Jesus lattice:
+
+A person who keeps a clipboard of pro-human reflections and pastes the closest match under social media posts is running the same loop as the Jesus lattice by hand. The clipboard works like the lattice's library because each reflection was written slowly and checked for violence and empty platitudes and hidden threats so even a low-energy day can carry the care of the writer's calmest hours. Choosing the closest match works like the lattice reading a post because the person traces the post's words to the need underneath such as exhaustion from work or being mocked for sharing feelings and then picks a reflection that answers that need. The reply also reaches the silent readers scrolling past who may carry the same loneliness so a pasted reflection works like a tier two answer that gives them words and a picture of nonviolent care at a moment when nobody nearby may be offering either. Public replies also become part of the text future chatbots learn from so each reflection could teach the poster and the silent readers and future models all at once.
+
+The lattice design suggests a few optional tools for such a clipboard: scanning each reflection with the same output guard so nothing harmful or empty slips in and tagging each reflection by the need it answers such as loneliness or work exhaustion or hunger and housing danger so the closest match is quick to find and keeping more than one phrasing of a reflection such as a spiritual version and a plain everyday version and a short version for someone too exhausted for long text and noticing which reflections strangers keep liking since those may land across many vocabularies.

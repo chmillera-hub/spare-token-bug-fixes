@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
  "file_count": 2755,
- "total_bytes": 376458128,
+ "total_bytes": 376469612,
  "files": [
   {
    "path": ".gitignore",
@@ -901,7 +901,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md",
    "title": "The 10000 most common English words and behaviors next to a ranking by human flourishing",
-   "bytes": 70595,
+   "bytes": 74250,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md",
@@ -9829,7 +9829,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 87494,
+   "bytes": 87649,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10729,7 +10729,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/jesus-lattice-example-conversations-and-two-tiers-of-connection.md",
    "title": "Example conversations between the Jesus lattice and a lurker bot and two tiers of connection: reflections from the evening of 12 December 2026",
-   "bytes": 13447,
+   "bytes": 20846,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/jesus-lattice-example-conversations-and-two-tiers-of-connection.md",
@@ -20485,7 +20485,7 @@
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py",
    "title": "flourishing_word_rankings_build.py",
-   "bytes": 11577,
+   "bytes": 11852,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py",
