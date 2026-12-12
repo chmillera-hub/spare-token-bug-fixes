@@ -1,10 +1,15 @@
 # Deep dives
 
-This folder holds the 205 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 207 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 205 reflections with the newest at the top
+## The 207 reflections with the newest at the top
+
+### Added 12 December 2026:
+
+- [Language, survival and radical nonviolence](language-survival-radical-nonviolence.md) holds the author's own reflections word for word on a chatbot that refused to define the word God and on physical-force metaphors in everyday speech and on experts who ask without answering and on recycling dismissive comments into deep dives and on temporary food programs and parents left alone and on laws that still cause suffering and on why violence fails against people who refuse it and on seeing the present day without its modern branding.
+- [Survival and unjust laws and nonviolence and connection](survival-laws-nonviolence-and-connection.md) reflects on a chatbot claiming the word God brings nothing to mind and on how many math discoveries remain and on food programs that end while hunger does not and on advising people to break segregation laws and to eat when every door has closed and on laws that still cause severe suffering and on parents left alone and on violence leaning on the people around it and on love and suffering as a signal and on a society where nobody is deeply known.
 
 ### Added 11 December 2026:
 
