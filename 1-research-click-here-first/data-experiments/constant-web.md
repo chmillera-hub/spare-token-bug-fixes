@@ -45,7 +45,7 @@ Each constant lists the constants tied to it by a known equation (blue in the dr
 
 ## Why sine and cosine add nothing for the lone constants
 
-- **Cosine already sits inside the web:** the ties from phi and √2 to e and π and i come from phi = 2cos(π/5) and √2 = 2cos(π/4). Drawing cosine as its own circle would add lines only to e and π and i.
+- **Cosine already sits inside the web:** the ties from phi and √2 to e and π and i grow out of phi = 2cos(π/5) and √2 = 2cos(π/4). Drawing cosine as its own circle would add lines only to e and π and i.
 - **Trigonometry touches the lone constants only through endless areas:** the Catalan constant equals the area under arctan(x) ÷ x from 0 to 1 and gamma equals the area under −e^(−x) × ln x from 0 to infinity. An endless area works like a definition rather than a closed equation so neither area counts as a tie.
 - **Nodes that could add something new:** the gamma function (a smooth version of the factorial) links to π because its value at 1/2 is √π and touches gamma the constant because gamma equals minus the slope of the gamma function at 1. That slope works like a definition rather than an equation tying gamma to π. The zeta function holds zeta(2) and zeta(3) as two values of one function which shows the two sums are siblings while leaving zeta(3) without a tie to π.
 
