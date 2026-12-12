@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2753,
- "total_bytes": 376439901,
+ "file_count": 2754,
+ "total_bytes": 376442719,
  "files": [
   {
    "path": ".gitignore",
@@ -9829,7 +9829,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 86951,
+   "bytes": 87494,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -20481,6 +20481,15 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/guard.py",
+   "title": "guard.py",
+   "bytes": 2275,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/guard.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/guard.py"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/lists.py",
