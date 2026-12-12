@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-11",
- "file_count": 2691,
- "total_bytes": 375715529,
+ "file_count": 2695,
+ "total_bytes": 375754835,
  "files": [
   {
    "path": ".gitignore",
@@ -123,6 +123,42 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-video-conversations/README.md",
+   "title": "AI video conversations:",
+   "bytes": 1529,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-video-conversations/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-video-conversations/bigger-boat-transcript.md",
+   "title": "A bigger boat: transcript of a video conversation with an AI",
+   "bytes": 13130,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/bigger-boat-transcript.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-video-conversations/bigger-boat-transcript.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-video-conversations/left-behind-transcript.md",
+   "title": "The people society leaves behind: transcript of a video conversation with an AI",
+   "bytes": 15817,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/left-behind-transcript.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-video-conversations/left-behind-transcript.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-video-conversations/reflections-on-the-video-conversations.md",
+   "title": "Reflections on two video conversations with an AI: the people society leaves behind and the need for a bigger boat",
+   "bytes": 8830,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/reflections-on-the-video-conversations.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-video-conversations/reflections-on-the-video-conversations.md"
   },
   {
    "path": "1-research-click-here-first/animated-videos/README.md",
