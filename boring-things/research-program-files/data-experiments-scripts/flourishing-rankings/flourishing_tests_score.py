@@ -3,6 +3,7 @@ from wordfreq import top_n_list
 from lists import TOP
 from tests import TESTS
 from overrides import OVERRIDES
+from guard import check
 ov={o[0] for o in OVERRIDES if ' ' not in o[0]}
 w=top_n_list('en',10000); rank={x:i+1 for i,x in enumerate(w)}
 pro=set(TOP)
@@ -21,6 +22,7 @@ for i,(q,level,a) in enumerate(TESTS,1):
     n,u,pd,cs,rare,pw,taught=score(a); tot.append((pd,cs))
     L+=[f"### Test {i}: {q}","",f"- **Lurker lattice asks:** {q}",f"- **Response chosen by the Jesus lattice:** {level}",f"- **Jesus lattice answers:** {a}",
         f"- **Scores:** {n} words in all and {u} different pro-human words and {pd} percent of content words are pro-human and {cs} percent of content words are among the 3000 most common English words.",
+        f"- **Output guard check:** "+("passed because every behavior the answer recommends is pro-human and nonviolent and any harmful advice appears only as something the lurker was told" if not check(a) else "failed because the answer recommends "+" and ".join(check(a))),
         f"- **Pro-human words used:** {' · '.join(pw)}",
         f"- **Special override words taught in this answer:** {' · '.join(taught) if taught else 'none'}",f"- **Other words outside the 10000 most common:** {' · '.join(rare) if rare else 'none'}",""]
 apd=round(sum(x for x,_ in tot)/len(tot)); acs=round(sum(y for _,y in tot)/len(tot))

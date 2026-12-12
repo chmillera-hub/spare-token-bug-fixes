@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2744,
- "total_bytes": 376301840,
+ "file_count": 2753,
+ "total_bytes": 376439901,
  "files": [
   {
    "path": ".gitignore",
@@ -897,6 +897,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/family-tree.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md",
+   "title": "The 10000 most common English words and behaviors next to a ranking by human flourishing",
+   "bytes": 69634,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/flourishing-word-and-behavior-rankings.md"
   },
   {
    "path": "1-research-click-here-first/data-experiments/hidden-pathways.md",
@@ -11204,6 +11213,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/pro-human-alignment-infinite-ideas.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/pro-human-rosetta-stone-in-short-and-its-relatives.md",
+   "title": "The pro-human Rosetta stone in short and its relatives in AI training: reflections from the evening of 12 December 2026",
+   "bytes": 5469,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/pro-human-rosetta-stone-in-short-and-its-relatives.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/pro-human-rosetta-stone-in-short-and-its-relatives.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/program-could-write.md",
    "title": "A comment that a program could have written",
    "bytes": 2686,
@@ -20427,6 +20445,69 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/epsilon_checks_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/epsilon_checks_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/extra.json",
+   "title": "extra.json",
+   "bytes": 22468,
+   "type": "json",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/extra.json",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/extra.json"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/falsefriends.py",
+   "title": "falsefriends.py",
+   "bytes": 2804,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/falsefriends.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/falsefriends.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_tests_score.py",
+   "title": "flourishing_tests_score.py",
+   "bytes": 3634,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_tests_score.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_tests_score.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py",
+   "title": "flourishing_word_rankings_build.py",
+   "bytes": 11024,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/flourishing_word_rankings_build.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/lists.py",
+   "title": "lists.py",
+   "bytes": 10696,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/lists.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/lists.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/overrides.py",
+   "title": "overrides.py",
+   "bytes": 6399,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/overrides.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/overrides.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/tests.py",
+   "title": "tests.py",
+   "bytes": 5933,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/tests.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/tests.py"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/letter_shift.py",

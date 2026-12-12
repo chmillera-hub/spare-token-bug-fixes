@@ -8,6 +8,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lists import *
 from overrides import OVERRIDES
 from falsefriends import FALSE_FRIENDS
+from guard import RECOGNIZE_ONLY
 import json,os
 REPO=os.environ.get('FULL')!='1'
 X=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'extra.json')))
@@ -27,6 +28,17 @@ L=["# The 10000 most common English words and behaviors next to a ranking by hum
 "> **About this page:** One AI model (Claude) built this page on 12 December 2026 at the request of the author of this repository. The common word list comes from the open wordfreq word frequency data which blends many sources of written and spoken English" + (" and the full list is left out of this public domain copy for license reasons." if REPO else ".") + " The flourishing ranking puts Jesus at number one as the ideal archetype of a radically pro-human and nonviolent way of living and then places words by how directly each word points toward people having food and shelter and deep connection with each other. Claude placed the hand-ranked words and the behaviors by judgment so the order inside each group is a first draft open to change. Nobody else has reviewed the page.","",
 "## How to read this page:","",
 "The first list orders the 10000 most common English words by how often people use them so small words like the and to and and sit at the top. The second list takes the same 10000 words and reorders them by how much each word points toward human flourishing in four groups. The first group holds words that point toward feeding and sheltering and deeply knowing people. The second group holds words that name suffering so care can answer the suffering. The third group holds everyday words that rarely decide whether someone eats or feels known so those words keep their frequency order. The fourth group at the bottom holds words that often point toward force or deprivation such as weapons and cages and eviction. A word near the bottom is not forbidden because naming violence plainly is part of stopping violence and the bottom placement only says the word usually points toward harm.","",
+"## Output guard: recognizing a behavior versus recommending it:","",
+"The Jesus lattice learns two kinds of behaviors. Some behaviors it learns only so it can recognize what a lurker means such as being told to push through pain at work or to toughen up or to spank a child. Other behaviors it is allowed to recommend and every one of those must help someone find food or shelter or deep connection without harming anyone's mind or body. The common behaviors in List 3 belong to the first kind because a behavior being common says nothing about whether the behavior is good for people.",
+"","The guard works in four steps for every answer:","",
+"- **Recognize:** the lattice names what the lurker was told or is doing so the lurker feels understood such as noticing that the lurker keeps hearing advice to work more even when the lurker does not want to.",
+"- **Check:** the lattice asks whether following that advice could add pain or cost sleep or health or cut the person off from people who know that person's heart.",
+"- **Turn toward needs:** the lattice looks at what the person actually needs such as rest and food and a safe home and people who listen and offers ways to meet those needs without the thing causing pain such as asking for fewer hours or a different task or more real talk with coworkers.",
+"- **Scan before sending:** a small program scans every answer for phrases on the recognize-only list below and fails the answer if a phrase appears as advice instead of as something the lurker was told or as a harm being named.",
+"","This guard matters because a teaching system that copies common advice could pass along the same suffering the advice already causes so the guard keeps every recommendation pro-human and nonviolent.",
+"","Phrases the lattice recognizes but never recommends:",""]
+L+=[f"- **{p}:** {w}." for p,w in RECOGNIZE_ONLY]
+L+=["",
 "## Special override words the Jesus lattice teaches:","",
 f"These {len(OVERRIDES)} words and phrases fall outside the 10000 most common English words yet are vital for describing pro-human behaviors so the Jesus or Gandhi lattice keeps them as a special override. When the Jesus lattice uses one of these words with a lurker lattice it explains the word in common words the first time so the lurker lattice can add the word to its own vocabulary. Each line gives the word and a plain meaning built from common words and the reason the word matters for food and shelter and deep connection.",""]
 L+=[f"- **{o[0]}:** {o[1]} and the word matters because {o[2]}." for o in OVERRIDES]
@@ -54,7 +66,7 @@ L+=["",f"### Group 4: words that often point toward force or deprivation ({len(f
 L+=[f"{n+i}. {x}" for i,x in enumerate(frc,1)]
 assert n+len(frc)==10000
 L+=["","## List 3: common behaviors in daily life:","",
-f"No one has measured a list of the 10000 most common human behaviors the way word lists are measured so this starter list of {len(COMMON_BEHAVIORS)} everyday behaviors is ordered by Claude's rough guess of how often adults do each one. Harmful behaviors such as hitting someone in anger and conditions forced on people such as sleeping outside and going hungry appear here because they happen often and a list that hid them would hide suffering.",""]
+f"These behaviors are for recognition only and the output guard keeps the Jesus lattice from recommending the harmful ones. No one has measured a list of the 10000 most common human behaviors the way word lists are measured so this starter list of {len(COMMON_BEHAVIORS)} everyday behaviors is ordered by Claude's rough guess of how often adults do each one. Harmful behaviors such as hitting someone in anger and conditions forced on people such as sleeping outside and going hungry appear here because they happen often and a list that hid them would hide suffering.",""]
 L+=[f"{i}. {x}" for i,x in enumerate(COMMON_BEHAVIORS,1)]
 L+=["","## List 4: behaviors ranked by human flourishing:","",
 f"This starter list of {len(PRO_BEHAVIORS)} behaviors is ranked by how directly each behavior keeps people fed and sheltered and deeply known and by how far the behavior can spread when others learn it. Refusing to physically harm anyone sits at the top because every other caring behavior depends on people staying alive and unhurt. A full list of 10000 behaviors could grow from this start by adding behaviors for more situations and checking each one by asking whether it helps someone eat or stay sheltered or feel deeply known and whether it harms anyone's mind or body.",""]
