@@ -1,6 +1,6 @@
 # Tricks that keep formulas from breaking when every variable stays positive
 
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked which changes keep equations away from division by zero and other undefined values such as adding 1 beneath a division or inside a natural logarithm when the variables can only be positive. The author then asked the same question for variables that can be negative as well as positive and asked about a tiny epsilon in place of the 1 and about square roots under a division. The page lists well known techniques and needed no program. No other person has reviewed the page.
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked which changes keep equations away from division by zero and other undefined values such as adding 1 beneath a division or inside a natural logarithm when the variables can only be positive. The author then asked the same question for variables that can be negative as well as positive and asked about a tiny epsilon in place of the 1 and about the softened inverse 1 ÷ √(x² + ε²).and asked about a tiny epsilon in place of the 1 and about square roots under a division. The page lists well known techniques and needed no program. No other person has reviewed the page.
 
 ## The short answer
 
@@ -62,6 +62,29 @@ The author asked about 1 ÷ √(1 + x) in place of 1 ÷ x.
 - **For negative x:** 1 ÷ √(1 + x) breaks at x = −1 because the bottom reaches zero and breaks below −1 because the square root of a negative number is not a real number. So this version helps only when x stays above −1.
 - **The version that works for every real x:** 1 ÷ √(x² + ε²) never breaks because x² + ε² stays positive. Far from zero this version matches 1 ÷ |x| closely and near zero the curve flattens into a rounded top of height 1 ÷ ε.
 - **Where the rounded version appears:** computer simulations of stars and galaxies replace the pull 1 ÷ distance with 1 ÷ √(distance² + ε²) so two stars that pass very close together do not fling each other off at infinite speed.
+
+## A tiny epsilon in place of the 1
+
+The author suggested a tiny positive number called epsilon in place of the 1. Any positive epsilon avoids the singularity because no smallest positive number exists which means epsilon gets chosen to suit the problem rather than found.
+
+- **Division:** 1 ÷ (x² + ε²) never divides by zero because the bottom stays at ε² or more.
+- **Division that keeps the sign:** x ÷ (x² + ε²) matches 1 ÷ x almost exactly once x sits a few epsilons away from zero and peaks at 1 ÷ (2ε) when x = ε.
+- **Logarithms:** ½ × ln(x² + ε²) matches ln |x| away from zero and bottoms out at ln ε instead of plunging toward minus infinity.
+- **Absolute value:** √(x² + ε²) differs from |x| by at most ε and stays above zero.
+- **Why x + ε fails for negative numbers:** x + ε equals zero when x equals −ε so the square inside x² + ε² is what blocks every negative value.
+- **Choosing epsilon:** a smaller epsilon matches the original formula more closely but raises the spike near zero because the peak grows like 1 ÷ ε. A common choice sizes epsilon to the smallest difference that matters such as the precision of a measurement.
+- **Computer limits:** an ordinary computer number cannot store a positive value below about 5 × 10^(−324) and dividing 1 by anything below about 5.6 × 10^(−309) overflows to infinity. Programs often use an epsilon near 10^(−12) because that size sits between the computer's rounding size of about 2 × 10^(−16) and everyday measurement sizes.
+
+## The softened inverse 1 ÷ √(x² + ε²)
+
+The author asked about 1 ÷ (1 + x²)^(1/2) and the epsilon version 1 ÷ (x² + ε²)^(1/2) in place of 1 ÷ x.
+
+- **Distance to a hovering point:** √(x² + ε²) is the straight-line distance from the spot x on a number line to a point floating at height ε above zero. That distance never reaches zero because the floating point sits off the line so 1 ÷ √(x² + ε²) never divides by zero.
+- **Matching 1 ÷ |x| far away:** once x sits many epsilons from zero the ε² barely changes the square root so the softened inverse matches 1 ÷ |x|. Near zero the softened inverse levels off at a peak of 1 ÷ ε instead of shooting to infinity.
+- **The sign:** the softened inverse gives the same value for x and −x so the softened inverse copies 1 ÷ |x| rather than 1 ÷ x. Multiplying by x gives x ÷ √(x² + ε²) which keeps the sign and runs smoothly between −1 and 1.
+- **Physics simulations:** programs that follow stars and galaxies under gravity use the softened inverse for the pull between two stars. A plain 1 ÷ distance would send two stars that pass very close into an infinite pull and wreck the simulation so a small softening length plays the role of epsilon.
+- **Angles:** 1 ÷ √(1 + x²) equals the cosine of the angle whose tangent is x. So the softened inverse with epsilon equal to 1 measures how flat a line of slope x lies.
+- **A logarithm safe for every real number:** the area under 1 ÷ √(1 + x²) from 0 to x equals ln(x + √(1 + x²)). That logarithm accepts every real x because x + √(1 + x²) stays positive even for negative x. The logarithm also keeps the sign of x and grows like ln(2x) far from zero.
 
 ## The cost of each trick
 

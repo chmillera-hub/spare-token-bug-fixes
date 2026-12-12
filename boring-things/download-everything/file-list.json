@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
  "file_count": 2715,
- "total_bytes": 375914924,
+ "total_bytes": 375918257,
  "files": [
   {
    "path": ".gitignore",
@@ -883,7 +883,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/safe-formula-tricks.md",
    "title": "Tricks that keep formulas from breaking when every variable stays positive",
-   "bytes": 8311,
+   "bytes": 11644,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/safe-formula-tricks.md",
