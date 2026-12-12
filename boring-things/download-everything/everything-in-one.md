@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1075 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-12. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1078 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-12. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -85,6 +85,9 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/cube-sums/layers-findings.md
 - 1-research-click-here-first/data-experiments/README.md
 - 1-research-click-here-first/data-experiments/letter-frequency.md
+- 1-research-click-here-first/data-experiments/omega-and-gamma.md
+- 1-research-click-here-first/data-experiments/root-towers.md
+- 1-research-click-here-first/data-experiments/safe-formula-tricks.md
 - 1-research-click-here-first/data-experiments/tower-findings.md
 - 1-research-click-here-first/delivery-routes/README.md
 - 1-research-click-here-first/delivery-routes/known-answer-findings.md
@@ -9396,7 +9399,7 @@ This folder holds small number experiments such as comparisons and counts built 
 - [letter-frequency.md](letter-frequency.md) compares the order of English letters from most common to least common with plain ABC order (the letters move 182 spots in total and H and X and Z never move while B and T trade places 18 spots apart) and compares the order from counting running text with the order from counting dictionary words (only 56 spots apart which no random shuffle in 200 thousand tries matched).
 - [omega-and-gamma.md](omega-and-gamma.md) explains the omega constant 0.567143 (where the endless tower of 1/e settles and where e^x meets 1/x) and shows that omega and the gamma constant 0.577216 share one double exponential curve with provable walls omega < gamma < omega + 0.0101 and no simple whole number formula linking the two constants.
 - [root-towers.md](root-towers.md) follows towers of n^(1/n) that are n levels tall (the value peaks at 1.861 near n = 3 and slides toward 1) and finds the single swapped value at each level that holds a tower at exactly n and compares famous endless towers such as √2 and 1/16 and i.
-- [safe-formula-tricks.md](safe-formula-tricks.md) lists ways to keep formulas from dividing by zero or taking logarithms of invalid numbers for positive variables (plus one shifts) and for variables of either sign (squares and exponentials and absolute values plus a positive constant).
+- [safe-formula-tricks.md](safe-formula-tricks.md) lists ways to keep formulas from dividing by zero or taking logarithms of invalid numbers for positive variables (plus one shifts) and for variables of either sign (squares and exponentials and absolute values plus a positive constant) and explains a tiny epsilon in place of the 1 and square roots under a division.
 - [tower-findings.md](tower-findings.md) follows towers of powers whose base and height share the same number (n copies of n ÷ (n − 1) slide toward 1 while adding 0.444668 to the base makes every tower from height 6 upward explode after a stall near e) and measures an averaged recipe for the natural logarithm that is correct to nine decimals and compares inner and outer shapes around a circle (misses settle into a two to one ratio) and around a ball (a ratio near 1.8).
 
 The programs sit in the folder boring-things/research-program-files/data-experiments-scripts.
@@ -9507,6 +9510,220 @@ The best guess is that each big shift traces back to a handful of short words th
 - **P climbs 6 spots in the dictionary count:** Starts such as "pro-" and "pre-" and "per-" show up across a huge number of longer words so P gains when every word counts equally.
 
 The program that checks every number on this page sits in the folder boring-things/research-program-files/data-experiments-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/data-experiments/omega-and-gamma.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/omega-and-gamma.md
+
+# The omega constant and the gamma constant: why two constants sit only 0.0101 apart
+
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked what the endless tower of 1/e equals and what the crossing of e^x and 1/x means and why that crossing value sits so close to the gamma constant. The numbers were made with the program omega_and_root_towers.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the program. No other person has reviewed the page.
+
+## The short answer
+
+- **The omega constant is 0.567143:** the endless tower of 1/e settles there and the curves e^x and 1/x cross there because both questions reduce to x × e^x = 1.
+- **The gamma constant is 0.577216:** gamma is the gap left between the sum 1 + 1/2 + 1/3 + … + 1/n and the natural logarithm of n as n grows forever.
+- **Both constants live on one curve:** omega is where the double exponential curve y = e^(−e^(−x)) crosses the line y = x and gamma is the average of the spread of chances that the same curve describes.
+- **The gap is pinned between two provable walls:** omega < gamma < omega + 0.0101 and finite sums prove both walls.
+- **No simple exact formula turned up:** a whole number relation search found no formula tying the two constants together with whole numbers up to 100000.
+
+## What the omega constant is
+
+The endless tower of 1/e must satisfy (1/e)^T = T which is the same as e^(−T) = T. Multiplying e^x = 1/x by x gives x × e^x = 1 which is the same equation. So the tower of 1/e and the crossing of e^x with 1/x land on one number 0.567143.
+
+- The natural log of omega is −0.567143 which means omega is the one number whose natural log is its own mirror image across zero.
+- e^omega is 1.763223 which is exactly 1 ÷ omega.
+- Equations that mix a plain x with e^x cannot be solved by ordinary algebra because no step pulls x out of both places at once. Mathematicians defined the product logarithm to undo x × e^x the same way the natural log undoes e^x and omega is the product logarithm of 1.
+- The product logarithm appears in the levels of medicines that the liver clears at a capped speed and in the color where a hot object glows brightest and in currents through a one-way electric valve called a diode and in every endless tower that settles.
+
+## The shared curve
+
+- **Omega on the curve:** the tower of 1/e repeats the step t → e^(−t). Doing that step twice gives e^(−e^(−t)) which is the double exponential curve so the tower's resting value also rests on that curve. The curve at omega gives back exactly 0.567143.
+- **Gamma on the curve:** the double exponential curve describes the chances for the biggest value among many random waits such as the highest flood across many years. The average of that biggest value is 0.577216 which matched gamma to sixteen digits in the check.
+- **The gentle middle stretch:** the curve rises with a slope of only 0.32 near omega so the curve barely moves across that stretch. The curve at gamma gives 0.570376 which sits between the two constants.
+
+## Three exact facts that explain the closeness
+
+- **The closeness equals one question:** the curve x × e^x always rises and equals 1 only at omega so gamma sits above omega exactly when gamma × e^gamma sits above 1. The check gives gamma × e^gamma = 1.028063 which misses 1 by under 3 percent. Dividing that miss by the steepness of x × e^x near 0.57 predicts a gap of 0.00999 while the true gap is 0.01007. So asking why gamma sits near omega is the same as asking why e^gamma sits near 1 ÷ gamma.
+- **The gap is a near tie between two areas:** gamma minus omega equals the area above the double exponential curve to the right of omega minus the area under the curve to the left of omega. The right area is 0.495878 and the left area is 0.485806 so the gap of 0.010072 is what survives when two areas near one half almost cancel. That near tie means omega almost splits the spread of chances into balanced halves which is what an average does.
+- **Gamma sits inside the zigzag of the tower of 1/e:** starting the tower of 1/e at gamma gives 0.5614595 then 0.570376 then 0.5653128 then 0.5681824 then 0.5665543 which zigzag inward toward omega.
+
+## The provable walls around the gap
+
+- **Lower wall:** the running value 1 + 1/2 + … + 1/n − ln(n + 1) always climbs toward gamma. At n = 49 that running value reaches 0.5671823 which already beats omega at 0.5671433 so a sum of 49 fractions proves gamma sits above omega.
+- **Upper wall:** the running value 1 + 1/2 + … + 1/n − ln n always slides down toward gamma. At n = 18100 that running value drops to 0.5772433 which sits below omega + 0.0101 so a finite sum proves the gap stays under 0.0101.
+
+## The search for an exact formula
+
+An integer relation search hunts for whole numbers a and b and c that make a × gamma + b × omega + c exactly zero. At 30 digits of precision the search found nothing with whole numbers up to 100000. Adding ln 2 or π or e or gamma × omega to the search also found nothing. An empty search does not prove that no formula exists but the empty search rules out any simple formula built from those familiar pieces.
+
+## Best reading
+
+The shared curve and the near tie between the two areas are exact and explain the closeness. Nothing found here forces those two areas to nearly tie so the 0.0101 gap looks like the curve's own shape placing omega near the balance point by chance. A deeper identity would need to explain why gamma × e^gamma lands within 3 percent of 1 and no such explanation turned up in this search.
+
+
+---
+
+# FILE: 1-research-click-here-first/data-experiments/root-towers.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/root-towers.md
+
+# Towers built from n to the power 1/n and the values that hold a tower at exactly n
+
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked what happens to a tower of powers built from the base n^(1/n) when the tower is n levels tall and what single swapped value would hold the tower at exactly n. The numbers were made with the program omega_and_root_towers.py in the folder boring-things/research-program-files/data-experiments-scripts with the printed results beside the program. No other person has reviewed the page.
+
+## The short answer
+
+- **The stacking test:** an endless tower that settles on a value T must satisfy base^T = T because stacking one more copy of the base on top changes nothing. The base n^(1/n) passes that test for T = n because (n^(1/n))^n = n.
+- **Endless towers land on n only from 1/e up to e:** past e the base n^(1/n) has a second smaller partner that also passes the stacking test and the tower climbs from below and stops at that smaller partner first. For example 4^(1/4) equals √2 so the endless tower of 4^(1/4) settles on 2 and never reaches 4.
+- **Towers exactly n levels tall peak near n = 3:** the tower value rises to 1.861 at n = 3 and then slides toward 1 because the base n^(1/n) flattens toward 1 as n grows.
+- **One swapped level can hold the tower at n:** every untouched level passes the value n straight down so a swapped value x at any level only needs x^(tower above x) = n which means x = n^(1/tower above x).
+
+## Towers of n^(1/n) that are n levels tall
+
+Each tower below is built from the top down so each level raises the base to the value below it.
+
+- n = 2: the base is 1.414214 and the tower is 1.632527.
+- n = 3: the base is 1.442250 and the tower is 1.860808 which is the highest value in the list.
+- n = 4: the base is 1.414214 and the tower is 1.840911.
+- n = 5: the base is 1.379730 and the tower is 1.729428.
+- n = 6: the base is 1.348006 and the tower is 1.617369.
+- n = 8: the base is 1.296840 and the tower is 1.462318.
+- n = 10: the base is 1.258925 and the tower is 1.371285.
+- n = 20: the base is 1.161586 and the tower is 1.196236.
+- n = 50: the base is 1.081383 and the tower is 1.088933.
+- n = 100: the base is 1.047129 and the tower is 1.049519.
+- n = 1000: the base is 1.006932 and the tower is 1.006980.
+- n = 10000: the base is 1.000921 and the tower is 1.000922.
+
+The small towers fall short of n because two or three levels give the tower too few steps to climb all the way up. The big towers slide toward 1 because a base barely above 1 builds a tower barely above 1. From n = 8 upward the tower with n levels matches the endless tower to four or more decimals because a base near 1 settles within a few dozen levels.
+
+## The bottom value that holds each tower at n
+
+The bottom base x must satisfy x^T = n where T is the tower of n − 1 copies of n^(1/n) above the bottom so x = n^(1/T).
+
+- n = 2: the bottom must be 1.6325.
+- n = 3: the bottom must be 1.9114.
+- n = 4: the bottom must be 2.1974.
+- n = 5: the bottom must be 2.5747.
+- n = 6: the bottom must be 3.0431.
+- n = 8: the bottom must be 4.1467.
+- n = 10: the bottom must be 5.3610.
+- n = 20: the bottom must be 12.2350.
+- n = 50: the bottom must be 36.3258.
+- n = 100: the bottom must be 80.4701.
+- n = 1000: the bottom must be 953.2449.
+- n = 10000: the bottom must be 9915.4896.
+
+The bottom dips to about half of n near n = 10 because the tower above still sits near 1.37 and a power of 1.37 boosts the bottom a lot. The bottom climbs back toward n for big towers because the tower above sits barely above 1 and a number raised to a power near 1 stays almost itself.
+
+## The swap value needed at each level
+
+Level 1 is the bottom and the top level is level n. Any value at or above the listed swap value keeps the tower at n or above because every base sits above 1 so raising one entry raises every level below it.
+
+- **Height 4 with base √2:** level 1 needs 2.1974 and level 2 needs 2.3377 and level 3 needs 2.6651 and level 4 at the top needs 4.
+- **Height 10 with base 1.258925:** levels 1 through 5 need about 5.36 because the tower above each of those levels has already settled near 1.371. Level 6 needs 5.3838 and level 7 needs 5.4343 and level 8 needs 5.6021 and level 9 needs 6.2277 and level 10 at the top needs 10.
+
+The swap value climbs near the top because a short tower above means a small exponent so the swapped value itself must be bigger to reach n.
+
+## Holding n from the top
+
+Putting n at the very top of the tower keeps every level at exactly n because (n^(1/n))^n = n hands n to each level below. For n larger than e that balance sits on a knife edge because the tiniest rounding error pushes the tower down toward the smaller partner or up toward infinity. In the checks a tower of height 20 drifted to 20.00007 and a tower of height 50 overflowed past what the computer can store.
+
+## Famous endless towers for comparison
+
+- **Base √2:** the tower settles on 2 because (√2)^2 = 2. The number 4 also passes the stacking test but the tower stops at 2 first.
+- **Base e^(1/e) = 1.444668:** the tower creeps toward e because e^(1/e) raised to the power e leaves e. This base is the ceiling where the two partner numbers merge into one.
+- **Base 3^(1/3) = 1.442250:** the tower settles on 2.478053 instead of 3 because 2.478053 is the lower partner.
+- **Base 1/e:** the tower settles on 0.567143 which is the omega constant described on the page omega-and-gamma.md in this folder.
+- **Base (1/e)^e = 0.065988:** the tower creeps very slowly toward 1/e (0.3707 after 100000 steps) because this base is the floor where settling barely still works.
+- **Base 1/16:** the tower never settles and flips between 1/4 and 1/2 forever because the square root of 1/16 is 1/4 and the fourth root of 1/16 is 1/2.
+- **Base i:** the tower spirals inward to the point 0.438283 + 0.360592i because each imaginary power turns the value around a circle and shrinks the value a little.
+
+## Stacks of square roots
+
+- √(2 + √(2 + √(2 + …))) settles on 2 because 2 = √(2 + 2).
+- √(1 + √(1 + √(1 + …))) settles on the golden ratio 1.618034 because the golden ratio squared equals the golden ratio plus 1.
+- √(2√(2√(2…))) settles on 2 because the exponents 1/2 + 1/4 + 1/8 and so on add up to exactly 1.
+
+
+---
+
+# FILE: 1-research-click-here-first/data-experiments/safe-formula-tricks.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/safe-formula-tricks.md
+
+# Tricks that keep formulas from breaking when every variable stays positive
+
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked which changes keep equations away from division by zero and other undefined values such as adding 1 beneath a division or inside a natural logarithm when the variables can only be positive. The author then asked the same question for variables that can be negative as well as positive and asked about a tiny epsilon in place of the 1 and about square roots under a division. The page lists well known techniques and needed no program. No other person has reviewed the page.
+
+## The short answer
+
+Every trick here keeps denominators and logarithm inputs safely above zero and keeps exponents from growing without limit. Each trick changes the formula a little so the trade is a small loss of exactness in exchange for a formula that never breaks.
+
+## Shifting the danger point away
+
+- **Plus one under a division:** 1 ÷ (1 + x) keeps the bottom at 1 or more so the value stays between 0 and 1 for every positive x.
+- **Plus one inside a logarithm:** ln(1 + x) keeps the input at 1 or more so the output starts at 0 instead of plunging toward minus infinity near zero. The value of ln(1 + x) is almost exactly x when x is tiny so small values pass through nearly unchanged.
+- **A chosen scale inside the shift:** ln(1 + x ÷ c) or 1 ÷ (c + x) with a chosen number c decides where the shift starts to matter because a plain plus one can swamp a variable measured in tiny units such as 0.001.
+
+## Swapping a breaking function for a calm cousin
+
+- **Arctangent instead of tangent:** the tangent shoots to infinity at quarter turns while the arctangent glides between 0 and a quarter turn for positive inputs.
+- **Squares on the bottom:** 1 ÷ (1 + x²) stays between 0 and 1 and smooth everywhere which is why bell-like curves in physics and statistics use this shape.
+- **A ratio of a sum:** x ÷ (x + y) stays between 0 and 1 and never divides by zero while at least one variable stays positive.
+- **Sine of x divided by x:** the value approaches 1 as x shrinks toward zero so defining the value at zero as 1 fills the hole.
+- **x to the power x:** the value approaches 1 as x shrinks toward zero so defining 0^0 as 1 fills that hole too.
+
+## Taming growth that explodes
+
+- **Logarithms of products:** ln(a × b) = ln a + ln b turns towering products into modest sums so a computer avoids overflowing.
+- **The soft ramp:** ln(1 + e^x) behaves like x for big x and like a tiny positive number for very negative x so the soft ramp never reaches zero and never jumps.
+- **Decay instead of growth:** e^(−x) stays between 0 and 1 for positive x which is why the endless tower of 1/e settles while the endless tower of e explodes.
+- **Capped tower bases:** a tower base between e^(−e) and e^(1/e) guarantees an endless tower settles because those two numbers are the floor and the ceiling described on the page tower-findings.md in this folder.
+
+## When variables can be negative as well as positive
+
+The author pointed out that a plain plus one fails once a variable can go negative because 1 + x equals zero when x is −1. The fix is building every denominator and every logarithm input from pieces that can never drop below zero such as squares and exponentials and then adding a positive number.
+
+- **Squares on the bottom:** 1 ÷ (1 + x²) never divides by zero for any real x because x² is never negative so the bottom stays at 1 or more.
+- **Keeping the sign with a square on the bottom:** x ÷ (x² + c) with a small positive c behaves like 1 ÷ x far from zero but passes smoothly through zero instead of blowing up. The sign of the answer still follows the sign of x.
+- **Squeezing any number into a safe range:** x ÷ (1 + |x|) and x ÷ √(1 + x²) send every real number into the range between −1 and 1 so nothing downstream ever sees an infinite input.
+- **Exponentials on the bottom:** 1 ÷ (1 + e^(−x)) never divides by zero because e^(−x) stays positive for every real x. That S-shaped curve runs between 0 and 1 for all inputs.
+- **Logarithms for any real input:** ln(1 + x²) accepts every real x because 1 + x² stays at 1 or more. A version that keeps the sign is sign(x) × ln(1 + |x|) which acts like x near zero and like a logarithm far from zero on both sides.
+- **A smooth absolute value:** √(x² + c) with a small positive c stays above zero and has no sharp corner at zero so the smooth absolute value can sit safely under a division or inside a logarithm.
+- **Square roots for any real input:** √(1 + x²) accepts every real x for the same reason as ln(1 + x²).
+- **Allowing imaginary numbers:** if imaginary numbers are welcome then the logarithm of a negative number is defined because ln(−a) = ln a + iπ for positive a. The square root of a negative number is defined too because √(−a) = i√a. Division by zero stays undefined even with imaginary numbers so the square or exponential tricks still apply there.
+
+The universal recipe is a positive constant plus a square or an exponential or an absolute value because each of those three pieces stays at zero or above for every real input. The cost is that a square throws away the sign so the formulas above that keep the sign multiply by x or by sign(x) afterward.
+
+## Using a tiny epsilon instead of 1
+
+The author suggested a tiny number called epsilon in place of the 1. No smallest epsilon exists because between zero and any positive number sits a smaller positive number so any positive epsilon avoids the singularity and the choice depends on the problem.
+
+- **Division for either sign:** 1 ÷ (x² + ε²) never divides by zero because the bottom stays at ε² or more.
+- **Division that keeps the sign:** x ÷ (x² + ε²) matches 1 ÷ x almost exactly once x sits a few epsilons away from zero and peaks at 1 ÷ (2ε) when x = ε.
+- **Logarithms:** ½ × ln(x² + ε²) matches ln |x| away from zero and bottoms out at ln ε instead of plunging to minus infinity.
+- **Absolute value:** √(x² + ε²) differs from |x| by at most ε and stays above zero.
+- **Why x + ε alone fails:** x + ε equals zero when x equals −ε so the square inside x² + ε² is what blocks every negative value.
+- **Choosing epsilon:** a smaller epsilon matches the original formula more closely but makes a taller spike near zero (an epsilon of one millionth lets x ÷ (x² + ε²) reach five hundred thousand) while a larger epsilon keeps the spike low but blurs the formula around zero. A common choice sizes epsilon to the smallest difference that matters in the problem such as the precision of a measurement.
+- **Computer limits:** an ordinary computer number cannot store a positive value below about 5 × 10^(−324) and dividing 1 by anything below about 5.6 × 10^(−309) overflows to infinity. Programs often pick an epsilon near 10^(−12) because that sits safely above the computer rounding size of about 2 × 10^(−16).
+
+## Square roots under a division
+
+The author asked about 1 ÷ √(1 + x) in place of 1 ÷ x.
+
+- **For positive x:** 1 ÷ √(1 + x) never divides by zero and equals 1 at x = 0. Far from zero the curve shrinks like 1 ÷ √x which fades more slowly than 1 ÷ x.
+- **For negative x:** 1 ÷ √(1 + x) breaks at x = −1 because the bottom reaches zero and breaks below −1 because the square root of a negative number is not a real number. So this version helps only when x stays above −1.
+- **The version that works for every real x:** 1 ÷ √(x² + ε²) never breaks because x² + ε² stays positive. Far from zero this version matches 1 ÷ |x| closely and near zero the curve flattens into a rounded top of height 1 ÷ ε.
+- **Where the rounded version appears:** computer simulations of stars and galaxies replace the pull 1 ÷ distance with 1 ÷ √(distance² + ε²) so two stars that pass very close together do not fling each other off at infinite speed.
+
+## The cost of each trick
+
+Each shift produces a different function so ln(1 + x) differs from ln x and the difference matters most for small x. When the exact original formula matters the safer path keeps the original formula and checks the inputs first so the formula only runs where the original stays defined.
 
 
 ---
@@ -275562,6 +275779,8 @@ Most viewed pages
 - boring-things/research-program-files/data-experiments-scripts/ball_polyhedra.py (1483 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/ball_polyhedra.py
 - boring-things/research-program-files/data-experiments-scripts/ball_polyhedra_output.txt (642 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/ball_polyhedra_output.txt
 - boring-things/research-program-files/data-experiments-scripts/letter_shift.py (1687 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py
+- boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py (3260 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py
+- boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt (3211 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt
 - boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py (1897 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py
 - boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks_output.txt (1520 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks_output.txt
 - boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp (3483 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp

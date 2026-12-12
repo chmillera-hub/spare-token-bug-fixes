@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2710,
- "total_bytes": 375888060,
+ "file_count": 2715,
+ "total_bytes": 375914924,
  "files": [
   {
    "path": ".gitignore",
@@ -847,7 +847,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/README.md",
    "title": "Data experiments",
-   "bytes": 2423,
+   "bytes": 2503,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/README.md",
@@ -861,6 +861,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/letter-frequency.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/letter-frequency.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/omega-and-gamma.md",
+   "title": "The omega constant and the gamma constant: why two constants sit only 0.0101 apart",
+   "bytes": 5655,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/omega-and-gamma.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/omega-and-gamma.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/root-towers.md",
+   "title": "Towers built from n to the power 1/n and the values that hold a tower at exactly n",
+   "bytes": 6347,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/root-towers.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/root-towers.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/safe-formula-tricks.md",
+   "title": "Tricks that keep formulas from breaking when every variable stays positive",
+   "bytes": 8311,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/safe-formula-tricks.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/safe-formula-tricks.md"
   },
   {
    "path": "1-research-click-here-first/data-experiments/tower-findings.md",
@@ -20256,6 +20283,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py",
+   "title": "omega_and_root_towers.py",
+   "bytes": 3260,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt",
+   "title": "omega_and_root_towers_output.txt",
+   "bytes": 3211,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py",

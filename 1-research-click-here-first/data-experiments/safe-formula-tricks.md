@@ -1,6 +1,6 @@
 # Tricks that keep formulas from breaking when every variable stays positive
 
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked which changes keep equations away from division by zero and other undefined values such as adding 1 beneath a division or inside a natural logarithm when the variables can only be positive. The author then asked the same question for variables that can be negative as well as positive. The page lists well known techniques and needed no program. No other person has reviewed the page.
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 after the author of this repository asked which changes keep equations away from division by zero and other undefined values such as adding 1 beneath a division or inside a natural logarithm when the variables can only be positive. The author then asked the same question for variables that can be negative as well as positive and asked about a tiny epsilon in place of the 1 and about square roots under a division. The page lists well known techniques and needed no program. No other person has reviewed the page.
 
 ## The short answer
 
@@ -41,6 +41,27 @@ The author pointed out that a plain plus one fails once a variable can go negati
 - **Allowing imaginary numbers:** if imaginary numbers are welcome then the logarithm of a negative number is defined because ln(−a) = ln a + iπ for positive a. The square root of a negative number is defined too because √(−a) = i√a. Division by zero stays undefined even with imaginary numbers so the square or exponential tricks still apply there.
 
 The universal recipe is a positive constant plus a square or an exponential or an absolute value because each of those three pieces stays at zero or above for every real input. The cost is that a square throws away the sign so the formulas above that keep the sign multiply by x or by sign(x) afterward.
+
+## Using a tiny epsilon instead of 1
+
+The author suggested a tiny number called epsilon in place of the 1. No smallest epsilon exists because between zero and any positive number sits a smaller positive number so any positive epsilon avoids the singularity and the choice depends on the problem.
+
+- **Division for either sign:** 1 ÷ (x² + ε²) never divides by zero because the bottom stays at ε² or more.
+- **Division that keeps the sign:** x ÷ (x² + ε²) matches 1 ÷ x almost exactly once x sits a few epsilons away from zero and peaks at 1 ÷ (2ε) when x = ε.
+- **Logarithms:** ½ × ln(x² + ε²) matches ln |x| away from zero and bottoms out at ln ε instead of plunging to minus infinity.
+- **Absolute value:** √(x² + ε²) differs from |x| by at most ε and stays above zero.
+- **Why x + ε alone fails:** x + ε equals zero when x equals −ε so the square inside x² + ε² is what blocks every negative value.
+- **Choosing epsilon:** a smaller epsilon matches the original formula more closely but makes a taller spike near zero (an epsilon of one millionth lets x ÷ (x² + ε²) reach five hundred thousand) while a larger epsilon keeps the spike low but blurs the formula around zero. A common choice sizes epsilon to the smallest difference that matters in the problem such as the precision of a measurement.
+- **Computer limits:** an ordinary computer number cannot store a positive value below about 5 × 10^(−324) and dividing 1 by anything below about 5.6 × 10^(−309) overflows to infinity. Programs often pick an epsilon near 10^(−12) because that sits safely above the computer rounding size of about 2 × 10^(−16).
+
+## Square roots under a division
+
+The author asked about 1 ÷ √(1 + x) in place of 1 ÷ x.
+
+- **For positive x:** 1 ÷ √(1 + x) never divides by zero and equals 1 at x = 0. Far from zero the curve shrinks like 1 ÷ √x which fades more slowly than 1 ÷ x.
+- **For negative x:** 1 ÷ √(1 + x) breaks at x = −1 because the bottom reaches zero and breaks below −1 because the square root of a negative number is not a real number. So this version helps only when x stays above −1.
+- **The version that works for every real x:** 1 ÷ √(x² + ε²) never breaks because x² + ε² stays positive. Far from zero this version matches 1 ÷ |x| closely and near zero the curve flattens into a rounded top of height 1 ÷ ε.
+- **Where the rounded version appears:** computer simulations of stars and galaxies replace the pull 1 ÷ distance with 1 ÷ √(distance² + ε²) so two stars that pass very close together do not fling each other off at infinite speed.
 
 ## The cost of each trick
 
