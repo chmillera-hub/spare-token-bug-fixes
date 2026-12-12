@@ -28,7 +28,7 @@ Claude selection (about 10 quotes per agent):
 personal selection (about 13 quotes per agent):
 
 - One agent: "and dont sin / you righteous people / that i may live / upward for the wise / things to your heart / and will have / and there they will be / with his brothers / so he will come / but those who were / all of the disciples / you wont believe / not to the flesh"
-- Another agent: "he is yahweh / and all the righteous / the heart of the wise / should eat and drink / are in the earth / like the wilderness / and will rejoice / themselves in him / to the sword / take away therefore / and you shall have them / for the works which the"
+- Another agent: "he is god / and all the righteous / the heart of the wise / should eat and drink / are in the earth / like the wilderness / and will rejoice / themselves in him / to the sword / take away therefore / and you shall have them / for the works which the"
 
 Words of Jesus (about 11 quotes per agent):
 
@@ -38,7 +38,7 @@ Words of Jesus (about 11 quotes per agent):
 ## Differences that can be counted
 
 - The most used content words for the words of Jesus were "father" and "life" and "believe" and "go" and "know" and "world".
-- The most used content words for the personal selection were "disciples" and "yahweh" and "come" and "righteousness" and "father" and "righteous".
+- The most used content words for the personal selection were "disciples" and "god" and "come" and "righteousness" and "father" and "righteous".
 - The most used content words for the Claude selection were "earth" and "heaven" and "father" and "know" and "sight" and "love".
 - The words "will" and "shall" made up 5 percent of the built quotes for the personal selection and 4 percent for the words of Jesus and 2 percent for the Claude selection.
 - The words "you" and "your" made up 9 percent of the built quotes for the Claude selection and 8 percent for the words of Jesus and 6 percent for the personal selection.
@@ -57,7 +57,7 @@ Claude selection:
 personal selection:
 
 - and dont sin you righteous people *so* that i may live upward for the wise *with* things to your heart and will have and there they will be with his brothers so he will come but those who were *with* all of the disciples *whom* you wont believe *but* not to the flesh
-- he is yahweh and all the righteous *with* the heart of the wise should eat and drink *while* are in the earth like the wilderness and will rejoice themselves in him *until* to the sword take away therefore and you shall have them for the works which the
+- he is god and all the righteous *with* the heart of the wise should eat and drink *while* are in the earth like the wilderness and will rejoice themselves in him *until* to the sword take away therefore and you shall have them for the works which the
 
 Words of Jesus:
 
@@ -82,7 +82,7 @@ Claude selection:
 personal selection:
 
 - and dont sin you righteous people *so* that i may live upward for the wise *with* things to your heart and will have *those* and there they will be with his brothers so he will come but those who were *with* all of the disciples *whom* you wont believe *for they* not to the flesh
-- he is yahweh and all the righteous *with* the heart of the wise should eat and drink *while you* are in the earth like the wilderness and will rejoice themselves in him *until he* to the sword take away therefore and you shall have them for the works which the
+- he is god and all the righteous *with* the heart of the wise should eat and drink *while you* are in the earth like the wilderness and will rejoice themselves in him *until he* to the sword take away therefore and you shall have them for the works which the
 
 Words of Jesus:
 
@@ -101,13 +101,13 @@ The AI model reran all three selections twice more with different random startin
 
 Claude selection in the second run:
 
-- "god made the expanse / on the earth / your male servant / you his saints / know that yahweh / you are there / and know my heart / your father who is in heaven / your heavenly father / and you visited me / who is my neighbor"
+- "god made the expanse / on the earth / your male servant / you his saints / know that god / you are there / and know my heart / your father who is in heaven / your heavenly father / and you visited me / who is my neighbor"
 - "in the beginning / fill the earth / which is on the surface / listen to me / made in the earth / he said to him / and in your sight / heaven and in your sight / and your father has / for god is love"
 
 personal selection in the second run:
 
 - "among the nations / by your name / for your loving kindness is good / and that which is / for all this / god is my salvation / and not spirit / no one answered / against all the / and there they will be / and against judah / which of you / into all the earth"
-- "for who is god / because of your / therefore i love your / come with us / the neighbor and his / and not return / goodness of yahweh / and tell him / and it will be / he was troubled / as they went out / jesus came out / you from the father / righteousness through the"
+- "for who is god / because of your / therefore i love your / come with us / the neighbor and his / and not return / goodness of god / and tell him / and it will be / he was troubled / as they went out / jesus came out / you from the father / righteousness through the"
 
 Words of Jesus in the second run:
 
@@ -118,7 +118,7 @@ What repeated across all three runs:
 
 - The word "earth" was the most used content word for the Claude selection in all three runs and "heaven" was in the top three in all three runs.
 - The word "father" was the most used content word for the words of Jesus in all three runs and "know" or "believe" or "receive" appeared near the top each time.
-- The words "yahweh" and "righteousness" appeared near the top for the personal selection in all three runs while the rest of the top words changed from run to run which fits a much larger and more varied source.
+- The words "god" and "righteousness" appeared near the top for the personal selection in all three runs while the rest of the top words changed from run to run which fits a much larger and more varied source.
 - The exact quotes changed almost completely from run to run which means a single run shows one draw out of many possible draws.
 
 ## A third pass on the second run that also allows a pronoun for any named person or thing
@@ -128,13 +128,13 @@ The AI model applied all three rules to the six strings of the second run and ev
 
 Claude selection:
 
-- god made the expanse on the earth *for* your male servant *and* you his saints know that yahweh *he and* you are there and know my heart *like* your father who is in heaven your heavenly father *for he* and you visited me *so* who is my neighbor
+- god made the expanse on the earth *for* your male servant *and* you his saints know that god *he and* you are there and know my heart *like* your father who is in heaven your heavenly father *for he* and you visited me *so* who is my neighbor
 - in the beginning fill the earth which is on the surface *and* listen to me *about what he* made in the earth *as* he said to him and in your sight *from* heaven and in your sight and your father has *it* for god is love
 
 personal selection:
 
 - among the nations by your name for your loving kindness is good and that which is *yours* for all this *because* god is my salvation and not spirit *yet* no one answered *him* against all the and there they will be and against judah *so* which of you *with him* into all the earth
-- for who is god because of your *and* therefore i love your *so* come with us the neighbor and his and not return *from the* goodness of yahweh and tell him and it will be *that* he was troubled as they went out *when* jesus came out *to* you from the father *with his* righteousness through the
+- for who is god because of your *and* therefore i love your *so* come with us the neighbor and his and not return *from the* goodness of god and tell him and it will be *that* he was troubled as they went out *when* jesus came out *to* you from the father *with his* righteousness through the
 
 Words of Jesus:
 
@@ -154,13 +154,13 @@ The AI model read the rule as covering connecting words and reference words and 
 
 Claude selection:
 
-- god made the expanse on the earth *for you* your male servant *and for* you his saints *so* know that yahweh *and* you are there *with them* and know my heart *like* your father who is in heaven your heavenly father *for he* and you visited me *so* who is my neighbor *here*
+- god made the expanse on the earth *for you* your male servant *and for* you his saints *so* know that god *and* you are there *with them* and know my heart *like* your father who is in heaven your heavenly father *for he* and you visited me *so* who is my neighbor *here*
 - in the beginning *you* fill the earth which is on the surface *so* listen to me *about what he* made in the earth *as* he said to him *there* and in your sight *from* heaven and in your sight and your father has *it for them* for god is love
 
 personal selection:
 
 - among the nations *over there* by your name for your loving kindness is good and that which is *yours* for all this *because* god is my salvation and not spirit *yet* no one answered *him* against all the *others* and there they will be and against judah *so* which of you *with him* into all the earth
-- for who is god because of your *own* and therefore i love your *own so* come with us the neighbor and his *own* and not return *from the* goodness of yahweh and tell him and it will be *that* he was troubled as they went out *when* jesus came out *to* you from the father *with his* righteousness through the *others*
+- for who is god because of your *own* and therefore i love your *own so* come with us the neighbor and his *own* and not return *from the* goodness of god and tell him and it will be *that* he was troubled as they went out *when* jesus came out *to* you from the father *with his* righteousness through the *others*
 
 Words of Jesus:
 

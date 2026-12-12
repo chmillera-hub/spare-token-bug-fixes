@@ -1,13 +1,14 @@
 # Deep dives
 
-This folder holds the 209 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 210 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 209 reflections with the newest at the top
+## The 210 reflections with the newest at the top
 
 ### Added 12 December 2026:
 
+- [Love warriors and shelter gaslighting and power towers](love-warriors-shelter-gaslighting-and-power-towers.md) reflects on small videos versus a lasting library and big houses that feel like solitary cells and whether people in the United States always have food and shelter and how "there are lots of resources" can work as gaslighting and why shared writing deserves extra care and love that refuses violence and a clerk at the Pearly Gates reading a spiritual quotes collection and a plant defense game as a picture of society and power towers in math and public writing shaping the people who rate chatbot replies.
 - [Feedback barriers and runaway loops and where computing power goes](feedback-barriers-and-compute.md) reflects on echoes that fade and echoes that feed and the calm stall before a runaway and on tool building as a tower and on runaway loops that build good things and on how two more zeros hides an enormous gap in money and homes and on where society's exploding computing power goes and on chatbots as a redirect toward daily help.
 - [Precision and scaling and pro-human leverage](precision-scaling-leverage.md) holds the author's own reflections word for word on the expected value of public language and on pairing rigor with warmth and on game math scaling as a picture of society and on towers of powers as paradigm shifts and on logarithmic illusions and on the taste of the people who rate AI replies and on the doubling threshold and on redirecting computing toward human relief.
 - [Language, survival and radical nonviolence](language-survival-radical-nonviolence.md) holds the author's own reflections word for word on a chatbot that refused to define the word God and on physical-force metaphors in everyday speech and on experts who ask without answering and on recycling dismissive comments into deep dives and on temporary food programs and parents left alone and on laws that still cause suffering and on why violence fails against people who refuse it and on seeing the present day without its modern branding.

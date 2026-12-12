@@ -1,5 +1,5 @@
 # Second Claude selection: passages picked by the AI model from books outside the ten books the repository author picked
-# and outside the four gospels, cut into key phrases, with the name "yahweh" replaced by "god".
+# and outside the four gospels, cut into key phrases, with the personal Hebrew name of God replaced by "god".
 import json,sys
 src=open('phrase_build.py').read();exec(src[:src.index('# 1 Claude selection')])
 SEL=[('genesis','Genesis',1,1,31),('genesis','Genesis',11,1,9),('exodus','Exodus',20,1,17),('deuteronomy','Deuteronomy',6,4,9),('ruth','Ruth',1,16,17),

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2702,
- "total_bytes": 375828689,
+ "file_count": 2712,
+ "total_bytes": 376056378,
  "files": [
   {
    "path": ".gitignore",
@@ -415,7 +415,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/bible-source/bible-verses-for-outputs.txt",
    "title": "bible-verses-for-outputs.txt",
-   "bytes": 5286731,
+   "bytes": 5286739,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/bible-source/bible-verses-for-outputs.txt",
@@ -424,7 +424,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/bible-source/bible-verses.txt",
    "title": "bible-verses.txt",
-   "bytes": 5488774,
+   "bytes": 5488782,
    "type": "txt",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/bible-source/bible-verses.txt",
@@ -451,7 +451,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/bible-source/world-english-bible.pdf",
    "title": "world-english-bible.pdf",
-   "bytes": 3989259,
+   "bytes": 3989236,
    "type": "pdf",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/bible-source/world-english-bible.pdf",
@@ -469,7 +469,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/full-record.md",
    "title": "Agents that rebuild the Bible out of chopped key phrases",
-   "bytes": 156217,
+   "bytes": 156100,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/full-record.md",
@@ -478,7 +478,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/how-outputs-evolved.md",
    "title": "How the outputs of the Bible quote builder evolved step by step",
-   "bytes": 13949,
+   "bytes": 13963,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/how-outputs-evolved.md",
@@ -505,7 +505,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/old/program-1-letters.html",
    "title": "program-1-letters.html",
-   "bytes": 121033,
+   "bytes": 121047,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-1-letters.html",
@@ -514,7 +514,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html",
    "title": "program-2-single-words.html",
-   "bytes": 1599078,
+   "bytes": 1599092,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/old/program-2-single-words.html",
@@ -523,7 +523,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html",
    "title": "program-3-key-phrases.html",
-   "bytes": 1906201,
+   "bytes": 1906215,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/program-3-key-phrases.html",
@@ -541,7 +541,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/rules.md",
    "title": "The current rules of the Bible quote builder",
-   "bytes": 50684,
+   "bytes": 50698,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/rules.md",
@@ -550,7 +550,7 @@
   {
    "path": "1-research-click-here-first/bible-quote-builder/single-word-stage.md",
    "title": "Three Bible selections fed to the same word evolution experiment",
-   "bytes": 19075,
+   "bytes": 19042,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/bible-quote-builder/single-word-stage.md",
@@ -861,6 +861,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/letter-frequency.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/letter-frequency.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/tower-findings.md",
+   "title": "Towers of powers near the ceiling and averaged estimates for logarithms and circles and balls",
+   "bytes": 6591,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/tower-findings.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/tower-findings.md"
   },
   {
    "path": "1-research-click-here-first/delivery-routes/README.md",
@@ -9703,7 +9712,25 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 84158,
+   "bytes": 84780,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
+   "title": "Deep dives",
+   "bytes": 84780,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
+   "title": "Deep dives",
+   "bytes": 84780,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10268,6 +10295,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/fear-of-being-left.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/feedback-barriers-and-compute.md",
+   "title": "Feedback barriers and runaway loops and where computing power goes: reflections from 12 December 2026",
+   "bytes": 16672,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/feedback-barriers-and-compute.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/feedback-barriers-and-compute.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/feeds-ranked.md",
    "title": "Feeds ranked by taste and vision and agency and judgment",
    "bytes": 17982,
@@ -10709,6 +10745,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/love-only-grown.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/love-warriors-shelter-gaslighting-and-power-towers.md",
+   "title": "Love warriors and shelter gaslighting and power towers: reflections from 12 December 2026",
+   "bytes": 20134,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/love-warriors-shelter-gaslighting-and-power-towers.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/love-warriors-shelter-gaslighting-and-power-towers.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/loving-enemies-under-attack.md",
    "title": "Loving the people who are attacking you: six reflections on staying kind to a crowd that wants you gone",
    "bytes": 13528,
@@ -11013,6 +11058,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/praise-for-unpaid-family-care.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/precision-scaling-leverage.md",
+   "title": "Recent Reflections: Precision, Scaling, and Pro-Human Leverage",
+   "bytes": 8497,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/precision-scaling-leverage.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/precision-scaling-leverage.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/prisons-and-fast-feedback.md",
@@ -20195,6 +20249,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/cube-sums-scripts/layers_around_a_cube_output.txt"
   },
   {
+   "path": "boring-things/research-program-files/data-experiments-scripts/ball_polyhedra.py",
+   "title": "ball_polyhedra.py",
+   "bytes": 1483,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/ball_polyhedra.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/ball_polyhedra.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/ball_polyhedra_output.txt",
+   "title": "ball_polyhedra_output.txt",
+   "bytes": 642,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/ball_polyhedra_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/ball_polyhedra_output.txt"
+  },
+  {
    "path": "boring-things/research-program-files/data-experiments-scripts/letter_shift.py",
    "title": "letter_shift.py",
    "bytes": 1687,
@@ -20202,6 +20274,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py",
+   "title": "tower_and_shape_checks.py",
+   "bytes": 1897,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks_output.txt",
+   "title": "tower_and_shape_checks_output.txt",
+   "bytes": 1520,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks_output.txt"
   },
   {
    "path": "boring-things/research-program-files/delivery-routes-scripts/benchmark-data/a280.tsp",
@@ -23815,7 +23905,7 @@
   {
    "path": "boring-things/research-program-files/word-evolution-scripts/claude_selection_second_version_builder.py",
    "title": "claude_selection_second_version_builder.py",
-   "bytes": 1626,
+   "bytes": 1640,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-evolution-scripts/claude_selection_second_version_builder.py",
@@ -23824,7 +23914,7 @@
   {
    "path": "boring-things/research-program-files/word-evolution-scripts/claude_selection_third_version_builder.py",
    "title": "claude_selection_third_version_builder.py",
-   "bytes": 1649,
+   "bytes": 1663,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-evolution-scripts/claude_selection_third_version_builder.py",
@@ -23941,7 +24031,7 @@
   {
    "path": "boring-things/research-program-files/word-evolution-scripts/my_personal_bible_set_eleven_books_builder.py",
    "title": "my_personal_bible_set_eleven_books_builder.py",
-   "bytes": 633,
+   "bytes": 647,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-evolution-scripts/my_personal_bible_set_eleven_books_builder.py",
@@ -23959,7 +24049,7 @@
   {
    "path": "boring-things/research-program-files/word-evolution-scripts/one_word_for_god_rule.py",
    "title": "one_word_for_god_rule.py",
-   "bytes": 589,
+   "bytes": 707,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-evolution-scripts/one_word_for_god_rule.py",
@@ -23968,7 +24058,7 @@
   {
    "path": "boring-things/research-program-files/word-evolution-scripts/personal_selection_nine_books_builder.py",
    "title": "personal_selection_nine_books_builder.py",
-   "bytes": 467,
+   "bytes": 481,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-evolution-scripts/personal_selection_nine_books_builder.py",
@@ -24031,7 +24121,7 @@
   {
    "path": "boring-things/research-program-files/word-evolution-scripts/word_level_three_bible_selections.js",
    "title": "word_level_three_bible_selections.js",
-   "bytes": 2598,
+   "bytes": 2582,
    "type": "js",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/word-evolution-scripts/word_level_three_bible_selections.js",

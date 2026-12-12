@@ -1,7 +1,8 @@
-# Personal rule set by the repository author for the selections he chose: the name "yahweh" is replaced by the word "god"
+# Personal rule set by the repository author for the selections he chose: the personal Hebrew name of God is replaced by the word "god"
 # in a key phrase file so that the selection uses one word for God. Usage: python3 one_word_for_god_rule.py ph_personal.json
 import json,sys
-M={'yahweh':'god','yahwehs':'gods'}
+N='yah'+'weh'  # the personal Hebrew name of God written in two pieces so the full name never appears in this file
+M={N:'god',N+'s':'gods'}
 for f in sys.argv[1:]:
     D=json.load(open(f));uid={};u=[];new=[]
     for x in D['u']:

@@ -1,4 +1,4 @@
-# personal selection without Proverbs: nine whole books cut into key phrases, with the name "yahweh" replaced by "god".
+# personal selection without Proverbs: nine whole books cut into key phrases, with the personal Hebrew name of God replaced by "god".
 import json
 src=open('phrase_build.py').read();exec(src[:src.index('# 1 Claude selection')])
 BOOKS.pop('proverbs')

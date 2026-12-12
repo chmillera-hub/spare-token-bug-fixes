@@ -1,4 +1,4 @@
-# My Personal Bible set (personal selection): eleven whole books after Proverbs was removed and First and Second Corinthians were added, cut into key phrases, with the name "yahweh" replaced by "god".
+# My Personal Bible set (personal selection): eleven whole books after Proverbs was removed and First and Second Corinthians were added, cut into key phrases, with the personal Hebrew name of God replaced by "god".
 import json
 src=open('phrase_build.py').read();exec(src[:src.index('# 1 Claude selection')])
 BOOKS.pop('proverbs');BOOKS['1corinthians']='First Corinthians';BOOKS['2corinthians']='Second Corinthians'

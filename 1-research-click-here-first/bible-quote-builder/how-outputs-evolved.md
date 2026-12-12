@@ -6,7 +6,7 @@ Every sample comes from the words of Jesus in the four gospels unless the line s
 Added or changed words carry stars from stage 4 onward and the scores use seven sentence rules from the page named writing-rules in the folder named writing-rules with a top score of 14.
 The AI model graded outputs that the AI model wrote which means the scores are a rough guide and not an outside measurement.
 
-Warning about changed wording: the later samples are not exact Bible quotes because the rules allow added words and swapped pronouns and replaced names and added punctuation and the name "yahweh" is always replaced by the word "god" which means a reader who wants the exact wording needs to open the World English Bible itself.
+Warning about changed wording: the later samples are not exact Bible quotes because the rules allow added words and swapped pronouns and replaced names and added punctuation and the personal Hebrew name of God is always replaced by the word "god" which means a reader who wants the exact wording needs to open the World English Bible itself.
 
 ## Stage 1: agents copy single letters
 

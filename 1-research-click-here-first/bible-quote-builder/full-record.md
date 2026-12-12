@@ -1,6 +1,6 @@
 # Agents that rebuild the Bible out of chopped key phrases
 
-Warning about a wording change: the repository author replaces the name "yahweh" with the word "god" everywhere in the Bible programs and in the newer results as a personal reading choice that helps the repository author follow the quotes which means the quotes differ from the World English Bible at every place where the World English Bible prints the name and a reader who wants the original wording can open the World English Bible itself.
+Warning about a wording change: the repository author replaces the name "god" with the word "god" everywhere in the Bible programs and in the newer results as a personal reading choice that helps the repository author follow the quotes which means the quotes differ from the World English Bible at every place where the World English Bible prints the name and a reader who wants the original wording can open the World English Bible itself.
 
 Warning about changed wording in the joined Bible passages: the passages that the AI model joined by hand for the Claude selection and the personal selection and the words of Jesus are not exact Bible quotes because the repository author set rules that allow pronouns such as "he" and "him" and "they" to be deleted or swapped for naming words and allow rarely used names such as the names of little-known cities to be replaced with generic words and allow the word "the" and punctuation marks to be added or removed which means a reader who wants the exact wording needs to open the World English Bible itself.
 
@@ -11,7 +11,7 @@ An AI model (Claude) ran the test on 11 November 2026 and no other person has re
 
 - A key phrase is a short piece of about four words such as "i shall lack nothing" or "in green pastures".
 - A program cut the text at punctuation marks and before linking words such as "and" and "for" and "in" and joined any one-word piece to a neighbor because one word alone rarely makes sense.
-- Psalm 23 came out as "yahweh is my shepherd / i shall lack nothing / he makes me lie down / in green pastures / he leads me beside still waters / he restores my soul / he guides me / in the paths of righteousness / for his names sake".
+- Psalm 23 came out as "god is my shepherd / i shall lack nothing / he makes me lie down / in green pastures / he leads me beside still waters / he restores my soul / he guides me / in the paths of righteousness / for his names sake".
 - The cutting is done by simple rules and not by understanding which means some pieces are awkward such as "for you are" followed by "with me".
 
 ## The three selections
@@ -31,7 +31,7 @@ An AI model (Claude) ran the test on 11 November 2026 and no other person has re
 Claude selection (about 23 of 24 phrases per agent sat inside a rebuilt stretch):
 
 - [Genesis 1] god called the light day and the darkness he called night there was evening and there was morning
-- [Psalm 27] in yahwehs house all the days of my life to see yahwehs beauty and to inquire
+- [Psalm 27] in gods house all the days of my life to see gods beauty and to inquire
 - [Matthew 6] but when you do merciful deeds dont let your left hand know what your right hand does so that your merciful deeds may be in secret
 - [Matthew 6] neither do they spin yet i tell you that even solomon in all his glory was not dressed like one of these
 - [John 15] i command these things to you that you may love one another
@@ -43,7 +43,7 @@ personal selection (about 18 of 24 phrases per agent sat inside a rebuilt stretc
 - [Mark 5] he said to her daughter cheer up
 - [Luke 5] i have not come to call the righteous
 - [Luke 12] how god clothes the grass in the field
-- [Isaiah 33] but there yahweh will be with us jesus said to him you shall love the lord your god
+- [Isaiah 33] but there god will be with us jesus said to him you shall love the lord your god
 
 Words of Jesus (about 22 of 24 phrases per agent sat inside a rebuilt stretch):
 
@@ -58,7 +58,7 @@ Words of Jesus (about 22 of 24 phrases per agent sat inside a rebuilt stretch):
 
 - Whole phrases made the output far more readable than whole words or single letters because every unit already makes some sense alone and the agents only had to find the right neighbors.
 - The longest rebuilt stretch in every selection was 6 key phrases in a row which is about 25 words.
-- Some rebuilt stretches jump between two places in the Bible at a phrase that occurs in both places such as "i tell you" or "jesus said to him" which produced blends such as "the lord your vows but i tell you love your enemies" and "but there yahweh will be with us jesus said to him you shall love the lord your god".
+- Some rebuilt stretches jump between two places in the Bible at a phrase that occurs in both places such as "i tell you" or "jesus said to him" which produced blends such as "the lord your vows but i tell you love your enemies" and "but there god will be with us jesus said to him you shall love the lord your god".
 - The jumps happen because the reader checks one pair of neighbors at a time and a common phrase has many true neighbors.
 - The large personal selection rebuilt less (18 phrases against 22 or 23) because the chance that a random phrase is the true neighbor of another phrase falls as the list grows.
 - The key phrase version ran about 2400000 to 2900000 pastes per second on the test machine which is faster than the word version.
@@ -74,7 +74,7 @@ Claude selection (all eleven stretches came from Matthew 5):
 
 personal selection (stretches from Psalm 24 and Psalm 89 and Proverbs 8 and Isaiah 52 and Matthew 9 and Matthew 12):
 
-- and those who were before you in that day says yahweh of armies yahweh says *to them* before your face who will prepare your way before you most certainly i tell you *this* by the way for the sword of the enemy *over there and* from there says yahweh with the sword *to those others* and sinners jesus answered them i told you *so when* they asked him what then are you elijah he said *that to them*
+- and those who were before you in that day says god of armies god says *to them* before your face who will prepare your way before you most certainly i tell you *this* by the way for the sword of the enemy *over there and* from there says god with the sword *to those others* and sinners jesus answered them i told you *so when* they asked him what then are you elijah he said *that to them*
 
 Words of Jesus (stretches from Matthew 5 and 6 and 11 and 17 and 25):
 
@@ -97,7 +97,7 @@ Claude selection:
 
 personal selection:
 
-- they asked him what then are you elijah he said *to them* and sinners jesus answered them i told you *of him* before your face who will prepare your way before you most certainly i tell you *that he* and those who were before you in that day says yahweh of armies yahweh says *this* from there says yahweh with the sword *so not* by the way for the sword of the enemy
+- they asked him what then are you elijah he said *to them* and sinners jesus answered them i told you *of him* before your face who will prepare your way before you most certainly i tell you *that he* and those who were before you in that day says god of armies god says *this* from there says god with the sword *so not* by the way for the sword of the enemy
 
 Words of Jesus:
 
@@ -155,9 +155,9 @@ Claude selection (10 of 14) from the stretches "on the earth there was evening" 
 
 - on the earth there was evening *and* herbs yielding seed after their kind and it was so god saw everything. *those* who mourn for they shall be comforted *here* and be exceedingly glad for great is your reward in heaven. *those* who were before you you are the salt of the earth *for him* who is in secret. *anyone here* at a woman to lust after her has committed adultery *so* yes and your no be no. *as for him* who is evil but whoever strikes you *then* you shall love your neighbor and hate your enemy *no longer*.
 
-personal selection (9 of 14) from the stretches "in heart if the foundations are destroyed" and "i have set yahweh always before me whose sandal strap im" and "who rose up against me and by" and "in labor they will look on him" and "who has had boldness to approach me says yahweh shouldnt my soul be avenged" and "neither has he gone into captivity" and "the kingdom of heaven is at hand":
+personal selection (9 of 14) from the stretches "in heart if the foundations are destroyed" and "i have set god always before me whose sandal strap im" and "who rose up against me and by" and "in labor they will look on him" and "who has had boldness to approach me says god shouldnt my soul be avenged" and "neither has he gone into captivity" and "the kingdom of heaven is at hand":
 
-- i have set yahweh always before me whose sandal strap im *under because* the kingdom of heaven is at hand. *even* in heart if the foundations are destroyed neither has he gone into captivity *with those* who rose up against me and by *them*. in labor they will look on him who has had boldness to approach me says yahweh *for* shouldnt my soul be avenged.
+- i have set god always before me whose sandal strap im *under because* the kingdom of heaven is at hand. *even* in heart if the foundations are destroyed neither has he gone into captivity *with those* who rose up against me and by *them*. in labor they will look on him who has had boldness to approach me says god *for* shouldnt my soul be avenged.
 
 Words of Jesus (10 of 14) from the stretches "they persecuted the prophets who were" and "and whoever says you fool will be" and "and not sacrifice for i came not" and "on an old garment for the patch would tear away" and "women there has not arisen anyone greater than john the baptizer" and "for you to enter into gods kingdom before you most certainly i tell you i havent found" and "even the chosen ones behold i have told you beforehand" and "and prepare a place for you":
 
@@ -168,7 +168,7 @@ Notes on the three passages:
 - The Claude selection passage scored 10 because five sentences each carry a claim and a reason while "him who is in secret" and "him who is evil" name nobody.
 - The words "no longer" were added to the stretch "you shall love your neighbor and hate your enemy" because the stretch quotes an old saying that the speaker in Matthew 5 goes on to reject and the two generic words keep the passage from teaching hatred of an enemy.
 - The personal selection passage scored 9 because the stretches came from six different books and three of the stretches were cut in the middle of a thought such as "whose sandal strap im" and "who rose up against me and by".
-- The line "shouldnt my soul be avenged" is a question spoken by yahweh in the book of Jeremiah and the passage keeps the line as a question and does not present harm to any person as good.
+- The line "shouldnt my soul be avenged" is a question spoken by god in the book of Jeremiah and the passage keeps the line as a question and does not present harm to any person as good.
 - The words of Jesus passage scored 10 because each sentence pairs a claim with "yet" or "for" while "for all of you and not sacrifice" lacks the thing that is wanted in place of sacrifice which is the word "mercy" in the source.
 
 ## The same passages after the repository author allowed naming words that already appear in the string
@@ -186,7 +186,7 @@ Claude selection (12 of 14 and up from 10):
 
 personal selection (10 of 14 and up from 9):
 
-- i have set yahweh always before me whose sandal strap im *under because* the kingdom of heaven is at hand. *even* in heart if the foundations *of the kingdom* are destroyed neither has he gone into captivity *with those* who rose up against me and by *their boldness against yahweh*. in labor they will look on him who has had boldness to approach me says yahweh *for* shouldnt my soul be avenged.
+- i have set god always before me whose sandal strap im *under because* the kingdom of heaven is at hand. *even* in heart if the foundations *of the kingdom* are destroyed neither has he gone into captivity *with those* who rose up against me and by *their boldness against god*. in labor they will look on him who has had boldness to approach me says god *for* shouldnt my soul be avenged.
 
 Words of Jesus (12 of 14 and up from 10):
 
@@ -200,7 +200,7 @@ What the naming words changed:
 
 ## A special rule for the words of Jesus selection: the names of the speaker and of God may be added freely
 
-The repository author added a rule for the words of Jesus selection only: the AI model may add "the father" and "jesus" and "the christ" and "god" and "yahweh" wherever a sentence needs one of those names even when the name appears nowhere in the string.
+The repository author added a rule for the words of Jesus selection only: the AI model may add "the father" and "jesus" and "the christ" and "god" and "god" wherever a sentence needs one of those names even when the name appears nowhere in the string.
 Every added word is marked with stars and the grades use the same seven rules with a top score of 14.
 
 First string (13 of 14 and up from 12):
@@ -227,19 +227,19 @@ The word "seed" was added to the words of Jesus list because the repository auth
 
 Claude selection special words:
 
-- Naming words: god and yahweh and love and earth and father and time and day and heaven and man and light and son and heart.
+- Naming words: god and god and love and earth and father and time and day and heaven and man and light and son and heart.
 - Action words: made and give and know and tell and saw and see and keep and heard and called and seek and put and make.
 - Describing words: good and evil and blessed and right and great and holy and wicked and righteous and secret and perfect and living and new.
 
 personal selection special words:
 
-- Naming words: yahweh and god and man and jesus and son and people and lord and day and king and house and land and heart.
+- Naming words: god and god and man and jesus and son and people and lord and day and king and house and land and heart.
 - Action words: says and know and tell and give and see and say and made and make and take and heard and hear and answered.
 - Describing words: good and evil and great and wicked and righteous and holy and high and right and wise and blessed and dead and poor.
 
 Words of Jesus special words:
 
-- Naming words: father and man and son and god and kingdom and lord and heaven and world and house and life and day and earth and love and seed plus the names jesus and christ and yahweh from the earlier special rule.
+- Naming words: father and man and son and god and kingdom and lord and heaven and world and house and life and day and earth and love and seed plus the names jesus and christ and god from the earlier special rule.
 - Action words: tell and see and know and give and sent and say and hear and take and believe and enter and receive and made.
 - Describing words: good and evil and little and great and blessed and greater and dead and eternal and last and righteous and right and full.
 
@@ -260,7 +260,7 @@ Claude selection (13 of 14 and up from 12):
 
 personal selection (12 of 14 and up from 10):
 
-- i have set yahweh always before me *the great king* whose sandal strap im *under because* the kingdom of heaven is at hand. *the righteous man answered* in heart if the foundations *of the house* are destroyed *the wise people know the righteous man* neither has he gone into captivity *with the wicked people* who rose up against me and by *evil made the land poor*. *the people of the land* in labor they will look on him *the holy king* who has had boldness to approach me says yahweh *and the lord answered* shouldnt my soul be avenged.
+- i have set god always before me *the great king* whose sandal strap im *under because* the kingdom of heaven is at hand. *the righteous man answered* in heart if the foundations *of the house* are destroyed *the wise people know the righteous man* neither has he gone into captivity *with the wicked people* who rose up against me and by *evil made the land poor*. *the people of the land* in labor they will look on him *the holy king* who has had boldness to approach me says god *and the lord answered* shouldnt my soul be avenged.
 
 What the three kinds of special words changed:
 
@@ -269,7 +269,7 @@ What the three kinds of special words changed:
 - Both words of Jesus strings reached the top score while the gain was only 1 point each because the earlier rule had already lifted both strings to 13.
 - The added words now carry a large share of the meaning (for example "the father sent the son to give love" stands where the source verse has "i desire mercy") which means the passages read more like sentences written by the AI model around Bible fragments than like chance output of the agents.
 - The ending "last in the kingdom" is milder than the source verse about the word "fool" and that mildness is a choice of the AI model and not a finding.
-- The line "shouldnt my soul be avenged" stays a question spoken by yahweh in the book of Jeremiah and the passage does not present harm to any person as good.
+- The line "shouldnt my soul be avenged" stays a question spoken by god in the book of Jeremiah and the passage does not present harm to any person as good.
 
 What the program does with the same lists:
 
@@ -301,7 +301,7 @@ Special words for John 10 with counts:
 
 Special words for Psalm 88 with counts:
 
-- Naming words: yahweh 4 and day 2 and prayer 2 and soul 2 and pit 2 and grave 2 and wrath 2 and friends 2 and wonders 2 and terrors 2 and god 1 and night 1.
+- Naming words: god 4 and day 2 and prayer 2 and soul 2 and pit 2 and grave 2 and wrath 2 and friends 2 and wonders 2 and terrors 2 and god 1 and night 1.
 - Action words: cried 2 and made 2 and cut 2 and remember and turn and enter and show and rise and praise and spread and reject and hide.
 - Describing words: dead 2 and afflicted 2 and full and dim and dark and lowest and darkest and fierce and near and loving.
 
@@ -311,20 +311,20 @@ John 10 joined by hand from the best string of agent 1 (13 of 14) with added wor
 
 Psalm 88 joined by hand from the best string of agent 1 (12 of 14) with added words marked by stars:
 
-- *yahweh god* i have cried in the morning *and in the night* on you daily yahweh i have spread out my hands to you *because* my prayer comes before you yahweh why do you reject my soul. i am afflicted and ready to die from my youth up while i suffer your terrors i am distracted your fierce wrath has gone over me *the afflicted soul* like the slain who lie in the grave whom you remember no more. you have laid me in the lowest pit in the darkest depths *because* your wrath lies heavily on me you have afflicted me with all your waves. your terrors have cut me off they came around me like water all day long *and the dark night cut the day* from me and my friends. *show your wonders* in the dark or your righteousness *in the night so the afflicted soul may rise and praise yahweh*.
+- *god god* i have cried in the morning *and in the night* on you daily god i have spread out my hands to you *because* my prayer comes before you god why do you reject my soul. i am afflicted and ready to die from my youth up while i suffer your terrors i am distracted your fierce wrath has gone over me *the afflicted soul* like the slain who lie in the grave whom you remember no more. you have laid me in the lowest pit in the darkest depths *because* your wrath lies heavily on me you have afflicted me with all your waves. your terrors have cut me off they came around me like water all day long *and the dark night cut the day* from me and my friends. *show your wonders* in the dark or your righteousness *in the night so the afflicted soul may rise and praise god*.
 
 What the comparison showed:
 
 - John 10 has many speakers and many action words about relationship such as "know" and "believe" and "follow" and "hear" while Psalm 88 has one voice speaking to "you" and naming words about a low place such as "pit" and "grave" and "wrath" and "terrors".
-- John 10 repeats a few words many times ("sheep" 16 times and "father" 11 times) while Psalm 88 repeats almost nothing (the top word "yahweh" appears 4 times) which means the special word list for Psalm 88 is thin and nearly every allowed word is a one-time word.
+- John 10 repeats a few words many times ("sheep" 16 times and "father" 11 times) while Psalm 88 repeats almost nothing (the top word "god" appears 4 times) which means the special word list for Psalm 88 is thin and nearly every allowed word is a one-time word.
 - Both hand-joined passages scored about as high as the passages from the large selections after far fewer rule changes because every stretch comes from one chapter and already shares one subject.
 - The added words in the John 10 passage mostly restore what the chapter says (for example "by a demon" finishes a line the cutting rule had split) which means the high score reflects a small and connected source more than skill in joining.
-- Psalm 88 in the source ends in darkness with no turn toward relief and the closing words "so the afflicted soul may rise and praise yahweh" are a choice of the AI model built from two questions in the psalm ("do the departed spirits rise up and praise you" and "are your wonders made known in the dark").
+- Psalm 88 in the source ends in darkness with no turn toward relief and the closing words "so the afflicted soul may rise and praise god" are a choice of the AI model built from two questions in the psalm ("do the departed spirits rise up and praise you" and "are your wonders made known in the dark").
 - The John 10 passage reports that people picked up stones and the passage keeps the question "for which of the good works do you stone me" as a question which means the passage does not present harm to any person as good.
 
 ## A personal rule from the repository author: one word for God in the selections the repository author chose
 
-The repository author set a personal rule for the selections that the repository author chose: the name "yahweh" is replaced by the word "god" everywhere because the repository author wants one word for God and keeps the word "lord" because "lord" connects with Christ for the repository author.
+The repository author set a personal rule for the selections that the repository author chose: the name "god" is replaced by the word "god" everywhere because the repository author wants one word for God and keeps the word "lord" because "lord" connects with Christ for the repository author.
 The rule applies to the personal selection and to the words of Jesus and to the two single chapters and the rule does not apply to the Claude selection.
 The sections above this section were written before the rule and still show the older wording.
 
@@ -335,8 +335,8 @@ What the rule changed:
 - The words of Jesus and John 10 held no key phrase with the name so only the special word list of the words of Jesus changed (the name was removed from the list).
 - Psalm 88 held the name 4 times and now reads "god" in those 4 places.
 - The the repository author special naming words are now god and man and jesus and son and people and lord and day and king and house and land and heart and earth.
-- A few phrases now repeat the word such as "god the god of my salvation" because the source reads "yahweh the god of my salvation".
-- The form "yahwehs" (which means "belonging to yahweh" because the cutting rule strips the mark of possession) became "gods" and a reader could mistake "gods" for more than one god.
+- A few phrases now repeat the word such as "god the god of my salvation" because the source reads "god the god of my salvation".
+- The form "gods" (which means "belonging to god" because the cutting rule strips the mark of possession) became "gods" and a reader could mistake "gods" for more than one god.
 
 personal selection passage under the rule:
 
@@ -350,7 +350,7 @@ Psalm 88 passage under the rule:
 
 The repository author made three rule changes at once:
 
-- The name "yahweh" is now always replaced by the word "god" in every selection and every Bible program because the repository author wants one word for God (this is a personal reading choice and the warning at the top of this page says so).
+- The name "god" is now always replaced by the word "god" in every selection and every Bible program because the repository author wants one word for God (this is a personal reading choice and the warning at the top of this page says so).
 - When the AI model adds a naming word right beside a pronoun the AI model may delete that pronoun so that "i *jesus* bear with you" becomes "*jesus* bear with you" because the doubled wording reads badly.
 - The AI model may add periods and commas and question marks and quote marks and other neutral break marks wherever a break helps a reader because the key phrase cutting had removed every mark.
 

@@ -2136,7 +2136,7 @@ Exodus 28:32	It shall have a hole for the head in the middle of it. It shall hav
 Exodus 28:33	On its hem you shall make pomegranates of blue, and of purple, and of scarlet, all around its hem; with bells of gold between and around them:
 Exodus 28:34	a golden bell and a pomegranate, a golden bell and a pomegranate, around the hem of the robe.
 Exodus 28:35	It shall be on Aaron to minister: and its sound shall be heard when he goes in to the holy place before the LORD, and when he comes out, that he not die.
-Exodus 28:36	“You shall make a plate of pure gold, and engrave on it, like the engravings of a signet, ‘HOLY TO YAHWEH.’
+Exodus 28:36	“You shall make a plate of pure gold, and engrave on it, like the engravings of a signet, ‘HOLY TO THE LORD.’
 Exodus 28:37	You shall put it on a lace of blue, and it shall be on the sash. It shall be on the front of the sash.
 Exodus 28:38	It shall be on Aaron’s forehead, and Aaron shall bear the iniquity of the holy things, which the children of Israel shall make holy in all their holy gifts; and it shall be always on his forehead, that they may be accepted before the LORD.
 Exodus 28:39	You shall weave the tunic with fine linen. You shall make a turban of fine linen. You shall make a sash, the work of the embroiderer.
@@ -2501,7 +2501,7 @@ Exodus 39:26	a bell and a pomegranate, a bell and a pomegranate, around the skir
 Exodus 39:27	They made the tunics of fine linen of woven work for Aaron and for his sons,
 Exodus 39:28	the turban of fine linen, the linen headbands of fine linen, the linen trousers of fine twined linen,
 Exodus 39:29	the sash of fine twined linen, blue, purple, and scarlet, the work of the embroiderer, as the LORD commanded Moses.
-Exodus 39:30	They made the plate of the holy crown of pure gold, and wrote on it an inscription, like the engravings of a signet: “HOLY TO YAHWEH”.
+Exodus 39:30	They made the plate of the holy crown of pure gold, and wrote on it an inscription, like the engravings of a signet: “HOLY TO THE LORD”.
 Exodus 39:31	They tied to it a lace of blue, to fasten it on the turban above, as the LORD commanded Moses.
 Exodus 39:32	Thus all the work of the tabernacle of the Tent of Meeting was finished. The children of Israel did according to all that the LORD commanded Moses; so they did.
 Exodus 39:33	They brought the tabernacle to Moses: the tent, with all its furniture, its clasps, its boards, its bars, its pillars, its sockets,
@@ -5152,7 +5152,7 @@ Deuteronomy 28:54	The man who is tender among you, and very delicate, his eye wi
 Deuteronomy 28:55	so that he will not give to any of them of the flesh of his children whom he will eat, because he has nothing left to him, in the siege and in the distress with which your enemy will distress you in all your gates.
 Deuteronomy 28:56	The tender and delicate woman among you, who would not venture to set the sole of her foot on the ground for delicateness and tenderness, her eye will be evil toward the husband that she loves, toward her son, toward her daughter,
 Deuteronomy 28:57	toward her young one who comes out from between her feet, and toward her children whom she bears; for she will eat them secretly for lack of all things in the siege and in the distress with which your enemy will distress you in your gates.
-Deuteronomy 28:58	If you will not observe to do all the words of this law that are written in this book, that you may fear this glorious and fearful name, YAHWEH your God,
+Deuteronomy 28:58	If you will not observe to do all the words of this law that are written in this book, that you may fear this glorious and fearful name, the LORD your God,
 Deuteronomy 28:59	then the LORD will make your plagues and the plagues of your offspring fearful, even great plagues, and of long duration, and severe sicknesses, and of long duration.
 Deuteronomy 28:60	He will bring on you again all the diseases of Egypt, which you were afraid of; and they will cling to you.
 Deuteronomy 28:61	Also every sickness and every plague which is not written in the book of this law, the LORD will bring them on you until you are destroyed.
@@ -21373,7 +21373,7 @@ Zechariah 14:16	It will happen that everyone who is left of all the nations that
 Zechariah 14:17	It will be that whoever of all the families of the earth doesn’t go up to Jerusalem to worship the King, the LORD of Armies, on them there will be no rain.
 Zechariah 14:18	If the family of Egypt doesn’t go up and doesn’t come, neither will it rain on them. This will be the plague with which the LORD will strike the nations that don’t go up to keep the feast of booths.
 Zechariah 14:19	This will be the punishment of Egypt and the punishment of all the nations that don’t go up to keep the feast of booths.
-Zechariah 14:20	In that day there will be inscribed on the bells of the horses, “HOLY TO YAHWEH”; and the pots in the LORD’s house will be like the bowls before the altar.
+Zechariah 14:20	In that day there will be inscribed on the bells of the horses, “HOLY TO THE LORD”; and the pots in the LORD’s house will be like the bowls before the altar.
 Zechariah 14:21	Yes, every pot in Jerusalem and in Judah will be holy to the LORD of Armies; and all those who sacrifice will come and take of them, and cook in them. In that day there will no longer be a Canaanite in the house of the LORD of Armies.
 Malachi 1:1	A revelation, the LORD’s word to Israel by Malachi.
 Malachi 1:2	“I have loved you,” says the LORD. Yet you say, “How have you loved us?” “Wasn’t Esau Jacob’s brother?” says the LORD, “Yet I loved Jacob;

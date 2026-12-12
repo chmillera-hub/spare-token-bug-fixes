@@ -28,7 +28,7 @@ Warning about changed wording: passages made under these rules are not exact Bib
 4. Joining words may be added anywhere (for example "and" and "because" and "so" and "but" and "while" and "those" and "here") because the cutting removed the links between thoughts.
 5. A naming word that already appears in the passage may be reused anywhere because that reuse says who or what a sentence is about without bringing in an outside subject.
 6. Each selection has special words that may be added anywhere which are about 12 of its most used naming words and action words and describing words (for the words of Jesus the list starts with father and man and son and god and kingdom) because an action word lets a gap hold a whole small claim.
-7. The name "yahweh" is always replaced by the word "god" because the repository author wants one word for God and keeps the word "lord" because "lord" connects with Christ for the repository author.
+7. the personal Hebrew name of God is always replaced by the word "god" because the repository author wants one word for God and keeps the word "lord" because "lord" connects with Christ for the repository author.
 8. Any pronoun may be added or deleted or swapped for another pronoun or for a naming word anywhere because a passage full of "he" and "him" and "they" leaves a reader guessing who is meant.
 9. A word may change its form when a swap would break the grammar (for example "i have told" becomes "jesus has told") because a correct sentence is easier to follow.
 10. The word "the" may be added or removed anywhere because the cutting often leaves a phrase with a missing or doubled "the".

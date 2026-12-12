@@ -11,7 +11,7 @@ for(const [name,f] of Object.entries(sets)){
     if(a<3)console.log(`Agent ${a+1} (${inf.n} quotes, ${inf.scenes} passages): `+inf.story.map(o=>o.c).join(' / '));}
   const share=(m,tot,ws)=>Math.round(100*ws.reduce((x,w)=>x+(m.get(w)||0),0)/tot);
   const src=new Map();let sw=0;for(const q of W.D.p)for(const w of q.split(' ')){src.set(w,(src.get(w)||0)+1);sw++;}
-  const G={'you/your':['you','your','yours','yourselves'],'i/me/my':['i','me','my','mine'],'he/him/they/them':['he','him','his','they','them','their'],'father':['father'],'love':['love','loved','loves'],'will/shall':['will','shall'],'dont/not/no':['dont','not','no','neither','nor'],'yahweh/god/lord':['yahweh','god','lord']};
+  const G={'you/your':['you','your','yours','yourselves'],'i/me/my':['i','me','my','mine'],'he/him/they/them':['he','him','his','they','them','their'],'father':['father'],'love':['love','loved','loves'],'will/shall':['will','shall'],'dont/not/no':['dont','not','no','neither','nor'],'god/lord':['god','lord']};
   console.log('word shares in evolved quotes vs in the whole source list: '+Object.entries(G).map(([k,ws])=>k+' '+share(cnt,nw,ws)+'% vs '+share(src,sw,ws)+'%').join(' | '));
   const stop=new Set('and the of to in a is that for it with as be on not this but by from or an at are was were his her their they them he him you your i me my we our us who which what will shall have has had do does did so if all no nor then there when one out up into dont also may can let more than those these its am been being about over after before because'.split(' '));
   console.log('most used content words:',[...cnt.entries()].filter(e=>!stop.has(e[0])).sort((a,b)=>b[1]-a[1]).slice(0,22).map(e=>e[0]+' '+e[1]).join(', '));
