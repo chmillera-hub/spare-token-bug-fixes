@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2722,
- "total_bytes": 376004453,
+ "file_count": 2729,
+ "total_bytes": 376021554,
  "files": [
   {
    "path": ".gitignore",
@@ -854,6 +854,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/README.md"
   },
   {
+   "path": "1-research-click-here-first/data-experiments/collatz-primes.md",
+   "title": "The Collatz rule and the primes: how adding 1 scrambles prime building blocks",
+   "bytes": 5583,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/collatz-primes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/collatz-primes.md"
+  },
+  {
    "path": "1-research-click-here-first/data-experiments/constant-web.html",
    "title": "constant-web.html",
    "bytes": 6985,
@@ -874,7 +883,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/family-tree.html",
    "title": "family-tree.html",
-   "bytes": 41102,
+   "bytes": 48408,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.html",
@@ -20321,6 +20330,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/ball_polyhedra_output.txt"
   },
   {
+   "path": "boring-things/research-program-files/data-experiments-scripts/collatz_steps.c",
+   "title": "collatz_steps.c",
+   "bytes": 856,
+   "type": "c",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/collatz_steps.c",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/collatz_steps.c"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/collatz_steps_output.txt",
+   "title": "collatz_steps_output.txt",
+   "bytes": 519,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/collatz_steps_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/collatz_steps_output.txt"
+  },
+  {
    "path": "boring-things/research-program-files/data-experiments-scripts/epsilon_checks.py",
    "title": "epsilon_checks.py",
    "bytes": 1630,
@@ -20364,6 +20391,42 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/prime_scramble.py",
+   "title": "prime_scramble.py",
+   "bytes": 543,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_scramble.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/prime_scramble.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/prime_scramble_output.txt",
+   "title": "prime_scramble_output.txt",
+   "bytes": 393,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_scramble_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/prime_scramble_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/prime_sums.c",
+   "title": "prime_sums.c",
+   "bytes": 955,
+   "type": "c",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_sums.c",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/prime_sums.c"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt",
+   "title": "prime_sums_output.txt",
+   "bytes": 946,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py",
