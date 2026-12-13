@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2756,
- "total_bytes": 376476889,
+ "file_count": 2757,
+ "total_bytes": 376491121,
  "files": [
   {
    "path": ".gitignore",
@@ -9829,7 +9829,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 87649,
+   "bytes": 87755,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10729,7 +10729,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/jesus-lattice-example-conversations-and-two-tiers-of-connection.md",
    "title": "Example conversations between the Jesus lattice and a lurker bot and two tiers of connection: reflections from the evening of 12 December 2026",
-   "bytes": 21818,
+   "bytes": 34768,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/jesus-lattice-example-conversations-and-two-tiers-of-connection.md",
@@ -20463,6 +20463,15 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/checklist.py",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/checklist.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/echo_rule.py",
+   "title": "echo_rule.py",
+   "bytes": 1176,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/echo_rule.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/echo_rule.py"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/flourishing-rankings/extra.json",
