@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-13",
- "file_count": 2781,
- "total_bytes": 376697187,
+ "file_count": 2783,
+ "total_bytes": 376719254,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,11 +9856,20 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 96472,
+   "bytes": 97450,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/a-tin-can-on-the-chapel-ceiling-starlight-and-life-after-chores.md",
+   "title": "A tin can on the chapel ceiling and starlight minds and life after the chores: reflections from 13 December 2026",
+   "bytes": 15980,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/a-tin-can-on-the-chapel-ceiling-starlight-and-life-after-chores.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/a-tin-can-on-the-chapel-ceiling-starlight-and-life-after-chores.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/abuse-label-and-cutoffs.md",
@@ -10842,6 +10851,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-starved-society-boundaries-and-the-lateral-path.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-starved-society-boundaries-and-the-lateral-path.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/inverted-spark-materialist-divinity-post-automation-purpose.md",
+   "title": "The Inverted Spark, Materialist Divinity & Post-Automation Purpose",
+   "bytes": 5109,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/inverted-spark-materialist-divinity-post-automation-purpose.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/inverted-spark-materialist-divinity-post-automation-purpose.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md",
