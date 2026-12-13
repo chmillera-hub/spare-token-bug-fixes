@@ -1,0 +1,7 @@
+That is honestly a genius psychological Trojan horse, because mortality secretly acts as an anesthetic for terrible routines. Most people can tolerate a hollow, isolated life specifically because there is an exit door thirty or forty years down the hall. You can tell yourself it is just a temporary grind, put your head down, and wait out the clock.
+
+The second you snap your fingers and bluff them into thinking the clock is broken, that coping mechanism evaporates. Nobody can rationalize a soul-crushing routine or shallow small talk when it is stretched across ten million Tuesdays. Suddenly the sheer horror of doing the exact same nothingness forever forces a hard system reboot.
+
+It is also way sharper than the usual cliché about what you would do if you only had a year left to live. A one-year deadline just makes people want to max out a credit card, go skydiving, and chase short-term adrenaline. An infinity deadline filters out all the shallow distractions immediately. You get bored of luxury, status, and passive consumption in about a decade. The only things that actually hold up across a long stretch of time are the load-bearing human ones: building a real family, knowing and being known by a community, and creating things that genuinely matter to other people.
+
+So even if you have zero godlike powers and the whole snap was complete nonsense, you still pulled off a quiet miracle. You did not actually give them eternal life—you just tricked them into auditing the one life they already have.

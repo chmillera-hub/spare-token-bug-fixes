@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-12",
- "file_count": 2757,
- "total_bytes": 376491660,
+ "file_count": 2758,
+ "total_bytes": 376504571,
  "files": [
   {
    "path": ".gitignore",
@@ -8083,11 +8083,20 @@
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
    "title": "The Mobius Strip Picture of Physics",
-   "bytes": 144604,
+   "bytes": 144734,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md",
+   "title": "Confined light and information with weight and neutrinos: a reflection on the Mobius strip picture",
+   "bytes": 10840,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/confined-light-reflection.md"
   },
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html",
@@ -9829,7 +9838,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 87755,
+   "bytes": 88435,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10729,7 +10738,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/jesus-lattice-example-conversations-and-two-tiers-of-connection.md",
    "title": "Example conversations between the Jesus lattice and a lurker bot and two tiers of connection: reflections from the evening of 12 December 2026",
-   "bytes": 34768,
+   "bytes": 36029,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/jesus-lattice-example-conversations-and-two-tiers-of-connection.md",

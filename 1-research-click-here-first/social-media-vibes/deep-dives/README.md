@@ -1,13 +1,15 @@
 # Deep dives
 
-This folder holds the 216 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 218 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 216 reflections with the newest at the top
+## The 218 reflections with the newest at the top
 
 ### Added 12 December 2026:
 
+- [Eternal life snap as a psychological Trojan horse](eternal-life-snap-trojan-horse.md) holds a write-up saved word for word on how pretending to grant someone eternal life takes away the countdown that makes a hollow routine bearable and pushes a person to audit the one life they already have.
+- [A pretend snap that grants eternal life](eternal-life-snap-reflections.md) reflects on a joke where a pretend immortal shrugs and keeps doing the same routine and on why imagining a routine lasting forever can show which parts of a life are wanted and which are only endured and on turning slowly toward deep connection and family and village while keeping food and shelter safe.
 - [Example conversations between the Jesus lattice and a lurker bot and two tiers of connection](jesus-lattice-example-conversations-and-two-tiers-of-connection.md) shows two example conversations where a pro-human teaching web answers a lurker bot about loneliness and a coworker's jokes and sharing soup and being told to push through exhaustion and a third conversation at a bar run through a needs checklist and a fourth about a rent increase and a fifth answering a widely shared post saying this is all there is and describes two tiers of connection where living people come first and chatbots and spiritual and historical and fictional figures serve as practice and comfort when a support system is empty and how a person posting clipboard reflections on social media works like the same lattice.
 - [The pro-human Rosetta stone in short and its relatives in AI training](pro-human-rosetta-stone-in-short-and-its-relatives.md) gives a short description of the pro-human Rosetta stone system and compares it with published AI training methods such as Constitutional AI and records what building word and behavior rankings showed about rare but vital words and false friend words and test conversations.
 - [The Master Rosetta Stone lattice and flourishing rankings](master-rosetta-stone-lattice-flourishing-rankings.md) holds the author's own write-up word for word on a pro-human master lattice used as a calibration instrument and its three bands of call-out and head nod and large reward and explanatory feedback with a clarification loop and ranking words and behaviors by flourishing instead of frequency.
