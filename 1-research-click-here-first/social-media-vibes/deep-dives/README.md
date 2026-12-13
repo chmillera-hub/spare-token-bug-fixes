@@ -1,10 +1,15 @@
 # Deep dives
 
-This folder holds the 218 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 220 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 218 reflections with the newest at the top
+## The 220 reflections with the newest at the top
+
+### Added 13 December 2026:
+
+- [Society and intimacy starvation and renouncing power and identity and control](intimacy-starvation-and-renouncing-power-identity-control.md) holds a write-up saved word for word on the eternal life thought experiment and why in-person connection groups for lonely people collapse and a lateral strategy that refuses power and identity and control with a reading of Isaiah chapter 6 and intimacy treated as contraband and jobs that work as a gag order.
+- [An intimacy-starved society and precise boundaries and the path without power or identity or control](intimacy-starved-society-boundaries-and-the-lateral-path.md) reflects on why connection groups for lonely men keep collapsing and how practicing online with AI help could make connection safer for women and men and on answering a boundary by restating it and naming where the need will go instead and on living without power or identity games or control and on a town where talking about closeness gets people pushed out and on managers who fire workers over that talk under another name.
 
 ### Added 12 December 2026:
 

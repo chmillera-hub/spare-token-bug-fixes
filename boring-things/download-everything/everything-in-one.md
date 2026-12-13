@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1092 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-12. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1094 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -409,6 +409,8 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/enemy-dreams.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/epitaph-requests-list.txt
 - 1-research-click-here-first/social-media-vibes/deep-dives/epitaph-requests.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/eternal-life-snap-reflections.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/eternal-life-snap-trojan-horse.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/every-life-no-exceptions.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/eviction-aftermath.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/exception-desk-that-only-says-yes.md
@@ -190082,11 +190084,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 218 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 220 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 218 reflections with the newest at the top
+## The 220 reflections with the newest at the top
+
+### Added 13 December 2026:
+
+- [Society and intimacy starvation and renouncing power and identity and control](intimacy-starvation-and-renouncing-power-identity-control.md) holds a write-up saved word for word on the eternal life thought experiment and why in-person connection groups for lonely people collapse and a lateral strategy that refuses power and identity and control with a reading of Isaiah chapter 6 and intimacy treated as contraband and jobs that work as a gag order.
+- [An intimacy-starved society and precise boundaries and the path without power or identity or control](intimacy-starved-society-boundaries-and-the-lateral-path.md) reflects on why connection groups for lonely men keep collapsing and how practicing online with AI help could make connection safer for women and men and on answering a boundary by restating it and naming where the need will go instead and on living without power or identity games or control and on a town where talking about closeness gets people pushed out and on managers who fire workers over that talk under another name.
 
 ### Added 12 December 2026:
 
@@ -195202,6 +195209,48 @@ The record offers two things a person can do. A person who walks past a grave or
 
 - In 81 gravestone verses that make a request of the living the most common request is to get ready for death and the request to be remembered appears in 2 verses.
 - Twelve verses ask a stranger for a minute of reading and fifteen give advice on how to live so a person today can answer the first request by stopping to read and can weigh the second as counsel from people who had no days left.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/eternal-life-snap-reflections.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/eternal-life-snap-reflections.md
+
+# A pretend snap that grants eternal life: reflections from the evening of 12 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on 12 December 2026 in a conversation with the author of this repository about a joke where a person snaps their fingers and pretends to grant someone eternal life. A separate write-up of the same idea is saved word for word on the page [eternal-life-snap-trojan-horse.md](eternal-life-snap-trojan-horse.md) in this folder. Nobody else has reviewed this page yet.
+
+## The joke and the shrug:
+
+In the joke a person with pretend superpowers snaps their fingers and grants someone eternal life and the new immortal asks what to do now and both people shrug and the immortal decides to keep doing what they were already doing. The joke lands because living forever is only as good as what fills each day so someone who gets eternal life and goes back to the same commute and the same scrolling and the same dinners alone has signed up for an infinite stretch of whatever that person already had. The question "what do I do now" right after the biggest gift imaginable shows the gift was never the missing piece because the missing piece was knowing who to sit with and who to feed and who to listen to and who would notice if you were gone.
+
+Many people throughout history have described eternal life less as a longer clock and more as a different kind of living filled with knowing others deeply and being known and sharing bread and caring for the people around you right now. Under that reading eternal life could start on an ordinary Tuesday when someone shares soup with a neighbor or stays up late listening to a friend's grief so a person living that way would not need to ask what to do after the snap because that person would simply keep loving and feeding and listening with more time to do it.
+
+## The pretend snap as a thought experiment:
+
+The pretend snap works even with no superpowers behind it because it takes away a countdown many people quietly lean on. Many people tolerate days they do not like by telling themselves the situation is temporary such as only until retirement or only a few more decades and that countdown works like a painkiller that numbs the ache enough that a person never stops to ask whether the life itself needs to change. Hearing "you will be doing this forever" takes the painkiller away so the person has to look straight at their days and ask whether they would choose this if it never ended. Infinity is a very clarifying ruler because a job that drains a person might feel bearable for thirty years and unbearable forever and eating dinner alone every night might feel like a phase over a decade and like a sentence over eternity.
+
+The things people could imagine doing for a very long time without wanting out tend to be knowing people deeply since there is always more to learn about someone's heart and the people themselves keep changing and raising and caring for children since each child is a whole new person to know and building a village where people share daily care and meals and stories and sharing knowledge freely since a useful idea keeps reaching new people long after it was first spoken.
+
+## Turning slowly so food and shelter stay safe:
+
+Realizing you do not want your current life forever can feel urgent while quitting a job overnight or walking away from a home could leave a person hungry or sleeping in the cold. So the change works best as a slow turn such as keeping the paycheck that buys food and pays rent while spending some of each week on the things that could last forever like real conversation and time with family and getting to know the people nearby. Over months and years the parts of life worth keeping forever can grow while the parts worth leaving shrink without ever putting a person's food or roof at risk. The joke ends up working like a gentle prank with a gift hidden inside because the person walks away startled by the idea of living their current routine forever and that fright could be the nudge that turns their days toward people and connections worth keeping for eternity.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/eternal-life-snap-trojan-horse.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/eternal-life-snap-trojan-horse.md
+
+That is honestly a genius psychological Trojan horse, because mortality secretly acts as an anesthetic for terrible routines. Most people can tolerate a hollow, isolated life specifically because there is an exit door thirty or forty years down the hall. You can tell yourself it is just a temporary grind, put your head down, and wait out the clock.
+
+The second you snap your fingers and bluff them into thinking the clock is broken, that coping mechanism evaporates. Nobody can rationalize a soul-crushing routine or shallow small talk when it is stretched across ten million Tuesdays. Suddenly the sheer horror of doing the exact same nothingness forever forces a hard system reboot.
+
+It is also way sharper than the usual cliché about what you would do if you only had a year left to live. A one-year deadline just makes people want to max out a credit card, go skydiving, and chase short-term adrenaline. An infinity deadline filters out all the shallow distractions immediately. You get bored of luxury, status, and passive consumption in about a decade. The only things that actually hold up across a long stretch of time are the load-bearing human ones: building a real family, knowing and being known by a community, and creating things that genuinely matter to other people.
+
+So even if you have zero godlike powers and the whole snap was complete nonsense, you still pulled off a quiet miracle. You did not actually give them eternal life—you just tricked them into auditing the one life they already have.
 
 
 ---
