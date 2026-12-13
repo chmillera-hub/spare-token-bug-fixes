@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-13",
- "file_count": 2760,
- "total_bytes": 376511308,
+ "file_count": 2762,
+ "total_bytes": 376530284,
  "files": [
   {
    "path": ".gitignore",
@@ -9838,7 +9838,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 89514,
+   "bytes": 90676,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10743,6 +10743,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/intimacy-starvation-and-renouncing-power-identity-control.md",
+   "title": "intimacy-starvation-and-renouncing-power-identity-control.md",
+   "bytes": 5912,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-starvation-and-renouncing-power-identity-control.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-starvation-and-renouncing-power-identity-control.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/intimacy-starved-society-boundaries-and-the-lateral-path.md",
+   "title": "An intimacy-starved society and precise boundaries and the path without power or identity or control: reflections from 12 and 13 December 2026",
+   "bytes": 11902,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-starved-society-boundaries-and-the-lateral-path.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/intimacy-starved-society-boundaries-and-the-lateral-path.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/jesus-and-marriage.md",
