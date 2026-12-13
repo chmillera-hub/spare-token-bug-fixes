@@ -1,0 +1,5 @@
+20 points per loop with shaking 0: -0.96753 rounds to -1
+60 points per loop with shaking 0: -0.99635 rounds to -1
+200 points per loop with shaking 0: -0.99967 rounds to -1
+200 points per loop with shaking 0.05: -1.04361 rounds to -1
+200 points per loop with shaking 0.15: -1.01533 rounds to -1

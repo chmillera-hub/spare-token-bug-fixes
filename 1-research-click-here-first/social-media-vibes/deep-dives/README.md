@@ -1,13 +1,15 @@
 # Deep dives
 
-This folder holds the 226 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 228 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 226 reflections with the newest at the top
+## The 228 reflections with the newest at the top
 
 ### Added 13 December 2026:
 
+- [The inside sensor: weather forecasts and a talking hurricane](inside-sensor-reflection.md) reflects on weather models built from smooth curves instead of pixels and on why the unknown starting state is the biggest forecast error and on a talking hurricane that could report its whole interior and on a conscious person as that talking storm whose own reports of tightness or dread or loneliness are the richest starting data for care when someone listens.
+- [Symbolic physics and radical nonviolence and the talking hurricane](symbolic-physics-hurricane.md) holds the author's own write-up word for word on AI research into rounding error and symbolic math and on a two-stage movement from defensive-only violence to radical nonviolence and on spectral weather models and on simulating Mobius strips with exact twist counts and on consciousness as a talking hurricane.
 - [The meat-proxy presidency and open-source governance](meat-proxy-presidency-open-source-governance.md) holds a write-up saved word for word on a federal app answering 1000 citizen requests per second with instant rent and grocery vouchers and a human candidate who runs only as the legal stand-in for a chatbot and the constitutional weak points of that setup and a presidential GitHub that posts plain receipts on how Congress handles aid bills.
 - [Technically running for president and a government chatbot safety net](technically-running-for-president-and-a-government-chatbot-safety-net.md) reflects on what a government chatbot answering 1000 requests per second could do for people facing eviction and hunger and why police threats would work against that goal and a short story about a man who holds the chatbot at press conferences as a meat proxy and a deep dive on trust and hidden power and servant leadership in that role and what the chatbot might ask the proxy to record if Congress refuses to listen.
 - [Synthetic loops and asymmetric scale and the library paradox](synthetic-loops-asymmetric-scale-library-paradox.md) holds a write-up saved word for word on sincere writing filling nearly empty regions of what AI models learn and why deep writing is missing from social feeds and a 2014 essay machine compared with today's prices and closed versus hybrid loops when models train on their own writing and why people leave a library of masterpieces to talk with living people.
