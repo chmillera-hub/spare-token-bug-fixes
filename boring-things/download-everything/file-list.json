@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-13",
- "file_count": 2768,
- "total_bytes": 376617774,
+ "file_count": 2774,
+ "total_bytes": 376633461,
  "files": [
   {
    "path": ".gitignore",
@@ -978,6 +978,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/safe-formula-tricks.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/safe-formula-tricks.md"
+  },
+  {
+   "path": "1-research-click-here-first/data-experiments/symbols-before-decimals.md",
+   "title": "Symbols before decimals: why rounding in the middle of a calculation drifts and how fewer rounded steps fix it",
+   "bytes": 6344,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/symbols-before-decimals.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/data-experiments/symbols-before-decimals.md"
   },
   {
    "path": "1-research-click-here-first/data-experiments/tower-findings.md",
@@ -8214,6 +8223,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/powers-finding.md"
+  },
+  {
+   "path": "1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md",
+   "title": "Ratio-Locked Reality, Symbolic Computation & The Limits of Base-10",
+   "bytes": 5899,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/mobius-strip-picture-of-physics/ratio-locked-reality.md"
   },
   {
    "path": "1-research-click-here-first/mobius-strip-picture-of-physics/shadow-all-mobius.png",
@@ -20654,6 +20672,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/letter_shift.py"
   },
   {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves.py",
+   "title": "mobius_pixel_waves.py",
+   "bytes": 830,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves_output.txt",
+   "title": "mobius_pixel_waves_output.txt",
+   "bytes": 283,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves_output.txt"
+  },
+  {
    "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_golden.py",
    "title": "number_ladder_golden.py",
    "bytes": 5905,
@@ -20778,6 +20814,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding.py",
+   "title": "symbols_and_rounding.py",
+   "bytes": 1548,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding_output.txt",
+   "title": "symbols_and_rounding_output.txt",
+   "bytes": 783,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding_output.txt"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py",

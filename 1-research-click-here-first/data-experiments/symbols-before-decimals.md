@@ -36,7 +36,7 @@
 - Rearrange to avoid subtracting nearly equal numbers.
 - Use one-step functions for tiny inputs instead of adding them to 1 first.
 - Combine a multiply and an add into one rounding (most modern chips have an instruction for a × b + c with a single rounding).
-- Delay division by putting fractions over one denominator so several roundings become one.
+- Delay division by putting fractions over one denominator so several roundings merge into one.
 
 ## Where research could still help
 
