@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-13",
- "file_count": 2778,
- "total_bytes": 376654880,
+ "file_count": 2779,
+ "total_bytes": 376666401,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,7 +9856,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 94310,
+   "bytes": 95401,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10572,6 +10572,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/from-violence-to-radical-nonviolence-and-what-society-looks-like.md",
+   "title": "From violence to defensive violence to radical nonviolence and what society looks like through recent discussions: reflections from 13 December 2026",
+   "bytes": 10430,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/from-violence-to-radical-nonviolence-and-what-society-looks-like.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/from-violence-to-radical-nonviolence-and-what-society-looks-like.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/fruit-test.md",
