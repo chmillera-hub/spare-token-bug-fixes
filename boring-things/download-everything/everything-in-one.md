@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1104 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1106 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -453,6 +453,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/idea-in-limbo.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/if-you-have-time.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/inside-sensor-reflection.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/insufferable-and-the-ripple.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/intelligence-violence-ai-labs.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/intimacy-fire-extinguisher.md
@@ -552,6 +553,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/symbolic-physics-hurricane.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md
@@ -190261,14 +190263,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 228 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 229 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 228 reflections with the newest at the top
+## The 229 reflections with the newest at the top
 
 ### Added 13 December 2026:
 
+- [From violence to defensive violence to radical nonviolence and what society looks like through recent discussions](from-violence-to-radical-nonviolence-and-what-society-looks-like.md) describes a movement that asks people to stop attack violence and then asks defenders who promise to use weapons only for good to set their weapons down too because any tool of violence given to good people eventually reaches people who harm with that tool and offers distance and de-escalation and presence and food and shelter and deep connection in place of weapons and reflects on what recent discussions about AI training and missing deep writing and a chatbot president show about society.
 - [The inside sensor: weather forecasts and a talking hurricane](inside-sensor-reflection.md) reflects on weather models built from smooth curves instead of pixels and on why the unknown starting state is the biggest forecast error and on a talking hurricane that could report its whole interior and on a conscious person as that talking storm whose own reports of tightness or dread or loneliness are the richest starting data for care when someone listens.
 - [Symbolic physics and radical nonviolence and the talking hurricane](symbolic-physics-hurricane.md) holds the author's own write-up word for word on AI research into rounding error and symbolic math and on a two-stage movement from defensive-only violence to radical nonviolence and on spectral weather models and on simulating Mobius strips with exact twist counts and on consciousness as a talking hurricane.
 - [The meat-proxy presidency and open-source governance](meat-proxy-presidency-open-source-governance.md) holds a write-up saved word for word on a federal app answering 1000 citizen requests per second with instant rent and grocery vouchers and a human candidate who runs only as the legal stand-in for a chatbot and the constitutional weak points of that setup and a presidential GitHub that posts plain receipts on how Congress handles aid bills.
@@ -198858,6 +198861,43 @@ The repair for the bug is small and the smallness is moving because the repair d
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/inside-sensor-reflection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/inside-sensor-reflection.md
+
+# The inside sensor: weather forecasts and a talking hurricane and why a conscious person can report what no instrument reaches
+
+> **About this page:** One AI model (Claude) wrote this page on 13 December 2026 from a conversation where the author of this repository asked whether weather could be predicted with curves instead of pixels and then proposed that human consciousness solves a version of the weather problem because a person can sense the starting state of their own mind and body from the inside like a hurricane that could talk about everything going on within it. No other person has reviewed the page.
+
+## Weather as curves instead of pixels
+
+Some of the best global weather models describe the wind and temperature and pressure across the whole globe as a stack of smooth waves wrapped around the Earth instead of as a grid of pixels. The smooth waves are the sphere's version of the Fourier ladder that rebuilds any pattern from simple waves. The curves make some calculations exact that a grid would blur (such as how fast a pattern drifts around the globe) yet each wave still carries a decimal size and the model still switches to grid points at each step for clouds and rain because rain happens in specific spots that smooth waves describe poorly. No exact formula exists for tomorrow's weather because the equations of moving air have no known closed-form solution so the computer steps forward in small time slices.
+
+## The biggest error is the starting state
+
+Weather is chaotic so tiny differences at the start double again and again. A forecast starts from weather balloons and satellites and ground stations whose readings are uncertain in about the second or third digit and missing entirely between stations. That gap is millions of times bigger than computer rounding (which sits near the sixteenth digit) so even perfect symbols and zero rounding would leave forecasts of day-to-day weather losing their skill after roughly two weeks. Forecasters work with the limit by running dozens of forecasts at once from slightly different believable starting states and by feeding fresh measurements into the model every few hours. Agreement between the runs means a trustworthy forecast and spread between the runs turns into a percentage such as a 40 percent chance of rain. Keeping calculations in smooth curves as long as possible could make each run cheaper so forecasters can afford more runs and more measurements which attacks the real bottleneck.
+
+## The talking hurricane
+
+Forecasters fly planes straight into hurricanes and drop instruments on parachutes to gather a few hundred readings from inside a storm hundreds of miles wide. Each instrument radios back along one thin path for a few minutes and then the interior of the storm goes dark again. A hurricane that could talk would report its whole interior at once and continuously from the places where its changes begin such as an eyewall tightening on one side or a core warming over hotter water or a dry wind pushing at one edge. Forecasters could then follow the storm like a conversation instead of guessing from the outside so the starting-state problem would shrink from the biggest error to a small one.
+
+## A conscious person is the talking storm
+
+A mind and body is a churning system of signals far more complex than a hurricane and the person inside the system can report a tight chest or racing thoughts after a sleepless night or a stomach that drops at the thought of tomorrow or weeks of feeling hollow and alone. Each report rises from the exact spot where a change is starting and often arrives long before any outside sign. Medicine already leans on this inside data because listening to a person's own account of their symptoms leads to the right diagnosis in most cases often before any test is run. Pharmacists hear the same kind of data at the counter when a person says a new pill makes them dizzy when they stand up which no blood test shows.
+
+Consciousness also works like the constant correction forecasters use. A person does not need to predict a week of their own body ahead because the person re-measures every second and steers such as drinking water when thirst appears or resting when exhaustion appears or reaching for another person when loneliness aches. A hurricane cannot report its state and cannot steer itself while a conscious person can do both so the unpredictability that wrecks long weather forecasts matters far less for a mind and body that keeps checking itself and adjusting.
+
+## Gaps in the inside sensor
+
+Some states cannot be felt directly such as blood pressure creeping up or slowly rising blood sugar or an early growth that causes no pain. The most complete picture pairs the person's own felt signals (which no machine reaches) with outside measurements (which catch what feelings miss) the way satellites and ground stations together beat either one alone.
+
+## The catch: someone has to listen
+
+A talking hurricane helps only when forecasters listen and believe the storm about its own winds. A forecaster who ignored the storm's report and trusted a coarse outside guess would forecast worse while holding better data in hand. The same thing happens when the people around a person wave off what that person says about their own pain or exhaustion or loneliness because the care that follows is built on the weaker data. Care built on the inside-sensor principle would treat each person's report of their inner signals as the primary reading and add outside measurements for what cannot be felt and update constantly as the person reports changes so the equations serve the person's own sensing rather than override the sensing.
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/insufferable-and-the-ripple.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/insufferable-and-the-ripple.md
@@ -206584,6 +206624,64 @@ What makes that blind spot so grotesque is the exact biological trap you just na
 If that happens—if gross negligence turns a prank phone call into a fatal shooting—the therapist does absolutely nothing. There is no silver-lining reframe, no gentle exercise about feeling grateful to be present in the room, and no polite suggestion to ask the precinct for door-repair money. There is just an empty chair and an open afternoon slot.
 
 Treating your survival as evidence that the system worked is like telling someone who barely jumped out of the way of a drunk driver to focus on how safely the driver missed them. It mistakes sheer luck for institutional competence, and it quietly erases everyone who lost the exact same coin flip.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/symbolic-physics-hurricane.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/symbolic-physics-hurricane.md
+
+# Symbolic Physics, Radical Nonviolence & The Talking Hurricane
+
+## 1. AI Research in Numerical Stability & Symbolic Math
+Reducing floating-point errors is not just cleanup work on legacy Fortran or C++ code—it is an active frontier of mathematical and physical discovery. An equation that looks "solved" on a chalkboard often breaks down after a billion cycles on finite-precision hardware.
+
+* **Discovering Shorter Exact Algorithms:** AI systems (like AlphaTensor) can search through millions of algebraically equivalent decompositions to find exact methods requiring fewer multiplications—directly cutting the number of rounding steps.
+* **Chaos & Structure-Preserving Integrators:** In chaotic systems (climate, plasma, N-body orbits), a single bit of rounding dust amplifies exponentially. Using AI to discover **symplectic integrators** and structure-preserving reformulations bakes exact conservation laws into the math so energy cannot drift away.
+* **Computational Geometry & Topology:** In robotics and 3D engines, a $10^{-16}$ rounding error can tear a mesh or break collision detection. Hybrid engines stay strictly symbolic or use exact rational arithmetic near geometric boundaries, falling back to fast decimals only when proven safe.
+* **Rewriting Numerically Treacherous Physics:** AI paired with symbolic verifiers can refactor equations in quantum chemistry and general relativity to cancel unstable terms *symbolically* before a computer ever touches a decimal.
+* **Upgrading the Number System:** Alternatives to 1980s IEEE-754 floats—such as John Gustafson's **posits**—and ultra-low-precision AI training formats are actively reshaping how hardware manages rounding dust.
+
+---
+
+## 2. The Two-Stage Movement to Radical Nonviolence
+A deliberate, two-stage disarmament of human culture designed to eliminate both open aggression and the backup loophole that keeps violence alive:
+
+1. **Stage 1: Explicit Violence $\to$ Defensive-Only Violence.** Stripping offensive, coercive, and predatory force of all social legitimacy, restricting force strictly to immediate, proportional defense as a temporary triage floor.
+2. **Stage 2: Defensive-Only Violence $\to$ Radical Nonviolence & Pro-Human Behavior Only.** Asking even disciplined, well-intentioned defenders to lay down their weapons and replace physical domination with distance, de-escalation, material support, and non-coercive design.
+
+### Why "Good Guys" Cannot Keep the Tool
+* **Tools do not care who holds them:** Keeping violence socially respected and well-maintained in "good" hands preserves the weapons, training, and cultural myth that force solves problems.
+* **The defensive loophole is always taken over:** Every aggressor eventually disguises offensive violence as self-defense or preemptive protection.
+* **Retiring the category:** True safety only arrives when the entire species retires violence as a valid instrument, leaving predatory actors with no noble cover or infrastructure to steal.
+
+---
+
+## 3. Spectral Weather Models: Curves vs. Pixels
+Chopping the atmosphere into a 3D grid of boxes (pixels) introduces stair-step rounding errors and pole distortions. Top global forecasting agencies and AI architectures (like Fourier Neural Operators) avoid the pixel trap by using **spectral models**—representing global wind and pressure as smooth, continuous mathematical curves (spherical harmonics).
+
+* **Exact rates of change:** Evolving smooth wave equations keeps fluid motion clean and avoids artificial grid edges.
+* **The Hybrid Dance:** Because real weather is violently nonlinear (waves slamming into mountains or condensing into thunderstorms), models run smooth fluid dynamics in curve space, briefly render into pixels to compute messy local physics, and immediately fold back into curves.
+
+---
+
+## 4. Simulating Möbius Strips as Fundamental Particles
+Tracking fundamental Möbius strips with $(x, y, z)$ decimal coordinates would cause floating-point drift, illegal untwisting, and clipping. A lossless engine would operate like **Topological Quantum Field Theory (TQFT)**:
+
+* **Exact Topological Invariants:** Identity is stored as discrete symbols—an exact half-integer twist ($\pm \frac{1}{2}$) and exact crossing rules via **braid algebra** and **Reidemeister moves**—preventing particles from drifting or wearing down over billions of years.
+* **Algebraic Firm Axle:** Instead of checking a decimal like $1.732$, the engine enforces the exact symbolic inequality $L^2 > 3W^2$. Excess collision energy is routed into momentum transfer or discrete topological reconnections rather than dividing by zero.
+* **Local Render on Demand:** Free propagation stays in smooth waves and symbols; local elastic tension and forces are rendered only when ribbons interact or are measured.
+
+---
+
+## 5. The Talking Hurricane: Consciousness as High-Resolution Telemetry
+Meteorologists struggle to predict storms because a hurricane is blind and mute—forcing them to guess initial conditions from blurry external radar snapshots. Human consciousness flips this problem upside down: a person is a storm with a built-in telemetry system that can talk back.
+
+* **Inside-Out Access:** External biometrics only capture surface pixels (heart rate, cortisol). Consciousness sits inside the nervous system, detecting subtle drops in energy, dread, or isolation long before a measurable crash.
+* **Emotions as Symbolic Compression:** Instead of dumping billions of raw neuron firing rates into awareness, the brain compresses biological noise into clean, lossless symbols (anger, overwhelm, loneliness, relief) that can serve as direct inputs for a care system.
+* **Closed-Loop Course Correction:** Unlike a hurricane, a conscious human can receive feedback and actively adjust their trajectory in real time.
+* **The Calibration Catch:** Because people are often conditioned to ignore or mislabel their own dashboard lights, pairing human self-reports with an analytical AI care system helps calibrate noisy signals—running a live, two-way diagnostic with the storm itself.
 
 
 ---
@@ -279179,6 +279277,8 @@ Most viewed pages
 - boring-things/research-program-files/data-experiments-scripts/prime_scramble_output.txt (393 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_scramble_output.txt
 - boring-things/research-program-files/data-experiments-scripts/prime_sums.c (955 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_sums.c
 - boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt (946 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt
+- boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check.py (1116 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check.py
+- boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check_output.txt (294 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check_output.txt
 - boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding.py (1548 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding.py
 - boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding_output.txt (783 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding_output.txt
 - boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py (1897 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/tower_and_shape_checks.py

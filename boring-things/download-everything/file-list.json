@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-13",
- "file_count": 2774,
- "total_bytes": 376641035,
+ "file_count": 2778,
+ "total_bytes": 376654880,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,7 +9856,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 93627,
+   "bytes": 94310,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10763,6 +10763,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/im-fine-signal.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/inside-sensor-reflection.md",
+   "title": "The inside sensor: weather forecasts and a talking hurricane and why a conscious person can report what no instrument reaches",
+   "bytes": 5679,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/inside-sensor-reflection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/inside-sensor-reflection.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/insufferable-and-the-ripple.md",
    "title": "Insufferable and the ripple after the sneer: reflections on mocking comments under honest posts and on what the word insufferable really says",
    "bytes": 5914,
@@ -11652,6 +11661,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/symbolic-physics-hurricane.md",
+   "title": "Symbolic Physics, Radical Nonviolence & The Talking Hurricane",
+   "bytes": 6073,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/symbolic-physics-hurricane.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/symbolic-physics-hurricane.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md",
@@ -20814,6 +20832,24 @@
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/prime_sums_output.txt"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check.py",
+   "title": "ribbon_linking_check.py",
+   "bytes": 1116,
+   "type": "py",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check.py",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check.py"
+  },
+  {
+   "path": "boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check_output.txt",
+   "title": "ribbon_linking_check_output.txt",
+   "bytes": 294,
+   "type": "txt",
+   "area": "boring-things",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check_output.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/research-program-files/data-experiments-scripts/ribbon_linking_check_output.txt"
   },
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/symbols_and_rounding.py",
