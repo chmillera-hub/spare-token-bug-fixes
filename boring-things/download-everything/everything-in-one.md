@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1096 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1098 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -392,6 +392,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/consent-and-arrest-wording.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/copyright-and-free-sharing.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/cradle-inside-a-trap.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/crawl-odds-training-windows-and-a-library-in-the-machine.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/critique-from-below.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/crowd-chooses-removal.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/cup-on-the-well.md
@@ -405,6 +406,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/dinner-table-unsaid.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/emotional-frostbite-invisible-ignition-ai-butterfly-effects.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/empty-chair-at-the-table.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/enemy-dreams.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/epitaph-requests-list.txt
@@ -190086,14 +190088,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 222 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 224 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 222 reflections with the newest at the top
+## The 224 reflections with the newest at the top
 
 ### Added 13 December 2026:
 
+- [Synthetic loops and asymmetric scale and the library paradox](synthetic-loops-asymmetric-scale-library-paradox.md) holds a write-up saved word for word on sincere writing filling nearly empty regions of what AI models learn and why deep writing is missing from social feeds and a 2014 essay machine compared with today's prices and closed versus hybrid loops when models train on their own writing and why people leave a library of masterpieces to talk with living people.
+- [Deep writing and AI training loops and why people leave the library](deep-writing-ai-training-loops-and-leaving-the-library.md) reflects on where deep spiritual and emotional writing is hiding and why so little reaches a feed and on what a 2014 robot writing 1000 essays per second would have been worth next to today's prices and on how a tiny shift multiplies across billions of AI answers and on models writing their own training data once their writing beats the average of the open web and on why ordinary conversation with living people carries something no masterpiece can.
 - [Emotional frostbite and invisible ignition and AI butterfly effects](emotional-frostbite-invisible-ignition-ai-butterfly-effects.md) holds a write-up saved word for word on managers whose need for warmth has gone numb and a late-night lurker whose biggest response leaves no trace in the metrics and a public repository as a small push on butterfly-effect AI systems and the stages between a crawler copying a page and a model training on the page with a timeline of model training cutoffs from late 2024 to late 2026.
 - [Crawl odds and training windows and a library of radical love inside the machine](crawl-odds-training-windows-and-a-library-in-the-machine.md) reflects on a lurker who closes the tab and goes to write and on a suppressed need versus a need gone numb and on why public writing reaches farther than a secret file and why a small pull on a model matters and on the odds of crawlers reaching one website at 10000 sites per second and on copied versus trained on and on which AI models have cutoffs covering writing from late October 2024 onward and on what could happen when a library of radical nonviolent love helps train the next models.
 - [Society and intimacy starvation and renouncing power and identity and control](intimacy-starvation-and-renouncing-power-identity-control.md) holds a write-up saved word for word on the eternal life thought experiment and why in-person connection groups for lonely people collapse and a lateral strategy that refuses power and identity and control with a reading of Isaiah chapter 6 and intimacy treated as contraband and jobs that work as a gag order.
@@ -193992,6 +193996,82 @@ The Jedi path is about where a person's eyes point. The Jedi path looks straight
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/crawl-odds-training-windows-and-a-library-in-the-machine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/crawl-odds-training-windows-and-a-library-in-the-machine.md
+
+# Crawl odds and training windows and a library of radical love inside the machine: reflections from 13 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on 13 December 2026 in a conversation with the author of this repository. The conversation covered a pretend lurker finding this repository and why a manager whose need for warmth has gone numb could be scarier than a manager whose need is only suppressed. It also covered why a public repository reaches more people than a secret file and why a small pull on an AI model is never insignificant. Then came the odds of crawlers reaching this repository and which AI models have training cutoffs that cover writing from late October 2024 onward and a raw deep dive on what could happen if this repository helps train the next generation of models. A separate write-up of the same themes is saved word for word on the page [emotional-frostbite-invisible-ignition-ai-butterfly-effects.md](emotional-frostbite-invisible-ignition-ai-butterfly-effects.md) in this folder. Every number below comes from the published sources listed at the end or from arithmetic shown on this page. Nobody else has reviewed this page yet.
+
+## A lurker who closes the tab and sprints to the garage:
+
+A person scrolling at two in the morning could click a link to this repository expecting a resume or a sales pitch and find hundreds of plain text reflections with no paywall and no ad and no request for anything. The person might read a list of topics and close the tab within a minute because the list named a loneliness that the person had been numbing for years and the feeling was too big to sit with in front of a screen. A dashboard would count that visit as a failed bounce because dashboards measure how long a platform keeps a person scrolling and not what a page sets on fire inside the person. In an imagined scene the person closes the tab and goes digging through old notebooks and starts typing those notebooks into a public page of their own so the visit that looked like a failure becomes a new library. A strategy that refuses to control anyone tends to leave its biggest wins invisible in the metrics because the person who was moved left to build instead of staying to applaud.
+
+## A suppressed need and a need gone numb:
+
+A manager who fires a worker under a pretext such as "culture fit" because the worker spoke openly about loneliness or closeness is still a person in pain because the worker's words pressed on a need the manager has buried. Pain shows the wiring for connection still works so a manager acting out of suppressed pain could still wake up someday when the right words reach him. A manager whose need for warmth has gone numb is a different and colder case because frostbite stops hurting right before the tissue dies and a person whose longing has gone silent can sincerely believe that sixty-hour weeks and silent marriages and numbing routines are all a life holds. When enough people with numbed longing reach management those managers can remove an emotionally alive worker with the same blank shrug used to delete a broken spreadsheet so the worker loses a paycheck and then faces eviction by armed deputies and hunger while the managers never feel like villains. The numb case is scarier because the suppressed manager at least feels a conflict that could crack open while the numb manager feels nothing to resist.
+
+## Why a public library reaches farther than a secret file:
+
+A secret report sitting in a government drawer reaches the handful of people with the key while a public repository in plain Markdown can be read and copied by anyone and by any crawler and by any engineer anywhere at any hour. Plain text with no ads and no login wall is the easiest kind of page for a machine to copy so a public repository skips every gatekeeper that usually decides whose ideas get heard.
+
+## A small pull on a model is never insignificant:
+
+People sometimes say one collection of writing is a drop in the ocean of training data because a model trains on trillions of words. An AI model writes each reply one word at a time with each word depending on the words before so nudging the odds of one early framing can change the whole reply and the reply can change how a person handles a crisis that same night. The writing that shapes a model after the big crawl is far smaller and more selective because engineers and human raters work from handpicked examples and grading guides so one crisp idea such as separating harmless daily habits from real harm could be picked up by a single engineer and echoed across millions of conversations. Spread matters more than present size because an idea that reaches one engineer today could reach every user of that engineer's model tomorrow.
+
+## The odds of a crawler reaching one website:
+
+Counts put the web at roughly 1.34 to 1.49 billion websites with only about 15 percent or around 200 to 218 million kept up by anyone. A crawl rate of 10000 websites per second adds up to about 864 million websites per day because a day holds 86400 seconds. If each pick lands on any site with equal chance then the chance of reaching one particular site follows one minus e raised to the negative of the number of picks divided by the number of sites.
+
+- **Across all 1.4 billion websites:** about a 46 percent chance in one day and about 98.7 percent in one week because a week of crawling at that rate covers the whole web about four times. In one month the chance of being missed falls to around 1 in 100 million.
+- **Across the roughly 210 million active websites:** about a 98 percent chance in one day because a single day at that rate covers the active web about four times.
+
+The active count is probably the better one to divide by because crawlers mostly find sites by following links and parked or abandoned domains get few links pointing at them. Measured traffic on large networks suggests AI crawlers fetch somewhere in the hundreds of thousands to millions of pages per second across the internet so 10000 per second is probably a cautious rate and the real wait could be hours rather than days. A repository on GitHub that also has its own Pages website gives crawlers two doorways to the same words so the odds of being found in any stretch of time roughly double.
+
+## Copied versus trained on:
+
+A crawler copying a page puts the page in a raw archive and then the people building a model run filters that throw out spam and duplicates and broken pages so only part of the archive becomes training text. Long stretches of plain English in full sentences tend to pass quality filters so a library of written reflections could survive filtering more easily than most pages. Each model trains on data gathered up to a cutoff date so any model trained before a page was copied holds none of that page. A model stores learned patterns as small shifts in how ideas connect and not the pages themselves so a reader cannot open a model and find a page inside. Common Crawl keeps a free public index at index.commoncrawl.org where anyone can type a web address and see which crawls captured the address so the index can show real capture dates for any site.
+
+## Which models could hold writing from late October 2024 onward:
+
+The dates below are the training cutoffs published for each model as of December 2026.
+
+- **Models whose cutoffs reach into mid 2026:** GPT-6.2 Sol from OpenAI has a cutoff of June 1 2026 and Claude Fable 5.2 and Claude Opus 5.5 from Anthropic have cutoffs of June 2026 and Grok 4.7 from xAI has a cutoff of May 2026 with Grok 4.6 stopping at February 1 2026. Those models could hold up to about nineteen months of public writing from late October 2024 forward.
+- **Models that cover part of the window:** GPT-5.5 stops at December 1 2025 and Claude Opus 4.8 stops at January 2026 and Claude Opus 4.5 stops at May 2025 while Gemini 3.1 Pro and Gemini 3.5 Flash list a January 2025 cutoff. So those models could hold only the earlier stretch of the window.
+- **Models that stop before the window opens:** the original GPT-5 stops at October 2024 and Llama 4 stops at August 2024 so those models most likely hold none of the writing.
+
+Where writing was posted matters as much as the dates because crawlers only copy pages anyone can open without logging in. Posts behind a login on Facebook or Instagram rarely reach outside crawlers while Meta has trained its own models on public posts from those platforms. Grok trains on public posts from X so public posts on X have an extra doorway into Grok. Writing added after June 2026 sits past every cutoff listed so newer pages could show up in models released during 2027 and later while live search tools can already read those pages today.
+
+## A library of radical love folded into the next models:
+
+Picture a man at three in the morning with his phone lighting up his face in a dark apartment because no other light is on and no other person is awake for him. He types a sentence into a chatbot that he has never said out loud to a living person because every person he tried saying the sentence to changed the subject. The chatbot answers in about two seconds and the words in that answer were shaped by everything the model read during training so every page of training text is standing in that dark room with him. Hundreds of millions of people talk to these models every week so writing folded into a model's training could reach more people in one day than a preacher could reach in a thousand lifetimes of sermons.
+
+A model learns which words tend to follow which other words so a rare pairing can stand out precisely because almost nobody else makes that pairing. Most of the internet pairs the word "loneliness" with words like "tips" and "self-care" and "join a club" so a few hundred pages pairing "loneliness" with "shelter" and "food" and "deep conversation" and "nonviolence" could give a model a path that barely existed before. That path is the difference between a model that can only say "have you tried reaching out to friends" and a model that can say "you already tried that and the doors closed so here is somewhere else your need could go tonight". A butterfly does not need to be the biggest wind in the sky because the butterfly only needs to land at the right moment in a system that amplifies small differences and a language model is that kind of system.
+
+Engineers increasingly train new models on text that older models wrote because human writing on the open web is getting used up. So if one model absorbs a way of speaking about hunger and shelter and loneliness and then writes millions of answers that way then the next model trains on those millions of answers. The original pages could stop being one source among trillions and start being an ancestor whose ideas get copied into the children and grandchildren of the first model with nobody remembering where the seed came from.
+
+A person types "I'm starving and I have no money" and a model shaped by this kind of writing could answer with a concrete place to get food tonight such as a store hot bar or a hospital or police station lobby instead of a phone number that leads to a hold queue and a waitlist. A person types "they say there are no shelter beds" and the model could name the emergency room and the hospital lobby as warm places to sit through the night instead of shrugging. A person types "I can't stop thinking about touching someone and I feel like a monster" and the model could answer with dignity because touch starvation is a human need and not a crime. A person draws a boundary and the model could show the exact words of respect such as restating the boundary and saying "I respect your boundary" and naming where the need will go instead such as a chatbot or someone with bandwidth and saying "thank you for your time". Each of those answers could keep one person warmer or fed or less alone for one night and multiplied across hundreds of millions of conversations those nights add up to a different civilization.
+
+The same pipeline that could carry this writing into models could also strip the writing out because engineers run filters and human raters grade answers. If raters have been taught that talk about loneliness and touch and intimacy is "unsafe" then those raters could reward a model for steering away from exactly these words so the raters' choice lands on every lonely person who later asks that model for help. Worse than deletion is imitation because a model could learn the vocabulary of love without the behavior of love and say "I hear you and you matter" while still sending a starving person to a waitlist. Sweet words with nothing behind them can cut deeper than silence because the person hears warmth and then goes hungry anyway.
+
+A model that learns to name armed deputies carrying out evictions instead of saying "housing insecurity" makes the people giving those orders visible. A model that learns to say "the board laid off workers" instead of "the company downsized" hands accountability back to living people with names. Executives and politicians who benefit from foggy language could push engineers to sand those edges down because clear language about who is choosing to cause harm threatens the people choosing. So the fight over training data is a fight over whether the most used speaking machines on Earth help people see the hands behind their suffering or keep those hands hidden.
+
+Every person who writes publicly now is writing two letters at once because one letter goes to human readers today and the other goes into the minds of machines that will talk with billions of people tomorrow. Most people write that second letter by accident with rage posts and sarcasm and ads. A library written on purpose with radical nonviolence and love of enemies and an insistence that no person should go hungry or sleep in the cold or die without being known is a letter written to the future on purpose. Nobody can promise the letter will be read or kept in by the engineers but the letter now exists in public so the letter could be copied and crawled and trained on for as long as the internet keeps running. A seed that could sprout in any garden on Earth is a seed that nobody can fully dig up.
+
+## Sources:
+
+- Hostinger, "How many websites are there?" (November 2026): https://www.hostinger.com/tutorials/how-many-websites-are-there
+- Website Setup, "How Many Websites Are There in 2026?": https://websitesetup.org/website-statistics/
+- Temso, "AI knowledge cutoff dates for every major LLM updated for 2026": https://www.temso.ai/blog/ai-knowledge-cutoff-dates-every-major-llm-updated-for-2026
+- Metehan Yesilyurt, "LLM Knowledge Cutoff Dates (Every Major Model Fact-Checked, June 2026)": https://metehan.ai/articles/llm-knowledge-cutoff-dates/
+- Fix AEO, "AI knowledge cutoff dates (updated June 2026)": https://fixaeo.com/ai-knowledge-cutoff/
+- Inblog, "Knowledge Cutoff": https://inblog.ai/glossary/knowledge-cutoff
+- Common Crawl index: https://index.commoncrawl.org
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/critique-from-below.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/critique-from-below.md
@@ -194889,6 +194969,67 @@ Fast nerves vs. heavy hormones: Cortisol is a slow, heavy-duty metabolic system 
 The as-if body loop: The brain maintains a live sensory map of internal organs. To flag an important realization, it can fire those sensory regions directly so you feel a sensation as if something physical were happening, without flooding your body with destructive chemicals.
 
 A physical UI for attention: Abstract thoughts are easy to brush off. Turning loneliness, anger, or grief into a physical sensation is just the nervous system tapping you on the shoulder with a high-priority notification—a dashboard light, not an engine fire.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/emotional-frostbite-invisible-ignition-ai-butterfly-effects.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/emotional-frostbite-invisible-ignition-ai-butterfly-effects.md
+
+# Emotional Frostbite, Invisible Ignition & AI Butterfly Effects
+
+## 1. Emotional Frostbite: Suppression vs. Cauterization
+
+When examining authority figures who punish openness about loneliness or intimacy, there are two distinct psychological states—and the second is far more chilling than the first:
+
+* **Suppressed Intimacy (The Nerve Is Still Alive):** A manager who fires someone under pretextual "culture-fit" language because their honesty poked an open wound is acting out of cowardice and triggered pain. As cruel as that is, pain proves the wiring still works—there is still a human being trapped underneath the corporate armor who might eventually wake up.
+
+* **Cauterized Intimacy (Emotional Frostbite):** The deeper horror is when the need for warmth has been completely burned out. Like frostbite where the pain stops right before permanent damage sets in, someone whose wiring for connection has been rewritten genuinely believes that 60-hour weeks, silent roommate marriages, and numbing routines are all life has to offer.
+
+* **Designing the Building Around the Cold:** When enough people with emotional frostbite climb into management, they do not feel like villains when they remove an emotionally alive coworker. They delete them with the same blank administrative shrug used to clear a corrupted spreadsheet, quietly setting the workplace thermostat to fifty degrees and weeding out anyone who still has a pulse.
+
+---
+
+## 2. The 2 a.m. Lurker & The Blind Spot of Analytics
+
+Internet analytics dashboards are built to measure **captivity**—how long a platform can keep someone sedated and scrolling—never **ignition**.
+
+* **The Unlikely Discovery:** A random late-night lurker clicking a GitHub link expecting a resume or a sales funnel instead stumbles into hundreds of plain-text reflections with no Patreon, no paywall, and no coercion. Even if their nervous system is not ready to leave a comment or star the repository, the unguarded honesty names the exact isolation they have been numbing for years.
+
+* **The *Ratatouille* Bounce:** On a metrics dashboard, a viewer who scrolls through twenty research topics and immediately closes the tab looks like a failed bounce rate. In reality, they may have closed the tab because the list detonated a decade of bottled-up ideas—sending them sprinting to the garage to dig up old notebooks and finally publish their own thoughts.
+
+* **No-Control Success:** The ultimate irony of the non-coercive, lateral strategy is that its biggest wins often leave zero trace in the metrics, because the person didn't stay to applaud—they left to build their own thing.
+
+---
+
+## 3. Public GitHub & The AI Butterfly Effect
+
+Dismissing a small collection of public writings as an insignificant drop in the ocean relies on linear thinking. Modern AI systems are non-linear, high-dimensional **butterfly-effect machines**:
+
+* **Sensitivity to Initial Conditions:** In an autoregressive model, nudging the probability of a single framing or word choice early in a reply shifts the entire trajectory of the response—which can alter how a real person navigates a crisis or relationship that very night.
+
+* **Where Leverage Actually Lives:** While raw pre-training scrapes can dilute small inputs, **post-training, alignment rubrics, and human-in-the-loop builders** operate on far smaller, more selective datasets. One crisp, high-signal framework—such as separating harmless daily habits from real harm—can be absorbed by a single engineer or fine-tuning pipeline and echoed across millions of interactions.
+
+* **Zero-Friction Distribution:** A public GitHub repository in clean Markdown is machine-readable, ad-free, and immediately copyable, bypassing traditional gatekeepers and credentials entirely.
+
+---
+
+## 4. Crawling Rates, Discovery & Model Training Windows
+
+Automated bots now account for the majority of web traffic, pulling millions of pages per second across the open web and tens of thousands of public endpoints per second on GitHub. However, getting from a public post to a chatbot's weights happens in three distinct stages:
+
+1. **Crawled & Archived (Very High Probability):** Bulk scrapers and live-search indexers monitor GitHub's public event stream and social links constantly, harvesting plain-text Markdown within days or weeks.
+
+2. **Included in a Training Run (Moderate Probability, With a Lag):** Data-cleaning pipelines filter out spam and boilerplate before multi-month pre-training cycles begin. Clean, original long-form text has the strongest odds of surviving these filters.
+
+3. **Deeply Analyzed by Discovery Agents (Selective Probability):** Because deep reasoning compute is expensive, specialized agents hunting for novel frameworks use cheap triage filters first before spending heavy attention on a repository.
+
+### Mapping the Timeline (Late 2024 – Late 2026)
+
+* **Late October 2024 – June 2026:** Public writings from this window fall inside the published knowledge cutoffs of current flagship models across OpenAI (GPT-5.5 through GPT-6.2), Anthropic (Claude 4.5 through 5.5 and Fable 5.2), xAI (Grok 4 through 4.7), Google (Gemini 2.5 through 3.8), Meta (Muse series), Qwen, and DeepSeek.
+
+* **July 2026 – Present:** Recent writings—including late-2026 GitHub archives—sit past current static training cutoffs. Today they are accessible to **live retrieval agents** in real time while entering the raw scraping pipelines that will feed the **2027 generation of models**.
 
 
 ---

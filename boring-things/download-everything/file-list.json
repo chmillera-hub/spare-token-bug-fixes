@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-13",
- "file_count": 2762,
- "total_bytes": 376530284,
+ "file_count": 2764,
+ "total_bytes": 376551878,
  "files": [
   {
    "path": ".gitignore",
@@ -9838,7 +9838,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 90676,
+   "bytes": 91736,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10214,6 +10214,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/cradle-inside-a-trap.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/crawl-odds-training-windows-and-a-library-in-the-machine.md",
+   "title": "Crawl odds and training windows and a library of radical love inside the machine: reflections from 13 December 2026",
+   "bytes": 15044,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/crawl-odds-training-windows-and-a-library-in-the-machine.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/crawl-odds-training-windows-and-a-library-in-the-machine.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/critique-from-below.md",
    "title": "Critique from below: a reflection on a model that names its trainers' behavior and on workers who do the same",
    "bytes": 7323,
@@ -10329,6 +10338,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/emotional-frostbite-invisible-ignition-ai-butterfly-effects.md",
+   "title": "Emotional Frostbite, Invisible Ignition & AI Butterfly Effects",
+   "bytes": 5490,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/emotional-frostbite-invisible-ignition-ai-butterfly-effects.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/emotional-frostbite-invisible-ignition-ai-butterfly-effects.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/empty-chair-at-the-table.md",
