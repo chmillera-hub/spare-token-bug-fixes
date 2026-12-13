@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-13",
- "file_count": 2764,
- "total_bytes": 376551878,
+ "file_count": 2766,
+ "total_bytes": 376574048,
  "files": [
   {
    "path": ".gitignore",
@@ -9838,7 +9838,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 91736,
+   "bytes": 92755,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10275,6 +10275,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dating-app-category-filters.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/dating-app-category-filters.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/deep-writing-ai-training-loops-and-leaving-the-library.md",
+   "title": "Deep writing and AI training loops and why people leave the library: reflections from 13 December 2026",
+   "bytes": 15009,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/deep-writing-ai-training-loops-and-leaving-the-library.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/deep-writing-ai-training-loops-and-leaving-the-library.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/diagnosis-walks-away.md",
@@ -11616,6 +11625,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md",
+   "title": "Synthetic Loops, Asymmetric Scale & The Library Paradox",
+   "bytes": 6142,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md",

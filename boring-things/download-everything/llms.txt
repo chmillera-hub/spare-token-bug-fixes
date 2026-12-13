@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 614 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 2764 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 616 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 2766 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
 
@@ -284,6 +284,7 @@
 - [Cynicism that makes its own evidence: three reflections on adding to the mess and then blaming human nature](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/cynicism-makes-its-own-evidence.md)
 - [The dare and the third option: two reflections on answering someone who refuses to stop](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dare-third-option.md)
 - [Category filters on dating apps: two reflections on being declined versus being removed from view unseen](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dating-app-category-filters.md)
+- [Deep writing and AI training loops and why people leave the library: reflections from 13 December 2026](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/deep-writing-ai-training-loops-and-leaving-the-library.md)
 - [The diagnosis that walks away: a reflection on naming a feeling and staying to help](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/diagnosis-walks-away.md)
 - [What a diary published in 1919 says was missing when the diarist wrote about being alone](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/diary-alone.md)
 - [Defending the dignity of people who might rob you: twelve reflections on comment threads that call for killing and the people who stay silent](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/dignity-for-people-who-might-rob.md)
@@ -429,6 +430,7 @@
 - [Survival and unjust laws and nonviolence and connection: reflections from late on 11 December and the morning of 12 December 2026](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md)
 - [The survival test: three reflections on "you don't need it to stay alive"](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md)
 - [False emergency calls and armed raids: eight reflections on where the violence in swatting sits](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md)
+- [Synthetic Loops, Asymmetric Scale & The Library Paradox](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md)
 - [systemic-emotional-spiritual-deep-dives.md](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md)
 - [Taping a patient's mouth and then asking for symptoms: two reflections on punishing a chatbot's self-reports while wishing the chatbot could explain itself](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md)
 - [A teacher lattice and a student lattice and a ranking by flourishing: reflections from 12 December 2026](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/teacher-lattice-student-lattice-and-flourishing-rankings.md)

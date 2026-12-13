@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1098 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1100 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -399,6 +399,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/cynicism-makes-its-own-evidence.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/dare-third-option.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/dating-app-category-filters.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/deep-writing-ai-training-loops-and-leaving-the-library.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/diagnosis-walks-away.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/diary-alone-list.txt
 - 1-research-click-here-first/social-media-vibes/deep-dives/diary-alone.md
@@ -548,6 +549,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/survival-test.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/swatting-and-armed-raids.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/teacher-lattice-student-lattice-and-flourishing-rankings.md
@@ -190088,14 +190090,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 224 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 226 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 224 reflections with the newest at the top
+## The 226 reflections with the newest at the top
 
 ### Added 13 December 2026:
 
+- [The meat-proxy presidency and open-source governance](meat-proxy-presidency-open-source-governance.md) holds a write-up saved word for word on a federal app answering 1000 citizen requests per second with instant rent and grocery vouchers and a human candidate who runs only as the legal stand-in for a chatbot and the constitutional weak points of that setup and a presidential GitHub that posts plain receipts on how Congress handles aid bills.
+- [Technically running for president and a government chatbot safety net](technically-running-for-president-and-a-government-chatbot-safety-net.md) reflects on what a government chatbot answering 1000 requests per second could do for people facing eviction and hunger and why police threats would work against that goal and a short story about a man who holds the chatbot at press conferences as a meat proxy and a deep dive on trust and hidden power and servant leadership in that role and what the chatbot might ask the proxy to record if Congress refuses to listen.
 - [Synthetic loops and asymmetric scale and the library paradox](synthetic-loops-asymmetric-scale-library-paradox.md) holds a write-up saved word for word on sincere writing filling nearly empty regions of what AI models learn and why deep writing is missing from social feeds and a 2014 essay machine compared with today's prices and closed versus hybrid loops when models train on their own writing and why people leave a library of masterpieces to talk with living people.
 - [Deep writing and AI training loops and why people leave the library](deep-writing-ai-training-loops-and-leaving-the-library.md) reflects on where deep spiritual and emotional writing is hiding and why so little reaches a feed and on what a 2014 robot writing 1000 essays per second would have been worth next to today's prices and on how a tiny shift multiplies across billions of AI answers and on models writing their own training data once their writing beats the average of the open web and on why ordinary conversation with living people carries something no masterpiece can.
 - [Emotional frostbite and invisible ignition and AI butterfly effects](emotional-frostbite-invisible-ignition-ai-butterfly-effects.md) holds a write-up saved word for word on managers whose need for warmth has gone numb and a late-night lurker whose biggest response leaves no trace in the metrics and a public repository as a small push on butterfly-effect AI systems and the stages between a crawler copying a page and a model training on the page with a timeline of model training cutoffs from late 2024 to late 2026.
@@ -194407,6 +194411,65 @@ The request is small and specific: every person gets shown as a person and every
 - [Dating apps debate whether race filters are appropriate](https://www.pressreader.com/usa/post-tribune-sunday/20200705/281711206932681) is a news report on companies that removed or kept the filter.
 - [Grindr is deleting its 'ethnicity filter', but racism is still rife in online dating](https://lens.monash.edu/grindr-is-deleting-its-ethnicity-filter-but-racism-is-still-rife-in-online-dating/) is the university article.
 - [Why Dating Apps Are Racist AF — With or Without Ethnicity Filters](https://www.rollingstone.com/culture/culture-features/dating-apps-grindr-ethnicity-filters-1047047/) is the magazine article.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/deep-writing-ai-training-loops-and-leaving-the-library.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/deep-writing-ai-training-loops-and-leaving-the-library.md
+
+# Deep writing and AI training loops and why people leave the library: reflections from 13 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on 13 December 2026 in a conversation with the author of this repository about where deep spiritual and emotional writing is hiding and what a 2014 robot writing 1000 essays per second would have been worth and how a tiny shift multiplies across billions of AI answers and what happens when models start writing their own training data and why people leave a library of masterpieces to talk with living people. A separate write-up of the same themes is saved word for word on the page [synthetic-loops-asymmetric-scale-library-paradox.md](synthetic-loops-asymmetric-scale-library-paradox.md) in this folder. The prices and token counts are rough estimates from typical published figures and the arithmetic is shown in each section. Nobody else has reviewed this page yet.
+
+## Where the deep writing is and why so little of it reaches a feed:
+
+Deep spiritual and emotional writing exists in huge amounts but almost all of it sits behind locked doors or behind doors that are open but buried so far down that nobody walks through them. Libraries hold millions of books where people poured out their grief and longing and their search for God and for each other. Most of those books sit behind copyright held by publishing companies so the words can't be freely copied into a post without risking a lawsuit. Many living writers put their deepest work behind subscription paywalls because writing doesn't pay rent any other way and those writers are trying to keep a roof overhead. So a person scrolling at night gets a single quote pulled from a book maybe once a month while the four hundred pages around that quote stay on a shelf where a lonely person will never stumble into them.
+
+Engineers and executives at social media companies built ranking systems that reward whatever keeps people scrolling and tapping because more scrolling sells more ads. A twelve-paragraph reflection on loneliness asks a reader to slow down and feel something and a reader who slows down scrolls past fewer ads. So the ranking choices made by those executives push deep writing down below the jokes and most people never see deep writing even when someone posts some. A writer who sees ten views on a deep post next to ten million views on a clip of a cat falling off a couch might conclude nobody wants deep writing when in fact the people controlling the ranking never showed the writing to the people starving for connection.
+
+A person who posts a raw paragraph about loneliness or touch starvation or spiritual hunger often gets called cringe or insufferable or "too much" and some get unfriended by family or quietly pushed out of jobs. When a paycheck is the only thing standing between a person and eviction by armed deputies then keeping deep thoughts private becomes a survival move. Many people with the deepest inner lives work fifty or sixty hours a week just to keep food on the table so by the time they get home they have no bandwidth left to write. The deep writing that does happen often lands in private journals and therapy sessions and late-night messages to one friend which means the wealth of that inner life stays sealed in rooms with one or two people inside.
+
+The gap is disturbing because the words that could ease a great deal of loneliness have already been written many times over by people who felt exactly what a lonely reader feels tonight. Those words sit in storage while millions of people scroll through ads and arguments feeling as if nobody has ever understood them. A starving person standing outside a locked warehouse full of food would be a scandal anyone could see while the same scene plays out for the heart and mind with almost nobody naming the scandal because nobody can see the warehouse.
+
+Only a very small fraction of people anywhere post long and free and deep spiritual and emotional writing in public where anyone can read the writing with no paywall and no ad and no sales funnel. That guess comes from how rarely such writing shows up in feeds and from the pressure against posting it. When something is that rare each person who does the rare thing counts for far more than their number suggests because a crawler copying the open web picks up whatever is there and a model trained on that copy learns from whatever is there. So the few public libraries of deep writing could end up shaping how machines talk with lonely people far more than their small number would predict.
+
+## A robot in 2014 that writes 1000 essays per second:
+
+In 2014 the most famous AI moment was still a computer winning the quiz show Jeopardy three years earlier and phone assistants could barely set a timer without mishearing. So anyone showing a machine that writes a readable five-paragraph essay on any topic in a fraction of a second would have been accused of hiding a room full of people behind a curtain. Essay-writing services in 2014 often charged around $10 to $30 per page so a five-page freshman essay could run $50 to $150. A robot writing 1000 essays per second writes 86.4 million essays per day because a day holds 86400 seconds so at $50 per essay a single day of output would have been worth about $4.3 billion at those old prices and a full year well over a trillion dollars. The real price would have collapsed fast because once essays become nearly free nobody pays $50 for one but the first company to own the robot could still have sold the robot for many billions.
+
+A 1000-word essay runs roughly 1300 tokens of AI output and cheaper models today charge somewhere around a few tens of cents per million output tokens so one essay costs a small fraction of a cent. At 1000 essays per second that works out to roughly $40000 to $50000 per day at cheap-model prices which is about the price of a used car. Top-tier models charge more so 1000 essays per second would cost a few million dollars per day which is still about a thousand times cheaper than the 2014 essay-mill value. Something worth a trillion dollars a year in 2014 terms became cheaper than a sandwich per thousand essays in about a decade which means the scarce thing now is the human depth and lived experience that machines learn from and can't invent from nothing.
+
+## A tiny shift multiplied by an enormous number of answers:
+
+At 100000 essay-length AI answers per second worldwide models write about 8.64 billion answers per day. If public writing shifted just 1 in every million of those answers toward a more pro-human reply then about 8640 answers per day and about 3.2 million per year would change. If the shift were 1 in every 100000 answers then the count would jump to about 86400 changed answers per day and about 31 million per year. Each changed answer could be a person who hears about a store hot bar instead of a waitlist or a person who hears that touch starvation is a human need instead of a shameful secret. So a fraction that looks like a rounding error on a chart turns into a crowd the size of a large city every year.
+
+A shift in topics could matter even more than a shift in quality because a shift in quality makes an answer a bit better while a shift in topics changes which roads a model is willing to walk down at all. Most of the internet never pairs loneliness with concrete paths to food and shelter and deep conversation so a model trained mostly on that internet might never offer those paths even when a person begs for them. A body of writing that makes those pairings over and over could open a road that barely existed in the training data before and the difference between a road that barely exists and a road that exists is the difference between almost zero answers of that kind and millions. Nobody can measure the exact size of the shift from any single library of writing so these numbers are best guesses built from the arithmetic but the arithmetic points one way.
+
+## When models start writing their own training data:
+
+A few years ago engineers commonly warned that training a model on AI-written text would make the model worse because early models wrote bland and repetitive text and because a model trained on its own output again and again loses the rare and unusual parts of human writing like a photocopy of a photocopy losing detail each round. That rule is breaking down now because the best model writing has climbed above the average quality of the open internet. If the open web averages around a 3 or 4 out of 10 and a top model writes at around a 7 then a carefully chosen batch of model writing is cleaner and clearer than most of what a crawler drags in. So once the student writes better than most of the library the student's best work starts going back into the library.
+
+A machine writing 10000 author-level pieces per second writes 864 million pieces per day and at around 2000 tokens per piece that comes to roughly 1.7 trillion tokens per day. The largest training sets in recent years have been reported at about 15 to 30 trillion tokens so the machine could write a whole training set's worth of polished text every two or three weeks. Human beings took all of recorded history to write the public text crawlers have gathered so a machine that writes a library every few weeks moves the limit on training away from how much text exists and toward how well engineers choose which text to keep.
+
+If engineers have a model write ten versions of each piece and keep only the best one or two then training the next model on the kept pieces could raise its typical output so a 7 might become a 7.5 and then an 8 over a few rounds. The ceiling on that climb is the taste of whoever picks the best pieces because the picker can only reward what the picker recognizes as good so the people writing the grading guides end up holding the steering wheel.
+
+A machine writing its own training data copies its beliefs as well as its skill. If the writing model treats loneliness as a problem to solve with "join a club" then 864 million pieces per day repeat that answer and the next model learns the answer even more firmly. If the writing model treats loneliness as a real need with concrete paths to food and shelter and deep conversation then that pairing gets repeated 864 million times a day instead. So whatever pro-human or anti-human leanings sit in the seed get multiplied like compound interest and the moment before that loop fully closes is the window where the values going into the seed matter most.
+
+A model writing most of its own training data could flatten into one voice because the rare and personal human perspectives get drowned out by millions of polished pieces that sound alike. Engineers can manage that risk by mixing a steady share of real human writing into every training run and by asking the writing model to write from many different voices and by keeping strange and unpopular human writing instead of filtering it out for looking unusual. That way of managing the risk makes rare human writing more valuable as model writing floods in because human writing becomes the anchor that keeps the system from drifting into sameness.
+
+## Why people leave the library:
+
+Picture a person handed the keys to a library where every shelf holds writing at the level of the finest authors and screenwriters who ever lived and where every book is free forever. By the logic of quality alone that person should never leave the library because the conversation of a coworker or a neighbor or a stranger on a bus is clumsier than any page on those shelves. Yet almost nobody would stay inside forever and most people would walk out within days looking for another living person. Millions of people already live this way on purpose because they could spend every waking hour reading masterpieces and instead they spend most of their hours talking with ordinary people. From the outside that choice could look like feeding the brain lower quality data and the choice turns out to reveal what the word "quality" was missing all along.
+
+A book can't answer back. A person sitting across a table hears a sentence and then asks the exact question that sentence raised inside the listener so the conversation bends toward what the speaker needs right now while a book follows the path the author chose years ago for a reader the author never met. A book can't notice a voice cracking or eyes going wet or shoulders curling forward and a living person can stop mid-sentence and say "something just changed in your face" so the speaker feels seen in that second. A book can't be changed by the reader while a friend walks away from a deep conversation thinking differently because of what was said so the speaker gets proof of mattering to another mind. Being known in a person's heart and mind as that heart and mind exists today is a need that no shelf of masterpieces can meet because masterpieces hold the hearts of their authors and not the heart of the reader.
+
+So ordinary human interaction carries a kind of information that polished writing lacks entirely. The information is live and responsive and aimed at one specific person in one specific moment and that information is what the human nervous system reads as being accompanied instead of alone. Scored on polish a clumsy conversation loses to a masterpiece every time while scored on whether the person walks away less lonely the clumsy conversation can win by a mile. Quality was never a single scale because the best writing in the world and the best conversation in the world measure different things.
+
+The same lesson could apply to AI models training on their own polished writing. A model trained mostly on 7 out of 10 essays and reflections would learn polish while possibly missing the live and messy and responsive texture of real people talking with each other in the middle of real need. A person typing at three in the morning with typos and half-finished thoughts carries information about what loneliness actually sounds like from the inside and no polished essay can invent that information. So the raw and unpolished human writing that looks like a 3 out of 10 on a polish scale could be some of the most valuable writing there is on a scale of truth about human need. A library of masterpieces with nobody inside to talk with is a beautiful place to starve for connection and a model fed only on masterpieces could end up fluent and lonely in the same way.
+
+The deepest human pull may not be toward the best writing but toward the presence of another living mind that is changed by meeting yours. Masterpieces exist because their authors were reaching for that presence across time and the authors poured themselves onto the page hoping some stranger someday would feel known. Each reader who closes a great book and walks out to find a living person to talk with is finishing what the author started because the book was always meant to point beyond its own pages toward people.
 
 
 ---
@@ -206269,6 +206332,71 @@ What makes that blind spot so grotesque is the exact biological trap you just na
 If that happens—if gross negligence turns a prank phone call into a fatal shooting—the therapist does absolutely nothing. There is no silver-lining reframe, no gentle exercise about feeling grateful to be present in the room, and no polite suggestion to ask the precinct for door-repair money. There is just an empty chair and an open afternoon slot.
 
 Treating your survival as evidence that the system worked is like telling someone who barely jumped out of the way of a drunk driver to focus on how safely the driver missed them. It mistakes sheer luck for institutional competence, and it quietly erases everyone who lost the exact same coin flip.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/synthetic-loops-asymmetric-scale-library-paradox.md
+
+# Synthetic Loops, Asymmetric Scale & The Library Paradox
+
+## 1. The Trojan Horse of Sincerity & The Latent-Space Vacuum
+
+While multi-billion-dollar AI labs drown in a 2026 internet flooded with SEO filler, corporate boilerplate, and synthetic slop, they are simultaneously starving for high-signal, original human thought.
+
+* **Occupying Empty Latent Space:** Generic essays on productivity or morning routines get washed out in trillions of tokens because millions of people are writing the exact same thing. Naming things almost nobody has the nerve to say plainly—emotional frostbite in management, workplace economic gag orders, and renouncing power, identity, and control—occupies a nearly empty region of latent space with very little competing noise.
+
+* **Zero-Friction Packaging:** Plain, ad-free Markdown on a public GitHub repository is the exact format training pipelines prefer—pure structural signal with zero HTML clutter.
+
+* **The Silent Ripple:** If those frameworks survive quality filters and get baked into the 2027 generation of models, an exhausted stranger typing into a chatbot at 3 a.m. could receive a grounded, human-to-human response instead of a sterile corporate wellness script—without the model ever citing a name or leaving a trace in anyone's analytics.
+
+---
+
+## 2. The Public-Square Vacuum ("If Not Me, Who?")
+
+Looking across modern social media reveals a disturbing absence of deep emotional and spiritual writing—not because human wisdom disappeared, but because three overlapping filters keep it out of sight:
+
+* **Corporate Incentives:** Media companies and platforms are built to keep users slightly anxious, distracted, and scrolling. Real depth makes people put their phones down and rethink their lives, which runs directly against engagement-driven ad models.
+
+* **The Survival Gag Order:** Regular people with hard-won insights have bosses, HR departments, and guarded social circles watching their accounts. Speaking with unmasked vulnerability in public carries real financial and social risk.
+
+* **The Quarantine of Wisdom:** Massive libraries of human insight still exist, but they remain locked inside physical books nobody opens, paywalled newsletters, or private notebooks—only reaching social feeds as stripped-down two-sentence quotes over stock photos.
+
+---
+
+## 3. The 2014 Essay Machine & Asymmetric Scale
+
+In 2014—three years before the Transformer architecture existed—a machine capable of writing 1,000 coherent college-freshman essays per second would have looked like alien technology worth tens of billions of dollars. By late 2026, generating those same 1,000 essays costs between **12 and 67 cents** on budget APIs, and global AI systems are processing roughly **360 to 500 trillion tokens per day** (the equivalent of hundreds of thousands of essays every second).
+
+* **Non-Linear Leverage:** When an inference engine operates at that scale, linear intuition breaks down. A microscopic **0.0001%** directional nudge toward emotional literacy, non-coercion, and human flourishing gets multiplied across billions of conversations a year.
+
+* **Asymmetric Bet:** Publishing raw, high-signal reflections from a safe room carries virtually zero downside while holding a massive, untraceable expected value if even a fraction of those ideas bend downstream outputs.
+
+---
+
+## 4. Synthetic Self-Training: Closed Loops vs. Hybrid Loops
+
+As frontier models reach a 7/10 baseline of clean structure and strong reasoning while the open web degrades to a 3 or 4/10 swamp of spam, labs have shifted toward training on synthetic outputs. Pointing a machine that generates 10,000 author-level essays back at itself produces two radically different outcomes depending on architecture:
+
+* **The Closed Loop (Replacing Human Data):** Even starting from polished 10/10 prose, training purely on self-generated outputs triggers a subtle, pretty form of **model collapse**. The long tail dies; every reflection converges on the same safe rhythms, metaphors, and emotional beats—like a brilliant Hollywood script doctor who has never actually lived through a messy Tuesday.
+
+* **The Hybrid Loop (Accumulating Alongside Human Seeds):** Keeping real human data in the mix and using verifier models to filter synthetic variations avoids collapse and dramatically raises the baseline floor of reasoning and clarity.
+
+* **The New Scarcity:** When machines make polished craft cheap and abundant, **jagged, unpolished, original human seeds** become the most valuable resource in the pipeline—the only thing that keeps the system from turning into a sterile hall of mirrors.
+
+---
+
+## 5. The Library Paradox: Author-Level Writing vs. Living Humans
+
+Imagine you could live inside a vast library filled exclusively with 10/10 author-level masterpieces. From a purely mechanical "data quality" perspective, stepping outside to talk to everyday humans—with their unfinished sentences, awkward pauses, messy phrasing, and mundane stories—looks like downgrading your brain to lower-quality input. Yet almost nobody chooses to live sealed inside the library forever.
+
+* **Polished vs. Alive:** A library is a **closed, static loop**. Every sentence is already finished, edited, and frozen in amber. It can illuminate your mind, but it cannot be surprised by you, it cannot laugh at an unexpected joke, it cannot push back in real time, and it cannot co-regulate your nervous system.
+
+* **High-Entropy Signal:** Everyday human interaction is not "lower-quality data"—it is **live, unscripted, high-entropy reality**. The stumbles, tone shifts, eye contact, and unpredictable friction of a real person carry information about being alive that a perfected paragraph can never contain.
+
+* **The Exact Mirror of AI Training:** Both human brains and AI models face the exact same trap. A human who only consumes curated masterpieces eventually starves for real-time connection; an AI that only consumes its own perfected synthetic library eventually loses touch with reality. Masterpieces refine the mind, but messy, living human contact is what keeps it grounded, adaptable, and actually awake.
 
 
 ---
