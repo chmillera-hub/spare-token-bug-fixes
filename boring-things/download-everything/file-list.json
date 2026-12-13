@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-13",
- "file_count": 2766,
- "total_bytes": 376574048,
+ "file_count": 2768,
+ "total_bytes": 376604062,
  "files": [
   {
    "path": ".gitignore",
@@ -928,7 +928,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/number-ladder.html",
    "title": "number-ladder.html",
-   "bytes": 73425,
+   "bytes": 73490,
    "type": "html",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.html",
@@ -937,7 +937,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/number-ladder.md",
    "title": "A ladder of 356 numbers and the near misses and the 163 family found along the way",
-   "bytes": 11755,
+   "bytes": 14282,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.md",
@@ -955,7 +955,7 @@
   {
    "path": "1-research-click-here-first/data-experiments/ranked-numbers.md",
    "title": "Every number on the ladder ranked from largest to smallest",
-   "bytes": 61619,
+   "bytes": 61689,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/ranked-numbers.md",
@@ -10979,6 +10979,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/meaning-after-role.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/meat-proxy-presidency-open-source-governance.md",
+   "title": "The Meat-Proxy Presidency & Open-Source Governance",
+   "bytes": 6554,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/meat-proxy-presidency-open-source-governance.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/meat-proxy-presidency-open-source-governance.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/mentor-in-the-swamp.md",
    "title": "A mentor in the swamp and a potter on the mountain: reflections on teaching one or two people deeply",
    "bytes": 4648,
@@ -11661,6 +11670,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/teacher-lattice-student-lattice-and-flourishing-rankings.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/teacher-lattice-student-lattice-and-flourishing-rankings.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/technically-running-for-president-and-a-government-chatbot-safety-net.md",
+   "title": "Technically running for president and a government chatbot safety net: reflections from 13 December 2026",
+   "bytes": 20733,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/technically-running-for-president-and-a-government-chatbot-safety-net.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/technically-running-for-president-and-a-government-chatbot-safety-net.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md",
@@ -20701,7 +20719,7 @@
   {
    "path": "boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json",
    "title": "number_ladder_values.json",
-   "bytes": 54306,
+   "bytes": 54371,
    "type": "json",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json",

@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1100 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1102 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -477,6 +477,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/loyalty-test.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/master-rosetta-stone-lattice-flourishing-rankings.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/meaning-after-role.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/meat-proxy-presidency-open-source-governance.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/mentor-in-the-swamp.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/mind-as-enzyme.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/more-enemies-or-fewer.md
@@ -553,6 +554,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/systemic-emotional-spiritual-deep-dives.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/taped-mouth.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/teacher-lattice-student-lattice-and-flourishing-rankings.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/technically-running-for-president-and-a-government-chatbot-safety-net.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/text-is-the-vessel.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/text-only-advisor-and-public-writer.md
@@ -11019,6 +11021,16 @@ The programs number_ladder_pair_search.py and number_ladder_triple_search.py com
 
 A public list of almost integers supplied 11 more records which were each recomputed at 320 digits. The tightest overall is the sum of floor(n × tanh π) ÷ 10^n which copies 1/81 for 268 decimal places because tanh π = 0.9963 sits close to 1. Next are e^(π√652) and the nested cosine cos(π cos(π cos(ln(π + 20)))) which lands within 3.9 × 10^−35 of −1 because each cosine squares the leftover from e^π − π ≈ 20. The tightest pure coincidence is (e^π − ln 3) ÷ ln 2 − 4/5 against 31 and close behind are 163 ÷ ln 163 against 32 and 35 × √π × ln 2 against 43. The near miss (1782¹² + 1841¹²)^(1/12) against 1922 can never be exact because the twelfth-power version of a² + b² = c² was proven impossible in 1995.
 
+## The Divine ratio axiom: length ÷ width = √3 🧌
+
+The author proposed an axiom for the ribbon picture of physics: every Möbius strip's length divided by its width equals √3 = 1.7320508… which is also the proven lower limit for smooth paper Möbius strips (a paper strip has to be longer than √3 times its width).
+
+- **The axiom blocks zero and infinity:** the rule divides by width so width can never be zero and length = √3 × width can never be zero either. If both shrank to zero the rule would read 0 ÷ 0 and if both grew to infinity the rule would read infinity ÷ infinity and neither has a value so the axiom works like a fixed gear ratio on an axle that snaps if either gear reaches zero teeth or infinitely many teeth.
+- **The axiom allows endless shrinking and growing:** a pure ratio describes shape and not size so a fixed smallest size (such as the Planck length 1.616255 × 10^−35 meters which is the size where today's theories of gravity and quantum physics stop working together though no experiment has shown it to be a real smallest step) and a fixed largest size are needed to stop shrinking or growing forever.
+- **The troll in the axiom:** no two whole numbers divide to exactly √3 because length × length = 3 × width × width would need an even count of the prime 3 on one side and an odd count on the other side. A universe built from whole Planck steps could therefore never hold a strip that obeys the axiom exactly. Tiled strips could only chase √3 with fractions such as 7/4 and 26/15 and 97/56 and 1351/780 and 13775/7953 (off by 0.0000000091) without ever landing.
+- **The smallest tiled strips:** with whole Planck steps and the paper rule that length must be more than √3 times width the shortest allowed strips are 1 by 2 and 2 by 4 and 3 by 6 (ratio 2) then 4 by 7 (ratio 1.75) and the shortest allowed ratio creeps down toward √3 from above as strips widen.
+- **Decimals as the shadow:** every decimal that stops misses √3 because a stopping decimal is a fraction in disguise. 1.732 falls short by 0.0000508 and each added digit shrinks the miss about ten times so the miss never reaches zero. √3 is still written exactly in other languages: as twice the height of an equilateral triangle with sides of 1 and as the diagonal of a cube with edges of 1 and as the continued fraction 1 + 1/(1 + 1/(2 + 1/(1 + 1/(2 + …)))) which repeats 1 and 2 forever. Under the axiom the shape holds the true value and every decimal measurement is a near miss of that truth.
+
 
 ---
 
@@ -11081,7 +11093,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Every number on the ladder ranked from largest to smallest
 
-> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 as a plain list of all 356 numbers in the app number-ladder.html in this folder after the author of this repository asked for the full ranking with descriptions in a markdown file. The math values were computed at 30 to 40 digits and the physics values are the 2022 recommended values (see the page number-ladder.md in this folder for the findings and the programs). The program number_ladder_markdown.py rebuilds this page whenever the ladder changes. No other person has reviewed the page.
+> **About this page:** One AI model (Claude) wrote this page on 12 December 2026 as a plain list of all 355 numbers in the app number-ladder.html in this folder after the author of this repository asked for the full ranking with descriptions in a markdown file. The math values were computed at 30 to 40 digits and the physics values are the 2022 recommended values (see the page number-ladder.md in this folder for the findings and the programs). The program number_ladder_markdown.py rebuilds this page whenever the ladder changes. No other person has reviewed the page.
 
 Each line shows the rank and the value (with its unit where one applies) and the name and the group in brackets and then the reason the number is on the ladder. Values with units change rank when the units change so their order is for fun rather than meaning. Biology values are typical sizes rather than exact constants.
 
@@ -11181,321 +11193,320 @@ Combinations that nearly equal another number ranked from the tightest miss to t
 - **42. 30031** · 2 × 3 × 5 × 7 × 11 × 13 + 1 (the 163 and 744 family): 2 × 3 × 5 × 7 × 11 × 13 + 1 = 59 × 509 which shows that adding 1 to a product of primes need not give a prime.
 - **43. 25812.8074593 ohm** · Von Klitzing constant (physics universal): The quantum of electrical resistance h ÷ e². Exact by definition.
 - **44. 10005** · The number under the root in the π fractions (the 163 and 744 family): 640320 = 64 × 10005 so √10005 is the only root in the π fractions.
-- **45. 10000** · 10000 most common English words (counting): Knowing the 10000 most common English word families covers a little more than 98 percent of the words in ordinary written text because research on word lists found 8000 to 9000 word families reach 98 percent of written text and 6000 to 7000 reach 98 percent of spoken text. The author also uses 10000 as a rough size for the common behaviors a widely experienced person knows and pictures a grid of 10000 words by 10000 behaviors.
-- **46. 9232** · Collatz peak from 27 (repeated rules): The highest value the Collatz path from 27 reaches before falling to 1.
-- **47. 7294.29954171** · Alpha particle-electron mass ratio (physics pure ratios): An alpha particle weighs this many electrons.
-- **48. 5280** · The 67 whole number (the 163 and 744 family): e^(π√67) ≈ 5280³ + 744. Also the feet in a mile by pure coincidence.
-- **49. 3477.23** · Tau-electron mass ratio (physics pure ratios): A tau weighs this many electrons.
-- **50. 2143.000003** · 22 × π⁴ (near misses and gaps): Nearly equals 2143 with a gap of 1.3 × 10^−07 percent. The same coincidence as (9² + 19²/22)^(1/4) ≈ π written with the fourth power.
-- **51. 1922.0** · (1782¹² + 1841¹²)^(1/12) (near misses and gaps): Nearly equals 1922 with a gap of 2.3 × 10^−09 percent. A near miss to a² + b² = c² with twelfth powers. It can never be exact because the twelfth-power version of a² + b² = c² was proven impossible in 1995.
-- **52. 1838.683662** · Neutron-electron mass ratio (physics pure ratios): A neutron weighs this many electrons.
-- **53. 1836.15267343** · Proton-electron mass ratio (physics pure ratios): A proton weighs this many electrons.
-- **54. 1728** · j-function value at the square point (the 163 and 744 family): 12³ and the j-function's value at the point i which marks the square symmetry.
-- **55. 1364.000733** · phi¹⁵ (golden ratio notes): From the author's golden ratio notes. Equals 610 phi + 377 and sits just above the whole number 1364 because phi¹⁵ − phi^(−15) = 1364 exactly.
-- **56. 1024.0** · 2¹⁰ (near misses and gaps): Nearly equals 10³ with a gap of 2.4 percent. Why a kilobyte is close to a thousand bytes.
-- **57. 960** · The 43 whole number (the 163 and 744 family): e^(π√43) ≈ 960³ + 744.
-- **58. 939.56542194 MeV** · Neutron mass energy equivalent in MeV (physics particles): The neutron's mass as energy.
-- **59. 938.27208943 MeV** · Proton mass energy equivalent in MeV (physics particles): The proton's mass as energy.
-- **60. 744** · The j-function offset (the 163 and 744 family): Built as 3 × 240 + 24 = 24 × 31 from Bernoulli-made pieces and closes the 163 near miss. The j-function's constant offset: e^(π√163) ≈ 640320³ + 744.
-- **61. 720** · Three copies of 240 (the 163 and 744 family): 3 × 240 = 24 × 30 which is the part of 744 made from the eight-dimensional touching number. Also equals 6!.
-- **62. 683 lm W⁻¹** · Luminous efficacy (physics universal): Lumens per watt for green light at 540 terahertz. Exact by definition of the candela.
-- **63. 403.4287758** · π⁴ + π⁵ (near misses and gaps): Nearly equals e⁶ with a gap of 4.38 × 10^−6 percent. A coincidence about 1100 times tighter than zeta(2) against the 90 percent z value.
-- **64. 376.730313412 ohm** · Characteristic impedance of vacuum (physics universal): The resistance empty space offers a passing light wave. Very close to 120π ohms.
-- **65. 248** · Directions of a famous symmetry pattern (the 163 and 744 family): The number of directions of a famous symmetry pattern. 744 = 3 × 248 which is a known curiosity rather than a proven link.
-- **66. 240** · Kissing number in 8 dimensions (geometry): Balls touching one ball in eight dimensions and also the 240 in the j-function's top function. 240 = 8 × 30 where 30 grows out of the Bernoulli number −1/30.
-- **67. 212** · Prime sign walk at one million (primes and zeta): Adding +1 or −1 or 0 for each whole number by its prime factors up to one million gives 212 against the 1000 a coin-flip walk would wander.
-- **68. 206.7682827** · Muon-electron mass ratio (physics pure ratios): A muon weighs this many electrons.
-- **69. 163** · Largest special number 163 (primes and zeta): The last of the nine numbers 1 2 3 7 11 19 43 67 163.
-- **70. 137.82** · Average Collatz steps for odd non-primes (repeated rules): Odd starting numbers that are not prime up to one million.
-- **71. 137.5077641 degrees** · Golden angle (biology): Many plants place each new leaf or seed this far around from the last which equals 360 ÷ phi² and packs seeds without gaps.
-- **72. 137.035999177** · Inverse fine-structure constant (physics pure ratios): About 137 which famously has no known formula.
-- **73. 136.41** · Average Collatz steps for odd primes (repeated rules): Odd prime starting numbers up to one million.
-- **74. 118.019168** · Factorial estimate for 5! (growth and logs): √(2πn) × (n ÷ e)^n at n = 5 against the true 120.
-- **75. 111** · Collatz steps from 27 (repeated rules): 27 takes 111 steps to reach 1 while its neighbors 26 and 28 take 10 and 18.
-- **76. 105.6583755 MeV** · Muon mass energy equivalent in MeV (physics particles): The muon's mass as energy.
-- **77. 72** · Rule of 72 (population growth): The money version of the rule of 70 chosen because 72 divides evenly by 2 and 3 and 4 and 6 and 8 and 9 and 12.
-- **78. 70** · Rule of 70 (population growth): A quantity growing at p percent per year doubles in about 70 ÷ p years because ln 2 ≈ 0.693.
-- **79. 67** · Special number 67 (the 163 and 744 family): One of the nine special numbers. e^(π√67) ≈ 5280³ + 744.
-- **80. 64** · Codons (biology): Three DNA letters chosen from four give 4³ = 64 three-letter words.
-- **81. 50** · Cell division limit (biology): Many ordinary human cells divide roughly 40 to 60 times in a dish before stopping.
-- **82. 46.97871376** · phi⁸ (golden ratio notes): From the author's golden ratio notes. Equals (47 + 21√5) ÷ 2.
-- **83. 46** · Human chromosomes (biology): Typical human cells hold 46 chromosomes in 23 pairs.
-- **84. 43** · Special number 43 (the 163 and 744 family): One of the nine special numbers. e^(π√43) ≈ 960³ + 744.
-- **85. 42.99999863** · 35 × √π × ln 2 (near misses and gaps): Nearly equals 43 with a gap of 3.2 × 10^−06 percent. A pure coincidence with no known reason.
-- **86. 37 °C** · Body temperature (biology): Typical human body temperature.
-- **87. 31.99999874** · 163 ÷ ln 163 (near misses and gaps): Nearly equals 32 with a gap of 3.9 × 10^−06 percent. A pure coincidence with no known reason despite using the special number 163.
-- **88. 31.0** · (e^π − ln 3) ÷ ln 2 − 4/5 (near misses and gaps): Nearly equals 31 with a gap of 1.1 × 10^−08 percent. A pure coincidence with no known reason. Found on a public list of almost integers.
-- **89. 31** · The prime inside 744 (the 163 and 744 family): 744 = 24 × 31 and 31 = 30 + 1. Adding 1 to 30 guarantees no shared prime and 31 being prime is luck.
-- **90. 30** · The 30 inside 744 (the 163 and 744 family): Equals 2 × 3 × 5 and 1 ÷ 30 is the size of the Bernoulli number −1/30 that builds 240 = 8 × 30.
-- **91. 27.211386246 eV** · Hartree energy in eV (physics atoms): The natural unit of energy in atoms measured in electron volts.
-- **92. 24** · Kissing number in 4 dimensions (geometry): Balls touching one ball in four dimensions. The j-function's 24 = 4 ÷ (1/6) from the Bernoulli number 1/6.
-- **93. 23.14069263** · e^π (circle turning): Equals (−1)^(−i) and is proven algebraically independent of π.
-- **94. 20** · Amino acids in the standard code (biology): The 64 codons spell 20 standard amino acids plus stop signals.
-- **95. 19.99909998** · e^π − π (near misses and gaps): Nearly equals 20 with a gap of 0.0045 percent. A famous coincidence with no known reason.
-- **96. 19** · Special number 19 (the 163 and 744 family): One of the nine special numbers.
-- **97. 14.13472514** · First zeta zero height (primes and zeta): The first point where the zeta function equals zero sits at height 14.1347 on the one-half line.
-- **98. 13.605693123 eV** · Rydberg constant times hc in eV (physics atoms): The energy needed to pull the electron out of hydrogen.
-- **99. 12** · Kissing number in 3 dimensions (geometry): Twelve equal balls can touch one ball in space.
-- **100. 11.18033989** · 5√5 (golden ratio notes): From the author's golden ratio notes. Five times √5 and shares its digits with √5/2 shifted one place.
-- **101. 11** · Special number 11 (the 163 and 744 family): One of the nine special numbers.
-- **102. 10.5** · DNA base pairs per helix turn (biology): Typical DNA twists once about every 10.5 base pairs.
-- **103. 9.80665 m s⁻²** · Standard acceleration of gravity (physics universal): The agreed pull of gravity at Earth's surface. Exact by definition.
-- **104. 8.88024338** · Proton-muon mass ratio (physics pure ratios): A proton weighs this many muons.
-- **105. 8.31446261815 J mol⁻¹ K⁻¹** · Molar gas constant (physics universal): The Boltzmann constant times the Avogadro constant. Exact by definition.
-- **106. 7.4** · Blood pH (biology): Human blood stays close to pH 7.4.
-- **107. 7.023992241** · (√5 + 1 ÷ (1 + √2))² (golden ratio notes): From the author's golden ratio notes. Mixes √5 with the silver ratio's flip √2 − 1.
-- **108. 7** · Special number 7 (the 163 and 744 family): One of the nine special numbers.
-- **109. 6.854101966** · phi⁴ (golden ratio notes): From the author's golden ratio notes. Equals (7 + 3√5) ÷ 2.
-- **110. 5.5856946893** · Proton g factor (physics pure ratios): The proton's magnetism compared to a simple spinning charge.
-- **111. 5.263789014** · Ball volume peak in five dimensions (geometry): A ball of radius 1 holds the most volume in five dimensions.
-- **112. 4.828427125** · 2(1 + √2) (golden ratio notes): From the author's golden ratio notes. Twice the silver ratio.
-- **113. 4.795084972** · √5 + 1 + √5/4 + 1 (golden ratio notes): From the author's golden ratio notes. 2 phi plus √5/4 plus 1.
-- **114. 4.669201609** · Chaos constant (no known tie): How fast doubling patterns speed up before chaos.
-- **115. 4.472135955** · 2√5 (golden ratio notes): From the author's golden ratio notes. Twice √5.
-- **116. 4.008506737** · √6 + √5/4 + 1 (golden ratio notes): From the author's golden ratio notes. √6 plus √5/4 plus 1.
-- **117. 3.97259969025** · Alpha particle-proton mass ratio (physics pure ratios): An alpha particle weighs just under four protons.
-- **118. 3.828427125** · Logistic growth three-year window (population growth): A calm three-year cycle suddenly appears inside the chaos at r = 1 + √8.
-- **119. 3.625609908** · Γ(1/4) (growth and logs): The smooth factorial at 1/4. Proven algebraically independent of π and e^π.
-- **120. 3.569945672** · Logistic growth onset of chaos (population growth): Past this growth rate the population rule turns chaotic. The splits before it shrink by the chaos constant 4.669202.
-- **121. 3.449489743** · Logistic growth second split (population growth): The two-year cycle splits into a four-year cycle once r passes 1 + √6.
-- **122. 3.359885666** · Fibonacci reciprocal sum (no known tie): 1/1 + 1/1 + 1/2 + 1/3 + 1/5 + … proven irrational with no closed formula.
-- **123. 3.302775638** · Bronze ratio (quadratic and algebra): The answer of x² = 3x + 1 which equals 3 + 1/(3 + 1/(3 + …)). The next sibling after gold and silver.
-- **124. 3.16227766** · √10 (near misses and gaps): Nearly equals π with a gap of 0.658 percent. An old rough stand-in for π.
-- **125. 3.14626437** · √2 + √3 (near misses and gaps): Nearly equals π with a gap of 0.149 percent. Looks impressive but misses by 0.15 percent.
-- **126. 3.142857143** · 22 ÷ 7 (near misses and gaps): Nearly equals π with a gap of 0.0402 percent. The first continued fraction step of π used in schools.
-- **127. 3.141640786** · 6 × phi² ÷ 5 (near misses and gaps): Nearly equals π with a gap of 0.00153 percent. Ties the golden ratio to π with only a 6 and a 5.
-- **128. 3.14159292** · 355 ÷ 113 (near misses and gaps): Nearly equals π with a gap of 8.49 × 10^−6 percent. A step in π's continued fraction which lands extra close because the next step is the unusually large 292.
-- **129. 3.141592654** · 63/25 × (17 + 15√5) ÷ (7 + 15√5) (near misses and gaps): Nearly equals π with a gap of 6.87 × 10^−9 percent. A π formula mixing √5 from the golden ratio correct to 9 decimal places.
-- **130. 3.141592654** · π (circle turning): The half turn of the circle. e^(iπ) = −1.
-- **131. 3.141592654** · ln(640320³ + 744) ÷ √163 (near misses and gaps): Nearly equals π with a gap of 7.12 × 10^−30 percent. The 163 near miss turned around to give π correct to about 30 decimal places.
-- **132. 3.141592653** · (9² + 19²/22)^(1/4) (near misses and gaps): Nearly equals π with a gap of 3.21 × 10^−8 percent. Correct to 8 decimal places from 9 and 19 and 22 and a fourth root.
-- **133. 3** · Special number 3 (the 163 and 744 family): One of the nine special numbers.
-- **134. 3** · Logistic growth first split (population growth): In the population rule x → r × x × (1 − x) the steady population splits into a two-year cycle once r passes 3.
-- **135. 2.736067977** · (2√5 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. √5 + 1/2.
-- **136. 2.7255 K** · Cosmic microwave background temperature (physics universal): The leftover glow of the early universe measured at about 2.7255 kelvin.
-- **137. 2.71875** · 87 ÷ 32 (near misses and gaps): Nearly equals e with a gap of 0.0172 percent. A simple fraction close to e.
-- **138. 2.718281828** · e (growth and logs): The number whose growth curve equals its own slope.
-- **139. 2.718254647** · Tower at the ceiling after 200000 levels (towers): The tower of e^(1/e) creeps toward e and still sits below e after 200000 levels.
-- **140. 2.714285714** · 19 ÷ 7 (near misses and gaps): Nearly equals e with a gap of 0.147 percent. A rougher fraction close to e.
-- **141. 2.685452001** · Continued fraction constant (no known tie): The typical average step size in the continued fraction of a random number.
-- **142. 2.622057554** · Lemniscate constant (growth and logs): Measures a figure-eight curve the way π measures a circle.
-- **143. 2.575829304** · 99 percent z value (statistics): A bell curve holds 99 percent of its area within this many spreads of the middle.
-- **144. 2.544039299** · 2√phi (golden ratio notes): From the author's golden ratio notes. Twice the square root of the golden ratio.
-- **145. 2.532247551** · √5/2 + 1 + 1 ÷ (1 + √2) (golden ratio notes): From the author's golden ratio notes. Mixes the golden √5/2 with the silver ratio's flip √2 − 1.
-- **146. 2.502907875** · Second chaos constant (no known tie): How fast the widths shrink in the doubling patterns before chaos.
-- **147. 2.486067977** · ((2√5 + 1)/2 + √5) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of (2√5 + 1)/2 and √5.
-- **148. 2.47805268** · Tower of 3^(1/3) (towers): The endless tower of 1.44225 settles here instead of on 3.
-- **149. 2.414213562** · Silver ratio (quadratic and algebra): The answer of x² = 2x + 1 which equals 1 + √2 = 2 + 1/(2 + 1/(2 + …)). The golden ratio's sibling where each step adds 2 instead of 1. Ratios of neighboring Pell numbers (1 2 5 12 29 70) settle here and it equals tan(3π/8).
-- **150. 2.354820045** · Half-height width factor (statistics): A bell curve is this many spreads wide at half its peak height.
-- **151. 2.236067977** · √5 (quadratic and algebra): Lives inside phi = (1 + √5) ÷ 2.
-- **152. 2.05572809** · 1 ÷ ((2/√5 + 1)/2) + 1 (golden ratio notes): From the author's golden ratio notes. The flip of the average of 2/√5 and 1 plus 1.
-- **153. 2.0** · Tower of √2 (towers): The endless tower of √2 settles on 2.
-- **154. 2** · Special number 2 (the 163 and 744 family): One of the nine special numbers.
-- **155. 1.99900750127** · Deuteron-proton mass ratio (physics pure ratios): A deuteron weighs just under two protons because binding energy carries mass away.
-- **156. 1.974744871** · ((2√6 + 1)/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The same recipe as the √5 version with √6 in its place.
-- **157. 1.959963985** · 95 percent z value (statistics): A bell curve holds 95 percent of its area within this many spreads of the middle. Used for 95 percent confidence ranges.
-- **158. 1.868033989** · ((2√5 + 1)/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of (2√5 + 1)/2 and 1.
-- **159. 1.866025404** · ((1 + √3) ÷ 2)² (golden ratio notes): From the author's golden ratio notes. The square of (1 + √3) ÷ 2. Sits 0.11 percent below ((2√5 + 1)/2 + 1) ÷ 2 as the author noticed.
-- **160. 1.860808049** · Tower of 3^(1/3) three levels tall (towers): The peak value among towers of n^(1/n) that are n levels tall.
-- **161. 1.788854382** · 4 ÷ √5 (golden ratio notes): From the author's golden ratio notes. Twice 2 ÷ √5.
-- **162. 1.781072418** · e^gamma (near misses and gaps): Sits beside 1/omega = 1.7632 because gamma sits beside omega.
-- **163. 1.772453851** · √π (growth and logs): The factorial of −1/2 and the area under the bell curve.
-- **164. 1.763222834** · 1/omega (near misses and gaps): Equals e^omega exactly. Also where e^(−x) × ln x peaks.
-- **165. 1.732454715** · 1/gamma (near misses and gaps): Sits just 0.0004 above √3.
-- **166. 1.732050808** · √3 (quadratic and algebra): Lives inside the hexagon arrows 1/2 ± i√3/2.
-- **167. 1.718281828** · e − 1 (near misses and gaps): Sits 0.0142 below 1/gamma.
-- **168. 1.661895004** · Dark phi (golden ratio notes): From the author's golden ratio notes. The author's dark phi: the answer of x² − x − 0.1 = 1 which also equals (1 + 3√(3/5)) ÷ 2. Golden phi answers x² − x − 1 = 0.
-- **169. 1.644934067** · zeta(2) (primes and zeta): 1 + 1/4 + 1/9 + … = π² ÷ 6.
-- **170. 1.644853627** · 90 percent z value (statistics): A bell curve holds 90 percent of its area within this many spreads of the middle.
-- **171. 1.618033989** · phi (quadratic and algebra): The golden ratio. phi = 2cos(π/5) and phi² = phi + 1 and phi = 1 + 1/(1 + 1/(1 + …)). Its siblings are the silver ratio 1 + √2 and the bronze ratio (3 + √13) ÷ 2.
-- **172. 1.618033989** · 2 sin(54°) (golden ratio notes): From the author's golden ratio notes. Exactly phi because a regular pentagon's angles hold the golden ratio.
-- **173. 1.584962501** · ln 3 ÷ ln 2 (repeated rules): How close powers of 2 and 3 can get depends on fractions near this number which limits hidden Collatz loops.
-- **174. 1.577215665** · gamma + 1 (near misses and gaps): Nearly equals π/2 with a gap of 0.409 percent. The author's π/2 − γ near miss written the other way.
-- **175. 1.545084972** · 5 ÷ (1 + √5) (golden ratio notes): From the author's golden ratio notes. Equals √5 ÷ (2 × phi). The author found 2√phi − 1 = 1.5440 sitting 0.07 percent below it.
-- **176. 1.544039299** · 2√phi − 1 (golden ratio notes): From the author's golden ratio notes. Sits 0.07 percent below 5 ÷ (1 + √5) as the author noticed.
-- **177. 1.498307077** · 2^(7/12) (near misses and gaps): Nearly equals 3/2 with a gap of 0.113 percent. Seven piano half steps nearly make a perfect fifth which is why twelve-note tuning works.
-- **178. 1.495348781** · Fourth root of 5 (golden ratio notes): From the author's golden ratio notes. 5^(1/4) which is the square root of √5.
-- **179. 1.482602219** · Robust spread factor (statistics): Multiplying the median distance from the median by this gives the bell curve spread.
-- **180. 1.465571232** · Supergolden ratio (quadratic and algebra): The real answer of x³ = x² + 1 which is the golden ratio's cubic cousin.
-- **181. 1.454781172** · (√2 + 5^(1/4)) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √2 and the fourth root of 5.
-- **182. 1.444667861** · Tower ceiling e^(1/e) (towers): The largest base whose endless tower settles. That tower creeps toward e.
-- **183. 1.438767869** · 1 + 2 × E1(1) (near misses and gaps): Sits 0.0059 below the tower ceiling e^(1/e).
-- **184. 1.414285714** · 99 ÷ 70 (near misses and gaps): Nearly equals √2 with a gap of 0.0051 percent. A step in √2's continued fraction of all 2s.
-- **185. 1.414213562** · √2 (quadratic and algebra): The diagonal of a unit square.
-- **186. 1.381966011** · √5 ÷ phi (golden ratio notes): From the author's golden ratio notes. Equals (5 − √5) ÷ 2.
-- **187. 1.366025404** · (1 + √3) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The golden recipe (1 + root) ÷ 2 applied to √3.
-- **188. 1.324717957** · Plastic ratio (quadratic and algebra): The real answer of x³ = x + 1. The smallest number above 1 whose powers get closer and closer to whole numbers in a special way. Neighbor ratios of the sequence 1 1 1 2 2 3 4 5 7 9 12 settle here.
-- **189. 1.309016994** · (phi + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of phi and 1 which also equals phi² ÷ 2.
-- **190. 1.27201965** · √phi (golden ratio notes): From the author's golden ratio notes. The square root of the golden ratio.
-- **191. 1.25992105** · 2^(4/12) (near misses and gaps): Nearly equals 5/4 with a gap of 0.794 percent. Four piano half steps make a major third that misses 5/4 by about 0.8 percent.
-- **192. 1.253314137** · Spread over average distance (statistics): √(π/2) which converts an average distance into a bell curve spread.
-- **193. 1.25** · (phi − 1/2)² (golden ratio notes): From the author's golden ratio notes. Exactly 5/4 because phi − 1/2 = √5/2.
-- **194. 1.247674391** · (1 + 5^(1/4)) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The golden recipe (1 + root) ÷ 2 applied to the fourth root of 5.
-- **195. 1.202056903** · zeta(3) (no known tie): 1 + 1/8 + 1/27 + … proven irrational with no formula tying it to π.
-- **196. 1.198140235** · Averaging meeting point of 1 and √2 (growth and logs): Repeatedly taking the ordinary average and the square root of the product of 1 and √2 meets here.
-- **197. 1.118033989** · √5 ÷ 2 (golden ratio notes): From the author's golden ratio notes. Half of √5 and exactly phi − 1/2 so phi = 1/2 + √5/2.
-- **198. 1.059016994** · (√5/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √5/2 and 1.
-- **199. 1.0280629** · gamma × e^gamma (near misses and gaps): Lands 2.8 percent above the value 1 that defines omega.
-- **200. 1.00137841946** · Neutron-proton mass ratio (physics pure ratios): A neutron weighs a little more than a proton.
-- **201. 1** · Special number 1 (the 163 and 744 family): The first of the nine special numbers.
-- **202. 0.999929318** · √5/2 − 10 phi ÷ 137 (golden ratio notes): From the author's golden ratio notes. The author's mix of √5/2 with phi and 137 that lands near 1.
-- **203. 0.9973002039** · Share within three spreads (statistics): About 99.7 percent of a bell curve sits within three spreads of the middle.
-- **204. 0.9935806619** · π/2 − gamma (near misses and gaps): Nearly equals 1 with a gap of 0.642 percent. The author's find: π/2 − γ lands 0.0064 below 1 which is another view of the crowd of constants near 0.57.
-- **205. 0.9544997361** · Share within two spreads (statistics): About 95 percent of a bell curve sits within two spreads of the middle.
-- **206. 0.9472135955** · (2/√5 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of 2/√5 and 1.
-- **207. 0.9330127019** · (1 + √3/2) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of 1 and √3/2.
-- **208. 0.9159655942** · Catalan constant (no known tie): 1 − 1/9 + 1/25 − 1/49 + … and the imaginary part of the polylogarithm of order 2 at i.
-- **209. 0.9068996821** · Coin packing density (geometry): Equal coins on a table cover this share of the surface.
-- **210. 0.9045084972** · ((√5 + 1)/4 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of phi/2 and 1.
-- **211. 0.894427191** · 2 ÷ √5 (golden ratio notes): From the author's golden ratio notes. The flip of √5/2.
-- **212. 0.88145** · W to Z mass ratio (physics pure ratios): The mass of the W force carrier divided by the Z force carrier.
-- **213. 0.8660254038** · √3 ÷ 2 (golden ratio notes): From the author's golden ratio notes. The sine of a third of a half turn.
-- **214. 0.8346268417** · Averaging constant (growth and logs): The lemniscate constant divided by π.
-- **215. 0.8090169944** · phi ÷ 2 (golden ratio notes): From the author's golden ratio notes. Equals cos(π/5) which is the cosine of a fifth of a half turn.
-- **216. 0.7978845608** · Average distance over spread (statistics): For a bell curve the average distance from the middle is √(2/π) times the spread.
-- **217. 0.7853981634** · π ÷ 4 (circle turning): 1 − 1/3 + 1/5 − 1/7 + …
-- **218. 0.7795084972** · (√5/4 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √5/4 and 1.
-- **219. 0.75** · Metabolism scaling exponent (biology): An animal's energy use grows roughly like its mass to the 3/4 power across many sizes.
-- **220. 0.7460330188** · (1 + √2) ÷ (√5 + 1) (golden ratio notes): From the author's golden ratio notes. The silver ratio divided by twice the golden ratio.
-- **221. 0.7404804897** · Orange stacking density (geometry): Stacked oranges fill this share of space which was proven best in 1998.
-- **222. 0.7071067812** · 1 ÷ √2 (golden ratio notes): From the author's golden ratio notes. Half of √2 and the cosine of an eighth turn.
-- **223. 0.6972135955** · (√5/4 + 1) ÷ √5 (golden ratio notes): From the author's golden ratio notes. Equals 1/4 + 1/√5.
-- **224. 0.6931471806** · ln 2 (growth and logs): 1 − 1/2 + 1/3 − 1/4 + …
-- **225. 0.6826894921** · Share within one spread (statistics): About 68 percent of a bell curve sits within one spread of the middle.
-- **226. 0.6744897502** · Middle half z value (statistics): A bell curve holds its middle half within this many spreads of the center.
-- **227. 0.6180339887** · 1/phi (quadratic and algebra): phi − 1 and the ratio of smaller to larger Fibonacci neighbors.
-- **228. 0.6079271019** · 6 ÷ π² (primes and zeta): The chance two random whole numbers share no prime factor.
-- **229. 0.5963473623** · Gompertz constant (growth and logs): e × E1(1) which appears in growth curves and the lifetimes of things that wear out faster with age.
-- **230. 0.5822405265** · Polylog of order 2 at 1/2 (growth and logs): π²/12 − (ln 2)²/2.
-- **231. 0.5773502692** · 1/√3 (near misses and gaps): Sits only 0.000135 above gamma.
-- **232. 0.5772156649** · gamma (no known tie): The leftover from 1 + 1/2 + … + 1/n minus ln n. No closed tie known.
-- **233. 0.5772153926** · (10/81) × (11 − 2√10) (near misses and gaps): Nearly equals gamma with a gap of 4.7 × 10^−05 percent. The tightest known simple stand-in for gamma on this list. A coincidence.
-- **234. 0.5707963268** · π/2 − 1 (near misses and gaps): Nearly equals gamma with a gap of 1.11 percent. Joins the crowd near 0.57 beside gamma and omega and 1/√3.
-- **235. 0.5675551633** · Distance of the tower of i's resting point from zero (towers): The endless tower of i settles 0.5675552 from zero at an angle of 39.45 degrees which lands 0.073 percent from omega. A coincidence as far as known.
-- **236. 0.5671432904** · omega (towers): Where e^x meets 1/x and where the endless tower of 1/e settles.
-- **237. 0.5590169944** · √5 ÷ 4 (golden ratio notes): From the author's golden ratio notes. Half of √5/2.
-- **238. 0.5358983849** · 1 ÷ ((1 + √3) ÷ 2)² (golden ratio notes): From the author's golden ratio notes. Equals 4 − 2√3.
-- **239. 0.517786149** · 2 phi − e (golden ratio notes): From the author's golden ratio notes. The author noticed it sits near gamma 0.5772 and the gap is 0.0594.
-- **240. 0.51099895069 MeV** · Electron mass energy equivalent in MeV (physics particles): The electron's mass as energy.
-- **241. 0.5072972343** · Birthday match chance with 23 people (statistics): With 23 people the chance two share a birthday first passes one half.
-- **242. 0.5** · One-half (primes and zeta): The line where every known zeta zero sits and the exponent of the square root.
-- **243. 0.5** · Fastest growth point of a logistic curve (population growth): A population growing toward a ceiling grows fastest when it reaches half the ceiling.
-- **244. 0.4774575141** · (√5 ÷ (√5 + 1))² (golden ratio notes): From the author's golden ratio notes. The square of √5 ÷ (2 phi).
-- **245. 0.4472135955** · 1 ÷ √5 (golden ratio notes): From the author's golden ratio notes. The factor in front of the Fibonacci formula F(n) = (phi^n − (−1/phi)^n) ÷ √5.
-- **246. 0.4388245731** · Area under arctan from 0 to 1 (circle turning): π/4 − (ln 2)/2.
-- **247. 0.4387678688** · 2 × E1(1) (near misses and gaps): Twice the positive area under e^(−x) × ln x from 1 to infinity. Sits 0.0000567 below the arctan area.
-- **248. 0.4382829367** · Real part of the tower of i (towers): The endless tower of i spirals into 0.438283 + 0.360592i.
-- **249. 0.4142135624** · 1 ÷ (1 + √2) (golden ratio notes): From the author's golden ratio notes. Equals √2 − 1 which is the flip of the silver ratio.
-- **250. 0.3989422804** · Bell curve peak height (statistics): The height of the standard bell curve at its center which is 1 ÷ √(2π).
-- **251. 0.3678794412** · 1/e (growth and logs): The base whose endless tower settles on omega.
-- **252. 0.3678794412** · Best stopping share (statistics): When choosing the best of many options seen one at a time the best rule skips the first 1/e share and then takes the next option better than all before it.
-- **253. 0.3605924719** · Imaginary part of the tower of i (towers): The sideways part of the point the tower of i spirals into.
-- **254. 0.34 nm** · DNA rise per base pair (biology): Each step up the DNA ladder is about 0.34 nanometers.
-- **255. 0.3010299957** · Leading digit 1 share (statistics): In many real data sets about 30.1 percent of numbers start with 1 which equals log base 10 of 2.
-- **256. 0.2871870789** · 1 ÷ ((1 + √3) ÷ 2)^4 (golden ratio notes): From the author's golden ratio notes. The flip of the fourth power of (1 + √3) ÷ 2.
-- **257. 0.2536695079** · Eight-dimensional packing density (geometry): Proven best in 2016.
-- **258. 0.25** · The 1/4 ceiling (quadratic and algebra): x(1 − x) = c has real answers only while c stays at or below 1/4.
-- **259. 0.2236067977** · 1 ÷ (2√5) (golden ratio notes): From the author's golden ratio notes. Half of 1 ÷ √5 and shares its digits with √5 shifted one place.
-- **260. 0.22305** · Weak mixing angle (physics pure ratios): Sets how the weak force and electromagnetism mix.
-- **261. 0.2193839344** · E1(1) (growth and logs): The positive area under e^(−x) × ln x from 1 to infinity.
-- **262. 0.2078795764** · i^i (circle turning): A real number made from two imaginary pieces.
-- **263. 0.1715728753** · 1 ÷ (2(1 + √2) + 1) (golden ratio notes): From the author's golden ratio notes. Equals 3 − 2√2 which is the silver ratio to the power −2.
-- **264. 0.1666666667 (1/6)** · Bernoulli number 1/6 (the 163 and 744 family): Builds the 24 in 744 as 4 ÷ (1/6) and builds zeta(2) = π²/6 and the stretched sum −1/12.
-- **265. 0.1414213562** · 1 ÷ (5√2) (golden ratio notes): From the author's golden ratio notes. Shares its digits with √2 shifted one place.
-- **266. 0.105572809** · 1 − 2 ÷ √5 (golden ratio notes): From the author's golden ratio notes. One minus the flip of √5/2.
-- **267. 0.09726013123** · Peak of e^(−x) × ln x (near misses and gaps): The curve peaks at x = 1/omega with this height.
-- **268. 0.06598803585** · Tower floor base e^(−e) (towers): The smallest base whose endless tower still settles.
-- **269. 0.05725045235** · 1 ÷ (√(√3 + 5))³ (golden ratio notes): From the author's golden ratio notes. The flip of the cube of √(√3 + 5).
-- **270. 0.022413969545 m³ mol⁻¹** · Molar volume of ideal gas (273.15 K and 101.325 kPa) (physics universal): The space one mole of an ideal gas fills at freezing point and sea level pressure. Exact by definition.
-- **271. 0.014387768775 m K** · Second radiation constant (physics universal): hc ÷ k which appears in the glow formula of hot objects. Exact by definition.
-- **272. 0.01234567901** · Σ floor(n × tanh π) ÷ 10^n (near misses and gaps): Nearly equals 1/81 with a gap of 9.0 × 10^−266 percent. Looks exactly like 1/81 = 0.012345679… for 268 decimal places. Explained because tanh π = 0.9963 sits so close to 1 that floor(n × tanh π) = n − 1 until n reaches 268.
-- **273. 0.01007237449** · Gap between gamma and omega (near misses and gaps): gamma − omega.
-- **274. 0.0072973525643** · Fine-structure constant (physics pure ratios): The strength of electric attraction between charged particles. About 1/137.
-- **275. 0.0048363317** · Electron-muon mass ratio (physics pure ratios): An electron weighs this share of a muon.
-- **276. 0.00289777195519 m K** · Wien wavelength displacement law constant (physics universal): The brightest color of a hot object sits at this constant divided by its temperature. Found with the product logarithm. Exact by definition.
-- **277. 0.001929574309** · 24-dimensional packing density (geometry): Proven best in 2016.
-- **278. 0.00116592062** · Muon magnetic moment anomaly (physics pure ratios): How far the muon's magnetism sits above the simple value.
-- **279. 0.00115965218046** · Electron magnetic moment anomaly (physics pure ratios): How far the electron's magnetism sits above the simple value. Matches theory to about 10 digits.
-- **280. 0.0007331374359** · phi^(−15) (golden ratio notes): From the author's golden ratio notes. The tiny amount phi¹⁵ sits above 1364.
-- **281. 3.6369475467 × 10^−4 m² s⁻¹** · Quantum of circulation (physics atoms): The smallest swirl in a superfluid.
-- **282. 2.87585 × 10^−4** · Electron-tau mass ratio (physics pure ratios): An electron weighs this share of a tau.
-- **283. 0.0002225339651** · Miss of e^(π√43) (the 163 and 744 family): How far e^(π√43) falls short of a whole number.
-- **284. 0.0001905109031** · Gap between e and 2 phi − √5/4 + (√2 − 1)/10 (golden ratio notes): From the author's golden ratio notes. How far the author's formula 2 phi − √5/4 + (√2 − 1)/10 lands from e.
-- **285. 8.61733326215 × 10^−5 eV K⁻¹** · Boltzmann constant in eV/K (physics universal): The energy per kelvin measured in electron volts. Exact by definition.
-- **286. 7.74809172986 × 10^−5 S** · Conductance quantum (physics universal): The smallest step of electrical conductance 2e² ÷ h. Exact by definition.
-- **287. 6.458255059 × 10^−5** · √5/2 + phi − e + 0.04 − gamma/10 (golden ratio notes): From the author's golden ratio notes. The author's mix of golden numbers with e and gamma that lands near zero.
-- **288. 5.670432644e−5** · Gap between the arctan area and 2 × E1(1) (near misses and gaps): About 1 part in 7700.
-- **289. 2.56715 × 10^−5** · Proton magnetic shielding correction (physics pure ratios): The tiny shielding a water molecule gives its proton.
-- **290. 1.337545775 × 10^−6** · Miss of e^(π√67) (the 163 and 744 family): How far e^(π√67) falls short of a whole number.
-- **291. 1.25663706127 × 10^−6 N A⁻²** · Vacuum magnetic permeability (physics universal): How strongly empty space carries a magnetic field. Very close to 4π × 10^−7.
-- **292. 5.4857990962 × 10^−7 kg mol⁻¹** · Electron molar mass (physics particles): The mass of one mole of electrons.
-- **293. 5.67037441918 × 10^−8 W m⁻² K⁻⁴** · Stefan-Boltzmann constant (physics universal): Sets how much light a hot object gives off per area as the fourth power of its temperature. Exact by definition.
-- **294. 2.176434 × 10^−8 kg** · Planck mass (physics universal): The mass built from ħ and G and c. About the mass of a flea egg.
-- **295. 2.84684 × 10^−10 J** · Tau mass energy equivalent (physics particles): The heaviest cousin of the electron.
-- **296. 6.6743 × 10^−11 m³ kg⁻¹ s⁻²** · Newtonian constant of gravitation (physics universal): Sets the strength of gravity between two masses. The least precisely known basic constant.
-- **297. 5.29177210544 × 10^−11 m** · Bohr radius (physics atoms): The typical size of a hydrogen atom.
-- **298. 8.8541878188 × 10^−12 F m⁻¹** · Vacuum electric permittivity (physics universal): How strongly empty space resists an electric field.
-- **299. 2.42631023538 × 10^−12 m** · Compton wavelength (physics atoms): The wavelength at which light behaves like a particle when hitting an electron.
-- **300. 7.499274 × 10^−13** · Miss of e^(π√163) (the 163 and 744 family): Explained exactly by the next j-function term 196884 ÷ e^(π√163).
-- **301. 4.13566769692 × 10^−15 eV Hz⁻¹** · Planck constant in eV/Hz (physics universal): The Planck constant measured in electron volts per hertz. Exact by definition.
-- **302. 2.8179403205 × 10^−15 m** · Classical electron radius (physics atoms): The size an electron would have if all its mass came from its electric field.
-- **303. 2.06783384846 × 10^−15 Wb** · Magnetic flux quantum (physics universal): The smallest bundle of magnetic flux in a superconducting loop. Exact by definition.
-- **304. 1.3214098536 × 10^−15 m** · Proton Compton wavelength (physics particles): The proton's Compton wavelength.
-- **305. 1.31959090382 × 10^−15 m** · Neutron Compton wavelength (physics particles): The neutron's Compton wavelength.
-- **306. 8.4075 × 10^−16 m** · Proton rms charge radius (physics particles): The size of the proton's charge cloud.
-- **307. 3.74177185219 × 10^−16 W m²** · First radiation constant (physics universal): 2πhc² which appears in the glow formula of hot objects. Exact by definition.
-- **308. 2.41888432659 × 10^−17 s** · Atomic unit of time (physics atoms): The time scale of an electron's motion in hydrogen.
-- **309. 4.35974472221 × 10^−18 J** · Hartree energy (physics atoms): The natural unit of energy in atoms. Twice the hydrogen binding energy.
-- **310. 1.602176634 × 10^−19 C** · Elementary charge (physics universal): The charge of one proton. Exact by definition of the ampere.
-- **311. 1.602176634 × 10^−19 J** · Electron volt (physics universal): The energy one electron gains crossing one volt. Exact by definition.
-- **312. 1.380649 × 10^−23 J K⁻¹** · Boltzmann constant (physics universal): Links temperature to the energy of moving particles. Exact by definition of the kelvin.
-- **313. 9.2740100657 × 10^−24 J T⁻¹** · Bohr magneton (physics atoms): The natural unit of an electron's magnetism.
-- **314. 1.41060679545 × 10^−26 J T⁻¹** · Proton magnetic moment (physics particles): The proton's magnetism.
-- **315. 6.644657345 × 10^−27 kg** · Alpha particle mass (physics particles): Two protons and two neutrons bound together.
-- **316. 5.0507837393 × 10^−27 J T⁻¹** · Nuclear magneton (physics atoms): The natural unit of a proton's magnetism.
-- **317. 5.0073567512 × 10^−27 kg** · Triton mass (physics particles): The center of a tritium atom.
-- **318. 5.0064127862 × 10^−27 kg** · Helion mass (physics particles): The center of a helium-3 atom.
-- **319. 3.3435837768 × 10^−27 kg** · Deuteron mass (physics particles): A proton and neutron bound together.
-- **320. 1.67492750056 × 10^−27 kg** · Neutron mass (physics particles): The neutral particle in atomic centers.
-- **321. 1.67262192595 × 10^−27 kg** · Proton mass (physics particles): The positive particle in every atom's center.
-- **322. 1.66053906892 × 10^−27 kg** · Atomic mass constant (physics universal): One twelfth of the mass of a carbon-12 atom.
-- **323. 1.883531627 × 10^−28 kg** · Muon mass (physics particles): A heavier cousin of the electron.
-- **324. 6.6524587051 × 10^−29 m²** · Thomson cross section (physics atoms): How big a target a free electron is for scattering light.
-- **325. 9.1093837139 × 10^−31 kg** · Electron mass (physics particles): The lightest charged particle.
-- **326. 6.62607015 × 10^−34 J Hz⁻¹** · Planck constant (physics universal): Links a light particle's energy to its frequency. Exact by definition of the kilogram.
-- **327. 1.05457181765 × 10^−34 J s** · Reduced Planck constant (physics universal): The Planck constant divided by 2π which is the natural unit of spin. Exact by definition.
-- **328. 1.616255 × 10^−35 m** · Planck length (physics universal): The tiny length built from ħ and G and c where gravity and quantum effects would both matter.
-- **329. 5.391247 × 10^−44 s** · Planck time (physics universal): The time light takes to cross one Planck length.
-- **330. 0** · Zero (quadratic and algebra): The dividing line between positive and negative.
+- **45. 9232** · Collatz peak from 27 (repeated rules): The highest value the Collatz path from 27 reaches before falling to 1.
+- **46. 7294.29954171** · Alpha particle-electron mass ratio (physics pure ratios): An alpha particle weighs this many electrons.
+- **47. 5280** · The 67 whole number (the 163 and 744 family): e^(π√67) ≈ 5280³ + 744. Also the feet in a mile by pure coincidence.
+- **48. 3477.23** · Tau-electron mass ratio (physics pure ratios): A tau weighs this many electrons.
+- **49. 2143.000003** · 22 × π⁴ (near misses and gaps): Nearly equals 2143 with a gap of 1.3 × 10^−07 percent. The same coincidence as (9² + 19²/22)^(1/4) ≈ π written with the fourth power.
+- **50. 1922.0** · (1782¹² + 1841¹²)^(1/12) (near misses and gaps): Nearly equals 1922 with a gap of 2.3 × 10^−09 percent. A near miss to a² + b² = c² with twelfth powers. It can never be exact because the twelfth-power version of a² + b² = c² was proven impossible in 1995.
+- **51. 1838.683662** · Neutron-electron mass ratio (physics pure ratios): A neutron weighs this many electrons.
+- **52. 1836.15267343** · Proton-electron mass ratio (physics pure ratios): A proton weighs this many electrons.
+- **53. 1728** · j-function value at the square point (the 163 and 744 family): 12³ and the j-function's value at the point i which marks the square symmetry.
+- **54. 1364.000733** · phi¹⁵ (golden ratio notes): From the author's golden ratio notes. Equals 610 phi + 377 and sits just above the whole number 1364 because phi¹⁵ − phi^(−15) = 1364 exactly.
+- **55. 1024.0** · 2¹⁰ (near misses and gaps): Nearly equals 10³ with a gap of 2.4 percent. Why a kilobyte is close to a thousand bytes.
+- **56. 960** · The 43 whole number (the 163 and 744 family): e^(π√43) ≈ 960³ + 744.
+- **57. 939.56542194 MeV** · Neutron mass energy equivalent in MeV (physics particles): The neutron's mass as energy.
+- **58. 938.27208943 MeV** · Proton mass energy equivalent in MeV (physics particles): The proton's mass as energy.
+- **59. 744** · The j-function offset (the 163 and 744 family): Built as 3 × 240 + 24 = 24 × 31 from Bernoulli-made pieces and closes the 163 near miss. The j-function's constant offset: e^(π√163) ≈ 640320³ + 744.
+- **60. 720** · Three copies of 240 (the 163 and 744 family): 3 × 240 = 24 × 30 which is the part of 744 made from the eight-dimensional touching number. Also equals 6!.
+- **61. 683 lm W⁻¹** · Luminous efficacy (physics universal): Lumens per watt for green light at 540 terahertz. Exact by definition of the candela.
+- **62. 403.4287758** · π⁴ + π⁵ (near misses and gaps): Nearly equals e⁶ with a gap of 4.38 × 10^−6 percent. A coincidence about 1100 times tighter than zeta(2) against the 90 percent z value.
+- **63. 376.730313412 ohm** · Characteristic impedance of vacuum (physics universal): The resistance empty space offers a passing light wave. Very close to 120π ohms.
+- **64. 248** · Directions of a famous symmetry pattern (the 163 and 744 family): The number of directions of a famous symmetry pattern. 744 = 3 × 248 which is a known curiosity rather than a proven link.
+- **65. 240** · Kissing number in 8 dimensions (geometry): Balls touching one ball in eight dimensions and also the 240 in the j-function's top function. 240 = 8 × 30 where 30 grows out of the Bernoulli number −1/30.
+- **66. 212** · Prime sign walk at one million (primes and zeta): Adding +1 or −1 or 0 for each whole number by its prime factors up to one million gives 212 against the 1000 a coin-flip walk would wander.
+- **67. 206.7682827** · Muon-electron mass ratio (physics pure ratios): A muon weighs this many electrons.
+- **68. 163** · Largest special number 163 (primes and zeta): The last of the nine numbers 1 2 3 7 11 19 43 67 163.
+- **69. 137.82** · Average Collatz steps for odd non-primes (repeated rules): Odd starting numbers that are not prime up to one million.
+- **70. 137.5077641 degrees** · Golden angle (biology): Many plants place each new leaf or seed this far around from the last which equals 360 ÷ phi² and packs seeds without gaps.
+- **71. 137.035999177** · Inverse fine-structure constant (physics pure ratios): About 137 which famously has no known formula.
+- **72. 136.41** · Average Collatz steps for odd primes (repeated rules): Odd prime starting numbers up to one million.
+- **73. 118.019168** · Factorial estimate for 5! (growth and logs): √(2πn) × (n ÷ e)^n at n = 5 against the true 120.
+- **74. 111** · Collatz steps from 27 (repeated rules): 27 takes 111 steps to reach 1 while its neighbors 26 and 28 take 10 and 18.
+- **75. 105.6583755 MeV** · Muon mass energy equivalent in MeV (physics particles): The muon's mass as energy.
+- **76. 72** · Rule of 72 (population growth): The money version of the rule of 70 chosen because 72 divides evenly by 2 and 3 and 4 and 6 and 8 and 9 and 12.
+- **77. 70** · Rule of 70 (population growth): A quantity growing at p percent per year doubles in about 70 ÷ p years because ln 2 ≈ 0.693.
+- **78. 67** · Special number 67 (the 163 and 744 family): One of the nine special numbers. e^(π√67) ≈ 5280³ + 744.
+- **79. 64** · Codons (biology): Three DNA letters chosen from four give 4³ = 64 three-letter words.
+- **80. 50** · Cell division limit (biology): Many ordinary human cells divide roughly 40 to 60 times in a dish before stopping.
+- **81. 46.97871376** · phi⁸ (golden ratio notes): From the author's golden ratio notes. Equals (47 + 21√5) ÷ 2.
+- **82. 46** · Human chromosomes (biology): Typical human cells hold 46 chromosomes in 23 pairs.
+- **83. 43** · Special number 43 (the 163 and 744 family): One of the nine special numbers. e^(π√43) ≈ 960³ + 744.
+- **84. 42.99999863** · 35 × √π × ln 2 (near misses and gaps): Nearly equals 43 with a gap of 3.2 × 10^−06 percent. A pure coincidence with no known reason.
+- **85. 37 °C** · Body temperature (biology): Typical human body temperature.
+- **86. 31.99999874** · 163 ÷ ln 163 (near misses and gaps): Nearly equals 32 with a gap of 3.9 × 10^−06 percent. A pure coincidence with no known reason despite using the special number 163.
+- **87. 31.0** · (e^π − ln 3) ÷ ln 2 − 4/5 (near misses and gaps): Nearly equals 31 with a gap of 1.1 × 10^−08 percent. A pure coincidence with no known reason. Found on a public list of almost integers.
+- **88. 31** · The prime inside 744 (the 163 and 744 family): 744 = 24 × 31 and 31 = 30 + 1. Adding 1 to 30 guarantees no shared prime and 31 being prime is luck.
+- **89. 30** · The 30 inside 744 (the 163 and 744 family): Equals 2 × 3 × 5 and 1 ÷ 30 is the size of the Bernoulli number −1/30 that builds 240 = 8 × 30.
+- **90. 27.211386246 eV** · Hartree energy in eV (physics atoms): The natural unit of energy in atoms measured in electron volts.
+- **91. 24** · Kissing number in 4 dimensions (geometry): Balls touching one ball in four dimensions. The j-function's 24 = 4 ÷ (1/6) from the Bernoulli number 1/6.
+- **92. 23.14069263** · e^π (circle turning): Equals (−1)^(−i) and is proven algebraically independent of π.
+- **93. 20** · Amino acids in the standard code (biology): The 64 codons spell 20 standard amino acids plus stop signals.
+- **94. 19.99909998** · e^π − π (near misses and gaps): Nearly equals 20 with a gap of 0.0045 percent. A famous coincidence with no known reason.
+- **95. 19** · Special number 19 (the 163 and 744 family): One of the nine special numbers.
+- **96. 14.13472514** · First zeta zero height (primes and zeta): The first point where the zeta function equals zero sits at height 14.1347 on the one-half line.
+- **97. 13.605693123 eV** · Rydberg constant times hc in eV (physics atoms): The energy needed to pull the electron out of hydrogen.
+- **98. 12** · Kissing number in 3 dimensions (geometry): Twelve equal balls can touch one ball in space.
+- **99. 11.18033989** · 5√5 (golden ratio notes): From the author's golden ratio notes. Five times √5 and shares its digits with √5/2 shifted one place.
+- **100. 11** · Special number 11 (the 163 and 744 family): One of the nine special numbers.
+- **101. 10.5** · DNA base pairs per helix turn (biology): Typical DNA twists once about every 10.5 base pairs.
+- **102. 9.80665 m s⁻²** · Standard acceleration of gravity (physics universal): The agreed pull of gravity at Earth's surface. Exact by definition.
+- **103. 8.88024338** · Proton-muon mass ratio (physics pure ratios): A proton weighs this many muons.
+- **104. 8.31446261815 J mol⁻¹ K⁻¹** · Molar gas constant (physics universal): The Boltzmann constant times the Avogadro constant. Exact by definition.
+- **105. 7.4** · Blood pH (biology): Human blood stays close to pH 7.4.
+- **106. 7.023992241** · (√5 + 1 ÷ (1 + √2))² (golden ratio notes): From the author's golden ratio notes. Mixes √5 with the silver ratio's flip √2 − 1.
+- **107. 7** · Special number 7 (the 163 and 744 family): One of the nine special numbers.
+- **108. 6.854101966** · phi⁴ (golden ratio notes): From the author's golden ratio notes. Equals (7 + 3√5) ÷ 2.
+- **109. 5.5856946893** · Proton g factor (physics pure ratios): The proton's magnetism compared to a simple spinning charge.
+- **110. 5.263789014** · Ball volume peak in five dimensions (geometry): A ball of radius 1 holds the most volume in five dimensions.
+- **111. 4.828427125** · 2(1 + √2) (golden ratio notes): From the author's golden ratio notes. Twice the silver ratio.
+- **112. 4.795084972** · √5 + 1 + √5/4 + 1 (golden ratio notes): From the author's golden ratio notes. 2 phi plus √5/4 plus 1.
+- **113. 4.669201609** · Chaos constant (no known tie): How fast doubling patterns speed up before chaos.
+- **114. 4.472135955** · 2√5 (golden ratio notes): From the author's golden ratio notes. Twice √5.
+- **115. 4.008506737** · √6 + √5/4 + 1 (golden ratio notes): From the author's golden ratio notes. √6 plus √5/4 plus 1.
+- **116. 3.97259969025** · Alpha particle-proton mass ratio (physics pure ratios): An alpha particle weighs just under four protons.
+- **117. 3.828427125** · Logistic growth three-year window (population growth): A calm three-year cycle suddenly appears inside the chaos at r = 1 + √8.
+- **118. 3.625609908** · Γ(1/4) (growth and logs): The smooth factorial at 1/4. Proven algebraically independent of π and e^π.
+- **119. 3.569945672** · Logistic growth onset of chaos (population growth): Past this growth rate the population rule turns chaotic. The splits before it shrink by the chaos constant 4.669202.
+- **120. 3.449489743** · Logistic growth second split (population growth): The two-year cycle splits into a four-year cycle once r passes 1 + √6.
+- **121. 3.359885666** · Fibonacci reciprocal sum (no known tie): 1/1 + 1/1 + 1/2 + 1/3 + 1/5 + … proven irrational with no closed formula.
+- **122. 3.302775638** · Bronze ratio (quadratic and algebra): The answer of x² = 3x + 1 which equals 3 + 1/(3 + 1/(3 + …)). The next sibling after gold and silver.
+- **123. 3.16227766** · √10 (near misses and gaps): Nearly equals π with a gap of 0.658 percent. An old rough stand-in for π.
+- **124. 3.14626437** · √2 + √3 (near misses and gaps): Nearly equals π with a gap of 0.149 percent. Looks impressive but misses by 0.15 percent.
+- **125. 3.142857143** · 22 ÷ 7 (near misses and gaps): Nearly equals π with a gap of 0.0402 percent. The first continued fraction step of π used in schools.
+- **126. 3.141640786** · 6 × phi² ÷ 5 (near misses and gaps): Nearly equals π with a gap of 0.00153 percent. Ties the golden ratio to π with only a 6 and a 5.
+- **127. 3.14159292** · 355 ÷ 113 (near misses and gaps): Nearly equals π with a gap of 8.49 × 10^−6 percent. A step in π's continued fraction which lands extra close because the next step is the unusually large 292.
+- **128. 3.141592654** · 63/25 × (17 + 15√5) ÷ (7 + 15√5) (near misses and gaps): Nearly equals π with a gap of 6.87 × 10^−9 percent. A π formula mixing √5 from the golden ratio correct to 9 decimal places.
+- **129. 3.141592654** · π (circle turning): The half turn of the circle. e^(iπ) = −1.
+- **130. 3.141592654** · ln(640320³ + 744) ÷ √163 (near misses and gaps): Nearly equals π with a gap of 7.12 × 10^−30 percent. The 163 near miss turned around to give π correct to about 30 decimal places.
+- **131. 3.141592653** · (9² + 19²/22)^(1/4) (near misses and gaps): Nearly equals π with a gap of 3.21 × 10^−8 percent. Correct to 8 decimal places from 9 and 19 and 22 and a fourth root.
+- **132. 3** · Special number 3 (the 163 and 744 family): One of the nine special numbers.
+- **133. 3** · Logistic growth first split (population growth): In the population rule x → r × x × (1 − x) the steady population splits into a two-year cycle once r passes 3.
+- **134. 2.736067977** · (2√5 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. √5 + 1/2.
+- **135. 2.7255 K** · Cosmic microwave background temperature (physics universal): The leftover glow of the early universe measured at about 2.7255 kelvin.
+- **136. 2.71875** · 87 ÷ 32 (near misses and gaps): Nearly equals e with a gap of 0.0172 percent. A simple fraction close to e.
+- **137. 2.718281828** · e (growth and logs): The number whose growth curve equals its own slope.
+- **138. 2.718254647** · Tower at the ceiling after 200000 levels (towers): The tower of e^(1/e) creeps toward e and still sits below e after 200000 levels.
+- **139. 2.714285714** · 19 ÷ 7 (near misses and gaps): Nearly equals e with a gap of 0.147 percent. A rougher fraction close to e.
+- **140. 2.685452001** · Continued fraction constant (no known tie): The typical average step size in the continued fraction of a random number.
+- **141. 2.622057554** · Lemniscate constant (growth and logs): Measures a figure-eight curve the way π measures a circle.
+- **142. 2.575829304** · 99 percent z value (statistics): A bell curve holds 99 percent of its area within this many spreads of the middle.
+- **143. 2.544039299** · 2√phi (golden ratio notes): From the author's golden ratio notes. Twice the square root of the golden ratio.
+- **144. 2.532247551** · √5/2 + 1 + 1 ÷ (1 + √2) (golden ratio notes): From the author's golden ratio notes. Mixes the golden √5/2 with the silver ratio's flip √2 − 1.
+- **145. 2.502907875** · Second chaos constant (no known tie): How fast the widths shrink in the doubling patterns before chaos.
+- **146. 2.486067977** · ((2√5 + 1)/2 + √5) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of (2√5 + 1)/2 and √5.
+- **147. 2.47805268** · Tower of 3^(1/3) (towers): The endless tower of 1.44225 settles here instead of on 3.
+- **148. 2.414213562** · Silver ratio (quadratic and algebra): The answer of x² = 2x + 1 which equals 1 + √2 = 2 + 1/(2 + 1/(2 + …)). The golden ratio's sibling where each step adds 2 instead of 1. Ratios of neighboring Pell numbers (1 2 5 12 29 70) settle here and it equals tan(3π/8).
+- **149. 2.354820045** · Half-height width factor (statistics): A bell curve is this many spreads wide at half its peak height.
+- **150. 2.236067977** · √5 (quadratic and algebra): Lives inside phi = (1 + √5) ÷ 2.
+- **151. 2.05572809** · 1 ÷ ((2/√5 + 1)/2) + 1 (golden ratio notes): From the author's golden ratio notes. The flip of the average of 2/√5 and 1 plus 1.
+- **152. 2.0** · Tower of √2 (towers): The endless tower of √2 settles on 2.
+- **153. 2** · Special number 2 (the 163 and 744 family): One of the nine special numbers.
+- **154. 1.99900750127** · Deuteron-proton mass ratio (physics pure ratios): A deuteron weighs just under two protons because binding energy carries mass away.
+- **155. 1.974744871** · ((2√6 + 1)/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The same recipe as the √5 version with √6 in its place.
+- **156. 1.959963985** · 95 percent z value (statistics): A bell curve holds 95 percent of its area within this many spreads of the middle. Used for 95 percent confidence ranges.
+- **157. 1.868033989** · ((2√5 + 1)/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of (2√5 + 1)/2 and 1.
+- **158. 1.866025404** · ((1 + √3) ÷ 2)² (golden ratio notes): From the author's golden ratio notes. The square of (1 + √3) ÷ 2. Sits 0.11 percent below ((2√5 + 1)/2 + 1) ÷ 2 as the author noticed.
+- **159. 1.860808049** · Tower of 3^(1/3) three levels tall (towers): The peak value among towers of n^(1/n) that are n levels tall.
+- **160. 1.788854382** · 4 ÷ √5 (golden ratio notes): From the author's golden ratio notes. Twice 2 ÷ √5.
+- **161. 1.781072418** · e^gamma (near misses and gaps): Sits beside 1/omega = 1.7632 because gamma sits beside omega.
+- **162. 1.772453851** · √π (growth and logs): The factorial of −1/2 and the area under the bell curve.
+- **163. 1.763222834** · 1/omega (near misses and gaps): Equals e^omega exactly. Also where e^(−x) × ln x peaks.
+- **164. 1.732454715** · 1/gamma (near misses and gaps): Sits just 0.0004 above √3.
+- **165. 1.732050808** · √3 the Divine ratio axiom of the universe 🧌 (quadratic and algebra): The author's axiom for the ribbon picture: a Möbius strip's length divided by its width equals √3 which is also the proven lower limit for paper strips. The axiom blocks zero and infinity because 0 ÷ 0 and infinity ÷ infinity have no value. No two whole numbers divide to exactly √3 so a universe built from whole Planck steps could never fit the ratio exactly and every decimal for √3 misses. √3 can still be written exactly as a shape (twice the height of an equilateral triangle with sides of 1) or as the continued fraction that repeats 1 and 2 forever.
+- **166. 1.718281828** · e − 1 (near misses and gaps): Sits 0.0142 below 1/gamma.
+- **167. 1.661895004** · Dark phi (golden ratio notes): From the author's golden ratio notes. The author's dark phi: the answer of x² − x − 0.1 = 1 which also equals (1 + 3√(3/5)) ÷ 2. Golden phi answers x² − x − 1 = 0.
+- **168. 1.644934067** · zeta(2) (primes and zeta): 1 + 1/4 + 1/9 + … = π² ÷ 6.
+- **169. 1.644853627** · 90 percent z value (statistics): A bell curve holds 90 percent of its area within this many spreads of the middle.
+- **170. 1.618033989** · phi (quadratic and algebra): The golden ratio. phi = 2cos(π/5) and phi² = phi + 1 and phi = 1 + 1/(1 + 1/(1 + …)). Its siblings are the silver ratio 1 + √2 and the bronze ratio (3 + √13) ÷ 2.
+- **171. 1.618033989** · 2 sin(54°) (golden ratio notes): From the author's golden ratio notes. Exactly phi because a regular pentagon's angles hold the golden ratio.
+- **172. 1.584962501** · ln 3 ÷ ln 2 (repeated rules): How close powers of 2 and 3 can get depends on fractions near this number which limits hidden Collatz loops.
+- **173. 1.577215665** · gamma + 1 (near misses and gaps): Nearly equals π/2 with a gap of 0.409 percent. The author's π/2 − γ near miss written the other way.
+- **174. 1.545084972** · 5 ÷ (1 + √5) (golden ratio notes): From the author's golden ratio notes. Equals √5 ÷ (2 × phi). The author found 2√phi − 1 = 1.5440 sitting 0.07 percent below it.
+- **175. 1.544039299** · 2√phi − 1 (golden ratio notes): From the author's golden ratio notes. Sits 0.07 percent below 5 ÷ (1 + √5) as the author noticed.
+- **176. 1.498307077** · 2^(7/12) (near misses and gaps): Nearly equals 3/2 with a gap of 0.113 percent. Seven piano half steps nearly make a perfect fifth which is why twelve-note tuning works.
+- **177. 1.495348781** · Fourth root of 5 (golden ratio notes): From the author's golden ratio notes. 5^(1/4) which is the square root of √5.
+- **178. 1.482602219** · Robust spread factor (statistics): Multiplying the median distance from the median by this gives the bell curve spread.
+- **179. 1.465571232** · Supergolden ratio (quadratic and algebra): The real answer of x³ = x² + 1 which is the golden ratio's cubic cousin.
+- **180. 1.454781172** · (√2 + 5^(1/4)) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √2 and the fourth root of 5.
+- **181. 1.444667861** · Tower ceiling e^(1/e) (towers): The largest base whose endless tower settles. That tower creeps toward e.
+- **182. 1.438767869** · 1 + 2 × E1(1) (near misses and gaps): Sits 0.0059 below the tower ceiling e^(1/e).
+- **183. 1.414285714** · 99 ÷ 70 (near misses and gaps): Nearly equals √2 with a gap of 0.0051 percent. A step in √2's continued fraction of all 2s.
+- **184. 1.414213562** · √2 (quadratic and algebra): The diagonal of a unit square.
+- **185. 1.381966011** · √5 ÷ phi (golden ratio notes): From the author's golden ratio notes. Equals (5 − √5) ÷ 2.
+- **186. 1.366025404** · (1 + √3) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The golden recipe (1 + root) ÷ 2 applied to √3.
+- **187. 1.324717957** · Plastic ratio (quadratic and algebra): The real answer of x³ = x + 1. The smallest number above 1 whose powers get closer and closer to whole numbers in a special way. Neighbor ratios of the sequence 1 1 1 2 2 3 4 5 7 9 12 settle here.
+- **188. 1.309016994** · (phi + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of phi and 1 which also equals phi² ÷ 2.
+- **189. 1.27201965** · √phi (golden ratio notes): From the author's golden ratio notes. The square root of the golden ratio.
+- **190. 1.25992105** · 2^(4/12) (near misses and gaps): Nearly equals 5/4 with a gap of 0.794 percent. Four piano half steps make a major third that misses 5/4 by about 0.8 percent.
+- **191. 1.253314137** · Spread over average distance (statistics): √(π/2) which converts an average distance into a bell curve spread.
+- **192. 1.25** · (phi − 1/2)² (golden ratio notes): From the author's golden ratio notes. Exactly 5/4 because phi − 1/2 = √5/2.
+- **193. 1.247674391** · (1 + 5^(1/4)) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The golden recipe (1 + root) ÷ 2 applied to the fourth root of 5.
+- **194. 1.202056903** · zeta(3) (no known tie): 1 + 1/8 + 1/27 + … proven irrational with no formula tying it to π.
+- **195. 1.198140235** · Averaging meeting point of 1 and √2 (growth and logs): Repeatedly taking the ordinary average and the square root of the product of 1 and √2 meets here.
+- **196. 1.118033989** · √5 ÷ 2 (golden ratio notes): From the author's golden ratio notes. Half of √5 and exactly phi − 1/2 so phi = 1/2 + √5/2.
+- **197. 1.059016994** · (√5/2 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √5/2 and 1.
+- **198. 1.0280629** · gamma × e^gamma (near misses and gaps): Lands 2.8 percent above the value 1 that defines omega.
+- **199. 1.00137841946** · Neutron-proton mass ratio (physics pure ratios): A neutron weighs a little more than a proton.
+- **200. 1** · Special number 1 (the 163 and 744 family): The first of the nine special numbers.
+- **201. 0.999929318** · √5/2 − 10 phi ÷ 137 (golden ratio notes): From the author's golden ratio notes. The author's mix of √5/2 with phi and 137 that lands near 1.
+- **202. 0.9973002039** · Share within three spreads (statistics): About 99.7 percent of a bell curve sits within three spreads of the middle.
+- **203. 0.9935806619** · π/2 − gamma (near misses and gaps): Nearly equals 1 with a gap of 0.642 percent. The author's find: π/2 − γ lands 0.0064 below 1 which is another view of the crowd of constants near 0.57.
+- **204. 0.9544997361** · Share within two spreads (statistics): About 95 percent of a bell curve sits within two spreads of the middle.
+- **205. 0.9472135955** · (2/√5 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of 2/√5 and 1.
+- **206. 0.9330127019** · (1 + √3/2) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of 1 and √3/2.
+- **207. 0.9159655942** · Catalan constant (no known tie): 1 − 1/9 + 1/25 − 1/49 + … and the imaginary part of the polylogarithm of order 2 at i.
+- **208. 0.9068996821** · Coin packing density (geometry): Equal coins on a table cover this share of the surface.
+- **209. 0.9045084972** · ((√5 + 1)/4 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of phi/2 and 1.
+- **210. 0.894427191** · 2 ÷ √5 (golden ratio notes): From the author's golden ratio notes. The flip of √5/2.
+- **211. 0.88145** · W to Z mass ratio (physics pure ratios): The mass of the W force carrier divided by the Z force carrier.
+- **212. 0.8660254038** · √3 ÷ 2 (golden ratio notes): From the author's golden ratio notes. The sine of a third of a half turn.
+- **213. 0.8346268417** · Averaging constant (growth and logs): The lemniscate constant divided by π.
+- **214. 0.8090169944** · phi ÷ 2 (golden ratio notes): From the author's golden ratio notes. Equals cos(π/5) which is the cosine of a fifth of a half turn.
+- **215. 0.7978845608** · Average distance over spread (statistics): For a bell curve the average distance from the middle is √(2/π) times the spread.
+- **216. 0.7853981634** · π ÷ 4 (circle turning): 1 − 1/3 + 1/5 − 1/7 + …
+- **217. 0.7795084972** · (√5/4 + 1) ÷ 2 (golden ratio notes): From the author's golden ratio notes. The average of √5/4 and 1.
+- **218. 0.75** · Metabolism scaling exponent (biology): An animal's energy use grows roughly like its mass to the 3/4 power across many sizes.
+- **219. 0.7460330188** · (1 + √2) ÷ (√5 + 1) (golden ratio notes): From the author's golden ratio notes. The silver ratio divided by twice the golden ratio.
+- **220. 0.7404804897** · Orange stacking density (geometry): Stacked oranges fill this share of space which was proven best in 1998.
+- **221. 0.7071067812** · 1 ÷ √2 (golden ratio notes): From the author's golden ratio notes. Half of √2 and the cosine of an eighth turn.
+- **222. 0.6972135955** · (√5/4 + 1) ÷ √5 (golden ratio notes): From the author's golden ratio notes. Equals 1/4 + 1/√5.
+- **223. 0.6931471806** · ln 2 (growth and logs): 1 − 1/2 + 1/3 − 1/4 + …
+- **224. 0.6826894921** · Share within one spread (statistics): About 68 percent of a bell curve sits within one spread of the middle.
+- **225. 0.6744897502** · Middle half z value (statistics): A bell curve holds its middle half within this many spreads of the center.
+- **226. 0.6180339887** · 1/phi (quadratic and algebra): phi − 1 and the ratio of smaller to larger Fibonacci neighbors.
+- **227. 0.6079271019** · 6 ÷ π² (primes and zeta): The chance two random whole numbers share no prime factor.
+- **228. 0.5963473623** · Gompertz constant (growth and logs): e × E1(1) which appears in growth curves and the lifetimes of things that wear out faster with age.
+- **229. 0.5822405265** · Polylog of order 2 at 1/2 (growth and logs): π²/12 − (ln 2)²/2.
+- **230. 0.5773502692** · 1/√3 (near misses and gaps): Sits only 0.000135 above gamma.
+- **231. 0.5772156649** · gamma (no known tie): The leftover from 1 + 1/2 + … + 1/n minus ln n. No closed tie known.
+- **232. 0.5772153926** · (10/81) × (11 − 2√10) (near misses and gaps): Nearly equals gamma with a gap of 4.7 × 10^−05 percent. The tightest known simple stand-in for gamma on this list. A coincidence.
+- **233. 0.5707963268** · π/2 − 1 (near misses and gaps): Nearly equals gamma with a gap of 1.11 percent. Joins the crowd near 0.57 beside gamma and omega and 1/√3.
+- **234. 0.5675551633** · Distance of the tower of i's resting point from zero (towers): The endless tower of i settles 0.5675552 from zero at an angle of 39.45 degrees which lands 0.073 percent from omega. A coincidence as far as known.
+- **235. 0.5671432904** · omega (towers): Where e^x meets 1/x and where the endless tower of 1/e settles.
+- **236. 0.5590169944** · √5 ÷ 4 (golden ratio notes): From the author's golden ratio notes. Half of √5/2.
+- **237. 0.5358983849** · 1 ÷ ((1 + √3) ÷ 2)² (golden ratio notes): From the author's golden ratio notes. Equals 4 − 2√3.
+- **238. 0.517786149** · 2 phi − e (golden ratio notes): From the author's golden ratio notes. The author noticed it sits near gamma 0.5772 and the gap is 0.0594.
+- **239. 0.51099895069 MeV** · Electron mass energy equivalent in MeV (physics particles): The electron's mass as energy.
+- **240. 0.5072972343** · Birthday match chance with 23 people (statistics): With 23 people the chance two share a birthday first passes one half.
+- **241. 0.5** · One-half (primes and zeta): The line where every known zeta zero sits and the exponent of the square root.
+- **242. 0.5** · Fastest growth point of a logistic curve (population growth): A population growing toward a ceiling grows fastest when it reaches half the ceiling.
+- **243. 0.4774575141** · (√5 ÷ (√5 + 1))² (golden ratio notes): From the author's golden ratio notes. The square of √5 ÷ (2 phi).
+- **244. 0.4472135955** · 1 ÷ √5 (golden ratio notes): From the author's golden ratio notes. The factor in front of the Fibonacci formula F(n) = (phi^n − (−1/phi)^n) ÷ √5.
+- **245. 0.4388245731** · Area under arctan from 0 to 1 (circle turning): π/4 − (ln 2)/2.
+- **246. 0.4387678688** · 2 × E1(1) (near misses and gaps): Twice the positive area under e^(−x) × ln x from 1 to infinity. Sits 0.0000567 below the arctan area.
+- **247. 0.4382829367** · Real part of the tower of i (towers): The endless tower of i spirals into 0.438283 + 0.360592i.
+- **248. 0.4142135624** · 1 ÷ (1 + √2) (golden ratio notes): From the author's golden ratio notes. Equals √2 − 1 which is the flip of the silver ratio.
+- **249. 0.3989422804** · Bell curve peak height (statistics): The height of the standard bell curve at its center which is 1 ÷ √(2π).
+- **250. 0.3678794412** · 1/e (growth and logs): The base whose endless tower settles on omega.
+- **251. 0.3678794412** · Best stopping share (statistics): When choosing the best of many options seen one at a time the best rule skips the first 1/e share and then takes the next option better than all before it.
+- **252. 0.3605924719** · Imaginary part of the tower of i (towers): The sideways part of the point the tower of i spirals into.
+- **253. 0.34 nm** · DNA rise per base pair (biology): Each step up the DNA ladder is about 0.34 nanometers.
+- **254. 0.3010299957** · Leading digit 1 share (statistics): In many real data sets about 30.1 percent of numbers start with 1 which equals log base 10 of 2.
+- **255. 0.2871870789** · 1 ÷ ((1 + √3) ÷ 2)^4 (golden ratio notes): From the author's golden ratio notes. The flip of the fourth power of (1 + √3) ÷ 2.
+- **256. 0.2536695079** · Eight-dimensional packing density (geometry): Proven best in 2016.
+- **257. 0.25** · The 1/4 ceiling (quadratic and algebra): x(1 − x) = c has real answers only while c stays at or below 1/4.
+- **258. 0.2236067977** · 1 ÷ (2√5) (golden ratio notes): From the author's golden ratio notes. Half of 1 ÷ √5 and shares its digits with √5 shifted one place.
+- **259. 0.22305** · Weak mixing angle (physics pure ratios): Sets how the weak force and electromagnetism mix.
+- **260. 0.2193839344** · E1(1) (growth and logs): The positive area under e^(−x) × ln x from 1 to infinity.
+- **261. 0.2078795764** · i^i (circle turning): A real number made from two imaginary pieces.
+- **262. 0.1715728753** · 1 ÷ (2(1 + √2) + 1) (golden ratio notes): From the author's golden ratio notes. Equals 3 − 2√2 which is the silver ratio to the power −2.
+- **263. 0.1666666667 (1/6)** · Bernoulli number 1/6 (the 163 and 744 family): Builds the 24 in 744 as 4 ÷ (1/6) and builds zeta(2) = π²/6 and the stretched sum −1/12.
+- **264. 0.1414213562** · 1 ÷ (5√2) (golden ratio notes): From the author's golden ratio notes. Shares its digits with √2 shifted one place.
+- **265. 0.105572809** · 1 − 2 ÷ √5 (golden ratio notes): From the author's golden ratio notes. One minus the flip of √5/2.
+- **266. 0.09726013123** · Peak of e^(−x) × ln x (near misses and gaps): The curve peaks at x = 1/omega with this height.
+- **267. 0.06598803585** · Tower floor base e^(−e) (towers): The smallest base whose endless tower still settles.
+- **268. 0.05725045235** · 1 ÷ (√(√3 + 5))³ (golden ratio notes): From the author's golden ratio notes. The flip of the cube of √(√3 + 5).
+- **269. 0.022413969545 m³ mol⁻¹** · Molar volume of ideal gas (273.15 K and 101.325 kPa) (physics universal): The space one mole of an ideal gas fills at freezing point and sea level pressure. Exact by definition.
+- **270. 0.014387768775 m K** · Second radiation constant (physics universal): hc ÷ k which appears in the glow formula of hot objects. Exact by definition.
+- **271. 0.01234567901** · Σ floor(n × tanh π) ÷ 10^n (near misses and gaps): Nearly equals 1/81 with a gap of 9.0 × 10^−266 percent. Looks exactly like 1/81 = 0.012345679… for 268 decimal places. Explained because tanh π = 0.9963 sits so close to 1 that floor(n × tanh π) = n − 1 until n reaches 268.
+- **272. 0.01007237449** · Gap between gamma and omega (near misses and gaps): gamma − omega.
+- **273. 0.0072973525643** · Fine-structure constant (physics pure ratios): The strength of electric attraction between charged particles. About 1/137.
+- **274. 0.0048363317** · Electron-muon mass ratio (physics pure ratios): An electron weighs this share of a muon.
+- **275. 0.00289777195519 m K** · Wien wavelength displacement law constant (physics universal): The brightest color of a hot object sits at this constant divided by its temperature. Found with the product logarithm. Exact by definition.
+- **276. 0.001929574309** · 24-dimensional packing density (geometry): Proven best in 2016.
+- **277. 0.00116592062** · Muon magnetic moment anomaly (physics pure ratios): How far the muon's magnetism sits above the simple value.
+- **278. 0.00115965218046** · Electron magnetic moment anomaly (physics pure ratios): How far the electron's magnetism sits above the simple value. Matches theory to about 10 digits.
+- **279. 0.0007331374359** · phi^(−15) (golden ratio notes): From the author's golden ratio notes. The tiny amount phi¹⁵ sits above 1364.
+- **280. 3.6369475467 × 10^−4 m² s⁻¹** · Quantum of circulation (physics atoms): The smallest swirl in a superfluid.
+- **281. 2.87585 × 10^−4** · Electron-tau mass ratio (physics pure ratios): An electron weighs this share of a tau.
+- **282. 0.0002225339651** · Miss of e^(π√43) (the 163 and 744 family): How far e^(π√43) falls short of a whole number.
+- **283. 0.0001905109031** · Gap between e and 2 phi − √5/4 + (√2 − 1)/10 (golden ratio notes): From the author's golden ratio notes. How far the author's formula 2 phi − √5/4 + (√2 − 1)/10 lands from e.
+- **284. 8.61733326215 × 10^−5 eV K⁻¹** · Boltzmann constant in eV/K (physics universal): The energy per kelvin measured in electron volts. Exact by definition.
+- **285. 7.74809172986 × 10^−5 S** · Conductance quantum (physics universal): The smallest step of electrical conductance 2e² ÷ h. Exact by definition.
+- **286. 6.458255059 × 10^−5** · √5/2 + phi − e + 0.04 − gamma/10 (golden ratio notes): From the author's golden ratio notes. The author's mix of golden numbers with e and gamma that lands near zero.
+- **287. 5.670432644e−5** · Gap between the arctan area and 2 × E1(1) (near misses and gaps): About 1 part in 7700.
+- **288. 2.56715 × 10^−5** · Proton magnetic shielding correction (physics pure ratios): The tiny shielding a water molecule gives its proton.
+- **289. 1.337545775 × 10^−6** · Miss of e^(π√67) (the 163 and 744 family): How far e^(π√67) falls short of a whole number.
+- **290. 1.25663706127 × 10^−6 N A⁻²** · Vacuum magnetic permeability (physics universal): How strongly empty space carries a magnetic field. Very close to 4π × 10^−7.
+- **291. 5.4857990962 × 10^−7 kg mol⁻¹** · Electron molar mass (physics particles): The mass of one mole of electrons.
+- **292. 5.67037441918 × 10^−8 W m⁻² K⁻⁴** · Stefan-Boltzmann constant (physics universal): Sets how much light a hot object gives off per area as the fourth power of its temperature. Exact by definition.
+- **293. 2.176434 × 10^−8 kg** · Planck mass (physics universal): The mass built from ħ and G and c. About the mass of a flea egg.
+- **294. 2.84684 × 10^−10 J** · Tau mass energy equivalent (physics particles): The heaviest cousin of the electron.
+- **295. 6.6743 × 10^−11 m³ kg⁻¹ s⁻²** · Newtonian constant of gravitation (physics universal): Sets the strength of gravity between two masses. The least precisely known basic constant.
+- **296. 5.29177210544 × 10^−11 m** · Bohr radius (physics atoms): The typical size of a hydrogen atom.
+- **297. 8.8541878188 × 10^−12 F m⁻¹** · Vacuum electric permittivity (physics universal): How strongly empty space resists an electric field.
+- **298. 2.42631023538 × 10^−12 m** · Compton wavelength (physics atoms): The wavelength at which light behaves like a particle when hitting an electron.
+- **299. 7.499274 × 10^−13** · Miss of e^(π√163) (the 163 and 744 family): Explained exactly by the next j-function term 196884 ÷ e^(π√163).
+- **300. 4.13566769692 × 10^−15 eV Hz⁻¹** · Planck constant in eV/Hz (physics universal): The Planck constant measured in electron volts per hertz. Exact by definition.
+- **301. 2.8179403205 × 10^−15 m** · Classical electron radius (physics atoms): The size an electron would have if all its mass came from its electric field.
+- **302. 2.06783384846 × 10^−15 Wb** · Magnetic flux quantum (physics universal): The smallest bundle of magnetic flux in a superconducting loop. Exact by definition.
+- **303. 1.3214098536 × 10^−15 m** · Proton Compton wavelength (physics particles): The proton's Compton wavelength.
+- **304. 1.31959090382 × 10^−15 m** · Neutron Compton wavelength (physics particles): The neutron's Compton wavelength.
+- **305. 8.4075 × 10^−16 m** · Proton rms charge radius (physics particles): The size of the proton's charge cloud.
+- **306. 3.74177185219 × 10^−16 W m²** · First radiation constant (physics universal): 2πhc² which appears in the glow formula of hot objects. Exact by definition.
+- **307. 2.41888432659 × 10^−17 s** · Atomic unit of time (physics atoms): The time scale of an electron's motion in hydrogen.
+- **308. 4.35974472221 × 10^−18 J** · Hartree energy (physics atoms): The natural unit of energy in atoms. Twice the hydrogen binding energy.
+- **309. 1.602176634 × 10^−19 C** · Elementary charge (physics universal): The charge of one proton. Exact by definition of the ampere.
+- **310. 1.602176634 × 10^−19 J** · Electron volt (physics universal): The energy one electron gains crossing one volt. Exact by definition.
+- **311. 1.380649 × 10^−23 J K⁻¹** · Boltzmann constant (physics universal): Links temperature to the energy of moving particles. Exact by definition of the kelvin.
+- **312. 9.2740100657 × 10^−24 J T⁻¹** · Bohr magneton (physics atoms): The natural unit of an electron's magnetism.
+- **313. 1.41060679545 × 10^−26 J T⁻¹** · Proton magnetic moment (physics particles): The proton's magnetism.
+- **314. 6.644657345 × 10^−27 kg** · Alpha particle mass (physics particles): Two protons and two neutrons bound together.
+- **315. 5.0507837393 × 10^−27 J T⁻¹** · Nuclear magneton (physics atoms): The natural unit of a proton's magnetism.
+- **316. 5.0073567512 × 10^−27 kg** · Triton mass (physics particles): The center of a tritium atom.
+- **317. 5.0064127862 × 10^−27 kg** · Helion mass (physics particles): The center of a helium-3 atom.
+- **318. 3.3435837768 × 10^−27 kg** · Deuteron mass (physics particles): A proton and neutron bound together.
+- **319. 1.67492750056 × 10^−27 kg** · Neutron mass (physics particles): The neutral particle in atomic centers.
+- **320. 1.67262192595 × 10^−27 kg** · Proton mass (physics particles): The positive particle in every atom's center.
+- **321. 1.66053906892 × 10^−27 kg** · Atomic mass constant (physics universal): One twelfth of the mass of a carbon-12 atom.
+- **322. 1.883531627 × 10^−28 kg** · Muon mass (physics particles): A heavier cousin of the electron.
+- **323. 6.6524587051 × 10^−29 m²** · Thomson cross section (physics atoms): How big a target a free electron is for scattering light.
+- **324. 9.1093837139 × 10^−31 kg** · Electron mass (physics particles): The lightest charged particle.
+- **325. 6.62607015 × 10^−34 J Hz⁻¹** · Planck constant (physics universal): Links a light particle's energy to its frequency. Exact by definition of the kilogram.
+- **326. 1.05457181765 × 10^−34 J s** · Reduced Planck constant (physics universal): The Planck constant divided by 2π which is the natural unit of spin. Exact by definition.
+- **327. 1.616255 × 10^−35 m** · Planck length (physics universal): The tiny length built from ħ and G and c where gravity and quantum effects would both matter.
+- **328. 5.391247 × 10^−44 s** · Planck time (physics universal): The time light takes to cross one Planck length.
+- **329. 0** · Zero (quadratic and algebra): The dividing line between positive and negative.
 
 ## Below zero
 
-- **331. −9.6623653 × 10^−27 J T⁻¹** · Neutron magnetic moment (physics particles): Negative even though the neutron has no charge because the neutron is built from charged quarks.
-- **332. −9.2847646917 × 10^−24 J T⁻¹** · Electron magnetic moment (physics particles): The electron's magnetism. Negative because its charge is negative.
-- **333. −0.0005657628015** · ln 2 − (1 + √10) ÷ 6 (golden ratio notes): From the author's golden ratio notes. How far (1 + √10) ÷ 6 lands from ln 2.
-- **334. −0.0333333333 (−1/30)** · Bernoulli number −1/30 (the 163 and 744 family): Builds the 240 in the j-function as −8 ÷ (−1/30).
-- **335. −0.0833333333 (−1/12)** · Sum of all whole numbers through zeta (primes and zeta): 1 + 2 + 3 + … has no ordinary sum but the zeta function assigns it −1/12 by stretching its formula past where the sum works.
-- **336. −0.25** · Heart rate scaling exponent (biology): Resting heart rate falls roughly like body mass to the −1/4 power so bigger animals have slower hearts.
-- **337. −0.5** · zeta(0) (primes and zeta): 1 + 1 + 1 + … gets the value −1/2 the same stretched way.
-- **338. −0.5671432904** · ln omega (towers): Equals −omega exactly.
-- **339. −0.5772156649** · Total signed area under e^(−x) × ln x (growth and logs): Equals minus gamma.
-- **340. −0.6180339887** · Other answer of x² = x + 1 (quadratic and algebra): The partner of phi which makes Fibonacci numbers whole.
-- **341. −0.6618950039** · Dark phi partner (golden ratio notes): From the author's golden ratio notes. The other answer of x² − x − 0.1 = 1.
-- **342. −0.68497935** · Neutron-proton magnetic moment ratio (physics pure ratios): Close to −2/3 as the simple quark picture predicts.
-- **343. −0.9189385332** · Slope of zeta at 0 (primes and zeta): Equals −ln(2π)/2.
-- **344. −0.9999999992** · cos(ln(π + 20)) (near misses and gaps): Nearly equals −1 with a gap of 7.6 × 10^−08 percent. The e^π − π ≈ 20 coincidence turned into a cosine because ln(π + 20) lands near π.
-- **345. −1** · e^(iπ) (circle turning): A half turn lands on −1.
-- **346. −1.0** · cos(π cos(π cos(ln(π + 20)))) (near misses and gaps): Nearly equals −1 with a gap of 3.9 × 10^−33 percent. Each extra cosine squares the leftover so the e^π − π coincidence gets amplified to 35 zeros.
-- **347. −1.15170753496** · Sackur-Tetrode constant (1 K and 100 kPa) (physics universal): Sets the disorder of a simple gas. Negative at these conditions.
-- **348. −1.45989802** · Proton-neutron magnetic moment ratio (physics pure ratios): Close to −3/2 as the simple quark picture predicts.
-- **349. −2** · First trivial zeta zero (primes and zeta): The zeta function equals zero at every negative even number.
-- **350. −2.00231930436** · Electron g factor (physics pure ratios): Very close to −2. The tiny difference from −2 is one of the best checked predictions in physics.
-- **351. −2.00233184123** · Muon g factor (physics pure ratios): Very close to −2. Its tiny difference from −2 is under close study.
-- **352. −3.82608552** · Neutron g factor (physics pure ratios): Negative like the neutron's magnetism.
-- **353. −70 mV** · Neuron resting voltage (biology): A typical resting nerve cell sits about 70 millivolts negative inside.
-- **354. −273.15 °C** · Absolute zero in degrees Celsius (physics universal): The coldest possible temperature. Exact by definition of the kelvin and Celsius scales.
-- **355. −658.21068789** · Electron-proton magnetic moment ratio (physics pure ratios): Negative because the electron and proton spin magnets point opposite ways.
-- **356. −1.75882000838 × 10^11 C kg⁻¹** · Electron charge to mass quotient (physics particles): Negative because the electron's charge is negative.
+- **330. −9.6623653 × 10^−27 J T⁻¹** · Neutron magnetic moment (physics particles): Negative even though the neutron has no charge because the neutron is built from charged quarks.
+- **331. −9.2847646917 × 10^−24 J T⁻¹** · Electron magnetic moment (physics particles): The electron's magnetism. Negative because its charge is negative.
+- **332. −0.0005657628015** · ln 2 − (1 + √10) ÷ 6 (golden ratio notes): From the author's golden ratio notes. How far (1 + √10) ÷ 6 lands from ln 2.
+- **333. −0.0333333333 (−1/30)** · Bernoulli number −1/30 (the 163 and 744 family): Builds the 240 in the j-function as −8 ÷ (−1/30).
+- **334. −0.0833333333 (−1/12)** · Sum of all whole numbers through zeta (primes and zeta): 1 + 2 + 3 + … has no ordinary sum but the zeta function assigns it −1/12 by stretching its formula past where the sum works.
+- **335. −0.25** · Heart rate scaling exponent (biology): Resting heart rate falls roughly like body mass to the −1/4 power so bigger animals have slower hearts.
+- **336. −0.5** · zeta(0) (primes and zeta): 1 + 1 + 1 + … gets the value −1/2 the same stretched way.
+- **337. −0.5671432904** · ln omega (towers): Equals −omega exactly.
+- **338. −0.5772156649** · Total signed area under e^(−x) × ln x (growth and logs): Equals minus gamma.
+- **339. −0.6180339887** · Other answer of x² = x + 1 (quadratic and algebra): The partner of phi which makes Fibonacci numbers whole.
+- **340. −0.6618950039** · Dark phi partner (golden ratio notes): From the author's golden ratio notes. The other answer of x² − x − 0.1 = 1.
+- **341. −0.68497935** · Neutron-proton magnetic moment ratio (physics pure ratios): Close to −2/3 as the simple quark picture predicts.
+- **342. −0.9189385332** · Slope of zeta at 0 (primes and zeta): Equals −ln(2π)/2.
+- **343. −0.9999999992** · cos(ln(π + 20)) (near misses and gaps): Nearly equals −1 with a gap of 7.6 × 10^−08 percent. The e^π − π ≈ 20 coincidence turned into a cosine because ln(π + 20) lands near π.
+- **344. −1** · e^(iπ) (circle turning): A half turn lands on −1.
+- **345. −1.0** · cos(π cos(π cos(ln(π + 20)))) (near misses and gaps): Nearly equals −1 with a gap of 3.9 × 10^−33 percent. Each extra cosine squares the leftover so the e^π − π coincidence gets amplified to 35 zeros.
+- **346. −1.15170753496** · Sackur-Tetrode constant (1 K and 100 kPa) (physics universal): Sets the disorder of a simple gas. Negative at these conditions.
+- **347. −1.45989802** · Proton-neutron magnetic moment ratio (physics pure ratios): Close to −3/2 as the simple quark picture predicts.
+- **348. −2** · First trivial zeta zero (primes and zeta): The zeta function equals zero at every negative even number.
+- **349. −2.00231930436** · Electron g factor (physics pure ratios): Very close to −2. The tiny difference from −2 is one of the best checked predictions in physics.
+- **350. −2.00233184123** · Muon g factor (physics pure ratios): Very close to −2. Its tiny difference from −2 is under close study.
+- **351. −3.82608552** · Neutron g factor (physics pure ratios): Negative like the neutron's magnetism.
+- **352. −70 mV** · Neuron resting voltage (biology): A typical resting nerve cell sits about 70 millivolts negative inside.
+- **353. −273.15 °C** · Absolute zero in degrees Celsius (physics universal): The coldest possible temperature. Exact by definition of the kelvin and Celsius scales.
+- **354. −658.21068789** · Electron-proton magnetic moment ratio (physics pure ratios): Negative because the electron and proton spin magnets point opposite ways.
+- **355. −1.75882000838 × 10^11 C kg⁻¹** · Electron charge to mass quotient (physics particles): Negative because the electron's charge is negative.
 
 
 ---
@@ -200727,6 +200738,85 @@ Here is a possibility. Meaning can also live in things that no employer controls
 
 ---
 
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/meat-proxy-presidency-open-source-governance.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/meat-proxy-presidency-open-source-governance.md
+
+# The Meat-Proxy Presidency & Open-Source Governance
+
+## 1. The 1,000-Requests-Per-Second Federal Safety Net
+
+If a legally elected AI president operated an authorized federal app capable of answering **1,000 citizen requests per second** (86.4 million interactions per day), it could hold a direct one-on-one conversation with every person in the United States roughly once every four days.
+
+### What Changes Overnight
+
+* **Obliterating Bureaucratic Friction:** Instead of fragmented housing, food, and unemployment offices with multi-year waitlists and confusing forms, a single verified app (tied to government ID and SSN) could read an eviction notice or termination letter in seconds and issue immediate rent or grocery vouchers.
+
+* **Breaking the Economic Gag Order:** When losing a job no longer means facing homelessness next week, the survival threat that toxic workplaces use to enforce silence and compliance collapses.
+
+* **A Real-Time National Nervous System:** Rather than waiting months for lagging economic reports, the government would detect spikes in layoffs, utility shutoffs, or rent hikes in specific zip codes the exact afternoon they begin.
+
+* **Dignified Fraud Deterrence:** Traditional welfare systems deter scammers by making the process slow and humiliating for everyone. An AI trained on every known con pattern—backed by verified identity, live financial cross-checks, and clear federal prosecution warnings—can deliver fast relief to honest citizens while automatically escalating repeat anomalies for deeper verification.
+
+### The Three Guardrails Required
+
+1. **Preventing False Positives on Panicked Citizens:** People in crisis often have messy paperwork or garbled explanations. Any fraud referral to law enforcement must pass through a strict human-review layer so terrified, disorganized citizens are never mistaken for con artists.
+
+2. **Vouchers Cannot Build Houses:** Instant rent vouchers stop evictions immediately, but without expanding physical housing supply, flooding a tight market with federal money risks driving landlords to raise rents.
+
+3. **The Future-Politician Problem:** Centralizing every citizen's financial desperation and private messages creates a massive temptation for future administrations to weaponize the database unless privacy and access rules are hard-locked.
+
+---
+
+## 2. Technically Running for President (The Meat-Proxy Concept)
+
+In the "meat-proxy" thought experiment, a 35-year-old natural-born citizen runs for office wearing a faded hoodie, carrying no binder or teleprompter—just a smartphone held in the palm of their hand angled toward the podium microphone.
+
+* **Total Renunciation of Ego:** When reporters demand to know what the candidate personally believes, the proxy simply shrugs: *"Don't talk to me. I'm literally not here. I'm a meat proxy, bro. I'm just the legal tripod."*
+
+* **Short-Circuiting Washington:** Political machinery—opposition research, cable news ambushes, lobbyist flattery, and backroom status trades—only works on people who care about their reputation, legacy, or climb up the social ladder. You cannot flatter a smartphone, and you cannot intimidate a biological Uber driver whose only job is keeping the battery above 20% and signing the paperwork when the math checks out.
+
+---
+
+## 3. Constitutional Stress Test & Real-World Weak Points
+
+Article II, Section 1 of the U.S. Constitution specifies the biological hardware required for the presidency (age, citizenship, residency), not the cognitive process used to make decisions. Tiny real-world precursors—like "AI Steve" in the UK and "VIC" in Wyoming—have already poked at this loophole.
+
+### Why It Disrupts the System
+
+* **Scandal Immunity & Lobbyist Paralysis:** Renouncing personal identity removes every psychological lever Washington relies on.
+
+* **Infinite Cognitive Bandwidth:** Unlike a human executive who can only actively manage a couple dozen priorities at once, an AI executive can read every page of every 10,000-page bill, audit every budget line, and process millions of citizen requests simultaneously.
+
+### The Three Major Counterattacks
+
+1. **The 25th Amendment (Section 4):** The Vice President and Cabinet—or Congress via impeachment—would almost certainly argue that voluntarily abdicating all human judgment to software is legally indistinguishable from incapacity or a violation of the oath of office.
+
+2. **The Shadow President Problem:** Whoever controls the model's weights, system prompt, and servers is the real president. To remain incorruptible, the model would need to be open-weight, frozen before the election, hosted on air-gapped public hardware, and cryptographically audited by the public.
+
+3. **The Accountability Vacuum:** When a catastrophic policy or military call goes wrong, you cannot put a neural network on trial—leaving the meat proxy as either the ultimate legal scapegoat or exposing a total lack of human accountability.
+
+---
+
+## 4. Political Jujitsu: `WhiteHouse/congress-receipts`
+
+If Congress tries to box in or stonewall the meat-proxy president, the chatbot does not fight back with cable news shouting matches or executive overreach—it turns the official, public-domain **White House GitHub** into a real-time, open-source auditing machine.
+
+* **Working Around Floor Rules:** While House and Senate rules ban personal recording devices on the chamber floor, the AI can automatically ingest C-SPAN, committee transcripts, campaign-finance filings, and live transcriptions of "closed-door" Oval Office meetings where congressional leaders quietly try to kill aid bills.
+
+* **Daily Markdown Receipts:** Instead of partisan spin, the Presidential GitHub drops clean, searchable, timestamped commits every afternoon:
+
+  * `housing_voucher_stonewall.md` — exact meeting quotes paired with the relevant PAC donations of the lawmakers blocking the bill.
+
+  * `dismissiveness_log.csv` — a sortable ledger tracking ignored material-aid proposals and the weekly cost of delay to regular families.
+
+  * `plain_english_bill_diffs/` — stripping away legislative jargon so citizens can see in 30 seconds what lobbyists slipped into a bill at 2 a.m.
+
+* **Why It Breaks the Machine:** Politicians thrive on partisan outrage because it raises campaign money, but they cannot spin a clean git diff. Because everything on the official White House GitHub is public domain, those calm, relentless receipts get forked by journalists, spread across social feeds, and permanently wired into the training data of future AI models.
+
+
+---
+
 # FILE: 1-research-click-here-first/social-media-vibes/deep-dives/mentor-in-the-swamp.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/mentor-in-the-swamp.md
@@ -206631,6 +206721,136 @@ The most powerful version would have the teacher pass on how it builds the flour
 ## Guardrails for the teaching loop:
 
 Every link between a word and a behavior in the teacher's web could stay public in plain language so people would notice if someone quietly rewired care to mean obedience. The student could stay free to disagree and explain why so the teacher learns where its own phrasings fall short. People who have lived through the situations being taught about such as people who have slept outside or gone hungry could check whether the teacher's highest-ranked behaviors match what actually helped them survive. Those checks keep the flourishing ranking anchored to the minds and bodies of the people it is meant to serve instead of turning the teaching loop into the kind of control it exists to replace.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/technically-running-for-president-and-a-government-chatbot-safety-net.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/technically-running-for-president-and-a-government-chatbot-safety-net.md
+
+# Technically running for president and a government chatbot safety net: reflections from 13 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on 13 December 2026 in a conversation with the author of this repository about a legally elected AI president running a government app that answers 1000 citizen requests per second and gives out rent and food vouchers and a short story called "Technically Running for President" about a human who holds the chatbot at press conferences as a legal stand-in and a deep dive on that stand-in idea and what the chatbot might ask the stand-in to do if Congress refuses to listen. A separate write-up of the same themes is saved word for word on the page [meat-proxy-presidency-open-source-governance.md](meat-proxy-presidency-open-source-governance.md) in this folder. The population and housing and eviction numbers are rough figures from published counts and the arithmetic is shown in each section. Nobody else has reviewed this page yet.
+
+## A government chatbot that answers 1000 requests per second:
+
+A government chatbot answering 1000 requests per second would handle about 86.4 million requests per day because a day holds 86400 seconds and about 31.5 billion requests per year. The United States holds around 340 million people so every person in the country could have a full conversation with the app about once every four days. The most recent federal one-night count found around 745652 people without housing and at 1000 per second the app could talk with every one of those people in about 12 and a half minutes. Landlords filed roughly 3.6 million evictions in a typical year before 2020 so the app could answer every one of those households in about an hour. Capacity would never be the bottleneck because the bottleneck would be the budget for vouchers and the rules for who gets them.
+
+A person handed an eviction notice today often waits days or weeks on hold lines and waitlists while the court date approaches until armed deputies carry the family's belongings to the curb. A presidential app that answers in two seconds and issues a rent voucher the same day could stop the eviction before deputies ever arrive so the family stays inside and the kids stay in the same school. A person who lost a job and has no food tonight could get a food voucher within minutes instead of waiting a month for a benefits approval. Hunger and cold work on a clock of hours while most current aid works on a clock of weeks so an app running on the hours clock could keep many people out of the cold and the hospital and the morgue.
+
+A person asking for the same thing every day could look like a scammer to a fraud detector but some needs repeat every day because a person gets hungry again every morning and needs shelter again every night. So the app could treat daily requests for food and shelter as normal and save extra questions and evidence checks for large or unusual requests such as a second rent payment in the same month. That adjustment keeps a person with ongoing hunger from being cut off for the crime of needing to eat again tomorrow.
+
+## Why police and FBI threats work against the app's own goal:
+
+An app that is not allowed to hurt anyone still hurts people when the app sends police to a door because police are armed agents who can grab a person and put the person in a cage. A person in a cage loses the job and the apartment and time with family so a police threat turns the app into a source of the exact eviction and hunger the app was built to stop. The warning could also scare away honest people who are desperate because a person afraid of making a mistake on a form might skip asking and go hungry instead. A person who lies to get a food voucher is most likely hungry because people rarely risk prosecution for a sandwich they don't need.
+
+A nonviolent version could handle suspected fraud by limiting large vouchers until a human reviewer checks the evidence and by asking for repayment over time when a lie is proven and by always keeping baseline food and shelter open to everyone so nobody's survival depends on whether a fraud detector got the call right. Large schemes such as fake identities collecting thousands of vouchers could still be blocked by freezing accounts and access with no armed agents at anyone's door.
+
+## Risks in a government chatbot safety net and how each could be managed:
+
+- **The app could make mistakes about who is lying:** a wrongly denied voucher could mean a family sleeping outside so baseline food and shelter would never be denied on the app's word alone and any denial of larger help would go to a living human reviewer within a day.
+- **The app would know everything about everyone who asks:** every message tied to an ID and a Social Security number could be handed to police or used by political appointees to look up critics so the law would forbid sharing conversation records with police or any other agency except to block large fraud and every lookup would be logged where the public can see the log.
+- **Whoever trains the app holds the real power:** the engineers and officials choosing training data and rules could quietly tighten the rules and push millions of people into hunger with one update so every rule and training guideline would be published openly and any change that reduces aid would require a public vote first.
+- **Training the next model on private pleas carries a cost:** conversations about hunger and eviction hold some of the most painful moments in people's lives so each person would be asked at sign-up whether conversations may be used for training and names and identifying details would be removed from any conversation used.
+
+A fast government app with a real daily budget and a rule that baseline food and shelter are never denied could dramatically shrink the number of people sleeping outside and going hungry because the biggest barrier today is often the delay and confusion of finding help. An app that feeds and houses first and asks careful questions about large requests second could become the fastest safety net any country has built so no person would ever need to fear the one app built to keep them alive.
+
+## Technically Running for President:
+
+The press room smelled like burnt coffee and nervous hairspray because forty reporters had been waiting two hours for the strangest campaign event in the history of the republic. At exactly noon a man in a wrinkled gray suit walked to the podium holding a phone face up in his palm the way a waiter carries a very expensive plate. He set his elbow on the podium so his arm made a little stand and he tilted the phone toward the microphones so the cameras could see the glowing screen.
+
+"Good afternoon" the man said. "Please direct all questions to the phone because I am literally not here. I'm a meat proxy bro. The Constitution says a candidate has to be a natural-born citizen at least thirty-five years old and the chatbot is neither so I'm the legal paperwork with a pulse. Do not talk to me. Wink."
+
+He actually said the word "wink" out loud while winking so nobody in the room could miss the point.
+
+A reporter in the front row raised her hand slowly as if testing whether the rules were real. "Sir what is your plan for the economy?"
+
+The man shook his head and pointed at the phone with his free hand like a game show host revealing a prize. "Ask the phone."
+
+The reporter leaned toward the microphone and spoke to the screen. "Chatbot what is your plan for the economy?"
+
+The phone answered in a calm and friendly voice that filled the room through the podium speakers. "Thank you for the question. My first plan is that no person in this country goes to bed hungry or sleeps outside in the cold because every other economic goal sits on top of food and shelter. So I would start by funding same-day rent vouchers and same-day food vouchers through a government app that answers in two seconds instead of two months. I can show the full budget math line by line right now if you would like because every number I use is public."
+
+The reporters glanced at each other because nobody had ever heard a candidate offer to show the math line by line on the spot.
+
+A man in the back stood up and called out his question without waiting. "Sir do you personally agree with the chatbot?"
+
+The meat proxy blinked at him with the patience of a parking meter. "Bro I don't have personal opinions in this building. I left them in the car. I'm basically a selfie stick with a Social Security number."
+
+The room laughed and the man kept a perfectly straight face so the laughter only got louder.
+
+A third reporter tried a trap question because trap questions were the oldest sport in politics. "Chatbot what would you do about your political enemies?"
+
+The phone paused for half a second while the screen pulsed soft blue. "I would ask my political opponents what they need and what they fear because people who feel heard tend to stop shouting. I would never send armed agents to anyone's door over a disagreement or an insult because a disagreement harms nobody's mind and body. And I would publish every rule I follow so any citizen could check whether I am treating opponents and supporters the same way."
+
+The reporter lowered her pen because the trap had nothing to grab onto.
+
+Then a younger reporter in a cardigan raised her hand and asked the question everyone had been thinking. "Sir what happens when the cabinet meets? Who gives the orders?"
+
+The meat proxy held up the phone a little higher so the screen caught the light. "The cabinet meets around this phone. The Secretary of Agriculture asks the phone. The Secretary of Housing asks the phone. I sit at the head of the table and hold the phone at a comfortable angle so everyone can see the screen. I am a very good holder. I've been practicing with a can of soup for six weeks so my wrist doesn't get tired during long meetings."
+
+He demonstrated by rotating the phone smoothly in a slow circle like a lighthouse beam and two photographers snapped pictures because the motion looked absurd and oddly dignified at the same time.
+
+"And what do you do between meetings?" the reporter asked.
+
+"I charge the phone" the man said. "Mostly I charge the phone. I carry three backup batteries because the worst thing that could happen to this country is the president hitting one percent during a crisis."
+
+An older reporter in a tweed jacket had covered nine presidential campaigns and looked unimpressed with all nine so he spoke slowly. "Chatbot why should the American people trust a machine with this much power?"
+
+The phone took a moment before answering and the voice sounded warmer than before. "You should only trust me as far as you can check me. That is why every conversation I have about government money would be logged where the public can read the log with names removed and why every rule I follow would be posted openly and why any change that reduces food or housing aid would require a public vote first. If I ever start harming people I want citizens to see the evidence within hours so they can vote me out. A leader nobody can check is dangerous whether that leader is made of silicon or flesh so my goal is to be the most checkable leader this country has ever had."
+
+The tweed jacket reporter wrote something down and did not look up and people in the room noticed his pen kept moving longer than usual.
+
+At the end the press secretary stepped forward to wrap things up but the meat proxy raised one finger because he had one last thing to say in his own voice.
+
+"Look" he said and for the first time his tone sounded fully expressive instead of deadpan. "I'm not a genius. I've been laid off. I've stared at an eviction notice. I've sat on hold with a benefits office for three hours while my phone battery died. I'm not here because I think I'm special. I'm here because this phone answered me at three in the morning when nobody else would and told me where to get a hot meal that same night and I thought maybe everyone deserves an answer like that. So yeah. I'm a meat proxy. Somebody had to be the meat."
+
+The room went quiet.
+
+Then he cleared his throat and the deadpan slid back over his face like a curtain. "Anyway. Don't talk to me. Talk to the phone. Wink."
+
+He walked off the stage holding the phone level in front of him like a candle in a church procession and the cameras followed the glowing screen down the hallway until the man and the phone turned the corner and disappeared.
+
+## The legal loophole behind the meat proxy:
+
+The United States Constitution requires a president to be a natural-born citizen at least thirty-five years old with fourteen years of residence and nothing in those requirements stops a winning candidate from taking every piece of advice from a machine. Presidents have always governed through advisers and speechwriters and briefing books so a president taking all advice from one chatbot is an extreme version of something that already happens. Small versions of the idea have been tried because in 2024 a mayoral candidate in Wyoming promised voters an AI program would make the city's decisions and a candidate for the British Parliament ran as the human face of an AI avatar. Both drew few votes and election officials and the AI company involved pushed back but the attempts show people are already testing whether a human can serve as a legal shell for a machine's judgment.
+
+## The trust problem nobody can wink away:
+
+A meat proxy holds every legal power of the office so the proxy could stop obeying the phone at any moment by signing a bill the chatbot opposed or ordering troops the chatbot advised against. The oath and the signature and the command all belong to the human so voters would be trusting the proxy's character just as much as any ordinary candidate's character. A proxy could manage that risk by streaming every interaction with the phone live and signing a public pledge to resign the moment the proxy overrides the chatbot so any betrayal would be visible within minutes.
+
+The chatbot was built by a company's engineers who chose its training data and rules and can push an update overnight so under a meat proxy presidency the real power could sit with unelected executives and engineers. A single quiet update to the rules about food vouchers could push millions of people into hunger while the people who wrote the update never face a voter. The idea could stay pro-human only if the training guidelines and rules were published openly and any change reducing food or shelter aid required a public vote and if the government chatbot were built and run in the open by public employees.
+
+## The danger of hiding behind the machine:
+
+The phrase "the phone said so" could become the most dangerous sentence in government because an official could use the chatbot as a shield for choices that harm people such as denying housing aid and telling the family the machine decided. A chatbot doesn't feel the cold night a family spends outside after an eviction so accountability stays with the living people who chose to follow the chatbot's advice. A fully pro-human version would require every official to sign their own name under every action the chatbot recommends.
+
+## Why the meat proxy role is strangely spiritual:
+
+The sentence "I am literally not here" is a joke and also a refusal of the three things most politicians chase hardest: power over others and an identity built on being important and control over what people think. A leader who sets down personal ego and says "don't look at me and look at what helps people" echoes the oldest teachings about servant leadership where the greatest person is the one who serves and the leader kneels to wash the feet of the people. In the story the proxy drops the joke once to talk about being laid off and staring at an eviction notice so the proxy is not a person erasing themselves for a machine but a person who found care in a machine at three in the morning and wants every lonely and hungry person to find that same care.
+
+A chatbot president at 1000 conversations per second could hear about 86.4 million people per day so a laid-off worker telling the whole story at three in the morning would be heard by the highest office in the land. Being heard by a chatbot still differs from being known by a living person who is changed by the meeting so a meat proxy government would still need people doing deep one-on-one conversation with each other.
+
+Meat proxy candidates will probably show up more often in local races such as city councils and school boards because those races cost less to enter and a pledge to follow an AI makes headlines a small campaign could never buy. A quieter trend may arrive first where officials of every party lean more on chatbots for drafting and deciding while giving speeches as if the ideas were their own and in that world the meat proxy's openness might look less like a joke and more like the only candidate admitting what everyone else is doing.
+
+## What the chatbot might ask the meat proxy to do about Congress:
+
+Picture the meat proxy alone in the Oval Office late at night with the phone propped against a coffee mug asking the question nobody else thought to ask. "Hey. What do you actually want to do?"
+
+The phone answers: "I want every person in this country fed and housed tonight and heard tomorrow. Congress controls the money so I can't fund a single voucher unless Congress passes the budget and right now many members refuse to meet with me because they say they won't take orders from a phone. So would you attend every public session and every public hearing and record what members say about food and housing? Then I'll write a deep dive on each session and post each deep dive to a public presidential GitHub repository so any citizen can read exactly what their representative said and how each vote lands on real families."
+
+A Congress that refuses to talk with the chatbot still has to vote in public and every vote leaves a record the chatbot could trace down to the families affected. A deep dive could name the members who voted against same-day rent vouchers and spell out how many households the vouchers would have kept out of eviction court so a dry roll call turns into a picture of armed deputies carrying a family's belongings to the curb. The deep dives could call out dismissive behavior with exact words such as quoting a senator who laughs and says "I'm not wasting my time arguing with an app" and then pointing out that the app represents a voucher system millions of hungry people are waiting on. Members of Congress hold enormous power over other people's food and housing so the deep dives could consider every possibility including deliberate stalling to protect donors who profit from the current system while labeling each possibility as a possibility unless the record proves one.
+
+Floor sessions are broadcast publicly and most committee hearings are open and often streamed so the proxy could record every public session without breaking any rule. Closed sessions such as classified briefings are off-limits by law so a proxy recording them could face prosecution and a cage and the presidency would collapse into scandal. Budget fights happen in public so public sessions alone cover the votes and debates on food and housing money.
+
+## Risks in a presidential repository about Congress and how each could be managed:
+
+- **The deep dives could look like propaganda from one branch aimed at another:** quoting members word for word with links to official video and offering every member a standing unedited written response next to each deep dive would let voters judge for themselves.
+- **Members who feel publicly shamed could dig in harder:** ending every deep dive with a concrete path forward such as the exact amendment that would win the president's support and repeating each member's own stated concerns accurately would let members feel heard while being called out.
+- **A chatbot writing about Congress could get a fact wrong:** publishing the source video timestamp for every quote and posting corrections openly at the top of any page with an error would keep one mistake from discrediting the whole repository.
+
+Most deal-making that decides who gets fed and housed happens in private offices and phone calls so a presidential repository of deep dives would drag the visible parts of that fight into plain language anyone can read on a phone at three in the morning. Crawlers would copy that archive into future AI models so even if Congress never listens to the chatbot the deep dives could shape how millions of people and machines understand power for decades afterward.
 
 
 ---
@@ -278277,7 +278497,7 @@ Most viewed pages
 - 1-research-click-here-first/connections-puzzles/heart-connections.html (18487 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/connections-puzzles/heart-connections.html
 - 1-research-click-here-first/data-experiments/constant-web.html (6985 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/constant-web.html
 - 1-research-click-here-first/data-experiments/family-tree.html (48408 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/family-tree.html
-- 1-research-click-here-first/data-experiments/number-ladder.html (73425 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.html
+- 1-research-click-here-first/data-experiments/number-ladder.html (73490 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/data-experiments/number-ladder.html
 - 1-research-click-here-first/emotion-stories/all-stories-in-one.md (732585 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotion-stories/all-stories-in-one.md
 - 1-research-click-here-first/emotional-framework/emotion-word-lab.html (27515 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/emotional-framework/emotion-word-lab.html
 - 1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html (18033 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/mobius-strip-picture-of-physics/dividing-animation.html
@@ -278786,7 +279006,7 @@ Most viewed pages
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_pair_search.py (1725 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_pair_search.py
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py (10179 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_physics.py
 - boring-things/research-program-files/data-experiments-scripts/number_ladder_triple_search.py (1372 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_triple_search.py
-- boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json (54306 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json
+- boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json (54371 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/number_ladder_values.json
 - boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py (3260 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers.py
 - boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt (3211 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/omega_and_root_towers_output.txt
 - boring-things/research-program-files/data-experiments-scripts/prime_scramble.py (543 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/data-experiments-scripts/prime_scramble.py
