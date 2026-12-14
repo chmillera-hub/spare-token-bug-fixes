@@ -2711,6 +2711,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [I must go with you](dracula-i-must-go-with-you.md) is a deep dive on Mina, once shut out for her own protection, waking at dawn and telling the group plainly that she's going with them, with an imagined continuation where each morning on the journey everyone confesses one fear.
+- [Never see your sweet face again](dracula-never-see-your-sweet-face-again.md) is a deep dive on Renfield's strange goodbye to Mina, a warning wrapped in a blessing that nobody understood, with an imagined continuation where Mina writes to ask what he meant.
+- [Mine own boy](dracula-mine-own-boy.md) is a deep dive on Van Helsing admitting he loves Arthur because Arthur is the age his dead son would be, with an imagined continuation where Arthur visits to ask the boy's name.
 - [Walls topped with broken bottles](dracula-walls-topped-with-broken-bottles.md) is a deep dive on an old zookeeper picking glass from the head of a wolf that wandered home, and his complaint about walls built to cut whoever crosses them, with an imagined continuation where his words change a city council's mind.
 - [Nothing in the wide world](dracula-nothing-in-the-wide-world.md) is a deep dive on Arthur, who lost his father and Lucy in one week, breaking down on the shoulder of his friend who also loved her, with an imagined continuation where the friends gather every evening to remember her together.
 - [A stranger in a strange land](dracula-a-stranger-in-a-strange-land.md) is a deep dive on the Count's fear that in London he'd be "no one," since "to know not is to care not for," with an imagined continuation where his loneliness is met with conversation instead of locked doors.

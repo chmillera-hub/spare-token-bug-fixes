@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2900,
- "total_bytes": 378700941,
+ "file_count": 2903,
+ "total_bytes": 378735789,
  "files": [
   {
    "path": ".gitignore",
@@ -278,6 +278,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/doors-doors-doors-everywhere.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
+   "title": "A stranger in a strange land",
+   "bytes": 12128,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/dracula-all-for-the-best-as-she-think.md",
    "title": "All for the best as she think",
    "bytes": 10765,
@@ -341,6 +350,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-not-into-that-land-alone.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/dracula-nothing-in-the-wide-world.md",
+   "title": "Nothing in the wide world",
+   "bytes": 10484,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-nothing-in-the-wide-world.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-nothing-in-the-wide-world.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/dracula-rarer-than-a-lover.md",
    "title": "Rarer than a lover",
    "bytes": 8056,
@@ -384,6 +402,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-unclean-unclean.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-unclean-unclean.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-walls-topped-with-broken-bottles.md",
+   "title": "Walls topped with broken bottles",
+   "bytes": 11177,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-walls-topped-with-broken-bottles.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-walls-topped-with-broken-bottles.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-work-work.md",
@@ -523,7 +550,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 27224,
+   "bytes": 27986,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -568,7 +595,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 17036,
+   "bytes": 17333,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
