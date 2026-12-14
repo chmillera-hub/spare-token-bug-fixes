@@ -4,6 +4,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Family caregivers carrying the work alone](family-caregivers-carrying-it-alone.md) starts from a report finding 63 million Americans give ongoing care and one in five caregivers can't afford food and names how praise without pay leaves caregivers alone and hungry.
+- [Power and heat shut off for unpaid bills](power-and-heat-shut-off.md) starts from a federal report counting about 13.4 million electricity shutoffs in 2024 and names the utility executives and regulators who choose shutoff policies and what a person can do before and after a final notice.
+- [Medical debt and the fear of getting care](medical-debt-and-the-fear-of-getting-care.md) starts from a survey finding about one in four Americans or their families owe medical debt and explains how a person can get care first and use financial assistance policies and legal protections.
 - [Writing feelings down and why it can help](writing-feelings-down.md) starts from decades of experiments where writing about deep feelings for short sessions brought small health improvements even though distress rose right after writing and explains why the sting comes first and how to turn private writing into being heard.
 - [Posting a comment safely when online strangers feel frightening](posting-a-comment-safely.md) starts from a survey finding four in ten American adults faced online harassment and walks a frightened person through checking a comment against core values, rehearsing harsh replies with a chatbot, and staying steady when mocked.
 - [Phone calls that listen and the loneliness they eased](phone-calls-that-listen.md) starts from a trial where briefly trained young callers who listened more than they talked eased loneliness and depression among homebound older adults and explores why being known matters and what happens when the calls stop.

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2824,
- "total_bytes": 377101543,
+ "file_count": 2826,
+ "total_bytes": 377117383,
  "files": [
   {
    "path": ".gitignore",
@@ -217,7 +217,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 8103,
+   "bytes": 8954,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -226,7 +226,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 5637,
+   "bytes": 5875,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -267,6 +267,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/phone-calls-that-listen.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/posting-a-comment-safely.md",
+   "title": "Posting a comment safely when online strangers feel frightening",
+   "bytes": 8128,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/posting-a-comment-safely.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/posting-a-comment-safely.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
@@ -330,6 +339,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/workplace-wellness-programs-and-who-carries-the-burden.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/workplace-wellness-programs-and-who-carries-the-burden.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/writing-feelings-down.md",
+   "title": "Writing feelings down and why it can help",
+   "bytes": 6623,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/writing-feelings-down.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/writing-feelings-down.md"
   },
   {
    "path": "1-research-click-here-first/ai-video-conversations/README.md",
