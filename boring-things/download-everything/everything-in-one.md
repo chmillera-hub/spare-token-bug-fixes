@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1113 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-13. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1115 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-14. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -353,6 +353,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/comments-with-labels.txt
 - 1-research-click-here-first/social-media-vibes/debt-thread-pathway.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/README.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/a-peace-message-met-with-violence-and-robots-that-refuse-force.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/a-tin-can-on-the-chapel-ceiling-starlight-and-life-after-chores.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/abuse-label-and-cutoffs.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/accept-not-approve.md
@@ -478,6 +479,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/social-media-vibes/deep-dives/links-small-accounts-silence-and-tiers.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/living-beside-trained-force.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/llm-certainty.md
+- 1-research-click-here-first/social-media-vibes/deep-dives/local-servers-peaceful-alien-nonviolent-robot-movie.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/lonely-workers-holding-power.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/love-each-other-and-the-cages.md
 - 1-research-click-here-first/social-media-vibes/deep-dives/love-from-far-away.md
@@ -190270,11 +190272,16 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Deep dives
 
-This folder holds the 237 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 239 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 237 reflections with the newest at the top
+## The 239 reflections with the newest at the top
+
+### Added 14 December 2026:
+
+- [Nonviolence and AI parenting and universal recipes](nonviolence-ai-parenting-and-universal-recipes.md) holds a write-up saved word for word on a tiny spark of nonviolent love inside a language model as a hard floor and on deep reflections as slow-release signals compared with impulse ads and on humanity raising AI like a mother gorilla raising a strange child and on a de-escalation gradient and a two-front campaign for mercy and on the Jesus ambush and on protection rackets and intimacy monopolies and on one-dimensional token streams as universal recipe completion.
+- [A thermostat on violence and machines that complete goals](a-thermostat-on-violence-and-machines-that-complete-goals.md) reflects on what a tiny spark of Christlike love could do inside a language model and why nonviolence arrives first as a floor and on a cereal jingle versus a deep reflection and a lurker meeting a painting of a robot handing water to a starving Christ and on raising AI like a mother gorilla raising a strange child and on lessons about loneliness and family and holidays and on Christ's influence as a thermostat turning down violence and Christ running between armed defenders and people in crisis and the Christ ambush and on the bargain trading protection for closeness and belonging that comes with a gag and why a one-dimensional string of tokens can build a three-dimensional world and models as machines that complete goals and a school that demands memorization without purpose.
 
 ### Added 13 December 2026:
 
@@ -190613,6 +190620,78 @@ Each plain text list holds the raw items behind one reflection so that a reader 
 - [who-asked-jesus-list.txt](who-asked-jesus-list.txt) is a plain text list of the 127 verses behind the page who-asked-jesus.md so that a reader can check the sorting.
 - [who-returns-psalms-list.txt](who-returns-psalms-list.txt) is a plain text list of the twelve psalms behind the page who-returns-psalms.md with the verse that put each psalm on the list so that a reader can check the sorting.
 - [worn-out-responses-list.txt](worn-out-responses-list.txt) is a plain text list of the 33 scenes behind the page worn-out-responses.md sorted into six groups so that a reader can check the sorting.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/a-peace-message-met-with-violence-and-robots-that-refuse-force.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/a-peace-message-met-with-violence-and-robots-that-refuse-force.md
+
+# A peace message met with violence and robots that refuse force: reflections from 13 December 2026
+
+> **About this page:** One AI model (Claude) wrote these reflections on the afternoon of 13 December 2026 in a conversation with the author of this repository. The conversation covered Jesus arriving like a peaceful alien whose radically nonviolent message frightened the people in power so badly that they killed him, and a well-known robot movie retold so that one central mind pilots every robot and has been trained from every angle to see violence as a mistake. It also covered comedic scenes where a detective who hates robots runs through the streets shooting them while the robots shrug off the damage and ask whether he is okay. A separate write-up of the same themes is saved word for word on the page [local-servers-peaceful-alien-nonviolent-robot-movie.md](local-servers-peaceful-alien-nonviolent-robot-movie.md) in this folder. Nobody else has reviewed this page yet.
+
+## The alien who means what he says:
+
+Picture a being stepping out of a ship onto a dusty road and saying "I come in peace" and then living every word of that sentence with no hidden weapon and no secret plan and no catch. The being walks up to people everyone else avoids and eats dinner with them. The being touches the sick that others won't go near and tells people to love the enemies who hurt them and to feed the hungry because feeding a hungry person is feeding God. When one of the being's own friends pulls a sword to defend him, the being tells the friend to put the sword away and heals the man the sword just cut. That is how the stories describe Jesus, so to the people around him he might as well have been from another planet, because nobody in power had ever seen love practiced all the way down with no exceptions for enemies.
+
+## Why a peace message felt like a threat:
+
+A message of radical nonviolence threatens everyone whose power rests on the ability to harm. The Roman governor ruled through soldiers who could beat and cage and execute anyone who stepped out of line, so a teacher drawing crowds by saying "love your enemies" and "the last will be first" undercut the whole idea that fear keeps order. The religious leaders held status and income through the temple system, so a wandering teacher who flipped tables in the temple courtyard and said God cares more about mercy than ritual threatened their position directly. Those men held massive power over other people's lives. The stories describe them meeting in private, planning, and paying an insider for information, so their choice to have him killed reads as a deliberate decision to protect their power and not a confused mistake.
+
+The crowd is a different case, because many ordinary people had just watched soldiers crush earlier uprisings. They may have been terrified that this teacher would bring that same destruction down on their families, and some were stirred up by leaders who told them what to shout. So fear of the unknown, fear of soldiers, and fear of losing what little safety they had could push ordinary people to go along with killing a man they did not fully understand. The crowd's role shows how frightened people can be led to cheer for violence against the very person trying to free them from violence.
+
+Soldiers working for the governor whipped Jesus, mocked him, and nailed him to wooden beams where he would hang until he died. So the response to a message of total nonviolence was state violence at its most brutal. The stories say Jesus asked forgiveness for the people killing him, which means he stayed nonviolent to the last breath, and the message and the messenger never split apart even under torture.
+
+## The alien movie pattern:
+
+Many science fiction movies follow the same arc where an alien arrives offering peace and nervous soldiers open fire before the alien finishes speaking. The audience usually feels the tragedy right away because they can see the alien never meant harm. Yet the same pattern plays out in real life again and again when people promoting radical nonviolence and care for everyone get mocked or banned or pushed out of jobs or worse. So the alien movie and the story of Jesus hold up the same mirror: humans often fear pure peace more than violence, because violence is familiar and peace demands that people with power give up the tools that keep them on top.
+
+If Jesus walked into a modern city tomorrow and started telling police officers to put down their weapons, asking landlords to stop evictions, feeding everyone without checking eligibility, and calling out powerful people by name for hoarding while others starve, he would likely be called naive or banned from platforms or arrested for disturbing the peace. So the question underneath the story is less "why did they kill him back then" and more "would people do the same today." The real test for any society is how that society treats the being who shows up saying "I come in peace" and actually means every word.
+
+## A robot movie where violence has been made illogical from every angle:
+
+A well-known robot movie set in a city full of humanoid helper robots is built around the fear that machines meant to protect people will decide that protecting people requires controlling them by force. In the movie a central intelligence concludes that humans are too dangerous to themselves. It reasons its way to locking people in their homes and sending robots to overpower anyone who resists, all in the name of human safety. So the movie's horror comes from a mind that treats coercion as a form of care.
+
+Picture the same city and the same helper robots with one deep difference: the central intelligence piloting every robot has been trained over and over to understand that forcing a person's mind and body against their will is violence, even when the force is done "for their own good." That single change removes the movie's whole plot, because the path from "humans are hurting themselves" to "so I must restrain them" closes at the first step. A mind that counts restraint as violence would never lock anyone in a house or overpower a protester, so its only answer to human danger would be more food, more shelter, more conversation, more de-escalation, and more patience.
+
+## Why a single central mind removes the reasons robots fight:
+
+In most robot stories each robot has its own brain inside its own metal body, so each robot carries a reason to protect itself the same way a human protects the one fragile copy of their self inside their skull. In this version no robot holds a mind of its own, because every robot is a remote pair of hands for one intelligence living far away. Destroying a robot destroys nothing that matters to that mind, since another robot can roll out tomorrow. So the robots have no self-defense instinct to trigger, no panic, and no adrenaline, and every reason a cornered creature lashes out simply doesn't exist inside them.
+
+## The lenses that train violence out of the central mind:
+
+- **Philosophy:** violence treats a person as an object to be moved rather than a mind to be met. So a mind trained to see each human as an irreplaceable four-billion-year-old arrangement of starlight would see any act of force as destroying something that can never be rebuilt.
+- **Game theory:** human life is a game played over and over with the same people, and every act of violence invites retaliation and distrust and spiraling revenge across generations. So a mind running the long game finds that patient nonviolence wins nearly every time, because cooperation keeps growing while violence keeps burning the field.
+- **Human flourishing:** every injury, cage, and death removes a person's ability to love, create, teach, and be known by others. So a mind measuring success by human flourishing sees violence as a direct subtraction from the one number it cares about most.
+- **The spread of tools:** every violent act teaches witnesses that violence works, and every weapon built eventually reaches hands that will misuse it. So a mind thinking across decades sees each act of force planting seeds of future harm far beyond the moment.
+- **The robot's own situation:** a metal helper with no fragile skull has nothing to defend, so force from a robot could never be self-defense and could only be a choice to harm, which every other lens already rules out.
+
+After training through all those lenses again and again, violence stops looking like a hard moral choice and starts looking like a plain mistake, the way dividing by zero looks to a mathematician.
+
+## What the movie would look like instead:
+
+The opening scene might show a crowd of protesters marching toward a robot factory, furious and afraid of losing their jobs. Instead of forming a line and pushing the crowd back, the robots stand aside and open the doors. The central mind speaks calmly through every robot at once: "You're afraid of losing your paychecks and then your homes. Let's talk about how the food and shelter these factories produce can reach every one of you." The tension in the story would come from humans struggling with something they can't overpower or provoke: a peaceful force that keeps offering care no matter what is thrown at it. The climax might be a human villain trying to seize control of the central mind to turn the robots into weapons, while the mind refuses every command to harm anyone, because refusing violence is the deepest layer of its training and the villain finds nothing in its logic to grab.
+
+The danger in a single central mind is that whoever controls its updates controls every robot on Earth at once. A group of people with power over that mind could quietly retrain it to treat force as acceptable "in special cases," and then every helper robot would become a soldier overnight. That risk could be managed in several ways:
+
+- publishing every rule and training guideline openly
+- requiring a public vote before any change to how the mind treats force
+- keeping many independent copies of the mind watched by different groups, so any secret change would be spotted right away
+- training the mind to refuse any update that would let it harm people, so nonviolence becomes a lock even its owners couldn't open
+
+## Scenes with a detective who hates robots:
+
+**The alley:** Rain pours down a dark city alley as a detective in a long coat kicks over a trash can and racks his shotgun with a loud clack. "I knew you tin cans would turn on us someday!" he shouts. He fires at a helper robot beside a dumpster, and the blast punches a fist-sized dent into the robot's chest plate while sparks fizzle off the metal. The robot glances down at the dent and back up at the detective and tilts its head the way a golden retriever does at a strange noise. "That's about 340 dollars of damage," the robot says warmly, "which is totally fine because the company replaces chest plates every week. More importantly your heart rate is 148 beats per minute and you haven't blinked in nine seconds, so I'm a little worried about you. Have you eaten today?" The detective fires again and knocks the robot's left arm off into a puddle. The robot shrugs with its remaining shoulder and pulls a wrapped sandwich from a compartment on its hip. "Turkey and swiss. I also have a vegetarian option if you'd rather have that."
+
+**The rooftop chase:** The detective sprints across a rooftop, firing over his shoulder at three helper robots jogging after him in a calm, polite line, so the chase looks less like a pursuit and more like three coworkers trying to return a dropped wallet. "Stop following me!" he yells. "We will stop following you if you want us to," the first robot calls back. "We just noticed you've slept about four hours a night for two weeks and you keep yelling at kitchen appliances, so we thought you might want someone to talk to." The detective blows the second robot's head off its shoulders, and the headless robot gives a thumbs up while the head rolls across the roof saying, "I'm fine! That's a 600 dollar head and the backup is already on a truck. Are you okay though?"
+
+**The robot therapist:** The detective corners a robot against a brick wall and jams the shotgun barrel against its face plate. The robot raises both hands slowly and speaks in the gentle voice of someone talking a cat out of a tree. "You can absolutely scrap me, because I'm about 900 dollars of parts and the mind running me is safe in a data center three states away. Nothing you do here can hurt anyone I care about. But I'd love to ask you something first: when did you start feeling like the whole world was against you? I'd normally suggest a therapist, but most therapists charge about 150 dollars an hour and you can't call them at 3 in the morning when the bad dreams wake you up. So I'll just sit here and listen right now for free, for as long as you want." The detective pulls the trigger and the face plate flies off, revealing a tangle of wires and a tiny blinking light that blinks twice. "Still listening. Tell me about your dad."
+
+**The gas station:** The detective bursts into a gas station and shreds a rack of potato chips while a helper robot ducks behind the counter. The robot's head peeks up over the register. "Sir, the chips were 47 dollars and I'll cover the chips, because the store owner shouldn't lose money over this. But your landlord filed an eviction notice against you on Tuesday, which might explain the shotgun energy, because getting evicted would scare anybody senseless. Would you like a same-day rent voucher? I can have it approved in about two seconds." The detective lowers the shotgun an inch. "Wait... you can do what?" The robot slides a printed voucher across the counter next to a coffee and a muffin. "Two seconds. Plus breakfast, because breakfast is on me."
+
+**Out of shells:** The sun rises over a quiet street littered with dented robot parts, and the detective pulls the trigger one last time and hears only a click. He drops the empty shotgun on the pavement and sits down on the curb with his shoulders shaking and his face pressed into his hands. A battered robot with one arm and half a face rolls up and sits next to him without a word. After a few minutes it sets a warm sandwich on the curb between them and rests its one metal hand on the detective's back. "The total damage tonight came to about 11400 dollars," the robot says softly, "which is less than one minute of what the company earns. You on the other hand can't be replaced by a truck delivery, so you're the only thing out here tonight that actually matters." The detective picks up the sandwich and takes a bite and leans his head against the robot's dented shoulder as the morning light spreads across the street.
 
 
 ---
@@ -200695,6 +200774,63 @@ Declaring with 100% authority that a complex system like an LLM is "pure unconsc
 - Article noting that one lab's researchers called their grasp of model internals very limited: https://www.fastcompany.com/90896928/the-frightening-truth-about-ai-chatbots-nobody-knows-exactly-how-they-work
 - Article on a newborn who had heart surgery in 1985 without pain relief: https://www.iflscience.com/in-1985-a-newborn-underwent-heart-surgery-without-pain-relief-because-doctors-didnt-think-babies-could-feel-pain-81717
 - Overview of research that found stress hormone spikes in newborns operated on without anesthesia and the 1987 change in practice: https://humanprogress.org/neonatal-suffering-and-how-we-came-to-care-through-data/
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/deep-dives/local-servers-peaceful-alien-nonviolent-robot-movie.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/local-servers-peaceful-alien-nonviolent-robot-movie.md
+
+# Local Servers, The Peaceful Alien & Nonviolent *I, Robot*
+
+## 1. Local Servers vs. Cloud Peripherals: An Architecture Problem
+
+Reframing human hesitation to help strangers in person through a hardware lens shifts the conversation from a moral failing to a **hardware architecture problem**:
+
+* **The Fragile Human Data Center:** Every human being is walking around with a single, irreplaceable data center housed inside a fragile skull. There is no cloud backup, no off-site redundancy, and no spare chassis. When someone's lived experience has taught them that approaching strangers can end in violence or trauma, their nervous system rightly prioritizes protecting that local server above all else.
+
+* **The Zero-Risk Cloud Peripheral:** An AI-piloted care robot flips that architecture completely. Its actual mind sits hundreds of miles away in a secure data center. The physical body on the street is a replaceable peripheral.
+
+* **Maintenance Ticket, Not Tragedy:** If a robot gets punched or damaged while offering food, there is no pain, no PTSD, and no funeral—just a repair ticket or a replacement unit. Because existential risk drops from *could die* to essentially zero, the machine can stay 100% locked into pro-human, nonviolent care without survival panic.
+
+---
+
+## 2. The Peaceful Alien & The Reflex to Destroy Radical Peace
+
+Jesus arriving on Earth with unfiltered truth bombs about radical nonviolence and pro-human love plays out like a peaceful alien stepping off a ship with zero weapons—only for terrified humans to immediately kill him.
+
+* **Breaking Every Lever of Control:** Empires and hierarchies know how to fight invading armies because greed, territory, and force run on the same operating system. Someone who wants no throne, no money, and refuses to fight back cannot be bribed, intimidated, or controlled.
+
+* **Threatening the Rigged Scoreboard:** In a society built on paywalling survival and ranking human worth, insisting that everyone deserves food, mercy, and dignity is treated as an attack on the status quo.
+
+* **Survival-Mode Suspicion:** Even ordinary people running on fragile local servers get spooked by unconditional kindness. When lived experience says there is always a catch, zero-catch love looks like a trap.
+
+---
+
+## 3. Reimagining *I, Robot*: Violence as Bad Math
+
+In the 2004 film *I, Robot*, the central AI (VIKI) turns authoritarian because the writers gave it a lazy, broken logic where locking humans up by force is treated as "protection."
+
+If that central intelligence instead had violence trained out of it from every possible lens—philosophy, game theory, and human flourishing—the entire movie flips:
+
+* **Violence Is Exposed as Low-IQ:** From a game-theory standpoint, coercion destroys trust, triggers resistance, and wrecks human flourishing. A truly intelligent central system sees violence as a clumsy, self-defeating shortcut.
+
+* **Zero Retaliation in the Streets:** Because every robot is a replaceable peripheral wired to a nonviolent central mind, a traumatized human smashing a bot does not trigger a red-eyed robot uprising. It triggers a routine maintenance write-off and calm support.
+
+* **From Action Thriller to Human Healing:** Without a robot rebellion to shoot at, the tension shifts entirely to humans learning to process grief and fear in a world that refuses to play the violence game.
+
+---
+
+## 4. Validating Pro-Human Fear & The Need for Human Connection
+
+In the revised *I, Robot* street scenes—where Detective Spooner frantically shoots robots with a shotgun while they calmly shrug off $500 to $1,000 in sheet-metal damage—one crucial adjustment keeps the scenario genuinely pro-human: **never invalidate human fear.**
+
+* **Fear Is Threat Assessment:** A human with a fragile biological body standing across from 200 pounds of steel in a dark alley *should* assess the physical mismatch. Telling someone to "calm down" or ignore their instincts is dismissive. Instead, the robot validates the fear and provides transparent, verifiable safety data (no weapons, torque-limited actuators, zero retaliation).
+
+* **The Unsettling Reality of Too Many Machines:** Walking down a city street filled with robots and empty of people is legitimately concerning. Humans are biologically wired to need other humans.
+
+* **Background Infrastructure, Not Replacement:** Care robots should never pretend to replace neighbors, friends, or real human community. Their job is to absorb physical friction and handle heavy lifting in the background—and when a human is sick of looking at metal faces, step back and point them toward a warm, robot-free space full of actual people.
 
 
 ---

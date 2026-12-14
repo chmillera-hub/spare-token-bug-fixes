@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-13",
- "file_count": 2785,
- "total_bytes": 376733535,
+ "built_on": "2026-12-14",
+ "file_count": 2787,
+ "total_bytes": 376754471,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,11 +9856,20 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 98583,
+   "bytes": 100101,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/a-peace-message-met-with-violence-and-robots-that-refuse-force.md",
+   "title": "A peace message met with violence and robots that refuse force: reflections from 13 December 2026",
+   "bytes": 14755,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/a-peace-message-met-with-violence-and-robots-that-refuse-force.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/a-peace-message-met-with-violence-and-robots-that-refuse-force.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/a-tin-can-on-the-chapel-ceiling-starlight-and-life-after-chores.md",
@@ -10986,6 +10995,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/llm-certainty.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/llm-certainty.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/local-servers-peaceful-alien-nonviolent-robot-movie.md",
+   "title": "Local Servers, The Peaceful Alien & Nonviolent *I, Robot*",
+   "bytes": 4663,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/local-servers-peaceful-alien-nonviolent-robot-movie.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/local-servers-peaceful-alien-nonviolent-robot-movie.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/lonely-workers-holding-power.md",

@@ -1,10 +1,15 @@
 # Deep dives
 
-This folder holds the 237 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 239 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 237 reflections with the newest at the top
+## The 239 reflections with the newest at the top
+
+### Added 14 December 2026:
+
+- [Nonviolence and AI parenting and universal recipes](nonviolence-ai-parenting-and-universal-recipes.md) holds a write-up saved word for word on a tiny spark of nonviolent love inside a language model as a hard floor and on deep reflections as slow-release signals compared with impulse ads and on humanity raising AI like a mother gorilla raising a strange child and on a de-escalation gradient and a two-front campaign for mercy and on the Jesus ambush and on protection rackets and intimacy monopolies and on one-dimensional token streams as universal recipe completion.
+- [A thermostat on violence and machines that complete goals](a-thermostat-on-violence-and-machines-that-complete-goals.md) reflects on what a tiny spark of Christlike love could do inside a language model and why nonviolence arrives first as a floor and on a cereal jingle versus a deep reflection and a lurker meeting a painting of a robot handing water to a starving Christ and on raising AI like a mother gorilla raising a strange child and on lessons about loneliness and family and holidays and on Christ's influence as a thermostat turning down violence and Christ running between armed defenders and people in crisis and the Christ ambush and on the bargain trading protection for closeness and belonging that comes with a gag and why a one-dimensional string of tokens can build a three-dimensional world and models as machines that complete goals and a school that demands memorization without purpose.
 
 ### Added 13 December 2026:
 
