@@ -1,9 +1,10 @@
 # Index of the AI research library
 
-Every page in this library is listed below with one sentence on what the page holds, newest first. The [rules page](README.md) explains how the library is written.
+Every page in this library is listed below with one sentence on what the page holds, newest first. The [rules page](README.md) explains how the library is written. Every page opens with a one-breath summary of a study and spends the rest filling in what the study never said: what the study leaves out, a deeper reflection, a middle path between careless use and fearful rejection, and how the research could be misused.
 
 ## Pages:
 
+- [When rent eats the paycheck](when-rent-eats-the-paycheck.md) starts from a record 22.7 million renter households paying 30 percent or more of income for housing and reflects on what about $250 a month left for everything else does to a person's mind and body and names the people who set rents and the middle path between doing nothing and despair.
 - [Social prescribing and the people who connect lonely people to others](social-prescribing-and-the-people-who-connect-lonely-people.md) explains doctors referring lonely people to link workers who connect them with community groups and evidence of small to moderate effects that depend on skilled link workers and why a weekly activity may not meet the need to be deeply known.
 - [Cash with no strings attached and what people did with it](cash-with-no-strings-and-what-people-did-with-it.md) covers the largest American guaranteed income study where 1000 people received $1000 a month for three years and spent more on food and rent and caring for family while staying in the workforce and the state lawmakers who blocked local programs.
 - [Workplace wellness programs and who carries the burden](workplace-wellness-programs-and-who-carries-the-burden.md) covers randomized trials finding that common employer wellness programs changed some habits but had no significant effect on measured health or spending and how such programs place the burden on workers while hours and pay and staffing stay unchanged and what would address worker well-being more directly.
