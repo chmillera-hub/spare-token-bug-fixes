@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 14 December 2026 (twenty-fourth run, started by the author's request): added three pages following rules 1 through 25 on the SSI savings limit and peer respite houses and unarmed crisis teams. Folder size after the run: about 438 KB out of the 100 MB cap.
 - 14 December 2026 (twenty-third run, started by the author's request): added rule 25 so every page that says a person needs people also gives the steps for when nobody exists yet. Added a page on when there is nobody to call, built around warmlines and clubhouses, and added a step for having nobody yet, written differently for each page, to the middle path of twenty pages. Folder size after the run: about 415 KB out of the 100 MB cap.
 - 14 December 2026 (twenty-second run, started by the author's request): added three pages following rules 1 through 24 on hospital discharges to the street and missing public restrooms and being looked at as though air. Folder size after the run: about 395 KB out of the 100 MB cap.
 - 14 December 2026 (twenty-first run, started by the author's request): added three pages following rules 1 through 24, with fresh wording for the repeated lessons, on aging out of foster care and schedules that change every week and hearing loss. Folder size after the run: about 373 KB out of the 100 MB cap.

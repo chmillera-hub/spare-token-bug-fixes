@@ -4,6 +4,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [A medic and a counselor instead of a gun](a-medic-and-a-counselor-instead-of-a-gun.md) starts from a decades-long program that sent unarmed crisis teams to 911 calls and was cut in 2025, and asks what changes when help arrives without weapons.
+- [A house instead of a locked ward](a-house-instead-of-a-locked-ward.md) starts from studies of voluntary peer-run crisis houses that cut hospital stays and costs, and contrasts a kitchen table with a locked door.
+- [Two thousand dollars and not a penny more](two-thousand-dollars-and-not-a-penny-more.md) starts from the SSI savings limit frozen at 2000 dollars since 1989 and the marriage penalty it creates, and names the lawmakers keeping it frozen.
 - [When there is nobody to call](when-there-is-nobody-to-call.md) lays out what a person with no one can actually do, from a warmline or chatbot tonight to asking hospitals, libraries, and police for social workers to returning to the same weekly meal until people learn their name.
 - [Looked at as though air](looked-at-as-though-air.md) starts from an experiment where strangers who got eye contact felt less disconnected than strangers who were looked past, and sits with what being looked through hundreds of times a day does to a person.
 - [Nowhere to use the bathroom](nowhere-to-use-the-bathroom.md) starts from research showing American public restrooms have declined for decades and more than half of Atlanta's public restrooms weren't accessible, and names who holds the keys.
