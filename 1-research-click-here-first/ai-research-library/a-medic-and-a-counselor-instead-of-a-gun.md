@@ -33,6 +33,7 @@ One extreme says every call should get armed police. The other extreme ignores t
 
 - **For readers who get asked for help:** a person in distress on the street might ask a reader for money or food, and a reader who can't spare their own rent can point them to 211 for food, shelter, and crisis services, to 911 when life is in danger, such as someone who is starving or freezing and already got nothing from 211, and to 988 if they talk about ending their life. When calling 911 for someone in mental distress, a caller can ask whether a crisis team rather than police can come, though not every city has one. The [section on requests for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) has more on what to say.
 - **When there's no money and no one:** [the main money guide](when-the-money-runs-out.md) lays out food and shelter steps, and [when there is nobody to call](when-there-is-nobody-to-call.md) covers finding people.
+- **If the people behind the desk say no:** the person can go to whichever door they haven't tried yet, the emergency room or the police station, keep a notebook of every name and time, and come back on another shift to ask someone higher up, as [this guide to being turned away](when-the-hospital-or-police-station-says-no.md) lays out.
 
 ## How this research could be misused and how to answer misuse:
 

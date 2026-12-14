@@ -36,6 +36,7 @@ One extreme says food aid should have no expectations ever. The other extreme sa
 - **When the food money stops anyway:** a person can ask for a fair hearing within the deadline on the cutoff letter, because some cutoffs come from paperwork mistakes. The person can also apply for General Assistance where it exists and use free meal sites and pantries through 211 the same week.
 - **When every door says no:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking a store manager out loud for food to going to a hospital or police station and saying plainly "I am starving and every place I asked turned me away," so a person never has to guess the next step.
 - **Asking upward:** the members of Congress who voted for the time limit and the state officials who carry it out hold the power to change it, so a person who lost food money can write to them, describe the hunger in plain words, and ask for the food money back.
+- **If the people behind the desk say no:** the person can go to whichever door they haven't tried yet, the emergency room or the police station, keep a notebook of every name and time, and come back on another shift to ask someone higher up, as [this guide to being turned away](when-the-hospital-or-police-station-says-no.md) lays out.
 
 ## How this reporting could be misused and how to answer misuse:
 

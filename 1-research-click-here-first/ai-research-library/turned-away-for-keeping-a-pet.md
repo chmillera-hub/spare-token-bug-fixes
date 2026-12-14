@@ -36,6 +36,7 @@ One extreme says shelters should ban all pets for safety. The other extreme says
 - **When a person with a pet needs shelter:** a person can ask 211 specifically for pet-friendly shelters, and can ask local animal welfare groups whether they offer temporary foster care that keeps the pet safe and returns it when the person is housed, so the bond isn't broken.
 - **When a person can't afford pet food:** many food pantries and animal welfare groups offer free pet food, so a person can ask 211 or a local pantry, which can keep a person from giving their own food to the pet.
 - **When there's nowhere to go tonight:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, including going to a hospital emergency department and saying plainly that a night outside puts their life in danger.
+- **If the hospital or police station brushes the person off:** writing down each staff member's name or badge number and exact words, trying the other door the same day, and coming back when a new shift is working to ask for a supervisor keeps the request alive, and [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) covers recording rules and how to file complaints.
 
 ## How this research could be misused and how to answer misuse:
 

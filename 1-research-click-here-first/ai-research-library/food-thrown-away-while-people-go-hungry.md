@@ -36,6 +36,7 @@ One extreme says stores own their food and can throw it away however they like. 
 - **When a person is hungry tonight:** a person can ask a store manager directly, for example by saying "I have no money and no food and I am hungry, is there anything you're throwing out tonight that I could have." Asking out loud is never theft, and some managers say yes. A person who gets a no can ask for the name of the manager who said no and ask whether the store donates surplus to a pantry nearby.
 - **Finding rescued food:** 211 and local food bank websites can list pantries and community fridges that carry rescued food, often available the same day.
 - **When every door says no:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, including food stamps with seven-day expedited service and going to a hospital or police station to say plainly "I am starving and every place I asked turned me away."
+- **When staff shrug or hand over a list that already failed:** a calm request for the person's name, notes taken on the spot, a trip to the other door, and a return visit with those notes in hand can turn a dismissal into a record that supervisors and officials have to answer, and [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) explains each step and the risks of recording.
 
 ## How this research could be misused and how to answer misuse:
 

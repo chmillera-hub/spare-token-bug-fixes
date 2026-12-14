@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2853,
- "total_bytes": 377373964,
+ "file_count": 2856,
+ "total_bytes": 377402900,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 22606,
+   "bytes": 23829,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -154,7 +154,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-medic-and-a-counselor-instead-of-a-gun.md",
    "title": "A medic and a counselor instead of a gun",
-   "bytes": 6769,
+   "bytes": 7107,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-medic-and-a-counselor-instead-of-a-gun.md",
@@ -172,7 +172,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md",
    "title": "Aging out of foster care with no one to call",
-   "bytes": 7838,
+   "bytes": 8195,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md",
@@ -199,7 +199,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discharged-to-the-sidewalk.md",
    "title": "Discharged from the hospital to the sidewalk",
-   "bytes": 7690,
+   "bytes": 8047,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discharged-to-the-sidewalk.md",
@@ -208,7 +208,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dying-of-heat-outside.md",
    "title": "Dying of heat outside",
-   "bytes": 8126,
+   "bytes": 8550,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dying-of-heat-outside.md",
@@ -244,7 +244,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
    "title": "Fines and cages for sleeping outside",
-   "bytes": 10325,
+   "bytes": 10738,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
@@ -253,7 +253,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
    "title": "Food stamp time limits and the adults who lose food money",
-   "bytes": 8950,
+   "bytes": 9288,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
@@ -262,7 +262,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md",
    "title": "Food thrown away while people go hungry",
-   "bytes": 7816,
+   "bytes": 8240,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md",
@@ -271,7 +271,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
    "title": "Freezing to death outside",
-   "bytes": 8920,
+   "bytes": 9258,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
@@ -280,7 +280,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
    "title": "Getting food fast when money runs out",
-   "bytes": 9486,
+   "bytes": 9899,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
@@ -307,7 +307,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 15898,
+   "bytes": 16192,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -316,7 +316,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md",
    "title": "Libraries as daytime shelter",
-   "bytes": 9282,
+   "bytes": 9620,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md",
@@ -325,7 +325,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/living-in-a-car.md",
    "title": "Living in a car",
-   "bytes": 8204,
+   "bytes": 8628,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/living-in-a-car.md",
@@ -343,7 +343,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 11096,
+   "bytes": 11461,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -377,6 +377,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/medical-debt-and-the-fear-of-getting-care.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/meeting-a-partner-online.md",
+   "title": "Meeting a partner online",
+   "bytes": 7030,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/meeting-a-partner-online.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/meeting-a-partner-online.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
    "title": "Men losing close friends",
    "bytes": 9231,
@@ -384,6 +393,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/more-generations-under-one-roof.md",
+   "title": "More generations under one roof",
+   "bytes": 6964,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/more-generations-under-one-roof.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/more-generations-under-one-roof.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
@@ -485,6 +503,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/stepping-away-from-social-media.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/strangers-on-the-same-street.md",
+   "title": "Strangers on the same street",
+   "bytes": 6946,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/strangers-on-the-same-street.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/strangers-on-the-same-street.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/strangers-return-lost-wallets.md",
    "title": "Strangers return lost wallets more often than people expect",
    "bytes": 7322,
@@ -514,7 +541,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
    "title": "Turned away from shelter for keeping a pet",
-   "bytes": 7914,
+   "bytes": 8327,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
@@ -550,7 +577,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/when-the-money-runs-out.md",
    "title": "When the money runs out and what a person can do to stay fed and housed",
-   "bytes": 15780,
+   "bytes": 16603,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-the-money-runs-out.md",
@@ -559,7 +586,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/when-the-nearest-hospital-closes.md",
    "title": "When the nearest hospital closes",
-   "bytes": 7121,
+   "bytes": 7478,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-the-nearest-hospital-closes.md",
@@ -568,7 +595,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/when-there-is-nobody-to-call.md",
    "title": "When there is nobody to call",
-   "bytes": 13890,
+   "bytes": 14247,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-there-is-nobody-to-call.md",

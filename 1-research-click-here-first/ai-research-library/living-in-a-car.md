@@ -35,6 +35,7 @@ One extreme says people sleeping in cars should be ticketed and towed. The other
 - **When a person is living in a car now:** a person can call 211 and ask whether any safe parking program exists nearby, and ask about emergency rental help that could pay a deposit on a new place.
 - **When a car is about to be towed:** a person can ask the officer or tow company in writing where the car is going and what it costs to get back, and contact a free legal aid office, since some places have programs that reduce towing fees for people without homes.
 - **When the cold or heat becomes dangerous:** a person sleeping in a car can go to a warming or cooling center or a hospital emergency department, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order.
+- **When staff shrug or hand over a list that already failed:** a calm request for the person's name, notes taken on the spot, a trip to the other door, and a return visit with those notes in hand can turn a dismissal into a record that supervisors and officials have to answer, and [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) explains each step and the risks of recording.
 
 ## How this research could be misused and how to answer misuse:
 

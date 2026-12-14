@@ -39,6 +39,7 @@ One extreme says encampments must be cleared by force with fines and jail. The o
 - **When police order a person to move:** moving without resisting protects the person from injury and a cage, and asking the officer out loud where the person can sleep tonight puts the question of shelter on the officer's shoulders.
 - **When there is nowhere to go:** the hospital emergency department is one door that must screen anyone regardless of ability to pay, so a person with nowhere to sleep can go there, say plainly that sleeping outside puts their life in danger, and ask for the name of each person who says no.
 - **Where to turn next:** [the library's guide for when money is gone](when-the-money-runs-out.md) keeps the full sequence, from food stamps in a week to a hospital bed on a freezing night, so nobody has to invent a plan while frightened and hungry.
+- **If the hospital or police station brushes the person off:** writing down each staff member's name or badge number and exact words, trying the other door the same day, and coming back when a new shift is working to ask for a supervisor keeps the request alive, and [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) covers recording rules and how to file complaints.
 
 ## How this reporting could be misused and how to answer misuse:
 

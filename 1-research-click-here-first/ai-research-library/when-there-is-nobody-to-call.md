@@ -68,6 +68,7 @@ Some places are social deserts, with no drop-in center, no clubhouse, no support
 ## The middle path:
 
 One extreme tells a lonely person to just go make friends, as if the doors were obvious. The other extreme treats a lonely person as too fragile to do anything for themselves. The middle path gives the person exact steps, honors how heavy each step can feel, and keeps going when a step fails. No single step guarantees that a person who knows your heart will appear, and saying otherwise would be a lie, but each step opens one more door where that person might be standing.
+- **When the last open door shuts:** a person turned away can calmly ask for names, leave if asked, write everything down right away, and return the next day to ask a charge nurse, shift supervisor, or patient advocate, with the full set of steps on [the page about dismissive hospitals and police stations](when-the-hospital-or-police-station-says-no.md).
 
 ## How this research could be misused and how to answer misuse:
 

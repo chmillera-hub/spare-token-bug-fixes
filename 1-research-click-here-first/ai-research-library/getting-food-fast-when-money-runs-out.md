@@ -38,6 +38,7 @@ One extreme says food help exists everywhere, so nobody truly goes hungry and no
 - **When every door says no:** a person can go to a police station or hospital and say plainly "I am starving and every place I asked turned me away," and write down the name of each person who says no, because that record shows the person asked for help before anything else happened.
 - **Avoiding a cage over an apple:** some people who were turned away everywhere choose to eat what they need in a store, which carries a risk of arrest. The way to keep that risk as low as possible is to stay calm, not resist if police arrive, and say exactly why, while the full pathway works to make sure a person never reaches that point.
 - **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+- **If the hospital or police station brushes the person off:** writing down each staff member's name or badge number and exact words, trying the other door the same day, and coming back when a new shift is working to ask for a supervisor keeps the request alive, and [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) covers recording rules and how to file complaints.
 
 ## How this research could be misused and how to answer misuse:
 
