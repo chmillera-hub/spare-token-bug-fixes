@@ -6,6 +6,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [As much soul as you](jane-eyre-as-much-soul-as-you.md) is a deep dive on Jane telling the wealthy man she loves that being poor, plain, and little doesn't make her soulless or heartless, with an imagined continuation where he answers her claim of equality with the truth he was hiding.
+- [Solitary and hated](jane-eyre-solitary-and-hated.md) is a deep dive on ten-year-old Jane telling her only friend that thinking well of herself isn't enough and she can't bear to be solitary and hated, with an imagined continuation where her friend quietly gathers a whole dormitory around her.
+- [A discord in Gateshead Hall](jane-eyre-a-discord-in-gateshead-hall.md) is a deep dive on the adult Jane explaining why the family who raised her never loved her, a child who was "like nobody there," with an imagined continuation where the nursemaid unlocks the red room and holds her.
 - [Now let me do mine](jane-eyre-now-let-me-do-mine.md) is a deep dive on a servant bolting the door on starving Jane Eyre with threats of dogs and guns, and St. John Rivers telling her she did her duty in excluding and now he'll do his in admitting, with an imagined continuation where the household makes a rule that anyone who knocks at night is fed.
 - [T' pig doesn't want it](jane-eyre-t-pig-doesnt-want-it.md) is a deep dive on starving Jane Eyre asking a little girl for cold porridge meant for the pigs, and the mercy that left her feeling lower than an animal, with an imagined continuation where the child brings bread and walks her toward help.
 - [The white door closed](jane-eyre-the-white-door-closed.md) is a deep dive on starving Jane Eyre asking for work at a pretty cottage because asking for bread felt too shameful, and the door closing gently just before she found the courage, with an imagined continuation where the woman asks, "Have you eaten today?"
