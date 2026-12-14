@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2791,
- "total_bytes": 376810888,
+ "file_count": 2793,
+ "total_bytes": 376828630,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,7 +9856,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 102201,
+   "bytes": 103191,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -9978,6 +9978,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/asking-a-feeling.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/asking-a-feeling.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/asking-for-help-paradox-one-way-altruism-hidden-dragon.md",
+   "title": "Recent Reflections (Part 3): The Asking-for-Help Paradox, One-Way Altruism, and The Hidden Dragon",
+   "bytes": 4471,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/asking-for-help-paradox-one-way-altruism-hidden-dragon.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/asking-for-help-paradox-one-way-altruism-hidden-dragon.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/asking-for-help-the-hidden-hoard-and-the-duck-who-learned-the-wrong-lesson.md",
+   "title": "Asking for help and the hidden hoard and the duck who learned the wrong lesson: reflections from 14 December 2026",
+   "bytes": 12281,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/asking-for-help-the-hidden-hoard-and-the-duck-who-learned-the-wrong-lesson.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/asking-for-help-the-hidden-hoard-and-the-duck-who-learned-the-wrong-lesson.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/asteroid-can-hear.md",
