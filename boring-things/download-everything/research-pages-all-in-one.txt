@@ -1441,10 +1441,13 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. The [rules page](README.md) explains how the library is written. Every page opens with a one-breath summary of a study and spends the rest filling in what the study never said: what the study leaves out, a deeper reflection, a middle path between careless use and fearful rejection, and how the research could be misused.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, starting with Dracula.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, starting with Dracula and Jane Eyre.
 
 ## Pages:
 
+- [Now let me do mine](jane-eyre-now-let-me-do-mine.md) is a deep dive on a servant bolting the door on starving Jane Eyre with threats of dogs and guns, and St. John Rivers telling her she did her duty in excluding and now he'll do his in admitting, with an imagined continuation where the household makes a rule that anyone who knocks at night is fed.
+- [T' pig doesn't want it](jane-eyre-t-pig-doesnt-want-it.md) is a deep dive on starving Jane Eyre asking a little girl for cold porridge meant for the pigs, and the mercy that left her feeling lower than an animal, with an imagined continuation where the child brings bread and walks her toward help.
+- [The white door closed](jane-eyre-the-white-door-closed.md) is a deep dive on starving Jane Eyre asking for work at a pretty cottage because asking for bread felt too shameful, and the door closing gently just before she found the courage, with an imagined continuation where the woman asks, "Have you eaten today?"
 - [Guard him, and give me peace](dracula-guard-him-and-give-me-peace.md) is a deep dive on Lucy's last words, when her gentle self returns after a strange voice calls Arthur to kiss her, and she asks the old doctor to protect the man she loves, with an imagined continuation where she tells Arthur the truth herself.
 - [Not the last](dracula-not-the-last.md) is a deep dive on Arthur offering the last drop of his blood for Lucy and Van Helsing answering with a gentle joke, "not the last," with an imagined continuation where Arthur discovers what he can give every day without giving himself away.
 - [Gifts on the coach](dracula-gifts-on-the-coach.md) is a deep dive on mountain villagers pressing gifts and blessings on a foreign stranger heading into danger, with an imagined continuation where one passenger asks him to write every week and keeps her promise when the letters stop.
@@ -1567,6 +1570,7 @@ This folder holds full plain-text copies of public domain books that the library
 ## Texts:
 
 - [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../doors-doors-doors-everywhere.md) and [No secrets amongst us](../no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
+- [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-video-conversations/README.md

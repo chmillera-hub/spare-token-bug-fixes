@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2912,
- "total_bytes": 378836514,
+ "file_count": 2915,
+ "total_bytes": 378869969,
  "files": [
   {
    "path": ".gitignore",
@@ -332,6 +332,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-from-the-depths-of-my-heart.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/dracula-gifts-on-the-coach.md",
+   "title": "Gifts on the coach",
+   "bytes": 10564,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-gifts-on-the-coach.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-gifts-on-the-coach.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-guard-him-and-give-me-peace.md",
+   "title": "Guard him, and give me peace",
+   "bytes": 11261,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-guard-him-and-give-me-peace.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-guard-him-and-give-me-peace.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/dracula-i-must-go-with-you.md",
    "title": "I must go with you",
    "bytes": 10112,
@@ -402,6 +420,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-not-into-that-land-alone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-not-into-that-land-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-not-the-last.md",
+   "title": "Not the last",
+   "bytes": 9944,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-not-the-last.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-not-the-last.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-nothing-in-the-wide-world.md",
@@ -631,7 +658,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 30523,
+   "bytes": 31511,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -676,7 +703,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 18304,
+   "bytes": 18804,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -883,7 +910,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 1116,
+   "bytes": 1314,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",

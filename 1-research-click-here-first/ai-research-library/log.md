@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 14 December 2026 (forty-seventh run, started by the author's request): started a series on Charlotte Brontë's Jane Eyre, chosen because its destitution chapter speaks directly to the library's focus on food, shelter, and being known. Added the full stripped text to the source texts folder and three full-page deep dives on chapter 28: the white door that closed, the porridge meant for the pig, and St. John Rivers letting Jane in. Folder size after the run: about 3055 KB out of the 100 MB cap.
 - 14 December 2026 (forty-sixth run, started by the author's request): added three more full-page Dracula deep dives, on the coach passengers' gifts, Arthur's offer of his last drop of blood, and Lucy's last words. Folder size after the run: about 1975 KB out of the 100 MB cap.
 - 14 December 2026 (forty-fifth run, started by the author's request): added three more full-page Dracula deep dives, on Mr. Hawkins inviting Jonathan and Mina to make their home with him, Renfield begging for a kitten, and Mina asking for the burial service to be read over her while alive. Folder size after the run: about 1942 KB out of the 100 MB cap.
 - 14 December 2026 (forty-fourth run, started by the author's request): added three more full-page Dracula deep dives, on Lucy's call into the dark hallway, Jonathan healing once he knew his memories were true, and the closing note about the boy named after every friend. Folder size after the run: about 1908 KB out of the 100 MB cap.

@@ -5,3 +5,4 @@ This folder holds full plain-text copies of public domain books that the library
 ## Texts:
 
 - [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../doors-doors-doors-everywhere.md) and [No secrets amongst us](../no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
+- [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
