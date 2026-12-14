@@ -2680,6 +2680,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Turned away from shelter for keeping a pet](turned-away-for-keeping-a-pet.md) starts from a study finding nearly half of unsheltered pet owners were turned away from shelters over pets and a program that sheltered thousands of people with their animals, and honors the love behind choosing a pet over a bed.
+- [Dying of heat outside](dying-of-heat-outside.md) starts from reports that 48 percent of the 427 people who died from heat around Phoenix in 2025 were experiencing homelessness and names the choices about cooling centers, shade, and broken air conditioners behind those deaths.
+- [Payday loans and the debt that repeats](payday-loans-and-the-debt-that-repeats.md) starts from research finding payday loans carry median rates around 322 percent and most are taken out right after repaying another, and names the lenders and lawmakers who built the treadmill.
 - [Strangers return lost wallets more often than people expect](strangers-return-lost-wallets.md) starts from a report finding lost wallets were returned about twice as often as people predicted and honors caution while making room for trust built in small steps.
 - [Living in a car](living-in-a-car.md) starts from research estimating about 20000 people live in vehicles in Los Angeles with only a few hundred safe parking spaces and names the officials whose towing rules and budgets decide whether working people keep their cars and jobs.
 - [Wages that can't reach rent](wages-that-cant-reach-rent.md) starts from a report finding a full-time worker needs 33.63 dollars an hour for a modest two-bedroom and a minimum wage worker would need nearly 116 hours a week, and names what that gap takes from people's homes and time.
