@@ -2680,6 +2680,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Strangers return lost wallets more often than people expect](strangers-return-lost-wallets.md) starts from a report finding lost wallets were returned about twice as often as people predicted and honors caution while making room for trust built in small steps.
+- [Living in a car](living-in-a-car.md) starts from research estimating about 20000 people live in vehicles in Los Angeles with only a few hundred safe parking spaces and names the officials whose towing rules and budgets decide whether working people keep their cars and jobs.
+- [Wages that can't reach rent](wages-that-cant-reach-rent.md) starts from a report finding a full-time worker needs 33.63 dollars an hour for a modest two-bedroom and a minimum wage worker would need nearly 116 hours a week, and names what that gap takes from people's homes and time.
 - [Locked alone in solitary confinement](locked-alone-in-solitary.md) starts from reports estimating more than 122000 people in solitary in American prisons and jails and more than 10500 in immigration detention over 14 months and names the people who choose isolation and the harm it does to a mind.
 - [Libraries as daytime shelter](libraries-as-daytime-shelter.md) starts from research showing libraries have become daytime shelter for people without homes and some now hire social workers and names the library boards who choose between social workers and guards.
 - [Food thrown away while people go hungry](food-thrown-away-while-people-go-hungry.md) starts from a report estimating nearly a third of American food is wasted, equal to 114 billion meals a year, and names the store leaders and lawmakers who could get that food to hungry people.
