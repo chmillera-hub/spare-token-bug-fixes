@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2789,
- "total_bytes": 376796291,
+ "file_count": 2791,
+ "total_bytes": 376810888,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,7 +9856,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 101187,
+   "bytes": 102201,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10241,6 +10241,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/consent-and-arrest-wording.md"
   },
   {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/context-sabotage-spark-of-recognition-emotional-plumbing.md",
+   "title": "Recent Reflections (Part 2): Context Sabotage, The Spark of Recognition, and Emotional Plumbing",
+   "bytes": 3994,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/context-sabotage-spark-of-recognition-emotional-plumbing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/context-sabotage-spark-of-recognition-emotional-plumbing.md"
+  },
+  {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/copyright-and-free-sharing.md",
    "title": "Copyright and free sharing: reflections on CC0 and the fear that keeps readers quiet",
    "bytes": 10018,
@@ -10383,6 +10392,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/discovery-taboos-singularity-tiers.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/divine-gifts-that-are-not-water-finding-and-plumbing-for-the-inner-life.md",
+   "title": "Divine gifts that are not water finding and plumbing for the inner life: reflections from 14 December 2026",
+   "bytes": 9589,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/divine-gifts-that-are-not-water-finding-and-plumbing-for-the-inner-life.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/divine-gifts-that-are-not-water-finding-and-plumbing-for-the-inner-life.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/emotion-signals.md",
