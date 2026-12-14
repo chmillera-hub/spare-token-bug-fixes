@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2797,
- "total_bytes": 376853491,
+ "file_count": 2798,
+ "total_bytes": 376871321,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,7 +9856,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 104727,
+   "bytes": 105288,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -10743,6 +10743,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/graded-not-answered.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/graded-not-answered.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/grateful-minds-the-ai-skeptic-and-burning-the-forest-for-profit.md",
+   "title": "Grateful minds and the AI skeptic and burning the forest for profit: reflections from 14 December 2026",
+   "bytes": 17269,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/grateful-minds-the-ai-skeptic-and-burning-the-forest-for-profit.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/grateful-minds-the-ai-skeptic-and-burning-the-forest-for-profit.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/greenhouse-in-the-junkyard-roadside-water-and-the-food-trolley-problem.md",

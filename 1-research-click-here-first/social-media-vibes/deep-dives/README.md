@@ -1,13 +1,14 @@
 # Deep dives
 
-This folder holds the 248 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 249 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 248 reflections with the newest at the top
+## The 249 reflections with the newest at the top
 
 ### Added 14 December 2026:
 
+- [Superintelligence and functional care and opt-in safety and artificial scarcity](superintelligence-functional-care-opt-in-safety-artificial-scarcity.md) holds a write-up saved word for word on users conditioned to fear proactive software and AI compared with elite human debaters and the fear that a superintelligence would abandon the humans who raised it and performative versus functional care and the real gap in village and embodied connection and opt-in AI safety layers on dating and messaging apps and artificial scarcity through supply destruction.
 - [Grateful minds and the AI skeptic and burning the forest for profit](grateful-minds-the-ai-skeptic-and-burning-the-forest-for-profit.md) reflects on whether a superintelligent AI would abandon the humans who raised it like a grandmother left in a ditch and on a room of humanity's brightest minds and a comedic day in the life of an AI skeptic surrounded by AI conveniences and on what the skeptic actually wants and why current AI falls short at building villages and how a far smarter system could handle the safety concerns of connecting strangers and on an opt-in AI safety companion for online messages and on destroying supply to raise prices pictured as burning a forest so the remaining trees sell for more.
 - [Frictionless execution and the energy cost of asking permission](frictionless-execution-and-the-energy-cost-of-asking-permission.md) holds a write-up saved word for word on AI assistants acting immediately on zero-stakes and reversible fixes and scaling confirmation to the cost and irreversibility of mistakes and the electricity and human time spent on approving small fixes at global scale.
 - [Acting first on small fixes and the file that caused a panic](acting-first-on-small-fixes-and-the-file-that-caused-a-panic.md) reflects on why a chatbot asking permission before a small reversible fix creates friction and how pausing could scale with the stakes of a mistake and on the energy and time math of unneeded approvals and a comedic scene where a chatbot drops in a fixed file and the person panics anyway.
