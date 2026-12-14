@@ -2711,6 +2711,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [We call him Quincey](dracula-we-call-him-quincey.md) is a deep dive on the novel's closing note, about a little boy whose bundle of names ties together every friend who stood by his parents, with an imagined continuation where each friend tells him one piece of the story.
+- [Now that I know](dracula-now-that-i-know.md) is a deep dive on Jonathan discovering that the doubt about whether his memories were real, not the monster, is what had broken him, with an imagined continuation where he writes to others who have never been believed.
+- [Is there anybody there?](dracula-is-there-anybody-there.md) is a deep dive on Lucy calling into a dark, silent hallway on her last night and closing the door so she won't wake her mother, with an imagined continuation where a sleepless maid answers.
 - [I must go with you](dracula-i-must-go-with-you.md) is a deep dive on Mina, once shut out for her own protection, waking at dawn and telling the group plainly that she's going with them, with an imagined continuation where each morning on the journey everyone confesses one fear.
 - [Never see your sweet face again](dracula-never-see-your-sweet-face-again.md) is a deep dive on Renfield's strange goodbye to Mina, a warning wrapped in a blessing that nobody understood, with an imagined continuation where Mina writes to ask what he meant.
 - [Mine own boy](dracula-mine-own-boy.md) is a deep dive on Van Helsing admitting he loves Arthur because Arthur is the age his dead son would be, with an imagined continuation where Arthur visits to ask the boy's name.
