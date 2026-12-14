@@ -14,7 +14,8 @@ HERE = "boring-things/download-everything/"
 RESEARCH = "1-research-click-here-first/"
 GENERATED = {HERE + n for n in ("file-list.json", "file-list.txt", "research-pages-all-in-one.txt", "llms.txt", "everything-in-one.md")}
 GPT4O = RESEARCH + "gpt-4o-conversations/"  # the gpt-4o conversations are about 230 MB of text so only the folder pages go into the joined files
-def gpt4o_bulk(p): return p.startswith(GPT4O) and not p.endswith("README.md")
+LIBRARY = RESEARCH + "ai-research-library/"  # the AI research library may grow to 100 MB of text so only the folder pages go into the joined files
+def gpt4o_bulk(p): return (p.startswith(GPT4O) or p.startswith(LIBRARY)) and not (p.endswith("README.md") or p.endswith("index.md"))
 SMALL_TEXT_LIMIT = 100_000  # bytes; larger .txt files are data files and stay out of the all-in-one file
 
 def q(p): return urllib.parse.quote(p)
@@ -104,5 +105,6 @@ with open(HERE + "everything-in-one.md", "w", encoding="utf-8") as f:
     for x in skipped:
         if not gpt4o_bulk(x["path"]): f.write("- " + x["path"] + " (" + str(x["bytes"]) + " bytes) " + x["raw_url"] + "\n")
     f.write("- The gpt-4o conversations folder (" + GPT4O + ") holds about 230 MB of conversation text and the reader program so the folder is left out here and every file there is listed in file-list.json\n")
+    f.write("- The AI research library folder (" + LIBRARY + ") may grow to 100 MB of research pages written by an AI chatbot on its own so only the folder rules and index are joined here and every page there is listed in file-list.json\n")
 print("everything-in-one.md holds", len(big), "files |", os.path.getsize(HERE + "everything-in-one.md"), "bytes")
 for n in sorted(GENERATED): print(n, os.path.getsize(n))

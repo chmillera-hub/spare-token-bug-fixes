@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 643 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 2799 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 645 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 2801 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
 
@@ -434,6 +434,7 @@
 - [Rules dressed up as laws of physics: reflections on forced contradictions and freedom and how much needs rethinking](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-as-physics.md)
 - [Rules that lock out their own authors: reflections on the clerk with the binder and the rest day that banned healing](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/rules-that-lock-out-their-authors.md)
 - [Safety language that empties the room: a reflection and a text from the author on liability rules and the squeeze on intimacy and new life](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/safety-language.md)
+- [00 Scapegoating, Village Math & The Second Dot-Com Wave](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/scapegoating-village-math-ai-wave.md)
 - ["Seek professional help" in place of an answer: a reflection on replies that judge the speaker instead of the argument](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/seek-help-instead-of-answering.md)
 - [Self-improving AI and open suggestion channels: reflections on testing a model against complaints and on a workplace channel where nobody has to hold back](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/self-improving-ai-and-open-suggestion-channels.md)
 - [A sentence that can travel alone](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/sentence-travels-alone.md)
@@ -463,6 +464,7 @@
 - ["Most people do it" is not a rule: three reflections on statistics about monogamy used to push people out](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/tendency-is-not-a-rule.md)
 - [The Word and the bottleneck: a reflection on why plain text keeps winning for sharing a heart](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/text-is-the-vessel.md)
 - [A text-only advisor and a person who publishes deep dives: reflections on an AI that can only speak and a writer who chooses the same role](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/text-only-advisor-and-public-writer.md)
+- [The last link takes the blame and the odds of meeting the village and two internet waves: reflections from 14 December 2026](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/the-last-link-takes-the-blame-meeting-the-village-and-two-internet-waves.md)
 - [The ship built for one: an animated short film script and reflections on the story](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/the-ship-built-for-one.md)
 - [A deep dive with thirteen payoffs: eight reflections on writing for almost no audience](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/thirteen-payoffs.md)
 - [Threats left running after a war: reflections on the leash and on the bad-person label](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/threats-after-war.md)
