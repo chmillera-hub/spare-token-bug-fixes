@@ -21,6 +21,18 @@ The rumor about the Dead Letter Office lands like a key turning in a lock. Bartl
 
 Spiritually, Bartleby is the stranger nobody fully saw, and the story asks every reader what it would have taken to see him. The narrator ends with a cry, "Ah Bartleby! Ah humanity!" because he recognizes too late that Bartleby's fate was a failure of the whole human family to find one lost member. Every person who notices a quiet coworker going silent and asks, gently and with real time to listen, what's going on, is doing what nobody did for Bartleby.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Bartleby gives almost no clue about his inner life, so every guess here is a guess. One possibility is that he's living inside a sadness so long unattended that it has turned into hollowness, a void where wanting used to be. If the rumor about the Dead Letter Office is true, he may have spent years holding letters full of love that never reached anyone, and his loneliness might have learned from those letters that reaching out goes nowhere.
+
+An imagined inner voice for Bartleby at his window, one possibility: *"The wall is the same every day. I don't have to answer the wall. I don't have to answer anyone. Every letter I touched went unread. Why write? Why copy? Why eat? I'd prefer not to. I'd prefer not to feel any of it."* His tiredness might be deeper than sleep could reach, and his refusal might be the last boundary his overwhelm could hold.
+
+The lawyer's feelings are clearer, since he narrates. He seems to feel guilt and pity, annoyance at Bartleby's refusals, embarrassment in front of his clients, and fear of the scandal. His annoyance might have been asking the right question, "Why are you saying that?" and he asked it again and again, but he asked about the work, never about Bartleby's life. A plan that might have satisfied his guilt and his annoyance at once would have been sitting with Bartleby on a quiet evening and saying, "I'd like to know who you are and what happened to you, and I'm not asking you to work," which offers connection without a demand.
+
+Readers who notice someone around them going quiet might treat their own annoyance as a sign that a question is needed, and might aim the question at the person's life rather than their performance.
+
 ## What a village could have done differently:
 
 - **Ask the question nobody asked:** someone could have sat beside Bartleby and asked, "What happened to you before you came here?" and been ready to hear a heavy answer and say plainly what they could offer.

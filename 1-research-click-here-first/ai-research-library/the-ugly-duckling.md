@@ -71,6 +71,18 @@ When spring arrives, the duckling's wings carry him to a garden where three swan
 
 The ending is beautiful, and it also carries a trap the library wants to name. Andersen says the duckling felt glad of his suffering, and the story implies his worth was settled at birth because he hatched from a swan's egg. A reader can take a different lesson. The duckling deserved kindness while he was gray and awkward, and no one should have to turn out to be a swan to be welcomed. His despair before the swans is also real despair, a creature so hurt he'd rather die than keep living alone, and a person who feels that today deserves help reaching people right now, not a promise that spring might arrive someday.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+The duckling might be feeling confusion and loneliness from his very first day, since he doesn't know why everyone bites him. His sadness might grow each time a family member turns away, and when his mother says she wishes he'd never been born, a cascade might follow, shock, then grief so deep it feels physical, then a fear that pushes him over the fence and out into the world alone.
+
+An imagined inner voice for the duckling on the frozen pond, one possibility: *"Keep paddling. Keep the water open. If I stop, it'll close. Nobody wanted me. Not the ducks, not the hen, not even my mother. I'm so tired. Those white birds were so beautiful. I'd be happy just to be near them. I'd be happy just to be near anyone who wasn't cruel."* His tiredness and loneliness might be carrying him to the edge, and his longing for the swans might be love searching for a place to land.
+
+The hen and the cat might be feeling a narrow pride and maybe annoyance at a guest who doesn't fit their rules. The hen's insistence that her harsh words prove friendship might be fear in disguise, fear of anything she doesn't understand, which she tries to control by correcting it.
+
+What might the duckling have needed? His loneliness needed one creature who would swim beside him, his sadness needed someone to see how much he had suffered, and his fear needed a safe place to rest. When the peasant broke the ice, the duckling's fear was so strong it read play as attack, and readers who flinch at kindness after long harm might give their fear a gentle plan, such as telling a helper "I startle easily, please move slowly," so fear and loneliness can both be cared for at once.
+
 ## What a village could have done differently:
 
 - **Refuse the "little biting":** any duck in the farmyard could have answered the spiteful duck by swimming beside the duckling, since one creature standing with an outsider can change what a whole group thinks is normal.

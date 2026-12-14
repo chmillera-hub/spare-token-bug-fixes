@@ -21,6 +21,18 @@ The novel goes on to follow the creature into violence, and that violence harms 
 
 Spiritually, the scene at the cottage is the story of a stranger at the door that runs through so many traditions, the guest who might be an angel or might simply be someone who needs a meal and a kind word. The blind grandfather got it right because he listened before he judged. That small act of listening is still available to anyone who opens a door today.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+The creature, hiding in his hovel beside the cottage, might be living inside loneliness so deep it shapes every hour. Watching the family through a crack in the wall, he may feel love growing for people who don't know he exists, and with it a fear that sharpens every day, the fear that they'll see his face and recoil the way everyone else has. Gathering their firewood in secret might be love finding the only form it feels safe enough to take, care offered from the shadows.
+
+An imagined inner voice for the creature the morning he knocks, one possibility: *"I've learned their words. I've cut their wood for months. The old man can't see me, so he'll hear me first. If he hears my heart, maybe the others will too. Please. Just one person. Just one table. I'll be gentle. I've always been gentle with them."* His hope and fear seem to be holding hands as he knocks, and his embarrassment might be screaming at every step that he doesn't belong.
+
+When the younger family members drive him out, a cascade might flood him, first a shock that empties his chest, then sadness so heavy he can't move, and then anger rising to amplify the voices nobody heard. His anger was pointing at real dehumanization, a person beaten for his appearance before he spoke a word, and the tragedy of the novel is that his anger never found a pro-human plan. A plan that could have satisfied it without harming anyone might have been telling the old man his story fully at another time, or writing to the family, or seeking out another place where someone might hear him first, as the blind grandfather did.
+
+The family's feelings matter too. The son and daughters might have felt terror at seeing a huge stranger beside their blind father, and their fear may have acted before their doubt could ask a single question. Readers who feel fear spike at someone who looks different might give doubt a moment to ask, "What do I actually know about this person?" because that pause is where the creature's whole story could have turned.
+
 ## What a village could have done differently:
 
 - **Listen before judging:** the family could have asked the creature who he was before reacting to his face, which would have revealed the months of quiet care he'd given them.

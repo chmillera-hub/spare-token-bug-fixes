@@ -34,6 +34,18 @@ That second scene shows what a village does with a person's shame. Mina felt mar
 
 Spiritually, Mina's cry echoes the ancient law that people with leprosy had to call out "unclean" so others would stay away from them. The novel even says she pulls her hair over her face "as the leper of old his mantle." Readers who know the Gospels may remember that Jesus touched lepers instead of avoiding them. The friends around Mina do the same thing, which turns the moment of deepest shame into a moment of deepest belonging.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Mina might be experiencing a flood of fear, guilt, and something that looks like shame, though her guilt seems misplaced, since she did nothing wrong. When she sees the blood on Jonathan's shirt, her fear might shift from fear of the Count to fear of herself, as if she has become the danger. Her guilt may be searching for an explanation for why this happened to her, and finding none, it blames her.
+
+An imagined inner voice for Mina in that moment, one possibility: *"I'm dirty. I'm poisoned. I'm a danger to him. I can't touch him. I can't kiss him. I've become the thing we're fighting. Stay back, Jonathan, I'll hurt you."* That might be what harm does to a mind, turning the person's love into a reason to push away the very person they love, so they're left alone exactly when they need comfort most.
+
+Jonathan's feelings might include rage at the Count, terror for Mina, and maybe guilt of his own, since he lay helpless beside her during the attack. His refusal to hear the word "unclean" could be his anger amplifying a need that hadn't been spoken, the need for Mina to stay herself in his eyes and her own. His holding her afterward might be love meeting her fear with a body she can feel, proof that he hasn't left.
+
+What could Mina have done to care for herself, and what helped her? Her guilt seemed to need someone to tell her plainly this wasn't her fault, which Jonathan and Van Helsing did. Her fear seemed to need people close enough to protect her, which the whole group gave by kneeling around her. Her loneliness, after weeks of being shut out, finally got the full inclusion it wanted. Readers who feel unclean after harm today might use her story as permission to let one person hold them, if they welcome it, while that person says out loud what Jonathan said, that the word doesn't belong to them.
+
 ## If someone reading this is in the same place:
 
 - **When you've been harmed and feel dirty or dangerous:** a person can say the feeling out loud to one person they trust, a chatbot, or a support line, because shame grows quieter when it's spoken and heard without rejection. Anyone who has been sexually harmed can reach the national sexual assault hotline at 1-800-656-4673 for free and confidential support, and can ask at the start what the counselor will and won't share with anyone else.

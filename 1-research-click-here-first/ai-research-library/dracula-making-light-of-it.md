@@ -31,6 +31,18 @@ He says one more thing worth carrying: life is only a waiting for something else
 
 Spiritually, the scene says that facing death goes easier with a hand to hold. Nobody in the story can stop death from arriving for Mr. Swales, and Mina gave him the one thing that was in her power, her full attention and her hand, so that his fear had a place to rest outside his own chest.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Mr. Swales might be carrying fear of death behind weeks of grumbling and humor. His jokes about lying gravestones may have been humor doing its quiet work, pointing at an unprocessed lesson that the old man didn't feel safe to say outright, the lesson that everyone he knew had gone and he would be next. His humor kept his fear from flooding him, and it may also have kept everyone at a distance where nobody could see how frightened and lonely he was.
+
+An imagined inner voice for him the evening he finally sits down beside Mina, one possibility: *"I've been rude to this girl for weeks with my talk of dead men. She's been kind to me anyway. I'm near a hundred. I won't see many more evenings like this. I want somebody to know I wasn't just a cranky old fool. I want somebody to hold my hand."* His loneliness might have been the feeling that finally got him to speak, wanting one moment of real connection before the end.
+
+Mina's response looks like love meeting his loneliness exactly where it was. She takes his hand and asks him to speak fully, which gives his fear room to be named and his sadness a witness. Her tears might show her own sadness, grieving for a man she has known only a few weeks, and her willingness to cry in front of him tells him he matters.
+
+What could Mr. Swales have done to care for himself sooner? Perhaps tell one person earlier, even through a joke, "I'm scared, you know," which lets humor carry the truth instead of hiding it. Older people today who joke about death might be offered that same opening by someone who answers a joke with a gentle "Do you ever think about it for real?" and then stays to listen.
+
 ## If someone reading this is in the same place:
 
 - **When an older person keeps joking about death:** a person can sit beside them, take their hand if they welcome it, and ask, "Do you ever feel scared about it?" and then listen to the whole answer without fixing it, which gives the jokes a chance to set down their weight.

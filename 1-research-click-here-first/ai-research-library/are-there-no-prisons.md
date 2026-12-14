@@ -21,6 +21,18 @@ What changes Scrooge isn't an argument. The spirits show him faces: the clerk's 
 
 Spiritually, the story is a conversion, a man who wakes up and realizes his money was always meant to flow toward people. Many traditions teach that wealth is held in trust for the community, and that a person who feeds the hungry is feeding the sacred. Scrooge's joy on Christmas morning comes from finally belonging, buying the biggest turkey for the family he'd ignored and walking into his nephew's party. Generosity brought him home to the human family.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Scrooge, when the two men ask him to give for the poor, might be feeling something like frugality gone rigid, a fear of losing money that has grown so strong it drowns out every other emotion. Under his sharp words there may be old loneliness and sadness he has buried for decades, since the novel shows him as a boy left alone at school over the holidays. His coldness could be a wall his fear built long ago so that no one could ever leave him again, because a person who wants nothing can't be disappointed.
+
+An imagined inner voice for Scrooge as the men walk out, one possibility: *"They want my money for idlers. I pay my taxes. The workhouses exist. Let them go there. Why should I feel anything? Nobody ever gave me a thing. I built this myself, alone. Alone is safe. Alone is cheap."* That might be frugality and fear speaking together, and somewhere underneath, a small voice of guilt asking whether the logic makes sense at all.
+
+What changes Scrooge in the story is that the spirits show him faces, his own young face crying alone, his sister who loved him, Bob Cratchit's family around a small goose, and a child who might die. Each face might have woken a different feeling, sadness for the boy he was, love for the sister he lost, guilt for the family he underpaid. When those feelings finally get to speak, his frugality seems to find a new plan it can agree to, giving from his plenty, and happiness arrives once his emotions stop fighting.
+
+The two charity collectors might have felt annoyance at his coldness and maybe a flash of anger at his talk of the surplus population. They answer him calmly, which might be their anger choosing to call out his words without attacking him as a person. Readers who meet people like Scrooge today could borrow that steadiness, naming the dehumanizing words plainly while still treating the person as someone whose heart might open later.
+
 ## What a village could have done differently:
 
 - **Show the faces behind the numbers:** a person with money and power can visit the shelters and food lines their decisions shape, and listen to the people there.

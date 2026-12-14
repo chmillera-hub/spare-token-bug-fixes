@@ -23,6 +23,18 @@ The ending of the story says people found her in the morning and said she must h
 
 Spiritually, the girl's vision of her grandmother lifting her up into the light is the story's mercy, a love that reaches her when the living didn't. A reader can take the vision as comfort and also as an accusation, because the love that finally held the girl had to arrive from beyond death, and a single neighbor opening a door could have given her that love while she was alive.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+The little girl might be feeling cold so sharp it blurs into pain, hunger gnawing under the cold, and a fear of going home that weighs more than either. Her loneliness might be total, since a whole street walks past without seeing her. When she strikes the first match, her impulsivity might be breaking through her fear of wasting her only stock, wanting something warm right now.
+
+An imagined inner voice for her in the corner, one possibility: *"Nobody bought any. Father will hit me. It's so cold. Just one match. Just one, just to warm my fingers. Oh, a stove. Oh, a goose. Oh, Grandmother, don't go. Don't go. Light them all, light them all so she stays."* Her love for her grandmother might be the strongest feeling in the whole story, the one that holds her even as her body fails.
+
+The people hurrying past might be feeling cold themselves, the rush to get home, and maybe a flash of guilt or discomfort they push away. Some might have felt embarrassment at the thought of stopping, the sense that it isn't their place. Their discomfort might have been asking them to act, and each one probably assumed someone else would.
+
+What might the girl have needed? Her body needed warmth and food, her fear needed a safe place other than her father's attic, and her loneliness needed one person to kneel and ask her name. Readers who feel that flash of discomfort passing someone in the cold might treat the discomfort as a message from their own guilt and love, and act on it with a call to 911 or a coat they can spare, because the discomfort was pointing at a person who needed them.
+
 ## What a village could have done differently:
 
 - **Stop for the child in the snow:** any passerby could have knelt down and asked the girl where her shoes were and whether she had somewhere warm, and then brought her inside or called for help. Today calling 911 for a person, child or adult, who is outside in dangerous cold can bring an ambulance and a warm place, though police might also arrive, so a caller can say plainly that the person needs warmth and medical care.

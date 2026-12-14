@@ -31,6 +31,18 @@ That's the shape the library hopes for whenever someone is sinking. The person i
 
 Earlier the same morning, Mina herself had wondered aloud whether death might be easier than what lay ahead, and Van Helsing answered her with a promise from the whole group: "There are here some who would stand between you and death. You must not die." He told her she must struggle and strive to live, even when death seemed a relief. That's the novel's answer to Jonathan's vow, said before Jonathan ever wrote it. The group's love doesn't follow Mina into the dark. It stands between her and the dark and holds her in the world of the living. Spiritually, the passage says that the most loving way to walk with someone into a dark place is to keep hold of the rope that leads back out, so that "not alone" means company in the darkness and a way home, never a second person lost.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Jonathan might be feeling love, fear, grief, and a desperate kind of resolve all at once. His fear might be imagining losing Mina to the darkness forever, and his love might answer with the only plan that guarantees he won't be separated from her, following her. That plan might calm his fear for a moment, since a decision feels better than uncertainty, and his doubt then steps in a sentence later to question whether the plan helps anyone.
+
+An imagined inner voice for Jonathan, one possibility: *"If she turns, I'll go with her. There, it's decided. No more fear of losing her. Wait. That's how it spreads, isn't it? One by one, the people who love them follow. What good am I to her if I'm lost too? Who'll be left to bring her back?"* That turn looks like doubt doing its protective work, questioning a plan made in the heat of love and fear so the other emotions can find a better one.
+
+Mina might be feeling guilt about being a burden, fear of what she might be turning into, and maybe an exhaustion so deep that death starts to look like rest. When Van Helsing tells her the people around her will stand between her and death, he might be answering her tiredness and fear with a promise that she won't have to hold herself in the world alone. Her loneliness needed exactly that, people who would stay.
+
+What might each of them have needed? Jonathan's fear needed a plan that kept both of them alive, which the group gave him by fighting together. Mina's tiredness needed rest and her fear needed company, both of which the group took turns providing. Readers who feel the pull to follow someone they love into ruin might listen for doubt's quiet question, "who'll be left to bring them back?" because that question might be what keeps a person standing beside someone without falling in after them.
+
 ## If someone reading this is in the same place:
 
 - **When someone you love is sinking and you feel pulled to go down with them:** a person can stay beside them while protecting what keeps their own life going, such as their own food, their own home, their own sleep, and their own other relationships, because a person who stays strong can keep reaching back in. Support groups for families of people in crisis or addiction exist in many cities and online, and a person can ask 211 what's nearby, while knowing some towns have none.

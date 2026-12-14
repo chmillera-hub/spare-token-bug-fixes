@@ -68,6 +68,18 @@ Michael learns the last truth when a woman visits with twin girls she has raised
 
 This is the story's answer to loneliness. Every person alive today was kept alive as an infant by somebody else's care, and every person freezing tonight can be kept alive by somebody's willingness to stop. Michael also says God doesn't reveal to each person what they need for themselves because God wants people to live united, which means human beings were built to need each other. A person living alone and trying to carry everything by themselves is living against that design, and reaching out is living with it.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Simon, walking past the shrine, might be feeling fear, frugality, and a guilt he tries to outrun. His fear might be imagining robbery or worse, and his frugality might be counting how little he has to give. His guilt catches him in the road, which might be the moment his emotions refuse to let a plan stand that ignores a dying man.
+
+An imagined inner voice for Simon turning back, one possibility: *"You coward. He's freezing. What are you guarding? You've got nothing to steal. Go back. Give him the coat. Matryona will be furious. Let her be. Go back."* When the stranger looks at him, the story says Simon becomes fond of him at once, which might be love arriving the moment fear stepped aside.
+
+Matryona might be feeling frugality, fear for her children, disappointment, and an anger built from years of strain. Her anger might be amplifying an unheard need, "I've stretched this bread all week and nobody sees what that costs me," and when she lashes out, the need comes out as rage at Simon. When Simon asks whether she has no love of God and she looks at the stranger's face, her love might rise to meet her fear, and her fear seems to agree to a new plan, feeding him now and trusting tomorrow.
+
+The stranger, Michael, might be feeling cold, hunger, despair, and the shock of a body he has never had before. His first smile at Matryona might be love recognized, the relief of seeing life return to a face that a moment ago looked like death. Readers who feel Simon's fear passing someone in need, or Matryona's anger when another mouth appears, might ask what need their fear or anger is guarding, then look for a plan that meets that need while still caring for the person in front of them.
+
 ## What a village could have done differently:
 
 - **Pay the shoemaker what he's owed:** the villagers who owed Simon money left him without a coat for winter, and paying a worker in full is the first thing that keeps a family warm enough to help strangers.

@@ -30,6 +30,18 @@ Many people today who end up in a hospital far from home, alone and frightened, 
 
 Spiritually, the hospital in the story runs on the belief that every sick person deserves care because they are a person, with payment as a gift that keeps the care going rather than a gate that keeps people out. Jonathan's wish that "others who need shall not be wanting" is the prayer of someone who has been on the receiving end of that belief and wants it to keep reaching people.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Jonathan, waking up in a strange hospital after weeks of fever, might be swimming in fear, confusion, embarrassment, and a deep exhaustion that sleep alone can't fix. He may have woken not knowing where he was or how long he'd been there, with the castle's terrors still close. One possibility is that his first clear feeling was gratitude mixed with frugality, a worry that he was costing these kind strangers money he didn't have, which is why one of his first messages concerns paying.
+
+An imagined inner voice for Jonathan, one possibility: *"These sisters have fed me and washed me for six weeks and I didn't even know my own name some days. I have nothing to give them. I don't want them to go without because of me. Tell Mina I'm alive. Tell Mina I love her. Tell them I'll pay."* His frugality might be guarding the hospital's resources out of care, and his love might be reaching toward Mina across Europe. Both feelings point outward, toward other people, even while his body can barely lift a pen.
+
+Sister Agatha's feelings might be quieter and steadier. Love seems to be her ground, and her postscript shows a fear for Jonathan's future, asking Mina to be careful so nothing stirs up his trauma. A nurse who writes like that might also carry tiredness from long shifts and sadness for the patients she couldn't save, and her care for herself might live in her faith and in the small joy of reuniting a frightened young man with the woman he loves.
+
+What might Jonathan have needed to heal? His tiredness needed rest, which the sisters gave. His fear needed safety and maybe, in time, a person who could hear the whole story of the castle without flinching. His loneliness needed Mina, who traveled across Europe to marry him at his bedside. Readers who wake up in a hospital alone today might borrow his first move, asking a nurse to contact one person who loves them, because that single message can start the healing that rest alone can't.
+
 ## If someone reading this is in the same place:
 
 - **When you're afraid to go to the hospital because of money:** hospitals that take emergency patients must screen and stabilize everyone who arrives, whatever they can pay, and nonprofit hospitals must offer financial assistance programs, as [a hospital bill is never a reason to stay outside](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains in full, along with what a bill can and can't do afterward.

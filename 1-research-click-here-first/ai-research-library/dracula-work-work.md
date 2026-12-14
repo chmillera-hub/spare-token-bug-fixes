@@ -32,6 +32,18 @@ There's also something painful in how Seward looks at Renfield. He calls him "my
 
 The novel answers Seward's wish in a way he could never have expected. Within weeks, Lucy falls ill, and Seward calls in his old teacher Van Helsing, and the fight to save Lucy, and later to save Mina, becomes the good, unselfish cause he longed for. He finds his meaning not in more work alone, but in work done alongside people he loves, for someone he loves. That's the library's lens, which says the deepest meaning usually grows out of deep connection, so a person searching for a cause might start by looking for the people they'd want to fight beside.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Seward might be feeling sadness, loneliness, and a quiet anger he won't let himself have. His sadness may be grieving a future he pictured with Lucy, and his loneliness might be sharp because the only two people he'd normally confide in are Lucy and Arthur. His anger, if he let it speak, might say something like "I'm hurt and nobody did anything wrong and I'm still hurt," and because he refuses it, the hurt might freeze into overwork.
+
+An imagined inner voice for Seward, one possibility: *"Don't be angry. She chose a good man. Arthur's my friend. Be glad for them. Be glad. Fine, then work. Look at that patient adding up his flies. At least he believes in something. What do I believe in now? Get back to the notes."* His boredom might be part of the picture too, a sign that his work hasn't been justified as meaningful enough to hold his heart, which is why he longs for a cause.
+
+What might Seward have done to care for himself? His sadness might want comfort and to be seen, which a single conversation with Quincey, who also lost Lucy that same day, could have given. His anger might be satisfied simply by being heard, perhaps saying to the phonograph, "I'm angry, and I don't need to blame anyone to be angry." His boredom and loneliness together might be pointing at the cure he finds later, work joined with people he loves for a cause that reduces suffering.
+
+Readers who bury grief in long hours might listen for boredom under the busyness. When work fills the day and leaves the heart restless, that restlessness could be asking for meaning and company, not more tasks.
+
 ## If someone reading this is in the same place:
 
 - **When you're drowning heartbreak in work:** a person can keep working and still set aside one conversation a week where they say the real feeling out loud to someone, such as a friend, a warmline, or a chatbot, so the work isn't the only place the grief goes.

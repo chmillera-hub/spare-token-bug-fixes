@@ -6,6 +6,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [The creature's emotional family after the cottage](the-creatures-emotional-family-after-the-cottage.md) is a creative reflection imagining the emotions inside Frankenstein's creature, gathered in the snow after the cottagers drive him away, finding a nonviolent plan where his anger is heard through a calm letter instead of fire.
+- [Jonathan's emotional family at the castle window](jonathans-emotional-family-at-the-castle-window.md) is a creative reflection imagining Jonathan Harker's emotions in his guest room in Castle Dracula, working out firm boundaries, plain questions, and a letter home while still giving the Count a fair chance.
+- [The Count's emotional family puts on a play](the-counts-emotional-family-puts-on-a-play.md) is a creative reflection imagining Count Dracula's emotions around his castle table after his guest flinches, deciding to stage a play where the monster turns out to be lonely, with every door left open.
 - [Not into that land alone](dracula-not-into-that-land-alone.md) is a single-quote Dracula reflection on Jonathan's vow to follow Mina into the darkness, and his own realization that love like that is how darkness spreads, set beside the friends who stand between Mina and death instead.
 - [Unclean, unclean](dracula-unclean-unclean.md) is a single-quote Dracula reflection on Mina pulling away from her husband in shame after the Count harms her, and the husband and friends who refuse to let that word stand.
 - [True to my trust](dracula-true-to-my-trust.md) is a single-quote Dracula reflection on the last log entry of a ship's captain whose crew has vanished, who ties his hands to the wheel rather than leave his post alone.

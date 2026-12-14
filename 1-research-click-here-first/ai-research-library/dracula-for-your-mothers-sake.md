@@ -29,6 +29,18 @@ Many people today who hold real knowledge get waved off the same way, because th
 
 There's another gift in the moment, which is how she respects his choice. She pleads with everything she has, and when he says no, she doesn't drag him back or lock the door. She lets him go and gives him what protection she can, which is a model of caring for a person without taking away their freedom. Spiritually, she gives across a line of difference, her faith to a man of another church, and her gift reaches him anyway, because care from the heart travels further than the shape of the symbol carrying it.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+The old woman might be living inside fear for a stranger, which is one of the most unselfish forms fear can take. She knows something about the Count that Jonathan doesn't, and her fear may be shouting that this young man's plan doesn't address his safety at all. Kneeling on the floor could be her fear and her love working together, trying everything to change the plan before it's too late. When he refuses, she might feel a wave of helplessness and maybe embarrassment too, since she has just knelt before a foreign guest who thinks she's ridiculous.
+
+An imagined inner voice for her as she stands up and dries her eyes, one possibility: *"He won't listen. He thinks I'm a foolish old woman. Fine. I can't keep him here, but I won't send him off with nothing. Somewhere a mother is waiting for this boy."* That turn, from pleading to giving, looks like her fear finding a new plan it could agree to, even begrudgingly. She couldn't keep him safe, so she gave the strongest protection she had and let him go, and her fear might have settled a little knowing she did everything in her power.
+
+Jonathan's feelings run the other way. He writes that it was all "very ridiculous," which might be his embarrassment and doubt protecting him from feeling the fear underneath. If he had let the fear speak, it might have said something like, *"Why is she so terrified? What does she know that I don't?"* A way he could have cared for himself in that moment, without cancelling his trip, would have been to sit down with her and ask what she knew about the Count, because doubt is satisfied by clarity, and a single question could have changed what he carried into the castle.
+
+Readers might notice how often embarrassment keeps people from asking the question that would save them. Jonathan didn't want to seem superstitious in front of an innkeeper, so he left her knowledge on the table. A person today who notices that same flush of embarrassment before asking an odd question might treat it as a sign to ask gently anyway.
+
 ## If someone reading this is in the same place:
 
 - **When you see someone walking into danger and they won't listen:** a person can say plainly what they fear and why, then offer something concrete that costs them nothing they need, such as a phone number, a ride, or the number for 988 or 211, and let the other person choose. If someone is in immediate danger of being hurt, calling 911 can bring help, and a caller can say exactly what they saw.

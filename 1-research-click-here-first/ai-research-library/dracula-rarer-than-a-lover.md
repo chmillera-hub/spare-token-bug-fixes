@@ -29,6 +29,18 @@ What makes the moment remarkable is that Quincey asked for the real reason and p
 
 Later in the novel, Quincey keeps that promise in full. When Lucy falls ill, he's among the men who give their own blood to save her, and after her death he joins the small band who fight to protect Mina. A friendship offered at the moment of rejection turned out to last the rest of his life. Spiritually, Quincey's answer turns a closed door into an open one, which is one of the most generous things a person can do with heartbreak.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Quincey might be feeling sadness, loneliness, and a sharp sting of embarrassment all at once, since he has just laid his heart open and heard that someone else holds hers. His jokes and his Texas swagger look like a shield his embarrassment built long ago, a way of measuring how much feeling to show in a room. In this moment he sets the shield down, which might be one of the bravest things a person can do under the weight of a no.
+
+An imagined inner voice for Quincey on the walk home, one possibility: *"Well, that's that. She was straight with me, and I'm glad she told me plainly. I meant what I said about being her friend. So why does my chest feel like somebody stepped on it? Don't think about the other fellow. Don't think about her face. Keep walking."* His loneliness might already be imagining the long road ahead, the "lonely walk between this and Kingdom Come," and his sadness may be quietly grieving a future he had pictured in detail.
+
+What might Quincey have done to care for himself that evening? His sadness might want comfort and to be fully seen, and his loneliness might want one conversation where he didn't have to be the strong cowboy. He could have gone to Arthur or Seward, both of whom also loved Lucy, and said, "I'm hurting tonight and I'd rather not be alone," which gives his loneliness company and his sadness a witness without putting any weight on Lucy.
+
+Lucy's feelings matter too. She might be feeling guilt for hurting a good man, sadness at his pain, and maybe a strange mix of relief and gratitude that he made the no so gentle. Her crying afterward could be her sadness asking for its moment, and writing to Mina gave it a listener. Both of them show a way rejection can be held, with each person's feelings given room instead of pushed down.
+
 ## If someone reading this is in the same place:
 
 - **When someone you love says no:** a person can name the loneliness plainly, as Quincey did, and still say what they can offer instead, such as "I'd still like to talk with you" or "I'll still be here as a friend," and mean only what's true. If being near the person hurts too much for now, saying that plainly is also a clear and kind answer.

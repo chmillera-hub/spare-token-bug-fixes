@@ -23,6 +23,18 @@ Spiritually, the bishop sees what everyone else in Digne refuses to see, a hungr
 
 There's a cost the story names quietly too. The bishop gives away silver he can spare, because he lives simply and the silver was the last luxury left in his house. He never gives away his own bed or his own food for the week. Giving from what a person can spare is how the bishop keeps his door open for the next traveler as well.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Jean Valjean, sitting at the bishop's table, might be living inside fear and anger that nineteen years have carved into his nerves. His anger might be shouting about every voice that was never heard, a man caged for feeding children, and his fear might be scanning every kindness for the trap. When the bishop treats him as a guest, his doubt might go into overdrive, since nothing in his experience explains a stranger's trust.
+
+An imagined inner voice for Valjean in the night with the silver in his sack, one possibility: *"He's a fool. Or it's a trick. Nobody's kind to a convict. Nineteen years and nobody was kind. Take it and run. They'll never give you anything, so take. Why does my chest hurt? Run."* His guilt might be stirring even as he flees, which could be the first crack where the bishop's kindness got in.
+
+When the bishop hands him the candlesticks in front of the gendarmes, a cascade might flood Valjean, shock first, then confusion so deep it feels like falling, then something like grief and love he hasn't felt since he was young. The novel shows him wandering and weeping afterward, which might be sadness finally being allowed to speak about nineteen years of suffering.
+
+The bishop's feelings seem steady, and love appears to be his ground. One possibility is that he also felt sadness at being robbed and a flicker of fear for his sister and housekeeper, and he chose a plan that met all of those feelings without harm, keeping his household safe by not pressing charges and giving the silver he didn't need. Readers who have been wronged by someone in desperate need might notice whether their anger wants punishment or wants the unheard need addressed, since the bishop answered the need.
+
 ## What a village could have done differently:
 
 - **Never cage a person for taking bread:** the people writing laws and the judges and police enforcing them could treat hunger as an emergency that calls for food, since locking up a hungry father or uncle leaves the children hungrier while he sits behind bars.

@@ -23,6 +23,18 @@ That cost is the gap the story leaves for readers today. The Prince could see th
 
 At the end of the story, God asks an angel to bring the two most precious things in the city, and the angel brings the Prince's cracked lead heart and the dead swallow. The officials melted the statue because it looked worthless, and heaven gathered exactly the pieces they threw away. Spiritually, the story says the value of a person lies in what they gave of their heart, never in how polished they look to the people in charge.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+The Swallow might start the story feeling mostly impulsivity and a little annoyance, eager to fly to Egypt and irritated at being delayed. When the Prince weeps, love might arrive unexpectedly, and each errand might deepen it until the Swallow's love for the Prince outweighs his longing for warmth. His tiredness and the cold might be warning him night after night, and his love keeps asking for one more day.
+
+An imagined inner voice for the Swallow on the last night, one possibility: *"My friends are by the river in the sun. I could still go. But he can't see now, he gave his eyes away. Who'll tell him what's happening in the city? I'm so cold. I'll stay. I'll stay with him. Just let me kiss his hand."* His love seems to have made its choice, and his wellness and tiredness never got a plan that met their needs, which is why he froze.
+
+The Prince might be feeling sadness so large it fills his whole lead heart, the sadness of seeing every misery in the city and being unable to move. His guilt might be asking why he lived in the palace without ever seeing, and giving his jewels might be his guilt finding a pro-human plan. He also might be feeling loneliness, and the Swallow's company could be the first friendship he has ever known.
+
+What might each of them have needed? The Swallow's wellness needed a plan where someone else could carry the next jewel, and the Prince's sadness needed the whole town to share the work. Readers who give until they're frozen might listen to their tiredness and wellness the way they listen to their love, since a plan that meets all three keeps a helper alive to keep helping.
+
 ## What a village could have done differently:
 
 - **Share the carrying:** the townspeople could have done the walking and the giving themselves, which would have spread the work across many hands so one small helper didn't freeze doing it alone.

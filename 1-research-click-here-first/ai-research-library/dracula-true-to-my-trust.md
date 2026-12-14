@@ -33,6 +33,18 @@ His message in a bottle is a prayer for understanding, sent out with no idea who
 
 The townspeople of Whitby, the novel says, mostly decided the captain was a hero, and they gave him a grand funeral. He was understood after all, though only after his death. Spiritually, the scene asks readers to understand people while they're still at the wheel, which means noticing who is carrying everything alone and offering to take a watch before the fog closes in.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+The captain might be feeling fear, loneliness, tiredness, and a fierce sense of duty that could be guilt and love fused together. His fear seems to have watched his crew vanish one by one, and his loneliness grew with each disappearance until only he was left at the helm. His tiredness, after nights without sleep, might be past the point of rest being possible, since leaving the wheel for even an hour feels like abandoning the ship.
+
+An imagined inner voice for the captain on his last night, one possibility: *"They're all gone. The mate was right to jump, maybe. No. I'm captain. I won't leave her. If I die, they'll say I killed my men. Let the log tell them the truth. Mother of God, help me. I'm so tired. Tie the hands. Hold the cross. Don't let it look at me again."* His guilt might be the voice saying his honor is at stake, and his love might be directed at the ship and the men he lost.
+
+What might the captain have needed? His fear needed company and a plan with more than one person in it, and his tiredness needed someone to take a watch. With nobody left, he did the only thing that eased his fear, binding himself to his post with his crucifix, which might have been his faith giving his fear a place to rest. His message in a bottle looks like loneliness sending out the last reach it could, hoping someone would understand.
+
+Readers today carrying a crisis alone might notice the moment their tiredness turns into the captain's kind of desperate faithfulness. That might be the moment to ask one person by name to take one watch, because tiredness needs rest and loneliness needs company, and both are far easier to meet before the fog closes in.
+
 ## If someone reading this is in the same place:
 
 - **When you're the last one holding everything together:** a person can name one concrete task they could hand to someone else, such as a night shift with a sick parent or one meal a week, and ask a specific person for it, because a clear request is easier to say yes to than a general plea. Calling 211 can also reach respite care and family support programs in many areas.

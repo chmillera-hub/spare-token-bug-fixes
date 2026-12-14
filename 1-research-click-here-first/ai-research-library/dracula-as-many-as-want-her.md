@@ -29,6 +29,18 @@ The novel's later chapters echo her wish in an unexpected way. When Lucy falls i
 
 The library's lens is deep connection, which means knowing another person's heart and mind and being known back. Lucy's wish points at a world where a person could keep every deep connection that truly exists in their life, instead of cutting all but one. People can imagine many shapes for that world, such as shared homes, chosen families, or circles of close friends who stay close through every marriage and move, and the page on [more generations under one roof](more-generations-under-one-roof.md) shows one shape some families are already building.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Lucy might be caught between guilt and love in a very particular way. Her guilt seems to be asking whether there's something wrong with turning down good men who did nothing wrong, and her love seems to be saying she cares for each of them in a real way. When the two collide, a wish slips out that would let both be satisfied, "as many as want her," and then embarrassment rushes in to pull the wish back, calling it heresy.
+
+An imagined inner voice for Lucy at her desk, one possibility: *"I'm a horrid flirt. No, I'm not. I liked him, I really did. I liked the doctor too. Why does saying yes to one mean breaking two hearts? Why is that the only way? Stop it, Lucy, someone would be scandalized."* Her embarrassment might be acting as a social calibrator, checking the wish against what her world allows, and it might be calibrated to a world much stricter than her heart.
+
+What could Lucy have done to care for herself? Maybe let the wish sit a little longer on the page before scolding it, asking what need it was pointing toward. One possibility is that her loneliness and love were picturing a life with a wider circle of deep connection, people who knew her heart and stayed close, and that need could be met in many ways her world did allow, such as keeping the two men as dear friends, which Quincey offered anyway.
+
+The men's feelings can be guessed too. Seward and Quincey might each have felt the sting of rejection, and later, when they gave their blood to save her, love may have found a shape it was allowed to take. That turn suggests that love which can't take one form often looks for another, and a person whose love has been turned down might ask what other form it could take that both people would welcome.
+
 ## If someone reading this is in the same place:
 
 - **When you have a loving thought that feels forbidden:** a person can write it down in full, as Lucy did, and share it with one person or a chatbot, to see what it means to them before deciding whether it's something they want to build.

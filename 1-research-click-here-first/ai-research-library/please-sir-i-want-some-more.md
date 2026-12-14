@@ -60,6 +60,18 @@ This is the most important line in these chapters. Two starving children who own
 
 The scene also shows what the adults in the workhouse took from these boys. Dick dreams of "kind faces that I never see when I am awake," which means a dying child had to look in his dreams for the kindness that the grown men around him withheld.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Oliver, walking up to the master with his empty bowl, might be carrying hunger so loud it drowns out almost everything else, along with fear so strong his hands may be shaking. The story says he was "alarmed at his own temerity," which might be fear and hunger fighting inside one small body, fear saying "sit down" and hunger saying "you'll starve if you do." His impulsivity might have helped him walk the last few steps before fear could stop him.
+
+An imagined inner voice for Oliver as he stands up, one possibility: *"They all picked me. My stomach hurts so much. Everyone's watching. Just say it. Say please. Say sir. He can't hit me for saying please. Please, sir. Please."* After the ladle strikes, a cascade might follow, shock, then fear, then deep sadness and loneliness in the dark room where they lock him, since no one comes to comfort him.
+
+Little Dick, dying in the workhouse farm, might be feeling a peace mixed with sadness and a powerful love for his friend. His dreams of "kind faces that I never see when I am awake" might be loneliness searching in sleep for what the waking world withheld. When he climbs the gate and hugs Oliver, love seems to be giving the only gift it has.
+
+The board members might be feeling a self-satisfied frugality, and maybe a doubt they never let speak, since part of them might suspect that thin gruel and starving children don't add up to wisdom. The gentleman in the white waistcoat's certainty that Oliver will hang might be fear disguised as prophecy, fear of the poor as a danger. Readers who notice that certainty in themselves about people who ask for help might let doubt ask, "What do I actually know about this child's future?" because that question can break a prophecy before it becomes a trap.
+
 ## What a village could have done differently:
 
 - **Feed the children enough:** the board had the money and the power to serve full meals, and they chose thin gruel because they believed the poor were living too well. People with power today can set food benefits and wages high enough to keep children fed, since a hungry child can't learn or connect.

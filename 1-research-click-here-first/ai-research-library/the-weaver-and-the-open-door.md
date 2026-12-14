@@ -23,6 +23,18 @@ Dolly Winthrop is the novel's quiet village-builder. She visited Silas after the
 
 Years later, the wealthy man who turns out to be Eppie's father, who kept his first marriage secret and let his child be raised by a stranger, arrives with his wife to claim her and offer her wealth. Eppie chooses to stay with Silas, because Silas knew her heart and the wealthy man only knew her name. Spiritually, the novel says a family is made by who stays close and knows your heart every day, and money and blood can't buy that bond after years of absence.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Silas, after his friend's betrayal and the drawing of lots, might be feeling grief, anger, and a collapse of trust so complete that his whole inner world shuts down. His anger might have had nowhere to go, since the community and even his faith seemed to turn on him, and his loneliness might have numbed into routine, the loom's rhythm and the coins' glow standing in for faces.
+
+An imagined inner voice for Silas counting his gold, one possibility: *"One, two, three. You're bright. You're warm in my hands. You don't lie. You don't leave. Nobody here knows me and nobody will. That's fine. The loom, the coins, the fire. That's enough."* When the gold is stolen, his grief might break through fifteen years of numbness, and that rupture might be what pushes him into the inn, loneliness finally forcing him to reach out.
+
+When the child toddles in, his first feeling might be confusion, thinking the gold has returned, and then a slow, astonished tenderness. Love seems to grow in him day by day as he learns to bathe and feed her, and his fear might rise too, the fear of losing her, which he handles by staying close and accepting Dolly's help.
+
+Dolly Winthrop might be feeling a steady love and maybe a little embarrassment knocking on the strange weaver's door the first time. Her kindness looks practical and patient, with no demand that Silas change before she visits. Readers who want to be someone's Dolly might notice that embarrassment and let it adjust how they approach, gently and plainly, while still knocking, because embarrassment can set the tone without cancelling the visit.
+
 ## What a village could have done differently:
 
 - **Refuse to let chance decide a person's guilt:** Silas's congregation drew lots instead of listening to him and looking at the evidence, which cost an innocent man his home, his love, and his faith. A community today can listen fully to a person accused of something before casting them out, because a wrong exile can break a life.

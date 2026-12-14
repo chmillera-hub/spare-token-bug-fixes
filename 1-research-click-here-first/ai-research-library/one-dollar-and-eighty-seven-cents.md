@@ -23,6 +23,18 @@ There's a shadow under the sweetness, though. Della and Jim had to sell pieces o
 
 Spiritually, the title points back to the wise men who traveled to bring gifts to a newborn, and the story claims that two broke people in a cheap flat carry the same wisdom. The wisdom is knowing another person's heart well enough to give what matters to them, which costs attention more than money, and attention is something even a person with one dollar and eighty-seven cents can give.
 
+## What the characters might have been feeling:
+
+Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+
+Della, counting her pennies, might be feeling frugality straining against love. Her frugality has worked for months, haggling with the grocer and the butcher, and it's still not enough, which might bring a wave of sadness and maybe a flush of embarrassment at how little she can give the man she loves. When she lets her hair down before the mirror, her sadness might be grieving a part of herself before she gives it away.
+
+An imagined inner voice for Della at the mirror, one possibility: *"It's only hair. It grows. He deserves something fine, something worthy of that watch. But it's my hair, it's the one beautiful thing I have. What if he doesn't think I'm pretty anymore? Stop it. Go. Before you change your mind."* Her fear might be asking whether Jim will still love her looks, and her love might answer by acting fast before fear can win.
+
+Jim, walking home with the combs in his pocket, might be feeling the same mix in reverse, sadness at losing his grandfather's watch, love for Della, and excitement at her face when she opens the gift. When he sees her short hair, the story says he stares, and one possibility is that his first feeling is a jolt of confusion and grief for the gift he can't give, then a slow rush of love as he understands what she did.
+
+What could they have done to care for themselves? Their frugality and their love were in tension because no one around them offered any slack. Their loneliness as a couple, with no neighbors or family appearing, might have been asking for exactly what the library keeps pointing to, people nearby who would share a holiday table, so love didn't have to cost a treasure to show itself. Readers in the same squeeze might let love take a form that costs nothing they need, such as a letter naming exactly what they treasure in the other person.
+
 ## What a village could have done differently:
 
 - **Know the couple too:** neighbors in the building could have known Della and Jim by name and by heart, which would have meant someone noticed the pay cut and the empty pantry before Christmas Eve.
