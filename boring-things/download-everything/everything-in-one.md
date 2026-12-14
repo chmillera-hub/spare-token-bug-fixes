@@ -2686,6 +2686,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [No way to get there](no-way-to-get-there.md) starts from a survey finding 19 percent of American adults couldn't reliably get where they needed to go in a month, and shows how a missing ride becomes a missing meal and a missing friend.
+- [A phone as a lifeline](a-phone-as-a-lifeline.md) starts from the federal Lifeline phone discount and explains why a working phone is the first step to reaching food, shelter, and people.
+- [When the nearest hospital closes](when-the-nearest-hospital-closes.md) starts from about 195 rural hospital closures since 2005 and hundreds more at risk, and asks where people turn when the hospital door moves an hour away.
 - [A medic and a counselor instead of a gun](a-medic-and-a-counselor-instead-of-a-gun.md) starts from a decades-long program that sent unarmed crisis teams to 911 calls and was cut in 2025, and asks what changes when help arrives without weapons.
 - [A house instead of a locked ward](a-house-instead-of-a-locked-ward.md) starts from studies of voluntary peer-run crisis houses that cut hospital stays and costs, and contrasts a kitchen table with a locked door.
 - [Two thousand dollars and not a penny more](two-thousand-dollars-and-not-a-penny-more.md) starts from the SSI savings limit frozen at 2000 dollars since 1989 and the marriage penalty it creates, and names the lawmakers keeping it frozen.
