@@ -4,6 +4,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Hearing loss and the shrinking circle](hearing-loss-and-the-shrinking-circle.md) starts from a trial where older adults given hearing aids kept about one more person in their lives and explores how losing the sound of voices can quietly empty a social life.
+- [Schedules that change every week](schedules-that-change-every-week.md) starts from a survey of more than 37000 hourly workers finding the most unpredictable schedules doubled the odds of going hungry and names the executives who push uncertainty onto workers.
+- [Aging out of foster care with no one to call](aging-out-of-foster-care.md) starts from a study finding 31 to 46 percent of people leaving foster care became homeless by 26 and names the officials who decide when support ends.
 - [Turned away from shelter for keeping a pet](turned-away-for-keeping-a-pet.md) starts from a study finding nearly half of unsheltered pet owners were turned away from shelters over pets and a program that sheltered thousands of people with their animals, and honors the love behind choosing a pet over a bed.
 - [Dying of heat outside](dying-of-heat-outside.md) starts from reports that 48 percent of the 427 people who died from heat around Phoenix in 2025 were experiencing homelessness and names the choices about cooling centers, shade, and broken air conditioners behind those deaths.
 - [Payday loans and the debt that repeats](payday-loans-and-the-debt-that-repeats.md) starts from research finding payday loans carry median rates around 322 percent and most are taken out right after repaying another, and names the lenders and lawmakers who built the treadmill.
