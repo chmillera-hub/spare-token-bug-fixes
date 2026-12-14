@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 14 December 2026 (nineteenth run, started by the author's request): updated rule 23 and every page's 211 and 911 and 988 step so that a person who is starving or has nowhere safe to sleep and already called 211 with no help knows to call 911, with words to say, the risks, and how to manage them. Added a full section on that call to the page about when the money runs out.
 - 14 December 2026 (eighteenth run, started by the author's request): added three pages following rules 1 through 23 on payday loans and dying of heat outside and being turned away from shelter for keeping a pet. Folder size after the run: about 348 KB out of the 100 MB cap.
 - 14 December 2026 (seventeenth run, started by the author's request): added three pages following rules 1 through 23 on wages that can't reach rent and living in a car and strangers who return lost wallets. Folder size after the run: about 323 KB out of the 100 MB cap.
 - 14 December 2026 (sixteenth run, started by the author's request): added rule 23 so pages tell readers to point people toward 211 and 911 and 988 when asked for money or food or shelter they can't spare. Added a full section on what to say and the risks of each line to the page about when the money runs out, and added a short version linking to that section to every page with a money section and to the page about posting a comment safely. Folder size after the run: about 301 KB out of the 100 MB cap.

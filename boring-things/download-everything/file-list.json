@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2837,
- "total_bytes": 377225291,
+ "file_count": 2840,
+ "total_bytes": 377253453,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 19025,
+   "bytes": 19200,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-free-lawyer-in-eviction-court-keeps-families-housed.md",
    "title": "A free lawyer in eviction court keeps families housed",
-   "bytes": 9415,
+   "bytes": 9509,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-free-lawyer-in-eviction-court-keeps-families-housed.md",
@@ -145,7 +145,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/cash-with-no-strings-and-what-people-did-with-it.md",
    "title": "Cash with no strings attached and what people did with it",
-   "bytes": 9450,
+   "bytes": 9544,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/cash-with-no-strings-and-what-people-did-with-it.md",
@@ -161,9 +161,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/dying-of-heat-outside.md",
+   "title": "Dying of heat outside",
+   "bytes": 8068,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dying-of-heat-outside.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dying-of-heat-outside.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/eating-every-meal-alone.md",
    "title": "Eating every meal alone",
-   "bytes": 9173,
+   "bytes": 9267,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/eating-every-meal-alone.md",
@@ -172,7 +181,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/eviction-records-follow-people.md",
    "title": "Eviction records follow people even when they win",
-   "bytes": 8162,
+   "bytes": 8256,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/eviction-records-follow-people.md",
@@ -181,7 +190,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/family-caregivers-carrying-it-alone.md",
    "title": "Family caregivers carrying the work alone",
-   "bytes": 8415,
+   "bytes": 8509,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/family-caregivers-carrying-it-alone.md",
@@ -190,7 +199,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
    "title": "Fines and cages for sleeping outside",
-   "bytes": 10240,
+   "bytes": 10334,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
@@ -199,7 +208,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
    "title": "Food stamp time limits and the adults who lose food money",
-   "bytes": 8771,
+   "bytes": 8865,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
@@ -208,7 +217,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md",
    "title": "Food thrown away while people go hungry",
-   "bytes": 7688,
+   "bytes": 7782,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md",
@@ -217,7 +226,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
    "title": "Freezing to death outside",
-   "bytes": 8964,
+   "bytes": 9058,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
@@ -226,7 +235,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
    "title": "Getting food fast when money runs out",
-   "bytes": 9424,
+   "bytes": 9518,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
@@ -235,7 +244,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/housing-first-keeps-people-housed.md",
    "title": "Housing First keeps people housed",
-   "bytes": 8891,
+   "bytes": 8985,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/housing-first-keeps-people-housed.md",
@@ -253,7 +262,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md",
    "title": "Libraries as daytime shelter",
-   "bytes": 8468,
+   "bytes": 8562,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md",
@@ -262,7 +271,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/living-in-a-car.md",
    "title": "Living in a car",
-   "bytes": 7653,
+   "bytes": 7747,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/living-in-a-car.md",
@@ -280,7 +289,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 7816,
+   "bytes": 8192,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -298,7 +307,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/medical-debt-and-the-fear-of-getting-care.md",
    "title": "Medical debt and the fear of getting care",
-   "bytes": 8304,
+   "bytes": 8398,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/medical-debt-and-the-fear-of-getting-care.md",
@@ -323,9 +332,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/payday-loans-and-the-debt-that-repeats.md",
+   "title": "Payday loans and the debt that repeats",
+   "bytes": 8372,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/payday-loans-and-the-debt-that-repeats.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/payday-loans-and-the-debt-that-repeats.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",
    "title": "Phone calls that listen and the loneliness they eased",
-   "bytes": 8944,
+   "bytes": 9038,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",
@@ -334,7 +352,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/posting-a-comment-safely.md",
    "title": "Posting a comment safely when online strangers feel frightening",
-   "bytes": 10587,
+   "bytes": 10681,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/posting-a-comment-safely.md",
@@ -343,7 +361,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/power-and-heat-shut-off.md",
    "title": "Power and heat shut off for unpaid bills",
-   "bytes": 7788,
+   "bytes": 7882,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/power-and-heat-shut-off.md",
@@ -352,7 +370,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
    "title": "Shared housing that works like a village",
-   "bytes": 10367,
+   "bytes": 10461,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
@@ -361,7 +379,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
    "title": "Social prescribing and the people who connect lonely people to others",
-   "bytes": 10132,
+   "bytes": 10226,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
@@ -388,7 +406,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/three-days-to-grieve.md",
    "title": "Three days to grieve",
-   "bytes": 8349,
+   "bytes": 8443,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/three-days-to-grieve.md",
@@ -404,9 +422,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
+   "title": "Turned away from shelter for keeping a pet",
+   "bytes": 7970,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/wages-that-cant-reach-rent.md",
    "title": "Wages that can't reach rent",
-   "bytes": 7076,
+   "bytes": 7170,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wages-that-cant-reach-rent.md",
@@ -415,7 +442,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/when-rent-eats-the-paycheck.md",
    "title": "When rent eats the paycheck",
-   "bytes": 9843,
+   "bytes": 9937,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-rent-eats-the-paycheck.md",
@@ -424,7 +451,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/when-the-money-runs-out.md",
    "title": "When the money runs out and what a person can do to stay fed and housed",
-   "bytes": 14733,
+   "bytes": 15772,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-the-money-runs-out.md",
@@ -433,7 +460,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/workplace-wellness-programs-and-who-carries-the-burden.md",
    "title": "Workplace wellness programs and who carries the burden",
-   "bytes": 8447,
+   "bytes": 8541,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/workplace-wellness-programs-and-who-carries-the-burden.md",
