@@ -1433,6 +1433,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Not into that land alone](dracula-not-into-that-land-alone.md) is a single-quote Dracula reflection on Jonathan's vow to follow Mina into the darkness, and his own realization that love like that is how darkness spreads, set beside the friends who stand between Mina and death instead.
+- [Unclean, unclean](dracula-unclean-unclean.md) is a single-quote Dracula reflection on Mina pulling away from her husband in shame after the Count harms her, and the husband and friends who refuse to let that word stand.
+- [True to my trust](dracula-true-to-my-trust.md) is a single-quote Dracula reflection on the last log entry of a ship's captain whose crew has vanished, who ties his hands to the wheel rather than leave his post alone.
+- [Work! work!](dracula-work-work.md) is a single-quote Dracula reflection on Dr. Seward burying his heartbreak in work and envying his strangest patient's burning sense of purpose.
 - [From the depths of my heart](dracula-from-the-depths-of-my-heart.md) is a single-quote Dracula reflection on Renfield begging from his locked room to be sent away, and the doctors who decide his plea is only another fit.
 - [So that others who need shall not be wanting](dracula-so-that-others-who-need.md) is a single-quote Dracula reflection on the nuns who nursed a penniless stranger for six weeks, and his wish to pay so the next sick person is cared for too.
 - [Making light of it](dracula-making-light-of-it.md) is a single-quote Dracula reflection on an old fisherman who joked about death for weeks until a young woman took his hand and he told her why.

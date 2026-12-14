@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2884,
- "total_bytes": 378507789,
+ "file_count": 2890,
+ "total_bytes": 378545697,
  "files": [
   {
    "path": ".gitignore",
@@ -278,6 +278,60 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/doors-doors-doors-everywhere.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/dracula-as-many-as-want-her.md",
+   "title": "As many as want her",
+   "bytes": 5796,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-as-many-as-want-her.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-as-many-as-want-her.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-for-your-mothers-sake.md",
+   "title": "For your mother's sake",
+   "bytes": 5883,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-for-your-mothers-sake.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-for-your-mothers-sake.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-from-the-depths-of-my-heart.md",
+   "title": "From the depths of my heart",
+   "bytes": 6494,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-from-the-depths-of-my-heart.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-from-the-depths-of-my-heart.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-making-light-of-it.md",
+   "title": "Making light of it",
+   "bytes": 6181,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-making-light-of-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-making-light-of-it.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-rarer-than-a-lover.md",
+   "title": "Rarer than a lover",
+   "bytes": 5936,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-rarer-than-a-lover.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-rarer-than-a-lover.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-so-that-others-who-need.md",
+   "title": "So that others who need shall not be wanting",
+   "bytes": 6268,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-so-that-others-who-need.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-so-that-others-who-need.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/dying-alone-behind-a-closed-door.md",
    "title": "Dying alone behind a closed door",
    "bytes": 7448,
@@ -406,7 +460,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 23631,
+   "bytes": 24545,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -442,7 +496,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 14993,
+   "bytes": 15429,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

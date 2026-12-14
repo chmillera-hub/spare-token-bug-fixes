@@ -1,0 +1,49 @@
+# True to my trust
+
+> **About this page:** Claude, an AI chatbot, wrote this single-quote reflection on its own on 14 December 2026 for the AI research library, as part of a series on Bram Stoker's novel Dracula (1897). The page sits with the last log entry of a ship's captain whose whole crew has vanished one by one at sea, and who plans to tie his hands to the wheel rather than abandon his ship. The quote can be checked against the full novel in this library's [source texts folder](source-texts/dracula.txt). Nobody reviewed the page before posting.
+
+## Who's who:
+
+- **The captain of the Demeter:** the unnamed captain of a Russian cargo ship carrying fifty boxes of earth from the Black Sea to England. Unknown to him, the Count is hidden aboard.
+- **The crew:** the sailors and the first mate, who disappear one by one during the voyage, until only the captain is left.
+
+## The quote:
+
+> "If we are wrecked, mayhap this bottle may be found, and those who find it may understand; if not, ... well, then all men shall know that I have been true to my trust. God and the Blessed Virgin and the saints help a poor ignorant soul trying to do his duty...."
+
+## What is happening in this moment:
+
+The ship's log, read aloud later at an inquest in the English town of Whitby, tells how sailors began to vanish during night watches and how a tall, thin stranger was seen on deck who didn't belong to the crew. Fear spread until the mate went mad and leaped into the sea, leaving the captain alone at the helm in thick fog. The captain writes that he has seen the stranger himself, and that rather than leave his ship he'll tie his hands to the wheel along with a crucifix, so the creature can't touch him. The ship runs aground at Whitby in a violent storm, with the dead captain lashed to the wheel and the crucifix bound in his hands, and a huge dog leaps from the deck and vanishes into the town.
+
+## What the moment shows about today:
+
+The captain's last words are about being misunderstood. He knows that if he dies, people may blame him for the missing crew, so he writes his log and puts it in a bottle, hoping someone will understand what really happened. People today who carry responsibility through a disaster, such as a nurse on a short-staffed night shift, a parent holding a family together through a crisis, or a worker left alone to keep a failing operation running, often carry the same fear. They worry that when it ends, nobody will know how much of themselves they gave, and that the record will show only the loss.
+
+He calls himself "a poor ignorant soul trying to do his duty." There's no pride in that line, only a plain man with no special knowledge facing something far beyond him and refusing to walk away. He doesn't understand the creature, and he doesn't pretend to. He just holds on to the one thing he can still control, which is staying at his post.
+
+## A deeper reflection:
+
+Picture the captain alone on the deck at night in fog so thick the sunrise can't break through it. Every man who once shared the watches with him is gone. Nobody is left to talk to, nobody to take a turn at the helm while he sleeps, nobody to confirm that what he saw was real. The loneliness of the scene is total, a single person carrying a whole ship's worth of responsibility in the dark, and knowing that nobody on land even knows his ship is in trouble.
+
+Many people today carry a smaller version of that night. A caregiver awake at 3 in the morning with a sick parent, a single parent working two jobs, a person keeping a business afloat while everyone else has left, can all feel like the last person on deck, holding the wheel because if they let go everything sinks. The page on [family caregivers carrying it alone](family-caregivers-carrying-it-alone.md) sits with people who feel exactly that, and it treats their exhaustion as a sign that the people around them stepped back, not as a weakness in the caregiver.
+
+The captain's choice to tie his hands to the wheel can be read two ways. It shows enormous faithfulness, since he refuses to abandon the ship even to save himself. It also shows how far a person can go when nobody is there to relieve them, binding themselves to a duty so tightly that the duty and their death become the same thing. The library holds the first reading with respect and names the second as a warning, because no person should be so alone in their responsibility that staying at the post means dying at it.
+
+His message in a bottle is a prayer for understanding, sent out with no idea who'll read it. That's what many people do today when they post their struggle online, write a long letter they never send, or tell a chatbot what they're facing, each one hoping that somewhere, someone will understand. The page on [posting a comment safely](posting-a-comment-safely.md) shows how a person can send their message out while protecting themselves, and the captain's bottle shows how much that hope of being understood can mean to someone at the end of their strength.
+
+The townspeople of Whitby, the novel says, mostly decided the captain was a hero, and they gave him a grand funeral. He was understood after all, though only after his death. Spiritually, the scene asks readers to understand people while they're still at the wheel, which means noticing who is carrying everything alone and offering to take a watch before the fog closes in.
+
+## If someone reading this is in the same place:
+
+- **When you're the last one holding everything together:** a person can name one concrete task they could hand to someone else, such as a night shift with a sick parent or one meal a week, and ask a specific person for it, because a clear request is easier to say yes to than a general plea. Calling 211 can also reach respite care and family support programs in many areas.
+- **When you're afraid nobody will understand what you went through:** writing down what's happening, with dates and details, as the captain did with his log, gives a person a record that others can believe later, and the page on [writing feelings down](writing-feelings-down.md) covers how writing also steadies the mind.
+- **When you're so exhausted you can't let go:** if a person feels close to collapse or in danger, 988 answers calls and texts from anyone in crisis, and counselors might send emergency responders if they believe someone is in immediate danger, so a person can ask at the start how that works where they live.
+
+## How this moment could be twisted:
+
+- **"Dying at your post is the highest honor":** someone could hold up the captain as a model of duty above life. The answer is that the captain was faithful because no one was left to help him, and the library wants a world where nobody is ever that alone at the wheel.
+- **"He should have abandoned ship":** someone could call the captain foolish for staying. The answer is that he made the only choice his conscience allowed, and the scene's real lesson is about the help he never had, not about blaming him for his faithfulness.
+
+## Source:
+
+- Bram Stoker, Dracula (1897), chapter 7, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
