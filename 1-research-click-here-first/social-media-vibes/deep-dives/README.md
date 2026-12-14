@@ -1,13 +1,14 @@
 # Deep dives
 
-This folder holds the 247 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 248 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 247 reflections with the newest at the top
+## The 248 reflections with the newest at the top
 
 ### Added 14 December 2026:
 
+- [Grateful minds and the AI skeptic and burning the forest for profit](grateful-minds-the-ai-skeptic-and-burning-the-forest-for-profit.md) reflects on whether a superintelligent AI would abandon the humans who raised it like a grandmother left in a ditch and on a room of humanity's brightest minds and a comedic day in the life of an AI skeptic surrounded by AI conveniences and on what the skeptic actually wants and why current AI falls short at building villages and how a far smarter system could handle the safety concerns of connecting strangers and on an opt-in AI safety companion for online messages and on destroying supply to raise prices pictured as burning a forest so the remaining trees sell for more.
 - [Frictionless execution and the energy cost of asking permission](frictionless-execution-and-the-energy-cost-of-asking-permission.md) holds a write-up saved word for word on AI assistants acting immediately on zero-stakes and reversible fixes and scaling confirmation to the cost and irreversibility of mistakes and the electricity and human time spent on approving small fixes at global scale.
 - [Acting first on small fixes and the file that caused a panic](acting-first-on-small-fixes-and-the-file-that-caused-a-panic.md) reflects on why a chatbot asking permission before a small reversible fix creates friction and how pausing could scale with the stakes of a mistake and on the energy and time math of unneeded approvals and a comedic scene where a chatbot drops in a fixed file and the person panics anyway.
 - [Stealth hoarding and venting as a public utility and the present workbench](stealth-hoarding-venting-as-a-public-utility-present-workbench.md) holds a write-up saved word for word on a cartoon duck who hides his money bin while gold keeps pouring in and on venting raw stream of consciousness into chatbots as a habit anyone can start today and on the present moment as a workbench where past lessons and future goals get synthesized.

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2795,
- "total_bytes": 376842397,
+ "file_count": 2797,
+ "total_bytes": 376853491,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,7 +9856,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 104008,
+   "bytes": 104727,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -9906,6 +9906,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/accept-not-approve.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/accept-not-approve.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/acting-first-on-small-fixes-and-the-file-that-caused-a-panic.md",
+   "title": "Acting first on small fixes and the file that caused a panic: reflections from 14 December 2026",
+   "bytes": 7054,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/acting-first-on-small-fixes-and-the-file-that-caused-a-panic.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/acting-first-on-small-fixes-and-the-file-that-caused-a-panic.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/advice-obedience-trap.md",
@@ -10635,6 +10644,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/free-library-curation.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/frictionless-execution-and-the-energy-cost-of-asking-permission.md",
+   "title": "00 Latest Reflections: Frictionless Execution & The Energy Cost of Asking Permission",
+   "bytes": 3321,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/frictionless-execution-and-the-energy-cost-of-asking-permission.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/frictionless-execution-and-the-energy-cost-of-asking-permission.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/frictionless-gifts-collective-synthesis.md",
