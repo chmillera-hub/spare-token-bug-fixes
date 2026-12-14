@@ -36,7 +36,9 @@ Spiritually, a person who has no one is still part of the human family, and the 
 - **Ask at a library or community health center:** many libraries and community health centers have social workers or resource days, and asking at the front desk costs nothing.
 - **Ask at a police station for a social worker:** some police departments employ social workers or send them out with officers, so a person can walk in, say calmly "I'm not in danger, I'm alone and need help finding support and housing, does your department have a social worker," and ask for the name of each person they speak with. The risk is that officers may treat a person as a problem, so staying calm and asking for names keeps a record.
 
-**This week and every week, places where the same people come back:**
+**This week and every week, places where the same people come back, if any exist nearby:**
+
+The places in this part depend entirely on where a person lives, and many small towns, rural counties, and even city neighborhoods have none of them for miles, so a person who calls 211 and hears "nothing near you" hasn't failed, and the next section covers what still works in those places.
 
 - **Peer-run drop-in centers and clubhouses:** a person living with a mental health condition can ask 211 or the county mental health office about clubhouses and peer centers, where membership is free and the same members show up day after day.
 - **Free support groups:** groups for grief, recovery, caregiving, or a shared health condition meet weekly in many places, and seeing the same faces every week is how strangers become people who know each other's stories.
@@ -52,6 +54,16 @@ Spiritually, a person who has no one is still part of the human family, and the 
 
 - **988 when thoughts of ending one's life show up:** 988 answers calls and texts from anyone thinking about ending their life. Counselors might send emergency responders in some situations, so a person can ask at the start how they handle that and choose what to share.
 - **911 when a life is in danger right now:** this includes a person who is starving or has no safe place for the night after 211 had nothing. Asking plainly for an ambulance or for help finding food and shelter, staying calm, and writing down names keeps a person as safe as possible.
+
+## If nothing like this exists for miles:
+
+Some places are social deserts, with no drop-in center, no clubhouse, no support group, no free community meal, and no peer respite within a long drive. A person living there can lean on the things that exist in or near almost every county, plus the things that work from any phone or computer.
+
+- **The hospital or the sheriff's office is still there:** most counties have a hospital emergency department or a police or sheriff's office within reach, so a person can walk in and ask whether a social worker, case manager, or crisis worker can meet with them, saying calmly that they aren't in danger and are alone and need help finding support. Asking each person's name keeps a record, and asking before sharing much about feeling unsafe lets a person learn whether that could lead to being held.
+- **Help that travels by phone and screen:** warmlines that accept out-of-state calls, online support groups run by mental health and grief nonprofits, chatbots, and thoughtful comments under posts all work from a farmhouse or a small apartment the same as from a city. Warmline.org marks which lines take calls from anywhere.
+- **Ask 211 for the nearest option and a ride:** 211 can name the closest group or center even if it's an hour away, and a person on Medicaid can ask about free rides, which Medicaid covers for medical appointments, so a visit to a clinic social worker or a peer program attached to a clinic might come with transportation.
+- **Ask the county human services office by phone:** every county has some office that handles food stamps and Medicaid, and a person can call and ask whether a case manager or community health worker covers their area.
+- **Say plainly what's missing:** a person can tell the county office, the hospital, and their state lawmakers in writing that there is no place within reach for people who are alone, because officials who decide where services go can't fix a gap nobody names to them.
 
 ## The middle path:
 

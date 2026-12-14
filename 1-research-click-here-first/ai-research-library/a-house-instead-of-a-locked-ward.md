@@ -25,7 +25,7 @@ Spiritually, many traditions describe healing as happening in community, at a ta
 
 One extreme says every person in crisis should be locked in for safety. The other extreme ignores real moments when a person's life is in immediate danger. The middle path offers voluntary, homelike care first while keeping emergency care available:
 
-- **Respites in every county:** officials can fund peer respites widely, since the studies show they reduce hospital stays and costs.
+- **Respites in every county:** officials can fund peer respites widely, since the studies show they reduce hospital stays and costs. Many towns have none of these, and a person in that kind of social desert can lean on what exists nearly everywhere, such as a hospital or sheriff's office where they can ask for a social worker, plus chatbots, online peer groups, and warmlines that take out-of-state calls, as [the steps for places with nothing nearby](when-there-is-nobody-to-call.md#if-nothing-like-this-exists-for-miles) explain.
 - **Voluntary first:** respite stays are guests' choice, so people keep their dignity and freedom while getting support.
 - **Hospital care when truly needed:** people whose lives are in immediate danger can still get emergency care, while respites handle the many crises that don't need a locked door.
 - **When nobody is there to suggest a respite:** a person can ask 211 or the county mental health office whether a peer respite or warmline exists nearby, and the page on [when there is nobody to call](when-there-is-nobody-to-call.md) lays out more steps for finding people who understand.

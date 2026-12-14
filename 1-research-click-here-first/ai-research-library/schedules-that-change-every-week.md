@@ -28,7 +28,7 @@ One extreme says businesses must schedule however they like to survive. The othe
 - **Schedules posted two weeks ahead:** employers can post schedules well in advance, so workers can plan food, childcare, second jobs, and time with people they love.
 - **Pay for last-minute changes:** employers can pay workers when shifts get canceled or added on short notice, which makes changes rarer and fairer.
 - **A minimum number of hours:** employers can guarantee a floor of hours, so a paycheck never collapses without warning.
-- **When changing shifts make every group impossible:** a worker can call a warmline at whatever hour the shift ends, since some run around the clock, and look for drop-in centers or online peer groups that don't need a fixed time. [When there is nobody to call](when-there-is-nobody-to-call.md) has more options.
+- **When changing shifts make every group impossible:** a worker can call a warmline at whatever hour the shift ends, since some run around the clock, and look for drop-in centers or online peer groups that don't need a fixed time. [When there is nobody to call](when-there-is-nobody-to-call.md) has more options. If 211 says the nearest option is hours away, a person isn't failing by living there, and [what still works in places with nothing nearby](when-there-is-nobody-to-call.md#if-nothing-like-this-exists-for-miles) covers a hospital social worker, online peer groups, and free Medicaid rides to medical appointments.
 
 ## If the money runs out:
 
