@@ -17,7 +17,7 @@ The coach is climbing toward the Borgo Pass at night, rocking wildly on its leat
 
 ## Reading the quote with nothing else:
 
-Someone reading only this passage might guess the writer is an outsider in a place whose customs he doesn't understand, receiving kindness from strangers who know something he doesn't. "An earnestness which would take no denial" suggests the givers weren't being polite, they were urgent, as if refusing the gifts might cost him his life. "Simple good faith" suggests the writer, even while puzzled, recognized the gifts came from honest care.
+Someone reading only this passage might guess the writer is an outsider in a place whose customs he doesn't understand, receiving kindness from strangers who know something he doesn't. "An earnestness which would take no denial" suggests the givers weren't being polite, they were urgent, as if refusing the gifts might cost him his life. "Simple good faith" suggests the writer, even while puzzled, recognized the gifts came from sincere care.
 
 A reader might also guess the writer is a little uneasy about the gestures, the crossing and the signs against the evil eye, calling them "fear-meaning movements." He sees the fear and the care together, and doesn't quite know what to do with either. With only this passage, a reader might picture a coach full of ordinary people trying to protect a foolish young stranger in the only way they know how.
 
