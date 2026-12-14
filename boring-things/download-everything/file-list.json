@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2861,
- "total_bytes": 377463557,
+ "file_count": 2863,
+ "total_bytes": 377480620,
  "files": [
   {
    "path": ".gitignore",
@@ -179,6 +179,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/after-the-door-closes.md",
+   "title": "After the door closes",
+   "bytes": 9245,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/after-the-door-closes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/after-the-door-closes.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md",
    "title": "Aging out of foster care with no one to call",
    "bytes": 8477,
@@ -186,6 +195,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
+   "title": "Awake at 3 in the morning and alone",
+   "bytes": 6919,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/cash-with-no-strings-and-what-people-did-with-it.md",
@@ -325,7 +343,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 17712,
+   "bytes": 18361,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -361,7 +379,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 12528,
+   "bytes": 12778,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
