@@ -4,6 +4,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Locked alone in solitary confinement](locked-alone-in-solitary.md) starts from reports estimating more than 122000 people in solitary in American prisons and jails and more than 10500 in immigration detention over 14 months and names the people who choose isolation and the harm it does to a mind.
+- [Libraries as daytime shelter](libraries-as-daytime-shelter.md) starts from research showing libraries have become daytime shelter for people without homes and some now hire social workers and names the library boards who choose between social workers and guards.
+- [Food thrown away while people go hungry](food-thrown-away-while-people-go-hungry.md) starts from a report estimating nearly a third of American food is wasted, equal to 114 billion meals a year, and names the store leaders and lawmakers who could get that food to hungry people.
 - [Eviction records follow people even when they win](eviction-records-follow-people.md) starts from a study where tenants who won their eviction cases were still denied homes because of the filing and names the screening company leaders and lawmakers who could seal those records.
 - [Three days to grieve](three-days-to-grieve.md) starts from surveys finding most employers give three to five days of bereavement leave and explores what grief needs instead, including leave for chosen family and company that stays.
 - [Family caregivers carrying the work alone](family-caregivers-carrying-it-alone.md) starts from a report finding 63 million Americans give ongoing care and one in five caregivers can't afford food and names how praise without pay leaves caregivers alone and hungry.
