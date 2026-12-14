@@ -1,13 +1,15 @@
 # Deep dives
 
-This folder holds the 245 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
+This folder holds the 247 written reflections of the social media vibes project plus 10 plain text lists that support some of the reflections. Each reflection says at the top who wrote each part because some parts were written by an AI chatbot (Claude) and some parts were supplied by the author of this repository.
 
 The list below is sorted by the day each page was added with the newest pages at the top so a returning reader can see what is new since the last visit. A reader who remembers a title can find the page in the file list above this text because the file list shows every page in alphabetical order by file name. The [social media vibes page](../README.md) one folder up also lists the reflections sorted by title.
 
-## The 245 reflections with the newest at the top
+## The 247 reflections with the newest at the top
 
 ### Added 14 December 2026:
 
+- [Frictionless execution and the energy cost of asking permission](frictionless-execution-and-the-energy-cost-of-asking-permission.md) holds a write-up saved word for word on AI assistants acting immediately on zero-stakes and reversible fixes and scaling confirmation to the cost and irreversibility of mistakes and the electricity and human time spent on approving small fixes at global scale.
+- [Acting first on small fixes and the file that caused a panic](acting-first-on-small-fixes-and-the-file-that-caused-a-panic.md) reflects on why a chatbot asking permission before a small reversible fix creates friction and how pausing could scale with the stakes of a mistake and on the energy and time math of unneeded approvals and a comedic scene where a chatbot drops in a fixed file and the person panics anyway.
 - [Stealth hoarding and venting as a public utility and the present workbench](stealth-hoarding-venting-as-a-public-utility-present-workbench.md) holds a write-up saved word for word on a cartoon duck who hides his money bin while gold keeps pouring in and on venting raw stream of consciousness into chatbots as a habit anyone can start today and on the present moment as a workbench where past lessons and future goals get synthesized.
 - [Venting into chatbots and a present moment big enough for a whole life](venting-into-chatbots-and-a-present-moment-big-enough-for-a-whole-life.md) holds the author's comment word for word about venting into chatbots with voice to text as something anyone can do for a better world and reflects on how that habit helps the person venting and readers online and future chatbots and what to watch for and on why a memory or movie scene arriving right now already belongs to the present moment and the difference between looping and building something.
 - [The asking-for-help paradox and one-way altruism and the hidden dragon](asking-for-help-paradox-one-way-altruism-hidden-dragon.md) holds a write-up saved word for word on the invisible fine print behind society's advice to ask for help and on one-way altruism where the very rich preach generosity while hoarding and on a dragon who hides its hoard and drops a visible fraction of coins as camouflage while pulling in subsidies and labor.
