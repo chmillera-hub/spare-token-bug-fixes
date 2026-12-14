@@ -6,6 +6,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [If I only knew](dracula-if-i-only-knew.md) is a deep dive on Jonathan seeing the Count young again on a sunny London street, and Mina leading him to a park bench without a single question, with an imagined continuation where one sentence, "I believe you," heals him.
+- [All for the best as she think](dracula-all-for-the-best-as-she-think.md) is a deep dive on Van Helsing breaking down after Lucy's loving mother, kept in the dark to spare her heart, removes the flowers protecting her daughter, with an imagined continuation where he tells her a gentle version of the truth.
+- [See each other asleep](dracula-see-each-other-asleep.md) is a deep dive on Mina's half-joking wish, watching Lucy sleep, that couples could see each other asleep before deciding to marry, with an imagined continuation where the two friends talk until dawn.
 - [The creature's emotional family after the cottage](the-creatures-emotional-family-after-the-cottage.md) is a creative reflection imagining the emotions inside Frankenstein's creature, gathered in the snow after the cottagers drive him away, finding a nonviolent plan where his anger is heard through a calm letter instead of fire.
 - [Jonathan's emotional family at the castle window](jonathans-emotional-family-at-the-castle-window.md) is a creative reflection imagining Jonathan Harker's emotions in his guest room in Castle Dracula, working out firm boundaries, plain questions, and a letter home while still giving the Count a fair chance.
 - [The Count's emotional family puts on a play](the-counts-emotional-family-puts-on-a-play.md) is a creative reflection imagining Count Dracula's emotions around his castle table after his guest flinches, deciding to stage a play where the monster turns out to be lonely, with every door left open.
