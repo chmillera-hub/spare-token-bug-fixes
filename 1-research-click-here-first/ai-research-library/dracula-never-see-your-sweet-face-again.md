@@ -22,6 +22,12 @@ Someone reading only this goodbye might think it sounds cold at first, since "I 
 
 A reader might guess the speaker knows a danger she doesn't, and can't or won't explain it. His goodbye might be the only warning he's allowed to give, folded inside a blessing. A reader with only these words might picture someone who's trapped, who cares about another person more than about their own wish for company, and who's willing to give up ever seeing a kind face again so that face stays safe.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Renfield prays never to see Mina's "sweet face again." He isn't saying her face is unpleasant to see, quite the opposite, so the wish might be read as a reversal, where never seeing her again stands for her staying safe. That kind of figurative turn, saying "I hope I never see you again" to mean "please stay away from danger," might be how his love and fear speak when he's forbidden to explain. People today sometimes say "don't ever return here" to someone they love when the place is dangerous, and the words can sound like rejection while carrying care.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

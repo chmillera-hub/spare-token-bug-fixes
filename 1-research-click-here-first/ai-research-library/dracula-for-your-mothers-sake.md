@@ -29,6 +29,12 @@ Many people today who hold real knowledge get waved off the same way, because th
 
 There's another gift in the moment, which is how she respects his choice. She pleads with everything she has, and when he says no, she doesn't drag him back or lock the door. She lets him go and gives him what protection she can, which is a model of caring for a person without taking away their freedom. Spiritually, she gives across a line of difference, her faith to a man of another church, and her gift reaches him anyway, because care from the heart travels further than the shape of the symbol carrying it.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+"For your mother's sake" isn't really about Jonathan's mother, whom the old woman has never met. Read as feeling, it might be her way of reaching for the deepest love she can imagine in his life and asking him to carry her care inside it, which could be love and fear finding the only words that might get past his doubt. Jonathan calls the whole scene "very ridiculous," and that word might be a shield his embarrassment holds up, since calling something ridiculous can be a way of not feeling how frightened it made him.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

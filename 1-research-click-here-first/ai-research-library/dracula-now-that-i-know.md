@@ -22,6 +22,12 @@ Someone reading only these lines might guess the speaker survived something terr
 
 A reader might also guess the speaker is someone who finds strength in clarity. Once he knows, he says, he isn't afraid, which suggests a mind that can face almost anything as long as it's real and named. The phrase "she showed me" tells the reader that someone he loves carried the proof to him, so his healing arrived through another person's care.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Jonathan says the news "made a new man of me" and that the doubt "knocked me over." He wasn't literally knocked down or remade, so the phrases might name feelings, the doubt as a blow that left him unable to stand inside his own mind, and the confirmation as a rebirth of confidence. "I felt impotent, and in the dark" might be doubt and fear together, the feeling of being powerless and lost, which people today put as "I couldn't trust my own head."
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

@@ -23,6 +23,12 @@ If a reader knew nothing about the novel and saw only these two sentences, they 
 
 A reader might also guess that the writer values knowing someone fully. The idea she floats is about seeing a person when they aren't performing, when their face is soft and unguarded, which suggests the writer suspects that the people falling in love around her are falling for a polished surface. That guess turns out to fit Mina in the whole novel, since she's the one who later gathers every diary and letter into a single record so everyone can see the full truth.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Mina contrasts falling in love "only in the drawing-room" with seeing someone asleep. The drawing-room was a real formal sitting room, and in her sentence it might stand for every polished, performed version of a person, while sleep stands for the person unmasked. Read that way, her thought might be loneliness and curiosity wishing for a deeper knowing than courtship allowed, and it fits a feeling people today put as "I want someone who knows the real me."
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

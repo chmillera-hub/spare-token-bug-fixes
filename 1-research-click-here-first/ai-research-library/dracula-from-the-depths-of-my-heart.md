@@ -31,6 +31,12 @@ Seward isn't cruel by nature in the novel. He's overworked, grieving Lucy, and p
 
 Spiritually, Renfield is fighting for his soul, and he says so. He doesn't want to be the door the Count uses to reach Mina, and when he finally refuses the Count, he does it knowing it may cost him his life. A person the asylum treated as a madman turns out to have the novel's most desperate courage. The lesson for today is that a person's inner world can hold truth and goodness that no chart will ever record, and the only way to find it is to listen as if every word might be meant.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Renfield says he speaks "from the depths of my heart--of my very soul." He isn't describing a place in his chest, so the phrase might be his way of saying that every feeling he has is behind these words, his fear, guilt, and love together, and that nothing in him is performing. "Woe is me!" is an old cry of grief, and might be his sadness and overwhelm naming a pain too big for plain sentences. Seward hears the same words as signs of a fit, which shows how easily figurative language from a person in distress can be read as a symptom instead of as a report of what they feel.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

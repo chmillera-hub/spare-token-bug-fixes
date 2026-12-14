@@ -24,6 +24,12 @@ Someone reading only these lines might guess the speaker is a father who lived t
 
 "His bundle of names links all our little band of men together" might be the most beautiful phrase. A reader might picture a christening where every name on the certificate belongs to someone who stood by the parents, so the child literally carries his parents' whole circle of friends. "But we call him Quincey" suggests that out of all those names, the family chose to speak daily the name of the one who gave the most.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Jonathan writes that "seven years ago we all went through the flames." There was no fire, so the flames might stand for the whole year of terror, grief, and danger, which people today might call "going through hell." The boy's "bundle of names" is literal, and it also works like a metaphor for being held, a child carried inside a whole circle of people. Mina's belief that "some of our brave friend's spirit has passed into him" might be love refusing to let a friend's courage end, which many people feel when a child is born near the anniversary of a loss.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

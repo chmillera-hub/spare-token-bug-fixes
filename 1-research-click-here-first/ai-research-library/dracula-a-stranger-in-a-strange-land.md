@@ -21,6 +21,14 @@ Someone reading only these sentences might guess they were spoken by an immigran
 
 The final sentence might sound almost tender. He doesn't ask to be admired in London, only to blend in, so that nobody stops and laughs, "Ha, ha! a stranger!" A reader with only this passage might picture a proud but anxious older man preparing to start over, practicing his accent late at night, dreading the moment someone smirks at the way he says a word. They might feel sympathy for him. That sympathy is worth holding even after learning who he is in the novel, because the fear in these words is real fear that real people carry.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+"A stranger in a strange land, he is no one" might be the Count's way of naming a fear of disappearing, which people today put as "feeling invisible." Being "no one" isn't literal, since he'd still have a body walking the streets, so the phrase might point to loneliness and embarrassment together, the dread of being unseen and the dread of being laughed at. His wish that "no man stops if he see me" could also be read as a longing to belong so fully that he blends in, which might be loneliness asking for the kind of ease that comes from being known.
+
+His phrase "to know not is to care not for" sounds like a proverb, and it might carry a quiet grief, as if he learned long ago that people only care for those they know, and has given up on anyone knowing him.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

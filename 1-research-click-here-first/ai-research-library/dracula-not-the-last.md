@@ -23,6 +23,12 @@ Someone reading only this exchange might guess the first speaker is a young man 
 
 A reader might sense warmth in the reply. The older man doesn't lecture or refuse, he jokes, which keeps the young man's dignity intact while gently setting a limit. With only this exchange, a reader might guess the older man is someone who cares about everyone in the room, not just the patient.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Arthur says "my life is hers" and offers "the last drop of blood in my body." Within the story the blood is literal, since a transfusion is about to happen, and the phrases also work as metaphors for total devotion, the kind of thing people today say as "I'd give anything." Read as feeling, the offer might be love and helplessness together, wanting a way to act when nothing else can be done. Van Helsing's "not the last!" takes the metaphor literally on purpose, which might be his humor gently showing Arthur that love doesn't need to empty the lover.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

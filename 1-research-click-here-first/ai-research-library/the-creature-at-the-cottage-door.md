@@ -21,6 +21,12 @@ The novel goes on to follow the creature into violence, and that violence harms 
 
 Spiritually, the scene at the cottage is the story of a stranger at the door that runs through so many traditions, the guest who might be an angel or might simply be someone who needs a meal and a kind word. The blind grandfather got it right because he listened before he judged. That small act of listening is still available to anyone who opens a door today.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The creature watches the family through a crack in the wall, and the crack might be read as a metaphor for loneliness itself, seeing warmth and love up close without being able to reach it. He calls himself "an outcast in the world," and the blind father who welcomes him might stand for anyone who meets a person's heart before judging their face. The firewood he leaves at their door works as a metaphor for care offered from the shadows, the kind of love that hopes to be let in someday.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

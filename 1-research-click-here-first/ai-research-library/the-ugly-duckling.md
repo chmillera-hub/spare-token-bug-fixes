@@ -71,6 +71,12 @@ When spring arrives, the duckling's wings carry him to a garden where three swan
 
 The ending is beautiful, and it also carries a trap the library wants to name. Andersen says the duckling felt glad of his suffering, and the story implies his worth was settled at birth because he hatched from a swan's egg. A reader can take a different lesson. The duckling deserved kindness while he was gray and awkward, and no one should have to turn out to be a swan to be welcomed. His despair before the swans is also real despair, a creature so hurt he'd rather die than keep living alone, and a person who feels that today deserves help reaching people right now, not a promise that spring might arrive someday.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+"Ugly duckling" itself has become a metaphor people use today for anyone who doesn't fit in until they find where they belong. In the story, his ugliness might stand for difference of any kind, and the farmyard's cruelty might stand for every group that punishes difference. The frozen pond, where the open water shrinks each night, might be read as loneliness and sadness closing in, the space to breathe getting smaller, until someone breaks the ice. The swans' welcome might stand for finally being among people who see you as one of their own.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

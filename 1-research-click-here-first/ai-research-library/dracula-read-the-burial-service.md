@@ -22,6 +22,12 @@ Someone reading only these words might guess the speaker believes she may die so
 
 "Then it will be in your voice in my memory for ever" might be the heart of it. A reader might guess the speaker is someone who wants her last memories to be of love, not fear, and who's thinking ahead to what she'll carry with her into whatever comes. "Come what may" suggests she's accepted that she can't control what happens, and has chosen to control what she remembers.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Mina says she is "deeper in death at this moment than if the weight of an earthly grave lay heavy upon me." She's alive and speaking, so the grave is a metaphor, and it might name a feeling of being crushed, trapped, and slipping away from herself, which people today describe as "drowning" or "feeling buried." Wanting Jonathan's voice "in my memory for ever" might be love and fear together, wanting the last sound in the dark to be someone who loves her.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

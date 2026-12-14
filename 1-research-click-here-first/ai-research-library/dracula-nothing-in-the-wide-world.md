@@ -22,6 +22,12 @@ A reader with only these words might guess the speaker has suffered a loss so to
 
 A reader might also guess the speaker usually holds himself together, since the cry sounds like something that's been held in and finally broke loose. The phrase "nothing in the wide world for me to live for" is the kind of thing a person says when grief has erased their sense of a future, and a reader might feel worried for him, which is the right instinct.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Arthur says "the whole of life seems gone from me all at once." He's alive, so the phrase might mean that everything that made life feel like life, his father, his love, his future, has vanished together, which people today describe as "my whole world fell apart." "Nothing in the wide world for me to live for" might be sadness and loneliness naming a future that has gone dark, and it deserves to be heard as a serious feeling, since grief this deep can carry real danger, which is why the page lists 988.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

@@ -33,6 +33,12 @@ His message in a bottle is a prayer for understanding, sent out with no idea who
 
 The townspeople of Whitby, the novel says, mostly decided the captain was a hero, and they gave him a grand funeral. He was understood after all, though only after his death. Spiritually, the scene asks readers to understand people while they're still at the wheel, which means noticing who is carrying everything alone and offering to take a watch before the fog closes in.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The captain's message in a bottle is literal, and it might also be a metaphor for any reaching out with no idea who will receive it, which people today do when they post their struggles online or write letters they may never send. "True to my trust" might name a guilt and love so fused that duty feels like the last piece of himself he can hold onto. He describes the fog "which the sunrise cannot pierce," which might also be the inner fog of exhaustion and fear, where hope can't get through.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

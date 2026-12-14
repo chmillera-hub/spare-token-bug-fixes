@@ -32,6 +32,12 @@ There's also something painful in how Seward looks at Renfield. He calls him "my
 
 The novel answers Seward's wish in a way he could never have expected. Within weeks, Lucy falls ill, and Seward calls in his old teacher Van Helsing, and the fight to save Lucy, and later to save Mina, becomes the good, unselfish cause he longed for. He finds his meaning not in more work alone, but in work done alongside people he loves, for someone he loves. That's the library's lens, which says the deepest meaning usually grows out of deep connection, so a person searching for a cause might start by looking for the people they'd want to fight beside.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Seward says "my whole life ended with my new hope" the day Lucy turned him down, and speaks of "the Great Recorder" who will one day close his "ledger account." His life didn't literally end, so the phrase might name grief so sharp it felt like a death of the future he imagined. The ledger is a bookkeeping metaphor, and it might show how he tries to turn feelings into accounts, adding and closing, the same way Renfield tallies his flies, which might be his mind reaching for order when sadness feels like chaos.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

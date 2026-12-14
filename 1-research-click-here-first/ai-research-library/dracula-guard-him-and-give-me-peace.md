@@ -23,6 +23,12 @@ Someone reading only this passage might guess the speaker is a dying young woman
 
 "Guard him, and give me peace" might be the most striking phrase. A reader might guess she's asking for two things at once, protection for the man she loves, and peace for herself, as if those two things are connected. With only this passage, a reader might sense that something has been threatening both of them, and that she knows it, and that her last thought is for his safety before her own rest.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Lucy asks Van Helsing to "give me peace." She's dying, so peace might mean rest, and it might also mean an end to the war going on inside her between her loving self and the changed self the Count built. Read that way, "peace" could point to tiredness and guilt together, the longing to stop fighting and to know that the man she loves is safe. The novel says she spoke "with untellable pathos," which might be Seward's way of saying the sorrow in her voice was too large for any word he had.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

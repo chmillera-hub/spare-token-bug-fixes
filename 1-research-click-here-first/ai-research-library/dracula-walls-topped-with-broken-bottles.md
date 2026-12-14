@@ -22,6 +22,12 @@ Someone reading only this passage might guess the speaker is a working man with 
 
 A reader might also guess the speaker has a sense of fairness about the city. His anger isn't at the wolf for escaping, it's at the people who put broken glass on their walls, which he calls a shame that should not be allowed. He blames the cruelty built into the environment rather than the creature who got hurt by it, which is a rare and kind way of seeing.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The novel calls the returning wolf "a sort of vulpine prodigal son," borrowing the story of a lost son welcomed home. The wolf isn't a son, so the image might be the reporter's way of saying Bilder's welcome had the love of a parent in it, and it frames the escape as a frightened creature's wandering rather than a crime. The broken-glass walls themselves can be read as a metaphor too, for every barrier people build that wounds whoever tries to cross it, which is how the library reads them.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

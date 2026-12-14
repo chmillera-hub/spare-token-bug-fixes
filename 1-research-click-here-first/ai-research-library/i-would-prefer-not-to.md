@@ -21,6 +21,12 @@ The rumor about the Dead Letter Office lands like a key turning in a lock. Bartl
 
 Spiritually, Bartleby is the stranger nobody fully saw, and the story asks every reader what it would have taken to see him. The narrator ends with a cry, "Ah Bartleby! Ah humanity!" because he recognizes too late that Bartleby's fate was a failure of the whole human family to find one lost member. Every person who notices a quiet coworker going silent and asks, gently and with real time to listen, what's going on, is doing what nobody did for Bartleby.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Bartleby's "dead-wall reveries," the hours he spends staring at a brick wall outside his window, might be read as a picture of his inner state, a sadness and hollowness so total that the view in front of him is a blank wall. The Dead Letter Office, where letters full of love never reach anyone, works as a metaphor for loneliness itself, reaching out over and over with no answer. "I would prefer not to" is literal, and might also stand for a boundary his overwhelm drew around everything, when he had no other words left to say how much he was suffering.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

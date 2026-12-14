@@ -23,6 +23,12 @@ That cost is the gap the story leaves for readers today. The Prince could see th
 
 At the end of the story, God asks an angel to bring the two most precious things in the city, and the angel brings the Prince's cracked lead heart and the dead swallow. The officials melted the statue because it looked worthless, and heaven gathered exactly the pieces they threw away. Spiritually, the story says the value of a person lies in what they gave of their heart, never in how polished they look to the people in charge.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The Happy Prince's heart is made of lead, and it "snapped right in two" when the Swallow died. A lead heart can't feel, so the image might say that even a heart others thought was rigid and cold can break from grief and love. The gold leaf he gives away might stand for a person's outer shine, the polished surface others admire, being spent on care until only a plain, bare self is left. The town councillors calling him "shabby" might show how people who judge by surfaces miss the meaning of a worn-out giver.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

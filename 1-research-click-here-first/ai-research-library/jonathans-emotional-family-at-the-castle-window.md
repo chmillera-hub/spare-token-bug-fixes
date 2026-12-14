@@ -55,6 +55,12 @@ Love has been sitting quietly by the window the whole time, her face turned towa
 
 Jonathan picks up his pen.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The story turns Jonathan's feelings into a family in his room, and each prop is a small metaphor. Fear's lantern held high might stand for the urge to see every corner of a danger, Efficiency's pocket watch for the pressure to get home fast, and Love's face turned toward England for the person waiting far away. The mirror with no reflection is literal in the novel, and here it might also stand for a host who can't be read, which is part of what keeps Doubt asking questions.
+
 ## What the story shows about the emotions:
 
 In the novel, Jonathan's feelings mostly stay inside his journal, and by the time he acts, the doors are already locked. This imagined family shows what might have happened if each of his feelings had a seat early, while there was still time. Fear wanted to flee immediately and couldn't see a safe way, Tiredness wanted rest, and Efficiency wanted the fastest safe route home. Anger named the boundary crossings without asking for a fight. Doubt wanted facts before anyone decided who the Count was. Loneliness wanted Mina to know where he was, Embarrassment wanted the letter to stay calm, and Love held on to the person waiting for him.

@@ -22,6 +22,12 @@ Someone reading only these words might guess the speaker is a calm, clear-headed
 
 A reader might also guess the speaker has been left out of decisions before and has decided not to let it happen again. The request is gentle in tone and absolutely firm, which is the voice of someone who has learned what it costs to stay silent and wait for others to decide what's good for her.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Mina points to the scar on her forehead and says she must speak "whilst the sun is coming up." The sunrise is literal, since the Count's hold on her weakens by day, and it might also work as a metaphor for a clear moment in a person's mind, the hour when they can see their own situation plainly and say what they need before fear or confusion closes in again. People today sometimes describe "a window of clarity" in illness or grief, and Mina's sunrise might be her doubt and courage seizing that window.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

@@ -22,6 +22,12 @@ Someone reading only these lines might guess the speaker is frightened of someth
 
 The call "Is there anybody there?" might be the loneliest line a reader could find. The speaker doesn't call a name, which suggests she doesn't know who might be near, and she gets no answer at all. Then she chooses not to wake her mother out of care for her, closing the door and returning to her fear alone. A reader might guess the speaker is someone who puts others' rest ahead of her own need, even when she's terrified.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Lucy writes of "the old fear of sleep," which might mean more than a fear of dreams. Read as feeling, sleep could stand for losing control, letting go, being unprotected, so "the old fear of sleep" might be fear that has visited so often it feels like a familiar guest. Later in the same note, as she lies trapped beneath her mother's body, she hears a nightingale and writes that it "seemed like the voice of my dead mother come back to comfort me," which might be loneliness and love reaching for comfort in the only sound that was gentle.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

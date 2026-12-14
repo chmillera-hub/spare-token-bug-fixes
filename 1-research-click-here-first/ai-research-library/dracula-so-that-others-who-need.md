@@ -30,6 +30,12 @@ Many people today who end up in a hospital far from home, alone and frightened, 
 
 Spiritually, the hospital in the story runs on the belief that every sick person deserves care because they are a person, with payment as a gift that keeps the care going rather than a gate that keeps people out. Jonathan's wish that "others who need shall not be wanting" is the prayer of someone who has been on the receiving end of that belief and wants it to keep reaching people.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Sister Agatha writes that Jonathan had "a violent brain fever" and that he raved "of wolves and poison and blood; of ghosts and demons." To her, those were the ravings of illness, and readers know they were memories. They might also be read as the images his fear used to carry what happened to him, the way people today in shock sometimes talk in pictures because plain sentences can't yet hold what they lived through. She asks Mina to be careful that nothing stirs those memories, which might be her love and wisdom recognizing that the pictures held real pain.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

@@ -68,6 +68,12 @@ Michael learns the last truth when a woman visits with twin girls she has raised
 
 This is the story's answer to loneliness. Every person alive today was kept alive as an infant by somebody else's care, and every person freezing tonight can be kept alive by somebody's willingness to stop. Michael also says God doesn't reveal to each person what they need for themselves because God wants people to live united, which means human beings were built to need each other. A person living alone and trying to carry everything by themselves is living against that design, and reaching out is living with it.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The angel says he saw "death in his face" when Simon walked past, and saw him "alive" when he turned back. Simon wasn't dying, so death and life here might be metaphors for a heart closed by fear and a heart opened by love. The locked shrine works as a metaphor too, a building made for God that keeps out the very stranger it was built to welcome. When Matryona's words seem to carry "the spirit of death," that might stand for anger and fear so strong that, for a moment, they crowd out every other feeling.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

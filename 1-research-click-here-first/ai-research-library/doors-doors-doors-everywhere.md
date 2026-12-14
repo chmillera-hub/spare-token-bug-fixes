@@ -58,6 +58,12 @@ Jonathan watches the Count leave the castle dressed in Jonathan's own clothes, s
 
 People today held by someone else's power outside any official view, such as workers whose passports are taken by an employer, people trapped by a partner who controls every dollar, or people held in hidden places, live in exactly this gap. Nobody outside knows they're there, so no one can help. That's why the library keeps pointing to the doors that exist almost everywhere and stay open, such as 911, hospital emergency rooms, and police stations, since those are the places a trapped person can reach that answer to the public.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Jonathan writes that the Count "stood like a statue, as though his gesture of welcome had fixed him into stone," and that his hand felt "more like the hand of a dead than a living man." Read as feeling rather than fact, a statue and a dead hand might be Jonathan's way of saying the welcome carried no warmth, which could point to his doubt and fear noticing that the words and the body didn't match. Later, "the castle is a veritable prison" might hold the hollowness of a person who can see beauty through a window and touch none of it, the same feeling people today describe as being "trapped in my own life." Even the Count's line about his walls being broken and the wind breathing cold through them could be read as a picture of his inner life, a heart that has been open to grief for so long that nothing warm stays inside.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

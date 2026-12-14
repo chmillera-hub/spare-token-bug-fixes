@@ -22,6 +22,12 @@ Someone reading only these sentences might guess the speaker is an older man, a 
 
 A reader might also guess the speaker rarely talks about this. "There, you know now" sounds like a secret finally released, as if he's been carrying it alone and just let a friend see it. The broken grammar, "my heart bleed," hints that he's speaking in a second language, or speaking from a place so raw that grammar doesn't matter.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Van Helsing says "my heart bleed for that poor boy." His heart isn't literally bleeding, so the image might name a sadness so deep it feels like a wound, the kind people today describe as "heartache" or "my heart breaks for him." He also calls laughter "King Laugh," a king who arrives uninvited and makes "bleeding hearts, and dry bones of the churchyard, and tears that burn" all dance. Read as feeling, the king might be humor arriving where grief is too heavy to carry, and the dance might be his way of saying that grief and laughter live side by side in him.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

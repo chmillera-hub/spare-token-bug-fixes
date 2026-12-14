@@ -23,6 +23,12 @@ There's a shadow under the sweetness, though. Della and Jim had to sell pieces o
 
 Spiritually, the title points back to the wise men who traveled to bring gifts to a newborn, and the story claims that two broke people in a cheap flat carry the same wisdom. The wisdom is knowing another person's heart well enough to give what matters to them, which costs attention more than money, and attention is something even a person with one dollar and eighty-seven cents can give.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The story ends by calling Della and Jim the wisest of all who give gifts, comparing them to the magi who carried gifts to a newborn. They aren't literally magi, so the comparison might be the story's way of saying that two people who know each other's hearts carry a wisdom worth more than gold. Della's hair, which the story compares to treasures that would outshine a queen's jewels, might stand for the part of herself she valued most, which makes giving it away a measure of her love.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

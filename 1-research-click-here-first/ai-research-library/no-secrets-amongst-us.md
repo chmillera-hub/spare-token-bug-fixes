@@ -85,6 +85,12 @@ Near the end, after the Count has fed on Mina and left a scar on her forehead, t
 
 The novel ends with the men killing the Count, and in today's world the library never treats killing a living person as the answer to harm, since every human being who harms others is still a human being. Mina's words point further than the novel's ending. She refuses to let hatred take over her heart or her husband's, even toward the one who harmed her, and she sees in him the saddest case of all, a soul so far gone from love that he can only feed on others. People today who have been harmed are never required to feel this kind of pity, and Mina's choice shows that a person can protect themselves and others fully while still refusing to become hateful, which keeps their own heart from shrinking around the injury.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Seward writes that "loneliness will sit over our roofs with brooding wings." Loneliness isn't a bird, so the image might show how loneliness felt to him, a heavy presence settling over each separate house, waiting, the way people today say "a cloud hung over everything." Van Helsing calls people "ropes drawn tight with strain," with tears as rain that braces them and laughter as sunshine that eases the strain. Read as feeling, the ropes might be overwhelm and grief pulling a person in several directions at once, and the weather might be his way of describing how sadness and humor take turns keeping a person from snapping.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

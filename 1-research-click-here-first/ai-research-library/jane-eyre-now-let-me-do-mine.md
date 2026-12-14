@@ -23,6 +23,12 @@ Someone reading only these words might guess the speaker is someone with authori
 
 "I was near, and listened to both you and her" suggests he didn't rush to judgment. He heard both sides before deciding. "A peculiar case" suggests he noticed something unusual, perhaps that the beggar speaks like an educated woman. With only these words, a reader might picture a calm, thoughtful man who believes a house has two duties, to protect the people inside and to help the person at the door.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Jane calls being turned away "this banishment from my kind." She isn't literally exiled by law, so the word might name a loneliness so complete it feels like being cast out of the human family, which people today describe as "nobody wants me." Hannah's "a gentleman, and dogs, and guns" is a real threat, and might also stand for every fence a frightened household puts up. St. John frames welcome as a "duty," which might be his way of saying that opening the door isn't charity but something owed to the person outside.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

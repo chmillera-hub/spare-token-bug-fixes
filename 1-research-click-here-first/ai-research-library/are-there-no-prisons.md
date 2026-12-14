@@ -21,6 +21,12 @@ What changes Scrooge isn't an argument. The spirits show him faces: the clerk's 
 
 Spiritually, the story is a conversion, a man who wakes up and realizes his money was always meant to flow toward people. Many traditions teach that wealth is held in trust for the community, and that a person who feeds the hungry is feeding the sacred. Scrooge's joy on Christmas morning comes from finally belonging, buying the biggest turkey for the family he'd ignored and walking into his nephew's party. Generosity brought him home to the human family.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Scrooge's phrase "decrease the surplus population" treats people as numbers to subtract, and it might be read as frugality and fear speaking in a cold, mathematical voice so that no feeling has to enter. Dickens describes him as "solitary as an oyster," and an oyster shuts itself tight inside a shell, which might be a picture of a heart closed so long against loss that it stopped letting anything in. When the spirits show him faces, the shell might be what finally opens.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

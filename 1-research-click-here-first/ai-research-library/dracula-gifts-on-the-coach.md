@@ -21,6 +21,12 @@ Someone reading only this passage might guess the writer is an outsider in a pla
 
 A reader might also guess the writer is a little uneasy about the gestures, the crossing and the signs against the evil eye, calling them "fear-meaning movements." He sees the fear and the care together, and doesn't quite know what to do with either. With only this passage, a reader might picture a coach full of ordinary people trying to protect a foolish young stranger in the only way they know how.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Jonathan calls the passengers' crossings and hand signs "fear-meaning movements," which might be his way of saying he could read their bodies better than their words. The coach "swayed like a boat tossed on a stormy sea," and while that's partly a description of a real rough road, it might also carry the inner feeling of the ride, a mounting fear and unsteadiness as the mountains "frown down upon us." Mountains don't frown, so the image could be Jonathan's fear spreading onto the landscape around him, which is something people today do when they say a place "felt hostile."
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

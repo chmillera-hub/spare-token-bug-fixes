@@ -31,6 +31,12 @@ He says one more thing worth carrying: life is only a waiting for something else
 
 Spiritually, the scene says that facing death goes easier with a hand to hold. Nobody in the story can stop death from arriving for Mr. Swales, and Mina gave him the one thing that was in her power, her full attention and her hand, so that his fear had a place to rest outside his own chest.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Mr. Swales says he has "one foot abaft the krok-hooal," Yorkshire dialect for one foot past the edge of the grave, and that "the Aud Man is already whettin' his scythe," the old figure of Death sharpening his blade. Neither is literal, and both might be his humor dressing his fear in old sayings so he can talk about death without being swallowed by it. "Makin' light of it" is itself a metaphor, turning something heavy into something he can lift, which is exactly what he says the jokes were for, to "cheer up my own heart a bit."
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

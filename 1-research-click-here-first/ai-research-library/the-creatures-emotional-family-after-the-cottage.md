@@ -56,6 +56,12 @@ After a while, Love steps out from between the trees. She's carrying a small bun
 
 The fire catches. The creature takes his hands away from his face and holds them out to the warmth.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The story turns the creature's feelings into a family in the snow, and the firewood that Love carries at the end is a metaphor for care turned back toward oneself. All winter the creature gave firewood to others, so building a small fire for himself might stand for the moment a person who has only ever cared for others in secret finally offers themselves the same warmth. Anger's clenched fists unclenching might stand for anger being heard, and Hunger's empty sack for the plain truth that a starving person can't plan well.
+
 ## What the story shows about the emotions:
 
 In the novel, the creature's anger never finds a plan that meets its need, and the story turns tragic. This imagined family shows what anger might have been asking for underneath the urge to burn, to be heard and to have the hurt matter. Once Guilt asks him what he truly needs, Anger can name it, and a letter, calm and true, meets that need without harming the old man, Felix, or anyone else.

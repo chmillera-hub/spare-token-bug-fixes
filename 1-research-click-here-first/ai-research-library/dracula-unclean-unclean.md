@@ -34,6 +34,12 @@ That second scene shows what a village does with a person's shame. Mina felt mar
 
 Spiritually, Mina's cry echoes the ancient law that people with leprosy had to call out "unclean" so others would stay away from them. The novel even says she pulls her hair over her face "as the leper of old his mantle." Readers who know the Gospels may remember that Jesus touched lepers instead of avoiding them. The friends around Mina do the same thing, which turns the moment of deepest shame into a moment of deepest belonging.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Mina's cry "Unclean, unclean!" echoes the old law where people with leprosy had to warn others away, and Seward later writes that she pulled her hair over her face "as the leper of old his mantle." She has no disease of the skin, so the word might name shame, the feeling of being contaminated and untouchable after harm, which people today describe as feeling "dirty" or "ruined." Calling herself Jonathan's "worst enemy" might be guilt and fear turning her pain against herself, and Jonathan's refusal to hear the word might be love refusing to let the metaphor become her identity.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

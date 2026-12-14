@@ -29,6 +29,12 @@ The novel's later chapters echo her wish in an unexpected way. When Lucy falls i
 
 The library's lens is deep connection, which means knowing another person's heart and mind and being known back. Lucy's wish points at a world where a person could keep every deep connection that truly exists in their life, instead of cutting all but one. People can imagine many shapes for that world, such as shared homes, chosen families, or circles of close friends who stay close through every marriage and move, and the page on [more generations under one roof](more-generations-under-one-roof.md) shows one shape some families are already building.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Lucy calls her own wish "heresy," a word from religion that means a forbidden belief. She isn't on trial before a church, so the word might be her embarrassment speaking, a feeling of having said something her whole world would scold her for. People today might say "I shouldn't even think this" in the same spirit. Earlier in the same letter she writes that Quincey laid "his very heart and soul at my feet," which might be her way of saying he held nothing back, and that she felt the full weight of his love and the guilt of not returning it.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

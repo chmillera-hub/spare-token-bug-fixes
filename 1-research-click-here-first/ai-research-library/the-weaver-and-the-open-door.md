@@ -23,6 +23,12 @@ Dolly Winthrop is the novel's quiet village-builder. She visited Silas after the
 
 Years later, the wealthy man who turns out to be Eppie's father, who kept his first marriage secret and let his child be raised by a stranger, arrives with his wife to claim her and offer her wealth. Eppie chooses to stay with Silas, because Silas knew her heart and the wealthy man only knew her name. Spiritually, the novel says a family is made by who stays close and knows your heart every day, and money and blood can't buy that bond after years of absence.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Silas's gold coins might be read as a metaphor for love that has nowhere to go, since he touches them and talks to them the way a person cherishes faces. When a golden-haired child replaces the gold, the novel turns the metaphor into life, a living treasure where a cold one used to be. The open door is a metaphor too, for any opening a person leaves in their closed-off life, through which something good might walk. The loom's steady rhythm might stand for routine used to keep sadness from surfacing.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

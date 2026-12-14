@@ -62,6 +62,12 @@ That's when the door at the far end of the hall creaks open, and Love walks in. 
 
 "Well," she says. "This is the first time in a long while I've felt welcome here."
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The whole story is one long metaphor, turning feelings into people at a table so their needs can be heard and argued with. The props carry meaning too. Fear's ring of keys might stand for the urge to lock everything, Loneliness's guttering candle for a hope that keeps nearly going out, and the mirror that shows nothing for a being who can't see himself the way others might. When Fear sets her keys on the table, the gesture might be the most important metaphor of all, fear choosing to stop controlling once its need for safety is met.
+
 ## What the story shows about the emotions:
 
 In the novel, the Count's loneliness, if he has any, turns into control, locked doors, forged letters, and a guest held captive, and the story never shows any part of him asking another path. This imagined family shows how the same feelings could lead somewhere else entirely if each one were heard. Loneliness wanted company. Fear wanted safety. Embarrassment wanted a careful dial for how much to reveal. Anger wanted Loneliness heard. Doubt wanted facts instead of assumptions. Guilt wanted a plan that harmed no one. Sadness wanted her centuries of grief to mean something. Humor saw an unprocessed lesson in the absurdity of being everyone's villain, and the play was where that lesson could land.

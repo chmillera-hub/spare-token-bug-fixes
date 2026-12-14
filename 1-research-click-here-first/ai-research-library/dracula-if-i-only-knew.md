@@ -22,6 +22,12 @@ A reader with only these words might guess that the speaker has seen something t
 
 A reader might also guess the speaker has been through something terrible that nobody else believes, since the longing "if I only knew" sounds like someone who has spent a long time wondering whether a memory was real. That's the voice of a person living with trauma who can't confirm what happened to him, and the uncertainty may be as painful as the memory itself.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Jonathan says the Count "has grown young." That's literal within the story, and it might also carry a feeling many trauma survivors know, the shock of seeing the source of an old terror look stronger and healthier than you are. His repeated "My God! my God!" might be fear and doubt crying out for help, not a theological statement. When Mina writes that he "went quietly into a sleep" on her shoulder, the sleep might stand for overwhelm switching off the lights, which people today call "shutting down."
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

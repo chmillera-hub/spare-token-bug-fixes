@@ -23,6 +23,12 @@ Someone reading only this sentence might guess that the speaker is not a native 
 
 The last clause reveals the trap the speaker feels caught in. He can't warn the mother without risking her life, and he can't leave her unwarned without risking her daughter's. A reader might guess that the speaker is someone who carries terrible knowledge others don't have, and who feels the loneliness of carrying it, since he can't share it with the one person whose choices depend on it.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Van Helsing cries that the mother has lost her daughter "body and soul," and later asks whether there is "fate amongst us still, sent down from the pagan world of old." Read as feeling rather than theology, those images might be his overwhelm and grief reaching for words large enough to match what he feels, since ordinary words like "this is terrible" can't hold it. "All the powers of the devils against us" might be his anger looking for something big enough to blame, since he refuses to blame the mother, and anger without a target often reaches for the sky.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

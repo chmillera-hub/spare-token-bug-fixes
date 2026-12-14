@@ -21,6 +21,12 @@ Someone reading only this request might first picture a lonely person who longs 
 
 Then the repeated "and feed--and feed--and feed!" changes the tone. A reader might sense something urgent and strange in the repetition, a need that's growing faster than words can hold. With only the quote, a reader might guess the speaker is someone whose longing for care and closeness has twisted together with a compulsion they can't control, and who is reaching for comfort and danger at the same time.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Seward describes Renfield as fawning on him "like a dog," which might say more about how Seward sees his patient than about Renfield himself, since comparing a person to an animal can be a way of not seeing the person's loneliness. Renfield's own repeated "feed--and feed--and feed!" works almost like a metaphor in rhythm, each repetition sounding like a hunger that keeps growing past what one creature could satisfy. One possibility is that the endless feeding stands for a loneliness and a fear of death so large that no amount of company or life seems enough, which is a feeling many people describe as "a hole that nothing fills."
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

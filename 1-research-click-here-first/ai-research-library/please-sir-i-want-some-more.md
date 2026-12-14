@@ -60,6 +60,12 @@ This is the most important line in these chapters. Two starving children who own
 
 The scene also shows what the adults in the workhouse took from these boys. Dick dreams of "kind faces that I never see when I am awake," which means a dying child had to look in his dreams for the kindness that the grown men around him withheld.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Dickens writes that the boys stared at the copper pot "as if they could have devoured the very bricks of which it was composed." They weren't going to eat bricks, so the image might show how hunger felt, a craving so large it could swallow the pot itself. The board's "brick and mortar elysium" is a mocking metaphor, calling a starving house a paradise, which might show how far from reality the well-fed board members were. Dick's dream of "kind faces that I never see when I am awake" might be loneliness searching in sleep for the love that the waking world withheld.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

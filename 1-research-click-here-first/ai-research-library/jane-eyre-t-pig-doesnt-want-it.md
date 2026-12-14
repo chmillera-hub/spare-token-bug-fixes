@@ -22,6 +22,12 @@ Someone reading only this passage might guess the writer is so hungry that cold,
 
 The mother's answer might be the most striking line. "Give it her if she's a beggar. T' pig doesn't want it" is both kind and crushing. The porridge goes to the hungry woman, which is mercy, and it goes because the pig didn't want it, which places her one step below the animal. A reader might feel the sting of that mercy, food given only because it wasn't worth anything to anyone else.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+"T' pig doesn't want it" is literal, and it also works as a metaphor for how worthless the porridge was in the household's eyes, which might have made Jane feel she ranked below an animal. Earlier the same chapter, she calls hunger "the vulture" that "sank beak and talons in my side." Hunger isn't a bird, so the image might show how hunger felt in her body, something tearing at her that wouldn't let go, which is how people today sometimes describe "gnawing" hunger.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

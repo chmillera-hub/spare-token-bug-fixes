@@ -29,6 +29,12 @@ What makes the moment remarkable is that Quincey asked for the real reason and p
 
 Later in the novel, Quincey keeps that promise in full. When Lucy falls ill, he's among the men who give their own blood to save her, and after her death he joins the small band who fight to protect Mina. A friendship offered at the moment of rejection turned out to last the rest of his life. Spiritually, Quincey's answer turns a closed door into an open one, which is one of the most generous things a person can do with heartbreak.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Quincey says he faces "a pretty lonely walk between this and Kingdom Come." Kingdom Come means the end of life, so the "walk" stands for every year he has left, and the phrase might carry loneliness and sadness looking ahead at a future without the person he hoped to share it with. He asks for a kiss "to keep off the darkness now and then," and the darkness here might be the sadness and loneliness he expects to visit him, with the memory of one kind moment as a small light to carry.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

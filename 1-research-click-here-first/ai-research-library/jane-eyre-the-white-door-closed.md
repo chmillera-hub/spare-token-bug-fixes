@@ -21,6 +21,12 @@ Someone reading only these sentences might guess the writer has been in desperat
 
 The last sentence carries the deepest ache. "If she had held it open a little longer" suggests that a few more seconds would have changed everything, that the writer was gathering courage to ask for the one thing she truly needed, and the door closed before she could. With only this passage, a reader might picture someone who asked for work because asking for food felt too shameful, and who learned that even a polite no can leave a person starving.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Jane writes that the white door "shut me out," and a closed door is the most common metaphor in the library, standing for every refusal, every place that doesn't let a person in. She says she was "brought low," which might name the sinking of her pride and strength together, and she later describes herself wandering "like a lost and starving dog." She isn't a dog, so the comparison might show how she felt seen, or how she saw herself, as something to be shooed away, which might be shame and loneliness speaking. People today use similar words when they say they were "treated like a stray."
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).

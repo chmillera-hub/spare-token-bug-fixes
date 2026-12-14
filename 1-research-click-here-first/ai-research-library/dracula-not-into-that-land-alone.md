@@ -31,6 +31,12 @@ That's the shape the library hopes for whenever someone is sinking. The person i
 
 Earlier the same morning, Mina herself had wondered aloud whether death might be easier than what lay ahead, and Van Helsing answered her with a promise from the whole group: "There are here some who would stand between you and death. You must not die." He told her she must struggle and strive to live, even when death seemed a relief. That's the novel's answer to Jonathan's vow, said before Jonathan ever wrote it. The group's love doesn't follow Mina into the dark. It stands between her and the dark and holds her in the world of the living. Spiritually, the passage says that the most loving way to walk with someone into a dark place is to keep hold of the rope that leads back out, so that "not alone" means company in the darkness and a way home, never a second person lost.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+Jonathan calls the fate he fears for Mina "that unknown and terrible land." It isn't a place on a map, so the phrase might stand for whatever darkness she's being pulled into, death, change, or losing herself, and his vow not to let her go "alone" might be love refusing to let her face fear without company. Then he calls "the holiest love" a "recruiting sergeant" for the darkness, which is a military metaphor, and might be his doubt waking up and seeing that love can be used to pull more people in, the same way a recruiter uses loyalty to fill an army.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

@@ -23,6 +23,12 @@ The ending of the story says people found her in the morning and said she must h
 
 Spiritually, the girl's vision of her grandmother lifting her up into the light is the story's mercy, a love that reaches her when the living didn't. A reader can take the vision as comfort and also as an accusation, because the love that finally held the girl had to arrive from beyond death, and a single neighbor opening a door could have given her that love while she was alive.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The visions in the matches, a stove, a roast goose, a Christmas tree, a grandmother, aren't real, and they might be read as pictures of what the girl's heart needs most, warmth, food, beauty, and love. The story opens with "Most terribly cold it was," and the cold might also stand for the coldness of a street full of people who walk past. When the grandmother carries her up to a place with "neither cold, nor hunger, nor anxiety," that place might be the story's picture of every need being met at once.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

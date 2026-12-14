@@ -23,6 +23,12 @@ Spiritually, the bishop sees what everyone else in Digne refuses to see, a hungr
 
 There's a cost the story names quietly too. The bishop gives away silver he can spare, because he lives simply and the silver was the last luxury left in his house. He never gives away his own bed or his own food for the week. Giving from what a person can spare is how the bishop keeps his door open for the next traveler as well.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+The bishop tells Valjean, "you no longer belong to evil, but to good," and says he is buying back his soul. No money changes hands for a soul, so the words might be a metaphor for a new identity being offered, the feeling of being seen as good after years of being treated as evil. The yellow passport works as a metaphor too, a paper that tells everyone what to think of a person before he speaks, which might carry the shame and anger Valjean felt at being reduced to his worst day. The candlesticks themselves might stand for light given to someone who has been in darkness for nineteen years.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.

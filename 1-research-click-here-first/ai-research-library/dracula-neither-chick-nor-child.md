@@ -22,6 +22,12 @@ Someone reading only these words might guess the speaker is an older person who 
 
 "Neither chick nor child; all are gone" is a plain, old-fashioned way of saying he has no one left, and it might carry years of grief compressed into six words. A reader might picture an old man alone in a big house, setting one place at dinner every night, and deciding at last to fill the house with the people he already thinks of as his own. The invitation and the inheritance arrive together, which suggests he's not just leaving them money after he dies, he wants them near him while he lives.
 
+## Reading the metaphors:
+
+People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+
+"Neither chick nor child" is an old saying for having no family at all, and the image of a hen with no chicks might carry a tenderness the plain words wouldn't, a picture of someone whose nest is empty. Read as feeling, it might point to loneliness and sadness that Mr. Hawkins has carried for years. When he says he wants to "drink your health," that's a toast, and it might also be his love finding a socially acceptable way to say how much they mean to him, since a toast lets a person speak from the heart while holding a glass.
+
 ## What the characters might have been feeling:
 
 Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).
