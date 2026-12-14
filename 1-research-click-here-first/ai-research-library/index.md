@@ -4,6 +4,8 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Awake at 3 in the morning and alone](awake-at-3-in-the-morning-and-alone.md) starts from studies showing lonely people wake more often in the night and offers things a person can reach from bed in the dark.
+- [After the door closes](after-the-door-closes.md) starts from brain research showing rejection activates pain regions and walks a person through the minutes, evening, 3 a.m. hours, and days after reaching out and being turned away.
 - [Lonely at work](lonely-at-work.md) starts from a global survey finding one in five employees felt lonely a lot of the previous day, and asks why people can spend 40 hours a week beside coworkers without being known.
 - [Nowhere to just sit together](nowhere-to-just-sit-together.md) starts from studies showing gathering places between home and work declined fast and 21 percent of Americans have nowhere to meet neighbors, and names who decides whether those places survive.
 - [Dying alone behind a closed door](dying-alone-behind-a-closed-door.md) starts from data showing about 76 percent of recent U.S. overdose deaths happened alone, and covers naloxone and phone lines that stay on the line so no one has to be truly alone.

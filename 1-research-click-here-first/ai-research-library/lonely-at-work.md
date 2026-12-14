@@ -29,6 +29,7 @@ One extreme says work is only for work and feelings don't belong there. The othe
 - **Ask and offer something concrete:** a coworker who notices someone struggling can ask "how are you really doing?" and be ready for a heavy answer, listening for as long as they truly have and saying plainly what they can offer, such as covering a shift or sitting together at lunch.
 - **Let people choose what to share:** a worker can keep their life private if they want, and nobody owes their coworkers their feelings.
 - **When there's nobody at work to tell:** a person with no trusted coworker can use a warmline on a break, talk with a chatbot after work, or follow the steps on [when there is nobody to call](when-there-is-nobody-to-call.md), since being known doesn't have to start at work.
+- **When someone turns the person away:** the sting of a no is real, and carrying a quiet rule to stay away from someone can bring daily sadness and fear, so [the page on what to do after a no](after-the-door-closes.md) covers the first minutes, the 3 a.m. replay, and how to keep reaching toward other people.
 
 ## If the money runs out:
 

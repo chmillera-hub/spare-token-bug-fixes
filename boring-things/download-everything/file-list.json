@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2858,
- "total_bytes": 377433438,
+ "file_count": 2861,
+ "total_bytes": 377463557,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 25055,
+   "bytes": 26307,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -181,7 +181,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md",
    "title": "Aging out of foster care with no one to call",
-   "bytes": 8195,
+   "bytes": 8477,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md",
@@ -199,7 +199,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
    "title": "Deep conversation with strangers and why hesitation makes sense",
-   "bytes": 9903,
+   "bytes": 10217,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
@@ -215,6 +215,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/discharged-to-the-sidewalk.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/dying-alone-behind-a-closed-door.md",
+   "title": "Dying alone behind a closed door",
+   "bytes": 7448,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dying-alone-behind-a-closed-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dying-alone-behind-a-closed-door.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/dying-of-heat-outside.md",
    "title": "Dying of heat outside",
    "bytes": 8961,
@@ -226,7 +235,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/eating-every-meal-alone.md",
    "title": "Eating every meal alone",
-   "bytes": 9898,
+   "bytes": 10212,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/eating-every-meal-alone.md",
@@ -316,7 +325,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 17268,
+   "bytes": 17712,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -352,7 +361,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 12073,
+   "bytes": 12528,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -361,16 +370,25 @@
   {
    "path": "1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md",
    "title": "Loneliness grows from the environment people live in",
-   "bytes": 9098,
+   "bytes": 9409,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/lonely-at-work.md",
+   "title": "Lonely at work",
+   "bytes": 7470,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/lonely-at-work.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/lonely-at-work.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/looked-at-as-though-air.md",
    "title": "Looked at as though air",
-   "bytes": 8035,
+   "bytes": 8392,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/looked-at-as-though-air.md",
@@ -388,7 +406,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/meeting-a-partner-online.md",
    "title": "Meeting a partner online",
-   "bytes": 7030,
+   "bytes": 7387,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/meeting-a-partner-online.md",
@@ -397,7 +415,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
    "title": "Men losing close friends",
-   "bytes": 9231,
+   "bytes": 9513,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
@@ -431,6 +449,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/nowhere-to-just-sit-together.md",
+   "title": "Nowhere to just sit together",
+   "bytes": 7658,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/nowhere-to-just-sit-together.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/nowhere-to-just-sit-together.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/nowhere-to-use-the-bathroom.md",
    "title": "Nowhere to use the bathroom",
    "bytes": 7646,
@@ -460,7 +487,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/posting-a-comment-safely.md",
    "title": "Posting a comment safely when online strangers feel frightening",
-   "bytes": 10892,
+   "bytes": 11203,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/posting-a-comment-safely.md",
@@ -496,7 +523,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
    "title": "Social prescribing and the people who connect lonely people to others",
-   "bytes": 10505,
+   "bytes": 10862,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
@@ -514,7 +541,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/strangers-on-the-same-street.md",
    "title": "Strangers on the same street",
-   "bytes": 6946,
+   "bytes": 8189,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/strangers-on-the-same-street.md",
@@ -523,7 +550,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/strangers-return-lost-wallets.md",
    "title": "Strangers return lost wallets more often than people expect",
-   "bytes": 7322,
+   "bytes": 7604,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/strangers-return-lost-wallets.md",
@@ -532,7 +559,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/three-days-to-grieve.md",
    "title": "Three days to grieve",
-   "bytes": 9028,
+   "bytes": 9342,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/three-days-to-grieve.md",
@@ -541,7 +568,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md",
    "title": "Touch starvation and why touch only helps inside trust and consent",
-   "bytes": 10958,
+   "bytes": 11269,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md",
@@ -613,7 +640,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/when-there-is-nobody-to-call.md",
    "title": "When there is nobody to call",
-   "bytes": 14689,
+   "bytes": 15046,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-there-is-nobody-to-call.md",

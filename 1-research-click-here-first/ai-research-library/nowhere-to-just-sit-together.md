@@ -29,6 +29,7 @@ One extreme says gathering places will survive only if they make money. The othe
 - **Public space in new buildings:** builders and planners can include lobbies, courtyards, and community rooms open to the public.
 - **Places that let people linger:** businesses can let people sit without buying, and cities can support diners and cafés that serve as community anchors.
 - **Starting small where nothing exists:** a person in a place with no gathering spots can ask a library, place of worship, or community center to host a regular free meetup, or start one in a park with a simple invitation, knowing that showing up at the same time each week is how strangers begin to recognize each other. Many places have none of these within reach, and the [steps for places with nothing nearby](when-there-is-nobody-to-call.md#if-nothing-like-this-exists-for-miles) cover phone and online options.
+- **Bracing for a no:** a person can decide before reaching out what they'll say if the answer is no and plan something comforting for afterward, and if the no comes, [after the door closes](after-the-door-closes.md) offers steps for the hurt that follows, from writing it down to turning toward a voice at night.
 
 ## If the money runs out:
 

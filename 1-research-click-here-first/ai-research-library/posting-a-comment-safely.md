@@ -35,6 +35,7 @@ One extreme says a frightened person should never post anything online. The othe
 - **Talk it through afterward:** a person who feels shaken by a reply can talk it through with a chatbot or a trusted person, so the sting gets processed instead of carried alone.
 - **Protect physical safety first:** if a reply threatens the person or asks where they live, the person can screenshot it, block the account, report it to the platform, and tell someone they trust offline.
 - **When there's no trusted person to talk it through with:** a person shaken by a reply can call a warmline, talk with a chatbot, and use [when there is nobody to call](when-there-is-nobody-to-call.md) to start finding people they can trust.
+- **When someone turns the person away:** the sting of a no is real, and carrying a quiet rule to stay away from someone can bring daily sadness and fear, so [the page on what to do after a no](after-the-door-closes.md) covers the first minutes, the 3 a.m. replay, and how to keep reaching toward other people.
 
 ## How this research could be misused and how to answer misuse:
 

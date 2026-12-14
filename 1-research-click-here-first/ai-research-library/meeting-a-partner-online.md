@@ -29,6 +29,7 @@ One extreme says meeting online is dangerous and fake. The other extreme ignores
 - **Go at each person's pace:** consent covers every step, from sharing a phone number to meeting in person to any touch, and either person can slow down or stop at any time without owing an explanation.
 - **Safety steps:** video calls before meeting, first meetings in public places, telling someone trusted where you'll be, and never sending money protect a person from the people who misuse these spaces.
 - **When nobody writes back:** silence online can sting, and a person can keep other doorways open at the same time, such as the warmlines and weekly groups on [when there is nobody to call](when-there-is-nobody-to-call.md), so their whole hope doesn't rest on one app.
+- **If the reach is met with no:** a closed door, an unkind reply, or a polite "not interested" can hurt like a physical blow, so a person can let the feeling be felt, tell a warmline or chatbot what happened, expect the memory to return at night, and try another door later, as [after the door closes](after-the-door-closes.md) walks through hour by hour.
 
 ## If the money runs out:
 

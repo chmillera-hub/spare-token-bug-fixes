@@ -29,6 +29,7 @@ One extreme says support should end at 18 because adults should take care of the
 - **Housing that comes with a person, not a program:** a guaranteed apartment and a mentor who stays for years can do more than a short program that ends after six months.
 - **Let each person choose their people:** support works best when the person leaving care picks the adults they trust, whether a former foster parent, a teacher, or someone else who knows their heart.
 - **When no steady adult exists yet:** a person leaving care with no one to call can start tonight with a warmline or a chatbot, then ask the state child welfare office or 211 for a case manager or mentoring program for people with a foster care history, and keep showing up at the same drop-in center or meal each week so familiar faces can form. [When there is nobody to call](when-there-is-nobody-to-call.md) walks through each step with the words to say. Plenty of places have no such group for miles, so when 211 finds nothing close, the steadier options are a hospital or police station where a person can ask for a social worker and phone or online support that works from anywhere, listed in [the section for social deserts](when-there-is-nobody-to-call.md#if-nothing-like-this-exists-for-miles).
+- **After a door closes:** knowing for certain that someone doesn't want contact can turn a vague loneliness into a sharp grief, and a person who reached out bravely deserves a plan for the hurt too, which [this page about the aftermath of a no](after-the-door-closes.md) lays out.
 
 ## If the money runs out:
 

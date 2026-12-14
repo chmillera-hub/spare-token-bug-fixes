@@ -30,6 +30,7 @@ One extreme says strangers can't be trusted with anything. The other extreme say
 - **Share stories of kindness:** a person who experiences a stranger's kindness can share the story online or with friends, so feeds and conversations carry more than cruelty. A person who feels afraid of online strangers can prepare first, and the page on [posting a comment safely](posting-a-comment-safely.md) walks through each step.
 - **Keep the right to say no:** a person can still decline to share personal details or deep feelings until they feel safe, since trust grows at each person's own pace.
 - **When there's nobody to test trust with:** a person can start small with a warmline volunteer or a weekly group where people come back, which gives trust a safe place to grow, and [when there is nobody to call](when-there-is-nobody-to-call.md) lists more places to begin. Rural areas and small towns often lack every one of these, which is why [the part of the guide for places with nothing nearby](when-there-is-nobody-to-call.md#if-nothing-like-this-exists-for-miles) starts with hospitals and sheriff's offices, which exist in or near almost every county, and with online groups and warmlines that take callers from any state.
+- **After a door closes:** knowing for certain that someone doesn't want contact can turn a vague loneliness into a sharp grief, and a person who reached out bravely deserves a plan for the hurt too, which [this page about the aftermath of a no](after-the-door-closes.md) lays out.
 
 ## How this research could be misused and how to answer misuse:
 
