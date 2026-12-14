@@ -4,6 +4,8 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Writing feelings down and why it can help](writing-feelings-down.md) starts from decades of experiments where writing about deep feelings for short sessions brought small health improvements even though distress rose right after writing and explains why the sting comes first and how to turn private writing into being heard.
+- [Posting a comment safely when online strangers feel frightening](posting-a-comment-safely.md) starts from a survey finding four in ten American adults faced online harassment and walks a frightened person through checking a comment against core values, rehearsing harsh replies with a chatbot, and staying steady when mocked.
 - [Phone calls that listen and the loneliness they eased](phone-calls-that-listen.md) starts from a trial where briefly trained young callers who listened more than they talked eased loneliness and depression among homebound older adults and explores why being known matters and what happens when the calls stop.
 - [Eating every meal alone](eating-every-meal-alone.md) starts from a global report finding that sharing meals tracks well-being as strongly as income and that one in four Americans ate every meal alone and names the work hours and housing behind the empty table.
 - [Food stamp time limits and the adults who lose food money](food-stamp-time-limits.md) starts from a 2025 law limiting adults up to age 64 without young children to three months of food stamps unless they prove 80 hours a month and names the people who chose the cut and what a person can do when the food money stops.

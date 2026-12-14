@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2821,
- "total_bytes": 377071211,
+ "file_count": 2824,
+ "total_bytes": 377101543,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 14904,
+   "bytes": 16228,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -154,11 +154,20 @@
   {
    "path": "1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
    "title": "Deep conversation with strangers and why hesitation makes sense",
-   "bytes": 9134,
+   "bytes": 9574,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/eating-every-meal-alone.md",
+   "title": "Eating every meal alone",
+   "bytes": 8045,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/eating-every-meal-alone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/eating-every-meal-alone.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
@@ -168,6 +177,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
+   "title": "Food stamp time limits and the adults who lose food money",
+   "bytes": 8100,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/food-stamp-time-limits.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
@@ -199,7 +217,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 7445,
+   "bytes": 8103,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -208,7 +226,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 5225,
+   "bytes": 5637,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -217,7 +235,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md",
    "title": "Loneliness grows from the environment people live in",
-   "bytes": 8362,
+   "bytes": 8802,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md",
@@ -226,7 +244,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
    "title": "Men losing close friends",
-   "bytes": 8525,
+   "bytes": 8965,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
@@ -235,16 +253,25 @@
   {
    "path": "1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
    "title": "Naming a feeling out loud can calm the body",
-   "bytes": 7480,
+   "bytes": 7920,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",
+   "title": "Phone calls that listen and the loneliness they eased",
+   "bytes": 8273,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/phone-calls-that-listen.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
    "title": "Shared housing that works like a village",
-   "bytes": 9256,
+   "bytes": 9696,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
@@ -253,7 +280,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
    "title": "Social prescribing and the people who connect lonely people to others",
-   "bytes": 9021,
+   "bytes": 9461,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
@@ -262,7 +289,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/stepping-away-from-social-media.md",
    "title": "Stepping away from social media and what people did instead",
-   "bytes": 7756,
+   "bytes": 8196,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/stepping-away-from-social-media.md",
@@ -271,7 +298,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md",
    "title": "Touch starvation and why touch only helps inside trust and consent",
-   "bytes": 10322,
+   "bytes": 10762,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md",
