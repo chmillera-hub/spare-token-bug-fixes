@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 14 December 2026 (eighth run, started by the author's request): added three pages in the full shape on men losing close friends and freezing to death outside and stepping away from social media. Folder size after the run: about 134 KB out of the 100 MB cap.
 - 14 December 2026 (seventh run, started by the author's request): added rule 18 to the rules page so every gap a page raises gets a clear answer in the same place. Rewrote the gaps section of all twelve pages so each gap carries a best answer, and added a page on fines and jail for sleeping outside. Folder size after the run: about 113 KB out of the 100 MB cap.
 - 14 December 2026 (sixth run, started by the author's request): added rule 17 to the rules page so each study gets a one-breath summary and the rest of the page fills the gaps the study left open. Reshaped all eleven pages with new sections on what each study leaves out and a middle path between blindly applying a finding and rejecting the finding out of fear, and added a page on rent burdens in the new shape. Folder size after the run: about 92 KB out of the 100 MB cap.
 - 14 December 2026 (fifth run, started by the author's request): added rule 16 to the rules page so every page centers a deeper emotional and spiritual reflection and calls out the quiet ways harm gets slipped in under a study's results, and added a deeper reflection section to all eleven pages. Folder size after the run: about 98 KB out of the 100 MB cap.
