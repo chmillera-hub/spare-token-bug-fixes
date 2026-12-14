@@ -30,6 +30,14 @@ A law on paper keeps nobody housed unless officials fund enough lawyers to answe
 - **Ask the court for more time:** some places pause a case until the tenant has found a lawyer, so asking the judge for time to get counsel can protect the home while help arrives.
 - **Even without a win:** a lawyer who cannot stop an eviction can still negotiate more time to move or a smaller amount owed, which can mean the difference between moving to a new place and sleeping outside.
 
+## A deeper reflection:
+
+An eviction starts long before deputies knock. A family opens a court notice at the kitchen table and feels their stomach drop. A parent lies awake doing math that never adds up. Children notice the tension and ask questions nobody wants to answer. Then comes a courtroom where the landlord has a lawyer who knows every rule and the family has only fear and a folder of papers they don't fully understand. Losing in that room can mean deputies carrying belongings to the curb, nights in a car or on the street, and a record that closes doors for years.
+
+Society often describes eviction court as a neutral process where both sides make their case. That description hides a deep imbalance, because one side arrives trained and the other arrives terrified. Calling the process fair while one side has no lawyer is a quiet way of making a loss look like the family's own fault. Right to counsel laws strip away that disguise by giving families the same kind of help landlords already have, and the results show how many homes were being lost simply because families stood alone.
+
+There is something sacred about standing beside a person in their worst hour. A lawyer who sits next to a frightened family and says "I've got this, here's what we'll say" is doing the ancient work of refusing to let anyone face judgment alone. A society that guaranteed that presence to every family facing the loss of a home would be practicing a kind of love built into its laws.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"We passed a right to counsel law so the eviction problem is solved":** officials could point to a law on paper while funding too few lawyers. The answer: by 2025 more than half the households eligible for a free lawyer in New York City were not getting one, so a law protects families only when officials fund enough lawyers to answer every case.

@@ -26,6 +26,14 @@ A worker who is exhausted, lonely, and worried about rent might be handed a pamp
 - **Time and space for connection at work:** paid time for workers to talk with each other about real things could build the trust that makes a workplace feel like a community rather than a place to endure.
 - **Listening to workers:** asking workers what harms their health and changing those conditions puts the solution where the problem started.
 
+## A deeper reflection:
+
+Imagine finishing a ten-hour shift with aching feet and a head full of worries about rent, only to find a flyer in the break room cheerfully reminding everyone to drink more water, take the stairs, and practice gratitude. The flyer might mean well. Yet a tired worker reading it can feel something sting, because the flyer seems to say their exhaustion is a personal habit to fix rather than the result of how the job is run.
+
+Society often wraps the choices of employers in the language of personal wellness. When owners and executives set long hours, thin staffing, and wages that barely cover rent, the resulting stress and illness get described as workers failing to manage their health. That wrapping is sneaky because it turns harm caused by decisions at the top into a story about weakness at the bottom. Calling it out plainly matters because workers pushed past their limits can end up sick, injured, or unable to pay rent, which can cascade into eviction and hunger.
+
+At a spiritual level, a workplace could be a place where people are seen as whole human beings rather than as units of output. The deepest kind of wellness at work might come from leaders who ask workers what they need and then change the conditions, treating the people under their power with the same care they'd want for themselves.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"We offer a wellness program so worker health is the workers' job now":** employers could point to the program to deflect requests for better pay, hours, or staffing. The answer: careful trials found these programs had no significant effect on measured health, so the program can't stand in for the conditions employers control.
