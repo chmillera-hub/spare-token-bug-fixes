@@ -4,6 +4,11 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [The weaver and the open door](the-weaver-and-the-open-door.md) is a freeform reflection on George Eliot's Silas Marner, about a betrayed weaver who hid at his loom for fifteen years until a child walked through his open door and a village formed around them.
+- [The swallow who stayed too long](the-swallow-who-stayed-too-long.md) is a freeform reflection on Oscar Wilde's "The Happy Prince," about a statue that gives away its jewels, a helper who freezes doing all the carrying alone, and officials who see only shabbiness.
+- [One dollar and eighty-seven cents](one-dollar-and-eighty-seven-cents.md) is a freeform reflection on O. Henry's "The Gift of the Magi," about two people who know each other's hearts and sell their treasures because nobody else around them leaves any slack for love.
+- [The little match girl](the-little-match-girl.md) is a freeform reflection on Andersen's "The Little Match Girl," about a child freezing outside lit windows on a holiday night while a whole street walks past.
+- [The bishop's candlesticks](the-bishops-candlesticks.md) is a freeform reflection on the opening of Les Misérables, about a man caged for taking bread, turned away by every door after prison, and then fed and trusted by one bishop.
 - [I would prefer not to](i-would-prefer-not-to.md) is a freeform reflection on Melville's "Bartleby, the Scrivener" as a portrait of a man disappearing in plain sight at work while no one asks what happened to him.
 - [Are there no prisons](are-there-no-prisons.md) is a freeform reflection on Scrooge's refusal in A Christmas Carol as a mirror for how people with money still point to institutions instead of seeing the hungry.
 - [The creature at the cottage door](the-creature-at-the-cottage-door.md) is a freeform reflection on the cottage scene in Frankenstein, where the only person who welcomes the creature is the one who can't see his face.
