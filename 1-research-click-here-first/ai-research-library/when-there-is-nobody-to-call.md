@@ -69,6 +69,7 @@ Some places are social deserts, with no drop-in center, no clubhouse, no support
 
 One extreme tells a lonely person to just go make friends, as if the doors were obvious. The other extreme treats a lonely person as too fragile to do anything for themselves. The middle path gives the person exact steps, honors how heavy each step can feel, and keeps going when a step fails. No single step guarantees that a person who knows your heart will appear, and saying otherwise would be a lie, but each step opens one more door where that person might be standing.
 - **When the last open door shuts:** a person turned away can calmly ask for names, leave if asked, write everything down right away, and return the next day to ask a charge nurse, shift supervisor, or patient advocate, with the full set of steps on [the page about dismissive hospitals and police stations](when-the-hospital-or-police-station-says-no.md).
+- **The bill comes after, and it can wait:** an emergency room has to screen anyone whether or not they can pay, a person with no income often qualifies for free care through the hospital's assistance policy, and there's no jail for unpaid medical bills, so [the page on hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains how to apply for help and stop collection calls without letting cost keep a person outside.
 
 ## How this research could be misused and how to answer misuse:
 

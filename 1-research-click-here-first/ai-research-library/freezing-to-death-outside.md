@@ -39,6 +39,7 @@ One extreme says people outside should be left alone because they chose that lif
 - **Heating help for people still housed:** a person with a home whose heat is about to be shut off can call 211 for heating assistance, because a home without heat in winter can become as dangerous as the street.
 - **The rest of the steps:** [when the money runs out](when-the-money-runs-out.md) picks up where this page stops and keeps going, office by office, all the way to the emergency department.
 - **If the people behind the desk say no:** the person can go to whichever door they haven't tried yet, the emergency room or the police station, keep a notebook of every name and time, and come back on another shift to ask someone higher up, as [this guide to being turned away](when-the-hospital-or-police-station-says-no.md) lays out.
+- **When the price tag feels like a locked door:** a person facing hunger, cold, or a mind that feels like it's breaking can walk in first and handle the bill later, since a person with nothing has little a collector can take and can ask for the hospital's financial assistance application afterward, as [this guide to hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) lays out.
 
 ## How this research could be misused and how to answer misuse:
 

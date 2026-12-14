@@ -40,6 +40,7 @@ One extreme says encampments must be cleared by force with fines and jail. The o
 - **When there is nowhere to go:** the hospital emergency department is one door that must screen anyone regardless of ability to pay, so a person with nowhere to sleep can go there, say plainly that sleeping outside puts their life in danger, and ask for the name of each person who says no.
 - **Where to turn next:** [the library's guide for when money is gone](when-the-money-runs-out.md) keeps the full sequence, from food stamps in a week to a hospital bed on a freezing night, so nobody has to invent a plan while frightened and hungry.
 - **If the hospital or police station brushes the person off:** writing down each staff member's name or badge number and exact words, trying the other door the same day, and coming back when a new shift is working to ask for a supervisor keeps the request alive, and [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) covers recording rules and how to file complaints.
+- **The bill comes after, and it can wait:** an emergency room has to screen anyone whether or not they can pay, a person with no income often qualifies for free care through the hospital's assistance policy, and there's no jail for unpaid medical bills, so [the page on hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains how to apply for help and stop collection calls without letting cost keep a person outside.
 
 ## How this reporting could be misused and how to answer misuse:
 

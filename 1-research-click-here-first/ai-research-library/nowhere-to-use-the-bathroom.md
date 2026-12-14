@@ -35,6 +35,7 @@ One extreme says restrooms should be locked to prevent misuse. The other extreme
 - **For readers who get asked for help:** someone with no restroom, food, or bed might ask a reader for money, and a reader who can't spare rent can share 211 for shelters and day centers with restrooms and showers, 911 when someone's life is in danger, including a person who is starving or out in dangerous weather after 211 had nothing, and 988 for anyone who talks about ending their life. Those lines connect to offices and hospitals with far bigger resources, and [the section on requests for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say and the risks of each.
 - **For a person who needs a restroom and shower:** 211 can list day centers, shelters, and mobile shower programs nearby, and libraries are often open restrooms during the day.
 - **When there's nothing left:** [the library's step-by-step guide for when money is gone](when-the-money-runs-out.md) runs from food stamps in a week to a hospital door on a dangerous night.
+- **Money worries at the emergency room door:** nobody has to choose a bill over their life, because collectors can be told in writing to stop, medical debts under 500 dollars no longer show up on credit reports, and nonprofit hospitals must check for financial assistance before suing, all explained on [a hospital bill is never a reason to stay outside](a-hospital-bill-is-never-a-reason-to-stay-outside.md).
 
 ## How this research could be misused and how to answer misuse:
 

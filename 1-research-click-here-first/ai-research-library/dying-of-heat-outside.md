@@ -38,6 +38,7 @@ One extreme says people outside during heat waves are responsible for themselves
 - **When a person has no money for a cool place:** 211 can list cooling centers nearby, and a hospital emergency department is open to anyone whose body is affected by the heat.
 - **When the air conditioner is broken or the power is off:** a person can call 211 for help with power bills and air conditioner repairs, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order.
 - **When staff shrug or hand over a list that already failed:** a calm request for the person's name, notes taken on the spot, a trip to the other door, and a return visit with those notes in hand can turn a dismissal into a record that supervisors and officials have to answer, and [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) explains each step and the risks of recording.
+- **Money worries at the emergency room door:** nobody has to choose a bill over their life, because collectors can be told in writing to stop, medical debts under 500 dollars no longer show up on credit reports, and nonprofit hospitals must check for financial assistance before suing, all explained on [a hospital bill is never a reason to stay outside](a-hospital-bill-is-never-a-reason-to-stay-outside.md).
 
 ## How this research could be misused and how to answer misuse:
 

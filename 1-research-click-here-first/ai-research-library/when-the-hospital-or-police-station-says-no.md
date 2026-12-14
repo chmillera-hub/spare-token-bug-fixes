@@ -58,6 +58,7 @@ One extreme says a person turned away should accept the no and stop asking. The 
 
 - **For readers who get asked for help:** a person who was just turned away by a hospital or police station might ask a reader for money, and a reader whose own rent is tight can share the steps on this page along with 211, 911 for a life in danger, and 988 for thoughts of ending one's life, as [the section on being asked for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains.
 - **Every other step:** [when the money runs out](when-the-money-runs-out.md) covers food and shelter in order, and [when there is nobody to call](when-there-is-nobody-to-call.md) covers finding people.
+- **When the price tag feels like a locked door:** a person facing hunger, cold, or a mind that feels like it's breaking can walk in first and handle the bill later, since a person with nothing has little a collector can take and can ask for the hospital's financial assistance application afterward, as [this guide to hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) lays out.
 
 ## How this research could be misused and how to answer misuse:
 

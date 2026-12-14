@@ -4,6 +4,7 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [A hospital bill is never a reason to stay outside](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains what a hospital bill can and can't do to a person with nothing, from protected benefits and no jail for medical debt to stopping collectors in writing, so cost never keeps a starving or freezing person from the emergency room.
 - [When the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) walks a person turned away at the last open doors through writing down names, careful recording, trying the other door, returning on a new shift, and filing complaints, while staying calm and safe.
 - [Meeting a partner online](meeting-a-partner-online.md) starts from research finding online meeting became the most common way couples meet as introductions through friends declined, and covers saying plainly what you want, consent at every step, and safety.
 - [More generations under one roof](more-generations-under-one-roof.md) starts from Pew research showing people in multigenerational homes quadrupled since 1971 to 18 percent of Americans, and treats shared family homes as a small village rather than a failure.

@@ -35,6 +35,7 @@ One extreme says hospitals should keep every patient without a home until they f
 - **For a patient about to be discharged with nowhere to go:** a patient can ask to speak with the hospital social worker, say plainly "I have no home and I can't recover outside," ask whether any medical respite program exists nearby, and ask for the name of each person who signs off on sending them out. A patient who gets worse after discharge can return to the emergency department.
 - **When every door closes:** [the library's main page on running out of money](when-the-money-runs-out.md) carries the steps further, from fast food stamps to staying in a home until a judge decides.
 - **When the last open door shuts:** a person turned away can calmly ask for names, leave if asked, write everything down right away, and return the next day to ask a charge nurse, shift supervisor, or patient advocate, with the full set of steps on [the page about dismissive hospitals and police stations](when-the-hospital-or-police-station-says-no.md).
+- **The bill comes after, and it can wait:** an emergency room has to screen anyone whether or not they can pay, a person with no income often qualifies for free care through the hospital's assistance policy, and there's no jail for unpaid medical bills, so [the page on hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains how to apply for help and stop collection calls without letting cost keep a person outside.
 
 ## How this research could be misused and how to answer misuse:
 

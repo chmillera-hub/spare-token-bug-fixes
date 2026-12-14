@@ -37,6 +37,7 @@ One extreme says libraries should be only for reading and should remove anyone w
 - **When a person needs more than a warm room:** a person can ask the front desk whether the library has a social worker or a resource day, since some libraries schedule weekly times when service providers come in to help with housing and food.
 - **When the library closes for the night:** a person can call 211 from a library phone or computer before closing to ask about a shelter bed or warming center, and if 211 has none the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, including going to a hospital emergency department and saying plainly that a night outside puts their life in danger.
 - **If the people behind the desk say no:** the person can go to whichever door they haven't tried yet, the emergency room or the police station, keep a notebook of every name and time, and come back on another shift to ask someone higher up, as [this guide to being turned away](when-the-hospital-or-police-station-says-no.md) lays out.
+- **Money worries at the emergency room door:** nobody has to choose a bill over their life, because collectors can be told in writing to stop, medical debts under 500 dollars no longer show up on credit reports, and nonprofit hospitals must check for financial assistance before suing, all explained on [a hospital bill is never a reason to stay outside](a-hospital-bill-is-never-a-reason-to-stay-outside.md).
 
 ## How this research could be misused and how to answer misuse:
 

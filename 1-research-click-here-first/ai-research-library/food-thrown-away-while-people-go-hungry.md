@@ -37,6 +37,7 @@ One extreme says stores own their food and can throw it away however they like. 
 - **Finding rescued food:** 211 and local food bank websites can list pantries and community fridges that carry rescued food, often available the same day.
 - **When every door says no:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, including food stamps with seven-day expedited service and going to a hospital or police station to say plainly "I am starving and every place I asked turned me away."
 - **When staff shrug or hand over a list that already failed:** a calm request for the person's name, notes taken on the spot, a trip to the other door, and a return visit with those notes in hand can turn a dismissal into a record that supervisors and officials have to answer, and [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) explains each step and the risks of recording.
+- **When the price tag feels like a locked door:** a person facing hunger, cold, or a mind that feels like it's breaking can walk in first and handle the bill later, since a person with nothing has little a collector can take and can ask for the hospital's financial assistance application afterward, as [this guide to hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) lays out.
 
 ## How this research could be misused and how to answer misuse:
 

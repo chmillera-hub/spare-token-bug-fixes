@@ -36,6 +36,7 @@ One extreme says people should avoid medical care they can't afford. The other e
 - **When bills pile up beyond what a person can pay:** a person can apply for Medicaid, which may cover recent past bills in some states, and apply for the hospital's financial assistance policy at the same time, so the debt might shrink or disappear.
 - **When a collector calls or a lawsuit arrives:** a person can ask the collector in writing to prove the debt and can go to every court date, because a person who misses a court date usually loses automatically. A free legal aid office can help answer the lawsuit.
 - **When the debt leaves no money for food or rent:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from food stamps with seven-day expedited service to staying in a home until a judge rules, so medical debt never has to become hunger or the street.
+- **Money worries at the emergency room door:** nobody has to choose a bill over their life, because collectors can be told in writing to stop, medical debts under 500 dollars no longer show up on credit reports, and nonprofit hospitals must check for financial assistance before suing, all explained on [a hospital bill is never a reason to stay outside](a-hospital-bill-is-never-a-reason-to-stay-outside.md).
 
 ## How this research could be misused and how to answer misuse:
 

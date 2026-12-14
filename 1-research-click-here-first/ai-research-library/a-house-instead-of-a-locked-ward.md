@@ -35,6 +35,7 @@ One extreme says every person in crisis should be locked in for safety. The othe
 - **For readers who get asked for help:** someone in distress who also has no money might ask a reader for help with rent or food, and a reader whose own budget is thin can share 211 for respite houses, warmlines, and food, 911 when someone's life is in danger, which includes a person who is starving or out in dangerous cold after 211 had nothing, and 988 for thoughts of ending one's life, where a person can ask at the start whether counselors might send responders. The [guide's section on requests for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say and what can go wrong.
 - **For a person who needs a respite stay:** many respites are free, so a person can call ahead and ask about cost, length of stay, and how to get there.
 - **When money runs out completely:** [when the money runs out](when-the-money-runs-out.md) walks through food and shelter steps one by one.
+- **When the price tag feels like a locked door:** a person facing hunger, cold, or a mind that feels like it's breaking can walk in first and handle the bill later, since a person with nothing has little a collector can take and can ask for the hospital's financial assistance application afterward, as [this guide to hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) lays out.
 
 ## How this research could be misused and how to answer misuse:
 

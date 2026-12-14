@@ -35,6 +35,7 @@ One extreme says every small town must keep a full hospital no matter the cost. 
 - **For a person whose nearest hospital closed:** a person can ask the county sheriff's office, a nearby clinic, or the county human services office whether a social worker or case manager covers their area, and can call 211 for the nearest shelter and food. The [section for places with nothing nearby](when-there-is-nobody-to-call.md#if-nothing-like-this-exists-for-miles) lists more steps.
 - **When money is gone:** [when the money runs out](when-the-money-runs-out.md) walks through every next step.
 - **When the last open door shuts:** a person turned away can calmly ask for names, leave if asked, write everything down right away, and return the next day to ask a charge nurse, shift supervisor, or patient advocate, with the full set of steps on [the page about dismissive hospitals and police stations](when-the-hospital-or-police-station-says-no.md).
+- **If fear of a hospital bill is holding the person back:** a person with no money has little a bill can take, collectors can't threaten arrest and must stop calling when asked in writing, and Social Security and SSI are generally protected, so cost never has to decide whether a person stays out in the cold. [A hospital bill is never a reason to stay outside](a-hospital-bill-is-never-a-reason-to-stay-outside.md) covers financial assistance, Medicaid, blocking collectors, and the few real risks.
 
 ## How this research could be misused and how to answer misuse:
 
