@@ -8,7 +8,10 @@ Large randomized trials published in 2019 and later found that common employer w
 
 ## What the study leaves out:
 
-The trials measured blood pressure and spending but never asked how workers felt being handed wellness tips while working long hours for low pay. They never studied whether changing pay, hours, or staffing would improve health more than classes and gift cards. They didn't ask who decides the conditions that drive stress, which are owners and executives. And they never asked whether wellness programs make workers feel blamed for their own exhaustion.
+- **How workers feel being handed wellness tips:** the trials didn't ask. The best answer is that many workers likely feel blamed or unseen when told to manage stress while long hours and low pay stay in place. That feeling can deepen distrust between workers and leaders.
+- **Whether changing pay and hours would work better:** the trials didn't test it. The best answer is that money worries and lack of rest drive much of workers' stress, so higher wages and humane schedules address causes that classes can't touch. That is a best guess the trials themselves point toward by showing habit programs changed little.
+- **Who decides the conditions that drive stress:** the trials don't say. The best answer is that owners, executives, and managers set wages, hours, and staffing, so those people hold the most power over worker health.
+- **Whether wellness programs make workers feel blamed:** the trials didn't measure it. The best answer is that a program framing health as personal habit can quietly suggest that a sick or exhausted worker failed to try. So programs should be paired with leaders openly owning the conditions they control.
 
 ## A deeper reflection:
 

@@ -8,7 +8,10 @@ Programs where doctors refer lonely people to link workers who connect them with
 
 ## What the study leaves out:
 
-The studies rarely ask whether the activities on offer, such as crafts or walks, lead to deep conversation or stay at shallow shared tasks. They seldom ask what happens when a person has already tried local groups and stayed lonely. They rarely ask who pays for the community groups that link workers send people to. And they never ask whether a referral becomes a way to close a lonely person's file without anyone continuing to listen.
+- **Whether activities lead to depth:** the studies rarely ask. The best answer is that task-based activities such as crafts or walks offer contact and some warmth, while deep connection needs time set aside for people to share what's in their hearts. So programs should include groups built for real conversation.
+- **What happens when someone has already tried groups:** the studies rarely ask. The best answer is that a person who has tried many groups and stayed lonely likely needs depth or one-on-one connection rather than another activity. So the link worker should listen for what kind of connection is missing instead of repeating referrals.
+- **Who pays for the groups people are sent to:** the studies seldom ask. The best answer is that community centers, libraries, and local groups depend on public and charitable funding. Cuts to that funding hollow out social prescribing, so officials who fund link workers must also fund the places link workers send people.
+- **Whether a referral closes a person's file:** the studies never ask. The best answer is that a referral can quietly end a clinic's attention, so ongoing check-ins by a link worker or a trusted person keep a lonely person from being handed off and forgotten.
 
 ## A deeper reflection:
 

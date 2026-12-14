@@ -8,7 +8,10 @@ By 2026 at least 28 American cities, counties, and states guaranteed low-income 
 
 ## What the study leaves out:
 
-The program reports never describe what losing a home does to a child who changes schools mid-year or to a worker who loses a job after missing shifts for court. They rarely ask why rent climbed beyond what working families can pay in the first place, which points to landlords and the officials who shape housing supply. They don't ask what happens to the families who win more time but still have to move. And they never name the armed deputies who carry out evictions, which keeps the violence at the end of the process out of sight.
+- **What losing a home does to a family:** the reports count cases. The best answer is that a child who changes schools mid-year can fall behind and lose friends. A worker who misses shifts for court can lose a job. A family forced into a car or a shelter faces broken sleep, lost belongings, and fear, so an eviction harms mind and body for months or years after the move.
+- **Why rent climbed beyond what families can pay:** the reports focus on court. The best answer is that landlords set rents as high as the market allows, investors buy buildings to raise rents, and officials limit how many new homes can be built. Rents therefore rose faster than wages for many working families. So eviction court is often the last step of choices made far upstream.
+- **What happens to families who win time but still have to move:** the reports count outcomes as wins. The best answer is that extra time lets a family save a deposit, find a new place near work and school, and move without a night outside, which can mean the difference between a hard move and homelessness. Families still need help finding affordable homes, so a lawyer works best alongside rental assistance.
+- **Who carries out evictions:** the reports rarely say. The best answer is that armed sheriff's deputies or marshals remove families and their belongings, so eviction ends with the threat of force against people who can't pay. Naming that keeps the true cost of an eviction judgment visible.
 
 ## A deeper reflection:
 

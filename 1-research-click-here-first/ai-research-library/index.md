@@ -4,6 +4,7 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) starts from the 2024 Supreme Court ruling letting cities fine and jail people for sleeping outside and answers what sweeps do to a person and where people go and why some turn down shelter beds and builds a middle path that brings people indoors without force.
 - [When rent eats the paycheck](when-rent-eats-the-paycheck.md) starts from a record 22.7 million renter households paying 30 percent or more of income for housing and reflects on what about $250 a month left for everything else does to a person's mind and body and names the people who set rents and the middle path between doing nothing and despair.
 - [Social prescribing and the people who connect lonely people to others](social-prescribing-and-the-people-who-connect-lonely-people.md) explains doctors referring lonely people to link workers who connect them with community groups and evidence of small to moderate effects that depend on skilled link workers and why a weekly activity may not meet the need to be deeply known.
 - [Cash with no strings attached and what people did with it](cash-with-no-strings-and-what-people-did-with-it.md) covers the largest American guaranteed income study where 1000 people received $1000 a month for three years and spent more on food and rent and caring for family while staying in the workforce and the state lawmakers who blocked local programs.

@@ -8,7 +8,10 @@ In the largest American guaranteed income study, 1000 people who received $1000 
 
 ## What the study leaves out:
 
-The study didn't reach people sleeping outside without an address, so it can't say how cash would help them. It measured spending and work hours but said less about how the money changed fear, sleep, or relationships inside a household. It didn't ask why so many working people need extra cash just to cover food and rent, which points back to wages and housing costs. And it didn't ask why lawmakers in several states chose to ban local communities from running programs like this one.
+- **How cash would help people without an address:** the study reached people by mail. The best answer is that people sleeping outside would likely use cash for food, a phone, identification, and a deposit on a room. Programs could sign people up at free meal sites and load money onto cards that need no bank account.
+- **How the money changed fear, sleep, and relationships:** the study focused on spending and work. The best answer is that participants described the cash as giving them room to dream and plan, which suggests that constant money fear eased. Less fear usually means better sleep and more patience with family, though the study measured these less directly.
+- **Why working people need extra cash for basics:** the study doesn't ask. The best answer is that wages set by employers have not kept pace with rents set by landlords, so many working households fall short every month. Cash fills a gap that pay and housing costs created.
+- **Why lawmakers banned local programs:** the study doesn't ask. Here's a possibility: some lawmakers may believe cash discourages work or may want to keep control over how help is given. The study showed recipients stayed in the workforce and spent on necessities, so the bans block a form of help the evidence supports.
 
 ## A deeper reflection:
 

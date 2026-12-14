@@ -8,7 +8,10 @@ Brain scanning research from 2007 and later studies found that putting a feeling
 
 ## What the study leaves out:
 
-The studies mostly tested people labeling feelings about pictures in a lab, so they never asked what happens when the feeling comes from a real eviction notice or an empty fridge. They rarely ask what happens after a feeling is named, such as whether anyone listens or responds. They don't ask why so many people were taught to hide their feelings in the first place. And they never warn that naming a feeling can be misused as a cheap fix for dangers that need real action.
+- **What happens when the feeling comes from real danger:** the studies used pictures in a lab. The best answer is that naming fear of a real eviction can still calm the body enough to think clearly, though the danger itself remains. So naming works best as the first step that clears the mind for action, such as calling legal aid.
+- **What happens after a feeling is named:** the studies stop at the label. The best answer is that being heard after naming a feeling deepens the relief, because a listener who says "that sounds really frightening" tells the person they aren't alone. A named feeling met with silence or dismissal can leave a person feeling worse, so the presence of a caring listener matters.
+- **Why people were taught to hide feelings:** the studies don't ask. The best answer is that many families, schools, and workplaces reward a calm face and punish visible distress, often because the adults around a child were themselves taught to hide feelings. So hiding becomes a survival habit passed down, and naming feelings is a way to break that chain.
+- **How naming can be misused as a cheap fix:** the studies never warn. The best answer is that employers or officials could offer feeling-naming exercises instead of fixing pay, housing, or dangerous conditions, so naming must never replace action on the danger behind the feeling.
 
 ## A deeper reflection:
 

@@ -8,7 +8,10 @@ A 2021 English government study found that residents of cohousing and other comm
 
 ## What the study leaves out:
 
-The study mostly describes communities whose members had the money and time to join, so it doesn't answer how people with little money reach shared housing. It says little about what happens when a community pushes someone out or pressures members to conform. It rarely asks whether shared meals grow into deep conversation or stay at polite chat. And it doesn't ask why developers and city officials so rarely build shared housing in the first place.
+- **How people with little money reach shared housing:** the study mostly covers people who could afford to join. The best answer is that housing cooperatives and community land trusts can lower costs by owning land and buildings together, and that officials can fund those models. Until they do, people who trust each other can share a larger rental, so a small village forms even without a formal community.
+- **What happens when a community pushes someone out:** the study says little. The best answer is that exclusion can leave a person homeless and grieving at once, so communities need written agreements about how disagreements get resolved and how a member can leave with time and help to find a new home.
+- **Whether shared meals grow into deep conversation:** the study measures less loneliness but not depth. The best answer is that familiarity from shared meals creates the soil for depth without guaranteeing it. So communities that set aside regular time for real sharing give familiarity a chance to grow into being known.
+- **Why shared housing is rare:** the study doesn't ask. The best answer is that developers earn more from separate units sold or rented one by one, lenders prefer familiar designs, and zoning rules often block shared kitchens and courtyards. So the rarity of shared housing reflects choices by people with money and power rather than a lack of demand.
 
 ## A deeper reflection:
 

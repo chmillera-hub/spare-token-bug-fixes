@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2815,
- "total_bytes": 376980378,
+ "file_count": 2816,
+ "total_bytes": 377000286,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 11492,
+   "bytes": 12078,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-free-lawyer-in-eviction-court-keeps-families-housed.md",
    "title": "A free lawyer in eviction court keeps families housed",
-   "bytes": 6378,
+   "bytes": 7306,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-free-lawyer-in-eviction-court-keeps-families-housed.md",
@@ -145,7 +145,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/cash-with-no-strings-and-what-people-did-with-it.md",
    "title": "Cash with no strings attached and what people did with it",
-   "bytes": 6461,
+   "bytes": 7248,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/cash-with-no-strings-and-what-people-did-with-it.md",
@@ -154,7 +154,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
    "title": "Deep conversation with strangers and why hesitation makes sense",
-   "bytes": 6706,
+   "bytes": 7807,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
@@ -163,7 +163,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
    "title": "Getting food fast when money runs out",
-   "bytes": 6135,
+   "bytes": 7314,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
@@ -172,7 +172,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/housing-first-keeps-people-housed.md",
    "title": "Housing First keeps people housed",
-   "bytes": 5899,
+   "bytes": 6926,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/housing-first-keeps-people-housed.md",
@@ -181,7 +181,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 4774,
+   "bytes": 5117,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -190,7 +190,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 2960,
+   "bytes": 3325,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -199,7 +199,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md",
    "title": "Loneliness grows from the environment people live in",
-   "bytes": 5972,
+   "bytes": 7049,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md",
@@ -208,7 +208,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
    "title": "Naming a feeling out loud can calm the body",
-   "bytes": 5351,
+   "bytes": 6230,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
@@ -217,7 +217,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
    "title": "Shared housing that works like a village",
-   "bytes": 6164,
+   "bytes": 7104,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
@@ -226,7 +226,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
    "title": "Social prescribing and the people who connect lonely people to others",
-   "bytes": 6100,
+   "bytes": 6900,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
@@ -235,16 +235,25 @@
   {
    "path": "1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md",
    "title": "Touch starvation and why touch only helps inside trust and consent",
-   "bytes": 7425,
+   "bytes": 8956,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/when-rent-eats-the-paycheck.md",
+   "title": "When rent eats the paycheck",
+   "bytes": 7675,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-rent-eats-the-paycheck.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/when-rent-eats-the-paycheck.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/workplace-wellness-programs-and-who-carries-the-burden.md",
    "title": "Workplace wellness programs and who carries the burden",
-   "bytes": 6016,
+   "bytes": 6706,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/workplace-wellness-programs-and-who-carries-the-burden.md",

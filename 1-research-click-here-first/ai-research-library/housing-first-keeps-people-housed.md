@@ -8,7 +8,11 @@ Programs that give people without housing a permanent home first, with no requir
 
 ## What the study leaves out:
 
-The evaluations rarely track people after programs stop supporting them, so long-term results stay less certain. They seldom describe what the first night indoors feels like after years outside, or how loneliness can follow a person into a new apartment when the street was the only community they knew. They rarely ask why so few affordable homes exist for programs to use. And they rarely name the police sweeps and fines that often push people around before housing ever arrives.
+- **What happens after support ends:** the evaluations rarely track people long term. The best answer is that some people will need support again when a crisis hits, so programs that keep the door open for people to return to support can catch slips before they become evictions.
+- **What the first nights indoors feel like:** the evaluations don't describe them. The best answer is that many people describe a mix of relief, strangeness, and fear, such as trouble sleeping in silence after years of noise, or worrying the home will be taken away. So patient support during the first months helps a person settle into safety.
+- **How loneliness follows people indoors:** the evaluations rarely ask. The best answer is that people who left a street community may feel isolated alone in an apartment, so helping them stay in touch with old friends and meet neighbors keeps a home from becoming a lonely box.
+- **Why so few homes are available:** the evaluations note the shortage. The best answer is that officials have not funded enough affordable housing and developers build where profits are highest. So the reach of Housing First depends on leaders choosing to build and fund homes.
+- **What happens before housing arrives:** the evaluations rarely mention it. The best answer is that people sleeping outside are often moved along by police, fined, or have belongings thrown away during sweeps, which destroys identification papers and trust. So stopping sweeps protects people's chances of getting housed.
 
 ## A deeper reflection:
 

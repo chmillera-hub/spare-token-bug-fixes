@@ -8,7 +8,10 @@ A 2023 national health advisory in the United States reported that about half of
 
 ## What the study leaves out:
 
-The advisory describes loneliness mostly with health statistics and rarely with what loneliness feels like at 3 in the morning. Many of its recommendations stay broad, such as strengthening social infrastructure, without naming which officials or employers should change what by when. It leaves thin how a person with no power over housing or work hours can find deep connection tonight. And it rarely distinguishes shallow social contact, such as small talk at a club, from the deep connection of knowing another person's heart and mind.
+- **What loneliness feels like:** the advisory uses statistics. The best answer is that loneliness feels like a cold heaviness in the chest, a silent phone, endless scrolling to avoid the quiet, and the sting of seeing other people laugh together. Over time loneliness can harden into a belief that nobody would want to know you. So the statistics describe millions of people carrying that ache every day.
+- **Who should change what:** the advisory stays broad. The best answer is that city officials could approve shared housing and fund community spaces, employers could cap hours and protect time off, school boards could teach listening and emotional expression, and technology leaders could stop designing apps that keep people scrolling alone. Each of those groups holds a lever, so asking each one what it changed turns the advisory into action.
+- **What a person with no power over housing can do tonight:** the advisory leaves that thin. The best answer is to name the loneliness plainly to one person or by voice into a chatbot, look for or start a small group where people agree to talk about real things, and post deep reflections where other lonely people can find them. Those steps won't rebuild the environment but can start building a thread of connection now.
+- **The difference between contact and connection:** the advisory rarely separates them. The best answer is that small talk at a club is contact, while deep connection means knowing another person's heart and mind and being known in return. So a person surrounded by contact can still be deeply lonely, and solutions have to aim at depth.
 
 ## A deeper reflection:
 

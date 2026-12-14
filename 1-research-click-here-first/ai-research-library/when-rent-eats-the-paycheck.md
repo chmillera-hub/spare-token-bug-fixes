@@ -8,7 +8,10 @@ A national housing research center reported that a record 22.7 million American 
 
 ## What the study leaves out:
 
-The housing reports measure cost burdens in percentages and dollars but never describe what $250 a month for food, medicine, transportation, clothes, and a phone feels like in a person's mind and body. They don't follow the chain from a rent burden to skipped meals, untreated illness, and the night a family can no longer pay and armed deputies arrive. They rarely name the people who set rents, such as landlords and the corporate owners buying up apartment buildings. They also rarely name the officials whose zoning and budget choices decide how many affordable homes get built. And they never ask what a rent burden does to deep connection, since a person working extra shifts to cover rent has almost no time left to sit with anyone and be known.
+- **What $250 a month for everything else feels like:** the reports give the number. The best answer is that $250 has to cover food, medicine, transportation, a phone, and clothes, so people skip meals, ration medicine, walk long distances, and live one surprise bill away from losing their home. The constant fear wears down mind and body.
+- **Where the chain from rent burden leads:** the reports stop at the burden. The best answer is that months of shortfall lead to late payments, then court papers, then armed deputies carrying belongings to the curb and a family sleeping in a car or outside. So a rent burden is often the slow beginning of homelessness.
+- **Who sets rents and decides how many homes exist:** the reports rarely name them. The best answer is that landlords and building owners set rents, investors buy buildings to raise them, and city officials decide through zoning and budgets how many affordable homes get built. Those people could make different choices.
+- **What rent burden does to deep connection:** the reports never ask. The best answer is that a person working extra shifts and worrying about rent has little time or energy left to sit with anyone and be known. So rent burdens deepen loneliness as well as hunger.
 
 ## A deeper reflection:
 
