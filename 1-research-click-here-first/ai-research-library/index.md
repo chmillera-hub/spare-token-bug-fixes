@@ -2,8 +2,12 @@
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. The [rules page](README.md) explains how the library is written. Every page opens with a one-breath summary of a study and spends the rest filling in what the study never said: what the study leaves out, a deeper reflection, a middle path between careless use and fearful rejection, and how the research could be misused.
 
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, starting with Dracula.
+
 ## Pages:
 
+- [No secrets amongst us](no-secrets-amongst-us.md) is a quote-by-quote reflection on the middle of Dracula, about friends who gather after Lucy's death, cry on each other's shoulders, share everything they know, and learn what shutting Mina out "for her own good" costs.
+- [Doors, doors, doors everywhere](doors-doors-doors-everywhere.md) is a quote-by-quote reflection on Jonathan Harker's weeks in Castle Dracula, about a warm welcome that becomes isolation and a host who cuts his guest off from everyone who loves him.
 - [The ugly duckling](the-ugly-duckling.md) is a quote-by-quote reflection on Andersen's "The Ugly Duckling," about a bird driven out for how he looks, told his longings are crazy, and finally welcomed, and why he deserved kindness before he ever became a swan.
 - [What men live by](what-men-live-by.md) is a quote-by-quote reflection on Tolstoy's story of a poor shoemaker who almost walks past a freezing stranger, a wife counting her last bread, and a locked shrine.
 - [Please, sir, I want some more](please-sir-i-want-some-more.md) is a quote-by-quote reflection on the workhouse chapters of Oliver Twist, about a board that rations gruel, a starving boy punished for asking for more, and a dying friend's blessing.
