@@ -1421,6 +1421,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Meeting a partner online](meeting-a-partner-online.md) starts from research finding online meeting became the most common way couples meet as introductions through friends declined, and covers saying plainly what you want, consent at every step, and safety.
+- [More generations under one roof](more-generations-under-one-roof.md) starts from Pew research showing people in multigenerational homes quadrupled since 1971 to 18 percent of Americans, and treats shared family homes as a small village rather than a failure.
+- [Strangers on the same street](strangers-on-the-same-street.md) starts from a 2025 survey finding only 26 percent of Americans know most of their neighbors, and offers words for knocking on a neighbor's door.
 - [No way to get there](no-way-to-get-there.md) starts from a survey finding 19 percent of American adults couldn't reliably get where they needed to go in a month, and shows how a missing ride becomes a missing meal and a missing friend.
 - [A phone as a lifeline](a-phone-as-a-lifeline.md) starts from the federal Lifeline phone discount and explains why a working phone is the first step to reaching food, shelter, and people.
 - [When the nearest hospital closes](when-the-nearest-hospital-closes.md) starts from about 195 rural hospital closures since 2005 and hundreds more at risk, and asks where people turn when the hospital door moves an hour away.

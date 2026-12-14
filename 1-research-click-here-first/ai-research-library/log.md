@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 14 December 2026 (twenty-seventh run, started by the author's request): added three pages following rules 1 through 26 on knowing neighbors and multigenerational homes and meeting a partner online. Folder size after the run: about 490 KB out of the 100 MB cap.
 - 14 December 2026 (twenty-sixth run, started by the author's request): added three pages following rules 1 through 26 on rural hospital closures and the Lifeline phone program and transportation insecurity. Folder size after the run: about 469 KB out of the 100 MB cap.
 - 14 December 2026 (twenty-fifth run, started by the author's request): added rule 26 so advice about place-based services like drop-in centers and support groups always says many places have none, while advice about hospitals, police and sheriff's offices, 211, and phone or online help can be firmer. Added a section on places with nothing nearby to the page about when there is nobody to call and added a note pointing to it on every page that recommends a place-based service. Confirmed the library loads on the website.
 - 14 December 2026 (twenty-fourth run, started by the author's request): added three pages following rules 1 through 25 on the SSI savings limit and peer respite houses and unarmed crisis teams. Folder size after the run: about 438 KB out of the 100 MB cap.

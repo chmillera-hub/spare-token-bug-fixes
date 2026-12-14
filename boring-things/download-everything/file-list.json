@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2850,
- "total_bytes": 377352608,
+ "file_count": 2853,
+ "total_bytes": 377373964,
  "files": [
   {
    "path": ".gitignore",
@@ -161,6 +161,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-medic-and-a-counselor-instead-of-a-gun.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md",
+   "title": "A phone as a lifeline",
+   "bytes": 6696,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md",
    "title": "Aging out of foster care with no one to call",
    "bytes": 7838,
@@ -298,7 +307,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 15164,
+   "bytes": 15898,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -334,7 +343,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 10833,
+   "bytes": 11096,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -384,6 +393,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
+   "title": "No way to get there",
+   "bytes": 6542,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/nowhere-to-use-the-bathroom.md",
@@ -537,6 +555,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-the-money-runs-out.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/when-the-money-runs-out.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/when-the-nearest-hospital-closes.md",
+   "title": "When the nearest hospital closes",
+   "bytes": 7121,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-the-nearest-hospital-closes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/when-the-nearest-hospital-closes.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/when-there-is-nobody-to-call.md",
