@@ -29,6 +29,7 @@ One extreme says strangers owe each other nothing, not even a glance. The other 
 - **Respect a person's comfort:** a person who doesn't make eye contact can acknowledge someone in other ways, such as a word or a turn of the body, and a person who doesn't want eye contact deserves the same respect.
 - **Go deeper when there's time:** a person with time can ask "how are you doing today" and listen to the full answer. A person who asks that question can be ready for a heavy answer such as "I've been out here alone for months," listening for as long as they can and saying plainly what they can offer, such as a few minutes of company or directions to a place with food.
 - **Stay safe:** a person who feels unsafe can keep moving, because acknowledgment never requires putting oneself at risk.
+- **When nobody looks at the person at all:** being seen by a stranger for a second helps, and being known takes more, so a person can call a warmline, ask 211 for drop-in centers, and keep returning to one meal or group until people learn their name, as [when there is nobody to call](when-there-is-nobody-to-call.md) explains.
 
 ## If the money runs out:
 

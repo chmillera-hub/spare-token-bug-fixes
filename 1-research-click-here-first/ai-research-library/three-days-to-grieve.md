@@ -29,6 +29,7 @@ One extreme says grieving people should return to work quickly and keep their fe
 - **Leave for chosen family and friends:** employers could let each worker decide whose death matters to them, since closeness doesn't follow legal family lines.
 - **Ask and offer something concrete:** a coworker or friend can ask a grieving person how they are really doing and offer something specific, such as bringing dinner on Thursday or sitting with them for an hour. The asker can be ready for an answer like "I feel completely alone in this," and can listen for as long as they truly have time and say plainly what else they can offer rather than changing the subject.
 - **The smallest doorway when nobody nearby understands:** a grieving person can write about the person who died and share it in an online grief community, or talk through memories with an AI chatbot, so their love and loss get heard by another mind. Cruel answers and stored conversations come with these doorways, which a person can manage by muting anyone harsh and keeping identifying details private. The page on [posting a comment safely](posting-a-comment-safely.md) walks through how to share safely.
+- **When nobody nearby shares the grief:** a grieving person can ask 211, a hospice, or a hospital social worker for a free grief support group, where the same people return each week to talk about the people they lost, and call a warmline on nights the loss feels unbearable. More steps live on [when there is nobody to call](when-there-is-nobody-to-call.md).
 
 ## If the money runs out:
 

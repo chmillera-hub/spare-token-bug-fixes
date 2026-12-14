@@ -29,6 +29,7 @@ One extreme says writing about pain is dangerous and should be avoided. The othe
 - **Expect a sting and plan comfort:** a person can plan something soothing after writing, such as a warm drink, a walk, or a conversation, since distress right after writing is common.
 - **Turn writing into connection when ready:** a person can share part of what they wrote with a trusted person, in a thoughtful comment online, or with an AI chatbot, so the feeling gets heard by another mind. Chatbot conversations could later help train chatbots that help other people understand their feelings. The page on [posting a comment safely](posting-a-comment-safely.md) walks through how to share in a way that feels safe, including checking a comment against core values and rehearsing harsh replies with a chatbot first.
 - **Keep private writing private:** a person can keep their notebook somewhere others won't read it, so the person can write freely without fear of being judged.
+- **When there's nobody to read the pages:** a person can read part of what they wrote to a warmline volunteer, or bring it to a free support group, and [when there is nobody to call](when-there-is-nobody-to-call.md) lists the places where listeners can be found.
 
 ## How this research could be misused and how to answer misuse:
 

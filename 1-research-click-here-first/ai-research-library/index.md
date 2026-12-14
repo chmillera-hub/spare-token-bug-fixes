@@ -4,6 +4,7 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [When there is nobody to call](when-there-is-nobody-to-call.md) lays out what a person with no one can actually do, from a warmline or chatbot tonight to asking hospitals, libraries, and police for social workers to returning to the same weekly meal until people learn their name.
 - [Looked at as though air](looked-at-as-though-air.md) starts from an experiment where strangers who got eye contact felt less disconnected than strangers who were looked past, and sits with what being looked through hundreds of times a day does to a person.
 - [Nowhere to use the bathroom](nowhere-to-use-the-bathroom.md) starts from research showing American public restrooms have declined for decades and more than half of Atlanta's public restrooms weren't accessible, and names who holds the keys.
 - [Discharged from the hospital to the sidewalk](discharged-to-the-sidewalk.md) starts from research showing medical respite beds cut readmissions for patients without homes yet remain rare, and gives patients words to say before being sent out.

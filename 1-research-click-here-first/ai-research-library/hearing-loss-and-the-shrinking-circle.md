@@ -29,6 +29,7 @@ One extreme says hearing loss is just part of aging and nothing needs to be done
 - **Speak in ways that include everyone:** family and friends can face the person, lower background noise, and slow down, so conversation stays open.
 - **Let the person choose:** some people want hearing aids and some prefer other ways of communicating, and each choice deserves respect.
 - **Written words as a doorway:** a person who struggles to hear can still talk deeply through text messages, written letters, or by typing feelings to an AI chatbot, since reading and writing don't depend on hearing. Chat companies may store what gets typed, so leaving out addresses and full names keeps a person safer.
+- **When the circle has already emptied out:** an older person with nobody left can ask the agency on aging or a senior center about phone companionship programs and regular group meals, text a warmline if speech is hard to hear, and keep returning to the same senior center so the staff and regulars learn their name. The page on [when there is nobody to call](when-there-is-nobody-to-call.md) covers each rung.
 
 ## If the money runs out:
 

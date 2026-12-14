@@ -28,6 +28,7 @@ One extreme says support should end at 18 because adults should take care of the
 - **Extend care and housing to 21 or beyond:** states can let people stay in care or get housing help longer, so leaving care looks more like the gradual launch other young adults get from families.
 - **Housing that comes with a person, not a program:** a guaranteed apartment and a mentor who stays for years can do more than a short program that ends after six months.
 - **Let each person choose their people:** support works best when the person leaving care picks the adults they trust, whether a former foster parent, a teacher, or someone else who knows their heart.
+- **When no steady adult exists yet:** a person leaving care with no one to call can start tonight with a warmline or a chatbot, then ask the state child welfare office or 211 for a case manager or mentoring program for people with a foster care history, and keep showing up at the same drop-in center or meal each week so familiar faces can form. [When there is nobody to call](when-there-is-nobody-to-call.md) walks through each step with the words to say.
 
 ## If the money runs out:
 

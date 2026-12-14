@@ -34,6 +34,7 @@ One extreme says a frightened person should never post anything online. The othe
 - **A request you can't meet without risking your own home:** the most useful thing a stretched reader can give might be a phone number. 211 finds food pantries and open beds and rent help, 911 is for emergencies where someone could die, including going without food or shelter after 211 came up empty, and 988 is for anyone who wants to end their life. The people answering those lines sit on resources far beyond one household, while a reader who gives away rent could face the sheriff next. [The money page's section on being asked for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) covers what to say and what to do when the person answers that they already called.
 - **Talk it through afterward:** a person who feels shaken by a reply can talk it through with a chatbot or a trusted person, so the sting gets processed instead of carried alone.
 - **Protect physical safety first:** if a reply threatens the person or asks where they live, the person can screenshot it, block the account, report it to the platform, and tell someone they trust offline.
+- **When there's no trusted person to talk it through with:** a person shaken by a reply can call a warmline, talk with a chatbot, and use [when there is nobody to call](when-there-is-nobody-to-call.md) to start finding people they can trust.
 
 ## How this research could be misused and how to answer misuse:
 

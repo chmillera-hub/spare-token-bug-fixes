@@ -29,6 +29,7 @@ One extreme says libraries should be only for reading and should remove anyone w
 - **Rules that don't target people without homes:** library boards can review rules about bags and sleeping to make sure they don't punish people for having nowhere else to go.
 - **Conversation spaces:** libraries can host open conversation groups where anyone can share their thoughts, so the library meets the need for deep conversation as well as warmth.
 - **The smallest doorway inside the library:** a person using a library computer can leave a thoughtful comment online or talk through their feelings with an AI chatbot, so the spark of deep conversation stays alive. A stranger might answer unkindly and a chatbot company might keep a record of the chat, so blocking cruel replies and holding back names and addresses keeps a person safer, and the page on [posting a comment safely](posting-a-comment-safely.md) walks through each step.
+- **When the library is the only place a person goes:** a person can ask the front desk whether the library has a social worker, a conversation group, or a resource day, and go back to the same group every week, since familiar faces are often how connection starts. [When there is nobody to call](when-there-is-nobody-to-call.md) covers the rest.
 
 ## If the money runs out:
 
