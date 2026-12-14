@@ -4,6 +4,8 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Eviction records follow people even when they win](eviction-records-follow-people.md) starts from a study where tenants who won their eviction cases were still denied homes because of the filing and names the screening company leaders and lawmakers who could seal those records.
+- [Three days to grieve](three-days-to-grieve.md) starts from surveys finding most employers give three to five days of bereavement leave and explores what grief needs instead, including leave for chosen family and company that stays.
 - [Family caregivers carrying the work alone](family-caregivers-carrying-it-alone.md) starts from a report finding 63 million Americans give ongoing care and one in five caregivers can't afford food and names how praise without pay leaves caregivers alone and hungry.
 - [Power and heat shut off for unpaid bills](power-and-heat-shut-off.md) starts from a federal report counting about 13.4 million electricity shutoffs in 2024 and names the utility executives and regulators who choose shutoff policies and what a person can do before and after a final notice.
 - [Medical debt and the fear of getting care](medical-debt-and-the-fear-of-getting-care.md) starts from a survey finding about one in four Americans or their families owe medical debt and explains how a person can get care first and use financial assistance policies and legal protections.
