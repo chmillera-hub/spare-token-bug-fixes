@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 14 December 2026 (thirty-third run, started by the author's request): added three pages following rules 1 through 29 on homelessness after prison and veterans' loneliness and loneliness among disabled adults. Folder size after the run: about 615 KB out of the 100 MB cap.
 - 14 December 2026 (thirty-second run, started by the author's request): added three pages following rules 1 through 29 on family estrangement and solo agers and tears that draw support. Folder size after the run: about 594 KB out of the 100 MB cap.
 - 14 December 2026 (thirty-first run, started by the author's request): added rule 29 and pages on what to do after the door closes and on being awake at 3 in the morning and alone. Added a section on when a neighbor says no to the page about strangers on the same street, and added a step about the hurt after a no, worded four different ways, to fifteen pages that ask people to reach out. Folder size after the run: about 573 KB out of the 100 MB cap.
 - 14 December 2026 (thirtieth run, started by the author's request): added three pages following rules 1 through 28 on overdose deaths that happen alone and disappearing gathering places and loneliness at work. Folder size after the run: about 549 KB out of the 100 MB cap.

@@ -1427,6 +1427,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Disabled and left out](disabled-and-left-out.md) starts from a study finding about two thirds of working-age disabled adults experience severe loneliness and names the barriers others build that keep disabled people outside the circle.
+- [Coming home from service](coming-home-from-service.md) starts from studies finding most veterans feel lonely at least sometimes and few use connection programs, and sits with veterans who lost their whole circle when they left.
+- [Out of prison with nowhere to go](out-of-prison-with-nowhere-to-go.md) starts from a report finding people released from prison are nearly 10 times more likely to be homeless, and names the loop between locked-out housing and new cages.
 - [Tears that call people closer](tears-that-call-people-closer.md) starts from a 41-country study finding tears make people more willing to offer support, and asks why so many people, especially men, learned to hide them.
 - [Growing old with no one to call](growing-old-with-no-one-to-call.md) starts from surveys of older adults with no spouse and no children who fear dying alone, and lays out a just-in-case circle and written plans.
 - [Cut off from family](cut-off-from-family.md) starts from a national survey finding 27 percent of Americans are estranged from a relative, and honors both the grief and the protective choice of stepping away.
