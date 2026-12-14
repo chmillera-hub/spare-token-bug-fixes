@@ -6,6 +6,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Read the burial service](dracula-read-the-burial-service.md) is a deep dive on Mina asking her husband to read her funeral service while she's alive, so his voice will be in her memory forever, with an imagined continuation where each friend tells her what she has meant to them.
+- [A kitten I can play with](dracula-a-kitten-i-can-play-with.md) is a deep dive on Renfield begging his doctor for a kitten to play with, teach, and feed, a request tangled with loneliness that the doctor read only as a symptom, with an imagined continuation where the doctor asks him to explain it fully.
+- [Neither chick nor child](dracula-neither-chick-nor-child.md) is a deep dive on an old lawyer with no family left inviting the young couple he watched grow up to make their home with him, with an imagined continuation where his house fills with a whole village.
 - [We call him Quincey](dracula-we-call-him-quincey.md) is a deep dive on the novel's closing note, about a little boy whose bundle of names ties together every friend who stood by his parents, with an imagined continuation where each friend tells him one piece of the story.
 - [Now that I know](dracula-now-that-i-know.md) is a deep dive on Jonathan discovering that the doubt about whether his memories were real, not the monster, is what had broken him, with an imagined continuation where he writes to others who have never been believed.
 - [Is there anybody there?](dracula-is-there-anybody-there.md) is a deep dive on Lucy calling into a dark, silent hallway on her last night and closing the door so she won't wake her mother, with an imagined continuation where a sleepless maid answers.
