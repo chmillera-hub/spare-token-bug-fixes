@@ -2711,6 +2711,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Guard him, and give me peace](dracula-guard-him-and-give-me-peace.md) is a deep dive on Lucy's last words, when her gentle self returns after a strange voice calls Arthur to kiss her, and she asks the old doctor to protect the man she loves, with an imagined continuation where she tells Arthur the truth herself.
+- [Not the last](dracula-not-the-last.md) is a deep dive on Arthur offering the last drop of his blood for Lucy and Van Helsing answering with a gentle joke, "not the last," with an imagined continuation where Arthur discovers what he can give every day without giving himself away.
+- [Gifts on the coach](dracula-gifts-on-the-coach.md) is a deep dive on mountain villagers pressing gifts and blessings on a foreign stranger heading into danger, with an imagined continuation where one passenger asks him to write every week and keeps her promise when the letters stop.
 - [Read the burial service](dracula-read-the-burial-service.md) is a deep dive on Mina asking her husband to read her funeral service while she's alive, so his voice will be in her memory forever, with an imagined continuation where each friend tells her what she has meant to them.
 - [A kitten I can play with](dracula-a-kitten-i-can-play-with.md) is a deep dive on Renfield begging his doctor for a kitten to play with, teach, and feed, a request tangled with loneliness that the doctor read only as a symptom, with an imagined continuation where the doctor asks him to explain it fully.
 - [Neither chick nor child](dracula-neither-chick-nor-child.md) is a deep dive on an old lawyer with no family left inviting the young couple he watched grow up to make their home with him, with an imagined continuation where his house fills with a whole village.

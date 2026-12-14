@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2909,
- "total_bytes": 378802174,
+ "file_count": 2912,
+ "total_bytes": 378836514,
  "files": [
   {
    "path": ".gitignore",
@@ -278,6 +278,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/doors-doors-doors-everywhere.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/dracula-a-kitten-i-can-play-with.md",
+   "title": "A kitten I can play with",
+   "bytes": 11032,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-a-kitten-i-can-play-with.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-a-kitten-i-can-play-with.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
    "title": "A stranger in a strange land",
    "bytes": 12128,
@@ -368,6 +377,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-mine-own-boy.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/dracula-neither-chick-nor-child.md",
+   "title": "Neither chick nor child",
+   "bytes": 11131,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-neither-chick-nor-child.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-neither-chick-nor-child.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/dracula-never-see-your-sweet-face-again.md",
    "title": "Never see your sweet face again",
    "bytes": 11144,
@@ -411,6 +429,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-rarer-than-a-lover.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-rarer-than-a-lover.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/dracula-read-the-burial-service.md",
+   "title": "Read the burial service",
+   "bytes": 11011,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-read-the-burial-service.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/dracula-read-the-burial-service.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-see-each-other-asleep.md",
@@ -604,7 +631,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 29636,
+   "bytes": 30523,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -649,7 +676,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 18025,
+   "bytes": 18304,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
