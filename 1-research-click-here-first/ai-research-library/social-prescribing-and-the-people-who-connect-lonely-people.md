@@ -31,6 +31,12 @@ One extreme says a referral to a group fixes loneliness, so the clinic can move 
 - **Keep checking in:** a link worker or friend who follows up after weeks keeps the person from feeling handed off.
 - **Fund the places people are sent:** officials who cut community centers and libraries leave link workers nowhere to send people, so keeping those places funded keeps the program meaningful.
 
+## If the money runs out:
+
+- **When the lonely person is also out of money:** a referral to an art class doesn't help a person facing hunger or eviction, so a link worker can help first with applications for food stamps and Medicaid and General Assistance and emergency rental help, because loneliness and fear of losing a home often arrive together.
+- **When a group activity costs money:** fees and bus fare can keep a person with no money out of every activity a link worker suggests, so a link worker can ask the program's funders to cover those costs, since asking a person with nothing to pay shuts them out.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"We gave them a referral, so their loneliness is handled":** clinics or officials could treat a single referral as a complete answer and stop paying attention. The answer: the evidence shows effects that are small to moderate and depend heavily on skilled link workers who build relationships, so a referral without ongoing human support may change little.
@@ -40,6 +46,7 @@ One extreme says a referral to a group fixes loneliness, so the clinic can move 
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.
 - [Shared housing that works like a village](shared-housing-that-works-like-a-village.md) describes living arrangements where trust grows through daily life.
 

@@ -39,6 +39,7 @@ One extreme says the study proves fear is silly, so a lonely person should pour 
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [The emotional framework folder](../emotional-framework) describes what fear and loneliness and other emotions signal and what each emotion needs.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 

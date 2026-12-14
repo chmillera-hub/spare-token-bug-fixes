@@ -31,6 +31,12 @@ One extreme says wellness programs fix worker health, so nothing else needs to c
 - **Make time for connection:** paid time for coworkers to talk about real things builds the trust that eases loneliness at work.
 - **Protect workers who speak up:** a worker who names a harmful condition should face no retaliation, so honesty doesn't put their paycheck and their home at risk.
 
+## If the money runs out:
+
+- **When hours get cut or a job ends:** a person can apply for unemployment insurance the same week, and also apply for food stamps with seven-day expedited service and Medicaid, because a wellness program doesn't pay rent and a lost paycheck can lead to eviction within a couple of months.
+- **Asking upward:** the employer's leaders chose the hours and the layoffs, so a worker can ask them in writing for severance pay and extended health coverage, and the officials who run unemployment insurance hold the public's money for exactly that moment.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"We offer a wellness program so worker health is the workers' job now":** employers could point to the program to deflect requests for better pay, hours, or staffing. The answer: careful trials found these programs had no significant effect on measured health, so the program can't stand in for the conditions employers control.
@@ -39,6 +45,7 @@ One extreme says wellness programs fix worker health, so nothing else needs to c
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions such as work hours and housing shape loneliness.
 - [Touch starvation and why touch only helps inside trust and consent](touch-starvation-and-why-affectionate-touch-matters.md) explains why a health benefit never overrides a person's boundary.
 

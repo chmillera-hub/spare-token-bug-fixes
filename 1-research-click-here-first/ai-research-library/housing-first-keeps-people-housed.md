@@ -32,6 +32,13 @@ One extreme says housing should be earned through sobriety and good behavior fir
 - **Follow up for years:** keep checking in long after the first year, so a slip doesn't turn into losing the home.
 - **Ask officials for homes:** the approach depends on available apartments, so leaders choosing to build and fund affordable housing decide how many people Housing First can reach.
 
+## If the money runs out:
+
+- **While waiting for a Housing First apartment:** many programs have waiting lists, so a person can apply for food stamps and Medicaid and General Assistance at the same time, because those benefits keep a person fed and treated while the housing list moves.
+- **When the program's money runs out:** a tenant in a Housing First apartment who loses a subsidy can stay in the home until a judge rules, and can ask the program staff in writing to find other rental help first, because the program exists to keep people housed.
+- **When there are no beds tonight:** if 211 has no shelter beds, a person can go to a hospital emergency department and say plainly that a night outside puts their life in danger, and ask for the name of each person who says the person can't stay.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"Housing First means just handing out apartments with no support":** officials could cut the support services while keeping the label. The answer: the evaluations describe permanent homes paired with voluntary support shaped by each person, so cutting support changes the program the research studied.
@@ -40,6 +47,7 @@ One extreme says housing should be earned through sobriety and good behavior fir
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers keeping people in the homes they already have.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 

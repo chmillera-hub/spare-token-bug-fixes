@@ -31,6 +31,13 @@ One extreme says rent is a private deal between tenant and landlord, so nobody e
 - **Ask officials what they are building:** asking city leaders how many homes affordable to people earning under $30000 they approved this year keeps their choices visible.
 - **Name the people who set rents:** saying "the owner raised the rent" instead of "rent went up" keeps the responsibility with the person making the choice.
 
+## If the money runs out:
+
+- **When 250 dollars a month is all that's left:** a person with about 250 dollars left after rent can't cover food and heat and a phone, so the first step is applying for food stamps with seven-day expedited service and calling 211 for heating help, because those programs cover the costs that the leftover money can't.
+- **When rent itself can't be paid:** a person who falls behind can stay in the home until a judge rules and a sheriff carries out the order, because a landlord changing the locks without a court order is illegal in the United States. So the steps are applying for emergency rental help right away, going to every court date, and asking legal aid for a free lawyer who can ask the judge for more time.
+- **Why asking friends to cover rent can backfire:** a friend with little money who pays another person's rent can fall behind on their own rent and face eviction themselves, so requests go upward to government rental programs and large charities first.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"Half of renters are burdened, so being burdened is normal":** officials or landlords could treat the record as the new normal and stop worrying. The answer: a burden that leaves a family with about $250 a month for food and everything else means skipped meals and untreated illness, so a common emergency is still an emergency.
@@ -40,6 +47,7 @@ One extreme says rent is a private deal between tenant and landlord, so nobody e
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers keeping families in their homes when eviction papers arrive.
 - [Cash with no strings attached and what people did with it](cash-with-no-strings-and-what-people-did-with-it.md) shows that people given extra cash spent more on rent and food.
 

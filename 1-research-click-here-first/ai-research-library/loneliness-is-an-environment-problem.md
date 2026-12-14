@@ -39,6 +39,7 @@ One extreme says loneliness is each person's own job to fix with more effort. Th
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Shared housing that works like a village](shared-housing-that-works-like-a-village.md) describes research on cohousing communities and loneliness.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 

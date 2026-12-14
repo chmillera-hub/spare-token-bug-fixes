@@ -4,6 +4,7 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) starts from research showing there is no federal cash safety net for adults without children and that General Assistance pays as little as 79 dollars a month, and lays out a step-by-step pathway that asks government offices and hospitals for help first and shows how a person can stay nonviolent and avoid a cage.
 - [Stepping away from social media and what people did instead](stepping-away-from-social-media.md) starts from experiments where people who deactivated Facebook spent more time offline and felt slightly better and honors online friendships as real while naming the company leaders who designed feeds for scrolling and builds a middle path between quitting and endless scrolling.
 - [Freezing to death outside](freezing-to-death-outside.md) starts from about 2520 American hypothermia deaths in 2023 and research showing most cold injuries among people without housing happen on ordinary cold days and names the choices about beds and warming centers and guards behind those deaths.
 - [Men losing close friends](men-losing-close-friends.md) starts from a survey finding the share of American men with no close friends rose from 3 to 15 percent since 1990 and answers why men learned to guard their hearts and how time and work hours shape friendship and builds a middle path for men to find people who know them.

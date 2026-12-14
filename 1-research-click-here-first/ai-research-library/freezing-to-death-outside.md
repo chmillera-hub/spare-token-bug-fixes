@@ -31,6 +31,13 @@ One extreme says people outside should be left alone because they chose that lif
 - **Stop chasing people from shelter:** let people stay in covered doorways overnight instead of sending guards to move them into the rain.
 - **Homes as the lasting answer:** permanent housing ends the nightly danger, so officials who fund housing prevent the deaths that warming centers only delay.
 
+## If the money runs out:
+
+- **When a person has no money for a room tonight:** calling 211 and asking for a shelter bed or warming center is the first step, and if 211 has none the next step is the nearest hospital emergency department, where a person can say plainly that a night in the cold puts their life in danger and ask for the name of each person who says the person can't stay.
+- **When the hospital discharges a person back outside:** a person can ask to speak with the hospital social worker and say that discharge means sleeping in the cold, and can return if symptoms of cold injury appear, such as numb fingers or confusion, since those are medical emergencies.
+- **Heating help for people still housed:** a person with a home whose heat is about to be shut off can call 211 for heating assistance, because a home without heat in winter can become as dangerous as the street.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"Most cases happen on mild days, so cold isn't the real problem":** officials could twist the Toronto finding to avoid opening more centers. The answer: the finding means people need warmth on ordinary cold nights too, which calls for more warming spaces rather than fewer.
@@ -39,6 +46,7 @@ One extreme says people outside should be left alone because they chose that lif
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) covers what happens when people sleeping outside face police instead of help.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers a proven path from the street into a permanent home.
 

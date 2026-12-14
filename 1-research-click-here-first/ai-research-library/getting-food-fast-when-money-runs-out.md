@@ -31,6 +31,13 @@ One extreme says food help exists everywhere, so nobody truly goes hungry and no
 - **Share what you learn:** tell a neighbor or post the hours of the nearest langar or pantry, because hunger often hides behind shame and one shared tip can reach someone who was too embarrassed to ask.
 - **Name the people who set the waits:** state officials and lawmakers decide waiting periods and paperwork rules, so asking them publicly why a hungry person must wait keeps the delay from looking like weather.
 
+## If the money runs out:
+
+- **When pantries are closed or empty:** a person with no food tonight can ask a grocery store manager out loud for food, for example by saying "I have no money and no food and I am hungry," because asking is never theft and some managers give away food that would otherwise be thrown out.
+- **When every door says no:** a person can go to a police station or hospital and say plainly "I am starving and every place I asked turned me away," and write down the name of each person who says no, because that record shows the person asked for help before anything else happened.
+- **Avoiding a cage over an apple:** some people who were turned away everywhere choose to eat what they need in a store, which carries a risk of arrest. The way to keep that risk as low as possible is to stay calm, not resist if police arrive, and say exactly why, while the full pathway works to make sure a person never reaches that point.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"There are food pantries everywhere so nobody really goes hungry":** officials or commentators could point to pantries and emergency benefits to argue that cutting food aid or wages causes no harm. The answer: pantry hours are limited and change often, expedited benefits can take up to 7 days, and every delay means real people going to bed hungry, so the existence of emergency help is evidence of how many people fall into hunger rather than proof that hunger is solved.
@@ -39,6 +46,7 @@ One extreme says food help exists everywhere, so nobody truly goes hungry and no
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Sources:

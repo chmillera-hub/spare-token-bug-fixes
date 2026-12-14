@@ -31,6 +31,12 @@ One extreme says shared housing fixes loneliness, so everyone should cram in wit
 - **Agree on how to leave kindly:** a community that plans how members can move out without being cut off protects people from being trapped.
 - **Push for affordable versions:** housing cooperatives and community land trusts can bring shared living within reach of people with little money when officials choose to fund them.
 
+## If the money runs out:
+
+- **When a member of a shared house runs out of money:** asking housemates who also have little money to cover rent can push them toward eviction too, so the house can help the person apply for food stamps and General Assistance and emergency rental help, and ask government offices and large charities first.
+- **Staying until a judge rules:** a member who falls behind still has the same legal protection as any tenant in the United States, so nobody can be locked out without a court order and a sheriff, and the household can use that time to find help rather than pushing the person out.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"Cohousing proves people should just live with more roommates":** landlords could use the language of community to justify packing more people into small spaces at high rents. The answer: the research describes residents who chose their community and share decisions and common space, so crowding people together without shared control lacks the trust and choice that made the communities less lonely.
@@ -39,6 +45,7 @@ One extreme says shared housing fixes loneliness, so everyone should cram in wit
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) describes how widespread loneliness is and why the cause sits in shared conditions.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 

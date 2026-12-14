@@ -41,6 +41,7 @@ One extreme says touch is healthy, so people should touch more and anyone who re
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Deep conversation with strangers and why hesitation makes sense](deep-conversation-with-strangers-goes-better-than-expected.md) explains why caution with people who haven't earned trust is protective.
 - [The emotional framework folder](../emotional-framework) describes what loneliness and fear signal and what each emotion needs.
 

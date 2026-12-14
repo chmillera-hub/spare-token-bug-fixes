@@ -39,6 +39,7 @@ One extreme says social media is toxic, so everyone should quit. The other extre
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.
 - [Men losing close friends](men-losing-close-friends.md) covers how online friendships can count as real friendships.
 

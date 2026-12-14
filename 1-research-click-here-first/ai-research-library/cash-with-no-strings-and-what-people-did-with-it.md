@@ -31,6 +31,13 @@ One extreme says cash solves poverty, so nothing else is needed. The other extre
 - **Measure what matters to people:** ask participants about fear, sleep, and relationships, not just hours worked.
 - **Ask lawmakers about bans:** asking state lawmakers why they forbid local programs keeps their choice visible.
 
+## If the money runs out:
+
+- **When the payments end or fall short:** a guaranteed income of a few hundred dollars a month can't cover rent above a thousand dollars, and every pilot program ends on a set date. So a person in a pilot can apply for food stamps and Medicaid and General Assistance while the payments still arrive, because applications take days or weeks and a person who waits until the last check has nothing in between.
+- **Does cash count against benefits:** some pilots arrange waivers so the cash doesn't cut a person's food stamps or Medicaid, and some don't. So asking the pilot staff in writing whether the payments will reduce other benefits protects a person from losing food money without warning.
+- **Asking upward when the cash runs out:** the people who ran the pilot and the officials who watched the results know the cash helped, so a person whose payments ended can write to those officials and ask plainly for the help to continue, because the study itself is evidence the help kept people fed and housed.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"They worked fewer hours, so cash makes people lazy":** officials or commentators could seize on the slightly lower work hours to block any guaranteed income. The answer: recipients stayed in the workforce, spent more on food and rent and on caring for family, and some used the breathing room to find better jobs or go back to school. A few fewer hours can mean a parent finally home with a child or a person resting enough to stay healthy.
@@ -40,6 +47,7 @@ One extreme says cash solves poverty, so nothing else is needed. The other extre
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) covers emergency food help.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers a housing approach that also removes conditions on help.
 

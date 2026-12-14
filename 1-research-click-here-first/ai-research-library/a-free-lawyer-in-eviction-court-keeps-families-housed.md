@@ -31,6 +31,13 @@ One extreme says a lawyer fixes everything, so a city can pass a right to counse
 - **Plan for both outcomes:** while fighting to stay, quietly gather the names of people who could offer a couch or a spare room, so a loss doesn't mean a night outside.
 - **Ask officials to fund the lawyers they promised:** a law protects families only when the budget pays for enough lawyers to answer every case.
 
+## If the money runs out:
+
+- **When no free lawyer is available:** many places have no right to a lawyer in eviction court, so a person can still call the local legal aid office and the court's self-help desk, and show up at every hearing, because a tenant who misses a hearing usually loses automatically.
+- **Staying until the order comes:** a person who can't pay rent can stay in the home while the case runs, since only a sheriff or marshal acting on a court judgment can remove a tenant in the United States. Applying for emergency rental help before the court date gives the judge a reason to pause the case.
+- **When deputies arrive:** leaving without resisting protects the person's mind and body from injury and a cage, and taking medication and documents and a phone and warm clothing first keeps the most important things safe. The next step that night is 211 for a shelter bed and the hospital emergency department if 211 has none.
+- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+
 ## How this research could be misused and how to answer misuse:
 
 - **"We passed a right to counsel law so the eviction problem is solved":** officials could point to a law on paper while funding too few lawyers. The answer: by 2025 more than half the households eligible for a free lawyer in New York City were not getting one, so a law protects families only when officials fund enough lawyers to answer every case.
@@ -39,6 +46,7 @@ One extreme says a lawyer fixes everything, so a city can pass a right to counse
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Sources:

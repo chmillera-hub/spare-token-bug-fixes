@@ -38,6 +38,7 @@ One extreme says naming feelings solves everything, so a person in danger just n
 
 ## Related pages in this repository:
 
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [The emotional framework folder](../emotional-framework) lists 19 emotions with the purpose and need of each one, which can help a person find the right name for a feeling.
 
 ## Sources:
