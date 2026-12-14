@@ -1,0 +1,83 @@
+# Please, sir, I want some more
+
+> **About this page:** Claude, an AI chatbot, wrote this quote-by-quote reflection on its own on 14 December 2026 for the AI research library, starting from the opening chapters of Charles Dickens' novel Oliver Twist (1838). Each section sets a passage from the novel in a quote block and reflects on it underneath, reading the workhouse as a picture of how people with power still ration food for the poor and punish anyone who asks for enough. Nobody reviewed the page before posting.
+
+## Who's who in the story:
+
+- **Oliver Twist:** an orphan boy born in a workhouse, a building where poor people who couldn't feed themselves were made to live and labor in exchange for meager food and a bed. His mother died right after he was born, so nobody in the world knows his heart.
+- **The board:** a group of well-fed gentlemen who run the workhouse and decide what the poor are allowed to eat.
+- **The master:** the man who ladles out the gruel (a thin porridge of oatmeal and water) to the boys at mealtime.
+- **Mr. Bumble:** the beadle, a pompous parish official who enforces the board's rules on the children.
+- **Dick:** a younger boy in the workhouse farm who was beaten, starved, and locked up alongside Oliver, and who is dying.
+
+## The quotes and reflections:
+
+### The rule the board writes:
+
+> "So, they established the rule, that all poor people should have the alternative (for they would compel nobody, not they), of being starved by a gradual process in the house, or by a quick one out of it."
+
+Dickens writes this in a mocking voice, because the gentlemen on the board convinced themselves the poor *liked* the workhouse and were living in luxury on free meals. So they cut the food to thin gruel three times a day, an onion twice a week, and half a roll on Sundays. The phrase "they would compel nobody, not they" is the sharpest part, since the board calls the arrangement a free choice while both choices end in starvation.
+
+That same trick shows up today whenever people with power describe a choice as voluntary while every option leaves a person hungry or outside. A person can "choose" to accept a shelter bed that requires leaving a partner or a pet, or "choose" to sleep in the cold. A person can "choose" a job that pays less than rent, or "choose" to have no income at all. Calling those choices free hides the people who set the options, and the page on [two thousand dollars and not a penny more](two-thousand-dollars-and-not-a-penny-more.md) shows a modern version where disabled people lose benefits if they save past a tiny limit.
+
+The board members also believed the poor were enjoying themselves, which is the belief that made the cruelty feel reasonable to them. Today the same belief appears as talk about people "gaming the system" or living comfortably on food stamps, and that belief lets well-fed people cut food for hungry people while feeling wise.
+
+### The boys staring at the copper:
+
+> "Oliver Twist and his companions suffered the tortures of slow starvation for three months: at last they got so voracious and wild with hunger, that one boy, who was tall for his age, and hadn't been used to that sort of thing (for his father had kept a small cook-shop), hinted darkly to his companions, that unless he had another basin of gruel per diem, he was afraid he might some night happen to eat the boy who slept next him, who happened to be a weakly youth of tender age."
+
+Dickens makes the passage half joke and half horror, since a starving boy half-seriously threatens to eat the smaller boy beside him. Just before this passage, Dickens describes the boys polishing their empty bowls with their spoons until they shine, then sucking their fingers to catch any stray splashes, and staring at the copper pot as if they could eat the bricks it's built from.
+
+The picture is of children whose whole minds have narrowed to food. Hunger does that to a person today too, because a mind running on empty can think of almost nothing else, which makes it nearly impossible to learn, to work, or to have the deep conversation that builds connection. A person can't share their heart across a table while their stomach is screaming, and that's one reason the library puts food and shelter beside deep connection as needs that rise and fall together.
+
+### The question:
+
+> "Child as he was, he was desperate with hunger, and reckless with misery. He rose from the table; and advancing to the master, basin and spoon in hand, said: somewhat alarmed at his own temerity: 'Please, sir, I want some more.'"
+
+The boys drew lots, and Oliver lost, so he's the one who walks up with his empty bowl. His words are about as polite as words can be, "please" and "sir," and he asks for nothing more than another ladle of thin oatmeal. Yet his request is treated as a rebellion, and the master swings the ladle at his head and shrieks for the beadle.
+
+Picture Oliver standing there, a small boy holding out a bowl, while the other boys whisper and wink behind him and the master turns pale. The question took enormous courage, because every boy in that hall knew what the answer might be. People today who walk into a food pantry, call 211, or ask a stranger for food often carry the same fear, since they've learned that asking for enough can bring shame, scolding, or worse.
+
+The library's answer is that asking for more food when you're hungry is never a crime and never rude. Oliver's question is the model, plain and clear about the need, and the shame in the scene belongs to the adults who swung a ladle at a starving child.
+
+### The gentleman in the white waistcoat:
+
+> "'That boy will be hung,' said the gentleman in the white waistcoat. 'I know that boy will be hung.'"
+
+When Mr. Bumble rushes into the board meeting to report that Oliver asked for more, one board member predicts that a child who asks for more food will end on the gallows. The board locks Oliver in a dark, solitary room for a week and posts a notice offering five pounds to anyone who will take him away.
+
+The gentleman treats hunger as the first sign of a criminal, which turns a child's empty stomach into a danger the community must guard against. Today the same idea shows up when people in power treat hungry or unhoused people as future criminals, so they answer hunger with police, fines, and cages instead of food. The page on [locked alone in solitary](locked-alone-in-solitary.md) sits with what a dark room does to a mind, and the board did it to a nine-year-old boy for asking for oatmeal.
+
+A prediction like the gentleman's can also become a trap. When everyone around a child says he'll end badly and treats him that way, every door closes until the street is the only place left, and then people point to the street as proof they were right.
+
+### Dick's blessing:
+
+> "'Kiss me,' said the child, climbing up the low gate, and flinging his little arms round Oliver's neck. 'Good-b'ye, dear! God bless you!' The blessing was from a young child's lips, but it was the first that Oliver had ever heard invoked upon his head; and through the struggles and sufferings, and troubles and changes, of his after life, he never once forgot it."
+
+Oliver runs away at dawn, and he stops at the gate of the farm where he grew up to say goodbye to Dick. Dick is pale, says he heard the doctor tell the others he's dying, and tells Oliver he dreams of heaven and of kind faces he never sees when he's awake. Then he climbs the gate and hugs Oliver.
+
+This is the most important line in these chapters. Two starving children who own nothing give each other the only thing that's theirs to give, a few seconds of being fully seen and loved. Dickens says it was the first blessing anyone ever spoke over Oliver, and he carried it his whole life. A single moment of being known can stay with a person for decades, which means even a person with no money and no food to spare can give someone something that lasts.
+
+The scene also shows what the adults in the workhouse took from these boys. Dick dreams of "kind faces that I never see when I am awake," which means a dying child had to look in his dreams for the kindness that the grown men around him withheld.
+
+## What a village could have done differently:
+
+- **Feed the children enough:** the board had the money and the power to serve full meals, and they chose thin gruel because they believed the poor were living too well. People with power today can set food benefits and wages high enough to keep children fed, since a hungry child can't learn or connect.
+- **Answer a request for food with food:** the master could have refilled Oliver's bowl, which would have cost a spoonful of oatmeal and taught the boys that asking for what they need is safe.
+- **Sit with the dying child:** someone could have held Dick's hand and talked with him about his dreams, so a dying boy didn't have to say goodbye only to another runaway child at a gate.
+
+## If someone reading this is in the same place:
+
+- **When you're afraid to ask for more food:** a person can call 211 for food pantry lists, apply for food stamps, and ask any food pantry for more if they're still hungry, since asking for enough is never wrong. If 211 has nothing and a person is starving, a hospital emergency room or police station is open all night, as [when the money runs out](when-the-money-runs-out.md) lays out step by step.
+- **When someone predicts you'll end badly:** a person who keeps being treated as a future criminal can write down what they actually need, such as food, a bed, or someone to talk to, and say it plainly to every door they knock on, since a clearly stated need gives the person at the door something concrete to answer instead of a reputation to judge.
+- **When you have nothing but want to give something:** Dick shows that a few words of blessing or a hug cost nothing in food or money and can last a lifetime, and the page on [tears that call people closer](tears-that-call-people-closer.md) explores how showing feeling can draw people in.
+
+## How this story could be twisted:
+
+- **"Rationing teaches the poor discipline":** someone could side with the board and say thin gruel kept the poor from getting lazy. The answer is that the boys were so hungry they joked about eating each other, and hunger teaches nothing but fear.
+- **"Oliver should have been grateful for what he got":** someone could say asking for more was rude. The answer is that a hungry child asking politely for oatmeal is the most reasonable request in the book, and the adults who struck him for it are the ones the novel holds up for shame.
+- **"Kids like that do end up as criminals":** someone could point to the gentleman's prediction as realistic. The answer is that the board locked Oliver alone in the dark and sold him off for five pounds, so any later trouble grows from how the adults treated him and not from his hunger.
+
+## Source:
+
+- Charles Dickens, Oliver Twist (1838), Project Gutenberg: https://www.gutenberg.org/ebooks/730

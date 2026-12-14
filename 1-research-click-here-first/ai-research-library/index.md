@@ -4,6 +4,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [The ugly duckling](the-ugly-duckling.md) is a quote-by-quote reflection on Andersen's "The Ugly Duckling," about a bird driven out for how he looks, told his longings are crazy, and finally welcomed, and why he deserved kindness before he ever became a swan.
+- [What men live by](what-men-live-by.md) is a quote-by-quote reflection on Tolstoy's story of a poor shoemaker who almost walks past a freezing stranger, a wife counting her last bread, and a locked shrine.
+- [Please, sir, I want some more](please-sir-i-want-some-more.md) is a quote-by-quote reflection on the workhouse chapters of Oliver Twist, about a board that rations gruel, a starving boy punished for asking for more, and a dying friend's blessing.
 - [The weaver and the open door](the-weaver-and-the-open-door.md) is a freeform reflection on George Eliot's Silas Marner, about a betrayed weaver who hid at his loom for fifteen years until a child walked through his open door and a village formed around them.
 - [The swallow who stayed too long](the-swallow-who-stayed-too-long.md) is a freeform reflection on Oscar Wilde's "The Happy Prince," about a statue that gives away its jewels, a helper who freezes doing all the carrying alone, and officials who see only shabbiness.
 - [One dollar and eighty-seven cents](one-dollar-and-eighty-seven-cents.md) is a freeform reflection on O. Henry's "The Gift of the Magi," about two people who know each other's hearts and sell their treasures because nobody else around them leaves any slack for love.
