@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2798,
- "total_bytes": 376871321,
+ "file_count": 2799,
+ "total_bytes": 376877252,
  "files": [
   {
    "path": ".gitignore",
@@ -9856,7 +9856,7 @@
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/README.md",
    "title": "Deep dives",
-   "bytes": 105288,
+   "bytes": 106260,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/README.md",
@@ -11805,6 +11805,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/suffering-open-problems.md"
+  },
+  {
+   "path": "1-research-click-here-first/social-media-vibes/deep-dives/superintelligence-functional-care-opt-in-safety-artificial-scarcity.md",
+   "title": "00 Latest Reflections: Superintelligence, Functional Care, Opt-In Safety, and Artificial Scarcity",
+   "bytes": 4959,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/deep-dives/superintelligence-functional-care-opt-in-safety-artificial-scarcity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/social-media-vibes/deep-dives/superintelligence-functional-care-opt-in-safety-artificial-scarcity.md"
   },
   {
    "path": "1-research-click-here-first/social-media-vibes/deep-dives/survival-laws-nonviolence-and-connection.md",
