@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 14 December 2026 (thirtieth run, started by the author's request): added three pages following rules 1 through 28 on overdose deaths that happen alone and disappearing gathering places and loneliness at work. Folder size after the run: about 549 KB out of the 100 MB cap.
 - 14 December 2026 (twenty-ninth run, started by the author's request): added rule 28 and a page on why a hospital bill is never a reason to stay outside, and added a section or step pointing to it, worded four different ways, on sixteen pages that send people to hospitals. Folder size after the run: about 527 KB out of the 100 MB cap.
 - 14 December 2026 (twenty-eighth run, started by the author's request): added rule 27 and a page on what to do when the hospital or police station is dismissive, and added a section or step pointing to it, worded four different ways, on fifteen pages that send people to hospitals or police stations. Folder size after the run: about 509 KB out of the 100 MB cap.
 - 14 December 2026 (twenty-seventh run, started by the author's request): added three pages following rules 1 through 26 on knowing neighbors and multigenerational homes and meeting a partner online. Folder size after the run: about 490 KB out of the 100 MB cap.
