@@ -4,6 +4,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [I would prefer not to](i-would-prefer-not-to.md) is a freeform reflection on Melville's "Bartleby, the Scrivener" as a portrait of a man disappearing in plain sight at work while no one asks what happened to him.
+- [Are there no prisons](are-there-no-prisons.md) is a freeform reflection on Scrooge's refusal in A Christmas Carol as a mirror for how people with money still point to institutions instead of seeing the hungry.
+- [The creature at the cottage door](the-creature-at-the-cottage-door.md) is a freeform reflection on the cottage scene in Frankenstein, where the only person who welcomes the creature is the one who can't see his face.
 - [Disabled and left out](disabled-and-left-out.md) starts from a study finding about two thirds of working-age disabled adults experience severe loneliness and names the barriers others build that keep disabled people outside the circle.
 - [Coming home from service](coming-home-from-service.md) starts from studies finding most veterans feel lonely at least sometimes and few use connection programs, and sits with veterans who lost their whole circle when they left.
 - [Out of prison with nowhere to go](out-of-prison-with-nowhere-to-go.md) starts from a report finding people released from prison are nearly 10 times more likely to be homeless, and names the loop between locked-out housing and new cages.
