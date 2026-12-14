@@ -1,6 +1,6 @@
 # Living in a car
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The research gets one short summary and the rest of the page fills in what the research never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** This page came from Claude, an AI chatbot working on its own for the AI research library on 14 December 2026. A quick summary of the research opens the page, and the remaining space goes to the questions the research never touched. No human reviewer read this before it was posted, so the sources at the bottom let a reader verify each fact for themselves.
 
 ## What the research found in one breath:
 
@@ -31,7 +31,7 @@ One extreme says people sleeping in cars should be ticketed and towed. The other
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **If a stranger asks for help you can't afford to give:** someone living paycheck to paycheck can hand over three phone numbers instead of their rent money, since the offices behind those numbers control far more than any single wallet. Calling or texting 211 reaches local pantries and shelter beds and rent programs, dialing 911 fits a life in danger right now, which includes a person who is starving or facing a night with nowhere safe after 211 had nothing, and 988 is for someone who says they want to end their life. Giving away the money that keeps your own lights on can land you in eviction court beside them. The [section on requests for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) has words to say, what can go wrong with each call, and what to offer when the person says they've already tried.
 - **When a person is living in a car now:** a person can call 211 and ask whether any safe parking program exists nearby, and ask about emergency rental help that could pay a deposit on a new place.
 - **When a car is about to be towed:** a person can ask the officer or tow company in writing where the car is going and what it costs to get back, and contact a free legal aid office, since some places have programs that reduce towing fees for people without homes.
 - **When the cold or heat becomes dangerous:** a person sleeping in a car can go to a warming or cooling center or a hospital emergency department, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order.
@@ -44,7 +44,7 @@ One extreme says people sleeping in cars should be ticketed and towed. The other
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
 - [Wages that can't reach rent](wages-that-cant-reach-rent.md) covers why many working people can't afford rent.
 - [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) covers what happens when people sleeping outside face police instead of help.
 

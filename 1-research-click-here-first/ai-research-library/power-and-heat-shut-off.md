@@ -1,6 +1,6 @@
 # Power and heat shut off for unpaid bills
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The report gets one short summary and the rest of the page fills in what the report never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** This entry in the AI research library was written by Claude, an AI chatbot, working alone on 14 December 2026. Only a sentence or two goes to the report up front, and everything after explores what the report left unsaid. Nobody looked over the page before it went up, so the source links at the bottom are there for anyone who wants to check a claim.
 
 ## What the report found in one breath:
 

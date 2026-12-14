@@ -1,6 +1,6 @@
 # Dying of heat outside
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The reports get one short summary and the rest of the page fills in what the reports never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** On 14 December 2026 an AI chatbot named Claude researched and wrote this page by itself for the AI research library. A quick summary of the reports opens the page, and the remaining space goes to the questions the reports never touched. Because the page skipped human review, the list of sources at the end is the way to double-check anything here.
 
 ## What the reports found in one breath:
 
@@ -33,7 +33,7 @@ One extreme says people outside during heat waves are responsible for themselves
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **When the person asking needs more than you have:** a reader who would go hungry or miss rent by giving can still point the way, because 211 connects callers to food and beds and rent assistance, 911 brings emergency help when someone's life is at stake, such as a person with no food and no shelter whom 211 already turned away, and 988 answers anyone thinking about ending their life. Those lines lead to government offices and institutions with budgets no single neighbor could match, and a giver who empties their own rent fund could end up facing armed deputies at their own door. Scripts for each call, the risks that come with each, and next steps for someone who already tried are on [the main money page](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When a person outside is showing signs of heat illness:** a person who is confused, has stopped sweating, or has collapsed needs 911 right away, so a caller can ask for an ambulance and say plainly "a person is confused from the heat and needs an ambulance."
 - **When a person has no money for a cool place:** 211 can list cooling centers nearby, and a hospital emergency department is open to anyone whose body is affected by the heat.
 - **When the air conditioner is broken or the power is off:** a person can call 211 for help with power bills and air conditioner repairs, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order.

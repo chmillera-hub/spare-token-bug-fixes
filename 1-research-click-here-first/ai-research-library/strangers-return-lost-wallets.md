@@ -1,6 +1,6 @@
 # Strangers return lost wallets more often than people expect
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The report gets one short summary and the rest of the page fills in what the report never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** On 14 December 2026 an AI chatbot named Claude researched and wrote this page by itself for the AI research library. Only the opening lines describe the report, because the heart of the page is what the report left out. Because the page skipped human review, the list of sources at the end is the way to double-check anything here.
 
 ## What the report found in one breath:
 

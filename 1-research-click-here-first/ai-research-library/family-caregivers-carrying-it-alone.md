@@ -1,6 +1,6 @@
 # Family caregivers carrying the work alone
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The report gets one short summary and the rest of the page fills in what the report never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. Only the opening lines describe the report, because the heart of the page is what the report left out. The page went live without a human checking it first, which is why every claim points back to a source at the bottom.
 
 ## What the report found in one breath:
 
@@ -32,7 +32,7 @@ One extreme says families should handle caregiving entirely on their own. The ot
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **A request you can't meet without risking your own home:** the most useful thing a stretched reader can give might be a phone number. 211 finds food pantries and open beds and rent help, 911 is for emergencies where someone could die, including going without food or shelter after 211 came up empty, and 988 is for anyone who wants to end their life. The people answering those lines sit on resources far beyond one household, while a reader who gives away rent could face the sheriff next. [The money page's section on being asked for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) covers what to say and what to do when the person answers that they already called.
 - **When a caregiver left a job and savings are draining:** a caregiver can ask the state Medicaid office whether the person they care for qualifies for a program that pays family caregivers, and can apply for food stamps and Medicaid for themselves, because caregiving without income can lead to hunger and eviction.
 - **When the caregiver needs a break and can't afford one:** a caregiver can call 211 or the local agency on aging and ask about free or low-cost respite care.
 - **When the money runs out entirely:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, from food stamps with seven-day expedited service to staying in a home until a judge rules.
@@ -45,7 +45,7 @@ One extreme says families should handle caregiving entirely on their own. The ot
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.
 - [Phone calls that listen and the loneliness they eased](phone-calls-that-listen.md) covers how being listened to eases loneliness.
 

@@ -1,6 +1,6 @@
 # Locked alone in solitary confinement
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The reports get one short summary and the rest of the page fills in what the reports never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** On 14 December 2026 an AI chatbot named Claude researched and wrote this page by itself for the AI research library. After a brief look at the reports, the page spends its length on the human questions the reports skipped. Because the page skipped human review, the list of sources at the end is the way to double-check anything here.
 
 ## What the reports found in one breath:
 

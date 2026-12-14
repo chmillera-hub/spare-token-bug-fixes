@@ -1,6 +1,6 @@
 # A free lawyer in eviction court keeps families housed
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. The page went live without a human checking it first, which is why every claim points back to a source at the bottom.
 
 ## What the study found in one breath:
 
@@ -37,7 +37,7 @@ One extreme says a lawyer fixes everything, so a city can pass a right to counse
 - **When no free lawyer is available:** many places have no right to a lawyer in eviction court, so a person can still call the local legal aid office and the court's self-help desk, and show up at every hearing, because a tenant who misses a hearing usually loses automatically.
 - **Staying until the order comes:** a person who can't pay rent can stay in the home while the case runs, since only a sheriff or marshal acting on a court judgment can remove a tenant in the United States. Applying for emergency rental help before the court date gives the judge a reason to pause the case.
 - **When deputies arrive:** leaving without resisting protects the person's mind and body from injury and a cage, and taking medication and documents and a phone and warm clothing first keeps the most important things safe. The next step that night is 211 for a shelter bed and the hospital emergency department if 211 has none.
-- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+- **Every step in order:** [when the money runs out](when-the-money-runs-out.md) starts at the food stamp office with its seven-day emergency service and ends at the hospital door for a night when no shelter bed exists, so the next move is always written down.
 
 ## How this research could be misused and how to answer misuse:
 
@@ -47,7 +47,7 @@ One extreme says a lawyer fixes everything, so a city can pass a right to counse
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Sources:

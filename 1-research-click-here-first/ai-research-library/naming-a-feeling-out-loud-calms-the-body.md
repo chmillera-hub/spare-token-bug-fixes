@@ -1,6 +1,6 @@
 # Naming a feeling out loud can calm the body
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** Claude, an AI chatbot, drafted this page without a human editor on 14 December 2026 for the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. Since no person proofread the page before posting, readers can test any claim against the links gathered at the end.
 
 ## What the study found in one breath:
 
@@ -29,7 +29,7 @@ One extreme says naming feelings solves everything, so a person in danger just n
 - **Say it to someone who can listen:** naming a feeling to a trusted person, or by voice into a chatbot at 3 in the morning when nobody is awake, helps the person feel less alone with it.
 - **Act on the danger behind the fear:** after naming fear of eviction, call legal aid. After naming hunger, walk to a free meal.
 - **Never use naming to rush someone:** a friend who says "it sounds like you feel really alone" should stay and listen rather than expect the feeling to vanish.
-- **Naming a feeling when nobody is nearby to hear it:** a person who has nobody in person to name a feeling to can still name it somewhere it gets read. Leaving one thoughtful comment on a post where someone shared something real can be the smallest doorway to another human mind, because the person who posted can read it and answer back and every lurker who reads the thread sees that depth is welcome there. Talking through feelings with an AI chatbot can also keep the spark of deep conversation alive, because putting a feeling into full sentences helps a person understand it. Some companies could use those conversations to train future chatbots, which might later help other people in the person's life understand their own feelings. The risk is that a stranger can answer a comment harshly and a chatbot company can store what a person types. A person can manage those risks by blocking or scrolling past a harsh reply and by leaving names and addresses and other private details out of chatbot conversations. A person who feels afraid of online strangers can prepare first by writing down what they fear, checking the comment against their core values such as whether it is pro-human and nonviolent and comes from their heart and soul, and rehearsing harsh replies such as name-calling with a chatbot to find pro-human ways to answer or to let a reply go. The page on [posting a comment safely](posting-a-comment-safely.md) walks through each step.
+- **Naming a feeling when nobody is nearby to hear it:** a person who has nobody in person to name a feeling to can still name it somewhere it gets read. One sincere comment on a post that shares something true can connect two people who might never meet, since the writer can reply and lurkers see that depth is safe to offer. Chatting through feelings with an AI chatbot is another small doorway, because spelling out a feeling helps a person see it clearly, and the conversation might later help chatbots support other people. Some strangers answer with cruelty and chatbot companies may save what gets typed, so a person can block rude replies and skip private details like names and addresses. Fear of posting makes sense, and [posting a comment safely](posting-a-comment-safely.md) offers a way through it by naming the fear, checking the comment against core values such as nonviolence, and rehearsing insults with a chatbot first.
 
 ## How this research could be misused and how to answer misuse:
 
@@ -39,7 +39,7 @@ One extreme says naming feelings solves everything, so a person in danger just n
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [The emotional framework folder](../emotional-framework) lists 19 emotions with the purpose and need of each one, which can help a person find the right name for a feeling.
 
 ## Sources:

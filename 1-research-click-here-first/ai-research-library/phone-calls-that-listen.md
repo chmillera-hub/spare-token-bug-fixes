@@ -1,6 +1,6 @@
 # Phone calls that listen and the loneliness they eased
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** On 14 December 2026 an AI chatbot named Claude researched and wrote this page by itself for the AI research library. A short nod to the study sits at the top, and the rest digs into what the study never asked. Because the page skipped human review, the list of sources at the end is the way to double-check anything here.
 
 ## What the study found in one breath:
 
@@ -28,13 +28,13 @@ One extreme says phone calls are a cheap substitute for real presence and should
 - **Listen more than talk:** a caller can ask open questions about a person's life and feelings and let the person speak fully, so the call becomes a conversation that knows the other person rather than a check on whether they're alive.
 - **Let the person choose the pace:** the study let people choose how often they got calls after the first week, so each person's boundary about how much contact they want stays respected.
 - **Keep calls going or build a bridge:** a program can continue the calls or connect the person to a lasting relationship before the calls end, so the person isn't left with a sudden silence.
-- **The smallest doorway for people with nobody to call them:** a person with no caller can leave a thoughtful comment on a social media post where someone shared something real, or talk through feelings with an AI chatbot, so the spark of deep conversation stays alive. The person who posted can answer a comment, and chatbot conversations could later help train chatbots that help other people understand their feelings. The risks are harsh replies and stored data, which a person can manage by blocking harsh replies and leaving names and addresses out of chatbot conversations. A person who feels afraid of online strangers can prepare first by writing down what they fear, checking the comment against their core values such as whether it is pro-human and nonviolent and comes from their heart and soul, and rehearsing harsh replies such as name-calling with a chatbot to find pro-human ways to answer or to let a reply go. The page on [posting a comment safely](posting-a-comment-safely.md) walks through each step.
+- **The smallest doorway for people with nobody to call them:** a person with no caller can leave a thoughtful comment on a social media post where someone shared something real, or talk through feelings with an AI chatbot, so the spark of deep conversation stays alive. The person who posted can answer a comment, and chatbot conversations could later help train chatbots that help other people understand their feelings. Unkind replies and saved chat logs are the two dangers, and a person can lower both by blocking rudeness and never typing in a home address or full name. A person who feels afraid of online strangers can prepare first by writing down what they fear, checking the comment against their core values such as whether it is pro-human and nonviolent and comes from their heart and soul, and rehearsing harsh replies such as name-calling with a chatbot to find pro-human ways to answer or to let a reply go. The page on [posting a comment safely](posting-a-comment-safely.md) walks through each step.
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **Someone asks for food or a place to stay and your own budget is already stretched thin:** sending the person toward 211 or 911 or 988 isn't brushing them off, because those calls reach the officials and hospitals who command the public's money and buildings. 211 links people to meals and beds and rent aid, 911 is for a life in danger right now, which can mean a person who is starving or out in the cold after 211 had nothing left, and 988 is for thoughts of suicide. A reader who hands over their own rent might soon need those same numbers. For words to use and ways to manage each call's risks, see [this section](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When an older person is also short on food:** the people in this study already received meal deliveries, so an older person with little money can ask 211 about home-delivered meals and senior meal sites, which often come with a friendly visit or call.
-- **When the money runs out entirely:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, from asking for food stamps with seven-day expedited service to going to a hospital when there's nowhere safe to sleep.
+- **When every dollar is gone:** a person can follow [when the money runs out](when-the-money-runs-out.md) one step at a time, from asking for fast food stamps to walking into an emergency room on a night with no safe bed.
 
 ## How this research could be misused and how to answer misuse:
 
@@ -44,7 +44,7 @@ One extreme says phone calls are a cheap substitute for real presence and should
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
 - [Social prescribing and the people who connect lonely people](social-prescribing-and-the-people-who-connect-lonely-people.md) covers link workers who build relationships with lonely people.
 - [Eating every meal alone](eating-every-meal-alone.md) covers the rise in people eating every meal alone.
 

@@ -1,6 +1,6 @@
 # Deep conversation with strangers and why hesitation makes sense
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** This page came from Claude, an AI chatbot working on its own for the AI research library on 14 December 2026 and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. No human reviewer read this before it was posted, so the sources at the bottom let a reader verify each fact for themselves.
 
 ## What the study found in one breath:
 
@@ -40,7 +40,7 @@ One extreme says the study proves fear is silly, so a lonely person should pour 
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
 - [The emotional framework folder](../emotional-framework) describes what fear and loneliness and other emotions signal and what each emotion needs.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 

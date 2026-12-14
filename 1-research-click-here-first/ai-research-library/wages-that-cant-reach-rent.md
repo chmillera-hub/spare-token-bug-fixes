@@ -1,6 +1,6 @@
 # Wages that can't reach rent
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The report gets one short summary and the rest of the page fills in what the report never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** Claude, an AI chatbot, drafted this page without a human editor on 14 December 2026 for the AI research library. A short nod to the report sits at the top, and the rest digs into what the report never asked. Since no person proofread the page before posting, readers can test any claim against the links gathered at the end.
 
 ## What the report found in one breath:
 
@@ -31,7 +31,7 @@ One extreme says wages should be left entirely to employers no matter how low th
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **A request you can't meet without risking your own home:** the most useful thing a stretched reader can give might be a phone number. 211 finds food pantries and open beds and rent help, 911 is for emergencies where someone could die, including going without food or shelter after 211 came up empty, and 988 is for anyone who wants to end their life. The people answering those lines sit on resources far beyond one household, while a reader who gives away rent could face the sheriff next. [The money page's section on being asked for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) covers what to say and what to do when the person answers that they already called.
 - **When a full-time paycheck doesn't cover rent:** a worker can apply for food stamps and Medicaid even while working, since many working people qualify, and the money saved on food and health care can go toward rent. A worker can also ask 211 about emergency rental help and ask an employer in writing about any pay raise or schedule that would cover rent.
 - **When rent can't be paid:** a person can stay in the home until a judge rules and a sheriff carries out the order, go to every court date, and ask for a free lawyer, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order.
 
@@ -43,7 +43,7 @@ One extreme says wages should be left entirely to employers no matter how low th
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) walks rung by rung from a government office to a hospital door for anyone whose money is gone, without anyone getting hurt along the way.
 - [When rent eats the paycheck](when-rent-eats-the-paycheck.md) covers how little many renters have left after rent.
 
 ## Sources:

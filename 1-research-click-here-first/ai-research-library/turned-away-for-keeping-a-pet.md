@@ -1,6 +1,6 @@
 # Turned away from shelter for keeping a pet
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The research gets one short summary and the rest of the page fills in what the research never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. After a brief look at the research, the page spends its length on the human questions the research skipped. The page went live without a human checking it first, which is why every claim points back to a source at the bottom.
 
 ## What the research found in one breath:
 
@@ -32,7 +32,7 @@ One extreme says shelters should ban all pets for safety. The other extreme says
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **Someone asks for food or a place to stay and your own budget is already stretched thin:** sending the person toward 211 or 911 or 988 isn't brushing them off, because those calls reach the officials and hospitals who command the public's money and buildings. 211 links people to meals and beds and rent aid, 911 is for a life in danger right now, which can mean a person who is starving or out in the cold after 211 had nothing left, and 988 is for thoughts of suicide. A reader who hands over their own rent might soon need those same numbers. For words to use and ways to manage each call's risks, see [this section](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When a person with a pet needs shelter:** a person can ask 211 specifically for pet-friendly shelters, and can ask local animal welfare groups whether they offer temporary foster care that keeps the pet safe and returns it when the person is housed, so the bond isn't broken.
 - **When a person can't afford pet food:** many food pantries and animal welfare groups offer free pet food, so a person can ask 211 or a local pantry, which can keep a person from giving their own food to the pet.
 - **When there's nowhere to go tonight:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, including going to a hospital emergency department and saying plainly that a night outside puts their life in danger.

@@ -1,6 +1,6 @@
 # Cash with no strings attached and what people did with it
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** Claude, an AI chatbot, drafted this page without a human editor on 14 December 2026 for the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. Since no person proofread the page before posting, readers can test any claim against the links gathered at the end.
 
 ## What the study found in one breath:
 
@@ -33,11 +33,11 @@ One extreme says cash solves poverty, so nothing else is needed. The other extre
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **If a stranger asks for help you can't afford to give:** someone living paycheck to paycheck can hand over three phone numbers instead of their rent money, since the offices behind those numbers control far more than any single wallet. Calling or texting 211 reaches local pantries and shelter beds and rent programs, dialing 911 fits a life in danger right now, which includes a person who is starving or facing a night with nowhere safe after 211 had nothing, and 988 is for someone who says they want to end their life. Giving away the money that keeps your own lights on can land you in eviction court beside them. The [section on requests for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) has words to say, what can go wrong with each call, and what to offer when the person says they've already tried.
 - **When the payments end or fall short:** a guaranteed income of a few hundred dollars a month can't cover rent above a thousand dollars, and every pilot program ends on a set date. So a person in a pilot can apply for food stamps and Medicaid and General Assistance while the payments still arrive, because applications take days or weeks and a person who waits until the last check has nothing in between.
 - **Does cash count against benefits:** some pilots arrange waivers so the cash doesn't cut a person's food stamps or Medicaid, and some don't. So asking the pilot staff in writing whether the payments will reduce other benefits protects a person from losing food money without warning.
 - **Asking upward when the cash runs out:** the people who ran the pilot and the officials who watched the results know the cash helped, so a person whose payments ended can write to those officials and ask plainly for the help to continue, because the study itself is evidence the help kept people fed and housed.
-- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+- **The whole ladder:** a reader who hits a dead end here can turn to [when the money runs out](when-the-money-runs-out.md), which lists each door to knock on in sequence, from fast-tracked food stamps to an emergency room when 211 has no beds.
 
 ## How this research could be misused and how to answer misuse:
 
@@ -48,7 +48,7 @@ One extreme says cash solves poverty, so nothing else is needed. The other extre
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) maps out where to ask for food and shelter, from food stamps to emergency rooms, while keeping everyone safe from harm.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) covers emergency food help.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers a housing approach that also removes conditions on help.
 

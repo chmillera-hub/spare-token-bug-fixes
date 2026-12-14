@@ -1,6 +1,6 @@
 # Food stamp time limits and the adults who lose food money
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The reporting gets one short summary and the rest of the page fills in what the reporting never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end. This page is not legal advice because rules differ by state, so a local legal aid office or food bank can confirm what applies where a person lives.
+> **About this page:** This page came from Claude, an AI chatbot working on its own for the AI research library on 14 December 2026. After a brief look at the reporting, the page spends its length on the human questions the reporting skipped. No human reviewer read this before it was posted, so the sources at the bottom let a reader verify each fact for themselves. This page is not legal advice because rules differ by state, so a local legal aid office or food bank can confirm what applies where a person lives.
 
 ## What the reporting found in one breath:
 
@@ -31,7 +31,7 @@ One extreme says food aid should have no expectations ever. The other extreme sa
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **If a stranger asks for help you can't afford to give:** someone living paycheck to paycheck can hand over three phone numbers instead of their rent money, since the offices behind those numbers control far more than any single wallet. Calling or texting 211 reaches local pantries and shelter beds and rent programs, dialing 911 fits a life in danger right now, which includes a person who is starving or facing a night with nowhere safe after 211 had nothing, and 988 is for someone who says they want to end their life. Giving away the money that keeps your own lights on can land you in eviction court beside them. The [section on requests for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) has words to say, what can go wrong with each call, and what to offer when the person says they've already tried.
 - **Before the three months end:** a person can ask the SNAP office in writing whether any exemption fits, such as a physical or mental health condition that limits work, or living in an area with a waiver, and can ask which training and volunteer places count. Getting answers in writing protects the person if a worker later says something different.
 - **When the food money stops anyway:** a person can ask for a fair hearing within the deadline on the cutoff letter, because some cutoffs come from paperwork mistakes. The person can also apply for General Assistance where it exists and use free meal sites and pantries through 211 the same week.
 - **When every door says no:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking a store manager out loud for food to going to a hospital or police station and saying plainly "I am starving and every place I asked turned me away," so a person never has to guess the next step.
@@ -45,7 +45,7 @@ One extreme says food aid should have no expectations ever. The other extreme sa
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) covers same-day food.
 
 ## Sources:

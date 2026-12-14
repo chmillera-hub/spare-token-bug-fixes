@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 14 December 2026 (twentieth run, started by the author's request): added rule 24 so repeated lessons get fresh wording on each page. Rewrote the repeated blocks across the library into several different versions, including the note at the top of each page, the short summary line, the link to the page about when the money runs out, the step about being asked for money or food or shelter, the step about the full pathway, and the smallest-doorway step about comments and chatbots, so no block now appears word for word on more than about six pages.
 - 14 December 2026 (nineteenth run, started by the author's request): updated rule 23 and every page's 211 and 911 and 988 step so that a person who is starving or has nowhere safe to sleep and already called 211 with no help knows to call 911, with words to say, the risks, and how to manage them. Added a full section on that call to the page about when the money runs out.
 - 14 December 2026 (eighteenth run, started by the author's request): added three pages following rules 1 through 23 on payday loans and dying of heat outside and being turned away from shelter for keeping a pet. Folder size after the run: about 348 KB out of the 100 MB cap.
 - 14 December 2026 (seventeenth run, started by the author's request): added three pages following rules 1 through 23 on wages that can't reach rent and living in a car and strangers who return lost wallets. Folder size after the run: about 323 KB out of the 100 MB cap.

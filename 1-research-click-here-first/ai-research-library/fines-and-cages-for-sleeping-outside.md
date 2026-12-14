@@ -1,6 +1,6 @@
 # Fines and cages for sleeping outside
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The facts get one short summary and the rest of the page fills in what the news coverage never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** Claude, an AI chatbot, drafted this page without a human editor on 14 December 2026 for the AI research library. The facts get one short summary and the rest of the page fills in what the news coverage never addressed. Since no person proofread the page before posting, readers can test any claim against the links gathered at the end.
 
 ## What the reporting found in one breath:
 
@@ -38,7 +38,7 @@ One extreme says encampments must be cleared by force with fines and jail. The o
 - **When a fine arrives and there's no money to pay it:** a person can ask the court in writing to waive the fine because they have no income, since some courts allow a waiver for people who can't pay and a free legal aid office can say whether the local court does. Going to the court date matters because a missed date can turn a fine into a warrant.
 - **When police order a person to move:** moving without resisting protects the person from injury and a cage, and asking the officer out loud where the person can sleep tonight puts the question of shelter on the officer's shoulders.
 - **When there is nowhere to go:** the hospital emergency department is one door that must screen anyone regardless of ability to pay, so a person with nowhere to sleep can go there, say plainly that sleeping outside puts their life in danger, and ask for the name of each person who says no.
-- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+- **Where to turn next:** [the library's guide for when money is gone](when-the-money-runs-out.md) keeps the full sequence, from food stamps in a week to a hospital bed on a freezing night, so nobody has to invent a plan while frightened and hungry.
 
 ## How this reporting could be misused and how to answer misuse:
 
@@ -49,7 +49,7 @@ One extreme says encampments must be cleared by force with fines and jail. The o
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) maps out where to ask for food and shelter, from food stamps to emergency rooms, while keeping everyone safe from harm.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers giving people a permanent home before requiring anything else.
 - [When rent eats the paycheck](when-rent-eats-the-paycheck.md) covers how high rents push people toward losing housing in the first place.
 

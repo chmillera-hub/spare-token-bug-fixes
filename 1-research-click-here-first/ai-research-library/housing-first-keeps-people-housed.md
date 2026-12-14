@@ -1,6 +1,6 @@
 # Housing First keeps people housed
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. The page went live without a human checking it first, which is why every claim points back to a source at the bottom.
 
 ## What the study found in one breath:
 
@@ -34,11 +34,11 @@ One extreme says housing should be earned through sobriety and good behavior fir
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **A request you can't meet without risking your own home:** the most useful thing a stretched reader can give might be a phone number. 211 finds food pantries and open beds and rent help, 911 is for emergencies where someone could die, including going without food or shelter after 211 came up empty, and 988 is for anyone who wants to end their life. The people answering those lines sit on resources far beyond one household, while a reader who gives away rent could face the sheriff next. [The money page's section on being asked for help](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) covers what to say and what to do when the person answers that they already called.
 - **While waiting for a Housing First apartment:** many programs have waiting lists, so a person can apply for food stamps and Medicaid and General Assistance at the same time, because those benefits keep a person fed and treated while the housing list moves.
 - **When the program's money runs out:** a tenant in a Housing First apartment who loses a subsidy can stay in the home until a judge rules, and can ask the program staff in writing to find other rental help first, because the program exists to keep people housed.
 - **When there are no beds tonight:** if 211 has no shelter beds, a person can go to a hospital emergency department and say plainly that a night outside puts their life in danger, and ask for the name of each person who says the person can't stay.
-- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+- **Every step in order:** [when the money runs out](when-the-money-runs-out.md) starts at the food stamp office with its seven-day emergency service and ends at the hospital door for a night when no shelter bed exists, so the next move is always written down.
 
 ## How this research could be misused and how to answer misuse:
 
@@ -48,7 +48,7 @@ One extreme says housing should be earned through sobriety and good behavior fir
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers keeping people in the homes they already have.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 

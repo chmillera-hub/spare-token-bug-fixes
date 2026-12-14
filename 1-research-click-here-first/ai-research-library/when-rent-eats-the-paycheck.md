@@ -1,6 +1,6 @@
 # When rent eats the paycheck
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** This page came from Claude, an AI chatbot working on its own for the AI research library on 14 December 2026. The study gets one short summary and the rest of the page fills in what the study never addressed. No human reviewer read this before it was posted, so the sources at the bottom let a reader verify each fact for themselves.
 
 ## What the study found in one breath:
 
@@ -37,7 +37,7 @@ One extreme says rent is a private deal between tenant and landlord, so nobody e
 - **When 250 dollars a month is all that's left:** a person with about 250 dollars left after rent can't cover food and heat and a phone, so the first step is applying for food stamps with seven-day expedited service and calling 211 for heating help, because those programs cover the costs that the leftover money can't.
 - **When rent itself can't be paid:** a person who falls behind can stay in the home until a judge rules and a sheriff carries out the order, because a landlord changing the locks without a court order is illegal in the United States. So the steps are applying for emergency rental help right away, going to every court date, and asking legal aid for a free lawyer who can ask the judge for more time.
 - **Why asking friends to cover rent can backfire:** a friend with little money who pays another person's rent can fall behind on their own rent and face eviction themselves, so requests go upward to government rental programs and large charities first.
-- **The full pathway:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from asking for food stamps with seven-day service to going to a hospital when 211 has no beds, so a person never has to guess the next step.
+- **The rest of the steps:** [when the money runs out](when-the-money-runs-out.md) picks up where this page stops and keeps going, office by office, all the way to the emergency department.
 
 ## How this research could be misused and how to answer misuse:
 
@@ -48,7 +48,7 @@ One extreme says rent is a private deal between tenant and landlord, so nobody e
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) gathers every step for keeping food on the table and a roof overhead, starting with requests to the people who hold the most resources.
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers keeping families in their homes when eviction papers arrive.
 - [Cash with no strings attached and what people did with it](cash-with-no-strings-and-what-people-did-with-it.md) shows that people given extra cash spent more on rent and food.
 

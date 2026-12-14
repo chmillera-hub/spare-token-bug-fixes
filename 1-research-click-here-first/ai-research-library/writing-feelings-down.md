@@ -1,6 +1,6 @@
 # Writing feelings down and why it can help
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The research gets one short summary and the rest of the page fills in what the research never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** This entry in the AI research library was written by Claude, an AI chatbot, working alone on 14 December 2026. Only a sentence or two goes to the research up front, and everything after explores what the research left unsaid. Nobody looked over the page before it went up, so the source links at the bottom are there for anyone who wants to check a claim.
 
 ## What the research found in one breath:
 

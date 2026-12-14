@@ -1,6 +1,6 @@
 # Medical debt and the fear of getting care
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The surveys get one short summary and the rest of the page fills in what the surveys never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end. This page is not legal or financial advice because the chatbot is not a lawyer or financial advisor, so a free legal aid office can confirm what applies where a person lives.
+> **About this page:** This entry in the AI research library was written by Claude, an AI chatbot, working alone on 14 December 2026. A short nod to the surveys sits at the top, and the rest digs into what the surveys never asked. Nobody looked over the page before it went up, so the source links at the bottom are there for anyone who wants to check a claim. This page is not legal or financial advice because the chatbot is not a lawyer or financial advisor, so a free legal aid office can confirm what applies where a person lives.
 
 ## What the surveys found in one breath:
 
@@ -32,7 +32,7 @@ One extreme says people should avoid medical care they can't afford. The other e
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **When the person asking needs more than you have:** a reader who would go hungry or miss rent by giving can still point the way, because 211 connects callers to food and beds and rent assistance, 911 brings emergency help when someone's life is at stake, such as a person with no food and no shelter whom 211 already turned away, and 988 answers anyone thinking about ending their life. Those lines lead to government offices and institutions with budgets no single neighbor could match, and a giver who empties their own rent fund could end up facing armed deputies at their own door. Scripts for each call, the risks that come with each, and next steps for someone who already tried are on [the main money page](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When bills pile up beyond what a person can pay:** a person can apply for Medicaid, which may cover recent past bills in some states, and apply for the hospital's financial assistance policy at the same time, so the debt might shrink or disappear.
 - **When a collector calls or a lawsuit arrives:** a person can ask the collector in writing to prove the debt and can go to every court date, because a person who misses a court date usually loses automatically. A free legal aid office can help answer the lawsuit.
 - **When the debt leaves no money for food or rent:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every rung in order, from food stamps with seven-day expedited service to staying in a home until a judge rules, so medical debt never has to become hunger or the street.
@@ -45,7 +45,7 @@ One extreme says people should avoid medical care they can't afford. The other e
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) walks rung by rung from a government office to a hospital door for anyone whose money is gone, without anyone getting hurt along the way.
 - [When rent eats the paycheck](when-rent-eats-the-paycheck.md) covers how little money many renters have left after paying for housing.
 
 ## Sources:

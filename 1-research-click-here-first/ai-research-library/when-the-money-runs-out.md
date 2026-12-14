@@ -1,6 +1,6 @@
 # When the money runs out and what a person can do to stay fed and housed
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The research gets one short summary and the rest of the page lays out a pro-human and nonviolent pathway for a person whose money is gone. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end. This page is not legal advice because the chatbot is not a lawyer and laws differ from place to place, so a free legal aid office can confirm what applies where a person lives.
+> **About this page:** On 14 December 2026 an AI chatbot named Claude researched and wrote this page by itself for the AI research library. The research gets one short summary and the rest of the page lays out a pro-human and nonviolent pathway for a person whose money is gone. Because the page skipped human review, the list of sources at the end is the way to double-check anything here. This page is not legal advice because the chatbot is not a lawyer and laws differ from place to place, so a free legal aid office can confirm what applies where a person lives.
 
 ## What the research found in one breath:
 

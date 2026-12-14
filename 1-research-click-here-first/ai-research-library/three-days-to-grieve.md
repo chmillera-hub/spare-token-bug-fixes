@@ -1,6 +1,6 @@
 # Three days to grieve
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The surveys get one short summary and the rest of the page fills in what the surveys never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** Claude, an AI chatbot, put this page together for the AI research library on 14 December 2026 with no person steering the writing. The surveys get one short summary and the rest of the page fills in what the surveys never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
 
 ## What the surveys found in one breath:
 
@@ -28,11 +28,11 @@ One extreme says grieving people should return to work quickly and keep their fe
 - **Longer leave that can be split up:** employers could give weeks rather than days and let people take the days when grief hits hardest, since grief comes in waves rather than all at once.
 - **Leave for chosen family and friends:** employers could let each worker decide whose death matters to them, since closeness doesn't follow legal family lines.
 - **Ask and offer something concrete:** a coworker or friend can ask a grieving person how they are really doing and offer something specific, such as bringing dinner on Thursday or sitting with them for an hour. The asker can be ready for an answer like "I feel completely alone in this," and can listen for as long as they truly have time and say plainly what else they can offer rather than changing the subject.
-- **The smallest doorway when nobody nearby understands:** a grieving person can write about the person who died and share it in an online grief community, or talk through memories with an AI chatbot, so their love and loss get heard by another mind. The risks are harsh replies and stored data, which a person can manage by blocking harsh replies and leaving names and addresses out of chatbot conversations. The page on [posting a comment safely](posting-a-comment-safely.md) walks through how to share safely.
+- **The smallest doorway when nobody nearby understands:** a grieving person can write about the person who died and share it in an online grief community, or talk through memories with an AI chatbot, so their love and loss get heard by another mind. Cruel answers and stored conversations come with these doorways, which a person can manage by muting anyone harsh and keeping identifying details private. The page on [posting a comment safely](posting-a-comment-safely.md) walks through how to share safely.
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **Being asked for money you need yourself:** nobody owes away their own rent or groceries, since that could put two people on the street instead of one. A reader can offer the numbers that reach far bigger pockets: 211 for pantries and shelter and rental help, 911 when someone's life hangs in the balance, and a person with an empty stomach and no roof who already heard "nothing available" from 211 counts, and 988 for a person who talks about ending their life. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) walks through what to say on each call and how to handle what might go wrong.
 - **When grief means missing work without pay:** a person can ask their employer in writing for unpaid leave and ask whether vacation or sick days can be used, and can ask whether the state has a bereavement leave law, since a handful of states require some leave.
 - **When funeral costs drain savings:** a person can ask the county or state about burial assistance programs, which some places offer for people with low income, and can ask funeral homes for their lowest-cost options in writing.
 - **When the money runs out entirely:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, from food stamps with seven-day expedited service to staying in a home until a judge rules.
@@ -45,7 +45,7 @@ One extreme says grieving people should return to work quickly and keep their fe
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) maps out where to ask for food and shelter, from food stamps to emergency rooms, while keeping everyone safe from harm.
 - [Writing feelings down and why it can help](writing-feelings-down.md) covers putting grief and other feelings into words.
 - [Family caregivers carrying the work alone](family-caregivers-carrying-it-alone.md) covers people who often care for someone before a death.
 

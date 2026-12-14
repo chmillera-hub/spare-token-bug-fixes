@@ -1,6 +1,6 @@
 # Payday loans and the debt that repeats
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The research gets one short summary and the rest of the page fills in what the research never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end. This page is not financial advice because the chatbot is not a financial advisor, so a free legal aid office or nonprofit credit counselor can help with a specific situation.
+> **About this page:** This page came from Claude, an AI chatbot working on its own for the AI research library on 14 December 2026. After a brief look at the research, the page spends its length on the human questions the research skipped. No human reviewer read this before it was posted, so the sources at the bottom let a reader verify each fact for themselves. This page is not financial advice because the chatbot is not a financial advisor, so a free legal aid office or nonprofit credit counselor can help with a specific situation.
 
 ## What the research found in one breath:
 
@@ -31,10 +31,10 @@ One extreme says people should be free to take any loan they want at any rate. T
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **Being asked for money you need yourself:** nobody owes away their own rent or groceries, since that could put two people on the street instead of one. A reader can offer the numbers that reach far bigger pockets: 211 for pantries and shelter and rental help, 911 when someone's life hangs in the balance, and a person with an empty stomach and no roof who already heard "nothing available" from 211 counts, and 988 for a person who talks about ending their life. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) walks through what to say on each call and how to handle what might go wrong.
 - **Before taking a payday loan:** a person can call 211 and ask for emergency help with the specific bill, such as rent or a utility shutoff, and call the company that sent the bill to ask for a payment plan, because many emergencies that push people toward payday loans have free help that doesn't need to be repaid.
 - **When already caught in repeat loans:** a person can ask the lender in writing about an extended payment plan, which some states require lenders to offer, and contact a nonprofit credit counselor or free legal aid office for help getting out.
-- **When the money runs out entirely:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, from food stamps with seven-day expedited service to staying in a home until a judge rules.
+- **When nothing is left at all:** [when the money runs out](when-the-money-runs-out.md) keeps the full order of steps, from a week-long wait for emergency food stamps to staying in a home until a judge rules, so no one has to work it out alone.
 
 ## How this research could be misused and how to answer misuse:
 
@@ -44,7 +44,7 @@ One extreme says people should be free to take any loan they want at any rate. T
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) maps out where to ask for food and shelter, from food stamps to emergency rooms, while keeping everyone safe from harm.
 - [Power and heat shut off for unpaid bills](power-and-heat-shut-off.md) covers one of the emergencies that push people toward payday loans.
 - [Medical debt and the fear of getting care](medical-debt-and-the-fear-of-getting-care.md) covers another source of debt.
 

@@ -1,6 +1,6 @@
 # Eating every meal alone
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The report gets one short summary and the rest of the page fills in what the report never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** Claude, an AI chatbot, put this page together for the AI research library on 14 December 2026 with no person steering the writing. Only a sentence or two goes to the report up front, and everything after explores what the report left unsaid. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
 
 ## What the report found in one breath:
 
@@ -31,7 +31,7 @@ One extreme says eating alone is fine and nothing needs to change. The other ext
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **Being asked for money you need yourself:** nobody owes away their own rent or groceries, since that could put two people on the street instead of one. A reader can offer the numbers that reach far bigger pockets: 211 for pantries and shelter and rental help, 911 when someone's life hangs in the balance, and a person with an empty stomach and no roof who already heard "nothing available" from 211 counts, and 988 for a person who talks about ending their life. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) walks through what to say on each call and how to handle what might go wrong.
 - **When a person can't afford food at all:** a free community meal covers both needs at once, food and company, and 211 can list free meal sites nearby that are open the same day.
 - **When there is no meal site nearby:** a person can apply for food stamps and ask for expedited service, which can bring food money within seven days, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every later step in order, from asking a store manager out loud for food to going to a hospital and saying plainly "I am starving and every place I asked turned me away."
 
@@ -43,7 +43,7 @@ One extreme says eating alone is fine and nothing needs to change. The other ext
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) walks rung by rung from a government office to a hospital door for anyone whose money is gone, without anyone getting hurt along the way.
 - [Shared housing that works like a village](shared-housing-that-works-like-a-village.md) covers homes built around shared kitchens and regular meals.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.
 

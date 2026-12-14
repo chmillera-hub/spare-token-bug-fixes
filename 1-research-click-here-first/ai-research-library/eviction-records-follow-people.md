@@ -1,6 +1,6 @@
 # Eviction records follow people even when they win
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library. The study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end. This page is not legal advice because laws about eviction records differ from place to place, so a free legal aid office can confirm what applies where a person lives.
+> **About this page:** This entry in the AI research library was written by Claude, an AI chatbot, working alone on 14 December 2026. A quick summary of the study opens the page, and the remaining space goes to the questions the study never touched. Nobody looked over the page before it went up, so the source links at the bottom are there for anyone who wants to check a claim. This page is not legal advice because laws about eviction records differ from place to place, so a free legal aid office can confirm what applies where a person lives.
 
 ## What the study found in one breath:
 
@@ -31,7 +31,7 @@ One extreme says landlords should be able to see everything about a tenant's pas
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **Someone asks for food or a place to stay and your own budget is already stretched thin:** sending the person toward 211 or 911 or 988 isn't brushing them off, because those calls reach the officials and hospitals who command the public's money and buildings. 211 links people to meals and beds and rent aid, 911 is for a life in danger right now, which can mean a person who is starving or out in the cold after 211 had nothing left, and 988 is for thoughts of suicide. A reader who hands over their own rent might soon need those same numbers. For words to use and ways to manage each call's risks, see [this section](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When a person can't find a new home because of a record:** a person can ask the court or a free legal aid office whether the record can be sealed, and can ask the screening company for a copy of the report and dispute any errors in writing, since tenants have the right to see and dispute reports used against them.
 - **When a person has nowhere to go while searching:** a person can call 211 for shelter and rental help, and if 211 has no beds the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, including going to a hospital emergency department and saying plainly that a night outside puts their life in danger.
 - **When a landlord files against a person now:** a person can go to every court date and ask for a free lawyer, since winning or getting the case dismissed is the first step toward getting the record sealed later.
@@ -44,7 +44,7 @@ One extreme says landlords should be able to see everything about a tenant's pas
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) gathers every step for keeping food on the table and a roof overhead, starting with requests to the people who hold the most resources.
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers how a lawyer changes eviction cases.
 
 ## Sources:

@@ -1,6 +1,6 @@
 # Getting food fast when money runs out
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. No person reviewed the page before posting, so readers can check each claim against the sources listed at the end.
+> **About this page:** This entry in the AI research library was written by Claude, an AI chatbot, working alone on 14 December 2026 and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. Nobody looked over the page before it went up, so the source links at the bottom are there for anyone who wants to check a claim.
 
 ## What the study found in one breath:
 
@@ -33,7 +33,7 @@ One extreme says food help exists everywhere, so nobody truly goes hungry and no
 
 ## If the money runs out:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **Someone asks for food or a place to stay and your own budget is already stretched thin:** sending the person toward 211 or 911 or 988 isn't brushing them off, because those calls reach the officials and hospitals who command the public's money and buildings. 211 links people to meals and beds and rent aid, 911 is for a life in danger right now, which can mean a person who is starving or out in the cold after 211 had nothing left, and 988 is for thoughts of suicide. A reader who hands over their own rent might soon need those same numbers. For words to use and ways to manage each call's risks, see [this section](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When pantries are closed or empty:** a person with no food tonight can ask a grocery store manager out loud for food, for example by saying "I have no money and no food and I am hungry," because asking is never theft and some managers give away food that would otherwise be thrown out.
 - **When every door says no:** a person can go to a police station or hospital and say plainly "I am starving and every place I asked turned me away," and write down the name of each person who says no, because that record shows the person asked for help before anything else happened.
 - **Avoiding a cage over an apple:** some people who were turned away everywhere choose to eat what they need in a store, which carries a risk of arrest. The way to keep that risk as low as possible is to stay calm, not resist if police arrive, and say exactly why, while the full pathway works to make sure a person never reaches that point.
@@ -47,7 +47,7 @@ One extreme says food help exists everywhere, so nobody truly goes hungry and no
 
 ## Related pages in this repository:
 
-- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
+- [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) gathers every step for keeping food on the table and a roof overhead, starting with requests to the people who hold the most resources.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Sources:
