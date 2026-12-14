@@ -36,6 +36,12 @@ A finding that touch is healthy could be twisted into pressure: "the research sa
 - **Small steps with clear exits:** sitting side by side, a hand on the shoulder, or a short hug lets trust grow at a pace both people choose, and either person can pause at any moment.
 - **Paths that ask nothing of a boundary:** a person not ready for touch can still meet part of the longing through deep conversation, through caring for an animal, or through paid professional massage with clear rules, though those last two cost money or time not everyone has to spare.
 
+## How this research could be misused and how to answer misuse:
+
+- **"I only touched them because research says touch is good for you":** a person could cite touch research to excuse touching someone without permission. The answer: the research describes wanted touch from trusted people, and a 2024 study found touch was more pleasant when people were asked for consent first, so the full body of research supports asking first and accepting a no. Touch without consent falls outside every benefit the research describes and carries harm instead.
+- **"Touch is healthy so your boundary is the problem":** family members, coworkers, or partners could treat a person's boundary as an obstacle to their health. The answer: research describes some avoidance of touch as an adaptation and says supporting people means understanding their preferences, so a boundary deserves respect rather than pressure.
+- **"We told workers touch and closeness are healthy so loneliness is on them now":** employers could cite touch research in a wellness pamphlet while leaving long hours and short staffing untouched. The answer: the benefits come from trusted relationships built over time, and building trust takes time and safety that long hours and fear of losing a job don't allow, so conditions set by employers stand between workers and the connection the research describes.
+
 ## Related pages in this repository:
 
 - [Deep conversation with strangers and why hesitation makes sense](deep-conversation-with-strangers-goes-better-than-expected.md) explains why caution with people who haven't earned trust is protective.

@@ -22,6 +22,12 @@ Naming a feeling is different from pushing the feeling away. Suppressing fear or
 
 Naming a feeling can ease distress in the moment, but naming hunger doesn't put food on the table and naming loneliness doesn't put a friend in the room. So affect labeling works best as a first step that clears enough space to act on the need, rather than a replacement for meeting the need. A person whose fear comes from real danger, such as an unsafe home or an eviction notice, still needs the danger itself addressed. Naming the fear can help the person think clearly enough to find help.
 
+## How this research could be misused and how to answer misuse:
+
+- **"Just name your feelings and you'll be fine":** employers or officials could treat affect labeling as a cheap fix for problems such as hunger, eviction, or dangerous workplaces. The answer: naming a feeling eases distress in the moment and does nothing to put food on the table or keep a home, so the conditions causing the feeling still need to change.
+- **"You named the feeling so stop feeling it":** a person could use labeling to rush someone past their emotions. The answer: naming a feeling honors the feeling as a message about a need, so the next step is meeting the need rather than demanding the feeling disappear.
+- **"Talk to the chatbot instead of us":** family or institutions could push people to name their feelings to machines so nobody else has to listen. The answer: naming a feeling helps most as a first step toward connection, so a chatbot can help find words while people still deserve someone who listens and stays.
+
 ## Related pages in this repository:
 
 - [The emotional framework folder](../emotional-framework) lists 19 emotions with the purpose and need of each one, which can help a person find the right name for a feeling.

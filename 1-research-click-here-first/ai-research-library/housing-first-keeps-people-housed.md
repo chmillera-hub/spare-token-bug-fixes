@@ -23,6 +23,12 @@ Sleeping outside or in crowded shelters means constant cold, hunger, broken slee
 - **Tracking after people leave:** some programs stop tracking participants once they leave support services, so long-term results are less certain than first-year results. Programs could follow up for several years to learn who stays housed and why.
 - **Support that respects choice:** Housing First works best when support services stay voluntary and shaped by each person. Programs that slip back into requiring treatment as a condition of housing lose part of what makes the approach work, so staff training matters.
 
+## How this research could be misused and how to answer misuse:
+
+- **"Housing First means just handing out apartments with no support":** officials could cut the support services while keeping the label. The answer: the evaluations describe permanent homes paired with voluntary support shaped by each person, so cutting support changes the program the research studied.
+- **"Some participants left so the program fails":** critics could use the small share who lose housing to argue against the whole approach. The answer: retention around 85 to 97 percent means most people who had been sleeping outside stayed housed, so every person kept off the street is a person spared cold, hunger, and fear.
+- **"People must earn housing first":** officials could keep staircase rules that require sobriety or treatment before housing. The answer: people asked to recover while sleeping outside face the hardest work in the hardest conditions, so making housing conditional keeps many people stuck outside where recovery is least possible.
+
 ## Related pages in this repository:
 
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers keeping people in the homes they already have.

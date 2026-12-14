@@ -22,6 +22,12 @@ Telling a lonely person to talk with more strangers leaves the person to build t
 - **Fitting in:** not every community will feel welcoming to every person, and a group can pressure members to conform. A person considering cohousing can visit shared meals several times and ask current residents how disagreements get handled before joining.
 - **Deep conversation isn't guaranteed:** shared meals and chores build familiarity, but some communities stay on the surface. A community can set aside regular time specifically for deeper conversation, so familiarity can grow into being truly known.
 
+## How this research could be misused and how to answer misuse:
+
+- **"Cohousing proves people should just live with more roommates":** landlords could use the language of community to justify packing more people into small spaces at high rents. The answer: the research describes residents who chose their community and share decisions and common space, so crowding people together without shared control lacks the trust and choice that made the communities less lonely.
+- **"Community will take care of people so we can cut services":** officials could point to supportive neighbors as a reason to cut home care or other services. The answer: neighbors in the studied communities gave each other practical and emotional support on top of other help, so treating neighbors as a replacement for services puts unpaid burdens on people who are often struggling themselves.
+- **"Only people who fit in deserve a village":** a community could use the idea of tight-knit groups to exclude people who seem different. The answer: the value of a village is mutual care, so a community that pushes people out undermines the very trust that made the research results possible.
+
 ## Related pages in this repository:
 
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) describes how widespread loneliness is and why the cause sits in shared conditions.

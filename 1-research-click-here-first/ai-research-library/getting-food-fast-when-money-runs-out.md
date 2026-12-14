@@ -25,6 +25,12 @@ The federal food benefit program called SNAP normally takes up to 30 days to app
 - **Paperwork delays:** an application missing a document can stall benefits. A person can manage that risk by asking the worker exactly which documents are needed and by writing down the date and name for every call, so a delay can be traced and challenged.
 - **Shame that keeps people from asking:** many people skip free meals because asking feels humiliating. Prepared meals at soup kitchens usually ask no questions, and a langar serves everyone the same meal at the same table, so a person can eat without being singled out.
 
+## How this research could be misused and how to answer misuse:
+
+- **"There are food pantries everywhere so nobody really goes hungry":** officials or commentators could point to pantries and emergency benefits to argue that cutting food aid or wages causes no harm. The answer: pantry hours are limited and change often, expedited benefits can take up to 7 days, and every delay means real people going to bed hungry, so the existence of emergency help is evidence of how many people fall into hunger rather than proof that hunger is solved.
+- **"If you're hungry it's your fault for not applying":** caseworkers or officials could blame people who miss deadlines or lack documents. The answer: the rules themselves ask people in crisis to gather paperwork while hungry, so the people who write and enforce those rules own the delays that leave people without food.
+- **"Free meals mean we can stop worrying about wages":** employers could treat charity meals as a substitute for paying enough to buy food. The answer: free meals keep people alive in an emergency and don't replace wages that let a person feed themselves and their family every day.
+
 ## Related pages in this repository:
 
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.

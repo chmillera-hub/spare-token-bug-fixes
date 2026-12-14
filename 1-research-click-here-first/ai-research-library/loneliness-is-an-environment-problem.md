@@ -27,6 +27,12 @@ The advisory lays out six areas for action, and most of them place responsibilit
 
 Many of the advisory's suggestions are broad goals rather than concrete steps a lonely person can take tonight, so a person reading the advisory might feel more aware of the problem without being closer to a solution. A lonely person often has no power over housing design or work hours. So the most useful next step for an individual might be finding or helping build small ongoing groups of the same people who meet regularly and agree to talk about real things. Even so, the deeper fix depends on the people who hold power over housing, work, schools, and platforms choosing to build environments where villages can grow.
 
+## How this research could be misused and how to answer misuse:
+
+- **"Loneliness is a health risk so lonely people need to fix their habits":** leaders could cite the health statistics to put the burden on individuals with pamphlets about joining clubs. The answer: when about half of a country's adults report loneliness, the cause sits in shared conditions such as housing and work hours, so the people who control those conditions hold most of the power to change loneliness.
+- **"The advisory said everyone has a role so it's everyone's job and nobody's":** officials could spread responsibility so thin that nobody acts. The answer: the advisory names specific actions for governments, employers, and technology companies, so readers can ask those specific people what they have changed.
+- **"Lonely people are a health cost to cut":** insurers or employers could treat lonely people as expensive risks rather than people with unmet needs. The answer: loneliness signals a missing need for connection, so the response the advisory itself points toward is building connection rather than penalizing the people who feel its absence.
+
 ## Related pages in this repository:
 
 - [Shared housing that works like a village](shared-housing-that-works-like-a-village.md) describes research on cohousing communities and loneliness.

@@ -30,6 +30,12 @@ A law on paper keeps nobody housed unless officials fund enough lawyers to answe
 - **Ask the court for more time:** some places pause a case until the tenant has found a lawyer, so asking the judge for time to get counsel can protect the home while help arrives.
 - **Even without a win:** a lawyer who cannot stop an eviction can still negotiate more time to move or a smaller amount owed, which can mean the difference between moving to a new place and sleeping outside.
 
+## How this research could be misused and how to answer misuse:
+
+- **"We passed a right to counsel law so the eviction problem is solved":** officials could point to a law on paper while funding too few lawyers. The answer: by 2025 more than half the households eligible for a free lawyer in New York City were not getting one, so a law protects families only when officials fund enough lawyers to answer every case.
+- **"Tenants with lawyers just delay paying rent":** landlords or their lobbyists could describe tenant lawyers as a way to dodge rent. The answer: lawyers often secure more time to move or a lower amount owed, which can be the difference between a family finding a new home and sleeping outside, so slowing an eviction protects people from sudden homelessness.
+- **"Some represented tenants still get evicted so the program doesn't work":** officials could use partial results to cut funding. The answer: the represented tenants in Boulder had evictions on their records about a tenth as often as tenants without lawyers, so every family a lawyer keeps housed is a family spared nights outside.
+
 ## Related pages in this repository:
 
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.

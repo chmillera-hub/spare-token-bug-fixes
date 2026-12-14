@@ -26,6 +26,12 @@ A worker who is exhausted, lonely, and worried about rent might be handed a pamp
 - **Time and space for connection at work:** paid time for workers to talk with each other about real things could build the trust that makes a workplace feel like a community rather than a place to endure.
 - **Listening to workers:** asking workers what harms their health and changing those conditions puts the solution where the problem started.
 
+## How this research could be misused and how to answer misuse:
+
+- **"We offer a wellness program so worker health is the workers' job now":** employers could point to the program to deflect requests for better pay, hours, or staffing. The answer: careful trials found these programs had no significant effect on measured health, so the program can't stand in for the conditions employers control.
+- **"Workers who don't join the program don't care about their health":** managers could treat non-participants as lazy or uncommitted. The answer: workers already exhausted by long hours and money worries may have no time or energy left, so low participation points back to the working conditions.
+- **"Wellness programs failed so workers' health can't be improved":** leaders could use the weak results to give up on worker health entirely. The answer: the trials tested programs aimed at individual habits, so the results point toward changing pay, hours, staffing, and time for connection rather than toward doing nothing.
+
 ## Related pages in this repository:
 
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions such as work hours and housing shape loneliness.
