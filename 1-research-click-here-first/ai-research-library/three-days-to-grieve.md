@@ -32,6 +32,7 @@ One extreme says grieving people should return to work quickly and keep their fe
 
 ## If the money runs out:
 
+- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
 - **When grief means missing work without pay:** a person can ask their employer in writing for unpaid leave and ask whether vacation or sick days can be used, and can ask whether the state has a bereavement leave law, since a handful of states require some leave.
 - **When funeral costs drain savings:** a person can ask the county or state about burial assistance programs, which some places offer for people with low income, and can ask funeral homes for their lowest-cost options in writing.
 - **When the money runs out entirely:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, from food stamps with seven-day expedited service to staying in a home until a judge rules.

@@ -31,6 +31,7 @@ One extreme says eating alone is fine and nothing needs to change. The other ext
 
 ## If the money runs out:
 
+- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
 - **When a person can't afford food at all:** a free community meal covers both needs at once, food and company, and 211 can list free meal sites nearby that are open the same day.
 - **When there is no meal site nearby:** a person can apply for food stamps and ask for expedited service, which can bring food money within seven days, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every later step in order, from asking a store manager out loud for food to going to a hospital and saying plainly "I am starving and every place I asked turned me away."
 

@@ -32,6 +32,7 @@ One extreme says phone calls are a cheap substitute for real presence and should
 
 ## If the money runs out:
 
+- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
 - **When an older person is also short on food:** the people in this study already received meal deliveries, so an older person with little money can ask 211 about home-delivered meals and senior meal sites, which often come with a friendly visit or call.
 - **When the money runs out entirely:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, from asking for food stamps with seven-day expedited service to going to a hospital when there's nowhere safe to sleep.
 

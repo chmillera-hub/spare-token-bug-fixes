@@ -32,6 +32,7 @@ One extreme says libraries should be only for reading and should remove anyone w
 
 ## If the money runs out:
 
+- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
 - **When a person needs more than a warm room:** a person can ask the front desk whether the library has a social worker or a resource day, since some libraries schedule weekly times when service providers come in to help with housing and food.
 - **When the library closes for the night:** a person can call 211 from a library phone or computer before closing to ask about a shelter bed or warming center, and if 211 has none the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, including going to a hospital emergency department and saying plainly that a night outside puts their life in danger.
 

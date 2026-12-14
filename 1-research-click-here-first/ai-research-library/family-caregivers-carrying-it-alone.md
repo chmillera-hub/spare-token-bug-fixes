@@ -32,6 +32,7 @@ One extreme says families should handle caregiving entirely on their own. The ot
 
 ## If the money runs out:
 
+- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
 - **When a caregiver left a job and savings are draining:** a caregiver can ask the state Medicaid office whether the person they care for qualifies for a program that pays family caregivers, and can apply for food stamps and Medicaid for themselves, because caregiving without income can lead to hunger and eviction.
 - **When the caregiver needs a break and can't afford one:** a caregiver can call 211 or the local agency on aging and ask about free or low-cost respite care.
 - **When the money runs out entirely:** the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order, from food stamps with seven-day expedited service to staying in a home until a judge rules.
