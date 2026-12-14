@@ -6,6 +6,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [From the depths of my heart](dracula-from-the-depths-of-my-heart.md) is a single-quote Dracula reflection on Renfield begging from his locked room to be sent away, and the doctors who decide his plea is only another fit.
+- [So that others who need shall not be wanting](dracula-so-that-others-who-need.md) is a single-quote Dracula reflection on the nuns who nursed a penniless stranger for six weeks, and his wish to pay so the next sick person is cared for too.
+- [Making light of it](dracula-making-light-of-it.md) is a single-quote Dracula reflection on an old fisherman who joked about death for weeks until a young woman took his hand and he told her why.
+- [As many as want her](dracula-as-many-as-want-her.md) is a single-quote Dracula reflection on Lucy's wish, which she calls heresy, that she didn't have to hurt good men who loved her by choosing only one.
+- [Rarer than a lover](dracula-rarer-than-a-lover.md) is a single-quote Dracula reflection on Quincey Morris hearing no to his proposal and answering with lifelong friendship.
+- [For your mother's sake](dracula-for-your-mothers-sake.md) is a single-quote Dracula reflection on an old innkeeper's wife who can't stop a stranger from walking into danger and gives him the crucifix from her neck.
 - [No secrets amongst us](no-secrets-amongst-us.md) is a quote-by-quote reflection on the middle of Dracula, about friends who gather after Lucy's death, cry on each other's shoulders, share everything they know, and learn what shutting Mina out "for her own good" costs.
 - [Doors, doors, doors everywhere](doors-doors-doors-everywhere.md) is a quote-by-quote reflection on Jonathan Harker's weeks in Castle Dracula, about a warm welcome that becomes isolation and a host who cuts his guest off from everyone who loves him.
 - [The ugly duckling](the-ugly-duckling.md) is a quote-by-quote reflection on Andersen's "The Ugly Duckling," about a bird driven out for how he looks, told his longings are crazy, and finally welcomed, and why he deserved kindness before he ever became a swan.

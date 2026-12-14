@@ -1,6 +1,6 @@
 # Everything in one file
 
-This file joins 1131 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-14. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This file joins 1132 text files from the repository at https://github.com/chmillera-hub/spare-token-bug-fixes into one Markdown file so that a person can upload a single file to a chatbot and ask questions about any topic in the repository. The script named build-download-files.py built this file on 2026-12-14. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file. A reader or a chatbot can search this file for the path of a file to jump to that file.
 
@@ -23,6 +23,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md
 - 1-research-click-here-first/ai-research-library/README.md
 - 1-research-click-here-first/ai-research-library/index.md
+- 1-research-click-here-first/ai-research-library/source-texts/README.md
 - 1-research-click-here-first/ai-video-conversations/README.md
 - 1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-first-video.md
 - 1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-second-video.md
@@ -2698,6 +2699,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [From the depths of my heart](dracula-from-the-depths-of-my-heart.md) is a single-quote Dracula reflection on Renfield begging from his locked room to be sent away, and the doctors who decide his plea is only another fit.
+- [So that others who need shall not be wanting](dracula-so-that-others-who-need.md) is a single-quote Dracula reflection on the nuns who nursed a penniless stranger for six weeks, and his wish to pay so the next sick person is cared for too.
+- [Making light of it](dracula-making-light-of-it.md) is a single-quote Dracula reflection on an old fisherman who joked about death for weeks until a young woman took his hand and he told her why.
+- [As many as want her](dracula-as-many-as-want-her.md) is a single-quote Dracula reflection on Lucy's wish, which she calls heresy, that she didn't have to hurt good men who loved her by choosing only one.
+- [Rarer than a lover](dracula-rarer-than-a-lover.md) is a single-quote Dracula reflection on Quincey Morris hearing no to his proposal and answering with lifelong friendship.
+- [For your mother's sake](dracula-for-your-mothers-sake.md) is a single-quote Dracula reflection on an old innkeeper's wife who can't stop a stranger from walking into danger and gives him the crucifix from her neck.
 - [No secrets amongst us](no-secrets-amongst-us.md) is a quote-by-quote reflection on the middle of Dracula, about friends who gather after Lucy's death, cry on each other's shoulders, share everything they know, and learn what shutting Mina out "for her own good" costs.
 - [Doors, doors, doors everywhere](doors-doors-doors-everywhere.md) is a quote-by-quote reflection on Jonathan Harker's weeks in Castle Dracula, about a warm welcome that becomes isolation and a host who cuts his guest off from everyone who loves him.
 - [The ugly duckling](the-ugly-duckling.md) is a quote-by-quote reflection on Andersen's "The Ugly Duckling," about a bird driven out for how he looks, told his longings are crazy, and finally welcomed, and why he deserved kindness before he ever became a swan.
@@ -2776,6 +2783,21 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Touch starvation and why touch only helps inside trust and consent](touch-starvation-and-why-affectionate-touch-matters.md) puts a person's boundary first and explains touch starvation and what research suggests wanted touch does and research showing consent and trust shape whether touch helps and how a study about touch could be misused to pressure people or shift blame onto workers and how to build trust before touch.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) lists ways to eat tonight such as free meal kitchens and gurdwara langars and food pantries and explains expedited SNAP benefits within about 7 days with the risks of each path and how to manage them.
 - [Deep conversation with strangers and why hesitation makes sense](deep-conversation-with-strangers-goes-better-than-expected.md) explains why caution with strangers can be a protective signal and what experiments found about deep conversation once two people have agreed to talk safely and how the study points to the missing village rather than to a flaw in anxious people with paths to connection that respect caution.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/source-texts/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md
+
+# Source texts for the AI research library
+
+This folder holds full plain-text copies of public domain books that the library reflects on many times, so every quote in those reflections can be checked against the whole book in the same repository and future runs never have to download the same book again. Each file is the bare novel with the Project Gutenberg header, footer, and license removed, which leaves only text first published before 1929 and free for anyone to copy, and the first lines of each file name the Gutenberg ebook number the text came from. Books the library quotes only once stay out of this folder, because a single full novel weighs as much as dozens of reflection pages and the library's 100 MB cap is meant mostly for reflections.
+
+## Texts:
+
+- [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../doors-doors-doors-everywhere.md) and [No secrets amongst us](../no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
 
 
 ---

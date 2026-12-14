@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2880,
- "total_bytes": 377621986,
+ "file_count": 2884,
+ "total_bytes": 378507789,
  "files": [
   {
    "path": ".gitignore",
@@ -269,6 +269,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/discharged-to-the-sidewalk.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/doors-doors-doors-everywhere.md",
+   "title": "Doors, doors, doors everywhere",
+   "bytes": 12329,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/doors-doors-doors-everywhere.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/doors-doors-doors-everywhere.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/dying-alone-behind-a-closed-door.md",
    "title": "Dying alone behind a closed door",
    "bytes": 7448,
@@ -397,7 +406,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 22365,
+   "bytes": 23631,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -433,7 +442,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 14436,
+   "bytes": 14993,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -510,6 +519,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/no-secrets-amongst-us.md",
+   "title": "No secrets amongst us",
+   "bytes": 15166,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/no-secrets-amongst-us.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/no-secrets-amongst-us.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
@@ -627,6 +645,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
+   "title": "Source texts for the AI research library",
+   "bytes": 1116,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/dracula.txt",
+   "title": "dracula.txt",
+   "bytes": 855369,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/dracula.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/dracula.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/stepping-away-from-social-media.md",
