@@ -2686,6 +2686,8 @@ These rules exist because the pages are public and permanent and get copied into
     - **What the moment shows about today:** how people now live the same moment in their own lives.
     - **Where a reader in the same place can turn, and how the moment could be twisted:** concrete steps with their risks and the misuse answers the library always gives.
 
+34. **Read figurative language as a report of feelings:** characters, like real people, often speak in pictures, such as a heart that bleeds, a door that shuts someone out, loneliness that sits on a roof with brooding wings, or a whole life that seems gone, because plain words can't hold what they feel. Every reflection on a public domain story includes a section called "Reading the metaphors:" that reads those pictures as possible signs of feelings, such as sadness, fear, loneliness, anger, overwhelm, shame, or grief, rather than as literal claims, and offers each reading as a possibility. This matters because people today speak the same way, saying "my world fell apart" or "I'm drowning," and a reader who learns to hear the feeling under the picture can answer the person instead of the words.
+
 ## How a run works:
 
 A run reads this rulebook and the index, checks the folder size, and then picks work from three kinds:
