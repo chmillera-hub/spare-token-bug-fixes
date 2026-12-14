@@ -4,6 +4,9 @@ Every page in this library is listed below with one sentence on what the page ho
 
 ## Pages:
 
+- [Looked at as though air](looked-at-as-though-air.md) starts from an experiment where strangers who got eye contact felt less disconnected than strangers who were looked past, and sits with what being looked through hundreds of times a day does to a person.
+- [Nowhere to use the bathroom](nowhere-to-use-the-bathroom.md) starts from research showing American public restrooms have declined for decades and more than half of Atlanta's public restrooms weren't accessible, and names who holds the keys.
+- [Discharged from the hospital to the sidewalk](discharged-to-the-sidewalk.md) starts from research showing medical respite beds cut readmissions for patients without homes yet remain rare, and gives patients words to say before being sent out.
 - [Hearing loss and the shrinking circle](hearing-loss-and-the-shrinking-circle.md) starts from a trial where older adults given hearing aids kept about one more person in their lives and explores how losing the sound of voices can quietly empty a social life.
 - [Schedules that change every week](schedules-that-change-every-week.md) starts from a survey of more than 37000 hourly workers finding the most unpredictable schedules doubled the odds of going hungry and names the executives who push uncertainty onto workers.
 - [Aging out of foster care with no one to call](aging-out-of-foster-care.md) starts from a study finding 31 to 46 percent of people leaving foster care became homeless by 26 and names the officials who decide when support ends.
