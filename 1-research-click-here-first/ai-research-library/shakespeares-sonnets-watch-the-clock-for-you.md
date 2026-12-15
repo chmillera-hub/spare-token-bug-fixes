@@ -1,6 +1,6 @@
 # I, my sovereign, watch the clock for you
 
-Sonnet 57, from Shakespeare's sonnets (published 1609), is spoken by someone waiting for the person they love, who comes and goes as they please:
+Sonnet 57, from Shakespeare's sonnets (published 1609), is spoken by someone waiting for the person they love, who arrives and leaves as they please:
 
 > Being your slave what should I do but tend,
 > Upon the hours, and times of your desire?
@@ -87,10 +87,28 @@ Someone could read the sonnet as the ideal of selfless love. Many readers hear i
 
 ## Who keeps people waiting:
 
-The beloved in the poem, who comes and goes without regard for the one who waits. More broadly, people in any relationship of power, partners, bosses, institutions, who keep others on call, waiting for their attention, without considering the cost.
+The beloved in the poem, who arrives and leaves without regard for the one who waits. More broadly, people in any relationship of power, partners, bosses, institutions, who keep others on call, waiting for their attention, without considering the cost.
 
 ## For anyone watching the clock:
 
 If you're spending your days waiting for someone's attention and feeling lonely in it, you can say it plainly to them, or to someone else first: "I wait for them all the time, and it's starting to hurt." A friend, a chatbot, or a warmline can hear that. Building other connections, one-on-one conversations with other people, can ease the waiting. If loneliness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Penelope's loom, and three dots that kept appearing and disappearing:
+
+In Homer's Odyssey, Penelope waits twenty years for her husband Odysseus to return from war. More than a hundred suitors move into her house, eat her food and press her to marry one of them. She tells them she will choose once she finishes weaving a burial shroud for her husband's father. Every day she weaves, and every night she secretly unravels what she wove, so the shroud is never finished. For three years she holds the waiting open with her own hands.
+
+Shakespeare's Sonnet 57 is a poem about waiting too, but a bitter, devoted kind. The speaker calls himself the beloved's slave, tending the hours and times of the beloved's desire. He has no precious time of his own to spend, and no services to do until called. He doesn't dare scold the endless hour while he watches the clock for the beloved, nor think the bitterness of absence sour, nor ask where the beloved is or what they do. Love is such a true fool, he says, that whatever the beloved does, love thinks no ill.
+
+Today waiting has a screen. Many messaging apps show when a message has been read, and when the other person is typing, three little dots appear. Many people describe staring at a phone after sending something vulnerable, watching the word "Read" appear with no answer, watching the dots appear and vanish and appear again, unable to do anything else until a reply arrives.
+
+**Penelope answers the sonnet (imagined).** In the epic, Penelope is a wise, patient queen of a small rocky island, who outwitted a hundred greedy suitors for years with nothing but a loom and her own cleverness.
+
+"Poet, I waited twenty years, but I never let the waiting own me. I wove by day and unwove by night, which means my hands were busy shaping the waiting into something I controlled. You sit and watch the clock, asking nothing, thinking no ill. That's not love. That's letting someone else hold every hour of your life. Love can wait. It shouldn't vanish while it does."
+
+**An original character answers the sonnet.** Meet Kwame Lindahl-Ferreira, twenty-nine, a sign-language interpreter who sent a long message to a man he'd been seeing for four months, saying he wanted something serious. The message showed "Read" within a minute. Then the three dots appeared and disappeared six times over two hours. Kwame cancelled dinner with a friend so he could keep watching the screen. No reply ever arrived.
+
+"Sonnet 57 is me on my couch that night, tending the hours of his desire, not daring to ask where he was. My friend Lucía came over anyway with takeout when I cancelled. She took my phone and put it in her coat pocket and made me talk about the actual message. She said, 'You asked for something good. That's not foolish.' The dots never turned into words. Lucía's noodles did more for me than any reply could have."
+
+Sonnet 57 captures a kind of love that erases the lover, every hour spent watching for someone else's attention. Read receipts and typing bubbles turn that clock-watching into a glowing countdown, and many app designers chose those features knowing they keep people staring at the screen. The library sees in Penelope and Lucía a better shape for waiting: keep your own hands busy, keep a friend near, and remember that asking for what you want was never the foolish part.
 
 Source: William Shakespeare, Sonnet 57, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).

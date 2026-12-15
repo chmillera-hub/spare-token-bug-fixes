@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3279,
- "total_bytes": 414021318,
+ "total_bytes": 414043609,
  "files": [
   {
    "path": ".gitignore",
@@ -2251,7 +2251,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 62177,
+   "bytes": 62991,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2773,7 +2773,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-tired-with-all-these.md",
    "title": "Tired with all these",
-   "bytes": 6698,
+   "bytes": 10035,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-tired-with-all-these.md",
@@ -2782,7 +2782,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-watch-the-clock-for-you.md",
    "title": "I, my sovereign, watch the clock for you",
-   "bytes": 6631,
+   "bytes": 9982,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-watch-the-clock-for-you.md",
@@ -2791,7 +2791,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-what-silent-love-hath-writ.md",
    "title": "Learn to read what silent love hath writ",
-   "bytes": 6533,
+   "bytes": 9935,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-what-silent-love-hath-writ.md",
@@ -3574,7 +3574,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-comedy-of-errors-beg-thou-or-borrow.md",
    "title": "Beg thou, or borrow, to make up the sum",
-   "bytes": 7187,
+   "bytes": 10843,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-comedy-of-errors-beg-thou-or-borrow.md",
@@ -3583,7 +3583,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-comedy-of-errors-not-know-my-voice.md",
    "title": "Not know my voice!",
-   "bytes": 7038,
+   "bytes": 10595,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-comedy-of-errors-not-know-my-voice.md",
@@ -3727,7 +3727,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md",
    "title": "Hath not a Jew eyes?",
-   "bytes": 8338,
+   "bytes": 12512,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md",

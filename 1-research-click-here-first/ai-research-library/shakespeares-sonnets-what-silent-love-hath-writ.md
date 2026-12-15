@@ -97,4 +97,22 @@ People who mock others for saying their feelings directly, and cultures that tea
 
 If you love someone and freeze every time you try to say it, you can start by saying it to someone safer first: a friend, a chatbot, or a warmline, just to hear the words out loud. Then, when you're ready, say it to the person directly and plainly. If fear and loneliness turn into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Cyrano's letters, and a text drafted forty times:
+
+In Edmond Rostand's 1897 play, Cyrano de Bergerac is a brilliant poet and swordsman with a famously huge nose, who loves his cousin Roxane but believes she could never love a man with his face. When a handsome young soldier named Christian, who can't find words, falls for Roxane too, Cyrano writes all of Christian's love letters for him, even standing beneath her balcony in the dark whispering the words for Christian to repeat. Roxane falls in love with the letters. Only fifteen years later, as Cyrano is dying, does she realize who wrote them.
+
+Shakespeare's Sonnet 23 is spoken by someone like Cyrano and Christian at once. Like a nervous actor who forgets his lines in fright, or a creature so full of rage that its own strength weakens it, the speaker forgets to say love's ceremony out of fear of trust. So he asks the beloved to let his books be his eloquence, the silent messengers of his speaking heart. Learn to read what silent love has written, he pleads. To hear with eyes belongs to love's fine wit.
+
+Today, many people find it easier to say love through a screen than aloud. Someone may type an apology or a confession, delete it, rewrite it, and delete it again forty times. Some people share their deepest feelings only in texts, and freeze completely when the same person is in front of them.
+
+**Cyrano answers the sonnet (imagined).** In the play, Cyrano is a loud, proud, fearless swordsman and poet who could insult anyone to their face, yet hid his love for fifteen years behind another man's name because he was ashamed of his own face.
+
+"Poet, I wrote the most beautiful letters in Paris and signed someone else's name. I could fight a hundred men at the gate, but I couldn't say three words to her face. Your books are eloquent, yes. But I learned too late that the letters were never enough. She loved the soul in the letters, and it was mine, and I let her think it was someone else's. Write if you must. Then say it out loud before your fifteen years run out."
+
+**An original character answers the sonnet.** Meet Samuel Abernathy-Oduya, fifty-six, a hospital janitor who hadn't told his adult daughter he loved her since she was little, because his own father never said it to him. For a year, he typed "I love you, I'm proud of you" in a text to her almost every week and deleted it every time. Finally he sent it at eleven at night and turned his phone off. The next morning she called him crying. He said it again, aloud, for the first time in twenty-five years.
+
+"I'm the unperfect actor in that sonnet. My whole life, the words got stuck behind my teeth. The phone let me practice. I must have typed that sentence fifty times. But the text was the rehearsal. The real show was the next morning, with her crying on the phone and me saying it with my own mouth. My voice shook like an old man's. She said it was the best thing she'd ever heard."
+
+Sonnet 23 is a love poem written by someone too frightened to speak love aloud, and many people today live inside that fear with phones in their hands. The library's reading is that written words can carry a speaking heart, and screens can be a gentle rehearsal space for words people were never taught to say. Cyrano and Samuel both show where the rehearsal is meant to lead: the moment when the voice, shaking or not, finally says the words to the person's face.
+
 Source: William Shakespeare, Sonnet 23, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
