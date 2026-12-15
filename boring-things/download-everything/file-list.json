@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3089,
- "total_bytes": 392670293,
+ "file_count": 3097,
+ "total_bytes": 393144379,
  "files": [
   {
    "path": ".gitignore",
@@ -366,6 +366,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sit-down-and-feed.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/as-you-like-it-sit-down-and-feed.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md",
+   "title": "Sweep on, you fat and greasy citizens",
+   "bytes": 7587,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
@@ -1270,7 +1279,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 68783,
+   "bytes": 70343,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1439,6 +1448,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-henry-viii-naked-to-mine-enemies.md",
+   "title": "Naked to mine enemies",
+   "bytes": 8239,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-viii-naked-to-mine-enemies.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-viii-naked-to-mine-enemies.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-john-grief-fills-the-room-up.md",
    "title": "Grief fills the room up of my absent child",
    "bytes": 8923,
@@ -1594,7 +1612,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 34542,
+   "bytes": 35003,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1626,6 +1644,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/looked-at-as-though-air.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/looked-at-as-though-air.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/loves-labours-lost-visit-the-speechless-sick.md",
+   "title": "Visit the speechless sick",
+   "bytes": 6420,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/loves-labours-lost-visit-the-speechless-sick.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/loves-labours-lost-visit-the-speechless-sick.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/macbeth-more-needs-she-the-divine.md",
@@ -1880,6 +1907,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-tired-with-all-these.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-what-silent-love-hath-writ.md",
+   "title": "Learn to read what silent love hath writ",
+   "bytes": 6533,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-what-silent-love-hath-writ.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-what-silent-love-hath-writ.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
    "title": "Shared housing that works like a village",
    "bytes": 9233,
@@ -1900,7 +1936,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 9175,
+   "bytes": 9874,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2060,6 +2096,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-henry-viii.txt",
+   "title": "king-henry-viii.txt",
+   "bytes": 145951,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-viii.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-viii.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/king-john.txt",
    "title": "king-john.txt",
    "bytes": 123022,
@@ -2103,6 +2148,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/loves-labours-lost.txt",
+   "title": "loves-labours-lost.txt",
+   "bytes": 128979,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/loves-labours-lost.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/loves-labours-lost.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/macbeth.txt",
@@ -2229,6 +2283,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/timon-of-athens.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/timon-of-athens.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/troilus-and-cressida.txt",
+   "title": "troilus-and-cressida.txt",
+   "bytes": 160028,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/troilus-and-cressida.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/troilus-and-cressida.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/twelfth-night.txt",
@@ -2544,6 +2607,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/troilus-and-cressida-alms-for-oblivion.md",
+   "title": "Alms for oblivion",
+   "bytes": 7629,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/troilus-and-cressida-alms-for-oblivion.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/troilus-and-cressida-alms-for-oblivion.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
