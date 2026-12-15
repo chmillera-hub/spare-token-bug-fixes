@@ -72,7 +72,23 @@ Mina's wish is really a wish for unmasked knowing. Seeing someone asleep is one 
 ## How this could be misused:
 
 - **"Test your partner before committing":** a person might read the quote as advice to watch and judge a partner. A fuller answer is that Mina's wish grows from love and curiosity, and the novel shows its fulfillment as watching over Jonathan's rest, which is care, not a test.
-- **"New Women are ridiculous":** someone could read Mina's teasing as dismissing women who push for change. A caring answer is that Mina herself becomes the most capable person in the novel, gathering all the evidence and guiding the group, which shows her living out much of what the New Woman stood for.
+- **"New Women are ridiculous":** someone could read Mina's teasing as dismissing women who push for change. A caring answer is that Mina herself turns into the most capable person in the novel, gathering all the evidence and guiding the group, which shows her living out much of what the New Woman stood for.
+
+## Sleeping Beauty files a complaint:
+
+Mina watches Lucy asleep, pale and tired from her sleepwalking, and jokes in her journal that some "New Women" writers will someday propose that men and women be allowed to see each other asleep before proposing or accepting. The joke lands on a deep truth: courtship in her world happened entirely in drawing rooms, in good clothes, on best behavior, and two people could marry having never seen each other drool, toss, mumble or wake up cranky.
+
+The oldest fairy tales run the opposite way. In the 1697 French version of Sleeping Beauty, a prince pushes through a forest of thorns, finds a princess who's been asleep for a hundred years, kneels beside her, and she wakes and falls in love on the spot. He saw her asleep before he proposed, all right. She never saw him at all.
+
+**Sleeping Beauty answers Mina (imagined).** In the old tale, she's the king's daughter, cursed at her christening by an offended fairy to prick her finger on a spindle, softened into a century's sleep by a kinder fairy, and wakened by a prince who'd heard the legend of the castle in the thorns.
+
+"Miss Murray, I've been the object of exactly the experiment you propose, and I'd like to lodge a complaint. He saw me asleep for a full minute before he declared his love. I'd seen him for zero minutes. A fair version would have had me watch *him* sleep. Does he snore? Does he steal the blankets? Does he talk in his sleep about other princesses? I married him having learned nothing except that he liked the look of my face with my eyes shut. Your New Women are right. But it ought to go both ways."
+
+**Arthur Holmwood, if he'd read Mina's journal entry years later (imagined):** "I only ever saw her in the drawing-room. Lovely, laughing, sitting very straight. I'd have given anything to have seen her asleep, pale and tired and real, before the night I did see her that way, at the very end."
+
+**Mina, adding a line the next morning (imagined):** "It's not about catching someone at their worst. It's about seeing them when they're not performing for you at all, and loving that person too."
+
+Today many couples live together before marrying, partly for exactly Mina's reason: to see each other unguarded, ill, half-awake, irritable over coffee. Some long-married couples sleep in separate rooms and joke about "sleep divorce," which can be its own form of care. Underneath the jokes is the oldest wish in love: to be fully known, including the parts that happen with your eyes closed, and to be chosen anyway.
 
 ## Source:
 

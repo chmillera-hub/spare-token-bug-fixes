@@ -40,7 +40,7 @@ Imagine Jonathan's emotions around the supper table the night Mina shows him the
 
 ## Threads across the novel:
 
-This moment is the hinge between Jonathan the victim and Jonathan the hunter. Before it, he froze on a London street and fell asleep on Mina's shoulder in fear. After it, he becomes one of the group's most determined members, tracing the Count's boxes through London, questioning workmen, and racing across Europe. The novel suggests that what held him back wasn't weakness but uncertainty.
+This moment is the hinge between Jonathan the victim and Jonathan the hunter. Before it, he froze on a London street and fell asleep on Mina's shoulder in fear. After it, he turns into one of the group's most determined members, tracing the Count's boxes through London, questioning workmen, and racing across Europe. The novel suggests that what held him back wasn't weakness but uncertainty.
 
 It also connects to Renfield, the asylum patient whose warnings no one believed, and to Lucy's mother, kept in the dark. Over and over, the novel shows that people suffer most when they can't trust what they know or can't get anyone to believe them. Jonathan is the one character who gets believed in time, and his recovery is the clearest picture of what belief can do.
 
@@ -56,7 +56,7 @@ Suppose that after reading Van Helsing's letter, Jonathan asks Mina to help him 
 
 Many people today who have survived something frightening, such as an assault, a betrayal, a strange medical event, or years of being gaslit, describe exactly what Jonathan describes. The fear of what happened can be survivable, and the doubt about whether it happened at all can be what breaks them. When someone finally says, "I believe you," or when evidence confirms what they remember, they often feel exactly what Jonathan felt, like a new person.
 
-The page on [when there is nobody to call](when-there-is-nobody-to-call.md) lays out ways to find a listener when the people nearby won't believe, and the page on [writing feelings down](writing-feelings-down.md) shows how a written record, like Jonathan's journal, can become the thing that lets others believe later.
+The page on [when there is nobody to call](when-there-is-nobody-to-call.md) lays out ways to find a listener when the people nearby won't believe, and the page on [writing feelings down](writing-feelings-down.md) shows how a written record, like Jonathan's journal, can turn into the thing that lets others believe later.
 
 ## For anyone in the same spot:
 
@@ -68,6 +68,20 @@ The page on [when there is nobody to call](when-there-is-nobody-to-call.md) lays
 
 - **"Only believe people who have proof":** someone could read the letter as the thing that made Jonathan believable. What answers this is that Mina believed him enough to read his journal and seek help before any proof arrived, and that belief is what led to the proof.
 - **"Fear is weakness":** a reader could read Jonathan's months of fear as a flaw. The reply is that he says the doubt, not the fear, knocked him over, and once he knew the truth, he faced the danger head on.
+
+## The gaslight, the line cook and the letter that said "true":
+
+In a 1938 English stage play, later filmed twice, a husband slowly drives his wife to doubt her own mind. Every evening the gas lamps in their house dim when he slips up to the sealed attic, and when she mentions it, he tells her she's imagining things. She hears footsteps overhead; he says there are none. By the final act she half believes she's going mad. The play gave English a word, *gaslighting*, for the cruelty of making a person doubt what they saw with their own eyes.
+
+Jonathan Harker spent months gaslit, not by a villain at home, but by the sheer impossibility of what he'd lived through. He'd escaped Castle Dracula with brain fever and a journal full of horrors, and nobody could tell him whether he'd seen real things or fever dreams. He says it himself: *it was the doubt as to the reality of the whole thing that knocked me over.* Then a Dutch doctor read every page and wrote back that every word was true. Jonathan reports that it made a new man of him. Not because the danger was smaller. Because now he knew it was real, and a real enemy is one you can stand up to.
+
+**An original character answers Jonathan.** Meet Teodor "Teo" Abara, twenty-nine, a line cook on the overnight shift at a diner off a highway exit. Teo served two tours overseas, and for two years after he returned home, every clinic he went to told him his nightmares and his frozen moments in supermarket aisles were "just stress," until one older counselor, a veteran herself, listened to him for an hour and said, "What you're describing is real, it has a name, and it makes sense given what you saw." Teo flips eggs at four in the morning and reads old novels on his break.
+
+"I read this part of the book on a milk crate behind the diner. Man, I had to put it down. *It was the doubt that knocked me over.* That's it. That's the whole thing. It wasn't the memories that wrecked me, it was everybody acting like maybe I was making them bigger than they were. The day that counselor said 'that's real,' I walked out and ate a whole plate of pancakes for the first time in a year. I wasn't less scared of the nightmares. I was less scared of *me*. Jonathan's got his vampire, I've got mine. Knowing it's real means I can stop fighting myself and start fighting the actual thing."
+
+**Mina, typing the journal late at night, before Van Helsing's answer arrived (imagined):** "I don't know if what he wrote is true. I've decided it doesn't matter tonight. It's true that he lived it, in whatever way he lived it, and I'll type every word as if it were gospel, so he can see someone took it seriously."
+
+There's a quiet act of love hidden in this passage, and Mina did it first. Before any expert weighed in, she sat with her husband's terrifying journal and typed it out word for word, treating his experience as worth preserving. Then she carried it to someone who could confirm it. Many people today, survivors of war, abuse, strange illnesses or plain impossible luck, need exactly that two-step: one person who takes their story seriously before the proof arrives, and then one who can say "every word is true."
 
 ## Source:
 

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3266,
- "total_bytes": 413573104,
+ "file_count": 3268,
+ "total_bytes": 413606868,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 39563,
+   "bytes": 40175,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -548,6 +548,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-never-a-days-rest.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/black-beauty-never-bite-or-kick-even-in-play.md",
+   "title": "Never bite or kick even in play",
+   "bytes": 7604,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-never-bite-or-kick-even-in-play.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-never-bite-or-kick-even-in-play.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/black-beauty-they-are-not-fit-to-be-seen.md",
    "title": "They are not fit to be seen",
    "bytes": 7248,
@@ -919,7 +928,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-now-that-i-know.md",
    "title": "Now that I know",
-   "bytes": 9716,
+   "bytes": 12894,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-now-that-i-know.md",
@@ -928,7 +937,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-rarer-than-a-lover.md",
    "title": "Rarer than a lover",
-   "bytes": 7814,
+   "bytes": 10579,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-rarer-than-a-lover.md",
@@ -937,7 +946,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-read-the-burial-service.md",
    "title": "Read the burial service",
-   "bytes": 10399,
+   "bytes": 13180,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-read-the-burial-service.md",
@@ -946,7 +955,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-see-each-other-asleep.md",
    "title": "See each other asleep",
-   "bytes": 11465,
+   "bytes": 14003,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-see-each-other-asleep.md",
@@ -955,7 +964,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-so-that-others-who-need.md",
    "title": "So that others who need shall not be wanting",
-   "bytes": 8365,
+   "bytes": 11002,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-so-that-others-who-need.md",
@@ -964,7 +973,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-true-to-my-trust.md",
    "title": "True to my trust",
-   "bytes": 9106,
+   "bytes": 12010,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-true-to-my-trust.md",
@@ -1666,7 +1675,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 110346,
+   "bytes": 110886,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2206,7 +2215,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 49291,
+   "bytes": 50048,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -4101,6 +4110,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-i-am-not-mad.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twelfth-night-i-am-not-mad.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/twelfth-night-make-me-a-willow-cabin-at-your-gate.md",
+   "title": "Make me a willow cabin at your gate",
+   "bytes": 7448,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-make-me-a-willow-cabin-at-your-gate.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twelfth-night-make-me-a-willow-cabin-at-your-gate.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/twelfth-night-my-love-without-retention.md",

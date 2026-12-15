@@ -54,6 +54,18 @@ Lucy's feelings matter too. She might be feeling guilt for hurting a good man, s
 - **"Hide the hurt and act tough":** some people might hold up Quincey's stiff upper lip as the right way to take rejection. A caring answer is that Quincey said aloud he faced a lonely walk, and Lucy wept for him, which shows his hurt was seen, not hidden.
 - **"Friendship is a consolation prize":** a reader could read his offer as settling for less. A better reading is that Quincey called friendship "rarer than a lover," and the novel shows his friendship saving lives, so the offer was a gift, not a lesser prize.
 
+## Mags on the CB radio, and the long lonely walk:
+
+Old cowboy ballads and Western films are full of a single figure: a man riding alone across a big empty country, tipping his hat to a woman he loved who married someone else, and heading off toward a sunset with a joke on his lips. Quincey Morris steps out of that tradition into an English drawing room. He's just heard that Lucy loves another man. Instead of sulking, he tells her that her plain speaking and courage have made him a friend, which is "rarer than a lover" and more unselfish, and then, with the cowboy's grin over the ache, adds that he'll have a pretty lonely walk between now and Kingdom Come.
+
+**An original character answers Quincey.** Meet Margaret "Mags" Oduya, sixty-one, a long-haul trucker who has driven alone across North America for thirty-four years and more than four million miles. Mags was married once, briefly, in her twenties, and decided after that she'd rather have a hundred friends in a hundred truck stops than one person who didn't really know her. She keeps a CB radio on all night, talks to strangers on it under the handle "Night Owl," and sends postcards from every state to a goddaughter in Tulsa.
+
+"Honey, I know that walk you're talking about. It's about two thousand miles of interstate at three in the morning with nothing but your own headlights. And I'll tell you what I learned out there. You're right that a friend's rarer than a lover. I've had lovers that didn't last a tank of gas. I've got friends from 1992 who still pick up the radio when they hear my handle. But don't you go thinking a friend's a consolation prize, Texas. A friend who knows your heart is the main event. You just have to make sure the walk to Kingdom Come has some truck stops on it, people who'll pour you coffee and ask how your heart's doing and actually wait for the answer."
+
+**Lucy, writing in her diary that night (imagined, beyond what the novel shows):** "He called me his friend as if it were a prize he was giving me, and I cried more at that than at his proposal. I hope he never walks alone. I hope, if he must, that he always knows he can walk back to my door."
+
+The phrase "rarer than a lover" holds a whole philosophy. Many cultures treat friendship as the lesser bond, the one people settle for when the bigger prize goes elsewhere. Quincey flips that: a friendship freely given, without the hope of marriage, is the bond with no bargain inside it. And Mags adds the part a lonely person needs to hear: the long walk doesn't have to be solitary if it's dotted with people who know your name and your heart. In the novel, Quincey's friendship holds to the very end: he dies defending Mina, with all his friends around him, and the Harkers name their son after him.
+
 ## Source:
 
 - Bram Stoker, Dracula (1897), chapter 5, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)

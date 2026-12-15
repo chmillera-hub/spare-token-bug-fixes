@@ -18,7 +18,7 @@ The group is preparing to chase the Count across Europe, and Mina, who feels his
 
 Someone reading only these words might guess the speaker believes she may die soon and wants to face it with the person she loves most. "I want you to read the Burial Service" is startling, a living person asking to hear her own funeral words. Taking his hand and holding it over her heart suggests she isn't asking from despair but from love, wanting to share the moment instead of leaving him to face it alone later.
 
-"Then it will be in your voice in my memory for ever" might be the heart of it. A reader might guess the speaker is someone who wants her last memories to be of love, not fear, and who's thinking ahead to what she'll carry with her into whatever comes. "Come what may" suggests she's accepted that she can't control what happens, and has chosen to control what she remembers.
+"Then it will be in your voice in my memory for ever" might be the heart of it. A reader might guess the speaker is someone who wants her last memories to be of love, not fear, and who's thinking ahead to what she'll carry with her into whatever lies ahead. "Come what may" suggests she's accepted that she can't control what happens, and has chosen to control what she remembers.
 
 ## Metaphors as feelings:
 
@@ -28,7 +28,7 @@ Mina says she is "deeper in death at this moment than if the weight of an earthl
 
 Mina might be feeling a fear so large that it has turned into a strange calm. One possibility is that she's been afraid for days, of the Count, of herself, of hurting the people she loves, and that asking for the burial service is her way of giving that fear something to hold. Her sadness might want her suffering to mean something, and the service gives it a shape. Her love might want Jonathan's voice to be the thread she holds no matter what happens.
 
-A possible inner voice for Mina as she asks: *"I can feel him pulling. I don't know how long I'll be me. If I die, or worse, I won't have a chance to say goodbye properly. Let me have it now. Let me hear Jonathan say the words while I'm still here to hear them. Let me fall asleep, whenever it comes, with his voice in my ears instead of the Count's."*
+A possible inner voice for Mina as she asks: *"I can feel him pulling. I don't know how long I'll be me. If I die, or worse, I won't have a chance to say goodbye properly. Let me have it now. Let me hear Jonathan say the words while I'm still here to hear them. Let me fall asleep, whenever that hour arrives, with his voice in my ears instead of the Count's."*
 
 Jonathan might be feeling grief, horror, and resistance, since reading her funeral words while she's alive might feel like giving up on her. His groan and his protest "death is afar off from you" might be his love refusing the plan, and his fear begging her not to say such things. When she says it would comfort her, his love might shift from protecting her to giving her what she asked for, even though it breaks him to do it.
 
@@ -40,7 +40,7 @@ Imagine Mina's emotions in the sitting room as the sun goes down. Fear is standi
 
 ## Threads across the novel:
 
-This scene gathers the novel's thread of facing death together instead of alone. Lucy wrote her last note alone in a room with her dead mother. Old Mr. Swales talked about death to Mina on a bench with his hand in hers. Arthur wept over Lucy's body on Seward's chest. Here Mina chooses to face her possible death surrounded by everyone who loves her, before it comes, which turns the novel's long fear of dying alone into its opposite.
+This scene gathers the novel's thread of facing death together instead of alone. Lucy wrote her last note alone in a room with her dead mother. Old Mr. Swales talked about death to Mina on a bench with his hand in hers. Arthur wept over Lucy's body on Seward's chest. Here Mina chooses to face her possible death surrounded by everyone who loves her, before that hour arrives, which turns the novel's long fear of dying alone into its opposite.
 
 It also links to the novel's ending. Mina doesn't die, and the scar on her forehead vanishes. Jonathan's broken reading of the burial service turns out to be a farewell she never needed, and the voice she asked to remember is the voice she gets to hear for the rest of a long life. The novel suggests that preparing for death with love doesn't hasten it, and may make life afterward richer.
 
@@ -69,6 +69,20 @@ The scene also shows that talking about death doesn't mean giving up. Mina keeps
 
 - **"Talking about death invites it":** a critic might see Mina's request as morbid or dangerous. A better reading is that Mina lived, and the scene comforted everyone in it, which shows that facing death together can bring strength rather than harm.
 - **"She was giving up":** a person might read the request as surrender. The answer is that Mina kept fighting the Count with everything she had, and asked for the burial service so that her love, not her fear, would fill her final memories if the worst happened.
+
+## Living funerals and the death doula with a DJ's ear:
+
+In Japan, some older people hold a *seizensō*, a living funeral: friends gather, speeches are given, the person hears their own eulogies while still alive to thank everyone. In South Korea, workshops let people write a farewell letter, put on a burial shroud and lie for a few minutes in a closed wooden coffin, then climb out into the light, often weeping, and say they feel freshly in love with being alive. Across many countries, families now hire end-of-life doulas, companions who sit with a dying person and their loved ones, plan rituals, and help everyone say the unsayable before it's too late.
+
+Mina asks for the same gift. She feels the Count's influence growing inside her, she's already made her friends promise grave things if she's lost, and then she makes this gentler request: she asks Jonathan to read the Burial Service over her, now, while she's alive to hear it. He groans. She takes his hand, holds it over her heart, and says it would comfort her.
+
+**An original character answers Mina.** Meet Ines Calloway-Ruiz, forty-four, an end-of-life doula in a small river town. For fifteen years before that, Ines was a nightclub DJ, reading dance floors at two in the morning, knowing exactly when a crowd needed the beat to drop and when it needed one slow song. She switched careers after sitting with her grandmother through her last week and realizing the hospital room had no music, no ritual and nobody asking what her grandmother wanted to hear.
+
+"Mrs. Harker, I'd have helped you plan that night. Maybe candles. Maybe your husband reads it, and then you get to say something back to every one of them, because a living funeral is a two-way street. People think asking to hear your own burial words is morbid. It's the opposite. It's you deciding that you won't let fear write the last chapter. You wanted to hear the words while you could still hold his hand during them. That's like asking for your favorite song before the club closes, so you can dance to it, instead of hearing it play to an empty room."
+
+**Jonathan, reading with his voice breaking (the novel records that he read it; the inner words are imagined):** "Every line I read I hated, and every line I read I loved her more for asking. She wasn't preparing to die. She was making sure I'd already said everything."
+
+Seward, who's present and records the scene in his diary, says he can hardly tell of its solemnity, its gloom, its sadness and its horror, and, with all of that, its sweetness. Mina's request reaches toward something many dying people want and rarely get: to hear, out loud and while still breathing, what their loved ones would say once they're gone, so nothing important is left in the dark.
 
 ## Source:
 

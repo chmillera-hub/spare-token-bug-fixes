@@ -55,6 +55,20 @@ What might Jonathan have needed to heal? His tiredness needed rest, which the si
 - **"People should pay before they're treated":** someone could argue the nuns should have checked Jonathan's wallet first. The truth underneath is that he arrived raving and penniless and would have died untreated, and he paid gladly later, which shows care first saves lives and still invites giving back.
 - **"Charity means nobody needs to plan for health care":** a critic might say kind nuns make public systems unnecessary. A caring answer is that one hospital of kind sisters can't reach everyone, so the story is a picture of what every hospital could be, not a reason to leave care up to luck.
 
+## Suspended coffee and a nun's careful letter:
+
+In the cafés of Naples, there's a custom called *caffè sospeso*, "suspended coffee." A customer who's had a bit of luck pays for two coffees and drinks one. The second goes on a chalkboard or a jar by the register, and later anyone who can't afford a coffee can walk in and ask, "Is there a suspended one?" Nobody asks their name. The custom spread in recent decades to cities around the world, along with pay-it-forward lines at drive-throughs and "pay what you can" community cafés.
+
+Jonathan Harker, recovering from brain fever in a hospital in Budapest after escaping the castle, had too little money with him to pay for his care. But when he'd regained enough sense to ask, the nun who nursed him wrote to his fiancée on his behalf that he wanted to pay for his stay, *so that others who need shall not be wanting for help.* Weak, penniless and far from home, his worry wasn't whether he'd be thrown out. It was whether his bed was costing some other sick stranger theirs.
+
+**An original character answers Jonathan.** Meet Dusty Carbone, seventy-three, a retired dock worker in Naples who lost his pension in a bank failure a decade ago. Every morning at seven he walks into the same corner café, nods at the barista, and drinks a suspended coffee, standing at the counter. On the rare months his daughter sends extra money, he leaves two on the board.
+
+"Mister Harker, I like you. A sick man in a foreign bed and he's thinking about the next sick man. That's how the suspended coffee works. Some days I'm the one leaving it, some days I'm the one asking for it, and nobody keeps score. You didn't want to drink a coffee somebody else needed. Good. But listen to an old man: when you're the one who's sick, let the nuns pour. You'll leave yours on the board later."
+
+**Sister Agatha, the nun who wrote the letter, at prayers that night (imagined, beyond the letter in the novel):** "He has nothing, and he's worried about our accounts. I told him we'd care for him whether he paid or not, and he looked at me as if I'd given him a second gift. I think the fever burned away everything in him except gratitude and worry for others."
+
+Jonathan's request carries an instinct many people with very little share: the fear of taking more than their share, even of mercy. The fullest answer the novel gives is the nuns' patient care in the meantime, and Mina's journey to Budapest to marry him at his bedside. And the café custom adds the last piece: care can flow like coffee on a board, given when you can and received when you need, with nobody keeping a ledger of who owes whom.
+
 ## Source:
 
 - Bram Stoker, Dracula (1897), chapter 8, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)

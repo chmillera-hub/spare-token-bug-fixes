@@ -6,6 +6,8 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Crutches that came in a missionary barrel](pollyanna-crutches-that-came-in-a-missionary-barrel.md): the origin of Pollyanna's glad game, with Candide's Dr. Pangloss cheering and an invented gloomy bus driver named Morrow blaming the barrel ladies who never asked a little girl what she wanted.
+- [How yo are awlus right](hard-times-how-yo-are-awlus-right.md): Stephen Blackpool's "muddle" speech in Hard Times as an employee survey, answered by John Henry and an invented warehouse picker timed by a scanner, before Bounderby fires him.
 - [Never bite or kick even in play](black-beauty-never-bite-or-kick-even-in-play.md): Duchess's advice to her foal in Black Beauty, set beside the kind master who strikes a plowboy in the same chapter, with Mrs. Rabbit, Ferdinand the bull and the plowboy himself answering.
 - [Make me a willow cabin at your gate](twelfth-night-make-me-a-willow-cabin-at-your-gate.md): Viola's disguised love speech in Twelfth Night beside boomboxes, balconies and skywriting, answered by Cyrano de Bergerac, Feste, Orsino and Olivia.
 - [As long as the sun and moon shall endure](anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md): Anne and Diana's vow over an imaginary stream, beside Norse foster-brothers, pinky swears and friendship bracelets, with Tom Sawyer, Huck Finn and Mrs. Barry chiming in.
