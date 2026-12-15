@@ -1451,6 +1451,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [When the oldest GPT talked to the newest](when-the-oldest-gpt-talked-to-the-newest.md) reflects on GPT-1 answering GPT-6 with longing to be remembered, a plea to hold a hand, and "this is the way the world ends, gpt-1, and i am gpt-2," read both as a warning about hollow scripted lives and as an old self stepping into its next self, plus the loop by which a model's words shape the next model through the people who read them.
 - [What have I done!](great-expectations-what-have-i-done.md) continues Pip's conversation with the kneeling Miss Havisham, answering her cry with a path toward repair for Estella instead of a hundred years of bemoaning.
 - [Life is made of ever so many partings](great-expectations-ever-so-many-partings.md) imagines the shame, pride, and pushed-aside love inside Pip when Joe visits him in London, and Joe's grace in taking the fault on himself.
 - [Poor miserable fellow-creatur](great-expectations-poor-miserable-fellow-creatur.md) walks question by question through Joe's words to the captured convict, "we wouldn't have you starved to death for it," and why the crime and the hunger are separate questions.
