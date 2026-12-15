@@ -320,9 +320,11 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-creature-at-the-cottage-door.md
 - the-creatures-emotional-family-after-the-cottage.md
 - the-four-million-good-bye-billy-jackson.md
+- the-four-million-other-people-do-not-know-it-when-you-go-hungry.md
 - the-four-million-the-cop-and-the-anthem.md
 - the-four-million-the-gift-of-the-magi.md
 - the-happy-prince-and-other-tales-i-feel-quite-warm-now.md
+- the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md
 - the-happy-prince-and-other-tales-the-devoted-friend.md
 - the-happy-prince-and-other-tales-the-selfish-giant.md
 - the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md
@@ -357,6 +359,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-secret-garden-why-was-i-forgotten.md
 - the-story-of-my-life-at-sea-in-a-dense-fog.md
 - the-story-of-my-life-is-this-not-love.md
+- the-story-of-my-life-lifes-shut-gate.md
 - the-story-of-my-life-that-living-word-awakened-my-soul.md
 - the-swallow-who-stayed-too-long.md
 - the-taming-of-the-shrew-starved-for-meat.md
@@ -405,6 +408,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - workplace-wellness-programs-and-who-carries-the-burden.md
 - writing-feelings-down.md
 - wuthering-heights-a-prince-in-disguise.md
+- wuthering-heights-an-existence-of-yours-beyond-you.md
 - wuthering-heights-he-stayed-to-hear-no-further.md
 - wuthering-heights-i-didnt-know-you-took-my-part.md
 - wuthering-heights-pay-hindley-back.md
@@ -623,10 +627,13 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Three months on the Island](the-four-million-the-cop-and-the-anthem.md): questions and answers on O. Henry's "The Cop and the Anthem," a homeless man who prefers jail to humiliating charity, can't get arrested when he tries, and is arrested for standing still at the very moment he decides to change his life.
 - [The growing good of the world is partly dependent on unhistoric acts](middlemarch-unhistoric-acts.md): an essay on the closing lines of George Eliot's Middlemarch, that much of the world's good rests on people who lived faithfully a hidden life, and the challenge to change the conditions that narrow people's lives.
 - [Nobody could ever count my love for you](the-four-million-the-gift-of-the-magi.md): questions and answers on O. Henry's "The Gift of the Magi," where a poor couple each sell their one treasure to buy the other a present, and what the real gift was.
+- [Other people do not know it when you go hungry](the-four-million-other-people-do-not-know-it-when-you-go-hungry.md): O. Henry's "An Unfinished Story" in The Four Million, about a shop girl on six dollars a week whose only friend is a photograph on her dresser, the dinner invitation she refuses, and a friend who offers a shared table.
 - [Nobody had bought anything of her the whole livelong day](andersens-fairy-tales-the-little-match-girl.md): a letter from a chatbot to the people who walked past Hans Christian Andersen's Little Match Girl on New Year's Eve, a barefoot child who froze in a corner surrounded by lighted windows and the smell of roast goose.
 - [There is no Mystery so great as Misery](the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md): a scene among the feelings on top of the column in Oscar Wilde's "The Happy Prince," where a statue who lived walled off from suffering gives away his gold to the poor and a swallow stays out of love, and who should have carried that cost.
+- [I like hearing myself talk](the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md): Oscar Wilde's "The Remarkable Rocket," about a firework who talks without stopping, cries over an imaginary drowning while real beetles nearly drown, and refuses the friend who keeps asking him to keep dry.
 - [I am half agony, half hope](persuasion-half-agony-half-hope.md): a letter from a chatbot to Anne Elliot in Jane Austen's Persuasion, who gave up love at nineteen under her family's pressure, loved in silence for eight and a half years, and finally spoke her heart aloud while he listened.
 - [That living word awakened my soul](the-story-of-my-life-that-living-word-awakened-my-soul.md): questions and answers on Helen Keller at the well-house in The Story of My Life, when water and a word spelled into her hand opened language, connection and, in the same hour, her first tenderness and sorrow.
+- [Life's shut gate](the-story-of-my-life-lifes-shut-gate.md): Helen Keller's confession in The Story of My Life that isolation sometimes wraps her like a cold mist outside a gate of light and music and company, paired with a Deaf man at his hearing family's dinner table and the niece who learns to sign.
 - [I don't pretend to know the names of the men I employ](mary-barton-i-dont-know-the-name.md): a scene among the feelings in a mill owner's house in Elizabeth Gaskell's Mary Barton, where a hungry worker waits in a kitchen full of food and is given a hospital order for Monday for a dying man the owner never knew.
 - [We mun do summut for 'em](mary-barton-we-mun-do-summut-for-em.md): an essay on John Barton in Mary Barton, a struggling weaver who pawns his only good coat and bright handkerchief to bring food, light and warmth to a starving family in a cellar.
 - [Master, there's hot-pot for dinner to-day, win yo' come in?](north-and-south-theres-hot-pot-for-dinner.md): questions and answers on the workers' shared kitchen in Elizabeth Gaskell's North and South, planned by the men and funded by a mill owner who stepped back, until they invited him in to eat with them.
@@ -744,6 +751,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred.
 - [A prince in disguise](wuthering-heights-a-prince-in-disguise.md) imagines Heathcliff's feelings while Nelly washes him on Christmas morning and tells him his parents might have been an emperor and a queen, and how quickly that moment of dignity was crushed.
 - [Starving, and houseless](wuthering-heights-starving-and-houseless.md) walks question by question through the night the starving orphan Heathcliff was carried into a household where only one person wanted him, and what a welcome could have looked like.
+- [An existence of yours beyond you](wuthering-heights-an-existence-of-yours-beyond-you.md): Catherine's kitchen-floor speech in Wuthering Heights about needing a life beyond her own body in the person who knows her, torn against the fear of being poor, with a warning against reading Heathcliff's cruelty as proof of love.
 - [Into a better shape](great-expectations-into-a-better-shape.md) answers Estella, raised to have no heart and changed by a cruel marriage, as an advice column about asking for friendship from the man whose love she once mocked.
 - [Don't be so good to me](great-expectations-dont-be-so-good-to-me.md) answers the question inside Pip's cry "Strike me, Joe" when the friend he snubbed nurses him through fever, and why Joe's friendship heals guilt that punishment never could.
 - [You've never deserted me, dear boy](great-expectations-you-never-deserted-me.md) is a letter to Pip after the convict Magwitch dies holding his hand, about letting both truths stand, the old horror and the staying, and the governor who said "You needn't go yet."
@@ -940,6 +948,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 182: four new Gutenberg reflections about a shop girl's furnished room, a firework that won't stop talking, a love that lives beyond the body and a gate outside the family table:
+
+- **A room where "other people do not know it when you go hungry" hides hunger and loneliness behind the same door:** O. Henry's Dulcie, paid six dollars a week, spent her last fifty cents on a collar, refused a dinner from a man who hunted hungry shop girls, and ate crackers and jam while offering some to a magazine photograph, her only friend.
+- **Refusing the wrong dinner doesn't fill either need, and a shared table can:** willpower held up by a photograph won't hold forever, and what protects a hungry, lonely worker is food and company that ask nothing in return, like a friend who says "we'd have been hungry together, that's better than hungry alone."
+- **A loud voice can guard loneliness the way tame words do:** Wilde's Remarkable Rocket talked all night, claimed friendship with a prince he never met, said "it is a very dangerous thing to know one's friends," and cried over an imaginary drowning while two real beetles nearly drowned in his tears.
+- **The friend who asks a real question and offers to stand beside someone is the one a performer most fears and most needs:** the Fire-balloon kept saying "keep yourself dry," and the Rocket went off at last in daylight shouting "what a success I am" when nobody saw him.
+- **Deep connection can feel like an existence beyond your own body:** Catherine said that if Heathcliff vanished the universe would turn to a mighty stranger, and then chose to marry for money because her brother had made the man who knew her too poor to marry.
+- **Splitting the heart into one house and the body into another tends to leave everyone lonely, and the depth of a bond never excuses harm:** the imagined Nelly told Catherine love is a thing you tend like a fire, and the page warns against reading Heathcliff's later cruelty to Isabella and Hareton as proof of love.
+- **Even a famously cheerful life can hold a gate of loneliness, slipped into its happiest chapter:** Helen Keller wrote that isolation sometimes enfolds her like a cold mist outside a gate of light and music and sweet companionship, with bitter words falling back into her heart like unshed tears.
+- **The people inside the gate can open it without waiting to be asked:** an imagined Deaf carpenter who laughed a half second late at his family's table for thirty-four years laughed on time when his nine-year-old niece learned to sign the jokes, and his sixty-three-year-old mother joined her Saturday class.
 
 ## Run 181: four conversations about a bathroom code, a payday loan, a trash bag and a church report:
 
@@ -33431,6 +33450,103 @@ Source: "The Skylight Room," from The Four Million, by O. Henry (1906), quoted f
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/the-four-million-other-people-do-not-know-it-when-you-go-hungry.md
+
+# Other people do not know it when you go hungry
+
+**Emotional energy:** Lonely and quietly brave, a young worker whose only friend is a picture on her dresser, hungry where no one can see, saying no to the wrong dinner and still waiting for the right company.
+
+> "Dulcie lived in a furnished room. There is this difference between a furnished room and a boarding-house. In a furnished room, other people do not know it when you go hungry."
+
+> "General Kitchener was her only friend."
+
+O. Henry's story "An Unfinished Story," in his 1906 collection The Four Million, follows one evening in the life of Dulcie, a young woman who sells goods behind a department store counter in New York for six dollars a week. Her first year, she was paid five. O. Henry adds up her week for the reader to the penny: two dollars for the room, ten cents for breakfast cooked over the gas jet, sixty cents a week for lunches, a dollar and five for dinners, a Sunday feast of veal chops and pineapple fritters for a quarter, newspapers, and nothing left over for clothes. He gives up trying to make the numbers stretch. "'Tis a weary thing," he writes, "to count your pleasures by summers instead of by hours."
+
+On this Friday, a man the shop girls call Piggy has asked Dulcie to dinner. O. Henry describes him as a man who could look at a shop girl and tell to the hour how long it had been since she had eaten anything better than marshmallows and tea, and who prowled the stores with his dinner invitations. He expects something in return for the meal. Dulcie spends her last fifty cents, her supper, breakfast, lunch, savings and licorice money, on an imitation lace collar so she'll look nice. No gentleman has ever asked her out before.
+
+Her furnished room has a couch-bed, a dresser, a washstand and a chair. On the dresser stand her treasures: a gilt vase from her friend Sadie, a pickle company calendar, a dream book, artificial cherries on a pink ribbon, and photographs of famous people cut from magazines, among them General Kitchener, a British army officer with a stern, sad face. When the landlady knocks to say the gentleman is downstairs, Dulcie looks up and sees the general's eyes on her from his gilt frame, and she can't go. She sends word that she's sick. Then she falls on the bed and cries for ten minutes, takes off her best dress, and at nine o'clock eats crackers and raspberry jam from a tin in her trunk, offering some to the photograph. "I wonder," she tells him, "if you'd be so superior and snippy if you had to live on six dollars a week."
+
+The story, O. Henry says, doesn't end. The rest of it will happen some other night, when Piggy asks again, and Dulcie is lonelier than usual, and the general happens to be looking the other way. Then O. Henry finishes with a dream of judgment day, where an angel policeman points to a crowd of prosperous spirits and says they're the men who hired working girls and paid them five or six dollars a week to live on. Asked if he's one of them, the narrator says no, he's only the fellow who set fire to an orphan asylum and murdered a blind man for his pennies.
+
+## The sentence that hides everything:
+
+"In a furnished room, other people do not know it when you go hungry." O. Henry tucks the whole story into that line. A boarding house had a shared table. If a boarder skipped supper, the landlady noticed, the other boarders asked, somebody passed a plate. A furnished room was cheaper and more private: a door, a gas jet, and nobody watching. The privacy meant nobody could pry, and it also meant nobody would notice. Dulcie's hunger and her loneliness live behind the same locked door.
+
+And the second line answers what kind of company she has instead: a magazine photograph of a man who doesn't know she exists. Dulcie talks to him. She imagines him calling at the house someday with his sword clanking. Once, when a boy rattled a chain against a lamppost, she opened the window to look. She offers him jam on a cracker. He's the only face in her life that watches what she does and seems to care, and he's paper.
+
+## Dulcie and Sadie, the next morning at the counter:
+
+*An imagined conversation, picking up the morning after the story ends, between Dulcie and her friend Sadie, who works beside her at the store.*
+
+**Sadie:** Well? Tell me everything. Did he take you to the Hoffman House? Was there music? What did you eat?
+
+**Dulcie:** I didn't go.
+
+**Sadie:** You didn't go! Dulce, Piggy's a spender. Blanche had lobster.
+
+**Dulcie:** I know what Blanche had. I sent down word I was sick. I couldn't. I was dressed and everything, my blue dress, the new collar. Spent my last fifty cents on it. And then I looked at the general.
+
+**Sadie:** The picture.
+
+**Dulcie:** Don't laugh. He was looking at me like he knew. Like he knew what Piggy wanted for the price of a dinner. So I didn't go. And then I cried for ten minutes and ate crackers. Sadie, I haven't had a real dinner since Sunday. I had a cracker with jam last night and I offered one to a photograph.
+
+**Sadie:** Oh, Dulce.
+
+**Dulcie:** Don't. I'm fine. It's only that nobody in that house knows. Third floor back. The landlady only knocks to sniff for stolen gas. I could fall down in there and nobody'd know till the rent was late.
+
+**Sadie:** Why didn't you tell me you were short? I'd have split my supper.
+
+**Dulcie:** You make the same six dollars I do.
+
+**Sadie:** So we'd have been hungry together. That's better than hungry alone with Kitchener looking down his nose at you. Listen. My aunt keeps a boarding house on Twenty-Third. It's two-fifty a week instead of two, but supper's on the table every night, and she makes everybody sit down. Room's opening Monday. If we took it together, two beds, it'd be cheaper than both our rooms.
+
+**Dulcie:** And the general?
+
+**Sadie:** Bring him. He can sit on the dresser and watch you eat pot roast.
+
+## What the people might be feeling:
+
+Dulcie, as best a reader can guess, carries pride and fear braided together. She's proud of her collar, her dress, her pictures, her ten-cent savings, the dignity she's built on almost nothing. And she's afraid in two directions at once: afraid of the hunger that never quite goes away, and afraid of what accepting Piggy's dinner would cost. Underneath both, there's a loneliness so complete that a photograph has turned into her conscience and her company. She wants to be seen. When she looks in the mirror in her blue dress, she feels like a princess waking up. She has no one to show.
+
+General Kitchener, as a character in this room, might stand for the part of Dulcie that keeps her safe: her own sense of what she's worth, given a face because she has no living person to give it to. When she snaps at him over the jam, that part of her is tired. It's held her up all evening and still left her hungry.
+
+Piggy, as O. Henry draws him, feels nothing for Dulcie at all. He reads hunger in shop girls' faces the way a man reads a menu. That's what makes him dangerous: he's the only person in the story who notices that Dulcie is hungry, and he notices in order to use it.
+
+## The cliff under tame words:
+
+Dulcie never says "I'm hungry" or "I'm lonely" to anyone. She says "Tell him I'm sick, or something." She sings two verses of a popular song. She tells her fortune with old cards. She examines a red speck on her nose. These are the small, ordinary motions of a person alone in a room on a Friday night, and they sit right on top of the edge of a cliff: no food until Sunday, no friend but paper, and a man downstairs who knows exactly how hungry she is.
+
+People today say the same tame things. "I'm good, just tired." "I'll eat later." "I'm not really a going-out person." A worker in a studio apartment scrolling her phone at nine p.m. with a sleeve of crackers, whose most constant company is a face on a screen who doesn't know her name, is living Dulcie's evening. The screen face might be a streamer, a podcaster, a celebrity whose videos she watches every night. Like the general, the face seems to watch her back. Like the general, it can't knock on the door.
+
+And Piggy has modern relatives, too: people who search out lonely, broke young adults and offer dinners, rent, phone bills or attention online in exchange for something the young person doesn't want to give. They find the people who are hungry where no one else can see, because hunger behind a closed door is exactly what makes a person easy to approach.
+
+## A middle path:
+
+One extreme says Dulcie should have gone: a free dinner is a free dinner, and a hungry girl can't afford principles. The other says she's safe now that she said no, and the story's over. The path between sees both truths. She was right to refuse a meal that carried a price on her body, and she's still hungry and still alone, and the refusal alone won't fill either need. What protects her is food and company that ask nothing in return: a shared table, a friend who splits supper, a landlady who notices.
+
+## A misreading to watch for:
+
+A reader might take the story as a lesson in virtue: the good girl resists temptation and keeps her honor. O. Henry refuses that reading. He says the story isn't finished, and he names the night it might go differently, when she's lonelier and the general is looking away. Virtue held up by a photograph and a tin of crackers won't hold forever. The lesson isn't "be strong like Dulcie." It's that a city that pays girls six dollars a week and leaves them alone in furnished rooms is setting a trap, and the girls can't be expected to dodge it forever on willpower.
+
+## Who chose the harm:
+
+O. Henry names them himself, in his dream of judgment: the men who hired working girls and paid them five or six dollars a week to live on. The department store owners chose that wage. Piggy chose to hunt the girls it left hungry. The landlady chose to rent rooms where no one would notice. Today, employers who pay retail and service workers too little to eat and rent at once, landlords who charge most of a paycheck for a single room, and people who seek out lonely, broke young adults to trade meals or money for their bodies are making the same choices, and the people who live through them are left eating crackers in rooms where nobody knows.
+
+## For anyone eating alone in a room where nobody knows:
+
+If you're skipping meals to make rent, you can say it plainly to one person near you: a coworker, a neighbor, a friend at work. "I've been skipping meals. Money's short." Coworkers who are short too sometimes split groceries or cook together, which stretches food further than one person cooking alone. Free meals with no questions asked are served at many community kitchens and Sikh gurdwaras, which serve a free meal called langar to anyone. Food pantries usually ask only for a name. Emergency food benefits (SNAP) must arrive within seven days for households with very little money, though applying takes an interview call, so answer unknown numbers that week.
+
+If someone online or in person is offering meals, rent or money and you sense they expect something sexual in return, you're allowed to say no, block them and tell a friend who they are. If you're already in an arrangement like that and feel trapped, organizations that help people in exploitation, such as the National Human Trafficking Hotline in the United States (1-888-373-7888, or text 233733), will talk confidentially. That hotline may connect people with services or, in some situations involving immediate danger or minors, with law enforcement, which some callers don't want. Asking at the start of the call when they would involve police lets you decide what to share.
+
+If a screen face is your closest company, that doesn't make you strange. It means you're lonely for someone to see you. One step that sometimes helps is saying the true thing to one living person in a short sentence: "I'm lonely, and I'd like to eat dinner with someone this week."
+
+## Source:
+
+O. Henry, "An Unfinished Story," in The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](source-texts/the-four-million.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/the-four-million-the-cop-and-the-anthem.md
 
 # Three months on the Island
@@ -33669,6 +33785,101 @@ If you're caring for a sick child and can't afford medicine or food, in the Unit
 If you have something to give, you can be the Swallow: notice the tired person working on someone else's ball gown, and carry them something, a meal, a gift card, an hour of childcare, without waiting to be asked.
 
 Source: "The Happy Prince," from The Happy Prince and Other Tales, by Oscar Wilde (1888), quoted from the [plain-text copy in the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md
+
+# I like hearing myself talk
+
+**Emotional energy:** Comic on the surface and aching underneath, a loud voice that never lets anyone close, crying over pretend sorrows and missing every real friend in reach.
+
+> "I never said I knew him," answered the Rocket. "I dare say that if I knew him I should not be his friend at all. It is a very dangerous thing to know one's friends."
+
+> "I am not going to stop talking to him merely because he pays no attention. I like hearing myself talk. It is one of my greatest pleasures. I often have long conversations all by myself, and I am so clever that sometimes I don't understand a single word of what I am saying."
+
+Oscar Wilde's fairy tale "The Remarkable Rocket," from The Happy Prince and Other Tales (1888), takes place on the night of a royal wedding. The king has ordered fireworks, and the fireworks wait at the end of the garden, chatting while the court dances. There's a Catherine Wheel who once loved a deal box, a small Fire-balloon who plans to tell the stars about the pretty bride, a practical Roman Candle and Bengal Light who call everything "humbug," and a tall Rocket with a haughty manner and a long stick, who announces that he's remarkable.
+
+The Rocket talks without stopping. He boasts about his famous mother, a Catherine Wheel who danced, and his father, a Rocket of French descent. He claims friendship with the Prince, whom he has never met, and when the others point that out, he says the line above: it's a very dangerous thing to know one's friends. Then he imagines, step by step, that the Prince and Princess might someday have a son who might someday drown in a river, and he bursts into real tears over the boy who doesn't exist. The tears run down his stick and nearly drown two little beetles who were looking for a dry spot to set up house together. The Fire-balloon begs him to keep himself dry. He says he'll weep if he chooses.
+
+At midnight, every firework goes up in golden flowers of light. The Rocket is so damp with tears that he can't go off at all. The next morning a workman calls him a bad rocket and throws him over the wall into a muddy ditch, where he lectures a frog, a dragonfly and a duck, none of whom stay to listen. When the dragonfly flies off, the Rocket says the line above: he likes hearing himself talk. Finally two boys find him, call him an old stick, and use him to boil their kettle. He goes off at last in broad daylight, crying "What a success I am!" But nobody saw him. He bursts into nothing over the sleeping boys and falls on a goose. "I knew I should create a great sensation," he gasps, and goes out.
+
+## A loud voice that keeps everyone out:
+
+The funny thing about the Rocket is that he's surrounded by company all night. A dozen fireworks share his box. Each one, in its way, reaches toward him: the Fire-balloon worries he'll get wet, the Catherine Wheel thinks he must have a romantic nature, even the cranky Roman Candle tells him plainly that he doesn't know the Prince. Later, in the ditch, a frog wants to chat, a dragonfly answers him, a duck swims up to talk. He's never alone for long. He's lonely the whole time.
+
+The reason is in his own words: "It is a very dangerous thing to know one's friends." Knowing someone means letting them know you back, which means letting them see that your famous mother was just a firework and your friendship with the Prince is made up. The Rocket can't risk that. So he talks. He fills every silence with himself, so that nobody can get a word in close enough to touch him. And when he does feel something, it's about a drowning child he invented, while two real beetles nearly drown in his tears.
+
+## The Rocket and the Fire-balloon, in the box before midnight:
+
+*An imagined conversation, picking up in the firework box just before the display, when the Fire-balloon tries once more to reach the Rocket.*
+
+**Fire-balloon:** You're still crying. Your stick's soaked. Please. You'll never go up if you're wet.
+
+**Rocket:** You don't understand. You're hollow, Fire-balloon. You float about telling stars about brides. I feel things. Deeply. The little prince in the river, the nurse asleep under the elder tree.
+
+**Fire-balloon:** There isn't any little prince. The wedding was tonight.
+
+**Rocket:** I never said there was. I said there might be. A person of my sensitivity grieves in advance.
+
+**Fire-balloon:** Can I ask you something? Not about the prince. About you.
+
+**Rocket:** Of course. I am my favorite subject.
+
+**Fire-balloon:** Are you scared? About going up tonight?
+
+**Rocket:** Scared! I'm the most remarkable rocket in the box. My mother was the most celebrated Catherine Wheel of her day. My father...
+
+**Fire-balloon:** I know about your father. You told us four times. I'm asking about you. I'm scared, a little. I've never been up. I don't know what it's like to burn. I thought maybe you were too, and that's why you keep talking.
+
+**Rocket:** *(A long pause. The music from the palace drifts down the garden.)* What a trivial question.
+
+**Fire-balloon:** All right. I'll be right next to you, if you want. When they light us. We can go up together.
+
+**Rocket:** I don't need anyone to go up with. I shall go higher than the stars.
+
+**Fire-balloon:** *(Gently.)* Then keep yourself dry. Please. That's all. I'd like to see you up there.
+
+The Rocket turns away and starts telling the Bengal Light about his mother again. The Fire-balloon sighs and floats to its corner, and at midnight goes up alone, dropping tiny blue sparks and calling "Good-bye!"
+
+## What the characters might be feeling:
+
+The Rocket, as best a reader can guess, carries fear wearing the costume of pride. He has to be remarkable, because if he's ordinary, a stick of gunpowder like his "poor relations," he's nobody. So every sentence props him up. The tears over the imaginary drowning might be the closest he gets to his real sadness: he can only cry about a sorrow far enough away that it can't touch him. Grief about himself, about being unknown, about having no friend who's really his, would be too near.
+
+The Fire-balloon carries a light, open curiosity. It plans to talk to the stars, which is its way of wanting to share joy, and it keeps reaching toward the Rocket with simple care: keep dry, keep dry. It's the friend the Rocket refuses to know.
+
+The beetles, nearly drowned while looking for a dry place to start a home, are the quietest characters in the story, and maybe the saddest. They wanted shelter and each other. The Rocket's performance of grief almost washed them away, and he never noticed them.
+
+## The cliff under tame words:
+
+The Rocket's words aren't tame. They're loud. But loud can work the same way tame does: as a cover. "I like hearing myself talk" sounds like vanity, and it's also the confession of someone who's afraid of silence, because in silence somebody might ask a real question.
+
+Plenty of people today live the Rocket's night. A person posts forty times a day, shares opinions about strangers, reacts to every headline, cries publicly over tragedies on the other side of the world, and never once tells a single friend that they feel scared or alone. The crowd scrolls past the posts the way the dragonfly flew off. The person says, like the Rocket, "That is his loss, not mine," and posts again. Meanwhile, the friends near them, a coworker who asks how they're really doing, a sibling who texts "you okay?", are like the Fire-balloon saying "keep yourself dry," and get answered with another speech.
+
+And people can tell the difference between being talked at and being talked with. A thousand words aimed at nobody in particular leave the speaker emptier than one true sentence aimed at one person who stays.
+
+## A middle path:
+
+One extreme says the Rocket deserves his ditch: he's arrogant and rude, so let him burn out unseen. The other says everyone should applaud him, because he so badly wants applause. The path between takes his fear seriously without rewarding his performance. It looks like the Fire-balloon: refusing to argue about the invented prince, asking a real question about him, offering to stand beside him, and accepting that he might say no.
+
+## A misreading to watch for:
+
+A reader might take the story as a simple warning against pride, as if the lesson were "don't be full of yourself, or you'll end up in a ditch." Wilde's tale is sharper than that. The Rocket's pride isn't the opposite of loneliness; it's how his loneliness protects itself. Mocking people like him, calling them humbug the way the Roman Candle does, tends to make them talk louder. What might reach them is the thing the Rocket fears most and needs most: being known by one friend who stays after the speech.
+
+## Who chose the harm:
+
+In the story, the Rocket chose his own speeches, and the court chose to admire only the fireworks that went off on cue, and the workman chose to throw the damp one into the ditch without a second look. Today, the owners of social media companies choose to build timelines that reward the loudest and most constant posting with attention, while showing quiet, sincere posts to almost no one, which teaches lonely people that the way to be seen is to talk more and reveal less. People who mock loud, lonely posters instead of reaching one of them privately also make the choice to keep them in the ditch.
+
+## For anyone who talks a lot and still feels alone:
+
+If you notice that you fill every silence, post constantly or talk about big faraway things more easily than about yourself, you're not broken. Talking a lot can be a way of guarding something tender. One step that can help is saying one small true sentence about yourself to one person who's already reaching toward you: "I'm scared about this week," or "I talk a lot when I'm lonely." It might feel more dangerous than any speech. It's also the only kind of sentence that lets someone answer you instead of the performance.
+
+If you're the Fire-balloon, the friend whose care keeps getting answered with a lecture, you can keep the offer simple and concrete: "I'm going to the diner Thursday at six, want to sit with me?" Saying what you can offer, instead of "let me know if you need anything," gives the person a door they can walk through without having to admit they need it first.
+
+## Source:
+
+Oscar Wilde, "The Remarkable Rocket," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).
 
 
 ---
@@ -36125,6 +36336,91 @@ If you're unsure what love is or whether you've ever had it, you can ask someone
 If you love someone who is isolated, you can tell them in words they can take in, ask how they want to be close, and keep explaining, the way Anne Sullivan did, until it lands.
 
 Source: The Story of My Life, by Helen Keller (1903), chapter 6, quoted from the [plain-text copy in the source texts folder](source-texts/the-story-of-my-life.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-story-of-my-life-lifes-shut-gate.md
+
+# Life's shut gate
+
+**Emotional energy:** Tender and aching, sitting just outside the light and music of other people's company, the courage to say so, and the joy when someone finally opens the gate from the inside.
+
+> "Sometimes, it is true, a sense of isolation enfolds me like a cold mist as I sit alone and wait at life's shut gate. Beyond there is light, and music, and sweet companionship; but I may not enter. Fate, silent, pitiless, bars the way. Fain would I question his imperious decree, for my heart is still undisciplined and passionate; but my tongue will not utter the bitter, futile words that rise to my lips, and they fall back into my heart like unshed tears. Silence sits immense upon my soul."
+
+> "So I try to make the light in others' eyes my sun, the music in others' ears my symphony, the smile on others' lips my happiness."
+
+Helen Keller lost her sight and hearing to an illness when she was nineteen months old. In The Story of My Life (1903), written while she was a student at Radcliffe College, she describes the dark, wordless years before her teacher, Anne Sullivan, arrived, the day at the water pump when she understood that the letters spelled into her hand meant "water," and the long work of learning to read, write, speak and study alongside hearing and sighted students. Much of the book is joyful. She writes about trees and rivers she knows by touch, books she loves, friends who spell into her hand, and in chapter 22, the chapter about her pleasures, she lists museums, the theater, children who talk with her, and dogs.
+
+Then, near the end of that bright chapter, she turns. She admits that sometimes isolation wraps around her like a cold mist. She sits outside life's shut gate. Beyond it, there's light and music and sweet companionship, and she may not go in. She wants to protest, because her heart is still passionate, but the bitter words fall back into her heart like tears she doesn't cry. Silence sits on her soul. And then, she writes, hope whispers that there's joy in self-forgetfulness, so she tries to make other people's light her sun and other people's music her symphony.
+
+## The gate in the middle of the happiest chapter:
+
+The passage is startling because of where it sits. Keller has just finished describing a crowd of delights, and she seems determined to show readers that her life touches the world in countless good ways. "Everything has its wonders," she writes a moment before, "even darkness and silence." And then, in the same breath, she tells the truth underneath: there's a gate, and she's outside it, and the people inside are together in a way she can't reach.
+
+That's the cliff under tame words, written by a person who spent her whole life being watched for whether she was cheerful enough. Readers in 1903 wanted an inspiring young woman who'd conquered her limits. Keller gave them that, and she also slipped this paragraph in, about how it feels to sit beside a party you can't enter. The "light" is the faces she can't see lighting up in conversation. The "music" is the laughter, the jokes, the voices crossing a room. The "sweet companionship" is the easy, unplanned closeness of people who can all hear each other at once.
+
+## Helen Keller and Tobiah, at the edge of the family table:
+
+*An imagined conversation between Helen Keller and an invented modern person. Tobiah Rinaldi-Oyelaran is thirty-four and a carpenter. He was born Deaf into a hearing family, and he uses American Sign Language. His parents and three siblings never learned more than a few signs. At holiday dinners, eleven relatives talk and laugh around the table while Tobiah watches mouths move. When his sister notices him looking at his phone and asks if he's okay, he says, "It's fine. I'll catch up later."*
+
+**Helen:** Tell me what the table is like. I want to know the gate you sit at.
+
+**Tobiah:** Christmas at my mom's. Eleven people. Big table with the good tablecloth. Ham, my grandma's potato salad. Everybody talking at once. My uncle tells a story and the whole table explodes laughing, my mom has tears in her eyes, my brother's pounding the table. And I'm watching. I can feel the table shaking from the pounding. I can see everyone's faces light up. And I have no idea what was funny.
+
+**Helen:** The light in others' eyes. I wrote that I try to make it my sun.
+
+**Tobiah:** I've tried that too. Smiling when they smile, so I look included. Laughing a half second late. Thirty-four years of laughing a half second late. Somebody finally notices, usually my sister Gabriela, and she leans over and says "you okay?" with big slow lips. And I say "It's fine, I'll catch up later." And she nods and turns back to the table. And nobody ever catches me up later.
+
+**Helen:** And under "fine"?
+
+**Tobiah:** Under it, I've sat at my own family's table my whole life feeling like a guest. A guest nobody can talk to. My mom learned to sign "I love you" and "eat" and "bathroom" when I was little, and then she stopped. My dad never learned. My brothers know the alphabet. So every big moment in our family, I got told about after. When my grandpa died, I found out from a text. When my sister got engaged at Thanksgiving, everyone cried and hugged, and I hugged too, and I didn't know why until my brother typed it on his phone and showed me. I hugged my sister for her engagement without knowing she was engaged.
+
+**Helen:** I knew that silence. Before my teacher, my family loved me and couldn't reach me. I was angry. I kicked and screamed because I couldn't get through. Later, when I had words, I learned to be polite about the gate. To not say the bitter things.
+
+**Tobiah:** That's me now. I don't kick. I say "I'll catch up later." Because if I say the real thing, "I'm lonely at my own family's table and it's been thirty years," it sounds like I'm blaming them. My mom would cry. She'd say she tried. And she did try, a little, when I was small. So I keep the bitter words in. They fall back into my heart, like you said.
+
+**Helen:** Did anyone open the gate from the inside?
+
+**Tobiah:** My niece. Luz. She's nine. Gabriela's daughter. Last year, she watched a video in school about Deaf people and something called dinner table syndrome, where the Deaf person in a hearing family gets left out of every conversation at meals. And she went home and asked her mom, "Is that Uncle Toby?" And Gabriela started crying, because it was. And Luz decided to learn ASL. On her own, on a free app and from videos, and then Gabriela signed her up for a class at the community center on Saturdays. Gabriela started going with her.
+
+**Helen:** A child, spelling into a hand.
+
+**Tobiah:** That's what it felt like. This past Christmas, same table, same ham. My uncle starts a story. And Luz, at the end of the table, starts signing it to me. Clumsy, slow, finger-spelling half the words. But she's telling me. And when the punch line hits, she signs it, and I get it at the same moment everybody else does. And I laughed. On time. For the first time in thirty-four years, I laughed at the same moment as my family. And my mom looked at me laughing, and at Luz signing, and she put her napkin over her face.
+
+**Helen:** And then?
+
+**Tobiah:** After dinner, my mom sat next to me on the couch. She signed, badly, "I'm sorry." Then she typed on her phone and showed me: "I stopped learning because it was difficult and I was tired and I told myself you'd be okay. You weren't okay. I'm starting the class with Luz." She's sixty-three. She's in the Saturday class now, three generations, Luz, Gabriela and my mom. My mom signs like a toddler. It's the most beautiful thing I've ever seen. And my brothers set up captions on the TV at family game nights and started using a speech-to-text app on the table during dinner, so I can read along. It's not perfect. But I'm inside the gate.
+
+## What the people might be feeling:
+
+Helen Keller, as best a reader can guess from her own words, feels a deep, steady joy in much of her life, and a grief she rarely lets herself say. Her heart, she writes, is still "undisciplined and passionate," which might mean she still wants to rage at the gate, and has learned that rage won't open it. The turn toward "self-forgetfulness" might be both a real comfort and a way of surviving a loneliness no one around her could fix.
+
+Tobiah carries the same doubled feeling: love for his family and a long, quiet loneliness inside it. His "I'll catch up later" protects everyone from his sadness, and it also keeps the gate closed, because no one is asked to open it.
+
+Luz, at nine, feels the simple, fierce fairness of a child who just learned a name for something unfair happening to someone she loves. She doesn't wait for permission. She learns the language.
+
+## A middle path:
+
+One extreme says a disabled person's isolation is just fate, as Keller calls it in her darkest line, something to bear with cheerful self-forgetfulness. The other says the family is cruel and the disabled person should cut them off. The path between says the gate is real and the gate is built by people, mostly by accident and habit, and the people inside can open it: by learning a language, using captions, turning toward the person at the edge of the table, and asking what they're missing instead of waiting to be told it's fine.
+
+## A misreading to watch for:
+
+A reader might take Keller's final lines, making the light in others' eyes her sun, as a lesson for disabled people: stop complaining, find your joy in other people's happiness, and don't ask for more. That reading turns her courage into a muzzle. She wrote the cold-mist paragraph precisely to say the isolation was real and painful. Self-forgetfulness was her way of surviving it, not a rule that the people inside the gate get to rest on. The lesson for readers who can hear and see is the opposite: the person at the gate shouldn't have to make your light their only sun.
+
+## Who chose the harm:
+
+In Keller's time, the people who ran schools, colleges, theaters and churches chose to build them for people who could see and hear and to treat deafblind people as objects of charity or curiosity. Keller's companions spelled the world into her hand because they chose to. Today, parents and siblings who stop learning a Deaf child's language once the child seems "okay," schools that discourage families from learning sign language, employers and event organizers who skip interpreters and captions to save money, and families who let one member eat every holiday dinner outside the conversation are making the choices that keep the gate shut.
+
+## For anyone outside the gate, and anyone holding it:
+
+If you're the one at the edge of the table, you're allowed to say the true sentence, even to people you love: "I miss most of what's said at dinner, and I feel lonely here." It might feel like blaming them. It's also information they can't get any other way. Asking for one concrete change can make it easier for them to say yes: captions on during movies, a speech-to-text app on the table, one person who signs or types the jokes.
+
+If you're inside the gate, with a person at your table who is Deaf, has hearing loss, is blind or deafblind, or is otherwise left out, you can open it from your side without waiting to be asked. Free online lessons and community center classes teach sign language. Speech-to-text apps can caption a conversation on a phone. Turning to the person and asking "what did you miss? I'll tell you now" is better than "I'll tell you later," because later rarely happens. Saying what you'll do, such as "I'm signing up for the Saturday class," instead of "let me know if you need anything," gives them something solid to stand on.
+
+## Source:
+
+Helen Keller, The Story of My Life (1903), chapter 22, Project Gutenberg ebook 2397 at https://www.gutenberg.org/ebooks/2397, with a local copy in [the source texts folder](source-texts/the-story-of-my-life.txt).
 
 
 ---
@@ -40813,6 +41109,97 @@ Hindley, master of the house, held the power to make Heathcliff part of the fami
 If you've been made to feel like you're nothing, you can tell someone you trust exactly what's happening, and ask them to tell you what they see in you. A teacher, a counselor, a friend, a warmline, or a chatbot can hear that, though some adults are required to report concerns about a child's safety to child protection agencies, which can lead to a caseworker visit, so asking first what would happen next can help.
 
 Source: Emily Brontë, Wuthering Heights (1847), chapter 7, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/wuthering-heights-an-existence-of-yours-beyond-you.md
+
+# An existence of yours beyond you
+
+**Emotional energy:** Fierce and frightened longing, the need to live partly inside another person who knows you, torn against the fear of being poor, and the question of whether love that is that deep can stay gentle.
+
+> "I cannot express it; but surely you and everybody have a notion that there is or should be an existence of yours beyond you. What were the use of my creation, if I were entirely contained here? My great miseries in this world have been Heathcliff's miseries, and I watched and felt each from the beginning: my great thought in living is himself. If all else perished, and he remained, I should still continue to be; and if all else remained, and he were annihilated, the universe would turn to a mighty stranger: I should not seem a part of it."
+
+> "did it never strike you that if Heathcliff and I married, we should be beggars? whereas, if I marry Linton I can aid Heathcliff to rise, and place him out of my brother's power."
+
+In chapter 9 of Emily Brontë's Wuthering Heights (1847), Catherine Earnshaw, still in her teens, sits on the kitchen floor at the old farmhouse on the Yorkshire moors and tells Nelly Dean, the housekeeper who half raised her, that she has accepted a proposal from Edgar Linton, the gentle, rich young man from the grand house across the valley. She's uneasy. Her whole childhood was spent running wild on the moors with Heathcliff, a dark, ragged orphan her father brought home from the streets of Liverpool. After her father died, her brother Hindley took over the house, forced Heathcliff into the fields as a laborer, beat him, and kept him from schooling. Now Heathcliff is rough and poor, and Edgar is polished and rich.
+
+Catherine tries to explain herself to Nelly, and her words keep spilling past what she means to say. She'll marry Edgar because he's handsome and pleasant and rich and loves her. And yet the one she can't live without is Heathcliff, because, she says, he's more herself than she is. Then she reaches for the lines above. A person needs an existence beyond the edges of her own body, she says; otherwise, what was the point of being made? If everything else vanished and he remained, she would still exist. If everything else remained and he were gone, the whole universe would turn into a stranger. Marrying Heathcliff, she argues, would make them beggars. Marrying Edgar, she'll have money to help Heathcliff rise.
+
+Nelly tells her she's either ignorant of what marriage means or wicked. The tragedy of the novel unfolds from this night. Heathcliff, who overheard part of the speech, leaves for three years and returns rich and set on revenge. Catherine marries Edgar and wastes away between the two men. Heathcliff, grieving and bitter, turns cruel to nearly everyone left alive.
+
+## The existence beyond you:
+
+Strip away the storms and the ghosts, and Catherine's speech names something most people feel and few can put into words. A person isn't meant to be "entirely contained" in one body, she says. Some part of who you are lives in another person: the one who watched your miseries from the beginning, who knows the moor paths you ran as children, who carries your story the way you carry theirs. When that person exists, the world has a familiar face in it. When they vanish, everything else can still be standing, the house, the money, the polite husband, and the universe still turns into a mighty stranger.
+
+That's what deep connection is in this library's sense: knowing another person's heart and mind so fully that part of your life lives inside theirs. Catherine has it with Heathcliff. She doesn't have it with Edgar, who loves her sincerely and knows almost nothing about who she is.
+
+And then she trades it for money. Not because she stops loving Heathcliff, but because Hindley has made him a field hand, and a marriage to him would mean poverty on a hill farm with nothing. The second quote is the heartbreak: she believes she can keep the deep connection and buy safety too, using Edgar's money to lift Heathcliff out of her brother's power. She thinks she can have an existence beyond herself and a full pantry at once, by splitting her life between two men. The novel shows what that costs.
+
+## Catherine and Nelly, later the same night:
+
+*An imagined conversation, picking up after Joseph and Heathcliff have gone out into the storm and Catherine is waiting by the kitchen fire, not yet knowing Heathcliff heard her.*
+
+**Catherine:** Nelly, where is he? It's past midnight. It's pouring. He always walks in by now.
+
+**Nelly:** I don't know where he is, Miss. Sit down.
+
+**Catherine:** You think me a selfish wretch. I saw your face.
+
+**Nelly:** I think you're a girl who wants two houses and one heart. That's not wicked. It's young.
+
+**Catherine:** It isn't two hearts I want. It's one. His. I only want Edgar's house to keep it safe in. Do you know what Hindley does to him? He takes his supper away. He makes him sleep in the barn when he's angry. If I marry Heathcliff we'll have nothing, Nelly. Nothing. I've seen the cottagers in winter. I won't let him starve for me.
+
+**Nelly:** So instead you'll leave him lonely another way.
+
+**Catherine:** What do you mean?
+
+**Nelly:** You told me the whole universe turns stranger without him. Then you told me you'll marry a man who can't stand the sight of him. Where do you think Heathcliff goes, when you're Mrs. Linton? To your parlor, for tea, while Edgar watches the clock? Does he get the part of you that lives beyond you on Sunday afternoons?
+
+**Catherine:** *(She's quiet for a long time.)* I hadn't thought of it that way. I thought love was a thing you kept. Like a stone in your pocket.
+
+**Nelly:** Love's a thing you tend. Same as a fire. Keep the person away from it and it doesn't stay a stone. It turns to something else.
+
+**Catherine:** Then what am I to do? Marry him and be a beggar? Marry Edgar and be lonely the other way?
+
+**Nelly:** I don't know, Miss. But I know you can't do either one by pretending the other need isn't there.
+
+Outside, the storm splits a tree at the corner of the house. Heathcliff doesn't come home.
+
+## The tame version today:
+
+Catherine says her fear out loud, in wild, storming sentences. Most people today say it in tamer ones. "We're just at different places in life." "I need someone who has their life together." "Love doesn't pay the rent." Each of those sentences can be sensible, and each can also sit on top of the same cliff Catherine stood on: the terror that choosing the person who knows you means choosing hunger, cold or a parent's disapproval, and that the only way to stay safe is to place your heart in one house and your body in another. A young woman scrolling through her old friend's posts at two in the morning while her steady boyfriend sleeps, a man who calls his childhood best friend "just someone I grew up with" because his family looks down on her job, are living small versions of the kitchen-floor speech. Under the tame words is the same question: what was the use of my creation, if I'm entirely contained here?
+
+## What the people might be feeling:
+
+Catherine, as best a reader can guess, carries a wild, fierce love tangled with fear of poverty and fear of losing her place. She's grown up as the daughter of a farmhouse with a name, and she's seen what her brother does to the boy without one. Her speech rushes because she's trying to convince herself as much as Nelly. Underneath "I can aid Heathcliff to rise" there might be a terror she can't say: that if she chooses him, she'll fall into the life he's been forced into, and their love won't survive the cold.
+
+Heathcliff, hearing only that marrying him would degrade her, feels shame turn into rage. He's been beaten, denied schooling, called a vagabond and worse, and now the one person in whom his existence lived seems to say he's beneath her. He leaves without hearing the rest.
+
+Nelly carries worry and exasperation, and maybe a sadness of her own: she's a servant who raised these children, watched their miseries from the beginning too, and nobody's speech is about her.
+
+## A middle path:
+
+One extreme says money doesn't matter: follow your heart and starve if you must. The other says the heart is a luxury: marry for security and the feeling will fade. Catherine's tragedy sits between them. The path between says both needs are real. A person needs food and shelter, and a person needs the one who knows them. A love split across two houses, with money in one and the heart in the other, tends to leave both people in it lonely. The question isn't which need to give up. It's who chose to make those two needs compete, and whether there's any way to meet them together.
+
+## A misreading to watch for:
+
+Wuthering Heights is often read as the great romance, and Catherine's speech as proof that true love is all-consuming. A reader might take Heathcliff's later revenge as the measure of how deeply he loved. That reading is dangerous. After he returns, Heathcliff tricks and marries Catherine's sister-in-law Isabella and mistreats her, degrades Hindley's young son Hareton the way he was once degraded, and terrorizes the next generation. The depth of a bond doesn't excuse harm to anyone's mind or body. Catherine's line about an existence beyond yourself describes the need to be known. It doesn't describe owning another person, punishing them, or punishing everyone near them when the bond breaks.
+
+## Who chose the harm:
+
+Hindley Earnshaw chose to beat Heathcliff, take away his schooling and force him into field labor, making him poor enough that a marriage to him meant beggary. The Earnshaw and Linton families, and the gentry of their world, chose a system where a girl's only path to food and shelter was the marriage market, and where an orphan's only path was a master's whim. Heathcliff later chose cruelty toward Isabella, Hareton and young Cathy. Today, the people who set wages too low for two working people to share a home, and families who pressure their children to marry for money or status over the person who knows them, are making versions of the same choices.
+
+## For anyone torn between security and the person who knows them:
+
+If you're weighing a relationship with someone who knows you deeply against one that offers money or stability, it might help to say both hungers out loud to someone you trust, the way Catherine did to Nelly, and to say them fully: "I'm scared of being poor," and "I'm scared of living without the person who knows me." Naming both lets you look at whether there's a way to meet them together: two people working, family who could help, a smaller life with more of each other in it.
+
+If you're the one who feels left behind, the one who heard "it would degrade me" and walked out into the storm, you're allowed to grieve and to be angry. You're never owed revenge on anyone's mind or body, and revenge tends to destroy the person carrying it as well as everyone near them. Telling one trusted person exactly what you heard and what it did to you, instead of disappearing, can sometimes keep the rest of the story from being written in storms.
+
+## Source:
+
+Emily Brontë, Wuthering Heights (1847), chapter 9, with references to later chapters, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).
 
 
 ---

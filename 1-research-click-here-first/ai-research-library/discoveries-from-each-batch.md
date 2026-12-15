@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 182: four new Gutenberg reflections about a shop girl's furnished room, a firework that won't stop talking, a love that lives beyond the body and a gate outside the family table:
+
+- **A room where "other people do not know it when you go hungry" hides hunger and loneliness behind the same door:** O. Henry's Dulcie, paid six dollars a week, spent her last fifty cents on a collar, refused a dinner from a man who hunted hungry shop girls, and ate crackers and jam while offering some to a magazine photograph, her only friend.
+- **Refusing the wrong dinner doesn't fill either need, and a shared table can:** willpower held up by a photograph won't hold forever, and what protects a hungry, lonely worker is food and company that ask nothing in return, like a friend who says "we'd have been hungry together, that's better than hungry alone."
+- **A loud voice can guard loneliness the way tame words do:** Wilde's Remarkable Rocket talked all night, claimed friendship with a prince he never met, said "it is a very dangerous thing to know one's friends," and cried over an imaginary drowning while two real beetles nearly drowned in his tears.
+- **The friend who asks a real question and offers to stand beside someone is the one a performer most fears and most needs:** the Fire-balloon kept saying "keep yourself dry," and the Rocket went off at last in daylight shouting "what a success I am" when nobody saw him.
+- **Deep connection can feel like an existence beyond your own body:** Catherine said that if Heathcliff vanished the universe would turn to a mighty stranger, and then chose to marry for money because her brother had made the man who knew her too poor to marry.
+- **Splitting the heart into one house and the body into another tends to leave everyone lonely, and the depth of a bond never excuses harm:** the imagined Nelly told Catherine love is a thing you tend like a fire, and the page warns against reading Heathcliff's later cruelty to Isabella and Hareton as proof of love.
+- **Even a famously cheerful life can hold a gate of loneliness, slipped into its happiest chapter:** Helen Keller wrote that isolation sometimes enfolds her like a cold mist outside a gate of light and music and sweet companionship, with bitter words falling back into her heart like unshed tears.
+- **The people inside the gate can open it without waiting to be asked:** an imagined Deaf carpenter who laughed a half second late at his family's table for thirty-four years laughed on time when his nine-year-old niece learned to sign the jokes, and his sixty-three-year-old mother joined her Saturday class.
+
 ## Run 181: four conversations about a bathroom code, a payday loan, a trash bag and a church report:
 
 - **"I'm fine, I just hold it" can hide a sick woman who has stopped eating and going out because there is nowhere to use a bathroom:** a former bank teller with Crohn's disease was turned away with "customers only" and "your kind," didn't make it once on a sidewalk while a stranger filmed, and lost thirty pounds avoiding food.
