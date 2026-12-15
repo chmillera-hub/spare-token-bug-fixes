@@ -84,4 +84,20 @@ Her father, who used her as bait. Hamlet, who abused her and then killed her fat
 
 If your grief feels like it's breaking your mind, you can say it plainly to someone: "I lost too much at once, and no one will sit with me." A friend, a grief support group, a faith community, a chatbot, or a warmline can hear that. Making your own ritual, flowers, songs, saying the person's name, can help even alone, and it helps more with company. If the grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## The language of flowers, Miss Havisham's clocks and a florist's back table:
+
+In the 1800s, English and American households developed a whole secret vocabulary of flowers, sometimes called floriography: dictionaries explained that rosemary meant remembrance, pansies meant thoughts, rue meant regret, daisies meant innocence and violets meant faithfulness. Lovers and mourners could say in a bouquet what they couldn't say aloud. Much of that language had roots in older traditions that Shakespeare's audiences already knew.
+
+Ophelia speaks that language when she can no longer speak any other. Her father has been killed by Hamlet, the man she loved, who has rejected her cruelly. Her brother is abroad. Grief has unhinged her mind. She wanders into the royal court singing fragments of songs and handing out flowers: rosemary for remembrance, pansies for thoughts, fennel and columbines, rue for herself and the Queen. *I would give you some violets, but they withered all when my father died.* The Queen, before Ophelia arrives, has said: *I will not speak with her.*
+
+**Miss Havisham answers Ophelia (imagined).** In Great Expectations, Miss Havisham is the wealthy woman jilted on her wedding morning, who stopped every clock in her house at twenty minutes to nine, wore her wedding dress for decades, and left the wedding feast to rot on the table.
+
+"Child, I stopped my clocks. You hand out flowers. We both made our grief into a language because no one would listen to it plainly. They said 'I will not speak with her' about you. They said worse about me, behind my locked gate, for years. If one person had sat down with me in the first week, among the cake and the dust, and said 'tell me what happened,' I might have let the clocks run again. Give your violets to someone who'll ask what they mean."
+
+**An original character answers the Queen.** Meet Sung-min Oduya-Halloran, fifty-two, who owns a small flower shop near a hospital. In the back of the shop she keeps a table with clippings, ribbon and vases, and a small sign: "If you're grieving, you can make your own arrangement here, free, and take as long as you need." Many people sit there an hour, quietly choosing stems. Some talk the whole time. Some cry.
+
+"Ophelia's flower speech breaks me every time, because people really do this. They walk in after a death and they don't know what they want; they just start picking things up. Rosemary, because it smells like their mother's kitchen. White tulips, because that's what their brother brought to prom. Grief makes people speak in objects. The Queen said 'I will not speak with her.' That's the worst thing you can do to a grieving person. You don't have to understand the flowers. You just have to stay at the table while they choose them."
+
+Ophelia's flowers are a last, fragmentary attempt to be understood by a court that has stopped listening to her. The library's reading is that a mind overwhelmed by grief still communicates, in songs, flowers, repeated phrases, and that the cruelest response is the Queen's first instinct: refusing to speak with her. The kindest is Sung-min's: a table, and someone willing to sit at it.
+
 Source: William Shakespeare, Hamlet (about 1600), Act 4, Scenes 5 and 7, and Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).

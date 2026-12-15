@@ -75,4 +75,20 @@ Claudius, who held the crown and the power over everyone at court, used Hamlet's
 
 If you're surrounded by people who seem to want something from you, you can look for the person who has nothing to gain and keeps showing up anyway, and tell them, as Hamlet did, what they mean to you. If you don't have a Horatio yet, saying plainly to someone you trust, "I'm looking for a friend who'll stay through painful things, and I'd like to be that for you too," is a real place to start.
 
+## Joe Gargery, and two friends from third grade:
+
+Many people find, as they get older, that money and status change who calls them. When someone gets rich or important, new friends appear; when they lose a job or a fortune, some old friends vanish. The friends who matter most are often the ones who were there before anything changed and wanted nothing from you either way.
+
+Hamlet says exactly this to Horatio, his old friend from university, just before the play-within-the-play. He tells Horatio he's the most just man he's ever known, and then, catching himself, adds: don't think I'm flattering you. *For what advancement may I hope from thee, that no revenue hast but thy good spirits to feed and clothe thee? Why should the poor be flattered?* Let the sugary tongues lick absurd pomp, he says, and bow the knee where profit follows fawning. Hamlet wants a man who is not passion's slave, and he'll wear him in his heart's core, in his heart of heart, as he does Horatio.
+
+**Joe Gargery answers Hamlet (imagined).** In Great Expectations, Joe is the gentle, slow-speaking village blacksmith who raised his young brother-in-law Pip, and who stayed loyal even after Pip, suddenly rich, grew ashamed of him and kept him at a distance.
+
+"Your Highness, I was poor all my days, and I never had nothing anybody could get advancement out of, which I reckon means nobody ever flattered me neither, and I never flattered nobody. When Pip got his money he got a heap of new friends who wanted things off him. When he got sick and broke, it was me sat by his bed. Your friend Horatio's like that. He's got nothing to gain by you but you. That's the best kind of friend to wear in your heart."
+
+**An original character answers Hamlet.** Meet Ishmael Brenneman-Achebe, forty-nine, a school janitor whose best friend since third grade, Danny, started a software company that made him very rich. When Danny's company collapsed in a scandal, most of the people who'd called him "my friend" on stage at conferences stopped returning his calls. Ishmael drove four hours and showed up at his door with a bag of groceries and a pack of cards, the same game they'd played in third grade.
+
+"Danny told me afterward that he'd had a thousand people call him brilliant in ten years, and he didn't believe a word of it, because every one of them wanted something. Then everybody disappeared except the janitor. Hamlet's got it right: why would anyone flatter someone who can't give them anything? So when someone like me says 'I love you, man,' you know it's real. I can't get anything from him. I never could. I just like him."
+
+Hamlet's praise of Horatio is one of the most tender speeches about friendship in all of Shakespeare, and it's built on a plain test: a friend who can gain nothing from you has no reason to lie to you. Horatio stays with Hamlet to the very end, and Hamlet's dying request is that his friend stay alive to tell his story truly. The poor friend with nothing but good spirits ends up the only one trusted with the prince's name.
+
 Source: William Shakespeare, Hamlet (about 1600), Act 3, Scene 2, and Act 5, Scene 2, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).

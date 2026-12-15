@@ -58,7 +58,7 @@ Many traditions describe the end of tears, hunger, and pain, and a place where a
 
 ## The middle path:
 
-One extreme says suffering in life is natural and only death brings relief. The other says suffering doesn't matter because death comes for everyone equally. The path between honors the dead with gentleness and works so the living can stop fearing heat, cold, hunger, and the powerful, while they're still alive.
+One extreme says suffering in life is natural and only death brings relief. The other says suffering doesn't matter because death arrives for everyone equally. The path between honors the dead with gentleness and works so the living can stop fearing heat, cold, hunger, and the powerful, while they're still alive.
 
 ## A misreading to watch for:
 
@@ -71,5 +71,21 @@ The "great" whose frowns are feared, and the tyrants whose strokes fall on other
 ## For anyone living in the fears the song names:
 
 If you're facing heat or cold without shelter, or worried about food and clothes, shelters, cooling and warming centers, food banks, clothing closets, and 211 can point to help, though 211 may say there's no room; a hospital emergency room is warm and open all night, and saying plainly "I have nowhere to go and I'm cold" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket or a referral, can help. If the song's promise of rest starts to feel more appealing than living, you can say that plainly to someone, and 988 takes calls and texts; you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Tom the chimney sweep, and a jazz funeral:
+
+In parts of the English countryside where Shakespeare grew up, people may once have called dandelions gone to seed "chimney sweepers," because the fluffy grey heads look like a sweep's brush, and one breath scatters them to dust. In the city, the real chimney sweeps of his time and long after were small children, some only five or six, sent up narrow flues to scrape soot, many dying young of lung disease and burns. Shakespeare's song holds both at once: golden lads and girls, and chimney-sweepers, all come to dust.
+
+In Cymbeline, two young brothers raised wild in a Welsh cave find a gentle youth they've grown to love, named Fidele, apparently dead in their cave. They don't know Fidele is really the princess Imogen in disguise, and only drugged. They lay the youth down with flowers and sing over the body: *Fear no more the heat o' the sun, nor the furious winter's rages; thou thy worldly task hast done, home art gone, and ta'en thy wages.* It's a funeral song as a gift of rest: nothing can hurt you anymore, not cold, not tyrants, not the frown of the great.
+
+**Tom answers the song (imagined).** Tom is the little chimney sweep from the 1863 English novel The Water-Babies, a grimy, cheeky, beaten boy who has never been washed or taught a prayer, and who, running away from his cruel master, falls into a river and turns into a tiny water creature beginning a new life.
+
+"I like that song. 'Fear no more the heat.' I was always too hot in the chimneys and too cold outside them. My master beat me if I came down slow. Nobody sang over the little sweeps who died up the flues; they just sent the next one. If those two brothers had found me in their cave, I'd have liked to hear that song while I was still alive to hear it. Sing it to the living sweeps first. Tell them they can rest now. Then mean it."
+
+**An original character answers the brothers.** Meet Augustin "Gus" Thibodeaux-Mensah, sixty-three, who runs a family funeral home in a river city and has quietly provided free services for people who died unhoused or with no family to claim them for twenty years. Every one of those services ends with a small brass band leading a short walk down the street, the way his grandparents' jazz funerals did, slow and mournful going out, then lively and joyful coming back.
+
+"Those boys sang for somebody they barely knew, and they gave him flowers and a song anyway. That's all I've tried to do. The city sends me folks the medical examiner couldn't match to any family: a man who slept by the river, a woman found in a car. I put them in a good suit and we march them down the block with a trumpet. 'Home art gone and ta'en thy wages.' Most of them never got their wages in life. At least they get a band."
+
+The song's tenderness has a sting in it: it promises rest from heat, cold and cruelty only after death. The library's reading is that the brothers' instinct, to honor a stranger with flowers and music, belongs in the land of the living too: sung to the overworked, the cold and the frightened while they can still hear it, and backed up by shelter, so that "fear no more" is something a living person can believe.
 
 Source: William Shakespeare, Cymbeline (about 1610), Act 4, Scene 2, Project Gutenberg ebook 1538 at https://www.gutenberg.org/ebooks/1538, with a local copy in [the source texts folder](source-texts/cymbeline.txt).

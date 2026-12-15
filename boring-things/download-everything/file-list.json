@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3278,
- "total_bytes": 413869749,
+ "total_bytes": 413888836,
  "files": [
   {
    "path": ".gitignore",
@@ -694,7 +694,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/cymbeline-fear-no-more-the-heat-o-th-sun.md",
    "title": "Fear no more the heat o' th' sun",
-   "bytes": 6873,
+   "bytes": 10064,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/cymbeline-fear-no-more-the-heat-o-th-sun.md",
@@ -703,7 +703,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/cymbeline-here-is-money-for-my-meat.md",
    "title": "Here's money for my meat",
-   "bytes": 7465,
+   "bytes": 10515,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/cymbeline-here-is-money-for-my-meat.md",
@@ -1513,7 +1513,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hamlet-alas-poor-yorick.md",
    "title": "Alas, poor Yorick",
-   "bytes": 6217,
+   "bytes": 9191,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hamlet-alas-poor-yorick.md",
@@ -1522,7 +1522,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hamlet-i-have-lost-all-my-mirth.md",
    "title": "I have lost all my mirth",
-   "bytes": 8560,
+   "bytes": 11560,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hamlet-i-have-lost-all-my-mirth.md",
@@ -1531,7 +1531,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hamlet-in-my-hearts-core.md",
    "title": "In my heart's core",
-   "bytes": 7308,
+   "bytes": 10347,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hamlet-in-my-hearts-core.md",
@@ -1540,7 +1540,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hamlet-there-is-rosemary-for-remembrance.md",
    "title": "There's rosemary, that's for remembrance",
-   "bytes": 7941,
+   "bytes": 11098,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hamlet-there-is-rosemary-for-remembrance.md",
@@ -2242,7 +2242,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 56868,
+   "bytes": 57544,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

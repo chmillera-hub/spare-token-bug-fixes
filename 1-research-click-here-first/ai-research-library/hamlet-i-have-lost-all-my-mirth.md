@@ -74,4 +74,20 @@ Claudius, who murdered Hamlet's father and took his crown, sent Hamlet's own fri
 
 If you've lost your joy and the world looks like a barren rock, you can say it plainly to someone you trust: "I've lost all my joy and I don't know why." A friend, a chatbot, or a warmline can hear that. If you're not sure whether someone checking on you was sent by someone else, you can ask them as Hamlet did: "Were you sent? What will you share?" If the despair turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Jaques and the friends who were sent to watch:
+
+There's a moment many people living with depression describe: someone asks "how are you?", and they try, for once, to answer truthfully, describing the flatness, the way nothing seems to matter, the way even beautiful things look grey. Hamlet gives one of the most precise descriptions of that state ever written, and he gives it to two old school friends, Rosencrantz and Guildenstern, whom he has just caught spying on him for the King.
+
+He's begged them, by the rights of their fellowship, the harmony of their youth and their long love, to tell him plainly whether they were sent for. They admit they were. And then he tells them what the King wants to know: *I have of late, but wherefore I know not, lost all my mirth, forgone all custom of exercises.* The earth seems to him a sterile promontory, the sky a foul and pestilent congregation of vapors, and man, the paragon of animals, delights him not.
+
+**Jaques answers Hamlet (imagined).** In As You Like It, Jaques is the professional melancholic of the Forest of Arden, a wandering lord who sucks melancholy out of a song "as a weasel sucks eggs," who weeps over wounded deer and gives the famous speech that all the world's a stage.
+
+"Prince, I'm known in my forest as the gloomy one, and the others tease me for it, but they let me be gloomy among them. They sit with me by the brook. They don't report on my moods to a usurper. Your friends asked how you were because a king paid them to ask. That's the cruelest kind of question. You told them the truth anyway. I'd have sat on the bank and listened, and not written a word of it down."
+
+**An original character answers Hamlet.** Meet Corinne Abiola-Strand, forty-three, a high school English teacher who has lived with depression since college. A few years ago, a colleague started asking her every Monday how her weekend was, warmly, persistently. Corinne finally told her the truth one Monday, and learned weeks later that the colleague had been taking notes and reporting her "concerning statements" to the principal, who called Corinne in to discuss "whether she was fit to be around students."
+
+"When Hamlet says 'I have of late, but wherefore I know not, lost all my mirth,' I teach that speech every year, and every year I think about that Monday. I told the truth to someone I thought was a friend, and it went into a file. What I needed was what Jaques describes: someone who'd sit by the brook and let me be grey without reporting me. The deepest loneliness in that scene isn't the depression. It's finding out the people asking how you are were sent."
+
+Hamlet's speech is often quoted for its beauty. Read in context, it's also a warning about how depression is too often met: with surveillance instead of company. The friends who should have stayed with him chose the King's errand. The library's answer is simple and specific: ask how someone is only if you're asking for them, and when they tell you, stay by the brook.
+
 Source: William Shakespeare, Hamlet (about 1600), Act 2, Scene 2, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).

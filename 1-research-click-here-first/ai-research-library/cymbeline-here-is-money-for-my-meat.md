@@ -102,4 +102,20 @@ People who own and run stores, farms, and warehouses that throw out food while h
 
 If you're hungry and have nothing, food banks, meal programs, soup kitchens and community fridges can help, and 211 can list them. If 211 or a shelter says there's nothing available, a police station or hospital emergency room is open all night, and saying plainly "I haven't eaten and I have nothing" puts the need in front of people paid to respond; a police station also carries risks, like being questioned or searched, so asking calmly for something specific, like a meal or a referral, can help. Many store delis and hot bars have food that's discarded at night, and asking staff directly whether you can have some can work.
 
+## The creature's lesson about stolen food, and a farm stand honor box:
+
+All over rural America, farmers set up roadside stands with no one tending them: a table of sweet corn or eggs or tomatoes, and a coffee can or locked box with a slot labeled "Honor System. Pay what's marked." Drivers stop, take what they need, and push bills through the slot. Most farmers who run them say the vast majority of people pay, and some leave extra.
+
+Imogen, the princess of Cymbeline, has fled the court disguised as a boy and wandered for two nights sleeping on the ground, so hungry and exhausted she says she'd have fainted if not for her resolve. She finds a cave in the Welsh mountains with food inside and no one home. She calls out first. No answer. She decides she'll eat and pay, and enters, saying in effect: if anyone's here, speak; if they're savage, they'll take my money. *Here is money for my meat.* She would sooner starve than take without paying, she says, but hunger has made her bold.
+
+**Frankenstein's creature answers Imogen (imagined).** In Mary Shelley's novel, the creature hid in a hovel beside a poor family's cottage and stole from their food store at night, until he realized his stealing left them hungry, and then stopped, living on berries and roots, and began leaving them firewood in secret.
+
+"Lady, you put coins on the table before you ate. I wish I'd had coins. I took from the cottagers' store at night, until I saw the young people go without so their blind father could eat, and then I couldn't do it anymore. I didn't even know what money was yet. You knew. You also knew what I learned: taking food from someone with plenty is one thing, and taking it from someone with almost nothing is another. Your coins said, 'I see you, whoever you are, and I won't make you poorer.'"
+
+**An original character answers Imogen.** Meet Delphine Achterberg-Kamau, fifty-nine, who runs a roadside honor stand outside her small farm, selling eggs, honey and vegetables. Twice a week, a man who lives in his car stops and takes a dozen eggs and a jar of honey, and leaves whatever coins he has, sometimes fifty cents, sometimes nothing, sometimes a handwritten note that says "next week."
+
+"I've watched him through the kitchen window. Some weeks he empties his pockets onto the table, counts it, and looks embarrassed. That's Imogen. Hungry and still trying to pay. I wrote a new sign last spring: 'If you're hungry and short, take what you need. Pay when you can.' My neighbor said people would rob me blind. They didn't. That man still leaves notes. Last month he left twenty dollars and a drawing of my hens."
+
+Imogen's coins show a person clinging to fairness even in desperation, which many hungry people do, apologizing for needing, paying what they can, promising more. The cave's owners, when they return, don't treat her as a thief at all; they welcome the starved "boy" to their table. The honor box and the cave share a single idea: most people, hungry or not, want to give back, and a table that trusts them makes that easy.
+
 Source: William Shakespeare, Cymbeline (about 1610), Act 3, Scene 6, Project Gutenberg ebook 1538 at https://www.gutenberg.org/ebooks/1538, with a local copy in [the source texts folder](source-texts/cymbeline.txt).

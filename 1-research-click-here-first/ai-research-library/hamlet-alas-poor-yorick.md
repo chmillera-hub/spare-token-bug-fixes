@@ -68,4 +68,20 @@ Courts and communities that honor kings and generals but let the people who brou
 
 If someone who loved you as a child has died, and you've rarely spoken about them, you can say their name to someone and tell one story: "When I was little, someone used to carry me on their back. Let me tell you about them." A friend, a family member, a chatbot, or a warmline can listen. If grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Peggotty's arms, and a daycare worker found after thirty years:
+
+Ask most adults to name a grown-up from their early childhood who made them laugh, carried them, or let them ride on their shoulders, and many will name someone who wasn't a parent and whose name history never wrote down: a babysitter, a neighbor, a lunch lady, a school bus driver, a grandfather's best friend. Those people shape a whole person, and then fade from the story.
+
+Hamlet, standing in a graveyard, is handed a skull by a gravedigger who says it belonged to Yorick, the old king's jester, buried twenty-three years. Hamlet is stunned: *Alas, poor Yorick! I knew him, Horatio, a fellow of infinite jest, of most excellent fancy. He hath borne me on his back a thousand times.* He remembers the lips he kissed he knows not how oft, the jokes that set the table roaring. A prince's most tender memory, it turns out, isn't of a king or a battle. It's of a court clown who gave a little boy piggyback rides.
+
+**Peggotty answers Hamlet (imagined).** In Dickens's David Copperfield, Peggotty is David's round, red-cheeked childhood nurse, whose hugs burst the buttons off the back of her dress, who kept him company through his mother's remarriage to a cruel man, and who stayed devoted to him his whole life.
+
+"My lord, I carried a little boy around a parlor too, and popped my buttons hugging him. I wasn't his mother and I wasn't anybody grand. But when he grew up and wrote his life down, there I was in it, on nearly every page of his childhood. You remember your jester's back and his jokes because that's where you felt safe. The great folk are remembered in statues. We're remembered in grown men's throats going tight in graveyards."
+
+**An original character answers Hamlet.** Meet Malik Johansson-Adeyemi, thirty-eight, a firefighter who, after his father's death, found himself thinking about Miss Bernice, the woman who ran the home daycare he attended from age two to five, who used to carry him around her kitchen on her hip while she cooked and let him "help" stir the oatmeal. He searched for her for months and found her, eighty-four years old, in an assisted living home across the state.
+
+"I drove six hours. She didn't remember me at first; she'd watched maybe two hundred kids. Then I said 'oatmeal,' and she laughed and said, 'You're the one who always wanted to stir.' I sat with her the whole afternoon. Hamlet holding Yorick's skull, I get it now. The people who carried us when we were small are the ones who taught our bodies what it feels like to be safe. We almost never go back and tell them. I'm glad I got there while she was still alive."
+
+Hamlet's speech mourns not only a man but a whole kind of person: the ones who give love in small daily ways and are paid little, remembered less, and buried without fanfare. The library's invitation is the one Malik took: find the Yoricks of your childhood while they're still living, and tell them about the piggyback rides.
+
 Source: William Shakespeare, Hamlet (about 1600), Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).
