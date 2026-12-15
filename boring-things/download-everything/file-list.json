@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3214,
- "total_bytes": 413143486,
+ "file_count": 3218,
+ "total_bytes": 413172136,
  "files": [
   {
    "path": ".gitignore",
@@ -438,6 +438,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/as-you-like-it-sweet-are-the-uses-of-adversity.md",
+   "title": "Sweet are the uses of adversity",
+   "bytes": 6385,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweet-are-the-uses-of-adversity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweet-are-the-uses-of-adversity.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/as-you-like-it-thou-and-i-am-one.md",
@@ -1412,6 +1421,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-aw-a-muddle.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md",
+   "title": "Turtle soup and venison with a gold spoon",
+   "bytes": 6680,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md",
    "title": "Unless I knew who had got the money",
    "bytes": 7511,
@@ -1513,7 +1531,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 96358,
+   "bytes": 97446,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1635,6 +1653,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-wealth-to-the-heart.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-wealth-to-the-heart.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-will-you-give-me-a-piece-of-bread.md",
+   "title": "Will you give me a piece of bread?",
+   "bytes": 6688,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-will-you-give-me-a-piece-of-bread.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-will-you-give-me-a-piece-of-bread.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-you-starve-their-immortal-souls.md",
@@ -1972,7 +1999,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 42933,
+   "bytes": 43350,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2193,6 +2220,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/oliver-twist-perhaps-she-has-sat-by-me.md",
+   "title": "Perhaps she has sat by me",
+   "bytes": 7392,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-perhaps-she-has-sat-by-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/oliver-twist-perhaps-she-has-sat-by-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md",

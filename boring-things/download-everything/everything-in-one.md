@@ -2719,6 +2719,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [We've nothing to give them](the-wind-in-the-willows-weve-nothing-to-give-them.md): the Rat's Christmas evening at Mole End in The Wind in the Willows written as a recipe for a feast from an empty larder, after the Mole despairs that he has nothing to give the cold field-mice carolers.
+- [He had to drink to stay in them](the-jungle-he-had-to-drink-to-stay-in-them.md): a map of every place a grieving, lonely laborer in The Jungle could go on a winter evening and the price of getting in, from an unheated corner to a church that edged away from him to the saloon that sold warmth by the glass.
+- [Good-bye, Billy Jackson](the-four-million-good-bye-billy-jackson.md): the signs everyone on the boarding-house stoop could have noticed before Miss Leeson starved in her skylight room in O. Henry's story, and the star she named for a friend.
+- [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism.
 - [Sweet are the uses of adversity](as-you-like-it-sweet-are-the-uses-of-adversity.md): the exiled duke's famous line in As You Like It that there is good in everything, answered as a question, beside the old servant Adam collapsing from hunger in the same forest.
 - [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread.
 - [Perhaps she has sat by me](oliver-twist-perhaps-she-has-sat-by-me.md): an imagined night log kept by Mrs. Bedwin, the housekeeper who sat by Oliver Twist through his fever, after Oliver wakes and wonders if his dead mother has been watching over him.
