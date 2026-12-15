@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3105,
- "total_bytes": 393611387,
+ "file_count": 3111,
+ "total_bytes": 393800957,
  "files": [
   {
    "path": ".gitignore",
@@ -420,6 +420,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/coriolanus-in-hunger-for-bread.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/coriolanus-in-hunger-for-bread.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/coriolanus-o-mother-mother-what-have-you-done.md",
+   "title": "O mother, mother! What have you done?",
+   "bytes": 6668,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/coriolanus-o-mother-mother-what-have-you-done.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/coriolanus-o-mother-mother-what-have-you-done.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/cut-off-from-family.md",
@@ -1288,7 +1297,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 71881,
+   "bytes": 73320,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1455,6 +1464,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md",
+   "title": "Famine and no other hath slain me",
+   "bytes": 7819,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-vi-part-3-poor-harmless-lambs.md",
@@ -1630,7 +1648,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 35386,
+   "bytes": 35805,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1671,6 +1689,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/loves-labours-lost-visit-the-speechless-sick.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/loves-labours-lost-visit-the-speechless-sick.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/macbeth-i-must-also-feel-it-as-a-man.md",
+   "title": "I must also feel it as a man",
+   "bytes": 6274,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/macbeth-i-must-also-feel-it-as-a-man.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/macbeth-i-must-also-feel-it-as-a-man.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/macbeth-more-needs-she-the-divine.md",
@@ -1790,6 +1817,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/othello-sing-willow-willow-willow.md",
+   "title": "Sing willow, willow, willow",
+   "bytes": 7277,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/othello-sing-willow-willow-willow.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/othello-sing-willow-willow-willow.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/othello-who-steals-my-purse.md",
    "title": "Who steals my purse steals trash",
    "bytes": 6939,
@@ -1869,6 +1905,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/power-and-heat-shut-off.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/power-and-heat-shut-off.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/romeo-and-juliet-hang-beg-starve-die-in-the-streets.md",
+   "title": "Hang, beg, starve, die in the streets",
+   "bytes": 7392,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/romeo-and-juliet-hang-beg-starve-die-in-the-streets.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/romeo-and-juliet-hang-beg-starve-die-in-the-streets.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/romeo-and-juliet-no-world-without-verona-walls.md",
@@ -1972,7 +2017,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 10093,
+   "bytes": 10295,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2139,6 +2184,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-henry-vi-part-2.txt",
+   "title": "king-henry-vi-part-2.txt",
+   "bytes": 152080,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-vi-part-2.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-vi-part-2.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/king-henry-vi-part-3.txt",

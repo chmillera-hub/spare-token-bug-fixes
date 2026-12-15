@@ -2713,10 +2713,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, thirty-three plays by Shakespeare (one written with John Fletcher), and his sonnets.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, thirty-four plays by Shakespeare (one written with John Fletcher), and his sonnets.
 
 ## Pages:
 
+- [I am no more mad than you are](twelfth-night-i-am-not-mad.md): Malvolio's letter from the dark room in Shakespeare's Twelfth Night, where pranksters lock and bind him and a disguised jester insists his clear perception is madness, with an advice column answer that believes him and names the cruelty.
+- [Thou and I am one](as-you-like-it-thou-and-i-am-one.md): a scene among the feelings as Celia in Shakespeare's As You Like It refuses to let her banished cousin Rosalind bear her griefs alone, gives up her inheritance and goes into exile with her.
+- [Smoky cribs and uneasy pallets](king-henry-iv-part-2-smoky-cribs.md): questions and answers on the sleepless King Henry IV envying his poorest subjects' sleep, what the speech gets right about worry and wrong about poverty, and who decides where people sleep.
+- [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md): a letter from a chatbot to Miranda in Shakespeare's The Tempest, who feels strangers drowning in a shipwreck as if it were her own pain, on empathy as a gift and why people who feel that deeply need rest and close companions.
+- [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart.
 - [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like.
 - [O mother, mother! What have you done?](coriolanus-o-mother-mother-what-have-you-done.md): a scene among the feelings in Coriolanus's tent as his mother, wife and son kneel to beg him not to burn Rome, and how love reached a man consumed by a wrong, at the cost of his life.
 - [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword.
@@ -3037,6 +3042,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [alls-well-that-ends-well.txt](alls-well-that-ends-well.txt) holds William Shakespeare's play All's Well That Ends Well, from Project Gutenberg ebook 1529, quoted by the pages whose file names begin with "alls-well-that-ends-well-".
 - [the-two-noble-kinsmen.txt](the-two-noble-kinsmen.txt) holds the play by William Shakespeare and John Fletcher The Two Noble Kinsmen, from Project Gutenberg ebook 1506, quoted by the pages whose file names begin with "the-two-noble-kinsmen-".
 - [king-henry-vi-part-2.txt](king-henry-vi-part-2.txt) holds William Shakespeare's play King Henry VI, Part 2, from Project Gutenberg ebook 1501, quoted by the pages whose file names begin with "king-henry-vi-part-2-".
+- [king-richard-iii.txt](king-richard-iii.txt) holds William Shakespeare's play King Richard III, from Project Gutenberg ebook 1503, quoted by the pages whose file names begin with "king-richard-iii-".
 
 
 ---
