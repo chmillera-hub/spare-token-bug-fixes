@@ -2721,6 +2721,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [The master list of excuses for keeping the door shut](the-master-list-of-excuses-for-keeping-the-door-shut.md): every excuse the Gutenberg reflections caught people with power using to keep the pantry, the house and the circle shut, from "are there no prisons?" to "for your safety," with links to each page and an invented doorman's notebook.
+- [When safety is the word on the lock](when-safety-is-the-word-on-the-lock.md): why physical safety often drops off the list of human needs, how "for your safety" became the phrase spoken before restraints and sweeps, and plain questions that show whether protection is care or control.
+- [The same shut door across the centuries](the-same-shut-door-across-the-centuries.md): whether novels repeat the same needs in different metaphors, how many deep dives cover most human behavior, and why the good guys who win with weapons turn them on their own people.
 - [Crutches that came in a missionary barrel](pollyanna-crutches-that-came-in-a-missionary-barrel.md): the origin of Pollyanna's glad game, with Candide's Dr. Pangloss cheering and an invented gloomy bus driver named Morrow blaming the barrel ladies who never asked a little girl what she wanted.
 - [How yo are awlus right](hard-times-how-yo-are-awlus-right.md): Stephen Blackpool's "muddle" speech in Hard Times as an employee survey, answered by John Henry and an invented warehouse picker timed by a scanner, before Bounderby fires him.
 - [Never bite or kick even in play](black-beauty-never-bite-or-kick-even-in-play.md): Duchess's advice to her foal in Black Beauty, set beside the kind master who strikes a plowboy in the same chapter, with Mrs. Rabbit, Ferdinand the bull and the plowboy himself answering.

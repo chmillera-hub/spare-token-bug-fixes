@@ -73,6 +73,20 @@ The note also shows how grief and joy can live inside the same day. People today
 - **"Tragedies are worth it if things end happily":** someone could read Jonathan's line that the happiness was worth the pain as saying suffering is good. A fuller answer is that the novel mourns every loss, and the friends' happiness grew from how they stood together, not from the suffering itself.
 - **"A child should carry the weight of the dead":** some people might read the boy's names as a burden placed on him. A better reading is that the names are a gift of belonging, a way of telling him that many people loved his family before he was born, and the friends plan for him to know them with joy.
 
+## A bundle of names and a grandmother with no photographs:
+
+Naming a child after someone who died is one of the oldest ways people keep love moving forward. In many Jewish families, babies are named for a beloved relative who has passed, so the name carries a memory and a hope. In parts of West Africa, a child may be called by the day of the week they were born, and the name ties them to a whole web of meaning. Across Latin America, children often carry a long string of names honoring grandparents, saints and godparents. The Harkers do the same: their son's "bundle of names" links all the men of their little band, but they call him Quincey, after the friend who died fighting for Mina, born on the very anniversary of his death.
+
+And at the end of the novel, when Jonathan notices there's hardly an original document left to prove any of it happened, Van Helsing, with the little boy on his knee, says they want no proofs and ask no one to believe them. The boy will someday know what a brave and gallant woman his mother is, and how much his father's friends loved her.
+
+**An original character answers the Harkers.** Meet Ruth Abernathy-Cole, eighty-one, a retired seamstress in a small river town who lost every family photograph in a flood in 1972 and never replaced them. Instead, at every Thanksgiving, she goes around the table and tells, for each grandchild and great-grandchild, the story of whose name they carry and why. Her youngest great-grandson is named Otis, after her brother who pulled three neighbors from the floodwater and didn't make it back out himself.
+
+"I don't need the papers, Mr. Harker, and neither do you. The flood took my pictures and I thought I'd lost my brother all over again. But then little Otis was born, and every Thanksgiving I tell him how his name went into that brown water three times and came back out with a neighbor. He's eleven now. He can tell it better than me. That's proof enough. The name is the document. The story is the archive. You've got a boy named Quincey who'll hear about a Texan who gave his life for his mother. That boy will carry more truth than any stack of typed pages."
+
+**Quincey Morris himself, if the dead could speak at the christening (imagined):** "Well, I'll be. A little fella with my name in a house full of my friends. That's better than a monument, pardner. Monuments don't laugh."
+
+The novel's last note has a quiet answer to the oldest fear of the lonely: that a person who dies leaves no trace. Quincey had no wife or children of his own, and his friends made sure his name would sit on a little boy's knee, held by an old professor, surrounded by people who loved him. A life doesn't need proof to be remembered. It needs people who keep telling the story.
+
 ## Source:
 
 - Bram Stoker, Dracula (1897), closing note, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)

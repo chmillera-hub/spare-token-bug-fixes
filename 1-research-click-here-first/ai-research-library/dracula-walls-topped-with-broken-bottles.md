@@ -30,7 +30,7 @@ The story only hints at these inner lives, so each reading below is a guess, sha
 
 Bilder might be feeling a flood of relief and love at seeing Bersicker return, followed by sadness at the wolf's wounds and anger at the walls that caused them. His anger seems to be doing exactly what anger does well, noticing harm and naming who allowed it, without asking for revenge. Under all of it might be fear that he's been carrying all day, fear for the wolf and maybe fear for his job, since the escape happened on his watch.
 
-An imagined inner voice for Bilder as he examines the wolf, one possibility: *"Oh, you silly old boy. Look at you. Glass in your head. Who puts broken bottles on a wall? Who thinks that's decent? You only wanted out, you didn't mean harm to anybody. Everybody in London's been screaming about you all day, and you're just a frightened old dog with a cut head. Come on. Come in. Supper's waiting."*
+An imagined inner voice for Bilder as he examines the wolf, one possibility: *"Oh, you silly old boy. Look at you. Glass in your head. Who puts broken bottles on a wall? Who thinks that's decent? You only wanted out, you didn't mean harm to anybody. Everybody in London's been screaming about you all day, and you're just a frightened old dog with a cut head. Here, boy. In you go. Supper's waiting."*
 
 Bersicker himself, if a wolf can be guessed at, might have been feeling fear, exhaustion, and pain, and then the relief of a familiar voice. The novel describes him as "penitent" and calls the scene a homecoming of a "prodigal son." One possibility is that whatever pulled him out into the night, the Count's influence, left him confused and hurt, and his return to Bilder's window was a creature seeking the one person who had always been kind to him.
 
@@ -78,6 +78,20 @@ A plan that harms no one might be the one the library keeps pointing to: name th
 
 - **"Walls keep people safe, so whatever's on them is fine":** some people might defend broken glass as protection. The reply is that Bilder's point is about what the wall does to anyone who touches it, and a barrier that cuts people who are only trying to get home or find somewhere to rest causes harm that a plain wall wouldn't.
 - **"The wolf was dangerous, so his wounds don't matter":** a person might say the wolf deserved to be hurt. The reply is that Bilder knew the wolf as a frightened creature who meant no harm, and the novel shows the one who used him, not the wolf, as the danger.
+
+## The welder told to put armrests on the benches:
+
+Thomas Bilder's grumble about walls topped with broken bottles has a modern name: hostile architecture. Cities and building owners today install metal spikes in doorways where people might sleep, slanted benches nobody can lie on, armrests welded across the middle of park benches every two feet, sprinklers timed to switch on at night above sheltered sidewalks, and boulders set under bridges. Each one is designed to hurt or drive off whoever rests there. Bilder, an old zookeeper with a cottage on the grounds, sees his escaped wolf limp home with his head cut open on bottle glass, and he says plainly what most people walk past: it's a shame people are allowed to put up walls designed to wound.
+
+**An original character answers Bilder.** Meet Ruben Kahananui, forty-seven, a welder for a city parks department, a big quiet man who builds birdhouses on weekends with his twin daughters. Two winters ago, his supervisor handed him a work order to weld steel armrests onto forty benches along the river walk, "to discourage sleeping." Ruben welded the first six. Then he saw an old man he'd seen on the riverwalk for years, sitting upright on bench seven at dawn, shivering, unable to lie down.
+
+"I read that zookeeper's line in an old book my kid brought home and I felt my face go hot. *A shyme that people are allowed to top their walls with broken bottles.* That's me. I'm the guy with the bottles. Nobody calls it that. The work order said 'bench retrofit.' I asked my supervisor who decided, and he said the city council voted on it after some business owners complained. So I went to the next council meeting and told them, out loud, with my name, that I wouldn't weld the rest. They had another guy do it. But two council members came and sat on those benches with me afterward, and one of them's been fighting to take the armrests off ever since. Sometimes you're the one with the welding torch, and you get to choose."
+
+**The wolf Bersicker, if wolves could testify (imagined):** "I went over the wall because something called me. I came back because the old man's cottage was the only place in that city that had ever been kind. The glass on the wall didn't keep me out. It just meant I came home bleeding."
+
+**Bilder's wife, Mrs. Bilder, at the kitchen table (imagined):** "Thomas has always said walls are for keeping things in that love you, not for cutting things that come looking for you."
+
+That's the whole argument in one kitchen. The wall's owners put broken glass on top to make sure nobody climbs over. The glass didn't stop the wolf; it only made him bleed. Hostile architecture works the same way today: it doesn't end anyone's need for rest. It only makes sure the person who needs rest is hurt when they reach for it.
 
 ## Source:
 

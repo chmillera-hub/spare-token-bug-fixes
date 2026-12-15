@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3268,
- "total_bytes": 413606868,
+ "file_count": 3270,
+ "total_bytes": 413635354,
  "files": [
   {
    "path": ".gitignore",
@@ -982,7 +982,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-unclean-unclean.md",
    "title": "Unclean, unclean",
-   "bytes": 10455,
+   "bytes": 13255,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-unclean-unclean.md",
@@ -991,7 +991,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-walls-topped-with-broken-bottles.md",
    "title": "Walls topped with broken bottles",
-   "bytes": 11970,
+   "bytes": 14774,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-walls-topped-with-broken-bottles.md",
@@ -1000,7 +1000,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-we-call-him-quincey.md",
    "title": "We call him Quincey",
-   "bytes": 10581,
+   "bytes": 13333,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-we-call-him-quincey.md",
@@ -1009,7 +1009,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-work-work.md",
    "title": "Work! work!",
-   "bytes": 10171,
+   "bytes": 13260,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-work-work.md",
@@ -1547,6 +1547,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-girl-number-twenty-unable-to-define-a-horse.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hard-times-how-yo-are-awlus-right.md",
+   "title": "How yo are awlus right",
+   "bytes": 8217,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-how-yo-are-awlus-right.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-how-yo-are-awlus-right.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md",
    "title": "Turtle soup and venison with a gold spoon",
    "bytes": 6680,
@@ -1675,7 +1684,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 110886,
+   "bytes": 111792,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2215,7 +2224,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 50048,
+   "bytes": 50812,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2598,6 +2607,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/please-sir-i-want-some-more.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/please-sir-i-want-some-more.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/pollyanna-crutches-that-came-in-a-missionary-barrel.md",
+   "title": "Crutches that came in a missionary barrel",
+   "bytes": 7154,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pollyanna-crutches-that-came-in-a-missionary-barrel.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pollyanna-crutches-that-came-in-a-missionary-barrel.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/pollyanna-if-ye-has-a-home-ye-has-folks.md",
