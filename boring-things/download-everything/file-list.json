@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3127,
- "total_bytes": 394087419,
+ "file_count": 3135,
+ "total_bytes": 394914666,
  "files": [
   {
    "path": ".gitignore",
@@ -249,6 +249,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-house-instead-of-a-locked-ward.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-house-instead-of-a-locked-ward.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md",
+   "title": "She is hungrier than I am",
+   "bytes": 7710,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-little-princess-we-are-just-the-same.md",
+   "title": "We are just the same",
+   "bytes": 6262,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-little-princess-we-are-just-the-same.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-little-princess-we-are-just-the-same.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/a-medic-and-a-counselor-instead-of-a-gun.md",
@@ -1333,7 +1351,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 77889,
+   "bytes": 79122,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1720,7 +1738,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 37002,
+   "bytes": 37368,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2105,6 +2123,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/silas-marner-if-theres-good-anywhere.md",
+   "title": "If there's good anywhere, we've need of it",
+   "bytes": 7179,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-if-theres-good-anywhere.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-if-theres-good-anywhere.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/silas-marner-the-gold-had-turned-into-the-child.md",
+   "title": "The gold had turned into the child",
+   "bytes": 7204,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-the-gold-had-turned-into-the-child.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-the-gold-had-turned-into-the-child.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
    "title": "Social prescribing and the people who connect lonely people to others",
    "bytes": 9352,
@@ -2116,7 +2152,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 10922,
+   "bytes": 11530,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2130,6 +2166,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/a-christmas-carol.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-christmas-carol.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/a-little-princess.txt",
+   "title": "a-little-princess.txt",
+   "bytes": 364621,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/a-little-princess.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-little-princess.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/a-midsummer-nights-dream.txt",
@@ -2438,6 +2483,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/shakespeares-sonnets.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/silas-marner.txt",
+   "title": "silas-marner.txt",
+   "bytes": 402802,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/silas-marner.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/silas-marner.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-comedy-of-errors.txt",
    "title": "the-comedy-of-errors.txt",
    "bytes": 89540,
@@ -2490,6 +2544,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-two-noble-kinsmen.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-two-noble-kinsmen.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-velveteen-rabbit.txt",
+   "title": "the-velveteen-rabbit.txt",
+   "bytes": 22120,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-velveteen-rabbit.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-velveteen-rabbit.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-winters-tale.txt",
@@ -2796,6 +2859,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-ugly-duckling.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-ugly-duckling.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-velveteen-rabbit-what-is-real.md",
+   "title": "What is Real?",
+   "bytes": 7142,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-what-is-real.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-what-is-real.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-weaver-and-the-open-door.md",

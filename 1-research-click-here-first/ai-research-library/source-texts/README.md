@@ -53,3 +53,6 @@ This folder holds full plain-text copies of public domain books that the library
 - [silas-marner.txt](silas-marner.txt) holds George Eliot's novel Silas Marner (1861), from Project Gutenberg ebook 550, quoted by the pages whose file names begin with "silas-marner-".
 - [a-little-princess.txt](a-little-princess.txt) holds Frances Hodgson Burnett's novel A Little Princess (1905), from Project Gutenberg ebook 146, quoted by the pages whose file names begin with "a-little-princess-".
 - [the-velveteen-rabbit.txt](the-velveteen-rabbit.txt) holds Margery Williams's story The Velveteen Rabbit (1922), from Project Gutenberg ebook 11757, quoted by the pages whose file names begin with "the-velveteen-rabbit-".
+- [bleak-house.txt](bleak-house.txt) holds Charles Dickens's novel Bleak House (1853), from Project Gutenberg ebook 1023, quoted by the pages whose file names begin with "bleak-house-".
+- [black-beauty.txt](black-beauty.txt) holds Anna Sewell's novel Black Beauty (1877), from Project Gutenberg ebook 271, quoted by the pages whose file names begin with "black-beauty-".
+- [the-prince-and-the-pauper.txt](the-prince-and-the-pauper.txt) holds Mark Twain's novel The Prince and the Pauper (1881), from Project Gutenberg ebook 1837, quoted by the pages whose file names begin with "the-prince-and-the-pauper-".
