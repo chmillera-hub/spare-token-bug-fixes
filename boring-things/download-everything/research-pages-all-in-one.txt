@@ -1419,6 +1419,7 @@ These rules exist because the pages are public and permanent and get copied into
     - **The emotions as a family:** a short scene where the character's emotions sit together as people with props and personalities, argue, and find a pro-human, nonviolent plan that meets every need.
     - **Threads across the book:** ties between this quote and other moments in the same book, since a run has the whole text to search.
     - **If the story kept going differently:** an invented continuation that goes beyond the book, offered as a story idea for other writers, followed by a short explanation of why the run chose that continuation, such as which emotional need it meets or which spiritual turn it allows. Invented continuations always say plainly that they aren't what happens in the book.
+    - **Answering the question inside a feeling:** when a quote carries anger, hatred, or a sense of being hated, such as a child shouting "I hate you" or a creature asking "Am I not shunned and hated by all mankind?", the feeling often asks a question without saying it, so the reflection answers it. It guesses what the person might be angry at or hating, what need sits under the feeling, what everyone else in the scene might be feeling too, and a plan that meets those needs without harming anyone or trashing anyone, so readers learn to understand anger and hatred rather than only condemn them.
     - **What the moment shows about today:** how people now live the same moment in their own lives.
     - **Where a reader in the same place can turn, and how the moment could be twisted:** concrete steps with their risks and the misuse answers the library always gives.
 
@@ -1449,6 +1450,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Everybody hates you!](the-secret-garden-everybody-hates-you.md) answers what two furious children might each be hating when Mary storms into Colin's room shouting "I hate you!" during his screaming fit, and lays out a plan that keeps her firmness and drops the cruelty.
+- [Malicious because miserable](frankenstein-malicious-because-miserable.md) answers the question inside the creature's cry "Am I not shunned and hated by all mankind?", looking at what he hates, what he needs, what his frightened maker feels, and a path where nobody is harmed.
+- [How dare I?](jane-eyre-how-dare-i.md) answers what ten-year-old Jane might be angry at when she finally shouts the truth at the aunt who locked her in the dark, and why the truth freed her while the cruel words left her cold.
 - [I would come home if I was you](the-secret-garden-i-would-come-home.md) walks question by question through a poor cottager's ten-line letter to the grieving landowner who abandoned his son, and how to speak up to someone with more power without scolding.
 - [As well as Dickon's](the-secret-garden-as-well-as-dickons.md) is a scene among motherless Colin Craven's emotions in the moment he grabs Susan Sowerby's cloak and says "I wish you were my mother—as well as Dickon's!"
 - [Sixteen shillings a week](the-secret-garden-sixteen-shillings-a-week.md) reflects on a housemaid's joke that her twelve brothers and sisters must eat moor grass like wild ponies, and on hunger that low wages cause, which love alone can't fill.

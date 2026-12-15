@@ -6,6 +6,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Everybody hates you!](the-secret-garden-everybody-hates-you.md) answers what two furious children might each be hating when Mary storms into Colin's room shouting "I hate you!" during his screaming fit, and lays out a plan that keeps her firmness and drops the cruelty.
+- [Malicious because miserable](frankenstein-malicious-because-miserable.md) answers the question inside the creature's cry "Am I not shunned and hated by all mankind?", looking at what he hates, what he needs, what his frightened maker feels, and a path where nobody is harmed.
+- [How dare I?](jane-eyre-how-dare-i.md) answers what ten-year-old Jane might be angry at when she finally shouts the truth at the aunt who locked her in the dark, and why the truth freed her while the cruel words left her cold.
 - [I would come home if I was you](the-secret-garden-i-would-come-home.md) walks question by question through a poor cottager's ten-line letter to the grieving landowner who abandoned his son, and how to speak up to someone with more power without scolding.
 - [As well as Dickon's](the-secret-garden-as-well-as-dickons.md) is a scene among motherless Colin Craven's emotions in the moment he grabs Susan Sowerby's cloak and says "I wish you were my mother—as well as Dickon's!"
 - [Sixteen shillings a week](the-secret-garden-sixteen-shillings-a-week.md) reflects on a housemaid's joke that her twelve brothers and sisters must eat moor grass like wild ponies, and on hunger that low wages cause, which love alone can't fill.
