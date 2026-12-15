@@ -60,3 +60,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [little-lord-fauntleroy.txt](little-lord-fauntleroy.txt) holds Frances Hodgson Burnett's novel Little Lord Fauntleroy (1886), from Project Gutenberg ebook 479, quoted by the pages whose file names begin with "little-lord-fauntleroy-".
 - [the-wind-in-the-willows.txt](the-wind-in-the-willows.txt) holds Kenneth Grahame's novel The Wind in the Willows (1908), from Project Gutenberg ebook 289, quoted by the pages whose file names begin with "the-wind-in-the-willows-".
 - [david-copperfield.txt](david-copperfield.txt) holds Charles Dickens's novel David Copperfield (1850), from Project Gutenberg ebook 766, quoted by the pages whose file names begin with "david-copperfield-".
+- [hard-times.txt](hard-times.txt) holds Charles Dickens's novel Hard Times (1854), from Project Gutenberg ebook 786, quoted by the pages whose file names begin with "hard-times-".
+- [oliver-twist.txt](oliver-twist.txt) holds Charles Dickens's novel Oliver Twist (1838), from Project Gutenberg ebook 730, quoted by the pages whose file names begin with "oliver-twist-".
+- [north-and-south.txt](north-and-south.txt) holds Elizabeth Gaskell's novel North and South (1855), from Project Gutenberg ebook 4276, quoted by the pages whose file names begin with "north-and-south-".
+- [the-railway-children.txt](the-railway-children.txt) holds E. Nesbit's novel The Railway Children (1906), from Project Gutenberg ebook 1874, quoted by the pages whose file names begin with "the-railway-children-".

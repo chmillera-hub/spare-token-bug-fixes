@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3151,
- "total_bytes": 401131786,
+ "file_count": 3156,
+ "total_bytes": 401170304,
  "files": [
   {
    "path": ".gitignore",
@@ -260,6 +260,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/a-little-princess-to-the-little-girl-in-the-attic.md",
+   "title": "To the little girl in the attic. From a friend.",
+   "bytes": 6269,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-little-princess-to-the-little-girl-in-the-attic.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-little-princess-to-the-little-girl-in-the-attic.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/a-little-princess-we-are-just-the-same.md",
    "title": "We are just the same",
    "bytes": 6262,
@@ -431,6 +440,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-never-a-days-rest.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/black-beauty-they-are-not-fit-to-be-seen.md",
+   "title": "They are not fit to be seen",
+   "bytes": 7248,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-they-are-not-fit-to-be-seen.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-they-are-not-fit-to-be-seen.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md",
    "title": "He wos wery good to me",
    "bytes": 7404,
@@ -528,6 +546,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-a-lone-lorn-creetur.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/david-copperfield-a-lone-lorn-creetur.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/david-copperfield-i-should-wash-him.md",
+   "title": "I should wash him!",
+   "bytes": 6873,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-i-should-wash-him.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/david-copperfield-i-should-wash-him.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/david-copperfield-the-kings-bench-prison.md",
+   "title": "Annual income twenty pounds",
+   "bytes": 7661,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-the-kings-bench-prison.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/david-copperfield-the-kings-bench-prison.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
@@ -1387,7 +1423,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 82237,
+   "bytes": 83745,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1783,7 +1819,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 38155,
+   "bytes": 38534,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2168,6 +2204,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/silas-marner-any-father-but-one.md",
+   "title": "I can't feel as I've got any father but one",
+   "bytes": 7790,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-any-father-but-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-any-father-but-one.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/silas-marner-if-theres-good-anywhere.md",
    "title": "If there's good anywhere, we've need of it",
    "bytes": 7179,
@@ -2197,7 +2242,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 12389,
+   "bytes": 13179,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
