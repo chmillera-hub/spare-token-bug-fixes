@@ -83,7 +83,7 @@ Jonathan's answer in the novel is the same as the nurse's. The first night, he t
 
 ## Whose choice the touch was:
 
-Touch belongs to each person who's part of it. Mina has every right to decide that she doesn't want to be touched, for any reason or no reason, and that boundary would deserve full respect. But listen to what she actually says: *I must touch him or kiss him no more.* She isn't saying "I don't want to be held." She's saying "he must not hold me, because I'm poison." In that sentence, shame makes a decision for two people. It hands Jonathan a verdict about his own risk without asking him, and takes away his choice to come close to his wife, to decide for himself whether he's willing to be stained, frightened or endangered for her sake.
+Touch belongs to each person who's part of it. Mina has every right to decide that she doesn't want to be touched, for any reason or no reason, and that boundary would deserve full respect. But listen to what she actually says: *I must touch him or kiss him no more.* She isn't saying "I don't want to be held." She's saying "he must not hold me, because I'm poison." In that sentence, shame makes a decision for two people. It hands Jonathan a verdict about his own risk without asking him, and takes away his choice to draw close to his wife, to decide for himself whether he's willing to be stained, frightened or endangered for her sake.
 
 Jonathan answers by taking his choice back, out loud: he won't hear the word said of her, and he won't hear it from her, and he folds her into his arms, and she lets him, sobbing. The closeness happens because both of them choose it: his arms open, and her head stays on his chest.
 
