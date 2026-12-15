@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- Ninety-sixth run: added Little Dorrit to the source texts folder, and wrote four reflections: O. Henry's "The Cop and the Anthem," Oscar Wilde's "The Selfish Giant" and "The Devoted Friend," and Amy Dorrit, the Child of the Marshalsea. The library is now about 33791 KB.
 - Ninety-fifth run: added Middlemarch, Oscar Wilde's The Happy Prince and Other Tales, O. Henry's The Four Million, and Andersen's Fairy Tales to the source texts folder, and wrote four reflections: the Happy Prince and the Swallow, a letter to the people who passed the Little Match Girl, "The Gift of the Magi," and the closing lines of Middlemarch on unhistoric acts. The library is now about 31842 KB.
 - Ninety-fourth run: added Mary Barton, Helen Keller's The Story of My Life, and Persuasion to the source texts folder, and wrote four reflections: John Barton feeding the Davenports in their cellar, the mill owner who didn't know Davenport's name, Helen Keller's awakening at the well-house, and Anne Elliot's long silent love answered in Persuasion. The library is now about 29306 KB.
 - Ninety-third run: added Hard Times, Oliver Twist, North and South, and The Railway Children to the source texts folder, and wrote five reflections: Oliver's walk to London, Perks's birthday gifts, Sissy Jupe's wise "mistakes," Stephen Blackpool's dying words about needless deaths, and the workers' shared hot-pot dinners in North and South. The library is now about 27179 KB.

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3172,
- "total_bytes": 406201657,
+ "file_count": 3180,
+ "total_bytes": 408736920,
  "files": [
   {
    "path": ".gitignore",
@@ -339,6 +339,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-little-match-girl.md",
+   "title": "Nobody had bought anything of her the whole livelong day",
+   "bytes": 7217,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-little-match-girl.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-little-match-girl.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-a-bosom-friend.md",
@@ -1441,7 +1450,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 86327,
+   "bytes": 87572,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1837,7 +1846,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 39327,
+   "bytes": 39600,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1950,6 +1959,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/middlemarch-unhistoric-acts.md",
+   "title": "The growing good of the world is partly dependent on unhistoric acts",
+   "bytes": 7032,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/middlemarch-unhistoric-acts.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/middlemarch-unhistoric-acts.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/more-generations-under-one-roof.md",
@@ -2305,7 +2323,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 14780,
+   "bytes": 14973,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2346,6 +2364,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/alls-well-that-ends-well.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/alls-well-that-ends-well.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/andersens-fairy-tales.txt",
+   "title": "andersens-fairy-tales.txt",
+   "bytes": 303697,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/andersens-fairy-tales.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/andersens-fairy-tales.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt",
@@ -2645,6 +2672,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/measure-for-measure.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt",
+   "title": "middlemarch.txt",
+   "bytes": 1812941,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/much-ado-about-nothing.txt",
    "title": "much-ado-about-nothing.txt",
    "bytes": 124161,
@@ -2733,6 +2769,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-comedy-of-errors.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-comedy-of-errors.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-four-million.txt",
+   "title": "the-four-million.txt",
+   "bytes": 297018,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-four-million.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-four-million.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-happy-prince-and-other-tales.txt",
+   "title": "the-happy-prince-and-other-tales.txt",
+   "bytes": 91111,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-happy-prince-and-other-tales.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-happy-prince-and-other-tales.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-jungle.txt",
@@ -2967,6 +3021,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-creatures-emotional-family-after-the-cottage.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-creatures-emotional-family-after-the-cottage.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-four-million-the-gift-of-the-magi.md",
+   "title": "Nobody could ever count my love for you",
+   "bytes": 6499,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-four-million-the-gift-of-the-magi.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-four-million-the-gift-of-the-magi.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md",
+   "title": "There is no Mystery so great as Misery",
+   "bytes": 8037,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-jungle-i-will-work-harder.md",
