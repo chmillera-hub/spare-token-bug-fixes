@@ -67,7 +67,7 @@ Here's a little scene in the hospital, some months in:
 
 **Berowne:** "I'll laugh the way she did."
 
-That's a jest whose prosperity lies in the ear of the man hearing it. Berowne's wit isn't on display at all. He's listening, and the smile, when it comes, is from the sick man telling his own joke and being heard.
+That's a jest whose prosperity lies in the ear of the man hearing it. Berowne's wit isn't on display at all. He's listening, and the smile, when it arrives, is from the sick man telling his own joke and being heard.
 
 ## How it lives today:
 
@@ -92,5 +92,21 @@ People who run hospitals and care homes with no time or staff for anyone to sit 
 ## For anyone sick and unvisited, or wanting to visit:
 
 If you're in a hospital or care home and no one visits, you can say plainly to staff, a chaplain, or a social worker: "No one visits me, and I'm lonely." Many places can connect patients with volunteer visitors or friendly phone callers. If you want to be a visitor, hospitals, hospices, and care homes often welcome volunteers, and the first lesson is Rosaline's: listen first.
+
+## Puck on a hospital ward, and a clown called Dr. Noodle:
+
+In many children's hospitals today, trained performers in red noses and oversized lab coats, often called clown doctors, walk the wards making sick children laugh. They juggle bedpans, prescribe "giggle medicine," and let a frightened child boss them around for five minutes. Nurses report that a few minutes of real laughter can ease a child before a painful procedure. The best of these clowns describe the work as listening first: reading the room before pulling out a single joke.
+
+In Love's Labour's Lost, the witty lord Berowne has spent the whole play mocking everyone, a bright, sharp, showy talker who loves the sound of his own jests. At the end, the woman he loves, Rosaline, gives him a condition before she'll accept him. For a full year, he must visit the speechless sick and converse with groaning wretches, and use all the fierce endeavor of his wit to make the pained and helpless smile. Berowne protests: *to move wild laughter in the throat of death? It cannot be.* Rosaline answers that a jest's prosperity lies in the ear of the one who hears it, not the tongue of the one who makes it.
+
+**Puck answers Berowne (imagined).** In A Midsummer Night's Dream, Puck is the quick, mischievous fairy servant who boasts of tricking old women and horses for fun, and who, at the play's very end, steps forward alone to ask the audience's pardon and their kindness.
+
+"Lord Berowne, I've made a thousand mortals laugh at each other. I've turned a man's head into a donkey's and sent lovers chasing the wrong sweethearts. All good fun at someone's expense. Your lady's asking for the trickier task: making someone laugh *with* you, in a bed they may never leave. That's not mischief, that's magic. Learn the ear before the joke. Some days the funniest thing you'll do is sit quietly and let the sick man laugh at you."
+
+**An original character answers Rosaline.** Meet Ingrid Mbeki-Sorensen, forty-four, who has worked for fifteen years as a hospital clown called Dr. Noodle, visiting children's oncology and intensive care wards three days a week. Before Ingrid walks into any room, she stands outside the door and listens: to the monitors, to whether a parent is crying, to whether the child is asleep or awake.
+
+"Rosaline's line is the whole job: the jest lives in the ear that hears it. My first year, I did my big routine in every room, and half the time it was wrong. A kid who'd just heard bad news didn't want a rubber chicken. Now sometimes the joke is just letting a girl put my red nose on her teddy bear and declare him the doctor. Sometimes it's lying down on the floor and pretending I'm too tired to clown, and the kid gets to cheer me up. The laugh that matters most is the one where the child gets to be the funny one."
+
+Rosaline's sentence for Berowne is one of the wisest in Shakespeare's comedies: if your wit is only good for mocking, go spend a year making the dying smile, and learn whether your jokes were ever kind. The library hears in it a lesson about every kind of connection: the gift isn't in the giver's cleverness but in what the receiver needs, and learning to hear that need is the work of a year, or a life.
 
 Source: William Shakespeare, Love's Labour's Lost (about 1595), Act 5, Scene 2, Project Gutenberg ebook 1510 at https://www.gutenberg.org/ebooks/1510, with a local copy in [the source texts folder](source-texts/loves-labours-lost.txt).

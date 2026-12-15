@@ -87,4 +87,20 @@ Macbeth, who ordered the killing of a whole household. And Malcolm, who, needing
 
 If you're a man who's lost someone and you've been told to hold it together, you can say plainly to someone: "I lost them, and I need to feel it. I need to talk about them." A friend, a grief group for men, a chatbot, or a warmline can hear that. If your grief is turning into rage at someone, saying that out loud to someone who'll listen, before acting, can help. If the grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## The Tin Woodman's tears, and a father's grief group:
+
+In The Wonderful Wizard of Oz, the Tin Woodman, who has no heart and is desperate for one, steps on a beetle by accident on the yellow brick road and kills it. He's so sorry that he cries, and his tears run down onto the hinges of his jaw and rust them shut, so he can't speak until Dorothy oils him. After that, he's careful never to be cruel to anything. A man made of tin, without a heart, still weeps so hard he rusts.
+
+In Macbeth, the nobleman Macduff has fled to England to join the exiled prince Malcolm against the tyrant king. A messenger arrives with news: Macbeth's men have attacked Macduff's castle and murdered his wife and all his children. Macduff can barely take it in. *All my pretty ones? Did you say all? O hell-kite! All? What, all my pretty chickens and their dam at one fell swoop?* Malcolm, needing a soldier, urges him: *Dispute it like a man.* And Macduff answers: *I shall do so; but I must also feel it as a man.*
+
+**The Tin Woodman answers Macduff (imagined).** In the book, he's a gentle woodcutter whose body was replaced piece by piece with tin after a witch enchanted his axe, who lost his heart along the way, and who weeps easily anyway.
+
+"Sir, they told me I had no heart, and still I cried until I rusted over a beetle. You've lost your whole family, and a prince tells you to take it like a man. I can tell you what a man is. A man is the one who feels it. Weep till your jaw locks. Someone will bring the oil can. The man who's been told not to cry ends up colder than any tin I've ever been."
+
+**An original character answers Malcolm.** Meet Desmond Achterberg-Ola, fifty-seven, a high school wrestling coach whose wife and two daughters died in a highway crash nine years ago while he was at a tournament. At the funeral, three different men patted him on the back and said, "Stay strong." For a year, he didn't cry once in front of anyone. Then a grief counselor at a community center invited him to a fathers' group, eight men who'd lost children, who met in a church basement every Thursday and cried openly, together.
+
+"'Dispute it like a man.' I heard that sentence a hundred ways. 'Stay strong for your students.' 'Be a rock.' Macduff's answer is the truest thing a man ever said back: 'I must also feel it as a man.' The guys in my Thursday group taught me that. Big guys. A truck driver, a cop, a roofer. Crying with their whole bodies. First time I cried in that room, nobody looked away, and nobody told me to stop. That's when I stopped wanting to die."
+
+Malcolm's command, turn your grief into fighting, is still given to grieving men everywhere: on battlefields, at funerals, in locker rooms. Macduff's reply refuses it gently and firmly: being a man includes the feeling, not only the fight. The library's reading is that grief poured into rage often feeds more violence, while grief that's allowed to be felt among others can finally be carried.
+
 Source: William Shakespeare, Macbeth (about 1606), Act 4, Scene 3, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](source-texts/macbeth.txt).

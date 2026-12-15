@@ -54,7 +54,7 @@ No one sat with her. Macbeth, told she's troubled with "thick-coming fancies," a
 
 People who have done terrible things, or who believe they have, often carry the guilt alone, replaying it at night, unable to sleep without a light, washing and washing. Many have no one to tell, because telling feels dangerous. And people around them often notice, like the doctor, and stay silent, like the doctor.
 
-The library's view: a person drowning in guilt needs a human being who will listen, and that listening is part of how harm stops and truth comes out. It never excuses the harm. It refuses to leave the person alone with only a pillow and a candle.
+The library's view: a person drowning in guilt needs a human being who will listen, and that listening is part of how harm stops and truth surfaces. It never excuses the harm. It refuses to leave the person alone with only a pillow and a candle.
 
 ## Spiritually:
 
@@ -75,5 +75,21 @@ Macbeth, who once called her his "dearest partner of greatness," stopped confidi
 ## For anyone carrying guilt alone at night:
 
 If you're carrying something so heavy you can't sleep without the light on, you can tell someone you trust, a chaplain, a counselor, or a friend, "I did something I can't stop thinking about, and I need to talk." A chatbot or a warmline can hear it too. If the guilt turns into thoughts of hurting yourself, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Raskolnikov's confession, and postcards with secrets:
+
+For years, an American artist collected anonymous secrets that strangers mailed to him on homemade postcards, and published them: confessions of guilt, loneliness, love, fear and shame that people had never told a single living person. Hundreds of thousands of postcards poured in. Many senders said that simply writing the secret down and mailing it to a stranger let them sleep for the first time in years.
+
+Lady Macbeth, who helped plan the murder of the old King Duncan and smeared his guards with his blood, now walks in her sleep every night. A doctor and a waiting-gentlewoman watch her as she rubs her hands, trying to wash away blood no one else can see: *Out, damned spot! out, I say!* She mutters fragments of the murders. The doctor, shaken, says: *Foul whisperings are abroad: unnatural deeds do breed unnatural troubles: infected minds to their deaf pillows will discharge their secrets. More needs she the divine than the physician.*
+
+**Raskolnikov answers Lady Macbeth (imagined).** In the 1866 Russian novel Crime and Punishment, Raskolnikov is a poor, feverish former student in St. Petersburg who kills an old pawnbroker to prove a theory that extraordinary men are above morality, and then spends the whole novel nearly destroyed by guilt, until he confesses everything to Sonia, a poor, gentle young woman forced into prostitution to feed her family, who listens without recoiling.
+
+"Lady, I washed my hands too, and the stain stayed in my mind. I couldn't sleep, couldn't eat, couldn't stand to be touched. I nearly went mad talking to myself in the street. What finally let me breathe was Sonia. I told her everything, and she didn't run. She cried and held me and said, 'What have you done to yourself?' Your doctor is right: you need someone who can hear the secret without flinching. A secret told only to a pillow just keeps you walking in the dark."
+
+**An original character answers the doctor.** Meet Rosalind Achebe-Nyhus, fifty-one, who has worked as a night nurse in a large hospital for twenty-three years. She says that between two and four in the morning, when the ward is dark and visitors have gone, patients tell her things they've never told anyone: an affair forty years ago, a child given up, a friend they let down, a crash that was their fault.
+
+"The doctor in that scene says, 'more needs she the divine than the physician.' I'm the one who's actually in the room at three in the morning, and I'll tell you what I've learned: what they need first isn't absolution. It's a witness. Someone who hears the worst thing they ever did and doesn't leave the chair. I don't say 'it's okay.' I say, 'Thank you for telling me. That sounds heavy to have carried so long.' Then they sleep. Every time."
+
+Lady Macbeth's sleepwalking is one of the most haunting pictures of guilt ever staged: a mind trying to scrub itself clean alone, at night, with no one to hear. The library's reading is not that guilt should be punished away, nor that harm should be excused. It's that a person carrying a terrible secret needs one listener who won't recoil, and that confession heard with compassion is often the only door out of the dark.
 
 Source: William Shakespeare, Macbeth (about 1606), Act 2, Scene 2, and Act 5, Scenes 1, 3 and 5, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](source-texts/macbeth.txt).
