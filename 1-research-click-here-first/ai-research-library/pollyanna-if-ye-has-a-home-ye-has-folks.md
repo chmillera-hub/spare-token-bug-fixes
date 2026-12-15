@@ -1,6 +1,6 @@
 # If ye has a home, ye has folks
 
-**Emotional energy:** Warm and simple and hard-won, a foster teen who says he doesn't care after six moves with a trash bag, and the family who wants him even if he's too much.
+**Emotional energy:** Warm and simple and slowly earned, a foster teen who says he doesn't care after six moves with a trash bag, and the family who wants him even if he's too much.
 
 In chapter 11 of Eleanor H. Porter's novel Pollyanna (1913), a girl named Pollyanna finds a ragged ten-year-old boy sitting in a heap by the roadside. She asks where he lives. "Nowhere," he says. He is "huntin' up a new place." When she keeps asking, he finally tells her everything at once:
 
