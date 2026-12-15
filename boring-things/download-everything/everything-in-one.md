@@ -2719,6 +2719,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [A sort of warm, supported feeling](the-secret-garden-a-sort-of-warm-supported-feeling.md): a time-lapse of The Secret Garden from winter to late summer, ending when Susan Sowerby walks the garden between two lonely children and tells Colin his father must return home.
+- [So very, very lonely](andersens-fairy-tales-so-very-very-lonely.md): Andersen's "The Old House" retold as a picture book, one caption per page, about a little boy who sends his tin soldier across the street to a lonely old man everyone else avoided.
+- [What a pretty home ours is](silas-marner-what-a-pretty-home-ours-is.md): the toast Dolly Winthrop might have given at Eppie's wedding in Silas Marner, as the village that once avoided the lonely weaver gathers to wish him joy.
+- [Nothing will come of nothing](king-lear-nothing-will-come-of-nothing.md): King Lear's love test written up as a job interview with his own scoring sheet, where the daughters who flatter best get the land and the one who answers "Nothing" is disowned.
 - [Get him a new one](the-velveteen-rabbit-get-him-a-new-one.md): a lost-and-found notice for the worn Velveteen Rabbit, thrown in a sack to be burned after the Boy's scarlet fever while a doctor orders a new bunny, and the Rabbit's question about whether being loved was worth it.
 - [Girl number twenty unable to define a horse](hard-times-girl-number-twenty-unable-to-define-a-horse.md): two lesson plans for the hour in Hard Times when Gradgrind strips Sissy Jupe of her name and announces that the circus girl who has lived among horses all her life cannot define one.
 - [Lined with downy patience](silas-marner-lined-with-downy-patience.md): a checklist from Silas Marner's cottage for raising a small child safely without hurting her, after his one attempt at punishment in the coal-hole turns into Eppie's favorite game.

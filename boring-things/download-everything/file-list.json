@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3246,
- "total_bytes": 413382409,
+ "file_count": 3250,
+ "total_bytes": 413411739,
  "files": [
   {
    "path": ".gitignore",
@@ -1493,6 +1493,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-aw-a-muddle.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hard-times-girl-number-twenty-unable-to-define-a-horse.md",
+   "title": "Girl number twenty unable to define a horse",
+   "bytes": 7061,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-girl-number-twenty-unable-to-define-a-horse.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-girl-number-twenty-unable-to-define-a-horse.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md",
    "title": "Turtle soup and venison with a gold spoon",
    "bytes": 6680,
@@ -1612,7 +1621,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 105560,
+   "bytes": 106569,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1689,6 +1698,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-now-let-me-do-mine.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-now-let-me-do-mine.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-shut-her-out-from-your-converse.md",
+   "title": "Shut her out from your converse",
+   "bytes": 7106,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-shut-her-out-from-your-converse.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-shut-her-out-from-your-converse.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-solitary-and-hated.md",
@@ -2125,7 +2143,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 46186,
+   "bytes": 46519,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2670,6 +2688,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-if-theres-good-anywhere.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-if-theres-good-anywhere.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/silas-marner-lined-with-downy-patience.md",
+   "title": "Lined with downy patience",
+   "bytes": 7567,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-lined-with-downy-patience.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-lined-with-downy-patience.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/silas-marner-the-gold-had-turned-into-the-child.md",
@@ -3795,6 +3822,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-ugly-duckling.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-ugly-duckling.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-velveteen-rabbit-get-him-a-new-one.md",
+   "title": "Get him a new one",
+   "bytes": 6254,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-get-him-a-new-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-get-him-a-new-one.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-velveteen-rabbit-what-is-real.md",
