@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 171: four Little Women conversations about a woman who isn't a baby person, a man who likes his own space, a widower with his programs and an artist who barely used her tablet:
+
+- **"I'm just not a baby person" can hide decades of grief over a baby who died in her arms:** a cafeteria worker had held her neighbor's feverish three-month-old all night at twenty-four, because his mother feared an eight-hundred-dollar ER bill, and she never held a baby again.
+- **Naming who really set the price can lift a blame a person has carried alone:** her niece said "that's two women who couldn't afford a hospital," stood beside her at the sink until the baby grabbed her wet finger, and wrote down what fast breathing with the ribs pulling in means.
+- **"I like my own space" can mean no one has stepped inside a person's home in two years:** a remote software tester ate standing in the dark watching a family's kitchen across the courtyard and spent hours each night on strangers' family vlogs until he knew their children's birthdays.
+- **The people inside the warm window may be watching the lonely window too:** an eight-year-old told him the grandmother had noticed him eating alone and wanted him at Friday dinner, and now his mother and that grandmother send each other pictures of food.
+- **"I'm fine on my own, I've got my programs" can cover eighteen months without anyone's touch:** a retired band director held his own arm in his recliner to feel a hand, and yelled at kids on his lawn because it was the only time anyone looked at him.
+- **Crustiness in an old person can be touch starvation, and a child's hug can crack it:** he offered his late wife's closed piano to a shy girl next door, taught her his wife's nocturne, and when she finished she walked over and put her arms around his neck.
+- **"I barely used it anyway" can hide grief for the thing given up to keep a parent from sleeping in a car:** a young illustrator sold her tablet and her whole portfolio after her father was flown three hours away because the hometown ICU had closed, then cried every night with her hand on the bare spot of her desk.
+- **A sibling who refuses to let someone grieve alone can turn a secret sacrifice into shared help:** her fifteen-year-old brother told their mother, who then asked the hospital social worker for a ten-dollar family room and a travel fund, and he emailed the publisher who still wanted her sketches.
+
 ## Run 170: four Little Dorrit and Little Women conversations about a drywall finisher who can't complain, a girl who helps out a lot, a mother who is just tired and a boy who asks for sugar:
 
 - **"Can't complain" can end a conversation so nobody sees a skilled worker sitting idle half the week:** a drywall finisher waited in a Home Depot parking lot at dawn for work and ate standing up during four nights of cereal for dinner so his kids wouldn't see his empty bowl.

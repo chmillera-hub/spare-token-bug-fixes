@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 171: four Little Women conversations about a woman who isn't a baby person, a man who likes his own space, a widower with his programs and an artist who barely used her tablet:
+
+- **"I'm just not a baby person" can hide decades of grief over a baby who died in her arms:** a cafeteria worker had held her neighbor's feverish three-month-old all night at twenty-four, because his mother feared an eight-hundred-dollar ER bill, and she never held a baby again.
+- **Naming who really set the price can lift a blame a person has carried alone:** her niece said "that's two women who couldn't afford a hospital," stood beside her at the sink until the baby grabbed her wet finger, and wrote down what fast breathing with the ribs pulling in means.
+- **"I like my own space" can mean no one has stepped inside a person's home in two years:** a remote software tester ate standing in the dark watching a family's kitchen across the courtyard and spent hours each night on strangers' family vlogs until he knew their children's birthdays.
+- **The people inside the warm window may be watching the lonely window too:** an eight-year-old told him the grandmother had noticed him eating alone and wanted him at Friday dinner, and now his mother and that grandmother send each other pictures of food.
+- **"I'm fine on my own, I've got my programs" can cover eighteen months without anyone's touch:** a retired band director held his own arm in his recliner to feel a hand, and yelled at kids on his lawn because it was the only time anyone looked at him.
+- **Crustiness in an old person can be touch starvation, and a child's hug can crack it:** he offered his late wife's closed piano to a shy girl next door, taught her his wife's nocturne, and when she finished she walked over and put her arms around his neck.
+- **"I barely used it anyway" can hide grief for the thing given up to keep a parent from sleeping in a car:** a young illustrator sold her tablet and her whole portfolio after her father was flown three hours away because the hometown ICU had closed, then cried every night with her hand on the bare spot of her desk.
+- **A sibling who refuses to let someone grieve alone can turn a secret sacrifice into shared help:** her fifteen-year-old brother told their mother, who then asked the hospital social worker for a ten-dollar family room and a travel fund, and he emailed the publisher who still wanted her sketches.
+
 ## Run 170: four Little Dorrit and Little Women conversations about a drywall finisher who can't complain, a girl who helps out a lot, a mother who is just tired and a boy who asks for sugar:
 
 - **"Can't complain" can end a conversation so nobody sees a skilled worker sitting idle half the week:** a drywall finisher waited in a Home Depot parking lot at dawn for work and ate standing up during four nights of cereal for dinner so his kids wouldn't see his empty bowl.
@@ -24339,7 +24350,7 @@ Source: Louisa May Alcott, Little Women (1868), chapter 2, Project Gutenberg ebo
 
 # It died in my lap
 
-**Emotional energy:** Grief and guilt, a young caregiver watching a baby die.
+**Emotional energy:** Grief and guilt carried for decades, a caregiver who held a dying baby and now refuses to hold babies, and the niece who lets her set the blame down.
 
 In Louisa May Alcott's Little Women (1868), the March sisters' mother has gone to Washington to nurse their father, who is ill in an army hospital. Before leaving, she asked the girls not to forget the Hummels, a poor German immigrant family nearby: a mother with a newborn baby and six children who had huddled in one bed to keep from freezing, the family the Marches had once given their own Christmas breakfast.
 
@@ -24397,6 +24408,46 @@ If your child is sick and you can't afford a doctor, in the United States you ca
 
 If you keep meaning to check on someone, you can decide right now which day you'll go, and tell someone else which day is theirs.
 
+## Beth March and Dolores, who says she's just not a baby person:
+
+*An imagined conversation. In Little Women, while their mother is away nursing their father, shy Beth keeps visiting the Hummels, the poor immigrant family with a newborn baby, after her sisters forget. One day the baby is sick, and Beth holds it while Mrs. Hummel runs for a doctor, and it dies in Beth's lap before the doctor arrives. The doctor looks at the other sick children and says it's scarlet fever, and that they ought to have called him sooner. Mrs. Hummel says she was poor and tried to cure the baby herself. Dolores Reyes-Whitfield is invented. She's fifty-eight and works in a school cafeteria. Thirty-four years ago, at twenty-four, she was watching her neighbor's three-month-old son, Gabriel, while his mother worked a double shift. He had a fever and was breathing fast. The mother had no insurance and had told her the ER would cost too much. Dolores held him through the night. He died in her arms before morning. Now, at family gatherings, when someone holds out a new baby to her, she smiles and says, "Oh, no thanks, I'm just not a baby person."*
+
+**Beth:** He was so light. That's what I remember. He'd been crying for days, a thin little cry, and then he stopped crying, and I thought he was getting better. I thought he was sleeping. I was rocking him and humming. And his little hand was holding my finger. And then it wasn't. And I didn't know for a while. I just kept rocking.
+
+**Dolores:** "I'm just not a baby person." I say it every Christmas, every baptism, every baby shower. My niece had her first in October, a little girl, Rosalía. And at Thanksgiving she walked around the room letting everybody hold her. And when she got to me, she held her out, and I put my hands up like this, palms out, and smiled, and said, "Oh, no thanks, I'm just not a baby person." And my niece laughed and said, "Tía Lola, you're the only woman I know who doesn't want to hold a baby." Everybody laughed. I laughed.
+
+**Beth:** What's under it?
+
+**Dolores:** Gabriel. Three months old. Big black eyes and a cowlick that wouldn't lie down. His mother, Marisol, was my neighbor across the hall. She cleaned offices at night. One Friday she knocked on my door at nine o'clock, the baby on her hip, and he was hot like a stove, and she said, "Lola, he's got a fever, I can't miss work, if I miss one more shift they'll let me go, and the ER is eight hundred dollars just to walk in, will you watch him? I'll take him to the free clinic Monday." And I was twenty-four. I didn't know anything. I said yes.
+
+**Beth:** And the night?
+
+**Dolores:** I held him. All night, in the rocking chair by my window. He breathed so fast. Little fast breaths, and his chest pulling in under his ribs with each one. I didn't know that was dangerous. Nobody had told me. I thought it was just the fever. I gave him a little bottle of water with sugar like my mother used to. Around four in the morning, his breathing got slow. And I thought, good, he's resting. I rocked him and hummed. By six he wasn't breathing. I didn't know when it happened. I just kept rocking. Like you.
+
+**Beth:** The doctor told Mrs. Hummel she should have called him before.
+
+**Dolores:** The ER doctor said that to Marisol. When she got there at seven and I was screaming in the parking lot. He said, "If he'd been brought in last night, with breathing like that, we likely could have helped." He didn't mean to be cruel. But Marisol fell down on the asphalt. And I've carried that sentence for thirty-four years. "Last night." I was the one holding him last night. I could have walked across the street to that ER with him. Eight hundred dollars. I had three hundred in my account. I didn't go. Because Marisol told me not to and I was scared of the bill and I didn't know fast breathing could kill a baby.
+
+**Beth:** I got scarlet fever after. I nearly died. And for a long time I thought it was what I deserved.
+
+**Dolores:** I thought that too. That's why I don't hold babies. If I hold one, my arms remember. The weight. The heat. The moment it changed and I didn't notice. I'm the woman babies die on. That's what I've believed. So, "I'm just not a baby person."
+
+**Beth:** Has anyone ever heard the real thing?
+
+**Dolores:** My husband knew, sort of. Nobody else. Until Thanksgiving. After everybody laughed, my niece, Carmen, followed me into the kitchen. I was washing dishes. And she said, "Tía, I'm sorry, I didn't mean to make you feel weird. But I want to know. You used to babysit all of us. You held all of us. Something happened?" And I put the plate down in the water and I told her. Gabriel. The rocking chair. Four in the morning. Eight hundred dollars. I'd never said his name out loud to anyone in the family.
+
+**Beth:** What did she do?
+
+**Dolores:** She cried. And then she said, "Tía, you were twenty-four and alone and nobody told you about the breathing. Marisol was scared of a bill and so were you. That's not you being the woman babies die on. That's two women who couldn't afford a hospital." And then she went and got Rosalía from her husband and walked back into the kitchen and didn't hold her out to me. She just stood next to me at the sink with Rosalía on her shoulder. And after a while, Rosalía reached out and grabbed my wet finger. And held it.
+
+**Beth:** Like the little one held mine.
+
+**Dolores:** Like Gabriel held mine. And I started shaking. And Carmen said, "Do you want to?" And I said yes. And she put Rosalía in my arms, at the sink, my hands still wet. She was so heavy. Healthy heavy. Breathing slow and easy against my chest. I held her for an hour. I told Carmen everything I learned after Gabriel: what fast breathing with the ribs pulling in means, that you go to the ER that night, bill or no bill, and you fight the bill later. She wrote it on her phone. I'm going to watch Rosalía on Wednesdays now, when Carmen goes back to work.
+
+**What was underneath:** "Oh, no thanks, I'm just not a baby person" sounded like a harmless quirk that made a whole family laugh at Thanksgiving, but under it were thirty-four years of a three-month-old named Gabriel dying in her arms in a rocking chair at four in the morning, a fever and fast breathing that nobody had taught her to fear, an eight-hundred-dollar ER bill against three hundred in her account, and an ER doctor's "if he'd been brought in last night." Like Beth, who rocked the Hummel baby without knowing when he died, Dolores had kept rocking and had carried the guilt as if she alone chose it.
+
+*Afterward:* In Little Women the doctor who arrived too late was owed his fee from a mother who could not pay, and in Dolores's story the hospital executives who charged eight hundred dollars just to walk into an emergency room, and the office-cleaning company that threatened to fire a mother for missing one shift with a feverish baby, chose the prices and rules that kept a dying infant in a rocking chair across the street from help. Caregivers who held a child who died often carry the blame alone for decades and quietly refuse to hold babies again. Beth's thin little cry going quiet, Gabriel's cowlick, Carmen following her aunt into the kitchen and asking "something happened?", "that's two women who couldn't afford a hospital," Rosalía's hand grabbing a wet finger at the sink and a niece writing down what fast breathing means show how a buried grief can be set down with the people who love you.
+
 Source: Little Women, by Louisa May Alcott (1868), chapter 17, quoted from the [plain-text copy in the source texts folder](source-texts/little-women.txt).
 
 
@@ -24406,7 +24457,7 @@ Source: Little Women, by Louisa May Alcott (1868), chapter 17, quoted from the [
 
 # Like looking at a picture
 
-**Emotional energy:** Wistful and longing, watching warmth from the outside.
+**Emotional energy:** Wistful and longing and then welcomed, a lonely young man watching other families through windows and screens, and the grandmother who had been watching his dark window too.
 
 In chapter 5 of Louisa May Alcott's Little Women (1868), the four March sisters live with their mother in a modest house next door to a grand mansion. The family has lost most of its money, their father is away at the Civil War, and they mend their own dresses. Next door lives Laurie, a rich boy their age with no mother or father, raised by his stern grandfather and a tutor in a house full of books and servants.
 
@@ -24466,6 +24517,46 @@ If you're the one at the window, you can say what Laurie finally said, plainly, 
 
 If you have a warm table, you can look out your own window and wonder who might be watching. A neighbor who lives alone, an older person on your street, a kid whose parents work late. Jo's words are a good template: "Instead of peeping, come over and see us." Make the invitation concrete, with a day and a time, so they know you mean it.
 
+## Laurie and Aarav, watching other people's warm windows:
+
+*An imagined conversation. In Little Women, Laurie, a rich, orphaned boy who lives with his stern grandfather in a grand house, confesses to Jo that when he's alone upstairs he looks across at the Marches' house. Sometimes they forget to pull down the curtain, and when the lamps are lit, it's like looking at a picture, the fire and all of them around the table with their mother. He pokes the fire to hide his trembling lips. The solitary, hungry look in his eyes goes straight to Jo's heart. Aarav Bhattacharya-Quinn is invented. He's twenty-nine and a software tester who works from home. He moved to the city for the job two years ago and lives alone in a studio apartment on the fourth floor. Across the courtyard, he can see into a family's kitchen. In the evenings he also watches hours of family vlogs on his phone, families cooking and arguing and laughing. When his mother calls from Kolkata and asks if he's made friends, he says, "I'm good, Ma. I like my own space."*
+
+**Laurie:** I knew all their names before I'd met them. Meg, Jo, Beth, Amy. I'd hear them calling to each other in the garden. And at night, I'd sit by my window in the dark, with the big empty house behind me, and the clock ticking, and look across at their lamp. Four girls and their mother around the fire. Someone reading aloud. Laughing at something I couldn't hear. And I'd be there with my face near the glass. Not invited. Just looking.
+
+**Aarav:** "I like my own space." My mother calls every Sunday at nine her time, ten-thirty my time. And she asks the same thing every time. "Beta, have you made friends?" And I say, "I'm good, Ma. I like my own space." And she sighs and says, "Okay, okay, as long as you're happy." And then she tells me about my cousin's wedding.
+
+**Laurie:** And the window?
+
+**Aarav:** The window across the courtyard. Third floor, the kitchen. A family, I think they're Ethiopian. Mom, dad, three kids, a grandmother. Every night around seven, they cook. The grandmother stands at the stove. The kids do homework at the table. The dad gets home and kisses everybody on the head, one, two, three, and then the grandmother too. And I eat my microwave dinner standing at my counter with the lights off so they can't see me watching. I know the little girl's name is Selam because her brother yells it out the window when she's in the courtyard. I've never met them.
+
+**Laurie:** Like looking at a picture.
+
+**Aarav:** And when their light goes off, I have the vlogs. That's the part I'm ashamed of. I have six family vlog channels I watch every night. The Morenos, the Olsen family, a Korean family in Texas. I've watched the Morenos for two years. I know their kids' birthdays. I watched their youngest learn to walk. I cried when their grandpa died, I watched the funeral video. Three, four hours a night. I fall asleep with my phone on my chest and some family laughing in my ear. They don't know I exist. I'm one of four hundred thousand subscribers.
+
+**Laurie:** What's under "I like my own space"?
+
+**Aarav:** That I've been in this city two years and nobody has been inside my apartment. Not one person. The maintenance guy once, for the sink. I work from home. My coworkers are boxes on a screen with their cameras off. And I'm so lonely I learned a stranger's family's birthdays. "I like my own space" means "nobody has invited me into theirs, and I don't know how to ask, and I'm scared if I tell my mother the truth she'll worry from eight thousand miles away and there's nothing she can do."
+
+**Laurie:** Jo walked through the snow to my house. That's how it started. She marched up to the door with a dish of blancmange and her sister's kittens and said she was there to visit.
+
+**Aarav:** That's the part I keep waiting for. And it did sort of happen. In November, Selam, the little girl, maybe eight, lost her kite in the courtyard tree. Her brother couldn't reach it. I was down there taking out the trash. I'm tall. I pulled it down and handed it to her. And she said, "You're the man in the dark window." I froze. I said, "What?" She said, "Fourth floor. You eat standing up. Ayaya says you look lonely." Ayaya is the grandmother.
+
+**Laurie:** They'd seen you.
+
+**Aarav:** They'd seen me. All along. The whole time I was watching their light, the grandmother was watching my dark. And Selam said, "Ayaya says you should eat with us on Friday." And then she ran inside with her kite. I stood in the courtyard with my trash bag. I almost didn't go. On Friday I put on a clean shirt and stood outside their door for five minutes. Then I said, out loud, to myself, "Go now, before you get scared." And I knocked.
+
+**Laurie:** What was it like inside the picture?
+
+**Aarav:** Loud. Hot. It smelled like berbere and onions cooked a long time. The grandmother didn't speak much English. She took my face in both her hands and looked at me and said, "Too thin." And then she sat me at the table, between Selam and her brother, and put injera on my plate with her own fingers. The dad, Dawit, asked what I do. I told him. And then I told him the truth. I said, "I've been watching your kitchen for a year because I don't know anyone here." He didn't laugh. He said, "When I moved to this country, I knew no one for three years. My mother says the people who watch windows are the ones who need a table."
+
+**Laurie:** And now?
+
+**Aarav:** Fridays. Every Friday. I bring mangoes, because the grandmother loves them. Selam makes me do her math homework. I've cut the vlogs to maybe twenty minutes. And last Sunday, my mother called, and asked, "Beta, have you made friends?" And I said, "Ma, I have a family across the courtyard. The grandmother says I'm too thin." And my mother cried, and asked for her number. Now they send each other voice messages. They don't speak the same language. They send each other pictures of food.
+
+**What was underneath:** "I'm good, Ma, I like my own space" sounded like a self-sufficient young professional reassuring his mother, but under it were two years in a city where no one had stepped inside his apartment, coworkers who were boxes on a screen with cameras off, microwave dinners eaten standing in the dark so a family across the courtyard wouldn't see him watching, and three or four hours a night of strangers' family vlogs until he knew their children's birthdays and wept at their grandfather's funeral video. Like Laurie gazing at the Marches' lamp, Aarav was pressed against other people's warmth, unseen, he thought, until an eight-year-old told him the grandmother had been watching his dark window all along.
+
+*Afterward:* Laurie's grandfather chose a cold, silent house full of servants over warmth for a grieving boy, and in Aarav's story the employers who moved him across the world for a remote job with no colleagues in the room, and the platform owners who built endless family vlogs to keep lonely viewers watching for hours, chose to profit from his hunger for a family instead of putting him near one. People who move to a new city for remote work often go years without anyone entering their home. Laurie poking the fire to hide his lips, "you're the man in the dark window," "Ayaya says you should eat with us on Friday," "go now, before you get scared," a grandmother's hands on his face saying "too thin," injera placed on his plate with her fingers, and two mothers who share no language sending each other pictures of food show what happens when someone inside the warm window looks back.
+
 Source: Little Women, by Louisa May Alcott (1868), chapter 5, quoted from the [plain-text copy in the source texts folder](source-texts/little-women.txt).
 
 
@@ -24475,7 +24566,7 @@ Source: Little Women, by Louisa May Alcott (1868), chapter 5, quoted from the [p
 
 # Love casts out fear
 
-**Emotional energy:** Tender and reassuring, love that quiets a frightened heart.
+**Emotional energy:** Tender and reassuring, an old widower untouched for eighteen months who has turned crusty, and a shy child whose hug cracks the crust open.
 
 Beth March is the shyest of the four sisters in Louisa May Alcott's Little Women (1868), so shy she was taken out of school because it frightened her too much. Next door lives old Mr. James Laurence, a gruff, wealthy man whose granddaughter died young, and whose house holds a grand piano nobody plays. Beth loves music and has only an old, out-of-tune piano at home. Mr. Laurence quietly invites her to play his whenever she likes, and later sends her a small cabinet piano of her own, the one his granddaughter used to play, with a note signed "Your humble servant." Beth, who is terrified of him, does something nobody in her family expects:
 
@@ -24495,6 +24586,46 @@ People who have grown gruff with grief might also see themselves in Mr. Laurence
 
 A misreading to avoid would be treating this scene as a rule that shy people should push themselves into touch they aren't ready for, or that lonely people owe gratitude in the form of affection. The scene works because both people wanted it. A hug offered after reading the other person's face, and received gladly, is the gift. A hug forced or expected isn't.
 
+## Mr. Laurence and Walter, whom no one had touched in years:
+
+*An imagined conversation. In Little Women, old Mr. Laurence is a gruff, wealthy widower whose granddaughter died young. His grand piano sits silent. He invites shy Beth March, who loves music, to play it, and later sends her a little piano of her own. Beth, who is so frightened of the world she was taken out of school, walks across the garden to thank him before she can lose her nerve, and when she sees his kind face, she forgets her speech and throws both arms around his neck and kisses him. If the roof had flown off, the narrator says, he couldn't have been more astonished. But he liked it, amazingly, and all his crustiness vanished. Walter Dziedzic-Amankwah is invented. He's seventy-nine, a retired high school band director and a widower of six years. He lives alone in a house with his late wife's upright piano, which hasn't been opened since her funeral. His only regular visitor is a woman from the pharmacy who delivers his pills. When his daughter, on a video call from Seattle, asks if he's lonely, he says, "I'm fine on my own. I've got my programs."*
+
+**Mr. Laurence:** I'd forgotten. That's the truth of it. I'd forgotten what it was to be held. My wife was long gone, and then my little granddaughter. The servants bowed. Men shook my hand at the bank. Nobody touched me. And I'd grown a crust over it, the way an old wound grows a thick scab, and everyone thought the crust was me. And then that small, shy child walked across my garden shaking like a leaf and put her arms around my neck. And something in my chest cracked open like ice on a river.
+
+**Walter:** "I'm fine on my own. I've got my programs." Jeopardy at four-thirty, the news, then a Western. My daughter, Kasia, calls every other Sunday on the tablet she sent me. She sees me in my recliner with a TV tray. And she asks, "Dad, are you lonely?" And I say, "I'm fine on my own, I've got my programs," and I tap the remote like proof.
+
+**Mr. Laurence:** When was the last time someone touched you?
+
+**Walter:** I counted, once. Lying in bed. The last time somebody touched me on purpose, not by accident, not a doctor with cold hands, was my daughter's hug at the airport, a year and a half ago. Eighteen months. Before that, the funeral. People hugged me at the funeral, all those hugs in a line, and then they all went home. And then nobody. The pharmacy lady hands me a bag. Our fingers don't touch. Sometimes I'll put my own hand on my own arm, in the evening, in the recliner. Just to feel a hand. Isn't that something? Seventy-nine years old, holding my own arm.
+
+**Mr. Laurence:** Touch starvation. It makes a man crusty. People think you're stern. You're only hungry for a hand.
+
+**Walter:** The kids on my street think I'm the mean old man. I yell at them for cutting across my lawn. I don't know why I yell. I used to direct a hundred-and-twenty-piece marching band. I loved kids. Thirty-four years of teenagers. And now I stand on my porch and yell "off the grass!" like a cartoon. I think I yell because it's the only time anybody looks at me.
+
+**Mr. Laurence:** And the piano?
+
+**Walter:** Irena's piano. A Baldwin upright, walnut. She taught lessons on it for forty years, in our front room. Kids every afternoon, scales through the wall while I graded. Since the funeral I haven't opened the lid. There are her pencil marks on the music still on the stand. Chopin, a nocturne, with "breathe here" written over one measure in her handwriting. I can't play it, my arthritis. And I can't stand to have anybody else play it.
+
+**Mr. Laurence:** I couldn't bear anyone near my piano either. My granddaughter's.
+
+**Walter:** And then, in September, the new family moved in next door. A little girl, ten, named Wren. Very shy. Wouldn't look at me. Hid behind her mother. And one afternoon, I was on my porch, and I heard it through her open window. Somebody practicing on a cheap keyboard. Scales. Wrong fingering on the left hand. Over and over. And she'd get stuck at the same place and start over. And I sat there for an hour listening to her get stuck. And I couldn't stand it. I walked over and knocked on their door. Her mother answered. And I said, "I'm sorry to bother you, I'm the old man who yells about the grass. Your daughter's using her thumb wrong on the F scale. I used to teach music. I have a real piano next door nobody plays. She can practice on it if she wants."
+
+**Mr. Laurence:** That's what I did for Beth.
+
+**Walter:** She walked over the next afternoon, with her mother, hiding. Wouldn't talk. I opened the lid of Irena's piano for the first time in six years. The smell of it. Old wood and felt. I fixed her thumb. She played the F scale clean. And she looked up at me, first time she'd looked at me. And I said, "Good." That's all. She practiced every afternoon after that. Scales through the wall again, while I sat in the kitchen. The house sounded like Irena was alive.
+
+**Mr. Laurence:** And the arms around your neck?
+
+**Walter:** Three weeks ago. Wren learned the Chopin. Irena's nocturne, with "breathe here" over the measure. I taught it to her. And she played it all the way through for her mother and me, in my front room. And when she finished, she sat still for a second. And then she got off the bench and walked across the room and put her arms around my neck. Didn't say anything. Shy kid, never says anything. Just held on.
+
+**Mr. Laurence:** And the roof flew off.
+
+**Walter:** I sat in my chair and cried like a baby with a ten-year-old's arms around my neck and her mother crying in the doorway. And I didn't care. And that Sunday, when Kasia called and asked if I was lonely, I told her the truth for the first time. "I have been, sweetheart. Eighteen months without anybody touching me. But a little girl hugged me this week, and I'm teaching her your mother's piano." And Kasia cried too. She's flying home for Christmas. She said she's going to hug me every day for a week to make up for it. And I don't yell about the grass anymore. Wren's friends cut across it on their way to my piano.
+
+**What was underneath:** "I'm fine on my own, I've got my programs" sounded like a contented retiree with his Jeopardy and his Westerns, but under it were eighteen months without anyone touching him on purpose, a seventy-nine-year-old holding his own arm in his recliner just to feel a hand, a former band director yelling "off the grass" because it was the only time anyone looked at him, and his late wife's walnut piano closed for six years with "breathe here" still penciled over a measure of Chopin. Like Mr. Laurence, whose gruffness was a crust grown over grief and touch starvation, Walter had turned into the mean old man of the street, until a shy child's arms around his neck cracked it open.
+
+*Afterward:* Nobody in Little Women chose Mr. Laurence's losses, and in Walter's story no one person chose his isolation either. But a family scattered across the country by jobs, a medical system that sends pills by delivery instead of a visit, and a street where neighbors never knocked on each other's doors left a widower untouched for eighteen months. Older people who live alone after losing a spouse often go a very long time without anyone touching them, and their loneliness can look from the outside like grumpiness. Beth walking across the garden "before I get frightened thinking about it," Walter knocking to say "your daughter's using her thumb wrong," the lid of a piano lifted after six years, a shy ten-year-old playing a dead woman's nocturne, her arms around an old man's neck and a daughter promising to hug her father every day for a week show how a lonely crust can crack open.
+
 Source: Louisa May Alcott, Little Women (1868), chapter 6, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the full novel in [source-texts/little-women.txt](source-texts/little-women.txt).
 
 
@@ -24504,7 +24635,7 @@ Source: Louisa May Alcott, Little Women (1868), chapter 6, Project Gutenberg ebo
 
 # My one beauty
 
-**Emotional energy:** Loving sacrifice, giving up something precious to help family.
+**Emotional energy:** Loving sacrifice and secret grief, giving up something precious for family and crying over it in the dark, and the brother who refuses to let her grieve alone.
 
 When a telegram arrives in Little Women (1868) saying the March girls' father lies gravely ill in a war hospital in Washington, their mother must leave at once, and the family has almost no money for the journey. Jo, the second-oldest sister, disappears for an afternoon and returns with twenty-five dollars. When she takes off her bonnet, everyone cries out, because she has sold her long, thick hair to a barber. Jo laughs it off at supper, saying her head feels "deliciously light and cool." That night, in the dark, her sister Meg hears a muffled sob:
 
@@ -24573,6 +24704,42 @@ Meg's response is the quiet hero of the scene. The narrator says "It did not see
 Parents who gave up careers to raise children, people who left a home they loved to care for a sick relative, people who sold a treasured possession to pay rent, and people who gave up sleep, time, or health for someone else may know Jo's night. If that's you, the grief deserves a listener as much as any other grief, and saying "I'm glad I did it, and I'm sad about what it cost" to one person can let both truths rest.
 
 And if the sacrifice was something you needed to stay safe, fed, or housed, that's a different matter. Jo sold hair she could spare; she didn't sell her coat in winter. Giving away what you need to survive puts you in danger, and the page on [when the money runs out](when-the-money-runs-out.md) lays out where to turn first, so nobody has to choose between someone they love and their own roof.
+
+## Jo March and Ifeoma, who barely used it anyway:
+
+*An imagined conversation. In Little Women, when a telegram says the March girls' father lies gravely ill in a Washington war hospital, their mother must leave at once and has almost no money for the journey. Jo sells her long, thick hair, her one beauty, to a barber for twenty-five dollars and laughs it off at supper. That night in bed, her sister Meg hears her crying. Jo sobs, "My hair!" and insists she's not sorry, she'd do it again tomorrow, it's only the vain part of her crying. Ifeoma Chukwu-Halvorsen is invented. She's twenty-two and works at a print shop while trying to build a career as an illustrator. In October, her father had a stroke and was flown to a stroke center three hours away, because the hospital in their small town had closed its intensive care unit. Her mother needed money for gas and a motel near the hospital. Ifeoma sold her drawing tablet and laptop, all her art tools, for nine hundred dollars on a resale app. When her little brother asked where her tablet went, she said, "Oh, I barely used it anyway."*
+
+**Jo:** I'd do it again tomorrow. I said that, and I meant it. Twenty-five dollars, for Mother to go to Father. I'd have given my right arm. But that night, in the dark, I touched the back of my neck and it was bare, and I cried into the pillow until Meg heard me. Not about Father. About my hair. And I was so ashamed of crying about something so vain when Father might be dying.
+
+**Ifeoma:** "Oh, I barely used it anyway." That's what I told my brother, Chidi. He's fifteen. He noticed my desk was empty. He said, "Where's your tablet?" And I said, "Sold it. I barely used it anyway." I used it every single night. Four, five hours. It was where I lived.
+
+**Jo:** Tell me about it. What it was to you.
+
+**Ifeoma:** I saved for it for two years. Working at the print shop. A drawing tablet and a laptop strong enough to run the art programs. Twenty-one hundred dollars together. Every night after work, I'd draw. I was building a portfolio. Thirty-one finished pieces. I had an online shop with prints, I'd made four hundred dollars total, which isn't much, but it was mine. I had a series about my grandmother's village in Nigeria, from her stories. Twelve pieces. Children's book style. A publisher's assistant had emailed me in September asking to see more. That's what I sold. Nine hundred dollars to a guy in a parking lot who checked the screen for scratches.
+
+**Jo:** For your father.
+
+**Ifeoma:** For my dad. The stroke was in October. The hospital in our town closed its ICU two years ago. So he got flown to the stroke center three hours away. My mom had to stay near him. A motel was eighty-nine dollars a night. Gas, food, parking at the hospital, twelve dollars a day just to park. She drained her checking account in a week. She was sleeping in her car in the hospital garage. She didn't tell me. I found out when she called me at two in the morning and I could hear the echo of the parking structure. So I sold everything. I drove it to her in an envelope the next day.
+
+**Jo:** And you said you weren't sorry.
+
+**Ifeoma:** I'm not sorry. I'd do it again. But at night. At night, I sit at my empty desk. There's a rectangle in the dust where the tablet was. And I put my hand on the bare spot. And I cry like you did. Not about my dad. About the tablet. About the twelve pieces of my grandmother's village that I didn't back up, they were on the laptop, I wiped it to sell it. About the publisher's assistant whose email I never answered. And then I feel like a monster for crying about a piece of electronics when my father can't move his right side.
+
+**Jo:** Meg kissed me. She didn't laugh. She just held me.
+
+**Ifeoma:** Chidi heard me. Two weeks ago, through the wall, at one in the morning. He knocked and walked in and sat on my bed. Fifteen, all elbows. He said, "You didn't barely use it." I said, "I know." He said, "Why'd you lie?" And I said, "Because if I said I loved it, Mom would feel guilty, and Dad would feel guilty, and they have enough." And he said, "So you're going to feel it by yourself?" That's when I really cried.
+
+**Jo:** And then?
+
+**Ifeoma:** Two things. First, Chidi told Mom. I was furious for about an hour. And Mom called me from the hospital and said, "Ife, I didn't know it was your whole portfolio. You told me it was an old computer." And then she said something that changed everything. She said the hospital has a social worker whose job is family support, and she'd been too proud to talk to her. That night she went. The social worker got her into a hospitality house near the hospital, rooms for families of patients, ten dollars a night instead of eighty-nine. And a parking pass. And she said there's a fund for families of patients flown in from far away. Mom got six hundred dollars back from that.
+
+**Jo:** And the second thing?
+
+**Ifeoma:** Chidi emailed the publisher's assistant. Without telling me. He found her email on my phone. He wrote, "My sister sold her tablet to keep our mom from sleeping in her car while our dad had a stroke. That's why she didn't answer. She still has her sketchbooks." And the assistant wrote back. She said, "Tell your sister to send me photos of the paper sketches. And I'm so sorry about your dad." I had pencil sketches of all twelve village pieces, in a paper sketchbook, from before I drew them digitally. I photographed them on my phone and sent them. She wants to meet in January. And Mom sent me two hundred dollars from the fund money toward a used tablet. Dad's home now. He's learning to use his right hand again with a therapy ball. Last week, he held a pencil and drew a very wobbly circle and said, "Look, Ife, I'm an artist too."
+
+**What was underneath:** "Oh, I barely used it anyway" sounded like a shrug about an old gadget, but under it were two years of savings, five hours every night, thirty-one finished pieces, twelve paintings of her grandmother's village wiped from a laptop to sell to a stranger in a parking lot for nine hundred dollars, and a publisher's email left unanswered, all so her mother wouldn't sleep in her car in a hospital garage three hours from home. Like Jo laughing off her shorn head at supper and then sobbing "my hair!" into the pillow, Ifeoma would do it again, and still cried every night with her hand on the bare spot of her desk.
+
+*Afterward:* The leaders who started the war that put Mr. March in a Washington hospital chose that harm, and in Ifeoma's story the hospital system executives who closed their small town's intensive care unit chose to send a stroke patient three hours away and leave his wife sleeping in a parking garage, paying eighty-nine dollars a night for a motel and twelve dollars a day to park beside her husband. Family members often sell what they love most to keep someone they love afloat, and then grieve it in secret because it seems selfish to cry. Jo's bare neck in the dark, a rectangle in the dust on an empty desk, Chidi's "so you're going to feel it by yourself?", a hospital social worker and a ten-dollar room for families, an email a fifteen-year-old sent without asking, pencil sketches that survived and a father drawing a wobbly circle show how a gift given gladly can still be grieved out loud and partly returned.
 
 Source: Louisa May Alcott, Little Women (1868), chapter 15, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the novel kept whole in [source-texts/little-women.txt](source-texts/little-women.txt).
 

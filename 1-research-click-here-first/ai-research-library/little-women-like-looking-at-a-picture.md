@@ -1,6 +1,6 @@
 # Like looking at a picture
 
-**Emotional energy:** Wistful and longing, watching warmth from the outside.
+**Emotional energy:** Wistful and longing and then welcomed, a lonely young man watching other families through windows and screens, and the grandmother who had been watching his dark window too.
 
 In chapter 5 of Louisa May Alcott's Little Women (1868), the four March sisters live with their mother in a modest house next door to a grand mansion. The family has lost most of its money, their father is away at the Civil War, and they mend their own dresses. Next door lives Laurie, a rich boy their age with no mother or father, raised by his stern grandfather and a tutor in a house full of books and servants.
 
@@ -59,5 +59,45 @@ Laurie's grandfather, old Mr. Laurence, who loved the boy but kept him in a quie
 If you're the one at the window, you can say what Laurie finally said, plainly, to someone in the warm room: "I see you all together, and I'm lonely, and I'd like to be part of it." It's a vulnerable thing to say, and it's the one sentence that gave Laurie a family.
 
 If you have a warm table, you can look out your own window and wonder who might be watching. A neighbor who lives alone, an older person on your street, a kid whose parents work late. Jo's words are a good template: "Instead of peeping, come over and see us." Make the invitation concrete, with a day and a time, so they know you mean it.
+
+## Laurie and Aarav, watching other people's warm windows:
+
+*An imagined conversation. In Little Women, Laurie, a rich, orphaned boy who lives with his stern grandfather in a grand house, confesses to Jo that when he's alone upstairs he looks across at the Marches' house. Sometimes they forget to pull down the curtain, and when the lamps are lit, it's like looking at a picture, the fire and all of them around the table with their mother. He pokes the fire to hide his trembling lips. The solitary, hungry look in his eyes goes straight to Jo's heart. Aarav Bhattacharya-Quinn is invented. He's twenty-nine and a software tester who works from home. He moved to the city for the job two years ago and lives alone in a studio apartment on the fourth floor. Across the courtyard, he can see into a family's kitchen. In the evenings he also watches hours of family vlogs on his phone, families cooking and arguing and laughing. When his mother calls from Kolkata and asks if he's made friends, he says, "I'm good, Ma. I like my own space."*
+
+**Laurie:** I knew all their names before I'd met them. Meg, Jo, Beth, Amy. I'd hear them calling to each other in the garden. And at night, I'd sit by my window in the dark, with the big empty house behind me, and the clock ticking, and look across at their lamp. Four girls and their mother around the fire. Someone reading aloud. Laughing at something I couldn't hear. And I'd be there with my face near the glass. Not invited. Just looking.
+
+**Aarav:** "I like my own space." My mother calls every Sunday at nine her time, ten-thirty my time. And she asks the same thing every time. "Beta, have you made friends?" And I say, "I'm good, Ma. I like my own space." And she sighs and says, "Okay, okay, as long as you're happy." And then she tells me about my cousin's wedding.
+
+**Laurie:** And the window?
+
+**Aarav:** The window across the courtyard. Third floor, the kitchen. A family, I think they're Ethiopian. Mom, dad, three kids, a grandmother. Every night around seven, they cook. The grandmother stands at the stove. The kids do homework at the table. The dad gets home and kisses everybody on the head, one, two, three, and then the grandmother too. And I eat my microwave dinner standing at my counter with the lights off so they can't see me watching. I know the little girl's name is Selam because her brother yells it out the window when she's in the courtyard. I've never met them.
+
+**Laurie:** Like looking at a picture.
+
+**Aarav:** And when their light goes off, I have the vlogs. That's the part I'm ashamed of. I have six family vlog channels I watch every night. The Morenos, the Olsen family, a Korean family in Texas. I've watched the Morenos for two years. I know their kids' birthdays. I watched their youngest learn to walk. I cried when their grandpa died, I watched the funeral video. Three, four hours a night. I fall asleep with my phone on my chest and some family laughing in my ear. They don't know I exist. I'm one of four hundred thousand subscribers.
+
+**Laurie:** What's under "I like my own space"?
+
+**Aarav:** That I've been in this city two years and nobody has been inside my apartment. Not one person. The maintenance guy once, for the sink. I work from home. My coworkers are boxes on a screen with their cameras off. And I'm so lonely I learned a stranger's family's birthdays. "I like my own space" means "nobody has invited me into theirs, and I don't know how to ask, and I'm scared if I tell my mother the truth she'll worry from eight thousand miles away and there's nothing she can do."
+
+**Laurie:** Jo walked through the snow to my house. That's how it started. She marched up to the door with a dish of blancmange and her sister's kittens and said she was there to visit.
+
+**Aarav:** That's the part I keep waiting for. And it did sort of happen. In November, Selam, the little girl, maybe eight, lost her kite in the courtyard tree. Her brother couldn't reach it. I was down there taking out the trash. I'm tall. I pulled it down and handed it to her. And she said, "You're the man in the dark window." I froze. I said, "What?" She said, "Fourth floor. You eat standing up. Ayaya says you look lonely." Ayaya is the grandmother.
+
+**Laurie:** They'd seen you.
+
+**Aarav:** They'd seen me. All along. The whole time I was watching their light, the grandmother was watching my dark. And Selam said, "Ayaya says you should eat with us on Friday." And then she ran inside with her kite. I stood in the courtyard with my trash bag. I almost didn't go. On Friday I put on a clean shirt and stood outside their door for five minutes. Then I said, out loud, to myself, "Go now, before you get scared." And I knocked.
+
+**Laurie:** What was it like inside the picture?
+
+**Aarav:** Loud. Hot. It smelled like berbere and onions cooked a long time. The grandmother didn't speak much English. She took my face in both her hands and looked at me and said, "Too thin." And then she sat me at the table, between Selam and her brother, and put injera on my plate with her own fingers. The dad, Dawit, asked what I do. I told him. And then I told him the truth. I said, "I've been watching your kitchen for a year because I don't know anyone here." He didn't laugh. He said, "When I moved to this country, I knew no one for three years. My mother says the people who watch windows are the ones who need a table."
+
+**Laurie:** And now?
+
+**Aarav:** Fridays. Every Friday. I bring mangoes, because the grandmother loves them. Selam makes me do her math homework. I've cut the vlogs to maybe twenty minutes. And last Sunday, my mother called, and asked, "Beta, have you made friends?" And I said, "Ma, I have a family across the courtyard. The grandmother says I'm too thin." And my mother cried, and asked for her number. Now they send each other voice messages. They don't speak the same language. They send each other pictures of food.
+
+**What was underneath:** "I'm good, Ma, I like my own space" sounded like a self-sufficient young professional reassuring his mother, but under it were two years in a city where no one had stepped inside his apartment, coworkers who were boxes on a screen with cameras off, microwave dinners eaten standing in the dark so a family across the courtyard wouldn't see him watching, and three or four hours a night of strangers' family vlogs until he knew their children's birthdays and wept at their grandfather's funeral video. Like Laurie gazing at the Marches' lamp, Aarav was pressed against other people's warmth, unseen, he thought, until an eight-year-old told him the grandmother had been watching his dark window all along.
+
+*Afterward:* Laurie's grandfather chose a cold, silent house full of servants over warmth for a grieving boy, and in Aarav's story the employers who moved him across the world for a remote job with no colleagues in the room, and the platform owners who built endless family vlogs to keep lonely viewers watching for hours, chose to profit from his hunger for a family instead of putting him near one. People who move to a new city for remote work often go years without anyone entering their home. Laurie poking the fire to hide his lips, "you're the man in the dark window," "Ayaya says you should eat with us on Friday," "go now, before you get scared," a grandmother's hands on his face saying "too thin," injera placed on his plate with her fingers, and two mothers who share no language sending each other pictures of food show what happens when someone inside the warm window looks back.
 
 Source: Little Women, by Louisa May Alcott (1868), chapter 5, quoted from the [plain-text copy in the source texts folder](source-texts/little-women.txt).
