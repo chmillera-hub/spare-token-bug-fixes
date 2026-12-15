@@ -1,6 +1,6 @@
 # Consumed with homesickness
 
-**Emotional energy:** Aching and homesick, a child wasting away far from the mountains and people she loves.
+**Emotional energy:** Aching and homesick, someone far from home saying everything's great while quietly wasting away, until someone notices the tray carried back out.
 
 *An advice column, answering a worried father in Johanna Spyri's Heidi (1880-1881).*
 
@@ -88,5 +88,37 @@ Everyone in the house had eyes on Heidi every day: the housekeeper, the servants
 ## For anyone wasting away from homesickness:
 
 If you're far from home and the longing is making it difficult to eat or sleep, you can say it plainly to someone: "I'm so homesick it's making me sick." A friend, a chatbot, a warmline, or a counselor can hear that. Calling or writing to the people you miss, and asking for a visit or a way to go home, even briefly, can help. If the longing turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Heidi and Abena, who both said everything was fine far from home:
+
+*An imagined conversation. In Heidi, the little orphan girl Heidi is taken from her grandfather's mountain hut in the Swiss Alps to the city of Frankfurt, to be a companion to a rich invalid girl, Clara. Heidi loves Clara but is desperately homesick for the mountains, the goats, the wind in the fir trees and her grandfather. The stern housekeeper, Fräulein Rottenmeier, forbids her to talk about home and calls her ungrateful when she cries, so Heidi stops crying out loud and hides her grief. She grows thin and pale and starts sleepwalking at night, opening the front door, so the household thinks there's a ghost. Finally, a kind doctor discovers the truth: the child is wasting away with homesickness and must be sent home at once. Abena Osei-Lindqvist is invented. She's nineteen and a first-year student at a big university nine hundred miles from home, on a full scholarship, the first in her family to go to college. Every Sunday she video-calls her mother and grandmother and says, "Everything's great! I love it here!"*
+
+**Heidi:** In Frankfurt, there were only walls. Out every window, walls and roofs and more walls. I climbed to the top of a church tower once to see the mountains, and there were only more roofs, all the way to the sky. And Fräulein Rottenmeier said I must never speak of the Alm again, that I was ungrateful, when I had everything. So I stopped speaking of it. I cried only at night, into my pillow, so no one would hear.
+
+**Abena:** "Everything's great, I love it here!" Every Sunday at four, my time. My grandmother leans into the camera, way too close, so I can see up her nose, and says, "Are you eating?" And I say, "Yes, Nana, the dining hall is amazing!" My mom asks if I've made friends. "Yes, so many!" And they're so proud. Nana tells everyone at church. "My granddaughter at the big university." They put a picture of me in my dorm on the church bulletin board.
+
+**Heidi:** And it wasn't true.
+
+**Abena:** None of it. I haven't eaten in the dining hall since October. It's huge, like an airport, eight hundred kids, and I walk in and everyone's already in groups, at tables, laughing. Everybody seems to have known each other since summer orientation, which I couldn't go to because I was working. So I take a tray and stand there holding it, looking for a place, and then I walk back out. I eat ramen in my room. I've lost eleven pounds. My roommate's never there, she sleeps at her boyfriend's. I sleep until two in the afternoon some days and miss my morning classes. At night I can't sleep at all. I walk.
+
+**Heidi:** I walked too. In my sleep. Opening the great front door of the Sesemann house in my nightgown, looking for the mountain. They thought I was a ghost.
+
+**Abena:** I walk around campus at three in the morning. Past the dark library, past the frat houses with music still going, down to the lake. There's a bench by the lake where I sit. The water sounds a little like home, the river behind our house. I sit there in my hoodie till the sky gets gray. And then I go back and sleep through my nine a.m. Then Sunday arrives and I put on lipstick for the camera so I look healthy, and I say, "Everything's great!"
+
+**Heidi:** Why can't you tell them?
+
+**Abena:** Because I'm the one. The first one. My mom cleaned offices for twenty years so I'd have a chance. Nana prayed for this. The church paid for my laptop. If I say, "I'm lonely and I'm not eating and I'm failing chemistry," it feels like I'm telling them everything they sacrificed for was wasted. Like Fräulein Rottenmeier said. Ungrateful. When I have everything.
+
+**Heidi:** The doctor found me out. He watched for the ghost one night and saw it was me, sleepwalking, thin as a reed. And he didn't scold. He asked me where I wanted to go, and I said, the mountain, and grandfather. And he said, she goes home tomorrow.
+
+**Abena:** I got found out too. By a dining hall worker, of all people. Miss Pauline. She's sixty, works the swipe station at the door. She'd seen me walk in with a tray and walk out, over and over, for weeks. One night she stopped me. She said, "Baby, I've watched you leave this hall hungry twenty times. Where's your people?" And I said, "Nine hundred miles away." And she said, "Mm-hm. Well. Tonight you're eating with me." And she took her break, and sat with me at a little table in the corner by the dish return, and made me eat a whole plate of mac and cheese and green beans while she told me about her grandkids.
+
+**Heidi:** And after?
+
+**Abena:** She told me about a group on campus, first-generation students, that meets Thursday nights with free pizza. I went. Twenty kids, all of us, the first ones. Half of them had been eating in their rooms too. Half of them said "everything's great" to their parents every Sunday. A girl from Texas said, "I've been lying to my abuela for four months." And everybody laughed, the kind of laugh where you're almost crying. That Sunday, I told my mom the truth. Not everything. But I said, "Mommy, I've been really lonely. I'm doing better now. I found people." And she cried, and Nana leaned into the camera and said, "Why didn't you tell us? We'd have mailed you jollof." She mailed me jollof. It arrived frozen in a cooler. I shared it at Thursday pizza night.
+
+**What was underneath:** "Everything's great, I love it here!" sounded like a happy freshman's Sunday report, but under it was a nineteen-year-old who'd lost eleven pounds eating ramen alone, walking to a lake at three a.m. because the water sounded like the river at home, and under that was the fear that admitting loneliness would tell her family their sacrifices were wasted. Like Heidi forbidden to cry for the mountain, she hid her homesickness until it showed in her body.
+
+*Afterward:* Fräulein Rottenmeier chose to forbid a homesick child to speak of home and to call her ungrateful for crying, and in Abena's story the university leaders who scheduled orientation in summer, when working students couldn't attend, and who built dining halls the size of airports with no way to find a seat, made it easy for first-generation students to vanish into their rooms. The pressure of being "the first one" can make a young person hide hunger and loneliness behind a smiling camera. The doctor who asked Heidi where she wanted to go, Miss Pauline's "Where's your people?" and the plate of mac and cheese by the dish return, the Thursday pizza night and frozen jollof from Nana show what reaches a homesick student once someone notices the tray carried back out the door.
 
 Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapter XII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).

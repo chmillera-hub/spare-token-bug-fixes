@@ -1,6 +1,6 @@
 # Everything rattles and creaks
 
-**Emotional energy:** Cold and caring, an old blind woman's broken house and a child who notices.
+**Emotional energy:** Cold and caring, an old woman hiding a dangerous home behind "it just makes noises," and neighbors who refuse to wait for the landlord.
 
 Heidi, in Johanna Spyri's novel Heidi (1880-1881), is five years old when her aunt leaves her with her grandfather, a gruff old man the whole village of Dorfli calls Alm-Uncle. He lives alone in a hut high on an Alpine pasture, refuses to go to church, and is the subject of whispered stories nobody repeats to his face. But he takes the child in, makes her a bed of hay under the roof, and slowly opens to her.
 
@@ -63,5 +63,37 @@ The village of Dorfli was full of able-bodied people, and none of them had mende
 ## For anyone whose home is falling apart:
 
 If your home is unsafe and you can't fix it, you can tell someone plainly: "My house is falling apart and I'm afraid at night." Local home repair programs for elderly and disabled people, tenant unions if you rent, and places of worship sometimes help, and 211 can point you toward them, though help can take time. If you rent, many places require landlords to make repairs, and a tenant union or legal aid office can explain your rights, though asking can sometimes lead a landlord to retaliate, so getting advice first can protect you.
+
+## Peter's grandmother and Marisela, who both said the house just made noises:
+
+*An imagined conversation. In Heidi, Peter the goatherd lives with his mother and his blind grandmother in a little hut that is falling apart. The shutters bang in the wind, the walls creak, and the old grandmother lies awake at night trembling, afraid the house will collapse on them, though she says little about it. When Heidi visits and notices, the grandmother says that being blind she can't see it, but she hears the shutter and many other things, that everything rattles and creaks when the wind blows. Heidi runs home and begs her grandfather, Alm-Uncle, to fix it. He looks at her for a long time and says, "Yes, Heidi, we will do something to stop the rattling," and climbs up with his hammer and nails the next day. Marisela Quintero-Haugen is invented. She's eighty-eight and has lived alone for sixty years in the same small frame house, rented, at the edge of a town. Her eyesight is failing from macular degeneration. When her neighbors or her niece ask if the house is all right, she says, "Oh, it's fine, it's an old house, it just makes noises."*
+
+**Grandmother:** I couldn't see the shutter. But I could hear it. Bang, bang, all night when the wind came down the mountain. And the roof groaning, and something in the wall that went click, click, like a beetle. I'd lie there and think, one night it'll all fall down on us. On me and Brigitta and Peter. But what was I to do? A blind old woman. So I said nothing, and I lay there and trembled.
+
+**Marisela:** "It just makes noises." That's what I tell everybody. My niece Lupe calls from Phoenix every Sunday and asks, "How's the house, Tía?" And I say, "Oh, it's fine, mija, it's an old house, it just makes noises." The noises are the roof. There's a leak over the kitchen. I put a soup pot under it. When it rains, plink, plink, plink, all night. I can't see the pot anymore, my eyes, but I can hear it fill up. And the back porch step is soft. Rotted. I can feel it give under my foot like a sponge. I go out the front now.
+
+**Grandmother:** And your landlord?
+
+**Marisela:** I've told him. Three times. He's a young man, the son of the old landlord who died. He lives in another state. He says, "I'll send someone." Nobody shows up. And I'm scared to push, because the rent's only six hundred, which I can just pay with my Social Security. If he gets annoyed, he could sell it, or raise it. And then where does an eighty-eight-year-old blind woman go? So I stopped asking. Now I just say "it makes noises."
+
+**Grandmother:** That's the thing nobody hears, under "it makes noises." I was afraid of the house falling and afraid of being sent from it. Both at once.
+
+**Marisela:** Both at once. Last winter there was a storm, and a piece of the kitchen ceiling fell. Just a piece, the size of a dinner plate. Plaster, wet. It hit the table where I eat my breakfast. If I'd been sitting there. I was in bed. I heard it fall. I lay there in the dark shaking, like you. I couldn't see what fell or how much. I didn't call anybody. I didn't want to bother anybody at two in the morning. I lay there till it was light enough to see a little shape of the mess.
+
+**Grandmother:** And then Heidi came. A little child noticed what the grown people didn't.
+
+**Marisela:** I had my Heidi. A boy next door. Dario. He's fifteen. He mows my lawn in summer, I pay him five dollars and a Coke. He came over that morning to ask if I needed anything from the store, and he saw the plaster on the table. And he looked up at the ceiling, at the hole, and the water stain all brown around it, and he said, "Señora Marisela, this isn't noises. This is dangerous." And I said, "It's fine, mijo, it's an old house." And he said, "No. It's not fine." Just like that, fifteen years old, standing in my kitchen in his basketball shorts.
+
+**Grandmother:** Did he fix it? Like the grandfather with his hammer?
+
+**Marisela:** He went and got his father. His father, Mr. Ibáñez, works construction. He came over with a ladder and a tarp and looked at everything. The roof, the porch step, the wiring. He was quiet a long time. Then he said, "Señora, your landlord is supposed to fix this. It's the law. But we're not going to wait for him to kill you." And that Saturday he came back with Dario and two guys from his crew and they patched the roof and replaced the porch step and put a new piece of ceiling in. They wouldn't take money. And Mr. Ibáñez wrote a letter to the landlord on his company letterhead, listing everything wrong, with photos, and sent a copy to the town housing office. The landlord called me two days later, very polite, very sorry. He's paying to put a whole new roof on in the spring.
+
+**Grandmother:** And at night?
+
+**Marisela:** At night it's quiet now. No plink plink. I listen to the radio and fall asleep. And every Saturday Dario walks over and reads me the newspaper, because my eyes are too bad now. He reads me the obituaries first. I like to know who's gone. Then the sports. He gets very excited about the sports.
+
+**What was underneath:** "Oh, it's fine, it's an old house, it just makes noises" sounded like an old woman's cozy shrug about her home's character, but under it were a soup pot catching a roof leak, a rotted porch step that gave like a sponge, plaster falling on her breakfast table, and under that was the double fear of the house collapsing on her and of being pushed out if she complained. A fifteen-year-old in basketball shorts said "this isn't noises, this is dangerous," the way Heidi refused to let a blind grandmother tremble alone.
+
+*Afterward:* No one in Heidi repaired the blind grandmother's falling hut until a child begged, and in Marisela's story an out-of-state landlord chose to ignore three repair requests from an eighty-eight-year-old tenant whose rent took her whole Social Security check, which left her eating breakfast under a ceiling that fell. Older renters who fear rent increases or eviction often stop asking for repairs, which can leave them living with leaks, rot and falling plaster until someone is hurt. Alm-Uncle's "Yes, Heidi, we will do something to stop the rattling," Dario's "it's not fine," Mr. Ibáñez's ladder, tarp and letter on company letterhead, and Saturday newspaper readings that start with the obituaries show neighbors stepping in where a landlord wouldn't.
 
 Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapter IV, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).

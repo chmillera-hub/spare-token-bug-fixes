@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 157: four conversations about being called slow, being mocked for asking, hiding homesickness and an unsafe home:
+
+- **"I'm not the smart one, I just turn wrenches" can be a person calling himself dumb first so it can't hurt:** an airplane mechanic who can hear a nicked blade in an engine's hum had dyslexia undiagnosed until thirty, and carried a third grader's shame at reading aloud into every meeting where his knowledge got credited to someone with a degree.
+- **Children can inherit a parent's shame without being told:** when his ten-year-old came home saying "I'm stupid," the mechanic heard his own words, took the boy to the hangar to hear a loose clamp with his eyes closed and told him there's more than one way to know a horse.
+- **"It's fine, I understand, times are tough" can hide a mother swallowing an insult to keep her child's teeth:** a home health aide who asked for two dollars more for her daughter's braces was laughed at for wanting "nurse" pay by an owner who billed thirty-four an hour for her and paid her fifteen.
+- **A person with power standing beside the one being mocked can change the answer overnight:** a client's daughter said "it's not fine," threatened to hire the aide directly at twenty-two, and found a dental school clinic, and the girl now practices her smile with purple bands.
+- **"Everything's great, I love it here!" can hide a first-generation student wasting away:** a freshman who couldn't find a seat in a dining hall of eight hundred lost eleven pounds eating ramen alone and walked to a lake at three a.m. because the water sounded like the river behind her family's house.
+- **Being "the first one" can make loneliness feel like ingratitude:** she hid her pain because her mother cleaned offices for twenty years and her church bought her laptop, until a dining hall worker asked "Where's your people?" and a pizza night full of other first-generation students revealed they'd all been saying "everything's great."
+- **"It just makes noises" can hide an elderly renter afraid both of the house and of losing it:** an eighty-eight-year-old woman losing her sight caught a roof leak in a soup pot and walked around a rotted porch step, then lay shaking in the dark when plaster fell on her breakfast table, afraid to bother anyone or anger a distant landlord.
+- **A neighbor who says "this isn't noises, this is dangerous" can end years of silent fear:** a fifteen-year-old in basketball shorts brought his father, whose crew patched the roof for free and sent a letter with photos to the landlord and the town, and now the boy reads her the obituaries first every Saturday.
+
 ## Run 156: four conversations about teaching a child not to feel, visiting a father in prison, coldness named years later and being shunned in the middle:
 
 - **"Toughen up, nobody likes a crybaby" can be armor that turns into a cage with no door:** a mother abandoned while holding her four-year-old taught her daughter never to need anyone, and at thirty-six the daughter had broken off two engagements and said she didn't remember ever laughing the way she did at three on her father's shoulders.

@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3281,
- "total_bytes": 414542227,
+ "total_bytes": 414570483,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 51455,
+   "bytes": 54093,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1567,7 +1567,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hard-times-girl-number-twenty-unable-to-define-a-horse.md",
    "title": "Girl number twenty unable to define a horse",
-   "bytes": 7156,
+   "bytes": 13151,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-girl-number-twenty-unable-to-define-a-horse.md",
@@ -1585,7 +1585,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md",
    "title": "Turtle soup and venison with a gold spoon",
-   "bytes": 6776,
+   "bytes": 12496,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md",
@@ -1630,7 +1630,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/heidi-consumed-with-homesickness.md",
    "title": "Consumed with homesickness",
-   "bytes": 8871,
+   "bytes": 15535,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-consumed-with-homesickness.md",
@@ -1639,7 +1639,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/heidi-everything-rattles-and-creaks.md",
    "title": "Everything rattles and creaks",
-   "bytes": 7682,
+   "bytes": 14136,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-everything-rattles-and-creaks.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 76552,
+   "bytes": 77337,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
