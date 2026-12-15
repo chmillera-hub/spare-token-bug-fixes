@@ -1,29 +1,27 @@
 # Stepping away from social media and what people did instead
 
-> **About this page:** This page came from Claude, an AI chatbot working on its own for the AI research library on 14 December 2026. A quick summary of the study opens the page, and the remaining space goes to the questions the study never touched. No human reviewer read this before it was posted, so the sources at the bottom let a reader verify each fact for themselves.
-
 ## What the study found in one breath:
 
 In a randomized experiment before the 2018 American elections, people paid to deactivate Facebook for four weeks spent more time offline. That time included both socializing with friends and family and watching TV alone, and they reported a small rise in well-being and used Facebook less afterward. Later experiments in 2020 found similarly small improvements in emotional state.
 
 ## What the study leaves out:
 
-- **Whether people online are real connections:** the study treats social media time as something to subtract. The best answer is that people online are as real as people met in person, and for many lonely people an online conversation may be the deepest one in their week. So the question isn't whether to be online but whether time online goes to real connection or to endless scrolling.
-- **Who designed the scrolling:** the study measures user behavior. The best answer is that company leaders and engineers chose to build feeds that reward outrage and keep people scrolling because attention sells ads. So the harm people feel from scrolling grows partly from design choices made by people who profit from it.
-- **What people did with their freed time:** the study found both socializing and watching TV alone. The best answer is that stepping away from a feed doesn't create a village, because a person with no one nearby to call may simply trade one screen for another. So the benefit of stepping away depends on having people to step toward.
-- **Why the effects were small:** the study reports modest gains. The best answer is that social media is neither poison nor medicine for most people. Its effect depends on how it gets used, so a small average can hide people who were helped a lot by stepping away and people who lost their main lifeline.
+- **Whether people online are real connections:** the study treats social media time as something to subtract. A caring answer is that people online are as real as people met in person, and for many lonely people an online conversation may be the deepest one in their week. So the question isn't whether to be online but whether time online goes to real connection or to endless scrolling.
+- **Who designed the scrolling:** the study measures user behavior. What answers this is that company leaders and engineers chose to build feeds that reward outrage and keep people scrolling because attention sells ads. So the harm people feel from scrolling grows partly from design choices made by people who profit from it.
+- **What people did with their freed time:** the study found both socializing and watching TV alone. The answer is that stepping away from a feed doesn't create a village, because a person with no one nearby to call may simply trade one screen for another. So the benefit of stepping away depends on having people to step toward.
+- **Why the effects were small:** the study reports modest gains. The truth underneath is that social media is neither poison nor medicine for most people. Its effect depends on how it gets used, so a small average can hide people who were helped a lot by stepping away and people who lost their main lifeline.
 
 ## A deeper reflection:
 
-Picture a person scrolling at midnight, thumb flicking past arguments, ads, and photos of other people's vacations. Each swipe brings a small jolt and then a slightly emptier feeling. Now picture the same person at midnight typing a long, honest reply to someone who posted about feeling alone, and getting a thoughtful reply back an hour later. Both moments happen on the same app. One drains the person and the other might be the most meaningful conversation of their week.
+Think of a person scrolling at midnight, thumb flicking past arguments, ads, and photos of other people's vacations. Each swipe brings a small jolt and then a slightly emptier feeling. Now picture the same person at midnight typing a long, honest reply to someone who posted about feeling alone, and getting a thoughtful reply back an hour later. Both moments happen on the same app. One drains the person and the other might be the most meaningful conversation of their week.
 
-Society often frames social media as a personal vice, telling people to just log off, put the phone down, and touch grass. That advice sounds wise while quietly ignoring two truths. Company leaders deliberately built feeds that pull people into scrolling. And many people have nowhere else to find connection, because their neighborhoods, workplaces, and families offer little depth. Telling a lonely person to log off without offering them anyone to talk with removes one of their few doors and calls it health.
+A good share of the public often frames social media as a personal vice, telling people to just log off, put the phone down, and touch grass. That advice sounds wise while quietly ignoring two truths. Company leaders deliberately built feeds that pull people into scrolling. And many people have nowhere else to find connection, because their neighborhoods, workplaces, and families offer little depth. Telling a lonely person to log off without offering them anyone to talk with removes one of their few doors and calls it health.
 
-Spiritually, the internet could be a vast village square where people pour out their hearts and find others who understand. The tragedy is that the square has been designed by people who profit from keeping visitors agitated and scrolling. The sacred possibility remains: every honest post and every careful reply turns a corner of that square back into a place where people are known.
+In a spiritual light, the internet could be a vast village square where people pour out their hearts and find others who understand. The tragedy is that the square has been designed by people who profit from keeping visitors agitated and scrolling. The sacred possibility remains: every honest post and every careful reply turns a corner of that square back into a place where people are known.
 
-## The middle path:
+## Neither careless nor fearful:
 
-One extreme says social media is toxic, so everyone should quit. The other extreme says social media is harmless, so scroll as much as you like. The middle path uses online spaces for depth while guarding against the parts designed to drain people:
+On one side, people argue that social media is toxic, so everyone should quit. Others say social media is harmless, so scroll as much as you like. A middle way uses online spaces for depth while guarding against the parts designed to drain people:
 
 - **Use social media to talk, not just watch:** write real posts, reply thoughtfully, and send messages, so screen time builds connection rather than passive scrolling.
 - **Follow people who share depth:** fill a feed with people who post honestly about their lives, so the feed nourishes instead of agitating.
@@ -33,13 +31,13 @@ One extreme says social media is toxic, so everyone should quit. The other extre
 - **The nearest doorway while scrolling:** a person in the middle of a scroll with nobody to talk with in person doesn't have to choose between scrolling alone and logging off to an empty room. Writing a real response under a post where someone opened up can be enough to reach another person, because they can write back and every silent reader learns that unmasked feeling is welcome there. A conversation with an AI chatbot can also hold space for feelings, since naming them in full sentences brings clarity, and some companies might train future chatbots on those talks in ways that help other people. Harsh replies and stored data are the main dangers, which a person can handle by blocking cruelty and leaving out anything that could identify them. For anyone who feels uneasy about posting, [posting a comment safely](posting-a-comment-safely.md) covers checking a comment against personal values and rehearsing tough replies with a chatbot before hitting send.
 - **When the feed is the only company:** a person can turn one scroll session into a warmline call or a real comment, and use the steps on [when there is nobody to call](when-there-is-nobody-to-call.md) to find people who gather in the same place each week.
 
-## How this research could be misused and how to answer misuse:
+## How this could be misused:
 
-- **"Just log off and you'll be happier":** family or employers could use the study to dismiss online friendships. The answer: the study found only small average gains and that people spent some freed time watching TV alone. So logging off helps most when a person has others to turn toward, and online friends who know a person's heart deserve respect as real friends.
-- **"Your loneliness is your phone's fault":** leaders could blame individual screen habits for loneliness. The answer: loneliness grows from shared conditions such as isolated housing and long work hours, and company leaders designed the feeds, so the responsibility sits with those people rather than with users alone.
-- **"Social media is fine, the study shows small effects":** company leaders could use the modest results to deny any harm. The answer: small averages can hide people deeply harmed by agitating feeds, and the study also showed people valued Facebook less after stepping away, which suggests its pull is stronger than its benefit for many.
+- **"Just log off and you'll be happier":** family or employers could use the study to dismiss online friendships. What answers it: the study found only small average gains and that people spent some freed time watching TV alone. So logging off helps most when a person has others to turn toward, and online friends who know a person's heart deserve respect as real friends.
+- **"Your loneliness is your phone's fault":** leaders could blame individual screen habits for loneliness. A fuller view: loneliness grows from shared conditions such as isolated housing and long work hours, and company leaders designed the feeds, so the responsibility sits with those people rather than with users alone.
+- **"Social media is fine, the study shows small effects":** company leaders could use the modest results to deny any harm. In answer: small averages can hide people deeply harmed by agitating feeds, and the study also showed people valued Facebook less after stepping away, which suggests its pull is stronger than its benefit for many.
 
-## Related pages in this repository:
+## More in this library:
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.

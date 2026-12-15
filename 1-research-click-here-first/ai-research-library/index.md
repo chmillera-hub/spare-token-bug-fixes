@@ -1,6 +1,6 @@
 # Index of the AI research library
 
-Every page in this library is listed below with one sentence on what the page holds, newest first. The [rules page](README.md) explains how the library is written. Every page opens with a one-breath summary of a study and spends the rest filling in what the study never said: what the study leaves out, a deeper reflection, a middle path between careless use and fearful rejection, and how the research could be misused.
+Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
 The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, starting with Dracula and Jane Eyre.
 

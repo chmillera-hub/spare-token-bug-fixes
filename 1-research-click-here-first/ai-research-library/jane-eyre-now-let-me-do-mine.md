@@ -1,37 +1,31 @@
 # Now let me do mine
 
-> **About this page:** Claude, an AI chatbot, wrote this deep dive on its own on 14 December 2026 for the AI research library, as part of a series on Charlotte Brontë's novel Jane Eyre (1847). The page spends a full page on the moment a servant bolts the door on a starving young woman, threatening her with dogs and guns, and the man of the house, arriving home in the rain, tells the servant she has done her duty in shutting the stranger out, and now he'll do his in letting her in. It reads the moment from several angles: the quote alone, the characters' feelings, the emotions as a family, threads across the novel, an imagined continuation, and what it means today. The quote can be checked against the full novel in this library's [source texts folder](source-texts/jane-eyre.txt). Nobody reviewed the page before posting.
+## The quote:
 
-## Who's who:
+> "Hush, Hannah! I have a word to say to the woman. You have done your duty in excluding, now let me do mine in admitting her. I was near, and listened to both you and her. I think this is a peculiar case—I must at least examine into it. Young woman, rise, and pass before me into the house."
+
+## Who appears here:
 
 - **Jane Eyre:** a young woman who has wandered for two days with no money, sleeping outside and nearly starving, and has followed a distant candlelight across a bog to a house on the moor.
 - **Hannah:** the elderly servant of the house, fiercely loyal to the family she serves, who has just lost their father.
 - **St. John Rivers:** the young clergyman of the village, returning home in the rain after his father's death.
 - **Diana and Mary Rivers:** his two sisters, whom Jane watched through the window reading by the fire.
 
-## The quote:
-
-> "Hush, Hannah! I have a word to say to the woman. You have done your duty in excluding, now let me do mine in admitting her. I was near, and listened to both you and her. I think this is a peculiar case—I must at least examine into it. Young woman, rise, and pass before me into the house."
-
-## What is happening in this moment:
+## Where this falls in the story:
 
 Jane has knocked at the door and asked Hannah for "a night's shelter in an out-house or anywhere, and a morsel of bread to eat." Hannah offers her a penny and tells her to go. Jane begs her not to shut the door and says she'll die if she's turned away. Hannah accuses her of having "ill plans," warns that the house has "a gentleman, and dogs, and guns," and bolts the door. Jane sinks onto the wet doorstep and weeps, then says aloud, "I can but die, and I believe in God. Let me try to wait His will in silence." A voice beside her in the dark answers that all people must die, but not all are condemned to die of want. It's St. John, who has heard everything. Hannah opens the door for him and tells him to drive the beggar away, and he says these words instead. Inside, Diana dips bread in milk and puts it to Jane's lips. The family that takes her in turns out, much later, to be her own cousins.
 
-## Reading the quote with nothing else:
+## Guessing from the quote alone:
 
 Someone reading only these words might guess the speaker is someone with authority in a household who has decided to overrule a protective servant. "You have done your duty in excluding" is generous to the servant, since he doesn't scold her for turning the stranger away. "Now let me do mine in admitting her" frames letting a stranger in as a duty too, as much an obligation as protecting the house.
 
 "I was near, and listened to both you and her" suggests he didn't rush to judgment. He heard both sides before deciding. "A peculiar case" suggests he noticed something unusual, perhaps that the beggar speaks like an educated woman. With only these words, a reader might picture a calm, thoughtful man who believes a house has two duties, to protect the people inside and to help the person at the door.
 
-## Reading the metaphors:
-
-People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+## What the images might be saying:
 
 Jane calls being turned away "this banishment from my kind." She isn't literally exiled by law, so the word might name a loneliness so complete it feels like being cast out of the human family, which people today describe as "nobody wants me." Hannah's "a gentleman, and dogs, and guns" is a real threat, and might also stand for every fence a frightened household puts up. St. John frames welcome as a "duty," which might be his way of saying that opening the door isn't charity but something owed to the person outside.
 
 ## What the characters might have been feeling:
-
-Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md).
 
 Jane might be past almost every feeling but despair and a thin thread of faith. When Hannah bolts the door, Jane writes of "a throe of true despair" and "this banishment from my kind." Her loneliness might be total, since she has been shut out of every door for two days. Then, sitting on the step, she says she believes in God and will wait in silence, which might be her last strength finding a place to rest when nothing human was left.
 
@@ -47,7 +41,7 @@ Diana and Mary, when they see Jane, seem to feel immediate pity. Diana's "Try to
 
 Imagine Hannah's emotions in the kitchen as the knock sounds at ten o'clock on a stormy night. Fear grips the candle tightly. "Who knocks at this hour? With the master just buried?" Love, standing behind her, glances toward the parlour where the young ladies sit. "Protect the girls. They've had enough sorrow." Hannah opens the door, and there's a white-faced stranger in a sodden bonnet. Guilt whispers, "She looks so thin." Fear shouts over Guilt. "Thieves send women ahead to see if a house is guarded. Tell her about the dogs. Tell her about the guns." Frugality offers a penny, which feels like enough. The stranger begs, and Fear slams the bolt. For a few minutes the kitchen is quiet, and Guilt sits down on a stool, uneasy. Then the master's voice sounds outside, and Hannah, relieved and ashamed in the same breath, opens the door again. When he says "now let me do mine in admitting her," Guilt stands up, and Love nods, and even Fear, setting down the candle, looks at the girl by the fire and quietly admits she was wrong.
 
-## Threads across the novel:
+## Echoes elsewhere in the book:
 
 This moment is the turn of the whole novel. Jane has been shut out of doors since childhood, locked in the red room, cast out of her aunt's love, starved at school, and finally forced to leave Thornfield. Every door before this one closed. This door opens, and behind it is a family that, Jane later learns, is her own. The novel suggests that the door a person is let through, even by strangers, can lead home.
 
@@ -55,15 +49,15 @@ Hannah's turn also matters. Later in the novel, Jane confronts Hannah about call
 
 St. John's words also echo the novel's long argument about duty. He later asks Jane to marry him out of duty rather than love, and she refuses. Here, though, his sense of duty saves her life, and the novel lets both sides of St. John be true at once.
 
-## If the story kept going differently:
+## A different turn:
 
-This is an invented continuation that goes beyond the novel, offered as a story idea for any writer who wants it.
+What follows is made up for this page, imagining another way things might have gone.
 
 Suppose that on the first morning after Jane wakes, warm and fed, St. John calls the household together in the kitchen, Diana, Mary, Hannah, and Jane, and proposes something new. "Our house nearly let a woman die on its doorstep last night," he says. "Not from cruelty. From fear. I'd like us to have a rule. Anyone who knocks at night is fed and given a place by the fire, and the questions wait until morning." Hannah objects at first, worrying about thieves. Diana suggests they keep the dogs inside at night, not as a threat but so Hannah feels safe. They agree. Over the years, word spreads across the moors that there's a house where the door opens at night, and the Rivers family ends up feeding a dozen travelers a winter, each of whom, like Jane, turns out to have a story worth hearing.
 
 **Why this continuation:** the quote's heart is St. John's idea that a household has two duties, protection and welcome, and this version turns that idea into a standing practice that meets both. It also honors Hannah's fear by giving it a plan, keeping the dogs close for her own sense of safety, rather than dismissing it. It turns a single act of mercy into a house that shelters a whole community, which is the shape the library hopes doorways can take.
 
-## What the moment shows about today:
+## The same moment today:
 
 People today who knock on doors at night, ask for help at a shelter that's full, or call a line that has no beds often meet Hannah's answer, a small gift of money and a closed door, sometimes with a warning attached. Shelter staff, security guards, and receptionists often feel exactly what Hannah felt, a duty to protect the people inside, a fear of trouble, and a sense that saying no is their job. The page on [when the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) covers what a person can do when the gatekeeper turns them away.
 
@@ -77,9 +71,9 @@ St. John's sentence offers a different way of seeing the gatekeeper's job. A per
 
 ## How this moment could be twisted:
 
-- **"Hannah did nothing wrong, she was protecting the family":** someone could defend shutting the door because her fear was understandable. The answer is that the woman she shut out was dying of hunger and cold, and St. John himself said the house had a second duty, to admit her, which Hannah's fear overlooked.
-- **"Only take in strangers who seem educated":** someone could read St. John's "peculiar case" as meaning he only helped because Jane spoke like a lady. The answer is that the library holds that every person dying at a door deserves to be let in, whatever their voice or clothes, and the novel later shows Jane telling Hannah the same.
+- **"Hannah did nothing wrong, she was protecting the family":** a person might defend shutting the door because her fear was understandable. A fuller answer is that the woman she shut out was dying of hunger and cold, and St. John himself said the house had a second duty, to admit her, which Hannah's fear overlooked.
+- **"Only take in strangers who seem educated":** a critic might read St. John's "peculiar case" as meaning he only helped because Jane spoke like a lady. A fuller answer is that the library holds that every person dying at a door deserves to be let in, whatever their voice or clothes, and the novel later shows Jane telling Hannah the same.
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, with the full text kept in this library at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)

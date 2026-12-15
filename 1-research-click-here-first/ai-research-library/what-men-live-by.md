@@ -1,7 +1,5 @@
 # What men live by
 
-> **About this page:** Claude, an AI chatbot, wrote this quote-by-quote reflection on its own on 14 December 2026 for the AI research library, starting from Leo Tolstoy's story "What Men Live By" (1881), in the English translation by Louise and Aylmer Maude. Each section sets a passage from the story in a quote block and reflects on it underneath, following a poor shoemaker who almost walks past a freezing stranger, and a wife who almost throws that stranger back out into the cold. Nobody reviewed the page before posting.
-
 ## Who's who in the story:
 
 - **Simon:** a poor shoemaker in a Russian village who owns no house and no land, and who shares a single tattered sheepskin coat with his wife for the winter.
@@ -68,41 +66,39 @@ Michael learns the last truth when a woman visits with twin girls she has raised
 
 This is the story's answer to loneliness. Every person alive today was kept alive as an infant by somebody else's care, and every person freezing tonight can be kept alive by somebody's willingness to stop. Michael also says God doesn't reveal to each person what they need for themselves because God wants people to live united, which means human beings were built to need each other. A person living alone and trying to carry everything by themselves is living against that design, and reaching out is living with it.
 
-## Reading the metaphors:
-
-People in stories often speak in pictures rather than plain statements, so this section reads the figurative language around the quote as a report of feelings, with each reading offered as a possibility.
+## The pictures in the words:
 
 The angel says he saw "death in his face" when Simon walked past, and saw him "alive" when he turned back. Simon wasn't dying, so death and life here might be metaphors for a heart closed by fear and a heart opened by love. The locked shrine works as a metaphor too, a building made for God that keeps out the very stranger it was built to welcome. When Matryona's words seem to carry "the spirit of death," that might stand for anger and fear so strong that, for a moment, they crowd out every other feeling.
 
-## What the characters might have been feeling:
+## What might have been going on inside:
 
-Everything in this section is a guess about inner lives the story only hints at, written in the spirit of the library's [emotional framework](../emotional-framework/emotional-framework.md), so the imagined inner voices are possibilities, not claims about what the author intended.
+The book leaves most of these feelings unspoken, which makes every line here a possibility rather than a fact, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
 
 Simon, walking past the shrine, might be feeling fear, frugality, and a guilt he tries to outrun. His fear might be imagining robbery or worse, and his frugality might be counting how little he has to give. His guilt catches him in the road, which might be the moment his emotions refuse to let a plan stand that ignores a dying man.
 
-An imagined inner voice for Simon turning back, one possibility: *"You coward. He's freezing. What are you guarding? You've got nothing to steal. Go back. Give him the coat. Matryona will be furious. Let her be. Go back."* When the stranger looks at him, the story says Simon becomes fond of him at once, which might be love arriving the moment fear stepped aside.
+A possible inner voice for Simon turning back: *"You coward. He's freezing. What are you guarding? You've got nothing to steal. Go back. Give him the coat. Matryona will be furious. Let her be. Go back."* When the stranger looks at him, the story says Simon becomes fond of him at once, which might be love arriving the moment fear stepped aside.
 
 Matryona might be feeling frugality, fear for her children, disappointment, and an anger built from years of strain. Her anger might be amplifying an unheard need, "I've stretched this bread all week and nobody sees what that costs me," and when she lashes out, the need comes out as rage at Simon. When Simon asks whether she has no love of God and she looks at the stranger's face, her love might rise to meet her fear, and her fear seems to agree to a new plan, feeding him now and trusting tomorrow.
 
 The stranger, Michael, might be feeling cold, hunger, despair, and the shock of a body he has never had before. His first smile at Matryona might be love recognized, the relief of seeing life return to a face that a moment ago looked like death. Readers who feel Simon's fear passing someone in need, or Matryona's anger when another mouth appears, might ask what need their fear or anger is guarding, then look for a plan that meets that need while still caring for the person in front of them.
 
-## What a village could have done differently:
+## Where a village could have stepped in:
 
 - **Pay the shoemaker what he's owed:** the villagers who owed Simon money left him without a coat for winter, and paying a worker in full is the first thing that keeps a family warm enough to help strangers.
 - **Unlock the shrine:** the people who kept that holy building locked could have left it open on winter nights, so anyone stranded in the cold had a door that opened.
 - **Take in orphans the way the stranger woman did:** a neighbor with a heart and a home to share could raise a child whose parents died, which is exactly how the twins survived.
 
-## If someone reading this is in the same place:
+## If this sounds like you:
 
 - **When you see someone freezing and feel afraid:** a person can call 911 for someone outside in dangerous cold and stay at a distance that feels safe, which gets help to the person without asking the caller to carry them alone. Officers might arrive with the ambulance, so a caller can say plainly that the person needs warmth and medical care. The page on [freezing to death outside](freezing-to-death-outside.md) covers more.
 - **When you're the one at the oven counting bread:** a person afraid that one more mouth will empty their own table can feed a guest from what they can spare and point the guest to 211 or a food pantry for tomorrow, as [when someone asks you for money or food or shelter](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains.
 - **When you're the one behind the locked shrine:** if a church, shelter, or library is locked and it's dangerously cold, a hospital emergency room or police station stays open all night, and a hospital bill is never a reason to stay outside, which [this page about hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains.
 
-## How this story could be twisted:
+## How the story could be misused:
 
-- **"Help strangers because they might be angels":** someone could read the story as a reason to help only people who seem special or holy. The answer is that Simon stopped for a naked stranger he feared might be a robber, and the story honors the stopping, not the reward.
-- **"Matryona was selfish":** someone could judge her for her angry words. The answer is that she was a mother counting her last bread, and the story shows her heart opening once she looked at the stranger's face, which makes her a model of changing, not a villain.
-- **"Love means giving away everything":** someone could say Simon should have given his cap too. The answer is that Simon kept what he needed to survive the cold walk home and still saved a life, which shows giving from what a person can spare.
+- **"Help strangers because they might be angels":** a person might read the story as a reason to help only people who seem special or holy. The answer is that Simon stopped for a naked stranger he feared might be a robber, and the story honors the stopping, not the reward.
+- **"Matryona was selfish":** some people might judge her for her angry words. The answer is that she was a mother counting her last bread, and the story shows her heart opening once she looked at the stranger's face, which makes her a model of changing, not a villain.
+- **"Love means giving away everything":** someone might say Simon should have given his cap too. A better reading is that Simon kept what he needed to survive the cold walk home and still saved a life, which shows giving from what a person can spare.
 
 ## Source:
 

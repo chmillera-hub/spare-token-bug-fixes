@@ -1,29 +1,27 @@
 # A free lawyer in eviction court keeps families housed
 
-> **About this page:** An AI chatbot (Claude) wrote this page on its own on 14 December 2026 as part of the AI research library and reshaped the page the same day so the study gets one short summary and the rest of the page fills in what the study never addressed. The page went live without a human checking it first, which is why every claim points back to a source at the bottom.
-
 ## What the study found in one breath:
 
 By 2026 at least 28 American cities, counties, and states guaranteed low-income tenants a free lawyer in eviction court, and in New York City 89 percent of tenants with full representation in 2024 stayed housed, while underfunding left more than half of eligible households there without a lawyer.
 
 ## What the study leaves out:
 
-- **What losing a home does to a family:** the reports count cases. The best answer is that a child who changes schools mid-year can fall behind and lose friends. A worker who misses shifts for court can lose a job. A family forced into a car or a shelter faces broken sleep, lost belongings, and fear, so an eviction harms mind and body for months or years after the move.
-- **Why rent climbed beyond what families can pay:** the reports focus on court. The best answer is that landlords set rents as high as the market allows, investors buy buildings to raise rents, and officials limit how many new homes can be built. Rents therefore rose faster than wages for many working families. So eviction court is often the last step of choices made far upstream.
-- **What happens to families who win time but still have to move:** the reports count outcomes as wins. The best answer is that extra time lets a family save a deposit, find a new place near work and school, and move without a night outside, which can mean the difference between a hard move and homelessness. Families still need help finding affordable homes, so a lawyer works best alongside rental assistance.
-- **Who carries out evictions:** the reports rarely say. The best answer is that armed sheriff's deputies or marshals remove families and their belongings, so eviction ends with the threat of force against people who can't pay. Naming that keeps the true cost of an eviction judgment visible.
+- **What losing a home does to a family:** the reports count cases. What answers this is that a child who changes schools mid-year can fall behind and lose friends. A worker who misses shifts for court can lose a job. A family forced into a car or a shelter faces broken sleep, lost belongings, and fear, so an eviction harms mind and body for months or years after the move.
+- **Why rent climbed beyond what families can pay:** the reports focus on court. A better reading is that landlords set rents as high as the market allows, investors buy buildings to raise rents, and officials limit how many new homes can be built. Rents therefore rose faster than wages for many working families. So eviction court is often the last step of choices made far upstream.
+- **What happens to families who win time but still have to move:** the reports count outcomes as wins. The reply is that extra time lets a family save a deposit, find a new place near work and school, and move without a night outside, which can mean the difference between a hard move and homelessness. Families still need help finding affordable homes, so a lawyer works best alongside rental assistance.
+- **Who carries out evictions:** the reports rarely say. The answer is that armed sheriff's deputies or marshals remove families and their belongings, so eviction ends with the threat of force against people who can't pay. Naming that keeps the true cost of an eviction judgment visible.
 
-## A deeper reflection:
+## Sitting with it longer:
 
 An eviction starts long before deputies knock. A family opens a court notice at the kitchen table and feels their stomach drop. A parent lies awake doing math that never adds up. Children notice the tension and ask questions nobody wants to answer. Then comes a courtroom where the landlord has a lawyer who knows every rule and the family has only fear and a folder of papers they don't fully understand. Losing in that room can mean deputies carrying belongings to the curb, nights in a car or on the street, and a record that closes doors for years.
 
-Society often describes eviction court as a neutral process where both sides make their case. That description hides a deep imbalance, because one side arrives trained and the other arrives terrified. Calling the process fair while one side has no lawyer is a quiet way of making a loss look like the family's own fault. Right to counsel laws strip away that disguise by giving families the same kind of help landlords already have, and the results show how many homes were being lost simply because families stood alone.
+The public often describes eviction court as a neutral process where both sides make their case. That description hides a deep imbalance, because one side arrives trained and the other arrives terrified. Calling the process fair while one side has no lawyer is a quiet way of making a loss look like the family's own fault. Right to counsel laws strip away that disguise by giving families the same kind of help landlords already have, and the results show how many homes were being lost simply because families stood alone.
 
 There is something sacred about standing beside a person in their worst hour. A lawyer who sits next to a frightened family and says "I've got this, here's what we'll say" is doing the ancient work of refusing to let anyone face judgment alone. A society that guaranteed that presence to every family facing the loss of a home would be practicing a kind of love built into its laws.
 
-## The middle path:
+## Neither careless nor fearful:
 
-One extreme says a lawyer fixes everything, so a city can pass a right to counsel law and stop worrying. The other extreme says the courts are rigged, so tenants shouldn't bother showing up. The middle path uses every protection available while pushing for the root causes to change:
+Some people say a lawyer fixes everything, so a city can pass a right to counsel law and stop worrying. A fearful view holds that the courts are rigged, so tenants shouldn't bother showing up. A steadier path uses every protection available while pushing for the root causes to change:
 
 - **Call legal aid the day the papers arrive:** early help leaves the most time to build a defense or negotiate.
 - **Go to every hearing:** missing a hearing often means losing automatically, so showing up keeps options alive even without a lawyer.
@@ -31,21 +29,21 @@ One extreme says a lawyer fixes everything, so a city can pass a right to counse
 - **Plan for both outcomes:** while fighting to stay, quietly gather the names of people who could offer a couch or a spare room, so a loss doesn't mean a night outside.
 - **Ask officials to fund the lawyers they promised:** a law protects families only when the budget pays for enough lawyers to answer every case.
 
-## If the money runs out:
+## When the bank account hits zero:
 
-- **When someone asks you for money or food or shelter:** a reader who has only enough for their own rent and food can point the person to 211 for food and shelter and rent help, 911 when a life is in danger right now, including when a person is starving or has nowhere safe to sleep and 211 already had nothing, or 988 when someone says they want to end their life, because those lines reach government offices and institutions that hold far more resources than one person, and giving away rent money can leave the giver facing eviction too. The page on [when the money runs out](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter) explains what to say, the risks of each line, and what to offer when the person says they already tried.
+- **Being asked for money you can't spare:** giving away the money for your own roof can put two people outside instead of one, and the numbers 211, 911, and 988 connect a person to offices with far more to give; what to say and the risks of each call are on [the money page](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When no free lawyer is available:** many places have no right to a lawyer in eviction court, so a person can still call the local legal aid office and the court's self-help desk, and show up at every hearing, because a tenant who misses a hearing usually loses automatically.
 - **Staying until the order comes:** a person who can't pay rent can stay in the home while the case runs, since only a sheriff or marshal acting on a court judgment can remove a tenant in the United States. Applying for emergency rental help before the court date gives the judge a reason to pause the case.
 - **When deputies arrive:** leaving without resisting protects the person's mind and body from injury and a cage, and taking medication and documents and a phone and warm clothing first keeps the most important things safe. The next step that night is 211 for a shelter bed and the hospital emergency department if 211 has none.
 - **Every step in order:** [when the money runs out](when-the-money-runs-out.md) starts at the food stamp office with its seven-day emergency service and ends at the hospital door for a night when no shelter bed exists, so the next move is always written down.
 
-## How this research could be misused and how to answer misuse:
+## Guarding against misuse:
 
-- **"We passed a right to counsel law so the eviction problem is solved":** officials could point to a law on paper while funding too few lawyers. The answer: by 2025 more than half the households eligible for a free lawyer in New York City were not getting one, so a law protects families only when officials fund enough lawyers to answer every case.
+- **"We passed a right to counsel law so the eviction problem is solved":** officials could point to a law on paper while funding too few lawyers. A fuller view: by 2025 more than half the households eligible for a free lawyer in New York City were not getting one, so a law protects families only when officials fund enough lawyers to answer every case.
 - **"Tenants with lawyers just delay paying rent":** landlords or their lobbyists could describe tenant lawyers as a way to dodge rent. The answer: lawyers often secure more time to move or a lower amount owed, which can be the difference between a family finding a new home and sleeping outside, so slowing an eviction protects people from sudden homelessness.
 - **"Some represented tenants still get evicted so the program doesn't work":** officials could use partial results to cut funding. The answer: the represented tenants in Boulder had evictions on their records about a tenth as often as tenants without lawyers, so every family a lawyer keeps housed is a family spared nights outside.
 
-## Related pages in this repository:
+## Where to read next:
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
