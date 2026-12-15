@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3275,
- "total_bytes": 413764343,
+ "file_count": 3276,
+ "total_bytes": 413791523,
  "files": [
   {
    "path": ".gitignore",
@@ -1261,7 +1261,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-make-me-happy.md",
    "title": "Make me happy, and I shall again be virtuous",
-   "bytes": 9686,
+   "bytes": 12574,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-make-me-happy.md",
@@ -1270,7 +1270,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md",
    "title": "Malicious because miserable",
-   "bytes": 6108,
+   "bytes": 9145,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md",
@@ -1279,7 +1279,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-my-only-nurse.md",
    "title": "My only nurse",
-   "bytes": 9090,
+   "bytes": 12086,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-my-only-nurse.md",
@@ -1288,7 +1288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-no-father-had-watched.md",
    "title": "No father had watched my infant days",
-   "bytes": 7899,
+   "bytes": 10952,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-no-father-had-watched.md",
@@ -1297,7 +1297,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-procrastinate-my-feelings-of-affection.md",
    "title": "To procrastinate all that related to my feelings of affection",
-   "bytes": 9053,
+   "bytes": 11856,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-procrastinate-my-feelings-of-affection.md",
@@ -1306,7 +1306,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-so-easily-turned-from-your-design.md",
    "title": "So easily turned from your design",
-   "bytes": 8092,
+   "bytes": 10882,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-so-easily-turned-from-your-design.md",
@@ -1693,7 +1693,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 112698,
+   "bytes": 112999,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2233,7 +2233,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 53860,
+   "bytes": 54612,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -4038,6 +4038,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-weaver-and-the-open-door.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-weaver-and-the-open-door.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-wind-in-the-willows-but-a-banging-of-the-door.md",
+   "title": "But a banging of the door",
+   "bytes": 8560,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-but-a-banging-of-the-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-but-a-banging-of-the-door.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-wind-in-the-willows-tell-me-something-real-about-it.md",

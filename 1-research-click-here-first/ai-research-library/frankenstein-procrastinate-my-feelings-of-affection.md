@@ -38,7 +38,7 @@ I picture someone from home arriving at his door, not to scold him but to sit wi
 
 If you can't travel, a letter might do it, but write it differently from the last one.
 
-**Father's letter:** "My dear Victor, I'm not writing to ask why you haven't written. I'm writing to tell you I miss you, and that I think about your mother every day, and I wonder if you do too. You don't have to explain anything. If you write back even three lines, telling me how you're sleeping and what you're eating, I'll be glad. And if you're in trouble of any kind, I'll come, with no questions asked."
+**Father's letter:** "My dear Victor, I'm not writing to ask why you haven't written. I'm writing to tell you I miss you, and that I think about your mother every day, and I wonder if you do too. You don't have to explain anything. If you write back even three lines, telling me how you're sleeping and what you're eating, I'll be glad. And if you're in trouble of any kind, I'll be there, with no questions asked."
 
 (That letter removes the test. It names the shared grief, which might be the very thing he's running from. It asks for something small enough that he can't fail at it. And it offers concrete help, a visit, instead of a vague "let me know if you need anything.")
 
@@ -83,10 +83,26 @@ Someone could use this page to shame people who are absorbed in their work, or t
 
 ## Who could have reached him:
 
-Victor's professors watched a student grow sick and silent, and seem to have said nothing. People today who supervise students, workers, or researchers and see someone vanishing into their work, thinner and lonelier each month, have the chance to say "come eat with us," and the power they hold makes that invitation matter more.
+Victor's professors watched a student grow sick and silent, and seem to have said nothing. People today who supervise students, workers, or researchers and see someone vanishing into their work, thinner and lonelier each month, have the chance to say "eat with us tonight," and the power they hold makes that invitation matter more.
 
 ## For anyone buried in work and avoiding the people who love them:
 
 If you've gone silent on people because you're consumed by something, you can break the silence with something small. A few lines like "I've been buried in work and I miss you, and I'm sorry I went quiet" are enough to start. If someone you love has gone silent, you can send an invitation instead of a warning, naming exactly what you'll offer, such as "I'll call on Sunday at six, and I'd love to hear how you are."
+
+## Belle's goodbye to Scrooge, and a hospice nurse's list:
+
+Hospice nurses who sit with dying people have often reported the same handful of regrets they hear at the end, and one of the most common, especially from people who worked long careers, is some version of: *I wish I hadn't worked so much. I wish I'd spent more time with the people I loved.*
+
+Victor Frankenstein builds that regret into his own story as he tells it. Absorbed in making the creature, he doesn't write home for months. He knows his father will be hurt, but he can't tear his mind away from his work, which he calls loathsome and irresistible at the same time, and decides to postpone everything having to do with his feelings of affection until his great project is done. Looking back, he gives the lesson himself: a person in perfection ought to keep a calm and peaceful mind, and if a study weakens the affections and destroys the simple pleasures of home, that study is not lawful.
+
+**Belle answers Victor (imagined).** In A Christmas Carol, Belle is the young woman who loved the young Ebenezer Scrooge and gently released him from their engagement when she saw that another idol, money, had displaced her in his heart. The Ghost of Christmas Past shows Scrooge the scene years later, and he begs to be shown no more.
+
+"Mr. Frankenstein, I watched a young man I loved trade every warm thing in his life for one consuming purpose. He told me he'd grown wiser. He'd only grown colder. He said he was doing it all for our future together, and there was no future left by the time he looked up. Your father's waiting for a letter. Your cousin's waiting for you to return home. Your great work will still be there next week. They might not be. Write the letter tonight."
+
+**An original character answers Victor.** Meet Lena Okoro-Vasquez, sixty-two, a retired aerospace engineer who spent the last year of her father's life on an urgent project, promising each month to fly home "after launch." Her father died three weeks before the launch. She keeps her unused plane ticket in her desk.
+
+"Victor's sentence, 'procrastinate all that related to my feelings of affection until the great object was completed,' could've been my email signature. I told myself the work mattered more than any single visit. And it did matter. The rocket flew. But I'd trade it for one more afternoon on his porch. What I'd say to any young person with a great project now: your work can wait a weekend. Your people can't wait forever."
+
+Victor's own lesson, that a study which weakens love is not lawful, came after the harm. What he made in those lonely months went on to destroy nearly everyone he'd postponed loving. The library's reading is gentler and plainer: work is good, and no work is worth losing the people waiting for a letter.
 
 Source: Mary Shelley, Frankenstein (1818), chapter 4, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

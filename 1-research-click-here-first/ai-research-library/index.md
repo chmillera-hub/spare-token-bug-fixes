@@ -6,6 +6,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [That I and my heirs may sit](the-prince-and-the-pauper-that-i-and-my-heirs-may-sit.md): Miles Hendon waiting on a ragged boy who insists he's king, then asking for the right to sit, read through improv's "yes, and," memory care, Alice's failed corrections in Wonderland and an invented night aide.
 - [But a banging of the door](the-wind-in-the-willows-but-a-banging-of-the-door.md): the Sea Rat's call south and the Mole throwing his friend to the floor to stop him, read beside Odysseus asking to be tied to the mast, advance directives, and an invented sailor whose father hid her passport.
 - [Hand in hand in the vast church](andersens-fairy-tales-hand-in-hand-in-the-vast-church.md): Andersen's "The Bell," where a prince and a poor boy who had to return his borrowed boots reach the cliff at the same moment, answered by the legend of Siddhartha and an invented janitor who runs a free prom-clothes closet.
 - [Three waves aren't much](the-railway-children-three-waves-arent-much.md): the Railway Children waving their love to an imprisoned father by the 9:15, with Mrs. Darling's open window, truckers' horns, and an invented freight engineer who honked for the same little girl for thirteen years.

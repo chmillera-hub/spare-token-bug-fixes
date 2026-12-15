@@ -62,4 +62,20 @@ Victor made a being and refused to be his father. People today who bring childre
 
 If you grew up without anyone who delighted in you, that loss is real, and you can say it plainly: "No one ever really watched over me when I was little, and I feel the empty space where that should be." A friend, a chatbot, a warmline, or a support group for people raised in foster care or without parents can hear that. And if there's someone in your life now who feels like family, telling them, "You feel like family to me," gives them the chance to choose you back.
 
+## The Lost Boys and a DNA test at forty-four:
+
+In the 1911 novel Peter and Wendy, the Lost Boys are children who fell out of their prams when their nurses weren't looking, weren't claimed within seven days, and were sent away to Neverland. They have no mothers. When Peter brings Wendy to the island, the very first thing the boys beg of her, kneeling, is: be our mother. They'd never heard a bedtime story. They didn't remember a mother's face.
+
+The creature learns about families the same way: by eavesdropping. Through the cottage wall he hears the De Lacey family talk of how fathers dote on their infants' smiles, how a mother's whole life is wrapped up in her children, how brothers and sisters are bound together. Then he turns the question on himself. *Where were my friends and relations? No father had watched my infant days, no mother had blessed me with smiles and caresses.* His whole past is a blind vacancy in which he can make out nothing.
+
+**One of the Lost Boys answers the creature (imagined).** In the novel, the Lost Boys are a ragged band of small boys in animal skins, Tootles, Nibs, Slightly, Curly and the Twins, who long so badly for a mother that they build Wendy a little house around her while she sleeps.
+
+"We don't remember our mothers either, mister. Slightly says he remembers a song but I think he made it up. When Wendy came, we didn't care that she wasn't really our mother. We just wanted somebody to tuck us in and tell us stories and mend our pockets. And she did. You don't need someone who watched you as a baby. You need someone who'll watch you now. Maybe that's somebody who's never had a child either."
+
+**An original character answers the creature.** Meet Desta Hailu-Brookfield, forty-six, who was adopted as an infant and raised by kind parents in a small town, but spent decades with a hollow place she couldn't name, a blank where her first months should have been. At forty-four, she took a mail-order DNA test, found a half-sister, and through her learned her birth mother's name. Her birth mother had died two years earlier. Her half-sister sent her the only baby photograph of her that existed, taken in a hospital nursery by a nurse.
+
+"'A blind vacancy in which I distinguished nothing.' That's the most precise description of being adopted without any records that I've ever read. My parents loved me fiercely, and there was still a blank. When my half-sister sent that photo, I sat in my car in a grocery parking lot and cried for an hour, because somebody, a nurse I'll never meet, had watched my infant days, even if just for a minute, long enough to take a picture. The creature never got that. Nobody photographed his first minute. Nobody even stayed."
+
+The creature's grief reaches many people today: adoptees with sealed records, children raised in institutions, people whose families threw away every photograph. The Lost Boys' answer may be the kindest one: the past can't be filled in, but a person who arrives now, and watches, and stays, can begin a new memory where there was none.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 13, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

@@ -68,4 +68,20 @@ Victor's professors and the university knew a student was gravely ill and seem t
 
 If you're nursing someone alone, you can tell another person plainly, "I'm caring for someone who's very sick and I'm exhausted. Could you bring a meal or sit with them for two hours so I can sleep?" If you're sick and alone, saying to someone, "I'm sick and I have no one here. Could you check on me tomorrow?" is a real place to start, and a hospital emergency room is open all night if the illness is serious, though there can be costs and long waits, so asking at the desk about charity care or payment help can protect you from bills you can't pay.
 
+## Jim on the raft, and the buddies of the plague years:
+
+In Mark Twain's 1884 novel Adventures of Huckleberry Finn, Jim, a man escaping slavery, is finally close to freedom when the reckless boy Tom Sawyer is shot in the leg. Jim stays to nurse him, though staying means he'll be caught and chained again. The doctor who treats Tom later tells the townspeople he's never seen a better nurse or a more faithful one, a man who risked his freedom and was tired out but wouldn't leave the boy.
+
+Henry Clerval does something gentler but cut from the same cloth. Victor, the night he makes the creature and runs from it, collapses into a nervous fever that lasts months. Henry, who has just arrived in town to begin his own studies, turns into his only nurse. Knowing Victor's father is too old for the journey and that the news would devastate Elizabeth, Henry keeps the worst from the family, and nurses his friend himself through months of delirium. Victor says nothing but his friend's unbounded attention could have brought him back to life.
+
+**Jim answers Henry (imagined).** In the novel, Jim is a warm, wise, patient man who tells Huck stories on the raft at night, grieves for the wife and children he was forced to leave, and calls Huck "honey."
+
+"Mister Henry, I know that bed. I sat beside a foolish boy who got himself shot, and I could've slipped off into the night and been free. I didn't. A body don't leave somebody hurting in the dark when he can help it. You gave up your schooling for months to sit with your friend, and you did it quiet, so his old daddy wouldn't break his heart. That's the same thing I did. Folks call it loyal. I call it just bein' a friend all the way down."
+
+**An original character answers Henry.** Meet Raymond "Ray" Delacroix-Huang, sixty-eight, who in 1987, at twenty-nine, volunteered as a "buddy" in an AIDS support program in a big city, during years when many young men dying of the disease had been disowned by their families, and some hospital staff wouldn't enter their rooms. Ray sat with eleven men through their final months, cooked for them, cleaned up after them, and held their hands. Several had no one else.
+
+"Henry Clerval was a buddy. That's the word we used. You show up every day and do whatever's needed, the dishes, the sheets, sitting there at three in the morning while he hallucinates. Some of my guys' families never visited once. A couple didn't even claim the ashes. We did. What Henry did, nursing his friend for months and guarding his family from the worst of it, that's love of the plainest kind. Nobody writes songs about the sheets and the soup. They should."
+
+Henry's months at Victor's bedside are among the quietest heroic acts in the novel, and among the most painful in hindsight: Victor recovered because of Henry's love, and Henry later dies because of what Victor made. The novel doesn't make that a lesson about the risk of loving. It makes Henry's care the one bright thread that holds the dark book together.
+
 Source: Mary Shelley, Frankenstein (1818), chapters 5 and 6, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

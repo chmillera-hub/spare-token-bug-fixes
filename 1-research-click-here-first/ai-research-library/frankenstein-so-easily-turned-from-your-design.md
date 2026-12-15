@@ -70,4 +70,20 @@ Victor used the last of his strength and eloquence to push freezing men toward d
 
 If someone with power over you is pressuring you to risk your safety for their goals, you can say plainly, "I'm not willing to risk my life for this," and, like the sailors, go to them together with others who feel the same, since a group asking calmly is more difficult to dismiss. Writing down what's being asked and telling someone outside the situation can protect you too, though speaking up at work can risk your job, so finding allies first and knowing where food and shelter are available if the job is lost can help you choose safely.
 
+## A sailor's reply, and a wildland firefighter:
+
+History and film are full of stirring speeches before danger: generals on horseback, kings before battle, coaches in locker rooms, all summoning glory, honor and the scorn of cowards. A famous 1995 film about a Scottish rebel turned one such speech into a scene millions of people can quote, and the speech works: the men charge. What the speeches rarely show is the next morning, when the speaker counts the dead who believed him.
+
+Victor Frankenstein, dying on Walton's ice-bound ship, gives one of these speeches. The sailors, trapped in the Arctic, half-frozen, watching comrades die, have begged their captain to turn south and go home if the ice breaks. Victor, too weak to stand, rises in his bunk and shames them: did you not call this a glorious expedition? You were to be hailed as benefactors of your species, your names adored. And now, at the first sign of danger, you shrink away? He tells them to return as heroes, or not at all.
+
+**A sailor on Walton's ship answers Victor (imagined).** The novel never names the crew. Imagine one of them: Anders, a Norwegian deckhand of twenty-two, who signed on because the pay would buy his mother a new roof, and who has buried two shipmates in the ice.
+
+"Sir, with respect, you're dying in the warmest bunk on the ship, and you want me to die in the cold for a name. I never wanted a name. I wanted my mother's roof fixed. You called us cowards for wanting to see our families. I call it the bravest thing a man can say out loud, on a ship like this, to a captain like ours. And our captain listened. He turned us south. That's why I'm alive to say this."
+
+**An original character answers Victor.** Meet Sasha Morningstar-Quint, thirty-four, a wildland firefighter on her ninth season, who has walked off a fire line twice when a supervisor ordered her crew into a canyon she believed would trap them. The first time, she was written up for insubordination. The second time, the wind shifted an hour later, and the canyon burned.
+
+"Victor's speech is the speech every crew has heard: 'real firefighters don't quit, push through, don't be soft.' And it's usually said by somebody who isn't going into the canyon. My rule now: if the person giving the speech isn't walking in first, I don't move until I've looked at the wind myself. Courage isn't marching into death because someone shamed you. It's saying, out loud, in front of everybody, 'I want to go home alive,' and meaning it."
+
+In the novel, Walton finally agrees to turn back, bitterly, and Victor dies soon after. The sailors live. The novel lets the dying man have the beautiful speech, and the living men have the last word in practice. Every person who's been shamed for wanting to survive can read that ending as theirs.
+
 Source: Mary Shelley, Frankenstein (1818), Walton's letters at the end of chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

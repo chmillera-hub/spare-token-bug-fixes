@@ -95,4 +95,18 @@ Victor had money, a home, a loving family, an education, and the knowledge of ho
 
 If you feel shut out of every kind of love you can see, you can say it plainly to someone today, such as a friend, a warmline, a chatbot, or a stranger at a library, in words like "Everywhere I look people have each other, and I don't have anyone, and I need someone to talk to." If the loneliness starts turning into wanting to hurt yourself or anyone else, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if the counselor sees immediate danger, so you can decide what to share.
 
+## Adam reads the creature's plea:
+
+The creature learned the story of the first man from a book he found in a leather satchel in the woods: Paradise Lost, the 1667 English epic poem about the creation and fall of humankind. He read it as a true history. And in it, he found a maker who walked with his first creation in a garden, talked with him, and, when the first man said he was lonely, made him a companion. So when he finally stands before Victor on a glacier, he uses the poem's words: *I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed.* Then the simplest plea in the novel: *make me happy, and I shall again be virtuous.* Victor answers: *Begone! I will not hear you.*
+
+**Adam answers the creature (imagined).** In the epic poem, Adam is the first man, made from the dust, who walks and talks with his maker in the garden of Eden and names every animal, and who, seeing every creature paired but himself, tells his maker plainly that he is alone and asks for a companion.
+
+"Brother made from dust, I read your words and wept. I asked my maker for company in the first days of my life, and my maker listened. I said, 'In solitude what happiness?' and the answer was not 'Begone.' The answer was a companion, made while I slept, and a long evening's conversation about what makes a life good. You asked the same thing of yours, with the same plainness of need, and he shouted at you across the ice. The difference between us was never in our hearts. It was in our makers' ears."
+
+**An original character answers Victor.** Meet Kwame Asante-Fairbanks, forty-five, a bus mechanic whose father left when he was six and remarried in another state. Over twenty-five years, Kwame wrote his father forty-one letters. His father answered two, both short. The second one said, "Stop writing. We have nothing to say to each other." Kwame kept writing anyway, until his father died.
+
+"Victor said 'Begone, there can be no community between you and me.' My father said almost the same sentence in ink. Here's what that does to a kid. You don't stop wanting the father. You start believing something's wrong with you for wanting him. The creature said 'make me happy and I'll be good again,' and I know exactly what he meant: I'm not asking for much, just don't send me away. The cruelest thing a father can do isn't hitting you. It's looking at you asking to be loved, and saying 'go.'"
+
+The novel gives Victor every reason to fear the creature by the time of this meeting; the creature has already caused a terrible death. But the order matters. The creature's first plea, the hand reaching through the bed curtain on his first night, was met with flight. Now, years later, the same plea, older and angrier, is met with "Begone." The epic the creature read taught him what a maker could be. His own maker taught him what a maker usually is.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 10, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

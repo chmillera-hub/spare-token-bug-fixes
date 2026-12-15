@@ -26,7 +26,7 @@ His own words name it plainly: "the interchange of kindness," and one being who 
 
 ## Caring for Victor too:
 
-Victor is also in the scene, and he's terrified. The creature has already killed his little brother, and Victor fears that a second creature could mean more deaths. His refusal comes from fear and guilt, guilt that he made a being he couldn't love, and fear of making the same mistake twice. One possibility is that Victor's horror at the creature's face is mixed with horror at himself, since the creature is the living result of his own choices. That might explain why he can't look at him without rage.
+Victor is also in the scene, and he's terrified. The creature has already killed his little brother, and Victor fears that a second creature could mean more deaths. His refusal grows from fear and guilt, guilt that he made a being he couldn't love, and fear of making the same mistake twice. One possibility is that Victor's horror at the creature's face is mixed with horror at himself, since the creature is the living result of his own choices. That might explain why he can't look at him without rage.
 
 ## A plan where nobody is harmed:
 
@@ -45,5 +45,21 @@ A person feeling this way can say it out loud to someone right now, a friend, a 
 ## A misreading to avoid:
 
 Someone could read "I am malicious because I am miserable" as an excuse for harming people. The library never accepts misery as a reason to hurt anyone, and the novel shows the creature's revenge leaving him more alone than ever. Someone could also read the creature as simply evil. His own words about kindness, and his secret help to the cottage family, show a heart that turned to hatred only after it was refused again and again, which means the hatred might have been prevented by a single welcome.
+
+## Jean Valjean and the silver candlesticks:
+
+Victor Hugo's Jean Valjean walked out of nineteen years in the galleys, sentenced for stealing a loaf of bread for his sister's starving children, hardened into a man who felt nothing but bitterness toward a world that had caged him. Every inn turned him away. Then an old bishop let him in, fed him at his table, and gave him a bed. Valjean stole the bishop's silver in the night and was dragged back by police, and the bishop told them it was a gift, and handed him the silver candlesticks too, saying he'd forgotten to take them. Valjean spent the rest of his life growing into the man the bishop believed he could be.
+
+The creature says to Victor: *I am malicious because I am miserable. Am I not shunned and hated by all mankind?* He's naming the misery behind his rage. The novel never lets that misery excuse the harm he does to innocent people, and neither does this page. But the sentence also points at a door the novel never opens: what would have happened if anyone had answered his misery with a candlestick?
+
+**Jean Valjean answers the creature (imagined).** In the novel, Valjean is a broad-shouldered former convict of enormous strength who spends his life secretly helping the poor and raising an orphan girl as his own.
+
+"I know that sentence in my bones. Nineteen years in irons, and I came out a stone. I'd have harmed anyone who crossed me, and I did harm a child once, taking his coin, before I woke to what I'd turned into. Listen: your misery is real, and it was put there by people who chose stones over bread. But I also learned that my misery never gave me the right to pass it on. A bishop gave me candlesticks instead of a cell, and I spent my life trying to be worth them. No one gave you candlesticks. That's the tragedy of your story. It's not your excuse."
+
+**An original character answers the creature.** Meet Josephine "Jo" Oyelowo-Thorne, fifty, who facilitates restorative circles, gatherings where a person who caused harm and the people harmed sit together, by choice, with a trained guide, to speak about what happened and what's needed now. Jo began this work after her own nephew was harmed.
+
+"In my circles, I hear the creature's sentence all the time in different words: 'I did it because nobody ever cared about me.' I never answer, 'That's an excuse,' and I never answer, 'Then it's okay.' I say: 'That pain is real. Your pain doesn't make what you did okay. Now let's talk about both.' People need their misery heard, and they need their harm faced, in the same room, at the same table. When both happen, something shifts. The creature only ever got one or the other, never both at once."
+
+The creature's line holds two truths that people usually pull apart: misery left untended can turn into harm, and harm is never justified by misery. The library holds both, and adds the third truth Valjean's candlesticks point to: the surest way to prevent harm born from misery is for someone, early, to answer the misery with bread, a bed and belief.
 
 Source: Mary Shelley, Frankenstein (1818), chapter 17, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84.
