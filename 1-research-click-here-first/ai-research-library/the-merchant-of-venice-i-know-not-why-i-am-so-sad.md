@@ -80,4 +80,44 @@ His friends, who had time and affection but spent it guessing and joking. Today,
 
 If you're sad and can't explain it, you can say it plainly to someone: "I've been sad for a while and I don't know why. Can you help me figure it out?" A friend, a chatbot, or a warmline can ask open questions with you, like when it started and what's changed. If the sadness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Antonio and Arturo, two men who couldn't name their sadness:
+
+*An imagined conversation. Antonio is the rich merchant who opens The Merchant of Venice saying he doesn't know why he's so sad. His friends guess at his ships at sea and at love, and he waves both guesses away. In the same scene his closest friend Bassanio asks to borrow money so he can sail to Belmont and marry a rich woman, and Antonio says yes before Bassanio even finishes asking. Arturo Benítez-Sandqvist is invented. He's sixty-one and runs the forklift at a frozen food warehouse, where the air bites his knuckles through two pairs of gloves. His wife Graciela died fourteen months ago. His coworkers know him as the guy who brings the good donuts on Fridays.*
+
+**Arturo:** My supervisor asked me last week, "You doing okay, Art? You seem off." And I said what you said. I don't know why. I don't know what it's made of. He nodded like I'd answered and went back to the schedule board.
+
+**Antonio:** My friends made a game of it. Salarino said it was my ships, that every gust of wind would make me think of wrecks. Solanio said I must be in love. I told them no and no. They decided I was just a gloomy fellow and left me alone.
+
+**Arturo:** People need it to be one thing. A ship. A woman. Grief. If they can name the thing, they can bring you a casserole for it and feel like they've done their part.
+
+**Antonio:** Is it your wife?
+
+**Arturo:** That's what everybody would say. Sure. It's Graciela. But it's not her dying, exactly. It's what time of day it is. It's 6:40 at night. That was when she'd call me on my drive home and tell me about the lady at her bank who wore a different brooch every day. A beetle brooch. A lemon brooch. I didn't care about the brooches. I cared that somebody was telling me about her day at 6:40 so my day had a shape. Now at 6:40 I'm in the truck in the driveway with the engine off, watching videos of guys restoring old rusty tools. Tool restoring videos. Two hours sometimes. The engine ticks as it cools. The dome light times out and I'm just sitting there lit up blue by the phone.
+
+**Antonio:** What do the tool videos give you?
+
+**Arturo:** Somebody's hands taking care of something that was thrown away. Nobody talks in them. Just sanding sounds. And at the end the rusty thing is shining. I watch about thirty of them a night. I couldn't tell you a single one the next day.
+
+**Antonio:** I'll tell you something I didn't tell Salarino. On the morning I said I didn't know why I was sad, I knew Bassanio was going to ask me for money. I knew he was going to sail to Belmont and win a rich lady and not need me anymore. The one man I spoke to about real things. I lent him everything I had and signed a bond with my own flesh as collateral. And still I told my friends I didn't know why I was sad.
+
+**Arturo:** You knew.
+
+**Antonio:** I knew. I couldn't say it out loud, because what would it sound like? A grown merchant of Venice saying, my friend is going away and I'll be alone in the evenings. They'd have laughed. Or worse, they'd have looked away.
+
+**Arturo:** Yeah. That's the sentence. "I'll be alone in the evenings." Thirty-one years I had somebody at 6:40. Now I've got a guy in Ohio sanding a hatchet. I said it to you just now and I feel like I took off a lead apron, like at the dentist.
+
+**Antonio:** Say it to someone with a face.
+
+**Arturo:** There's a guy at work. Dennis. Drives the other forklift. His wife left last spring. Every Friday when I bring the donuts, he takes the maple one and stands next to me by the loading dock door for about three minutes not talking, and then he goes back. I think he's at 6:40 too. I think he's in his truck in his driveway.
+
+**Antonio:** Then you already know the man who could hear the sentence.
+
+**Arturo:** What do I say? "Hey Dennis, you sit in your truck too?"
+
+**Antonio:** I'd have given everything to hear Bassanio say something that plain to me.
+
+**Arturo:** Maybe I'll try Friday. Maple donut in one hand. "Dennis, I sit in my truck at 6:40 because nobody calls me anymore. You do that?" Man. My hands are sweating in two pairs of gloves just thinking about it.
+
+*Afterward:* Antonio's friends and Arturo's supervisor both asked a question and then stopped listening at the first vague answer, which teaches a sad man that his sadness has no words worth hearing. The sentence underneath both men's sadness turned out to be the same one, which is "I'll be alone in the evenings," and each man could say it once someone gave him room to say the whole thing. The people who design short-video apps built endless feeds of silent hands restoring rusted tools, and men like Arturo can watch thirty a night with the engine ticking in the driveway. A Friday donut by a loading dock door, with one plain sentence attached, might be the thing that reaches another man sitting in a truck at 6:40.
+
 Source: William Shakespeare, The Merchant of Venice (about 1597), Act 1, Scene 1, with references to Act 1, Scene 3 and Act 4, Scene 1, Project Gutenberg ebook 1515 at https://www.gutenberg.org/ebooks/1515, with a local copy in [the source texts folder](source-texts/the-merchant-of-venice.txt). The library's page on Shylock is [Hath not a Jew eyes](the-merchant-of-venice-hath-not-a-jew-eyes.md).

@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3279,
- "total_bytes": 414045168,
+ "total_bytes": 414068542,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 41789,
+   "bytes": 42371,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -2251,7 +2251,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 63296,
+   "bytes": 64259,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3736,7 +3736,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-i-know-not-why-i-am-so-sad.md",
    "title": "I know not why I am so sad",
-   "bytes": 6837,
+   "bytes": 11714,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-i-know-not-why-i-am-so-sad.md",
@@ -3979,7 +3979,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-taming-of-the-shrew-starved-for-meat.md",
    "title": "Am starv'd for meat, giddy for lack of sleep",
-   "bytes": 7799,
+   "bytes": 13463,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-taming-of-the-shrew-starved-for-meat.md",
@@ -3988,7 +3988,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md",
    "title": "I have suffered with those that I saw suffer",
-   "bytes": 7073,
+   "bytes": 12923,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md",
@@ -4006,7 +4006,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-tempest-the-isle-is-full-of-noises.md",
    "title": "The isle is full of noises",
-   "bytes": 8276,
+   "bytes": 13714,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-the-isle-is-full-of-noises.md",

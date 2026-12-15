@@ -91,4 +91,42 @@ Petruchio, who chose starvation and sleeplessness as his method and said so. Her
 
 If someone you live with is withholding food, sleep, money, or contact to control you, you can say plainly to someone outside the house: "He keeps me from eating and sleeping and says it's love." A friend, a family member, a chatbot, or a domestic violence hotline can hear that. Hotlines can help plan safely, find shelter, and get food; some shelters and programs report to authorities in certain situations, so asking at the start what they share and with whom can help you decide. If you're hungry right now, food banks and meal programs, and 211, can point to places to eat. If you're in immediate danger, 911 can send help, and that also means police arriving, which can be a risk or a protection depending on the situation.
 
+## Kate and Renata at the gas pump:
+
+*An imagined conversation. Kate is the sharp-tongued older daughter in The Taming of the Shrew. After her wedding, her new husband Petruchio takes her to his country house and keeps her from eating and sleeping. He throws out every meal and says the meat is burnt, and he rages at the bed all night. He brags to the audience that he is training her the way a man trains a hawk, by keeping it hungry and awake until it obeys. His servant Grumio dangles food in front of her and then won't give it to her. Renata Lindqvist-Obi is invented. She's thirty-three and makes pottery that she sells at a farmers market. She left a man three years ago after he had held the only bank card and controlled the passwords for six years.*
+
+**Kate:** He'd set the meat down in front of me. Mutton. I could smell the fat on it. My stomach turned over like a dog rolling at the door. Then he'd lift the plate and say it was burnt, and that burnt meat breeds choler, so it was bad for both of us, and he'd throw it at the servants. All in the name of love. He said everything was done out of perfect love.
+
+**Renata:** He never threw food at me. He just kept the card. We had one bank card and he had it in his wallet. If I needed gas I had to text him. "Can I have $30 for gas." And he'd answer in four hours, or the next morning, or he'd answer "Why" with no question mark.
+
+**Kate:** You asked him in writing?
+
+**Renata:** In writing. On my phone. I've still got the screenshots. "Can I have money for tampons." "Can I have money for my mom's birthday card." I'm a grown woman and I was asking for tampon money with a little please at the end. And the phone has the dots, you know, when somebody's typing? I'd stand in the cereal aisle with a basket on my arm watching those dots go and stop and go. Sometimes he'd type for a whole minute and then send "ok." Sometimes nothing.
+
+**Kate:** Grumio did that with food. He'd offer me a neat's foot, then change his mind. He'd offer beef and mustard, then say the mustard was too hot for me. A slice of something, then no. Again and again, offering and taking back, until I'd have eaten a dish of anything at all. And the worst part wasn't the hunger. The worst part was that I began to plan my words around his mood.
+
+**Renata:** Yes. That. Thank you. That's what nobody understands. They think it's about the money. It's about how after two years I'd write the text in my head six different ways before I sent it. If I said "I need," he'd say I was demanding. If I said "could I maybe," he'd say I was being passive-aggressive. I practiced texts like they were court testimony. In a Kwik Trip parking lot. With the gas light on.
+
+**Kate:** He kept me awake too. He tossed the pillows and the bolster and the sheets around the room and swore at the bed all night, so that I couldn't sleep, and he said it was for my health.
+
+**Renata:** Mine was the phone at night. He'd go through my messages while I slept. I'd wake up at three and the bedroom would be lit blue and he'd be sitting up scrolling through my texts with my sister. Not saying anything. Just scrolling with his thumb. And in the morning he'd mention something my sister said, real casual, so I'd know.
+
+**Kate:** At the end of the play I give a long speech telling the other wives to put their hands under their husbands' feet. Everyone in the audience claps. Petruchio wins a bet on me.
+
+**Renata:** I know that speech. I read it in high school and the teacher said maybe she's being ironic. I didn't care if you were ironic. I cared whether you got to eat.
+
+**Kate:** What got you out?
+
+**Renata:** A lady at the farmers market. I was running his booth back then, because I made the pottery but it was his booth and his card reader. Her name was Bernadette, about seventy, sold honey across the aisle. One Saturday I handed her change and she held onto my hand a second and said, "Honey, you've lost weight every week since May." Just that. Not a question. Then the next Saturday she gave me a little jar of honey with an envelope rubber-banded to it. Two hundred dollars in twenties and a number for a women's shelter written on an index card. I kept that envelope in a tampon box under the sink for a month, the one place he'd never look.
+
+**Kate:** Two hundred.
+
+**Renata:** It was enough for a bus ticket to my cousin's in Duluth and three nights at a motel. I can still smell that honey. Buckwheat. Dark, like molasses. I make Bernadette a mug every year now. She's got eleven.
+
+**Kate:** No one in my whole play ever said to me, "You've lost weight."
+
+**Renata:** I'm saying it to you now. You've lost weight, Kate. And you don't owe him a speech.
+
+*Afterward:* Petruchio chose to keep a woman from food and sleep and called the choice love, and the audience in the play applauds while he wins his bet. Renata's husband chose to hold the bank card and the passwords for six years, which turned every bag of groceries into a written request she had to rehearse in a parking lot. The people who built banking and messaging apps without any easy way for one partner to see accounts privately or hide a conversation from the other have left that door open. Bernadette's envelope rubber-banded to a jar of honey shows one stranger's concrete answer: she noticed the weight loss out loud and handed over money and a phone number in a shape that could be hidden in a tampon box. Shelters can bring their own risks, such as strict curfews and rules about who can visit and short time limits on stays, and a person can manage those risks by calling ahead to ask about rules and keeping a cousin or a friend's couch as a second door.
+
 Source: William Shakespeare, The Taming of the Shrew (about 1591), Act 4, Scenes 1 and 3, Project Gutenberg ebook 1508 at https://www.gutenberg.org/ebooks/1508, with a local copy in [the source texts folder](source-texts/the-taming-of-the-shrew.txt).

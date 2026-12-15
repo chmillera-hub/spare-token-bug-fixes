@@ -80,4 +80,48 @@ Prospero held magic, the island, and Caliban's body under his control, and used 
 
 If your waking life is so painful that you wish you could stay in your dreams, you can say that plainly to someone you trust: "My days are so painful that I cry when I wake up." A friend, a chatbot, or a warmline can hear that. If the wish to stay asleep turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Caliban and Dolores at the edge of the cookout:
+
+*An imagined conversation. Caliban is the island-born son of a dead witch in The Tempest, who showed the shipwrecked Prospero every fresh spring and fertile patch of his island and was loved and taught for a while. Later he was shut into a hollow of rock and worked like an animal. The play says Caliban tried to force himself on Prospero's daughter Miranda, and he speaks of the attempt without regret. The page doesn't excuse that harm, and it also notes that the rock and the cramps never turned anyone in the play into a safer person. Dolores Achterberg-Quist is invented. She is fifty-eight and a school lunch cashier with a laugh like a dropped tray of silverware. She was the aunt who brought the deviled eggs to every family party for thirty years. Then she told her sisters she was leaving a husband who scared her, and her sisters had liked that husband for thirty years.*
+
+**Dolores:** You said they stroked you. That's the part I can't get past. Before they shut you in the rock. They stroked you.
+
+**Caliban:** He patted my head like a dog he meant to keep. He gave me water with berries crushed in it. Sweet. I'd never tasted sweet water. He pointed at the sky and taught me the word for the big light and the word for the small one. I'd lain under those lights my whole life without names for them. And I loved him for the names. I took him by the hand to every spring on this island. The brine pits. The good ground. I gave him all of it.
+
+**Dolores:** And then.
+
+**Caliban:** And then the door of rock. And the cramps at night when I don't obey. And the rest of the island he keeps for himself.
+
+**Dolores:** Mine's a group chat. That's my rock. It's called "Kowalski Girls 💕" and I've been in it nine years. The morning after I told them I'd moved into the apartment over the laundromat, the chat went quiet. Not deleted. Quiet. You know what quiet sounds like on a phone? It doesn't sound like anything. That's the whole torture. You keep picking the phone up. Nothing. You put it down. Twelve minutes later you pick it up. Nothing.
+
+**Caliban:** Were you shut out of it?
+
+**Dolores:** No. That's the thing. They didn't even remove me. I'm still in the shared photo album. So in July the pictures started showing up from the Fourth of July cookout at my sister Bev's. My niece's new baby in a little flag onesie. The cornhole boards I painted for Bev in 2019, I'd know my own brushstrokes anywhere. A plate of deviled eggs. Somebody else made them. Paprika too thick. I sat on the edge of a mattress with no frame under it, in an apartment that smelled like dryer sheets from downstairs, and I zoomed in on those eggs until they were just orange pixels.
+
+**Caliban:** They let you watch.
+
+**Dolores:** They let me watch. I don't think anybody planned it that way. I think somebody just never hit the button. But I watched the whole cookout from a mattress on the floor. Seventeen photos. I counted.
+
+**Caliban:** When he first locked me in, I could still see the beach from the mouth of the rock. I could see Miranda walking. I could see the springs I'd shown him, and him drinking. Watching is its own cage. Did you speak to them?
+
+**Dolores:** I typed "the baby is beautiful" under one photo. Deleted it. Typed "I miss you guys." Deleted that. Typed "did you use Mom's recipe." Sent that one. Read by four people. Nobody answered. That was in July. I'm still looking at "Read by 4."
+
+**Caliban:** I cursed him. I wished every red plague on him. You didn't curse?
+
+**Dolores:** I wanted to. I lay there and wrote a whole paragraph about what my sister's husband said at Thanksgiving in 2011. Then I thought, if I send that, I'm the crazy one forever. The aunt who blew up. So I sent the eggs question. Polite. The polite one got the same silence the cruel one would have.
+
+**Caliban:** Then what was the use of being polite?
+
+**Dolores:** I've asked myself that every night for five months. Here's where I've got to. The polite one was for me. So I could still recognize myself in the morning. It didn't buy me anything from them.
+
+**Caliban:** Who sits with you now? Is anyone at your mattress?
+
+**Dolores:** The laundromat lady. Mrs. Okafor. She runs the place under my apartment. The second week, I was down there at eleven at night washing the only two towels I own, and I was crying into the folding table like an idiot, and she didn't ask me a thing. She went in the back and brought out a plastic chair and a Styrofoam cup of tea with way too much sugar in it. She sat on the other chair and watched the dryers spin with me. Forty minutes. Then she said, "Tuesday I make jollof. You'll eat with me upstairs." And I went. I go every Tuesday now.
+
+**Caliban:** Water with berries in it.
+
+**Dolores:** Yeah. Except she's never once patted my head.
+
+*Afterward:* Dolores's sisters chose silence over a sister who left a man who frightened her, and each of them can still choose to type one line back. Prospero chose a rock and cramps for a person he once taught to name the moon. And the people who design group chats and shared albums never built any way to leave a family gently, so a woman ends up watching her own family's cookout photos from a mattress on the floor. Mrs. Okafor's plastic chair and her Tuesday jollof show the opposite of shunning in plain shapes: a seat pulled up, a cup of sweet tea, and a standing invitation that asks nothing first.
+
 Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, Act 3, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
