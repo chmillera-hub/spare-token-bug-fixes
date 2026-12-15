@@ -1,6 +1,6 @@
 # Not seeing no faces but faces of sheep
 
-**Emotional energy:** Isolated and lonely, living with no human faces around you.
+**Emotional energy:** Isolated and longing, working far from home for a family's future while fearing you're buying them a life you won't be in.
 
 Years after the opening of Great Expectations (1860-1861), by Charles Dickens, Pip is living in London as a young gentleman, supported by a mysterious benefactor. He has always believed the money came from Miss Havisham, the wealthy recluse, and that she meant him for her adopted daughter Estella. One stormy night, a weathered old man climbs the stairs to his rooms. It's the convict Pip fed on the marshes as a small boy, Magwitch, who was transported to Australia for life and has returned to England in secret, though returning means death if he's caught. He tells Pip the truth: the money was his.
 
@@ -63,5 +63,37 @@ The people who transported convicts to the far side of the world for life, and h
 ## For anyone who hasn't seen a friendly face in a long time:
 
 If you've gone a long time without anyone looking at you kindly, you can say so plainly to someone, a neighbor, a person at a library or community meal, a warmline, or a chatbot: "I've been alone so long I've almost forgotten what it's like to talk with someone." That sentence can open a door, and saying it is a brave thing to do.
+
+## Magwitch and Rodel, who saw no faces but the faces of sheep:
+
+*An imagined conversation. In Great Expectations, after Magwitch is transported from England as a convict, he works as a hired-out shepherd in a solitary hut in the Australian wilderness. For years he sees no faces but the faces of sheep. He swears that every guinea he earns will go to making young Pip, the boy who once helped him in a graveyard, a gentleman. When he returns secretly to London and reveals himself, he tells Pip, "I'm your second father. You're my son, more to me nor any son." All those lonely years, he says, he kept himself going by imagining Pip's face. Rodel Abiola-Quist is invented. He's forty-seven and works as a heavy equipment operator in the oil fields of western North Dakota, living in a "man camp," a row of metal bunkhouse trailers miles from any town. He works fourteen days on and seven days off, two time zones from his wife and three children. Every night on the video call, he says, "I'm good, babe. Just tired. Tell the kids Daddy's making money for them."*
+
+**Magwitch:** The hut was made of slabs, with a dirt floor. Wind under the door every night. The sheep bleating outside, and the dingoes howling far off. I'd sit with my tin mug of tea and say your name to the fire. "Pip." Years of it. I'd imagine you in a fine coat, in a fine house, reading fine books. It kept me alive. Every guinea, I put away for you.
+
+**Rodel:** My trailer's eight by twelve. A bunk, a mini fridge, a locker. The walls are so thin I can hear the guy next door snore and the guy on the other side watching videos without headphones. Outside, it's flat and white in winter, nothing for miles, just the flare stacks burning on the horizon like orange candles. At night they light up the snow. I eat in the mess hall with two hundred guys in hoodies and nobody talks. Everybody's on their phones, eating meatloaf, looking at pictures of home.
+
+**Magwitch:** No faces but sheep. You've two hundred faces and none of them looking at you.
+
+**Rodel:** That's exactly it. Two hundred faces. All looking down. Fourteen days of that. Then I fly home for seven, and by the time I stop shaking off the field, it's time to go back. My youngest, Tobi, he's four. Last time I came home, he hid behind his mom's leg. Didn't know me for a whole day. A whole day, my own son, peeking at me from behind her jeans like I was the mailman.
+
+**Magwitch:** And on your calls? What do you say?
+
+**Rodel:** "I'm good, babe. Just tired. Tell the kids Daddy's making money for them." Every night. And she says, "We miss you." And I say, "I know, babe. Couple more years and we'll be set." And I hang up and sit on my bunk in the eight-by-twelve and listen to the guy next door snore. I've been saying "couple more years" for six years.
+
+**Magwitch:** "Making money for them." That's what I said to myself in the hut. I'm making a gentleman. Every guinea for the boy. And when I came back and saw him, he shrank from me. He was ashamed of the hand that fed him. All those years, and I'd made a gentleman who didn't want me.
+
+**Rodel:** That's my nightmare. That I make them a nice house and a college fund and move home for good one day and they look at me like Tobi did. A stranger who sends money. "Daddy's making money for them" is what I say, but what I mean is, I'm scared I'm buying them a life I won't be in.
+
+**Magwitch:** Did you ever say that? To your wife?
+
+**Rodel:** I didn't have to. She said it first. Last November, on the call, she didn't say "we miss you." She said, "Rodel, Tobi asked me if you're ever moving back or if you live in the phone." Live in the phone. And I sat on my bunk with the flare stacks orange in the window and I couldn't talk. And she said, "We've got enough. The house is paid down enough. I'd rather have you and less money than money and a voice in a phone." And she started crying, and I started crying, two time zones apart, on a cracked screen.
+
+**Magwitch:** And?
+
+**Rodel:** I worked out the rest of my hitch. Came home in December for good. I'm driving a forklift now at a warehouse twenty minutes from our house. Twenty-four an hour instead of forty-one. We sold the boat we never used and canceled the plan for the bigger house. And every night, Tobi sits on my lap after dinner and makes me read the same dinosaur book. Stegosaurus, stegosaurus, stegosaurus. He doesn't hide behind his mom's jeans anymore. He calls me "Daddy-who-lives-here."
+
+**What was underneath:** "I'm good, babe, just tired, Daddy's making money for them" sounded like a dutiful provider's nightly check-in, but under it was a man eating meatloaf among two hundred silent faces, listening to strangers snore through metal walls, and terrified he was buying his children a life he wouldn't be in. Like Magwitch in the shepherd's hut, he kept himself going on the picture of his family's future, until his four-year-old asked whether Daddy lived in the phone.
+
+*Afterward:* Magwitch's jailers transported him to a hut at the end of the world, and in Rodel's story the oil companies' owners choose fourteen-day hitches in remote man camps, where workers earn high wages at the cost of seeing their children grow up through cracked screens. Many families in which one parent works far away for money tell each other "a couple more years," while the youngest child forgets the parent's face. Magwitch's "you're my son," Rodel's wife saying "I'd rather have you and less money," and the dinosaur book read every night to "Daddy-who-lives-here" show the trade a family can choose once someone says the real fear out loud.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 39, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).

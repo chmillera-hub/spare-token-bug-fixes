@@ -1,6 +1,6 @@
 # Life is made of ever so many partings
 
-**Emotional energy:** Gentle and wise, accepting that life is made of goodbyes without letting go of love.
+**Emotional energy:** Gentle and wise, a parent stepping back from a child's new world, and the reunion that happens where the parent is himself.
 
 In Great Expectations (1860-1861), by Charles Dickens, the orphan Pip receives a fortune from a secret benefactor and moves to London to be made a gentleman. He leaves behind Joe Gargery, the village blacksmith who raised him alongside Pip's harsh older sister, and who loved and protected him through his whole childhood. When Joe writes that he's travelling to London to visit, Pip confesses exactly how he felt:
 
@@ -67,5 +67,37 @@ Someone might read Joe's "fault is mine" as proof that people from poor backgrou
 ## For anyone ashamed of where they came from, or snubbed by someone who left:
 
 If you feel ashamed of your family or hometown, you can say it to someone you trust plainly: "I'm embarrassed by where I grew up, and I treated someone badly because of it." If you're the one who was snubbed, you can, like Joe, tell the person where they can find you, and that the door is open, if your heart has room for that.
+
+## Joe Gargery and Teodoro, fathers who visited a world that had outgrown them:
+
+*An imagined conversation. In Great Expectations, Joe Gargery, the kind blacksmith who raised Pip, travels to London to visit him after Pip has turned into a gentleman. Joe wears his stiff Sunday clothes, fumbles his hat, calls Pip "sir," and can feel that Pip is ashamed of him. At the end of the visit, Joe tells Pip gently that life is made of ever so many partings welded together, that one man's a blacksmith and another's a goldsmith, and that divisions among such must come. He won't visit Pip in London in those clothes again. If Pip wants to see him, Pip should visit the forge, where Joe is himself. Then he blesses Pip and leaves. Teodoro Lindqvist-Banda is invented. He's sixty-three and a retired school bus mechanic. Last spring he flew across the country for the first time in his life to visit his son, Adrián, a software engineer in a big tech city. At the airport on his way home, when Adrián asked how the visit was, Teodoro said, "It was great, mijo. Real nice place you got. We should do it again sometime."*
+
+**Joe:** I put on my best clothes. A stiff collar that cut into my neck. My hat, which I couldn't find a place for, so I kept it on my knee and then it fell and I picked it up and it fell again. And Pip so fine, with his friend Herbert so fine. And I could see in his face that he wished me in the forge. I wasn't angry. I just saw it.
+
+**Teodoro:** I wore my church shirt. The blue one. On the plane I sat with my hands in my lap the whole four hours because I didn't know if I was allowed to use the tray table. Adrián met me at the airport in this electric car that doesn't make any sound. His apartment's on the thirtieth floor. Floor-to-ceiling windows. A refrigerator that talks. I didn't know where to sit. Everything was white. I sat on the edge of a white couch afraid to lean back because of my hair oil.
+
+**Joe:** And the visit?
+
+**Teodoro:** He took me to dinner with his friends. A place where the plates are huge and the food's tiny. Three bites of fish on a swirl of green sauce. Forty-two dollars. His friends were nice. They asked me questions slow, like I wouldn't understand. "So, Teo, what do you think of the city?" And I said, "Real nice." And they talked about their startups and their bike rides and I didn't understand any of it. I kept checking Adrián's face. He was laughing with them. When he looked at me, he looked worried. Like I might say something wrong. Like I might eat with the wrong fork.
+
+**Joe:** I knew that look on Pip's face. I didn't want him to have to wear it.
+
+**Teodoro:** That's it. That's why I said "it was great, we should do it again" at the airport. Because I saw his face at dinner, and I thought, I'm a weight on him here. I don't fit in his new life. I'll make it easy for him. "It was great, mijo." And then I sat on the plane home with my hands in my lap and cried for four hours behind my sunglasses. The flight attendant gave me extra pretzels. She didn't ask. She just put three bags on my tray.
+
+**Joe:** I told Pip that life is made of ever so many partings, and divisions among such must come. One's a blacksmith, one's a goldsmith. I didn't want him to be ashamed. So I told him I'd not visit in those clothes again. And that if he ever wanted to see Joe, the real Joe, he'd find him at the forge with his hammer and his pipe.
+
+**Teodoro:** I didn't say that. I should have. I said "we should do it again," which meant "I'll never visit again." And Adrián heard the polite version and said "Definitely, Pop!" and hugged me at security.
+
+**Joe:** And did he visit the forge? Your son?
+
+**Teodoro:** Two months later. Out of nowhere. He called and said, "Pop, I'm heading home for a week." And he showed up at my garage in old jeans. My garage, where I still fix the neighbors' lawnmowers. And I was under an old riding mower, and he lay down on the creeper next to me, on the concrete, and said, "Can I help?" And we changed the oil on Mrs. Ortega's mower together. His hands got all black. And while we were under there, side by side, looking up at the engine, he said, "Pop, I saw your face at that dinner. I'm sorry. I was scared my friends would think I wasn't one of them. And then you left, and I realized I don't have anybody in that city who knows me like you. Not one."
+
+**Joe:** That's the forge. That's where he could find you.
+
+**Teodoro:** That's exactly it. He stayed the week. Ate my menudo. Slept in his old bedroom with the posters still up. And on the last night, we sat in the garage with the door open, two beers, the street light buzzing, and he said, "Next time you visit, I'm taking you to the taquería by my office, not the fish place." I said, "Deal." I'm going in March. Wearing my work shirt.
+
+**What was underneath:** "It was great, we should do it again sometime" sounded like the most ordinary polite goodbye at an airport, but under it was a father who had seen his son's worried face at a forty-two-dollar dinner and decided to make himself small and disappear, and under that was a son who, it turned out, was lonely in the shining city too. Joe's "find me at the forge" points to a truth both men found under a riding mower: a parent and grown child meet best where the parent is himself.
+
+*Afterward:* Joe and Teodoro each saw a son's embarrassment and chose to step back, which can leave a parent crying behind sunglasses and a grown child alone among friends who don't know where he came from. Social circles built around expensive restaurants and polished talk can make people raised in working families feel they must choose between their old life and their new one. The garage creeper, Mrs. Ortega's mower, the menudo, the open garage door with the street light buzzing and a promise of the taquería instead of the fish place show that a son can return to the forge, and that a father can visit in his work shirt.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapters 27 and 57, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).

@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 154: four Great Expectations conversations about a hungry child's label, shame of a loving parent, stepping back from a grown child and providing from far away:
+
+- **A label written about a hungry child can harden into the person it predicted:** a second grader who stole peanut butter sandwiches from cubbies because the free breakfast closed at seven-forty-five was tested twice for behavior disorders and called "defiant," and decided he might as well be the problem kid since the other kids liked him when he was bad.
+- **Measuring the stomach instead of the head can change a whole life:** a lunch lady asked "did you eat breakfast?" and left a plate marked with masking tape for three years, and twenty grown men in work boots stood at the back of her funeral telling the same story.
+- **Climbing out of poverty can teach a person to erase the parent who loved them:** a corporate attorney told colleagues "we're not super close" and kept her diesel mechanic father away from her swearing-in, afraid one handshake would undo years of losing her accent.
+- **The parent you hid may be the one who sits by your bed when no one else does:** her father slept eleven nights in his truck in a hospital garage, read the crossword aloud by her ICU bed and smuggled in a vanilla milkshake, and when she finally told colleagues about him, a senior partner revealed her own coal-miner father.
+- **"It was great, we should do it again" can be a parent quietly making himself disappear:** a retired mechanic saw his son's worried face at a forty-two-dollar dinner, said the polite goodbye at the airport and cried behind his sunglasses for the whole four-hour flight home.
+- **Parent and grown child often meet best where the parent is himself:** the son flew home two months later, lay on a creeper under a neighbor's riding mower and admitted he had nobody in his shining city who knew him like his father did.
+- **"Daddy's making money for them" can hide the fear of buying children a life you won't be in:** an oil field worker in a man camp ate among two hundred silent faces for fourteen days at a time, and his four-year-old hid behind his mother's leg, not recognizing him.
+- **A family may choose less money for a parent who lives in the house instead of the phone:** when the boy asked whether Daddy lived in the phone, his wife said "I'd rather have you and less money," and now he reads the same dinosaur book every night to a son who calls him "Daddy-who-lives-here."
+
 ## Run 153: four conversations about joking about homelessness, being talked down to, a lonely night shift and "something will turn up":
 
 - **A joke can keep a person a welcome guest while hiding how close they are to sleeping outside:** a line cook on his two-hundredth night of friends' couches rated each one online like a hotel, believing that if he stopped being funny he'd turn from a guest into a problem nobody wanted.

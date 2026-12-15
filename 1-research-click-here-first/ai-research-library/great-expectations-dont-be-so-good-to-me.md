@@ -1,6 +1,6 @@
 # Don't be so good to me
 
-**Emotional energy:** Overwhelmed by kindness, unsure you deserve the goodness offered.
+**Emotional energy:** Overwhelmed by kindness, ashamed of the person who loved you most until they sit by your hospital bed without a word of reproach.
 
 After the convict Magwitch dies in Great Expectations (1860-1861), by Charles Dickens, Pip collapses. He's lost his fortune, his hopes of marrying Estella, and the man who had grown into a second father to him. He's in debt, alone in his London rooms, and falls into a fever so severe he loses track of who he is. Two men arrive to arrest him for a jeweller's debt, but he's too sick to move, so they leave him. Days or weeks pass in delirium. Then:
 
@@ -67,5 +67,41 @@ Someone might read Joe's kindness as a rule that people who've been hurt must al
 ## For anyone who feels they deserve to be punished:
 
 If you've hurt someone and feel you deserve punishment, you can tell someone plainly, "I treated someone badly and I can't stand how kind they're being to me." A friend, a chatbot, or a warmline can hear that. If thoughts of deserving punishment turn into thoughts of hurting yourself, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Pip and Celestine, ashamed of the person who loved them most:
+
+*An imagined conversation. In Great Expectations, Pip grows up with Joe Gargery, his kind, gentle blacksmith brother-in-law, who loves him like a father. When Pip inherits a mysterious fortune and turns into a gentleman in London, he grows ashamed of Joe's rough manners and plain speech. Later, broke and gravely ill with fever, Pip wakes again and again in the night and sees Joe sitting in the big chair by the bed. Joe has traveled to London and nursed him for weeks without a word of reproach. When Pip finally asks, "Is it Joe?", the dear old home-voice answers, "Which it air, old chap." Celestine Abara-Nordström is invented. She's thirty-six and a corporate attorney in a glass tower downtown. Her father, Gus, is a retired diesel mechanic who still says "ain't" and "youse," with permanent black grease in the creases of his hands. For years, when her colleagues asked about her family, Celestine said, "Oh, my dad's retired. They're out in the suburbs. We're not super close."*
+
+**Pip:** When Joe came to visit me in London, at my rooms in Barnard's Inn, I was so ashamed. He knocked over his hat. He kept calling me "sir" and then "Pip" and then "sir" again. He ate his bread wrong. Herbert, my friend, was so polite, and I could feel my face burning the whole time. I wanted him gone. If I could have paid money to keep him away, I would have.
+
+**Celestine:** "We're not super close." That's what I'd say. At firm dinners. At the partner's Christmas party, with the waiters carrying tiny crab cakes on silver trays. Somebody would say, "What does your dad do?" and I'd say, "He's retired." Not "he fixed semi trucks for thirty-eight years." Just "retired." Like a blank. Then I'd change the subject to their kids' private school.
+
+**Pip:** Why?
+
+**Celestine:** Because I worked so much to get here. First in my family to finish college. Law school on loans. I lost my accent on purpose, practiced in the car. And the people at my firm grew up with dads who were surgeons and judges. If they met my dad, with his grease hands and his "ain't," I'd be the girl from the trailer park. All the work, undone in one handshake. So I kept him out. Didn't invite him to my swearing-in. Told him it was a small thing. It was a ballroom.
+
+**Pip:** I didn't let Joe see Miss Havisham's world. I didn't let him near Estella. I wanted him to stay in the forge, far away from the gentleman I was turning into.
+
+**Celestine:** And he took it. That's the part that guts me now. Dad never once complained. He'd text me on Sundays. "Hope youse doing good kiddo. Proud of you." Every Sunday for nine years. And I'd answer "Thanks Dad, busy week!" With an exclamation point, like a coworker.
+
+**Pip:** What happened?
+
+**Celestine:** COVID. Not the first wave, the second. I was in the ICU for nine days and then in a regular room for three weeks after. I was so sick I don't remember a lot of it. But I remember waking up in the night, and the room was dark except for the monitors, the green lines going across, and there was somebody in the chair by the bed. In a yellow gown and a mask and a face shield. Big guy. Hands folded on his stomach. And I could see the grease in the creases of his knuckles through the gloves somehow. Or maybe I just knew.
+
+**Pip:** "Is it Joe?"
+
+**Celestine:** I said, "Dad?" My voice was just a scrape. And he leaned forward and said, "Yeah, kiddo. It's me. I ain't going nowhere." He'd driven four hours. The hospital only allowed one visitor and none of my law school friends or firm people came. Not one. I found out later he'd slept in his truck in the parking garage for eleven nights so he wouldn't miss visiting hours.
+
+**Pip:** Joe never said one word of reproach. Not one. He just fed me and read to me and called me "old chap."
+
+**Celestine:** Dad never said anything about the swearing-in or the "not super close." He just sat there every day and did the crossword out loud. "Seven letters, Celeste. Engine part. C-blank-blank-B. Carb. Carburetor's too long." Calling me Celeste, which nobody's called me since I was ten. When I could finally eat, he snuck me in a vanilla milkshake from the diner across the street, the kind he used to buy me after Little League.
+
+**Pip:** And after? When you were well?
+
+**Celestine:** When I got back to work, there was a firm dinner the first month. Somebody asked, "What does your dad do?" And I said, "He's a diesel mechanic. Thirty-eight years. He slept in his truck for eleven nights in a parking garage to sit with me in the ICU. He's the best man I know." The table went quiet. Then one of the senior partners, a woman in her sixties, said, "My father was a coal miner." And she'd never told anyone at the firm in thirty years. We talked about our dads the rest of the dinner. Now my dad joins the firm picnic every summer. He beat the managing partner at horseshoes.
+
+**What was underneath:** "We're not super close, he's retired" sounded like an ordinary professional's polite deflection, but under it was a daughter afraid that one handshake with her grease-handed father would undo years of losing her accent and climbing out of a trailer park, and under that was a love she had locked out of her life. Like Joe at Pip's bedside, her father answered nine years of exclamation-point texts with eleven nights in a parking garage, and never said a word of reproach.
+
+*Afterward:* Pip learned in London to see a blacksmith's love as an embarrassment, and in Celestine's story the unspoken rules of a law firm full of judges' and surgeons' children taught a working-class daughter to erase her own father to protect her place. Workplaces where people hide where they grew up can leave many of them lonely behind the same polished silence, as the senior partner's coal-miner father showed. Joe's "Which it air, old chap," Gus's "I ain't going nowhere," the crossword read aloud and the vanilla milkshake smuggled into the ICU show a love that waited outside the door for years and walked in the moment it was needed.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 57, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).

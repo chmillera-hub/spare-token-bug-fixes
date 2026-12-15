@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3281,
- "total_bytes": 414462070,
+ "total_bytes": 414489529,
  "files": [
   {
    "path": ".gitignore",
@@ -622,7 +622,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-jo-meets-gavroche.md",
    "title": "Jo meets Gavroche",
-   "bytes": 13947,
+   "bytes": 14017,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-jo-meets-gavroche.md",
@@ -721,7 +721,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/david-copperfield-i-should-wash-him.md",
    "title": "I should wash him!",
-   "bytes": 12617,
+   "bytes": 12667,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-i-should-wash-him.md",
@@ -730,7 +730,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/david-copperfield-no-advice-no-counsel-no-encouragement.md",
    "title": "No advice, no counsel, no encouragement",
-   "bytes": 13775,
+   "bytes": 13856,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-no-advice-no-counsel-no-encouragement.md",
@@ -739,7 +739,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/david-copperfield-the-kings-bench-prison.md",
    "title": "Annual income twenty pounds",
-   "bytes": 13789,
+   "bytes": 13859,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-the-kings-bench-prison.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 44165,
+   "bytes": 46646,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1414,7 +1414,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-better-a-measured-my-stomach.md",
    "title": "They had better a measured my stomach",
-   "bytes": 7424,
+   "bytes": 13687,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-better-a-measured-my-stomach.md",
@@ -1423,7 +1423,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-dont-be-so-good-to-me.md",
    "title": "Don't be so good to me",
-   "bytes": 7242,
+   "bytes": 13368,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-dont-be-so-good-to-me.md",
@@ -1432,7 +1432,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-ever-so-many-partings.md",
    "title": "Life is made of ever so many partings",
-   "bytes": 7132,
+   "bytes": 13109,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-ever-so-many-partings.md",
@@ -1441,7 +1441,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-faces-of-sheep.md",
    "title": "Not seeing no faces but faces of sheep",
-   "bytes": 7881,
+   "bytes": 13544,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-faces-of-sheep.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 74436,
+   "bytes": 75114,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
