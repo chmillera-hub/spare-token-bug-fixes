@@ -12,7 +12,7 @@ This page lays out the map of Jurgis's evenings as a list of every place he coul
 
 **The streets.** Price of entry: nothing. What they offer: winter gales sweeping through. A man can walk them, but not stay in them, and not talk to anyone there for long.
 
-**The church, on Sundays.** Price of entry: being clean, smelling decent, being free of lice, which a man who digs tunnels all week and sleeps in an unheated room can't manage. What it offers, if he enters anyway: the sight of people edging away and looking annoyed.
+**The church, on Sundays.** Price of entry: no money at all, since the doors were open and anyone could walk in. The real price was the looks. Sinclair says Jurgis smelled of his work and had lice crawling on his neck, and the people in the pews edged away from him and looked annoyed. Getting clean enough to avoid those looks would have taken things he didn't have, as best a reader can guess: hot water, soap, a tub, and a second set of clothes to wear while the first was washed. He worked underground from seven until half past five, went home to an unheated corner, and caught lice from the crowded places poor men slept. Cold water in an unheated room doesn't get rid of lice, and a man with one set of work clothes has nothing clean to put on afterward. So the church didn't charge him to enter, but the people in it charged him in embarrassment for being poor.
 
 **The saloon.** Price of entry: buying a drink, and then another, to keep his seat. What it offers: light, warmth, a little music, men to sit with and talk to, cards, a pool table. It's the only room in his whole city that will let a dirty, grieving laborer sit down among other people for the evening.
 

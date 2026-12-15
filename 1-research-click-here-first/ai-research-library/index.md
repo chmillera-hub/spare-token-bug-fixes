@@ -6,6 +6,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Not dressed like the other girls](anne-of-green-gables-not-dressed-like-the-other-girls.md): shy Matthew Cuthbert's Christmas errand in Anne of Green Gables told as a short play in three scenes, from noticing that Anne is marked apart by her plain dresses, to fleeing a store with a rake and twenty pounds of sugar, to the dress with puffed sleeves.
+- [There was nothing in this wooden shoe](les-miserables-there-was-nothing-in-this-wooden-shoe.md): an object study of the three shoes on the Thénardiers' hearth on Christmas Eve in Les Misérables, two dainty shoes with coins for their daughters and Cosette's muddy wooden one, empty, until Jean Valjean fills it.
+- [It died in my lap](little-women-it-died-in-my-lap.md): a ledger of the small excuses the March sisters gave for not visiting the poor Hummels in Little Women, set beside what each one cost, after Beth goes alone and the baby dies in her arms.
+- [In pattens I am, sir](bleak-house-in-pattens-i-am-sir.md): an imagined interview with Charley Neckett, grown, looking back on the garret in Bleak House where at thirteen she stood on her dead mother's pattens to reach the washtub and locked her little brother and sister in to keep them safe.
 - [We've nothing to give them](the-wind-in-the-willows-weve-nothing-to-give-them.md): the Rat's Christmas evening at Mole End in The Wind in the Willows written as a recipe for a feast from an empty larder, after the Mole despairs that he has nothing to give the cold field-mice carolers.
 - [He had to drink to stay in them](the-jungle-he-had-to-drink-to-stay-in-them.md): a map of every place a grieving, lonely laborer in The Jungle could go on a winter evening and the price of getting in, from an unheated corner to a church that edged away from him to the saloon that sold warmth by the glass.
 - [Good-bye, Billy Jackson](the-four-million-good-bye-billy-jackson.md): the signs everyone on the boarding-house stoop could have noticed before Miss Leeson starved in her skylight room in O. Henry's story, and the star she named for a friend.
