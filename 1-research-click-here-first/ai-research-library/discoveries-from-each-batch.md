@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 163: four conversations on research pages about eating alone, sleepless nights, hearing loss and caregiving:
+
+- **"I just eat in front of the TV, it's easier" can hide a table a person can't bear to sit at:** a widow ate frozen dinners on a TV tray because her husband's chair, its arms worn pale from forty-six years of his elbows, looked at her across the eight-seat table, and a news anchor's "good evening" was the only greeting in her day.
+- **Relief in a family member's voice can keep anyone from asking about the empty chair:** her son said "good, as long as you're eating," while a neighbor who knocked with a casserole and said "I mean eat it with me, at your table" turned the TV tray back into a table where "crying's allowed."
+- **"I'm just a night owl" can be grief that can't face an empty bed:** a divorced man stayed up fighting online monsters until the birds started, sleeping only once the world was awake enough that he wasn't the only one alive.
+- **Naming the fear behind a habit can lead a person back to sleep:** a guild-mate in Brazil, widowed and sleeping on his couch, asked "are you a night owl, or are you scared of the bed?", and now they say goodnight on headsets at eleven and lie down.
+- **"I just nod along, I get the gist" can keep a person at the table in body while shutting him out:** a retired band teacher who could once hear a sharp clarinet across a gym cheered without knowing his grandson had gotten into music school, and began skipping Sundays because a table of voices he couldn't hear was lonelier than an empty room.
+- **A family can rebuild the table around a person instead of talking around him:** his grandson played his audition piece loud in the living room, found two-hundred-ninety-dollar over-the-counter hearing aids, and announced at dinner, "One person talks at a time, and we turn off the TV."
+- **"I'm managing, it's what you do" can mean "please don't look closer":** a librarian turning her husband with ALS every two hours for three years hid her shaking hands and blood pressure because if anyone looked, she'd have to name what she needed, and she needed everything.
+- **Helpers who stop asking and start showing up can lift what "let me know" never could:** four retired bowlers arrived with a laminated care sheet and took Wednesday overnights, she slept eleven hours at her sister's, and now she tells people at church, "Wednesday nights are covered, I need someone for Sundays."
+
 ## Run 162: four Jane Eyre conversations about polite rejections, a DNA test "just for fun," asking for work instead of food and "creating dependency":
 
 - **"We'll keep your résumé on file" can be a soft click telling a skilled person he's used up:** a fifty-two-year-old motor builder applied for a hundred forty-three jobs, watched interviewers' faces drop at his gray hair, and sat in a parking lot for an hour after each one so he wouldn't have to tell his wife no again.

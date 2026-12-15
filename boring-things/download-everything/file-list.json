@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419178587,
+ "total_bytes": 419233844,
  "files": [
   {
    "path": ".gitignore",
@@ -541,7 +541,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
    "title": "Awake at 3 in the morning and alone",
-   "bytes": 6419,
+   "bytes": 12386,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 65982,
+   "bytes": 68442,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1063,7 +1063,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/eating-every-meal-alone.md",
    "title": "Eating every meal alone",
-   "bytes": 8870,
+   "bytes": 15016,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/eating-every-meal-alone.md",
@@ -1081,7 +1081,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/family-caregivers-carrying-it-alone.md",
    "title": "Family caregivers carrying the work alone",
-   "bytes": 8211,
+   "bytes": 15186,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/family-caregivers-carrying-it-alone.md",
@@ -1612,7 +1612,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md",
    "title": "Hearing loss and the shrinking circle",
-   "bytes": 7597,
+   "bytes": 13708,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 80837,
+   "bytes": 81539,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4468402,
+   "bytes": 4495298,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

@@ -1,6 +1,6 @@
 # Eating every meal alone
 
-**Emotional energy:** Quiet loneliness, the silence of a table set for one.
+**Emotional energy:** Quiet loneliness and a table refilled, a widow eating with the evening news because the empty chair looks at her, until a neighbor knocks with a casserole.
 
 ## What the report found in one breath:
 
@@ -48,6 +48,38 @@ One extreme says eating alone is fine and nothing needs to change. The other ext
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) walks rung by rung from a government office to a hospital door for anyone whose money is gone, without anyone getting hurt along the way.
 - [Shared housing that works like a village](shared-housing-that-works-like-a-village.md) covers homes built around shared kitchens and regular meals.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.
+
+## Silas Marner and Pauline, who both ate alone and called it easier:
+
+*An imagined conversation. Silas Marner, in George Eliot's novel, is a linen weaver who was falsely accused of theft and driven out of his chapel community. For fifteen years in the village of Raveloe he lives alone in a stone cottage by an abandoned quarry, weaving all day, eating his meals alone at the loom, speaking to no one, counting his gold coins at night. Then his gold is stolen, and soon after, a golden-haired toddler wanders into his cottage on a snowy New Year's Eve. He raises her, and his table fills up. Pauline Asante-Berg is invented. She's seventy-three and a retired church secretary. Her husband Walter died four years ago. Since then she has eaten every supper on a TV tray in front of the evening news. When her son asks on the phone whether she's eating properly, she says, "Oh, I just eat in front of the TV now. It's easier."*
+
+**Silas:** I'd eat standing at the loom, mostly. Bread and a bit of porridge, a scrap of meat on Sundays. I didn't set a table. What for? Nobody to sit across. I'd chew and look at the cloth and the shuttle, and after, I'd take out my gold and stack it in towers on the table, and count it, and feel the coins warm in my hands. It was company of a kind. The only kind I had.
+
+**Pauline:** The news anchor's my gold. Every night at five-thirty. I heat up a frozen dinner, the little ones with the compartments, Salisbury steak, the mashed potatoes in the corner. I put it on the TV tray, the one with the faded roses on it, and sit in my recliner and watch the news. "Good evening, I'm Linda Castellanos." She says good evening to me. That's the first time anybody's said good evening to me all day.
+
+**Silas:** And what is "easier," underneath?
+
+**Pauline:** *(quiet for a while)* The dining room table seats eight. Walter's chair is at the head. The arms are worn pale where he rested his elbows for forty-six years. I set that table every night of my married life. Cloth napkins on Sundays. When the kids were home, all five of us, chattering, the dog under the table begging. And after Walter died, the first week, I made a pot roast, his favorite, because I didn't know what else to do. And I set two places out of habit. And I sat down. And I looked at his chair. And I couldn't eat. I sat there till the gravy got a skin on it. So the next night, I took my plate to the TV. "It's easier" means I can't sit at that table. The empty chair looks at me.
+
+**Silas:** I hadn't a chair to look at me. Only the loom. But when the child came, Eppie, I had to set a table. You can't feed a little one standing at a loom. I put a stool across from me. She'd sit on it with her chin barely over the edge, and spill her milk, and laugh. And after a while, I'd hurry through the weaving to get to supper. Fifteen years I'd eaten like a beast. And then I was eating like a man again.
+
+**Pauline:** I don't have an Eppie. My grandkids are in Denver. My son calls Sundays. "You eating okay, Mom?" "Oh, I eat in front of the TV now, it's easier." And he says, "Good, as long as you're eating." He's relieved. Everybody's relieved when you say easier.
+
+**Silas:** Did anyone sit across from you? In the end?
+
+**Pauline:** In a way. The lady next door, Mrs. Fonseca. Rosario. She's eighty-one, widowed eleven years. Last winter she knocked on my door at five-fifteen holding a casserole dish wrapped in a dish towel. Chicken and rice. And she said, "Pauline, I made too much. I always make too much. My husband ate like a horse and my hands never learned to cook for one." And I said, "Oh, that's so kind, I'll put it in the fridge." And she said, "No. I mean eat it with me. At your table. I'm tired of eating with the news."
+
+**Silas:** And you let her in.
+
+**Pauline:** I almost said it. "Oh, I just eat in front of the TV, it's easier." But she was standing there holding the dish with both hands, and her hands were shaking a little, eighty-one, and I could see she'd been working up to it. So I said yes. And I took her to the dining room. And I didn't seat her in Walter's chair. I couldn't. I put her in my old spot and I sat in the one next to it. And we ate her chicken and rice. She talked about her husband's mustache the whole time. I talked about Walter's elbows. We laughed so much, Pauline and Rosario, two old widows at an eight-seat table.
+
+**Silas:** And now?
+
+**Pauline:** Tuesdays at her house, Thursdays at mine. She brings dessert to mine, I bring bread to hers. We've got a rule. No TV during supper. Last week we added a third. Another widow from church, Gladys. She cried at the first supper. She said she hadn't eaten at a table with another person in two years. Rosario patted her hand and said, "Pass the bread, dear. Crying's allowed at this table." Walter's chair's still empty. But the table's not.
+
+**What was underneath:** "Oh, I just eat in front of the TV now, it's easier" sounded like a practical widow's harmless habit, and her son was relieved to hear it, but under it was an eight-seat table she couldn't sit at because her husband's chair, its arms worn pale from forty-six years of his elbows, looked at her. Like Silas eating standing at the loom for fifteen years, she was eating with a news anchor because "good evening" from a television was the only greeting in her day.
+
+*Afterward:* Silas's accusers drove him out of his community into fifteen years of solitary meals, and Pauline's isolation came from no single villain but from a life where her children moved across the country and her neighbors stayed behind closed doors until one knocked. Many older people who live alone eat most of their meals alone, and the relief in family members' voices at "it's easier" can keep anyone from asking about the empty chair. Eppie's stool across the table, Rosario's casserole held in shaking hands, "I mean eat it with me, at your table," the rule of no TV during supper and "crying's allowed at this table" show how one knock and one shared plate can turn a TV tray back into a table.
 
 ## Sources:
 

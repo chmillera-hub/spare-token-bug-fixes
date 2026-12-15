@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 163: four conversations on research pages about eating alone, sleepless nights, hearing loss and caregiving:
+
+- **"I just eat in front of the TV, it's easier" can hide a table a person can't bear to sit at:** a widow ate frozen dinners on a TV tray because her husband's chair, its arms worn pale from forty-six years of his elbows, looked at her across the eight-seat table, and a news anchor's "good evening" was the only greeting in her day.
+- **Relief in a family member's voice can keep anyone from asking about the empty chair:** her son said "good, as long as you're eating," while a neighbor who knocked with a casserole and said "I mean eat it with me, at your table" turned the TV tray back into a table where "crying's allowed."
+- **"I'm just a night owl" can be grief that can't face an empty bed:** a divorced man stayed up fighting online monsters until the birds started, sleeping only once the world was awake enough that he wasn't the only one alive.
+- **Naming the fear behind a habit can lead a person back to sleep:** a guild-mate in Brazil, widowed and sleeping on his couch, asked "are you a night owl, or are you scared of the bed?", and now they say goodnight on headsets at eleven and lie down.
+- **"I just nod along, I get the gist" can keep a person at the table in body while shutting him out:** a retired band teacher who could once hear a sharp clarinet across a gym cheered without knowing his grandson had gotten into music school, and began skipping Sundays because a table of voices he couldn't hear was lonelier than an empty room.
+- **A family can rebuild the table around a person instead of talking around him:** his grandson played his audition piece loud in the living room, found two-hundred-ninety-dollar over-the-counter hearing aids, and announced at dinner, "One person talks at a time, and we turn off the TV."
+- **"I'm managing, it's what you do" can mean "please don't look closer":** a librarian turning her husband with ALS every two hours for three years hid her shaking hands and blood pressure because if anyone looked, she'd have to name what she needed, and she needed everything.
+- **Helpers who stop asking and start showing up can lift what "let me know" never could:** four retired bowlers arrived with a laminated care sheet and took Wednesday overnights, she slept eleven hours at her sister's, and now she tells people at church, "Wednesday nights are covered, I need someone for Sundays."
+
 ## Run 162: four Jane Eyre conversations about polite rejections, a DNA test "just for fun," asking for work instead of food and "creating dependency":
 
 - **"We'll keep your résumé on file" can be a soft click telling a skilled person he's used up:** a fifty-two-year-old motor builder applied for a hundred forty-three jobs, watched interviewers' faces drop at his gray hair, and sat in a parking lot for an hour after each one so he wouldn't have to tell his wife no again.
@@ -5809,7 +5820,7 @@ Source: William Shakespeare, As You Like It (about 1599), Act 1, Scene 3, with a
 
 # Awake at 3 in the morning and alone
 
-**Emotional energy:** Restless and lonely, the dark hours when there's no one to talk to.
+**Emotional energy:** Restless and lonely, a person calling himself a night owl because he can't face an empty bed, and a friend who names the fear.
 
 ## What the studies found in one breath:
 
@@ -5857,6 +5868,42 @@ A careless view holds that a person should just force themselves back to sleep a
 - [After the door closes](after-the-door-closes.md) covers processing a no after reaching out.
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers warmlines and other first steps toward people.
 - [Writing feelings down and why it can help](writing-feelings-down.md) covers putting feelings into words.
+
+## Heathcliff and Ingvar, who both said they were just night owls:
+
+*An imagined conversation. In Wuthering Heights, after Catherine Earnshaw dies, her heartbroken lover Heathcliff can't sleep. For years he wanders the moors at night, and the housekeeper Nelly finds him walking in the dark, or standing at the window in a rainstorm, or pacing his room till dawn, unable to rest. Near the end of his life, he stops eating and sleeping almost entirely, and tells Nelly he's haunted by Catherine's presence everywhere he looks. Ingvar Okeke-Strand is invented. He's forty-four and works from home as a software tester. Since his divorce three years ago, he's been awake most nights until four or five in the morning, playing online games or scrolling videos. When coworkers comment on his three a.m. messages, he says, "Ha, yeah, I'm just a night owl. Always have been."*
+
+**Heathcliff:** The nights were the worst. In the day, there were tasks. Accounts, the farm, Hindley's son to torment. But at night, the house was silent and the wind on the moor was the only voice, and I'd walk out into it. Up past the church, to her grave. I'd stand there with the rain running down my collar. I couldn't lie in a bed. A bed is where you're alone with your thoughts in the dark.
+
+**Ingvar:** "I'm just a night owl." That's my line. Coworkers see I sent a bug report at 3:47 a.m. and in the morning meeting someone jokes, "Ingvar, do you even sleep?" And I laugh and say, "Ha, night owl. Always have been." Which isn't true. I was asleep by eleven every night for fifteen years of marriage. Linnea and I would read in bed, her with a novel, me with my phone, her feet on my shins because she always had cold feet. Lights out at eleven.
+
+**Heathcliff:** Then she left.
+
+**Ingvar:** Then she left. Three years ago. And the first night alone in the apartment, I lay down at eleven out of habit, and I couldn't stand it. The quiet. The other half of the bed flat and cold. No cold feet on my shins. So I got up and turned on my computer. And I've been up till four ever since. Online games, mostly. A dungeon game where you join a team of strangers and fight monsters. I've got a guild. Twelve guys, all over the world. We talk on headsets all night. A guy in Australia, a guy in Brazil. They call me "Vik." We've never seen each other's faces.
+
+**Heathcliff:** And is that company? The voices in your ear?
+
+**Ingvar:** It's something. It's voices. At three a.m., in the dark, with the screen glowing, a guy in Australia saying "Vik, heal me, I'm dying here." It's somebody needing me. But here's the thing nobody says. Half the guys in my guild are like me. Divorced, widowed, laid off. One guy in Brazil, Thiago, his wife died last year. We're all night owls. Ha. We're twelve men who can't lie down in an empty bed.
+
+**Heathcliff:** I walked the moor and talked to the dead. You fight monsters and talk to strangers.
+
+**Ingvar:** Yeah. And I sleep from five a.m. till noon, then work on four hours of sleep. My eyes burn. My doctor said my blood pressure's up. I eat cereal at two a.m. I haven't seen the sun rise as a morning person in three years. I see it at the end of my night. Through the blinds. The birds start and I think, okay, now I can sleep, because the world's awake and I'm not alone in it anymore.
+
+**Heathcliff:** That's the truth of it. You sleep when the world wakes, because then you're not the only one alive.
+
+**Ingvar:** That's exactly it. I'd never said it like that.
+
+**Heathcliff:** Did anyone see through the "night owl"?
+
+**Ingvar:** Thiago did. The guy in Brazil. One night at three-thirty, after a raid, after everybody logged off, he stayed on the headset. And he said, "Vik. Can I ask you something real? Are you a night owl, or are you scared of the bed?" And I didn't say anything for a long time. Just his breathing on the headset. And then I said, "Scared of the bed." And he said, "Me too. Since Ana died. I sleep on the couch. I haven't been in our bedroom in nine months." Two grown men, eight thousand miles apart, saying they're scared of their beds.
+
+**Heathcliff:** And then?
+
+**Ingvar:** We made a deal. Thiago's idea. Every night at eleven my time, we get on the headset. Not to play. Just to talk. Ten minutes. And then we each go lie down. In the bed. With the headset on, if we want. And we just say goodnight. "Goodnight, Vik." "Goodnight, Thiago." The first week, I'd lie there with the headset on, listening to him breathe in Brazil, till I fell asleep. Now I sleep at midnight most nights. I still play with the guild on weekends. But I told them the truth too, one Saturday. "I'm not a night owl. I've been lonely." Three other guys said "same." Now four of us do the eleven o'clock goodnight.
+
+**What was underneath:** "Ha, yeah, I'm just a night owl, always have been" sounded like a quirky personality trait, but under it was a man who'd slept at eleven for fifteen years beside a wife with cold feet, and who now couldn't lie down in a half-empty bed, so he stayed up fighting monsters with strangers until the birds started and the world was awake enough that he wasn't the only one alive. Like Heathcliff pacing the moor rather than lie in the dark with his thoughts, the night owl was grief that couldn't face the bed.
+
+*Afterward:* Heathcliff's grief drove him onto the moors every night until it killed him, and Ingvar's divorce left him awake until dawn, his blood pressure rising and his eyes burning on four hours of sleep. Many people who live alone after a loss find the night hours the loneliest of the day, and games and scrolling can fill the dark with voices while keeping the real fear unspoken. Thiago's "are you a night owl, or are you scared of the bed?", the ten-minute goodnight at eleven, lying down with a friend's breathing in the headset, and three guild members answering "same" show how naming the fear can lead a person back to sleep.
 
 ## Sources:
 
@@ -11291,7 +11338,7 @@ At one end sits the view that people outside during heat waves are responsible f
 
 # Eating every meal alone
 
-**Emotional energy:** Quiet loneliness, the silence of a table set for one.
+**Emotional energy:** Quiet loneliness and a table refilled, a widow eating with the evening news because the empty chair looks at her, until a neighbor knocks with a casserole.
 
 ## What the report found in one breath:
 
@@ -11339,6 +11386,38 @@ One extreme says eating alone is fine and nothing needs to change. The other ext
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) walks rung by rung from a government office to a hospital door for anyone whose money is gone, without anyone getting hurt along the way.
 - [Shared housing that works like a village](shared-housing-that-works-like-a-village.md) covers homes built around shared kitchens and regular meals.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.
+
+## Silas Marner and Pauline, who both ate alone and called it easier:
+
+*An imagined conversation. Silas Marner, in George Eliot's novel, is a linen weaver who was falsely accused of theft and driven out of his chapel community. For fifteen years in the village of Raveloe he lives alone in a stone cottage by an abandoned quarry, weaving all day, eating his meals alone at the loom, speaking to no one, counting his gold coins at night. Then his gold is stolen, and soon after, a golden-haired toddler wanders into his cottage on a snowy New Year's Eve. He raises her, and his table fills up. Pauline Asante-Berg is invented. She's seventy-three and a retired church secretary. Her husband Walter died four years ago. Since then she has eaten every supper on a TV tray in front of the evening news. When her son asks on the phone whether she's eating properly, she says, "Oh, I just eat in front of the TV now. It's easier."*
+
+**Silas:** I'd eat standing at the loom, mostly. Bread and a bit of porridge, a scrap of meat on Sundays. I didn't set a table. What for? Nobody to sit across. I'd chew and look at the cloth and the shuttle, and after, I'd take out my gold and stack it in towers on the table, and count it, and feel the coins warm in my hands. It was company of a kind. The only kind I had.
+
+**Pauline:** The news anchor's my gold. Every night at five-thirty. I heat up a frozen dinner, the little ones with the compartments, Salisbury steak, the mashed potatoes in the corner. I put it on the TV tray, the one with the faded roses on it, and sit in my recliner and watch the news. "Good evening, I'm Linda Castellanos." She says good evening to me. That's the first time anybody's said good evening to me all day.
+
+**Silas:** And what is "easier," underneath?
+
+**Pauline:** *(quiet for a while)* The dining room table seats eight. Walter's chair is at the head. The arms are worn pale where he rested his elbows for forty-six years. I set that table every night of my married life. Cloth napkins on Sundays. When the kids were home, all five of us, chattering, the dog under the table begging. And after Walter died, the first week, I made a pot roast, his favorite, because I didn't know what else to do. And I set two places out of habit. And I sat down. And I looked at his chair. And I couldn't eat. I sat there till the gravy got a skin on it. So the next night, I took my plate to the TV. "It's easier" means I can't sit at that table. The empty chair looks at me.
+
+**Silas:** I hadn't a chair to look at me. Only the loom. But when the child came, Eppie, I had to set a table. You can't feed a little one standing at a loom. I put a stool across from me. She'd sit on it with her chin barely over the edge, and spill her milk, and laugh. And after a while, I'd hurry through the weaving to get to supper. Fifteen years I'd eaten like a beast. And then I was eating like a man again.
+
+**Pauline:** I don't have an Eppie. My grandkids are in Denver. My son calls Sundays. "You eating okay, Mom?" "Oh, I eat in front of the TV now, it's easier." And he says, "Good, as long as you're eating." He's relieved. Everybody's relieved when you say easier.
+
+**Silas:** Did anyone sit across from you? In the end?
+
+**Pauline:** In a way. The lady next door, Mrs. Fonseca. Rosario. She's eighty-one, widowed eleven years. Last winter she knocked on my door at five-fifteen holding a casserole dish wrapped in a dish towel. Chicken and rice. And she said, "Pauline, I made too much. I always make too much. My husband ate like a horse and my hands never learned to cook for one." And I said, "Oh, that's so kind, I'll put it in the fridge." And she said, "No. I mean eat it with me. At your table. I'm tired of eating with the news."
+
+**Silas:** And you let her in.
+
+**Pauline:** I almost said it. "Oh, I just eat in front of the TV, it's easier." But she was standing there holding the dish with both hands, and her hands were shaking a little, eighty-one, and I could see she'd been working up to it. So I said yes. And I took her to the dining room. And I didn't seat her in Walter's chair. I couldn't. I put her in my old spot and I sat in the one next to it. And we ate her chicken and rice. She talked about her husband's mustache the whole time. I talked about Walter's elbows. We laughed so much, Pauline and Rosario, two old widows at an eight-seat table.
+
+**Silas:** And now?
+
+**Pauline:** Tuesdays at her house, Thursdays at mine. She brings dessert to mine, I bring bread to hers. We've got a rule. No TV during supper. Last week we added a third. Another widow from church, Gladys. She cried at the first supper. She said she hadn't eaten at a table with another person in two years. Rosario patted her hand and said, "Pass the bread, dear. Crying's allowed at this table." Walter's chair's still empty. But the table's not.
+
+**What was underneath:** "Oh, I just eat in front of the TV now, it's easier" sounded like a practical widow's harmless habit, and her son was relieved to hear it, but under it was an eight-seat table she couldn't sit at because her husband's chair, its arms worn pale from forty-six years of his elbows, looked at her. Like Silas eating standing at the loom for fifteen years, she was eating with a news anchor because "good evening" from a television was the only greeting in her day.
+
+*Afterward:* Silas's accusers drove him out of his community into fifteen years of solitary meals, and Pauline's isolation came from no single villain but from a life where her children moved across the country and her neighbors stayed behind closed doors until one knocked. Many older people who live alone eat most of their meals alone, and the relief in family members' voices at "it's easier" can keep anyone from asking about the empty chair. Eppie's stool across the table, Rosario's casserole held in shaking hands, "I mean eat it with me, at your table," the rule of no TV during supper and "crying's allowed at this table" show how one knock and one shared plate can turn a TV tray back into a table.
 
 ## Sources:
 
@@ -11415,7 +11494,7 @@ On one side, people argue that landlords should be able to see everything about 
 
 # Family caregivers carrying the work alone
 
-**Emotional energy:** Exhausted and devoted, loving someone through illness with no one helping you carry it.
+**Emotional energy:** Exhausted and devoted, a caregiver saying "I'm managing" so no one looks closer, and friends who stop asking and start showing up.
 
 ## What the report found in one breath:
 
@@ -11464,6 +11543,42 @@ Some people say families should handle caregiving entirely on their own. A fearf
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.
 - [Phone calls that listen and the loneliness they eased](phone-calls-that-listen.md) covers how being listened to eases loneliness.
+
+## Amy Dorrit and Ezinne, who both said they were managing:
+
+*An imagined conversation. In Charles Dickens's Little Dorrit, Amy Dorrit is born inside the Marshalsea, a debtors' prison in London, where her father has been locked up for so many years that he's called "the Father of the Marshalsea." From childhood, tiny, quiet Amy takes care of everyone: she earns money as a seamstress, cooks for her father, finds work for her brother and sister and hides from her proud father how much she does, so he can keep his dignity. People call her "Little Mother." When anyone asks, she says she manages very well. Ezinne Holloway-Brandt is invented. She's fifty and a middle school librarian. For three years she has cared for her husband, Martin, who has ALS, a disease that slowly paralyzes the body. She feeds him, bathes him, turns him at night to prevent bedsores, manages his breathing machine, and still works full-time. When friends ask how she's doing, she says, "I'm managing. It's what you do."*
+
+**Amy:** I learned to manage before I could reach the stove. My mother died when I was eight. My father couldn't leave the prison, and he couldn't bear to know how poor we really were. So I'd go out to sew in great houses, and walk home, and cook his supper, and never let him see I'd been working. "Oh, Father, a friend gave me this." He'd believe it, because he needed to. And everyone said, "What a good little thing." And I said I managed very well.
+
+**Ezinne:** "I'm managing. It's what you do." I say it in the school library to the other teachers, at the grocery store when somebody from church corners me in the cereal aisle with sad eyes. "How's Martin? How are YOU?" "I'm managing. It's what you do." And they nod and say, "You're so strong," and push their cart away. "You're so strong." I hear that once a day.
+
+**Amy:** And what is "managing," under the word?
+
+**Ezinne:** Managing is my alarm going off every two hours all night, to turn him. ALS patients can't turn themselves, and if you don't turn them, they get pressure sores that can get infected and kill them. So every two hours, in the dark, I get up and roll him onto his other side and tuck the wedge pillows. Two a.m., four a.m., six a.m. Then I get up at six-thirty, set up his feeding tube, give him his twelve medications, wash him, dress him, get the home aide settled for the day, and drive to the middle school to check out books to sixth graders. I haven't slept more than two hours in a row in three years. My hands shake sometimes at the circulation desk.
+
+**Amy:** And Martin? Does he know?
+
+**Ezinne:** He knows. That's the cruelest part. He can't move or talk much anymore. He uses a computer that tracks his eyes to type. But his mind is perfect. And at night, when I turn him, I see him watching me in the dark with these sorry eyes. And once he typed on his eye-gaze screen, in that robot voice, "I am so sorry I am doing this to you." And I said, "You're not doing anything, honey. I'm managing." And he typed, "You are lying." And he was right.
+
+**Amy:** My father never let himself know. He would have fallen apart. So I kept it from him, and from everyone. I was small, and quiet, and nobody looked twice at me in the prison yard.
+
+**Ezinne:** Nobody looks twice at a librarian either. That's the thing about "I'm managing." It means "please don't look closer." Because if they look closer, they'll see a woman who hasn't slept in three years, whose own doctor told her in March that her blood pressure's dangerous, who cries in the school book closet between classes. And then they'll either back away, because it's too much, or say "let me know if you need anything," and I'll have to figure out what I need, which I can't, because I need everything. So "I'm managing" is easier for everybody.
+
+**Amy:** Did anyone look closer anyway?
+
+**Ezinne:** Martin's old bowling league. Four guys he bowled with on Wednesday nights for twenty years. Retired guys, sixties, seventies. Big bellies, bowling shirts. One of them, Hal, showed up at our door one Wednesday night in October with the other three behind him on the porch steps. And he said, "Ezinne, we've been talking. You're managing, we know. We're not asking. We read up on it. Wednesday nights, we're taking the overnight. All four of us. We'll turn him every two hours. We'll sit with him, watch the Brewers, play cards. He can play by looking at the cards. You go sleep at your sister's. Eight hours. We won't take no."
+
+**Amy:** They didn't ask what you needed.
+
+**Ezinne:** They didn't ask. They'd figured it out themselves. Hal even brought a printed sheet from the ALS association about turning and the feeding tube. Laminated. And I stood in the doorway in my bathrobe and couldn't say "I'm managing." I just said "okay." That first Wednesday, I drove to my sister's and slept eleven hours. Eleven. I woke up and didn't know where I was. My sister brought me coffee in bed and I cried into it.
+
+**Amy:** And Martin?
+
+**Ezinne:** Martin loves Wednesdays. The guys talk trash to him like nothing changed. They prop his eye-gaze computer up so he can play poker. He wins, a lot, because he can't make a facial expression, they say he's got the perfect poker face. Last Wednesday, Hal texted me at one a.m.: "Turned him. He's asleep. He typed 'tell Ezinne I love her and to sleep in.' So sleep in." I sleep in on Thursdays now. And when people at church ask how I'm doing, I've started saying something different. "Wednesday nights are covered. I need someone for Sundays." Last week, two people signed up.
+
+**What was underneath:** "I'm managing, it's what you do" sounded like the strong, capable answer people expect from a caregiver, and people answered "you're so strong," but under it was a woman turning her husband every two hours for three years, sleeping in two-hour pieces, with shaking hands and dangerous blood pressure, saying "please don't look closer" because if anyone did, she'd have to name what she needed, and she needed everything. Like Amy Dorrit, called Little Mother and praised for managing so well, she hid the cost to protect everyone else.
+
+*Afterward:* Amy Dorrit's father let a child carry his family's survival while pretending not to see, and Ezinne's husband's illness fell on a family where the officials who set long-term care coverage leave most overnight nursing to unpaid spouses, which can cost a caregiver her own health and sleep for years. Praising caregivers as "so strong" and offering "let me know if you need anything" can leave all the work of asking on the person with no strength left to ask. Martin's eye-gaze screen typing "you are lying," Hal and three retired bowlers on the porch with a laminated sheet, eleven hours of sleep at her sister's, a perfect poker face and "I need someone for Sundays" show what it looks like when helpers stop asking and start showing up, and when a caregiver begins naming a specific need.
 
 ## Sources:
 
@@ -17042,7 +17157,7 @@ Source: conversation between Claude and the author of this repository on 15 Dece
 
 # Hearing loss and the shrinking circle
 
-**Emotional energy:** Isolated and quiet, the world growing distant as hearing fades.
+**Emotional energy:** Isolated and quiet, a person nodding along at a table of voices he can't hear, and a grandchild who notices and rebuilds the table.
 
 ## What the trial found in one breath:
 
@@ -17090,6 +17205,38 @@ A careless view holds that hearing loss is just part of aging and nothing needs 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is where to look when food or rent money is gone, with each step kept peaceful.
 - [Phone calls that listen and the loneliness they eased](phone-calls-that-listen.md) covers older adults finding company through being listened to.
 - [Family caregivers carrying the work alone](family-caregivers-carrying-it-alone.md) covers the people who care for older relatives.
+
+## The Aged Parent and Oskar, who both nodded along:
+
+*An imagined conversation. In Great Expectations, John Wemmick's elderly father, whom Wemmick lovingly calls "the Aged," is very deaf. He lives with his son at the little castle in Walworth. When anyone speaks to him, he nods cheerfully and smiles, often without hearing a word. Wemmick has worked out ways to include him: shouting simple phrases, and firing a small cannon every evening at nine o'clock, which the Aged can hear and which delights him, so he cries out, "I heerd him!" Oskar Lindgren-Mensah is invented. He's seventy-nine and a retired high school band teacher, a trumpet player for sixty years. His hearing has faded badly over the past five years. At family dinners, when he can't follow the conversation, he smiles and nods. When his daughter asks if he heard something, he says, "Oh, I'm fine. I just nod along. I get the gist."*
+
+**The Aged:** They'd talk around me, at the table, my John and his friends. Mr. Pip, Miss Skiffins. I'd see their mouths moving. I'd nod. Nod, nod, nod. And smile. "All right, John!" Sometimes they were telling a sad story and I'd be smiling and nodding like a fool. But the cannon! At nine o'clock, John fired the cannon, and the whole castle shook, and I heard it. I heerd him! That was the best moment of every day.
+
+**Oskar:** "I just nod along. I get the gist." That's my cannon. Except I don't have a cannon. I have nodding. Family dinner on Sundays at my daughter Kirsten's house. Nine people, grandkids, the TV on in the next room, the dishwasher running, everybody talking at once. It sounds to me like being underwater at a swimming pool. All mush. Somebody laughs, I laugh. Somebody looks sad, I make my face sad. I get the gist.
+
+**The Aged:** Do you get the gist?
+
+**Oskar:** No. That's the joke. I get maybe one word in five. Last month my grandson Mattias announced he'd gotten into music school. Trumpet. Following his old grandpa. The whole table cheered, and I cheered too, because everybody was cheering. And I didn't know what for. I found out in the car on the way home when my wife told me. My own grandson, following in my footsteps, and I cheered for it without hearing it. Like your smiling at the sad story.
+
+**The Aged:** Why not tell them? That you can't hear?
+
+**Oskar:** Because they'd have to shout. And then everybody's shouting at Grandpa, and the conversation stops so somebody can repeat it slowly, and all the grandkids are rolling their eyes, and I'm the problem. I'm the old man at the table everyone has to work around. So I nod. And here's the other thing. The hearing aids are four thousand dollars. My insurance covers zero. My pension's fine, but four thousand is a lot. So I said to myself, I'll manage. "I get the gist."
+
+**The Aged:** I don't know if I'd have survived without John's cannon. Something every day that I could hear for certain. That I was part of.
+
+**Oskar:** That's the part I miss. Being part of it. I was a band teacher. Forty years. I could hear a second clarinet going sharp in a hundred-piece band from across the gym. And now I sit at my daughter's table watching mouths. And I've started skipping Sundays. "Oh, I'm tired this week." Because it's lonelier to sit at a table full of people you can't hear than to sit home alone with the TV captions on.
+
+**The Aged:** Did anyone notice? Like my John, working out how to reach me?
+
+**Oskar:** Mattias did. The trumpet grandson. Seventeen. He came over on a Saturday, just him, to practice. And while he was warming up, I said something to him, and he answered, and I said, "What?" And he answered again, and I said, "Sorry, what?" And he put his trumpet down and looked at me. And he said, slowly, right to my face, "Grandpa. Did you hear me at dinner? About music school?" And I couldn't lie to him. I shook my head. And he got real quiet. Then he said, "That's why you cheered late."
+
+**The Aged:** What did he do?
+
+**Oskar:** Two things. First, he picked up his trumpet and played the piece he'd auditioned with. Right in my living room. Loud. A trumpet's the one thing I can still hear clear as a bell. Like your cannon. And I cried. Then second, he looked up the hearing aid thing on his phone. He found out that hearing aids can now be bought over the counter, without a doctor, for a few hundred dollars. And a clinic at the university that does free hearing tests. He drove me there himself. Now I've got little gray hearing aids, two hundred and ninety dollars. At Sunday dinner last week, Mattias sat next to me and told the whole table, "New rule. One person talks at a time, and we turn off the TV." Everybody laughed. But they did it. I heard every word. Kirsten told a story about her dog eating a whole birthday cake, and I laughed on time.
+
+**What was underneath:** "Oh, I'm fine, I just nod along, I get the gist" sounded like a cheerful older man's easy shrug about his hearing, but under it was a band teacher who once heard a sharp clarinet across a gym, now cheering at a table without knowing his grandson had gotten into music school, skipping Sundays because a table full of voices he couldn't hear was lonelier than an empty room. Like the Aged smiling through a sad story, nodding kept him at the table in body while shutting him out of every conversation.
+
+*Afterward:* The Aged had a son who invented a cannon so his father could hear one thing every day, and Oskar had a family that loved him but didn't know he was missing four words in five, while insurers who covered nothing toward four-thousand-dollar hearing aids made "I'll manage" feel like the only choice. Hearing loss can shrink a person's circle quietly, because nodding hides it from everyone, including the person doing it. The nine o'clock cannon, Mattias asking "did you hear me at dinner?", the audition piece played loud in the living room, two-hundred-ninety-dollar hearing aids and "one person talks at a time, and we turn off the TV" show how a family can rebuild the table around a person instead of talking around him.
 
 ## Sources:
 

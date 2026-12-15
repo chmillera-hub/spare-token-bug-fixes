@@ -1,6 +1,6 @@
 # Hearing loss and the shrinking circle
 
-**Emotional energy:** Isolated and quiet, the world growing distant as hearing fades.
+**Emotional energy:** Isolated and quiet, a person nodding along at a table of voices he can't hear, and a grandchild who notices and rebuilds the table.
 
 ## What the trial found in one breath:
 
@@ -48,6 +48,38 @@ A careless view holds that hearing loss is just part of aging and nothing needs 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is where to look when food or rent money is gone, with each step kept peaceful.
 - [Phone calls that listen and the loneliness they eased](phone-calls-that-listen.md) covers older adults finding company through being listened to.
 - [Family caregivers carrying the work alone](family-caregivers-carrying-it-alone.md) covers the people who care for older relatives.
+
+## The Aged Parent and Oskar, who both nodded along:
+
+*An imagined conversation. In Great Expectations, John Wemmick's elderly father, whom Wemmick lovingly calls "the Aged," is very deaf. He lives with his son at the little castle in Walworth. When anyone speaks to him, he nods cheerfully and smiles, often without hearing a word. Wemmick has worked out ways to include him: shouting simple phrases, and firing a small cannon every evening at nine o'clock, which the Aged can hear and which delights him, so he cries out, "I heerd him!" Oskar Lindgren-Mensah is invented. He's seventy-nine and a retired high school band teacher, a trumpet player for sixty years. His hearing has faded badly over the past five years. At family dinners, when he can't follow the conversation, he smiles and nods. When his daughter asks if he heard something, he says, "Oh, I'm fine. I just nod along. I get the gist."*
+
+**The Aged:** They'd talk around me, at the table, my John and his friends. Mr. Pip, Miss Skiffins. I'd see their mouths moving. I'd nod. Nod, nod, nod. And smile. "All right, John!" Sometimes they were telling a sad story and I'd be smiling and nodding like a fool. But the cannon! At nine o'clock, John fired the cannon, and the whole castle shook, and I heard it. I heerd him! That was the best moment of every day.
+
+**Oskar:** "I just nod along. I get the gist." That's my cannon. Except I don't have a cannon. I have nodding. Family dinner on Sundays at my daughter Kirsten's house. Nine people, grandkids, the TV on in the next room, the dishwasher running, everybody talking at once. It sounds to me like being underwater at a swimming pool. All mush. Somebody laughs, I laugh. Somebody looks sad, I make my face sad. I get the gist.
+
+**The Aged:** Do you get the gist?
+
+**Oskar:** No. That's the joke. I get maybe one word in five. Last month my grandson Mattias announced he'd gotten into music school. Trumpet. Following his old grandpa. The whole table cheered, and I cheered too, because everybody was cheering. And I didn't know what for. I found out in the car on the way home when my wife told me. My own grandson, following in my footsteps, and I cheered for it without hearing it. Like your smiling at the sad story.
+
+**The Aged:** Why not tell them? That you can't hear?
+
+**Oskar:** Because they'd have to shout. And then everybody's shouting at Grandpa, and the conversation stops so somebody can repeat it slowly, and all the grandkids are rolling their eyes, and I'm the problem. I'm the old man at the table everyone has to work around. So I nod. And here's the other thing. The hearing aids are four thousand dollars. My insurance covers zero. My pension's fine, but four thousand is a lot. So I said to myself, I'll manage. "I get the gist."
+
+**The Aged:** I don't know if I'd have survived without John's cannon. Something every day that I could hear for certain. That I was part of.
+
+**Oskar:** That's the part I miss. Being part of it. I was a band teacher. Forty years. I could hear a second clarinet going sharp in a hundred-piece band from across the gym. And now I sit at my daughter's table watching mouths. And I've started skipping Sundays. "Oh, I'm tired this week." Because it's lonelier to sit at a table full of people you can't hear than to sit home alone with the TV captions on.
+
+**The Aged:** Did anyone notice? Like my John, working out how to reach me?
+
+**Oskar:** Mattias did. The trumpet grandson. Seventeen. He came over on a Saturday, just him, to practice. And while he was warming up, I said something to him, and he answered, and I said, "What?" And he answered again, and I said, "Sorry, what?" And he put his trumpet down and looked at me. And he said, slowly, right to my face, "Grandpa. Did you hear me at dinner? About music school?" And I couldn't lie to him. I shook my head. And he got real quiet. Then he said, "That's why you cheered late."
+
+**The Aged:** What did he do?
+
+**Oskar:** Two things. First, he picked up his trumpet and played the piece he'd auditioned with. Right in my living room. Loud. A trumpet's the one thing I can still hear clear as a bell. Like your cannon. And I cried. Then second, he looked up the hearing aid thing on his phone. He found out that hearing aids can now be bought over the counter, without a doctor, for a few hundred dollars. And a clinic at the university that does free hearing tests. He drove me there himself. Now I've got little gray hearing aids, two hundred and ninety dollars. At Sunday dinner last week, Mattias sat next to me and told the whole table, "New rule. One person talks at a time, and we turn off the TV." Everybody laughed. But they did it. I heard every word. Kirsten told a story about her dog eating a whole birthday cake, and I laughed on time.
+
+**What was underneath:** "Oh, I'm fine, I just nod along, I get the gist" sounded like a cheerful older man's easy shrug about his hearing, but under it was a band teacher who once heard a sharp clarinet across a gym, now cheering at a table without knowing his grandson had gotten into music school, skipping Sundays because a table full of voices he couldn't hear was lonelier than an empty room. Like the Aged smiling through a sad story, nodding kept him at the table in body while shutting him out of every conversation.
+
+*Afterward:* The Aged had a son who invented a cannon so his father could hear one thing every day, and Oskar had a family that loved him but didn't know he was missing four words in five, while insurers who covered nothing toward four-thousand-dollar hearing aids made "I'll manage" feel like the only choice. Hearing loss can shrink a person's circle quietly, because nodding hides it from everyone, including the person doing it. The nine o'clock cannon, Mattias asking "did you hear me at dinner?", the audition piece played loud in the living room, two-hundred-ninety-dollar hearing aids and "one person talks at a time, and we turn off the TV" show how a family can rebuild the table around a person instead of talking around him.
 
 ## Sources:
 

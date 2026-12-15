@@ -1,6 +1,6 @@
 # Awake at 3 in the morning and alone
 
-**Emotional energy:** Restless and lonely, the dark hours when there's no one to talk to.
+**Emotional energy:** Restless and lonely, a person calling himself a night owl because he can't face an empty bed, and a friend who names the fear.
 
 ## What the studies found in one breath:
 
@@ -48,6 +48,42 @@ A careless view holds that a person should just force themselves back to sleep a
 - [After the door closes](after-the-door-closes.md) covers processing a no after reaching out.
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers warmlines and other first steps toward people.
 - [Writing feelings down and why it can help](writing-feelings-down.md) covers putting feelings into words.
+
+## Heathcliff and Ingvar, who both said they were just night owls:
+
+*An imagined conversation. In Wuthering Heights, after Catherine Earnshaw dies, her heartbroken lover Heathcliff can't sleep. For years he wanders the moors at night, and the housekeeper Nelly finds him walking in the dark, or standing at the window in a rainstorm, or pacing his room till dawn, unable to rest. Near the end of his life, he stops eating and sleeping almost entirely, and tells Nelly he's haunted by Catherine's presence everywhere he looks. Ingvar Okeke-Strand is invented. He's forty-four and works from home as a software tester. Since his divorce three years ago, he's been awake most nights until four or five in the morning, playing online games or scrolling videos. When coworkers comment on his three a.m. messages, he says, "Ha, yeah, I'm just a night owl. Always have been."*
+
+**Heathcliff:** The nights were the worst. In the day, there were tasks. Accounts, the farm, Hindley's son to torment. But at night, the house was silent and the wind on the moor was the only voice, and I'd walk out into it. Up past the church, to her grave. I'd stand there with the rain running down my collar. I couldn't lie in a bed. A bed is where you're alone with your thoughts in the dark.
+
+**Ingvar:** "I'm just a night owl." That's my line. Coworkers see I sent a bug report at 3:47 a.m. and in the morning meeting someone jokes, "Ingvar, do you even sleep?" And I laugh and say, "Ha, night owl. Always have been." Which isn't true. I was asleep by eleven every night for fifteen years of marriage. Linnea and I would read in bed, her with a novel, me with my phone, her feet on my shins because she always had cold feet. Lights out at eleven.
+
+**Heathcliff:** Then she left.
+
+**Ingvar:** Then she left. Three years ago. And the first night alone in the apartment, I lay down at eleven out of habit, and I couldn't stand it. The quiet. The other half of the bed flat and cold. No cold feet on my shins. So I got up and turned on my computer. And I've been up till four ever since. Online games, mostly. A dungeon game where you join a team of strangers and fight monsters. I've got a guild. Twelve guys, all over the world. We talk on headsets all night. A guy in Australia, a guy in Brazil. They call me "Vik." We've never seen each other's faces.
+
+**Heathcliff:** And is that company? The voices in your ear?
+
+**Ingvar:** It's something. It's voices. At three a.m., in the dark, with the screen glowing, a guy in Australia saying "Vik, heal me, I'm dying here." It's somebody needing me. But here's the thing nobody says. Half the guys in my guild are like me. Divorced, widowed, laid off. One guy in Brazil, Thiago, his wife died last year. We're all night owls. Ha. We're twelve men who can't lie down in an empty bed.
+
+**Heathcliff:** I walked the moor and talked to the dead. You fight monsters and talk to strangers.
+
+**Ingvar:** Yeah. And I sleep from five a.m. till noon, then work on four hours of sleep. My eyes burn. My doctor said my blood pressure's up. I eat cereal at two a.m. I haven't seen the sun rise as a morning person in three years. I see it at the end of my night. Through the blinds. The birds start and I think, okay, now I can sleep, because the world's awake and I'm not alone in it anymore.
+
+**Heathcliff:** That's the truth of it. You sleep when the world wakes, because then you're not the only one alive.
+
+**Ingvar:** That's exactly it. I'd never said it like that.
+
+**Heathcliff:** Did anyone see through the "night owl"?
+
+**Ingvar:** Thiago did. The guy in Brazil. One night at three-thirty, after a raid, after everybody logged off, he stayed on the headset. And he said, "Vik. Can I ask you something real? Are you a night owl, or are you scared of the bed?" And I didn't say anything for a long time. Just his breathing on the headset. And then I said, "Scared of the bed." And he said, "Me too. Since Ana died. I sleep on the couch. I haven't been in our bedroom in nine months." Two grown men, eight thousand miles apart, saying they're scared of their beds.
+
+**Heathcliff:** And then?
+
+**Ingvar:** We made a deal. Thiago's idea. Every night at eleven my time, we get on the headset. Not to play. Just to talk. Ten minutes. And then we each go lie down. In the bed. With the headset on, if we want. And we just say goodnight. "Goodnight, Vik." "Goodnight, Thiago." The first week, I'd lie there with the headset on, listening to him breathe in Brazil, till I fell asleep. Now I sleep at midnight most nights. I still play with the guild on weekends. But I told them the truth too, one Saturday. "I'm not a night owl. I've been lonely." Three other guys said "same." Now four of us do the eleven o'clock goodnight.
+
+**What was underneath:** "Ha, yeah, I'm just a night owl, always have been" sounded like a quirky personality trait, but under it was a man who'd slept at eleven for fifteen years beside a wife with cold feet, and who now couldn't lie down in a half-empty bed, so he stayed up fighting monsters with strangers until the birds started and the world was awake enough that he wasn't the only one alive. Like Heathcliff pacing the moor rather than lie in the dark with his thoughts, the night owl was grief that couldn't face the bed.
+
+*Afterward:* Heathcliff's grief drove him onto the moors every night until it killed him, and Ingvar's divorce left him awake until dawn, his blood pressure rising and his eyes burning on four hours of sleep. Many people who live alone after a loss find the night hours the loneliest of the day, and games and scrolling can fill the dark with voices while keeping the real fear unspoken. Thiago's "are you a night owl, or are you scared of the bed?", the ten-minute goodnight at eleven, lying down with a friend's breathing in the headset, and three guild members answering "same" show how naming the fear can lead a person back to sleep.
 
 ## Sources:
 
