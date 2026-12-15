@@ -2,6 +2,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 147: four conversations about hiding a car, refusing help, an echo of friends and "they meant well":
+
+- **"I'm in between apartments" can hide a person sleeping diagonally in a hatchback:** a barista did her makeup under the grocery store's buzzing bathroom light at five every morning, and the secret she guarded most wasn't the car but that nobody at the café knew, since the café crew was her whole social world.
+- **The best help sometimes protects a person's secret along with their body:** an older coworker who saw the sunshades offered a basement room at two hundred a month "when you can pay it" and promised nobody at work would know, which let her keep both a locked door and her place at Tuesday trivia.
+- **"Don't worry about me, I'm good" can be a wall against a much bigger fear:** a seventy-six-year-old slept in his winter coat for three months under a landlord's sixty-two-degree thermostat, because saying yes to a neighbor's blanket felt like the first step toward a call to his son and a room with a curtain down the middle.
+- **An anonymous gift can reach someone too frightened to accept help directly:** an unsigned space heater and a thermos of soup marked "from a friend" let him get warm without admitting anything, and he recognized the giver weeks later by the squeeze of lemon in the soup.
+- **Hundreds of friends can turn out to be an echo:** a woman whose birthday drew a hundred and forty posts sat on her kitchen floor at two in the morning after her grandmother died, scrolling seven hundred contacts without finding one person to tell about her grandmother's hands smelling of lotion and onions.
+- **A plain, brave ask can turn an acquaintance into a bosom friend:** saying at a coworker's desk "I have a lot of friends but not that kind, would you get dinner with me and let me talk about her?" led to pad thai until closing time and someone who picks up at two in the morning.
+- **"They meant well" can protect the adults while making the child swallow "nobody wanted me":** a lineman raised on a laundry room cot beside a clicking water heater had said "it was fine" for forty years, until a wedding planner asked who should sit in his front row and he couldn't name one person.
+- **Someone may be waiting for you to stop saying "fine" before they dare to offer more:** his fiancée's mother had wanted to sit on the groom's side for weeks and was afraid to ask, and now a cream card with gold letters reading "Mother of the Groom" waits on that seat.
+
 ## Run 146: four conversations about tame words over grief, money shame, a lonely wall and a mother's hunger:
 
 - **"Let me know if you need anything" puts all the work on the person least able to do it:** a father back at his cubicle four days after burying his three-year-old heard the phrase from four coworkers, answered "doing okay" every time, and watched their relief as they walked away, because grief made the knock on their door impossible.

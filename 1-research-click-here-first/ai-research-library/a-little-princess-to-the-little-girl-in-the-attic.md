@@ -64,4 +64,40 @@ Miss Minchin, who starved a child as punishment while running a school for wealt
 
 If you're cold or hungry, food banks, meal programs, community fridges, shelters, and 211 can point to help, though 211 may say there's no room; a hospital emergency room is warm and open all night, and saying plainly "I'm cold and I haven't eaten" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket, a meal, or a referral, can help. If you know someone struggling, bringing food with a note that says "from a friend" might mean more than you'll ever know.
 
+## Sara Crewe and Gustavo, who both woke up to a gift from a friend:
+
+*An imagined conversation. In A Little Princess, Sara Crewe, starving and cold in her attic room, falls asleep one night and wakes to find the room transformed: a blazing fire in the grate, a brass kettle hissing on the hob, a thick crimson rug, cushioned chairs, a hot supper laid out on a little table, and warm soft blankets on her bed. A card says, "To the little girl in the attic. From a friend." She puts her face down on the page and bursts into tears. The gifts were carried over the rooftops by Ram Dass, the servant of the rich man next door. Gustavo Lindqvist-Okoye is invented. He's seventy-six and a retired upholsterer, and he lives alone in a drafty upstairs apartment of a two-family house. For three winters, whenever his downstairs neighbors offered help, he said, "Don't worry about me, I'm good."*
+
+**Sara:** I thought I was dreaming. I touched the rug. It was warm and soft, and I said out loud, "It's real. It must be." And I held my hands to the fire, and the kettle was singing, and there was hot tea and buttered toast and muffins. And the card. "From a friend." I didn't know who. I didn't know who in this whole cold world thought of me as someone to have a friend.
+
+**Gustavo:** Mine was on my doorstep. February. Nine degrees outside. A brand-new space heater in a box, the oil-filled kind that's safe to leave on overnight. And a thermos of chicken soup with rice, still steaming when I unscrewed the lid. And a card in block letters: "FOR THE MAN UPSTAIRS. FROM A FRIEND." I stood there in my slippers in the doorway with the cold creeping up the stairs and I couldn't move.
+
+**Sara:** You'd been cold.
+
+**Gustavo:** My landlord keeps the heat at sixty-two. Says it's in the lease. I'd been wearing my winter coat indoors since November. Sleeping in it. Two pairs of socks and a knit cap. I'd boil water on the stove just to hold my hands over the steam. My fingers, from forty years of upholstery, the joints swell up in the cold, and I couldn't button my shirt some mornings. I'd go back to bed in the coat.
+
+**Sara:** And when your neighbors asked?
+
+**Gustavo:** "Don't worry about me, I'm good." Every time. The young couple downstairs, the Haddads. She's a nurse. He teaches middle school. She'd catch me at the mailbox. "Mr. Gustavo, is it warm enough up there? We have an extra blanket." "Don't worry about me, I'm good." He'd offer to shovel my walk. "Don't worry about me, I'm good." I must have said it fifty times.
+
+**Sara:** Why? If you were so cold?
+
+**Gustavo:** Because if I say yes once, I'm the old man upstairs who needs help. And then they start checking on me. And then they talk to my son in Seattle. And then my son says it's time for "a facility." That's the word. Facility. My friend Ernesto went into a facility in 2021. I visited him there. A room with a curtain down the middle and a TV bolted to the wall and a roommate who yelled all night. He was dead in eight months. So "I'm good" isn't a polite phrase for me. "I'm good" is the wall between me and that curtain.
+
+**Sara:** So the friend gave you warmth without asking you to say you needed it.
+
+**Gustavo:** That's exactly what it was. If they'd knocked and said, "We bought you a heater," I'd have said "I'm good, take it back." But the card just said "from a friend." No names. No questions. No admitting anything. I could just carry it inside and plug it in. And I did. I sat in front of it that night with the soup, in my undershirt, no coat, for the first time since November. I cried into the thermos lid.
+
+**Sara:** I didn't learn for a long time who my friend was. It was Ram Dass, carrying everything over the slates in the dark, and his master, Mr. Carrisford, who'd been searching for me without knowing it.
+
+**Gustavo:** I figured it out by the soup. Mrs. Haddad's soup has that little squeeze of lemon. I didn't say anything for a week. Then one morning I knocked on their door with a footstool I'd reupholstered for them, dark green velvet, the best tufting I've done in years. And I said, "Thank you for the heater. And the soup. You put lemon in it." And she started laughing, and said, "We didn't know how else to do it. You always said you were good." And I said, "I wasn't good. I'm better now. Please don't call my son."
+
+**Sara:** Did they?
+
+**Gustavo:** No. They didn't. Now on Sundays I eat dinner downstairs with them. And when I'm cold I tell them I'm cold. It's a strange thing to say at seventy-six. "I'm cold." Three words. Took me three winters.
+
+**What was underneath:** "Don't worry about me, I'm good" sounded like a proud old man's polite refusal, but under it was a retired craftsman sleeping in his winter coat, and under that was terror that admitting need would lead to a phone call to his son and a room with a curtain down the middle. An anonymous gift worked where every direct offer had failed, because it let him accept warmth without saying the words he feared.
+
+*Afterward:* Gustavo's landlord chose to keep the heat at sixty-two degrees while an elderly tenant with swollen joints slept in his coat for three months, which can lead to falls, pneumonia and hypothermia in an older person. Fear of losing independence to "a facility" teaches many older people to answer every offer with "I'm good," which leaves them cold and alone behind a polite wall. Ram Dass's rooftop gifts and the Haddads' unsigned heater and lemon soup show a way to help someone too frightened to say yes, and Gustavo's green velvet footstool and "please don't call my son" show how trust can grow once the help arrives without strings.
+
 Source: Frances Hodgson Burnett, A Little Princess (1905), chapters 14, 15 and 16, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](source-texts/a-little-princess.txt).

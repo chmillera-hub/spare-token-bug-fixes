@@ -58,4 +58,40 @@ Not everyone finds their Diana on the first try, and many people live where it f
 
 Someone could read Anne's longing as childish, something to grow out of. Anne's whole life in the novel argues the opposite, since her deep friendships with Diana, Matthew, and eventually Marilla give her the security she never had. Someone could also read Marilla's warning as approval of conditional friendship. The novel shows Mrs. Barry's harsh judgment causing real pain to two innocent girls, and shows the friendship surviving because the girls' hearts held firm.
 
+## Anne Shirley and Renée, looking for a bosom friend:
+
+*An imagined conversation. When Anne Shirley arrives at Green Gables in Anne of Green Gables, almost the first thing she asks Marilla is whether she'll ever have a "bosom friend" in Avonlea. Marilla doesn't know what she means. Anne explains: an intimate friend, a really kindred spirit, to whom she can confide her inmost soul. She's dreamed of meeting her all her life, and she has never had one, so she used to talk to her own reflection in a glass bookcase door and to an echo in a valley. Renée Okafor-Brandt is invented. She's thirty-two and works as a social media coordinator for a chain of furniture stores. She has 2,300 followers on her personal account and a calendar full of brunches, and when people ask about her life, she says, "I have so many friends, I'm so lucky."*
+
+**Anne:** I asked Marilla almost before she'd taken off my hat. Would I ever have a bosom friend? And she said "a what?" And I had to explain. Not a friend you play with. A friend you can tell your inmost soul. The deepest room in you, the one with the door you never open.
+
+**Renée:** If you'd asked me a year ago, I'd have laughed at "bosom friend." Sounds like a Victorian cross-stitch. I'd have said, I've got tons of friends. Brunch girls. Work friends. The spin class group. College people. Group chats for all of them. My birthday last year, a hundred and forty people posted on my wall. A hundred and forty. I screenshotted it.
+
+**Anne:** A hundred and forty! I'd never had one. I had Katie Maurice, the girl in the bookcase door. My own reflection. I'd talk to her for hours. And Violetta, the echo in the valley. I'd call out to her and she'd call back my own words.
+
+**Renée:** *(quiet for a moment)* That's what the hundred and forty felt like. An echo. I realized it in March. My grandmother died. The one who raised me most summers. And I posted about it. Black and white photo, nice caption. Two hundred and twelve likes. Ninety comments. "So sorry for your loss 🙏." "Sending love ❤️." "Thinking of you." And that night, I was sitting on my kitchen floor at two in the morning with my back against the dishwasher, and I scrolled through my contacts looking for someone to call. Seven hundred and some contacts. And I couldn't find one person I could call at two in the morning and cry to about my grandma's hands.
+
+**Anne:** Her hands?
+
+**Renée:** She had these hands that smelled like Jergens lotion and onions. She'd braid my hair on her porch and her hands would smell like that. I wanted to tell someone about the Jergens and the onions. That's all. And I scrolled through seven hundred names and every one of them felt like a person who'd say "I'm so sorry 🙏" and then not know what to say next. Brunch friends. Friends of the brunch. Not friends of the soul.
+
+**Anne:** Did you find anyone?
+
+**Renée:** I called nobody. I sat on the floor until the dishwasher's dry cycle finished and the clicking stopped. Then I went to bed. And the next morning at the office I said "I'm good, thanks, it was her time" to four people who asked. That's when I knew. I had a hundred and forty birthday wishes and nobody to tell about the Jergens.
+
+**Anne:** When I met Diana Barry, I asked her right in her mother's garden. I said, "Oh, Diana, do you think you can like me a little, enough to be my bosom friend?" And we swore an oath, holding hands over the garden path.
+
+**Renée:** You just asked her? First day?
+
+**Anne:** First day. Why wait? I'd waited all my life.
+
+**Renée:** I did something like that. Not first day. But I did it. There's a woman at work, Nkechi, in the accounting department. We'd talked maybe five times. Once in the elevator she said her dad had died the year before, and she'd said it in a way that sounded real, not polished. So a few weeks after my grandma died, I went to her desk and said, "This is going to sound weird. My grandmother died in March and I don't have anyone I can talk to about it for real. I have a lot of friends but not that kind. Would you get dinner with me and let me talk about her?" And Nkechi looked at me for a second and said, "That doesn't sound weird. That sounds like the bravest thing anyone's said to me at this job. Thursday?"
+
+**Anne:** Did you tell her about the hands?
+
+**Renée:** I told her about the Jergens and the onions over pad thai. She told me about her dad's laugh, how it sounded like a car that won't start. We closed the restaurant. Now we get dinner every Thursday. She's the only person I've ever called at two in the morning. Twice. She picked up both times.
+
+**What was underneath:** "I have so many friends, I'm so lucky" sounded like a happy, well-connected woman's description of her life, but under it was a woman on her kitchen floor at two in the morning, scrolling past seven hundred contacts without finding one person to hear about her grandmother's hands. A hundred and forty birthday posts turned out to be an echo, like Anne's Violetta in the valley, calling her own words back to her.
+
+*Afterward:* Platform designers who choose to count friends, followers and likes create a measure of connection that can grow into the hundreds while the number of people a person can call at two in the morning stays at zero. Workplaces where "I'm good, it was her time" is the expected answer to grief keep people from finding each other. Anne's oath in the garden and Renée's sentence at Nkechi's desk, "I have a lot of friends but not that kind, would you get dinner with me and let me talk about her?", show the plain, brave ask that turns an acquaintance into a bosom friend.
+
 Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 8, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, and the full text sits in [source-texts/anne-of-green-gables.txt](source-texts/anne-of-green-gables.txt).

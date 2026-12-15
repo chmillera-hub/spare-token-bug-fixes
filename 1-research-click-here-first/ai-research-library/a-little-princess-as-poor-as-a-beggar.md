@@ -74,4 +74,36 @@ If you're a child and you're worried that someone you love doesn't have enough f
 
 If you're an adult and a child has asked you Lottie's question about someone, or about your own family, you can answer truthfully in words the child can hold, and tell them what is being done, so they don't have to keep climbing the stairs alone to find out.
 
+## Sara Crewe and Corinne, who both said they had a place to live:
+
+*An imagined conversation. In A Little Princess, after Sara Crewe loses her fortune, the littlest girl at the school, four-year-old Lottie, grabs her hand with tearful round eyes and asks whether Sara is as poor as a beggar now. Sara answers bravely that beggars have nowhere to live, and she has a place to live in. The place is a freezing attic room with a lumpy bed and rats in the walls. Corinne Adeyemi-Strand is invented. She's twenty-nine and works as a barista at a busy café near a university, pulling espresso shots from six in the morning. For four months she has been sleeping in her hatchback in the parking lot of a twenty-four-hour grocery store, and when coworkers ask where she lives now, she says, "I'm in between apartments, staying with friends."*
+
+**Sara:** Lottie squeezed my hand so tight. She was so little, and her face was crumpling, and I couldn't let her think I was a beggar. So I said, "I have a place to live in." And it was true, in a way. I did have the attic. Ice on the inside of the window in the mornings. The rat I named Melchisedec. A bed so stiff I'd wake with the slats printed on my back.
+
+**Corinne:** "I'm in between apartments." I've said it so many times it doesn't even sound like a lie to me anymore. My manager asked when I needed to update my address for payroll. "I'm in between apartments, staying with friends, I'll update it soon." The regulars ask what neighborhood I'm in. "Oh, I'm kind of floating right now." Floating. Like it's a fun phase. Like I'm a girl in a movie with a backpack.
+
+**Sara:** What's it like, the car?
+
+**Corinne:** It's a 2009 hatchback, so I can fold the back seats down and almost stretch out if I lie diagonal. I've got a sleeping bag rated to twenty degrees and two blankets and a pillow from the dollar store. The windows fog up from my breath by midnight. I put sunshades in them so nobody can see in. I park under the one light in the grocery lot that's not burned out, near the cart return, because security drives by every two hours and if you're under a light they figure you're a night-shift worker. I wake up every time the security car's headlights sweep across the sunshade.
+
+**Sara:** And in the morning?
+
+**Corinne:** I go in the grocery store at five and use the bathroom. Brush my teeth, wash my face, put on deodorant, and do my makeup in that mirror with the buzzing light over the sink. Then I drive to the café and put on my apron and I'm the cheerful girl who knows everybody's order. Oat milk cortado, extra hot. Large drip with room. Nobody knows. That's the thing I protect most. Not the car. That nobody knows.
+
+**Sara:** Why does nobody knowing matter so much?
+
+**Corinne:** Because the café is the only place where I'm still a regular person. If my coworkers find out, I turn into the homeless girl. They'll look at me different. They'll be nice in that careful way, or they'll worry I smell, or my manager might think I'm a liability. The café is my friends. My whole social life is the break room and the Tuesday trivia night we do at the bar after close. If I'm the homeless girl, maybe I'm not invited to trivia anymore. Maybe they're just weird around me. So the car is something I can survive. Losing the café people, I don't know if I can.
+
+**Sara:** I pretended the attic was a Bastille prison, and I was a prisoner who would escape. Pretending helped. But Becky knew. She lived in the next attic. We'd knock on the wall to each other. I didn't have to pretend with her.
+
+**Corinne:** Somebody knew. Desmond, the other opener. He's fifty-something, ex-Navy, quiet. One morning in November he got to the café early and saw me pulling out of the grocery lot at five-fifteen with the sunshades still in my windows. He didn't say anything that day. The next morning, he was waiting for me behind the café when I got there, holding two coffees. He said, "I saw the sunshades. You don't have to tell me anything. My daughter lived in her car for a while in 2019. I've got a basement room with a door that locks and a bathroom down there. Two hundred a month, which I'll take when you can pay it. Nobody at work has to know."
+
+**Sara:** Nobody at work has to know.
+
+**Corinne:** That's what got me. He knew that the secret mattered as much as the bed. He let me keep my dignity at the café while giving me a door that locks. I cried into the to-go lid. Then I moved in that weekend. It's a basement room with a little window at ground level, and I can see the feet of people walking by. I sleep straight, not diagonal. Last Tuesday at trivia, he and I were on the same team, and we won on a question about submarines, and nobody at the table had any idea that he's the reason I'm sleeping in a bed.
+
+**What was underneath:** "I'm in between apartments, staying with friends" sounded like an ordinary, even breezy phrase, but under it was a woman sleeping diagonal in a hatchback under the grocery lot's one working light, and under that was the fear that the café crew, her only friends, would treat her differently if they knew. Desmond understood that she needed both a locked door and a kept secret, and he offered both in one sentence.
+
+*Afterward:* Miss Minchin chose to move a grieving child into a freezing attic with rats in the walls, and in Corinne's story the landlords and owners who set rents beyond what a full-time barista earns choose to push working people into cars, where they sleep in sleeping bags under parking lot lights and wake every two hours to security headlights. People living in cars often hide it because the label "homeless" can cost them the relationships they still have, which adds loneliness on top of the cold. Desmond's two coffees, his basement room at two hundred a month payable "when you can" and his promise that nobody at work had to know show a kind of help that protects both the body and the person's place among friends.
+
 Source: A Little Princess, by Frances Hodgson Burnett (1905), chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/a-little-princess.txt).

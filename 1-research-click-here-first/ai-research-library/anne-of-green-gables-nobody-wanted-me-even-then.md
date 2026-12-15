@@ -59,4 +59,40 @@ If you're in foster care or a group home and something is wrong, you can tell yo
 
 If you're an adult with room in your life, foster care agencies can tell you what's involved in fostering, and mentoring programs for young people in care can match you with a teenager who needs one steady person.
 
+## Anne Shirley and Byron, who both said everyone meant well:
+
+*An imagined conversation. Early in Anne of Green Gables, Anne tells Marilla the story of her life: her parents died of fever when she was three months old, and nobody wanted her. She was taken in by Mrs. Thomas, who had a drunken husband and made Anne look after her children, then by Mrs. Hammond, who had three sets of twins for Anne to mind, then sent to an orphan asylum that was already overcrowded. Marilla asks whether those women were good to her. Anne stammers that they meant to be, and when people mean to be good to you, you don't mind very much when they're not quite always. Byron Achebe-Lindqvist is invented. He's forty and works as a lineman for the electric company, climbing poles in ice storms. Between the ages of six and seventeen he was raised in turn by his grandmother, an aunt and an uncle. He's getting married in June, and the wedding planner just asked who should sit in the front row on the groom's side.*
+
+**Anne:** Marilla asked me if those women were good to me. And I said, "Oh, they meant to be." And I meant it. Mrs. Thomas meant to be good. She was just tired, and her husband drank, and I was an extra mouth. I minded the babies and rocked them and was glad to have a place.
+
+**Byron:** That's my exact sentence. "They meant well." I've said it my whole life. Grandma took me in when my mom left, and she meant well, but she had emphysema and she was in the hospital half the time. Then my aunt Lorraine took me at nine, and she meant well, but she had four kids of her own and a two-bedroom, so I slept on a cot in the laundry room next to the water heater. It'd click on in the night. Then my uncle at thirteen. He meant well. He worked nights and I mostly raised myself on microwave burritos. Everybody meant well. That's what I say.
+
+**Anne:** And you don't mind very much.
+
+**Byron:** That's what I always say I feel. "I don't mind. They did their best." People ask me about my childhood and I say, "It was fine. I moved around some. Everybody meant well." And they say "that's good," and we move on. Real easy. Small sentence. Nobody digs.
+
+**Anne:** What made you dig?
+
+**Byron:** The wedding planner. She's very nice. She had a little tablet with a seating chart, and she said, "And for the front row on the groom's side, who are we seating? Parents, grandparents?" And my fiancée, Siobhan, she looked at me. And I opened my mouth to say something easy, and nothing came out. Grandma's dead. My aunt and I talk at Christmas. My uncle's in Arizona and I haven't seen him in six years. My mom, I don't know where she is. And I sat there in that planner's office with the little cake samples on the table and I couldn't name one person who'd been mine.
+
+**Anne:** Nobody wanted me even then. It seems to be my fate. That's what I told Marilla about being sent away again.
+
+**Byron:** That's it. That's the sentence under "they meant well." Nobody wanted me even then. I've never said it out loud. Not once in forty years. Because if I say it, it sounds ungrateful. My grandma had emphysema and took me anyway. Lorraine had four kids and took me anyway. So I'm supposed to be grateful. And I am. But the laundry room cot. The water heater clicking at night. I was nine and I knew nobody had picked me. They just couldn't say no.
+
+**Anne:** Marilla and Matthew picked me. Even though they'd asked for a boy. Matthew decided before Marilla did. He wanted me.
+
+**Byron:** Siobhan's family picked me, I think. That's what I'm figuring out. Her mom, Maureen, has called me "son" since the second Thanksgiving. I didn't even notice it at first. And her dad taught me to fish, at thirty-four, which is a weird age to learn to fish, and he never once made it weird. After the planner's office, Siobhan and I sat in the truck and I told her all of it. The cot, the water heater, "nobody wanted me." I'd never said that last part. And Siobhan said, "My mom wants to sit in the front row on your side. She asked me last week. She was afraid to ask you."
+
+**Anne:** She was afraid to ask you?
+
+**Byron:** She was afraid I'd think she was overstepping. Everybody was being careful around me. Because I was always saying "it was fine." And so the one person who wanted to sit in my front row was waiting for me to stop saying "fine."
+
+**Anne:** What did you do?
+
+**Byron:** I called Maureen from the truck. I said, "I heard you want to sit on my side." And she started crying, and I started crying, and Siobhan was crying in the driver's seat. And I said, "Yes. Please. Sit in my front row." In June, there'll be a card on that seat that says "Mother of the Groom." I picked it out myself. Cream colored, gold letters.
+
+**What was underneath:** "They meant well, it was fine" sounded like a grateful, settled adult's summary of a rough childhood, but under it was a nine-year-old on a cot beside a clicking water heater who knew nobody had chosen him, and the fear that saying "nobody wanted me" out loud would sound ungrateful. Saying it once, in a truck outside a wedding planner's office, uncovered a woman who'd been waiting to be invited to his front row.
+
+*Afterward:* Anne's caretakers and Byron's relatives took in a child they could barely afford to keep, and the officials who run child welfare without enough support for kinship caregivers, such as money for a bed, help for a grandmother with emphysema or a social worker who visits, leave children passed from house to house on cots and burritos. "They meant well" protects the adults' reputations and teaches the child to swallow the deeper sentence, "nobody wanted me." Matthew deciding he wanted Anne, Maureen calling Byron "son" and the cream card with gold letters reading "Mother of the Groom" show what it looks like when someone finally chooses the child, even when the child is forty.
+
 Source: Anne of Green Gables, by L. M. Montgomery (1908), chapters 3 and 5, quoted from the [plain-text copy in the source texts folder](source-texts/anne-of-green-gables.txt).
