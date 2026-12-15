@@ -4,6 +4,16 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 185: two new Gutenberg reflections about coins for company and a window at dawn:
+
+- **When people betray you, objects that can't betray you can take over the job of companionship:** Silas Marner, framed by his closest friend and cast out by his chapel, came to feel his gold coins were conscious of him and drew them out at night to enjoy "their companionship," his life narrowing into desire and satisfaction with no relation to any other being.
+- **Watching balances at night can stand in for the people who hurt you:** an imagined credit union worker falsely accused by her best friend of nine years watched her bank apps for an hour each night and said "I just like knowing my numbers, it's peaceful."
+- **Being useful to one person can feel safer than asking for closeness, and closeness can grow from it:** an old neighbor knocked with a flashlight about his shut-off power, she fixed his bills, found charges he never agreed to, and now does the building's statements at Sunday supper for pierogi.
+- **Grief allowed to be felt in full can turn outward by morning:** Dorothea Brooke lay sobbing on the floor all night believing she had lost the man she loved, then asked what she should do that very day if she could hold her pain still and think of the others involved.
+- **Opening the curtains can show a person she is one heartbeat among many, not a spectator above them:** Dorothea saw a man with a bundle and a woman with a baby at dawn and knew she could neither watch that life from her comfortable shelter nor hide her eyes in complaining.
+- **Late-night disaster scrolling can be a way of not feeling a grief closer to home:** an imagined woman whose husband left her scrolled floods and evictions until three a.m. saying "there's nothing anyone can do," until a video of a mother in a car twenty minutes away made her cry for the first time in eight months.
+- **Asking the people already doing the work what they need turns a spectator into a neighbor:** she asked a church office, took Tuesday nights with the children and Saturday breakfasts for families in cars, and helped the mother from the video move into an apartment.
+
 ## Run 184: two new Gutenberg reflections about an emperor's invisible clothes and a father in prison:
 
 - **A crowd can praise what isn't there because each person is alone with the fear of being the only fool:** in Andersen's "The Emperor's New Clothes," the faithful old minister stared at empty looms and thought "I will never confess that I could not see the stuff," and every compliment made the next person more afraid to say what they saw.
