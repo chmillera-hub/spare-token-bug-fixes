@@ -2,6 +2,18 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 144: four Christmas Carol conversations about stolen hours, a golden idol on a phone, debt collectors and a ledger turned into a chain:
+
+- **Wage theft trains a worker's whole body into fear:** Bob Cratchit reached for a ruler when Scrooge jumped off his stool, and a dishwasher learned to hear a boss's tasseled loafers through the kitchen door after nine years of having her time card punched out three hours early every night.
+- **Saying out loud that stolen hours were real can mean as much as the money:** a new restaurant owner printed the security camera timestamps and wrote a check for part of nearly forty thousand dollars taken, and the dishwasher said it was the first time anyone confirmed she wasn't crazy.
+- **A golden idol now glows green and red on a phone beside a person in bed:** Belle watched Scrooge's eyes start counting while he held her hand, and a teacher watched her husband's face tighten and soften with trading-app colors while their five-year-old waited with her arms in the air after her first flip.
+- **The idol always speaks in the voice of "it's for us":** both men insisted their chasing was for the family while the family's savings and attention drained away, and a husband's phone buzzed in the middle of his wife asking whether he'd still love her.
+- **A small wooden box by the door can be the start of a way back:** putting the phone in the box until a child fell asleep went from twenty minutes to three hours and a blanket fort, and under the idol there was a frightened man admitting on a cold back step that he'd lost too much to stop.
+- **Debt collection can reach children directly and teach them to price every meal:** a collector told a twelve-year-old to tell his father about the money he owed, and the boy began asking at dinner how much the chicken cost.
+- **The relief of a debt erased shows up in the body:** a roofer felt phantom phone buzzes in his leg for four years, then slept nine hours straight the night a charity mailed a letter saying sixty-three thousand dollars had been forgiven, and his son asked for the good cereal.
+- **People who make life-and-death rules from conference rooms never have to stand at the doors where the rules land:** a retired executive who set a five-days-late eviction rule in a hotel ballroom slideshow learned from his grandson at Thanksgiving that a family from one of his old complexes was sleeping in a minivan, while the gravy boat dripped onto the tablecloth.
+- **A powerful person can begin to look up by sitting where the harm happens:** the retired executive funds free lawyers in eviction court and sits in a folding chair at the back every Tuesday, watching one family at a time keep its door.
+
 ## Run 143: four Christmas Carol conversations about the boy left behind, the door circled a dozen times, rationed medicine and the cold sandwich:
 
 - **A child left behind learns sentences that follow them into adulthood:** a boy who sat on a group home staircase counting car doors every Christmas Eve still tells himself at twenty-nine "at least you're not on the stairs anymore," while his apartment on Christmas morning feels like a bigger staircase.

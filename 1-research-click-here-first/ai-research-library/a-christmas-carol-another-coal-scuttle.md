@@ -66,4 +66,38 @@ Scrooge always had the power to raise the wage, buy the coal, and feed the famil
 
 If someone with power over your livelihood has treated you harshly, you deserve fair pay and warm rooms now, not after a miracle. Talking with coworkers and asking together can be safer than asking alone, though speaking up can put a job at risk, so knowing where food and shelter help is available, through food pantries or 211, if the job is lost can help you choose safely.
 
+## Bob Cratchit and Teodora, two workers who flinched at the boss's voice:
+
+*An imagined conversation. Bob Cratchit is Scrooge's clerk in A Christmas Carol. He copies letters in a cold little cell that Scrooge calls the Tank, with a fire so small it looks like one coal, and he's afraid to ask for more coal because Scrooge has threatened to fire him. On the morning after Christmas, Bob arrives eighteen and a half minutes late. Scrooge growls that he won't stand for it any longer, jumps off his stool and jabs Bob in the waistcoat so sharply that Bob staggers. Bob is so frightened he reaches for a ruler. Then Scrooge says he's going to raise Bob's salary, and tells him to buy another coal scuttle before he dots another i. Teodora Benítez-Holm is invented. She's forty-five and has washed dishes in a steakhouse kitchen for nine years. Her forearms are pink and pruned from the hot water, and she ties her hair up in a red bandana. For years the old owner paid her for forty hours a week while she worked fifty-five.*
+
+**Bob:** When he jumped off that stool, I thought, that's it. Eighteen and a half minutes late, after the one day of the year I'd spent with my family. My heart went like a rabbit's. I could feel the cold ink stand under my hand. And I reached for the ruler, I'm ashamed to say. I had some idea of knocking him down and calling the people in the court for help.
+
+**Teodora:** I know that rabbit heart. For nine years I knew it every time Mr. Galloway's shoes came through the kitchen door. Black loafers with tassels. You can hear tassels, if you're listening for them. Little flaps. Every dishwasher in that kitchen learned to listen for tassels.
+
+**Bob:** What would he do?
+
+**Teodora:** Mostly he'd look at the clock. That's all. He'd stand by the dish pit in his tassels and look at the clock on the wall, the one with the beer company logo, and then look at me. And I'd scrub faster. Because I knew what the clock meant. My time card said I clocked out at ten. I never left before one. He'd punch my card out himself at ten, every night, with his own thumb, and say, "Finish up, Teo." Three hours a night for nine years. I did the math once on a napkin. It came to almost forty thousand dollars.
+
+**Bob:** Fifteen shillings a week. That's what I had. Fifteen shillings and the one coal in the Tank. I'd sit there in my white comforter wrapped around my neck because I couldn't afford a greatcoat, and try to warm my hands at the candle. My fingers would go stiff and the letters would wobble on the page.
+
+**Teodora:** I've got arthritis in both thumbs now. Forty-five. The doctor said it's from the water. Hot water and the spray nozzle, twelve hours a night. I hide it from my kids when I open jars. I hand the pickle jar to my son and say "you open it, you're strong," like it's a game.
+
+**Bob:** And then the master changed.
+
+**Teodora:** Mr. Galloway sold the restaurant last year. The new owner is a woman named Mrs. Achebe. First week, she called me into the office. The office. Nobody from the dish pit ever went to the office unless they were getting fired. I wiped my hands on my apron about fifty times walking down that hallway. My bandana was soaked. I sat down and I already had my sentence ready. "I'll clear out my locker."
+
+**Bob:** That's exactly how I felt when he jumped off his stool.
+
+**Teodora:** And she slid a paper across the desk. A printout of my real hours, from the security camera timestamps. She'd been going through the old records. Every night, the camera showed me walking out the back door at one or one-thirty. She said, "Mr. Galloway was stealing your time. I can't make him pay it back. But I'm going to pay you what I can of it, starting now. And from now on, you clock out when you leave." And she handed me a check for six thousand dollars.
+
+**Bob:** Not a farthing less, Scrooge said. A great many back payments included.
+
+**Teodora:** I sat in my car in the parking lot and couldn't drive for twenty minutes. I just held the check on the steering wheel. Six thousand isn't forty. But it's the first time anybody ever said out loud that the forty was real. That I wasn't crazy. That those three hours a night were mine.
+
+**Bob:** He told me to make up the fires and buy another coal scuttle before I dotted another i.
+
+**Teodora:** She bought a new spray nozzle with a soft grip for the dish pit, the kind that doesn't kill your thumbs. And rubber mats so your feet don't ache on the tile. I cried over a rubber mat. Can you imagine? A forty-five-year-old woman crying over a black rubber mat with holes in it.
+
+*Afterward:* Scrooge chose to pay Bob fifteen shillings a week and keep him freezing beside one coal, and Mr. Galloway chose to punch out a dishwasher's time card three hours early every night for nine years, taking nearly forty thousand dollars from a woman whose thumbs now ache too much to open a pickle jar. Both workers learned to flinch at the sound of a boss's shoes, which shows how wage theft trains a person's whole body into fear. Mrs. Achebe's printout of camera timestamps, her check and her soft-grip spray nozzle show a new boss choosing to say out loud that the stolen hours were real, and the rubber mat shows how much a little relief can mean to feet that have stood on tile for nine years.
+
 Source: Charles Dickens, A Christmas Carol (1843), Stave Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).

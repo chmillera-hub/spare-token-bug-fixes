@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3280,
- "total_bytes": 414178168,
+ "total_bytes": 414202570,
  "files": [
   {
    "path": ".gitignore",
@@ -154,7 +154,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-another-coal-scuttle.md",
    "title": "Buy another coal-scuttle before you dot another i",
-   "bytes": 7876,
+   "bytes": 13172,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-another-coal-scuttle.md",
@@ -163,7 +163,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-another-idol.md",
    "title": "Another idol has displaced me",
-   "bytes": 8233,
+   "bytes": 13459,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-another-idol.md",
@@ -181,7 +181,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-light-hearts-caroline.md",
    "title": "We may sleep to-night with light hearts, Caroline",
-   "bytes": 7454,
+   "bytes": 12426,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-light-hearts-caroline.md",
@@ -190,7 +190,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-mankind-was-my-business.md",
    "title": "Mankind was my business",
-   "bytes": 7060,
+   "bytes": 12555,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-mankind-was-my-business.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 20976,
+   "bytes": 23683,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 67452,
+   "bytes": 68158,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

@@ -93,4 +93,34 @@ The boy left alone at school, whose father seems to have been harsh, grew into a
 
 If someone you love is disappearing into work, money, or worry, you can name it the way Belle did, gently: "I think you're afraid of something, and it's taking you away from me." You can ask the plain question, "Do you still choose this, and me?" And if the answer breaks your heart, a friend, a chatbot, or a warmline can hear your grief, since releasing someone you love is a real loss that deserves company.
 
+## Belle and Marisol, two women replaced by a golden idol:
+
+*An imagined conversation. Belle is the young woman Scrooge was engaged to in his youth, shown to him by the Ghost of Christmas Past. Sitting beside him in a black mourning dress, she releases him from their engagement. She tells him another idol has displaced her, a golden one. She has watched his nobler hopes fall away one by one until the master passion, Gain, swallowed him whole. She says that if he met her now, a poor girl with no dowry, he would never try to win her. Marisol Achterberg-Delgado is invented. She's thirty-six and teaches second grade, and her classroom smells of crayons and the lavender hand lotion she keeps on her desk. Her husband Kevin, an insurance adjuster, started trading stocks and cryptocurrency on his phone three years ago.*
+
+**Belle:** He used to talk about everything. The stars over the river. What he'd do if he were rich enough to be generous. He said he'd buy a little house with a garden and we'd fill it with children. And then, over months, I watched his eyes go somewhere else. He'd be sitting right beside me, holding my hand, and I could see he was counting.
+
+**Marisol:** I can tell you the color. Green and red. The little numbers on his phone. He'd be in bed next to me and the light from the screen would be on his face, green, and his face would be soft and happy. Then red, and his jaw would go tight like a fist. Green, red, green, red. I'd watch the light move on his cheek in the dark. Like a traffic signal in a parking lot at night.
+
+**Belle:** When did you know?
+
+**Marisol:** Our daughter's fifth birthday. We were at the trampoline park. Twenty kids, a pizza on every table, Ava in a tiara. And she said, "Daddy, watch me do a flip!" And she did one, a real one, first time ever. And Kevin was standing by the wall with his phone two inches from his face, and he said, "That's great, babe," without looking up. She saw. She stood on the trampoline with her arms still up in the air from landing, waiting. And then she put her arms down.
+
+**Belle:** I said, you fear the world too much. Every other hope has merged into one hope, to be beyond the reach of the world's scorn. Gain had taken him. He told me he hadn't changed toward me. And I said, if you met me now, a girl with no dowry, would you choose me? And he couldn't answer.
+
+**Marisol:** I asked Kevin something like that. In the kitchen, at eleven at night, him eating cereal standing up at the counter while he checked something. I said, "If you met me now, a teacher who makes forty-four thousand a year, would you even notice me?" And he laughed and said, "Mari, that's crazy, everything I'm doing is for us. For Ava's college. For the house." And then his phone buzzed and he looked at it. In the middle of me asking him if he'd still love me. He looked at it.
+
+**Belle:** The idol always says it's for us.
+
+**Marisol:** Always. "It's for us." Meanwhile he moved our savings into it. Fourteen thousand. I found out when the mortgage autopay bounced. He said it was a temporary dip. The mortgage company sent a letter with red letters on the envelope. I stood at the mailbox in my slippers in January reading it.
+
+**Belle:** I let him go. I married someone else, a kinder man. Years later the Ghost showed Scrooge my home on Christmas Eve, full of children and noise, with my husband laughing and the baby in my arms. Scrooge saw what he'd traded.
+
+**Marisol:** I haven't left. I don't know if I will. I love him. I love who he was before the green and red. But I did something. I bought a little wooden box at the craft store and put it on the kitchen counter by the door. And I told him, "When you walk in this house, your phone goes in the box until Ava's asleep. Not for me. For her. She's five. She'll remember who looked at her flip." He looked at the box for a long time. The first week, he lasted twenty minutes. Last night, he lasted three hours. He built a blanket fort with her and they read a book about a bear with a flashlight inside it.
+
+**Belle:** And you? Who looks at you?
+
+**Marisol:** That's what I'm waiting to find out. Some nights after Ava's asleep, he takes the phone out of the box again. Some nights he doesn't. Last Thursday he didn't, and we sat on the back steps in our coats and he told me he was scared he'd lost too much money to stop. That was the first real thing he'd said to me in a year. I held his hand on the cold step. I don't know how the story ends.
+
+*Afterward:* Belle and Marisol both watched the man they loved trade their faces for a golden glow, and both heard the idol speak in his voice saying "it's for us" while the mortgage letter came in red. The people who design trading apps chose bright green and red flashes, buzzing alerts and round-the-clock markets that keep a man's eyes on a phone in bed, at the trampoline park and in the middle of his wife's question, and some families lose savings and homes once the losses deepen. Marisol's wooden box by the door and the blanket fort with the bear book show one small, concrete way back, and the back-step confession that he's afraid he's lost too much shows that under the idol there can still be a frightened man waiting to be held.
+
 Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
