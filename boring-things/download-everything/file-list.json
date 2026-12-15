@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3210,
- "total_bytes": 413111826,
+ "file_count": 3214,
+ "total_bytes": 413143486,
  "files": [
   {
    "path": ".gitignore",
@@ -1268,6 +1268,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/great-expectations-better-a-measured-my-stomach.md",
+   "title": "They had better a measured my stomach",
+   "bytes": 7341,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-better-a-measured-my-stomach.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/great-expectations-better-a-measured-my-stomach.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-dont-be-so-good-to-me.md",
    "title": "Don't be so good to me",
    "bytes": 7153,
@@ -1504,7 +1513,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 95250,
+   "bytes": 96358,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1880,6 +1889,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-dorrit-talk-beef-into-him.md",
+   "title": "Talk beef into him",
+   "bytes": 7711,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-dorrit-talk-beef-into-him.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-dorrit-talk-beef-into-him.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-dorrit-the-child-of-the-marshalsea.md",
    "title": "The Child of the Marshalsea",
    "bytes": 7762,
@@ -1954,7 +1972,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 42528,
+   "bytes": 42933,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2067,6 +2085,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/middlemarch-the-evils-which-lie-under-our-own-hands.md",
+   "title": "The evils which lie under our own hands",
+   "bytes": 7857,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/middlemarch-the-evils-which-lie-under-our-own-hands.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/middlemarch-the-evils-which-lie-under-our-own-hands.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/middlemarch-unhistoric-acts.md",
@@ -2238,6 +2265,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pericles-the-name-of-help-grew-odious.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pericles-the-name-of-help-grew-odious.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/persuasion-a-mere-mrs-smith.md",
+   "title": "A mere Mrs Smith",
+   "bytes": 7238,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/persuasion-a-mere-mrs-smith.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/persuasion-a-mere-mrs-smith.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/persuasion-half-agony-half-hope.md",

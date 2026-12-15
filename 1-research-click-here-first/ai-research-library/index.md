@@ -6,6 +6,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Sweet are the uses of adversity](as-you-like-it-sweet-are-the-uses-of-adversity.md): the exiled duke's famous line in As You Like It that there is good in everything, answered as a question, beside the old servant Adam collapsing from hunger in the same forest.
+- [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread.
+- [Perhaps she has sat by me](oliver-twist-perhaps-she-has-sat-by-me.md): an imagined night log kept by Mrs. Bedwin, the housekeeper who sat by Oliver Twist through his fever, after Oliver wakes and wonders if his dead mother has been watching over him.
+- [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison-with-a-gold-spoon.md): a translation table of what Coketown's workers asked for in Hard Times and how the mill owner Bounderby turned every request into a fantasy of eating with a gold spoon.
 - [The evils which lie under our own hands](middlemarch-the-evils-which-lie-under-our-own-hands.md): an imagined exhibition catalogue of the pleasant paintings in Mr. Brooke's drawing room in Middlemarch and the scenes nobody painted on his own rotting farms, after Dorothea tells her reformer uncle to fix the wrongs within his reach first.
 - [Talk beef into him](little-dorrit-talk-beef-into-him.md): Plornish's puzzle in Little Dorrit, that he can tell you who suffers in Bleeding Heart Yard but not whose fault it is, followed as a mystery until the rent collector Pancks names the smiling landlord who ordered him to squeeze the tenants dry.
 - [A mere Mrs Smith](persuasion-a-mere-mrs-smith.md): two evenings in Bath side by side in Persuasion, Sir Walter's at a viscountess's and Anne's with a poor, crippled widow he scorns, who knits small goods to support families poorer than herself.
