@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 170: four Little Dorrit and Little Women conversations about a drywall finisher who can't complain, a girl who helps out a lot, a mother who is just tired and a boy who asks for sugar:
+
+- **"Can't complain" can end a conversation so nobody sees a skilled worker sitting idle half the week:** a drywall finisher waited in a Home Depot parking lot at dawn for work and ate standing up during four nights of cereal for dinner so his kids wouldn't see his empty bowl.
+- **Forty comments of "hang in there" are words, and one neighbor's knock with a warm pan and a job offer is beef:** a neighbor who runs a small remodeling outfit noticed the truck in the driveway three Tuesdays in a row and offered four days a week, paid every Friday.
+- **"Good, I just help out a lot" can hide a thirteen-year-old dialing her grandmother's insulin and writing the household checks:** her father was jailed for ninety days over court fines he couldn't pay, and she made the house look fine so no one would split her from her little brother.
+- **Asking whether a person can afford a fine before jailing them can return a parent to his children:** a free legal aid lawyer got a hearing, the judge read car wash pay stubs and changed the fines to community service, and the girl slept until seven-fifteen with sun on her face.
+- **"Sorry I snapped, Mommy's just tired" can teach children to disguise anger the same way:** an eleven-year-old split his knuckles on a school wall and said his mother's exact sentence back to her.
+- **The true sentence about anger can relieve children instead of frightening them:** a mother parked at a gas station and told her son she was angry at money and at being alone and never at him, he answered "me too, I'm angry I can't help you," and her sister now takes bedtime every Tuesday.
+- **"Can we borrow some sugar" can be the only words a frightened child can manage when his family has no heat and a newborn baby:** an eleven-year-old started crying on a neighbor's doormat when the warm air rolled out of her house onto his face.
+- **Giving that keeps enough for the giver's own household can still change everything:** the neighbor gave away her baked ziti and kept grilled cheese for herself and her son, brought two space heaters, called the city about the broken heat and keeps a bag of sugar on her table that belongs to the boy.
+
 ## Run 169: four Les Misérables conversations about a father on the porch, a teenager raising cousins in a car, an uncle who eats last and a widower selling his wife's books:
 
 - **"They're newlyweds, I don't want to be in the way" can hide a parent disappearing in silence:** a retired mechanic whose son-in-law learned about his prison time at nineteen watched Sunday dinners shrink to coffee on the porch, then let groceries sour on his counter for four days because he couldn't eat.
@@ -23768,7 +23779,7 @@ Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapter 9, quoted from
 
 # Talk beef into him
 
-**Emotional energy:** Comic and kind, trying to cheer a hungry person with words instead of food.
+**Emotional energy:** Comic, kind and stung with shame, a skilled worker given encouraging words instead of food or work, and the neighbor who knocks with both.
 
 In Charles Dickens's Little Dorrit (1857), Bleeding Heart Yard is a crowded London court of poor tenants: plasterers, seamstresses, shoe-binders, people of every trade, nearly all of them wanting work and unable to get enough. In Book 1, Chapter 12, a plasterer named Plornish, a gentle, slow-speaking man who rarely finds anyone who wants to hire him, tries to explain the Yard to a visitor named Arthur Clennam. Dickens reports his words:
 
@@ -23830,6 +23841,42 @@ If you're behind on rent and being pressured, you can ask plainly, in writing, "
 
 If you're the one sent to collect, you can ask, like Pancks finally did, whose orders you're carrying out, and whether you'd sign your own name to them.
 
+## Plornish and Wendell, and the people who try to talk beef into a man:
+
+*An imagined conversation. In Little Dorrit, Plornish is a gentle, slow-speaking plasterer in Bleeding Heart Yard, a crowded London court where nearly everyone wants work and can't find enough of it. He explains to a visitor that a man who feels in his own back and belly that he's poor knows he's poor, and you can't talk it out of him, no more than you could talk beef into him. He adds that better-off people love to call the Yard "improvident," and if a man takes his family to Hampton Court once a year in a hired van, they say, I thought you were poor, my improvident friend. Wendell Achebe-Larsson is invented. He's fifty-two and finishes drywall. Since the housing slowdown, he gets work two or three days a week. His wife works at a bank. Last summer they spent three nights at a state park cabin with their kids, and at a family barbecue, his brother-in-law laughed, "Must be nice! I thought you guys were broke." When people ask how work is, Wendell says, "Can't complain."*
+
+**Plornish:** They'd give us words. That's what the better-off gave us in the Yard. Advice. "Be thrifty." "Be steady." "Better times are on the way." A man would stand there with his belly empty listening to all that kind talk, and he'd still be hungry at the end of it. You can't talk beef into a man. And then if he took his wife and little ones out once a year, one day in a hired van to see the gardens, oh, then they'd say it. "Improvident."
+
+**Wendell:** "Can't complain." I've said it for two years. Guy at the hardware store, "How's work, Wendell?" "Can't complain." My mother on the phone, "Can't complain." It's a perfect sentence. It ends the conversation. Nobody has to stand there feeling awkward.
+
+**Plornish:** And what would you complain of, if you could?
+
+**Wendell:** That I'm a good finisher. Twenty-eight years. I can float a ceiling so smooth you'd swear it was glass. And I sit in my truck at six in the morning in the Home Depot parking lot hoping a contractor I know pulls in and needs a guy. Two, three days a week. Some weeks one. My knees are shot from twenty-eight years on stilts and I'd work six days if anybody'd let me. My wife's paycheck covers the mortgage. Mine covers groceries some weeks and not others. In February we had cereal for dinner four nights. The kids thought it was fun. "Breakfast for dinner!" I ate standing up at the counter so they wouldn't see I didn't take a bowl.
+
+**Plornish:** And the van to the gardens?
+
+**Wendell:** The cabin. Three nights at the state park, forty-five dollars a night. We saved for it since January. A jar on top of the fridge, change and singles. My daughter, she's ten, put her birthday money in it. And we went, and it was the best three days of my year. The kids caught a frog. My wife laughed so much at the campfire. And then July Fourth at my sister's house, my brother-in-law Craig's at the grill with his big new smoker, and he says, loud, so everybody hears, "Saw the lake pictures. Must be nice! I thought you guys were broke." And everybody laughed. And I laughed. And I said, "Can't complain."
+
+**Plornish:** "I thought you was poor, my improvident friend."
+
+**Wendell:** Same exact sentence. Hundred and seventy years later. And the other thing people do, the talking-beef thing. When I told a few guys online, in a tradesman group, that work was slow, I got forty comments. "Hang in there brother." "It'll turn around." "Stay positive." "Have you tried marketing yourself on social media?" Forty comments. Not one job. Not one "I need a finisher Tuesday."
+
+**Plornish:** Words, not beef.
+
+**Wendell:** Words. And underneath "can't complain" is this. I'm so ashamed. I'm a fifty-two-year-old man who can't feed his family by himself and my own brother-in-law laughs about a frog at a forty-five-dollar campsite in front of my kids. And I can't say anything, because if I say it out loud, then it's real, and then I'm the guy at the barbecue who made it awkward.
+
+**Plornish:** Did anyone bring you beef? Actual beef?
+
+**Wendell:** One guy. Not from the forty comments. My neighbor, Ernesto, two doors down. He runs a little remodeling outfit, four guys. He doesn't do social media. He saw my truck in the driveway on a Tuesday at ten in the morning, three weeks in a row. On the third Tuesday he knocked and he had a foil pan of carne asada his wife made, still warm. He handed it to me and said, "My finisher retired in March. I've been subbing out to guys who leave tape lines. You want four days a week? I can't pay union, but I pay Friday, every Friday." And I stood there holding the carne asada and I couldn't say anything, so I just nodded.
+
+**Plornish:** Beef and work. In one knock.
+
+**Wendell:** Four days a week since August. Every Friday he pays. And he never said "hang in there." And Thanksgiving this year, at my sister's, Craig started up again. "Wendell, you guys going camping again? Must be nice!" And I didn't say "can't complain." I put my fork down and said, "Craig, we saved in a jar for six months for that cabin. My daughter put her birthday money in. In February we ate cereal for dinner. It wasn't funny then and it isn't now." The table went quiet. Craig turned red. And then my sister said, "Wendell, why didn't you tell me about February?" And after dinner she packed half the turkey in containers and put them in my truck without asking.
+
+**What was underneath:** "Can't complain" sounded like a steady working man's easy answer, but under it was a skilled finisher sitting in a Home Depot parking lot at dawn hoping for a day's work, cereal for dinner four nights in February while he ate standing up so his kids wouldn't notice his empty bowl, a jar of savings with a ten-year-old's birthday money in it, and a brother-in-law's "must be nice, I thought you guys were broke" laughed out loud at a barbecue. Like Plornish's neighbors hearing "improvident" for one day at the gardens, and getting advice instead of beef, Wendell got forty comments of "hang in there" and not one job.
+
+*Afterward:* Mr. Casby, the smiling landlord of Bleeding Heart Yard, chose to squeeze rent from people who couldn't find work while letting his collector take the blame, and in Wendell's story the developers and contractors who cut back hiring during the slowdown left a skilled tradesman sitting idle half the week. His brother-in-law's joke made the shame public. People in that squeeze often get flooded with encouraging words and offered almost nothing they can eat or bank. Plornish's "you couldn't talk beef into him," a foil pan of warm carne asada, Ernesto's "I pay Friday, every Friday," a fork put down at Thanksgiving and a sister packing half the turkey into a truck show the difference between talking beef into a man and handing it to him.
+
 Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapters 12 and 13, and Book 2, Chapter 32, quoted from the [plain-text copy in the source texts folder](source-texts/little-dorrit.txt).
 
 
@@ -23839,7 +23886,7 @@ Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapters 12 and 13, an
 
 # The Child of the Marshalsea
 
-**Emotional energy:** Steadfast and burdened, a girl raised in a debtors' prison caring for everyone.
+**Emotional energy:** Steadfast, burdened and finally rested, a child keeping a household running while her father is jailed for being poor, and the adults who let her be a child again.
 
 In Charles Dickens's Little Dorrit (1857), William Dorrit is locked in the Marshalsea, a London prison for debtors, unable to pay what he owes and unable to work his way out. He stays so long that he is known as "the Father of the Marshalsea." His wife joins him there with their two children, and a third child, Amy, is born inside the prison walls. When Amy is about eight, her mother dies.
 
@@ -23908,6 +23955,42 @@ The creditors and lawmakers who locked William Dorrit in a debtors' prison for d
 ## For any young person carrying their family:
 
 If you're young and taking care of your family, parents, siblings, money, or a parent in jail or in trouble, you can say plainly to a trusted adult, a teacher, a school counselor, or a young carers' organization: "I'm taking care of everyone at home, and I'm tired." Young carers' programs and family support services can sometimes help; some adults you tell are required to report certain things to child protection, so you can ask first what they'll do. If you know a child carrying too much, you can be their Bob.
+
+## Amy Dorrit and Nevaeh, the child who keeps the family running from inside:
+
+*An imagined conversation. In Little Dorrit, Amy Dorrit is born inside the Marshalsea, a London prison for people who couldn't pay their debts, where her father has been locked up so long he's called the Father of the Marshalsea. When she's about eight, her mother dies, and the small girl takes charge of everyone. Through ridicule of her youth and little figure, through weariness, hopelessness and many secret tears, she drudges on, cooking, sewing and managing, until she's useful and even indispensable. Nevaeh Castellano-Brooks is invented. She's thirteen and in eighth grade. Her father is serving ninety days in county jail because he couldn't pay about four thousand dollars in court fines and fees from old traffic tickets and a suspended license. Her mother died two years ago. She's staying with her grandmother, who has diabetes and bad eyesight, and her little brother, Jayce, who is seven. When her school counselor asks how things are at home, Nevaeh says, "Good. I just help out a lot."*
+
+**Amy Dorrit:** I was so small. That's what people laughed at, not cruelly, but they laughed. A little thing like me carrying the coals, haggling at the market. I learned to sew so I could earn. I learned to cook his dinner the way he liked it. I kept everything quiet so the other prisoners wouldn't see how poor we were. My father pretended we were gentlefolk. I made sure he could keep pretending.
+
+**Nevaeh:** "Good. I just help out a lot." Ms. Okafor, the counselor, nodded and wrote something and said, "That's great, Nevaeh, family is so important." And I went back to math. Help out a lot. That's one way to say it.
+
+**Amy Dorrit:** What does helping out look like?
+
+**Nevaeh:** I get up at five-forty. I check Grandma's blood sugar because she can't see the numbers on the meter anymore. I read them to her. If it's high, I give her the insulin pen, she does the shot, but I dial the units, because she dialed wrong once and had to go to the ER. I make Jayce's lunch, peanut butter, he won't eat anything else. I walk him to the bus. I go to school. After school, I do Grandma's mail. Bills. I read them to her and I write the checks and she signs. And Sundays we take two buses to the county jail and sit behind glass and talk to Dad on a phone for twenty minutes.
+
+**Amy Dorrit:** I visited my father every day. I lived there.
+
+**Nevaeh:** Jayce cries every time. He puts his hand on the glass, and Dad puts his hand on the other side. And Dad keeps saying, "It's fine, baby girl, it's just ninety days, it's like a vacation." He makes jokes. I laugh so Jayce will laugh. Then on the bus home, Jayce falls asleep on me, and I look out the window and do math. Ninety days. That's thirteen Sundays. That's eight hundred dollars he's not making at the car wash.
+
+**Amy Dorrit:** And under "I just help out a lot"?
+
+**Nevaeh:** Under it, I'm so tired I fell asleep in the shower Tuesday. Under it, if anybody knows Grandma can't see her own insulin numbers, somebody might decide she can't take care of us, and then me and Jayce go somewhere, maybe not together. So I make it look easy. Like you making your dad look like a gentleman. I'm making Grandma look fine. And under that, Dad's in jail for being broke. Not for hurting anybody. For tickets he couldn't pay, so they suspended his license, so he drove to work anyway, so more tickets. And I'm thirteen and I know more about fines and fees than my teachers.
+
+**Amy Dorrit:** Did anyone see past "help out"?
+
+**Nevaeh:** My language arts teacher, Mr. Dunleavy. We had to write a personal essay, "A Day in My Life." I wrote the five-forty part, the insulin pen, the buses, the glass. I didn't think about it. I just wrote what was true. And he kept me after class and said, "Nevaeh, this is the best writing in the class. And I'm worried about you. Can I tell you what I'm thinking of doing, and you tell me if it scares you?"
+
+**Amy Dorrit:** What was he thinking of doing?
+
+**Nevaeh:** He said there's a legal aid office downtown with lawyers for free, and in our state a judge is supposed to check whether a person can actually afford fines before jailing them for not paying. He said lots of people never get that check, and a lawyer can ask for it. He also said straight out that if he thought Jayce or I wasn't safe, he'd have to report it, and that could mean a social worker visiting. He said, "Here's how we protect against that. We show that you and Jayce are cared for, and we get your grandma help with her eyes, so it's not all on you." He set up a visiting nurse for Grandma through her Medicare. She visits twice a week now and checks the insulin. She brought a talking blood sugar meter. It says the number out loud.
+
+**Amy Dorrit:** And your father?
+
+**Nevaeh:** The legal aid lawyer, Ms. Feldstein, got a hearing. The judge looked at Dad's pay stubs from the car wash and said he couldn't afford four thousand dollars and changed it to community service. He got out on day forty-one instead of ninety. And she's working on getting his license back. Jayce saw him walk in the front door and screamed so loud the neighbor stepped outside. And that night Dad made dinner. And I sat on the couch and didn't do anything. Mr. Dunleavy said in my essay I never once wrote what I wanted. So I thought about it. I want to sleep till seven on a Saturday. And Dad let me. He made Jayce be quiet. Seven-fifteen. I woke up and the sun was on my face and nobody needed me for anything.
+
+**What was underneath:** "Good, I just help out a lot" sounded like a responsible thirteen-year-old describing chores, and her counselor answered "family is so important," but under it were a five-forty alarm, a grandmother who couldn't read her own insulin numbers while a child dialed the units, bills read aloud and checks written by an eighth grader, thirteen Sundays of two buses to a phone behind glass, a nap in the shower, and the fear that if anyone knew how much she carried, she and her brother would be split up. Like Amy Dorrit keeping her imprisoned father's dignity alive while she secretly drudged, Nevaeh made a failing household look fine so no one would take it apart.
+
+*Afterward:* The creditors who kept William Dorrit locked in the Marshalsea for decades over debts he couldn't pay chose that harm, and in Nevaeh's story the judges and court officials who jailed her father for fines and fees he couldn't afford, without checking whether he could pay, chose to take a working father away from two children and a nearly blind grandmother over traffic tickets. Children whose parents are jailed for poverty often quietly take over the adult work of the house. Amy's secret tears, a personal essay about a five-forty alarm, Mr. Dunleavy naming the risk of reporting and how to protect against it, a talking blood sugar meter, a judge reading car wash pay stubs, and a girl sleeping until seven-fifteen with sun on her face and nobody needing her show what it takes to let a child stop being the parent.
 
 Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 7, "The Child of the Marshalsea," Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963, with a local copy in [the source texts folder](source-texts/little-dorrit.txt).
 
@@ -24064,7 +24147,7 @@ Source: Little Lord Fauntleroy, by Frances Hodgson Burnett (1886), chapters 9 an
 
 # Angry nearly every day of my life
 
-**Emotional energy:** Unmasked struggle with anger, a mother admitting she battles her temper every day.
+**Emotional energy:** Unmasked struggle with anger, a mother who calls her anger tiredness until her son repeats her words, and the relief when the true sentence is said out loud.
 
 In chapter 8 of Louisa May Alcott's Little Women (1868), Jo March, fifteen, has had the worst day of her life. Her youngest sister Amy, in a spiteful moment, burned the manuscript of Jo's book, years of work. Jo refused to forgive her. The next day Amy followed Jo and their friend Laurie skating, and Jo, still furious, didn't warn her about the thin ice in the middle of the river. Amy fell through. Laurie and Jo pulled her out, and she's safe in bed now. Jo kneels by the bed and sobs to her mother that it's her dreadful temper, that she could hurt anyone and enjoy it when she's in a passion, that she's afraid she'll do something terrible someday. Her mother, whom the girls call Marmee and whom Jo has never seen angry, answers:
 
@@ -24130,6 +24213,46 @@ If you feel angry nearly every day, you can say so plainly to one person you tru
 
 If someone you love is angry often, you can do what Marmee did for Jo: tell them you've felt it too, and stay.
 
+## Marmee and Renée, angry nearly every day and saying sorry for snapping:
+
+*An imagined conversation. In Little Women, after Jo's temper nearly lets her little sister Amy drown in an icy river, Jo sobs to her mother that she'll never be able to control her anger. Her mother, Marmee, surprises her. She says she has been trying to cure her own temper for forty years and has only learned to control it. She's angry nearly every day of her life. And she says what tried her most was seeing her children wanting anything. Renée Kowalczyk-Diallo is invented. She's thirty-nine and a home health aide. She's raising three kids, eleven, eight and four, alone since her husband left. Most evenings she yells, over spilled milk, over shoes, over a question asked twice, and then she goes into the bathroom and later tells the kids, "Sorry I snapped, Mommy's just tired."*
+
+**Marmee:** Jo thought I was born patient. She thought I'd never felt what she felt. I had to tell her. I'm angry nearly every day of my life, I've only learned not to show it. And what made it worst, when they were little and we had so little, was watching my girls want things I couldn't give. That made me angry at everything.
+
+**Renée:** "Sorry I snapped, Mommy's just tired." I say it every night almost. Last night it was milk. My four-year-old, Bijou, knocked over a full glass at dinner, and it ran across the table into my lap, cold, and I screamed, "WHY can't you be careful? One time!" And she froze. Her face did this thing, crumpled from the chin up. And my eleven-year-old, Kai, got up without a word and got the towel. He's eleven and he already knows to get the towel when Mommy screams.
+
+**Marmee:** And afterward?
+
+**Renée:** Afterward, I go in the bathroom, lock it, sit on the edge of the tub, and hold my own face in my hands. I can feel my heart pounding in my teeth. And then I walk back out and kneel by Bijou, and say, "Sorry I snapped, Mommy's just tired." And she says, "It's okay, Mommy." Four years old, comforting me.
+
+**Marmee:** What's under "tired"?
+
+**Renée:** It's not the milk. Under "tired" is the milk costs four dollars and twenty-nine cents a gallon and that was the last of it till Friday. That's what I was screaming about. I wasn't screaming at Bijou. I was screaming at a gallon of milk and a paycheck. I work eight-hour shifts bathing and lifting old people, turning them in bed, and I love them, but I get home with my back on fire. And then I'm the only grown-up, for everything. Nobody to hand off to. Nobody to say, "Go lie down, I've got bedtime." And Kai needs new shoes, his toes are at the end, and I can't, not this month, and he knows it, so he stopped asking. That's what you said. Watching them want things. That makes me so angry I could tear the cabinet doors off.
+
+**Marmee:** I told Jo the truth because she thought she was the only one. Have you told your children the truth?
+
+**Renée:** No. I tell them I'm tired. Because I thought the truth would scare them. "Mommy's angry about money" sounds like the sky's falling.
+
+**Marmee:** Jo wasn't frightened by my truth. She was relieved. She thought her anger made her a monster. When she heard mine, she knew she wasn't alone.
+
+**Renée:** That's what happened, actually. Last month. Kai, the eleven-year-old, he punched a wall at school. Not a kid, a wall. Split his knuckles. The principal called. I picked him up and he sat in the car with his hand wrapped in a paper towel, and he wouldn't look at me, and he said, "I'm sorry, I'm just tired." Same exact sentence. My sentence. And something cracked in me.
+
+**Marmee:** He'd learned your words.
+
+**Renée:** He'd learned my words. So I pulled into a gas station and parked and turned around in my seat and told him the truth. I said, "Kai, I'm not tired. I mean, I am. But when I yell, I'm angry. I'm angry because I work all day lifting people and I still can't buy you shoes. I'm angry because your dad left and I do everything alone. I'm never angry at you for being you. I'm angry at money and at being alone." And he looked up at me with his split knuckles and said, "Me too. I'm angry I can't help you."
+
+**Marmee:** That's the moment.
+
+**Renée:** We sat in that gas station for half an hour. And then we made a plan. Not a fix, a plan. My sister, Aminata, lives fifteen minutes away. I'd never asked her for anything because she has two kids too and I didn't want to be the struggling sister. I called her from the gas station and said the true thing. "I'm yelling at my kids every night because I'm alone and broke. I need one evening a week where somebody else does bedtime." She said, "Renée, why didn't you say so? Tuesdays. And you take mine Thursdays." Now Tuesdays she does bedtime at my house and I lie on my bed with the door shut and do nothing. Thursdays I do hers. And she found Kai shoes from her son's closet, barely worn.
+
+**Marmee:** And the anger?
+
+**Renée:** Still there. Some nights I still yell. But now when I feel it, I say the real thing out loud. "I'm feeling angry about money right now and it's not your fault, I'm going to go sit in the bathroom for five minutes." And Bijou says, "Okay Mommy, take your five." And Kai, he doesn't get the towel anymore. He says, "Mom, take your five." He's going to be the kind of man who can say what he feels before he hits a wall. That's what I'm going for.
+
+**What was underneath:** "Sorry I snapped, Mommy's just tired" sounded like an ordinary worn-out mother's apology, but under it was a last gallon of milk running cold into her lap till Friday, a back on fire from lifting old people all day, no one to hand bedtime to, and an eleven-year-old whose toes were at the end of his shoes who had stopped asking. Then that same eleven-year-old split his knuckles on a school wall and handed her own sentence back to her. Like Marmee admitting to Jo that she was angry nearly every day, and that watching her children want things tried her most, Renée found that the true sentence relieved her children instead of frightening them.
+
+*Afterward:* The war that took Mr. March away and left Marmee raising four girls on almost nothing was chosen by the men who ran it, and in Renée's story the home care agency owners who chose to pay aides too little for their own children's shoes, and a husband who chose to leave her alone with three children, left a mother screaming over a gallon of milk every night. Parents carrying everything alone often call their anger tiredness, and their children learn the same disguise. Marmee's forty years, Bijou's face crumpling from the chin up, Kai's split knuckles and "me too, I'm angry I can't help you," half an hour parked at a gas station, a sister's "why didn't you say so? Tuesdays," and a four-year-old saying "take your five" show what changes when anger gets named out loud instead of called tired.
+
 Source: Little Women, by Louisa May Alcott (1868), chapter 8, quoted from the [plain-text copy in the source texts folder](source-texts/little-women.txt).
 
 
@@ -24139,7 +24262,7 @@ Source: Little Women, by Louisa May Alcott (1868), chapter 8, quoted from the [p
 
 # Bread and milk on Christmas morning
 
-**Emotional energy:** Generous and joyful, sisters giving away their Christmas breakfast to a hungry family.
+**Emotional energy:** Generous and joyful, a child too ashamed to ask for more than sugar, and a neighbor who gives her dinner away while keeping enough for her own household.
 
 A short note on one morning in Louisa May Alcott's Little Women (1868). The four March sisters, Meg, Jo, Beth, and Amy, live with their mother, whom they call Marmee, in a house that has grown poor while their father serves as an army chaplain in the Civil War. On Christmas morning they wait nearly an hour for breakfast, hungry, and then their mother walks in:
 
@@ -24166,6 +24289,46 @@ The giving also comes with presence. Marmee doesn't send a basket with a servant
 ## A misreading to avoid:
 
 Someone could hold up the March girls as proof that poor families should solve each other's hunger through charity alone. The novel itself notes elsewhere that Marmee "interested richer friends" in the Hummels' needs, bringing in people with more to give, which is a reminder that one family's breakfast was a beginning, not a solution.
+
+## Jo March and Mateus, the boy who asked to borrow sugar:
+
+*An imagined conversation. In Little Women, on Christmas morning, Marmee tells her four daughters that a poor German immigrant woman, Mrs. Hummel, lies nearby with a newborn baby and six children huddled in one bed to keep from freezing, with no fire and nothing to eat. The oldest boy had walked over to tell Marmee they were suffering. The girls hesitate, then carry their own Christmas breakfast to the Hummels, and Hannah stuffs the broken windows with old hats and her own cloak, and the girls go home to eat bread and milk. Mateus Ferreira-Nakamura is invented. He's eleven. His family moved into a basement apartment in October. His mother just had a baby by C-section and can barely stand. His father works nights at a meatpacking plant and the heat in the apartment broke in early December. On a Saturday he knocked on the door of the townhouse next door and told the woman who answered, "Hi, sorry, my mom was wondering if we could borrow some sugar."*
+
+**Jo:** The oldest Hummel boy. I've thought about him so much since. Marmee said he walked over and told her they were suffering hunger and cold. Just told her. I've wondered what that cost him. To walk up to a stranger's house in the snow and say it. I'd have been too proud. I'd have frozen first.
+
+**Mateus:** I didn't say it. That's the thing. I said "sugar." "My mom was wondering if we could borrow some sugar." My mom didn't ask for sugar. My mom was in bed with her stitches, holding my baby sister, Clara, under three blankets, and she didn't know I left. I just thought sugar was a normal thing to borrow. It's what people borrow on TV.
+
+**Jo:** What did you need?
+
+**Mateus:** Everything. The heat had been broken nine days. The landlord kept saying "next week." It was so cold we could see our breath in the kitchen. My mom couldn't get up to cook because of the C-section. Dad sleeps days and works nights at the plant, and he was bringing home bread and peanut butter, and my three little brothers had been eating peanut butter bread for three days. The baby was eight days old and Mom kept her inside her own shirt against her skin to keep her warm. I heard my mom crying at four in the morning and saying in Portuguese, "I can't keep her warm." So I put on my coat and went next door.
+
+**Jo:** And said "sugar."
+
+**Mateus:** And said sugar. And the woman, Mrs. Lindqvist, she's maybe sixty, she has a little dog, she said, "Of course, sweetheart, hang on." And went to get it. And while she was gone, I stood in her doorway and her house was so warm. The heat rolled out the door onto my face, and it smelled like something baking, and I started crying. I didn't mean to. I just stood on her doormat crying with my hands in my pockets.
+
+**Jo:** Because of the warm.
+
+**Mateus:** Because of the warm. And she returned with a bag of sugar and saw my face, and she put the sugar down on the table by the door. And she said, "Mateus, is it your mom? Is the baby okay?" And I told her. Not the sugar thing. The real thing. The heat, the stitches, Mom crying "I can't keep her warm."
+
+**Jo:** What did she do?
+
+**Mateus:** What Marmee did. She didn't say "oh, how terrible." She said, "Okay. Give me ten minutes." And she put on her boots. She had a pan of baked ziti in the oven, for her own dinner with her son who was visiting. She took it out of the oven and wrapped it in a towel. And she said to her son, "Scott, we're having grilled cheese tonight." She kept the cheese and bread for herself. Like your bread and milk. She took the whole ziti and two space heaters from her garage and a stack of blankets and walked over in the snow with me.
+
+**Jo:** And Hannah stuffed the windows with her cloak.
+
+**Mateus:** Mrs. Lindqvist's son Scott stuffed our basement window with a towel, because the glass was cracked. And she plugged the heaters in, one by my mom's bed, one in the kitchen. And she knelt down by my mom's bed and looked at the baby inside Mom's shirt and said, "Oh, look at her. Look at her." And my mom cried. And Mrs. Lindqvist held my mom's hand. They didn't even speak the same language very well. It didn't matter.
+
+**Jo:** And the landlord?
+
+**Mateus:** That was the next part. Mrs. Lindqvist used to work for the city. She knew a no-heat complaint in winter is an emergency. She called the city's code enforcement line that night with my dad and they sent an inspector Monday morning, and the landlord had to fix it in twenty-four hours or get fined. It was fixed Tuesday. She also told my mom about a nurse program that visits new moms at home, free. A nurse visited Wednesday and checked Mom's stitches and Clara.
+
+**Jo:** And the sugar?
+
+**Mateus:** It's still on her table by the door. She says it's my sugar. Whenever I want to borrow sugar, I can just walk over. Every Saturday now I go over and she teaches me to bake something. Last week, banana bread. I brought half home. Mom ate two slices sitting up in bed. She can walk around now. And I don't say "sugar" anymore when I mean something else. Mrs. Lindqvist said, "Next time, just say what you need. The first time is the worst, and you already did the worst one."
+
+**What was underneath:** "Hi, sorry, my mom was wondering if we could borrow some sugar" sounded like the most ordinary neighborly request in the world, but under it were nine days without heat, breath visible in a basement kitchen, a mother recovering from a C-section holding an eight-day-old baby inside her shirt and crying "I can't keep her warm" at four in the morning, and an eleven-year-old too ashamed to say any of it. Like the oldest Hummel boy who walked to a stranger's house, Mateus went for help, but the warm air rolling out the door made him cry before he could say what he really needed.
+
+*Afterward:* In Little Women, nobody in the March story is named for the Hummels' cold, but in Mateus's story the landlord chose to leave a family with a newborn baby without heat for nine days in December, saying "next week," and the meatpacking plant owners chose wages that left a father working nights unable to fix anything himself. A broken heater in winter with a newborn baby inside is an emergency. Children in families under that kind of strain often ask for something small, like sugar, when they need something enormous. Jo's bread and milk, Mrs. Lindqvist's "we're having grilled cheese tonight" that kept a meal for her own family, a baked ziti carried through the snow, two space heaters, a towel in a cracked window, a code enforcement call, a visiting nurse and a bag of sugar that stays on the table by the door show what giving looks like when the giver keeps enough for her own household.
 
 Source: Louisa May Alcott, Little Women (1868), chapter 2, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the full text in [source-texts/little-women.txt](source-texts/little-women.txt).
 

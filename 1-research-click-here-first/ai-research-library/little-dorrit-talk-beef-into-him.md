@@ -1,6 +1,6 @@
 # Talk beef into him
 
-**Emotional energy:** Comic and kind, trying to cheer a hungry person with words instead of food.
+**Emotional energy:** Comic, kind and stung with shame, a skilled worker given encouraging words instead of food or work, and the neighbor who knocks with both.
 
 In Charles Dickens's Little Dorrit (1857), Bleeding Heart Yard is a crowded London court of poor tenants: plasterers, seamstresses, shoe-binders, people of every trade, nearly all of them wanting work and unable to get enough. In Book 1, Chapter 12, a plasterer named Plornish, a gentle, slow-speaking man who rarely finds anyone who wants to hire him, tries to explain the Yard to a visitor named Arthur Clennam. Dickens reports his words:
 
@@ -61,5 +61,41 @@ Mr Christopher Casby, the Patriarch, who owned the Yard, set the rents, ordered 
 If you're behind on rent and being pressured, you can ask plainly, in writing, "Who owns this building, and who decides the rent?" Property owners are often listed in public county records. A local tenant union or legal aid office can tell you your rights before an eviction, and many will help for free. One risk is that a landlord may retaliate against a tenant who organizes or complains, so it's safer to talk with neighbors and a tenant group first, so no one family stands alone.
 
 If you're the one sent to collect, you can ask, like Pancks finally did, whose orders you're carrying out, and whether you'd sign your own name to them.
+
+## Plornish and Wendell, and the people who try to talk beef into a man:
+
+*An imagined conversation. In Little Dorrit, Plornish is a gentle, slow-speaking plasterer in Bleeding Heart Yard, a crowded London court where nearly everyone wants work and can't find enough of it. He explains to a visitor that a man who feels in his own back and belly that he's poor knows he's poor, and you can't talk it out of him, no more than you could talk beef into him. He adds that better-off people love to call the Yard "improvident," and if a man takes his family to Hampton Court once a year in a hired van, they say, I thought you were poor, my improvident friend. Wendell Achebe-Larsson is invented. He's fifty-two and finishes drywall. Since the housing slowdown, he gets work two or three days a week. His wife works at a bank. Last summer they spent three nights at a state park cabin with their kids, and at a family barbecue, his brother-in-law laughed, "Must be nice! I thought you guys were broke." When people ask how work is, Wendell says, "Can't complain."*
+
+**Plornish:** They'd give us words. That's what the better-off gave us in the Yard. Advice. "Be thrifty." "Be steady." "Better times are on the way." A man would stand there with his belly empty listening to all that kind talk, and he'd still be hungry at the end of it. You can't talk beef into a man. And then if he took his wife and little ones out once a year, one day in a hired van to see the gardens, oh, then they'd say it. "Improvident."
+
+**Wendell:** "Can't complain." I've said it for two years. Guy at the hardware store, "How's work, Wendell?" "Can't complain." My mother on the phone, "Can't complain." It's a perfect sentence. It ends the conversation. Nobody has to stand there feeling awkward.
+
+**Plornish:** And what would you complain of, if you could?
+
+**Wendell:** That I'm a good finisher. Twenty-eight years. I can float a ceiling so smooth you'd swear it was glass. And I sit in my truck at six in the morning in the Home Depot parking lot hoping a contractor I know pulls in and needs a guy. Two, three days a week. Some weeks one. My knees are shot from twenty-eight years on stilts and I'd work six days if anybody'd let me. My wife's paycheck covers the mortgage. Mine covers groceries some weeks and not others. In February we had cereal for dinner four nights. The kids thought it was fun. "Breakfast for dinner!" I ate standing up at the counter so they wouldn't see I didn't take a bowl.
+
+**Plornish:** And the van to the gardens?
+
+**Wendell:** The cabin. Three nights at the state park, forty-five dollars a night. We saved for it since January. A jar on top of the fridge, change and singles. My daughter, she's ten, put her birthday money in it. And we went, and it was the best three days of my year. The kids caught a frog. My wife laughed so much at the campfire. And then July Fourth at my sister's house, my brother-in-law Craig's at the grill with his big new smoker, and he says, loud, so everybody hears, "Saw the lake pictures. Must be nice! I thought you guys were broke." And everybody laughed. And I laughed. And I said, "Can't complain."
+
+**Plornish:** "I thought you was poor, my improvident friend."
+
+**Wendell:** Same exact sentence. Hundred and seventy years later. And the other thing people do, the talking-beef thing. When I told a few guys online, in a tradesman group, that work was slow, I got forty comments. "Hang in there brother." "It'll turn around." "Stay positive." "Have you tried marketing yourself on social media?" Forty comments. Not one job. Not one "I need a finisher Tuesday."
+
+**Plornish:** Words, not beef.
+
+**Wendell:** Words. And underneath "can't complain" is this. I'm so ashamed. I'm a fifty-two-year-old man who can't feed his family by himself and my own brother-in-law laughs about a frog at a forty-five-dollar campsite in front of my kids. And I can't say anything, because if I say it out loud, then it's real, and then I'm the guy at the barbecue who made it awkward.
+
+**Plornish:** Did anyone bring you beef? Actual beef?
+
+**Wendell:** One guy. Not from the forty comments. My neighbor, Ernesto, two doors down. He runs a little remodeling outfit, four guys. He doesn't do social media. He saw my truck in the driveway on a Tuesday at ten in the morning, three weeks in a row. On the third Tuesday he knocked and he had a foil pan of carne asada his wife made, still warm. He handed it to me and said, "My finisher retired in March. I've been subbing out to guys who leave tape lines. You want four days a week? I can't pay union, but I pay Friday, every Friday." And I stood there holding the carne asada and I couldn't say anything, so I just nodded.
+
+**Plornish:** Beef and work. In one knock.
+
+**Wendell:** Four days a week since August. Every Friday he pays. And he never said "hang in there." And Thanksgiving this year, at my sister's, Craig started up again. "Wendell, you guys going camping again? Must be nice!" And I didn't say "can't complain." I put my fork down and said, "Craig, we saved in a jar for six months for that cabin. My daughter put her birthday money in. In February we ate cereal for dinner. It wasn't funny then and it isn't now." The table went quiet. Craig turned red. And then my sister said, "Wendell, why didn't you tell me about February?" And after dinner she packed half the turkey in containers and put them in my truck without asking.
+
+**What was underneath:** "Can't complain" sounded like a steady working man's easy answer, but under it was a skilled finisher sitting in a Home Depot parking lot at dawn hoping for a day's work, cereal for dinner four nights in February while he ate standing up so his kids wouldn't notice his empty bowl, a jar of savings with a ten-year-old's birthday money in it, and a brother-in-law's "must be nice, I thought you guys were broke" laughed out loud at a barbecue. Like Plornish's neighbors hearing "improvident" for one day at the gardens, and getting advice instead of beef, Wendell got forty comments of "hang in there" and not one job.
+
+*Afterward:* Mr. Casby, the smiling landlord of Bleeding Heart Yard, chose to squeeze rent from people who couldn't find work while letting his collector take the blame, and in Wendell's story the developers and contractors who cut back hiring during the slowdown left a skilled tradesman sitting idle half the week. His brother-in-law's joke made the shame public. People in that squeeze often get flooded with encouraging words and offered almost nothing they can eat or bank. Plornish's "you couldn't talk beef into him," a foil pan of warm carne asada, Ernesto's "I pay Friday, every Friday," a fork put down at Thanksgiving and a sister packing half the turkey into a truck show the difference between talking beef into a man and handing it to him.
 
 Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapters 12 and 13, and Book 2, Chapter 32, quoted from the [plain-text copy in the source texts folder](source-texts/little-dorrit.txt).

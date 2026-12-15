@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 170: four Little Dorrit and Little Women conversations about a drywall finisher who can't complain, a girl who helps out a lot, a mother who is just tired and a boy who asks for sugar:
+
+- **"Can't complain" can end a conversation so nobody sees a skilled worker sitting idle half the week:** a drywall finisher waited in a Home Depot parking lot at dawn for work and ate standing up during four nights of cereal for dinner so his kids wouldn't see his empty bowl.
+- **Forty comments of "hang in there" are words, and one neighbor's knock with a warm pan and a job offer is beef:** a neighbor who runs a small remodeling outfit noticed the truck in the driveway three Tuesdays in a row and offered four days a week, paid every Friday.
+- **"Good, I just help out a lot" can hide a thirteen-year-old dialing her grandmother's insulin and writing the household checks:** her father was jailed for ninety days over court fines he couldn't pay, and she made the house look fine so no one would split her from her little brother.
+- **Asking whether a person can afford a fine before jailing them can return a parent to his children:** a free legal aid lawyer got a hearing, the judge read car wash pay stubs and changed the fines to community service, and the girl slept until seven-fifteen with sun on her face.
+- **"Sorry I snapped, Mommy's just tired" can teach children to disguise anger the same way:** an eleven-year-old split his knuckles on a school wall and said his mother's exact sentence back to her.
+- **The true sentence about anger can relieve children instead of frightening them:** a mother parked at a gas station and told her son she was angry at money and at being alone and never at him, he answered "me too, I'm angry I can't help you," and her sister now takes bedtime every Tuesday.
+- **"Can we borrow some sugar" can be the only words a frightened child can manage when his family has no heat and a newborn baby:** an eleven-year-old started crying on a neighbor's doormat when the warm air rolled out of her house onto his face.
+- **Giving that keeps enough for the giver's own household can still change everything:** the neighbor gave away her baked ziti and kept grilled cheese for herself and her son, brought two space heaters, called the city about the broken heat and keeps a bag of sugar on her table that belongs to the boy.
+
 ## Run 169: four Les Misérables conversations about a father on the porch, a teenager raising cousins in a car, an uncle who eats last and a widower selling his wife's books:
 
 - **"They're newlyweds, I don't want to be in the way" can hide a parent disappearing in silence:** a retired mechanic whose son-in-law learned about his prison time at nineteen watched Sunday dinners shrink to coffee on the porch, then let groceries sour on his counter for four days because he couldn't eat.

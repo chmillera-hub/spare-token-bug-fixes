@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419577985,
+ "total_bytes": 419637741,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 83535,
+   "bytes": 85896,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2152,7 +2152,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/little-dorrit-talk-beef-into-him.md",
    "title": "Talk beef into him",
-   "bytes": 7810,
+   "bytes": 14697,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-dorrit-talk-beef-into-him.md",
@@ -2161,7 +2161,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/little-dorrit-the-child-of-the-marshalsea.md",
    "title": "The Child of the Marshalsea",
-   "bytes": 7865,
+   "bytes": 15009,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-dorrit-the-child-of-the-marshalsea.md",
@@ -2188,7 +2188,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/little-women-angry-nearly-every-day-of-my-life.md",
    "title": "Angry nearly every day of my life",
-   "bytes": 7104,
+   "bytes": 14037,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-women-angry-nearly-every-day-of-my-life.md",
@@ -2197,7 +2197,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/little-women-bread-and-milk.md",
    "title": "Bread and milk on Christmas morning",
-   "bytes": 4537,
+   "bytes": 11307,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-women-bread-and-milk.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 85511,
+   "bytes": 86128,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4664690,
+   "bytes": 4693734,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

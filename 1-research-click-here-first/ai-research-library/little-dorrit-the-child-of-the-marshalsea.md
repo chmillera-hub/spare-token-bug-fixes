@@ -1,6 +1,6 @@
 # The Child of the Marshalsea
 
-**Emotional energy:** Steadfast and burdened, a girl raised in a debtors' prison caring for everyone.
+**Emotional energy:** Steadfast, burdened and finally rested, a child keeping a household running while her father is jailed for being poor, and the adults who let her be a child again.
 
 In Charles Dickens's Little Dorrit (1857), William Dorrit is locked in the Marshalsea, a London prison for debtors, unable to pay what he owes and unable to work his way out. He stays so long that he is known as "the Father of the Marshalsea." His wife joins him there with their two children, and a third child, Amy, is born inside the prison walls. When Amy is about eight, her mother dies.
 
@@ -69,5 +69,41 @@ The creditors and lawmakers who locked William Dorrit in a debtors' prison for d
 ## For any young person carrying their family:
 
 If you're young and taking care of your family, parents, siblings, money, or a parent in jail or in trouble, you can say plainly to a trusted adult, a teacher, a school counselor, or a young carers' organization: "I'm taking care of everyone at home, and I'm tired." Young carers' programs and family support services can sometimes help; some adults you tell are required to report certain things to child protection, so you can ask first what they'll do. If you know a child carrying too much, you can be their Bob.
+
+## Amy Dorrit and Nevaeh, the child who keeps the family running from inside:
+
+*An imagined conversation. In Little Dorrit, Amy Dorrit is born inside the Marshalsea, a London prison for people who couldn't pay their debts, where her father has been locked up so long he's called the Father of the Marshalsea. When she's about eight, her mother dies, and the small girl takes charge of everyone. Through ridicule of her youth and little figure, through weariness, hopelessness and many secret tears, she drudges on, cooking, sewing and managing, until she's useful and even indispensable. Nevaeh Castellano-Brooks is invented. She's thirteen and in eighth grade. Her father is serving ninety days in county jail because he couldn't pay about four thousand dollars in court fines and fees from old traffic tickets and a suspended license. Her mother died two years ago. She's staying with her grandmother, who has diabetes and bad eyesight, and her little brother, Jayce, who is seven. When her school counselor asks how things are at home, Nevaeh says, "Good. I just help out a lot."*
+
+**Amy Dorrit:** I was so small. That's what people laughed at, not cruelly, but they laughed. A little thing like me carrying the coals, haggling at the market. I learned to sew so I could earn. I learned to cook his dinner the way he liked it. I kept everything quiet so the other prisoners wouldn't see how poor we were. My father pretended we were gentlefolk. I made sure he could keep pretending.
+
+**Nevaeh:** "Good. I just help out a lot." Ms. Okafor, the counselor, nodded and wrote something and said, "That's great, Nevaeh, family is so important." And I went back to math. Help out a lot. That's one way to say it.
+
+**Amy Dorrit:** What does helping out look like?
+
+**Nevaeh:** I get up at five-forty. I check Grandma's blood sugar because she can't see the numbers on the meter anymore. I read them to her. If it's high, I give her the insulin pen, she does the shot, but I dial the units, because she dialed wrong once and had to go to the ER. I make Jayce's lunch, peanut butter, he won't eat anything else. I walk him to the bus. I go to school. After school, I do Grandma's mail. Bills. I read them to her and I write the checks and she signs. And Sundays we take two buses to the county jail and sit behind glass and talk to Dad on a phone for twenty minutes.
+
+**Amy Dorrit:** I visited my father every day. I lived there.
+
+**Nevaeh:** Jayce cries every time. He puts his hand on the glass, and Dad puts his hand on the other side. And Dad keeps saying, "It's fine, baby girl, it's just ninety days, it's like a vacation." He makes jokes. I laugh so Jayce will laugh. Then on the bus home, Jayce falls asleep on me, and I look out the window and do math. Ninety days. That's thirteen Sundays. That's eight hundred dollars he's not making at the car wash.
+
+**Amy Dorrit:** And under "I just help out a lot"?
+
+**Nevaeh:** Under it, I'm so tired I fell asleep in the shower Tuesday. Under it, if anybody knows Grandma can't see her own insulin numbers, somebody might decide she can't take care of us, and then me and Jayce go somewhere, maybe not together. So I make it look easy. Like you making your dad look like a gentleman. I'm making Grandma look fine. And under that, Dad's in jail for being broke. Not for hurting anybody. For tickets he couldn't pay, so they suspended his license, so he drove to work anyway, so more tickets. And I'm thirteen and I know more about fines and fees than my teachers.
+
+**Amy Dorrit:** Did anyone see past "help out"?
+
+**Nevaeh:** My language arts teacher, Mr. Dunleavy. We had to write a personal essay, "A Day in My Life." I wrote the five-forty part, the insulin pen, the buses, the glass. I didn't think about it. I just wrote what was true. And he kept me after class and said, "Nevaeh, this is the best writing in the class. And I'm worried about you. Can I tell you what I'm thinking of doing, and you tell me if it scares you?"
+
+**Amy Dorrit:** What was he thinking of doing?
+
+**Nevaeh:** He said there's a legal aid office downtown with lawyers for free, and in our state a judge is supposed to check whether a person can actually afford fines before jailing them for not paying. He said lots of people never get that check, and a lawyer can ask for it. He also said straight out that if he thought Jayce or I wasn't safe, he'd have to report it, and that could mean a social worker visiting. He said, "Here's how we protect against that. We show that you and Jayce are cared for, and we get your grandma help with her eyes, so it's not all on you." He set up a visiting nurse for Grandma through her Medicare. She visits twice a week now and checks the insulin. She brought a talking blood sugar meter. It says the number out loud.
+
+**Amy Dorrit:** And your father?
+
+**Nevaeh:** The legal aid lawyer, Ms. Feldstein, got a hearing. The judge looked at Dad's pay stubs from the car wash and said he couldn't afford four thousand dollars and changed it to community service. He got out on day forty-one instead of ninety. And she's working on getting his license back. Jayce saw him walk in the front door and screamed so loud the neighbor stepped outside. And that night Dad made dinner. And I sat on the couch and didn't do anything. Mr. Dunleavy said in my essay I never once wrote what I wanted. So I thought about it. I want to sleep till seven on a Saturday. And Dad let me. He made Jayce be quiet. Seven-fifteen. I woke up and the sun was on my face and nobody needed me for anything.
+
+**What was underneath:** "Good, I just help out a lot" sounded like a responsible thirteen-year-old describing chores, and her counselor answered "family is so important," but under it were a five-forty alarm, a grandmother who couldn't read her own insulin numbers while a child dialed the units, bills read aloud and checks written by an eighth grader, thirteen Sundays of two buses to a phone behind glass, a nap in the shower, and the fear that if anyone knew how much she carried, she and her brother would be split up. Like Amy Dorrit keeping her imprisoned father's dignity alive while she secretly drudged, Nevaeh made a failing household look fine so no one would take it apart.
+
+*Afterward:* The creditors who kept William Dorrit locked in the Marshalsea for decades over debts he couldn't pay chose that harm, and in Nevaeh's story the judges and court officials who jailed her father for fines and fees he couldn't afford, without checking whether he could pay, chose to take a working father away from two children and a nearly blind grandmother over traffic tickets. Children whose parents are jailed for poverty often quietly take over the adult work of the house. Amy's secret tears, a personal essay about a five-forty alarm, Mr. Dunleavy naming the risk of reporting and how to protect against it, a talking blood sugar meter, a judge reading car wash pay stubs, and a girl sleeping until seven-fifteen with sun on her face and nobody needing her show what it takes to let a child stop being the parent.
 
 Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 7, "The Child of the Marshalsea," Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963, with a local copy in [the source texts folder](source-texts/little-dorrit.txt).
