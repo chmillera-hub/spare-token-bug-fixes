@@ -1,6 +1,6 @@
 # Looked at as though air
 
-**Emotional energy:** Invisible and aching, being looked straight through as if you weren't there.
+**Emotional energy:** Invisible and aching, a night cleaner saying "you won't even notice me" until a stranger in a mirror asks her name.
 
 ## What the experiment found in one breath:
 
@@ -48,6 +48,42 @@ Some people say strangers owe each other nothing, not even a glance. The other e
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) names where to go for food and a bed and what to say when the answer is no.
 - [Strangers return lost wallets more often than people expect](strangers-return-lost-wallets.md) covers kindness between strangers.
 - [Deep conversation with strangers and why hesitation makes sense](deep-conversation-with-strangers-goes-better-than-expected.md) explains why caution about opening up is protective.
+
+## The Invisible Man and Florentyna, one who chose invisibility and one who didn't:
+
+*An imagined conversation. In H. G. Wells's 1897 novel The Invisible Man, a brilliant, bitter scientist named Griffin discovers how to make himself invisible and does it, thinking it will give him freedom and power. Instead, invisibility makes him desperately lonely and miserable: he can't eat without his food showing in his stomach, he's always cold because he can't wear clothes in public, and no one can see him, which means no one can know him. He grows more isolated and cruel. The novel does not excuse the harm he later does, and it shows how invisibility itself cut him off from human contact. Florentyna Osei-Haugen is invented. She's fifty-eight and has cleaned offices at night for nineteen years, for a contractor that serves a big downtown law firm. She vacuums around people still working late, empties their trash cans under their desks, and almost no one looks up. When a new coworker asks what the job's like, she says, "Oh, it's fine. You won't even notice me. That's the job."*
+
+**The Invisible Man:** I thought it would make me free. A man no one could see. I could go anywhere, take anything, be anyone. And within a week, I was the loneliest man in England. I couldn't sit by a fire without wrapping myself in bandages so people wouldn't scream. I couldn't eat in front of anyone. Nobody could look at me and smile. I'd stand in a crowded street and people would walk right into me and curse the air.
+
+**Florentyna:** "You won't even notice me. That's the job." That's what I tell the new girls. Nineteen years. Every night from six to two. I push my cart through the thirty-second floor of the law firm, past the young lawyers still at their desks at nine at night eating takeout. I reach right under their desks, by their feet, to get their trash cans. Sometimes I have to say "excuse me" three times before they move their feet. And they don't look at me. They move their feet like they're moving away from a draft.
+
+**The Invisible Man:** I chose my invisibility. You didn't.
+
+**Florentyna:** No. Mine came with the uniform. Gray tunic, the company logo, my hair in a net. The minute I put it on, I disappear. And here's the strange part. I know more about these people than their own mothers. I know who's getting divorced, from the papers in the shredder bin. I know who's drinking, from the little bottles in the trash. I know who's pregnant, from the saltine wrappers and the ginger ale cans. I know who cries in the bathroom at eleven at night, because I clean it at eleven-fifteen and the tissues are still warm. And not one of them knows my name.
+
+**The Invisible Man:** What's under "that's the job"?
+
+**Florentyna:** Under it is my granddaughter. Sofía. She's seven. I raise her, my daughter's in another state. And on Tuesday nights I don't get home till two-thirty, so I miss her bedtime. My neighbor watches her. And one Tuesday, Sofía drew a picture at school, "What my grandma does." And it was me, in my gray uniform, with my cart. And around me, all these people at desks, drawn in color. And me in gray pencil. Faint. Almost erased. And she'd written underneath, "My grandma is invisible at work." Seven years old. She heard me say it. "You won't even notice me."
+
+**The Invisible Man:** That's what invisibility does. It doesn't stay at work. It leaks into the rest of you.
+
+**Florentyna:** It leaks. I started feeling it at church, at the grocery store. Like I was gray pencil everywhere. Like I'd erase if somebody rubbed too firmly.
+
+**The Invisible Man:** Did anyone see you?
+
+**Florentyna:** One young lawyer. Third year. A woman named Adaeze. One night last spring, at about eleven-fifteen, I went in to clean the women's bathroom on thirty-two, and she was in there, at the sink, crying. Mascara everywhere. And she saw me in the mirror and said, "Oh my gosh, I'm sorry, I'll get out of your way." And I said, "No, no, honey, take your time." And I started wiping the counter at the far end, to give her space. And she said, still looking at me in the mirror, "Wait. What's your name? I've been here three years and I don't know your name."
+
+**The Invisible Man:** And you told her.
+
+**Florentyna:** I told her. "Florentyna." And she said it back, slowly, getting it right. And then she said, "Florentyna, my mom cleaned offices in Lagos for twenty years. I'm crying because a partner told me I'll never make partner. And I'm standing here thinking, my mom would be so ashamed I'm crying over this when she cleaned bathrooms so I could be here." And then she hugged me. In my gray tunic, with my rubber gloves still on. The first person on that floor who'd touched me on purpose in nineteen years.
+
+**The Invisible Man:** And after?
+
+**Florentyna:** After, she says hello every night. "Hi, Florentyna!" Loud. Across the whole floor. And the other young lawyers heard her and started saying it too, a few of them. "Hi, Florentyna." One of them asked about my granddaughter. And Adaeze did something else. She talked to the office manager, and now there's a little framed card at the front desk with the names of the night cleaning crew. All five of us. With a line that says "Thank you for taking care of us." I brought Sofía to see it on a Saturday. She stood in front of it and read my name out loud. And then at school she drew a new picture. Me, in color. Purple tunic, which isn't the right color, but she said purple's my color.
+
+**What was underneath:** "Oh, it's fine, you won't even notice me, that's the job" sounded like a seasoned worker's matter-of-fact advice, but under it were nineteen years of saying "excuse me" three times before a lawyer moved his feet, of knowing everyone's divorces and pregnancies and late-night tears from their trash while no one knew her name, and a granddaughter's drawing of her in faint gray pencil labeled "my grandma is invisible at work." Like Griffin discovering that invisibility cuts a person off from being known, she felt her invisibility leaking out of the job into church and the grocery store.
+
+*Afterward:* Griffin chose invisibility and found it unbearable, and Florentyna's was handed to her with a gray uniform by contractors and a law firm whose workplace habits taught well-paid employees to move their feet away from a cleaner like a draft. Night-shift cleaning, security and maintenance workers often see the most private sides of a workplace while remaining unknown, and that invisibility can seep into the rest of a person's life. Adaeze's "what's your name?" in the mirror, the hug with rubber gloves still on, "Hi, Florentyna!" shouted across the floor, the framed card with five names at the front desk and a granddaughter's new drawing in purple show how one person's attention can start to make a whole floor see.
 
 ## Sources:
 

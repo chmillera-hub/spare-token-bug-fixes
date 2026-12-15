@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 166: four research-page conversations about men drifting from friends, being invisible at work, hiding what you want on dating apps and the felony checkbox:
+
+- **"We should grab a beer sometime" can be a door two men keep politely closed for years:** a claims adjuster said "definitely, I'll text you" about forty times in ten years to friends from his wedding party, each man assuming the other was too busy, until a heart procedure made him realize his oldest friends wouldn't hear if it went wrong.
+- **A named day and place can do what "sometime" never will:** his group text from the hospital parking lot named a court and a time and said he'd shoot free throws alone if no one showed, and all four arrived, then told secrets about marriages, sons and a mother's dementia they'd kept for five years.
+- **"You won't even notice me, that's the job" can leak out of work into the rest of a life:** a night cleaner who knew everyone's divorces and tears from their trash, yet whose name no one knew, saw her granddaughter draw her in faint gray pencil captioned "my grandma is invisible at work."
+- **One person's attention can start a whole floor seeing:** a young lawyer crying at the sink asked the cleaner's name in the mirror, hugged her rubber-gloved, called "Hi, Florentyna!" across the floor every night, and got the crew's five names framed at the front desk.
+- **"No pressure" can hide the thing a person wants more than anything:** an architect hid his longing for marriage and a loud house behind "just seeing what's out there" for five years, after one date checked her phone when he mentioned kids.
+- **Naming the deepest want can narrow the field to the people who share it:** his rewritten profile cut his matches by eighty percent, then drew a nurse who wrote that it made her cry in a break room, and they now trade the funny parts of the paper over Sunday pancakes.
+- **A felony checkbox and a coached three-sentence answer can hide twelve years of change:** a man who earned a degree and baked twelve hundred loaves every morning in prison said "I made some mistakes, I've changed, I just want a chance" at forty-one interviews and heard nothing back.
+- **Testing the person instead of the paper can let someone show who they are:** a bakery owner asked "what was your starter?", let him make the morning batch alone at four a.m., handed him her floury apron, and now his teenage daughter asks to learn bread beside him on Saturdays.
+
 ## Run 165: four research-page conversations about being left at the bottom of the stairs, dying unnoticed, refusing shelter in the cold and food crushed by policy:
 
 - **"You guys go ahead, I'll just wait here" can keep a disabled person the easy friend and leave her out of her own social life:** a designer who uses a wheelchair sat out twenty-two outings in a year and keeps a folder of group photos she isn't in, because asking about an elevator brought a flicker of tired to her friends' faces.

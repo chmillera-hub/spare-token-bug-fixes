@@ -1,6 +1,6 @@
 # Men losing close friends
 
-**Emotional energy:** Quietly lonely, men drifting away from the friends they once had.
+**Emotional energy:** Quietly lonely, old friends saying "we should grab a beer sometime" for years, and the man who finally names a Saturday.
 
 ## What the study found in one breath:
 
@@ -47,6 +47,38 @@ At one end sits the view that men just need to toughen up and stop needing peopl
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) gathers every step for keeping food on the table and a roof overhead, starting with requests to the people who hold the most resources.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) explains how shared conditions shape loneliness.
 - [Deep conversation with strangers and why hesitation makes sense](deep-conversation-with-strangers-goes-better-than-expected.md) explains why caution about opening up is protective.
+
+## Horatio and Carl, and "we should grab a beer sometime":
+
+*An imagined conversation. In Hamlet, Horatio is Prince Hamlet's closest friend from university, steady and loyal. Hamlet tells him that he holds Horatio "in my heart's core, ay, in my heart of heart," because Horatio is a man who takes fortune's blows and rewards with equal thanks and isn't passion's slave. Horatio stays by Hamlet through his grief, his madness and the plot against him, and when Hamlet is dying, Horatio tries to drink the poison too so he won't outlive his friend. Hamlet stops him and asks him to live and tell his story. Carl Fitzgerald-Mensah is invented. He's fifty-two and an insurance claims adjuster. In his twenties and thirties, he had a tight group of five friends from college who played pickup basketball every Saturday. Then came marriages, kids, moves, jobs. Now when he runs into one of them, they say, "Man, we should grab a beer sometime," and Carl says, "Definitely. I'll text you."*
+
+**Horatio:** He told me, at the castle, that I was in his heart's core. In his heart of heart. Not something men often say to each other. He said it plainly, and I didn't know how to answer, so I just stood beside him. That's what I could do. Stand beside him. Through the ghost on the battlements, through the play, through his raving. To the end.
+
+**Carl:** "We should grab a beer sometime." "Definitely, I'll text you." I've said that exact exchange, I counted once, maybe forty times in ten years. At a kid's soccer game. At the hardware store. At a funeral. Last time was Jimmy, at Home Depot, in the paint aisle. We hadn't seen each other in three years. We were in each other's weddings. He held my son at the hospital. And there we were, two guys holding paint swatches, saying "we should grab a beer sometime." And I said, "Definitely. I'll text you." And neither of us did.
+
+**Horatio:** Why not?
+
+**Carl:** That's the thing. I don't know. I think about texting him. I get the phone out. And then I think, he's busy. He's got three kids. And it'll be weird after three years. And what would we even talk about? Our knees? So I put the phone away. And I think he does the same thing. We're two guys each thinking the other one's too busy. Forty times.
+
+**Horatio:** And what's under the beer? Under "sometime"?
+
+**Carl:** *(long pause)* Under it is that I don't have one person I'd call if something bad happened. My wife, sure. But outside her? Nobody. Last year I found out I needed a heart procedure. A catheterization, they put a tube up into your heart. And I lay in the pre-op bay, in the gown, with the IV, and I thought, if this goes wrong, who's going to tell Jimmy? Who's going to tell Dev and Marcus? They wouldn't even find out for months. And that scared me more than the procedure.
+
+**Horatio:** I'd have been there. In the pre-op bay. Hamlet never needed to ask.
+
+**Carl:** That's what I want. A friend who doesn't need to be asked. We had that, in our twenties. Saturday basketball at the Y. Then pizza after, at the place on Fifth. Every Saturday for twelve years. We'd talk about anything. Girls, jobs, Dev's dad dying, Marcus's divorce. Then Saturdays turned into kids' games. And the pizza place closed. And we never made a new Saturday. Nobody decided to stop. It just stopped.
+
+**Horatio:** Did anyone break the "sometime"?
+
+**Carl:** I did. Finally. After the heart thing. I sat in my truck in the hospital parking lot, discharge papers in my lap, a little bandage on my wrist where they'd gone in. And I opened a group text with the four of them. First text in that thread in five years. I didn't write "we should grab a beer sometime." I wrote, "Guys. I just had a heart procedure. I'm okay. But I sat in pre-op thinking none of you would even know if it went bad. That scared me. I miss you. Saturday, 9 a.m., the court at the Y on Elm. I'll bring a ball. If nobody shows I'll shoot free throws by myself and that's fine."
+
+**Horatio:** And did they show?
+
+**Carl:** All four. Dev drove two hours. Marcus brought his knee brace. Jimmy brought donuts, because he said none of us should be running on a heart procedure. We played terrible basketball for forty minutes, wheezing, and then sat on the bleachers eating donuts for two hours. Dev told us his marriage was in trouble. He'd told nobody. Marcus said his son wasn't talking to him. Jimmy said his mom had dementia. Nobody had said anything to anybody in five years. Now it's every other Saturday. We call it "cardiac basketball." No beer. Donuts.
+
+**What was underneath:** "Man, we should grab a beer sometime" and "definitely, I'll text you" sounded like friendly plans between old buddies, but under them were two men in a paint aisle who'd been in each other's weddings and hadn't spoken in three years, each assuming the other was too busy, and under that was a man in a hospital gown realizing that if his heart procedure went wrong, his oldest friends wouldn't hear about it for months. "Sometime" was a door both men kept politely closed.
+
+*Afterward:* Hamlet named Horatio as the friend in his heart's core, and Carl's group of five lost their Saturdays not through anyone's choice but through jobs, moves and kids, in a world where many men lose their close friendships after their thirties with nothing to replace them. Phrases like "we should grab a beer sometime" can let men feel friendly while never actually meeting, because neither one makes the first move. Horatio standing beside Hamlet to the end, Carl's group text from the hospital parking lot with a specific court and time, "if nobody shows I'll shoot free throws by myself and that's fine," four men on the bleachers with donuts, and every secret told after five years of silence show what a named Saturday can do that "sometime" never will.
 
 ## Sources:
 

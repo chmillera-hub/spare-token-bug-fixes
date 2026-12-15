@@ -1,6 +1,6 @@
 # Meeting a partner online
 
-**Emotional energy:** Hopeful and nervous, searching for love through a screen.
+**Emotional energy:** Hopeful and nervous, hiding the wish for marriage behind "no pressure," and the courage of saying the deepest want out loud.
 
 ## What the research found in one breath:
 
@@ -47,6 +47,38 @@ Some people say meeting online is dangerous and fake. The other extreme ignores 
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers other doorways to people.
 - [Posting a comment safely when online strangers feel frightening](posting-a-comment-safely.md) covers staying safe with online strangers.
 - [Men losing close friends](men-losing-close-friends.md) covers how thinning friend circles affect men.
+
+## Anne Elliot and Hamza, waiting behind "just seeing what's out there":
+
+*An imagined conversation. In Jane Austen's Persuasion, Anne Elliot, at nineteen, was engaged to a young naval officer, Frederick Wentworth, but was persuaded by a family friend to break it off because he had no fortune. Eight years later, Wentworth returns, now a rich captain, and Anne, now twenty-seven, quiet and overlooked, still loves him. She hides it, behaving politely and calmly while her heart aches. Finally, overhearing her say that women love longest when hope is gone, Wentworth writes her a letter: "You pierce my soul. I am half agony, half hope." Hamza Lindgren-Obi is invented. He's thirty-eight and an architect. He's been on dating apps on and off for five years. His profile says, "Just seeing what's out there. Good food, good conversation, no pressure."*
+
+**Anne:** Eight years. I said nothing. I went to parties where he was and sat at the pianoforte playing for the dancers so no one would see my face. I answered his politeness with politeness. "Captain Wentworth." "Miss Elliot." And all the while, every word he spoke to anyone else, I heard. I kept my heart in a locked box and smiled.
+
+**Hamza:** "Just seeing what's out there. Good food, good conversation, no pressure." That's my bio. Five years. It's the bio everybody has. It sounds relaxed. Healthy. Like I've got my life together and I'm not desperate. "No pressure." I wrote it after my first year on the apps, after a date where I mentioned wanting kids and she literally checked her phone and said she had an early morning.
+
+**Anne:** And what's under "no pressure"?
+
+**Hamza:** Under it is that I want to be married more than I want anything. That's the truth. I'm thirty-eight. My parents were married forty-four years. Every Sunday of my childhood my dad made pancakes and my mom read the paper to him out loud, the funny parts, and he laughed with his mouth full. I want that. Pancakes and a wife reading me the funny parts. I want kids, two or three, a loud house. I've wanted it since I was twenty-five. And I've hidden all of it behind "just seeing what's out there," because the first time I said it out loud, a woman ran.
+
+**Anne:** I was persuaded to hide my feelings once. And it cost me eight years.
+
+**Hamza:** Five, for me. Five years of first dates where we both pretend not to want anything. Small plates at the tapas place. "So what do you do?" "Architect." "Oh cool, like buildings?" "Like buildings." Two hours of nice talk about travel and podcasts. Then a hug in the parking lot and "this was fun." And then she texts "had a great time!" and I text "same!" and then we both just. Fade. Neither one says, "I want a family. Do you?" Because that's pressure.
+
+**Anne:** Captain Wentworth broke the silence in the end. He couldn't speak, so he wrote. He put a letter on the table while I was talking to his friend about how women love longest when hope is gone. I am half agony, half hope, he wrote. Tell me not that I am too late.
+
+**Hamza:** I read that letter. In college. I'd forgotten it. Then my sister texted it to me last fall, after I complained about the apps. She wrote under it, "Hamza, just say it." So I did something. I rewrote my profile. Deleted "no pressure." I wrote: "I want to get married and have kids. I want a loud house with pancakes on Sundays. I'd rather say that now than waste your time. If that scares you, swipe left, no bad feelings. If it doesn't, I'd love to hear what you want too." My sister said it was the bravest thing she'd ever seen me do. My friend said I'd never get another match.
+
+**Anne:** And?
+
+**Hamza:** He was right, sort of. My matches dropped by about eighty percent. For two weeks, almost nothing. I'd check the app at night in bed and feel stupid. Then a message from a woman named Ngozi. A pediatric nurse, thirty-five. She wrote: "I've been on here three years pretending I just want to 'see where things go.' I want four kids. I've never said that to anyone on this app. Your profile made me cry in a break room." We met for pancakes. On a Sunday. Her idea. We talked about our parents' marriages for three hours. The waitress refilled our coffee six times.
+
+**Anne:** Half agony, half hope.
+
+**Hamza:** That's what that first date felt like. All of it on the table. Nothing to hide. We've been together eight months. Last Sunday, she read me the funny parts of the paper while I made pancakes. And I laughed with my mouth full. Exactly like my dad.
+
+**What was underneath:** "Just seeing what's out there, good food, good conversation, no pressure" sounded like a relaxed, healthy dater's bio, but under it was a thirty-eight-year-old architect who wanted marriage and a loud house more than anything, who'd hidden that longing for five years after one woman checked her phone when he mentioned kids, and who kept fading after polite tapas dates where neither person would say what they wanted. Like Anne Elliot keeping her heart in a locked box for eight years, "no pressure" protected him and kept him alone.
+
+*Afterward:* Anne's family friend persuaded her to give up the man she loved, and in Hamza's story dating apps designed around light, endless browsing, along with an unspoken rule that wanting a family is "too much," taught two people who both wanted marriage to pretend they didn't. Hiding what you most want can attract people who don't want it and repel the ones who do. Wentworth's letter, "half agony, half hope," a sister's "just say it," a profile that names the loud house and the pancakes, an eighty percent drop in matches, Ngozi's message from a break room and the funny parts of the paper read aloud on a Sunday show that saying the deepest want out loud can narrow the field to the people who share it.
 
 ## Sources:
 

@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419347647,
+ "total_bytes": 419405140,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 73500,
+   "bytes": 75963,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 82876,
+   "bytes": 83522,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2287,7 +2287,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/looked-at-as-though-air.md",
    "title": "Looked at as though air",
-   "bytes": 7870,
+   "bytes": 14736,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/looked-at-as-though-air.md",
@@ -2368,7 +2368,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/meeting-a-partner-online.md",
    "title": "Meeting a partner online",
-   "bytes": 6852,
+   "bytes": 12687,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/meeting-a-partner-online.md",
@@ -2377,7 +2377,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
    "title": "Men losing close friends",
-   "bytes": 9231,
+   "bytes": 15079,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4550952,
+   "bytes": 4579769,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -2575,7 +2575,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/out-of-prison-with-nowhere-to-go.md",
    "title": "Out of prison with nowhere to go",
-   "bytes": 6673,
+   "bytes": 13691,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/out-of-prison-with-nowhere-to-go.md",

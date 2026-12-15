@@ -1,6 +1,6 @@
 # Out of prison with nowhere to go
 
-**Emotional energy:** Lost and stigmatized, walking out of prison with no home waiting.
+**Emotional energy:** Lost and stigmatized, a man reduced to a checkbox and a coached sentence, and the baker who tests the person instead of the paper.
 
 ## What the report found in one breath:
 
@@ -48,6 +48,38 @@ One extreme says people with records should be shut out of housing forever. The 
 - [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) covers arrests for having nowhere to sleep.
 - [Eviction records follow people even when they win](eviction-records-follow-people.md) covers how records block housing.
 - [Locked alone in solitary confinement](locked-alone-in-solitary.md) covers isolation inside prisons.
+
+## Jean Valjean and Dashon, carrying the yellow passport out the gate:
+
+*An imagined conversation. In Les Misérables, when Jean Valjean is released after nineteen years in the prison galleys, he's given a yellow passport that marks him as a former convict, and he must show it everywhere he goes. In the town of Digne, he has money in his pocket, but every inn turns him away once they learn what he is. A family drives him off their doorstep. He tries to sleep in a dog kennel and the dog chases him out. Finally, he knocks at the door of the bishop, Monseigneur Myriel, who welcomes him in, calls him "Monsieur," sets the silver at the table for him, and gives him a bed. Dashon Abernathy-Kowalski is invented. He's forty-one and was released last year after twelve years in state prison. He has a parole officer, a bus pass and a bunk in a halfway house. When a potential employer asks, "Have you ever been convicted of a felony?", he answers yes, and when they ask him to explain, he says, "I made some mistakes. I've changed. I just want a chance."*
+
+**Valjean:** Nineteen years. And they handed me a yellow paper at the gate, and a little money I'd earned in the galleys, and opened the door. And I walked into Digne in the evening with my sack and my stick, and I thought, now I'll eat, I've money. And the innkeeper looked at my paper and said, "There's no room." There was room. I could see the fire and the empty tables. "There's no room for you."
+
+**Dashon:** My yellow passport's a checkbox. On every job application. "Have you ever been convicted of a felony? Yes / No." And I check yes, because if I lie, they find out in the background check and fire me anyway. And every time I check it, I can feel the application go cold in my hands. I've applied at forty-one places since I got out. Forty-one. I counted because forty-one's my age.
+
+**Valjean:** And at the interviews? When they asked?
+
+**Dashon:** I say my line. "I made some mistakes. I've changed. I just want a chance." I practiced it in the halfway house bathroom mirror. Three short sentences. A counselor in prison told me to keep it short, don't go into details, show remorse, look them in the eye. So I do. "I made some mistakes. I've changed. I just want a chance." And they nod, real professional, and say they'll be in touch. And they're not.
+
+**Valjean:** What's under the line?
+
+**Dashon:** Under it is everything I can't say in a two-minute answer. That I went in at twenty-nine. That I got my GED inside, and then an associate's degree in business through a college program, with a 3.8. That I worked in the prison kitchen for eight years and ran the bakery, I made bread for twelve hundred men every morning starting at four a.m. That I taught a reading class to guys who couldn't read their own letters from home. That my daughter was four when I went in and she's sixteen now and I've met her three times since. That I wake up every morning in the halfway house at four a.m., still, because my body thinks it has bread to make, and I lie there in the dark listening to five other men breathe. "I've changed" is supposed to hold all of that. It can't.
+
+**Valjean:** It took a bishop to see me. One man who didn't look at the paper first. He looked at my face and said, sit down, Monsieur, and lit the good candles. Even after I stole his silver, he told the police he had given it to me, and gave me the candlesticks too, and said I belonged to God now, not to evil.
+
+**Dashon:** I don't have silver candlesticks. But I got a bishop. Sort of. A woman named Mrs. Thorne. She owns a bakery. Small one, on the east side, sourdough and pastries, a line out the door on Saturdays. I'd walked in to buy a loaf with my halfway-house allowance, just to smell a bakery again. And I stood there breathing. And she noticed. She said, "You okay?" And I said, "Yes ma'am, I used to be a baker." And she said, "Used to? Where?" And I didn't say "I made some mistakes." I just told her the truth. "State prison. Eight years in the kitchen. Twelve hundred loaves a morning."
+
+**Valjean:** And she?
+
+**Dashon:** She looked at me for a long minute. Then she said, "Twelve hundred. What was your starter?" And I told her about the starter we kept going for six years in a five-gallon bucket, how we fed it, how it smelled when the humidity was up. And she said, "Return tomorrow at four a.m. If you can make my morning batch without me watching, you're hired." I was there at three-forty. Couldn't sleep anyway. My body was already up. And I made her morning batch. And she came in at six and tasted it and didn't say anything. Then she handed me an apron. Her own apron, with flour on it.
+
+**Valjean:** You've been there since?
+
+**Dashon:** Ten months. She doesn't ask me about my conviction. She asks me about hydration percentages and oven spring. And last month, she let me teach a Saturday class. Bread-making, for teenagers in a program at the youth center, kids who've been in trouble. Eight of them, at the big steel table. One kid, Tavion, fifteen, punched the dough so roughly he tore it, and I showed him how to fold it instead, slow, like you fold a letter. And he said, "Where'd you learn this?" And I said, "In prison. Twelve years. Twelve hundred loaves a day." And he looked at me different. Not scared. Like, oh, you can recover from that. My daughter came to the bakery last week. Sixteen. She ordered a cinnamon roll and I made it for her myself. She said it was the best she ever had. That was the fourth time I've seen her. And she said, "Can I join Saturday and learn?"
+
+**What was underneath:** "I made some mistakes, I've changed, I just want a chance" sounded like the short, practiced answer every returning citizen is coached to give, but under it were twelve years he couldn't fit into two minutes: a degree with a 3.8, twelve hundred loaves every morning at four, a reading class for men who couldn't read their own mail, a daughter seen three times since she was four, and a body that still woke at four in a halfway house with nowhere to put its bread. Like Valjean's yellow passport, the felony checkbox told every employer what he was before he could show them who.
+
+*Afterward:* The authorities who issued Valjean a yellow passport chose to mark a released man so every door would close, and today the employers and landlords who screen out anyone who checks the felony box choose to keep people who've served their time from work and housing, which can push them back toward the streets or the cell they just left. A short, coached answer can't carry twelve years of change, so the checkbox speaks louder than the person. The bishop who lit the good candles, Mrs. Thorne's "what was your starter?", a morning batch made at three-forty with no one watching, her floury apron, a teenager learning to fold dough like a letter and a daughter asking "can I join Saturday and learn?" show what happens when someone tests the person instead of the paper.
 
 ## Sources:
 
