@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2936,
- "total_bytes": 381618122,
+ "file_count": 2940,
+ "total_bytes": 382080632,
  "files": [
   {
    "path": ".gitignore",
@@ -685,7 +685,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 36433,
+   "bytes": 37160,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -865,7 +865,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 22504,
+   "bytes": 22917,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1115,6 +1115,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
+   "title": "the-secret-garden.txt",
+   "bytes": 446379,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/stepping-away-from-social-media.md",
    "title": "Stepping away from social media and what people did instead",
    "bytes": 7563,
@@ -1194,6 +1203,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-little-match-girl.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-little-match-girl.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
+   "title": "A bit of earth",
+   "bytes": 3978,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-secret-garden-forever-and-ever.md",
+   "title": "Forever and ever and ever",
+   "bytes": 5474,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-forever-and-ever.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-forever-and-ever.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-secret-garden-im-lonely.md",
+   "title": "\"I'm lonely\"",
+   "bytes": 5539,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-im-lonely.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-im-lonely.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-swallow-who-stayed-too-long.md",
