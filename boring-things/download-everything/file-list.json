@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419833555,
+ "total_bytes": 419902437,
  "files": [
   {
    "path": ".gitignore",
@@ -334,7 +334,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md",
    "title": "A phone as a lifeline",
-   "bytes": 6216,
+   "bytes": 14024,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md",
@@ -343,7 +343,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/after-the-door-closes.md",
    "title": "After the door closes",
-   "bytes": 8851,
+   "bytes": 16835,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/after-the-door-closes.md",
@@ -487,7 +487,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/are-there-no-prisons.md",
    "title": "Are there no prisons",
-   "bytes": 9149,
+   "bytes": 16894,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/are-there-no-prisons.md",
@@ -640,7 +640,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/cash-with-no-strings-and-what-people-did-with-it.md",
    "title": "Cash with no strings attached and what people did with it",
-   "bytes": 8837,
+   "bytes": 17088,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/cash-with-no-strings-and-what-people-did-with-it.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 93308,
+   "bytes": 95800,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 88197,
+   "bytes": 88819,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4788664,
+   "bytes": 4822644,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

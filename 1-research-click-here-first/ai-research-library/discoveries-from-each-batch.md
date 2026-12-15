@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 174: four research-page conversations about a dead phone, a lost group chat, a landlord's programs and a thousand dollars a month:
+
+- **"My phone's acting up, email is best!" can hide a person slowly turning unreachable:** a laid-off line cook whose service was cut over a hundred and sixty dollars lost three jobs to voicemails she couldn't hear, and her five-year-old waited three hours in the nurse's office because the school couldn't reach her.
+- **A librarian who notices someone stuck on the phone number field can reconnect a whole life:** he showed her the Lifeline program, named its limits and the yearly renewal, and eleven days later she had a free working phone, called her sister abroad and got a job callback on the sidewalk.
+- **"People drift, it's fine" can hide being silently cut from a group and feeling it as a physical ache:** a woman found a lake-house photo of her four longtime friends captioned "love these women" and a new chat without her, then kept a fourteen-item list of things she might have done wrong.
+- **One true answer from one trusted friend can be better than months of silence:** her husband named it as being left out rather than drifting, she texted the friend she trusted most, and learned she had been cut for being the only one to warn about a controlling boyfriend who later proved her right.
+- **"There are programs for that" can be a wall a lonely person builds around his own past choices:** a widowed landlord estranged from his son for eight years had evicted a family with a crib into the rain and never checked on them, so letting a shelter family in would mean looking at what he did.
+- **A child's simple question can show a man that the program is waiting for his yes:** a ten-year-old in a too-big coat asked if his house had a maple, he called his son at two in the morning to apologize, learned rehousing programs need landlords, and rented the house without raising the rent.
+- **"It's just a little extra" can hide how close to the edge a family was living:** a school bus aide who had been about a hundred dollars short every month for six years used guaranteed income to clear overdraft fees, buy tires, get her daughter glasses and see her dying mother one last time.
+- **Telling a mocking relative exactly what the money bought can turn shame into dignity:** at Thanksgiving she said she "blew it on breathing," named the sneakers for her son's bleeding heels, and her brother-in-law found her afterward to apologize.
+
 ## Run 173: four research-page conversations about eviction court, an emergency room parking lot, a locked ward and a crisis call:
 
 - **"I'll just explain it to the judge myself, it's simple" can hide a tenant about to sign her home away in a hallway:** a home health aide with forty-one photos of a heatless apartment nearly signed a thirty-day move-out deal offered by her landlord's lawyer, because sixty tenants faced four landlord lawyers who knew the clerk by name.

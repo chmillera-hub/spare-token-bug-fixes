@@ -1,6 +1,6 @@
 # Cash with no strings attached and what people did with it
 
-**Emotional energy:** Hopeful and trusting, what happens when people are simply given money and believed.
+**Emotional energy:** Hopeful and trusting, a mother shamed for receiving guaranteed income who quietly spent it on breathing room, glasses, tires and one last visit with her mother.
 
 ## What the study found in one breath:
 
@@ -51,6 +51,42 @@ One extreme says cash solves poverty, so nothing else is needed. On the other si
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) maps out where to ask for food and shelter, from food stamps to emergency rooms, while keeping everyone safe from harm.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) covers emergency food help.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers a housing approach that also removes conditions on help.
+
+## Mr. Micawber and Latrice, and the thousand dollars nobody watched her spend:
+
+*An imagined conversation. In Charles Dickens's David Copperfield (1850), Mr. Micawber is a cheerful, florid, perpetually broke man who lodges young David and is eventually jailed for debt in the King's Bench Prison. He gives David his famous advice: annual income twenty pounds, annual expenditure nineteen pounds nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery. He knows from inside a debtors' prison that the difference between happiness and misery can be a single sixpence. Latrice Mbeki-Sandoval is invented. She's thirty-one, a single mother of two who works as a school bus aide. Last year she was randomly selected for a city guaranteed income pilot: a thousand dollars a month for eighteen months, no strings, no rules on how to spend it. When her brother-in-law heard about it at a birthday party and said, "They'll just blow it on sneakers and weed," Latrice said, "Oh, it's not a big deal. It's just a little extra."*
+
+**Micawber:** Sixpence. That's the whole of the science of it, my dear boy. A man may live like a gentleman on nineteen pounds nineteen and six, and be a wretch in a prison on twenty pounds ought and six. I have been both. I have been the wretch. The bars of the King's Bench are no more than sixpence wide, sir. It's the sixpence that locks the door.
+
+**Latrice:** "It's not a big deal, it's just a little extra." That's what I said to my brother-in-law, Kevin, at my niece's birthday party. In the backyard, with the bounce house going. He'd heard about the program from my sister, and he said it loud, with a beer, "They'll just blow it on sneakers and weed." And people laughed a little. And I didn't want to fight at a kid's party, so I said, "Oh, it's not a big deal, it's just a little extra," and went to cut the cake.
+
+**Micawber:** And was it a little?
+
+**Latrice:** It was the sixpence. That's exactly what it was. Before the program, I made nineteen hundred a month as a bus aide. Rent was twelve-fifty. My car payment, insurance, gas, two hundred fifty. Food, electric, phone. Every month I was short. Not by a lot. A hundred, a hundred fifty. Every single month. And that shortness compounds. It's late fees. It's an overdraft charge. It's thirty-five dollars to the bank because I was eleven dollars short. It's the car battery dying in February and I can't fix it, so I miss three days of work, so I'm shorter. I lived in your misery, Mr. Micawber. Twenty pounds ought and six. Every month for six years.
+
+**Micawber:** And what did you do with the thousand?
+
+**Latrice:** That's the thing I never said at the party. Kevin wanted to know. Everybody wants to know. They want to catch you buying sneakers. So I'll tell you. Month one: I paid off the overdraft and the late fees. Three hundred forty dollars. I'd been paying the bank to be poor. Month two: a new car battery and four used tires, because I'd been driving on bald tires with my kids in the car. Month three: my daughter Jazmyn's glasses. She's nine. She'd been squinting at the board since second grade. The school nurse sent home a paper. Glasses were two hundred and ten dollars with the exam. She put them on in the optometrist's office and looked out the window and said, "Mommy, trees have separate leaves." Nine years old. She thought trees were green blobs.
+
+**Micawber:** Trees have separate leaves.
+
+**Latrice:** I sat down on the floor of the optometrist's office and cried. And then month four, I started saving. A hundred a month into an account I'd never had. An emergency fund. Me. And month six, I did the thing I'm most proud of and most scared to say out loud. I drove my kids to see my mom. She's in a nursing home in Shreveport, five hours away. I hadn't seen her in two years because I couldn't afford the gas and a motel and missing work. We stayed two nights. She has dementia. She didn't know who I was the first day. The second day, she held Jazmyn's face and said my name. She thought Jazmyn was me as a little girl. Jazmyn let her. She said, "Yes, Grandma, it's me." My mom died in March. That was the last time I saw her awake.
+
+**Micawber:** And under "a little extra"?
+
+**Latrice:** Under it is, I was so ashamed. Ashamed to need it. Ashamed that people like Kevin think it's a handout for lazy people. Ashamed that a thousand dollars changed my whole life, because what does that say about how close to the edge I was? And under the shame, there's this. The first month, when the payment landed, I sat in my car in the Walmart parking lot and I breathed. I hadn't breathed like that in six years. All the way down. I didn't know I'd been holding it.
+
+**Micawber:** Result happiness.
+
+**Latrice:** Result I could breathe. And I kept working. Kevin thinks people stop working. I picked up a second route on the bus. Because when my car wasn't breaking down every month, I could actually take more hours. Last month I started a phlebotomy certification at the community college, nights, because for the first time I had a little cushion to take a risk on something. And I want to say something about the sneakers. I did buy sneakers. Month eight. My son DeShawn's feet were bleeding. He's twelve, growing so fast, his shoes were two sizes too small and his heels had blisters that bled through his socks. Sixty-four dollars. Kevin was right. I blew it on sneakers.
+
+**Micawber:** And did you ever tell him?
+
+**Latrice:** At Thanksgiving. He started up again. "How's the free money, Latrice?" And this time I didn't say "a little extra." I put down the green beans and said, "Kevin, I paid off my overdraft fees. I put tires on my car so I wouldn't crash with my kids in it. Jazmyn saw separate leaves for the first time. I saw my mother before she died. I'm training to be a phlebotomist. And yes, I bought DeShawn sneakers because his heels were bleeding. You want to know what I blew it on? I blew it on breathing." The table was quiet. My sister was crying. Kevin looked at his plate. And then DeShawn, at the kids' table, stuck his foot out from under the tablecloth and wiggled it. New sneaker. Everybody laughed. Even Kevin. After dinner, Kevin found me in the kitchen and said, "I didn't know about your mom. I'm sorry."
+
+**What was underneath:** "Oh, it's not a big deal, it's just a little extra" sounded like a modest mother brushing off a windfall at a birthday party, but under it were six years of being a hundred dollars short every month, thirty-five-dollar overdraft fees for being eleven dollars short, bald tires with children in the car, a nine-year-old who thought trees were green blobs until she said "trees have separate leaves," a last visit with a dying mother who mistook her granddaughter for her daughter, a twelve-year-old's heels bleeding through his socks, and the shame of how close to the edge a thousand dollars revealed she'd been. Like Mr. Micawber, who knew from inside a debtors' prison that sixpence separates happiness from misery, Latrice learned that the gap between drowning and breathing was a few hundred dollars a month.
+
+*Afterward:* Mr. Micawber's creditors chose to jail a man over debts he could not pay, and in Latrice's story the bank's executives chose to charge a struggling mother thirty-five dollars each time she was eleven dollars short, and the school district chose to pay bus aides nineteen hundred a month, below what rent and a car cost. Her brother-in-law chose to mock the program aloud at a child's party. People who receive guaranteed income often spend it on rent, food, transportation, children and family, and often keep working, and they are often shamed by others who assume they'll waste it. Micawber's sixpence, three hundred forty dollars of overdraft fees paid off, four used tires, "trees have separate leaves," a grandmother calling her granddaughter by her daughter's name, sixty-four-dollar sneakers for bleeding heels, "I blew it on breathing" said over green beans and a wiggling new shoe under a tablecloth show what a little extra can be when it's the sixpence that locks or unlocks the door.
 
 ## Sources:
 

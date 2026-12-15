@@ -1,6 +1,6 @@
 # Are there no prisons
 
-**Emotional energy:** Indignant and sober, the cold answer people with power give when asked about the poor.
+**Emotional energy:** Indignant and sober and then softened, a lonely landlord hiding behind "there are programs for that," until a child in a too-big coat asks if his house has a tree.
 
 ## The story in one breath:
 
@@ -58,6 +58,46 @@ A plan that cares for everyone might begin with someone asking Scrooge what he's
 
 - **"Charity at Christmas is enough":** someone could treat one generous holiday as the solution. In answer: Scrooge changed how he lived every day after, and hunger doesn't wait for a holiday.
 - **"Rich people just need a change of heart, so policy doesn't matter":** a reader could leave everything to private kindness. What answers it: Scrooge's question was about public institutions, and the answer includes making sure those institutions actually meet the need.
+
+## Scrooge and Gerald, who says there are programs for that:
+
+*An imagined conversation. In Charles Dickens's A Christmas Carol (1843), two gentlemen collecting for the poor visit the miser Ebenezer Scrooge on Christmas Eve. When they say many thousands lack common necessaries, Scrooge asks, "Are there no prisons?" and "And the Union workhouses? Are they still in operation?" When told many would rather die than go there, he says they'd better do it and decrease the surplus population. Then, alone in his cold rooms, he's visited by spirits who show him his own lonely boyhood, the love he gave up for money, the Cratchits' poor table and a future in which he dies with no one to mourn him. He wakes on Christmas morning changed. Gerald Thornbury-Achebe is invented. He's sixty-seven, retired, and owns three rental houses. He lives alone. When his church's coat drive volunteer asked if he'd donate, or if he'd consider renting one of his houses to a family leaving a shelter, he said, "There are programs for that. That's what I pay taxes for."*
+
+**Scrooge:** "Are there no prisons?" I meant it to end the conversation. I meant it to close the door on them and their collection book. And it did. They went out into the fog and I went back to my ledger and my one coal. And nobody ever asked me what was under it. I didn't know myself. It took ghosts.
+
+**Gerald:** "There are programs for that. That's what I pay taxes for." I said it to a woman named Bernadette at the church coat drive table, in the fellowship hall, after the ten o'clock service. She had a clipboard. I said it pleasant. I even smiled. And she said, "Of course, Gerald," and moved on to the next person. And I went home to my house.
+
+**Scrooge:** And who's in your house?
+
+**Gerald:** Me. And a television. And my wife's recliner that nobody sits in. Marjorie passed four years ago. My son and I don't talk. Long story. That's not true, it's a short story. I said something about his husband at a Thanksgiving in 2016 that I can't take back, and he stopped calling, and I let him. So it's me. I eat at the diner at six, same booth, the waitress knows my order. Turkey club, no tomato. I'm home by seven. I do my rental books at the kitchen table. The rents arrive on the first.
+
+**Scrooge:** The ledger. That was all I had, too.
+
+**Gerald:** And under "programs for that," I'll tell you what's under it, since nobody's asked. Fear. One of my rental houses had a family in it in 2011 who fell behind, and I chose to evict them. The deputies put their things on the lawn in the rain. Two kids. A crib. I watched from my truck. I told myself it was business. I told myself there were programs for them. And I've never once checked whether they found one. That's what's under it. If I let one family in from a shelter, I'd have to look at the one I put out.
+
+**Scrooge:** I was shown my own lonely schoolroom. A small boy reading by a feeble fire, forgotten at Christmas.
+
+**Gerald:** I didn't get a ghost. I got a ten-year-old. The week after the coat drive, there was a girl in the fellowship hall at the coffee hour, from one of the shelter families the church was helping. They'd started attending. A little girl in a coat that was too big, with the sleeves rolled up three times. She was eating cookies off a napkin. And she sat down at my table, because it was the only empty chair. And she said, "Are you the man with the houses?"
+
+**Scrooge:** The child knew.
+
+**Gerald:** Bernadette had mentioned it, I suppose. And the girl said, "My mom says maybe somebody will rent us a house someday. We're in the shelter at the Y. We have one room. My brother kicks in his sleep." And then she said, "Do your houses have a yard?" And I said, "One does." And she said, "Does it have a tree?" And I said, "A maple." And she said, "I would like a maple." And she went back to her cookies. And I sat there with my coffee going cold.
+
+**Scrooge:** And did you sleep that night?
+
+**Gerald:** No. I sat at the kitchen table with the rental books open and thought about the crib on the lawn in 2011. And the maple. My house on Linden Street, the one with the maple, had a tenant moving out in January. I'd been planning to raise the rent two hundred dollars for the next one. And I sat there till two in the morning. And I did something I hadn't done in eight years. I called my son. At two a.m. He picked up, scared, thinking somebody died. And I said, "Danny, it's Dad. I'm not dying. I'm calling because I've been a fool about a lot of things, starting with what I said about Marcus. I'm sorry. I was wrong. And I need to talk to somebody about a house."
+
+**Scrooge:** I bought the biggest turkey in the shop and sent it to the Cratchits.
+
+**Gerald:** Danny stayed on the phone an hour. He cried. I cried. Marcus got on the line and said, "Hi, Gerald." First time in eight years. And Danny said, "Dad, there's a program in your county, it's real, the rapid rehousing program. It pays part of the rent for a year for families leaving shelters, and a caseworker helps. You'd be the landlord. The program's real. But they need landlords. The program doesn't work if nobody like you says yes." I'd been saying "there are programs for that" for years, and the programs were waiting for me.
+
+**Scrooge:** And the girl with the rolled sleeves?
+
+**Gerald:** Her name is Amara. Her mother, Precious, works at a hospital laundry. They moved into Linden Street January fifth. I didn't raise the rent. The program pays a third the first year. On move-in day, I was there with the keys, and Amara ran straight through the house and out the back door and put both arms around the maple. Precious stood in the kitchen and didn't say anything for a long time. And then she said, "Mr. Thornbury, thank you for saying yes." And I said, "Thank your daughter. She asked me about the tree." And Danny and Marcus are driving up for Easter. They'll stay at my house. In Marjorie's room. Somebody's going to sit in her recliner.
+
+**What was underneath:** "There are programs for that, that's what I pay taxes for" sounded like a reasonable retired landlord pointing to the safety net, but under it were four years alone with his dead wife's empty recliner, eight years of silence with a son over words about his son's husband, a turkey club with no tomato at the same diner booth every night, and a family's crib set on a lawn in the rain in 2011 that he had never once checked on, so that letting one shelter family in would mean looking at the one he put out. Like Scrooge asking "are there no prisons?" to close the door on the collectors and on his own buried grief, Gerald used the programs as a wall, until a ten-year-old asked if his house had a tree.
+
+*Afterward:* Scrooge chose to hoard his money and dismiss the poor until the spirits showed him what it cost, and in Gerald's story Gerald himself chose to evict a family with two children into the rain in 2011, to wall himself off from his son and to plan a two-hundred-dollar rent increase while saying the poor had programs. Rehousing programs for families leaving shelters often depend on private landlords agreeing to rent to them, and many landlords who say "there are programs for that" never learn that the program needs their yes. Scrooge's one coal, a crib on a lawn in the rain, a girl in a coat with sleeves rolled up three times asking "does it have a tree?", a two a.m. call that begins "I'm not dying, I've been a fool," a son explaining that the program needs landlords like him, a child with both arms around a maple, and a dead woman's recliner about to be sat in again show what can open when one person stops pointing to the program and joins it.
 
 ## Source:
 

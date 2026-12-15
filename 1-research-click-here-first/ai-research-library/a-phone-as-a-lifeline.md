@@ -1,6 +1,6 @@
 # A phone as a lifeline
 
-**Emotional energy:** Practical hope, how a working phone keeps a person connected to help, work and the people who love them.
+**Emotional energy:** Practical hope, a laid-off cook whose dead phone makes her unreachable for work, school and family, and the librarian who helps her get a free working number.
 
 ## What the program offers in one breath:
 
@@ -47,6 +47,46 @@ One camp says phones are luxuries poor people don't need. The other extreme igno
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers warmlines and online support reachable by phone.
 - [Libraries as daytime shelter](libraries-as-daytime-shelter.md) covers libraries as places to charge and connect.
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) has the full set of steps for food and shelter.
+
+## Jane Eyre and Hollis, whose phone was "acting up":
+
+*An imagined conversation. In Charlotte Brontë's Jane Eyre (1847), eighteen-year-old Jane, a teacher at Lowood school, longs for a new life. She has no family to help her and no one to ask. So she writes an advertisement for a governess position, places it in a newspaper, and tells any replies to be sent to the post office in the town of Lowton under her initials, J.E. For a week she waits, and then walks to the post office, terrified there'll be nothing. There's one letter. It leads her to Thornfield and the rest of her life. Without that single address where a reply could reach her, she'd have stayed. Hollis Ngata-Brennan is invented. She's thirty-eight, a former restaurant line cook who lost her job when the restaurant closed in the spring. In August, her phone service was cut off for an unpaid bill. Since then she's been applying for jobs at the library. When a hiring manager emailed asking for a good number to reach her, she wrote back, "My phone's acting up right now, email is best!"*
+
+**Jane:** J.E., Post Office, Lowton. That was my whole hope. Four lines in a newspaper and a place where an answer could find me. I counted the days. When I finally walked to the post office, I made myself walk slowly, so I wouldn't run. And the old postmistress put on her spectacles and looked through her letters for so long. And then she handed me one. Just one. If there'd been no address, there'd have been no letter, and no Thornfield, and no life after Lowood.
+
+**Hollis:** "My phone's acting up right now, email is best!" With an exclamation point to sound cheerful. I've sent that sentence to six hiring managers. Two of them never wrote back. I think they figured out what "acting up" means.
+
+**Jane:** What does it mean?
+
+**Hollis:** It means my phone is a brick. It still turns on. It still has my photos. My son's first day of kindergarten, my mom's last birthday before she passed. But no service. The company cut it off August ninth. I owed a hundred and sixty dollars, two months. I was choosing between that and the electric bill. Electric won. So I have a phone I can only use on free Wi-Fi. At the library. At McDonald's if I buy a coffee. In the parking lot of the laundromat, where the Wi-Fi reaches the third parking spot.
+
+**Jane:** And the work?
+
+**Hollis:** Every job application asks for a phone number. Every one. It's a required field, you can't submit without it. So I put my old number and pray they email. They call. Of course they call. A kitchen manager wants to call you that afternoon and say "Can you start tomorrow at six?" And it rings on a dead phone, and by the time I'm at the library and see the voicemail notification pop up on Wi-Fi, it's two days later and they hired somebody else. That's happened three times. Three jobs, lost in a voicemail I couldn't hear.
+
+**Jane:** Like a letter sent to an address that doesn't exist.
+
+**Hollis:** And it's not only work. My son's school calls when he's sick. They called in September, he had a fever, and they couldn't reach me for three hours. He sat in the nurse's office with an ice pack on his head for three hours wondering why his mom didn't answer. When I finally walked in he was asleep on the cot. The nurse looked at me like I was a bad mother. I said, "Sorry, my phone's acting up." That sentence again.
+
+**Jane:** What's under it?
+
+**Hollis:** Under it is, I'm cut off. From everything. From work, from my son's school, from my sister in Auckland, I used to video call her Sundays. From the doctor's office that texts appointment reminders. From the bank's two-step verification codes, I got locked out of my own bank account for a week because the code went to the dead phone. Under "acting up" is, I'm turning into a person who can't be reached. And people treat you different when you can't be reached. Like you're flaky. Like you don't care. And I care so much I sit in a laundromat parking lot in the third spot at ten at night just to check if anybody wanted me.
+
+**Jane:** Did anyone find a way to reach you?
+
+**Hollis:** The librarian. Mr. Esposito. He's at the computer help desk. He's seen me there every day for two months. One day I was trying to fill out an application and I got stuck on the phone number field, and I just sat there with my hands over my face. And he walked over and said, quietly, "Is it the phone number field?" I nodded. He said, "A lot of people get stuck there. Can I show you something?" And he pulled up a government website. Lifeline. A federal program. If you're on food assistance, or Medicaid, or below a certain income, you can get a discount on phone service. And some phone companies give a free phone and free service with it. He said I qualified, because I was on SNAP since the restaurant closed.
+
+**Jane:** Did you believe him?
+
+**Hollis:** I asked what the catch was. He told me straight. The free plans have limited data, and you have to recertify every year or you lose it. And some of those companies are pushy about upgrades, so just say no. And it's one Lifeline benefit per household. He said the way to handle it is to set a reminder for the yearly recertification and don't sign anything extra. We filled out the application right there at the help desk. Twenty minutes. Uploaded my SNAP letter. Eleven days later, a free phone arrived at my sister-in-law's address, because I gave her address for mail. New number. Working.
+
+**Jane:** A new post office.
+
+**Hollis:** A new post office. The first call I made was to my sister in Auckland. She cried. She thought I'd been mad at her for two months. Then I put the new number on eight applications. A restaurant called me back the next day. Three-forty in the afternoon. I was walking home with my son and my pocket rang, and I almost didn't recognize the sound. I answered on the sidewalk. "Can you start Monday at six?" "Yes." I start Monday. And the school has my new number. Mr. Esposito asked me to tell him when I got the job. I walked into the library just to tell him. He did a little fist pump behind the help desk.
+
+**What was underneath:** "My phone's acting up right now, email is best!" sounded like a cheerful applicant with a glitchy phone, but under it was a phone cut off over a hundred and sixty dollars when the choice was between it and the electric bill, Wi-Fi caught in the third parking spot of a laundromat at ten at night, three jobs lost to voicemails she couldn't hear, a five-year-old asleep on a nurse's cot after three hours with an ice pack and no answer from his mother, a bank account locked by a code sent to a dead phone, and the slow fear of turning into someone who can't be reached. Like Jane walking slowly to the Lowton post office for the one letter that changed her life, Hollis needed a single place where an answer could find her.
+
+*Afterward:* No one in Jane Eyre stood between Jane and her letter, but in Hollis's story the phone company chose to cut off a laid-off mother's service over a hundred and sixty dollars, employers chose to make a phone number a required field and to fill jobs before an unreachable applicant could call back, and the people who run Lifeline chose to advertise it so quietly that a mother on food assistance didn't know she qualified. People without working phones often lose jobs, school calls and bank access all at once, and they get read as flaky when they are actually cut off. Jane's J.E. at the Lowton post office, the third parking spot at the laundromat, a librarian asking "is it the phone number field?", a twenty-minute application at a help desk, the first call to a sister in Auckland, a pocket ringing on a sidewalk and a fist pump behind the help desk show what a working number can give back.
 
 ## Sources:
 

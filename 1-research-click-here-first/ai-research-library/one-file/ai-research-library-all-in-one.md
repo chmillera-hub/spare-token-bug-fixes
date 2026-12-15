@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 174: four research-page conversations about a dead phone, a lost group chat, a landlord's programs and a thousand dollars a month:
+
+- **"My phone's acting up, email is best!" can hide a person slowly turning unreachable:** a laid-off line cook whose service was cut over a hundred and sixty dollars lost three jobs to voicemails she couldn't hear, and her five-year-old waited three hours in the nurse's office because the school couldn't reach her.
+- **A librarian who notices someone stuck on the phone number field can reconnect a whole life:** he showed her the Lifeline program, named its limits and the yearly renewal, and eleven days later she had a free working phone, called her sister abroad and got a job callback on the sidewalk.
+- **"People drift, it's fine" can hide being silently cut from a group and feeling it as a physical ache:** a woman found a lake-house photo of her four longtime friends captioned "love these women" and a new chat without her, then kept a fourteen-item list of things she might have done wrong.
+- **One true answer from one trusted friend can be better than months of silence:** her husband named it as being left out rather than drifting, she texted the friend she trusted most, and learned she had been cut for being the only one to warn about a controlling boyfriend who later proved her right.
+- **"There are programs for that" can be a wall a lonely person builds around his own past choices:** a widowed landlord estranged from his son for eight years had evicted a family with a crib into the rain and never checked on them, so letting a shelter family in would mean looking at what he did.
+- **A child's simple question can show a man that the program is waiting for his yes:** a ten-year-old in a too-big coat asked if his house had a maple, he called his son at two in the morning to apologize, learned rehousing programs need landlords, and rented the house without raising the rent.
+- **"It's just a little extra" can hide how close to the edge a family was living:** a school bus aide who had been about a hundred dollars short every month for six years used guaranteed income to clear overdraft fees, buy tires, get her daughter glasses and see her dying mother one last time.
+- **Telling a mocking relative exactly what the money bought can turn shame into dignity:** at Thanksgiving she said she "blew it on breathing," named the sneakers for her son's bleeding heels, and her brother-in-law found her afterward to apologize.
+
 ## Run 173: four research-page conversations about eviction court, an emergency room parking lot, a locked ward and a crisis call:
 
 - **"I'll just explain it to the judge myself, it's simple" can hide a tenant about to sign her home away in a hallway:** a home health aide with forty-one photos of a heatless apartment nearly signed a thirty-day move-out deal offered by her landlord's lawyer, because sixty tenants faced four landlord lawyers who knew the clerk by name.
@@ -3864,7 +3875,7 @@ Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scen
 
 # A phone as a lifeline
 
-**Emotional energy:** Practical hope, how a working phone keeps a person connected to help, work and the people who love them.
+**Emotional energy:** Practical hope, a laid-off cook whose dead phone makes her unreachable for work, school and family, and the librarian who helps her get a free working number.
 
 ## What the program offers in one breath:
 
@@ -3912,6 +3923,46 @@ One camp says phones are luxuries poor people don't need. The other extreme igno
 - [Libraries as daytime shelter](libraries-as-daytime-shelter.md) covers libraries as places to charge and connect.
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) has the full set of steps for food and shelter.
 
+## Jane Eyre and Hollis, whose phone was "acting up":
+
+*An imagined conversation. In Charlotte Brontë's Jane Eyre (1847), eighteen-year-old Jane, a teacher at Lowood school, longs for a new life. She has no family to help her and no one to ask. So she writes an advertisement for a governess position, places it in a newspaper, and tells any replies to be sent to the post office in the town of Lowton under her initials, J.E. For a week she waits, and then walks to the post office, terrified there'll be nothing. There's one letter. It leads her to Thornfield and the rest of her life. Without that single address where a reply could reach her, she'd have stayed. Hollis Ngata-Brennan is invented. She's thirty-eight, a former restaurant line cook who lost her job when the restaurant closed in the spring. In August, her phone service was cut off for an unpaid bill. Since then she's been applying for jobs at the library. When a hiring manager emailed asking for a good number to reach her, she wrote back, "My phone's acting up right now, email is best!"*
+
+**Jane:** J.E., Post Office, Lowton. That was my whole hope. Four lines in a newspaper and a place where an answer could find me. I counted the days. When I finally walked to the post office, I made myself walk slowly, so I wouldn't run. And the old postmistress put on her spectacles and looked through her letters for so long. And then she handed me one. Just one. If there'd been no address, there'd have been no letter, and no Thornfield, and no life after Lowood.
+
+**Hollis:** "My phone's acting up right now, email is best!" With an exclamation point to sound cheerful. I've sent that sentence to six hiring managers. Two of them never wrote back. I think they figured out what "acting up" means.
+
+**Jane:** What does it mean?
+
+**Hollis:** It means my phone is a brick. It still turns on. It still has my photos. My son's first day of kindergarten, my mom's last birthday before she passed. But no service. The company cut it off August ninth. I owed a hundred and sixty dollars, two months. I was choosing between that and the electric bill. Electric won. So I have a phone I can only use on free Wi-Fi. At the library. At McDonald's if I buy a coffee. In the parking lot of the laundromat, where the Wi-Fi reaches the third parking spot.
+
+**Jane:** And the work?
+
+**Hollis:** Every job application asks for a phone number. Every one. It's a required field, you can't submit without it. So I put my old number and pray they email. They call. Of course they call. A kitchen manager wants to call you that afternoon and say "Can you start tomorrow at six?" And it rings on a dead phone, and by the time I'm at the library and see the voicemail notification pop up on Wi-Fi, it's two days later and they hired somebody else. That's happened three times. Three jobs, lost in a voicemail I couldn't hear.
+
+**Jane:** Like a letter sent to an address that doesn't exist.
+
+**Hollis:** And it's not only work. My son's school calls when he's sick. They called in September, he had a fever, and they couldn't reach me for three hours. He sat in the nurse's office with an ice pack on his head for three hours wondering why his mom didn't answer. When I finally walked in he was asleep on the cot. The nurse looked at me like I was a bad mother. I said, "Sorry, my phone's acting up." That sentence again.
+
+**Jane:** What's under it?
+
+**Hollis:** Under it is, I'm cut off. From everything. From work, from my son's school, from my sister in Auckland, I used to video call her Sundays. From the doctor's office that texts appointment reminders. From the bank's two-step verification codes, I got locked out of my own bank account for a week because the code went to the dead phone. Under "acting up" is, I'm turning into a person who can't be reached. And people treat you different when you can't be reached. Like you're flaky. Like you don't care. And I care so much I sit in a laundromat parking lot in the third spot at ten at night just to check if anybody wanted me.
+
+**Jane:** Did anyone find a way to reach you?
+
+**Hollis:** The librarian. Mr. Esposito. He's at the computer help desk. He's seen me there every day for two months. One day I was trying to fill out an application and I got stuck on the phone number field, and I just sat there with my hands over my face. And he walked over and said, quietly, "Is it the phone number field?" I nodded. He said, "A lot of people get stuck there. Can I show you something?" And he pulled up a government website. Lifeline. A federal program. If you're on food assistance, or Medicaid, or below a certain income, you can get a discount on phone service. And some phone companies give a free phone and free service with it. He said I qualified, because I was on SNAP since the restaurant closed.
+
+**Jane:** Did you believe him?
+
+**Hollis:** I asked what the catch was. He told me straight. The free plans have limited data, and you have to recertify every year or you lose it. And some of those companies are pushy about upgrades, so just say no. And it's one Lifeline benefit per household. He said the way to handle it is to set a reminder for the yearly recertification and don't sign anything extra. We filled out the application right there at the help desk. Twenty minutes. Uploaded my SNAP letter. Eleven days later, a free phone arrived at my sister-in-law's address, because I gave her address for mail. New number. Working.
+
+**Jane:** A new post office.
+
+**Hollis:** A new post office. The first call I made was to my sister in Auckland. She cried. She thought I'd been mad at her for two months. Then I put the new number on eight applications. A restaurant called me back the next day. Three-forty in the afternoon. I was walking home with my son and my pocket rang, and I almost didn't recognize the sound. I answered on the sidewalk. "Can you start Monday at six?" "Yes." I start Monday. And the school has my new number. Mr. Esposito asked me to tell him when I got the job. I walked into the library just to tell him. He did a little fist pump behind the help desk.
+
+**What was underneath:** "My phone's acting up right now, email is best!" sounded like a cheerful applicant with a glitchy phone, but under it was a phone cut off over a hundred and sixty dollars when the choice was between it and the electric bill, Wi-Fi caught in the third parking spot of a laundromat at ten at night, three jobs lost to voicemails she couldn't hear, a five-year-old asleep on a nurse's cot after three hours with an ice pack and no answer from his mother, a bank account locked by a code sent to a dead phone, and the slow fear of turning into someone who can't be reached. Like Jane walking slowly to the Lowton post office for the one letter that changed her life, Hollis needed a single place where an answer could find her.
+
+*Afterward:* No one in Jane Eyre stood between Jane and her letter, but in Hollis's story the phone company chose to cut off a laid-off mother's service over a hundred and sixty dollars, employers chose to make a phone number a required field and to fill jobs before an unreachable applicant could call back, and the people who run Lifeline chose to advertise it so quietly that a mother on food assistance didn't know she qualified. People without working phones often lose jobs, school calls and bank access all at once, and they get read as flaky when they are actually cut off. Jane's J.E. at the Lowton post office, the third parking spot at the laundromat, a librarian asking "is it the phone number field?", a twenty-minute application at a help desk, the first call to a sister in Auckland, a pocket ringing on a sidewalk and a fist pump behind the help desk show what a working number can give back.
+
 ## Sources:
 
 - Federal Communications Commission on Lifeline: https://www.fcc.gov/lifeline-consumer
@@ -3925,7 +3976,7 @@ One camp says phones are luxuries poor people don't need. The other extreme igno
 
 # After the door closes
 
-**Emotional energy:** Lonely aftermath, what happens to a person once help has been refused and the door has shut.
+**Emotional energy:** Lonely aftermath and quiet repair, a woman silently cut from a long friendship who feels it as a physical ache and blames herself, until one friend tells her the truth.
 
 ## What the research found in one breath:
 
@@ -3992,6 +4043,50 @@ One camp says a person should shrug off rejection and feel nothing. On the other
 - [Strangers on the same street](strangers-on-the-same-street.md) covers knocking on a neighbor's door.
 - [Posting a comment safely when online strangers feel frightening](posting-a-comment-safely.md) covers handling harsh replies online.
 - [Awake at 3 in the morning and alone](awake-at-3-in-the-morning-and-alone.md) covers the night hours when loneliness hits hardest.
+
+## The Ugly Duckling and Wanda, left out of the group chat:
+
+*An imagined conversation. In Hans Christian Andersen's "The Ugly Duckling" (1843), a strange gray bird hatches in a duck's nest. The other ducks bite him and peck him and push him, the hens peck him, the girl who feeds the poultry kicks him, and even his brothers and sisters say they wish the cat would get him. He runs away and spends a long, cruel winter alone in the marshes, nearly freezing in the ice. In spring, he sees beautiful swans and flies toward them expecting to be killed, and instead sees his own reflection: he's a swan, and they welcome him. Wanda Esposito-Kariuki is invented. She's fifty, a dental receptionist. For eleven years she was part of a group of five women friends who'd met when their kids were in the same first-grade class. In June, she noticed the others had posted photos from a lake weekend she hadn't been told about. Then she realized there was a new group chat without her in it. When her husband asked why she hadn't seen "the girls" lately, she said, "People drift. It's fine. Everybody's busy."*
+
+**The Duckling:** They bit me. That's the thing nobody believes, that ducks bite. On the neck. They'd say, he's too big, he's ugly, he doesn't belong here. And my own mother at last said she wished I was far away. And I didn't understand what I'd done. I hadn't done anything. I was just there. And then I wasn't there. I ran through the hedge and the little birds flew up in fright, and I thought, that's because I'm ugly.
+
+**Wanda:** "People drift. It's fine. Everybody's busy." I said it to my husband, Paolo, in August, at dinner. He asked, "Haven't seen the girls in a while?" And I said it while cutting my chicken, very calm.
+
+**The Duckling:** And under "drift"?
+
+**Wanda:** Under "drift" is a photo. June twenty-second. I was scrolling on my lunch break at the dental office and there they were. Rhonda, Liz, Mei, and Gabby. In Rhonda's lake house kitchen, the one with the yellow cabinets. All four of them holding up wine glasses. Caption: "Girls' weekend, finally! Love these women." And I sat in the break room with my sandwich and read it maybe forty times. Love these women. Four women. We were five. For eleven years we were five.
+
+**The Duckling:** And the other ducks.
+
+**Wanda:** And then I scrolled back through the old group chat. "The Fab Five," we called it. Rhonda named it in 2014. And I saw the last message was from April. Two months of silence. In a chat that used to have a hundred messages a day. Recipes, kids, menopause jokes, Liz's divorce, Mei's mom's surgery. And I realized they hadn't stopped talking. They'd just made a new chat. Without me. And nobody told me. Nobody said a word. I was just not there anymore.
+
+**The Duckling:** It hurts in the body. People don't believe that either.
+
+**Wanda:** It hurts exactly in the body. I read later that being left out lights up the same part of the brain as a burn. That made sense to me. Because the night I saw that photo I lay in bed and my chest felt like I'd been kicked. A real ache, right under my breastbone. For weeks. I'd wake at three a.m. and replay everything I'd said for the past year, looking for the thing I did. Was it when I said Liz's new boyfriend seemed controlling? Was it that I couldn't afford the spa day in March? Was it just me. Was I always too much. I made a list in my notes app. "Things I might have done." Fourteen items.
+
+**The Duckling:** I thought I was too ugly. You thought you were too much.
+
+**Wanda:** And I couldn't say any of it, because what do you say? "I'm fifty and I got kicked out of a group chat and I can't sleep"? It sounds like middle school. So "people drift." It's a grown-up sentence. It sounds like nobody's fault. And under it is, the four women who were in the waiting room when my son had his appendix out, who brought me lasagna when my dad died, who knew me for eleven years, decided I was the one to cut, and didn't even tell me why. And I'm too ashamed to ask. Because if I ask and they tell me, then it's real, and maybe I am too much.
+
+**The Duckling:** And the winter? I lay frozen in the ice.
+
+**Wanda:** That was my fall. September, October. I stopped going to my spin class because Gabby went too. I stopped going to the grocery store near Rhonda's. I ate lunch in my car instead of the break room so I wouldn't scroll. Paolo noticed. He's a quiet man. He doesn't push. But one night in October I was standing in the kitchen at midnight eating crackers out of the box, and he walked in and said, "Wanda. It's not the drifting. Is it." And I just put the crackers down and cried. Big ugly crying. Like a kid. And I told him all of it. The photo. The chat. The fourteen-item list.
+
+**The Duckling:** What did he say?
+
+**Wanda:** He said, "That isn't drifting. That's being left out. And it's cruel to do it without a word." Just naming it. It wasn't me being too much. It was them choosing silence. And then he said, "Is there one of them you trust most?" And I said Mei. Mei and I used to walk at six a.m. And he said, "Then ask Mei. Just Mei. One person."
+
+**The Duckling:** And you asked.
+
+**Wanda:** I texted Mei. My hands were shaking. I wrote, "Mei, I saw the lake photos in June and I know there's a new chat. I've been hurting for months. I don't know what I did. Can you tell me the truth? I'd rather know." She called me in ten minutes. She was crying. She said Rhonda had been upset that I'd said Liz's boyfriend seemed controlling, and Rhonda started the new chat, and the others went along because it was easier, and Mei said she'd felt sick about it the whole time and didn't know how to fix it. She said, "Wanda, you were right about him. Liz left him in September. He was controlling. You were the only one who said it."
+
+**The Duckling:** You weren't ugly. You were a swan the whole time.
+
+**Wanda:** I wasn't too much. I was the one who said the true thing. And Mei and I started walking again at six a.m. on Saturdays. Just the two of us. And in November, Liz texted me. Just Liz. She wrote, "Mei told me. You saw him before I did. I'm so sorry I let it happen. Can I buy you breakfast?" We had pancakes. She cried into hers. We're not the Fab Five anymore. Maybe that's gone. But I have two women who told me the truth, and the ache under my breastbone is gone. And I deleted the fourteen-item list.
+
+**What was underneath:** "People drift, it's fine, everybody's busy" sounded like a calm fifty-year-old accepting the natural fading of friendships, but under it was a lake-house photo of four women captioned "love these women" read forty times on a lunch break, a group chat silent since April while a new one ran without her, an ache under her breastbone for weeks, three a.m. replays and a fourteen-item list of things she might have done, lunches eaten in her car, crackers at midnight, and the shame of a grown woman cast out with no word of why. Like the Ugly Duckling, bitten and pushed until he believed he was too ugly to belong, Wanda believed she was too much, until one true answer showed she had been cast out for saying the true thing.
+
+*Afterward:* The ducks and hens and the girl who kicked him chose to drive the duckling out, and in Wanda's story Rhonda chose to start a new chat to exclude her over a warning about a controlling boyfriend, and Liz, Mei and Gabby chose to go along in silence for months. People who are quietly cut out of a group often feel it as real physical pain and turn the blame inward, making lists of their own faults, because no one tells them why. The duckling frozen in the marsh ice, "love these women" under a photo of four, crackers at midnight, a husband saying "that isn't drifting, that's being left out," one text to the person she trusted most, "you were right about him," six a.m. Saturday walks and a deleted list show that the true answer can be better than months of silence.
 
 ## Sources:
 
@@ -5537,7 +5632,7 @@ Source: William Shakespeare, Antony and Cleopatra (about 1607), Act 4, Scenes 5,
 
 # Are there no prisons
 
-**Emotional energy:** Indignant and sober, the cold answer people with power give when asked about the poor.
+**Emotional energy:** Indignant and sober and then softened, a lonely landlord hiding behind "there are programs for that," until a child in a too-big coat asks if his house has a tree.
 
 ## The story in one breath:
 
@@ -5595,6 +5690,46 @@ A plan that cares for everyone might begin with someone asking Scrooge what he's
 
 - **"Charity at Christmas is enough":** someone could treat one generous holiday as the solution. In answer: Scrooge changed how he lived every day after, and hunger doesn't wait for a holiday.
 - **"Rich people just need a change of heart, so policy doesn't matter":** a reader could leave everything to private kindness. What answers it: Scrooge's question was about public institutions, and the answer includes making sure those institutions actually meet the need.
+
+## Scrooge and Gerald, who says there are programs for that:
+
+*An imagined conversation. In Charles Dickens's A Christmas Carol (1843), two gentlemen collecting for the poor visit the miser Ebenezer Scrooge on Christmas Eve. When they say many thousands lack common necessaries, Scrooge asks, "Are there no prisons?" and "And the Union workhouses? Are they still in operation?" When told many would rather die than go there, he says they'd better do it and decrease the surplus population. Then, alone in his cold rooms, he's visited by spirits who show him his own lonely boyhood, the love he gave up for money, the Cratchits' poor table and a future in which he dies with no one to mourn him. He wakes on Christmas morning changed. Gerald Thornbury-Achebe is invented. He's sixty-seven, retired, and owns three rental houses. He lives alone. When his church's coat drive volunteer asked if he'd donate, or if he'd consider renting one of his houses to a family leaving a shelter, he said, "There are programs for that. That's what I pay taxes for."*
+
+**Scrooge:** "Are there no prisons?" I meant it to end the conversation. I meant it to close the door on them and their collection book. And it did. They went out into the fog and I went back to my ledger and my one coal. And nobody ever asked me what was under it. I didn't know myself. It took ghosts.
+
+**Gerald:** "There are programs for that. That's what I pay taxes for." I said it to a woman named Bernadette at the church coat drive table, in the fellowship hall, after the ten o'clock service. She had a clipboard. I said it pleasant. I even smiled. And she said, "Of course, Gerald," and moved on to the next person. And I went home to my house.
+
+**Scrooge:** And who's in your house?
+
+**Gerald:** Me. And a television. And my wife's recliner that nobody sits in. Marjorie passed four years ago. My son and I don't talk. Long story. That's not true, it's a short story. I said something about his husband at a Thanksgiving in 2016 that I can't take back, and he stopped calling, and I let him. So it's me. I eat at the diner at six, same booth, the waitress knows my order. Turkey club, no tomato. I'm home by seven. I do my rental books at the kitchen table. The rents arrive on the first.
+
+**Scrooge:** The ledger. That was all I had, too.
+
+**Gerald:** And under "programs for that," I'll tell you what's under it, since nobody's asked. Fear. One of my rental houses had a family in it in 2011 who fell behind, and I chose to evict them. The deputies put their things on the lawn in the rain. Two kids. A crib. I watched from my truck. I told myself it was business. I told myself there were programs for them. And I've never once checked whether they found one. That's what's under it. If I let one family in from a shelter, I'd have to look at the one I put out.
+
+**Scrooge:** I was shown my own lonely schoolroom. A small boy reading by a feeble fire, forgotten at Christmas.
+
+**Gerald:** I didn't get a ghost. I got a ten-year-old. The week after the coat drive, there was a girl in the fellowship hall at the coffee hour, from one of the shelter families the church was helping. They'd started attending. A little girl in a coat that was too big, with the sleeves rolled up three times. She was eating cookies off a napkin. And she sat down at my table, because it was the only empty chair. And she said, "Are you the man with the houses?"
+
+**Scrooge:** The child knew.
+
+**Gerald:** Bernadette had mentioned it, I suppose. And the girl said, "My mom says maybe somebody will rent us a house someday. We're in the shelter at the Y. We have one room. My brother kicks in his sleep." And then she said, "Do your houses have a yard?" And I said, "One does." And she said, "Does it have a tree?" And I said, "A maple." And she said, "I would like a maple." And she went back to her cookies. And I sat there with my coffee going cold.
+
+**Scrooge:** And did you sleep that night?
+
+**Gerald:** No. I sat at the kitchen table with the rental books open and thought about the crib on the lawn in 2011. And the maple. My house on Linden Street, the one with the maple, had a tenant moving out in January. I'd been planning to raise the rent two hundred dollars for the next one. And I sat there till two in the morning. And I did something I hadn't done in eight years. I called my son. At two a.m. He picked up, scared, thinking somebody died. And I said, "Danny, it's Dad. I'm not dying. I'm calling because I've been a fool about a lot of things, starting with what I said about Marcus. I'm sorry. I was wrong. And I need to talk to somebody about a house."
+
+**Scrooge:** I bought the biggest turkey in the shop and sent it to the Cratchits.
+
+**Gerald:** Danny stayed on the phone an hour. He cried. I cried. Marcus got on the line and said, "Hi, Gerald." First time in eight years. And Danny said, "Dad, there's a program in your county, it's real, the rapid rehousing program. It pays part of the rent for a year for families leaving shelters, and a caseworker helps. You'd be the landlord. The program's real. But they need landlords. The program doesn't work if nobody like you says yes." I'd been saying "there are programs for that" for years, and the programs were waiting for me.
+
+**Scrooge:** And the girl with the rolled sleeves?
+
+**Gerald:** Her name is Amara. Her mother, Precious, works at a hospital laundry. They moved into Linden Street January fifth. I didn't raise the rent. The program pays a third the first year. On move-in day, I was there with the keys, and Amara ran straight through the house and out the back door and put both arms around the maple. Precious stood in the kitchen and didn't say anything for a long time. And then she said, "Mr. Thornbury, thank you for saying yes." And I said, "Thank your daughter. She asked me about the tree." And Danny and Marcus are driving up for Easter. They'll stay at my house. In Marjorie's room. Somebody's going to sit in her recliner.
+
+**What was underneath:** "There are programs for that, that's what I pay taxes for" sounded like a reasonable retired landlord pointing to the safety net, but under it were four years alone with his dead wife's empty recliner, eight years of silence with a son over words about his son's husband, a turkey club with no tomato at the same diner booth every night, and a family's crib set on a lawn in the rain in 2011 that he had never once checked on, so that letting one shelter family in would mean looking at the one he put out. Like Scrooge asking "are there no prisons?" to close the door on the collectors and on his own buried grief, Gerald used the programs as a wall, until a ten-year-old asked if his house had a tree.
+
+*Afterward:* Scrooge chose to hoard his money and dismiss the poor until the spirits showed him what it cost, and in Gerald's story Gerald himself chose to evict a family with two children into the rain in 2011, to wall himself off from his son and to plan a two-hundred-dollar rent increase while saying the poor had programs. Rehousing programs for families leaving shelters often depend on private landlords agreeing to rent to them, and many landlords who say "there are programs for that" never learn that the program needs their yes. Scrooge's one coal, a crib on a lawn in the rain, a girl in a coat with sleeves rolled up three times asking "does it have a tree?", a two a.m. call that begins "I'm not dying, I've been a fool," a son explaining that the program needs landlords like him, a child with both arms around a maple, and a dead woman's recliner about to be sat in again show what can open when one person stops pointing to the program and joins it.
 
 ## Source:
 
@@ -7310,7 +7445,7 @@ Source: Charles Dickens, Bleak House (1853), chapter 19, Project Gutenberg ebook
 
 # Cash with no strings attached and what people did with it
 
-**Emotional energy:** Hopeful and trusting, what happens when people are simply given money and believed.
+**Emotional energy:** Hopeful and trusting, a mother shamed for receiving guaranteed income who quietly spent it on breathing room, glasses, tires and one last visit with her mother.
 
 ## What the study found in one breath:
 
@@ -7361,6 +7496,42 @@ One extreme says cash solves poverty, so nothing else is needed. On the other si
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) maps out where to ask for food and shelter, from food stamps to emergency rooms, while keeping everyone safe from harm.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) covers emergency food help.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers a housing approach that also removes conditions on help.
+
+## Mr. Micawber and Latrice, and the thousand dollars nobody watched her spend:
+
+*An imagined conversation. In Charles Dickens's David Copperfield (1850), Mr. Micawber is a cheerful, florid, perpetually broke man who lodges young David and is eventually jailed for debt in the King's Bench Prison. He gives David his famous advice: annual income twenty pounds, annual expenditure nineteen pounds nineteen and six, result happiness. Annual income twenty pounds, annual expenditure twenty pounds ought and six, result misery. He knows from inside a debtors' prison that the difference between happiness and misery can be a single sixpence. Latrice Mbeki-Sandoval is invented. She's thirty-one, a single mother of two who works as a school bus aide. Last year she was randomly selected for a city guaranteed income pilot: a thousand dollars a month for eighteen months, no strings, no rules on how to spend it. When her brother-in-law heard about it at a birthday party and said, "They'll just blow it on sneakers and weed," Latrice said, "Oh, it's not a big deal. It's just a little extra."*
+
+**Micawber:** Sixpence. That's the whole of the science of it, my dear boy. A man may live like a gentleman on nineteen pounds nineteen and six, and be a wretch in a prison on twenty pounds ought and six. I have been both. I have been the wretch. The bars of the King's Bench are no more than sixpence wide, sir. It's the sixpence that locks the door.
+
+**Latrice:** "It's not a big deal, it's just a little extra." That's what I said to my brother-in-law, Kevin, at my niece's birthday party. In the backyard, with the bounce house going. He'd heard about the program from my sister, and he said it loud, with a beer, "They'll just blow it on sneakers and weed." And people laughed a little. And I didn't want to fight at a kid's party, so I said, "Oh, it's not a big deal, it's just a little extra," and went to cut the cake.
+
+**Micawber:** And was it a little?
+
+**Latrice:** It was the sixpence. That's exactly what it was. Before the program, I made nineteen hundred a month as a bus aide. Rent was twelve-fifty. My car payment, insurance, gas, two hundred fifty. Food, electric, phone. Every month I was short. Not by a lot. A hundred, a hundred fifty. Every single month. And that shortness compounds. It's late fees. It's an overdraft charge. It's thirty-five dollars to the bank because I was eleven dollars short. It's the car battery dying in February and I can't fix it, so I miss three days of work, so I'm shorter. I lived in your misery, Mr. Micawber. Twenty pounds ought and six. Every month for six years.
+
+**Micawber:** And what did you do with the thousand?
+
+**Latrice:** That's the thing I never said at the party. Kevin wanted to know. Everybody wants to know. They want to catch you buying sneakers. So I'll tell you. Month one: I paid off the overdraft and the late fees. Three hundred forty dollars. I'd been paying the bank to be poor. Month two: a new car battery and four used tires, because I'd been driving on bald tires with my kids in the car. Month three: my daughter Jazmyn's glasses. She's nine. She'd been squinting at the board since second grade. The school nurse sent home a paper. Glasses were two hundred and ten dollars with the exam. She put them on in the optometrist's office and looked out the window and said, "Mommy, trees have separate leaves." Nine years old. She thought trees were green blobs.
+
+**Micawber:** Trees have separate leaves.
+
+**Latrice:** I sat down on the floor of the optometrist's office and cried. And then month four, I started saving. A hundred a month into an account I'd never had. An emergency fund. Me. And month six, I did the thing I'm most proud of and most scared to say out loud. I drove my kids to see my mom. She's in a nursing home in Shreveport, five hours away. I hadn't seen her in two years because I couldn't afford the gas and a motel and missing work. We stayed two nights. She has dementia. She didn't know who I was the first day. The second day, she held Jazmyn's face and said my name. She thought Jazmyn was me as a little girl. Jazmyn let her. She said, "Yes, Grandma, it's me." My mom died in March. That was the last time I saw her awake.
+
+**Micawber:** And under "a little extra"?
+
+**Latrice:** Under it is, I was so ashamed. Ashamed to need it. Ashamed that people like Kevin think it's a handout for lazy people. Ashamed that a thousand dollars changed my whole life, because what does that say about how close to the edge I was? And under the shame, there's this. The first month, when the payment landed, I sat in my car in the Walmart parking lot and I breathed. I hadn't breathed like that in six years. All the way down. I didn't know I'd been holding it.
+
+**Micawber:** Result happiness.
+
+**Latrice:** Result I could breathe. And I kept working. Kevin thinks people stop working. I picked up a second route on the bus. Because when my car wasn't breaking down every month, I could actually take more hours. Last month I started a phlebotomy certification at the community college, nights, because for the first time I had a little cushion to take a risk on something. And I want to say something about the sneakers. I did buy sneakers. Month eight. My son DeShawn's feet were bleeding. He's twelve, growing so fast, his shoes were two sizes too small and his heels had blisters that bled through his socks. Sixty-four dollars. Kevin was right. I blew it on sneakers.
+
+**Micawber:** And did you ever tell him?
+
+**Latrice:** At Thanksgiving. He started up again. "How's the free money, Latrice?" And this time I didn't say "a little extra." I put down the green beans and said, "Kevin, I paid off my overdraft fees. I put tires on my car so I wouldn't crash with my kids in it. Jazmyn saw separate leaves for the first time. I saw my mother before she died. I'm training to be a phlebotomist. And yes, I bought DeShawn sneakers because his heels were bleeding. You want to know what I blew it on? I blew it on breathing." The table was quiet. My sister was crying. Kevin looked at his plate. And then DeShawn, at the kids' table, stuck his foot out from under the tablecloth and wiggled it. New sneaker. Everybody laughed. Even Kevin. After dinner, Kevin found me in the kitchen and said, "I didn't know about your mom. I'm sorry."
+
+**What was underneath:** "Oh, it's not a big deal, it's just a little extra" sounded like a modest mother brushing off a windfall at a birthday party, but under it were six years of being a hundred dollars short every month, thirty-five-dollar overdraft fees for being eleven dollars short, bald tires with children in the car, a nine-year-old who thought trees were green blobs until she said "trees have separate leaves," a last visit with a dying mother who mistook her granddaughter for her daughter, a twelve-year-old's heels bleeding through his socks, and the shame of how close to the edge a thousand dollars revealed she'd been. Like Mr. Micawber, who knew from inside a debtors' prison that sixpence separates happiness from misery, Latrice learned that the gap between drowning and breathing was a few hundred dollars a month.
+
+*Afterward:* Mr. Micawber's creditors chose to jail a man over debts he could not pay, and in Latrice's story the bank's executives chose to charge a struggling mother thirty-five dollars each time she was eleven dollars short, and the school district chose to pay bus aides nineteen hundred a month, below what rent and a car cost. Her brother-in-law chose to mock the program aloud at a child's party. People who receive guaranteed income often spend it on rent, food, transportation, children and family, and often keep working, and they are often shamed by others who assume they'll waste it. Micawber's sixpence, three hundred forty dollars of overdraft fees paid off, four used tires, "trees have separate leaves," a grandmother calling her granddaughter by her daughter's name, sixty-four-dollar sneakers for bleeding heels, "I blew it on breathing" said over green beans and a wiggling new shoe under a tablecloth show what a little extra can be when it's the sixpence that locks or unlocks the door.
 
 ## Sources:
 
