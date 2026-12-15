@@ -13,3 +13,4 @@ This folder holds full plain-text copies of public domain books that the library
 - [a-christmas-carol.txt](a-christmas-carol.txt) holds Charles Dickens's novella A Christmas Carol (1843), from Project Gutenberg ebook 46, quoted by the pages whose file names begin with "a-christmas-carol-".
 - [great-expectations.txt](great-expectations.txt) holds Charles Dickens's novel Great Expectations (1860-1861), from Project Gutenberg ebook 1400, quoted by the pages whose file names begin with "great-expectations-".
 - [wuthering-heights.txt](wuthering-heights.txt) holds Emily Brontë's novel Wuthering Heights (1847), from Project Gutenberg ebook 768, quoted by the pages whose file names begin with "wuthering-heights-".
+- [les-miserables.txt](les-miserables.txt) holds Victor Hugo's novel Les Misérables (1862) in Isabel F. Hapgood's translation, from Project Gutenberg ebook 135, quoted by the pages whose file names begin with "les-miserables-".
