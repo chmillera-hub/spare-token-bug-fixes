@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 420183264,
+ "total_bytes": 420255275,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 105686,
+   "bytes": 108250,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1702,7 +1702,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/how-the-other-half-lives-such-as-we.md",
    "title": "Such as we",
-   "bytes": 8197,
+   "bytes": 15941,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/how-the-other-half-lives-such-as-we.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 91460,
+   "bytes": 92124,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2404,7 +2404,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/middlemarch-unhistoric-acts.md",
    "title": "The growing good of the world is partly dependent on unhistoric acts",
-   "bytes": 7133,
+   "bytes": 14659,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/middlemarch-unhistoric-acts.md",
@@ -2476,7 +2476,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/north-and-south-theres-hot-pot-for-dinner.md",
    "title": "Master, there's hot-pot for dinner to-day, win yo' come in?",
-   "bytes": 7058,
+   "bytes": 15511,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/north-and-south-theres-hot-pot-for-dinner.md",
@@ -2539,7 +2539,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md",
    "title": "One dollar and eighty-seven cents",
-   "bytes": 8940,
+   "bytes": 17214,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4960484,
+   "bytes": 4997270,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

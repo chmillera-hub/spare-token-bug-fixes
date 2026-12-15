@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 179: four conversations about a crossing guard, a lead-painted windowsill, a boss behind glass and a pawned guitar:
+
+- **"I'm just a crossing guard, I don't do anything important" can hide a life whose good is nearly invisible to the one living it:** a woman who said three hundred children's names every morning for nineteen years and kept dollar-store gloves in her car believed her life had been small.
+- **The people a hidden life helped often know what it meant long before the helper does:** a grown pediatric nurse stopped at her corner with the red gloves she gave him in third grade, told her that her daily "good morning, Darius" was the only good thing before noon, and her own niece remembered being told her braids were pretty.
+- **"It's an old building, they're all like that" can hide a parent too afraid of eviction to report lead paint:** a hotel housekeeper whose two-year-old chewed peeling windowsills feared she had poisoned her child and feared losing the apartment if she complained.
+- **Learning that the law files the complaint, and that retaliation is illegal, can protect a family and a whole building:** her pediatrician's required report brought an inspection, the landlord paid for safe repairs while the family stayed in a hotel, a legal aid lawyer ended the landlord's angry calls, and she knocked on fourteen doors until every apartment got new windows.
+- **"I like to keep a professional distance" can hide an owner's fear of grief and a deep loneliness:** a cabinet shop owner whose father was broken by laying off men he ate with ate alone behind glass for twenty-two years, and learned from an HR email that a worker had collapsed thirty feet away.
+- **Eating with the people you employ can surface sickness, danger and need before they turn into tragedy:** a worker pulled out the chair beside him, over lunches he learned about a failing dust collector and a worker who had worked through chest pain, and he started an emergency fund.
+- **"It was just collecting dust" can hide a man grieving his father a second time to keep his wife warm:** a tire shop worker pawned his late father's 1968 guitar, the one he played every night, for a coat to replace the torn one his wife held shut at a freezing bus stop.
+- **Two people lying to protect each other can each grieve alone until the lies are told aloud:** she had secretly saved for strings and a strap stamped with his father's name, they told family, coworkers filled an envelope, and a pawnbroker who had kept the guitar behind the counter handed it back to her.
+
 ## Run 178: four research-page conversations about a voice lost in solitary, a drawer of unopened bills, one feeling word and a cut bus run:
 
 - **"I'm just not much of a talker anymore" can hide a voice taken by solitary confinement:** a man held fourteen months in a seven-by-twelve cell stopped speaking even to himself, then sat silent at his sister's dinner table while his six-year-old niece whispered "why doesn't Uncle Tav talk?"

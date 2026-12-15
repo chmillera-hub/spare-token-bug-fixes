@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 179: four conversations about a crossing guard, a lead-painted windowsill, a boss behind glass and a pawned guitar:
+
+- **"I'm just a crossing guard, I don't do anything important" can hide a life whose good is nearly invisible to the one living it:** a woman who said three hundred children's names every morning for nineteen years and kept dollar-store gloves in her car believed her life had been small.
+- **The people a hidden life helped often know what it meant long before the helper does:** a grown pediatric nurse stopped at her corner with the red gloves she gave him in third grade, told her that her daily "good morning, Darius" was the only good thing before noon, and her own niece remembered being told her braids were pretty.
+- **"It's an old building, they're all like that" can hide a parent too afraid of eviction to report lead paint:** a hotel housekeeper whose two-year-old chewed peeling windowsills feared she had poisoned her child and feared losing the apartment if she complained.
+- **Learning that the law files the complaint, and that retaliation is illegal, can protect a family and a whole building:** her pediatrician's required report brought an inspection, the landlord paid for safe repairs while the family stayed in a hotel, a legal aid lawyer ended the landlord's angry calls, and she knocked on fourteen doors until every apartment got new windows.
+- **"I like to keep a professional distance" can hide an owner's fear of grief and a deep loneliness:** a cabinet shop owner whose father was broken by laying off men he ate with ate alone behind glass for twenty-two years, and learned from an HR email that a worker had collapsed thirty feet away.
+- **Eating with the people you employ can surface sickness, danger and need before they turn into tragedy:** a worker pulled out the chair beside him, over lunches he learned about a failing dust collector and a worker who had worked through chest pain, and he started an emergency fund.
+- **"It was just collecting dust" can hide a man grieving his father a second time to keep his wife warm:** a tire shop worker pawned his late father's 1968 guitar, the one he played every night, for a coat to replace the torn one his wife held shut at a freezing bus stop.
+- **Two people lying to protect each other can each grieve alone until the lies are told aloud:** she had secretly saved for strings and a strap stamped with his father's name, they told family, coworkers filled an envelope, and a pawnbroker who had kept the guitar behind the counter handed it back to her.
+
 ## Run 178: four research-page conversations about a voice lost in solitary, a drawer of unopened bills, one feeling word and a cut bus run:
 
 - **"I'm just not much of a talker anymore" can hide a voice taken by solitary confinement:** a man held fourteen months in a seven-by-twelve cell stopped speaking even to himself, then sat silent at his sister's dinner table while his six-year-old niece whispered "why doesn't Uncle Tav talk?"
@@ -19388,7 +19399,7 @@ Source: How the Other Half Lives, by Jacob Riis (1890), chapter 6 on "the Bend,"
 
 # Such as we
 
-**Emotional energy:** Humble and dignified, poor people describing themselves in their own words.
+**Emotional energy:** Humble and dignified and then emboldened, a mother afraid to complain about lead paint for fear of eviction, and a doctor who tells her the law will complain for her.
 
 In 1890, a New York newspaper reporter named Jacob Riis published How the Other Half Lives, a book about the tenements of New York, the crowded rental buildings where hundreds of thousands of poor families lived. Riis was himself an immigrant who had once slept in police-station lodging rooms when he had no money. In chapter 4, "The Down Town Back-Alleys," he leads his reader by the hand into one tenement on Cherry Street. The hall is dark. You feel your way up the stairs. The only air comes from a hall door that never stops slamming. A woman is filling her pail at the one hydrant in the hall. Then Riis stops at a door:
 
@@ -19451,6 +19462,46 @@ The owners and agents of New York's tenements, who built and rented rooms withou
 ## For any family in a dangerous home:
 
 If your home has mold, lead paint, no heat or other dangers, and your child is sick, you can tell your child's doctor plainly, "I think our apartment is making my child sick," and ask the doctor to write that down, because a doctor's note can help with repairs or a move. In many cities you can call the local housing or code enforcement office (often reachable through 311 in the United States) to request an inspection. One risk is that a landlord may retaliate by refusing to renew the lease, and another is that in rare cases inspectors may declare a building unfit to live in and order everyone out; a local tenant union or legal aid office can tell you what protections you have before you call and help you plan where you'd go. Tenant unions, where neighbors in a building meet and ask for repairs together, make it less likely a landlord can punish any one family.
+
+## Jacob Riis and Rosalba, in the old building where they're all like that:
+
+*An imagined conversation. In How the Other Half Lives (1890), the newspaper reporter Jacob Riis, an immigrant who once slept in police-station lodging rooms himself, leads his readers into a tenement on Cherry Street in New York. The hall is so dark you can't see. You feel your way along the walls. From behind a door you hear a short hacking cough and a tiny, helpless wail. A baby is dying of measles in the dark, damp rooms. Riis writes that the landlords and the city let these buildings stand, crowded and airless, and that poor families had no choice but to live in them. Rosalba Tan-Okafor is invented. She's thirty-three and works as a hotel housekeeper. She rents a two-bedroom apartment in a building from 1912 with her two-year-old daughter, Amaia. In September, Amaia's pediatrician did a routine blood test and found high lead levels. The peeling paint on the windowsills was the likely source. When her coworker asked whether she'd complained to the landlord, Rosalba said, "Oh, it's an old building. They're all like that."*
+
+**Riis:** Feel your way along the wall. Mind the stairs. You can't see. And then, behind a door, a cough. A wail. A child. And no one in the city hall above Cherry Street asks why a baby must breathe that air. They're all like that, the landlord will tell you. The tenements are all like that. As if that were an answer instead of an accusation.
+
+**Rosalba:** "Oh, it's an old building. They're all like that." I said it to Nkechi in the hotel laundry room, folding towels. She asked about Amaia's blood test because I'd been crying in the supply elevator. And I said that. And kept folding.
+
+**Riis:** And what's in the old building?
+
+**Rosalba:** Paint. Layers of it. Every windowsill peels. White flakes, and under the white, yellow, and under the yellow, green. Old paint. Amaia's two. She stands at the window in her room and watches the trucks and puts her hands on the sill and then puts her hands in her mouth. She chews on the sill sometimes. All two-year-olds chew. I'd wipe the flakes off the floor with a wet paper towel every morning. I didn't know. I thought paint was just paint.
+
+**Riis:** And the doctor?
+
+**Rosalba:** Routine test at her two-year checkup. The pediatrician, Dr. Abiola, called me two days later. Her lead level was high. Very high. She said lead can hurt a child's brain, her learning, her attention, and some of the damage can't be undone, and we had to stop the exposure now. She asked how old my building was. I said 1912. She went quiet. Then she said, "Mrs. Tan-Okafor, it's almost certainly the paint."
+
+**Riis:** And under "they're all like that"?
+
+**Rosalba:** Under it is, I'm terrified I poisoned my baby. That I watched her put her hands on that sill a hundred times and didn't stop her. Under it is, I can't move. Every apartment I can afford is old. They really are all like that, in my price range. And under that, I'm scared of the landlord. Mr. Petrakis. Last year my neighbor upstairs, Mrs. Guzmán, complained about the mice and he didn't renew her lease. She had to move to her daughter's in another state. So I said "they're all like that," because complaining is how you lose your apartment, and losing my apartment is how Amaia ends up in a shelter.
+
+**Riis:** The tenants of Cherry Street had no one to complain to. The city didn't listen.
+
+**Rosalba:** The city listens now, a little. That's what I found out. Not from the city. From Dr. Abiola. When I told her I was scared of being evicted for complaining, she said, "Listen to me. When a child's lead level is this high, I'm required to report it to the health department. They'll inspect your apartment. That's their job, not yours. You're not the one complaining. The law is." And she told me the risk straight. She said some landlords still try to retaliate, but in our state it's illegal for a landlord to punish a tenant for a health inspection or a code complaint for a year afterward. She said, "If he tries, call this number," and wrote down the legal aid office.
+
+**Riis:** And the inspection?
+
+**Rosalba:** A woman from the health department, Ms. Wójcik, knocked two weeks later. She had a little gun-looking machine that reads lead in paint. Every windowsill in the apartment lit it up. She wrote an order. The landlord had thirty days to fix the windows safely, by professionals, with plastic sheeting, while we stayed somewhere else. And the city had to pay for our hotel during the work, because it was the landlord's violation, and they'd bill him.
+
+**Riis:** A hotel. You, who clean hotel rooms.
+
+**Rosalba:** That's what I said. I laughed when she told me. Ten nights in a hotel by the airport while they fixed the windows. I made the bed myself every morning out of habit. Amaia loved the pool. And here's the part about Mr. Petrakis. He didn't evict me. He was angry. He left me a nasty voicemail about the cost. I called legal aid, like Dr. Abiola said. A lawyer named Mr. Fairclough called Petrakis and explained the retaliation law. That was the end of the voicemails.
+
+**Riis:** And the child?
+
+**Rosalba:** Her lead level's going down. We test every three months. She's in an early intervention program, free, where a woman visits once a week and plays games with her to help her development. She's talking a lot. Too much. "Mama, truck! Mama, big truck!" At the new windows. White, smooth, no flakes. And I told Mrs. Guzmán, my old upstairs neighbor, on the phone. About the retaliation law. She cried. She said, "Nobody told me." And then I knocked on every door in our building with Nkechi on a Saturday. Fourteen apartments. Seven had kids under six. I told every parent about the lead test and the inspection and the law. Four more apartments got inspected. All of them had lead. The whole building has new windows now. All of them.
+
+**What was underneath:** "Oh, it's an old building, they're all like that" sounded like a resigned tenant shrugging at the state of the housing stock, but under it were layers of peeling white, yellow and green paint on every sill, a two-year-old who put her hands on the sill and then in her mouth, a pediatrician saying some of the damage can't be undone, a mother's fear that she had poisoned her own child, a neighbor who complained about mice and was forced out of state, and the knowledge that every apartment she could afford was just as old. Like the families Jacob Riis found in the dark tenements of Cherry Street, coughing behind closed doors, Rosalba believed there was no one to complain to, until a doctor told her the law would do the complaining for her.
+
+*Afterward:* The landlords and city officials of 1890 chose to let poor families breathe deadly air in Cherry Street tenements, and in Rosalba's story her landlord, Mr. Petrakis, chose to leave lead paint peeling on the sills of an apartment rented to a family with a toddler, and to push out a tenant who complained. Children in old rental buildings are often exposed to lead while their parents stay silent for fear of eviction, and many don't know that health inspections and anti-retaliation laws can protect them. Riis feeling his way along a dark wall, flakes wiped off the floor each morning with a wet paper towel, Dr. Abiola's "you're not the one complaining, the law is," a lead reader lighting up every sill, ten nights in a hotel for a woman who cleans hotel rooms, a lawyer who ended the voicemails, "Mama, big truck!" at a smooth new window, and fourteen doors knocked on in one Saturday show what can happen when one family learns the law and tells the whole building.
 
 Source: How the Other Half Lives: Studies Among the Tenements of New York, by Jacob A. Riis (1890), chapter 4, quoted from the [plain-text copy in the source texts folder](source-texts/how-the-other-half-lives.txt).
 
@@ -27324,7 +27375,7 @@ Source: Middlemarch, by George Eliot (1872), chapter 39, quoted from the [plain-
 
 # The growing good of the world is partly dependent on unhistoric acts
 
-**Emotional energy:** Quiet and luminous, the hidden good done by ordinary people no one remembers.
+**Emotional energy:** Quiet and luminous, a crossing guard who believes her life was small until a grown man she once said good morning to returns with the gloves she gave him.
 
 George Eliot's Middlemarch (1871–1872) is a long novel about the people of a provincial English town in the years around 1830. At its center is Dorothea Brooke, a young woman full of passionate longing to do great good in the world. As a girl she draws up plans for better cottages for the poor tenants on her uncle's land. She marries an elderly scholar, Mr. Casaubon, believing she'll help him with a great work; the marriage is lonely, and the work turns out to be empty. After his death she gives up much of her inheritance to marry a man she loves, Will Ladislaw, of whom her family disapproves.
 
@@ -27387,6 +27438,46 @@ People and institutions that shut groups out of public life, keep people too poo
 ## For anyone who feels their life is too small to matter:
 
 If you feel your life doesn't count, you can say it plainly to someone: "I don't think anything I do matters." A friend, a chatbot, or a warmline can hear that, and might remind you of the good you've done that you didn't notice. If that feeling turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Dorothea Brooke and Odalys, the crossing guard who doesn't do anything important:
+
+*An imagined conversation. At the end of George Eliot's Middlemarch (1871–72), Dorothea Brooke, who longed as a young woman to do great things for the world, has lived a life no one will write about. She never founded a movement. Her ardent spirit spent itself in channels that had no great name on the earth. But Eliot writes that the effect of her being on those around her was incalculably diffusive, because the growing good of the world is partly dependent on unhistoric acts, and that things are not so ill with you and me as they might have been is half owing to the number who lived faithfully a hidden life and rest in unvisited tombs. Odalys Fernández-Whitby is invented. She's fifty-five and has been a school crossing guard at the corner of Grand and Fourth for nineteen years. At her niece's graduation party, when a cousin's new husband asked her what she does, Odalys said, "Oh, I'm just a crossing guard. I don't do anything important."*
+
+**Dorothea:** When I was young, I drew plans for cottages for the poor. I wanted to build something. I wanted my life to have a shape people would see from far away. And instead my life went into a house, a husband, a child, the people around me. Small rooms. And I wondered, for a while, whether it had all been wasted.
+
+**Odalys:** "Oh, I'm just a crossing guard. I don't do anything important." I said it at my niece's party, standing by the cooler. The cousin's husband was an engineer. Bridges. He'd just said, "I design bridges," and then he turned to me and asked, and I said that. And I laughed. And he laughed. "Well, somebody's gotta do it!" And he went to get a hot dog.
+
+**Dorothea:** And under "just"?
+
+**Odalys:** Under "just" is, I believe it. That's the worst part. I stand on that corner in a yellow vest with a stop sign on a pole from seven to eight-thirty and two-forty-five to four. Rain, snow, ninety degrees. Nineteen years. I don't make much. My knees hurt. Nobody puts crossing guards in the newspaper. My sister's a nurse, my brother owns a restaurant, my niece just got a business degree. And me, I hold up a sign. Under it is, I'm fifty-five and I feel like my life was small. Like I stood on a corner and the whole world walked past me.
+
+**Dorothea:** Do you know the children's names?
+
+**Odalys:** All of them. That's my one trick. Every September, I learn them. Three hundred kids, maybe. I say good morning to every single one by name. "Morning, Jaylen. Morning, Priya. Morning, little Mateo, where's your hat?" I know who's got a new baby at home, whose grandma died, who's scared of the dog on Fourth Street. Last winter I kept a bag of extra gloves in my car because some kids show up with bare hands. I bought them at the dollar store. Forty pairs a year. That's not important. That's just gloves.
+
+**Dorothea:** "Things are not so ill with you and me as they might have been."
+
+**Odalys:** I didn't know that line till recently. Here's how I learned it. In October, a young man stopped at my corner. Maybe twenty-six. In scrubs, blue. He parked his car and walked up to me while I was waiting for the light and said, "Miss Odalys?" And I didn't recognize him. And he said, "I'm Darius. Darius Okonjo. You crossed me from second grade to fifth grade. 2005 to 2008."
+
+**Dorothea:** You remembered him?
+
+**Odalys:** When he said his name, I did. Little Darius. Skinny, quiet, always alone. Big coat that wasn't his. He'd stand at my corner every morning and not talk to anybody. And he told me something I never knew. He said those years his father was in and out of the house, and his mother was sick, and some mornings he didn't eat, and some mornings he got yelled at before he left. And he said, "You were the only grown-up who said my name every single day. 'Good morning, Darius.' Like you were glad I existed. Some days that was the only good thing that happened before noon."
+
+**Dorothea:** The effect of your being.
+
+**Odalys:** He said one winter morning in third grade, I gave him gloves, and I said, "Darius, you can't hold your pencil with frozen fingers, put these on." He kept them. He said he had them still. In his car. Red ones. Twenty years. And he said, "I'm a nurse in the pediatric ER now. Every kid they wheel in, I learn their name first and I say it. I got that from you." And then he hugged me on the corner, in my yellow vest, and the light turned, and the kids were waiting, and I had to go hold up my sign, crying.
+
+**Dorothea:** And did you tell your family?
+
+**Odalys:** At Thanksgiving. The engineer cousin was there again, and he asked, kind of joking, "Still crossing kids, Odalys?" And this time I didn't say "just." I told them about Darius. The red gloves. The pediatric ER. And my sister, the nurse, said, "Odalys, I didn't know you did that. The names." And then my niece, the business graduate, said, "Tía, you said good morning to me every day when I went to Grand Street Elementary. I forgot. I just remembered. You told me my braids were pretty when my mom couldn't do them right because she was working nights." She started crying at the table. I didn't even remember that.
+
+**Dorothea:** That's the thing about hidden lives. The one who lives it can't see it all.
+
+**Odalys:** And the engineer was quiet for a while. And then he said, "Bridges are good. But nobody's going to drive two hours to hug me about a bridge." And everybody laughed. And now, at the corner, I still say every name. Three hundred and twelve this year. I keep a little notebook now, because I'm getting older. And on the inside cover, I wrote that line you said. "Things are not so ill with you and me as they might have been." So on the cold mornings, when my knees hurt, I read it.
+
+**What was underneath:** "Oh, I'm just a crossing guard, I don't do anything important" sounded like a modest woman's self-deprecating joke at a party, but under it was a quiet belief that her life had been small, nineteen years on a corner in a yellow vest in rain and snow while the world walked past, a lifelong comparison to siblings with titles, and no idea that three hundred names said every morning and forty pairs of dollar-store gloves a winter had kept a hungry, frightened second grader going until noon. Like Dorothea, whose life spent itself in channels with no great name, Odalys's good was incalculably diffusive and nearly invisible to her, until a young pediatric nurse walked up to her corner with red gloves still in his car.
+
+*Afterward:* No one in Middlemarch chose to hide Dorothea's good, and in Odalys's story no one chose to hide hers either, but school district budgets that pay crossing guards little and leave them out of every recognition, and a culture that asks "what do you do?" and ranks the answer by title, taught a woman who held up a frightened child's day for years to call herself unimportant. Much of the good that keeps people going is unhistoric, a name said each morning or a pair of gloves, and the people who do it rarely learn what it meant. Dorothea's cottage plans, a stop sign on a pole at seven a.m., "good morning, Darius," red gloves kept twenty years in a nurse's car, a hug on the corner while the light turned, a niece remembering her braids, an engineer saying no one will drive two hours to hug him about a bridge, and Eliot's line written inside a notebook cover show how a hidden life can be seen at last.
 
 Source: George Eliot, Middlemarch (1871–1872), the Finale, Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145, with a local copy in [the source texts folder](source-texts/middlemarch.txt).
 
@@ -28080,7 +28171,7 @@ Source: North and South, by Elizabeth Gaskell (1855), chapter 13, quoted from th
 
 # Master, there's hot-pot for dinner to-day, win yo' come in?
 
-**Emotional energy:** Warm reconciliation, a worker inviting the boss in to share a meal.
+**Emotional energy:** Lonely behind glass and then welcomed, a business owner who keeps his distance from his workers out of fear until he walks across the hall and is handed a plate.
 
 Elizabeth Gaskell's North and South (1855) is set in Milton, an industrial mill town in the north of England. John Thornton is a proud, self-made cotton-mill owner who believes masters and workers are natural opponents. Nicholas Higgins is one of his workers, a fiery union man. During a strike, they're enemies.
 
@@ -28137,6 +28228,46 @@ The mill owners, Thornton among them, who set wages that left families eating ci
 ## For any worker without a good meal:
 
 If you're working and still can't afford decent food, you can say it plainly to coworkers or a workers' center: "We can't afford to eat properly on these wages." Coworkers sometimes start shared meal plans, bulk-buying groups, or community suppers together, and food banks and 211 can help in the meantime. If you have power at a workplace, asking workers what they need, funding it, and letting them run it might lead to an invitation to the table.
+
+## John Thornton and Raymond, who keeps a professional distance:
+
+*An imagined conversation. In Elizabeth Gaskell's North and South (1855), John Thornton is a proud, self-made cotton-mill owner in the northern town of Milton who once believed masters and workers were natural enemies. After a bitter strike and his growing respect for a worker named Nicholas Higgins, Thornton backs an experiment: his workers set up a dining room where they buy food in bulk and cook hot meals together, more cheaply and better than each could alone. One day they invite him, and he eats hot pot at their table. He tells a friend he has never tasted a better dinner, and that he goes back now when they ask, and that he's learned more about his men over that table than in all his years of giving orders. Raymond Okafor-Brandt is invented. He's fifty-nine and owns a cabinet-making shop with forty-two employees. He eats lunch every day alone in his glass-walled office, a sandwich at his desk while he answers email. When his plant manager suggested he eat in the break room sometime, Raymond said, "No, I like to keep a professional distance. It's better for everyone."*
+
+**Thornton:** I thought it was weakness, to sit with the hands. I thought a master who ate with his men would lose their respect, or that they'd take advantage, or that I'd hear things I didn't want to hear. And then Higgins asked me. And I went. And I sat on a bench with twenty men and a great pot of hot meat and potatoes, and they passed me a plate, and nobody bowed, and nobody begged, and we talked. I learned more over that pot than in fifteen years behind my desk.
+
+**Raymond:** "No, I like to keep a professional distance. It's better for everyone." I said it to my plant manager, Celestine, in my office doorway. She'd been at the shop twenty years. She said the guys did a potluck every Friday in the break room and I should join sometime. I said that. And closed my door. Glass door. I could see them all through it.
+
+**Thornton:** And what did you see through the glass?
+
+**Raymond:** Every day at noon, the break room. It's right across from my office. Long table. Microwave. A coffee maker that's older than some of my employees. And forty people laughing. Eating each other's food. Pablo's wife makes tamales. Hassan brings his mother's rice. The guys from the finishing room play cards. And me, in the glass box with a turkey sandwich, answering emails nobody needs answered at noon. Like a fish in a tank. Watching the people I pay have a better life than me for thirty minutes a day.
+
+**Thornton:** Then why stay behind the glass?
+
+**Raymond:** That's what's under "professional distance." It's not about professionalism. It's fear. My father started this shop in 1971. He ate lunch with the men every day. Then in 1998 we had a bad year, and he had to lay off twelve guys. Men he'd eaten with for twenty-five years. Men whose kids' baptisms he'd been to. And it broke him. He cried in the car after every conversation. He told me, when I took over, "Never get close to them, Ray. Someday you'll have to let them go, and it'll kill you." So I didn't get close. Twenty-two years. I don't know most of their kids' names. I don't know who's sick. I'm safe. And I'm the loneliest man in the building.
+
+**Thornton:** I was afraid of the same thing. That knowing them would make me weak when the lean times came.
+
+**Raymond:** And here's the thing. My wife died in 2021. My son's in Denver. I go home at six to an empty house. So the only people I see all day are the forty-two people I won't eat lunch with. Under "better for everyone" is, I've been alone at noon for twenty-two years and alone at night for three, and I chose half of it, and I don't know how to undo it.
+
+**Thornton:** How did Higgins reach you?
+
+**Raymond:** Celestine reached me. In June, Pablo, one of my best finishers, twenty-four years at the shop, had a heart attack at the bench. The guys did CPR till the ambulance arrived. He lived. And I found out from an email. An HR email. "Employee medical incident." I was behind my glass at my desk with my sandwich and I didn't know Pablo had collapsed thirty feet away until an email told me. And when I went to the hospital, his wife, Lourdes, looked at me in the waiting room like she didn't know who I was. Twenty-four years, and she didn't know my face. Because I'd never been to a single Friday potluck. And the guys from the shop were all there in the waiting room, still in their work clothes, holding her hands.
+
+**Thornton:** And that turned you.
+
+**Raymond:** That Friday, I opened the glass door at noon and walked across the hall into the break room. Everybody stopped talking. Like a record scratch. Forty-one people staring at the boss. And I stood there with my turkey sandwich in its plastic bag and I said, "Celestine invited me to the potluck. Like, three years ago. Is the offer still open?" And there was this silence. And then Hassan, from the saw room, pulled out the chair next to him and said, "Boss, put that sad sandwich away. Try my mom's rice."
+
+**Thornton:** They passed you a plate.
+
+**Raymond:** They passed me a plate. Rice with lamb, Pablo's wife's tamales that she'd sent even though he was in the hospital, Mei's dumplings. And I didn't know what to say, so I asked about Pablo. And they told me everything. His blood pressure, how he'd been working through chest pain for a week because he didn't want to miss a deadline, my deadline. That he'd been worried about his daughter's college tuition. Things I'd never have known behind the glass. And then they asked me things. About my wife. Nobody at the shop had ever asked about my wife. I talked about Helen for twenty minutes and cried into the rice. And Hassan put his hand on my back.
+
+**Thornton:** And the fear? What your father said?
+
+**Raymond:** It's still true. Someday there might be a bad year. But I learned something my father didn't. When you eat with people, you find out things before they turn into layoffs. Two months after I started going to lunch, the guys told me our sanding dust collector was failing and they'd been coughing. I'd never have heard it in an email. We fixed it. We set up a fund, I put in the first ten thousand, for workers' emergencies, like Pablo's bills. And I tell every new hire my lunch is in the break room. Pablo's back now, on light duty. Last Friday he made me sit next to him. He said, "Boss, Lourdes says you're welcome at our house for Christmas Eve. She said bring nothing. She said you've brought enough." I'm going.
+
+**What was underneath:** "No, I like to keep a professional distance, it's better for everyone" sounded like a sensible owner's management philosophy, but under it was a father who cried in his car after laying off twelve men he'd eaten with for twenty-five years and warned his son never to get close, twenty-two years of turkey sandwiches behind a glass door watching forty people laugh across the hall, a widower going home at six to an empty house, and a moment of finding out from an HR email that a twenty-four-year worker had collapsed thirty feet away, then standing in a waiting room where that worker's wife didn't know his face. Like John Thornton, who feared that eating with his men would weaken him and found instead that he learned more over a pot of hot food than in fifteen years behind his desk, Raymond's distance had protected him from grief and left him alone.
+
+*Afterward:* The Milton masters chose to treat their hands as enemies until a strike nearly ruined everyone, and in Raymond's story Raymond himself chose for twenty-two years to wall himself off from the people he employed, while his deadlines pushed a worker to labor through a week of chest pain. Owners and managers who keep their distance often learn about a worker's sickness, a failing machine or a family crisis only when it's too late. Thornton's plate of hot pot passed down a bench, a glass door opened at noon, a record-scratch silence, "put that sad sandwich away, try my mom's rice," a boss crying about his late wife into a plate of lamb, a dust collector fixed because someone mentioned the coughing at lunch, a ten-thousand-dollar emergency fund and a Christmas Eve invitation that said "bring nothing, you've brought enough" show what can grow when the person at the top walks across the hall and sits down.
 
 Source: Elizabeth Gaskell, North and South (1855), chapter 42, with references to earlier chapters, Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276, with a local copy in [the source texts folder](source-texts/north-and-south.txt).
 
@@ -28605,7 +28736,7 @@ Source: Oliver Twist, by Charles Dickens (1838), chapter 2, quoted from the [pla
 
 # One dollar and eighty-seven cents
 
-**Emotional energy:** Loving sacrifice, giving up what you treasure to give someone you love a gift.
+**Emotional energy:** Loving and bittersweet, a husband who secretly pawns his late father's guitar to buy his wife a coat while she secretly saves for its strings.
 
 ## The story in one breath:
 
@@ -28658,6 +28789,50 @@ What could they have done to care for themselves? Their frugality and their love
 
 - **"Real love means sacrificing until it hurts":** someone might read the story as a rule that love requires giving up what you need. The reply is that Della and Jim gave up treasures and kept their food and their flat, so a reader can give generously from what they can spare without giving away what keeps them housed and fed.
 - **"Poor people are happier because they have love":** a reader could use the story to say money doesn't matter to people who love each other. The truth underneath is that the story shows love squeezed so tight by poverty that it cost two treasures, and a fair wage would have let that same love breathe.
+
+## Jim Dillingham Young and Teodoro, who said the guitar was just collecting dust:
+
+*An imagined conversation. In O. Henry's "The Gift of the Magi" (1905), a young couple, Jim and Della, live in a shabby furnished flat in New York for eight dollars a week, on Jim's reduced salary of twenty dollars. On Christmas Eve, Della has only a dollar and eighty-seven cents. She sells her long, beautiful hair to buy Jim a platinum fob chain for his prized gold watch, which belonged to his father and grandfather. When Jim walks in, he stares at her short hair. He has sold the watch to buy her a set of tortoiseshell combs she'd longed for, for her hair. Each gave up the most precious thing they had for the other. O. Henry calls them the wisest of all who give gifts. Teodoro Villanueva-Price is invented. He's thirty-six and works at a tire shop. In November, he pawned his late father's 1968 acoustic guitar for three hundred and forty dollars to buy his wife, Inés, a new winter coat, after her old one tore and she'd been wearing two sweatshirts under it to her bus stop. When Inés asked where the guitar was, Teodoro said, "Oh, I sold it. It was just collecting dust anyway."*
+
+**Jim:** The watch was my grandfather's, then my father's. Gold. I carried it on an old leather strap because I couldn't afford a chain, and I'd look at the time on the sly, ashamed of the strap. And I sold it. For the combs. Because Della had stood at that shop window on Broadway for months looking at those combs. Tortoiseshell, jeweled rims. And when I got home, her hair was gone. And she held out a chain for the watch I no longer had.
+
+**Teodoro:** "Oh, I sold it. It was just collecting dust anyway." I said it to Inés in the kitchen when she noticed the empty spot in the corner of the living room. The guitar stand, with nothing on it. She said, "Teo, where's your dad's guitar?" I said that. Shrugged. Opened the fridge so she wouldn't see my face.
+
+**Jim:** Was it collecting dust?
+
+**Teodoro:** I played it every night. Every single night after the kids went to bed. My dad, Rogelio, bought it in 1968 in Guadalajara, before he moved here. A Martin. He played it every night of my childhood. Boleros. "Sabor a Mí." "Bésame Mucho." I fell asleep to it on the couch a thousand times. He died in 2019. Cancer. The last week, in the hospital, he couldn't hold it anymore, so I held it and played for him, badly, and he corrected my chords with one finger in the air. When he died, my mom gave it to me. Every night since, I play "Sabor a Mí." It's the only time all day I feel like he's in the room.
+
+**Jim:** And then?
+
+**Teodoro:** And then Inés's coat ripped. Her only winter coat, eight years old. The zipper broke and then the lining tore and the stuffing was spilling out. She works at a hospital laundry, catches a bus at five-fifty a.m. And it was November, twenty degrees in the morning. She started wearing two sweatshirts under the broken coat and holding it shut with her hand. I saw her at the bus stop one morning from the truck. Shivering. Holding her coat shut. And a good coat was two hundred and eighty dollars. We didn't have it. Rent took everything. The kids needed boots.
+
+**Jim:** So you went to the pawnbroker.
+
+**Teodoro:** On my lunch break. Pawn shop on Cermak. The guy, an old man, looked at the Martin for a long time. Played a chord. He said, "This is a 1968 D-18. Worth a lot more than I can give you." He offered three-forty. Ninety days to buy it back, plus interest. I took it. I bought Inés a coat. Dark green, long, warm, with a hood. I wrapped it. And then I went home and played nothing that night. I sat on the couch looking at the empty stand. And when she asked, I said "collecting dust."
+
+**Jim:** Why lie to her?
+
+**Teodoro:** Because if she knew, she'd never wear the coat. She'd take it back. She'd say "Teo, not your dad's guitar, I'll wear sweatshirts." And she'd freeze. So I lied. And under "collecting dust" is, I gave away the last thing I have of my father to keep my wife warm, and I'd do it again, and every night at ten when the kids are asleep the living room is so quiet I can't stand it. I don't hear "Sabor a Mí." I don't feel him. I grieved my dad all over again in November. Alone. Because I said "collecting dust."
+
+**Jim:** Della and I found out on the same night. We'd both done it.
+
+**Teodoro:** That's the part. Christmas morning. I gave Inés the coat. She opened it and put it on and cried. And then she handed me my gift. A small box. I opened it. Guitar strings. Martin strings, the good ones, and a new leather strap, with "Rogelio" stamped into it. She'd saved for three months from her laundry tips. For my dad's guitar. Which was in a pawn shop on Cermak.
+
+**Jim:** And then you told her.
+
+**Teodoro:** I couldn't speak. She saw my face. She said, "Teo. Where's the guitar really?" And I told her. And she sat down on the floor in her new green coat and wailed. Like your Della, I guess. And she said, "You lied to me so I'd be warm?" and I said, "Yeah." And she said, "I've been lying too. I said I was fine in the sweatshirts. I wasn't. I was so cold. I didn't want you to worry." Both of us. Lying to keep the other one warm.
+
+**Jim:** O. Henry said we were foolish, and then that we were the wisest.
+
+**Teodoro:** Inés said we're idiots. And then she said, "Okay. Ninety days. We're getting it back." And we did something we'd never done. We told her sister and my mom. My mom cried on the phone. "Your father's guitar?" And then she said she'd give a hundred. Inés's sister gave fifty. The guys at the tire shop heard, I don't know how, and they put eighty dollars in an envelope in my locker with a note that said "for Rogelio's guitar." Our tax refund was due in February. We had it by January twenty-eighth. Inés went to the pawnshop with me.
+
+**Jim:** And the old pawnbroker?
+
+**Teodoro:** He had it behind the counter, not on the wall. He said, "I don't put a '68 D-18 out for sale when a man pawns it with that face. I figured you'd return. Most don't. You did." And Inés handed him the money, and he handed her the guitar, not me. She carried it out to the truck like a baby. That night, after the kids were asleep, I put on the new strap with my dad's name and the new strings, and I played "Sabor a Mí." Inés sat on the couch in her green coat, in the house, with the heat on, just to wear it. And she sang. She never sings. And I swear the room felt like my dad was there.
+
+**What was underneath:** "Oh, I sold it, it was just collecting dust anyway" sounded like a practical man clearing out an unused instrument, but under it was a 1968 guitar bought in Guadalajara, boleros played every night of his childhood, a dying father correcting chords with one finger in the air, "Sabor a Mí" played every night since 2019 because it was the only time he felt his father in the room, a wife shivering at a five-fifty bus stop holding a broken coat shut, and a living room so silent at ten p.m. that he grieved his father a second time, alone. Like Jim, who sold his father's gold watch for Della's combs, Teodoro gave away his most precious thing in secret, while his wife was secretly saving for strings for the very guitar he'd sold.
+
+*Afterward:* No one in O. Henry's story chose Jim and Della's poverty by name, but Jim's employer cut his salary from thirty to twenty dollars, and in Teodoro's story the landlords and employers who chose to leave a tire shop worker and a hospital laundry worker with nothing left after rent for a two-hundred-eighty-dollar coat pushed a man to pawn his dead father's guitar. Couples under money pressure often each hide what they're giving up to protect the other, and so each grieves alone. Jim's leather strap, Della's combs, "Sabor a Mí" corrected by one finger in a hospital bed, two sweatshirts under a torn coat at a bus stop, a dark green coat and a leather strap stamped "Rogelio" exchanged on the same Christmas morning, "you lied to me so I'd be warm?", eighty dollars in a tire shop locker, a pawnbroker who kept the guitar behind the counter, and a wife singing in her new coat in a warm living room show what can happen when the two lies are finally told to each other.
 
 ## Source:
 

@@ -1,6 +1,6 @@
 # Such as we
 
-**Emotional energy:** Humble and dignified, poor people describing themselves in their own words.
+**Emotional energy:** Humble and dignified and then emboldened, a mother afraid to complain about lead paint for fear of eviction, and a doctor who tells her the law will complain for her.
 
 In 1890, a New York newspaper reporter named Jacob Riis published How the Other Half Lives, a book about the tenements of New York, the crowded rental buildings where hundreds of thousands of poor families lived. Riis was himself an immigrant who had once slept in police-station lodging rooms when he had no money. In chapter 4, "The Down Town Back-Alleys," he leads his reader by the hand into one tenement on Cherry Street. The hall is dark. You feel your way up the stairs. The only air comes from a hall door that never stops slamming. A woman is filling her pail at the one hydrant in the hall. Then Riis stops at a door:
 
@@ -63,5 +63,45 @@ The owners and agents of New York's tenements, who built and rented rooms withou
 ## For any family in a dangerous home:
 
 If your home has mold, lead paint, no heat or other dangers, and your child is sick, you can tell your child's doctor plainly, "I think our apartment is making my child sick," and ask the doctor to write that down, because a doctor's note can help with repairs or a move. In many cities you can call the local housing or code enforcement office (often reachable through 311 in the United States) to request an inspection. One risk is that a landlord may retaliate by refusing to renew the lease, and another is that in rare cases inspectors may declare a building unfit to live in and order everyone out; a local tenant union or legal aid office can tell you what protections you have before you call and help you plan where you'd go. Tenant unions, where neighbors in a building meet and ask for repairs together, make it less likely a landlord can punish any one family.
+
+## Jacob Riis and Rosalba, in the old building where they're all like that:
+
+*An imagined conversation. In How the Other Half Lives (1890), the newspaper reporter Jacob Riis, an immigrant who once slept in police-station lodging rooms himself, leads his readers into a tenement on Cherry Street in New York. The hall is so dark you can't see. You feel your way along the walls. From behind a door you hear a short hacking cough and a tiny, helpless wail. A baby is dying of measles in the dark, damp rooms. Riis writes that the landlords and the city let these buildings stand, crowded and airless, and that poor families had no choice but to live in them. Rosalba Tan-Okafor is invented. She's thirty-three and works as a hotel housekeeper. She rents a two-bedroom apartment in a building from 1912 with her two-year-old daughter, Amaia. In September, Amaia's pediatrician did a routine blood test and found high lead levels. The peeling paint on the windowsills was the likely source. When her coworker asked whether she'd complained to the landlord, Rosalba said, "Oh, it's an old building. They're all like that."*
+
+**Riis:** Feel your way along the wall. Mind the stairs. You can't see. And then, behind a door, a cough. A wail. A child. And no one in the city hall above Cherry Street asks why a baby must breathe that air. They're all like that, the landlord will tell you. The tenements are all like that. As if that were an answer instead of an accusation.
+
+**Rosalba:** "Oh, it's an old building. They're all like that." I said it to Nkechi in the hotel laundry room, folding towels. She asked about Amaia's blood test because I'd been crying in the supply elevator. And I said that. And kept folding.
+
+**Riis:** And what's in the old building?
+
+**Rosalba:** Paint. Layers of it. Every windowsill peels. White flakes, and under the white, yellow, and under the yellow, green. Old paint. Amaia's two. She stands at the window in her room and watches the trucks and puts her hands on the sill and then puts her hands in her mouth. She chews on the sill sometimes. All two-year-olds chew. I'd wipe the flakes off the floor with a wet paper towel every morning. I didn't know. I thought paint was just paint.
+
+**Riis:** And the doctor?
+
+**Rosalba:** Routine test at her two-year checkup. The pediatrician, Dr. Abiola, called me two days later. Her lead level was high. Very high. She said lead can hurt a child's brain, her learning, her attention, and some of the damage can't be undone, and we had to stop the exposure now. She asked how old my building was. I said 1912. She went quiet. Then she said, "Mrs. Tan-Okafor, it's almost certainly the paint."
+
+**Riis:** And under "they're all like that"?
+
+**Rosalba:** Under it is, I'm terrified I poisoned my baby. That I watched her put her hands on that sill a hundred times and didn't stop her. Under it is, I can't move. Every apartment I can afford is old. They really are all like that, in my price range. And under that, I'm scared of the landlord. Mr. Petrakis. Last year my neighbor upstairs, Mrs. Guzmán, complained about the mice and he didn't renew her lease. She had to move to her daughter's in another state. So I said "they're all like that," because complaining is how you lose your apartment, and losing my apartment is how Amaia ends up in a shelter.
+
+**Riis:** The tenants of Cherry Street had no one to complain to. The city didn't listen.
+
+**Rosalba:** The city listens now, a little. That's what I found out. Not from the city. From Dr. Abiola. When I told her I was scared of being evicted for complaining, she said, "Listen to me. When a child's lead level is this high, I'm required to report it to the health department. They'll inspect your apartment. That's their job, not yours. You're not the one complaining. The law is." And she told me the risk straight. She said some landlords still try to retaliate, but in our state it's illegal for a landlord to punish a tenant for a health inspection or a code complaint for a year afterward. She said, "If he tries, call this number," and wrote down the legal aid office.
+
+**Riis:** And the inspection?
+
+**Rosalba:** A woman from the health department, Ms. Wójcik, knocked two weeks later. She had a little gun-looking machine that reads lead in paint. Every windowsill in the apartment lit it up. She wrote an order. The landlord had thirty days to fix the windows safely, by professionals, with plastic sheeting, while we stayed somewhere else. And the city had to pay for our hotel during the work, because it was the landlord's violation, and they'd bill him.
+
+**Riis:** A hotel. You, who clean hotel rooms.
+
+**Rosalba:** That's what I said. I laughed when she told me. Ten nights in a hotel by the airport while they fixed the windows. I made the bed myself every morning out of habit. Amaia loved the pool. And here's the part about Mr. Petrakis. He didn't evict me. He was angry. He left me a nasty voicemail about the cost. I called legal aid, like Dr. Abiola said. A lawyer named Mr. Fairclough called Petrakis and explained the retaliation law. That was the end of the voicemails.
+
+**Riis:** And the child?
+
+**Rosalba:** Her lead level's going down. We test every three months. She's in an early intervention program, free, where a woman visits once a week and plays games with her to help her development. She's talking a lot. Too much. "Mama, truck! Mama, big truck!" At the new windows. White, smooth, no flakes. And I told Mrs. Guzmán, my old upstairs neighbor, on the phone. About the retaliation law. She cried. She said, "Nobody told me." And then I knocked on every door in our building with Nkechi on a Saturday. Fourteen apartments. Seven had kids under six. I told every parent about the lead test and the inspection and the law. Four more apartments got inspected. All of them had lead. The whole building has new windows now. All of them.
+
+**What was underneath:** "Oh, it's an old building, they're all like that" sounded like a resigned tenant shrugging at the state of the housing stock, but under it were layers of peeling white, yellow and green paint on every sill, a two-year-old who put her hands on the sill and then in her mouth, a pediatrician saying some of the damage can't be undone, a mother's fear that she had poisoned her own child, a neighbor who complained about mice and was forced out of state, and the knowledge that every apartment she could afford was just as old. Like the families Jacob Riis found in the dark tenements of Cherry Street, coughing behind closed doors, Rosalba believed there was no one to complain to, until a doctor told her the law would do the complaining for her.
+
+*Afterward:* The landlords and city officials of 1890 chose to let poor families breathe deadly air in Cherry Street tenements, and in Rosalba's story her landlord, Mr. Petrakis, chose to leave lead paint peeling on the sills of an apartment rented to a family with a toddler, and to push out a tenant who complained. Children in old rental buildings are often exposed to lead while their parents stay silent for fear of eviction, and many don't know that health inspections and anti-retaliation laws can protect them. Riis feeling his way along a dark wall, flakes wiped off the floor each morning with a wet paper towel, Dr. Abiola's "you're not the one complaining, the law is," a lead reader lighting up every sill, ten nights in a hotel for a woman who cleans hotel rooms, a lawyer who ended the voicemails, "Mama, big truck!" at a smooth new window, and fourteen doors knocked on in one Saturday show what can happen when one family learns the law and tells the whole building.
 
 Source: How the Other Half Lives: Studies Among the Tenements of New York, by Jacob A. Riis (1890), chapter 4, quoted from the [plain-text copy in the source texts folder](source-texts/how-the-other-half-lives.txt).
