@@ -1,6 +1,6 @@
 # The rolls are for grandmother
 
-**Emotional energy:** Tender and generous, a child saving soft bread for someone who can't chew tough crusts.
+**Emotional energy:** Tender and protective, a child hiding food "for later" because later once meant no one came, and the patience that lets the hiding stop.
 
 In Johanna Spyri's novel Heidi (1880-1881), the little girl Heidi is taken from her grandfather's mountain hut and sent to the city of Frankfurt, to be a companion for Clara, the daughter of a wealthy man. Clara can't walk and spends her days in a wheelchair. The house is run by a stern housekeeper, Fraulein Rottenmeier, who disapproves of everything Heidi does. Heidi is fed better than she ever was on the mountain. But all she can think about is home, and especially Peter's blind grandmother, who can barely chew the tough black bread she lives on.
 
@@ -65,5 +65,37 @@ The wealthy household in Frankfurt had plenty of food and could easily have sent
 ## For anyone saving food for someone they love:
 
 If you're saving food or money for someone you love who's going without, you can tell someone what you're doing and why, plainly: "My grandmother can't afford food she can chew, and I'm trying to help." Food pantries, senior meal programs, and home-delivered meal services can sometimes help elderly people directly, and 211 can list them, though there may be waiting lists.
+
+## Heidi and Mireille, and the food hidden for later:
+
+*An imagined conversation. In Heidi, while Heidi lives in the rich Sesemann house in Frankfurt, she secretly saves two soft white rolls from every meal, hiding them in her wardrobe, because she's thinking of Peter's blind grandmother back on the mountain, who can't chew the hard black bread she has. The pile grows for weeks. One day, the stern housekeeper Fräulein Rottenmeier discovers the hoard of stale rolls and orders the maid to throw them all out. Heidi screams, "The rolls are for grandmother!" and flings herself on Clara's couch, sobbing wildly. Mireille Okafor-Strand is invented. She's forty-one and works as a dental hygienist. Two years ago she and her husband adopted Joaquín, now eight, from foster care, where he'd been since he was four. A few months after he came home, Mireille found granola bars, packets of crackers and half a sandwich hidden under his bed and in his sock drawer. When she asked about it, he said, "I'm just saving it for later."*
+
+**Heidi:** The rolls were so soft. White and soft, not like the black bread on the Alm. The grandmother couldn't chew the black bread with her old teeth. And every meal, I thought, she'd love this. So I took two. And I hid them in the wardrobe, wrapped in my red shawl, and every day there were more, and I thought, when I go home, I'll have a whole basket for her. And Fräulein Rottenmeier found them. Hard as stones by then. And she said, throw them out.
+
+**Mireille:** "I'm just saving it for later." That's what Joaquín said. Very calm. Like it was normal. Like it was a plan. I was putting his laundry away, and I opened the sock drawer, and there they were. Six granola bars. A sleeve of saltines. Two of those little applesauce cups from his school lunch. And half a peanut butter sandwich wrapped in a paper towel, gone kind of crusty. "I'm just saving it for later." Eight years old.
+
+**Heidi:** Did you throw it out?
+
+**Mireille:** I almost did. My first reaction was, oh no, ants. Mice. That sandwich. I literally had my hand on it to take it to the trash. And then he walked in and saw me, and his whole face changed. He didn't say anything. He just went pale and froze in the doorway. And I could see his chest going up and down fast. And I thought, whatever's happening right now, it's not about ants.
+
+**Heidi:** I screamed. I screamed and cried on the couch until I couldn't breathe. Because it wasn't rolls. It was the grandmother. It was home. It was everything I had to give the person I loved.
+
+**Mireille:** I put the sandwich back. I sat down on his bed. And I said, "Hey. You're not in trouble. Can you tell me about later?" And he sat down next to me, not too close, and he said, "In my old house, sometimes there wasn't food on the weekends. Mom would be gone. So I'd save my lunch from school on Friday for Saturday and Sunday." He said it so plainly. Like he was telling me about the weather. "Sometimes it ran out by Saturday night." He was four, five years old.
+
+**Heidi:** So "later" meant the weekend when nobody came.
+
+**Mireille:** "Later" meant the weekend when nobody came. And then in foster care, three different homes, he never knew how long he'd be anywhere. So he kept saving. "For later." In case. In case we sent him away. In case we disappeared. In case there wasn't food on Saturday. And for four months he'd been living in our house, with a full pantry and a fridge with a light that clicks on, and he still had a stash in his sock drawer. Because he didn't believe us yet. "Later" was him still waiting for us to leave.
+
+**Heidi:** What did you do with the food?
+
+**Mireille:** Nothing. I let him keep it. All of it. Except the sandwich, which we agreed together to throw out, because, gross. And I said, "Okay. I want to show you something." And we went to the pantry. And I took down a plastic bin, a clear one, and I said, "This is your bin. You can put whatever snacks you want in it. Granola bars, crackers, anything. It lives on the bottom shelf, where you can reach it. It's yours. Nobody else touches it. And when it gets low, you tell me, and we go to the store together and fill it." And he looked at it for a long time. Then he said, "Every time?" And I said, "Every time. Forever."
+
+**Heidi:** Did he believe you?
+
+**Mireille:** Not right away. He kept his sock drawer stash for another three months. I didn't say a word about it. Just kept the bin full. Then one day, around Easter, I was putting his laundry away again, and the sock drawer just had socks in it. Only socks. And I sat on his bed and cried for ten minutes. My husband found me there and thought something terrible had happened. I said, "He moved his snacks to the bin." And my husband sat down and cried too. Two grown adults crying on an eight-year-old's bed over a sock drawer.
+
+**What was underneath:** "I'm just saving it for later" sounded like a calm, practical child's explanation, but under it was a five-year-old saving Friday's lunch for weekends when no adult came and the food ran out by Saturday night, and under that was an adopted son still waiting, four months in, for his new parents to disappear. Like Heidi hiding white rolls in her wardrobe for a grandmother far away, the hidden food carried a child's whole heart, and throwing it out would have thrown that heart away too.
+
+*Afterward:* Fräulein Rottenmeier chose to throw out a homesick child's carefully saved rolls, and in Joaquín's story the adults in his first home left a four-year-old alone on weekends with no food, and a foster system moved him through three homes, which taught him that food and family both run out. Children who have lived without enough food often hoard long after they're safe, and taking the hidden food away can tell them the scarcity is still real. Mireille putting the sandwich back, asking "can you tell me about later?", the clear bin on the bottom shelf filled "every time, forever," and the sock drawer holding only socks by Easter show the patient way a child stops saving for the day the grown-ups disappear.
 
 Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters VIII and XIII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).

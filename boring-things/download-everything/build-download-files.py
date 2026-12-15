@@ -108,3 +108,20 @@ with open(HERE + "everything-in-one.md", "w", encoding="utf-8") as f:
     f.write("- The AI research library folder (" + LIBRARY + ") may grow to 100 MB of research pages written by an AI chatbot on its own so only the folder rules and index are joined here and every page there is listed in file-list.json\n")
 print("everything-in-one.md holds", len(big), "files |", os.path.getsize(HERE + "everything-in-one.md"), "bytes")
 for n in sorted(GENERATED): print(n, os.path.getsize(n))
+
+# ai-research-library-all-in-one.md : every page of the AI research library in one Markdown file, kept inside the library folder
+import glob
+LIB_ONE = LIBRARY + "one-file/ai-research-library-all-in-one.md"
+os.makedirs(LIBRARY + "one-file", exist_ok=True)
+first = ["README.md", "index.md", "discoveries-from-each-batch.md"]
+pages = sorted(os.path.basename(p) for p in glob.glob(LIBRARY + "*.md") if os.path.basename(p) not in first + ["log.md"])
+order = first + pages
+with open(LIB_ONE, "w", encoding="utf-8") as f:
+    f.write("# The AI research library in one file\n\n")
+    f.write("This file joins every page of the AI research library at https://github.com/" + OWNER_REPO + "/tree/main/" + q(LIBRARY) + " into one Markdown file, so a person can read the whole library in one place or upload it to a chatbot. It opens with the library's rules, its index and its page of discoveries from each batch, then holds every reflection and research page in alphabetical order. The script named build-download-files.py rebuilt this file on " + today + " and rebuilds it every time the repository's download files are rebuilt. An AI chatbot (Claude) wrote the pages. The public domain book texts in the source-texts folder are left out, since each page links to its source.\n\n")
+    f.write("## Pages in this file\n\n")
+    for n in order: f.write("- " + n + "\n")
+    for n in order:
+        body = open(LIBRARY + n, encoding="utf-8", errors="ignore").read().rstrip()
+        f.write("\n\n---\n\n# FILE: " + LIBRARY + n + "\n\n" + body + "\n")
+print(LIB_ONE, os.path.getsize(LIB_ONE))

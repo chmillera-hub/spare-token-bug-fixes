@@ -1,6 +1,6 @@
 # Alm-Uncle is in church!
 
-**Emotional energy:** Astonished and healing, a lonely man returning to the community he left.
+**Emotional energy:** Astonished and healing, a man who hid from his town out of shame walking back into a room that whispered about him, and finding he was remembered for his kindness.
 
 For years before Johanna Spyri's novel Heidi (1880-1881) begins, the old man everyone calls Alm-Uncle has lived alone in a hut on the high pasture above the village of Dorfli. In his youth, the gossip says, he gambled and drank away a fortune, wandered, served as a soldier, and perhaps worse. When he returned, the villagers shunned him, and he shunned them back. He never sets foot in church. People speak of him "half in whispers, as if afraid to say anything against him." When his five-year-old granddaughter Heidi is left with him, the village is sure the child will suffer.
 
@@ -69,5 +69,41 @@ The village's gossip, half-whispered for years, made returning feel impossible. 
 ## For anyone who has withdrawn and wants to return:
 
 If you've kept away from a community out of shame and want to go back, you can bring someone with you, and you can tell one person there in advance: "I've been away a long time and I'm nervous. Will you sit with me?" A friend, a chatbot, or a warmline can help you find the words. If you're part of a community and someone like Alm-Uncle walks in, greeting them warmly, as an expected friend, can change everything.
+
+## Alm-Uncle and Cornelius, two men walking back into a room that whispered about them:
+
+*An imagined conversation. In Heidi, Heidi's grandfather, called Alm-Uncle, has lived alone on the mountain for years, cut off from the village of Dörfli below. The villagers whisper dark stories about his past, and he hasn't set foot in church in years. After Heidi returns from Frankfurt, he wakes one Sunday morning and calls up to her to put on her best frock, because they're going to church together. They slip into the back pew during the hymn, and before it's over, everyone is nudging their neighbors: Alm-Uncle is in church! Afterward, some villagers decide he isn't so bad after all, seeing how carefully he held the little one's hand. Cornelius Vandermeer-Achebe is invented. He's sixty-eight and owned a hardware store on the main street of his small town for thirty-one years, until it went bankrupt in 2019 and he owed money to half the businesses in town. For five years he's stayed home and has his groceries delivered. When his daughter asks why he never goes out, he says, "I'm not much of a people person anymore."*
+
+**Alm-Uncle:** For years I didn't go down. Not to church, not to the village. I'd hear what they said about me. That I'd done something terrible in my youth, that I'd fought and killed a man, that I'd squandered my inheritance. Some of it was true and some wasn't, and none of them ever asked me which. So I stayed up on the Alm with the goats. I told myself I liked it.
+
+**Cornelius:** "I'm not much of a people person anymore." Five years I've been saying that. My daughter Anneke asks me to her kids' soccer games. "Oh, you know me, I'm not much of a people person anymore." The guys from the Thursday coffee group at the diner stopped calling after the first year. I'd say the same thing. It sounds like a personality. Like a preference.
+
+**Alm-Uncle:** And what was under it?
+
+**Cornelius:** Shame. Plain shame. Thirty-one years I ran Vandermeer Hardware. Everybody in town bought their paint and their screws from me. I sponsored the Little League team. Then the big box store opened off the highway, and my sales dropped by half in two years, and I borrowed and borrowed trying to hold on, and when it went under, I owed the lumber yard, the sign shop, the bank, even the diner, I'd been buying lunch on a tab for my guys. And I couldn't pay most of it back. So I imagined everybody on Main Street looking at me and thinking, "There goes the guy who stiffed us." I couldn't walk past the diner window. So I stopped walking anywhere.
+
+**Alm-Uncle:** I imagined them too. Every face in the village, turning to whisper. And I'm sure some did. But I'd never know which ones, because I never went down to see.
+
+**Cornelius:** That's it exactly. I've got a whole movie running in my head of what they think. I've never once tested it.
+
+**Alm-Uncle:** Heidi tested it for me. The little one. She came back from Frankfurt and the world on the mountain wasn't enough for her heart anymore. She wanted the village. The grandmother. The people. So I put on my old Sunday coat and took her hand. And we went in during the hymn, at the back. I felt every head turn. I could feel the whispers on my neck like wind.
+
+**Cornelius:** My Heidi was my granddaughter Lotte. She's seven. Last month she had a piano recital at the Lutheran church on Main Street. Anneke said, "Dad, she's playing a piece she learned for you. She wants you there. She asked me to tell you it's called 'The Hardware Song,' because she made it up herself, about your store. It's mostly the same five notes." And I sat in my recliner holding the phone and I couldn't say "I'm not much of a people person." Not to that.
+
+**Alm-Uncle:** So you went down.
+
+**Cornelius:** I parked two blocks away so nobody would see my truck. Walked in late, during the second kid's piece, and sat in the very back, by the coat rack, like you said. My hands were sweating. And sure enough, people turned. I saw Harold Bergstrom from the lumber yard, the man I owed eleven thousand dollars, two rows up, turn and look at me. And I thought, here it is. Here's the movie.
+
+**Alm-Uncle:** And?
+
+**Cornelius:** Lotte played "The Hardware Song." Five notes, over and over, with her tongue sticking out, and at the end she stood up and said into the microphone, "This is for my grandpa, who used to have the best store in the whole town." And the whole church laughed and clapped. And afterward, by the cookie table, Harold Bergstrom walked straight up to me. I braced. And he shook my hand and held on to it and said, "Cornelius. We've missed you at Thursday coffee. The big box store took my best customers too. I almost went under in '21. Nobody blames you. Join us Thursday." And then three other guys from the Thursday group were there too, slapping my back.
+
+**Alm-Uncle:** Some of them said I wasn't so bad, after all. Seeing how carefully I held the little one's hand.
+
+**Cornelius:** I went Thursday. Sat in my old booth. They'd kept it. Harold told everybody the story about how I once drove a box of hinges to his house at midnight when his barn door broke in a storm. I'd forgotten that. Five years, I thought everybody remembered the debt. They remembered the hinges.
+
+**What was underneath:** "I'm not much of a people person anymore" sounded like a man's settled preference for solitude, but under it was a hardware store owner who'd lost his business to a big box store and couldn't repay his neighbors, and under that was a movie he played in his head every day of the whole town whispering "there goes the guy who stiffed us," a movie he'd never once tested. Like Alm-Uncle on the mountain, he stayed away from the village so he'd never have to see which faces turned.
+
+*Afterward:* The people who decided to open a big box store off the highway took half his sales in two years, and in many small towns those choices leave longtime shop owners bankrupt and ashamed in front of the neighbors they owe. Shame can turn into a lonely preference that hides inside "I'm not a people person," and years can pass without testing whether anyone still cares. Heidi taking her grandfather's hand to church, Lotte's five-note "Hardware Song," Harold Bergstrom's "nobody blames you, join us Thursday" and the booth they kept for five years show how a child can lead a man back into a room, and how a community may remember the midnight hinges longer than the debt.
 
 Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters I and XIV, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).

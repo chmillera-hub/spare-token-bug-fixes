@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3281,
- "total_bytes": 414570483,
+ "total_bytes": 414599577,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 44425,
+   "bytes": 44868,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 54093,
+   "bytes": 56341,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1621,7 +1621,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/heidi-alm-uncle-is-in-church.md",
    "title": "Alm-Uncle is in church!",
-   "bytes": 8046,
+   "bytes": 14574,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-alm-uncle-is-in-church.md",
@@ -1648,7 +1648,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/heidi-i-never-drank-any-so-good-before.md",
    "title": "I never drank any so good before",
-   "bytes": 6886,
+   "bytes": 12138,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-i-never-drank-any-so-good-before.md",
@@ -1657,7 +1657,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/heidi-peter-and-the-chair.md",
    "title": "One must be fair to him",
-   "bytes": 8696,
+   "bytes": 14915,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-peter-and-the-chair.md",
@@ -1666,7 +1666,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/heidi-the-rolls-are-for-grandmother.md",
    "title": "The rolls are for grandmother",
-   "bytes": 7697,
+   "bytes": 13827,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-the-rolls-are-for-grandmother.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 77337,
+   "bytes": 78031,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -24724,7 +24724,7 @@
   {
    "path": "boring-things/download-everything/build-download-files.py",
    "title": "build-download-files.py",
-   "bytes": 9567,
+   "bytes": 11147,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/build-download-files.py",

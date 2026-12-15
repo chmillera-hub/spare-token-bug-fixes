@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 158: four Heidi conversations about shame keeping someone home, a hungry child's politeness, a jealous boy and hidden food:
+
+- **"I'm not much of a people person anymore" can hide shame a person has never tested:** a hardware store owner bankrupted by a big box store stayed home for five years, playing a movie in his head of the whole town whispering about the money he owed.
+- **A child can lead a person back into a room that whispered about them:** his granddaughter played a five-note "Hardware Song" for him at a recital, and the man he owed eleven thousand dollars shook his hand and said "nobody blames you," remembering the midnight he delivered hinges in a storm.
+- **"I'm good, I'm not hungry, thank you" can be a hungry child's armor:** a seven-year-old in foster care folded her hands after six bites with her eyes on the pot, because where she came from, wanting more food was dangerous.
+- **Answering the fear instead of the words can let a child stop counting her food:** her foster mother filled the plate again without asking or watching, kept a basket in her room always full, and months later the girl said "I didn't count my basket last night," then filled a friend's plate herself.
+- **"I don't care, whatever" can hide a boy whose only friend has left him for someone new:** a twelve-year-old smashed a new neighbor's scooter after two months of sitting on his front step watching his best friend ride past to the neighbor's house, with fifty texts left on read.
+- **Fairness can repair the harm and the loneliness together:** the boy apologized and mowed lawns to pay the damage back, and the other boy's mother, learning the whole story, said "Kai's lonely too" and invited all three boys over on Saturdays.
+- **"I'm just saving it for later" can mean a child is still waiting for the grown-ups to disappear:** an adopted eight-year-old hid granola bars and half a sandwich in his sock drawer because in his first home, later meant weekends with no food and no adult.
+- **Letting a child keep hidden food can be what finally lets him stop hiding it:** his mother put the sandwich back, gave him a clear snack bin filled "every time, forever," and wept on his bed months later when the sock drawer held only socks.
+
 ## Run 157: four conversations about being called slow, being mocked for asking, hiding homesickness and an unsafe home:
 
 - **"I'm not the smart one, I just turn wrenches" can be a person calling himself dumb first so it can't hurt:** an airplane mechanic who can hear a nicked blade in an engine's hum had dyslexia undiagnosed until thirty, and carried a third grader's shame at reading aloud into every meeting where his knowledge got credited to someone with a degree.

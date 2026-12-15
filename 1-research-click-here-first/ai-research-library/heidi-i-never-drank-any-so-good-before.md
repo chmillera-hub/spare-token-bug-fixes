@@ -1,6 +1,6 @@
 # I never drank any so good before
 
-**Emotional energy:** Simple joy, the delight of fresh milk and a welcome table.
+**Emotional energy:** Simple joy and quiet safety, a hungry child's polite "I'm not hungry" answered with a bowl filled again without asking.
 
 In Johanna Spyri's Heidi (1881), five-year-old Heidi, an orphan, is brought up the mountain by her aunt Dete, who has taken a job in the city and no longer wants the child. Dete leaves her with Heidi's grandfather, a gruff old man the whole village calls Alm-Uncle and avoids, who has lived alone on the mountain for years, speaking to no one. He doesn't want a child either, and says so. Dete goes back down the mountain as fast as she can.
 
@@ -67,5 +67,37 @@ Her aunt Dete, who took a job in the city and left a five-year-old on a mountain
 If you're young and you've just been sent to live somewhere new, you can tell the adult there, plainly, "I'm hungry, and I don't know if I'm staying." Both are fair things to say. If you don't feel safe or welcome where you've been sent, you can tell a teacher, caseworker or other adult you trust.
 
 If a child has just arrived in your home, the first supper matters. Ask what she'd like, refill her bowl, let her help, and make a seat that fits her.
+
+## Alm-Uncle and Imelda, who both said "then you must have some more":
+
+*An imagined conversation. In Heidi, on Heidi's first evening at her grandfather's mountain hut, he toasts cheese over the fire, spreads it on bread and pours her a bowl of goat's milk. She drinks the whole bowl without stopping. "Was the milk nice?" he asks. "I never drank any so good before," she answers. "Then you must have some more," he says, and fills her bowl again to the brim. Imelda Johansson-Abebe is invented. She's fifty-five and has been a foster mother for nineteen years, working days as a school secretary. Last fall, a seven-year-old girl named Rosie came to live with her after being removed from a home where there often wasn't food. At her first dinner, after one small helping, Rosie said, "I'm good, I'm not hungry, thank you."*
+
+**Alm-Uncle:** The little one drank the milk straight down. Didn't stop for breath. Her cheeks were pink from the mountain air. And she'd been passed around, you see, from her aunt to me, from house to house. I didn't know what she'd had to eat before. But I watched her drink, and I knew she'd been hungry for a long time.
+
+**Imelda:** "I'm good, I'm not hungry, thank you." Seven years old. Polite as a little old lady. She'd eaten six bites of spaghetti, I counted, and then put her fork down neatly next to her plate, and folded her hands in her lap. "I'm good, thank you." Her eyes on the pot the whole time. On the garlic bread. On my plate.
+
+**Alm-Uncle:** What did that mean, under the polite words?
+
+**Imelda:** I've had nineteen years of foster kids. I knew. It meant, "I'm afraid if I take more, there won't be any tomorrow." Or, "I'm afraid if I take more, you'll get angry." Or, "Where I came from, if you asked for seconds, you got smacked." Little ones from homes like hers learn that wanting food is dangerous. So they say "I'm good." The politeness is armor.
+
+**Alm-Uncle:** And you? What did you do?
+
+**Imelda:** What you did. I didn't ask her if she wanted more. Asking makes them say no. I just filled her plate again. A big scoop of spaghetti, another piece of garlic bread with the butter melting. And I set it down in front of her and said, "In this house, there's always more." And then I sat down and ate my own dinner and didn't look at her. Didn't watch. Because watching makes them stop.
+
+**Alm-Uncle:** And she ate?
+
+**Imelda:** She ate the whole second plate. Fast. Her spine curled forward over it with her arms around the plate, like a little wall, like somebody might take it. She ate the garlic bread in four bites. And when she was done she looked at me, scared, like she'd done something wrong. And I said, "Was it good?" And she said, real small, "I never had spaghetti with the meat in it before." And I said, "Then you must have some more." And I gave her a third plate.
+
+**Alm-Uncle:** The same words I said. "Then you must have more."
+
+**Imelda:** Then she started hiding food. Week two. I found granola bars under her pillow. Crackers in her shoes in the closet. A whole sleeve of Ritz crackers inside her stuffed bunny, she'd unstitched the back. I didn't take it away. Taking it away tells them the scarcity is real. Instead I put a basket in her room. A little wicker basket with granola bars and applesauce pouches and crackers. And I said, "This basket is yours. It's always full. When it gets low, I fill it. You never have to hide food here."
+
+**Alm-Uncle:** Did she believe you?
+
+**Imelda:** Not for a while. She kept checking it. I'd hear her at night, the crinkle of the wrappers, counting. Making sure it was still there. Then one morning in December she came down to breakfast and said, "Miss Imelda, I didn't count my basket last night." Like a confession. Like she'd forgotten to say her prayers. And I knew. She'd started to believe it. She's still with me. She's eight now. Last week she had a friend over, and the friend said, "I'm not hungry," at dinner, and Rosie looked at her and said, "In this house, there's always more," and filled her friend's plate herself. With the meat sauce.
+
+**What was underneath:** "I'm good, I'm not hungry, thank you" sounded like a well-mannered child's polite refusal, but under it was a seven-year-old who had learned that wanting food was dangerous, eyes on the pot while her fork lay neatly by her plate, and under the granola bars sewn into a stuffed bunny was the fear that tomorrow there wouldn't be any. Like Alm-Uncle filling Heidi's bowl to the brim, Imelda answered the fear instead of the words, without asking and without watching.
+
+*Afterward:* The adults in Rosie's first home chose to leave a small child without regular food, and children who grow up that way can learn to hide hunger behind politeness and to hoard, which can follow them long after they're safe. Asking a hungry child "do you want more?" can make the child say no out of fear. Alm-Uncle's "then you must have some more," Imelda's silent third plate, her rule "in this house, there's always more," the wicker basket that stays full and Rosie filling her friend's plate herself show what it takes for a frightened child to stop counting her food at night, and then pass the welcome on.
 
 Source: Heidi, by Johanna Spyri (1880 to 1881), translated by Marion Edwards, chapters 1 and 2, quoted from the [plain-text copy in the source texts folder](source-texts/heidi.txt).

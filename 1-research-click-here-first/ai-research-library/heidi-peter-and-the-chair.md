@@ -1,8 +1,8 @@
 # One must be fair to him
 
-**Emotional energy:** Jealous and forgiven, a lonely boy's harmful act met with fairness and understanding.
+**Emotional energy:** Jealous and forgiven, a lonely boy who broke what he thought stole his friend, met with fairness that repairs both the harm and the loneliness.
 
-In the last chapters of Johanna Spyri's Heidi (1880-1881), Clara, the wealthy girl from Frankfurt who uses a wheelchair, comes to stay with Heidi and her grandfather on the mountain. The mountain air does her good. Every day Heidi pushes her chair out to the pastures. And Peter, the goat boy who has been Heidi's companion since she first came to the mountain, watches from the side. For weeks, Heidi hasn't gone out with him and the goats once. She's always beside Clara's chair.
+In the last chapters of Johanna Spyri's Heidi (1880-1881), Clara, the wealthy girl from Frankfurt who uses a wheelchair, arrives to stay with Heidi and her grandfather on the mountain. The mountain air does her good. Every day Heidi pushes her chair out to the pastures. And Peter, the goat boy who has been Heidi's companion since she first came to the mountain, watches from the side. For weeks, Heidi hasn't gone out with him and the goats once. She's always beside Clara's chair.
 
 One morning, Peter finds the chair standing alone outside the shed:
 
@@ -81,5 +81,37 @@ The adults on the mountain, including the grandfather who saw Peter's angry look
 ## For anyone eaten up by jealousy:
 
 If you're furious because someone you love is spending all their time with someone else, you can say it plainly instead of acting on it: "I miss you, and I feel left out." A friend, a chatbot, or a warmline can help you find the words first. If the anger is turning into wanting to hurt someone or something, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Peter's grandmother and Osman, who asked for fairness for a jealous boy:
+
+*An imagined conversation. In Heidi, Peter the goatherd is Heidi's only friend on the mountain. When Clara, the rich girl from Frankfurt who uses a wheelchair, arrives to stay, Heidi spends all her time with Clara, and Peter is left alone with the goats for weeks. Bitter with jealousy, one morning he finds Clara's empty wheelchair outside the hut and shoves it down the mountainside, where it smashes to pieces. No one is hurt, and in the end Clara learns to walk partly because the chair is gone. When the adults discover what Peter did, Peter's old blind grandmother pleads that the boy not be punished further. One must be fair to him, she says: strangers from Frankfurt came and carried away Heidi, his one possession, and he sat alone, day after day. Osman Delgado-Fairweather is invented. He's forty-six and works as a city bus mechanic. Last spring, his twelve-year-old son Teo smashed the new electric scooter belonging to a boy who'd just moved onto their street. When Osman confronted him, Teo shrugged and said, "I don't care. Whatever. It's just a stupid scooter."*
+
+**Grandmother:** The boy was beside himself. For weeks he'd walk home in the evening without a word. He'd sit at the table and not eat his soup. Before the Frankfurt people came, Heidi was with him every day on the mountain. She was his only friend. The only one who ever sat beside him in the grass. Then the chair arrived, and the rich girl, and Heidi had no time for him. He hated that chair. He looked at it like it was a monster that had stolen his friend.
+
+**Osman:** "I don't care. Whatever. It's just a stupid scooter." That's what Teo said. Shrugged. Hands in his hoodie pocket. Twelve years old. And the scooter was in pieces on the sidewalk, the handlebar snapped off, the battery cracked, the new kid, Kai, crying in his driveway, Kai's mom standing there with her phone saying she was going to call the police. Eight hundred dollars, that scooter.
+
+**Grandmother:** And did you see what was under "I don't care"?
+
+**Osman:** Not at first. At first I was so mad I could barely talk. I grabbed his arm, I'm ashamed to say, and marched him inside, and I was yelling. "What is wrong with you? You're grounded for a month. You're paying for every penny." And he just stood there in the kitchen saying "whatever" and looking at the floor. And then his little sister, Dalia, she's nine, she said from the doorway, "He's mad because Marco doesn't play with him anymore."
+
+**Grandmother:** Marco.
+
+**Osman:** His best friend. Since kindergarten. They did everything together. Video games every day after school, biking to the gas station for slushies. And then Kai moved in, with the new scooter, and a pool, and the newest game console. And Marco started going to Kai's house instead. Every day. For two months. Teo would sit on our front step after school, waiting, watching Marco ride past on his bike to Kai's. Every single day. I'd seen him sitting there. I thought he was just being lazy.
+
+**Grandmother:** That's the thing. Peter sat alone on the mountain for weeks, and nobody asked why he was so angry. They only noticed when the chair went over the cliff.
+
+**Osman:** "It's just a stupid scooter." What he meant was, "That scooter took my best friend." He couldn't fight Kai. He couldn't make Marco return. So he broke the thing he thought stole him. Just like your Peter with the chair.
+
+**Grandmother:** I asked them to be fair to Peter. Not to excuse him. The chair was smashed, and that was wrong, and he had to face it. But to be fair. To see the lonely boy who did it.
+
+**Osman:** That's what I tried to do, once I calmed down. I sat down on the kitchen floor next to him. He was sitting with his back against the dishwasher, knees up, hood up. And I said, "Teo, I'm sorry I grabbed you. You broke something that wasn't yours, and we're going to make that right. But first. You've been sitting on the front step every day. Waiting for Marco. Haven't you?" And he stayed stiff for a minute. And then he just collapsed. Crying into his knees. Twelve years old. "He doesn't even text me back, Dad. I sent him like fifty messages. He leaves me on read."
+
+**Grandmother:** What did you do then? About the scooter?
+
+**Osman:** Two things, both fair. First, Teo and I went over to Kai's house together. Teo apologized, and he meant it, I could tell. And he offered to work it off. He mowed their lawn and walked their dog every day for three months to pay back part of it, and I paid the rest. And second, Kai's mom, once she heard the whole story, she said something I didn't expect. She said, "Kai's lonely too. He doesn't know anybody here except Marco. Why don't all three of them hang out here Saturday?" And they did. Teo and Kai and Marco, playing video games in Kai's basement. It was awkward the first time. By the fourth Saturday, Teo and Kai were the ones teasing Marco. Kai taught Teo to fix scooters. They rebuilt a broken one together from parts.
+
+**What was underneath:** "I don't care, whatever, it's just a stupid scooter" sounded like a careless kid's shrug after doing something destructive, but under it was a twelve-year-old who had sat on his front step every afternoon for two months watching his best friend ride past to the new kid's house, and fifty unanswered messages left on read. Like Peter shoving the chair that had taken Heidi away, he broke the thing he believed had stolen his friend.
+
+*Afterward:* Peter pushed Clara's empty chair down the mountain, and Teo smashed an eight-hundred-dollar scooter, and both acts were wrong and both boys had to make them right, while neither act was the whole story of the boy. Adults who punish only the act, without asking about the weeks of loneliness before it, can teach a child that nobody cares why he hurts. The grandmother's "one must be fair to him," Osman sitting on the kitchen floor with his son, the three months of mowing and dog walking, and Kai's mother's "Kai's lonely too, why don't all three hang out here Saturday" show a way to repair the harm and the loneliness underneath it at the same time.
 
 Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters XXII and XXIII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).
