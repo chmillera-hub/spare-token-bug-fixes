@@ -1,6 +1,6 @@
 # Wealth to the heart
 
-**Emotional energy:** Joyful and generous, choosing to share a fortune so you can have family.
+**Emotional energy:** Joyful and generous, a lonely person searching "just for fun" and discovering family who had been searching too.
 
 ## Who appears here:
 
@@ -72,6 +72,38 @@ Jane's decision to divide her fortune equally also shows a way of thinking about
 
 - **"Money doesn't matter":** someone could read Jane's quote as dismissing the importance of money. The truth underneath is that Jane uses the money immediately to free her cousins from working far from home and to reunite them, which shows money mattering a great deal when it serves people.
 - **"Blood family is the only real family":** some people might read the joy of finding cousins as proof that only relatives count. A caring answer is that Jane loved the Rivers sisters as strangers before she knew they were kin, which shows the bond was already real.
+
+## Jane Eyre and Margit, discovering family that was there all along:
+
+*An imagined conversation. In Jane Eyre, after Jane has been taken in, half-dead, at Moor House by St. John Rivers and his sisters Diana and Mary, she learns that a long-lost uncle has died and left her twenty thousand pounds. Then she learns something that thrills her far more: Diana, Mary and St. John are her own first cousins. She has family. She writes that this is wealth indeed, wealth to the heart, a mine of pure affection, not like the heavy gift of gold. She insists on dividing the fortune equally among the four of them, so that they can all live together. Margit Okafor-Haynes is invented. She's forty-eight and a high school chemistry teacher. She was adopted as a baby, in a closed adoption, and grew up an only child with loving adoptive parents, now both gone. Last year she took a consumer DNA test. When coworkers asked why, she said, "Oh, it's just for fun. I'm curious about my ancestry percentages."*
+
+**Jane:** I'd been alone my whole life. Orphaned before I could remember my parents. My aunt hated me, my cousins at Gateshead tormented me. And then I learned that the three people who'd saved me from death on the moor, who'd taught me German by the fire and read with me in the evenings, were my blood. My cousins. And I didn't care about the twenty thousand pounds. I cared that I had a family.
+
+**Margit:** "It's just for fun. Curious about my percentages." That's what I said when I spit in the tube. Like I wanted to know if I was twelve percent Scottish. And I did check the percentages, the colorful pie chart. But that's not why I did it. My mom died in 2019 and my dad in 2022. I was an only child. And after Dad's funeral, I sat in his empty house, cleaning out his closet, and realized there was nobody alive who'd known me as a baby. Nobody who shared my face. Nobody I'd have to call at Christmas. So "just for fun" was me looking for anybody. Anyone at all.
+
+**Jane:** A lonely wretch, I called myself. A glorious discovery to a lonely wretch.
+
+**Margit:** The results came on a Tuesday night. I was grading lab reports. My phone buzzed. "Your DNA results are ready." I opened the app. And there was a section called "DNA Relatives." And at the top it said, "Close family: Half sibling. 25.3% shared DNA." A woman named Deborah. And under her, another one. "Half sibling." A man named Russell. Two of them. I put down my red pen and stared at the screen for twenty minutes.
+
+**Jane:** What did you do?
+
+**Margit:** Nothing, for a week. I was terrified. They might not want me. They might not know I existed. Their mother, my birth mother, might have kept me a secret. I didn't want to blow up their lives. So I just looked at their little profile pictures every night. Deborah's was her with a golden retriever. Russell's was a guy on a fishing boat holding up a huge fish. I'd look at Russell's nose, and it was my nose. Same bump.
+
+**Jane:** I didn't hesitate. I ran to them. I said we'll share everything.
+
+**Margit:** I hesitated a week. Then I wrote Deborah a message. Rewrote it maybe twenty times. "Hi. I'm Margit. I was adopted in 1976. The test says we're half siblings. I don't want anything from you and I don't want to upset your family. I just wanted you to know I exist. If you ever want to talk, I'd love that. If not, I understand." And I hit send at eleven p.m. and lay awake all night.
+
+**Jane:** And she wrote back.
+
+**Margit:** At six-fifteen in the morning. "Oh my gosh. Mom told us before she died. She said there was a baby girl in 1976 she had to give up, and she always wondered. We've been looking for you for nine years." Nine years. They'd been looking. They'd taken the test hoping I'd take it too. I read it standing in my kitchen in my bathrobe and dropped my coffee mug. It broke on the tile. I didn't even clean it up for an hour.
+
+**Jane:** Wealth to the heart.
+
+**Margit:** That's exactly the phrase. Three months later, I flew to Oregon. Deborah and Russell met me at the airport with a sign that said "WELCOME HOME, LITTLE SISTER" in glitter letters. Russell's kids made it. I'm the little sister. I'm forty-eight and I'm the little sister. We stayed up till three a.m. in Deborah's kitchen looking at pictures of our mother. She had my hands. Long fingers. Same crooked pinky. Now we're on a group text called "The Long Lost Ones." Every Sunday, they send me pictures of whatever they're cooking. Russell sent me a picture of the fish he caught last week with the caption, "Nose solidarity."
+
+**What was underneath:** "It's just for fun, I'm curious about my ancestry percentages" sounded like a casual hobby, but under it was an adopted only child cleaning out her father's closet who realized no one alive had known her as a baby or shared her face, and who was searching for anyone at all. Like Jane, who cared nothing for the twenty thousand pounds once she learned she had cousins, Margit discovered that what she'd wanted was a family, and that they had been searching for her for nine years.
+
+*Afterward:* The closed adoption laws of the 1970s, written by legislators who decided birth families and adopted children shouldn't know each other's names, kept Margit and her half-siblings apart for forty-eight years, each side wondering. A person who has lost their parents and has no siblings can carry a quiet loneliness behind casual words like "just for fun." Jane splitting her fortune four ways to live with her cousins, Margit's twenty drafts of one message, a broken coffee mug left on the tile for an hour, a glitter sign reading "WELCOME HOME, LITTLE SISTER," the same crooked pinky and "nose solidarity" show what wealth to the heart looks like when someone finally sends the message.
 
 ## Source:
 

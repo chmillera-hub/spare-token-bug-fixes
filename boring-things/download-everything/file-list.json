@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419123729,
+ "total_bytes": 419178587,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 63644,
+   "bytes": 65982,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1837,7 +1837,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-the-white-door-closed.md",
    "title": "The white door closed",
-   "bytes": 11503,
+   "bytes": 17348,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-the-white-door-closed.md",
@@ -1846,7 +1846,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-wealth-to-the-heart.md",
    "title": "Wealth to the heart",
-   "bytes": 10551,
+   "bytes": 16342,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-wealth-to-the-heart.md",
@@ -1855,7 +1855,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-will-you-give-me-a-piece-of-bread.md",
    "title": "Will you give me a piece of bread?",
-   "bytes": 6783,
+   "bytes": 12686,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-will-you-give-me-a-piece-of-bread.md",
@@ -1864,7 +1864,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-you-starve-their-immortal-souls.md",
    "title": "You starve their immortal souls",
-   "bytes": 8927,
+   "bytes": 15946,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-you-starve-their-immortal-souls.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 80025,
+   "bytes": 80837,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4441252,
+   "bytes": 4468402,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

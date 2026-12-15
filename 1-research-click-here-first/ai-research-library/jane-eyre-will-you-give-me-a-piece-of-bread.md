@@ -1,6 +1,6 @@
 # Will you give me a piece of bread?
 
-**Emotional energy:** Desperate and humble, a person begging for bread with nowhere to sleep.
+**Emotional energy:** Desperate and humble, a hungry person asking for work because asking for food feels like begging, and the question that cuts through.
 
 In chapter 28 of Charlotte Brontë's Jane Eyre (1847), Jane has fled Thornfield Hall with almost nothing and spent her last coins on a coach that set her down at a lonely crossroads. She has slept on the moor. By two o'clock the next afternoon she walks into a village, faint with hunger, and sees cakes of bread in a little shop window. She has a silk handkerchief and a pair of gloves, and plans to offer them in exchange for a roll. Then the shopkeeper, taking her for a lady, comes forward politely to serve her:
 
@@ -63,5 +63,33 @@ The shopkeeper, who sold bread but wouldn't trade a roll for a handkerchief to a
 If you're hungry, the words that fed Jane are available to you too: "Will you give me something to eat? I'm very hungry." You can say them to a church, a restaurant at closing time, a shelter or a stranger who's eating. In the United States, 211 can point you to food pantries and free meals nearby; one risk is that some pantries ask for ID or proof of address, so you can ask the operator which ones don't.
 
 If you're sitting with bread and someone asks, you can do what the farmer did: cut a thick slice, and don't ask why.
+
+## Jane Eyre and Lemuel, who asked for work when they needed bread:
+
+*An imagined conversation. In Jane Eyre, after two days without food on the moors, Jane walks into a bakery in a village. She has prepared to offer her gloves or handkerchief in exchange for a roll, but shame seizes her tongue and she can't say it. She only asks permission to sit down, because she's tired, and then asks if there's any dressmaker or plain-workwoman in the village, anyone who needs a worker. The woman says, "Poor folk mun get on as they can." Jane is turned away again. Later, at a farmhouse, she finally says the plain words: "Will you give me a piece of bread? for I am very hungry." Lemuel Hargrove-Diallo is invented. He's thirty-eight and was a line cook until the restaurant where he'd worked for nine years closed. He's been sleeping at a friend's place, then in his car, and he hasn't eaten in two days. On a Wednesday afternoon, he walks into the office of a big church downtown and asks the receptionist, "Hey, do you guys have any odd jobs? Like yard work, painting, anything?"*
+
+**Jane:** I'd rehearsed it all the way down the road. I'd say, I'm hungry, will you take these gloves for a roll? And then I walked into the bakery, and the woman looked up, and the smell of the bread hit me, warm and yeasty, and my tongue wouldn't move. I said, may I sit down? I'm tired. And then I asked about work. Was there a dressmaker in the village? Anyone needing a servant? I asked for anything except what I needed.
+
+**Lemuel:** "Do you guys have any odd jobs?" That's what I said. I'd practiced, "Do you have any food?" in the car. I said it out loud in the car four times. Then I walked into that church office, and there was this receptionist, older lady, cardigan, reading glasses on a chain, a bowl of peppermints on her desk, and the office smelled like coffee and somebody's microwave lunch, chicken, I think, and my mouth just changed it. "Do you guys have any odd jobs? Yard work, painting, anything?" Because asking for work is something a man can do. Asking for food is begging.
+
+**Jane:** Exactly that. Asking for work is respectable. Asking for bread is a beggar's word.
+
+**Lemuel:** And she said, "Oh, honey, I'm not sure. We have a facilities guy who does all that. You could leave your number." And I said, "Okay, thanks," and I picked up the pen to write my number on her little pad. And my hand was shaking so bad I couldn't make the numbers. I'd written the 3 and then the pen just wobbled. Two days, no food. And I was staring at the peppermints.
+
+**Jane:** What did she do?
+
+**Lemuel:** She watched my hand. Then she looked at my face. And she put her own hand flat on top of the notepad, over my shaky numbers, and said, real quiet, "When did you eat last, sweetheart?" And I said, "I'm good." Automatically. And she said, "No, you're not. Your hand's shaking. When?" And I said, "Monday." And she didn't say anything else. She stood up, walked into the back, and came out with a plate. Her own lunch. The chicken. Rice and green beans. And a fork. And she put it down on her desk in front of me and said, "Eat. Then we'll talk about odd jobs."
+
+**Jane:** I said the plain words, at last, at a farmhouse. Will you give me a piece of bread? For I am very hungry. And I didn't die of the shame of saying it.
+
+**Lemuel:** I never had to say the plain words. She said them for me. "When did you eat last?" That's the question. Nobody asks that. People ask "how are you" and "can I help you" and "what do you need." She asked the one thing that cut straight through. And I ate her lunch standing at her desk. I couldn't sit, I was too wound up. She just sat back down and pretended to type something while I ate, so I wouldn't feel watched. I could hear her typing nothing. Just tapping keys.
+
+**Jane:** And after?
+
+**Lemuel:** After, she got real practical. Her name's Miss Clarice. She called the church's food pantry, which I didn't know existed, it's open Tuesday and Thursday. Gave me a voucher for a week of meals at a diner down the street that the church partners with. And then she said, "Now. About those odd jobs. Can you cook?" And I said I was a line cook for nine years. And she said, "Our Wednesday community supper has been run by volunteers who burn the rice. Pastor's been looking for somebody to run the kitchen part-time. It pays." I've been running Wednesday supper for four months now. Three hundred plates every week. I make sure nobody leaves hungry. And every Wednesday, I set a plate aside for Miss Clarice, with extra green beans.
+
+**What was underneath:** "Hey, do you guys have any odd jobs? Yard work, painting, anything?" sounded like an ordinary man looking for work, but under it was a line cook two days without food, sleeping in his car, whose mouth changed "do you have any food" into "any odd jobs" because asking for work felt like something a man could do and asking for food felt like begging. Like Jane asking for any work except the bread she needed, his shaking hand on the notepad said the plain words for him.
+
+*Afterward:* The village baker told Jane that poor folk must get on as they can, and in Lemuel's story the restaurant's owners closed without warning after nine years, and the officials who let unemployment and rent outrun a cook's savings pushed him into his car without food for two days. Shame often turns a request for food into a request for work, so a helper who answers only the words can miss the hunger right in front of them. Jane's "Will you give me a piece of bread? for I am very hungry," Miss Clarice's hand over the shaky numbers, "When did you eat last, sweetheart?", her own chicken lunch on the desk, the keys tapped so he wouldn't feel watched and three hundred plates every Wednesday show how one direct question can open the door to both a meal and a job.
 
 Source: Jane Eyre, by Charlotte Brontë (1847), chapter 28, quoted from the [plain-text copy in the source texts folder](source-texts/jane-eyre.txt).

@@ -1,6 +1,6 @@
 # You starve their immortal souls
 
-**Emotional energy:** Furious and protective, calling out a man who keeps children hungry in the name of discipline.
+**Emotional energy:** Furious and protective, then redemptive, a powerful person calling hunger a lesson in character until she sees a child's head on a desk.
 
 In chapter 7 of Charlotte Brontë's Jane Eyre (1847), ten-year-old Jane is a pupil at Lowood, a charity school for orphan girls. The girls are always hungry. One morning the breakfast porridge is burnt so badly that nobody can eat it, and the superintendent, Miss Temple, quietly orders a lunch of bread and cheese for every girl so they won't go without food until dinner.
 
@@ -71,5 +71,41 @@ Mr. Brocklehurst, the school's treasurer and manager, who set the meager diet, s
 If you're living in a school, shelter, group home or care facility and you aren't getting enough to eat, you can say plainly to any adult or staff member you trust, "I'm hungry and the food here isn't enough." You can also tell an outside person, such as a teacher, a doctor, a social worker or an ombudsman who oversees the facility. One risk is that the people in charge may be angry with whoever complained, so you can ask the outside person to keep your name private when they raise it.
 
 If you're a staff member who has been quietly feeding people beyond the rules, like Miss Temple, you're not alone. Talking with coworkers about it together, or with a union or an outside oversight office, can make it less likely that one person in charge will punish any one of you.
+
+## Miss Temple and Evelyn, and the fear of "creating dependency":
+
+*An imagined conversation. At Lowood School in Jane Eyre, one morning the porridge is so burnt that the girls can't eat it, and the kind superintendent, Miss Temple, orders a lunch of bread and cheese for all of them so they won't fast till dinner. When the school's treasurer, the clergyman Mr. Brocklehurst, finds out, he scolds her in front of everyone. He says that when she puts bread and cheese instead of burnt porridge into the children's mouths, she may feed their vile bodies, but she starves their immortal souls. Children must learn to endure. Meanwhile his own wife and daughters arrive dressed in velvet, silk and furs. Evelyn Strand-Mbeki is invented. She's sixty-one, a retired bank vice president, and for nine years has sat on the board of a large food bank. Three years ago, when the food bank's director proposed opening a free hot breakfast program for kids at three schools, Evelyn voted against it, saying, "We have to be careful not to create dependency."*
+
+**Miss Temple:** The porridge was burnt black, scorched to the pan. The whole hall stank of it. A hundred and eighty hungry girls, many of them sickly already from the cold and the damp. And they lifted their spoons and set them down again. They couldn't swallow it. So I ordered bread and cheese, from the school's own stores. I took it on myself. And Mr. Brocklehurst said I'd starved their souls.
+
+**Evelyn:** "We have to be careful not to create dependency." I said it at the board meeting. Big conference table, nice coffee, pastries from the good bakery on a tray in the middle. Fourteen of us around the table. The director, Ramona, presented the breakfast plan. Three schools where more than eighty percent of kids qualify for free lunch, many of them showing up with nothing since the school lunch the day before. Free hot breakfast every morning. And I said, "We have to be careful not to create dependency. If we feed them breakfast, what's to stop parents from relying on us? We want to empower families, not replace them." Several board members nodded. The vote failed, eight to six.
+
+**Miss Temple:** Mr. Brocklehurst would have nodded too. He'd have called it building character. Teaching them endurance. While his daughters wore ostrich plumes.
+
+**Evelyn:** That stings. Because I was eating a cheese danish when I said it. I didn't notice that at the time. I noticed it later.
+
+**Miss Temple:** And what was under "dependency," for you?
+
+**Evelyn:** I've thought about that a lot. Under it was my father. He grew up in the Depression, dirt poor, and he used to say, "Nobody ever gave me a thing. I worked for every bite." He was so proud of that. And I absorbed it. That needing help was a moral failure. That a handout makes people weak. So when I heard "free breakfast," something in me flinched. Like it was an insult to my father's whole life. "Dependency" was a nice clean word for that flinch. It sounded like policy. It was really my father's pride.
+
+**Miss Temple:** What changed your mind?
+
+**Evelyn:** A second-grade teacher. Ramona invited me to visit one of the schools. To "see the need." I went thinking I'd confirm my vote. It was a Monday morning in February. And I stood in the back of Ms. Delacroix's second-grade classroom at eight-fifteen. And I watched a little boy, maybe seven, named Javon, put his head down on his desk during the math lesson. And Ms. Delacroix walked over, and didn't scold him. She knelt next to his desk and whispered something, and then she reached into her own desk drawer and took out a granola bar and a juice box and put them in front of him. And he ate them in about thirty seconds. Then he picked up his pencil.
+
+**Miss Temple:** And you asked her?
+
+**Evelyn:** After class. I asked her how often that happens. And she laughed, not a happy laugh. She said, "Mrs. Strand, it's Monday. Javon gets free lunch Friday at school, and then sometimes nothing till Monday. Mondays, I've got about six of them like that. I spend ninety dollars a month of my own money on granola bars." Ninety dollars. A second-grade teacher's own money. And she said, "You know what I've never once seen? A seven-year-old dependent on a granola bar. I've seen seven-year-olds who can't learn subtraction because they're hungry."
+
+**Miss Temple:** You can't teach a child whose stomach is empty. I knew that. That's why I ordered the bread and cheese.
+
+**Evelyn:** I sat in my car in the school parking lot afterward for a long time. Thinking about my father. And I realized something. My father didn't actually get through the Depression without help. My grandmother told me once, years ago, and I'd forgotten. There was a neighbor, Mrs. Kowalski, who left a loaf of bread and a jar of soup on their back step every Saturday for two years. My father never mentioned it. He'd erased it from his story. "Nobody gave me a thing." Somebody did. Every Saturday.
+
+**Miss Temple:** And the breakfast program?
+
+**Evelyn:** At the next meeting, I asked to reopen the vote. I stood up, with the pastries on the table in front of me, and I said, "I was wrong. I said dependency. What I meant was pride, my father's pride. I watched a seven-year-old eat a teacher's granola bar like it was the first food he'd seen since Friday. There's nothing to be dependent on except breakfast. Let's feed them." It passed, eleven to three. The program's been running two years now. Seven schools. Ms. Delacroix told me her math scores went up. And she got her ninety dollars a month back.
+
+**What was underneath:** "We have to be careful not to create dependency" sounded like a careful board member's responsible policy concern, but under it was a daughter absorbing her Depression-era father's pride, "nobody ever gave me a thing," a flinch that called needing help a moral failure, spoken over a cheese danish while children went from Friday lunch to Monday with nothing. Like Mr. Brocklehurst calling bread and cheese a starvation of the soul, the clean word hid a story her father had erased: a neighbor's bread and soup on the back step every Saturday for two years.
+
+*Afterward:* Mr. Brocklehurst chose to call feeding hungry girls a moral danger while his own family wore velvet, and Evelyn and seven other board members chose to vote down breakfast for children who were going hungry from Friday to Monday, using the word "dependency" for what was really one family's pride. People with power over food programs can carry old stories about self-reliance that erase the help their own families once received, and those stories can leave a second grader with his head down on his desk during math. Miss Temple's bread and cheese, Ms. Delacroix's ninety-dollar granola bar drawer, Mrs. Kowalski's Saturday soup on the back step and Evelyn standing up to say "I was wrong, what I meant was pride" show how a powerful person can see through her own clean words and change a vote that feeds seven schools.
 
 Source: Jane Eyre, by Charlotte Brontë (1847), chapters 7, 9 and 10, quoted from the [plain-text copy in the source texts folder](source-texts/jane-eyre.txt).

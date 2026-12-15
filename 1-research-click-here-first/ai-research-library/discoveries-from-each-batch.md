@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 162: four Jane Eyre conversations about polite rejections, a DNA test "just for fun," asking for work instead of food and "creating dependency":
+
+- **"We'll keep your résumé on file" can be a soft click telling a skilled person he's used up:** a fifty-two-year-old motor builder applied for a hundred forty-three jobs, watched interviewers' faces drop at his gray hair, and sat in a parking lot for an hour after each one so he wouldn't have to tell his wife no again.
+- **Testing the person instead of the paperwork can open a door that forms keep shut:** a small shop owner skipped the online application, handed him a burned-out motor and a toolkit, and hired him in four minutes.
+- **"It's just for fun" can hide a person searching for anyone at all:** an adopted only child took a DNA test after cleaning out her late father's closet, realizing no one alive had known her as a baby or shared her face.
+- **Family may have been searching for you the whole time:** her half-sister answered at six-fifteen in the morning that they'd been looking for nine years, and they met her at the airport with a glitter sign reading "WELCOME HOME, LITTLE SISTER."
+- **Asking for work instead of food can be how shame disguises hunger:** a laid-off line cook two days without eating practiced "do you have any food" four times in his car, then asked a church receptionist for odd jobs because asking for work felt like something a man could do.
+- **"When did you eat last?" can cut straight through a hungry person's cover story:** the receptionist saw his hand shaking too much to write his number, set her own lunch on the desk, typed nothing so he wouldn't feel watched, and later found him a paid job running the Wednesday supper.
+- **"We have to be careful not to create dependency" can be pride wearing the clothes of policy:** a food bank board member voted down free breakfast for children while eating a cheese danish, echoing her Depression-era father's "nobody ever gave me a thing."
+- **A family story of self-reliance may have erased the help that made it possible:** after watching a hungry second grader eat a teacher's granola bar, she remembered the neighbor who left bread and soup on her father's back step every Saturday for two years, then asked the board to reopen the vote, and breakfast now runs in seven schools.
+
 ## Run 161: four Jane Eyre conversations about being shunned for speaking up, an online pile-on, asking for food about to be thrown out and singing alone:
 
 - **"Just ignore her" can freeze out the person who spoke up, with dangers far beyond hurt feelings:** an emergency nurse who reported sixteen-hour shifts was labeled "drama," and coworkers began handing her the crash cart a beat slower and leaving no seat for her in the break room.

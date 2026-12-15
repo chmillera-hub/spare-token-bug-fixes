@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 162: four Jane Eyre conversations about polite rejections, a DNA test "just for fun," asking for work instead of food and "creating dependency":
+
+- **"We'll keep your résumé on file" can be a soft click telling a skilled person he's used up:** a fifty-two-year-old motor builder applied for a hundred forty-three jobs, watched interviewers' faces drop at his gray hair, and sat in a parking lot for an hour after each one so he wouldn't have to tell his wife no again.
+- **Testing the person instead of the paperwork can open a door that forms keep shut:** a small shop owner skipped the online application, handed him a burned-out motor and a toolkit, and hired him in four minutes.
+- **"It's just for fun" can hide a person searching for anyone at all:** an adopted only child took a DNA test after cleaning out her late father's closet, realizing no one alive had known her as a baby or shared her face.
+- **Family may have been searching for you the whole time:** her half-sister answered at six-fifteen in the morning that they'd been looking for nine years, and they met her at the airport with a glitter sign reading "WELCOME HOME, LITTLE SISTER."
+- **Asking for work instead of food can be how shame disguises hunger:** a laid-off line cook two days without eating practiced "do you have any food" four times in his car, then asked a church receptionist for odd jobs because asking for work felt like something a man could do.
+- **"When did you eat last?" can cut straight through a hungry person's cover story:** the receptionist saw his hand shaking too much to write his number, set her own lunch on the desk, typed nothing so he wouldn't feel watched, and later found him a paid job running the Wednesday supper.
+- **"We have to be careful not to create dependency" can be pride wearing the clothes of policy:** a food bank board member voted down free breakfast for children while eating a cheese danish, echoing her Depression-era father's "nobody ever gave me a thing."
+- **A family story of self-reliance may have erased the help that made it possible:** after watching a hungry second grader eat a teacher's granola bar, she remembered the neighbor who left bread and soup on her father's back step every Saturday for two years, then asked the board to reopen the vote, and breakfast now runs in seven schools.
+
 ## Run 161: four Jane Eyre conversations about being shunned for speaking up, an online pile-on, asking for food about to be thrown out and singing alone:
 
 - **"Just ignore her" can freeze out the person who spoke up, with dangers far beyond hurt feelings:** an emergency nurse who reported sixteen-hour shifts was labeled "drama," and coworkers began handing her the crash cart a beat slower and leaving no seat for her in the break room.
@@ -19548,7 +19559,7 @@ A fellow reader
 
 # The white door closed
 
-**Emotional energy:** Cold rejection, doors closing in the face of someone who is starving.
+**Emotional energy:** Cold rejection and a door that finally opens, a skilled worker hearing polite refusals for his age until someone tests the person instead of the paperwork.
 
 ## The lines:
 
@@ -19620,6 +19631,38 @@ The quote also shows how a "gentle and civil" no can still leave a person in dan
 - **"She should have just asked for bread":** someone could blame Jane for hiding her need. A better reading is that a lifetime of being told she was a burden taught her that her needs had no claim on anyone, and the shame was put there by the people who raised her.
 - **"Politeness is enough":** a critic might say the woman did nothing wrong because she was gentle. A caring answer is that Jane was starving at her door, and a gentle no still sent a hungry person away hungry, so gentleness alone wasn't enough to meet the need.
 
+## Jane Eyre and Ferdinand, at the doors that closed politely:
+
+*An imagined conversation. After Jane flees Thornfield, she arrives penniless in a small village called Whitcross and goes door to door asking for any work at all. She asks a shopkeeper whether anyone in the village needs a servant. She knocks at a neat house and asks a woman there for work, any kind. The woman shakes her head, says she's sorry she can give no information, and the white door closes, gently and civilly, but it shuts Jane out. Jane reflects that it wasn't the woman's business to find her a place, and that to strangers her story must have looked doubtful. Ferdinand Achebe-Kowal is invented. He's fifty-two and worked for twenty-six years on the assembly line at a plant that made washing machine motors, until the owners moved production overseas. In eight months, he's applied for a hundred and forty-three jobs. The answer he hears most is, "Thanks so much for stopping in. We'll keep your résumé on file."*
+
+**Jane:** Every door was polite. That's what I remember. Nobody shouted at me. The woman at the white door was neat and civil. She said she was sorry. She shook her head kindly. And the door closed with a soft click. And I stood on her clean step in the rain, and there was nowhere else to knock.
+
+**Ferdinand:** "We'll keep your résumé on file." That's my white door. Very polite. Very soft click. I've heard it at warehouses, at a hardware store, at a hospital laundry, at a call center. A hundred and forty-three applications. Eleven interviews. Every interview ends the same way. A young person with a lanyard, very nice, shakes my hand. "Thanks so much for stopping in. We'll keep your résumé on file." And I say, "Thank you, I appreciate it." And I walk out to the parking lot.
+
+**Jane:** And what's under "on file"?
+
+**Ferdinand:** Under it is my age. That's what I figured out around month four. Nobody says it. That's against the law. But you can see it. I walk in, gray hair, a little stiff in the knees from twenty-six years on concrete, and I see their face do a tiny thing. A little drop. And then it's very polite from there. "We're looking for someone who can grow with the company." "We need someone comfortable with fast-paced technology." Which means young. Which means not you.
+
+**Jane:** In the woman's eyes, how doubtful my character must have looked. A stranger with no references, no luggage, a strange story. I couldn't blame her, exactly. And yet I was starving.
+
+**Ferdinand:** That's what I tell myself too. I can't blame them. Who wants a fifty-two-year-old? But I'm not doubtful. I've got twenty-six years of never missing a shift. I trained half the guys on the line. I could rebuild a stator winding blindfolded. And none of it fits on the online application, which has a dropdown for "years of experience" that stops at "15+." My whole life is a dropdown that stops at fifteen.
+
+**Jane:** What did it do to you? The polite doors?
+
+**Ferdinand:** My unemployment ran out in month six. My wife's hours at the pharmacy cover the mortgage, barely. We're eating a lot of eggs. But it's not even the money that's the worst part. It's the clicks. A hundred and forty-three soft clicks. Every one says, "You're done. You're used up." I started not telling my wife about the interviews, because I couldn't stand to tell her no again. I'd sit in my truck in the Walmart parking lot after an interview for an hour before going home so I could say I was at the library.
+
+**Jane:** Then a door opened. For me it was Moor House, and St. John.
+
+**Ferdinand:** For me it was a woman named Tamsin, who runs a small company that refurbishes industrial motors. Old ones, for factories that can't afford new. I saw a handwritten flyer on the bulletin board at the diner. "Motor rebuild tech wanted. Experience over degrees." I called the number on the flyer instead of going online. And she said, "Stop by tomorrow." No application. And when I got there, she didn't interview me. She walked me to a workbench with a burned-out motor on it, an old one, a mess, and she handed me a toolkit and said, "Tell me what's wrong with it."
+
+**Jane:** And you knew.
+
+**Ferdinand:** In about four minutes. Shorted winding, and somebody'd put the wrong bearings in. I explained it, and showed her where. And she stood there with her arms crossed, and then she smiled, and she said, "My last two hires were twenty-five and couldn't tell me that in a day. When can you start?" I start Monday. I drove home and didn't sit in the Walmart lot. I went straight in and told my wife. She cried into the eggs.
+
+**What was underneath:** "Thanks so much for stopping in, we'll keep your résumé on file" sounded like the most courteous answer in the world, but under it was a fifty-two-year-old man with twenty-six years of skill being sorted out by his gray hair and a dropdown that stopped at "15+," and under his own "thank you, I appreciate it" was a man sitting in a Walmart parking lot for an hour so he wouldn't have to tell his wife no again. Like the white door closing on Jane, each polite click told him he was used up.
+
+*Afterward:* The plant's owners chose to move production overseas and end twenty-six years of work, and the hiring managers who screen out older applicants behind polite phrases choose the soft click that leaves a skilled man eating eggs while his unemployment runs out. Online forms that can't hold a long career turn experience into a box that stops counting. The white door that shut on Jane, Tamsin's handwritten flyer that said "experience over degrees," the burned-out motor on the workbench in place of an interview and a wife crying into the eggs show what it looks like when someone tests the person instead of the paperwork.
+
 ## Source:
 
 - Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
@@ -19631,7 +19674,7 @@ The quote also shows how a "gentle and civil" no can still leave a person in dan
 
 # Wealth to the heart
 
-**Emotional energy:** Joyful and generous, choosing to share a fortune so you can have family.
+**Emotional energy:** Joyful and generous, a lonely person searching "just for fun" and discovering family who had been searching too.
 
 ## Who appears here:
 
@@ -19704,6 +19747,38 @@ Jane's decision to divide her fortune equally also shows a way of thinking about
 - **"Money doesn't matter":** someone could read Jane's quote as dismissing the importance of money. The truth underneath is that Jane uses the money immediately to free her cousins from working far from home and to reunite them, which shows money mattering a great deal when it serves people.
 - **"Blood family is the only real family":** some people might read the joy of finding cousins as proof that only relatives count. A caring answer is that Jane loved the Rivers sisters as strangers before she knew they were kin, which shows the bond was already real.
 
+## Jane Eyre and Margit, discovering family that was there all along:
+
+*An imagined conversation. In Jane Eyre, after Jane has been taken in, half-dead, at Moor House by St. John Rivers and his sisters Diana and Mary, she learns that a long-lost uncle has died and left her twenty thousand pounds. Then she learns something that thrills her far more: Diana, Mary and St. John are her own first cousins. She has family. She writes that this is wealth indeed, wealth to the heart, a mine of pure affection, not like the heavy gift of gold. She insists on dividing the fortune equally among the four of them, so that they can all live together. Margit Okafor-Haynes is invented. She's forty-eight and a high school chemistry teacher. She was adopted as a baby, in a closed adoption, and grew up an only child with loving adoptive parents, now both gone. Last year she took a consumer DNA test. When coworkers asked why, she said, "Oh, it's just for fun. I'm curious about my ancestry percentages."*
+
+**Jane:** I'd been alone my whole life. Orphaned before I could remember my parents. My aunt hated me, my cousins at Gateshead tormented me. And then I learned that the three people who'd saved me from death on the moor, who'd taught me German by the fire and read with me in the evenings, were my blood. My cousins. And I didn't care about the twenty thousand pounds. I cared that I had a family.
+
+**Margit:** "It's just for fun. Curious about my percentages." That's what I said when I spit in the tube. Like I wanted to know if I was twelve percent Scottish. And I did check the percentages, the colorful pie chart. But that's not why I did it. My mom died in 2019 and my dad in 2022. I was an only child. And after Dad's funeral, I sat in his empty house, cleaning out his closet, and realized there was nobody alive who'd known me as a baby. Nobody who shared my face. Nobody I'd have to call at Christmas. So "just for fun" was me looking for anybody. Anyone at all.
+
+**Jane:** A lonely wretch, I called myself. A glorious discovery to a lonely wretch.
+
+**Margit:** The results came on a Tuesday night. I was grading lab reports. My phone buzzed. "Your DNA results are ready." I opened the app. And there was a section called "DNA Relatives." And at the top it said, "Close family: Half sibling. 25.3% shared DNA." A woman named Deborah. And under her, another one. "Half sibling." A man named Russell. Two of them. I put down my red pen and stared at the screen for twenty minutes.
+
+**Jane:** What did you do?
+
+**Margit:** Nothing, for a week. I was terrified. They might not want me. They might not know I existed. Their mother, my birth mother, might have kept me a secret. I didn't want to blow up their lives. So I just looked at their little profile pictures every night. Deborah's was her with a golden retriever. Russell's was a guy on a fishing boat holding up a huge fish. I'd look at Russell's nose, and it was my nose. Same bump.
+
+**Jane:** I didn't hesitate. I ran to them. I said we'll share everything.
+
+**Margit:** I hesitated a week. Then I wrote Deborah a message. Rewrote it maybe twenty times. "Hi. I'm Margit. I was adopted in 1976. The test says we're half siblings. I don't want anything from you and I don't want to upset your family. I just wanted you to know I exist. If you ever want to talk, I'd love that. If not, I understand." And I hit send at eleven p.m. and lay awake all night.
+
+**Jane:** And she wrote back.
+
+**Margit:** At six-fifteen in the morning. "Oh my gosh. Mom told us before she died. She said there was a baby girl in 1976 she had to give up, and she always wondered. We've been looking for you for nine years." Nine years. They'd been looking. They'd taken the test hoping I'd take it too. I read it standing in my kitchen in my bathrobe and dropped my coffee mug. It broke on the tile. I didn't even clean it up for an hour.
+
+**Jane:** Wealth to the heart.
+
+**Margit:** That's exactly the phrase. Three months later, I flew to Oregon. Deborah and Russell met me at the airport with a sign that said "WELCOME HOME, LITTLE SISTER" in glitter letters. Russell's kids made it. I'm the little sister. I'm forty-eight and I'm the little sister. We stayed up till three a.m. in Deborah's kitchen looking at pictures of our mother. She had my hands. Long fingers. Same crooked pinky. Now we're on a group text called "The Long Lost Ones." Every Sunday, they send me pictures of whatever they're cooking. Russell sent me a picture of the fish he caught last week with the caption, "Nose solidarity."
+
+**What was underneath:** "It's just for fun, I'm curious about my ancestry percentages" sounded like a casual hobby, but under it was an adopted only child cleaning out her father's closet who realized no one alive had known her as a baby or shared her face, and who was searching for anyone at all. Like Jane, who cared nothing for the twenty thousand pounds once she learned she had cousins, Margit discovered that what she'd wanted was a family, and that they had been searching for her for nine years.
+
+*Afterward:* The closed adoption laws of the 1970s, written by legislators who decided birth families and adopted children shouldn't know each other's names, kept Margit and her half-siblings apart for forty-eight years, each side wondering. A person who has lost their parents and has no siblings can carry a quiet loneliness behind casual words like "just for fun." Jane splitting her fortune four ways to live with her cousins, Margit's twenty drafts of one message, a broken coffee mug left on the tile for an hour, a glitter sign reading "WELCOME HOME, LITTLE SISTER," the same crooked pinky and "nose solidarity" show what wealth to the heart looks like when someone finally sends the message.
+
 ## Source:
 
 - Charlotte Brontë, Jane Eyre (1847), chapter 33, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
@@ -19715,7 +19790,7 @@ Jane's decision to divide her fortune equally also shows a way of thinking about
 
 # Will you give me a piece of bread?
 
-**Emotional energy:** Desperate and humble, a person begging for bread with nowhere to sleep.
+**Emotional energy:** Desperate and humble, a hungry person asking for work because asking for food feels like begging, and the question that cuts through.
 
 In chapter 28 of Charlotte Brontë's Jane Eyre (1847), Jane has fled Thornfield Hall with almost nothing and spent her last coins on a coach that set her down at a lonely crossroads. She has slept on the moor. By two o'clock the next afternoon she walks into a village, faint with hunger, and sees cakes of bread in a little shop window. She has a silk handkerchief and a pair of gloves, and plans to offer them in exchange for a roll. Then the shopkeeper, taking her for a lady, comes forward politely to serve her:
 
@@ -19779,6 +19854,34 @@ If you're hungry, the words that fed Jane are available to you too: "Will you gi
 
 If you're sitting with bread and someone asks, you can do what the farmer did: cut a thick slice, and don't ask why.
 
+## Jane Eyre and Lemuel, who asked for work when they needed bread:
+
+*An imagined conversation. In Jane Eyre, after two days without food on the moors, Jane walks into a bakery in a village. She has prepared to offer her gloves or handkerchief in exchange for a roll, but shame seizes her tongue and she can't say it. She only asks permission to sit down, because she's tired, and then asks if there's any dressmaker or plain-workwoman in the village, anyone who needs a worker. The woman says, "Poor folk mun get on as they can." Jane is turned away again. Later, at a farmhouse, she finally says the plain words: "Will you give me a piece of bread? for I am very hungry." Lemuel Hargrove-Diallo is invented. He's thirty-eight and was a line cook until the restaurant where he'd worked for nine years closed. He's been sleeping at a friend's place, then in his car, and he hasn't eaten in two days. On a Wednesday afternoon, he walks into the office of a big church downtown and asks the receptionist, "Hey, do you guys have any odd jobs? Like yard work, painting, anything?"*
+
+**Jane:** I'd rehearsed it all the way down the road. I'd say, I'm hungry, will you take these gloves for a roll? And then I walked into the bakery, and the woman looked up, and the smell of the bread hit me, warm and yeasty, and my tongue wouldn't move. I said, may I sit down? I'm tired. And then I asked about work. Was there a dressmaker in the village? Anyone needing a servant? I asked for anything except what I needed.
+
+**Lemuel:** "Do you guys have any odd jobs?" That's what I said. I'd practiced, "Do you have any food?" in the car. I said it out loud in the car four times. Then I walked into that church office, and there was this receptionist, older lady, cardigan, reading glasses on a chain, a bowl of peppermints on her desk, and the office smelled like coffee and somebody's microwave lunch, chicken, I think, and my mouth just changed it. "Do you guys have any odd jobs? Yard work, painting, anything?" Because asking for work is something a man can do. Asking for food is begging.
+
+**Jane:** Exactly that. Asking for work is respectable. Asking for bread is a beggar's word.
+
+**Lemuel:** And she said, "Oh, honey, I'm not sure. We have a facilities guy who does all that. You could leave your number." And I said, "Okay, thanks," and I picked up the pen to write my number on her little pad. And my hand was shaking so bad I couldn't make the numbers. I'd written the 3 and then the pen just wobbled. Two days, no food. And I was staring at the peppermints.
+
+**Jane:** What did she do?
+
+**Lemuel:** She watched my hand. Then she looked at my face. And she put her own hand flat on top of the notepad, over my shaky numbers, and said, real quiet, "When did you eat last, sweetheart?" And I said, "I'm good." Automatically. And she said, "No, you're not. Your hand's shaking. When?" And I said, "Monday." And she didn't say anything else. She stood up, walked into the back, and came out with a plate. Her own lunch. The chicken. Rice and green beans. And a fork. And she put it down on her desk in front of me and said, "Eat. Then we'll talk about odd jobs."
+
+**Jane:** I said the plain words, at last, at a farmhouse. Will you give me a piece of bread? For I am very hungry. And I didn't die of the shame of saying it.
+
+**Lemuel:** I never had to say the plain words. She said them for me. "When did you eat last?" That's the question. Nobody asks that. People ask "how are you" and "can I help you" and "what do you need." She asked the one thing that cut straight through. And I ate her lunch standing at her desk. I couldn't sit, I was too wound up. She just sat back down and pretended to type something while I ate, so I wouldn't feel watched. I could hear her typing nothing. Just tapping keys.
+
+**Jane:** And after?
+
+**Lemuel:** After, she got real practical. Her name's Miss Clarice. She called the church's food pantry, which I didn't know existed, it's open Tuesday and Thursday. Gave me a voucher for a week of meals at a diner down the street that the church partners with. And then she said, "Now. About those odd jobs. Can you cook?" And I said I was a line cook for nine years. And she said, "Our Wednesday community supper has been run by volunteers who burn the rice. Pastor's been looking for somebody to run the kitchen part-time. It pays." I've been running Wednesday supper for four months now. Three hundred plates every week. I make sure nobody leaves hungry. And every Wednesday, I set a plate aside for Miss Clarice, with extra green beans.
+
+**What was underneath:** "Hey, do you guys have any odd jobs? Yard work, painting, anything?" sounded like an ordinary man looking for work, but under it was a line cook two days without food, sleeping in his car, whose mouth changed "do you have any food" into "any odd jobs" because asking for work felt like something a man could do and asking for food felt like begging. Like Jane asking for any work except the bread she needed, his shaking hand on the notepad said the plain words for him.
+
+*Afterward:* The village baker told Jane that poor folk must get on as they can, and in Lemuel's story the restaurant's owners closed without warning after nine years, and the officials who let unemployment and rent outrun a cook's savings pushed him into his car without food for two days. Shame often turns a request for food into a request for work, so a helper who answers only the words can miss the hunger right in front of them. Jane's "Will you give me a piece of bread? for I am very hungry," Miss Clarice's hand over the shaky numbers, "When did you eat last, sweetheart?", her own chicken lunch on the desk, the keys tapped so he wouldn't feel watched and three hundred plates every Wednesday show how one direct question can open the door to both a meal and a job.
+
 Source: Jane Eyre, by Charlotte Brontë (1847), chapter 28, quoted from the [plain-text copy in the source texts folder](source-texts/jane-eyre.txt).
 
 
@@ -19788,7 +19891,7 @@ Source: Jane Eyre, by Charlotte Brontë (1847), chapter 28, quoted from the [pla
 
 # You starve their immortal souls
 
-**Emotional energy:** Furious and protective, calling out a man who keeps children hungry in the name of discipline.
+**Emotional energy:** Furious and protective, then redemptive, a powerful person calling hunger a lesson in character until she sees a child's head on a desk.
 
 In chapter 7 of Charlotte Brontë's Jane Eyre (1847), ten-year-old Jane is a pupil at Lowood, a charity school for orphan girls. The girls are always hungry. One morning the breakfast porridge is burnt so badly that nobody can eat it, and the superintendent, Miss Temple, quietly orders a lunch of bread and cheese for every girl so they won't go without food until dinner.
 
@@ -19859,6 +19962,42 @@ Mr. Brocklehurst, the school's treasurer and manager, who set the meager diet, s
 If you're living in a school, shelter, group home or care facility and you aren't getting enough to eat, you can say plainly to any adult or staff member you trust, "I'm hungry and the food here isn't enough." You can also tell an outside person, such as a teacher, a doctor, a social worker or an ombudsman who oversees the facility. One risk is that the people in charge may be angry with whoever complained, so you can ask the outside person to keep your name private when they raise it.
 
 If you're a staff member who has been quietly feeding people beyond the rules, like Miss Temple, you're not alone. Talking with coworkers about it together, or with a union or an outside oversight office, can make it less likely that one person in charge will punish any one of you.
+
+## Miss Temple and Evelyn, and the fear of "creating dependency":
+
+*An imagined conversation. At Lowood School in Jane Eyre, one morning the porridge is so burnt that the girls can't eat it, and the kind superintendent, Miss Temple, orders a lunch of bread and cheese for all of them so they won't fast till dinner. When the school's treasurer, the clergyman Mr. Brocklehurst, finds out, he scolds her in front of everyone. He says that when she puts bread and cheese instead of burnt porridge into the children's mouths, she may feed their vile bodies, but she starves their immortal souls. Children must learn to endure. Meanwhile his own wife and daughters arrive dressed in velvet, silk and furs. Evelyn Strand-Mbeki is invented. She's sixty-one, a retired bank vice president, and for nine years has sat on the board of a large food bank. Three years ago, when the food bank's director proposed opening a free hot breakfast program for kids at three schools, Evelyn voted against it, saying, "We have to be careful not to create dependency."*
+
+**Miss Temple:** The porridge was burnt black, scorched to the pan. The whole hall stank of it. A hundred and eighty hungry girls, many of them sickly already from the cold and the damp. And they lifted their spoons and set them down again. They couldn't swallow it. So I ordered bread and cheese, from the school's own stores. I took it on myself. And Mr. Brocklehurst said I'd starved their souls.
+
+**Evelyn:** "We have to be careful not to create dependency." I said it at the board meeting. Big conference table, nice coffee, pastries from the good bakery on a tray in the middle. Fourteen of us around the table. The director, Ramona, presented the breakfast plan. Three schools where more than eighty percent of kids qualify for free lunch, many of them showing up with nothing since the school lunch the day before. Free hot breakfast every morning. And I said, "We have to be careful not to create dependency. If we feed them breakfast, what's to stop parents from relying on us? We want to empower families, not replace them." Several board members nodded. The vote failed, eight to six.
+
+**Miss Temple:** Mr. Brocklehurst would have nodded too. He'd have called it building character. Teaching them endurance. While his daughters wore ostrich plumes.
+
+**Evelyn:** That stings. Because I was eating a cheese danish when I said it. I didn't notice that at the time. I noticed it later.
+
+**Miss Temple:** And what was under "dependency," for you?
+
+**Evelyn:** I've thought about that a lot. Under it was my father. He grew up in the Depression, dirt poor, and he used to say, "Nobody ever gave me a thing. I worked for every bite." He was so proud of that. And I absorbed it. That needing help was a moral failure. That a handout makes people weak. So when I heard "free breakfast," something in me flinched. Like it was an insult to my father's whole life. "Dependency" was a nice clean word for that flinch. It sounded like policy. It was really my father's pride.
+
+**Miss Temple:** What changed your mind?
+
+**Evelyn:** A second-grade teacher. Ramona invited me to visit one of the schools. To "see the need." I went thinking I'd confirm my vote. It was a Monday morning in February. And I stood in the back of Ms. Delacroix's second-grade classroom at eight-fifteen. And I watched a little boy, maybe seven, named Javon, put his head down on his desk during the math lesson. And Ms. Delacroix walked over, and didn't scold him. She knelt next to his desk and whispered something, and then she reached into her own desk drawer and took out a granola bar and a juice box and put them in front of him. And he ate them in about thirty seconds. Then he picked up his pencil.
+
+**Miss Temple:** And you asked her?
+
+**Evelyn:** After class. I asked her how often that happens. And she laughed, not a happy laugh. She said, "Mrs. Strand, it's Monday. Javon gets free lunch Friday at school, and then sometimes nothing till Monday. Mondays, I've got about six of them like that. I spend ninety dollars a month of my own money on granola bars." Ninety dollars. A second-grade teacher's own money. And she said, "You know what I've never once seen? A seven-year-old dependent on a granola bar. I've seen seven-year-olds who can't learn subtraction because they're hungry."
+
+**Miss Temple:** You can't teach a child whose stomach is empty. I knew that. That's why I ordered the bread and cheese.
+
+**Evelyn:** I sat in my car in the school parking lot afterward for a long time. Thinking about my father. And I realized something. My father didn't actually get through the Depression without help. My grandmother told me once, years ago, and I'd forgotten. There was a neighbor, Mrs. Kowalski, who left a loaf of bread and a jar of soup on their back step every Saturday for two years. My father never mentioned it. He'd erased it from his story. "Nobody gave me a thing." Somebody did. Every Saturday.
+
+**Miss Temple:** And the breakfast program?
+
+**Evelyn:** At the next meeting, I asked to reopen the vote. I stood up, with the pastries on the table in front of me, and I said, "I was wrong. I said dependency. What I meant was pride, my father's pride. I watched a seven-year-old eat a teacher's granola bar like it was the first food he'd seen since Friday. There's nothing to be dependent on except breakfast. Let's feed them." It passed, eleven to three. The program's been running two years now. Seven schools. Ms. Delacroix told me her math scores went up. And she got her ninety dollars a month back.
+
+**What was underneath:** "We have to be careful not to create dependency" sounded like a careful board member's responsible policy concern, but under it was a daughter absorbing her Depression-era father's pride, "nobody ever gave me a thing," a flinch that called needing help a moral failure, spoken over a cheese danish while children went from Friday lunch to Monday with nothing. Like Mr. Brocklehurst calling bread and cheese a starvation of the soul, the clean word hid a story her father had erased: a neighbor's bread and soup on the back step every Saturday for two years.
+
+*Afterward:* Mr. Brocklehurst chose to call feeding hungry girls a moral danger while his own family wore velvet, and Evelyn and seven other board members chose to vote down breakfast for children who were going hungry from Friday to Monday, using the word "dependency" for what was really one family's pride. People with power over food programs can carry old stories about self-reliance that erase the help their own families once received, and those stories can leave a second grader with his head down on his desk during math. Miss Temple's bread and cheese, Ms. Delacroix's ninety-dollar granola bar drawer, Mrs. Kowalski's Saturday soup on the back step and Evelyn standing up to say "I was wrong, what I meant was pride" show how a powerful person can see through her own clean words and change a vote that feeds seven schools.
 
 Source: Jane Eyre, by Charlotte Brontë (1847), chapters 7, 9 and 10, quoted from the [plain-text copy in the source texts folder](source-texts/jane-eyre.txt).
 

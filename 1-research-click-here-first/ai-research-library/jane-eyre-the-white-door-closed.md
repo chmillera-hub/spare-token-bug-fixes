@@ -1,6 +1,6 @@
 # The white door closed
 
-**Emotional energy:** Cold rejection, doors closing in the face of someone who is starving.
+**Emotional energy:** Cold rejection and a door that finally opens, a skilled worker hearing polite refusals for his age until someone tests the person instead of the paperwork.
 
 ## The lines:
 
@@ -71,6 +71,38 @@ The quote also shows how a "gentle and civil" no can still leave a person in dan
 
 - **"She should have just asked for bread":** someone could blame Jane for hiding her need. A better reading is that a lifetime of being told she was a burden taught her that her needs had no claim on anyone, and the shame was put there by the people who raised her.
 - **"Politeness is enough":** a critic might say the woman did nothing wrong because she was gentle. A caring answer is that Jane was starving at her door, and a gentle no still sent a hungry person away hungry, so gentleness alone wasn't enough to meet the need.
+
+## Jane Eyre and Ferdinand, at the doors that closed politely:
+
+*An imagined conversation. After Jane flees Thornfield, she arrives penniless in a small village called Whitcross and goes door to door asking for any work at all. She asks a shopkeeper whether anyone in the village needs a servant. She knocks at a neat house and asks a woman there for work, any kind. The woman shakes her head, says she's sorry she can give no information, and the white door closes, gently and civilly, but it shuts Jane out. Jane reflects that it wasn't the woman's business to find her a place, and that to strangers her story must have looked doubtful. Ferdinand Achebe-Kowal is invented. He's fifty-two and worked for twenty-six years on the assembly line at a plant that made washing machine motors, until the owners moved production overseas. In eight months, he's applied for a hundred and forty-three jobs. The answer he hears most is, "Thanks so much for stopping in. We'll keep your résumé on file."*
+
+**Jane:** Every door was polite. That's what I remember. Nobody shouted at me. The woman at the white door was neat and civil. She said she was sorry. She shook her head kindly. And the door closed with a soft click. And I stood on her clean step in the rain, and there was nowhere else to knock.
+
+**Ferdinand:** "We'll keep your résumé on file." That's my white door. Very polite. Very soft click. I've heard it at warehouses, at a hardware store, at a hospital laundry, at a call center. A hundred and forty-three applications. Eleven interviews. Every interview ends the same way. A young person with a lanyard, very nice, shakes my hand. "Thanks so much for stopping in. We'll keep your résumé on file." And I say, "Thank you, I appreciate it." And I walk out to the parking lot.
+
+**Jane:** And what's under "on file"?
+
+**Ferdinand:** Under it is my age. That's what I figured out around month four. Nobody says it. That's against the law. But you can see it. I walk in, gray hair, a little stiff in the knees from twenty-six years on concrete, and I see their face do a tiny thing. A little drop. And then it's very polite from there. "We're looking for someone who can grow with the company." "We need someone comfortable with fast-paced technology." Which means young. Which means not you.
+
+**Jane:** In the woman's eyes, how doubtful my character must have looked. A stranger with no references, no luggage, a strange story. I couldn't blame her, exactly. And yet I was starving.
+
+**Ferdinand:** That's what I tell myself too. I can't blame them. Who wants a fifty-two-year-old? But I'm not doubtful. I've got twenty-six years of never missing a shift. I trained half the guys on the line. I could rebuild a stator winding blindfolded. And none of it fits on the online application, which has a dropdown for "years of experience" that stops at "15+." My whole life is a dropdown that stops at fifteen.
+
+**Jane:** What did it do to you? The polite doors?
+
+**Ferdinand:** My unemployment ran out in month six. My wife's hours at the pharmacy cover the mortgage, barely. We're eating a lot of eggs. But it's not even the money that's the worst part. It's the clicks. A hundred and forty-three soft clicks. Every one says, "You're done. You're used up." I started not telling my wife about the interviews, because I couldn't stand to tell her no again. I'd sit in my truck in the Walmart parking lot after an interview for an hour before going home so I could say I was at the library.
+
+**Jane:** Then a door opened. For me it was Moor House, and St. John.
+
+**Ferdinand:** For me it was a woman named Tamsin, who runs a small company that refurbishes industrial motors. Old ones, for factories that can't afford new. I saw a handwritten flyer on the bulletin board at the diner. "Motor rebuild tech wanted. Experience over degrees." I called the number on the flyer instead of going online. And she said, "Stop by tomorrow." No application. And when I got there, she didn't interview me. She walked me to a workbench with a burned-out motor on it, an old one, a mess, and she handed me a toolkit and said, "Tell me what's wrong with it."
+
+**Jane:** And you knew.
+
+**Ferdinand:** In about four minutes. Shorted winding, and somebody'd put the wrong bearings in. I explained it, and showed her where. And she stood there with her arms crossed, and then she smiled, and she said, "My last two hires were twenty-five and couldn't tell me that in a day. When can you start?" I start Monday. I drove home and didn't sit in the Walmart lot. I went straight in and told my wife. She cried into the eggs.
+
+**What was underneath:** "Thanks so much for stopping in, we'll keep your résumé on file" sounded like the most courteous answer in the world, but under it was a fifty-two-year-old man with twenty-six years of skill being sorted out by his gray hair and a dropdown that stopped at "15+," and under his own "thank you, I appreciate it" was a man sitting in a Walmart parking lot for an hour so he wouldn't have to tell his wife no again. Like the white door closing on Jane, each polite click told him he was used up.
+
+*Afterward:* The plant's owners chose to move production overseas and end twenty-six years of work, and the hiring managers who screen out older applicants behind polite phrases choose the soft click that leaves a skilled man eating eggs while his unemployment runs out. Online forms that can't hold a long career turn experience into a box that stops counting. The white door that shut on Jane, Tamsin's handwritten flyer that said "experience over degrees," the burned-out motor on the workbench in place of an interview and a wife crying into the eggs show what it looks like when someone tests the person instead of the paperwork.
 
 ## Source:
 
