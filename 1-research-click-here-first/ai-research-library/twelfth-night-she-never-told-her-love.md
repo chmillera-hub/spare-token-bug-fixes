@@ -83,4 +83,38 @@ The circumstances of the shipwreck, and a ruler who held her livelihood and didn
 
 If you love someone, or need something deeply, and haven't said it, you can practice saying it plainly with a friend, a chatbot, or a warmline first: "I love this person and I've never told them," or "I need deep connection and I've never said it out loud." Then, when it's safe, you can say it to the person who needs to hear it. If the longing turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Viola and Julian, who never told their love:
+
+*An imagined conversation. Viola is the shipwrecked young woman in Twelfth Night who disguises herself as a young man named Cesario and goes to work for Duke Orsino. She falls in love with him, but he only sees her as his loyal young servant, and he sends her to court the lady Olivia on his behalf. When the Duke claims that no woman could love as deeply as a man, Viola tells him about her father's daughter who loved a man and never told her love. She let the secret feed on her pink cheek like a worm in a rosebud, and she sat like a statue of Patience on a tomb, smiling at grief. The Duke asks what became of the girl, and Viola answers that her history is a blank. Julian Rasmussen-Achebe is invented. He's thirty-seven and tunes pianos for a living. He can hear a string a hair out of pitch from across a church. He has loved his closest friend Nadia for eleven years and never once said so.*
+
+**Viola:** He'd ask me to sit with him in the evenings while the musicians played. He'd talk about Olivia, how cruel she was to refuse him, how he'd die without her. And I'd sit there in my doublet and hose, an arm's length from him, with the love in me like a mouthful of water I couldn't swallow or spit out.
+
+**Julian:** Nadia calls me after her bad dates. Eleven years of that. She'll call at eleven at night, lying in the bathtub, I can hear the water slosh when she moves. "Jules, he talked about crypto for two hours." And I lie on my bed in the dark with the phone on my chest on speaker and laugh in the right places. And after we hang up I lie there listening to the radiator tick.
+
+**Viola:** Why did you never tell her?
+
+**Julian:** Same reason as you, I guess. If I say it and she doesn't feel it, I lose the bathtub calls. I lose being the person she tells about the crypto guy. Eleven years of being the best seat in her life, and I'd be trading it for a fifty-fifty shot at the whole thing.
+
+**Viola:** I said she sat like Patience on a monument smiling at grief. That's what you're describing. A statue in a churchyard, smiling, while the moss grows up its legs.
+
+**Julian:** That's the right picture. I've been a statue a long time. You know what did it? Three weeks ago. She posted a ring. On Instagram. Her hand on a man's chest, a little diamond, the caption "said YES 💍." Four hundred likes in an hour. I watched the number go up. I was sitting in a parish hall in a church basement, halfway through tuning an old upright with a cracked soundboard. And my phone buzzed and there it was. I sat on the piano bench for forty minutes with the tuning hammer still in my hand. The church secretary came down to check on me because the hall had gone quiet.
+
+**Viola:** What did you do?
+
+**Julian:** I typed "congrats!!" and two heart emojis. Then deleted one heart because two seemed like too much. Then put it back because one seemed cold. I spent eleven minutes deciding on the number of hearts. And then I finished tuning the piano. You tune by listening for the beats, the wobble between two strings that are almost the same note. When they're perfectly in tune, the wobble stops. I sat there listening to the beats slow down and stop, one string after another, and I cried the whole time.
+
+**Viola:** The Duke asked what became of my father's daughter, and I told him her story was a blank. That's what silence makes of a life. A blank page where the love should have been written.
+
+**Julian:** Did you ever tell him?
+
+**Viola:** In the end, yes. Only after I'd been found out. But I'd have told him sooner if I'd known how short the play was.
+
+**Julian:** I'm not going to tell Nadia now. She's engaged. Telling her now would just be dumping my eleven years on her happy month. But I've been thinking about the next eleven. I'm thirty-seven. If I meet someone, I want to say it in the first month, not the eleventh year. I want to say, "Here's what I'm looking for. A wife. A family. A house with too many people in it at dinner." Before I start being a statue again.
+
+**Viola:** And Nadia?
+
+**Julian:** She asked me to play the piano at her wedding. I said yes. I'll tune that piano myself the night before. Get every string perfect. Then I'll play for her the best I've ever played, and that'll be the closest I ever get to saying it.
+
+*Afterward:* Viola and Julian both kept a love secret because saying it out loud risked losing the closeness they already had, and both paid with years of sitting beside the person they loved, smiling while the love went unsaid. The phone that delivered Nadia's engagement to Julian in the middle of a church basement shows how screens now deliver the end of an unspoken hope with no warning, between one piano string and the next. Julian's plan to name what he's looking for in the first month instead of the eleventh year is the lesson he took from the statue: love that's never spoken leaves a blank where a whole life could have been written.
+
 Source: William Shakespeare, Twelfth Night (about 1601), Act 2, Scene 4, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](source-texts/twelfth-night.txt).

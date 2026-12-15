@@ -72,4 +72,38 @@ Sebastian and Antonio, who mock the dream of sharing and then reach for the crow
 
 If you're mocked for imagining a world where no one goes hungry, you can say plainly what you see: "I want a world where everyone is fed and no one has to be afraid." Others share that dream, and finding them, in a village, a mutual aid group, a faith community, or a conversation with a chatbot, can make it feel less lonely. If you're hungry yourself, food banks, community fridges, meal programs, and 211 can point to places to eat.
 
+## Gonzalo and Beatriz at the corner fridge:
+
+*An imagined conversation. Gonzalo is the kind old counselor in The Tempest who is shipwrecked with the king's party. Standing on the strange island, he daydreams out loud about the commonwealth he'd build there: no riches, no poverty, no one working himself to the bone, and nature bringing forth enough of everything to feed his innocent people. Two cruel lords, Antonio and Sebastian, mock every sentence he speaks and laugh at him behind their hands. Beatriz Mwangi-Halvorsen is invented. She's forty-nine and drives a city bus on the late route, and she always smells faintly of the cinnamon gum she chews to stay awake. Two years ago she plugged a secondhand refrigerator into an outdoor outlet on the side of her friend's laundromat and painted "TAKE WHAT YOU NEED, LEAVE WHAT YOU CAN" on the door in sunflower yellow.*
+
+**Gonzalo:** I only said what I'd do. If I had the planting of this island. No one would buy or sell, no one would be master or servant, and the earth would bring forth everything in plenty to feed my innocent people. And those two lords snickered like boys behind a schoolhouse. "He'd be king, and yet he says there'd be no king."
+
+**Beatriz:** I got the online version. When the fridge went up, somebody took a picture and posted it in the neighborhood group. Two hundred comments. "This will attract the wrong element." "Who's liable when somebody gets sick?" "Enjoy your rats." One guy wrote, "Communism with a compressor." Ninety-four likes on that one. I read them all on my break, sitting in the driver's seat with the bus idling at the end of the line, the heater blowing on my knees.
+
+**Gonzalo:** Did they visit the fridge, the mockers?
+
+**Beatriz:** Not one. But other people did. First week, I put in a dozen eggs, two gallons of milk, a bag of oranges. Next morning, gone. Not the eggs carton, though. Somebody put the empty carton back on the shelf with a note in it. Pencil, on the back of a receipt. "Thank you. My kids had breakfast." That note's in my wallet. It's going soft from being unfolded.
+
+**Gonzalo:** That's my commonwealth. In one cold box on a wall.
+
+**Beatriz:** Then the stuff started showing up. A guy from the taqueria down the street drops off a tray of rice and beans every night at ten when he closes. A grandmother brings bags of plums from her tree every August. A nurse leaves baby formula on the top shelf, always the good kind. People I've never met. I'd pull up in my car at midnight to check on it and find a whole stranger's lasagna in there in a foil pan, still warm on the bottom.
+
+**Gonzalo:** And the mockers?
+
+**Beatriz:** The mockers called the city. Somebody filed a complaint about "unpermitted food distribution." An inspector came out with a clipboard. Nice enough guy, and kind of embarrassed, I think. He said I'd need a food handler's permit, a health inspection, liability insurance, a temperature log. Four hundred dollars in fees. And if I didn't, the city could have the fridge hauled off.
+
+**Gonzalo:** They mocked me too, until the moment I fell silent. Antonio said I'd have to live on lies if I ruled like that. Then he drew a sword to murder the king while he slept, and the spirit Ariel woke me just in time to stop it.
+
+**Beatriz:** See, that's what gets me. The guys mocking the dreamer are always the ones with the sword behind their back. The commenters who wrote "enjoy your rats" didn't lose anything from that fridge. Nobody took food out of their mouths. They just couldn't stand looking at something free.
+
+**Gonzalo:** What happened to your fridge?
+
+**Beatriz:** The taqueria guy started a temperature log on a clipboard he zip-tied to the side. The nurse paid for my food handler's class. A lady from a church across town who saw the posts put the insurance on her church's policy. The laundromat owner told the inspector the outlet was on his property and he'd vouch for it. Took three months of paperwork. The fridge is still there. Somebody painted little bees around my sunflower letters.
+
+**Gonzalo:** So the commonwealth survived the mockers.
+
+**Beatriz:** Barely. And only because a dozen strangers each carried one piece of the paperwork. I keep thinking about the people who needed it during those three months while we were filling out forms. That lady with the kids and the eggs. Did she stop by while we were scared it'd get hauled off and find the door taped shut?
+
+*Afterward:* Antonio and Sebastian chose to mock a kind old man's dream of a land where no one goes hungry, then drew a sword on a sleeping king. Commenters in Beatriz's neighborhood group chose to mock a refrigerator full of eggs and milk, and someone chose to file the complaint that could have had it hauled away. City officials chose rules that demand four hundred dollars and three months of forms before strangers can leave food for each other, which means a mother with hungry children can walk up to a taped door during the weeks the paperwork drags on. The pencil note in the empty egg carton, the taqueria's nightly rice and beans and the church that lent its insurance show Gonzalo's commonwealth working one shelf at a time.
+
 Source: William Shakespeare, The Tempest (about 1611), Act 2, Scene 1, with a reference to Act 1, Scene 2, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).

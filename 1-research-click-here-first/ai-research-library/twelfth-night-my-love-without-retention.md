@@ -98,4 +98,34 @@ The Duke, who could pardon Antonio or punish him and never says which. Sebastian
 
 If you loved someone deeply and they built a life that has no room for you, you can say it plainly to someone: "I gave someone everything, and now they have a family, and I'm on the outside." A friend, a chatbot, or a warmline can hear that. Saying it directly to the person you love, "I still want a place in your life," might open a door. If the loneliness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Antonio the sea captain and Cordelia, two people who gave everything and were looked at like strangers:
+
+*An imagined conversation. Antonio is the sea captain in Twelfth Night who rescues the shipwrecked young man Sebastian and loves him without holding anything back. Antonio is a wanted man in the city of Illyria, yet he follows Sebastian into it anyway to protect him, and gives him his purse full of money. Then Antonio is arrested. He begs for help from someone he thinks is Sebastian, who is actually Sebastian's twin sister Viola in disguise. She has never seen him before and says she doesn't know him and never had his purse. Antonio is dragged away crying out against the ingratitude. Cordelia Abiodun-Strand is invented. She's forty and works as a dental hygienist, and she hums along to the radio in the exam room while she scales teeth. Three years ago her closest friend from college, Simone, lost her apartment, and Cordelia let her live on her couch for five months.*
+
+**Antonio:** I couldn't stay behind. When he left my ship, my desire pricked sharper than filed steel. I knew Illyria held enemies who'd seize me if they saw me. I followed him anyway. A stranger in that country, unguided and unfriended, could be robbed or worse. So I went. And I handed him my purse in case he saw some trinket he wanted.
+
+**Cordelia:** Simone called me crying from her car on a Sunday morning. Eviction notice taped to her door, the orange kind, with a deputy's signature. She'd been sleeping in the parking lot of a twenty-four-hour gym so she could use the showers. I said, "Stay at my place." I didn't even think about it. She showed up at eleven that night with two trash bags and a box of her grandmother's dishes, and I made her grilled cheese at midnight while she cried into the dish towel.
+
+**Antonio:** And how long did she stay?
+
+**Cordelia:** Five months. My couch, my towels, my Wi-Fi. I paid for her phone for two of those months so employers could reach her. I drove her to interviews on my lunch break. I helped her rewrite her resume at my kitchen table at one in the morning, both of us eating cereal out of mugs because all the bowls were dirty. When she got the job at the hospital billing office, we danced in the kitchen to Whitney Houston in our socks.
+
+**Antonio:** Then what?
+
+**Cordelia:** She moved out. Got her own place. And slowly, I don't know. She stopped answering as fast. Then there was a new friend group on her Instagram. Girls from the billing office. Brunches. A trip to Nashville, all of them in matching cowboy boots. I wasn't invited. I told myself, she's busy, it's fine. Then her birthday. She had a party at a rooftop bar. Forty people tagged in the photos. I scrolled through every one. I was looking for me, you know? Like I'd been there and forgotten.
+
+**Antonio:** In the street, when the officers took me, I turned to him, the one I thought was my boy, and asked for a little of my own money back to help me. And he looked at me with no recognition at all. Said he didn't know me. I said, I snatched this young man from the jaws of death, and to his image, which I thought was holy, I gave devotion. And he denies me.
+
+**Cordelia:** I ran into her at a Target. Six months after the rooftop party. She was with two of the billing office girls in the candle aisle. I said, "Simone!" And she turned around and for one second her face did nothing. Blank. Like you said, no recognition. Then she smiled and said, "Oh my gosh, hi! Guys, this is Cordelia, an old friend from college." From college. Not "she let me live with her for five months." Not "she drove me to my interview." From college. And the girls said hi, and they went back to sniffing candles, and I stood there holding a pack of paper towels.
+
+**Antonio:** It wasn't my boy who denied me. In the end, it turned out to be his sister, who truly didn't know me. When Sebastian himself appeared, he ran to me.
+
+**Cordelia:** Yeah. And I've thought about that. Maybe Simone's version of those five months is different from mine. Maybe she's ashamed. The couch, the trash bags, crying in my dish towel. Maybe "old friend from college" is her way of not standing in a Target aisle in front of her new coworkers as the woman who got evicted. I don't know what was in her face in that one blank second.
+
+**Antonio:** Would you go to her again?
+
+**Cordelia:** I wrote her a letter. An actual letter, with a stamp, because texts felt too easy to skim. I said, "I don't need you to tell anyone. I just miss you. I miss cereal out of mugs at one in the morning." That was four months ago. Nothing yet. But I'm leaving the door unlocked, the way I did that Sunday night.
+
+*Afterward:* The deputy who taped the orange eviction notice to Simone's door was carrying out an order from people who chose to put a woman out, which left her sleeping in a gym parking lot until a friend's couch caught her. Antonio and Cordelia both gave without counting, and both were met by a face that showed no recognition, which can feel like the giving never happened. Here's a possibility: shame about a bad season can make the person who was rescued hide the rescuer, since the rescuer is a living reminder of the trash bags and the tears. Cordelia's stamped letter shows one gentle way through, which is naming plainly what was missed, cereal out of mugs at one in the morning, without asking for public credit.
+
 Source: William Shakespeare, Twelfth Night (about 1601), Act 3, Scenes 3 and 4, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](source-texts/twelfth-night.txt).

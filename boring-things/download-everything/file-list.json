@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3280,
- "total_bytes": 414128357,
+ "total_bytes": 414153324,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 15400,
+   "bytes": 18501,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 66018,
+   "bytes": 66751,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -4024,7 +4024,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-tempest-to-feed-my-innocent-people.md",
    "title": "To feed my innocent people",
-   "bytes": 6643,
+   "bytes": 11813,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-to-feed-my-innocent-people.md",
@@ -4204,7 +4204,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/twelfth-night-i-am-not-mad.md",
    "title": "I am no more mad than you are",
-   "bytes": 8143,
+   "bytes": 13744,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-i-am-not-mad.md",
@@ -4222,7 +4222,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/twelfth-night-my-love-without-retention.md",
    "title": "My love, without retention or restraint",
-   "bytes": 7983,
+   "bytes": 13384,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-my-love-without-retention.md",
@@ -4231,7 +4231,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md",
    "title": "She never told her love",
-   "bytes": 7191,
+   "bytes": 12152,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md",
