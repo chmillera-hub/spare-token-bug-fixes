@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3281,
- "total_bytes": 414318080,
+ "total_bytes": 414343718,
  "files": [
   {
    "path": ".gitignore",
@@ -577,7 +577,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/black-beauty-they-are-not-fit-to-be-seen.md",
    "title": "They are not fit to be seen",
-   "bytes": 7248,
+   "bytes": 12771,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-they-are-not-fit-to-be-seen.md",
@@ -586,7 +586,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-a-talkin-to-us.md",
    "title": "A-talkin to us",
-   "bytes": 8434,
+   "bytes": 13919,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-a-talkin-to-us.md",
@@ -595,7 +595,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-always-writing-for-ma.md",
    "title": "Always writing for Ma",
-   "bytes": 8221,
+   "bytes": 14025,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-always-writing-for-ma.md",
@@ -613,7 +613,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-in-pattens-i-am-sir.md",
    "title": "In pattens I am, sir",
-   "bytes": 7627,
+   "bytes": 13206,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-in-pattens-i-am-sir.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 34047,
+   "bytes": 36566,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 71249,
+   "bytes": 71977,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

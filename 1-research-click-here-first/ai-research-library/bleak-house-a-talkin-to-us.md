@@ -60,4 +60,36 @@ If you're sick and have no place to stay, a hospital emergency room has to exami
 
 If you know someone who is alone and sick, you can do what Woodcourt did: sit close, ask what they want, wait for the answer, and stay.
 
+## Jo and Delroy, who were prayed over but never talked to:
+
+*An imagined conversation. Jo is the homeless boy in Bleak House who sweeps a muddy street crossing in London for pennies. When he's dying, he tells a friend about the preacher Mr. Chadband, who once prayed at length over him at a house where Jo was brought in. Jo says the preacher sounded as if he were talking to himself, not to Jo, and Jo couldn't make anything of it. Other gentlemen came preaching too, but they mostly seemed to be talking about each other's mistakes, not talking to "us." Delroy Okonkwo-Lindahl is invented. He's fifty-five and has been unhoused for two years since he lost his job as a forklift mechanic and then his apartment. For a hot dinner on Wednesday nights, he goes to a church hall where the meal is served after a forty-minute sermon.*
+
+**Jo:** Mr. Chadband, he stood over me with his hands up, and he went on and on. "My young friend." Oily, like. And words like "Terewth." Big words. And he was looking up at the ceiling, or at the other people in the room, never at me. I was standing there with my broom, hungry. And I couldn't make out nothink of it.
+
+**Delroy:** Forty minutes. Folding chairs in rows, the metal kind that's cold through your jeans. A pastor up front with a microphone. And behind him, on a long table covered with foil pans, the food. You can smell it the whole time. Sloppy joes. Green beans with bacon. Somebody's sheet cake. Forty minutes of smelling sloppy joes while a man tells you about the prodigal son.
+
+**Jo:** Was he talking to you?
+
+**Delroy:** That's the thing. He was talking about me. "Many of our brothers here tonight have strayed." "The choices that brought you here." "It's never too late to turn your life around." Like I got here because I made bad choices. I got here because the warehouse closed and my unemployment ran out and my landlord raised the rent four hundred dollars. I didn't stray. The building I worked in got sold. But he never asked. He looked at us like a category. "Our brothers here tonight." And then he'd look at the volunteers in the back and smile at them, like they were the real audience.
+
+**Jo:** That's it. They were always talking to each other about us. Never to us.
+
+**Delroy:** And you can't leave. If you leave during the sermon, they don't let you back in for the food. There's a volunteer at the door with a clipboard. So you sit. Some guys sleep. Some guys stare at the floor tiles. I count the ceiling tiles. A hundred and twelve. I've counted them maybe sixty Wednesdays.
+
+**Jo:** Mr. Snagsby gave me half a crown. And Mr. Nemo, the poor one who died. He talked to me. He'd sit on the step with me and say, "Well, Jo, today you're as poor as I am." He didn't preach. He just sat.
+
+**Delroy:** I had a Nemo. One Wednesday last spring. There was a new volunteer, college kid, maybe twenty, serving the green beans. And after I got my plate, instead of going back behind the table like the others do, she came and sat down at my folding table. Across from me. With her own plate. And she said, "Hi. I'm Tessa. What's your name?" And I almost didn't answer. Nobody at that church had asked my name in a year. And I said, "Delroy." And she said, "What did you do before, Delroy?"
+
+**Jo:** What did you say?
+
+**Delroy:** I told her I was a forklift mechanic. Twenty-two years. Hydraulics, mostly. And she lit up and said her dad was a mechanic and she grew up handing him wrenches. And we talked about hydraulic fluid for twenty minutes. Hydraulic fluid. Best conversation I'd had in a year. Then she asked if I needed anything specific. Not "let me know if you need anything." Specific. And I said, plainly, I need my mechanic certifications renewed, they lapsed, it's a sixty-dollar fee and a test. She came back the next Wednesday with sixty dollars and the testing center's address.
+
+**Jo:** And the preacher?
+
+**Delroy:** Still preaching. Still forty minutes. But Tessa sits at my table every Wednesday now, and she started bringing two friends who sit at other tables. And the pastor noticed. Last month, he came and sat at a folding table too. Didn't preach. Just ate a sloppy joe next to a guy named Floyd and asked him where he grew up. I don't know if it'll stick. But I've got my certification back. Interview Monday, at a distribution center.
+
+**What was underneath:** The forty-minute sermon about "our brothers here tonight" sounded like care and blessing, but under it was a room full of people being talked about as a category while they smelled their dinner, and under Delroy's silence was a man aching for one person to ask his name and his story. A twenty-year-old who sat down at his table with her own plate did in one question what a year of sermons hadn't.
+
+*Afterward:* Mr. Chadband chose to preach over a starving boy instead of feeding him or asking his name, and the leaders of Delroy's church chose to make a hot meal depend on sitting through a sermon that blamed hungry people's "choices," when Delroy's homelessness traced to a warehouse sale and a four-hundred-dollar rent hike chosen by others. Making food conditional on listening teaches the hungry that they are an audience to be fixed rather than people to be known. Tessa's "What's your name?", her twenty minutes on hydraulic fluid and her sixty dollars for a lapsed certification show what speaking to people instead of about them looks like, and the pastor finally sitting at a folding table shows the change can spread.
+
 Source: Bleak House, by Charles Dickens (1853), chapters 11, 19 and 47, quoted from the [plain-text copy in the source texts folder](source-texts/bleak-house.txt).

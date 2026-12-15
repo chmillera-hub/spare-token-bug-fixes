@@ -2,6 +2,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 149: four conversations about a forced smile, being preached at, a parent saving the world and the oldest child:
+
+- **"I'm great, how are you?" can be a worker strapped into cheer like a horse in a bearing rein:** a cosmetics counter worker put on false lashes in her mother's hospice room every morning, then was written up for four minutes of crying on a box of moisturizers when a mystery shopper scored her on whether she "smiled genuinely."
+- **A worker who once suffered the same rein can be the one to loosen it:** a coworker who had smiled through her own husband's death in 2008 took the grieving woman's extra hours and told the manager she'd complain to HR if the write-ups continued, which gave the daughter ten seconds of her mother's open eyes.
+- **Being talked about is not the same as being talked to:** a man who lost his mechanic job and his apartment sat through forty-minute sermons about "our brothers here tonight" who had "strayed," counting a hundred and twelve ceiling tiles while smelling sloppy joes he couldn't eat until the preaching ended.
+- **One question can do what a year of sermons couldn't:** a twenty-year-old volunteer sat at his folding table with her own plate, asked his name, talked hydraulic fluid for twenty minutes and returned with sixty dollars for his lapsed certification.
+- **A child with food and a bed can still be lonely for the third need:** the daughter of a celebrated nonprofit director said "she's really passionate about her work" for years, hiding the sentence "I wasn't a cause, so I didn't count," after standing alone at her science fair while her mother posted "so proud of my girl" from a fundraiser.
+- **Strangers' admiration can reward a parent for looking far away:** ninety thousand followers called the mother a saint, until she turned her phone face down on Thanksgiving night and admitted she'd forgotten to matter to her own child.
+- **"I've got it" can be an oldest child's wall against the fear of siblings being split apart:** a boy who cooked on a dollar-store step stool at fourteen while his father drank told every teacher and neighbor he had it handled, because he'd seen a family two streets over scattered into separate foster homes.
+- **An oldest child may need someone to refuse the sentence:** seventeen years later, after losing a patient, he said "I've got it" at the stove, and his girlfriend turned off the burner, said "you haven't got it since you were fourteen," and brought him a grilled cheese on the kitchen floor.
+
 ## Run 148: four conversations about rusty love, constant apologies, a lonely driver and "crazy busy":
 
 - **"Proud of you, kid" and a handshake can stand in for a love a father never learned to say:** a mechanic who drove four hours to install his son's air conditioner and changed his daughter's brakes in the snow in church clothes still watched her face close a little when he offered his hand at her nursing pinning ceremony.

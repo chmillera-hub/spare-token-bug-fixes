@@ -78,4 +78,36 @@ The lady, who demanded the bearing rein for fashion. York, who carried it out wh
 
 If you're required to do something at work that hurts you or others for the sake of appearance, you can say plainly to someone: "This is hurting people and animals, and it's only for show." Workers' rights groups, animal welfare organizations, and coworkers who feel the same can be allies. Refusing can have real costs, like losing a job, and naming those costs openly with others can help you decide together.
 
+## Ginger and Lourdes, who both had to hold their heads up for show:
+
+*An imagined conversation. Ginger is the fiery chestnut mare in Black Beauty who pulls a carriage beside Beauty at Earlshall Park. The lady of the house insists the horses wear bearing reins, straps that force their heads high and painfully back so they look fashionable, telling the coachman the horses are "not fit to be seen" otherwise. Day by day the reins are shortened, hole by hole, until Ginger can't stand the pain, rears and kicks, and is never driven in the carriage again. Lourdes Mbeki-Andersen is invented. She's thirty-three and works at the cosmetics counter of a department store, under bright lights that make the glass cases glitter. Her job requires "full face" makeup, a black uniform and a smile her manager calls "approachable energy." Her mother has been in hospice since October.*
+
+**Ginger:** The rein pulls your head back so far you can't lean into the collar. Every step up a hill, your neck burns, your back aches, your mouth bleeds a little from the bit. And all for her ladyship to look out the window and see two horses with their heads held high like soldiers. We weren't fit to be seen otherwise. That's what she said. Fit to be seen.
+
+**Lourdes:** "Polished." That's my bearing rein. "Polished and approachable." It's written in the employee handbook. Full face makeup every shift, which takes me forty minutes at five-thirty in the morning, foundation, contour, lashes. Hair pulled back tight. And the smile. My manager, Kendra, does "mystery shopper" visits, people pretending to be customers who score you. One of the scoring boxes is "smiled genuinely." Genuinely. On a clipboard.
+
+**Ginger:** Your mother, though. That's the weight on your back.
+
+**Lourdes:** My mom's at the hospice on Delmont. She has pancreatic cancer. Weeks, they say. I go every morning before my shift and every night after. In the morning I do my full face in her room, in the little mirror over the sink, while she sleeps. Because I don't have time to go home between. So I'm putting on lashes in a hospice room with my mom breathing that rattly breath behind me. And then I drive to the mall and smile genuinely.
+
+**Ginger:** And when a customer asks how you are?
+
+**Lourdes:** "I'm great, how are you? What brings you in today?" That's the script. Great. Every day, forty times. "I'm great." And the women, they're nice mostly, they're picking out lipstick for a wedding or a date. Last Tuesday a woman was trying on a red called "Celebration" and asking me if it was too much for her daughter's graduation. And I said "No, it's perfect, it's a gorgeous color on you," and I meant it, and the whole time I was thinking, my mom hasn't opened her eyes since Saturday.
+
+**Ginger:** I couldn't bear it. One day they pulled the rein one hole tighter and I reared and kicked till I broke loose. They never put me in that carriage again. But they sold me on, and on, and I was ruined by the end.
+
+**Lourdes:** I almost did that. Rearing. Thursday. A mystery shopper came, I found out later, while I was in the back stockroom crying, sitting on a box of moisturizers. I'd gotten a text from the hospice nurse that Mom's breathing changed. My coworker covered the counter, but the shopper wrote "associate unavailable, counter unattended for four minutes." I got written up. "Unprofessional." Four minutes of crying on a moisturizer box.
+
+**Ginger:** Did anyone loosen your rein?
+
+**Lourdes:** My coworker, Precious. She's sixty-one, she's been at that counter since before I was born. After the write-up, she found me in the break room and sat down across from me with her lunch. She didn't say "it'll be okay." She said, "My husband died while I was working this counter in 2008. They made me smile for three more weeks. I'm not letting them do that to you." And she went to Kendra and said, "Lourdes needs to go part-time till her mother passes. I'll take her extra hours. If you write her up again, I'll file a complaint with HR about the mystery shopper scoring a grieving woman." Kendra signed off on part-time that afternoon.
+
+**Ginger:** One horse stood up for another.
+
+**Lourdes:** And the morning after, I went to the hospice without doing my face. I just sat by my mom in sweatpants and held her hand. No lashes. No contour. She opened her eyes for about ten seconds that day. She looked at me. I think she knew me. If I'd been at the counter smiling genuinely, I'd have missed it.
+
+**What was underneath:** "I'm great, how are you?" and a polished smile sounded like the most ordinary customer service sentences, but under them was a daughter putting on false lashes in a hospice room while her mother breathed with a rattle behind her, afraid that letting her grief show would cost her the job. A coworker who had once smiled through her own husband's death recognized the bearing rein and loosened it.
+
+*Afterward:* The lady at Earlshall chose to strap horses' heads up until their mouths bled, so her carriage would look fashionable, and the department store's managers choose rules like "full face," "approachable energy" and mystery shoppers scoring "smiled genuinely," which force workers to perform cheer through grief or risk write-ups that can end with a lost paycheck and the rent that rides on it. Precious going to the manager, taking Lourdes's hours and naming the threat of a complaint shows one worker loosening another's rein, and ten seconds of her mother's open eyes show what the polished smile would have cost.
+
 Source: Anna Sewell, Black Beauty (1877), chapters 10, 22 and 23, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](source-texts/black-beauty.txt).

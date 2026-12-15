@@ -70,4 +70,36 @@ If you're young and the adults in your home are so busy with work, causes or the
 
 If you notice a young person like Caddy, ink-stained, worn out and alone, you can do what Esther did: be kind even when they're rude, stay when they cry, and offer to teach them something concrete, like cooking a meal, that they've never had the chance to learn.
 
+## Caddy Jellyby and Imogen, daughters of mothers who were saving the world:
+
+*An imagined conversation. Caddy Jellyby is the eldest daughter of Mrs. Jellyby in Bleak House. Mrs. Jellyby devotes every waking hour to a charity project for a far-off village in Africa, dictating letters from dawn to midnight, while her own house falls apart: the children are dirty and unfed, one falls down the stairs with his head stuck in the railings, and the dinner is half raw. Caddy, ink-stained and miserable, is kept writing letters for her mother all day. She tells the narrator, Esther, that she can't do anything except write, that she's always writing for Ma, and that if Esther could only have taught her, she might have learned something. Imogen Haddad-Pettersson is invented. She's twenty-seven and works as a veterinary technician. Her mother runs a well-known nonprofit for refugee families. When people find out who her mother is, they say "Your mom is amazing," and Imogen says, "Yeah, she's really passionate about her work."*
+
+**Caddy:** Ink. That's what I remember about my childhood. Ink on my fingers, ink on my dress, ink in my hair. Ma dictating, and me writing, letter after letter about the natives of Borrioboola-Gha and the coffee they'd grow there. And all around us, my little brothers crying, Peepy covered in bruises from falling, the cook drunk in the kitchen, nobody's stockings mended. And Ma's eyes, always looking far away, like they could see Africa but not the room.
+
+**Imogen:** Far away. Yes. My mom's eyes do that. Usually looking at a phone. "Your mom is amazing." I've heard that sentence maybe a thousand times. At her galas. At my school. On her social media, which has ninety thousand followers. People comment "you're a saint" under every post. And I say, "Yeah, she's really passionate about her work." Which is true. She is. That's the sentence. "She's really passionate about her work." Sounds proud. Sounds fine.
+
+**Caddy:** And underneath?
+
+**Imogen:** Underneath is my eighth-grade science fair. I built a working water filter out of sand and charcoal and two-liter bottles. Won first place for the district. Mom was supposed to be there. She was at a fundraiser across town. She texted me a photo of herself with a congressman, captioned "So proud of my girl!!! 🏆" and posted it, and four thousand people liked it. She wasn't there. My dad was out of town. I stood next to my water filter with my blue ribbon, and other kids' parents took pictures of them. A teacher took one of me so I'd have one.
+
+**Caddy:** Ma never came to anything of mine either. She didn't help with my wedding preparations. She hardly noticed I was getting married. She said my husband was "a dancing master" and went back to her letters.
+
+**Imogen:** That's the part that's painful to say, because who complains about a mom who helps refugees? I sound like a spoiled brat. She was literally helping families escape wars. And I'm upset she missed a science fair. I know how it sounds. So I say "she's passionate," because the real sentence makes me the villain.
+
+**Caddy:** What's the real sentence?
+
+**Imogen:** *(after a long time)* I wasn't a cause. So I didn't count. That's the real one. If I'd been a refugee kid, she'd have shown up. She'd have posted about me in a good way. She'd have known what I needed. But I was just her kid, in her house, with food and a bed. So I was fine. Everyone kept saying I was fine. I had food and shelter. What else could I need?
+
+**Caddy:** I needed someone to teach me things. To sew and cook and keep a house. To be a girl instead of a pen. That's what I told Esther. If only you could have taught me.
+
+**Imogen:** I had my grandmother. My dad's mom. Nana Ruth. Every Sunday, she'd pick me up and we'd make pierogies at her table, pinching the edges with a fork. She asked me about every single thing. My friends, the water filter, the boy I liked in seventh grade. She came to the science fair the next year. She brought a lawn chair and sat in it next to my table for four hours.
+
+**Caddy:** Is your mother still far away?
+
+**Imogen:** Last year, I finally said it. The real sentence. Not at a gala. At her kitchen table, Thanksgiving night, after everyone left. I said, "Mom, I wasn't a cause, so I didn't count. That's how it felt my whole life." And she put down her phone. Face down. Which I'd never seen her do. And she was quiet a long time. Then she said, "My mother worked two jobs, and I always swore I'd matter to more people than she did. I think I forgot to matter to you." And she cried. And I cried. And her phone buzzed on the table face down and she didn't pick it up.
+
+**What was underneath:** "She's really passionate about her work" sounded like a proud daughter's praise, but under it was a girl standing alone beside a prize-winning water filter while her mother posted "so proud of my girl" from across town, and under that was a sentence she was afraid would make her the villain: "I wasn't a cause, so I didn't count." A child who has food and shelter can still be lonely for the third need, a parent who knows her heart.
+
+*Afterward:* Mrs. Jellyby chose distant causes over the children bruised and unfed in her own house, and in Imogen's story her mother chose galas and posts with four thousand likes over her daughter's science fair, which shows how admiration from strangers can reward a parent for looking far away. Children in such homes are told they're fine because they have food and a bed, and their loneliness for the deep connection of a parent who knows their heart goes unnamed. Nana Ruth's pierogies and her lawn chair beside the science fair table show what filled the gap, and a mother turning her phone face down on Thanksgiving night shows what can happen when the real sentence is finally said.
+
 Source: Bleak House, by Charles Dickens (1853), chapter 4, quoted from the [plain-text copy in the source texts folder](source-texts/bleak-house.txt).
