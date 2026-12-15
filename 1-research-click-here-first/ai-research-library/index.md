@@ -6,6 +6,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Rather than a dozen boys](anne-of-green-gables-rather-than-a-dozen-boys.md) is a short reflection on shy Matthew Cuthbert telling Anne on the last evening of his life that he'd rather have her than a dozen boys, and on saying words like that while there's still time.
+- [My one beauty](little-women-my-one-beauty.md) is a scene among Jo March's emotions on the night she cries in secret over the hair she sold for her mother's train fare, about grieving a sacrifice you would make again.
+- [Love casts out fear](little-women-love-casts-out-fear.md) is a flowing essay on shy Beth March hugging the grieving old neighbor who gave her his dead granddaughter's piano, and on courage that moves before fear can stop it.
 - [A rusty smile](anne-of-green-gables-a-rusty-smile.md) is a story among Marilla Cuthbert's emotions on the night an orphan girl sobs "Nobody ever did want me" at her kitchen table, imagining why a lonely woman's smile, "rusty from long disuse," began to move.
 - [A bosom friend](anne-of-green-gables-a-bosom-friend.md) walks question by question through Anne Shirley asking whether she'll ever find "a really kindred spirit to whom I can confide my inmost soul," and what her plain asking teaches lonely people today.
 - [Bread and milk on Christmas morning](little-women-bread-and-milk.md) is a short note on the March sisters giving their Christmas breakfast to a freezing, starving family while keeping bread and milk for themselves, which shows giving what can be spared.
