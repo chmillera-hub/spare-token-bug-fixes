@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2925,
- "total_bytes": 379955275,
+ "file_count": 2928,
+ "total_bytes": 379974888,
  "files": [
   {
    "path": ".gitignore",
@@ -658,7 +658,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 34165,
+   "bytes": 34975,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -692,6 +692,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-as-much-soul-as-you.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-half-myself.md",
+   "title": "Half myself",
+   "bytes": 6508,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-half-myself.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-half-myself.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-i-like-to-have-you-near-me.md",
    "title": "I like to have you near me",
    "bytes": 9867,
@@ -699,6 +708,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-i-like-to-have-you-near-me.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-i-like-to-have-you-near-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-no-lightning-struck-tree.md",
+   "title": "No lightning-struck tree",
+   "bytes": 6003,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-no-lightning-struck-tree.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-no-lightning-struck-tree.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-now-let-me-do-mine.md",
@@ -726,6 +744,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-t-pig-doesnt-want-it.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-t-pig-doesnt-want-it.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-the-poor-orphan-child.md",
+   "title": "The poor orphan child",
+   "bytes": 5432,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-the-poor-orphan-child.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-the-poor-orphan-child.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-the-white-door-closed.md",
@@ -784,7 +811,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 21268,
+   "bytes": 21711,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -991,7 +1018,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 1314,
+   "bytes": 1731,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",

@@ -2,10 +2,13 @@
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, starting with Dracula and Jane Eyre.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, and Anne of Green Gables.
 
 ## Pages:
 
+- [A rusty smile](anne-of-green-gables-a-rusty-smile.md) is a story among Marilla Cuthbert's emotions on the night an orphan girl sobs "Nobody ever did want me" at her kitchen table, imagining why a lonely woman's smile, "rusty from long disuse," began to move.
+- [A bosom friend](anne-of-green-gables-a-bosom-friend.md) walks question by question through Anne Shirley asking whether she'll ever find "a really kindred spirit to whom I can confide my inmost soul," and what her plain asking teaches lonely people today.
+- [Bread and milk on Christmas morning](little-women-bread-and-milk.md) is a short note on the March sisters giving their Christmas breakfast to a freezing, starving family while keeping bread and milk for themselves, which shows giving what can be spared.
 - [No lightning-struck tree](jane-eyre-no-lightning-struck-tree.md) is a flowing essay on blinded, maimed Mr. Rochester calling himself a ruined tree and Jane answering that he is green and vigorous and others lean toward him gladly, written for people who feel their disability has made them a burden.
 - [Half myself](jane-eyre-half-myself.md) is a dialogue between two present-day friends about Jane's choice to refuse a loveless marriage that would make her "abandon half myself," for anyone tempted to trade being known for being approved.
 - [The poor orphan child](jane-eyre-the-poor-orphan-child.md) is a letter to anyone who cries at a song like the orphan ballad the nursemaid sings to ten-year-old Jane, offering something better than "don't cry."

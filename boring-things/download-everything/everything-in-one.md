@@ -2711,10 +2711,13 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, starting with Dracula and Jane Eyre.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, and Anne of Green Gables.
 
 ## Pages:
 
+- [A rusty smile](anne-of-green-gables-a-rusty-smile.md) is a story among Marilla Cuthbert's emotions on the night an orphan girl sobs "Nobody ever did want me" at her kitchen table, imagining why a lonely woman's smile, "rusty from long disuse," began to move.
+- [A bosom friend](anne-of-green-gables-a-bosom-friend.md) walks question by question through Anne Shirley asking whether she'll ever find "a really kindred spirit to whom I can confide my inmost soul," and what her plain asking teaches lonely people today.
+- [Bread and milk on Christmas morning](little-women-bread-and-milk.md) is a short note on the March sisters giving their Christmas breakfast to a freezing, starving family while keeping bread and milk for themselves, which shows giving what can be spared.
 - [No lightning-struck tree](jane-eyre-no-lightning-struck-tree.md) is a flowing essay on blinded, maimed Mr. Rochester calling himself a ruined tree and Jane answering that he is green and vigorous and others lean toward him gladly, written for people who feel their disability has made them a burden.
 - [Half myself](jane-eyre-half-myself.md) is a dialogue between two present-day friends about Jane's choice to refuse a loveless marriage that would make her "abandon half myself," for anyone tempted to trade being known for being approved.
 - [The poor orphan child](jane-eyre-the-poor-orphan-child.md) is a letter to anyone who cries at a song like the orphan ballad the nursemaid sings to ten-year-old Jane, offering something better than "don't cry."
@@ -2852,6 +2855,8 @@ This folder holds full plain-text copies of public domain books that the library
 
 - [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../doors-doors-doors-everywhere.md) and [No secrets amongst us](../no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
 - [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
+- [little-women.txt](little-women.txt) holds Louisa May Alcott's novel Little Women (1868-1869), from Project Gutenberg ebook 514, quoted by the pages whose file names begin with "little-women-".
+- [anne-of-green-gables.txt](anne-of-green-gables.txt) holds L. M. Montgomery's novel Anne of Green Gables (1908), from Project Gutenberg ebook 45, quoted by the pages whose file names begin with "anne-of-green-gables-".
 
 
 ---
