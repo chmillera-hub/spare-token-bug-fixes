@@ -36,6 +36,24 @@ Love leans close to the others. "See? She doesn't think it's silly. She thinks w
 
 Pride relaxes a little. "I'm still not sorry," Jo says aloud, and Pride nods, because that's true. Embarrassment, still blushing, adds, "Don't tell anyone." And Sadness, finally heard, can rest. "It's all over now," Jo says, and for the first time all day, it is.
 
+## Jo's letter to an advice column:
+
+Imagine Jo, who loved writing, sending this in secret: "I sold my hair to help my family, and I'm glad I did. But I cried about it in bed last night, and now I feel silly and vain. Am I a hypocrite for being sad about a choice I'd make again?"
+
+Dear Jo, you aren't a hypocrite. You're a person with more than one feeling at once, which is what every whole person is. Your gladness and your sadness aren't arguing about whether you did right. They're talking about two different things. Gladness is speaking for your love of your father. Sadness is speaking for something you lost, and it deserves a goodbye. The phrase "the vain part of me" puts a nasty name on a part of you that only wanted to grieve, and I'd gently suggest a kinder name, maybe "the part of me that loved my hair."
+
+What I envision is you letting Meg in, since she's already awake and already holding you. Here's how the next minute might go:
+
+**Jo:** "Don't tell anyone. It's only vanity."
+
+**Meg:** "I won't tell. But it isn't vanity to miss something beautiful you had. You had the loveliest hair in the family. You can be proud of what you did and sad about what it cost."
+
+**Jo:** "Both at once?"
+
+**Meg:** "Both at once. And when you want, I'll help you try the new short style, and I'll brush it every night like I used to brush the long one."
+
+That offer of a nightly brushing turns the loss into a new small ritual of touch and care between sisters, which might be the deepest thing the sacrifice could grow.
+
 ## What the scene might teach:
 
 Jo's line "I'm not sorry... I'd do it again tomorrow" and her tears for "my one beauty" are both true at once, which might be the heart of the passage. People often believe that if they chose a sacrifice freely, they have no right to grieve it. Jo shows otherwise. A person can give something away out of love and still mourn its loss, and the mourning doesn't cancel the love.

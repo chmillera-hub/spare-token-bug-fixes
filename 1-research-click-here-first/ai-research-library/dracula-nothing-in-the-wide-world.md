@@ -62,6 +62,26 @@ Many people today lose more than one person close together, or lose a person alo
 
 Men in particular are often expected to hold grief in, as Arthur did downstairs. The page on [tears that call people closer](tears-that-call-people-closer.md) explores how crying draws support, and the page on [three days to grieve](three-days-to-grieve.md) shows how little time many workplaces allow, which means many people today are holding Arthur's cry inside them at their desks.
 
+## The column Arthur might have written to:
+
+Suppose Arthur, weeks later, wrote: "My father died and then my fiancée died within days. I broke down on my friend's chest. I keep feeling there's nothing left to live for. What do I do with myself?"
+
+A columnist might answer him like this.
+
+Dear Arthur, the first thing I notice is what you did in that room. You didn't send your friend away. You pulled Jack inside, told him that Lucy loved him too, and then let him hold you. You reached for the one other person who was grieving her, which might be the wisest thing a grieving person can do. "Nothing in the wide world for me to live for" sounds to me like your loneliness speaking, since the two people whose love organized your days are both gone. It doesn't mean nothing is there. It means the things that are there haven't reached you yet.
+
+What I envision is you surrounded, not alone in a big house. Here's how a conversation with Jack might go, a few days on:
+
+**Arthur:** "Jack, I don't know how to get through the evenings."
+
+**Jack:** "Then don't get through them alone. Join me for dinner at my place tomorrow and the next night. Quincey's in town. We'll talk about her, all of it, the good and the awful."
+
+**Arthur:** "I don't want to be a burden."
+
+**Jack:** "You're not a burden. I lost her too, and I'd rather sit with you than sit alone. That's what I'm offering: dinner and my company, for as many nights as you want."
+
+That's the plan: grief shared at a table, with friends who knew the person who died, until the wide world has faces in it again. If the thought of nothing to live for ever turns into planning not to live, the help section below names where to turn and what each option might cost.
+
 ## For anyone in the same spot:
 
 - **When grief makes it feel like there's nothing left to live for:** that feeling can be spoken out loud, and 988 answers calls and texts from anyone in emotional crisis, including grief. a counselor could send emergency help if they fear for someone's life, which a caller can ask about first. Grief support groups, in person or online, exist in many areas, though not everywhere.

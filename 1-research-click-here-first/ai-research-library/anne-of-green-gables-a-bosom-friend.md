@@ -34,6 +34,22 @@ She does. When she meets Diana, the two girls clasp hands in the garden and swea
 
 Many adults today carry Anne's question silently, wondering whether they'll ever have one person to confide their inmost soul to, and the page on [men losing close friends](men-losing-close-friends.md) sits with that gap. Anne's way of asking might be the most useful part of the passage. She names exactly what she wants, a kindred spirit, an intimate friend, and asks the other person directly whether they want it too. Saying it plainly lets the right person recognize the invitation.
 
+## What if Anne had written to a column?
+
+Picture the letter: "I'm eleven and I've never had a real friend. I want someone I can tell my whole soul to. Is that too much to hope for? How do I find her?"
+
+Dear Anne, it isn't too much to hope for. It's one of the most important things a person can hope for. What you're asking for is a friend who knows your heart and lets you know hers, and that's a need, not a luxury. Your hope sounds strong to me, and your worry ("I never really supposed I would") sounds like it was learned in houses where nobody had time to listen.
+
+How to get there is something you're already good at, which is saying what you want out loud. When you meet a girl who might be the one, you could try words like these:
+
+**Anne:** "I'd like to be your friend, the deep kind, where we tell each other everything that matters. Would you want that?"
+
+**The other girl:** "I think so. I've never had a friend like that either."
+
+**Anne:** "Then let's promise to tell each other our feelings, even the sad ones, and to meet every day we can."
+
+In the novel, Anne does almost exactly this with Diana in the garden, and they swear a solemn oath to be faithful "as long as the sun and moon shall endure." If the first girl says no, the columnist's plan is to keep saying the same words to new people, because the right friend is usually found by someone who keeps asking plainly.
+
 ## And if no one answers the way Diana did?
 
 Not everyone finds their Diana on the first try, and many people live where it feels like there's no one at all. A person can keep asking plainly in more places, such as online spaces where people share deep things, and the page on [when there is nobody to call](when-there-is-nobody-to-call.md) lays out steps from total aloneness toward one listener. If a parent, landlord, or employer stands between two people who've found each other, the page on [posting a comment safely](posting-a-comment-safely.md) and similar pages show ways to keep a connection alive across distance while honoring everyone's safety.

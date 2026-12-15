@@ -43,6 +43,24 @@ What could Lucy have done to care for herself? Maybe let the wish sit a little l
 
 The men's feelings can be guessed too. Seward and Quincey might each have felt the sting of rejection, and later, when they gave their blood to save her, love may have found a shape it was allowed to take. That turn suggests that love which can't take one form often looks for another, and a person whose love has been turned down might ask what other form it could take that both people would welcome.
 
+## If Lucy had written to an advice column:
+
+Picture the letter Lucy might have sent that evening: "Three good men asked to marry me today, and I love one of them, but I care about the other two, and I hate hurting them. Why do I have to choose just one and break two hearts? Is something wrong with me for wishing I didn't have to?"
+
+Here's how a columnist might answer.
+
+Dear Lucy, nothing is wrong with you. What I hear in your wish is love that doesn't fit inside the shape the world handed you. You don't want to hurt anyone, and the rule that one woman marries one man forces you to cause two heartbreaks in a single day. Your "heresy" sounds to me less like a wish for three husbands and more like a wish to keep all three men close without anyone losing anything. One possibility is that what you're grieving is the friendship that might end along with the proposals.
+
+What I envision is you saying yes to Arthur, and saying something more than no to Jack and Quincey, so that each man leaves knowing exactly what place he has in your heart. Here's how the words might go with Quincey, who has just asked whether there's someone else:
+
+**Lucy:** "There is someone. I love Arthur, and I'm going to marry him. And I'm crying because you're so good, and I was half laughing at you a minute ago, and I'm ashamed of that."
+
+**Quincey:** "Then I'll be your friend, if you'll have me."
+
+**Lucy:** "I will have you. I mean that. I want you at my table, at my wedding, and in my life, and I'd like you to know that I'll think of you as one of my people, not as a man I turned down."
+
+That last sentence is the part most people skip, because they're afraid of giving false hope. Said plainly, though, it gives real hope of a real thing, friendship, and the novel shows the three men did stay close to Lucy and to each other for the rest of the story. Spiritually, your wish might point at something the world rarely allows: a love that widens rather than narrows, where choosing one person doesn't mean losing the others.
+
 ## For a reader living this now:
 
 - **When you have a loving thought that feels forbidden:** a person can write it down in full, as Lucy did, and share it with one person or a chatbot, to see what it means to them before deciding whether it's something they want to build.

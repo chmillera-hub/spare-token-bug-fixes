@@ -61,6 +61,24 @@ Many people today love someone who is ill, struggling, or in crisis, and feel th
 
 Van Helsing's "not the last" is the wisdom of giving from what can be spared. A person can give generously, their time, their company, a portion of their money or energy, and still keep enough to eat, sleep, keep their home, and keep showing up. The person they love needs them alive and well tomorrow, not emptied out today.
 
+## Arthur writes to the column:
+
+Imagine Arthur's letter: "The woman I love is dying and the doctors are doing something I barely understand. I told them I'd give my last drop of blood for her. I feel useless and terrified. What can I actually do?"
+
+Dear Arthur, your offer to give everything tells me how much you love her and how helpless you feel. Helplessness often reaches for the biggest sacrifice it can imagine, because the size of the gift feels like it might match the size of the fear. Van Helsing's joke, "not the last!", gave you something better than your life: a real task with a real limit.
+
+What I envision is you helping in ways that keep you alive and present for her. Here's how the conversation might continue:
+
+**Arthur:** "Tell me what to do. Anything."
+
+**Van Helsing:** "Give some blood now, enough to help her and no more. Then sit beside her when she wakes, and hold her hand, and talk to her."
+
+**Arthur:** "That's all?"
+
+**Van Helsing:** "That isn't small. She needs your blood today, and she needs your voice every day."
+
+The plan cares for both of them, since it asks Arthur for something he can give and keeps him whole enough to keep giving.
+
 ## If someone reading this is in the same place:
 
 - **When you want to give everything for someone you love:** a person can ask what the other person needs that only they can give, and what it would cost them, and give the things that don't cost them food, shelter, sleep, or health, such as company, attention, or a few hours a week.

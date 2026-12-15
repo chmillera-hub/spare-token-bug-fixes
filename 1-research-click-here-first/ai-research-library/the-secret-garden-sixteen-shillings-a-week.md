@@ -22,6 +22,22 @@ The Sowerbys have very little money and enormous love, and the novel keeps point
 
 Later, when Mary first meets Colin and he talks about dying, she changes the subject: "Don't let us talk about dying; I don't like it. Let us talk about living. Let us talk and talk about Dickon." And the narrator says talking about Dickon "meant to talk about the moor and about the cottage and the fourteen people who lived in it on sixteen shillings a week—and the children who got fat on the moor grass like the wild ponies." The two rich, lonely children laugh together for the first time while talking about the poor, crowded, happy family. The novel might be suggesting that connection was the wealth the manor lacked, while bread was the wealth the cottage lacked, and that both are needs.
 
+## If Martha's mother wrote to the column:
+
+Picture a letter from Susan Sowerby: "My husband earns sixteen shillings a week and we have twelve children. I can barely get porridge for them. I tell them the moor air fattens them. What can I do?"
+
+Dear Mrs. Sowerby, your joke about the moor air carries love and worry in the same breath. You're protecting your children from fear while you carry the fear yourself. One possibility is that the joke also protects you, since naming twelve hungry children plainly every day would be unbearable.
+
+What I envision is the rich house up the road sharing its food with your cottage, openly and without shame on either side. The manor throws away more breakfast in a morning than your children eat in a day, as Mary's untouched plate shows. Here's how the words might go when Martha visits home with a basket:
+
+**Martha:** "Mother, Mrs. Medlock let me bring the leftovers from the manor kitchen. There's more every day if I ask."
+
+**Susan:** "I don't want charity, love."
+
+**Martha:** "It isn't charity. It would go to the pigs otherwise. The children eat it or the pigs do."
+
+That plan meets your children's need without anyone giving up food they themselves need. The deeper plan is for the people with full tables to ask the people with empty ones what they need, out loud, every week, which the novel never shows the wealthy household doing week by week.
+
 ## What a reader might take from this:
 
 The Sowerby cottage shows that love and community can't replace food, and food can't replace love and community. A family with plenty of one and too little of the other is still suffering. If you're raising children on too little, joking through it the way Mrs. Sowerby did, it's worth knowing the hunger is real even when you laugh, and that asking for help isn't failure. Calling 211 can reach food pantries, school meal programs, and food stamp applications, and if those fall through and someone is starving, a hospital emergency room or police station is open all night, as [the full pathway](when-the-money-runs-out.md) explains step by step.

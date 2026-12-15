@@ -63,6 +63,24 @@ Millions of people today move to new countries, new cities, or new neighborhoods
 
 The Count's answer, control instead of connection, is a warning, and his fear is still worth honoring. People who are new somewhere can be met with the same thing he asked for, patient conversation that helps them find their footing, and people who live somewhere can choose to know the stranger next door, which is the first step to caring for them. The page on [strangers on the same street](strangers-on-the-same-street.md) explores what it takes to knock on a neighbor's door.
 
+## An advice column for the Count:
+
+Suppose the Count had written: "In my homeland I'm known and respected. I'm about to move to a great city where nobody knows me, and I'm afraid of being a stranger whom people laugh at. How do I belong there?"
+
+Dear Count, your fear is one that almost every person who moves to a new country carries. "To know not is to care not for" might be the truest line in your letter, because what you seem to dread isn't the laughter itself but the indifference behind it, being looked through. One possibility is that your wish to blend in so "no man stops if he see me" is loneliness asking to be safe before it asks to be loved.
+
+What I envision is you belonging not by being invisible, but by being known by a few people who choose to know you. Here's how it might start with your guest from England:
+
+**Count:** "Will you stay a while and correct my English, even the smallest error?"
+
+**Jonathan:** "Gladly. And you could tell me about your country in return, since I know nothing about it."
+
+**Count:** "You would want to hear about it?"
+
+**Jonathan:** "Yes. That's how I'll get to know you, and how you'll stop being a stranger to me."
+
+The plan is an exchange between equals, each teaching the other, instead of one man studying the other in secret. In the novel the Count kept Jonathan prisoner instead, which turned a chance for friendship into terror, and that choice is never excused here. The column shows the door the Count walked past.
+
 ## If someone reading this is in the same place:
 
 - **When you're new somewhere and afraid of being "no one":** a person can tell one neighbor or coworker plainly, "I'm new here and I'd like to know people," which invites them to stop being strangers. Language exchange groups, libraries, and community centers often host free conversation hours, though many towns have none, as [when there is nobody to call](when-there-is-nobody-to-call.md#if-nothing-like-this-exists-for-miles) notes.
