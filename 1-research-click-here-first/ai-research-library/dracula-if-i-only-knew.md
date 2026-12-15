@@ -67,6 +67,20 @@ The people beside them matter enormously. Mina's choice not to interrogate Jonat
 - **"He was just imagining things":** someone might use Jonathan's doubt to dismiss people who report frightening memories. The truth underneath is that the Count was real, and the novel shows that believing Jonathan is what healed him.
 - **"Never ask a frightened person anything":** a critic might read Mina's silence as a rule to avoid the subject forever. A better reading is that Mina stayed silent only in the moment of terror, and soon after she read his journal and learned the whole truth so she could help him.
 
+## Sherlock Holmes on a Piccadilly bench:
+
+London in the 1890s was crowded with people carrying invisible weight: soldiers home from wars in Afghanistan and Africa, sailors back from long voyages, clerks who'd seen terrible things in the colonies. Doctors of the time had names like "soldier's heart" and "nervous exhaustion" for the shaking and the staring and the sudden terror on a crowded street. Today many people call such moments flashbacks: the mind dropping someone back inside the worst place they've ever been while their feet stand on an ordinary sidewalk.
+
+That's what Mina saw on Piccadilly. Her husband's hand clamped on her arm until it hurt. His eyes locked on a tall thin man with a pointed beard. And a whispered prayer: *if I only knew.*
+
+**Sherlock Holmes answers the quote (imagined).** Holmes is the consulting detective from the stories that began in 1887, a thin, restless Londoner who reads strangers' whole lives from a frayed cuff or a tan line, and whose closest friend, Dr. Watson, came home from the war in Afghanistan with a wound and a haunted look.
+
+"Observe. The young man's grip tightened on the lady's arm before he spoke: fear reached his hand before it reached his tongue. His pallor, his fixed stare, the repetition of 'if I only knew': this is not a man seeing a stranger. This is a man seeing a memory walk across the street in daylight. I would have followed the bearded gentleman. I would have deduced a great deal. And I would have been wrong to leave the young man on the pavement while I did it. The lady's method is superior to mine. She asked him nothing. She found him a bench in the shade. She let him sleep. Watson, when he first came back from the war, needed precisely that, and I gave him violin music at three in the morning instead. I have since revised my methods."
+
+**Mina, in her journal, choosing silence (paraphrased from the novel):** She decided not to ask him anything, for fear of stirring the very memory that was tearing at him. She led him into Green Park, sat him down, and twenty minutes later he woke on her shoulder and seemed to have forgotten the whole thing.
+
+There are times for questions and there are times for a shady bench. Mina read which one this was in a heartbeat. She didn't solve the mystery on that pavement. She held the man who had lived it, and let his mind rest against her before asking it to remember anything at all.
+
 ## Source:
 
 - Bram Stoker, Dracula (1897), chapter 13, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)

@@ -39,11 +39,11 @@ Van Helsing might be feeling fear, fierce protectiveness, and deep sorrow. One p
 
 ## The inner family:
 
-Imagine Lucy's emotions in the dim sickroom, gathered around a bed where two Lucys seem to be lying. One is pale and smiling with sharp teeth, calling Arthur's name in a strange voice. The other is barely visible beneath her, thin and tired. Love kneels beside the second Lucy, holding her face. "Wake up. Wake up. Come back. Just for a moment." Fear stands frozen at the foot of the bed, watching Arthur lean in. Guilt is screaming silently. Then the old professor pulls Arthur back, and Love feels the first Lucy's grip loosen. "Now," Love whispers. "Now, while she's quiet." The true Lucy opens her eyes. Gratitude, who has barely spoken all illness, guides her hand toward the old man's. Love gives her the words. Tiredness waits gently at the head of the bed, holding a blanket, ready to cover her once she's said what she needs to say.
+Imagine Lucy's emotions in the dim sickroom, gathered around a bed where two Lucys seem to be lying. One is pale and smiling with sharp teeth, calling Arthur's name in a strange voice. The other is barely visible beneath her, thin and tired. Love kneels beside the second Lucy, holding her face. "Wake up. Wake up. Return to me. Just for a moment." Fear stands frozen at the foot of the bed, watching Arthur lean in. Guilt is screaming silently. Then the old professor pulls Arthur back, and Love feels the first Lucy's grip loosen. "Now," Love whispers. "Now, while she's quiet." The true Lucy opens her eyes. Gratitude, who has barely spoken all illness, guides her hand toward the old man's. Love gives her the words. Tiredness waits gently at the head of the bed, holding a blanket, ready to cover her once she's said what she needs to say.
 
 ## Connections across the story:
 
-This scene sets up the novel's most painful chapters. After her death, Lucy rises as a vampire, and Arthur must later face what she's become. Van Helsing keeps his promise to "guard him," leading Arthur through the grief and terror of what follows, and Lucy's plea "give me peace" is what the friends finally believe they're giving her when they release her soul. The novel insists that the being in the tomb isn't truly Lucy, and that the gentle woman who kissed Van Helsing's hand is who she really was.
+This scene sets up the novel's most painful chapters. After her death, Lucy rises as a vampire, and Arthur must later face what she's turned into. Van Helsing keeps his promise to "guard him," leading Arthur through the grief and terror of what follows, and Lucy's plea "give me peace" is what the friends finally believe they're giving her when they release her soul. The novel insists that the being in the tomb isn't truly Lucy, and that the gentle woman who kissed Van Helsing's hand is who she really was.
 
 The scene also echoes Mina's later struggle. Like Lucy, Mina is bitten and slowly pulled toward the Count, and like Lucy, she uses her clearest moments to ask her friends to protect the people she loves from her. Both women, in the moments when they're most themselves, think first of others.
 
@@ -53,7 +53,7 @@ The kiss on the hand ties back to the very first chapter too, when the innkeeper
 
 Nothing below happens in the story itself, offered freely to any writer who wants it.
 
-Suppose that in this last clear moment, Lucy has the strength for one more sentence, and she uses it not for herself but to tell Arthur what's happening. "Arthur, something has been changing me. That wasn't my voice. The professor knows. Trust him, and don't be angry with him. Be angry with what did this, never with me, never with him." Arthur, who had been hurt and confused at being pulled away, takes her hand and promises. After her death, when Van Helsing explains the terrible truth about what she might become, Arthur doesn't fight him or refuse to believe, because Lucy already told him. He grieves fully, and he never once doubts that the woman he loved was gentle and good. When the time comes to face what rises in the tomb, he says, "That isn't her. She told me so herself."
+Suppose that in this last clear moment, Lucy has the strength for one more sentence, and she uses it not for herself but to tell Arthur what's happening. "Arthur, something has been changing me. That wasn't my voice. The professor knows. Trust him, and don't be angry with him. Be angry with what did this, never with me, never with him." Arthur, who had been hurt and confused at being pulled away, takes her hand and promises. After her death, when Van Helsing explains the terrible truth about what she might turn into, Arthur doesn't fight him or refuse to believe, because Lucy already told him. He grieves fully, and he never once doubts that the woman he loved was gentle and good. When the time arrives to face what rises in the tomb, he says, "That isn't her. She told me so herself."
 
 **Why this continuation:** Lucy's plea carries love and guilt, wanting Arthur protected and wanting him to understand, so this version lets her give him the understanding the novel withholds for chapters. In the novel, Arthur fights Van Helsing's explanation for a long time, which adds pain to his grief, and this version spares him that. It shows how a few clear words from someone who is suffering can protect the people who love them from years of confusion and anger.
 
@@ -73,6 +73,20 @@ Families today often struggle to hold both truths, that the person they love is 
 
 - **"People who change in illness were never who you thought":** a critic might read the changed Lucy as her true self. The reply is that the novel insists the gentle woman who kissed Van Helsing's hand was the real Lucy, and the changed self was something done to her.
 - **"Physical force is the answer to danger":** a critic might read Van Helsing pulling Arthur back as approval of force. A fuller answer is that he moved Arthur only out of reach, harmed no one, and then let Arthur kiss her forehead, which shows protection that keeps everyone's dignity.
+
+## Horatio, keeper of last requests:
+
+Every age has its deathbed asks. In the old epic of Troy, a dying hero begs even the enemy who struck him to return his body to his parents. In countless war films, a soldier presses a letter into a buddy's hand: *get this to her.* A grandmother on a hospital bed whispers to her eldest grandchild, "Look after your grandpa, he can't cook." The ask is almost never for the dying person. It's for whoever they're leaving behind, and it's handed to the one person they trust to carry it.
+
+Lucy's ask has two halves bolted together: *guard him* and *give me peace*. As best a reader can guess, she couldn't have the second without the first. She'd felt the changed thing inside her reach for Arthur's lips; she'd felt Van Helsing pull him back. Her peace now depended on knowing that someone strong would stand between the man she loved and what she was turning into.
+
+**Horatio answers Lucy (imagined).** Horatio is Prince Hamlet's loyal, level-headed friend in Shakespeare's tragedy, the scholar who believes in ghosts only once he sees one, and the man Hamlet, dying, begs to stay alive and tell his story truly to the world.
+
+"Lady, I know that weight. My friend died in my arms asking me not to follow him, to stay and tell the world who he truly was, so his name wouldn't be twisted by those who didn't understand. I'd have drunk the poison with him, gladly, to end the grief. He wouldn't let me. That's what a last request does: it keeps the one who's left alive, by giving them a task. You've given this old professor a task. Guard him. He'll do it every day for the rest of his life, and some part of you will be standing behind him while he does."
+
+**Arthur, years later, telling Quincey's namesake about that night (imagined):** "I wanted to kiss her goodbye. The professor pulled me back with such force I nearly shoved him away. Then she kissed his hand, not mine, and called him my friend. I was jealous for half a breath. Then I understood she'd chosen me after all. She'd chosen to keep me safe over getting what she wanted."
+
+The deepest love in this scene doesn't look like a kiss. It looks like a dying woman handing her beloved into another man's keeping, and asking for peace only after he's safe.
 
 ## Source:
 

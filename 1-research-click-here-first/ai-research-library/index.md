@@ -6,6 +6,8 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [As long as the sun and moon shall endure](anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md): Anne and Diana's vow over an imaginary stream, beside Norse foster-brothers, pinky swears and friendship bracelets, with Tom Sawyer, Huck Finn and Mrs. Barry chiming in.
+- [I did not then know how happy I was](andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md): Andersen's Fir Tree telling his one story to the attic mice until the rats demand larder stories, answered by Scheherazade and Eeyore, with mono no aware and the thinning room.
 - [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle.
 - [Where heroes could fitly feast](the-wind-in-the-willows-where-heroes-could-fitly-feast.md): the Badger's living, grinning kitchen in The Wind in the Willows, set beside mead-halls, Harvest Home, hygge and cozy video games, with the lost hedgehogs who knocked "as everyone knows."
 - [Is this not love?](the-story-of-my-life-is-this-not-love.md): Helen Keller's guesses at what love means, laid out as a guessing game (the violets, the sun, the clouds before the sun) until she feels invisible lines between her spirit and others'.

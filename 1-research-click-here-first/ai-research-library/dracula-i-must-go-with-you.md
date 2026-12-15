@@ -50,7 +50,7 @@ The book never goes here, imagining another way things might have gone.
 
 Suppose the men agree, and on the long train ride east, Mina asks them for one more thing. "Each morning, before I'm hypnotized, I'd like each of you to tell me one thing you're afraid of. And I'll tell you mine. If he's going to try to get into my mind, I want my mind full of all of you." The men are awkward at first, but over the days of the journey, they each begin to confess fears they'd never said aloud, Arthur that he'll never love again, Seward that he chose the wrong work, Quincey that he'll die far from home, Van Helsing that he's too old for this. By the time they reach the mountains, the group isn't just allies against a monster. They know each other's hearts.
 
-**Why this continuation:** Mina's request in the quote comes from loneliness and fear wanting to be surrounded, and from love for the whole group, so this version deepens the togetherness she asked for into a daily practice of being known. It also offers a pro-human answer to her fear of losing her mind to the Count, filling it instead with the people she loves. Many people today facing illness, crisis, or a frightening journey could borrow that morning practice with the people around them.
+**Why this continuation:** Mina's request in the quote grows from loneliness and fear wanting to be surrounded, and from love for the whole group, so this version deepens the togetherness she asked for into a daily practice of being known. It also offers a pro-human answer to her fear of losing her mind to the Count, filling it instead with the people she loves. Many people today facing illness, crisis, or a frightening journey could borrow that morning practice with the people around them.
 
 ## The moment in present-day life:
 
@@ -67,7 +67,21 @@ Her phrasing is worth borrowing because it isn't a plea. She doesn't ask whether
 ## Misreadings to watch for:
 
 - **"Vulnerable people should stay home where it's safe":** a critic might side with the plan to leave Mina behind. A better reading is that leaving her behind once already left her alone and harmed, and her inclusion is what kept her safe and guided the group.
-- **"Insisting means you don't trust the people helping you":** someone could read Mina's firmness as distrust. The reply is that she says they'll be safer too, and her request comes from trusting them to keep her close and watch over her.
+- **"Insisting means you don't trust the people helping you":** someone could read Mina's firmness as distrust. The reply is that she says they'll be safer too, and her request grows from trusting them to keep her close and watch over her.
+
+## The girl who took her father's place, and a wife who wouldn't stay behind:
+
+An old Chinese folk ballad, sung for something like fifteen hundred years, tells of Mulan, a girl who hears the army's call-up list read out with her aging father's name on it. She sighs at her loom, buys a horse, a saddle, a bridle and a whip in four different markets, and rides off in his place. Twelve years later she returns home, puts her own clothes back on, and her comrades are astonished they never knew. The ballad ends with a riddle: when two rabbits run side by side, who can tell which one is which?
+
+Mina's line has that same quiet steel. The men had decided to leave her safely behind while they hunted the Count, partly to protect her, partly because the Count's bond with her might let him spy through her mind. She doesn't storm or plead. She says it "quite simply": *I must go with you.* And then she adds the part that turns protection inside out: *I am safer with you, and you shall be safer, too.*
+
+**Mulan answers Mina (imagined).** In the old ballad, Mulan is practical and quiet, a weaver who thinks before she sighs and buys her horse before anyone can argue.
+
+"They'll tell you it's for your safety. They told me nothing at all, they just read my father's name. Sister, here's what I learned in twelve years of marching: the place they call safe is often only the place where they can't see you being afraid. You know things they don't. You can feel where he is. Ride with them. Not behind them. Beside them, like two rabbits running, so no one can say which of you is protecting which."
+
+**Jonathan, writing that night in his journal (imagined, beyond what the novel shows):** "I wanted to lock her in the safest room in England. She looked at me and I saw that the safest room in England would be a cell for her, alone with him whispering in her head while we were three hundred miles away. She isn't asking to be brave. She's asking not to be alone."
+
+That last line is the hidden core. People often call it protection when they leave someone behind, and the person left behind often feels it as abandonment with a lock on the door. Mina knew the difference, and she named it in two plain sentences.
 
 ## Source:
 

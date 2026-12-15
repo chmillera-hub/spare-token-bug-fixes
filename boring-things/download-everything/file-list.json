@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3262,
- "total_bytes": 413511525,
+ "file_count": 3264,
+ "total_bytes": 413543003,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 38964,
+   "bytes": 39563,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -793,7 +793,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-gifts-on-the-coach.md",
    "title": "Gifts on the coach",
-   "bytes": 10198,
+   "bytes": 12552,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-gifts-on-the-coach.md",
@@ -802,7 +802,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-guard-him-and-give-me-peace.md",
    "title": "Guard him, and give me peace",
-   "bytes": 10940,
+   "bytes": 13208,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-guard-him-and-give-me-peace.md",
@@ -811,7 +811,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-i-must-go-with-you.md",
    "title": "I must go with you",
-   "bytes": 9791,
+   "bytes": 12002,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-i-must-go-with-you.md",
@@ -820,7 +820,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-if-i-only-knew.md",
    "title": "If I only knew",
-   "bytes": 10293,
+   "bytes": 12706,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-if-i-only-knew.md",
@@ -829,7 +829,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-is-there-anybody-there.md",
    "title": "Is there anybody there?",
-   "bytes": 10924,
+   "bytes": 13225,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-is-there-anybody-there.md",
@@ -838,7 +838,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-making-light-of-it.md",
    "title": "Making light of it",
-   "bytes": 7940,
+   "bytes": 10348,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-making-light-of-it.md",
@@ -1648,7 +1648,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 109266,
+   "bytes": 109828,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2188,7 +2188,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 48081,
+   "bytes": 48750,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3572,6 +3572,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-four-million-the-gift-of-the-magi.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-feel-quite-warm-now.md",
+   "title": "I feel quite warm now",
+   "bytes": 7334,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-feel-quite-warm-now.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-feel-quite-warm-now.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-the-devoted-friend.md",
    "title": "When people are in trouble they should be left alone",
    "bytes": 7625,
@@ -3966,6 +3975,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-weve-nothing-to-give-them.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-weve-nothing-to-give-them.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-wind-in-the-willows-where-heroes-could-fitly-feast.md",
+   "title": "Where heroes could fitly feast",
+   "bytes": 8359,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-where-heroes-could-fitly-feast.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-wind-in-the-willows-where-heroes-could-fitly-feast.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-wind-in-the-willows-you-wouldnt-turn-back.md",

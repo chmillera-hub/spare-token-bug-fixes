@@ -54,6 +54,20 @@ What could Mr. Swales have done to care for himself sooner? Perhaps tell one per
 - **"Old people who joke are fine":** a critic might read the joking as proof that older people don't need company. The fuller picture is that Mr. Swales said plainly the jokes were how he cheered up his own heart, which means he needed someone and finally found one.
 - **"Don't take an old man's words seriously":** a reader could brush off Mr. Swales as a rambling eccentric. The answer is that his last real conversation was one of the clearest and most loving in the novel, and Mina was right to listen.
 
+## The gravedigger, the calaveras and Mr. Swales:
+
+On the Day of the Dead in Mexico, newspapers print *calaveras literarias*, short rhyming poems in which Death herself, a grinning skeleton lady in a fancy hat, arrives to collect politicians, neighbors and celebrities, and teases each one on the way out. Families picnic on graves, build altars with marigolds and sugar skulls, and set out the favorite foods of the ones they've lost. The jokes don't mean death is small. They mean people would rather look at it laughing than look away.
+
+Mr. Swales is an old Yorkshire sailor living by that same instinct, without the marigolds. For weeks he'd sat on the churchyard bench at Whitby mocking the gravestones, saying half of them were lies because the sailors they named had drowned and never made it home. Then one evening he lets the joke drop and tells Mina the truth underneath it: he's been making light of death to cheer up his own heart, and he isn't afraid of dying, he just doesn't want to die if he can help it.
+
+**The gravedigger from Hamlet answers Mr. Swales (imagined).** In Shakespeare's tragedy, the gravedigger is a cheerful, sharp-tongued laborer who sings while he shovels, tosses up old skulls, trades riddles with a prince, and has been digging graves since the day Hamlet was born.
+
+"Ah, a brother of the spade and the sea! You and I, sir, we've made our living beside the dead, and you learn to talk cheeky to your neighbor or you'd never sleep. I sang over every grave I dug. Folk thought me heartless. It was the opposite. If I didn't sing, I'd have wept into every one, and a man can't dig while he's weeping. But you did the brave thing, old salt. You took the joke off and told the young lady you're afraid. I never told anybody. I just kept singing."
+
+**Mina, holding his hand (from the novel, in brief):** She took his wrinkled old hand in hers and asked him to speak fully, and he left it there while he talked. When she began crying, he told her not to grieve.
+
+Humor around death is a lantern people carry into the dark, and it helps. But the lantern can hide the face of the person carrying it. What Mr. Swales needed, after weeks of jokes, was one person who'd sit still, take his hand, and let him put the lantern down for a minute. Mina did. A few days later he was found on that same bench, and the last person he'd told the truth to was a young woman who had listened.
+
 ## Source:
 
 - Bram Stoker, Dracula (1897), chapter 6, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)

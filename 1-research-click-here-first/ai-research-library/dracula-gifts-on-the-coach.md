@@ -55,7 +55,7 @@ Suppose one passenger, a young schoolteacher who speaks a little German, decides
 
 People today traveling far from home, or moving into a situation others can tell is risky, sometimes receive the same kind of urgent, wordless care from strangers, a bus driver who says "be careful out there," a shopkeeper who presses a phone number into a hand, a neighbor who watches from the window. The care can feel strange or even insulting to the person receiving it, and it often carries knowledge they don't have.
 
-The scene also shows what happens when care stops at a gift. The passengers couldn't think of anything beyond blessings, and Jonathan still disappeared into the castle. People today who notice someone heading into danger can go one step further than the passengers did, offering a way to stay in touch, or a promise to check in. The page on [strangers on the same street](strangers-on-the-same-street.md) explores how strangers become people who watch out for each other.
+The scene also shows what happens when care stops at a gift. The passengers couldn't think of anything beyond blessings, and Jonathan still disappeared into the castle. People today who notice someone heading into danger can go one step further than the passengers did, offering a way to stay in touch, or a promise to check in. The page on [strangers on the same street](strangers-on-the-same-street.md) explores how strangers turn into people who watch out for each other.
 
 ## If someone reading this is in the same place:
 
@@ -67,6 +67,20 @@ The scene also shows what happens when care stops at a gift. The passengers coul
 
 - **"Superstitious people are foolish":** someone might read the gifts as quaint nonsense. A fuller answer is that the passengers were right about the danger, and the novel shows their protections helping later.
 - **"Strangers' warnings should be ignored":** someone could read Jonathan's journey as proof that travelers should push on regardless. A better reading is that Jonathan's refusal to take the warnings seriously led him into weeks as a prisoner, so the passengers' fear was information he needed.
+
+## A kiss on the forehead from Oz, and a charm from a temple gate:
+
+Gift-giving to a traveler heading into danger is one of the oldest stories humans tell. In Japan, shrines sell small embroidered pouches called *omamori*, protective charms that people tuck into backpacks and car mirrors and press into the hands of friends leaving on long trips. Mexican grandmothers pin a little saint's medal inside a grandchild's coat before a bus ride north. Sailors' families once sewed a lock of hair into a pocket. None of these charms stop a storm. All of them say the same thing: *I can't go with you, so let some of me go along.*
+
+The coach passengers did exactly that. Odd and varied gifts, which Jonathan never lists: strangers emptying their pockets into the lap of a young Englishman they'd known for an hour, because they knew where the road led and he didn't.
+
+**Dorothy Gale answers the passengers (imagined).** Dorothy is the Kansas farm girl from the 1900 novel The Wonderful Wizard of Oz, blown by a cyclone into a strange land, plain-spoken and stubborn and kind. Early in her journey, the Good Witch of the North kisses her on the forehead, leaving a shining mark that no one in Oz dares to harm.
+
+"I didn't know what it meant at first either. A lady I'd just met kissed my forehead and told me nobody would hurt me, and I thought she was just being sweet. Then the Winged Monkeys came, and they saw the mark and set me down gentle as anything. So, Jonathan, you hold onto those funny gifts. The folks in that coach looked at you the way Aunt Em looked at me when the sky turned green. That's not superstition. That's love that doesn't know what else to do with its hands."
+
+**One of the coach passengers, that night, back home in her village (imagined):** "He wrote things in a little book the whole time. He smiled at us like we were quaint. I gave him my garlic anyway. You don't stop loving a fool just because he's polite about not believing you."
+
+What the passengers knew in their bones, and what Jonathan's notebook couldn't hold, is that a gift can be a prayer with weight to it. Jonathan was in a coach full of people who couldn't stop him, couldn't explain, and couldn't bear to send him up that pass empty-handed. Every odd little gift in his lap was a stranger saying, *you matter to me more than our hour together should allow.*
 
 ## Source:
 

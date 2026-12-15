@@ -30,7 +30,7 @@ The book leaves most of these feelings unspoken, which makes every line here a p
 
 Lucy might be living in fear and tiredness locked in a cruel battle. Her fear wants her awake and watching, her tiredness pulls her toward sleep, and the conflict between them might be its own kind of torment. Her loneliness might peak at the door, when the empty hallway answers her call with silence. One possibility is that she feels betrayed in a quiet way, since she was promised someone would be in the next room, and nobody is.
 
-If the thoughts of Lucy at her door could be overheard, they might sound like this: *"Dr. Seward said he'd be here. Someone said someone would be here. Hello? Anyone? Nothing. Mother's asleep, and her heart. I can't frighten her. Close the door. Go back to bed. Don't sleep. Don't sleep. Please, God, let someone come."* Her love for her mother wins against her fear when she chooses not to wake her, which might be the most selfless moment in a night full of terror.
+If the thoughts of Lucy at her door could be overheard, they might sound like this: *"Dr. Seward said he'd be here. Someone said someone would be here. Hello? Anyone? Nothing. Mother's asleep, and her heart. I can't frighten her. Close the door. Go back to bed. Don't sleep. Don't sleep. Please, God, let someone be there."* Her love for her mother wins against her fear when she chooses not to wake her, which might be the most selfless moment in a night full of terror.
 
 Her later decision to write everything down "so that no one may by any chance get into trouble through me" might be guilt and love working together. One possibility is that even as she believes she's dying, she worries the servants or doctors will be blamed, and she uses her last strength to protect them.
 
@@ -38,7 +38,7 @@ Mrs. Westenra, looking in on her daughter, might be feeling the same uneasy pull
 
 ## The inner family:
 
-Imagine Lucy's emotions in her bedroom in the dark. Tiredness is lying across the foot of the bed, her eyelids drooping. "Just a few minutes. Just close your eyes." Fear is standing at the window, watching the shape that keeps flapping against the glass. "Not a chance. Stay awake. Stay awake." Loneliness is at the door with her hand on the knob. "Let's call out. Somebody was promised. Somebody's supposed to be here." She opens the door and calls into the dark hallway. The silence that comes back is so complete that Loneliness flinches. Love touches her shoulder. "Mother's down the hall. We could wake her." Fear whispers, "Her heart." Guilt says quietly, "We can't be the one to frighten her." So Loneliness closes the door, slowly, and sits down on the edge of the bed with Tiredness and Fear, the three of them waiting together for a dawn that feels very far away.
+Imagine Lucy's emotions in her bedroom in the dark. Tiredness is lying across the foot of the bed, her eyelids drooping. "Just a few minutes. Just close your eyes." Fear is standing at the window, watching the shape that keeps flapping against the glass. "Not a chance. Stay awake. Stay awake." Loneliness is at the door with her hand on the knob. "Let's call out. Somebody was promised. Somebody's supposed to be here." She opens the door and calls into the dark hallway. The silence that answers is so complete that Loneliness flinches. Love touches her shoulder. "Mother's down the hall. We could wake her." Fear whispers, "Her heart." Guilt says quietly, "We can't be the one to frighten her." So Loneliness closes the door, slowly, and sits down on the edge of the bed with Tiredness and Fear, the three of them waiting together for a dawn that feels very far away.
 
 ## Echoes elsewhere in the book:
 
@@ -73,6 +73,20 @@ The scene also shows the hidden danger of promised help that isn't there. People
 
 - **"She should have woken her mother":** a critic might blame Lucy for staying silent. The truth underneath is that Lucy was protecting her mother's weak heart out of love, and the people who promised to be next door were the ones who weren't there.
 - **"Nobody can help at night anyway":** someone could read the silence as proof that calling out is useless. The reply is that her mother did arrive soon after, and many lines and people answer at night today, so calling out is still worth doing.
+
+## Echo answers the hallway:
+
+In 1912 an English poet published a poem called "The Listeners," in which a lone traveler rides through moonlight to an empty house, knocks on the door, and calls into the silence, "Is there anybody there?" Nobody answers. Only a crowd of phantom listeners stand on the dark stair, hearing him and saying nothing, until he rides away. Lucy's question in her hidden note uses those same five words, written fifteen years earlier, by a frightened girl in a nightgown calling into a dark hallway in her mother's house.
+
+Today the same five words live in a thousand quieter forms: the 3 a.m. message to a group chat that stays on "delivered," the post with zero replies, the late-night call-in radio host who picks up line four and says, "You're on the air, I'm listening," and the caller exhales like they've been holding their breath for years.
+
+**Echo answers Lucy (imagined).** Echo, in old Greek myth, was a mountain nymph cursed by a jealous goddess so that she could never speak first, only repeat the last words of anyone who spoke to her. She fell in love with a young man who never looked away from his own reflection, and she faded until only her voice remained among the rocks.
+
+"*There*... *there*... I would have answered you, if those had been your last words. I live in empty halls and canyons. Every night someone calls 'Is there anybody there?' and all I'm allowed to give them is their own voice back, thinner. I know what that does to a heart. It's worse than silence, because it sounds like company and isn't. Child, I'm sorry. I would have said your name first if the gods had let me."
+
+**Lucy's mother, listening from her own bed before she rose to check (imagined):** "I heard her door. I heard her ask if anyone was there. I lay still, thinking she'd fall back asleep and I mustn't fuss, with my heart the way it is. Then I couldn't bear it, and I went to her. I wish I'd gone the first time."
+
+Lucy closed her door again because she was afraid of waking her mother. She guarded her mother's frail heart with her own fear. That's the tender knot in this line: a young woman so careful not to burden anyone that she let her question echo unanswered in the dark, then wrote it down afterward in a note hidden in her dress, so no one would be blamed.
 
 ## Source:
 
