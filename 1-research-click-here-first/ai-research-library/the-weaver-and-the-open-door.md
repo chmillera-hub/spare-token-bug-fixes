@@ -1,5 +1,7 @@
 # The weaver and the open door
 
+**Emotional energy:** Welcoming and redemptive, a lonely man opening his door and his heart.
+
 ## The story in one breath:
 
 Silas Marner is a linen weaver in a tight religious community until his closest friend frames him for stealing the chapel's money, the congregation draws lots to decide his guilt, the lots say guilty, and the woman he was going to marry leaves him and marries the friend. Silas walks away from everyone he knew and settles in the village of Raveloe, where he weaves at his loom for fifteen years, speaks to almost nobody, and counts the gold coins he saves each night as the only companions he has. A young man from the wealthy family in the village steals the gold, and in his grief Silas stumbles into the village inn to beg for help, which is the first time the villagers really see him. On New Year's Eve, a golden-haired toddler whose mother has died in the snow nearby wanders through his open door to his hearth, and Silas raises her as his daughter, Eppie, with the help of a kind neighbor named Dolly Winthrop, until the whole village has woven itself around the two of them.

@@ -1,5 +1,7 @@
 # I am half agony, half hope
 
+**Emotional energy:** Trembling and hopeful, finally confessing a love held for years.
+
 In Jane Austen's Persuasion (1817), Anne Elliot, at nineteen, fell deeply in love with a young naval officer, Frederick Wentworth, and agreed to marry him. But he had no fortune and no connections, and Anne's family, proud of their rank, disapproved. Her godmother and closest adviser, Lady Russell, persuaded her that the engagement was imprudent and would harm him, and Anne broke it off. Wentworth left, hurt and angry.
 
 Eight and a half years later, Anne is twenty-seven, unmarried, overlooked by her vain father and sisters, quietly grieving what she gave up. Wentworth returns, now a wealthy captain, and seems cold to her. They move in the same circles for months without speaking of the past.

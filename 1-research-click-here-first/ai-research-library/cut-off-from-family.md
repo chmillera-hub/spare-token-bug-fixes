@@ -1,5 +1,7 @@
 # Cut off from family
 
+**Emotional energy:** Grieving and estranged, the loneliness of losing family while they're still alive.
+
 ## What the survey found in one breath:
 
 The first large national survey on family estrangement, of about 1340 American adults, found that 27 percent had cut off contact with a relative, which works out to tens of millions of people, and most said the rift upset them. Among those estranged, about 24 percent were estranged from a parent, 14 percent from a child, and 30 percent from a sibling.

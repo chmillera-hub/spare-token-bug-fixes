@@ -1,5 +1,7 @@
 # I am your spaniel
 
+**Emotional energy:** Humiliated longing, begging for love from someone who keeps pushing you away.
+
 In Shakespeare's A Midsummer Night's Dream (about 1595), Helena loves Demetrius. He once loved her back, then switched his affection to her best friend Hermia. Hermia loves someone else and runs away with him into the woods outside Athens. Demetrius chases after them, and Helena follows Demetrius, though he's told her plainly he doesn't love her and wants her gone. In the moonlit forest, he turns on her:
 
 > DEMETRIUS. Do I entice you? Do I speak you fair?

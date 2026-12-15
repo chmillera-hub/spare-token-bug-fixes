@@ -1,5 +1,7 @@
 # Tired with all these
 
+**Emotional energy:** Weary of injustice, carrying the world's wrongs and holding on for love.
+
 Sonnet 66, from Shakespeare's sonnets (published 1609), is a list of everything wrong with the world, spoken by someone so weary of it that they want to leave it, and then, in the last line, the one reason they stay:
 
 > Tired with all these, for restful death I cry:

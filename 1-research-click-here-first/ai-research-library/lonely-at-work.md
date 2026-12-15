@@ -1,5 +1,7 @@
 # Lonely at work
 
+**Emotional energy:** Surrounded and alone, spending all day around people without being known.
+
 ## What the survey found in one breath:
 
 A 2024 global workplace survey found that about one in five employees felt lonely a lot of the previous day, with fully remote workers reporting loneliness at 25 percent compared with 16 percent for workers fully on site. Employees who said their opinions counted were 39 percent less likely to be lonely, while working people overall were less lonely than people without jobs.

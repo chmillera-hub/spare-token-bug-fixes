@@ -1,5 +1,7 @@
 # Thou and I am one
 
+**Emotional energy:** Loyal and loving, two friends refusing to be separated by banishment.
+
 In Shakespeare's As You Like It (about 1599), Rosalind and her cousin Celia have grown up together at the court of Celia's father, Duke Frederick, who seized the throne from Rosalind's father and banished him to the forest. Rosalind was allowed to stay only because Celia loved her so much. Now, suddenly, Duke Frederick banishes Rosalind too, on pain of death, with no reason except his suspicion and his dislike of her popularity.
 
 Celia pleads with her father, and he tells her she's a fool, that Rosalind makes Celia look worse by comparison, and that Celia will shine brighter once her cousin is gone. Celia refuses to accept it. When they're alone, Rosalind is in despair. Celia tells her she isn't going alone:

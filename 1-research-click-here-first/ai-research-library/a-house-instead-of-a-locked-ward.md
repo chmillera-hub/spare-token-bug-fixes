@@ -1,5 +1,7 @@
 # A house instead of a locked ward
 
+**Emotional energy:** Gentle and dignified, choosing a home with a door you can open over a locked room for people in crisis.
+
 ## What the studies found in one breath:
 
 Peer respites are voluntary, homelike houses where trained staff who have lived through their own mental health crises offer round-the-clock support, unlike locked hospital units. A New York study found that people who used peer-staffed crisis respites had 2.9 fewer hospitalizations and about 2138 dollars lower Medicaid costs per month enrolled than expected over the following year, and a California study found respite users were less likely to need inpatient or emergency services.

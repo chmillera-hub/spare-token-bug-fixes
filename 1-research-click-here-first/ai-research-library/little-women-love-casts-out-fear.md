@@ -1,5 +1,7 @@
 # Love casts out fear
 
+**Emotional energy:** Tender and reassuring, love that quiets a frightened heart.
+
 Beth March is the shyest of the four sisters in Louisa May Alcott's Little Women (1868), so shy she was taken out of school because it frightened her too much. Next door lives old Mr. James Laurence, a gruff, wealthy man whose granddaughter died young, and whose house holds a grand piano nobody plays. Beth loves music and has only an old, out-of-tune piano at home. Mr. Laurence quietly invites her to play his whenever she likes, and later sends her a small cabinet piano of her own, the one his granddaughter used to play, with a note signed "Your humble servant." Beth, who is terrified of him, does something nobody in her family expects:
 
 > "...she didn't finish, for he looked so friendly that she forgot her speech and, only remembering that he had lost the little girl he loved, she put both arms round his neck and kissed him. If the roof of the house had suddenly flown off, the old gentleman wouldn't have been more astonished. But he liked it. Oh, dear, yes, he liked it amazingly! And was so touched and pleased by that confiding little kiss that all his crustiness vanished, and he just set her on his knee, and laid his wrinkled cheek against her rosy one, feeling as if he had got his own little granddaughter back again. Beth ceased to fear him from that moment, and sat there talking to him as cozily as if she had known him all her life, for love casts out fear, and gratitude can conquer pride."

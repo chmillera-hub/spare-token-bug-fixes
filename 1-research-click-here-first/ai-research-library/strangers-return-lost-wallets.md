@@ -1,5 +1,7 @@
 # Strangers return lost wallets more often than people expect
 
+**Emotional energy:** Surprised and hopeful, discovering strangers are more trustworthy than people expect.
+
 ## What the report found in one breath:
 
 A 2025 global happiness report found that when wallets were dropped in public as an experiment, they were returned about twice as often as people predicted. Believing that others would return a lost wallet turned out to be a strong predictor of happiness across countries.

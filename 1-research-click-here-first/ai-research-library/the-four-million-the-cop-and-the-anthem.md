@@ -1,5 +1,7 @@
 # Three months on the Island
 
+**Emotional energy:** Ironic and longing, a man trying to get arrested just for a warm place to sleep.
+
 O. Henry's "The Cop and the Anthem," from his collection The Four Million (1906), is about Soapy, a homeless man who sleeps on a bench in Madison Square in New York City. A dead leaf falls in his lap, and he knows winter is near. Last night, three Sunday newspapers wrapped around his coat, ankles, and lap failed to keep out the cold.
 
 Soapy has a plan for the winter: get arrested. Three months in the jail on Blackwell's Island means a bed, meals, and company:

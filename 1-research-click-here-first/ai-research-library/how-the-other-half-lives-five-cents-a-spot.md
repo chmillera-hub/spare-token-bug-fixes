@@ -1,5 +1,7 @@
 # Five cents a spot
 
+**Emotional energy:** Grim and crowded, paying a few cents for a patch of floor to sleep on.
+
 In How the Other Half Lives (1890), the New York reporter Jacob Riis describes going along with the police on night visits to "the Bend," the most crowded corner of Mulberry Street. Health officers had ordered a count of illegal overcrowding. From midnight into the small hours, police officers pound on closed doors and order them opened, and the tenants open them, unwillingly, knowing they have no choice. Riis carries a camera with a flash. Behind one door he finds this:
 
 > In a room not thirteen feet either way slept twelve men and women, two or three in bunks set in a sort of alcove, the rest on the floor.

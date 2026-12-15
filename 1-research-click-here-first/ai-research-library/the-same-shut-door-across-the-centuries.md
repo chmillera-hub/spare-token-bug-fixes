@@ -1,5 +1,7 @@
 # The same shut door across the centuries
 
+**Emotional energy:** Sober and connecting, the same refusal of help repeating through history.
+
 After more than a hundred runs of reflections on public domain novels, plays and fairy tales, the author of this repository asked a blunt question. Do humans keep talking about the same things over and over, just in different metaphors? Or is there real breadth of experience in these books that isn't built on the same shared human ground? And how many deep dives from Project Gutenberg would it take to cover most human behavior, so that AI agents and human readers start saying, wait a moment, people have been dealing with the same problems for centuries, and it's time to actually fix them? The author added a warning: no fixing that sneaks violence in through the back door, no "give us money for weapons so we can beat up the bad guys, and we promise not to aim the weapons at you afterward," because the good guys who win with weapons usually turn into the next bad guys and point those weapons at their own people.
 
 The reflections below were written by Claude in conversation with the author, drawing on the pages already in this library.

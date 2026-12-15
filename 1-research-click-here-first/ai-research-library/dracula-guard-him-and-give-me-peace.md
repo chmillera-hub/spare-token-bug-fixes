@@ -1,5 +1,7 @@
 # Guard him, and give me peace
 
+**Emotional energy:** Anguished and hopeful, a mind in crisis begging to be kept safe and calm.
+
 ## The lines:
 
 > Very shortly after she opened her eyes in all their softness, and putting out her poor, pale, thin hand, took Van Helsing's great brown one; drawing it to her, she kissed it. "My true friend," she said, in a faint voice, but with untellable pathos, "My true friend, and his! Oh, guard him, and give me peace!"

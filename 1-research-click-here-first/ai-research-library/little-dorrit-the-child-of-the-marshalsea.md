@@ -1,5 +1,7 @@
 # The Child of the Marshalsea
 
+**Emotional energy:** Steadfast and burdened, a girl raised in a debtors' prison caring for everyone.
+
 In Charles Dickens's Little Dorrit (1857), William Dorrit is locked in the Marshalsea, a London prison for debtors, unable to pay what he owes and unable to work his way out. He stays so long that he is known as "the Father of the Marshalsea." His wife joins him there with their two children, and a third child, Amy, is born inside the prison walls. When Amy is about eight, her mother dies.
 
 From then on, the small girl takes care of everyone:

@@ -1,5 +1,7 @@
 # Wages that can't reach rent
 
+**Emotional energy:** Tight and frightened, working full time and still not making the rent.
+
 ## What the report found in one breath:
 
 A national housing report found that in 2025 a full-time worker needed to earn 33.63 dollars an hour to afford a modest two-bedroom rental and 28.17 dollars for a one-bedroom, and in no state or county could a full-time minimum wage worker afford a modest two-bedroom. The typical minimum wage worker would need to work nearly 116 hours a week, close to three full-time jobs, to afford that two-bedroom.

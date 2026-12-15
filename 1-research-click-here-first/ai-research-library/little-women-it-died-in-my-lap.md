@@ -1,5 +1,7 @@
 # It died in my lap
 
+**Emotional energy:** Grief and guilt, a young caregiver watching a baby die.
+
 In Louisa May Alcott's Little Women (1868), the March sisters' mother has gone to Washington to nurse their father, who is ill in an army hospital. Before leaving, she asked the girls not to forget the Hummels, a poor German immigrant family nearby: a mother with a newborn baby and six children who had huddled in one bed to keep from freezing, the family the Marches had once given their own Christmas breakfast.
 
 In chapter 17, ten days after their mother leaves, shy Beth, the third sister, asks the others to visit the Hummels. Each one has a reason not to. Beth has gone every day, but the baby is sick, she doesn't know what to do, and she has a headache. So she lies down, the others go back to what they were doing, and the Hummels are forgotten. An hour later, Beth quietly puts on her hood, fills a basket with odds and ends, and goes out alone into the cold. She comes back late, and Jo finds her sitting in their mother's closet with red eyes and a bottle of camphor:

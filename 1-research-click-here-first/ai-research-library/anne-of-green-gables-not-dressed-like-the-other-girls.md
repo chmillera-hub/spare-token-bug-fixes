@@ -1,5 +1,7 @@
 # Not dressed like the other girls
 
+**Emotional energy:** Tender worry, a child trying to belong and a quiet parent noticing what the clothes stand in for.
+
 In chapter 25 of L. M. Montgomery's Anne of Green Gables (1908), Anne is thirteen and has lived at Green Gables for about two and a half years with Marilla Cuthbert and her brother Matthew, the painfully shy old farmer who chose to keep her. One December evening, a group of girls gathers in the Green Gables kitchen to practice for a school concert. Matthew, who is terrified of girls and women, hides in the shadows by the woodbox with a boot in one hand and watches them laugh and chatter as they put on their coats. Anne stands among them, as bright as any of them. But Matthew notices something about her that is different from the others, and Montgomery writes:
 
 > And what worried Matthew was that the difference impressed him as being something that should not exist.

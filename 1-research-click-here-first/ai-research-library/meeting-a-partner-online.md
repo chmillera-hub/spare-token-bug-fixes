@@ -1,5 +1,7 @@
 # Meeting a partner online
 
+**Emotional energy:** Hopeful and nervous, searching for love through a screen.
+
 ## What the research found in one breath:
 
 A nationally representative 2017 survey found that about 39 percent of heterosexual couples who got together that year met online, up from about 22 percent in 2009, making online meeting the most common way couples met. More than 60 percent of same-sex couples that year met online, and meeting through friends, once the most common path, had fallen sharply.

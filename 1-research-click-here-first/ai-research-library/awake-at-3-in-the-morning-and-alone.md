@@ -1,5 +1,7 @@
 # Awake at 3 in the morning and alone
 
+**Emotional energy:** Restless and lonely, the dark hours when there's no one to talk to.
+
 ## What the studies found in one breath:
 
 A 2002 study found that lonely people didn't sleep fewer hours but woke more often after falling asleep and slept less efficiently, both in a lab and at home. A 2011 study of 95 adults in a close-knit farming community found that people who felt lonelier had more broken-up sleep even though none of them were socially isolated, suggesting a person needs to feel secure among others to rest well.

@@ -1,5 +1,7 @@
 # The great ones eat up the little ones
 
+**Emotional energy:** Wry and sober, the powerful swallowing the small without even noticing.
+
 In Shakespeare's Pericles, Prince of Tyre (about 1608), Pericles, a young prince fleeing danger, is shipwrecked in a storm and washed up alone on the shore of a foreign kingdom, half-frozen, with nothing. He overhears three poor fishermen mending their nets and talking about the storm, the drowned sailors, and the sea:
 
 > THIRD FISHERMAN. Master, I marvel how the fishes live in the sea.

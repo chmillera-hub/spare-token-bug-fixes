@@ -1,5 +1,7 @@
 # No way to get there
 
+**Emotional energy:** Stuck and frustrated, needing help that's out of reach without a ride.
+
 ## What the study found in one breath:
 
 A 2022 national survey found that 19 percent of American adults had experienced transportation insecurity in the past month, meaning they couldn't reliably get where they needed to go, more than the 16 percent who reported trouble getting enough food. Transportation insecurity was most closely tied to food insecurity, and people facing it were more likely to report poor health and depressive symptoms.

@@ -1,5 +1,7 @@
 # No secrets amongst us
 
+**Emotional energy:** Open and trusting, the closeness that grows from hiding nothing from each other.
+
 ## Who's who in the story:
 
 - **Lucy Westenra:** Mina's closest friend, a warm young woman who falls mysteriously ill and dies after the Count feeds on her night after night.

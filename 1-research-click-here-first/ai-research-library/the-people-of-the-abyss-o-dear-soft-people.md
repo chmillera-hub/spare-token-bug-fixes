@@ -1,5 +1,7 @@
 # O dear, soft people
 
+**Emotional energy:** Indignant and pleading, calling out comfortable people who don't see the suffering.
+
 In August 1902, the American writer Jack London lived in disguise among the homeless and hungry in London's East End and wrote about it in The People of the Abyss (1903). In chapter 8 he walks toward Poplar Workhouse with two old men hoping for a bed in its "casual ward," the bare overnight lodging a workhouse offered to people with nowhere else to sleep. One, whom he calls the Carter, is fifty-eight and has spent the last three nights without shelter or sleep. The other, the Carpenter, is sixty-five and has been out five nights. Then London turns away from the story and speaks straight to his readers:
 
 > But, O dear, soft people, full of meat and blood, with white beds and airy rooms waiting you each night, how can I make you know what it is to suffer as you would suffer if you spent a weary night on London's streets!

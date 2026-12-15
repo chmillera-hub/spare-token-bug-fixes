@@ -1,5 +1,7 @@
 # I spect I grow'd
 
+**Emotional energy:** Wild and unloved, a child who believes no one ever made or wanted her.
+
 In Harriet Beecher Stowe's Uncle Tom's Cabin (1852), Topsy is an enslaved girl of eight or nine whom the wealthy Augustine St. Clare buys in New Orleans and hands to his cousin, Miss Ophelia, a strict, upright woman from Vermont, as a child to raise and teach. Topsy arrives with old scars on her back from beatings. In chapter 20, once she has been washed and dressed in clean clothes, Miss Ophelia sits her down and begins to question her: How old are you? Who was your mother? Where were you born?
 
 > “Never was born,” reiterated the creature, more emphatically; “never had no father nor mother, nor nothin’. I was raised by a speculator, with lots of others. Old Aunt Sue used to take car on us.”

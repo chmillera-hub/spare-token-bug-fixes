@@ -1,5 +1,7 @@
 # The isle is full of noises
 
+**Emotional energy:** Wounded and longing, being loved and then shut away, and the ache of being watched from outside.
+
 Caliban, in Shakespeare's The Tempest (about 1611), is the son of a witch named Sycorax who once ruled a remote island. After she died, Caliban lived there alone. Then the magician Prospero, a duke overthrown and set adrift with his young daughter Miranda, washed ashore. At first Prospero was kind to him, and Caliban loved him for it. Then, Prospero says, Caliban tried to harm Miranda, and Prospero turned him into a slave, confining him to a rock and punishing him with cramps and pinches through magic whenever he disobeyed.
 
 Caliban tells his side early in the play:

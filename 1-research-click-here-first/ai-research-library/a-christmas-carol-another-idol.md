@@ -1,5 +1,7 @@
 # Another idol has displaced me
 
+**Emotional energy:** Quietly heartbroken, watching someone you love trade your face for money and wondering whether they'd still choose you.
+
 *An advice column, answering a young woman in Charles Dickens's A Christmas Carol (1843) who decided to end her engagement.*
 
 The Ghost of Christmas Past shows Ebenezer Scrooge a scene from his young manhood. He's no longer the lonely schoolboy. He's a man in his prime, already starting to show "the signs of care and avarice," and he's sitting beside a young woman in a mourning dress, Belle, the girl he was engaged to marry. She's crying, and gently, she releases him:

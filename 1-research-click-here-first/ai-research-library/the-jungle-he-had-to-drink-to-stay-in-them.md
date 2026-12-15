@@ -1,5 +1,7 @@
 # He had to drink to stay in them
 
+**Emotional energy:** Grim and trapped, a worker driven to drink to survive his job.
+
 In Upton Sinclair's The Jungle (1906), Jurgis Rudkus came to Chicago from Lithuania with his young wife and her family, full of strength and hope, and worked in the meatpacking yards. By chapter 23, he has lost almost everything: the house they were buying, his wife, who died in childbirth, and then his small son, who drowned in a flooded street. Alone, he takes a job digging freight tunnels under the city, working from seven in the morning until half past five, with half an hour for dinner, so that he never sees daylight on a weekday. Sinclair describes his evenings:
 
 > In the evenings there was no place for him to go except a barroom; no place where there was light and warmth, where he could hear a little music or sit with a companion and talk. He had now no home to go to; he had no affection left in his life—only the pitiful mockery of it in the _camaraderie_ of vice. On Sundays the churches were open—but where was there a church in which an ill-smelling workingman, with vermin crawling upon his neck, could sit without seeing people edge away and look annoyed? He had, of course, his corner in a close though unheated room, with a window opening upon a blank wall two feet away; and also he had the bare streets, with the winter gales sweeping through them; besides this he had only the saloons—and, of course, he had to drink to stay in them.

@@ -1,5 +1,7 @@
 # Posting a comment safely when online strangers feel frightening
 
+**Emotional energy:** Cautious and protective, sharing your heart online without being exposed.
+
 ## What the survey found in one breath:
 
 A 2020 national survey of more than 10000 American adults found that 41 percent had experienced some form of online harassment. Name-calling and purposeful embarrassment were the most common forms, and 25 percent had faced more severe forms such as physical threats, stalking, sexual harassment, or sustained harassment.

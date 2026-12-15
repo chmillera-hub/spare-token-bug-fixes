@@ -1,5 +1,7 @@
 # There is no world without Verona walls
 
+**Emotional energy:** Exiled and grieving, banishment from everyone you love.
+
 In Shakespeare's Romeo and Juliet (about 1595), Romeo has secretly married Juliet, the daughter of his family's enemies, only hours before disaster strikes. Juliet's cousin Tybalt kills Romeo's closest friend, Mercutio, in a street fight, and Romeo, in a rage of grief, kills Tybalt. The Prince of Verona, who had sworn death to anyone who fought in the streets again, instead banishes Romeo from the city. Romeo hides in the cell of Friar Lawrence, who married the couple, and the friar brings him the news, thinking it's good:
 
 > FRIAR LAWRENCE. A gentler judgment vanish'd from his lips,

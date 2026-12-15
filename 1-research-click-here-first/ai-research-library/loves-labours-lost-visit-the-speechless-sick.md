@@ -1,5 +1,7 @@
 # Visit the speechless sick
 
+**Emotional energy:** Humbling and caring, being sent to sit with the sick to learn real tenderness.
+
 Shakespeare's Love's Labour's Lost (about 1595) is a comedy of clever young lords and ladies trading jokes. The King of Navarre and his three companions swear to give up women and study for three years, then immediately fall in love with a visiting Princess and her three ladies. They woo with wordplay, disguises, and poems. The wittiest of the lords is Berowne, who loves Rosaline, a woman as sharp-tongued as he is.
 
 At the very end, news arrives that the Princess's father has died. The mood changes. The ladies must leave, and each sets her lover a task to complete over a year of mourning before she'll accept him. Rosaline tells Berowne that his reputation is for mockery, for "wounding flouts" aimed at anyone within reach of his wit, and gives him his task:

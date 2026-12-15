@@ -1,5 +1,7 @@
 # I have suffered with those that I saw suffer
 
+**Emotional energy:** Overwhelmed compassion, carrying the pain of watching others suffer without being able to speak of it.
+
 Shakespeare's The Tempest (about 1611) opens with a ship breaking apart in a violent storm. On the island nearby, a young woman named Miranda has watched it happen from the shore. She has lived on the island since she was a small child, with only her father, the magician Prospero, for company. She has never seen a ship before, never met any other human beings she can remember. And yet when she sees strangers drowning, she runs to her father in anguish:
 
 > MIRANDA. If by your art, my dearest father, you have

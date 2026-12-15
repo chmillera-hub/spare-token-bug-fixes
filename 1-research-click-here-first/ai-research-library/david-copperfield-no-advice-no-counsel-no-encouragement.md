@@ -1,5 +1,7 @@
 # No advice, no counsel, no encouragement
 
+**Emotional energy:** Abandoned and small, a child sent to work with no one guiding him.
+
 In Charles Dickens's David Copperfield (1850), David's mother has died, and his cold stepfather, Mr. Murdstone, sends him at ten years old to work in a London warehouse owned by Murdstone and Grinby, washing and labeling wine bottles alongside rough working men and boys. He is paid six or seven shillings a week. He lodges with the debt-ridden Micawber family, and has to feed himself for the whole week out of his wages. In chapter 11, looking back as a grown man, he writes:
 
 > My own exclusive breakfast of a penny loaf and a pennyworth of milk, I provided myself. I kept another small loaf, and a modicum of cheese, on a particular shelf of a particular cupboard, to make my supper on when I came back at night. This made a hole in the six or seven shillings, I know well; and I was out at the warehouse all day, and had to support myself on that money all the week. From Monday morning until Saturday night, I had no advice, no counsel, no encouragement, no consolation, no assistance, no support, of any kind, from anyone, that I can call to mind, as I hope to go to heaven!

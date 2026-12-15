@@ -1,5 +1,7 @@
 # I am no more mad than you are
 
+**Emotional energy:** Trapped and disbelieved, being called mad for telling the truth.
+
 In Shakespeare's Twelfth Night (about 1601), Malvolio is the steward of the Countess Olivia's household: strict, proud, humorless, and disliked by the household's merrymakers. One night he scolds Olivia's uncle, Sir Toby, and his friends for drinking and singing loudly past midnight. In revenge, Olivia's maid Maria forges a love letter in her mistress's handwriting, which convinces Malvolio that Olivia secretly loves him. Following the letter's instructions, he appears before Olivia in yellow stockings, cross-gartered, smiling constantly. Olivia, baffled, thinks he's ill.
 
 The pranksters seize the chance. They declare him mad, and Sir Toby says:

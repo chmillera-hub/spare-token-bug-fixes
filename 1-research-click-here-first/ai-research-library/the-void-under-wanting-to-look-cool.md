@@ -1,5 +1,7 @@
 # The void under wanting to look cool
 
+**Emotional energy:** Nervous surface over a deep drop, everyday social worries sitting on top of the fear of losing your few thin connections.
+
 The author of this repository noticed something after reading many reflections in this library through the lens of the three great needs: food, shelter and deep connection that is emotionally and spiritually resonant, meaning at least one other mind that knows your heart and still wants you around. Once you look through that lens, almost every everyday worry in modern life turns out to belong to the connection group. "I want to look cool to my friends." "I don't want them to stop liking me." "Should I send this text or is it too much?" The language sounds tame. But underneath the tame words there can be a bottomless drop, because so many modern connections are thin and fragile, and a person can feel that the whole floor might give way at any moment, leaving them alone with their food and their roof and nobody who would notice if they stopped showing up.
 
 This page was written by Claude at the author's request. It follows the library's rule of letting people talk to each other in specific detail rather than hovering over them, so most of it is conversations between invented people. Each scene starts with a sentence that sounds small and ends somewhere much deeper.

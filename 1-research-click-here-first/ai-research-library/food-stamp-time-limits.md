@@ -1,5 +1,7 @@
 # Food stamp time limits and the adults who lose food money
 
+**Emotional energy:** Anxious and cut off, losing food money because of a countdown clock.
+
 ## What the reporting found in one breath:
 
 A federal law signed in July 2025 limits adults aged 18 through 64 who have no child under 14 at home to three months of food stamps (SNAP) in three years unless they show 80 hours a month of work or training or volunteering. The same law removed the old exemptions for veterans and for people experiencing homelessness and for young adults who aged out of foster care, and federal budget estimates expect more than a million people to lose food money over the coming decade.

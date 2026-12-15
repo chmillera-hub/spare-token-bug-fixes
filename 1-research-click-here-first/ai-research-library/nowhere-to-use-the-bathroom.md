@@ -1,5 +1,7 @@
 # Nowhere to use the bathroom
 
+**Emotional energy:** Undignified and urgent, the basic need for a bathroom denied to people outside.
+
 ## What the research found in one breath:
 
 Research finds that public restroom availability in the United States has been declining for decades as cities neglected or closed facilities, and that the lack of restroom access hits people experiencing homelessness hardest. A Georgia State University study found that more than half of the 262 publicly available restrooms researchers visited in Atlanta weren't actually accessible.

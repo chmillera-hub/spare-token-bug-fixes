@@ -1,5 +1,7 @@
 # Men losing close friends
 
+**Emotional energy:** Quietly lonely, men drifting away from the friends they once had.
+
 ## What the study found in one breath:
 
 A 2021 national survey found that the share of American men with no close friends rose from 3 percent in 1990 to 15 percent, while the share with six or more close friends fell from 55 percent to 27 percent. Single men fared worst, with one in five reporting no close friends.

@@ -1,5 +1,7 @@
 # Loneliness grows from the environment people live in
 
+**Emotional energy:** Clear-eyed and hopeful, seeing loneliness as something built by surroundings that can be rebuilt.
+
 ## What the study found in one breath:
 
 A 2023 national health advisory in the United States reported that about half of American adults felt measurable loneliness even before the pandemic and linked lacking connection to a health risk comparable to smoking up to 15 cigarettes a day.

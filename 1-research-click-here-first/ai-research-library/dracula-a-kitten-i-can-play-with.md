@@ -1,5 +1,7 @@
 # A kitten I can play with
 
+**Emotional energy:** Unsettling and protective, noticing when someone with power treats a person as a toy.
+
 ## Characters:
 
 - **Renfield:** a patient locked in Dr. Seward's private asylum who collects flies, feeds them to spiders, and has now tamed a colony of sparrows, because he believes taking in living things will lengthen his own life.

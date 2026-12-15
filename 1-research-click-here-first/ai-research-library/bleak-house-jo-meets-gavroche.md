@@ -1,5 +1,7 @@
 # Jo meets Gavroche
 
+**Emotional energy:** Companionable sorrow, two street children from different books recognizing each other.
+
 Two of the most famous homeless boys in nineteenth-century novels lived about twenty years and one sea apart.
 
 Jo, in Charles Dickens's Bleak House (1853), sweeps a street crossing in London and sleeps in a rotting slum. He can't read a single word on the signs and shop windows all around him. In chapter 16, Dickens steps inside the boy's head and imagines what his life must feel like:

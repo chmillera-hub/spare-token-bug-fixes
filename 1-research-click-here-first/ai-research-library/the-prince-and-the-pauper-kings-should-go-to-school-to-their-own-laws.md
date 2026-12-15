@@ -1,5 +1,7 @@
 # Kings should go to school to their own laws
 
+**Emotional energy:** Awakening and humbled, a ruler learning how his laws feel from below.
+
 In Mark Twain's The Prince and the Pauper (1881), young Prince Edward of England, son of King Henry VIII, meets a poor boy from the London slums, Tom Canty, who looks exactly like him. As a game, they trade clothes. Then the guards throw the prince, in Tom's rags, out of the palace, and he finds himself living as a pauper on the streets of London while Tom is mistaken for the prince. His father dies, and Edward is now king while he's still wandering in rags, and no one believes him.
 
 He travels with a kind, down-on-his-luck soldier, Miles Hendon, who takes care of him, thinking the boy is out of his mind. Eventually they both end up in jail. While imprisoned, Edward questions the other prisoners about their crimes, to learn about the kingdom he's meant to rule. What he hears horrifies him. A poor, simple-minded woman is to be hanged for stealing a yard or two of cloth. A man is to be hanged for killing a deer in the King's park. An apprentice is to be hanged for keeping a hawk he found, believing he was entitled to it. And an old lawyer, who wrote a pamphlet criticizing the Lord Chancellor, has had his ears cut off and faces worse, along with fines and life in prison.

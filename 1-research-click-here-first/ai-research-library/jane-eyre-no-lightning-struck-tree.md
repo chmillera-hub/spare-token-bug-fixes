@@ -1,5 +1,7 @@
 # No lightning-struck tree
 
+**Emotional energy:** Healing and devoted, love that stays when a person has been broken.
+
 Near the end of Charlotte Brontë's Jane Eyre (1847), Jane finds Mr. Rochester living in a lonely, half-wild house in the woods called Ferndean. A fire destroyed his great house at Thornfield, and trying to save the people inside, he lost one hand and the sight of both eyes. He believes no one could want him now. Sitting beside her, with a tear sliding from beneath his closed eyelid, he says:
 
 > "I am no better than the old lightning-struck chestnut-tree in Thornfield orchard," he remarked ere long. "And what right would that ruin have to bid a budding woodbine cover its decay with freshness?"

@@ -1,5 +1,7 @@
 # How I shall pay Hindley back
 
+**Emotional energy:** Seething and wounded, a mistreated child dreaming of revenge.
+
 On Christmas Day in Emily Brontë's Wuthering Heights (1847), the orphan Heathcliff, who has spent the morning being washed and combed so he can sit with Catherine and her wealthy guests, is shoved out of the room by Catherine's brother Hindley, now master of the house. Hindley mocks his hair and calls him a vagabond who'll steal the tarts. A guest's son, Edgar Linton, remarks that his hair looks like a colt's mane. Heathcliff throws a dish of hot apple sauce in Edgar's face. Hindley drags him off, by every sign beats him, and has him locked in the garret, without food, for the rest of the day.
 
 That night Catherine sneaks him out across the roof, and Nelly Dean, the young housekeeper, sets him by the kitchen fire with food. He barely eats. He sits with his elbows on his knees and his chin in his hands. Nelly asks what he's thinking about:

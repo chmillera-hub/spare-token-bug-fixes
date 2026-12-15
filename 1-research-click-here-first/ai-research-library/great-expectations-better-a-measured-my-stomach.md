@@ -1,5 +1,7 @@
 # They had better a measured my stomach
 
+**Emotional energy:** Wry hunger, a person who would rather be fed than measured.
+
 In Charles Dickens's Great Expectations (1861), Abel Magwitch is the escaped convict who terrified young Pip on the marshes in the novel's first chapter, and who, Pip learns years later, secretly paid for Pip's whole education and fortune from Australia, where he'd been shipped as a prisoner. In chapter 42, Magwitch sits by the fire in Pip's rooms and tells Pip and his friend Herbert the story of his life. He begins:
 
 > "In jail and out of jail, in jail and out of jail, in jail and out of jail. There, you’ve got it."

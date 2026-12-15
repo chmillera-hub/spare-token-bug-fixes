@@ -1,5 +1,7 @@
 # Like looking at a picture
 
+**Emotional energy:** Wistful and longing, watching warmth from the outside.
+
 In chapter 5 of Louisa May Alcott's Little Women (1868), the four March sisters live with their mother in a modest house next door to a grand mansion. The family has lost most of its money, their father is away at the Civil War, and they mend their own dresses. Next door lives Laurie, a rich boy their age with no mother or father, raised by his stern grandfather and a tutor in a house full of books and servants.
 
 When Laurie falls ill, Jo marches over through the snow to visit him. They talk easily, and then Laurie admits how he knows all the sisters' names:

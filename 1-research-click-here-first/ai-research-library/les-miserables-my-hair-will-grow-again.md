@@ -1,5 +1,7 @@
 # My hair will grow again, but my teeth!
 
+**Emotional energy:** Devastating sacrifice, a mother selling parts of herself to feed her child.
+
 Fantine, in Victor Hugo's Les Misérables (1862), is a young working woman who was abandoned by the father of her little daughter, Cosette. To find work, she left Cosette in the care of an innkeeping couple, the Thénardiers, in a distant village, paying them every month for the child's keep. The Thénardiers mistreat Cosette badly and keep inventing new expenses to squeeze more money out of her mother. Fantine loses her factory job when gossip reveals she has a child out of wedlock. She sews shirts by candlelight for a pittance, coughing, cold, and alone. She has already sold her long, golden hair to a barber for ten francs, after the Thénardiers wrote that Cosette was shivering with nothing to wear, and sent her daughter a knitted petticoat. "My child is no longer cold," she thought. "I have clothed her with my hair." The Thénardiers, who wanted money rather than clothing, gave the petticoat to their own daughter.
 
 Then a letter arrives from the Thénardiers: Cosette has a "miliary fever," expensive drugs are needed, and if Fantine doesn't send forty francs within the week, "the little one will be dead." The letter is a lie. Cosette isn't sick. But Fantine can't know that.

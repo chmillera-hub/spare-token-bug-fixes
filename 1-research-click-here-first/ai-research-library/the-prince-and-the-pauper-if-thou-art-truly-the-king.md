@@ -1,5 +1,7 @@
 # If thou art truly the King
 
+**Emotional energy:** Loyal and believing, a stranger who stands by someone no one else believes.
+
 In Mark Twain's The Prince and the Pauper (1881), young Edward, the true King of England, has traded clothes with a beggar boy, Tom Canty, and been thrown out of his own palace in rags. Nobody believes who he is. In chapter 19, cold, exhausted and hungry after a night in a barn, he meets two little peasant girls. He tells them he's the King. The older one, Prissy, studies him for a moment and then says simply:
 
 > “If thou art truly the King, then I believe thee.”

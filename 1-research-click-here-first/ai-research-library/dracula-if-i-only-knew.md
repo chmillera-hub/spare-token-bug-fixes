@@ -1,5 +1,7 @@
 # If I only knew
 
+**Emotional energy:** Helpless worry, waiting for news about someone far away.
+
 ## The passage:
 
 > "I believe it is the Count, but he has grown young. My God, if this be so! Oh, my God! my God! If I only knew! if I only knew!"

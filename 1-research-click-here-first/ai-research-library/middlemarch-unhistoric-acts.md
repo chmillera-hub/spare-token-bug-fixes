@@ -1,5 +1,7 @@
 # The growing good of the world is partly dependent on unhistoric acts
 
+**Emotional energy:** Quiet and luminous, the hidden good done by ordinary people no one remembers.
+
 George Eliot's Middlemarch (1871–1872) is a long novel about the people of a provincial English town in the years around 1830. At its center is Dorothea Brooke, a young woman full of passionate longing to do great good in the world. As a girl she draws up plans for better cottages for the poor tenants on her uncle's land. She marries an elderly scholar, Mr. Casaubon, believing she'll help him with a great work; the marriage is lonely, and the work turns out to be empty. After his death she gives up much of her inheritance to marry a man she loves, Will Ladislaw, of whom her family disapproves.
 
 She never becomes famous. She never founds a great movement or writes a great book. Her life is spent in a home, a family, and the lives of the people around her. And Eliot ends the whole enormous novel with this:

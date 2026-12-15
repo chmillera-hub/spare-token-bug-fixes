@@ -1,5 +1,7 @@
 # I wish there'd been a wheel
 
+**Emotional energy:** Weary and wistful, wishing for a simple fix to a life of grinding labor.
+
 In chapter 13 of Elizabeth Gaskell's North and South (1855), Margaret Hale, a minister's daughter newly arrived in the northern mill town of Milton, sits by the bed of her friend Bessy Higgins, a young woman who will be nineteen in July and is dying. Bessy explains why:
 
 > “I think I was well when mother died, but I have never been rightly strong sin’ somewhere about that time. I began to work in a carding-room soon after, and the fluff got into my lungs, and poisoned me.”

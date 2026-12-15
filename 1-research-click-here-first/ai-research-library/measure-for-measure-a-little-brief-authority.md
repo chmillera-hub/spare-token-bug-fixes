@@ -1,5 +1,7 @@
 # Dressed in a little brief authority
 
+**Emotional energy:** Sharp and humbling, how a little power can make people cruel.
+
 In Shakespeare's Measure for Measure (about 1604), the Duke of Vienna leaves the city and hands his power to his deputy, Angelo, a cold, strict man known for his rigid virtue. Angelo immediately revives an old law, unenforced for years, that punishes sex outside marriage with death. His first victim is a young man, Claudio, whose fiancée is pregnant. They were engaged and planned to marry. Angelo sentences Claudio to die the next day.
 
 Claudio's sister Isabella, about to enter a convent, arrives to beg for her brother's life. Angelo refuses: the law is the law, and making an example of Claudio will prevent future crimes. Isabella answers with one of the fiercest speeches in Shakespeare about power:

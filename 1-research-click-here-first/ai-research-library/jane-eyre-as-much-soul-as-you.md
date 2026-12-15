@@ -1,5 +1,7 @@
 # As much soul as you
 
+**Emotional energy:** Fierce and dignified, insisting that a poor person's heart is as full as anyone's.
+
 ## The people in the scene:
 
 - **Jane Eyre:** a young governess at Thornfield Hall, paid a small salary to teach a little French girl, with no family, money, or connections.

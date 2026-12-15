@@ -1,5 +1,7 @@
 # Discoveries from each batch
 
+**Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
+
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
 ## Run 149: four conversations about a forced smile, being preached at, a parent saving the world and the oldest child:

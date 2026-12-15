@@ -1,5 +1,7 @@
 # My one beauty
 
+**Emotional energy:** Loving sacrifice, giving up something precious to help family.
+
 When a telegram arrives in Little Women (1868) saying the March girls' father lies gravely ill in a war hospital in Washington, their mother must leave at once, and the family has almost no money for the journey. Jo, the second-oldest sister, disappears for an afternoon and returns with twenty-five dollars. When she takes off her bonnet, everyone cries out, because she has sold her long, thick hair to a barber. Jo laughs it off at supper, saying her head feels "deliciously light and cool." That night, in the dark, her sister Meg hears a muffled sob:
 
 > "Jo, dear, what is it? Are you crying about father?" "No, not now." "What then?" "My... My hair!" burst out poor Jo, trying vainly to smother her emotion in the pillow. It did not seem at all comical to Meg, who kissed and caressed the afflicted heroine in the tenderest manner. "I'm not sorry," protested Jo, with a choke. "I'd do it again tomorrow, if I could. It's only the vain part of me that goes and cries in this silly way. Don't tell anyone, it's all over now. I thought you were asleep, so I just made a little private moan for my one beauty."

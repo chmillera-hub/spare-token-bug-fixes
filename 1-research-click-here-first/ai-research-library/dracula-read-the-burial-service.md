@@ -1,5 +1,7 @@
 # Read the burial service
 
+**Emotional energy:** Solemn and brave, facing death together with ritual and love.
+
 ## The lines:
 
 > "I want you to read the Burial Service." She was interrupted by a deep groan from her husband; taking his hand in hers, she held it over her heart, and continued: "You must read it over me some day. Whatever may be the issue of all this fearful state of things, it will be a sweet thought to all or some of us. You, my dearest, will I hope read it, for then it will be in your voice in my memory for ever--come what may!"

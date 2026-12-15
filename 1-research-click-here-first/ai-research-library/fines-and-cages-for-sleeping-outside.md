@@ -1,5 +1,7 @@
 # Fines and cages for sleeping outside
 
+**Emotional energy:** Indignant and protective, people punished for sleeping when they have nowhere else to sleep.
+
 ## What the reporting found in one breath:
 
 On 28 June 2024 the United States Supreme Court ruled that cities may punish people for sleeping and camping in public places with fines and jail even when no shelter bed is available. More than 100 cities passed camping bans within the following months. In Grants Pass, Oregon, prohibited camping charges rose from 4 in the year before the ruling to 41 in the year after.

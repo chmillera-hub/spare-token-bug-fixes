@@ -1,5 +1,7 @@
 # Go not till he speak
 
+**Emotional energy:** Patient and healing, a voice that keeps returning until a withdrawn person answers.
+
 In Shakespeare's Pericles, Prince of Tyre (about 1608), Pericles lost his wife at sea, as he believed, moments after she gave birth to their daughter, Marina, during a storm. He left the baby in the care of friends in the city of Tarsus while he returned to rule his kingdom. Years later, when he came back for her, those friends showed him a tomb and told him she was dead. Pericles collapsed into grief. Now his ship drifts off the city of Mytilene, and his counselor Helicanus tells the city's governor what has become of him:
 
 > HELICANUS. A man who for this three months hath not spoken

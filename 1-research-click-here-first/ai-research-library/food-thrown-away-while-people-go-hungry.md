@@ -1,5 +1,7 @@
 # Food thrown away while people go hungry
 
+**Emotional energy:** Frustrated and sorrowful, good food locked in dumpsters while people nearby are hungry.
+
 ## What the report found in one breath:
 
 A national food waste research group estimates that nearly one third of all food in the United States is lost or wasted between farms and plates, equal to about 114 billion meals a year that could have gone to people without enough food. About 85 percent of surplus food was wasted, while the rest went to donation, animal feed, or industrial uses.

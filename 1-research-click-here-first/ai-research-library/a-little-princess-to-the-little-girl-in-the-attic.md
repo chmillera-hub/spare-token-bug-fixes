@@ -1,5 +1,7 @@
 # To the little girl in the attic. From a friend.
 
+**Emotional energy:** Wonder and tears, warmth arriving anonymously for someone too proud or too frightened to ask for help.
+
 In Frances Hodgson Burnett's A Little Princess (1905), Sara Crewe, orphaned and penniless, lives as a servant in a bare, freezing attic at Miss Minchin's school. One night Miss Minchin catches Sara and two friends sharing a small feast that a friend had smuggled up, scolds them, and sends Sara to bed with no breakfast, lunch, or dinner the next day. Sara falls asleep cold, hungry, and miserable.
 
 She dreams of warmth, and then wakes, and the warmth is still there:

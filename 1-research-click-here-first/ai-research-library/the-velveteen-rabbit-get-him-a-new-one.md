@@ -1,5 +1,7 @@
 # Get him a new one
 
+**Emotional energy:** Heartbroken and discarded, a beloved thing thrown away after serving its purpose.
+
 In Margery Williams's The Velveteen Rabbit (1922), a stuffed rabbit learns from the old Skin Horse in the nursery that a toy turns Real when a child loves it for a long, long time. The Boy loves the Rabbit so much that he takes him everywhere, sleeps with him every night, and the Rabbit's velvet wears thin and shabby from hugging. Then the Boy falls ill with scarlet fever. The Rabbit stays under the covers with him through all the long, hot nights. When the Boy recovers and is to be taken to the seaside, the doctor orders the sickroom disinfected and everything the Boy had in bed burned. Nana, the nursemaid, asks about the old Bunny:
 
 > "That?" said the doctor. "Why, it's a mass of scarlet fever germs!-Burn it at once. What? Nonsense! Get him a new one. He mustn't have that any more!"

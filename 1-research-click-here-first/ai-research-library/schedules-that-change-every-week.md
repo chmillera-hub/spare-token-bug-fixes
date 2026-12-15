@@ -1,5 +1,7 @@
 # Schedules that change every week
 
+**Emotional energy:** Unsettled and exhausted, never knowing when you'll work or see your family.
+
 ## What the research found in one breath:
 
 A survey of more than 37000 hourly retail and food service workers at many of the largest companies in the country found that workers with the most unpredictable schedules were about twice as likely to go hungry as workers with stable schedules, even after accounting for wages. Related research found unstable schedules were tied to poor sleep and psychological distress more strongly than low wages were.

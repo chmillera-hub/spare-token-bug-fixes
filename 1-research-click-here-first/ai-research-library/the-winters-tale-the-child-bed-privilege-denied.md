@@ -1,5 +1,7 @@
 # The child-bed privilege denied
 
+**Emotional energy:** Violated and exhausted, a mother forced back into the world before her body has healed.
+
 In Shakespeare's The Winter's Tale (about 1611), King Leontes of Sicilia is seized suddenly by violent jealousy, convinced without evidence that his pregnant wife, Queen Hermione, has been unfaithful with his oldest friend. He takes their young son, Mamillius, away from her, throws her into prison, and when she gives birth there to a baby girl, orders the newborn carried off and abandoned in some remote wild place. Then, days after the birth, he puts Hermione on public trial for her life.
 
 Standing before the court, still weak from childbirth, Hermione answers his threat of death:

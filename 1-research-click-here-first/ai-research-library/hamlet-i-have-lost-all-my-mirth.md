@@ -1,5 +1,7 @@
 # I have lost all my mirth
 
+**Emotional energy:** Heavy and numb, the world losing its color and no one understanding why.
+
 Hamlet, prince of Denmark, in Shakespeare's play (about 1600), is grieving his father, who died suddenly. Within a month his mother, Gertrude, married his uncle Claudius, who became king. Hamlet has since learned, from what appears to be his father's ghost, that Claudius murdered his father. He's carrying that secret, and his grief, alone, and acting so strangely that the king and queen are worried.
 
 So they send for two of Hamlet's old school friends, Rosencrantz and Guildenstern, to cheer him up, and to find out what's wrong with him and report back. When the friends arrive, Hamlet is glad to see them at first. Then he notices something in their faces, and asks them directly:

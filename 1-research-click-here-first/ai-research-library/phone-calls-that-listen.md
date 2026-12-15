@@ -1,5 +1,7 @@
 # Phone calls that listen and the loneliness they eased
 
+**Emotional energy:** Comforting and connected, how a regular call can ease loneliness.
+
 ## What the study found in one breath:
 
 In a 2020 randomized trial, 16 callers aged 17 to 23 got brief training in empathetic listening and then phoned 240 mostly homebound older adults who received home-delivered meals, daily for the first week and at least twice a week after that. After four weeks the people who got calls felt less lonely and less depressed and less anxious than people who got no calls.

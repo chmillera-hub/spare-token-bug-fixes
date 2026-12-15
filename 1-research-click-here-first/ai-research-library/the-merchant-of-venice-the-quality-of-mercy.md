@@ -1,5 +1,7 @@
 # The quality of mercy is not strain'd
 
+**Emotional energy:** Pleading and gentle, mercy that blesses both giver and receiver.
+
 In the trial scene of Shakespeare's The Merchant of Venice (about 1597), the Christian merchant Antonio has failed to repay his loan to Shylock, the Jewish moneylender he once spat on, kicked, and called a dog. Shylock, whose daughter has fled him and whom all of Venice mocks, demands his bond: a pound of Antonio's flesh. The court is helpless under the law. Then a young "lawyer" arrives, actually Portia, a wealthy woman in disguise who has just married Antonio's friend Bassanio. She tells Shylock he must be merciful. He asks:
 
 > SHYLOCK. On what compulsion must I? Tell me that.

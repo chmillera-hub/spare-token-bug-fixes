@@ -1,5 +1,7 @@
 # When rent eats the paycheck
 
+**Emotional energy:** Anxious and stretched, watching rent swallow nearly everything you earn.
+
 ## What the study found in one breath:
 
 A national housing research center reported that a record 22.7 million American renter households spent 30 percent or more of their income on housing in 2024. Renters earning under $30000 a year who carried that burden had on average only about $250 a month left for everything else after paying for housing.

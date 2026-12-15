@@ -1,5 +1,7 @@
 # There's room for him at the forge
 
+**Emotional energy:** Welcoming and loyal, a home kept open for someone who might return.
+
 Early in Great Expectations (1860-1861), by Charles Dickens, the small orphan Pip sits by the kitchen fire with Joe Gargery, the village blacksmith married to Pip's much older sister. Mrs. Joe raised Pip "by hand," which in her house means with a cane she calls "Tickler" and a quick slap for anything. Pip asks Joe why he never stands up to her. Joe, slowly, with the poker in his hand, tells his own story. His father drank, and beat Joe's mother, and beat Joe. His mother tried to run away with him again and again, and his father kept bringing them back. Joe went to work at the forge, kept his father until his father died, and then cared for his mother until she died too. Then, lonely, he met Pip's sister. And here's what he said when he asked her to marry him:
 
 > "When I offered to your sister to keep company, and to be asked in church at such times as she was willing and ready to come to the forge, I said to her, 'And bring the poor little child. God bless the poor little child,' I said to your sister, 'there's room for _him_ at the forge!'"

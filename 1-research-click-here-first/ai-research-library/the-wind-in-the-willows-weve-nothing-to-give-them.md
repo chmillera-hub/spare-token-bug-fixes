@@ -1,5 +1,7 @@
 # We've nothing to give them
 
+**Emotional energy:** Embarrassed and then warm, having nothing to offer guests and finding friends will share.
+
 In chapter 5 of Kenneth Grahame's The Wind in the Willows (1908), "Dulce Domum," the Mole and his friend the Water Rat are walking home through the snow a few days before Christmas when the Mole catches the scent of his old home, the little underground house he abandoned months ago for adventures on the river. They find it at last: Mole End, dusty, cold and shabby. The Mole is ashamed of it. The Rat praises everything. There's no food in the house but some sardines and biscuits, and a few bottles of beer in the cellar.
 
 Then they hear small feet in the snowy forecourt: a band of young field-mice, holding a lantern, arrive carol-singing, as they've done at Mole End every Christmas. They sing, bashful and smiling, and the Rat calls them in to warm themselves and have something hot. Then the Mole remembers the empty cupboard:

@@ -1,5 +1,7 @@
 # Make me a willow cabin at your gate
 
+**Emotional energy:** Passionate and devoted, love that would camp at the door and call out a name.
+
 In Act 1, Scene 5 of Shakespeare's Twelfth Night (around 1601), Viola, a young woman shipwrecked on the shore of Illyria and believing her twin brother drowned, has disguised herself as a young man named Cesario and gone to work for Duke Orsino. She's fallen in love with the Duke. The Duke, meanwhile, is in love with the Countess Olivia, a grieving noblewoman who has vowed to hide her face behind a veil for seven years to mourn her brother, and who refuses all suitors. So the Duke sends Cesario, of all people, to woo Olivia on his behalf.
 
 Olivia lifts her veil and tells the messenger plainly that she can't love the Duke, however noble he is, and he should have taken his answer long ago. Viola answers that if she loved Olivia the way the Duke does, she wouldn't understand a no. Olivia, curious, asks what she'd do. And Viola, in disguise, speaking someone else's love and hiding her own, lets loose:

@@ -1,5 +1,7 @@
 # Payday loans and the debt that repeats
 
+**Emotional energy:** Trapped and anxious, borrowing to survive and sinking deeper.
+
 ## What the research found in one breath:
 
 Federal consumer finance research found that payday loans carried a median annual interest rate of about 322 percent, and that more than 80 percent of payday loans were taken out within two weeks of paying off a previous one. The typical borrower spent about five months of the year in debt and paid about 520 dollars in fees to repeatedly borrow about 375 dollars.

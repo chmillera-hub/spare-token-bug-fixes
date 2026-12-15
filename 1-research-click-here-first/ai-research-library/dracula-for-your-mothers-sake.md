@@ -1,5 +1,7 @@
 # For your mother's sake
 
+**Emotional energy:** Pleading and loving, care offered in the name of someone who is gone.
+
 ## Who appears here:
 
 - **Jonathan Harker:** a young English lawyer's clerk traveling through the Carpathian Mountains to reach the castle of a client, Count Dracula, whom he has never met.

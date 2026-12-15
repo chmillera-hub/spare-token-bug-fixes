@@ -1,5 +1,7 @@
 # Berries, nuts, and roots
 
+**Emotional energy:** Simple survival, living on scraps with no one to share them.
+
 > "This trait of kindness moved me sensibly. I had been accustomed, during the night, to steal a part of their store for my own consumption, but when I found that in doing this I inflicted pain on the cottagers, I abstained and satisfied myself with berries, nuts, and roots which I gathered from a neighbouring wood."
 
 The speaker is the creature from Mary Shelley's Frankenstein (1818), a giant being built out of dead bodies by the young scientist Victor Frankenstein and abandoned by him on the night he first opened his eyes. Months later the creature, still nameless and still alone, is telling Victor the story of his first winter. He had hidden in a lean-to shed against the wall of a poor cottage and was watching the family inside through a crack in the boards: a blind old father, De Lacey, and his two grown children, Felix and Agatha. The family was so poor that the two young people "placed food before the old man when they reserved none for themselves," and the creature saw it.

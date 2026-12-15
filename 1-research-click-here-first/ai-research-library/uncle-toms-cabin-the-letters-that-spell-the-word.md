@@ -1,5 +1,7 @@
 # The letters that spell the word
 
+**Emotional energy:** Tender and yearning, learning to read and write to reach the people you love.
+
 In chapter 9 of Harriet Beecher Stowe's Uncle Tom's Cabin (1852), a state senator named John Bird arrives home in Ohio tired from a week of lawmaking. Over tea, his gentle wife Mary asks whether it's true the legislature has passed a law forbidding people to give food and drink to the enslaved people escaping across the river from Kentucky. It is true, and he voted for it. Sheltering them for a night, feeding them and sending them on would count as "aiding and abetting," he explains.
 
 Mary Bird, a woman the narrator says could be scattered by a turkey, rises with red cheeks:

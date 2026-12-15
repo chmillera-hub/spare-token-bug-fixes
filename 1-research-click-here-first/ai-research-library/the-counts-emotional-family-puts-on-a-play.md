@@ -1,5 +1,7 @@
 # The Count's emotional family puts on a play
 
+**Emotional energy:** Searching and theatrical, a lonely villain's emotions acting out his heart.
+
 ## The people in the scene:
 
 - **Count Dracula:** in the novel, an ancient nobleman living alone in a crumbling castle in the mountains of Transylvania, who looks frightening, keeps no servants, and turns out to be a vampire. In this story, he's the consciousness at the head of the table, the part of him that listens to his emotions and decides what to do.

@@ -1,5 +1,7 @@
 # He is cold, he cannot answer me
 
+**Emotional energy:** Grief and remorse, speaking to someone who can no longer hear.
+
 At the very end of Mary Shelley's Frankenstein (1818), Victor Frankenstein dies of exhaustion and illness in the cabin of Robert Walton's ship, trapped in Arctic ice. He has spent his last months hunting the creature he made, the being who killed his brother, his best friend, and his bride. That night, Walton hears a voice in the cabin. He finds the creature standing over Victor's body:
 
 > "'That is also my victim!' he exclaimed. 'In his murder my crimes are consummated; the miserable series of my being is wound to its close! Oh, Frankenstein! Generous and self-devoted being! What does it avail that I now ask thee to pardon me? I, who irretrievably destroyed thee by destroying all thou lovedst. Alas! He is cold, he cannot answer me.'"

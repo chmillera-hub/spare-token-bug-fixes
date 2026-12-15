@@ -1,5 +1,7 @@
 # Sweep on, you fat and greasy citizens
 
+**Emotional energy:** Sorrowful and pointed, watching the comfortable crowd walk past the wounded one.
+
 In Shakespeare's As You Like It (about 1599), a banished Duke lives in the Forest of Arden with a band of loyal lords. They hunt deer for food. One of the lords, Jaques, is known for his melancholy, and the Duke asks what Jaques said that day. A lord reports that they found Jaques lying under an oak by a brook, watching a deer that had been wounded by a hunter and had wandered off alone to that spot to suffer:
 
 > FIRST LORD. To the which place a poor sequestered stag,

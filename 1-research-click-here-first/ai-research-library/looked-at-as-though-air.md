@@ -1,5 +1,7 @@
 # Looked at as though air
 
+**Emotional energy:** Invisible and aching, being looked straight through as if you weren't there.
+
 ## What the experiment found in one breath:
 
 In a 2012 experiment, a research assistant walking across a college campus either met a passing stranger's eyes, met their eyes and smiled, or looked past them "as though air," and then another researcher asked the stranger how disconnected they felt. People who got eye contact, with or without a smile, felt less disconnected than people who were looked through.

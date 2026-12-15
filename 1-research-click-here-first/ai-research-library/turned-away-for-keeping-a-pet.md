@@ -1,5 +1,7 @@
 # Turned away from shelter for keeping a pet
 
+**Emotional energy:** Heartbroken and torn, being told to choose between shelter and the animal you love.
+
 ## What the research found in one breath:
 
 A study of unsheltered adults in Los Angeles County found that about 12 percent owned pets, and 48 percent of those pet owners reported being turned away from a shelter because of pet policies. A California program that funded pet-friendly shelters helped 4407 people experiencing homelessness and their 4636 animals find shelter over four years, with about a fifth moving on to permanent housing.

@@ -1,5 +1,7 @@
 # Aging out of foster care with no one to call
 
+**Emotional energy:** Untethered and scared, turning eighteen with a trash bag of clothes and no one to call.
+
 ## What the study found in one breath:
 
 A long-running study of people who left foster care in three Midwestern states found that between 31 and 46 percent had been homeless at least once by age 26. People with a foster care history who became homeless also stayed homeless longer on average than people without that history, about 27 months compared with about 19.

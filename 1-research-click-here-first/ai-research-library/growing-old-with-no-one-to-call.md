@@ -1,5 +1,7 @@
 # Growing old with no one to call
 
+**Emotional energy:** Lonely and aging, getting older with no one to check on you.
+
 ## What the surveys found in one breath:
 
 A national survey of "solo agers," people 50 and older who live alone with no spouse or partner and no living children, found that they were more likely than other older adults to fear dying alone (46 percent compared with 37 percent) and being moved somewhere against their will. Only about one quarter had someone to call for help with daily needs such as cooking, shopping, or managing bills, and almost half worried about having enough emotional support as they age.

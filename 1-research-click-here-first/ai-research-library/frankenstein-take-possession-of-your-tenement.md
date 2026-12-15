@@ -1,5 +1,7 @@
 # Take possession of your tenement
 
+**Emotional energy:** Bitter and cast out, being told to go claim a home that was taken from others.
+
 The day after the creature in Mary Shelley's Frankenstein (1818) revealed himself to the blind old man De Lacey, and was beaten out of the cottage by De Lacey's son Felix, he crept back to his shed beside it. He had a plan: he would find the old man alone again and win him over. But the cottage stayed dark. No one rose at the usual hour. Then Felix appeared with another man, the owner of the cottage, and the creature listened through the wall:
 
 > "'Do you consider,' said his companion to him, 'that you will be obliged to pay three months' rent and to lose the produce of your garden? I do not wish to take any unfair advantage, and I beg therefore that you will take some days to consider of your determination.'"

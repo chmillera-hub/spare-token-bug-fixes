@@ -1,5 +1,7 @@
 # Alm-Uncle is in church!
 
+**Emotional energy:** Astonished and healing, a lonely man returning to the community he left.
+
 For years before Johanna Spyri's novel Heidi (1880-1881) begins, the old man everyone calls Alm-Uncle has lived alone in a hut on the high pasture above the village of Dorfli. In his youth, the gossip says, he gambled and drank away a fortune, wandered, served as a soldier, and perhaps worse. When he returned, the villagers shunned him, and he shunned them back. He never sets foot in church. People speak of him "half in whispers, as if afraid to say anything against him." When his five-year-old granddaughter Heidi is left with him, the village is sure the child will suffer.
 
 Instead, Heidi softens him. She fills the hut with chatter, makes him fix the blind grandmother's house, and loves him without fear. When she's taken to Frankfurt and returns nearly a year later, she brings back a book of stories, and one evening she reads him the parable of the son who wasted his inheritance, sank into misery, and came home to find his father running to meet him. The old man says it's a beautiful tale, and looks very grave.

@@ -1,5 +1,7 @@
 # He wos wery good to me
 
+**Emotional energy:** Tender grief, a boy the world ignores mourning the one person who was kind to him.
+
 In Charles Dickens's Bleak House (1853), Jo is a boy who sweeps a street crossing in London, clearing mud and dung so ladies and gentlemen can cross without dirtying their shoes, in hope of a coin. He sleeps in a ruined, disease-ridden slum called Tom-all-Alone's. He has no family, no school, no last name. He can't read a single letter.
 
 A poor, lonely copying clerk who lodged above a rag-and-bottle shop has been found dead in his room. At the inquest, someone mentions that the dead man used to talk with a boy who sweeps a crossing. They fetch Jo, and the coroner begins to question him:

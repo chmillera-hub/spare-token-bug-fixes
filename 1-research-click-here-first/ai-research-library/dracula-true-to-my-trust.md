@@ -1,5 +1,7 @@
 # True to my trust
 
+**Emotional energy:** Faithful and dutiful, keeping a promise even when it costs you.
+
 ## Who appears here:
 
 - **The captain of the Demeter:** the unnamed captain of a Russian cargo ship carrying fifty boxes of earth from the Black Sea to England. Unknown to him, the Count is hidden aboard.

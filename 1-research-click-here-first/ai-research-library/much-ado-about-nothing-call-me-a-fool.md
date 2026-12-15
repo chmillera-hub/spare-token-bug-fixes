@@ -1,5 +1,7 @@
 # Call me a fool
 
+**Emotional energy:** Loyal and wounded, standing by someone falsely shamed.
+
 In Shakespeare's Much Ado About Nothing (about 1599), Hero, the young daughter of Leonato, governor of Messina, is about to marry Claudio, a young soldier. The night before the wedding, a jealous man, Don John, tricks Claudio and his commander, the Prince, into watching a staged scene at Hero's window that makes it look as if she's meeting another man. It's a lie: the woman at the window was a maid in Hero's clothes.
 
 At the altar, in front of everyone, Claudio refuses to marry her and denounces her as unfaithful. The Prince backs him. Hero faints. Her own father, Leonato, believes the accusation at once, because two princes and the man who loved her wouldn't lie, and wishes her dead: "Hence from her! let her die."

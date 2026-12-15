@@ -1,5 +1,7 @@
 # I would prefer not to
 
+**Emotional energy:** Quiet refusal and mystery, a person withdrawing from a world that doesn't see them.
+
 ## The story in one breath:
 
 A lawyer hires a quiet copyist named Bartleby, who works hard at first but then begins answering every request with the same calm words, "I would prefer not to." He stops working, stops leaving the office, and eventually stops eating. The lawyer, unsure how to help, moves his office away rather than throw Bartleby out, and Bartleby is taken to jail, where he dies, curled against a wall. Afterward the lawyer hears a rumor that Bartleby once worked in the Dead Letter Office, sorting letters that never reached the people they were written for.

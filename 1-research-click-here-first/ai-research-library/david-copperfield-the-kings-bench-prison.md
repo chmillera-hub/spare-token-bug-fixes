@@ -1,5 +1,7 @@
 # Annual income twenty pounds
 
+**Emotional energy:** Rueful and wry, debt that swallows a family and the arithmetic of misery.
+
 In Charles Dickens's David Copperfield (1850), ten-year-old David, sent by his stepfather to work in a London bottle warehouse, lodges with the family of Mr. Wilkins Micawber, a cheerful, grandly spoken, always-broke man who is forever waiting for "something to turn up." The Micawbers are in constant debt. Creditors bang on the door and shout up the stairs. But they're kind to David, the only kindness he has in London, and he loves them.
 
 Then Mr. Micawber is arrested for debt and taken to the King's Bench Prison, a prison for people who can't pay what they owe. David, all alone in the city, goes to visit him on Sunday:

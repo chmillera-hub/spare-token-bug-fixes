@@ -1,5 +1,7 @@
 # Do you not love another?
 
+**Emotional energy:** Anxious and uncertain, wondering whether the person you love loves someone else.
+
 *An advice column, answering one of the bravest letters in Mary Shelley's Frankenstein (1818).*
 
 Elizabeth Lavenza and Victor Frankenstein grew up together in Geneva. She was adopted into his family as a small child, and his parents always said the two would marry someday. Victor's mother, dying, told them so again. Now Victor has been away for years, first at university, then traveling through England and Scotland, and he has returned changed: pale, silent, haunted, avoiding everyone. Elizabeth doesn't know about the creature he made or the threats it has made. She only sees a man who looks miserable at the thought of marrying her. So, after a talk with his father, she writes to him:

@@ -1,5 +1,7 @@
 # "Everybody hates you!"
 
+**Emotional energy:** Furious and lonely, spoiled children who were never loved lashing out.
+
 Colin Craven, the bedridden boy in The Secret Garden (1911), has screamed himself into a frenzy in the middle of the night. Every servant in the house is terrified of him, and no one has ever told him no. His nurse runs to his cousin Mary, who is furious with him because he sent her away that morning, and begs her to go scold him. Mary storms down the corridor:
 
 > "You stop!" she almost shouted. "You stop! I hate you! Everybody hates you! I wish everybody would run out of the house and let you scream yourself to death! You will scream yourself to death in a minute, and I wish you would!"

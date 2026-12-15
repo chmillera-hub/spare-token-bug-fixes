@@ -1,5 +1,7 @@
 # A lone lorn creetur
 
+**Emotional energy:** Self-pitying and lonely, a person who feels everything goes worse for her than for anyone.
+
 In Charles Dickens's David Copperfield (1850), young David, about eight years old, is taken by his beloved nurse Peggotty to visit her brother, Mr. Peggotty, a fisherman in the seaside town of Yarmouth. Mr. Peggotty lives in an old boat turned upside down on the beach, made into a snug little house. David is enchanted.
 
 That night, Peggotty quietly explains who lives there. Mr. Peggotty isn't married and has no children of his own. The young man Ham and the little girl Em'ly are his orphaned nephew and niece, whom he took in when they were left destitute. And the widow, Mrs. Gummidge, is the widow of his old fishing partner, who died very poor:

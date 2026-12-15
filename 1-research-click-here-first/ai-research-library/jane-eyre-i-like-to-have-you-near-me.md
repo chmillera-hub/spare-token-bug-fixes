@@ -1,5 +1,7 @@
 # I like to have you near me
 
+**Emotional energy:** Quiet longing, the plain wish to be near someone you care for.
+
 ## The lines:
 
 > "How comfortable I am! That last fit of coughing has tired me a little; I feel as if I could sleep: but don't leave me, Jane; I like to have you near me." "I'll stay with you, dear Helen: no one shall take me away." "Are you warm, darling?" "Yes." "Good-night, Jane." "Good-night, Helen."

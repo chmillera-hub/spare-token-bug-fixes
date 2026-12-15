@@ -1,5 +1,7 @@
 # So easily turned from your design
 
+**Emotional energy:** Pressured and torn, being talked out of a promise.
+
 Near the end of Mary Shelley's Frankenstein (1818), the explorer Robert Walton's ship is frozen into the Arctic ice. Several of his sailors have already died. Victor Frankenstein, rescued from the ice weeks before and now dying in Walton's cabin, has told Walton his whole story. One morning half a dozen sailors arrive at the cabin as a deputation from the crew. They don't threaten mutiny. They ask for one thing: a solemn promise that if the ice breaks and frees the ship, the captain will turn south for home, instead of sailing farther into danger.
 
 Walton hesitates. Then Victor, barely able to lift his head, rouses himself and speaks to the men:

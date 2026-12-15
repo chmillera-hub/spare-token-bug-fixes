@@ -1,5 +1,7 @@
 # Mine would, sir, were I human
 
+**Emotional energy:** Quiet pity, a bound worker choosing to lean toward the person in pain.
+
 Near the end of Shakespeare's The Tempest (about 1611), the magician Prospero has every enemy he has in his power. Twelve years earlier, his brother Antonio, with help from Alonso, the King of Naples, stole his dukedom of Milan and set Prospero and his three-year-old daughter Miranda adrift in a rotten boat to die. They survived and reached a remote island, where Prospero mastered magic. Now, with a storm he raised, he has shipwrecked his old enemies on the island and trapped them, frozen by his spells, half-mad with fear and grief.
 
 His servant is Ariel, a spirit of the air whom Prospero freed from imprisonment in a tree and who has served him ever since, longing for full freedom. Ariel reports on the prisoners: the king and his brother and Prospero's brother "distracted," the rest of the court mourning, and especially the old counselor Gonzalo, who once secretly helped Prospero survive, crying "like winter's drops from eaves of reeds." Then:

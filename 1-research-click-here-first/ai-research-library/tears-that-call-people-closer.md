@@ -1,5 +1,7 @@
 # Tears that call people closer
 
+**Emotional energy:** Tender and inviting, how tears can draw others near.
+
 ## What the research found in one breath:
 
 A study of more than 7000 people across 41 countries found that seeing a person with tears made viewers more willing to offer support, partly because a tearful person looked warmer and more in need of help and viewers felt more connected to them. Earlier studies found people were more likely to approach a tearful person to offer help than a person without tears.

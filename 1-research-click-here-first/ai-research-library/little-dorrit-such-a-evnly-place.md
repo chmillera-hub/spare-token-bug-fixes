@@ -1,5 +1,7 @@
 # Such a Ev'nly place
 
+**Emotional energy:** Gentle irony and warmth, finding something heavenly in a poor and crowded place.
+
 In Book 1, Chapter 9 of Charles Dickens's Little Dorrit (1857), Amy Dorrit, a small young woman who grew up in a debtors' prison and supports her whole family, is walking through the rain with a visitor, Arthur Clennam, when a large woman carrying a basket of potatoes stumbles and spills them in the mud. This is Maggy, who calls Amy "little mother." Maggy is about twenty-eight, with a great white cap over her bald head and clothes that Dickens says look like seaweed. Amy explains Maggy's history to Clennam. Maggy's grandmother, who raised her, drank and beat her: Maggy acts it out herself, pretending to drink from her fist, saying "Gin," then pretending to beat a child, saying "Broom-handles and pokers." When Maggy was ten, she had a terrible fever, and her mind never grew older than ten afterward. She was taken to a hospital, and that is the part of her history she always returns to:
 
 > ‘Ten years old,’ said Maggy, nodding her head. ‘But what a nice hospital! So comfortable, wasn’t it? Oh so nice it was. Such a Ev’nly place!’

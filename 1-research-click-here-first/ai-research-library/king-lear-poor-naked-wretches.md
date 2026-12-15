@@ -1,5 +1,7 @@
 # Poor naked wretches
 
+**Emotional energy:** Stormy and awakening, a king finally feeling the cold that the homeless feel.
+
 King Lear, in Shakespeare's play (about 1606), is an old king who divides his kingdom between his two elder daughters, Goneril and Regan, after they flatter him with speeches about how much they love him. His youngest, Cordelia, refuses to flatter, and he banishes her. Within weeks, the two daughters he enriched strip him of his knights and his dignity, and finally shut their doors against him on a night of violent storm. Lear, half-mad with grief and rage, wanders out onto a wild heath with his Fool and his loyal servant Kent, who has disguised himself to keep serving the king who banished him.
 
 Kent finds a rough hovel, a hut, and begs Lear to go inside out of the rain. Lear sends the shivering Fool in first. Then, standing in the doorway in the storm, the old king who once owned everything thinks, maybe for the first time in his life, about people who have nothing:

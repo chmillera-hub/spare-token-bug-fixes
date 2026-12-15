@@ -1,5 +1,7 @@
 # Dwell I but in the suburbs of your good pleasure?
 
+**Emotional energy:** Hurt and longing, a spouse asking to be let into the center of a partner's heart.
+
 In Shakespeare's Julius Caesar (about 1599), Brutus, a respected Roman senator, is being drawn into a conspiracy to assassinate Caesar, who many fear will make himself king. For nights, Brutus hasn't slept. Strange men with their faces hidden visit his house in the dark. He snaps at his wife, Portia, and won't tell her what's wrong. On the night before the assassination, she finds him walking in the orchard before dawn, and kneels:
 
 > PORTIA. You have some sick offence within your mind,

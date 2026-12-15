@@ -1,5 +1,7 @@
 # O mother, mother! What have you done?
 
+**Emotional energy:** Wrenching and tender, a son undone by his mother's plea.
+
 In Shakespeare's Coriolanus (about 1608), Caius Martius, called Coriolanus, is Rome's greatest soldier and a proud man who despises the common people. When he runs for high office, his contempt for the citizens turns them against him, and Rome banishes him. Furious, he goes over to Rome's enemy, Aufidius, leader of the Volscians, and leads a Volscian army back to destroy the city that cast him out.
 
 Rome sends his old friends to beg for mercy. He turns them away. Then the city sends his mother, Volumnia, his wife, Virgilia, and his young son. They kneel before him in his camp. Volumnia pleads for a long time, and he stays silent. She asks:

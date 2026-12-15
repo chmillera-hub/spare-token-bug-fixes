@@ -1,5 +1,7 @@
 # After the door closes
 
+**Emotional energy:** Lonely aftermath, what happens to a person once help has been refused and the door has shut.
+
 ## What the research found in one breath:
 
 A 2003 brain imaging study found that being left out of a simple ball-tossing game on a computer activated a region of the brain that is also active during physical pain, and the more active that region was, the more distress people reported. Later research found that strong experiences of rejection can involve brain regions tied to both the hurt and the bodily sensation of physical pain.

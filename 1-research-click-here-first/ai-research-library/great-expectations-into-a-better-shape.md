@@ -1,5 +1,7 @@
 # Into a better shape
 
+**Emotional energy:** Remorseful and hopeful, wanting to reshape a broken relationship.
+
 Estella was adopted as a small child by Miss Havisham, the jilted bride of Great Expectations (1860-1861), by Charles Dickens, who raised her to break men's hearts as revenge for her own. Pip loved Estella from boyhood and was taught by both of them that he was common and coarse and would never be enough. Estella married a cruel man, Bentley Drummle, who mistreated her. Now, eleven years later, he has died, and Pip, visiting the ruins of Miss Havisham's house one evening, finds Estella walking there alone. She says:
 
 > "But you said to me," returned Estella, very earnestly, "'God bless you, God forgive you!' And if you could say that to me then, you will not hesitate to say that to me now,—now, when suffering has been stronger than all other teaching, and has taught me to understand what your heart used to be. I have been bent and broken, but—I hope—into a better shape. Be as considerate and good to me as you were, and tell me we are friends."

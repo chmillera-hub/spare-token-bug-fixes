@@ -1,5 +1,7 @@
 # Now that I know
 
+**Emotional energy:** Shaken and resolved, the moment knowledge changes what you must do.
+
 ## The quote:
 
 > "She showed me in the doctor's letter that all I wrote down was true. It seems to have made a new man of me. It was the doubt as to the reality of the whole thing that knocked me over. I felt impotent, and in the dark, and distrustful. But, now that I know, I am not afraid, even of the Count."

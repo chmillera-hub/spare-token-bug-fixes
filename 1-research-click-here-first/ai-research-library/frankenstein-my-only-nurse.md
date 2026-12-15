@@ -1,5 +1,7 @@
 # My only nurse
 
+**Emotional energy:** Grateful and close, the friend who cared for you when no one else did.
+
 > "This was the commencement of a nervous fever which confined me for several months. During all that time Henry was my only nurse. I afterwards learned that, knowing my father's advanced age and unfitness for so long a journey, and how wretched my sickness would make Elizabeth, he spared them this grief by concealing the extent of my disorder. He knew that I could not have a more kind and attentive nurse than himself; and, firm in the hope he felt of my recovery, he did not doubt that, instead of doing harm, he performed the kindest action that he could towards them."
 
 > "But I was in reality very ill, and surely nothing but the unbounded and unremitting attentions of my friend could have restored me to life."

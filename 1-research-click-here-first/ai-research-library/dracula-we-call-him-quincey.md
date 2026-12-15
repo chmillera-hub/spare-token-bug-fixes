@@ -1,5 +1,7 @@
 # We call him Quincey
 
+**Emotional energy:** Gentle remembrance, a child named so a lost friend lives on.
+
 ## Who appears here:
 
 - **Jonathan and Mina Harker:** the young couple at the center of the novel, who survived the Count's attacks with the help of a small band of friends.

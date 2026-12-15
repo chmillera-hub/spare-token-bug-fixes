@@ -1,5 +1,7 @@
 # Sit down and feed, and welcome to our table
 
+**Emotional energy:** Relieved and welcomed, a desperate stranger met with food instead of a sword.
+
 In Shakespeare's As You Like It (about 1599), the young Orlando has fled his murderous elder brother into the Forest of Arden with Adam, the old servant who gave him his life savings. They're lost, and Adam collapses: "I can go no further. O, I die for food!" Orlando carries him to shelter and goes looking for anything to eat.
 
 He finds, in a clearing, a banished duke and his followers, exiles themselves, sitting down to a meal under the trees. Desperate, Orlando draws his sword and demands food, threatening to kill anyone who eats before he's answered. The duke, Duke Senior, answers him:

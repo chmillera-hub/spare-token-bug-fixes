@@ -1,5 +1,7 @@
 # The rules of the spike
 
+**Emotional energy:** Humiliating and harsh, the cold rules of a shelter that punishes need.
+
 In chapter 9 of The People of the Abyss (1903), Jack London, living in disguise among London's homeless in 1902, finally gets into "the spike," the casual ward of the Whitechapel Workhouse, where a person with no money could get one night's food and bed. He joins the line before three in the afternoon. The doors open at six. He's number twenty, and word has gone round that only twenty-two will be let in. By four o'clock there are thirty-four in line.
 
 Then come the rules, one after another. Name, age, work, birthplace, how destitute, where you slept last night. A lump of bread as heavy as a brick. Three-quarters of a pint of bitter corn gruel in a dark cellar. All twenty-two men bathing two at a time in the same unchanged water. Canvas strips for beds, six inches apart, slung from shared rails so that every time one man moves, everyone rocks. A morning task to pay for it all: picking oakum, scrubbing, or carrying the infirmary's garbage. And one rule above all:

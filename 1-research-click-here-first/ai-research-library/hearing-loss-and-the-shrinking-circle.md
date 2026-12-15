@@ -1,5 +1,7 @@
 # Hearing loss and the shrinking circle
 
+**Emotional energy:** Isolated and quiet, the world growing distant as hearing fades.
+
 ## What the trial found in one breath:
 
 A three-year trial of 977 adults aged 70 to 84 with untreated hearing loss found that people given hearing aids and counseling kept about one more person in their social circle than people who got general health education instead. Before treatment, 38 percent of these older adults reported loneliness, and worse hearing went with more loneliness.

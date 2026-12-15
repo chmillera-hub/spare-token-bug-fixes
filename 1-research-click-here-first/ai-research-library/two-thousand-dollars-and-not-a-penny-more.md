@@ -1,5 +1,7 @@
 # Two thousand dollars and not a penny more
 
+**Emotional energy:** Tight and anxious, a family stretched to the last dollar.
+
 ## What the reporting found in one breath:
 
 Supplemental Security Income, a federal payment for very poor people with disabilities and older adults, cuts off anyone holding more than 2000 dollars in savings and other countable assets, or 3000 dollars for a married couple, and those limits haven't changed since 1989. Had the limit kept pace with inflation it would be about 10000 dollars, and because a couple's limit is 25 percent lower than two single people's, the rule works as a marriage penalty.

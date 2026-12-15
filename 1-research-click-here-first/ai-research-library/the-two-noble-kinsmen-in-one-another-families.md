@@ -1,5 +1,7 @@
 # We are, in one another, families
 
+**Emotional energy:** Intense and fragile, chosen family that can break over one moment.
+
 The Two Noble Kinsmen (about 1613), written by William Shakespeare with John Fletcher, follows two cousins, Palamon and Arcite, who are captured in war by Duke Theseus of Athens and locked in prison for life. At first they grieve: their youth, their honor, the battles and marriages and children they'll never have. Then Arcite turns the grief around and describes what they still have, each other:
 
 > ARCITE. And here being thus together,

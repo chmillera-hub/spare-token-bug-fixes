@@ -1,5 +1,7 @@
 # I don't pretend to know the names of the men I employ
 
+**Emotional energy:** Cold distance, an employer who doesn't know the names of the people he employs.
+
 In Elizabeth Gaskell's Mary Barton (1848), Ben Davenport, a cotton-mill worker in Manchester, lies dying of fever in a cellar with his wife and small children, during a time of mass unemployment and hunger. His friends George Wilson and John Barton have sat up all night with him. At dawn, Wilson walks to the grand house of Mr. Carson, the owner of the mill where Davenport worked, to ask for an "infirmary order," a note from a subscriber that would get Davenport admitted to the hospital's fever wards.
 
 Wilson waits in the kitchen. He hasn't eaten since dinner the day before. Around him, the cook broils steaks, the kitchen-maid toasts bread and boils eggs, and the coffee steams:

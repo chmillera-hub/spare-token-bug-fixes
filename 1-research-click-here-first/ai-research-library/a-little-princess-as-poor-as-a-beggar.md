@@ -1,5 +1,7 @@
 # As poor as a beggar
 
+**Emotional energy:** Brave on the surface and frightened underneath, hiding where you sleep so the friends you have won't treat you differently.
+
 In Frances Hodgson Burnett's A Little Princess (1905), Sara Crewe was the richest pupil at Miss Minchin's boarding school in London until news arrived that her father had died and lost his fortune. Miss Minchin, who runs the school, took away Sara's rooms, clothes and books, sent her to sleep in a cold attic, and put her to work as a servant and teacher of the youngest children, with too little food.
 
 Before all that, Sara had comforted a motherless little girl named Lottie by offering to be her "mamma," and Lottie never forgot it. In chapter 9, Lottie is seven, and Sara now teaches her French class. The first morning, Lottie slips her fat hand into Sara's thin one:

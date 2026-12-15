@@ -1,5 +1,7 @@
 # Naked to mine enemies
 
+**Emotional energy:** Humbled and regretful, a powerful man stripped bare and wishing he'd served better.
+
 In Shakespeare's King Henry VIII (about 1613), Cardinal Wolsey is the most powerful man in England after the King. He has gathered enormous wealth, palaces, and offices, and the nobles hate and fear him. Then, by accident, the papers that ruin him reach the King: an inventory of his vast private riches, and a letter showing he worked secretly to block the King's marriage to Anne Bullen. In a single afternoon, the King turns cold, the nobles strip him of his offices, and Wolsey is left alone. He speaks to himself:
 
 > WOLSEY. Farewell? A long farewell to all my greatness!

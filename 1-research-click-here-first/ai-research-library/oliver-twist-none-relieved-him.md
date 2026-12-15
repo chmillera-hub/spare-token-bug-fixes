@@ -1,5 +1,7 @@
 # None relieved him
 
+**Emotional energy:** Desolate and ignored, a starving boy passing door after door with no help.
+
 In Charles Dickens's Oliver Twist (1838), Oliver, a workhouse orphan about nine or ten years old, runs away from the undertaker he was apprenticed to after being beaten and mocked. He sets out to walk to London, seventy miles away, with a crust of bread, a coarse shirt, two pairs of stockings, and a penny. For seven days he walks, sleeping in fields, begging when he can bear to.
 
 The villages aren't kind:

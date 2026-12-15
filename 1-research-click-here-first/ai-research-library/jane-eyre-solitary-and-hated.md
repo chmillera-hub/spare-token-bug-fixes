@@ -1,5 +1,7 @@
 # Solitary and hated
 
+**Emotional energy:** Bleak and enduring, feeling alone and disliked in a cold house.
+
 ## Characters:
 
 - **Jane Eyre:** a ten-year-old orphan newly sent to Lowood, a cold, underfed charity school for girls.

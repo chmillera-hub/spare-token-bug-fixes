@@ -1,5 +1,7 @@
 # Don't be so good to me
 
+**Emotional energy:** Overwhelmed by kindness, unsure you deserve the goodness offered.
+
 After the convict Magwitch dies in Great Expectations (1860-1861), by Charles Dickens, Pip collapses. He's lost his fortune, his hopes of marrying Estella, and the man who had grown into a second father to him. He's in debt, alone in his London rooms, and falls into a fever so severe he loses track of who he is. Two men arrive to arrest him for a jeweller's debt, but he's too sick to move, so they leave him. Days or weeks pass in delirium. Then:
 
 > "I opened my eyes in the night, and I saw, in the great chair at the bedside, Joe. I opened my eyes in the day, and, sitting on the window-seat, smoking his pipe in the shaded open window, still I saw Joe. I asked for cooling drink, and the dear hand that gave it me was Joe's. I sank back on my pillow after drinking, and the face that looked so hopefully and tenderly upon me was the face of Joe."

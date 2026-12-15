@@ -1,5 +1,7 @@
 # More generations under one roof
 
+**Emotional energy:** Warm and practical, families sharing one home and the connection it brings.
+
 ## What the research found in one breath:
 
 The number of Americans living in homes with two or more adult generations quadrupled from 1971 to 2021, reaching 59.7 million people or 18 percent of the population. People most often named money as a major reason, many also named caregiving, and more than half said living together was mostly or always rewarding while about a quarter said it was stressful most of the time.

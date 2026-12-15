@@ -1,5 +1,7 @@
 # Who was I? What was I?
 
+**Emotional energy:** Lost and questioning, not knowing who or what you are without anyone to tell you.
+
 > "My person was hideous and my stature gigantic. What did this mean? Who was I? What was I? Whence did I come? What was my destination? These questions continually recurred, but I was unable to solve them."
 
 > "When I looked around I saw and heard of none like me. Was I, then, a monster, a blot upon the earth, from which all men fled and whom all men disowned?"

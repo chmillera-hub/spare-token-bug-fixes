@@ -1,5 +1,7 @@
 # Coming home from service
 
+**Emotional energy:** Disoriented and longing, returning from service to a world that doesn't know how to hold you.
+
 ## What the studies found in one breath:
 
 A national study of more than 4000 mostly older veterans found that 56.9 percent felt lonely at least sometimes. A separate study of veterans leaving the military found that 89 percent hadn't used any program designed to help them connect socially, and the veterans least likely to use programs were often those with the fewest resources and the hardest transitions.

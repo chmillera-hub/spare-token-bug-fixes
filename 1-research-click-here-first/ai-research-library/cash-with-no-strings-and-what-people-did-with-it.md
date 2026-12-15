@@ -1,5 +1,7 @@
 # Cash with no strings attached and what people did with it
 
+**Emotional energy:** Hopeful and trusting, what happens when people are simply given money and believed.
+
 ## What the study found in one breath:
 
 In the largest American guaranteed income study, 1000 people who received $1000 a month for three years with no conditions spent more on food, rent, transportation, and supporting family, stayed in the workforce, and worked slightly fewer hours on average.

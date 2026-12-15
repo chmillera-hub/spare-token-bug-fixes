@@ -1,5 +1,7 @@
 # I can't feel as I've got any father but one
 
+**Emotional energy:** Loyal and loving, a daughter choosing the father who raised her.
+
 In George Eliot's Silas Marner (1861), the lonely weaver Silas has raised Eppie, the little girl who toddled to his hearth on a snowy New Year's Eve after her mother died in the snow. Sixteen years have passed. Eppie is eighteen, cheerful and loving, engaged to a young working man, Aaron Winthrop, the son of their kind neighbor Dolly. She and Silas are deeply happy together in their cottage.
 
 What no one in the village knows is that Eppie's real father is Godfrey Cass, the squire's eldest son. Years ago he secretly married her mother, a poor woman, then hid the marriage, and on the night she died, he let Silas keep the child rather than admit she was his. He married a gentle woman named Nancy. They have no children.

@@ -1,5 +1,7 @@
 # Out of prison with nowhere to go
 
+**Emotional energy:** Lost and stigmatized, walking out of prison with no home waiting.
+
 ## What the report found in one breath:
 
 A national report estimated that people who have been to prison are nearly 10 times more likely to be homeless than the general public, and people recently released are nearly 12 times more likely. People incarcerated more than once faced homelessness at 13 times the general rate, and nearly twice as many again were living in precarious housing close to homelessness.

@@ -1,5 +1,7 @@
 # Shared housing that works like a village
 
+**Emotional energy:** Hopeful and communal, homes where people share daily life like a village.
+
 ## What the study found in one breath:
 
 A 2021 English government study found that residents of cohousing and other community-led housing, where households share kitchens, gardens, and regular meals, were measurably less lonely than people with similar social contact elsewhere and trusted their neighbors more.

@@ -1,5 +1,7 @@
 # Carrying the banner
 
+**Emotional energy:** Weary and wandering, walking all night because there's nowhere to sleep.
+
 In the summer of 1902, the American writer Jack London put on secondhand clothes and lived for weeks among the poorest people in London's East End, sleeping in workhouses, standing in food lines and walking the streets with men who had no beds. He wrote it all down in The People of the Abyss (1903). Chapter 10 is called "Carrying the Banner," which he explains in its first line:
 
 > "To carry the banner" means to walk the streets all night; and I, with the figurative emblem hoisted, went out to see what I could see.

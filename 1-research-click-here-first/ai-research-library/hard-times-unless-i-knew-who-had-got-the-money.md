@@ -1,5 +1,7 @@
 # Unless I knew who had got the money
 
+**Emotional energy:** Skeptical and pointed, numbers used to hide who is going hungry.
+
 In Charles Dickens's Hard Times (1854), Sissy Jupe is the daughter of a circus clown. When her father disappears, ashamed that he can no longer make people laugh, the wealthy Mr. Gradgrind takes her into his house and enrolls her in his model school, where children are taught nothing but "Facts" and are called by numbers. Sissy is "girl number twenty." She is warm, loyal, and imaginative, and at this school, she is considered stupid.
 
 One night she tells Gradgrind's daughter Louisa about her "mistakes." Her teacher, Mr. M'Choakumchild, had explained "National Prosperity":

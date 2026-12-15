@@ -1,5 +1,7 @@
 # But a banging of the door
 
+**Emotional energy:** Restless and longing, the pull of the world outside a comfortable home.
+
 In chapter 9 of Kenneth Grahame's The Wind in the Willows (1908), "Wayfarers All," it's late summer, and the Water Rat feels restless. The swallows are gathering to fly south, the field mice are packing up, and everyone seems to be going somewhere. On the road he meets a travel-worn stranger, a seafaring rat, who has sailed to Constantinople, Corsica, Sicily and Venice. Over a picnic lunch the Sea Rat tells story after story of southern ports, starlit harbors and ships pointing south, until the Water Rat is lost in a waking dream. Then the Sea Rat rises, still holding him with his sea-grey eyes, and invites him along:
 
 > ’Tis but a banging of the door behind you, a blithesome step forward, and you are out of the old life and into the new!

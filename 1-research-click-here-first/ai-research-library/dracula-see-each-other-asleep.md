@@ -1,5 +1,7 @@
 # See each other asleep
 
+**Emotional energy:** Quiet and intimate, the trust of resting safely near someone.
+
 ## From the book:
 
 > "If Mr. Holmwood fell in love with her seeing her only in the drawing-room, I wonder what he would say if he saw her now. Some of the 'New Women' writers will some day start an idea that men and women should be allowed to see each other asleep before proposing or accepting."

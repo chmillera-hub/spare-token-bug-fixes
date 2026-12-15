@@ -1,5 +1,7 @@
 # Starving, and houseless
 
+**Emotional energy:** Desolate and pitiable, a lost child found hungry and homeless.
+
 Wuthering Heights (1847), by Emily Brontë, is told mostly by Nelly Dean, a housekeeper who grew up as a servant at a remote farmhouse on the Yorkshire moors called Wuthering Heights. One night, when Nelly was a girl, the master of the house, Mr. Earnshaw, came home from a long walk to Liverpool, sixty miles each way, with something bundled inside his coat:
 
 > "See here, wife! I was never so beaten with anything in my life: but you must e'en take it as a gift of God; though it's as dark almost as if it came from the devil."

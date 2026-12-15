@@ -1,5 +1,7 @@
 # Making light of it
 
+**Emotional energy:** Brave and masking, joking to hide fear so others won't worry.
+
 ## The quote:
 
 > "We aud folks that be daffled, and with one foot abaft the krok-hooal, don't altogether like to think of it, and we don't want to feel scart of it; an' that's why I've took to makin' light of it, so that I'd cheer up my own heart a bit. But, Lord love ye, miss, I ain't afraid of dyin', not a bit; only I don't want to die if I can help it."

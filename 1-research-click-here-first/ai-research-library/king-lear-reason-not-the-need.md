@@ -1,5 +1,7 @@
 # O, reason not the need
 
+**Emotional energy:** Raging and wounded, being told you don't need what makes you feel human.
+
 Early in Shakespeare's King Lear (about 1606), old King Lear divides his kingdom between his two elder daughters, Goneril and Regan, keeping only a hundred knights to travel with him and the title of king. He plans to live month by month in each daughter's house. Within weeks, both daughters begin cutting him down. Goneril demands he halve his company. He flees to Regan, who tells him she'll allow only twenty-five. Goneril offers fifty again, and then both of them, one after the other, ask why he needs any at all:
 
 > GONERIL. Hear me, my lord:

@@ -1,5 +1,7 @@
 # More needs she the divine than the physician
 
+**Emotional energy:** Haunted and sorrowful, a mind that needs spiritual comfort more than medicine.
+
 In Shakespeare's Macbeth (about 1606), Lady Macbeth urges her husband to murder King Duncan, a guest in their castle, so that Macbeth can take the crown. She scorns his hesitation and helps him carry it out. When Macbeth returns with blood on his hands, horrified, she tells him, "A little water clears us of this deed." Macbeth is crowned king, and then, to keep the crown, orders murder after murder: his friend Banquo, the wife and children of his rival Macduff. Lady Macbeth, who once seemed the stronger of the two, withdraws. Macbeth stops confiding in her.
 
 Late in the play, a waiting-gentlewoman calls a doctor to watch her mistress at night. Lady Macbeth now insists on having a light beside her always. She walks in her sleep, carrying a candle, rubbing her hands as if washing them, sometimes for a quarter of an hour:

@@ -1,5 +1,7 @@
 # What's in a name?
 
+**Emotional energy:** Tender and defiant, love trying to see past a hated label.
+
 *An advice column, answering a letter from a thirteen-year-old in Shakespeare's Romeo and Juliet (about 1595).*
 
 In Verona, two powerful families, the Montagues and the Capulets, have been feuding for so long that no one in the play can say what started it. Their servants brawl in the streets. The prince has threatened death to anyone who disturbs the peace again. At a Capulet party, Juliet, the Capulets' daughter, not quite fourteen, meets a young man and falls in love in a single conversation. Only afterward does she learn he's Romeo, the only son of the Montagues, her family's enemies.

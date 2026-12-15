@@ -1,5 +1,7 @@
 # The child was not afraid
 
+**Emotional energy:** Fragile trust, a mistreated child finally safe with someone.
+
 Cosette, in Victor Hugo's Les Misérables (1862), is eight years old and lives with the Thénardiers, innkeepers in the village of Montfermeil who were paid by her mother to care for her. Instead they treat her as an unpaid servant, dressed in rags, beaten, sent barefoot on errands, while their own daughters play with dolls by the fire. Her mother, Fantine, has died, though Cosette doesn't know it.
 
 On Christmas Eve, the inn runs out of water, and Madame Thénardier sends Cosette alone into the dark forest to fill a bucket at the spring, a quarter of an hour's walk away. The child is terrified of the dark, of the trees, of everything, but she's more terrified of Madame Thénardier. She fills the bucket. She can barely lift it.

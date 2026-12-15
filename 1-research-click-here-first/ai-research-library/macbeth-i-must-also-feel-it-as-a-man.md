@@ -1,5 +1,7 @@
 # I must also feel it as a man
 
+**Emotional energy:** Raw grief and permission, a man allowed to feel his loss before acting.
+
 In Shakespeare's Macbeth (about 1606), Macduff, a Scottish nobleman, has fled to England to persuade the exiled prince Malcolm to return and overthrow the tyrant Macbeth. While he's away, Macbeth sends men to Macduff's castle, and they kill everyone there: his wife, his young children, his servants. A messenger, Ross, arrives in England with the news. He can barely bring himself to say it. When he does, Macduff can't take it in:
 
 > MACDUFF. He has no children.—All my pretty ones?

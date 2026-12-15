@@ -1,5 +1,7 @@
 # A transparent pool
 
+**Emotional energy:** Shattering self-recognition, seeing yourself through the eyes of a world that rejects you.
+
 > "I had admired the perfect forms of my cottagers—their grace, beauty, and delicate complexions; but how was I terrified when I viewed myself in a transparent pool! At first I started back, unable to believe that it was indeed I who was reflected in the mirror; and when I became fully convinced that I was in reality the monster that I am, I was filled with the bitterest sensations of despondence and mortification."
 
 The speaker is the creature from Mary Shelley's Frankenstein (1818), the giant being that the student Victor Frankenstein built from dead bodies and abandoned the night he came alive. It's his first winter. He's hiding in a shed beside a poor family's cottage, watching them through a crack in the wall, and he has fallen in love with them, the blind old father De Lacey, his son Felix, and his daughter Agatha. He has been studying their faces for weeks. Then, near the end of winter, he leans over a clear pool and sees his own face for the first time.

@@ -1,5 +1,7 @@
 # Rather see Jimmy Bean grow than just a report
 
+**Emotional energy:** Caring over counting, choosing to love a real child rather than a statistic.
+
 In Eleanor H. Porter's novel Pollyanna (1913), an eleven-year-old orphan girl named Pollyanna Whittier meets a ten-year-old boy named Jimmy Bean sitting by the roadside, whittling a stick with a broken knife. He has left the Orphans' Home because it is full and he believes nobody there ever wanted him. He has knocked on four houses asking for a place, offering to work, and been turned away at every one. Pollyanna's own Aunt Polly says no to him too and calls him a little beggar.
 
 So Pollyanna walks, on her own, into the town's Ladies' Aid meeting at the chapel and lays his case before the women there. In chapter 12 she tells them:

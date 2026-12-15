@@ -1,5 +1,7 @@
 # I know not why I am so sad
 
+**Emotional energy:** Unnamed sadness, men who know exactly why they're sad and have no one to tell.
+
 Shakespeare's The Merchant of Venice (about 1597) opens with its title character, Antonio, a wealthy merchant, walking a street in Venice with two acquaintances and confessing something he can't explain:
 
 > ANTONIO. In sooth I know not why I am so sad,

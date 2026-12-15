@@ -1,5 +1,7 @@
 # The white door closed
 
+**Emotional energy:** Cold rejection, doors closing in the face of someone who is starving.
+
 ## The lines:
 
 > "But it was not her business to think for me, or to seek a place for me: besides, in her eyes, how doubtful must have appeared my character, position, tale. She shook her head, she 'was sorry she could give me no information,' and the white door closed, quite gently and civilly: but it shut me out. If she had held it open a little longer, I believe I should have begged a piece of bread; for I was now brought low."

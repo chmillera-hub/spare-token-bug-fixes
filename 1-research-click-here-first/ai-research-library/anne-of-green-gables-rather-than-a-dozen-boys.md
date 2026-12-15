@@ -1,5 +1,7 @@
 # Rather than a dozen boys
 
+**Emotional energy:** Fragile and reassured, fearing you're a burden and being told you're wanted exactly as you are.
+
 Near the end of Anne of Green Gables (1908), Anne Shirley, now sixteen, has won a university scholarship and returned home to Green Gables for the summer. Matthew Cuthbert, the shy old farmer who met her at the train station five years earlier expecting a boy, is working far beyond his strength, and his heart is weak. One evening they walk together to bring in the cows, and Anne wishes aloud that she'd been the boy they asked for, so she could help him:
 
 > "If I had been the boy you sent for," said Anne wistfully, "I'd be able to help you so much now and spare you in a hundred ways. I could find it in my heart to wish I had been, just for that." "Well now, I'd rather have you than a dozen boys, Anne," said Matthew patting her hand. "Just mind you that--rather than a dozen boys. Well now, I guess it wasn't a boy that took the Avery scholarship, was it? It was a girl--my girl--my girl that I'm proud of."

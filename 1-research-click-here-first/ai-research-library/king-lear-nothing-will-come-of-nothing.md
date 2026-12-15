@@ -1,5 +1,7 @@
 # Nothing will come of nothing
 
+**Emotional energy:** Stubborn and painful, love that won't flatter and the rejection that follows.
+
 In the first scene of Shakespeare's King Lear (around 1606), the old king announces he will divide his kingdom among his three daughters and retire. But first, each must tell him how much she loves him, and the one who loves him most will get the richest share. The eldest, Goneril, says she loves him more than words can say, dearer than eyesight, space and liberty, no less than life. Lear gives her a third of the kingdom. The second, Regan, says her sister's speech fell short: she cares for no other joy in the world but her father's love. Lear gives her a third. Then he turns to his youngest and favorite, Cordelia, who has been whispering to herself, "Love, and be silent":
 
 > LEAR. ...what can you say to draw

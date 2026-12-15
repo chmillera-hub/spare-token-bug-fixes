@@ -1,5 +1,7 @@
 # Libraries as daytime shelter
 
+**Emotional energy:** Quiet refuge, a warm public room where anyone can sit and belong.
+
 ## What the research found in one breath:
 
 Research on public libraries finds that because of affordable housing shortages and the criminalization of homelessness, libraries have become daytime shelter for thousands of people without homes, and some libraries have begun hiring social workers. One of the first to hire a full-time social worker was a large city library in 2009, and more libraries have added social workers since.

@@ -1,5 +1,7 @@
 # My love, without retention or restraint
 
+**Emotional energy:** Generous and betrayed, giving everything and being looked at like a stranger.
+
 In Shakespeare's Twelfth Night (about 1601), Antonio is a sea captain who pulls a young man named Sebastian out of the sea after a shipwreck. For three months he cares for him. When Sebastian decides to travel to the court of Duke Orsino in Illyria, Antonio, who has enemies there because he once fought against the Duke's ships, follows him anyway, at the risk of his life:
 
 > ANTONIO. I could not stay behind you: my desire,

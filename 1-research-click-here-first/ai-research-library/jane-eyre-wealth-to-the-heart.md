@@ -1,5 +1,7 @@
 # Wealth to the heart
 
+**Emotional energy:** Joyful and generous, choosing to share a fortune so you can have family.
+
 ## Who appears here:
 
 - **Jane Eyre:** now nineteen, working as the village schoolteacher after nearly starving on the moors. She has no family that she knows of, beyond the aunt who rejected her.

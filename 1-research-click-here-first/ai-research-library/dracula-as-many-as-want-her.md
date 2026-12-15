@@ -1,5 +1,7 @@
 # As many as want her
 
+**Emotional energy:** Warm and bittersweet, being wanted by many and still having to choose.
+
 ## Characters:
 
 - **Lucy Westenra:** a warm young woman who receives three marriage proposals in one day, from Dr. John Seward, from Quincey Morris, and from Arthur Holmwood, the man she loves.

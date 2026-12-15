@@ -1,5 +1,7 @@
 # I must go with you
 
+**Emotional energy:** Loyal and determined, refusing to let someone you love face danger alone.
+
 ## Who is involved:
 
 - **Mina Harker:** a young woman whom the Count has harmed and bound to him by blood, so that he can sometimes pull her thoughts toward him and she can sometimes sense where he is.

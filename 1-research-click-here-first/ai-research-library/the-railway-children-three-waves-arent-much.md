@@ -1,5 +1,7 @@
 # Three waves aren't much
 
+**Emotional energy:** Small courage, a little act of kindness that matters more than it seems.
+
 In chapter 3 of Edith Nesbit's The Railway Children (1906), three children, Roberta (called Bobbie), Peter and Phyllis, have moved with their mother from a comfortable London villa to a small house in the country beside a railway line. Their father has gone away suddenly, and their mother won't say where. (He's been wrongly imprisoned as a spy, but the children don't know.) Every morning they sit on the fence by the line to watch the 9:15 train, which they call the Green Dragon, roar out of the tunnel toward London, where they believe Father is. Phyllis wonders why Father never writes, and then has an idea:
 
 > “I say,” Phyllis suggested, “let's all wave to the Green Dragon as it goes by. If it's a magic dragon, it'll understand and take our loves to Father. And if it isn't, three waves aren't much. We shall never miss them.”

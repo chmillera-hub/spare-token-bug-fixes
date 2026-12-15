@@ -1,5 +1,7 @@
 # One must be fair to him
 
+**Emotional energy:** Jealous and forgiven, a lonely boy's harmful act met with fairness and understanding.
+
 In the last chapters of Johanna Spyri's Heidi (1880-1881), Clara, the wealthy girl from Frankfurt who uses a wheelchair, comes to stay with Heidi and her grandfather on the mountain. The mountain air does her good. Every day Heidi pushes her chair out to the pastures. And Peter, the goat boy who has been Heidi's companion since she first came to the mountain, watches from the side. For weeks, Heidi hasn't gone out with him and the goats once. She's always beside Clara's chair.
 
 One morning, Peter finds the chair standing alone outside the shed:

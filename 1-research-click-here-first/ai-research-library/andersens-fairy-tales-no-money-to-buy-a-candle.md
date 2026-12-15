@@ -1,5 +1,7 @@
 # No money to buy a candle
 
+**Emotional energy:** Cold and dim, poverty measured in the light a person can't afford.
+
 In Hans Christian Andersen's fairy tale "The Dream of Little Tuk," a small boy called Tuk has two jobs on the same evening. He has to mind his little sister Augusta, and he has to learn every town in Zealand by heart for tomorrow's geography lesson. He sits with his sister on his lap, singing her every song he knows and glancing at the book when he can. When his mother finally takes the baby, he runs to the window to read:
 
 > Tuk ran quickly to the window, and read so eagerly that he pretty nearly read his eyes out; for it got darker and darker, but his mother had no money to buy a candle.

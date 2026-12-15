@@ -1,5 +1,7 @@
 # Sing willow, willow, willow
 
+**Emotional energy:** Quiet foreboding, a woman singing a sad song while sensing danger.
+
 In Shakespeare's Othello (about 1604), Desdemona's husband, the general Othello, has been poisoned against her by the lies of his ensign Iago, who has convinced him she's unfaithful. She is innocent. Earlier that day, Othello struck her in public, in front of visiting nobles from Venice, and later called her vile names in private. Tonight he has ordered her to go to bed and send her attendant, Emilia, away.
 
 Emilia helps her undress. Desdemona defends her husband, saying even his "checks" and "frowns" have grace in them. Then she says something chilling:

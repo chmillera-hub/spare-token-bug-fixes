@@ -1,5 +1,7 @@
 # It is an heretic that makes the fire
 
+**Emotional energy:** Fierce and courageous, refusing to carry out cruelty even at great cost.
+
 In Shakespeare's The Winter's Tale (about 1611), Leontes, King of Sicilia, is seized by a sudden, baseless jealousy. He grows convinced that his pregnant wife, Queen Hermione, is having an affair with his oldest friend, the visiting King of Bohemia. There's no evidence. His courtiers beg him to reconsider. He throws Hermione in prison, where she gives birth to a daughter.
 
 Paulina, the wife of one of the king's lords and a friend of the queen, carries the newborn into the king's chamber, believing that the sight of his own child will soften him. Instead, Leontes rages, calls the baby another man's, orders Paulina dragged out, and threatens to have her burned. She doesn't back down:

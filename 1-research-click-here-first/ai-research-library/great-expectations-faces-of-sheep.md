@@ -1,5 +1,7 @@
 # Not seeing no faces but faces of sheep
 
+**Emotional energy:** Isolated and lonely, living with no human faces around you.
+
 Years after the opening of Great Expectations (1860-1861), by Charles Dickens, Pip is living in London as a young gentleman, supported by a mysterious benefactor. He has always believed the money came from Miss Havisham, the wealthy recluse, and that she meant him for her adopted daughter Estella. One stormy night, a weathered old man climbs the stairs to his rooms. It's the convict Pip fed on the marshes as a small boy, Magwitch, who was transported to Australia for life and has returned to England in secret, though returning means death if he's caught. He tells Pip the truth: the money was his.
 
 > "Yes, Pip, dear boy, I've made a gentleman on you! It's me wot has done it! I swore that time, sure as ever I earned a guinea, that guinea should go to you. I swore arterwards, sure as ever I spec'lated and got rich, you should get rich. I lived rough, that you should live smooth; I worked hard, that you should be above work."

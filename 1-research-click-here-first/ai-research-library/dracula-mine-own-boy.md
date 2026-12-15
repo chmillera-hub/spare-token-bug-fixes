@@ -1,5 +1,7 @@
 # Mine own boy
 
+**Emotional energy:** Fatherly and tender, an older man's love for a younger one in grief.
+
 ## The words:
 
 > "My heart bleed for that poor boy--that dear boy, so of the age of mine own boy had I been so blessed that he live, and with his hair and eyes the same. There, you know now why I love him so."

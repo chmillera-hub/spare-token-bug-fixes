@@ -1,5 +1,7 @@
 # Now let me do mine
 
+**Emotional energy:** Steady and reciprocal, taking a turn to care for someone who cared for you.
+
 ## The quote:
 
 > "Hush, Hannah! I have a word to say to the woman. You have done your duty in excluding, now let me do mine in admitting her. I was near, and listened to both you and her. I think this is a peculiar case—I must at least examine into it. Young woman, rise, and pass before me into the house."

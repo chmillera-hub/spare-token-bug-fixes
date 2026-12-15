@@ -1,5 +1,7 @@
 # Talk beef into him
 
+**Emotional energy:** Comic and kind, trying to cheer a hungry person with words instead of food.
+
 In Charles Dickens's Little Dorrit (1857), Bleeding Heart Yard is a crowded London court of poor tenants: plasterers, seamstresses, shoe-binders, people of every trade, nearly all of them wanting work and unable to get enough. In Book 1, Chapter 12, a plasterer named Plornish, a gentle, slow-speaking man who rarely finds anyone who wants to hire him, tries to explain the Yard to a visitor named Arthur Clennam. Dickens reports his words:
 
 > When a man felt, on his own back and in his own belly, that poor he was, that man (Mr Plornish gave it as his decided belief) know’d well that he was poor somehow or another, and you couldn’t talk it out of him, no more than you could talk Beef into him.

@@ -1,5 +1,7 @@
 # A phone as a lifeline
 
+**Emotional energy:** Practical hope, how a working phone keeps a person connected to help, work and the people who love them.
+
 ## What the program offers in one breath:
 
 Lifeline is a federal program available in every state that gives eligible low-income people a discount of up to 9.25 dollars a month on phone or internet service, and up to 34.25 dollars on Tribal lands. A person can apply online, by mail, or through a participating phone company, and some companies offer phones and service to Lifeline subscribers at no cost.

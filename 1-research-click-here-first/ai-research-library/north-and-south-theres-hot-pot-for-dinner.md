@@ -1,5 +1,7 @@
 # Master, there's hot-pot for dinner to-day, win yo' come in?
 
+**Emotional energy:** Warm reconciliation, a worker inviting the boss in to share a meal.
+
 Elizabeth Gaskell's North and South (1855) is set in Milton, an industrial mill town in the north of England. John Thornton is a proud, self-made cotton-mill owner who believes masters and workers are natural opponents. Nicholas Higgins is one of his workers, a fiery union man. During a strike, they're enemies.
 
 Then sorrow changes things. Higgins's daughter Bessy dies young of a lung disease from breathing cotton fluff in the mills. Another worker, Boucher, dies in despair after the strike fails, leaving six young children with nothing. Higgins takes Boucher's orphaned children into his own care and, swallowing his pride, comes to Thornton to ask for work so he can feed them. Thornton, after first refusing and then learning the truth, hires him. Slowly, the two men begin to talk, argue, and respect each other.

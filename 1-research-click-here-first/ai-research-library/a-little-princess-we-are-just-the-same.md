@@ -1,5 +1,7 @@
 # We are just the same
 
+**Emotional energy:** Humbling and kind, the luck that separates a worker from the person they serve and the relief of being seen as equal.
+
 Early in Frances Hodgson Burnett's A Little Princess (1905), Sara Crewe is still the wealthy star pupil of Miss Minchin's school, with her own sitting room and fine clothes. Becky is the school's scullery maid, about fourteen, small for her age, who scrubs floors, carries coal up the stairs, and is scolded and slapped by the cook. One afternoon, sent to tidy Sara's room, Becky sits down by the warm fire for a moment and falls asleep in Sara's chair.
 
 Sara comes in, in her rose-colored dancing dress, and finds her there. Becky wakes in terror, sure she'll be reported and punished:

@@ -1,5 +1,7 @@
 # What is Real?
 
+**Emotional energy:** Tender and wise, turning real by being loved for a long time.
+
 Margery Williams's The Velveteen Rabbit (1922) is a short story about a stuffed rabbit given to a little boy one Christmas. At first the Boy forgets him among the fancier, mechanical toys, which boast about how modern and lifelike they are. The Rabbit feels shabby and common. The oldest toy in the nursery, a worn Skin Horse with most of his hair rubbed off, has seen many fancy toys arrive and pass away. One evening the Rabbit asks him:
 
 > "What is REAL?" asked the Rabbit one day, when they were lying side by side near the nursery fender, before Nana came to tidy the room. "Does it mean having things that buzz inside you and a stick-out handle?"

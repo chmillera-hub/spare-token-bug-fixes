@@ -1,5 +1,7 @@
 # Which we are accustomed to call valueless
 
+**Emotional energy:** Tender and dignified, finding worth in lives others call worthless.
+
 In chapter 2 of Elizabeth Gaskell's Mary Barton (1848), set among the cotton workers of Manchester, Old Alice Wilson lives alone in a damp cellar room. She earns her living as a washerwoman, nurses sick neighbors for nothing, and on fine days, when there's no paid work, walks out as far as her legs will carry her into the lanes and meadows to gather wild plants for medicine. One evening she comes home footsore, loaded with nettles, and hangs them in bunches all over her cellar. Gaskell describes the room:
 
 > As the cellar window looked into an area in the street, down which boys might throw stones, it was protected by an outside shelter, and was oddly festooned with all manner of hedge-row, ditch, and field plants, which we are accustomed to call valueless, but which have a powerful effect either for good or for evil, and are consequently much used among the poor.

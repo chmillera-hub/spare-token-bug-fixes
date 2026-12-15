@@ -1,5 +1,7 @@
 # We may sleep to-night with light hearts, Caroline
 
+**Emotional energy:** Guilty relief, the strange lightness when a merciless creditor is gone and a family can finally sleep.
+
 The third and last spirit, a silent hooded phantom of the future, in Charles Dickens's A Christmas Carol (1843), shows Ebenezer Scrooge a future in which a certain rich man has died, unmourned. Scrooge, frightened, asks to see anyone who feels something about the death. The Ghost takes him to a poor home where a young mother, Caroline, waits anxiously for her husband, pacing, starting at every sound, glancing at the clock, barely able to bear the noise of the children at play. He arrives with "a kind of serious delight of which he felt ashamed." They owe money to the dead man, and they'd been facing ruin. The husband explains that he went to beg for a week's delay, and found the creditor dying:
 
 > "To whom will our debt be transferred?"

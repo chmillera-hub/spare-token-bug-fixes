@@ -1,5 +1,7 @@
 # Angry nearly every day of my life
 
+**Emotional energy:** Unmasked struggle with anger, a mother admitting she battles her temper every day.
+
 In chapter 8 of Louisa May Alcott's Little Women (1868), Jo March, fifteen, has had the worst day of her life. Her youngest sister Amy, in a spiteful moment, burned the manuscript of Jo's book, years of work. Jo refused to forgive her. The next day Amy followed Jo and their friend Laurie skating, and Jo, still furious, didn't warn her about the thin ice in the middle of the river. Amy fell through. Laurie and Jo pulled her out, and she's safe in bed now. Jo kneels by the bed and sobs to her mother that it's her dreadful temper, that she could hurt anyone and enjoy it when she's in a passion, that she's afraid she'll do something terrible someday. Her mother, whom the girls call Marmee and whom Jo has never seen angry, answers:
 
 > “I’ve been trying to cure it for forty years, and have only succeeded in controlling it. I am angry nearly every day of my life, Jo, but I have learned not to show it, and I still hope to learn not to feel it, though it may take me another forty years to do so.”

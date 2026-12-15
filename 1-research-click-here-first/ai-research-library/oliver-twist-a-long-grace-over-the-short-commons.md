@@ -1,5 +1,7 @@
 # A long grace over the short commons
 
+**Emotional energy:** Hungry and ironic, a long prayer over too little food.
+
 In chapter 2 of Charles Dickens's Oliver Twist (1838), nine-year-old Oliver lives in a workhouse, the place where poor people without homes were sent in Victorian England. The board of gentlemen who run it has decided the poor will get three meals a day of thin gruel, an onion twice a week, and half a roll on Sundays. The boys eat in a big stone hall. Each gets one small bowl. When it's gone, they polish their bowls with their spoons until the bowls shine, and then sit staring at the copper pot with eager eyes, sucking their fingers in case a splash of gruel landed there. After three months of this, Dickens writes, they are wild with hunger. They draw lots for who will ask for more, and it falls to Oliver.
 
 That evening, before supper, Dickens notes one small detail:

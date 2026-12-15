@@ -1,5 +1,7 @@
 # One dollar and eighty-seven cents
 
+**Emotional energy:** Loving sacrifice, giving up what you treasure to give someone you love a gift.
+
 ## The story in one breath:
 
 On Christmas Eve, Della counts the money she has saved for months by bargaining with the grocer and the butcher, and the total is one dollar and eighty-seven cents, which isn't enough to buy her husband Jim a gift worthy of him. Their furnished flat costs eight dollars a week, and Jim's pay has been cut, so every penny already belongs to rent and food. Della has her long, beautiful hair cut off and sells it for twenty dollars to buy a platinum chain for Jim's gold watch, the one treasure he inherited. Jim walks in, stares at her short hair, and pulls out his own gift, a set of tortoiseshell combs for the long hair she no longer has, because he sold his watch to buy them.

@@ -1,5 +1,7 @@
 # Bare ruin'd choirs, where late the sweet birds sang
 
+**Emotional energy:** Autumnal and tender, aging and the love that holds tighter because of it.
+
 Sonnet 73, from Shakespeare's sonnets (published 1609), is spoken by someone growing old to someone who loves them. It paints aging three times, as autumn, as twilight, and as a dying fire, and then turns to the person listening:
 
 > That time of year thou mayst in me behold

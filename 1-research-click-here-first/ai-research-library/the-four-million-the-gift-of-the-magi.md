@@ -1,5 +1,7 @@
 # Nobody could ever count my love for you
 
+**Emotional energy:** Loving sacrifice, two poor people giving up their treasures for each other.
+
 O. Henry's "The Gift of the Magi," from his collection The Four Million (1906), is set in a shabby furnished flat in New York that rents for eight dollars a week. It's Christmas Eve, and Della Young has counted her savings three times:
 
 > One dollar and eighty-seven cents. That was all.

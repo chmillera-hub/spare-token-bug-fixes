@@ -1,5 +1,7 @@
 # The monster that he said I was
 
+**Emotional energy:** Wounded identity, turning into what you were called because no one saw anything else.
+
 Justine Moritz is one of the quietest people in Mary Shelley's Frankenstein (1818), and one of the most wronged. She came to the Frankenstein household in Geneva as a girl, after her own mother treated her harshly, and Victor's mother took her in and raised her almost as a daughter. Years later, when Victor's little brother William is found murdered, a small portrait of Victor's mother that the boy had been wearing turns up in Justine's pocket. The creature planted it there while she slept in a barn. She is tried, the court finds her guilty, and then word spreads that she has confessed. Elizabeth, Victor's adopted sister who loves Justine, goes to her cell. Justine, on her knees and sobbing, tells her what happened:
 
 > "I did confess, but I confessed a lie. I confessed, that I might obtain absolution; but now that falsehood lies heavier at my heart than all my other sins. The God of heaven forgive me! Ever since I was condemned, my confessor has besieged me; he threatened and menaced, until I almost began to think that I was the monster that he said I was. He threatened excommunication and hell fire in my last moments if I continued obdurate. Dear lady, I had none to support me; all looked on me as a wretch doomed to ignominy and perdition. What could I do? In an evil hour I subscribed to a lie; and now only am I truly miserable."

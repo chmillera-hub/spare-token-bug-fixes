@@ -1,5 +1,7 @@
 # Nothing in the wide world
 
+**Emotional energy:** Devoted and total, love that would give everything.
+
 ## Who's who:
 
 - **Arthur Holmwood:** a young nobleman, now Lord Godalming after his father's death a few days ago, who was engaged to Lucy Westenra.

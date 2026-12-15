@@ -1,5 +1,7 @@
 # There is no Mystery so great as Misery
 
+**Emotional energy:** Solemn and compassionate, seeing the suffering hidden in a city.
+
 In Oscar Wilde's fairy tale "The Happy Prince" (1888), a statue of a dead prince stands on a tall column above a city, covered in thin leaves of gold, with sapphires for eyes and a ruby in his sword-hilt. People admire him. But the Prince, who lived his whole life behind palace walls never asking what lay beyond them, can now see all the misery of his city, and though his heart is made of lead, he weeps.
 
 A little Swallow, late leaving for Egypt, stops to rest at his feet. The Prince asks him to carry the ruby to a seamstress whose little boy is sick with fever and asking for oranges, and whose mother has only river water to give him. The Swallow, impatient to fly south, agrees to stay one night. Then another, to carry a sapphire eye to a starving young writer in a freezing garret. Then another, to give the other eye to a little match girl who will be beaten if she comes home without money. Now blind, the Prince asks the Swallow to fly over the city and tell him what he sees:

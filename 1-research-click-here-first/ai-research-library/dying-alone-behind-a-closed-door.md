@@ -1,5 +1,7 @@
 # Dying alone behind a closed door
 
+**Emotional energy:** Somber and urgent, the fear of dying unnoticed and how neighbors can check on each other.
+
 ## What the study found in one breath:
 
 Of nearly 192000 accidental or undetermined drug overdose deaths in the United States from 2022 to 2024, about 76 percent happened when the person was alone, most often in a house or apartment. A Canadian telephone line that stays on the phone with people while they use and sends emergency help if they stop responding reported more than 20000 calls, including 170 overdoses, none of which ended in death.

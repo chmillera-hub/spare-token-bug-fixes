@@ -1,5 +1,7 @@
 # If sorrow can admit society
 
+**Emotional energy:** Shared grief, mourners sitting together because sorrow is easier in company.
+
 In Shakespeare's King Richard III (about 1593), Richard has seized the English throne by murdering everyone in his way, including his brother and his two young nephews, the princes in the Tower. Near the end of the play, three women who have lost husbands and sons to the long wars and to Richard sit down together on the ground outside the palace in London.
 
 They are the old Duchess of York, Richard's own mother, whose sons have died one after another. Queen Elizabeth, widow of King Edward, whose two little boys Richard has just had killed. And old Queen Margaret, widow of the King whose family Edward's house overthrew, a woman who has lost her husband and her son and has spent years cursing the house of York. For most of their lives, these women have been enemies.

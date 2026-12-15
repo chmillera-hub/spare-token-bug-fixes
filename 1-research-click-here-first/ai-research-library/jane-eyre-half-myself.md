@@ -1,5 +1,7 @@
 # Half myself
 
+**Emotional energy:** Devoted and intimate, the feeling that another person is half of your own soul.
+
 Late in Charlotte Brontë's Jane Eyre (1847), Jane's cousin St. John Rivers, a stern and devoted clergyman, asks her to marry him and travel to India as a missionary's wife. He admires her strength and her work, and he says plainly that he wants her as a helper, not as someone he loves. Jane, who still loves Mr. Rochester and believes she has lost him forever, sits by a waterfall on the moors and argues with herself:
 
 > "Alas! If I join St. John, I abandon half myself: if I go to India, I go to premature death. And how will the interval between leaving England for India, and India for the grave, be filled? Oh, I know well! That, too, is very clear to my vision. By straining to satisfy St. John till my sinews ache, I shall satisfy him—to the finest central point and farthest outward circle of his expectations."

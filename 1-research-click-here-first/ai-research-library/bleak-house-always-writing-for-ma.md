@@ -1,5 +1,7 @@
 # Always writing for Ma
 
+**Emotional energy:** Neglected and invisible, a child with food and a bed who still feels she didn't count.
+
 In chapter 4 of Charles Dickens's Bleak House (1853), Esther Summerson, a young woman raised as an orphan, spends a night at the London home of Mrs. Jellyby, a woman famous for her charity work. Mrs. Jellyby's whole life is devoted to a scheme to send English families to settle a faraway place in Africa. Her eyes, a friend of Esther's jokes, seem to see nothing nearer than Africa.
 
 What Esther finds in the house is chaos. When her carriage pulls up, one of the small Jellyby children has his head stuck between the iron railings out front, and Esther is the one who gets him free. Inside, another little one tumbles down a whole flight of stairs while Mrs. Jellyby, unbothered, goes on talking about her project. The rooms are filthy, the fire is out, and dinner is served at all hours by a servant who drinks. And at a desk buried in papers sits Mrs. Jellyby's eldest daughter, Caddy, covered in ink, writing letter after letter for her mother's charity.

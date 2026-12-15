@@ -1,5 +1,7 @@
 # Can I do anything to make you more comfortable?
 
+**Emotional energy:** Gentle and caring, the plain offer of comfort to someone who is suffering.
+
 After the creature murders Victor Frankenstein's best friend, Henry Clerval, in Mary Shelley's Frankenstein (1818), Victor himself is the one arrested. A storm has blown his small boat to the coast of Ireland, he lands in a fishing town on the same night the body is found, and the townspeople take him before the local magistrate, Mr. Kirwin. When Victor is shown Henry's body, he collapses into a fever that lasts two months. He wakes in a prison cell, with two people tending him. The first is an old woman, a hired nurse:
 
 > "For that matter," replied the old woman, "if you mean about the gentleman you murdered, I believe that it were better for you if you were dead, for I fancy it will go hard with you! However, that's none of my business; I am sent to nurse you and get you well; I do my duty with a safe conscience; it were well if everybody did the same."

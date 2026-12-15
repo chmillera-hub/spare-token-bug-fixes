@@ -1,5 +1,7 @@
 # She never told her love
 
+**Emotional energy:** Quietly aching, a love kept secret for years and the blank it leaves.
+
 In Shakespeare's Twelfth Night (about 1601), Viola is shipwrecked on the coast of Illyria, believing her twin brother drowned. Alone in a strange country, she disguises herself as a young man, calls herself Cesario, and takes service with the local ruler, Duke Orsino. Orsino is lovesick for a countess, Olivia, who won't see him, and he sends "Cesario" to court her on his behalf. Viola, meanwhile, has fallen in love with Orsino. She can't tell him, because he thinks she's a boy, and she's bound to woo another woman for him.
 
 One evening, listening to music, Orsino lectures his servant that women can't love as deeply as men. Viola answers with a story about "her father's daughter":

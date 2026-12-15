@@ -1,5 +1,7 @@
 # I would come home if I was you
 
+**Emotional energy:** Gently urging, a voice calling a grieving father back to his son.
+
 Archibald Craven, the grieving father in The Secret Garden (1911), has spent ten years wandering Europe to avoid the house where his wife died and the son he can't bear to see. One evening by a lake in the Austrian Tyrol, he falls asleep and dreams his wife's voice calling him: "In the garden!" The next morning, his mail includes a letter in a plain, unfamiliar handwriting from Yorkshire:
 
 > "Dear Sir: I am Susan Sowerby that made bold to speak to you once on the moor. It was about Miss Mary I spoke. I will make bold to speak again. Please, sir, I would come home if I was you. I think you would be glad to come and—if you will excuse me, sir—I think your lady would ask you to come if she was here. Your obedient servant, Susan Sowerby."

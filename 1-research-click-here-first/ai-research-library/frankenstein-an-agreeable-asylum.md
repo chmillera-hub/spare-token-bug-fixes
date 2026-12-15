@@ -1,5 +1,7 @@
 # An agreeable asylum
 
+**Emotional energy:** Humble relief, a small shelter that feels like a palace to someone with nothing.
+
 *An advice column, answering a letter from someone in the village that stoned the creature.*
 
 Days after he loses his campfire, the creature in Mary Shelley's Frankenstein (1818), the being abandoned by his maker Victor Frankenstein, walks across snowy fields looking for food and shelter. First he finds a shepherd's hut, and the old man inside shrieks and runs away. The creature eats the shepherd's breakfast and sleeps in the hut. Then, at sunset, he reaches a village:

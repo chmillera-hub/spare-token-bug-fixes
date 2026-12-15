@@ -1,5 +1,7 @@
 # Please, sir, I want some more
 
+**Emotional energy:** Brave hunger, a starving child daring to ask for more food.
+
 ## Who's who in the story:
 
 - **Oliver Twist:** an orphan boy born in a workhouse, a building where poor people who couldn't feed themselves were made to live and labor in exchange for meager food and a bed. His mother died right after he was born, so nobody in the world knows his heart.

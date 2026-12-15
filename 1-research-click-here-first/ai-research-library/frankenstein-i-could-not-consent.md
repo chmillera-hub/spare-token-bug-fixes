@@ -1,5 +1,7 @@
 # I could not consent to the death of any human being
 
+**Emotional energy:** Principled and tender, refusing to accept harm to any human being.
+
 Elizabeth Lavenza is Victor Frankenstein's adopted cousin in Mary Shelley's Frankenstein (1818), raised in his family from early childhood and promised to marry him. She grew up beside Justine Moritz, a girl taken into the household as a servant and loved like a sister. When Victor's little brother William is murdered, Justine is accused, tried, and executed, though she was innocent. Elizabeth spoke for her at the trial and visited her in the cell the night before. Afterward, in the gray weeks of mourning, she tells Victor what the execution did to her:
 
 > "When I reflect, my dear cousin," said she, "on the miserable death of Justine Moritz, I no longer see the world and its works as they before appeared to me. Before, I looked upon the accounts of vice and injustice that I read in books or heard from others as tales of ancient days or imaginary evils; at least they were remote and more familiar to reason than to the imagination; but now misery has come home, and men appear to me as monsters thirsting for each other's blood."

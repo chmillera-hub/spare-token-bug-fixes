@@ -1,5 +1,7 @@
 # Doors, doors, doors everywhere
 
+**Emotional energy:** Overwhelmed and searching, a city full of doors and none of them open.
+
 ## Who's who in the story:
 
 - **Jonathan Harker:** a young English solicitor (a lawyer's clerk) sent by his employer to a castle in the mountains of Transylvania, in Eastern Europe, to help a foreign nobleman buy a house in London. He keeps a shorthand journal, and the first chapters are that journal.

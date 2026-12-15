@@ -1,5 +1,7 @@
 # The belly and the members
 
+**Emotional energy:** Skeptical and probing, a fable the powerful use to justify keeping the food.
+
 Shakespeare's Coriolanus (about 1608) opens with Rome's citizens starving and armed, angry that the senators are hoarding grain while the people go hungry. Before they can march on the Capitol, an old senator named Menenius Agrippa, known for being friendly with the common people, steps out to calm them. He tells them a fable.
 
 Once, he says, all the parts of the body rebelled against the belly:

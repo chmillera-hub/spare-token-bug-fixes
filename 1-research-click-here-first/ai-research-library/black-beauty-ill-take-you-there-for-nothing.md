@@ -1,5 +1,7 @@
 # I'll take you there for nothing
 
+**Emotional energy:** Protective and warm, a stranger refusing to let a mother and sick child walk alone, and a lonely driver finally being needed.
+
 In chapter 43 of Anna Sewell's Black Beauty (1877), told by the horse himself, Beauty is pulling a London cab for a good-hearted cabman named Jerry Barker. It's election day, and the streets are jammed with crowds and cabs full of half-drunk voters hurrahing out the windows. Jerry and Beauty have stopped for a bite to eat when a young woman from the country, carrying a heavy child, comes up to Jerry, bewildered. She has an order to admit her little boy to St. Thomas' Hospital. He is four years old, cries with a feeble, pining cry, and can't walk any more than a baby. The doctor said he might get well if he could get into the hospital. She asks the way. Jerry tells her it's three miles off, through these crowds, and she can't carry the child that far:
 
 > “No, sir, no; I can’t do that, thank you, I have only just money enough to get back with. Please tell me the way.”

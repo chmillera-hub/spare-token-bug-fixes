@@ -1,5 +1,7 @@
 # On equal terms at any white man's table
 
+**Emotional energy:** Dignified and hopeful, a table where everyone sits as equals.
+
 In chapter 13 of Harriet Beecher Stowe's Uncle Tom's Cabin (1852), Eliza, who fled slavery across the ice of the Ohio River carrying her small son Harry, has been brought to a Quaker settlement in Indiana and taken into the home of Rachel and Simeon Halliday. That night her husband George, who has also escaped, finds her there. The next morning the whole Halliday household makes breakfast together: one son runs to the spring for water, another sifts meal for corn-cakes, Mary grinds coffee, Rachel makes biscuits and cuts up chicken, and Simeon shaves in the corner. When George, Eliza and Harry walk in, they're met with a welcome so warm it seems to them like a dream. Then everyone sits down:
 
 > It was the first time that ever George had sat down on equal terms at any white man’s table; and he sat down, at first, with some constraint and awkwardness; but they all exhaled and went off like fog, in the genial morning rays of this simple, overflowing kindness.

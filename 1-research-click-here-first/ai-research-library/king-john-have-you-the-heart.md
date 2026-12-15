@@ -1,5 +1,7 @@
 # Have you the heart?
 
+**Emotional energy:** Pleading and tender, a child begging for mercy from the man sent to harm him.
+
 In Shakespeare's King John (about 1596), young Arthur, the boy with a claim to the English throne, is held prisoner in a castle by his uncle, King John. John has quietly ordered Arthur's jailer, Hubert, to get rid of the boy. Now Hubert arrives with a warrant, and executioners waiting nearby with cords and irons. His orders are to burn out the child's eyes.
 
 Hubert is afraid of his own softness. Before he even begins, he says to himself:

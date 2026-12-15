@@ -1,5 +1,7 @@
 # For pax of little price
 
+**Emotional energy:** Grim and pleading, a man hanged over a small theft.
+
 In Shakespeare's King Henry V (about 1599), the English army marches through France, sick, hungry, and worn down. Among the soldiers is Bardolph, an old companion from Henry's wild youth in the taverns of Eastcheap, a red-faced drinker who once robbed travelers alongside Falstaff and the young Prince Hal. Now Bardolph has stolen a pax, a small plaque used in church services, worth very little. The Duke of Exeter has sentenced him to hang.
 
 His friend Pistol begs the Welsh captain Fluellen to intercede:

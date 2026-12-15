@@ -1,5 +1,7 @@
 # Sixteen shillings a week
 
+**Emotional energy:** Humble abundance, a big poor family living with more love than money.
+
 On Mary Lennox's first morning at Misselthwaite Manor in The Secret Garden (1911), a young housemaid named Martha Sowerby chatters to her about the family cottage out on the Yorkshire moor:
 
 > "Eh! you should see 'em all," she said. "There's twelve of us an' my father only gets sixteen shilling a week. I can tell you my mother's put to it to get porridge for 'em all. They tumble about on th' moor an' play there all day an' mother says th' air of th' moor fattens 'em. She says she believes they eat th' grass same as th' wild ponies do."

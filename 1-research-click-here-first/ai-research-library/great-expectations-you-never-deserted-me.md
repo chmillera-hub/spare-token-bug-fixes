@@ -1,5 +1,7 @@
 # You've never deserted me, dear boy
 
+**Emotional energy:** Faithful and grateful, love that stayed through disgrace.
+
 Near the end of Great Expectations (1860-1861), by Charles Dickens, the transported convict Magwitch, who secretly made the orphan Pip a gentleman, has been caught trying to escape England. He was badly injured in the capture, tried, and sentenced to death. He lies in the prison infirmary, dying before the sentence can be carried out. Pip, who once recoiled from him in horror, now visits every day. On the last day:
 
 > "Thank'ee dear boy, thank'ee. God bless you! You've never deserted me, dear boy."

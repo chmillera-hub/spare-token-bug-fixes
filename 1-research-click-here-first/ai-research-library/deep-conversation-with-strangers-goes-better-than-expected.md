@@ -1,5 +1,7 @@
 # Deep conversation with strangers and why hesitation makes sense
 
+**Emotional energy:** Nervous then encouraged, the fear of going deep with someone new and how often it lands well.
+
 ## What the study found in one breath:
 
 Psychologists running a dozen experiments in 2021 found that pairs of strangers who had agreed to take part in a study enjoyed deep conversations more and found them less awkward than they predicted, and underestimated how much their partner cared about their answers.

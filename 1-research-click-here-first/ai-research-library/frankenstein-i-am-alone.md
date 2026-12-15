@@ -1,5 +1,7 @@
 # I am alone and miserable
 
+**Emotional energy:** Desolate and pleading, a being who has no one at all.
+
 This time the letter to the column arrives from the other side of the glacier. Victor Frankenstein, the young scientist in Mary Shelley's Frankenstein (1818) who built a living being and fled from it, has just heard that being's whole life story in a mountain hut. At the end of the story, the creature makes a demand:
 
 > "I am alone and miserable; man will not associate with me; but one as deformed and horrible as myself would not deny herself to me. My companion must be of the same species and have the same defects. This being you must create."

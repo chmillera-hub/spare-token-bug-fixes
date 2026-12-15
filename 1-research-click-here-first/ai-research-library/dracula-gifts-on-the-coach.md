@@ -1,5 +1,7 @@
 # Gifts on the coach
 
+**Emotional energy:** Kind and fearful, strangers pressing small gifts on a traveler they're worried for.
+
 ## Characters:
 
 - **Jonathan Harker:** a young English clerk traveling by public coach through the Carpathian Mountains toward the castle of a client he has never met, Count Dracula.

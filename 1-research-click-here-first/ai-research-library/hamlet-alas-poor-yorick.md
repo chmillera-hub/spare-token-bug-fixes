@@ -1,5 +1,7 @@
 # Alas, poor Yorick
 
+**Emotional energy:** Bittersweet memory, holding the remains of someone who once carried you on his back.
+
 Near the end of Shakespeare's Hamlet (about 1600), Prince Hamlet, returning secretly to Denmark, wanders into a churchyard with his friend Horatio. A gravedigger is digging a new grave and tossing up old bones as he works. He picks up a skull and tells them whose it is: Yorick, the old King's jester, dead some twenty-three years. Hamlet takes it in his hands:
 
 > HAMLET. Alas, poor Yorick. I knew him, Horatio, a fellow of infinite jest, of most excellent fancy. He hath borne me on his back a thousand times; and now, how abhorred in my imagination it is! My gorge rises at it. Here hung those lips that I have kiss'd I know not how oft. Where be your gibes now? your gambols? your songs? your flashes of merriment, that were wont to set the table on a roar?

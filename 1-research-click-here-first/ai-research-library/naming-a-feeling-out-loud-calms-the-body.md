@@ -1,5 +1,7 @@
 # Naming a feeling out loud can calm the body
 
+**Emotional energy:** Calming and empowering, how saying a feeling out loud can steady the body.
+
 ## What the study found in one breath:
 
 Brain scanning research from 2007 and later studies found that putting a feeling into words, such as saying "I feel afraid," quiets the brain's alarm response and lowers reported distress about as much as deliberately reframing a situation.

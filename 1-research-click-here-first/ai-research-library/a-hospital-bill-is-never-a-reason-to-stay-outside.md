@@ -1,5 +1,7 @@
 # A hospital bill is never a reason to stay outside
 
+**Emotional energy:** Urgent and reassuring, fear of a bill weighed against a body in danger and permission to seek care.
+
 ## What the research found in one breath:
 
 Debt collectors can't threaten arrest, can't call more than seven times in seven days about a debt, and must stop contacting a person who tells them in writing to stop, though the debt itself can remain. Nonprofit hospitals must check whether a patient qualifies for their financial assistance policy before suing, reporting to credit bureaus, or selling the debt, and must wait at least 120 days after the first bill and accept assistance applications for 240 days. Social Security and SSI benefits generally can't be garnished, and the major credit bureaus no longer report medical collections under 500 dollars or medical debt that's been paid.

@@ -1,5 +1,7 @@
 # Aw a muddle
 
+**Emotional energy:** Weary and bewildered, a worker trapped in a system nobody can untangle.
+
 In Charles Dickens's Hard Times (1854), Stephen Blackpool is a power-loom weaver in the mill town of Coketown, a gentle, truthful, worn man of forty who looks older. He loves Rachael, a fellow mill worker, but he's bound in a hopeless marriage he can't afford to escape. Over the course of the novel, everything goes against him. Because of a promise to Rachael, he refuses to join the other workers' union, and his fellow workers shun him: no one speaks to him at all. Then his employer, the bullying mill owner Bounderby, fires him for speaking plainly about the workers' conditions. He leaves town to find work elsewhere, and in his absence he's falsely accused of robbing a bank. Walking back across the fields to clear his name, he falls into an abandoned mine shaft, the Old Hell Shaft, and lies at the bottom for days, badly broken, before Rachael and Sissy Jupe find him.
 
 The townspeople bring him up. He's laid on a bed of straw, and the surgeon covers him. He looks up at the sky and says Rachael's name, and she takes his hand:

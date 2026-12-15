@@ -1,5 +1,7 @@
 # A prince in disguise
 
+**Emotional energy:** Tender and encouraging, telling a mistreated boy he might be a prince.
+
 In Emily Brontë's Wuthering Heights (1847), Heathcliff is the orphan boy brought home from the streets of Liverpool by old Mr. Earnshaw. After Mr. Earnshaw dies, his son Hindley, who always hated the boy, takes over as master of the house, sends Heathcliff to work with the farm laborers, and stops his schooling. Meanwhile Catherine, Heathcliff's closest friend, spends five weeks recovering at a wealthy neighboring house, Thrushcross Grange, and returns at Christmas looking like a fine young lady, in silk and feathers, laughing at how dirty Heathcliff has grown. He runs off, humiliated.
 
 On Christmas morning, while the family is at church, he comes to the kitchen and asks Nelly Dean, the young housekeeper, to make him "decent." He's ashamed of his rough looks next to Catherine's new friends, the Linton children, especially Edgar with his "great blue eyes and even forehead." Nelly washes him, combs his hair, and talks to him:

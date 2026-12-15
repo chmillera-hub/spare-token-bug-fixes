@@ -1,5 +1,7 @@
 # A friend should bear his friend's infirmities
 
+**Emotional energy:** Wounded and reconciling, friends who argue and still choose each other.
+
 In Shakespeare's Julius Caesar (about 1599), after Caesar's assassination, the two men who led the plot, Brutus and Cassius, are camped with their armies near Sardis, preparing to fight Caesar's heirs. They've been friends and allies for years. Now, alone in Brutus's tent, they turn on each other. Brutus accuses Cassius of taking bribes and of refusing to send him gold to pay his soldiers. Cassius denies it, and the quarrel grows bitter:
 
 > CASSIUS. I did not. He was but a fool

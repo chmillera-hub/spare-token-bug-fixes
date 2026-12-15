@@ -1,5 +1,7 @@
 # Three days to grieve
 
+**Emotional energy:** Rushed and raw, grief squeezed into a few days off work.
+
 ## What the surveys found in one breath:
 
 The United States has no federal law giving workers paid time off after a death, and a 2023 survey of employers found that 57 percent offered three days of bereavement leave while 18 percent offered five. A separate 2023 survey found that about 30 percent of workers had to use vacation or sick days after a family member died.

@@ -1,5 +1,7 @@
 # I did not then know how happy I was
 
+**Emotional energy:** Bittersweet regret, realizing too late that the ordinary days were the good ones.
+
 Hans Christian Andersen's fairy tale "The Fir Tree" follows a young fir in a forest who can never enjoy where he is. The sunbeams tell him to rejoice in his youth; he only wants to be tall. The air and sunlight tell him to rejoice in their presence; he only wants to be chosen and carried off somewhere grand. At last he's cut down and turned into a Christmas tree in a fine house, hung with candles, sweets and a gold star, and even then he's too anxious about what happens next to enjoy the evening. A plump man tells the children a fairy tale about Humpy-Dumpy, who fell downstairs and still married a princess. The next morning, servants drag the tree up to a dark attic and leave him there.
 
 In the attic, little mice find him. They ask where he's from and what he can do, and he tells them about the forest and the Christmas evening, and as he talks he realizes, for the first time, that those were happy times. The mice return night after night, bringing friends, and he tells them the Humpy-Dumpy story, the only one he knows. Then one Sunday two rats show up:

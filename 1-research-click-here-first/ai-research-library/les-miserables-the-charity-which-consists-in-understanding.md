@@ -1,5 +1,7 @@
 # The charity which consists in understanding
 
+**Emotional energy:** Gentle and wise, kindness that begins by trying to understand.
+
 In Volume 1, Book 5 of Victor Hugo's Les Misérables (1862), a man calling himself Monsieur Madeleine (secretly Jean Valjean, years after the bishop's candlesticks) has brought prosperity to the town of Montreuil-sur-Mer by inventing a cheaper way to make black glass jewelry. He builds a factory with two workrooms, one for men and one for women, and Hugo describes its rule:
 
 > Any one who was hungry could present himself there, and was sure of finding employment and bread.

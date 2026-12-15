@@ -1,5 +1,7 @@
 # He stayed to hear no further
 
+**Emotional energy:** Heartbreaking misunderstanding, leaving before you hear the part that would have kept you.
+
 One night in Emily Brontë's Wuthering Heights (1847), Catherine Earnshaw comes into the kitchen to tell Nelly Dean, the housekeeper, that she has just accepted a marriage proposal from Edgar Linton, the gentle, wealthy son of the neighboring estate. She's uneasy. She tries to explain why she's marrying Edgar when her heart belongs elsewhere, to Heathcliff, the orphan who grew up beside her and whom her brother Hindley has reduced to a farm laborer. Neither of them knows Heathcliff is sitting on a bench in the shadows, out of sight. Catherine says:
 
 > "I've no more business to marry Edgar Linton than I have to be in heaven; and if the wicked man in there had not brought Heathcliff so low, I shouldn't have thought of it. It would degrade me to marry Heathcliff now; so he shall never know how I love him: and that, not because he's handsome, Nelly, but because he's more myself than I am. Whatever our souls are made of, his and mine are the same; and Linton's is as different as a moonbeam from lightning, or frost from fire."

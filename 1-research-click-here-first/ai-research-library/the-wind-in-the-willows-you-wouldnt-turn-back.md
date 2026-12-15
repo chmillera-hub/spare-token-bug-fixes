@@ -1,5 +1,7 @@
 # You wouldn't turn back, Ratty
 
+**Emotional energy:** Tender and homesick, a friend who notices someone longing for home.
+
 In Kenneth Grahame's The Wind in the Willows (1908), Mole once lived alone in a little underground home. One spring morning, tired of cleaning, he left it on impulse, wandered up to the riverbank, met Water Rat, and began a whole new life of boating, picnics, and friendship. He never went home again.
 
 Months later, on a dark, snowy December evening, Mole and Rat are walking back to Rat's cozy riverbank house after a long day. Rat strides ahead. Suddenly, Mole stops dead. A faint smell in the air has reached him, and with it, a flood of memory:

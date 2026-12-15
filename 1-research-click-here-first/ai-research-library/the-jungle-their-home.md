@@ -1,5 +1,7 @@
 # Their home! They had lost it!
 
+**Emotional energy:** Devastating loss, a family losing the home they sacrificed everything for.
+
 In Upton Sinclair's The Jungle (1906), Jurgis and his family, immigrants working in Chicago's meatpacking district, were drawn in by a glossy advertising circular and a smooth-talking agent to buy a small house on installments. They didn't understand the contract. It was full of hidden charges, interest, and extra payments, and if they ever missed a payment, they would lose the house and everything they had paid. For years, the whole family worked, the adults in the plants, even the children selling newspapers, pouring every spare cent into that house.
 
 Then Jurgis was sent to jail for a month. When he's released, he walks home through the rain, and finds a strange boy on the porch and a stranger living in his house. She tells him it's a new house, and asks if he'd ever rented it:

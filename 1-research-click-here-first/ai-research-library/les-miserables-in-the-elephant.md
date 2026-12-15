@@ -1,5 +1,7 @@
 # In the elephant
 
+**Emotional energy:** Scrappy and protective, a street child making a home inside a giant statue for two little boys.
+
 Gavroche, in Victor Hugo's Les Misérables (1862), is a boy of about eleven or twelve who lives on the streets of Paris. His parents, the cruel innkeepers the Thénardiers, have thrown him out, and he survives by his wits, cheerful, quick-tongued, and barefoot. He sleeps inside a strange shelter: a huge, crumbling plaster model of an elephant, forty feet tall, built in the square where the Bastille prison once stood as a monument Napoleon never finished. Gavroche has found a hole between its front legs and climbs up into its belly every night.
 
 One rainy evening he watches two small, neatly dressed boys, about seven and five, timidly ask for help inside a barber's shop. The barber shoves them out with his hand and his knee and slams the door. Gavroche catches up with them, crying in the street:

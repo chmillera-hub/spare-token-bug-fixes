@@ -1,5 +1,7 @@
 # I am blind and cannot judge of your countenance
 
+**Emotional energy:** Hopeful and fragile, being welcomed by someone who can't see the face others fear.
+
 For many months the creature in Mary Shelley's Frankenstein (1818) has lived hidden in a shed against the wall of a cottage, secretly cutting firewood and clearing snow for the poor family inside. He has learned to speak and read by listening through a crack. He loves them. He has decided that the safest way to reveal himself is through the father, old De Lacey, who is blind and so can't be frightened by his face. He waits for a day when the son Felix, the daughter Agatha, and Felix's beloved Safie have all gone out walking. Then he knocks.
 
 He tells the old man he's a traveler in need of rest, and the two talk by the fire. Slowly the creature explains that he has friends nearby whom he loves and has secretly helped, but who will fear and hate him on sight. The old man answers:

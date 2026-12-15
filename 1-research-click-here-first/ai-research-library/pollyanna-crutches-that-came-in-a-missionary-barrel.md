@@ -1,5 +1,7 @@
 # Crutches that came in a missionary barrel
 
+**Emotional energy:** Resilient and searching, finding gladness in a gift that disappointed.
+
 In chapter 5 of Eleanor H. Porter's Pollyanna (1913), eleven-year-old Pollyanna Whittier has just arrived to live with her stern Aunt Polly after both her parents have died. Her father was a poor minister in the West, whose household received donations in "missionary barrels" sent by church women in the East. On her first evening, the housemaid Nancy finds her sitting by the window in the twilight, and Pollyanna explains the game her father taught her:
 
 > “Why, we began it on some crutches that came in a missionary barrel.”

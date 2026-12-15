@@ -1,5 +1,7 @@
 # The King is but a man as I am
 
+**Emotional energy:** Humbling and equal, a king admitting he is a man like any other.
+
 In Shakespeare's King Henry V (about 1599), the night before the battle of Agincourt, the English army is tired, sick, hungry, and badly outnumbered. King Henry borrows an old knight's cloak and walks through the camp in disguise. He sits by a fire with three ordinary soldiers, John Bates, Alexander Court and Michael Williams, who don't know who he is. When they ask what the King thinks of their chances, Henry, pretending to be a soldier himself, says:
 
 > KING HENRY. For though I speak it to you, I think the King is but a man as I am. The violet smells to him as it doth to me; the element shows to him as it doth to me; all his senses have but human conditions. His ceremonies laid by, in his nakedness he appears but a man...

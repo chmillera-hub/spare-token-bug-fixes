@@ -1,5 +1,7 @@
 # Wretched, helpless, and alone
 
+**Emotional energy:** Bleak and abandoned, the loneliness of being cast out from the very start.
+
 > "Like Adam, I was apparently united by no link to any other being in existence; but his state was far different from mine in every other respect. He had come forth from the hands of God a perfect creature, happy and prosperous, guarded by the especial care of his Creator; he was allowed to converse with and acquire knowledge from beings of a superior nature, but I was wretched, helpless, and alone. Many times I considered Satan as the fitter emblem of my condition, for often, like him, when I viewed the bliss of my protectors, the bitter gall of envy rose within me."
 
 In Mary Shelley's Frankenstein (1818), the creature built and abandoned by Victor Frankenstein finds a leather case in the woods holding three books. One of them is Paradise Lost, John Milton's long poem retelling the creation of Adam and the fall of Satan. Having no other way to understand where he came from, the creature reads it "as a true history." He keeps looking for himself in it. The passage above is what he finds.

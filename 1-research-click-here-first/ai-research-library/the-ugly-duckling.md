@@ -1,5 +1,7 @@
 # The ugly duckling
 
+**Emotional energy:** Lonely then transformed, being rejected by everyone until you find where you belong.
+
 ## Who's who in the story:
 
 - **The duckling:** the last bird to hatch from the biggest egg in a duck's nest, larger and grayer than his brothers and sisters, who turns out at the end to be a young swan.

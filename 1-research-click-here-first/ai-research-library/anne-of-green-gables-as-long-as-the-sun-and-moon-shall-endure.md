@@ -1,5 +1,7 @@
 # As long as the sun and moon shall endure
 
+**Emotional energy:** Joyful and sacred, the vow of a friendship meant to last a lifetime.
+
 In chapter 12 of L. M. Montgomery's Anne of Green Gables (1908), Anne Shirley, an eleven-year-old orphan who has just been allowed to stay at Green Gables after years of being passed from house to house, meets Diana Barry, the girl next door. Earlier, during her first days with Marilla, Anne had asked whether she'd ever have a "bosom friend," and explained exactly what she meant: an intimate friend, a really kindred spirit, someone she could confide her inmost soul to. Now the two girls stand bashfully in Diana's mother's garden, a riot of tiger lilies, bleeding-hearts, peonies and mint in the sunset. Anne clasps her hands and asks, almost in a whisper:
 
 > “Oh, Diana,” said Anne at last, clasping her hands and speaking almost in a whisper, “oh, do you think you can like me a little--enough to be my bosom friend?”

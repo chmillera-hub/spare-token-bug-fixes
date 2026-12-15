@@ -1,5 +1,7 @@
 # Work! work!
 
+**Emotional energy:** Driven and aching, burying grief and fear in endless tasks.
+
 ## The lines:
 
 > "Oh, Lucy, Lucy, I cannot be angry with you, nor can I be angry with my friend whose happiness is yours; but I must only wait on hopeless and work. Work! work! If I only could have as strong a cause as my poor mad friend there--a good, unselfish cause to make me work--that would be indeed happiness."

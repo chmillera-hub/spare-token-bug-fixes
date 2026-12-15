@@ -1,5 +1,7 @@
 # The poor orphan child
 
+**Emotional energy:** Tender and forlorn, a lonely child singing to herself on a long road.
+
 In chapter three of Charlotte Brontë's Jane Eyre (1847), ten-year-old Jane lies ill the morning after being locked in the red room by her aunt. The nursemaid Bessie sits nearby sewing a bonnet for a cousin's doll and sings to pass the time. First she sings a cheerful song that sounds like a funeral hymn to Jane that day, and then she drifts into a sad ballad about an orphan walking alone through wild country:
 
 > "My feet they are sore, and my limbs they are weary;

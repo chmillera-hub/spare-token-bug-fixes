@@ -1,5 +1,7 @@
 # A dead hare; eat and be refreshed
 
+**Emotional energy:** Unexpected kindness, even the creature offering food to the one who abandoned him.
+
 By the last chapters of Mary Shelley's Frankenstein (1818), Victor Frankenstein has lost his little brother William, his adopted sister Justine, his best friend Henry Clerval, his bride Elizabeth, and his father, who died of grief. The creature he built and abandoned is responsible for the killings, and Victor has sworn to hunt him down. The chase runs across Europe, through Russia, and into the frozen north. Along the way, the creature leaves messages carved into tree bark and stone, and one of them says:
 
 > "My reign is not yet over"—these words were legible in one of these inscriptions—"you live, and my power is complete. Follow me; I seek the everlasting ices of the north, where you will feel the misery of cold and frost, to which I am impassive. You will find near this place, if you follow not too tardily, a dead hare; eat and be refreshed."

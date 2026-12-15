@@ -1,5 +1,7 @@
 # When the hospital or police station says no
 
+**Emotional energy:** Steady and practical, what to do next when even emergency doors refuse you.
+
 ## What the research found in one breath:
 
 Anyone can file a complaint against a hospital emergency department under the federal emergency care law, either with the state survey agency where the hospital sits or through an online federal form, and complaints can be anonymous. For recording conversations, about forty states let a person record a conversation they're part of without telling anyone, while about ten states, including California, Florida, Illinois, Pennsylvania, and Washington, require everyone's consent for private conversations.

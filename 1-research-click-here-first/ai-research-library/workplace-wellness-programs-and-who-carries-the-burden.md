@@ -1,5 +1,7 @@
 # Workplace wellness programs and who carries the burden
 
+**Emotional energy:** Skeptical and pointed, wellness programs that put the burden on workers instead of conditions.
+
 ## What the study found in one breath:
 
 Large randomized trials published in 2019 and later found that common employer wellness programs nudged some habits such as exercise but had no significant effect on measured health, medical spending, or absenteeism.

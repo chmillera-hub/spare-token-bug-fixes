@@ -1,5 +1,7 @@
 # Beg thou, or borrow, to make up the sum
 
+**Emotional energy:** Desperate and storytelling, racing a deadline to save a life.
+
 Shakespeare's The Comedy of Errors (about 1594) is mostly a farce about two sets of identical twins mistaken for each other. But it opens with an old man about to die. Egeon, a merchant from the city of Syracuse, has been arrested in the city of Ephesus. The rulers of the two cities are feuding, and both have decreed that anyone born in the other city who is caught in theirs will be put to death and have their goods taken, unless they pay a ransom of a thousand marks. Egeon doesn't have it.
 
 The Duke of Ephesus, Solinus, asks why he came. Egeon tells a long story: years ago a shipwreck split his family in two. He kept one twin son, and his wife and the other twin were carried away by another ship. When the son he raised grew up, the young man set out to find his lost brother, and Egeon, longing to see him again, set out after him. He has been searching ever since:

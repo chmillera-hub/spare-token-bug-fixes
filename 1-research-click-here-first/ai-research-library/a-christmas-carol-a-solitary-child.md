@@ -1,5 +1,7 @@
 # A solitary child, neglected by his friends
 
+**Emotional energy:** Aching then rescued, the loneliness of the child left behind at the holidays and the joy of a sibling who finally arrives.
+
 In Charles Dickens's A Christmas Carol (1843), the first spirit to visit the old miser Ebenezer Scrooge is the Ghost of Christmas Past. It takes him by the hand, through the wall of his bedroom, and out onto a country road from his boyhood. Schoolboys ride past on ponies, shouting Merry Christmas to one another as they head home for the holidays, and Scrooge, who has spent decades sneering at Christmas, finds his eyes shining. Then the Ghost says:
 
 > "The school is not quite deserted," said the Ghost. "A solitary child, neglected by his friends, is left there still."

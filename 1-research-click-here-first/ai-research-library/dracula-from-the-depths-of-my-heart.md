@@ -1,5 +1,7 @@
 # From the depths of my heart
 
+**Emotional energy:** Heartfelt and open, gratitude spoken without holding anything back.
+
 ## The words:
 
 > "I am speaking from the depths of my heart--of my very soul. You don't know whom you wrong, or how; and I may not tell. Woe is me! I may not tell."

@@ -1,5 +1,7 @@
 # It is dreadful not to live
 
+**Emotional energy:** Despairing and urgent, the horror of a life without what makes it worth living.
+
 At the end of Victor Hugo's Les Misérables (1862), Jean Valjean, the former convict who raised Cosette as his daughter, has given her away in marriage to the young man she loves, Marius. On the night after the wedding, Valjean tells Marius the truth he has hidden all his life: that he was a galley-slave, number 24601, and that he broke his parole long ago. He tells it because he won't let Cosette's new family rest on a lie.
 
 Marius is horrified. Without saying so outright, he begins to push Valjean away. Valjean is allowed to visit Cosette only in a cold, bare ground-floor room, in the evenings. Each visit, the room is a little less warm. One evening there's no fire. The next, the fire is lit but the two armchairs have been moved to the far end of the room, by the door. Valjean understands, and stops visiting. Cosette, busy and happy in her new life, sends a servant to ask whether he's ill. He sends back word that he's not ill, only busy, and about to take a little journey, and that they're not to worry about him. So the weeks pass.

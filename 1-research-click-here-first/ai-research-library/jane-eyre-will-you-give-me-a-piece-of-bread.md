@@ -1,5 +1,7 @@
 # Will you give me a piece of bread?
 
+**Emotional energy:** Desperate and humble, a person begging for bread with nowhere to sleep.
+
 In chapter 28 of Charlotte Brontë's Jane Eyre (1847), Jane has fled Thornfield Hall with almost nothing and spent her last coins on a coach that set her down at a lonely crossroads. She has slept on the moor. By two o'clock the next afternoon she walks into a village, faint with hunger, and sees cakes of bread in a little shop window. She has a silk handkerchief and a pair of gloves, and plans to offer them in exchange for a roll. Then the shopkeeper, taking her for a lady, comes forward politely to serve her:
 
 > I was seized with shame: my tongue would not utter the request I had prepared. I dared not offer her the half-worn gloves, the creased handkerchief: besides, I felt it would be absurd. I only begged permission to sit down a moment, as I was tired.

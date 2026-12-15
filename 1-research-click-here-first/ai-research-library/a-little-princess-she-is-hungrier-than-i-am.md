@@ -1,5 +1,7 @@
 # She is hungrier than I am
 
+**Emotional energy:** Aching generosity, a hungry person giving away food and the hidden hunger of parents who say they already ate.
+
 In Frances Hodgson Burnett's A Little Princess (1905), Sara Crewe was once the richest pupil at Miss Minchin's boarding school in London. Then her father died, his fortune seemed lost, and Miss Minchin, furious at the unpaid bills, moved the eleven-year-old into a freezing attic and made her a servant. Sara runs errands in all weather, is scolded from morning to night, and is often sent to bed without supper as punishment.
 
 One cold, muddy afternoon, starving and soaked, Sara finds a fourpenny piece in the gutter, right in front of a baker's shop where a woman is putting hot currant buns in the window. Sara, truthful even now, goes to ask the baker if she's lost it. And on the step she sees a girl even worse off than herself, in rags, barefoot, with "big, hollow, hungry eyes":

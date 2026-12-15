@@ -1,5 +1,7 @@
 # I should wash him!
 
+**Emotional energy:** Warm and practical, a no-nonsense rescuer who answers a ragged child with a bath and a home.
+
 In Charles Dickens's David Copperfield (1850), young David's mother has died, and his cold, cruel stepfather, Mr. Murdstone, has sent him, at about ten years old, to work long days in a London warehouse washing and labeling bottles. David is miserable, lonely, and half-starved. He decides to run away to the only relative he's heard of: his father's aunt, Miss Betsey Trotwood, who lives near Dover, on the coast, many days' walk away.
 
 He's robbed of his box and his money at the very start. He walks the whole way, selling his jacket and waistcoat for a few pence to buy bread, sleeping under haystacks and against walls. When he finally reaches his aunt's neat garden, ragged, filthy, and sunburned, he tells her:

@@ -1,5 +1,7 @@
 # What the Gutenberg reflections show about the human condition
 
+**Emotional energy:** Sweeping and reflective, what centuries of stories reveal about human needs.
+
 By this point the library holds about 250 reflections on passages from 71 public domain books, all in the [source texts folder](source-texts/README.md). They span three centuries and many kinds of writing: Shakespeare's plays from around 1600, Victorian novels by Dickens, Gaskell, the Brontës and George Eliot, Hugo's Les Misérables from France, Andersen's and Wilde's fairy tales, Shelley's Frankenstein and Stoker's Dracula, American stories by O. Henry and Porter, Canadian and Swiss children's books, Helen Keller's autobiography, and reporting by Jack London and Jacob Riis from the slums of London and New York.
 
 This page steps back from single quotes and asks whether any patterns run through all of them, or whether it's just a pile of unrelated stories. It also asks the question the patterns raise: if writers have been describing the same suffering for four hundred years, why do people without money today still have such a struggle getting food, shelter and someone to talk to?

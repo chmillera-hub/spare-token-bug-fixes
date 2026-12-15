@@ -1,5 +1,7 @@
 # When the money runs out and what a person can do to stay fed and housed
 
+**Emotional energy:** Urgent and steadying, concrete steps to stay fed and housed when money is gone.
+
 ## What the research found in one breath:
 
 For an adult without children who doesn't qualify for disability payments, the federal government in the United States offers no cash safety net at all, so state General Assistance programs are the last resort. Those programs exist in only about half the states, and in nearly every state that has one the monthly payment sits below half the poverty line, with Delaware paying 79 dollars a month for one person. Rental help through housing vouchers means waiting years in many cities because most housing agencies have closed their waiting lists.

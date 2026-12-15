@@ -1,5 +1,7 @@
 # Are there no prisons
 
+**Emotional energy:** Indignant and sober, the cold answer people with power give when asked about the poor.
+
 ## The story in one breath:
 
 Two men collecting money for the poor visit the miser Scrooge on Christmas Eve, and when they tell him many people lack basic comforts, he asks, "Are there no prisons?" and "And the Union workhouses?" When they say many would rather die than go there, he answers that the dying had better do it and "decrease the surplus population." Over one night, a series of spirits shows him the lives his money could have touched, and he wakes changed.

@@ -1,5 +1,7 @@
 # To a poor one most
 
+**Emotional energy:** Shy shame melting into belonging, hiding how little you can bring until someone says broke out loud.
+
 In Stave 3 of Charles Dickens's A Christmas Carol (1843), the Ghost of Christmas Present, a giant robed in green with a torch in his hand, takes Scrooge through the streets of London on Christmas morning. Church bells are ringing, and out of countless back streets and lanes pour poor families carrying their Christmas dinners to the bakers' shops. Many poor homes in Dickens's London had no oven, so families paid the baker a small fee to roast their goose or pie in his oven while they were at church. The Ghost stands in a baker's doorway, lifts the covers from the dishes as they pass, and sprinkles incense on them from his torch. When two dinner-carriers jostle each other and start quarreling, he sprinkles a few drops on them, and they laugh it off. Scrooge asks if what he sprinkles has a special flavor:
 
 > "There is. My own."

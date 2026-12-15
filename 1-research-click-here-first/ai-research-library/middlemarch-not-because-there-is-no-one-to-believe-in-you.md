@@ -1,5 +1,7 @@
 # Not because there is no one to believe in you?
 
+**Emotional energy:** Steady faith, believing in someone the town has turned against.
+
 In George Eliot's Middlemarch (1871–72), Tertius Lydgate is an ambitious young doctor in a provincial English town, deep in debt after marrying Rosamond Vincy and furnishing a home beyond his income. The rich banker Bulstrode lends him a thousand pounds. Days later, a man named Raffles, who had been blackmailing Bulstrode over his shady past, dies at Bulstrode's house while in Lydgate's care. When Bulstrode's past comes out, the whole town decides the loan was a bribe and that Lydgate helped hide a killing. Patients stop calling him. People cross the street. Even his friends hesitate.
 
 In chapter 72, Dorothea Brooke, a young widow who had been Lydgate's patient, insists at her uncle's dinner table that his friends should stand by him. Her brother-in-law and the vicar urge caution. She answers:

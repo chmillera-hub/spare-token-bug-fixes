@@ -1,5 +1,7 @@
 # I never drank any so good before
 
+**Emotional energy:** Simple joy, the delight of fresh milk and a welcome table.
+
 In Johanna Spyri's Heidi (1881), five-year-old Heidi, an orphan, is brought up the mountain by her aunt Dete, who has taken a job in the city and no longer wants the child. Dete leaves her with Heidi's grandfather, a gruff old man the whole village calls Alm-Uncle and avoids, who has lived alone on the mountain for years, speaking to no one. He doesn't want a child either, and says so. Dete goes back down the mountain as fast as she can.
 
 In chapter 2, Heidi explores his hut and makes herself a bed in the hayloft. Then her grandfather asks if she'd like something to eat. She has had nothing since a piece of bread and a little cup of thin coffee before dawn, and a long, hot climb. He blows up the fire, toasts a large piece of cheese on a long iron fork until it's golden on each side, while Heidi, without being asked, sets the table with the loaf, two plates and two knives. He fills a bowl with goat's milk and sets it before her on his own chair, since she's too small to reach the table from her stool:

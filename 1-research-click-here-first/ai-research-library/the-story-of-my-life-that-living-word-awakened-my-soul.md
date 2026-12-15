@@ -1,5 +1,7 @@
 # That living word awakened my soul
 
+**Emotional energy:** Radiant breakthrough, the moment one word connects a soul to the world.
+
 Helen Keller lost her sight and hearing to an illness when she was about nineteen months old. In her autobiography, The Story of My Life (1903), she describes the years that followed as a "still, dark world" with no way to share her thoughts or understand others', a world in which she grew more and more frustrated and given to outbursts. When she was nearly seven, a young teacher, Anne Sullivan, arrived at her family's home in Alabama and began spelling words into her hand with her fingers. Helen copied the finger movements without understanding that they meant anything.
 
 One day, after a frustrating struggle over the words "mug" and "water," Helen threw her new doll on the floor and broke it, and felt nothing but satisfaction. Her teacher swept the pieces aside, and took her outside:

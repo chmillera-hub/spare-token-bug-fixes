@@ -1,5 +1,7 @@
 # A discord in Gateshead Hall
 
+**Emotional energy:** Wronged and lonely, a child who doesn't fit in a family that doesn't want her.
+
 ## The quote:
 
 > "I was a discord in Gateshead Hall: I was like nobody there; I had nothing in harmony with Mrs. Reed or her children, or her chosen vassalage. If they did not love me, in fact, as little did I love them. They were not bound to regard with affection a thing that could not sympathise with one amongst them; a heterogeneous thing, opposed to them in temperament, in capacity, in propensities; a useless thing, incapable of serving their interest, or adding to their pleasure..."

@@ -1,5 +1,7 @@
 # A bosom friend
 
+**Emotional energy:** Yearning and brave, having many friends but no one who knows your inmost soul, and finally asking for one.
+
 Early in L. M. Montgomery's Anne of Green Gables (1908), eleven-year-old Anne Shirley, an orphan who has just learned she'll be allowed to stay at Green Gables farm with the elderly brother and sister who took her in, sits at the kitchen table studying a prayer. Suddenly she asks Marilla Cuthbert a question she has carried her whole life:
 
 > "Marilla," she demanded presently, "do you think that I shall ever have a bosom friend in Avonlea?" "A--a what kind of friend?" "A bosom friend--an intimate friend, you know--a really kindred spirit to whom I can confide my inmost soul. I've dreamed of meeting her all my life. I never really supposed I would, but so many of my loveliest dreams have come true all at once that perhaps this one will, too. Do you think it's possible?"

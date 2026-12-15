@@ -1,5 +1,7 @@
 # Family caregivers carrying the work alone
 
+**Emotional energy:** Exhausted and devoted, loving someone through illness with no one helping you carry it.
+
 ## What the report found in one breath:
 
 A 2025 national report found that 63 million Americans, nearly one in four adults, provided ongoing care for an adult or child with a complex medical condition or disability, up about 20 million since 2015. Nearly one in four caregivers gave 40 or more hours of care a week, and one in five couldn't afford basic needs like food.

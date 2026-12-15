@@ -1,5 +1,7 @@
 # A medic and a counselor instead of a gun
 
+**Emotional energy:** Calm and protective, meeting a person in crisis with care instead of a weapon.
+
 ## What the research found in one breath:
 
 For decades a program in Eugene, Oregon, sent two-person teams of a crisis worker and a medic, with no guns and no uniforms, to 911 calls about people in distress, and researchers estimated the teams handled about 17.6 percent of calls that would otherwise have needed police. The city of Eugene ended the program's contract in April 2025, even as at least 130 similar 911-dispatched alternatives have spread across the country.

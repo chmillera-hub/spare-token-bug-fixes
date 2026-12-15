@@ -1,5 +1,7 @@
 # Alms for oblivion
 
+**Emotional energy:** Cold and excluded, being deliberately ignored by people who once admired you.
+
 In Shakespeare's Troilus and Cressida (about 1602), set during the long siege of Troy, the Greek hero Achilles has stopped fighting. He sulks in his tent. The Greek commanders want him back on the battlefield, and the cunning counselor Ulysses devises a plan: the generals will walk past Achilles' tent one by one and pretend not to notice him:
 
 > ULYSSES. Achilles stands i' th'entrance of his tent.

@@ -1,5 +1,7 @@
 # T' pig doesn't want it
 
+**Emotional energy:** Humbling hunger, a starving woman asking for the scraps meant for a pig.
+
 ## Who is involved:
 
 - **Jane Eyre:** a young woman who has been wandering the moors and villages of northern England for two days with no money, sleeping outside and begging for work and food, mostly turned away.

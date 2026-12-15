@@ -1,5 +1,7 @@
 # What a pretty home ours is
 
+**Emotional energy:** Contented and grateful, the simple joy of a shared home.
+
 The last chapter of George Eliot's Silas Marner (1861) is a wedding. Eppie, the orphan who toddled through Silas's open door on New Year's Eve sixteen years earlier, marries Aaron Winthrop, the son of Silas's kind neighbor Dolly. The whole village of Raveloe turns out. These are the same villagers who once whispered that the strange, lonely weaver might be in league with the devil, and who kept their distance for fifteen years. Now, gathered in the yard of the Rainbow inn before the feast, they talk over his story:
 
 > they had also ample leisure to talk of Silas Marner’s strange history, and arrive by due degrees at the conclusion that he had brought a blessing on himself by acting like a father to a lone motherless child.

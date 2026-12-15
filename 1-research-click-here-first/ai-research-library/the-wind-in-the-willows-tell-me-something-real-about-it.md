@@ -1,5 +1,7 @@
 # Tell me something real about it
 
+**Emotional energy:** Homesick and searching, wanting to hear about the real life behind a place.
+
 In chapter 8 of Kenneth Grahame's The Wind in the Willows (1908), Mr. Toad, rich, boastful and reckless, has been sentenced to twenty years in the dungeon of an old castle for stealing a motor car, driving it dangerously and being rude to the police. He lies on the floor of his cell, weeping and refusing all food, sure he will never see his home again. The jailer's daughter, a kind-hearted girl, feels sorry for him and tells her father she'll look after him. First she brings him some of her own dinner, hot cabbage and potatoes, and though he wails and won't eat, the smell alone starts him thinking of home and friends. Hours later she returns:
 
 > When the girl returned, some hours later, she carried a tray, with a cup of fragrant tea steaming on it; and a plate piled up with very hot buttered toast, cut thick, very brown on both sides, with the butter running through the holes in it in great golden drops, like honey from the honeycomb.

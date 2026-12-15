@@ -1,5 +1,7 @@
 # To procrastinate all that related to my feelings of affection
 
+**Emotional energy:** Regretful and distant, putting off love until it's too late.
+
 *An advice column, with the letter written by a worried father and the answer written to both father and son.*
 
 Before Victor Frankenstein ever brings his creature to life in Mary Shelley's Frankenstein (1818), he disappears into the work of building it. He's a student at the university in Ingolstadt, far from his family in Geneva, and for nearly two years he barely leaves his rooms. He stops writing home. He grows thin and pale. His father had warned him, in a letter Victor quotes, that silence would be read as a sign that something was wrong: "You must pardon me if I regard any interruption in your correspondence as a proof that your other duties are equally neglected." Victor read the warning and kept working anyway:

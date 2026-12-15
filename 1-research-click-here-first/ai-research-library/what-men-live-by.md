@@ -1,5 +1,7 @@
 # What men live by
 
+**Emotional energy:** Spiritual and gentle, discovering that people live by love.
+
 ## Who's who in the story:
 
 - **Simon:** a poor shoemaker in a Russian village who owns no house and no land, and who shares a single tattered sheepskin coat with his wife for the winter.

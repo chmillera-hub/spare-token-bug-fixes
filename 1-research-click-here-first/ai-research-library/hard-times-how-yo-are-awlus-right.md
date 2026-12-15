@@ -1,5 +1,7 @@
 # How yo are awlus right
 
+**Emotional energy:** Bitter and worn, being told you're wrong by people who always claim to be right.
+
 In Book 2, Chapter 5 of Charles Dickens's Hard Times (1854), Stephen Blackpool, a middle-aged power-loom weaver in the smoky mill town of Coketown, is summoned to the house of his employer, Josiah Bounderby, a banker and mill owner who loves to boast that he rose from the gutter. Stephen has just been shunned by every worker in his mill for refusing to join their union, because he'd made a private promise he wouldn't break. Bounderby assumes the outcast will now be useful to him. A smooth gentleman visiting from London and Bounderby's young wife Louisa sit watching. Bounderby asks what "you people" complain of. Stephen, who has never been good at speeches, tries:
 
 > ‘Sir, I were never good at showin o ’t, though I ha had’n my share in feeling o ’t.  ’Deed we are in a muddle, sir.

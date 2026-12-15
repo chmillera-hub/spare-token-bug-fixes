@@ -1,5 +1,7 @@
 # The master list of excuses for keeping the door shut
 
+**Emotional energy:** Clear-eyed and constructive, naming every excuse for refusing help and answering each with care.
+
 The author of this repository asked for one page that gathers every excuse the reflections in this library have caught people with power using to avoid helping other human beings get food, shelter, or deep, emotionally and spiritually expansive connection. This is that page. It was built by Claude by reading back through the call-out sections of the library's reflections on novels, plays and fairy tales, from Dickens and Shakespeare to Andersen and Stowe, and grouping the excuses by the door they keep shut.
 
 The same few excuses show up century after century, in castles, mill towns, workhouses, attics and courtrooms, spoken by earls and beadles, landlords and preachers, aunts and kings. Their costumes change; their shape barely does. Learning to recognize the shape is the first step toward answering it. Every excuse below is followed by the worry that usually sits underneath it, taken seriously, and a pro-human, nonviolent way to answer that worry, so that nobody, rich or poor, is left hungry, cold or alone by the answer. The cure in these books is always a key handed over, never a weapon raised, and the answers here try to hand over keys in ways that protect the key-holder's own food and roof too.

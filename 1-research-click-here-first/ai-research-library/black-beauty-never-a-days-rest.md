@@ -1,5 +1,7 @@
 # Never a day's rest
 
+**Emotional energy:** Exhausted and grieving, working so many hours that your children forget your face.
+
 Anna Sewell's Black Beauty (1877) is told by a horse, Black Beauty, who passes through many owners. For a time he works as a London cab horse for Jerry Barker, a kind, steady driver who owns his own cab and horses. At the cab stand where the drivers wait for fares, Beauty hears them talk about their lives.
 
 One day a ragged, worn-out driver called "Seedy Sam" brings in a horse that looks dreadfully overworked, and the senior driver, called the Governor, scolds him: he and his horse look fit for the police station. Sam turns on him:

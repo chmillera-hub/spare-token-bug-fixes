@@ -1,5 +1,7 @@
 # Why was I forgotten?
 
+**Emotional energy:** Hurt and abandoned, a child wondering why no one remembered her.
+
 Frances Hodgson Burnett's The Secret Garden (1911) opens with a judgment: when Mary Lennox was sent to England to live with her uncle, everybody said she was the most disagreeable-looking child ever seen. Burnett agrees. Mary is thin, sallow, sour and, by six years old, a tyrant to the servants who raise her.
 
 Then the first chapter explains how she got that way. Mary was born in India to a father always busy and ill, and a beautiful mother who cared only for parties and who had never wanted a little girl. She handed the baby to a nursemaid with instructions to keep the child out of sight. When Mary was about nine, cholera swept through the household. Her nursemaid died, servants died or fled, and in the panic Mary hid in the nursery, where she was forgotten by everyone. She ate fruit and biscuits from an abandoned table, fell asleep, and woke to a silent house. At last, men's footsteps. A British officer opens the nursery door and nearly jumps back:

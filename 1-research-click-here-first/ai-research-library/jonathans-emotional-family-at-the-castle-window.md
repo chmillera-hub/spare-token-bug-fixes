@@ -1,5 +1,7 @@
 # Jonathan's emotional family at the castle window
 
+**Emotional energy:** Searching and inward, a trapped man's emotions speaking to each other at a dark window.
+
 ## Characters:
 
 - **Jonathan Harker:** in the novel, a young English clerk sent to a castle in Transylvania to help a nobleman buy a London house. In this story, he's the consciousness sitting on the edge of his bed, the part of him that listens to his feelings and decides what to do.

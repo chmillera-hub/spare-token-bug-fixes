@@ -1,5 +1,7 @@
 # Unclean, unclean
 
+**Emotional energy:** Shame and violation, a woman branded unclean for harm done to her, and the friends who refuse to pull away.
+
 ## The lines:
 
 > "Unclean, unclean! I must touch him or kiss him no more. Oh, that it should be that it is I who am now his worst enemy, and whom he may have most cause to fear."

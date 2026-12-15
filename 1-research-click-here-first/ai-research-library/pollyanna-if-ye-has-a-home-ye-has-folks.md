@@ -1,5 +1,7 @@
 # If ye has a home, ye has folks
 
+**Emotional energy:** Warm and simple, home defined as the people who love you.
+
 In chapter 11 of Eleanor H. Porter's novel Pollyanna (1913), a girl named Pollyanna finds a ragged ten-year-old boy sitting in a heap by the roadside. She asks where he lives. "Nowhere," he says. He is "huntin' up a new place." When she keeps asking, he finally tells her everything at once:
 
 > "All right then--here goes! I'm Jimmy Bean, and I'm ten years old goin' on eleven. I come last year ter live at the Orphans' Home; but they've got so many kids there ain't much room for me, an' I wa'n't never wanted, anyhow, I don't believe. So I've quit. I'm goin' ter live somewheres else--but I hain't found the place, yet. I'd LIKE a home--jest a common one, ye know, with a mother in it, instead of a Matron. If ye has a home, ye has folks; an' I hain't had folks since--dad died. So I'm a-huntin' now. I've tried four houses, but--they didn't want me--though I said I expected ter work, 'course. There! Is that all you want ter know?"

@@ -1,5 +1,7 @@
 # Thy love is better than high birth to me
 
+**Emotional energy:** Rich in love, valuing one person's love above every status symbol.
+
 Sonnet 91, from Shakespeare's sonnets (published 1609), begins with a list of everything people take pride in, and then sets one thing above all of it:
 
 > Some glory in their birth, some in their skill,

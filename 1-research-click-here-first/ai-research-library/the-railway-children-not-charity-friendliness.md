@@ -1,5 +1,7 @@
 # It wasn't charity. That was just friendliness.
 
+**Emotional energy:** Warm and dignified, help that feels like friendship instead of pity.
+
 In E. Nesbit's The Railway Children (1906), three children, Roberta (called Bobbie), Peter, and Phyllis, move with their mother to a small house near a country railway station after their father is mysteriously taken away. They're poor now, and their mother writes stories to pay the bills. Their best friend at the station is Perks, the porter, who talks with them, teaches them about trains, and is kind to them every day.
 
 When they learn it's Perks's birthday and that he never celebrates it, they decide to give him a party. They go around the village asking people for gifts for him: clothes for his children from their mother, a perambulator, honey, a shovel the blacksmith made, sweets, a tobacco pipe, a gold pound from an old gentleman. They pile everything up at his house.

@@ -1,5 +1,7 @@
 # Strangers on the same street
 
+**Emotional energy:** Quiet distance, living beside neighbors you never meet.
+
 ## What the survey found in one breath:
 
 A March 2025 survey of 9482 American adults found that 26 percent knew all or most of their neighbors, 62 percent knew only some, and 12 percent knew none. The share who knew most of their neighbors had fallen from 31 percent in 2018 and, by one count, from 43 percent in 2010.

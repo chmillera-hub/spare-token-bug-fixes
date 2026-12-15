@@ -1,5 +1,7 @@
 # The swallow who stayed too long
 
+**Emotional energy:** Sacrificial and tender, a friend who stays too long to help and pays for it.
+
 ## The story in one breath:
 
 A gilded statue called the Happy Prince stands high above a city, covered in gold leaf with sapphires for eyes and a ruby on his sword, and from up there he can finally see all the misery he never noticed while he lived in a palace. A small swallow, late to fly south for the winter, rests at his feet one night, and the Prince asks the swallow to carry the ruby to a seamstress whose sick son lies in bed asking for oranges. Night after night the Prince asks for more, a sapphire eye for a young writer too cold to finish his play, the other eye for a little match girl whose father will beat her for dropping her matches, and then every leaf of gold for the hungry children in the streets. The swallow stays to help instead of flying south, freezes to death at the Prince's feet, and the Prince's lead heart cracks in two, and then the mayor and town councillors decide the shabby statue is no longer beautiful and melt it down.

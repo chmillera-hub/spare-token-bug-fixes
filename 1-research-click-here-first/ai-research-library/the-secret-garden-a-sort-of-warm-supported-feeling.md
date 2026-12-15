@@ -1,5 +1,7 @@
 # A sort of warm, supported feeling
 
+**Emotional energy:** Comforting and safe, the warm feeling of being cared for.
+
 In chapter 26 of Frances Hodgson Burnett's The Secret Garden (1911), late in the summer, Susan Sowerby, the mother of twelve children in a tiny cottage on the Yorkshire moor, comes at last into the hidden garden. Her son Dickon and her daughter Martha have told her all about the two lonely children at the great house: Mary, the sour orphan sent from India, and Colin, the master's son, who had spent his whole life in bed believing he would die young or grow up with a crooked back. Now Colin stands up to meet her, strong and flushed. She looks at him with tears in her eyes:
 
 > “Do you think,” said Colin a little awkwardly, “that will make my father like me?”

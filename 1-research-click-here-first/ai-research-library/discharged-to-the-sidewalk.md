@@ -1,5 +1,7 @@
 # Discharged from the hospital to the sidewalk
 
+**Emotional energy:** Abandoned and cold, being sent out of a hospital with nowhere to go.
+
 ## What the research found in one breath:
 
 A review of studies found that medical respite programs, which give patients without homes a bed and care while they recover after a hospital stay, cut later hospital admissions, hospital days, and readmissions and improved housing outcomes. One New York report found that sending patients to respite instead of the street cut emergency visits after discharge by 45 percent and readmissions by 35 percent, yet these programs are few and far between.

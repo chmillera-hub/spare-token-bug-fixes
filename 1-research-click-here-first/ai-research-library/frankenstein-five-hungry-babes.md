@@ -1,5 +1,7 @@
 # Five hungry babes
 
+**Emotional energy:** Tender and compassionate, a poor family with too many mouths and a lot of love.
+
 > "She found a peasant and his wife, hard working, bent down by care and labour, distributing a scanty meal to five hungry babes."
 
 > "They were fond of the sweet orphan. Her presence had seemed a blessing to them, but it would be unfair to her to keep her in poverty and want when Providence afforded her such powerful protection. They consulted their village priest, and the result was that Elizabeth Lavenza became the inmate of my parents' house—my more than sister—the beautiful and adored companion of all my occupations and my pleasures."

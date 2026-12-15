@@ -1,5 +1,7 @@
 # No cause, no cause
 
+**Emotional energy:** Forgiving and tender, a daughter who owes no grudge to the father who wronged her.
+
 At the start of Shakespeare's King Lear (about 1606), the old king asks his three daughters to say how much they love him before he divides his kingdom among them. The two elder daughters, Goneril and Regan, pour out flattery. The youngest, Cordelia, who loves him most, refuses to perform: she says she loves him as a daughter should, no more and no less. In a rage, Lear disowns her and banishes her. She leaves for France, married to its king.
 
 The flattering daughters then strip Lear of everything and shut him out in a storm. He wanders the heath, loses his mind, and is finally found by Cordelia, who has returned with an army to rescue him. She has him bathed, dressed, and put to sleep under a doctor's care. When he wakes, he doesn't know where he is. He thinks she might be a spirit. Then:

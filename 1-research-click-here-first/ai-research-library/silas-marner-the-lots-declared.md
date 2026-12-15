@@ -1,5 +1,7 @@
 # The lots declared
 
+**Emotional energy:** Betrayed and bitter, a man falsely condemned by his community.
+
 In chapter 1 of George Eliot's Silas Marner (1861), long before Silas turns into the lonely miser of Raveloe, he is a young weaver in a northern town, a devout member of a small chapel congregation that meets in a place called Lantern Yard. He is engaged to a young woman named Sarah, and his closest friend is a fellow member named William Dane.
 
 One night Silas sits up with a dying deacon. The deacon dies, and his money bag goes missing. Silas's pocketknife is found where the bag had been, and when the brethren search Silas's room, it's William Dane who finds the bag, empty, tucked behind his chest of drawers. Silas says he remembers now that the knife wasn't in his pocket. The congregation, which forbids going to the law, decides to find the truth another way:

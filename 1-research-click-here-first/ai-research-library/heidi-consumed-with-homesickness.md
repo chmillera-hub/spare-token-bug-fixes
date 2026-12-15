@@ -1,5 +1,7 @@
 # Consumed with homesickness
 
+**Emotional energy:** Aching and homesick, a child wasting away far from the mountains and people she loves.
+
 *An advice column, answering a worried father in Johanna Spyri's Heidi (1880-1881).*
 
 The little girl Heidi has been living in a grand house in Frankfurt for nearly a year, brought from her grandfather's mountain hut in the Swiss Alps to be a companion for Clara, the wealthy Herr Sesemann's daughter, who uses a wheelchair. Heidi has been told she must not cry, must not run outside, must not talk to the servants. Strange things begin happening at night: the front door is found wide open every morning. The household is terrified of a ghost. Herr Sesemann returns and asks his friend, the family doctor, to sit up with him one night and catch the intruder. The "ghost" turns out to be Heidi, walking in her sleep, barefoot in her nightgown, dreaming she's opening the door of her grandfather's hut to see the stars.

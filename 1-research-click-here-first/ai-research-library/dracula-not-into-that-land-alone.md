@@ -1,5 +1,7 @@
 # Not into that land alone
 
+**Emotional energy:** Fierce companionship, refusing to let someone walk into darkness by themselves.
+
 ## The people in the scene:
 
 - **Jonathan Harker:** a young Englishman who escaped Castle Dracula and now hunts the Count with a small group of friends.

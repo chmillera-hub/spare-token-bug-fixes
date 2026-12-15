@@ -1,5 +1,7 @@
 # Make me happy, and I shall again be virtuous
 
+**Emotional energy:** Pleading and hopeful, the belief that being loved would make you kind again.
+
 *An advice column, answering a letter pieced together from the creature's own words in Mary Shelley's Frankenstein (1818).*
 
 ## The letter:

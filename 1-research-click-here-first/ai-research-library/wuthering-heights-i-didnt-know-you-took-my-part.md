@@ -1,5 +1,7 @@
 # I didn't know you took my part
 
+**Emotional energy:** Surprised and moved, learning someone defended you all along.
+
 By the last chapters of Emily Brontë's Wuthering Heights (1847), Heathcliff has had his revenge. He owns both houses. He has raised Hareton Earnshaw, the son of his old tormentor Hindley, as an uneducated farm laborer who can't read, deliberately repeating what Hindley once did to him. And he has forced young Cathy Linton, the daughter of his lost love Catherine, into a miserable marriage with his own sickly son, who has since died. Cathy, widowed and trapped at the Heights, has spent months mocking Hareton for his ignorance and his rough speech. Hareton, ashamed and furious, has answered her with silence and contempt.
 
 Then one day, sitting by the kitchen fire with the housekeeper Nelly Dean, Cathy tries to make peace, and Hareton refuses:

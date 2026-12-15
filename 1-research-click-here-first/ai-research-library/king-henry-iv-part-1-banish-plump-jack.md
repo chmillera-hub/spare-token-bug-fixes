@@ -1,5 +1,7 @@
 # Banish plump Jack, and banish all the world
 
+**Emotional energy:** Playful and pleading, an outcast friend begging not to be thrown away.
+
 Across three of Shakespeare's plays, King Henry IV Part 1 (about 1597), King Henry IV Part 2 (about 1598), and King Henry V (about 1599), one friendship rises and breaks. Prince Hal, heir to the English throne, spends his youth in the taverns of Eastcheap with Sir John Falstaff, an old, fat, witty, boastful knight who drinks too much, owes everyone money, and loves the prince.
 
 In a famous tavern scene, the two of them take turns pretending to be Hal's stern father the King. When Hal plays the King, he calls Falstaff "that old white-bearded Satan." Falstaff, playing Hal, pleads for himself:

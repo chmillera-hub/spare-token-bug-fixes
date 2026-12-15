@@ -1,5 +1,7 @@
 # The bishop's candlesticks
 
+**Emotional energy:** Transforming mercy, being forgiven and trusted when you expected punishment.
+
 ## The story in one breath:
 
 Jean Valjean broke a bakery window to take a loaf of bread for his sister's hungry children, and guards kept him in a prison galley for nineteen years because the five-year sentence grew each time he tried to escape. When he walks free, he carries a yellow passport that marks him as a former convict, so every inn and every house in the town of Digne turns him away, and he lies down on a stone bench to sleep in the cold. A woman passing by points to one last door, the home of the town's bishop, who sets a place for him at the table with the good silver, gives him a bed with white sheets, and calls him "monsieur" instead of "convict." In the night Valjean steals the silver and runs, and when the gendarmes drag him back the next morning, the bishop tells them the silver was a gift and hands Valjean the two silver candlesticks as well, saying he forgot to take them.

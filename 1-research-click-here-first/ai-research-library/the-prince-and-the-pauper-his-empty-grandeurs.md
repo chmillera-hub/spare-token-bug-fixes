@@ -1,5 +1,7 @@
 # His empty grandeurs
 
+**Emotional energy:** Hollow and lonely, finding that luxury can't fill a heart.
+
 In chapter 2 of Mark Twain's The Prince and the Pauper (1881), set in London in the 1540s, Tom Canty is a boy born into the poorest family in Offal Court, a crowded, rotting alley off Pudding Lane. His father and grandmother send him out to beg, and beat him when he comes home with nothing. An old priest in the same building, Father Andrew, teaches Tom to read and tells him stories of kings and princes. Tom reads every book he can, and in his imagination turns into a prince. He begins, without meaning to, to act like one, so wise and courteous that grown people bring him their troubles:
 
 > In fact he was become a hero to all who knew him except his own family--these, only, saw nothing in him.

@@ -1,5 +1,7 @@
 # The happiness he gives
 
+**Emotional energy:** Warm and wistful, how small words and looks from someone with power can make a person feel they exist.
+
 *An advice column, answering a letter from a small employer, with the answer borrowed partly from Ebenezer Scrooge himself.*
 
 In Charles Dickens's A Christmas Carol (1843), the Ghost of Christmas Past takes Scrooge to the warehouse where he worked as a young apprentice, under a jolly old merchant named Fezziwig. On Christmas Eve, Fezziwig shuts the shop early, clears the floor, and throws a party for his apprentices, his clerks, his family, and the whole neighborhood: a fiddler, dancing, cake, roast meat, mince pies. The Ghost, watching young Scrooge and his friend praising Fezziwig afterward, needles the old man: it was a "small matter," it says, just "three or four" pounds spent. Old Scrooge, forgetting himself, snaps back:

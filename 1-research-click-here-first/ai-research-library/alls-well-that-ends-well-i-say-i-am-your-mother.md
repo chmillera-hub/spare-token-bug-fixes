@@ -1,5 +1,7 @@
 # I say I am your mother
 
+**Emotional energy:** Tender and claiming, choosing to be family to someone who isn't yours by blood.
+
 In Shakespeare's All's Well That Ends Well (about 1604), Helena is the orphaned daughter of a famous physician. When her father died, the Countess of Rossillon took her into her household and raised her. Helena has secretly fallen in love with the Countess's son, Bertram, a young count far above her in rank. She weeps alone and tells no one.
 
 The Countess notices. She calls Helena in and begins gently:

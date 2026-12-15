@@ -1,5 +1,7 @@
 # I am glad you enjoy it
 
+**Emotional energy:** Simple warmth, sharing food with someone hungry and being glad they eat.
+
 Great Expectations (1860-1861), by Charles Dickens, opens in a graveyard on the marshes of Kent on a cold Christmas Eve. Pip, a small orphan boy raised by his harsh older sister and her gentle husband Joe, the village blacksmith, is visiting his parents' graves when a man leaps up from among the stones:
 
 > "Hold your noise!" cried a terrible voice, as a man started up from among the graves at the side of the church porch. "Keep still, you little devil, or I'll cut your throat!"

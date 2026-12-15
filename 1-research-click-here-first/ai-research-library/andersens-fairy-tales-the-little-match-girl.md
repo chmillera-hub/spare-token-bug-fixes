@@ -1,5 +1,7 @@
 # Nobody had bought anything of her the whole livelong day
 
+**Emotional energy:** Heartbreaking and cold, a child freezing unnoticed while warm windows glow nearby.
+
 In Hans Christian Andersen's "The Little Match Girl," a small girl walks the snowy streets of a city on New Year's Eve, bareheaded and barefoot, selling matches. She lost her mother's too-big slippers dodging two carriages, and another child ran off with one. Her feet are red and blue with cold:
 
 > She carried a quantity of matches in an old apron, and she held a bundle of them in her hand. Nobody had bought anything of her the whole livelong day; no one had given her a single farthing.

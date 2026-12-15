@@ -1,5 +1,7 @@
 # It is your garden now, little children
 
+**Emotional energy:** Thawing and joyful, a lonely giant opening his garden to children.
+
 In Oscar Wilde's fairy tale "The Selfish Giant" (1888), children used to play every afternoon in a Giant's beautiful garden while he was away visiting a friend for seven years. There was soft green grass, flowers like stars, and twelve peach trees that blossomed in spring and bore fruit in autumn. "How happy we are here!" the children cried.
 
 Then the Giant came back:

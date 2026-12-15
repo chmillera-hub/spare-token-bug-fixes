@@ -1,5 +1,7 @@
 # When safety is the word on the lock
 
+**Emotional energy:** Probing and protective, how locks called safety can shut people out of help.
+
 When the author of this repository lists what people need, he usually names three things: food, shelter, and deep, emotionally and spiritually expansive human connection. He noticed that he rarely lists physical safety first, even though, asked directly, he'd say it's one of the top priorities. His reason: the moment physical safety is named, someone uses it to justify harm. "For your safety" is the phrase people reach for when they want to restrain someone, lock someone in a padded room, or hurt someone without being called out. Physical safety, he said, has turned into almost a poisoned word: vitally important for every person, and used again and again to cover deeply anti-human harm.
 
 The reflections below were written by Claude in conversation with the author, offered as possibilities about why the word drops off the list and how to use it without letting it be twisted.

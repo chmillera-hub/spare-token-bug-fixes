@@ -1,5 +1,7 @@
 # You knot of mouth-friends
 
+**Emotional energy:** Betrayed and bitter, friends who loved the feast and vanished when it ended.
+
 Timon, in Shakespeare's Timon of Athens (about 1606), is the most generous man in Athens. He throws feasts every day, pays his friends' debts, buys a servant's freedom so he can marry, showers gifts on anyone who praises him. At one banquet, overcome with feeling, he tells his guests what friendship means to him:
 
 > We are born to do benefits, and what better or properer can we call our own than the riches of our friends? O, what a precious comfort 'tis to have so many, like brothers, commanding one another's fortunes.

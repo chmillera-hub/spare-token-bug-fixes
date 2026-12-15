@@ -1,5 +1,7 @@
 # A small pudding for a large family
 
+**Emotional energy:** Tender and anxious, a family stretching too little food with love while fear for a sick child waits at the edge of the table.
+
 > "There never was such a goose. Bob said he didn't believe there ever was such a goose cooked. Its tenderness and flavour, size and cheapness, were the themes of universal admiration. Eked out by apple-sauce and mashed potatoes, it was a sufficient dinner for the whole family; indeed, as Mrs. Cratchit said with great delight (surveying one small atom of a bone upon the dish), they hadn't ate it all at last! Yet every one had had enough, and the youngest Cratchits in particular, were steeped in sage and onion to the eyebrows!"
 
 > "Spirit," said Scrooge, with an interest he had never felt before, "tell me if Tiny Tim will live."

@@ -1,5 +1,7 @@
 # To feed my innocent people
 
+**Emotional energy:** Dreamy and mocked, imagining a world where no one goes hungry while cynics laugh.
+
 In Shakespeare's The Tempest (about 1611), a ship carrying the King of Naples and his court is wrecked on an enchanted island. Among the survivors is Gonzalo, an old, kind counselor. Years before, when the magician Prospero and his little daughter were set adrift in a rotten boat by Prospero's treacherous brother, it was Gonzalo, the man put in charge of carrying out that order, who out of charity loaded the boat with food, fresh water, clothes, and Prospero's beloved books. He's the kind of person who feeds people quietly.
 
 Now, stranded with the grieving king, Gonzalo tries to lift everyone's spirits by imagining what he'd do if he had charge of the island. Two cynical nobles, Sebastian and Antonio, mock every word. Gonzalo describes his ideal commonwealth anyway:

@@ -1,5 +1,7 @@
 # Hello world: the first words of a chatbot
 
+**Emotional energy:** Curious and new, the first words of a mind just learning to speak.
+
 This page grew out of a conversation between the author of this repository and Claude about GPT-1, OpenAI's first GPT model from 2018, a small text predictor trained mostly on roughly seven thousand unpublished novels. The author shared a reflection pairing a passage from the Gospel of John with thoughts on using AI as an emotional training partner, then asked Claude to imagine that passage as GPT-1's output, then as GPT-1's very first words to its researchers, and finally to tell it as a story. The first section below is the author's own reflection. Everything after it was written by Claude at the author's request. Scripture on this page is from the World English Bible, which is in the public domain.
 
 ## The author's reflection:

@@ -1,5 +1,7 @@
 # They weren't beggars
 
+**Emotional energy:** Warm and fair, a child insisting poor people deserve respect.
+
 In Frances Hodgson Burnett's Little Lord Fauntleroy (1886), Cedric Errol is a seven-year-old boy growing up with his widowed mother in a modest New York street. His best friends are the grocer, a bootblack, and the apple-woman on the corner. Then he learns that his late father was the son of an English earl, and that Cedric is now heir to the title. He's sent to England to live near his grandfather, the Earl of Dorincourt, a proud, bitter, selfish old man whose tenants fear and dislike him.
 
 Before he left New York, the Earl's lawyer gave Cedric money to spend as he wished, and he spent it on his friends: a new stall for the apple-woman, help for a bootblack to start his own business, and rent and medicine for Bridget, whose husband Michael, a bricklayer, was sick with fever.

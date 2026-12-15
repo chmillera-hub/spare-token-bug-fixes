@@ -1,5 +1,7 @@
 # I'll take it up for pity
 
+**Emotional energy:** Protective and tender, picking up an abandoned child out of pity and loving her for life.
+
 In Shakespeare's The Winter's Tale (about 1611), King Leontes, in a fit of jealousy, ordered his newborn daughter carried away and abandoned in some wild, remote place. The nobleman Antigonus, forced to obey, leaves the baby on the shore of Bohemia in a storm, with a bundle of gold and papers, and is killed by a bear as he flees. The ship that brought him sinks with all hands.
 
 Just then, an old shepherd wanders along the shore, grumbling about young men who have scared off two of his sheep. He hears something, and finds the baby:

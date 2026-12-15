@@ -1,5 +1,7 @@
 # Forever and ever and ever
 
+**Emotional energy:** Joyful and alive, a once-sickly child declaring he will live.
+
 In The Secret Garden (1911), ten-year-old Colin Craven has spent his whole life in one dim room of his father's mansion, lying in bed. Servants are forbidden to speak of him. Everyone around him, doctors, nurses, his frightened father, has treated him as a boy who will die young, and he believes it. When his cousin Mary discovers him one night by following the sound of crying through the corridors, he tells her:
 
 > "Because I am like this always, ill and having to lie down. My father won't let people talk me over either. The servants are not allowed to speak about me. If I live I may be a hunchback, but I shan't live. My father hates to think I may be like him."

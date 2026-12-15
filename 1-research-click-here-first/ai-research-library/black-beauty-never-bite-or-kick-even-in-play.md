@@ -1,5 +1,7 @@
 # Never bite or kick even in play
 
+**Emotional energy:** Gentle and wise, a mother's teaching about kindness that holds even when others are rough.
+
 In the first chapter of Anna Sewell's Black Beauty (1877), the story is told by the horse himself, remembering his earliest home: a pleasant meadow with a clear pond, shady trees, water lilies, a fir grove at the top and a running brook at the bottom. As a foal he drinks his mother's milk, runs beside her by day and lies down close to her at night. Six older colts share the meadow, and they gallop round and round together, but their play gets rough, with plenty of biting and kicking. One day, during a lot of kicking, his mother whinnies for him to trot over to her side and tells him:
 
 > I hope you will grow up gentle and good, and never learn bad ways; do your work with a good will, lift your feet up well when you trot, and never bite or kick even in play.

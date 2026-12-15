@@ -1,5 +1,7 @@
 # A hand stretched out
 
+**Emotional energy:** Longing and rejected, reaching for connection and being met with horror.
+
 There are two accounts of the first night of the creature's life in Mary Shelley's Frankenstein (1818), and they sit almost two hundred pages apart. The first belongs to Victor Frankenstein, the young student who spent nearly two years building a man from parts gathered in dissecting rooms and charnel houses, brought him to life one November night, and fled to bed in disgust. He woke from a nightmare to find the creature standing over him:
 
 > "He held up the curtain of the bed; and his eyes, if eyes they may be called, were fixed on me. His jaws opened, and he muttered some inarticulate sounds, while a grin wrinkled his cheeks. He might have spoken, but I did not hear; one hand was stretched out, seemingly to detain me, but I escaped and rushed downstairs."

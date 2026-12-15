@@ -1,5 +1,7 @@
 # I live with bread like you
 
+**Emotional energy:** Humbled and human, a king admitting he needs bread and friends like anyone.
+
 In Shakespeare's King Richard II (about 1595), King Richard returns from a war in Ireland to find that his cousin Bolingbroke has raised an army, the nobles have gone over to Bolingbroke's side, and the Welsh soldiers Richard counted on have scattered. Standing on the coast of Wales with a handful of loyal followers, he hears one piece of bad news after another, and the man who used to call himself God's anointed sits down on the ground:
 
 > For God's sake let us sit upon the ground

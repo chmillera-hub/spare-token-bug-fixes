@@ -1,5 +1,7 @@
 # Mankind was my business
 
+**Emotional energy:** Remorseful and awakening, a heavy chain of past choices and the first steps toward looking up at the people harmed.
+
 > "But you were always a good man of business, Jacob," faltered Scrooge, who now began to apply this to himself.
 
 > "Business!" cried the Ghost, wringing its hands again. "Mankind was my business. The common welfare was my business; charity, mercy, forbearance, and benevolence, were, all, my business. The dealings of my trade were but a drop of water in the comprehensive ocean of my business!"

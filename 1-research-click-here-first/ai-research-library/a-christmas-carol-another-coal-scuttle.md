@@ -1,5 +1,7 @@
 # Buy another coal-scuttle before you dot another i
 
+**Emotional energy:** Fearful then relieved, a worker who flinches at the boss's voice and the warmth of finally being paid what was owed.
+
 On the morning after Christmas, at the end of Charles Dickens's A Christmas Carol (1843), Ebenezer Scrooge arrives at his counting house early, determined to catch his clerk, Bob Cratchit, arriving late. Bob shows up eighteen and a half minutes behind time, after a day of celebrating with his family, and scrambles onto his stool. Scrooge growls at him in his old voice, and Bob, terrified, pleads that it's only once a year. Then:
 
 > "Now, I'll tell you what, my friend," said Scrooge, "I am not going to stand this sort of thing any longer. And therefore," he continued, leaping from his stool, and giving Bob such a dig in the waistcoat that he staggered back into the Tank again; "and therefore I am about to raise your salary!"

@@ -1,5 +1,7 @@
 # The rolls are for grandmother
 
+**Emotional energy:** Tender and generous, a child saving soft bread for someone who can't chew tough crusts.
+
 In Johanna Spyri's novel Heidi (1880-1881), the little girl Heidi is taken from her grandfather's mountain hut and sent to the city of Frankfurt, to be a companion for Clara, the daughter of a wealthy man. Clara can't walk and spends her days in a wheelchair. The house is run by a stern housekeeper, Fraulein Rottenmeier, who disapproves of everything Heidi does. Heidi is fed better than she ever was on the mountain. But all she can think about is home, and especially Peter's blind grandmother, who can barely chew the tough black bread she lives on.
 
 So Heidi starts a secret project:

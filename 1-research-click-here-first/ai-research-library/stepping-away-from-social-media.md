@@ -1,5 +1,7 @@
 # Stepping away from social media and what people did instead
 
+**Emotional energy:** Reflective and freeing, what people found when they put the screen down.
+
 ## What the study found in one breath:
 
 In a randomized experiment before the 2018 American elections, people paid to deactivate Facebook for four weeks spent more time offline. That time included both socializing with friends and family and watching TV alone, and they reported a small rise in well-being and used Facebook less afterward. Later experiments in 2020 found similarly small improvements in emotional state.

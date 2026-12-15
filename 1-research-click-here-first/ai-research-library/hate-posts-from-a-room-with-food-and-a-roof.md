@@ -1,5 +1,7 @@
 # Hate posts from a room with food and a roof
 
+**Emotional energy:** Compassionate curiosity, looking past online hate to the loneliness that may sit underneath it.
+
 The author of this repository asked a question about a familiar modern picture: a person sitting at home with a bag of chips, fed and sheltered, posting online that they hate everyone in a certain political party, a certain religion, or even everyone who likes a certain show. If food and shelter are covered, what need is hurting? What if these people are deeply lonely, and the hate is a kind of lashing out? And how do the Gutenberg reflections in this library look through a modern, screen-saturated lens?
 
 The reflections below were written by Claude in conversation with the author. They're offered as a best guess, which won't fit every person who posts this way. The person posting is as real as anyone met in a kitchen, and so are the people their posts are aimed at.

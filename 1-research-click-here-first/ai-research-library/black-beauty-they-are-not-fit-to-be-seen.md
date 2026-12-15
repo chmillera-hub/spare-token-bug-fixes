@@ -1,5 +1,7 @@
 # They are not fit to be seen
 
+**Emotional energy:** Strained and suppressed, being forced to look cheerful and polished while your heart is breaking.
+
 In Anna Sewell's Black Beauty (1877), Black Beauty and his friend Ginger, a spirited chestnut mare, are sold to a grand estate, Earlshall, where they pull the carriage of the lady of the house. She wants her horses to look elegant and high-headed, the fashion of the day, so the coachman, York, is ordered to use the "bearing rein," a strap that pulls the horse's head up high and holds it there. With it, a horse can't lower its head to pull a load, and every step strains its neck, back, and legs.
 
 On the second day, the lady comes down the steps in rustling silk:

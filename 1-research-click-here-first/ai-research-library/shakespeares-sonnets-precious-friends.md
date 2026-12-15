@@ -1,5 +1,7 @@
 # Precious friends hid in death's dateless night
 
+**Emotional energy:** Grieving and comforted, old losses returning and a living friend easing them.
+
 Sonnet 30, which follows directly after Sonnet 29 in Shakespeare's sequence of 154 sonnets (published 1609), is a poem about grief, the kind that returns again and again, paid over and over like a debt that never ends:
 
 > When to the sessions of sweet silent thought

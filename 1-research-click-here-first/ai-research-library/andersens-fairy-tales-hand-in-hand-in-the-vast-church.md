@@ -1,5 +1,7 @@
 # Hand in hand in the vast church
 
+**Emotional energy:** Quietly reverent, two people finding something holy simply by walking together.
+
 In Hans Christian Andersen's fairy tale "The Bell," the people of a town keep hearing a deep, beautiful bell ringing somewhere in the forest at sunset. Nobody knows where it is. Crowds walk out looking for it, but the grown-ups only make it as far as a clump of willows at the edge of the woods, where a confectioner sets up his booth and a second one hangs up a fake bell with no clapper as a sign. They sit under the willows, fancy they're deep in the forest, and go home calling it very romantic. The king offers the title of "Universal Bell-ringer" to whoever finds the source, and a man who never went any farther than the others wins it by announcing the sound rises from a learned owl knocking its head in a hollow tree; he writes a yearly treatise "On the Owl," and everyone is just as wise as before.
 
 On the day of their confirmation, a group of children set out together to find it, holding hands, all of equal rank. One by one they drop away: some are tired, some stop to make flower garlands, some are satisfied with a little bell hanging on a hut of branches in the woods. Three never start at all. One of those three is a poor boy who had to borrow his confirmation clothes:

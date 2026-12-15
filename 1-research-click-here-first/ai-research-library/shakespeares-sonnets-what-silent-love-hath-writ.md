@@ -1,5 +1,7 @@
 # Learn to read what silent love hath writ
 
+**Emotional energy:** Shy and longing, love too frightened to speak aloud and hoping to be read.
+
 Sonnet 23, from Shakespeare's sonnets (published 1609), is spoken by someone who loves so much that they can't get the words out:
 
 > As an unperfect actor on the stage,

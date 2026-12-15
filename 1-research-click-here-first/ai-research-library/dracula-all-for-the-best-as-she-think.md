@@ -1,5 +1,7 @@
 # All for the best as she think
 
+**Emotional energy:** Tender and tragic, a mother's loving choice that goes terribly wrong.
+
 ## The quote:
 
 > "This poor mother, all unknowing, and all for the best as she think, does such thing as lose her daughter body and soul; and we must not tell her, we must not even warn her, or she die, and then both die."

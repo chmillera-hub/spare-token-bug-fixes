@@ -1,5 +1,7 @@
 # Neither chick nor child
 
+**Emotional energy:** Solitary and plain, an old man with no family and a quiet longing underneath.
+
 ## Who's who:
 
 - **Mr. Peter Hawkins:** an elderly lawyer in the city of Exeter who employed Jonathan Harker and sent him to Transylvania. His family has all died.

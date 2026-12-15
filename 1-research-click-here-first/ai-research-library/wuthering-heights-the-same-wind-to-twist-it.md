@@ -1,5 +1,7 @@
 # The same wind to twist it
 
+**Emotional energy:** Sober and hopeful, how the same harsh conditions shape people and how care can change them.
+
 In Emily Brontë's Wuthering Heights (1847), Heathcliff arrives as a ragged, starving orphan whom old Mr. Earnshaw picks up from the streets of Liverpool and brings home. After the old man dies, his son Hindley takes over the farm and, out of jealousy, drives Heathcliff out of the family's company to work with the servants, stops his schooling and makes him labor in the fields. Years later, Heathcliff returns rich and gets everything Hindley owned. When Hindley dies, in chapter 17, Heathcliff lifts Hindley's small son, Hareton, onto a table at the funeral and says:
 
 > “Now, my bonny lad, you are _mine_! And we’ll see if one tree won’t grow as crooked as another, with the same wind to twist it!”

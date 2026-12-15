@@ -1,5 +1,7 @@
 # And each beast have his mate
 
+**Emotional energy:** Aching loneliness, longing for one companion when every other creature has one.
+
 On a bleak island in Scotland's Orkney chain, Victor Frankenstein, the scientist in Mary Shelley's Frankenstein (1818), has been building the companion his creature begged for, a second being who would share the creature's life so he would no longer be alone. The creature had promised that the two of them would leave humanity forever and live in the wilds of South America. Victor agreed, and worked for months, sick with dread. Then one night, thinking of what two such beings might do, and of children they might have, he looks up and sees the creature's face at the window, watching him work, and he tears the half-finished body to pieces before the creature's eyes.
 
 The creature leaves with "a howl of devilish despair." Hours later he returns to Victor's hut, and Victor refuses him again: "Begone! I am firm." The creature answers:

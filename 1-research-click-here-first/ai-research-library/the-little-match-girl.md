@@ -1,5 +1,7 @@
 # The little match girl
 
+**Emotional energy:** Heartbreaking and cold, a child freezing unseen beside warm windows.
+
 ## The story in one breath:
 
 On the last evening of the year, in snow and near darkness, a small girl walks the streets barefoot because she lost her too-big slippers crossing the road, trying to sell bundles of matches that nobody buys. She's afraid to go home because she sold nothing, and the story says her father would hit her, and home is a drafty attic with straw stuffed in the cracks anyway. She curls up in a corner between two houses and strikes her matches one by one to warm her fingers, and in each small flame she sees a warm iron stove, a roasted goose on a white tablecloth, and a glittering Christmas tree. In the last flames she sees her dead grandmother, the only person who ever loved her, and strikes the whole bundle to keep her grandmother from fading, and in the morning people find the girl frozen in the corner with burnt matches in her hand.

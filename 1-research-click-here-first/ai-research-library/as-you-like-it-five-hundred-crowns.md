@@ -1,5 +1,7 @@
 # I have five hundred crowns
 
+**Emotional energy:** Loyal and selfless, an old servant offering his life savings to someone in danger.
+
 In Shakespeare's As You Like It (about 1599), Orlando is the youngest son of a dead nobleman. His eldest brother, Oliver, inherited everything, refused to educate him, and kept him like a farmhand. Now Orlando learns from Adam, an old servant who served their father, that Oliver plans to burn down Orlando's lodging that very night with him inside. Orlando must flee, and he has nowhere to go and no money:
 
 > What, wouldst thou have me go and beg my food,

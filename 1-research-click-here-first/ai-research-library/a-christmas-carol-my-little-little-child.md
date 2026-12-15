@@ -1,5 +1,7 @@
 # My little, little child
 
+**Emotional energy:** Raw grief held gently, a parent's fear that a lost child will vanish if no one says her name.
+
 In the future that the third spirit, a silent hooded phantom, shows Ebenezer Scrooge, in Charles Dickens's A Christmas Carol (1843), Tiny Tim has died. The Cratchit house is quiet. The mother and daughters are sewing black mourning clothes. Peter, the oldest son, reads aloud from the Bible. Mrs. Cratchit says the color hurts her eyes, and hides her tears so her husband won't see them when he comes home. Then she says:
 
 > "I have known him walk with--I have known him walk with Tiny Tim upon his shoulder, very fast indeed."

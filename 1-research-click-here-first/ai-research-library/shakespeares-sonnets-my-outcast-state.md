@@ -1,5 +1,7 @@
 # I all alone beweep my outcast state
 
+**Emotional energy:** Envious and low, then lifted, comparing yourself to everyone until one loved person rises in the mind.
+
 Shakespeare's Sonnet 29, from the sequence of 154 sonnets first published in 1609, is fourteen lines long and follows one mind from the bottom of a pit to the sky:
 
 > When in disgrace with fortune and men's eyes

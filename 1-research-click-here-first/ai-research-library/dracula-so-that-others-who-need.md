@@ -1,5 +1,7 @@
 # So that others who need shall not be wanting
 
+**Emotional energy:** Generous and outward, sharing what you have so others aren't left without.
+
 ## Characters:
 
 - **Jonathan Harker:** the young Englishman who escaped Castle Dracula and turned up in the city of Budapest in a terrible state of shock and fever.

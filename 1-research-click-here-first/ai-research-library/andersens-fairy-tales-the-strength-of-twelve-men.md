@@ -1,5 +1,7 @@
 # The strength of twelve men
 
+**Emotional energy:** Fierce and loving, the power that grows from a pure heart refusing to give up on a friend.
+
 In Hans Christian Andersen's fairy tale "The Snow Queen," a wicked magic mirror that makes everything good look ugly shatters into millions of splinters that fly around the world. One lodges in the eye of a boy named Kay, and another in his heart, which turns to a lump of ice. Overnight, Kay grows sneering and cold toward his dearest friend, Gerda, a little girl from the attic across the narrow gap between their houses, where they used to grow roses together in window boxes. Then the Snow Queen carries him away in her sledge to her frozen palace.
 
 Gerda goes looking for him, barefoot, alone. She's held back by an old woman who makes her forget, helped by a crow, a prince and princess, and a fierce little robber girl, and finally carried north on the back of a reindeer to the hut of a wise Finland woman. The reindeer begs the woman to give Gerda a potion so she'll have the strength of twelve men and can defeat the Snow Queen. The Finland woman scoffs:

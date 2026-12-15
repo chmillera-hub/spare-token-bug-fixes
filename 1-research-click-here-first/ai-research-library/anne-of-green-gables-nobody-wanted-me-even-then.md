@@ -1,5 +1,7 @@
 # Nobody wanted me even then
 
+**Emotional energy:** Quietly devastating, saying everyone meant well while swallowing the sentence nobody wanted me.
+
 In chapter 5 of L. M. Montgomery's Anne of Green Gables (1908), eleven-year-old Anne Shirley is riding in a buggy with Marilla Cuthbert, who is taking her back to be returned, because the Cuthberts had asked the orphan asylum for a boy to help on the farm and a girl was sent by mistake. Marilla asks Anne to tell her about herself, and Anne does.
 
 Her parents were both teachers, poor as church mice, living in a tiny yellow house. Her mother died of fever when Anne was three months old, and her father died four days later. A poor woman, Mrs. Thomas, who used to scrub for them, took the baby, though she had a husband who drank. Anne helped look after the four younger Thomas children until she was eight. When Mr. Thomas died, his mother took in his widow and children, but not Anne. Mrs. Hammond up the river took her next, because she was handy with children, and Anne carried three sets of Hammond twins until Mr. Hammond died and the family broke up. Nobody took her then, so she went to the orphan asylum, which said it was overcrowded already. Of the first of those turns, Anne says:

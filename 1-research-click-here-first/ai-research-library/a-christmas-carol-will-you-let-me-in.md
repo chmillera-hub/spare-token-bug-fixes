@@ -1,5 +1,7 @@
 # Will you let me in, Fred?
 
+**Emotional energy:** Trembling and hopeful, circling the door of someone you hurt and finding it was held open the whole time.
+
 > "He passed the door a dozen times, before he had the courage to go up and knock. But he made a dash, and did it:"
 
 > "It's I. Your uncle Scrooge. I have come to dinner. Will you let me in, Fred?"

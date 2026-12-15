@@ -1,5 +1,7 @@
 # "I'm lonely"
 
+**Emotional energy:** Plain and aching, a child finally naming her loneliness.
+
 Mary Lennox, the girl at the center of Frances Hodgson Burnett's The Secret Garden (1911), arrives in England at about nine years old as "the most disagreeable-looking child ever seen." She was born in India to a mother who "had not wanted a little girl at all" and handed her to servants with orders to keep her "out of sight as much as possible." When cholera kills her parents and nearly everyone in the house, she's found alone, forgotten, in an empty bungalow. Sent to live in her uncle's huge, silent mansion on the Yorkshire moors, she's sour, rude, and cross with everyone. Then, in a walled kitchen garden, she meets a robin and a grumpy old gardener named Ben Weatherstaff, who tells her the robin's brothers and sisters flew off and left him, and that "he knew he was lonely":
 
 > Mistress Mary went a step nearer to the robin and looked at him very hard. "I'm lonely," she said. She had not known before that this was one of the things which made her feel sour and cross. She seemed to find it out when the robin looked at her and she looked at the robin.

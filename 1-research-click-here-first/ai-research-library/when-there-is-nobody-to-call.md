@@ -1,5 +1,7 @@
 # When there is nobody to call
 
+**Emotional energy:** Lonely and searching, finding someone to reach when your contact list feels empty.
+
 ## What the research found in one breath:
 
 Warmlines are free phone, chat, or text lines staffed by peers with their own lived experience, meant for people who need someone to talk to but aren't in an emergency. Clubhouses are free community programs for adults living with mental illness, where membership has no time limit, and studies link membership to fewer hospital stays and more social connection.

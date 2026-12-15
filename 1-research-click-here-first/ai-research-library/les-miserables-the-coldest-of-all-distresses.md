@@ -1,5 +1,7 @@
 # The coldest of all distresses
 
+**Emotional energy:** Cold and isolated, the misery of poverty endured alone.
+
 In Victor Hugo's Les Misérables (1862), Monsieur Mabeuf is a gentle old botanist in Paris, about eighty years old, who spent his life studying plants and collecting rare books. He once published a book on the wildflowers around a mountain town in the Pyrenees, with colored plates. He lives alone, and his only companion is his elderly housekeeper, Mother Plutarque.
 
 In Volume 4, Book 4, Chapter 2, a homeless boy named Gavroche, hiding under the hedge of Mabeuf's garden at dusk, overhears the two of them on a stone bench:

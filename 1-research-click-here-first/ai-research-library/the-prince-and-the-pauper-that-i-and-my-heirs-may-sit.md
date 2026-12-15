@@ -1,5 +1,7 @@
 # That I and my heirs may sit
 
+**Emotional energy:** Warm and playful, earning the right to sit with a king and being welcomed as you are.
+
 In chapter 12 of Mark Twain's The Prince and the Pauper (1881), Miles Hendon, a ragged soldier just escaped from seven years in a foreign dungeon, rescues a small, filthy boy from a mob on London Bridge. The boy insists he is Edward, the King of England. He is, though Hendon has no way to know it: Edward traded clothes with a beggar boy for fun, was thrown out of his own palace, and has been mocked by everyone since. Hendon is penniless himself, cheated out of his inheritance by a lying younger brother, and has nothing to offer but a cheap room at an inn. He decides the boy has lost his wits from suffering, and promises himself:
 
 > Poor ruined little head, it shall not lack friend or shelter whilst I bide with the living.

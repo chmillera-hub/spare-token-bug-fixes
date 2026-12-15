@@ -1,5 +1,7 @@
 # You starve their immortal souls
 
+**Emotional energy:** Furious and protective, calling out a man who keeps children hungry in the name of discipline.
+
 In chapter 7 of Charlotte Brontë's Jane Eyre (1847), ten-year-old Jane is a pupil at Lowood, a charity school for orphan girls. The girls are always hungry. One morning the breakfast porridge is burnt so badly that nobody can eat it, and the superintendent, Miss Temple, quietly orders a lunch of bread and cheese for every girl so they won't go without food until dinner.
 
 Then Mr. Brocklehurst visits. He is the school's treasurer and manager, the man who controls its money. Going over the housekeeper's accounts, he has found bread and cheese served twice in two weeks, and he wants to know who allowed it. Miss Temple answers:

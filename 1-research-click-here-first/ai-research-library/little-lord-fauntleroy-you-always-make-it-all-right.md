@@ -1,5 +1,7 @@
 # You always make it all right
 
+**Emotional energy:** Trusting and tender, a child's faith that someone will make things right.
+
 In chapter 9 of Frances Hodgson Burnett's Little Lord Fauntleroy (1886), Cedric, an American boy of about seven or eight who has suddenly turned out to be heir to an English earldom, sits by his grandfather, the old Earl of Dorincourt, and tells him about a place his mother has seen at the far end of the village. Cedric's mother, whom he calls Dearest, visits the poor of the village. Cedric is close to tears as he describes it:
 
 > The houses are close together, and almost falling down; you can scarcely breathe; and the people are so poor, and everything is dreadful!

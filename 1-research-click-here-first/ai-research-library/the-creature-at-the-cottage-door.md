@@ -1,5 +1,7 @@
 # The creature at the cottage door
 
+**Emotional energy:** Hopeful and devastated, knocking for acceptance and being driven away.
+
 ## The story in one breath:
 
 In the novel, a newly made creature, abandoned by the man who built him, hides for months in a shed beside a poor family's cottage, secretly gathering their firewood and learning to speak by listening through a crack in the wall. He finally knocks and speaks to the blind grandfather, who welcomes him kindly, but when the younger family members return and see his face, they drive him out by force, and the creature's loneliness curdles into rage.

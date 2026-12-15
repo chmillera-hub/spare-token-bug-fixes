@@ -1,5 +1,7 @@
 # Food for powder
 
+**Emotional energy:** Bleak and cutting, poor men treated as nothing but bodies to spend in war.
+
 In Shakespeare's King Henry IV, Part 1 (around 1597), the old knight Sir John Falstaff, a fat, funny, much-loved rogue, is given the king's authority to gather a company of a hundred and fifty soldiers for a war against rebels. In Act 4, Scene 2, on a road near Coventry, he admits to the audience what he has done with that authority. First he drafted comfortable men, householders' sons and young men about to be married, who would pay anything to get out of fighting. They bought their way out, and he pocketed more than three hundred pounds. Then he filled their places with the poorest men he could find: out-of-work tapsters and stable hands, younger sons with nothing, and men he let out of prison. Their clothes are so ragged he won't march them through Coventry.
 
 When Prince Hal sees them and calls them the most pitiful rascals he has ever seen, Falstaff answers:

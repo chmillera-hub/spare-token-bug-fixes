@@ -1,5 +1,7 @@
 # Girl number twenty unable to define a horse
 
+**Emotional energy:** Belittled and misunderstood, a child whose real knowledge is dismissed.
+
 In Book 1, Chapter 2 of Charles Dickens's Hard Times (1854), Thomas Gradgrind, a wealthy man who believes in nothing but Facts, is visiting the school he founded in the factory town of Coketown. The children sit in rows on a sloping floor, each known by number. Gradgrind points at a girl and calls her "girl number twenty." She tells him her name is Sissy Jupe. He tells her that "Sissy" is not a name, and her name is Cecilia. He asks what her father does. She says he belongs to the horse-riding, the circus, and Gradgrind waves the subject away: they don't want to hear about that here. Her father breaks horses, doesn't he, and doctors sick ones? Yes. Then:
 
 > ‘Very well, then.  He is a veterinary surgeon, a farrier, and horsebreaker.  Give me your definition of a horse.’

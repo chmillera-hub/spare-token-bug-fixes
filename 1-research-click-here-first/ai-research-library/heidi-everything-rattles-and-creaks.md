@@ -1,5 +1,7 @@
 # Everything rattles and creaks
 
+**Emotional energy:** Cold and caring, an old blind woman's broken house and a child who notices.
+
 Heidi, in Johanna Spyri's novel Heidi (1880-1881), is five years old when her aunt leaves her with her grandfather, a gruff old man the whole village of Dorfli calls Alm-Uncle. He lives alone in a hut high on an Alpine pasture, refuses to go to church, and is the subject of whispered stories nobody repeats to his face. But he takes the child in, makes her a bed of hay under the roof, and slowly opens to her.
 
 Heidi befriends Peter, the goat boy, and visits his family's tumbledown hut lower down the mountain, where his blind grandmother sits spinning in the corner. The shutters bang in the wind. Heidi says her grandfather could fix it in a minute. The grandmother answers:

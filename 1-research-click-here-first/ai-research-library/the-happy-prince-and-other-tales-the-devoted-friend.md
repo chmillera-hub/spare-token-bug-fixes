@@ -1,5 +1,7 @@
 # When people are in trouble they should be left alone
 
+**Emotional energy:** Bitterly ironic, a so-called friend who takes everything and gives nothing.
+
 In Oscar Wilde's fairy tale "The Devoted Friend" (1888), a little bird tells a story about Hans, a kind, poor man who lives alone in a tiny cottage with the loveliest flower garden in the countryside. His "most devoted friend" is Hugh the Miller, who is rich, with a hundred sacks of flour, six cows, and a flock of sheep. Whenever the Miller passes Hans's garden, he leans over the wall and helps himself to flowers, herbs, plums, and cherries:
 
 > "'Real friends should have everything in common,' the Miller used to say, and little Hans nodded and smiled, and felt very proud of having a friend with such noble ideas."

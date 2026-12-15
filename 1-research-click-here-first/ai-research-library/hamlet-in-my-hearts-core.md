@@ -1,5 +1,7 @@
 # In my heart's core
 
+**Emotional energy:** Devoted and trusting, the rare friend you hold at the center of your heart.
+
 Hamlet, prince of Denmark, in Shakespeare's play (about 1600), is surrounded by people who are watching him. His uncle Claudius, who murdered Hamlet's father and married his mother, has sent Hamlet's old school friends Rosencrantz and Guildenstern to spy on him. His girlfriend Ophelia has been told by her father to return his letters and report what he says. The old counselor Polonius hides behind curtains to listen. Almost everyone who speaks to Hamlet is reporting back to someone with power.
 
 Except one man. Horatio is Hamlet's friend from university, poor, with no position at court, who came home for the funeral and stayed. Hamlet has trusted him alone with the secret of his father's ghost and the murder. Just before a play that Hamlet has arranged to test the king's guilt, he takes Horatio aside and tells him why he trusts him:

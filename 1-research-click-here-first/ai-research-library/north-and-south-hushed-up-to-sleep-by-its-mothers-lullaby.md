@@ -1,5 +1,7 @@
 # Hushed up to sleep by its mother's lullaby
 
+**Emotional energy:** Aching and indignant, people told to keep quiet about suffering.
+
 In chapter 25 of Elizabeth Gaskell's North and South (1855), Margaret Hale goes to see her friend Bessy Higgins, a young millworker in the manufacturing town of Milton who is dying of a lung disease from breathing cotton fluff in the carding room of a mill. Bessy's mother is dead. Her father, Nicholas, is a leader in a strike for better wages. Margaret finds her lying flat on the settle by the fire on a sultry day, and gently props her up so she can breathe. Bessy had sent her sister to fetch Margaret the day before, and explains why:
 
 > “Yo’d m’appen think I went beyond my place in sending Mary for yo’. But the wraglin’ and the loud voices had just torn me to pieces, and I thought when father left, oh! if I could just hear her voice, reading me some words o’ peace and promise, I could die away into the silence and rest o’ God, just as a baby is hushed up to sleep by its mother’s lullaby.”

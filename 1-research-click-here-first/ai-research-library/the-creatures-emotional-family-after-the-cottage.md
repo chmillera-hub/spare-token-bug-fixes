@@ -1,5 +1,7 @@
 # The creature's emotional family after the cottage
 
+**Emotional energy:** Wounded and inward, a rejected being's emotions trying to make sense of the pain.
+
 ## Who appears here:
 
 - **The creature:** a being made by a young scientist, Victor Frankenstein, who ran from him in horror the moment he woke. The creature taught himself to speak and read by secretly watching a poor family through a crack in the wall of their cottage. In this story, he's the consciousness sitting in the snow, the part of him that listens to his feelings and decides what to do.

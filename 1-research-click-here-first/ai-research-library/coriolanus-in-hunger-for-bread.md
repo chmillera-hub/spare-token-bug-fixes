@@ -1,5 +1,7 @@
 # In hunger for bread, not in thirst for revenge
 
+**Emotional energy:** Urgent and righteous, hungry people demanding bread rather than revenge.
+
 Shakespeare's Coriolanus (about 1608) opens on a street in ancient Rome during a famine. A crowd of hungry citizens has armed themselves with clubs and staves. They blame the patricians, Rome's wealthy ruling class, who they say are hoarding grain, and especially Caius Martius, a proud general who despises common people. One citizen says they should kill him and get corn at their own price. Then the First Citizen explains why:
 
 > FIRST CITIZEN. We are accounted poor citizens, the patricians good. What authority surfeits on would relieve us. If they would yield us but the superfluity while it were wholesome, we might guess they relieved us humanely. But they think we are too dear. The leanness that afflicts us, the object of our misery, is as an inventory to particularize their abundance; our sufferance is a gain to them. Let us revenge this with our pikes ere we become rakes; for the gods know I speak this in hunger for bread, not in thirst for revenge.

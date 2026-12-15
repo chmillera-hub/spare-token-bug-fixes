@@ -1,5 +1,7 @@
 # The reward of my benevolence
 
+**Emotional energy:** Betrayed and bitter, being attacked for a kindness.
+
 After the cottage family flees and the creature in Mary Shelley's Frankenstein (1818) burns their empty home in his grief, he sets out alone across the country to find his maker, Victor Frankenstein, in Geneva. He travels by night to avoid being seen. One spring morning, walking through a wood, he feels gentleness return to him for the first time in weeks, with the sunshine and the new leaves. Then:
 
 > "I was scarcely hid when a young girl came running towards the spot where I was concealed, laughing, as if she ran from someone in sport. She continued her course along the precipitous sides of the river, when suddenly her foot slipped, and she fell into the rapid stream. I rushed from my hiding-place and with extreme labour, from the force of the current, saved her and dragged her to shore."

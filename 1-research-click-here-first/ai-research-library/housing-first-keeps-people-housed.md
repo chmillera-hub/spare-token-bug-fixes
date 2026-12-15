@@ -1,5 +1,7 @@
 # Housing First keeps people housed
 
+**Emotional energy:** Hopeful and practical, the steadiness that grows from giving people a home first.
+
 ## What the study found in one breath:
 
 Programs that give people without housing a permanent home first, with no requirement to be sober or in treatment, have kept roughly 85 to 97 percent of participants housed in evaluations across several cities and countries.

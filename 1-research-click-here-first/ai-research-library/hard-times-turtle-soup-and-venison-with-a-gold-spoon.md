@@ -1,5 +1,7 @@
 # Turtle soup and venison with a gold spoon
 
+**Emotional energy:** Sharp and indignant, the rich mocking the poor's wish for a decent meal.
+
 In Charles Dickens's Hard Times (1854), Josiah Bounderby is a banker and mill owner in the smoky factory town of Coketown. He loves telling everyone he was born in a ditch and raised himself up by his own efforts, a story that turns out to be false. The workers in his mills are called "Hands," as if they were nothing else.
 
 Bounderby has one answer to every complaint a worker ever makes. In Book 1, Chapter 11, when a weaver named Stephen Blackpool comes to his house, Bounderby greets him by praising him for not being one of the unreasonable ones:

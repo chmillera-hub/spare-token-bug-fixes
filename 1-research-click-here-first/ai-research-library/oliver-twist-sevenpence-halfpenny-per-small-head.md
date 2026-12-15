@@ -1,5 +1,7 @@
 # Sevenpence-halfpenny per small head
 
+**Emotional energy:** Cold and calculating, children's food measured in pennies by people who profit.
+
 In chapter 2 of Charles Dickens's Oliver Twist (1838), the parish authorities decide that the newborn orphan Oliver should be "farmed": sent, with twenty or thirty other workhouse babies and small children, to a branch house three miles away, run by an elderly woman named Mrs. Mann. The parish pays her a set amount for each child:
 
 > under the parental superintendence of an elderly female, who received the culprits at and for the consideration of sevenpence-halfpenny per small head per week. Sevenpence-halfpenny’s worth per week is a good round diet for a child; a great deal may be got for sevenpence-halfpenny, quite enough to overload its stomach, and make it uncomfortable. The elderly female was a woman of wisdom and experience; she knew what was good for children; and she had a very accurate perception of what was good for herself. So, she appropriated the greater part of the weekly stipend to her own use, and consigned the rising parochial generation to even a shorter allowance than was originally provided for them.

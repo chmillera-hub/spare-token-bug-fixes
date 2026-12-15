@@ -1,5 +1,7 @@
 # Freezing to death outside
 
+**Emotional energy:** Urgent and protective, the danger of winter for people with nowhere warm to sleep.
+
 ## What the research found in one breath:
 
 About 2520 Americans died of hypothermia in 2023, up about 35 percent from 2014 according to provisional federal data, with older people sleeping outside among those at highest risk. A Toronto study found that most cases of hypothermia among people without housing happened on days of low and moderate cold rather than only on the coldest nights.

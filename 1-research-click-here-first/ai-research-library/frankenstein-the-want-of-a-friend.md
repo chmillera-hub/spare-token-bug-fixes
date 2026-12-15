@@ -1,5 +1,7 @@
 # The want of a friend
 
+**Emotional energy:** Lonely and searching, the deep wish for one friend who understands.
+
 *An advice column, answering a real letter from the opening pages of Mary Shelley's Frankenstein (1818).*
 
 Frankenstein opens not with Victor or the creature but with Robert Walton, an English explorer of twenty-eight, writing to his married sister Margaret back in England. He's in the Russian port of Archangel, hiring a ship and crew for a voyage toward the North Pole, a dream he has held since boyhood. He has money, a ship, and a plan. What he doesn't have, he tells her, is anyone to share it with. Here is his letter, as it might arrive at an advice column's desk:

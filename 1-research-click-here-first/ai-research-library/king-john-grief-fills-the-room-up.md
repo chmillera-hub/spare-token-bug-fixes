@@ -1,5 +1,7 @@
 # Grief fills the room up of my absent child
 
+**Emotional energy:** Consuming grief, a mother who feels her lost child in every empty space.
+
 In Shakespeare's King John (about 1596), Constance is a widowed mother whose young son, Arthur, has a claim to the English throne. King John, Arthur's uncle, holds the crown. The King of France, Philip, swore to fight for Arthur's claim, then made a peace treaty with John instead, sealed by a royal marriage, leaving Constance's cause behind. When war breaks out again anyway, John's forces capture Arthur and carry him off to England.
 
 Constance arrives at the French king's tent with her hair torn loose, crying out for her son. The men around her, the King of France and a cardinal named Pandulph, tell her she's speaking madness, that she holds grief in too much respect, that she loves her grief as much as her child. She answers:

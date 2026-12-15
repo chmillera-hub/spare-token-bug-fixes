@@ -1,5 +1,7 @@
 # In language which painted your own horrors
 
+**Emotional energy:** Bitter and wounded, discovering how your maker described you.
+
 In chapter 15 of Mary Shelley's Frankenstein (1818), the creature tells Victor Frankenstein, his maker, how he learned what he was. While hiding in a hovel beside a cottage, he had taught himself to read by listening to the family inside. Then he found some papers in the pocket of the coat he'd taken from Victor's laboratory the night he was made:
 
 > It was your journal of the four months that preceded my creation. You minutely described in these papers every step you took in the progress of your work; this history was mingled with accounts of domestic occurrences. You doubtless recollect these papers. Here they are. Everything is related in them which bears reference to my accursed origin; the whole detail of that series of disgusting circumstances which produced it is set in view; the minutest description of my odious and loathsome person is given, in language which painted your own horrors and rendered mine indelible. I sickened as I read.

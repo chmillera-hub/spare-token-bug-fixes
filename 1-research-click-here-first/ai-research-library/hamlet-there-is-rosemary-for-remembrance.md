@@ -1,5 +1,7 @@
 # There's rosemary, that's for remembrance
 
+**Emotional energy:** Broken and tender, grief so deep it scatters the mind, and flowers handed out in sorrow.
+
 In Shakespeare's Hamlet (about 1600), Ophelia is a young woman at the Danish court. In a short time, she loses almost everyone. Prince Hamlet, who courted her, turns on her with cruel words and pushes her away. Her father, Polonius, ordered her to reject Hamlet and then used her as bait to spy on him. Then Hamlet kills her father by mistake, stabbing through a curtain, and is sent away to England. Her brother Laertes is in France. Her father is buried hastily, in secret, without ceremony.
 
 When she next appears, her mind has broken under the grief. A gentleman reports that she speaks constantly of her father, beats her breast, says things that are only half sense. The Queen's first response is:

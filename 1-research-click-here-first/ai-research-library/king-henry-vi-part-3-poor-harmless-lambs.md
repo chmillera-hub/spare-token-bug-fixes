@@ -1,5 +1,7 @@
 # Poor harmless lambs
 
+**Emotional energy:** Grieving and sorrowful, a ruler mourning the ordinary people crushed by war.
+
 In Shakespeare's King Henry VI, Part 3 (about 1591), England is tearing itself apart in the Wars of the Roses: the royal house of Lancaster, whose badge is a red rose, against the house of York, whose badge is a white rose. In the middle of the battle of Towton, King Henry, a gentle, pious man whose own queen and generals have told him to stay off the battlefield because he only gets in the way, sits alone on a molehill and dreams aloud of a different life:
 
 > KING HENRY. O God! Methinks it were a happy life

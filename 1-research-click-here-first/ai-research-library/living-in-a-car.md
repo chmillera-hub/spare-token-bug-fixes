@@ -1,5 +1,7 @@
 # Living in a car
 
+**Emotional energy:** Hidden and enduring, sleeping in a car while keeping up appearances.
+
 ## What the research found in one breath:
 
 A November 2026 study estimated that about 20000 people live in cars, vans, and RVs in Los Angeles while safe parking programs there have only a few hundred spaces. People living in vehicles tend to be employed and early in homelessness, and safe parking participants were nearly 60 percent less likely to be chronically homeless than other people without homes.

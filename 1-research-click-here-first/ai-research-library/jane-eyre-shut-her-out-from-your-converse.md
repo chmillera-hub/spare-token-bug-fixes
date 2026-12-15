@@ -1,5 +1,7 @@
 # Shut her out from your converse
 
+**Emotional energy:** Cruel exclusion, a child singled out and shut away from other children.
+
 In chapter 7 of Charlotte Brontë's Jane Eyre (1847), ten-year-old Jane has been at Lowood, the charity school for orphan girls, only a few weeks when Mr. Brocklehurst, the school's treasurer and manager, visits with his wife and daughters in their silks and furs. Jane accidentally drops her slate, and it breaks. Brocklehurst has her placed on a high stool in the middle of the schoolroom, in front of every pupil and teacher, and announces what Jane's aunt, Mrs. Reed, had told him about her:
 
 > “My dear children,” pursued the black marble clergyman, with pathos, “this is a sad, a melancholy occasion; for it becomes my duty to warn you, that this girl, who might be one of God’s own lambs, is a little castaway: not a member of the true flock, but evidently an interloper and an alien. You must be on your guard against her; you must shun her example; if necessary, avoid her company, exclude her from your sports, and shut her out from your converse.

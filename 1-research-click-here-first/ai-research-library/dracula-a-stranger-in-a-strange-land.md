@@ -1,5 +1,7 @@
 # A stranger in a strange land
 
+**Emotional energy:** Uneasy and isolated, arriving somewhere strange where no one is on your side.
+
 ## Who appears here:
 
 - **Count Dracula:** an ancient nobleman living alone in a crumbling castle in the mountains of Transylvania, in Eastern Europe, who has bought a house in London and plans to move there. He has taught himself English from books.

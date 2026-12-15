@@ -1,5 +1,7 @@
 # Medical debt and the fear of getting care
 
+**Emotional energy:** Anxious and trapped, avoiding needed care out of fear of the bill.
+
 ## What the surveys found in one breath:
 
 A survey of more than 10000 adults found that about 27 percent of Americans said they or a family member owed medical debt at the end of 2025, with more than half of that debt owed to hospitals and more than four in ten adults with disabilities carrying it. A separate 2025 survey found that many people with medical debt were overwhelmed by aggressive collection practices and that fear of high bills kept some people from getting care they needed.

@@ -1,5 +1,7 @@
 # Eviction records follow people even when they win
 
+**Emotional energy:** Frustrated and trapped, an eviction mark that keeps closing doors long after the case is over.
+
 ## What the study found in one breath:
 
 A 2024 study followed Pennsylvania tenants who had lawyers and won or got their eviction cases dismissed, and found that simply having a case filed left a public record that followed them. Among the tenants who moved afterward, 65 percent said a prospective landlord asked about the eviction record and more than half said a landlord denied their application because of the filing.

@@ -1,5 +1,7 @@
 # Nous etre bong pour vous
 
+**Emotional energy:** Welcoming and kind, strangers caring for a lost foreigner despite the language gap.
+
 In chapter 5 of E. Nesbit's The Railway Children (1906), three children, Bobbie, Peter and Phyllis, are living in a cottage near a country railway station with their mother, who writes stories to pay for food since their father has been taken away. One afternoon they find a crowd in the station booking office around a ragged, coughing man who speaks no English. He has no ticket and doesn't seem to know where he's going. A farmer says his eyes look like a fox's in a trap. The Station Master takes his arm, and the man wrenches away, terrified, and cowers back.
 
 Bobbie sees that he thinks they're going to lock him up. She steps in front of him and digs through her school French for any words at all:

@@ -1,5 +1,7 @@
 # A hope of meeting you in another world
 
+**Emotional energy:** Grieving and faithful, hope of reunion after a death.
+
 When Victor Frankenstein is seventeen, in Mary Shelley's Frankenstein (1818), his cousin Elizabeth catches scarlet fever. His mother Caroline, who adopted Elizabeth as a small child and loves her as a daughter, can't stay away from her bedside, though the family begs her to. Elizabeth recovers. Caroline catches the fever, and within days she's dying. Victor remembers her last words:
 
 > "My children," she said, "my firmest hopes of future happiness were placed on the prospect of your union. This expectation will now be the consolation of your father. Elizabeth, my love, you must supply my place to my younger children. Alas! I regret that I am taken from you; and, happy and beloved as I have been, is it not hard to quit you all? But these are not thoughts befitting me; I will endeavour to resign myself cheerfully to death and will indulge a hope of meeting you in another world."

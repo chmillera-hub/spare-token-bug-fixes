@@ -1,5 +1,7 @@
 # The evils which lie under our own hands
 
+**Emotional energy:** Humble and responsible, tending to the small harms within reach.
+
 In chapter 39 of George Eliot's Middlemarch (1872), set around 1830, Mr. Brooke, a rich, rambling country landowner, is running for Parliament as a reformer, a man who says he cares about improving the lives of the people. His niece Dorothea, a young woman who has wanted all her life to do some real good, speaks up in his drawing room, among his collection of paintings:
 
 > “Think of Kit Downes, uncle, who lives with his wife and seven children in a house with one sitting room and one bedroom hardly larger than this table!—and those poor Dagleys, in their tumble-down farmhouse, where they live in the back kitchen and leave the other rooms to the rats! That is one reason why I did not like the pictures here, dear uncle—which you think me stupid about. I used to come from the village with all that dirt and coarse ugliness like a pain within me, and the simpering pictures in the drawing-room seemed to me like a wicked attempt to find delight in what is false, while we don’t mind how hard the truth is for the neighbors outside our walls. I think we have no right to come forward and urge wider changes for good, until we have tried to alter the evils which lie under our own hands.”

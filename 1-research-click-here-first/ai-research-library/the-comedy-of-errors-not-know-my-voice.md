@@ -1,5 +1,7 @@
 # Not know my voice!
 
+**Emotional energy:** Heartbroken and unrecognized, a parent's voice forgotten by a child.
+
 In Shakespeare's The Comedy of Errors (about 1594), old Egeon, condemned to die in Ephesus unless someone pays a thousand marks, has spent his last day searching the city for help. As he's led to execution, he sees a young man he believes is his son Antipholus, whom he raised and who left home seven years ago to find his lost twin brother. Egeon's heart leaps. Surely his son will save him.
 
 But this is the other twin, Antipholus of Ephesus, separated from the family as a baby in a shipwreck. He has never seen Egeon in his life. He looks at the old man blankly. Egeon can't understand it:

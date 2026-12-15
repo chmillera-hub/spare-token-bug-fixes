@@ -1,5 +1,7 @@
 # Bread and milk on Christmas morning
 
+**Emotional energy:** Generous and joyful, sisters giving away their Christmas breakfast to a hungry family.
+
 A short note on one morning in Louisa May Alcott's Little Women (1868). The four March sisters, Meg, Jo, Beth, and Amy, live with their mother, whom they call Marmee, in a house that has grown poor while their father serves as an army chaplain in the Civil War. On Christmas morning they wait nearly an hour for breakfast, hungry, and then their mother walks in:
 
 > "Merry Christmas, little daughters! I'm glad you began at once, and hope you will keep on. But I want to say one word before we sit down. Not far away from here lies a poor woman with a little newborn baby. Six children are huddled into one bed to keep from freezing, for they have no fire. There is nothing to eat over there, and the oldest boy came to tell me they were suffering hunger and cold. My girls, will you give them your breakfast as a Christmas present?"

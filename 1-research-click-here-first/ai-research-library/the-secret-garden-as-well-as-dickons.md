@@ -1,5 +1,7 @@
 # As well as Dickon's
 
+**Emotional energy:** Wishful and growing, wanting to be loved the way someone else is loved.
+
 Colin Craven's mother died the day he was born, and his father, too grief-stricken to look at him, has spent ten years traveling. Near the end of The Secret Garden (1911), Colin has grown strong in the hidden garden with his cousin Mary and his friend Dickon, and one afternoon Dickon's mother, Susan Sowerby, a poor cottager with twelve children of her own, comes to visit the garden for the first time. She laughs with them, praises how well Colin looks, and talks about his mother. As she gets up to leave:
 
 > But before he got into his chair he stood quite close to Susan and fixed his eyes on her with a kind of bewildered adoration and he suddenly caught hold of the fold of her blue cloak and held it fast. "You are just what I—what I wanted," he said. "I wish you were my mother—as well as Dickon's!" All at once Susan Sowerby bent down and drew him with her warm arms close against the bosom under the blue cloak—as if he had been Dickon's brother. The quick mist swept over her eyes. "Eh! dear lad!" she said. "Thy own mother's in this 'ere very garden, I do believe. She couldna' keep out of it. Thy father mun come back to thee—he mun!"

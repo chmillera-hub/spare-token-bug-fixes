@@ -1,5 +1,7 @@
 # A-talkin to us
 
+**Emotional energy:** Overlooked and longing, being preached at as a category and aching for someone to ask your name.
+
 In Charles Dickens's Bleak House (1853), Jo is a boy who sweeps a muddy street crossing in London for coins and sleeps in a ruined slum called Tom-all-Alone's. He can't read, has no family, and has been told to "move on" by police officers his whole life. The only person who was ever kind to him was a poor copying clerk who, learning Jo had not a friend in the world, said "Neither have I," gave him the price of a supper and a night's lodging, and afterward often stopped to ask how he slept and how he bore cold and hunger. When the clerk had no money, he would say, "I am as poor as you to-day, Jo." That man died, and was buried in a crowded, locked graveyard behind an iron gate, whose step Jo used to sweep.
 
 By chapter 47, "Jo's Will," Jo is dying of a fever he caught in Tom-all-Alone's. A young doctor named Allan Woodcourt has found him wandering sick, walked him across London wondering where on earth a homeless boy could be taken in, and finally, with help from an old patient, gotten him a place to lie down in the back of a shooting gallery run by a kind former soldier, Mr. George. Woodcourt thinks to himself that in the heart of the civilized world, this boy is more difficult to find a place for than a stray dog. As Jo lies there, Woodcourt asks him whether he ever knew a prayer. Jo answers:

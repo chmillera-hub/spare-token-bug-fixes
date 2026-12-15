@@ -1,5 +1,7 @@
 # Smoky cribs and uneasy pallets
 
+**Emotional energy:** Restless and sleepless, the poor sleeping peacefully while a king lies awake.
+
 In Shakespeare's King Henry IV, Part 2 (about 1598), King Henry is old and sick, worn out by rebellions against the crown he took by force years before. It's the middle of the night. He can't sleep. Alone in his nightgown, he speaks to Sleep itself:
 
 > KING HENRY. How many thousands of my poorest subjects

@@ -1,5 +1,7 @@
 # Here's money for my meat
 
+**Emotional energy:** Honorable hunger, a starving traveler who wants to pay for what she eats.
+
 In Shakespeare's Cymbeline (about 1610), Imogen, a British princess, has been falsely accused of unfaithfulness by her husband, who ordered her killed. The servant sent to kill her couldn't do it, and instead disguised her as a boy and sent her toward the Welsh port of Milford Haven. Now, dressed as a young man and calling herself Fidele, she's lost in the Welsh mountains, alone, and has slept on the ground two nights running:
 
 > I see a man's life is a tedious one.

@@ -1,5 +1,7 @@
 # Dying of heat outside
 
+**Emotional energy:** Urgent and protective, the danger of heat to people with nowhere cool to go.
+
 ## What the reports found in one breath:
 
 In the county around Phoenix, Arizona, 427 people died from heat in 2025, and 48 percent of them were experiencing homelessness when they died. In 2024 more than three quarters of heat deaths there happened outdoors, and among people who died indoors, most had an air conditioner that wasn't working.

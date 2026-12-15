@@ -1,5 +1,7 @@
 # Such as we
 
+**Emotional energy:** Humble and dignified, poor people describing themselves in their own words.
+
 In 1890, a New York newspaper reporter named Jacob Riis published How the Other Half Lives, a book about the tenements of New York, the crowded rental buildings where hundreds of thousands of poor families lived. Riis was himself an immigrant who had once slept in police-station lodging rooms when he had no money. In chapter 4, "The Down Town Back-Alleys," he leads his reader by the hand into one tenement on Cherry Street. The hall is dark. You feel your way up the stairs. The only air comes from a hall door that never stops slamming. A woman is filling her pail at the one hydrant in the hall. Then Riis stops at a door:
 
 > Listen! That short hacking cough, that tiny, helpless wail--what do they mean?

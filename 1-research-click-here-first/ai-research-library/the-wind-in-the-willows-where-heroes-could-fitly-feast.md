@@ -1,5 +1,7 @@
 # Where heroes could fitly feast
 
+**Emotional energy:** Cozy and celebratory, a warm table where friends belong.
+
 In chapter 4 of Kenneth Grahame's The Wind in the Willows (1908), the Mole and the Water Rat are lost in the Wild Wood on a winter night. Snow buries every path. Faces seem to peer from holes, whistles circle them in the dark, and the Mole cuts his shin on a hidden boot-scraper half-buried in the drifts. That scraper turns out to belong to a doormat, and the doormat to a door: the door of the Badger, a gruff old recluse who hates company and has probably been shuffling off to bed in his dressing gown and down-at-heel slippers. He opens it, sees two half-frozen small animals, and his voice changes completely. He tells them both to get inside at once, and leads them down a shabby tunnel into his kitchen:
 
 > It seemed a place where heroes could fitly feast after victory, where weary harvesters could line up in scores along the table and keep their Harvest Home with mirth and song, or where two or three friends of simple tastes could sit about as they pleased and eat and smoke and talk in comfort and contentment.

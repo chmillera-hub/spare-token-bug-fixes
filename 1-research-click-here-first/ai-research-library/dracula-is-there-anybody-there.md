@@ -1,5 +1,7 @@
 # Is there anybody there?
 
+**Emotional energy:** Lonely and frightened, calling out in an empty place hoping someone will answer.
+
 ## Who appears here:
 
 - **Lucy Westenra:** a young woman who has grown weaker each night from attacks she doesn't understand. Her doctors have hung garlic flowers in her room and around her neck and told her a doctor would be sleeping in the next room.

@@ -1,5 +1,7 @@
 # Why wasn't he natural in his lifetime?
 
+**Emotional energy:** Chilling then reaching, the fear of dying unnoticed behind a wall you built and the courage of one knock.
+
 In Stave 4 of Charles Dickens's A Christmas Carol (1843), the silent Ghost of Christmas Yet to Come shows Ebenezer Scrooge a future Christmas. A rich man has died. In a filthy back-street shop that buys rags, bones and old iron, three people gather in front of the owner, old Joe, each carrying a bundle: a charwoman who cleaned the dead man's house, a laundress named Mrs. Dilber, and an undertaker's man. They've taken whatever they could from the dead man's rooms. The charwoman, unashamed, explains why:
 
 > "If he wanted to keep 'em after he was dead, a wicked old screw," pursued the woman, "why wasn't he natural in his lifetime? If he had been, he'd have had somebody to look after him when he was struck with Death, instead of lying gasping out his last there, alone by himself."

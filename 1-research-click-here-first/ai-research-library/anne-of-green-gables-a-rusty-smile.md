@@ -1,5 +1,7 @@
 # A rusty smile
 
+**Emotional energy:** Stiff love thawing, a parent who never learned to say I love you and the grinding first time the words finally spill out.
+
 On the first night of L. M. Montgomery's Anne of Green Gables (1908), a shy farmer named Matthew Cuthbert drives home from the train station with a talkative red-haired orphan girl instead of the boy he and his sister Marilla had asked for to help on the farm. When Marilla sees her, the two adults argue over the mistake in front of the child, and eleven-year-old Anne suddenly understands:
 
 > "You don't want me!" she cried. "You don't want me because I'm not a boy! I might have expected it. Nobody ever did want me. I might have known it was all too beautiful to last. I might have known nobody really did want me. Oh, what shall I do? I'm going to burst into tears!"

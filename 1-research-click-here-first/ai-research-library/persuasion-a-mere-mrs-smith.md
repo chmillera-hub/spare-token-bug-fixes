@@ -1,5 +1,7 @@
 # A mere Mrs Smith
 
+**Emotional energy:** Dignified and overlooked, a poor widow dismissed by those who value status.
+
 In Jane Austen's Persuasion (1817), Anne Elliot is the overlooked middle daughter of Sir Walter Elliot, a vain baronet who has spent his family into debt and moved to the fashionable city of Bath to economize. In chapter 17, Anne learns that an old schoolfellow is living in Bath. Years ago, when Anne was fourteen, grieving her mother and miserable at boarding school, this older girl, then Miss Hamilton, had been kind to her in a way Anne never forgot.
 
 Now she is Mrs Smith: a widow, poor, her husband dead and his money gone in debts, crippled by a fever that settled in her legs. She lives in two small rooms in Westgate Buildings, a plain part of Bath, can't afford a servant, and leaves the house only to be carried to the warm baths. Anne begins visiting her.

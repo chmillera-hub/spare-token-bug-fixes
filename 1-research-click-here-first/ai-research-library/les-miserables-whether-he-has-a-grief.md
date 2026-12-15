@@ -1,5 +1,7 @@
 # Whether he has a grief
 
+**Emotional energy:** Open-hearted and welcoming, offering a stranger a place without asking his history.
+
 In Victor Hugo's Les Misérables (1862), Jean Valjean is let out of the galleys, the brutal prison ships and labor yards of southern France, after nineteen years. He first went in for breaking a window and taking a loaf of bread when his widowed sister's seven children had nothing to eat. Escape attempts stretched five years into nineteen. When he walks out, the officials give him a yellow passport that marks him wherever he goes as a released convict, "a very dangerous man."
 
 Four days later, at the end of twelve leagues on foot, he arrives at the town of Digne at dusk, starving, and knocks on a door. In Volume 1, Book 2, Chapter 3, he tells the old man who opens it everything at once: who he is, where he's been, who turned him away, and that he has money and will pay. The old man is the town's bishop, whom the poor call Monseigneur Bienvenu, which means "welcome." The bishop tells his housekeeper to set another place and put white sheets on the bed. Valjean can't believe it and says again that he's a convict. The bishop touches his hand:

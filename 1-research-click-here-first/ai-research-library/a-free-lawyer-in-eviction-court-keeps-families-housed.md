@@ -1,5 +1,7 @@
 # A free lawyer in eviction court keeps families housed
 
+**Emotional energy:** Steady and protective, the relief of having someone stand beside you when a judge decides whether you keep your home.
+
 ## What the study found in one breath:
 
 By 2026 at least 28 American cities, counties, and states guaranteed low-income tenants a free lawyer in eviction court, and in New York City 89 percent of tenants with full representation in 2024 stayed housed, while underfunding left more than half of eligible households there without a lawyer.

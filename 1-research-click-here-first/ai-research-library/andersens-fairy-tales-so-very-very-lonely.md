@@ -1,5 +1,7 @@
 # So very, very lonely
 
+**Emotional energy:** Deep loneliness, a heart surrounded by others yet unseen by anyone.
+
 In Hans Christian Andersen's fairy tale "The Old House," a very old house, nearly three hundred years old, stands on a street of neat new houses whose owners think it's an eyesore. An old man lives in it alone, in old-fashioned plush breeches and a real wig, with only a servant who comes each morning to tidy and run errands. Across the street, a little boy with rosy cheeks sits at his window and loves the old house best of all. When the old man comes to his window, the boy nods, and the old man nods back. They turn into friends, though they've never spoken. Then the boy hears his parents say the old man opposite is very well off, but very, very lonely. The next Sunday the boy wraps something in paper and waits in the doorway for the old servant:
 
 > “I say, master! will you give this to the old man over the way from me? I have two pewter soldiers--this is one of them, and he shall have it, for I know he is so very, very lonely.”

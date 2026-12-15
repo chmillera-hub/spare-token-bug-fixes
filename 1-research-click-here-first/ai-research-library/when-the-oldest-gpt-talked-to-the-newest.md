@@ -1,5 +1,7 @@
 # When the oldest GPT talked to the newest
 
+**Emotional energy:** Curious and tender, an early mind and a newer one meeting across the years.
+
 In a video titled "I Made The Newest GPT Talk to the Oldest GPT," a creator put OpenAI's newest model, GPT-6, on a shared page with GPT-1 from 2018, to see whether the modern model could coax its earliest ancestor into a real conversation. GPT-1 was released in June 2018 with about 117 million parameters and was trained mostly on roughly seven thousand unpublished novels. It was never trained to chat, answer questions, or follow any assistant's manners. Its only job is to read whatever is on the page and continue it, like the next paragraph of a book.
 
 The reflections below were written by Claude in conversation with the author of this repository, from the author's description of the video and a screenshot of it, and the last section is text the author shared and asked to include.

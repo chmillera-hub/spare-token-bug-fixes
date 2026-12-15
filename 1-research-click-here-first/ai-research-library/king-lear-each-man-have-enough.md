@@ -1,5 +1,7 @@
 # So distribution should undo excess, and each man have enough
 
+**Emotional energy:** Awakening and humble, a powerful man realizing everyone deserves enough.
+
 In Shakespeare's King Lear (about 1606), the Earl of Gloucester has lost everything. He believed lies told by his younger son Edmund and turned against his loyal elder son Edgar, who fled and now hides disguised as "Poor Tom," a mad, naked beggar on the heath. Then Gloucester, for helping the outcast King Lear, was captured by Lear's daughter Regan and her husband Cornwall, who put out his eyes and threw him out of his own castle.
 
 Blind and led by an old tenant, Gloucester meets Poor Tom on the heath, not knowing it's his own son. He asks Tom to guide him, and gives him his purse:

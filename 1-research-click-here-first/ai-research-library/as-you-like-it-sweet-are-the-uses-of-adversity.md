@@ -1,5 +1,7 @@
 # Sweet are the uses of adversity
 
+**Emotional energy:** Searching and resilient, finding meaning in bitter exile without excusing the people who caused it.
+
 In Shakespeare's As You Like It (around 1599), a duke has been overthrown by his younger brother and driven out of his court. He now lives in the Forest of Arden with a band of loyal lords who followed him into exile. In Act 2, Scene 1, dressed as foresters, they gather around him, and he tells them how much better this life is than the flattering, scheming court:
 
 > Here feel we not the penalty of Adam,

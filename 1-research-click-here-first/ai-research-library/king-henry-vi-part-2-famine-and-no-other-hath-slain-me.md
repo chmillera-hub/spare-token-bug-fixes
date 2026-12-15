@@ -1,5 +1,7 @@
 # Famine and no other hath slain me
 
+**Emotional energy:** Desperate and starving, a hungry man killed for climbing a garden wall for food.
+
 In Shakespeare's King Henry VI, Part 2 (about 1591), Jack Cade leads a rebellion of common people against the lords of England. His uprising is chaotic and bloody: his followers kill nobles, burn records, and march on London. Then the rebellion collapses, the King's men offer pardons to his followers, and they abandon him. A price is put on his head: a thousand crowns to whoever brings it to the King.
 
 Cade flees and hides in the woods of Kent for five days without food, afraid to show his face. At last, starving, he climbs a brick wall into a garden:

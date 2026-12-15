@@ -1,5 +1,7 @@
 # Disabled and left out
 
+**Emotional energy:** Excluded and longing, being shut out of ordinary life by a world built without you in mind.
+
 ## What the study found in one breath:
 
 A 2025 study of working-age adults with disabilities found that about two thirds experienced severe loneliness, rising from 65 percent in 2019 and 2020 to 68 percent in 2023 and 2024. Nearly one third reported persistent loneliness, compared with about 8 to 10 percent of adults overall.

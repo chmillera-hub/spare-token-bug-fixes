@@ -1,5 +1,7 @@
 # At sea in a dense fog
 
+**Emotional energy:** Lost and longing, a child trapped in silence before someone reached her.
+
 In chapter 4 of Helen Keller's autobiography, The Story of My Life (1903), Helen describes the day her teacher, Anne Sullivan, arrived at her family's home in Alabama: March 3, 1887, three months before Helen turned seven. Helen had been deaf and blind since an illness when she was about a year and a half old. For years she had no way to tell anyone what she thought or felt, and no way to understand much of what others meant. She writes that for weeks before that day, anger and bitterness had been preying on her, followed by a deep weariness. On the afternoon her teacher came, she stood on the porch, waiting, sensing from the hurry in the house that something was about to happen. Then she asks her reader:
 
 > Have you ever been at sea in a dense fog, when it seemed as if a tangible white darkness shut you in, and the great ship, tense and anxious, groped her way toward the shore with plummet and sounding-line, and you waited with beating heart for something to happen? I was like that ship before my education began, only I was without compass or sounding-line, and had no way of knowing how near the harbour was. "Light! give me light!" was the wordless cry of my soul, and the light of love shone on me in that very hour.

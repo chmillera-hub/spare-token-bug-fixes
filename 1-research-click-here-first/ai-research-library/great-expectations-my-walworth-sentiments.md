@@ -1,5 +1,7 @@
 # My Walworth sentiments
 
+**Emotional energy:** Split and protective, a person who keeps his warm self hidden at work.
+
 In Charles Dickens's Great Expectations (1861), John Wemmick is the clerk of Mr. Jaggers, a powerful, intimidating London criminal lawyer. At the office, Wemmick is dry and tight-lipped, a man whose mouth Pip compares to the slot of a post-office, who advises everyone to collect "portable property" and never to get involved. But in chapter 25 Pip visits Wemmick's home in the suburb of Walworth and finds a tiny wooden cottage built like a castle, with a drawbridge, a flag, a little cannon he fires every evening, a garden, pigs and rabbits, and Wemmick's very old, very deaf father, whom Wemmick calls "the Aged" and cares for with great tenderness. Pip asks whether Mr. Jaggers admires the place:
 
 > “Never seen it,” said Wemmick. “Never heard of it. Never seen the Aged. Never heard of him. No; the office is one thing, and private life is another. When I go into the office, I leave the Castle behind me, and when I come into the Castle, I leave the office behind me."

@@ -1,5 +1,7 @@
 # Hang, beg, starve, die in the streets
 
+**Emotional energy:** Terrifying rejection, a child threatened with the street for loving the wrong person.
+
 In Shakespeare's Romeo and Juliet (about 1595), Juliet, not yet fourteen, has secretly married Romeo. The next day, after Romeo has been banished from Verona for killing her cousin Tybalt in a street fight, her parents announce that she will marry a nobleman named Paris on Thursday. Juliet refuses, and her father, Lord Capulet, explodes:
 
 > CAPULET. And then to have a wretched puling fool,

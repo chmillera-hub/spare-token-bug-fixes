@@ -1,5 +1,7 @@
 # Her mother could not endure her
 
+**Emotional energy:** Wounded and rejected, a child unwanted by her own mother and taken in by someone else.
+
 *An advice column, answering a letter that a twelve-year-old girl in Mary Shelley's Frankenstein (1818) never got to write.*
 
 Most readers of Frankenstein remember Justine Moritz only for her trial and death. Her story begins much earlier, in a letter Elizabeth Lavenza writes to Victor Frankenstein while he's away at university:

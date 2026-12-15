@@ -1,5 +1,7 @@
 # Thou mine of bounty
 
+**Emotional energy:** Stunned and ashamed, receiving generosity from someone you betrayed.
+
 In Shakespeare's Antony and Cleopatra (about 1607), Enobarbus is Mark Antony's closest companion and soldier, a blunt, witty man who has followed Antony through years of war and feasting. But Antony is losing his war against Octavius Caesar, making reckless decisions, and Enobarbus decides, with a heavy heart, to desert him and go over to Caesar's side, which looks like the winning one.
 
 When Antony hears that Enobarbus has left, leaving his belongings behind, he doesn't rage. He says:

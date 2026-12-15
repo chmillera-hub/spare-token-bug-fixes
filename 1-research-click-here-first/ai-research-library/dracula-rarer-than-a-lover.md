@@ -1,5 +1,7 @@
 # Rarer than a lover
 
+**Emotional energy:** Warm and steady, the rare gift of a true friend.
+
 ## The quote:
 
 > "Little girl, your honesty and pluck have made me a friend, and that's rarer than a lover; it's more unselfish anyhow. My dear, I'm going to have a pretty lonely walk between this and Kingdom Come."

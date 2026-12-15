@@ -1,5 +1,7 @@
 # Power and heat shut off for unpaid bills
 
+**Emotional energy:** Cold and urgent, losing heat and light over unpaid bills.
+
 ## What the report found in one breath:
 
 A first-of-its-kind federal report released in April 2026 found that utility companies disconnected American households from electricity about 13.4 million times and from gas about 1.7 million times in 2024 because of unpaid bills. Households most often lost power in the South, with Texas and Florida recording the most shutoffs.

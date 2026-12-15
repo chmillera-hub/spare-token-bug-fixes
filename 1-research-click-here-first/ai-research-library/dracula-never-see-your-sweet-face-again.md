@@ -1,5 +1,7 @@
 # Never see your sweet face again
 
+**Emotional energy:** Heartbroken farewell, the fear of losing someone forever.
+
 ## The people in the scene:
 
 - **Renfield:** a patient locked in Dr. Seward's asylum who eats flies and spiders because he once believed that taking in living things would lengthen his own life. He has fallen under the Count's influence, though nobody knows it yet.

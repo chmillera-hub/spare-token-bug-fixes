@@ -1,5 +1,7 @@
 # Hath not a Jew eyes?
 
+**Emotional energy:** Wounded and powerful, the shared humanity of the hated and the danger of learning revenge.
+
 In Shakespeare's The Merchant of Venice (about 1597), Shylock is a Jewish moneylender living in Venice, where Jews were forced to live in a separate quarter, barred from many trades, and openly despised. Antonio, a wealthy Christian merchant, has spat on Shylock in public, called him a dog, and kicked him, and has mocked his business. When Antonio needs a loan to help his friend Bassanio, Shylock lends him the money with a strange condition: if Antonio can't repay on time, Shylock may take a pound of his flesh.
 
 Then Shylock's daughter Jessica runs away with a Christian, taking his money and jewels. Antonio's ships are reported lost. Two of Antonio's friends, Salarino and Solanio, taunt Shylock about his daughter and ask whether he'd really take Antonio's flesh, and what good it would do him. Shylock answers:

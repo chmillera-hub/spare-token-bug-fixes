@@ -1,5 +1,7 @@
 # The name of help grew odious to repeat
 
+**Emotional energy:** Ashamed to ask, a city that despised asking for help until it needed help itself.
+
 In Shakespeare's Pericles, Prince of Tyre (about 1608), the city of Tarsus is starving. Its governor, Cleon, and his wife, Dionyza, sit together in their house and talk about how far the city has fallen. Cleon remembers what Tarsus used to be:
 
 > CLEON. This Tarsus, o'er which I have the government,

@@ -1,5 +1,7 @@
 # Who steals my purse steals trash
 
+**Emotional energy:** Wounded reputation, a good name stolen by people who never asked a question.
+
 Othello, in Shakespeare's play (about 1603), is a Black general, a Moor, commanding the army of Venice. He has secretly married Desdemona, the daughter of a Venetian senator, who loves him for the stories of his dearly won life. His ensign, Iago, hates him, for passing him over for promotion and, Iago hints, for reasons he can't quite name. Iago sets out to destroy Othello by making him believe Desdemona is unfaithful with Othello's lieutenant, Cassio. She isn't. Iago works by hints, pauses, and pretended reluctance, so that Othello begs him to say what he's thinking. Then Iago delivers a speech about reputation:
 
 > IAGO. Good name in man and woman, dear my lord,

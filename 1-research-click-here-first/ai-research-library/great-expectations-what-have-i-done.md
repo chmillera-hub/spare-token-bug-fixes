@@ -1,5 +1,7 @@
 # What have I done!
 
+**Emotional energy:** Anguished remorse, suddenly seeing the harm you caused.
+
 Miss Havisham is one of the most haunting figures in Great Expectations (1860-1861), by Charles Dickens. Decades before the story begins, she was jilted on her wedding day: the letter breaking off the marriage arrived while she was dressing, at twenty minutes to nine. She stopped every clock in the house at that minute, and never took off her wedding dress. She lives in a dark mansion with the curtains shut and the rotting wedding cake still on the table. She adopted a little girl, Estella, and raised her to break men's hearts, as revenge on all men for the one who broke hers. Pip, the orphan boy brought to the house to play, fell in love with Estella and was taught, year after year, that he would never be good enough for her.
 
 Now Estella has married a cruel man, and Pip has told Miss Havisham, plainly and without accusation, how much he loved Estella and how much he suffered. Something in his words breaks through. She kneels at his feet:

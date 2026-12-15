@@ -1,5 +1,7 @@
 # Malicious because miserable
 
+**Emotional energy:** Anguished and candid, how loneliness can curdle into cruelty.
+
 In Mary Shelley's Frankenstein (1818), the creature Victor Frankenstein built and abandoned has tracked his maker to a glacier high in the Alps. He has lived alone since the night he was made, been chased from every village, and been beaten by the family he secretly helped. He asks Victor to make him a companion, a second being like himself, so he won't be alone. When Victor refuses in horror, the creature says:
 
 > "You are in the wrong," replied the fiend; "and instead of threatening, I am content to reason with you. I am malicious because I am miserable. Am I not shunned and hated by all mankind? You, my creator, would tear me to pieces and triumph; remember that, and tell me why I should pity man more than he pities me?"

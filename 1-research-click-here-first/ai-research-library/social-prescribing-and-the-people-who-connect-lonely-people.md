@@ -1,5 +1,7 @@
 # Social prescribing and the people who connect lonely people to others
 
+**Emotional energy:** Warm and practical, people whose job is connecting lonely people to others.
+
 ## What the study found in one breath:
 
 Programs where doctors refer lonely people to link workers who connect them with community activities have shown small to moderate effects on loneliness in early studies, with skilled link workers who build real relationships appearing central to whatever success the programs have.

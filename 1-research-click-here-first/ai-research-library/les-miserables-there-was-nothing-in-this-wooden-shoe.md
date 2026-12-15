@@ -1,5 +1,7 @@
 # There was nothing in this wooden shoe
 
+**Emotional energy:** Heartbreaking and tender, a child's empty Christmas shoe until someone fills it.
+
 In Victor Hugo's Les Misérables (1862), Cosette is a little girl of about eight whose mother, Fantine, left her with an innkeeping couple, the Thénardiers, and paid them to care for her. The Thénardiers took the money and made Cosette their servant instead: she sweeps, scrubs and fetches water in the dark, dressed in rags, while their own two daughters, Éponine and Azelma, are dressed prettily and play.
 
 On Christmas Eve, Jean Valjean arrives at the inn, having promised the dying Fantine that he would find her child. That night, in Volume 2, Book 3, Chapter 8, he finds the cubbyhole under the stairs where Cosette sleeps: a straw pallet on the floor with holes in it, a tattered blanket, no sheets. She sleeps fully dressed, because in winter she doesn't undress, to keep from being so cold. She clutches a doll he gave her that evening. Beside her bed is only one of her wooden shoes.

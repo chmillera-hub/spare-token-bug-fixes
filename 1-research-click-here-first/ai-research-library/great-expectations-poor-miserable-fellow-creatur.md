@@ -1,5 +1,7 @@
 # Poor miserable fellow-creatur
 
+**Emotional energy:** Compassionate and humble, recognizing a hunted man as a fellow creature.
+
 On Christmas Day in Great Expectations (1860-1861), by Charles Dickens, soldiers arrive at the forge of Joe Gargery, the gentle village blacksmith who is raising his young brother-in-law Pip. They need Joe to mend a pair of handcuffs, because two convicts have escaped from the prison ship on the river. Joe and Pip follow the soldiers onto the marshes and watch them capture both men. One of them is the starving convict Pip had secretly fed that morning with food stolen from his sister's pantry.
 
 Pip is terrified the convict will tell everyone where the food came from. Instead, the convict turns to the sergeant and says he took some food from the blacksmith's house himself, to protect the boy. Then he turns to Joe:

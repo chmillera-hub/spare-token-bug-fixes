@@ -1,5 +1,7 @@
 # Well, why should she?
 
+**Emotional energy:** Gently questioning, wondering why anyone should be left out.
+
 Eleanor H. Porter's novel Pollyanna (1913) is famous for "the glad game." Pollyanna's father, a poor minister, invented it the day a missionary barrel arrived. She had wanted a doll, and the barrel held a pair of child's crutches instead. The game, she explains in chapter 5, "was to just find something about everything to be glad about--no matter what 'twas." Her answer about the crutches was to be glad because she didn't need them.
 
 Pollyanna teaches the game to half the town. Then, near the end of the novel, an automobile strikes her, and through a door left ajar she overhears her aunt crying out to the doctors in the hall, after an examination, that the child will never walk again. In chapter 27, her friend Nancy, who works as the household's servant, tells John Pendleton, a man who has grown to love Pollyanna, what has happened since:

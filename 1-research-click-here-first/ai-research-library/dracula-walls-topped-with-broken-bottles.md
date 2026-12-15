@@ -1,5 +1,7 @@
 # Walls topped with broken bottles
 
+**Emotional energy:** Guarded and cold, the cruelty built into barriers meant to keep people out.
+
 ## The passage:
 
 > "There, I knew the poor old chap would get into some kind of trouble; didn't I say it all along? Here's his head all cut and full of broken glass. 'E's been a-gettin' over some bloomin' wall or other. It's a shyme that people are allowed to top their walls with broken bottles. This 'ere's what comes of it. Come along, Bersicker."

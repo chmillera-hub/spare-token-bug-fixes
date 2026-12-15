@@ -1,5 +1,7 @@
 # An ever-fixed mark
 
+**Emotional energy:** Steadfast and loving, love that stays through every change.
+
 Sonnet 116, from Shakespeare's sonnets (published 1609), is one of the most quoted poems about love in English, and it's often read at weddings:
 
 > Let me not to the marriage of true minds

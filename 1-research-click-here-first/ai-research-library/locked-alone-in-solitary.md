@@ -1,5 +1,7 @@
 # Locked alone in solitary confinement
 
+**Emotional energy:** Suffocating isolation, the harm of a person locked away from all human contact.
+
 ## What the reports found in one breath:
 
 A 2023 report estimated that more than 122000 people were held in solitary confinement in American prisons and jails, more than one in 20 incarcerated people, and the United Nations says prolonged solitary confinement can be psychological torture. A 2025 medical human rights report found that immigration officials placed more than 10500 people in solitary confinement over 14 months, with placements of people with mental health conditions rising sharply.

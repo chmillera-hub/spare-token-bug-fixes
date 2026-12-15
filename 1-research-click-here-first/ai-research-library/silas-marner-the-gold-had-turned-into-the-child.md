@@ -1,5 +1,7 @@
 # The gold had turned into the child
 
+**Emotional energy:** Wonder and redemption, a lonely miser finding a child where his gold used to be.
+
 George Eliot's Silas Marner (1861) is the story of a weaver who lost everyone. As a young man, Silas belonged to a small, close religious congregation in a northern town called Lantern Yard. His closest friend, William Dane, stole money from a dying church deacon and arranged things so the blame fell on Silas. The congregation decided his guilt by drawing lots, and the lots declared him guilty. He was cast out unless he confessed. His fiancée broke off their engagement, and soon after married William.
 
 Silas fled south to the village of Raveloe, where he lived alone for fifteen years in a stone cottage near an old quarry pit, weaving linen day and night, speaking to almost no one, and saving every coin he was paid. He began to love the gold itself: he counted it each night, held it, felt it in his hands. It was the only thing left that was his.

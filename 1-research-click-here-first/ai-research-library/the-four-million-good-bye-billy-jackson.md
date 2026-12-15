@@ -1,5 +1,7 @@
 # Good-bye, Billy Jackson
 
+**Emotional energy:** Sorrowful and unseen, a person passing through the city unnoticed.
+
 In O. Henry's story "The Skylight Room," from his collection The Four Million (1906), a landlady named Mrs. Parker shows rooms in her New York boarding house in a particular order. First the grand double parlors, for doctors and dentists. Then the eight-dollar room. Then, if the room-hunter admits to having only a few dollars, Mrs. Parker turns her back, calls the maid, and marches downstairs. The maid takes the hunter up a ladder to the skylight room: seven by eight feet, an iron cot, a washstand, a chair, four bare walls like a coffin, and above it all a little square of sky. Two dollars a week.
 
 Miss Leeson, a small, cheerful young typist who copies papers for a living, takes it. On summer evenings she sits on the front steps with the other roomers, and the men gather round her. One night she points up at a steady blue star and says she's named it Billy Jackson; she can see it through her skylight every night. A schoolteacher on the top step corrects her: it's Gamma, in the constellation Cassiopeia.

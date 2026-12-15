@@ -1,5 +1,7 @@
 # We are fellows still
 
+**Emotional energy:** Loyal and sorrowful, coworkers holding each other up as their workplace collapses.
+
 In Shakespeare's Timon of Athens (about 1606), the generous Timon has lost everything and fled Athens to live in a cave, cursing mankind. His creditors have stripped his house. His servants, the people who cooked and cleaned and carried for him, are suddenly without a master, without wages, and without a home. They gather in the empty house with his steward, Flavius, who has managed Timon's household for years.
 
 One servant asks whether any of Timon's rich friends will stand by him now. Another answers that they've all slipped away, leaving him to walk alone like a beggar, shunned for his poverty. Then more servants enter, and Flavius looks at them:

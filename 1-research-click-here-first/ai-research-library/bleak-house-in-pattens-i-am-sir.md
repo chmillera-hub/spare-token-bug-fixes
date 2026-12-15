@@ -1,5 +1,7 @@
 # In pattens I am, sir
 
+**Emotional energy:** Brave and overburdened, an oldest child who says I've got it while carrying a whole family.
+
 In chapter 15 of Charles Dickens's Bleak House (1853), Esther Summerson, her friend Ada and their guardian Mr. Jarndyce climb to a garret room in a London lodging house and find two small children locked inside: a boy of five or six named Tom, walking up and down nursing his baby sister Emma, about eighteen months old. Their father, a man named Neckett, has died. Their mother died soon after the baby was born. When Mr. Jarndyce asks where Charley is, the boy says, "Out a-washing."
 
 Then Charley runs in, out of breath, a very small girl in a woman's bonnet much too large for her, drying her bare arms on an apron, her fingers white and wrinkled from washing. The baby stretches out its arms to her. Mr. Jarndyce asks how old she is. "Over thirteen, sir." He asks how she lives:

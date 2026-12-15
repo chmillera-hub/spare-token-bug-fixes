@@ -1,5 +1,7 @@
 # Like to a double cherry
 
+**Emotional energy:** Nostalgic and wounded, a childhood friendship torn by a sudden betrayal.
+
 In Shakespeare's A Midsummer Night's Dream (about 1595), Helena and Hermia have been best friends since childhood. Then love tangles them. Both young men in the story, Lysander and Demetrius, first love Hermia, while Helena loves Demetrius, who scorns her. In the enchanted forest outside Athens, a fairy's love potion goes wrong, and suddenly both men are chasing Helena, swearing they adore her.
 
 Helena, who has been rejected for so long, can't believe it. She's sure it's a cruel joke, and that Hermia is part of it. She turns to her oldest friend:

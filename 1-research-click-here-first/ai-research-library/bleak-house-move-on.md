@@ -1,5 +1,7 @@
 # Where can I possibly move to?
 
+**Emotional energy:** Weary and pushed, being told to move along when there is nowhere left to go.
+
 In Charles Dickens's Bleak House (1853), Jo, a homeless boy who sweeps a London street crossing for pennies, is dragged by a police constable into the doorway of Mr. Snagsby's law-stationery shop. The constable has told Jo again and again to "move on," and Jo hasn't:
 
 > "This boy," says the constable, "although he's repeatedly told to, won't move on—"

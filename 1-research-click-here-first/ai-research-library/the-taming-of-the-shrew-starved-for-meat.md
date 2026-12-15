@@ -1,5 +1,7 @@
 # Am starv'd for meat, giddy for lack of sleep
 
+**Emotional energy:** Controlled and silenced, hunger and sleeplessness used to break a person, and the stranger who notices.
+
 In Shakespeare's The Taming of the Shrew (about 1591), Katherina is a sharp-tongued young woman in Padua whom the men around her call a "shrew." Petruchio, a fortune-seeker, marries her for her dowry and carries her off to his country house. There, alone with his servants, he tells the audience his plan. He compares her to a falcon he's training, which hunters kept hungry and awake until it would obey:
 
 > My falcon now is sharp and passing empty.

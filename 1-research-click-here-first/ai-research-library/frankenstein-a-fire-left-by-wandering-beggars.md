@@ -1,5 +1,7 @@
 # A fire left by wandering beggars
 
+**Emotional energy:** Wonder and warmth, a lonely being discovering fire left by others.
+
 > "One day, when I was oppressed by cold, I found a fire which had been left by some wandering beggars, and was overcome with delight at the warmth I experienced from it. In my joy I thrust my hand into the live embers, but quickly drew it out again with a cry of pain. How strange, I thought, that the same cause should produce such opposite effects!"
 
 The creature in Mary Shelley's Frankenstein (1818) is very new to the world when this happens. Victor Frankenstein, the student who built him from dead bodies and brought him to life, fled from him on the first night, and the creature wandered out into a forest outside the university town of Ingolstadt. He knows nothing. He's learning the world one sensation at a time: light and dark, the moon, the songs of birds, the taste of berries, the bite of cold. Then he finds the remains of someone's campfire.

@@ -1,5 +1,7 @@
 # If there's good anywhere, we've need of it
 
+**Emotional energy:** Humble faith, a neighbor trusting there's good to be found and shared.
+
 In George Eliot's Silas Marner (1861), the lonely weaver Silas has lived for fifteen years in a stone cottage near the old quarry pits of Raveloe, speaking to almost no one, saving his gold. When his gold is stolen, the village, which has always kept its distance from the strange, staring weaver, begins to see him as someone suffering. Neighbors start to visit.
 
 One of them is Dolly Winthrop, the wheelwright's wife, a patient, kind woman who is the first to be called whenever anyone in Raveloe is sick or dying. One Sunday afternoon she walks to his cottage with her small son Aaron, carrying a plate of lard-cakes she baked the day before. Silas, who once would have resented any visitor, opens the door:

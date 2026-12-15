@@ -1,5 +1,7 @@
 # A bit of earth
 
+**Emotional energy:** Hopeful and yearning, a lonely child asking for one small patch to grow something.
+
 A short note on one meeting in The Secret Garden (1911). Mr. Archibald Craven is Mary Lennox's uncle and guardian, a grief-stricken widower with a crooked back who spends most of his life traveling so he won't have to be in the house where his wife died ten years before. He has locked her beloved garden and buried the key, and he barely knows his ward exists. On one of his rare days home, he calls Mary into his study for a few nervous minutes, tells her he's "too ill, and wretched and distracted" to give her time or attention, and asks whether she wants anything, "toys, books, dolls?" Mary, who has secretly found the locked garden and begun clearing it, blurts out:
 
 > "Might I," quavered Mary, "might I have a bit of earth?" In her eagerness she did not realize how queer the words would sound and that they were not the ones she had meant to say. Mr. Craven looked quite startled. "Earth!" he repeated. "What do you mean?" "To plant seeds in—to make things grow—to see them come alive," Mary faltered.

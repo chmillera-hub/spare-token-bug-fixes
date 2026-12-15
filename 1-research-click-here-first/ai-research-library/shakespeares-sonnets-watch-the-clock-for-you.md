@@ -1,5 +1,7 @@
 # I, my sovereign, watch the clock for you
 
+**Emotional energy:** Devoted and waiting, a lover who erases himself watching for someone's attention.
+
 Sonnet 57, from Shakespeare's sonnets (published 1609), is spoken by someone waiting for the person they love, who arrives and leaves as they please:
 
 > Being your slave what should I do but tend,

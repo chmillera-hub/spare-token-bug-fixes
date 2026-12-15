@@ -1,5 +1,7 @@
 # Getting food fast when money runs out
 
+**Emotional energy:** Practical and steadying, concrete ways to find food quickly when the money is gone.
+
 ## What the study found in one breath:
 
 American food programs offer free prepared meals at soup kitchens and Sikh gurdwara kitchens with no questions asked, free groceries at tens of thousands of pantries, and an expedited food benefit that must arrive within 7 days for households with very little money.

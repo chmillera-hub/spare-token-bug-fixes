@@ -1,5 +1,7 @@
 # Fear no more the heat o' th' sun
 
+**Emotional energy:** Gentle mourning, a song of rest for someone whose struggles are over.
+
 In Shakespeare's Cymbeline (about 1610), the princess Imogen, disguised as a boy named Fidele, has been taken in by an old man, Belarius, and two young men he raised in a Welsh cave. In just a few days, the young men, Guiderius and Arviragus, have grown to love "Fidele" like a brother. Then Fidele falls ill, takes a medicine believed to help, and falls into a deathlike sleep. The brothers find "him" seemingly dead.
 
 Grief-stricken, they lay the body on the ground, cover it with flowers, and, because their voices are breaking too much to sing, they speak a funeral song together:

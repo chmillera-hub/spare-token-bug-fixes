@@ -1,5 +1,7 @@
 # Perhaps she has sat by me
 
+**Emotional energy:** Longing and tender, an orphan imagining his mother's love.
+
 In Charles Dickens's Oliver Twist (1838), Oliver is a workhouse orphan who has run away to London and fallen in with a gang of child pickpockets. On his first outing with them, the other boys pick an old gentleman's pocket and run, and Oliver, who didn't even understand what they were doing, is the one chased down, knocked to the ground and dragged before a magistrate. The old gentleman, Mr. Brownlow, sees something in the boy's face and doesn't believe he's guilty. When Oliver faints in the courtroom, burning with fever, Mr. Brownlow takes him home in a coach.
 
 For many days Oliver lies in a strange bed, unconscious, wasting with fever. In chapter 12 he finally wakes, weak and thin, and asks where he is. A motherly old lady, Mrs. Bedwin, Mr. Brownlow's housekeeper, has been sitting beside the bed doing her needlework. She lays his head gently back on the pillow and smooths his hair, and he puts his thin hand in hers and draws her arm around his neck. Through tears she says his mother would be glad to see him now, if only she had sat by him as Mrs. Bedwin has. Oliver whispers:

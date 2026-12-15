@@ -1,5 +1,7 @@
 # Lined with downy patience
 
+**Emotional energy:** Gentle and soothing, patience that softens a rough life.
+
 In chapter 14 of George Eliot's Silas Marner (1861), Silas, the once-lonely weaver of Raveloe, is raising Eppie, the little girl who toddled into his cottage on New Year's Eve. By three years old she has a fine talent for mischief. His kind neighbor Dolly Winthrop tells him that punishment is good for a child: he must either smack her now and then, or shut her up for a minute in the coal-hole, the small dark closet by the hearth, or she'll grow so headstrong there'll be no holding her.
 
 Silas can't bring himself to hurt Eppie, and he's afraid she'll love him less. Then one morning she cuts the cloth strap tying her safely to his loom, runs out the door, and he searches in terror, fearing she's fallen into the deep pit of water nearby, until he finds her sitting happily in the mud by a pond, using her own boot as a bucket. Shaking with relief, he decides he must try the coal-hole. He puts her in and holds the door. After a moment she calls "Opy, opy!" and he lets her out at once. He washes her and changes her clothes. Half an hour later she peeps out at him with a black face and hands, delighted:

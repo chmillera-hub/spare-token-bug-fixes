@@ -1,5 +1,7 @@
 # How dare I?
 
+**Emotional energy:** Defiant and trembling, a child finally speaking back to cruelty.
+
 Ten-year-old Jane Eyre has been hit by her cousin, locked screaming in a dark room, and described to a stranger, in front of her, as a deceitful child. The stranger is Mr. Brocklehurst, the manager of the charity school where her aunt, Mrs. Reed, is sending her, and he leaves Jane a book about a liar who died. When he goes, Mrs. Reed tells Jane to leave the room. Jane walks to the door, turns around, and walks back:
 
 > "How dare I, Mrs. Reed? How dare I? Because it is the truth. You think I have no feelings, and that I can do without one bit of love or kindness; but I cannot live so: and you have no pity. I shall remember how you thrust me back—roughly and violently thrust me back—into the red-room, and locked me up there, to my dying day; though I was in agony; though I cried out, while suffocating with distress, 'Have mercy! Have mercy, Aunt Reed!'"

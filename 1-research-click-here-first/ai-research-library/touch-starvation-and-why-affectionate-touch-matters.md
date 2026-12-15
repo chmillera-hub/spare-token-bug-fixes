@@ -1,5 +1,7 @@
 # Touch starvation and why touch only helps inside trust and consent
 
+**Emotional energy:** Tender and careful, the aching need for touch within trust and consent.
+
 ## What the study found in one breath:
 
 Research has found that affectionate touch from trusted people such as close friends, family, and partners can calm stress and is linked with lower inflammation and better heart health over years, and a 2024 study found touch felt more pleasant when people were asked for consent first.

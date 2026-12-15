@@ -1,5 +1,7 @@
 # We mun do summut for 'em
 
+**Emotional energy:** Urgent compassion, poor neighbors insisting they must help a family worse off.
+
 Elizabeth Gaskell's Mary Barton (1848) is set in Manchester during the "hungry forties," a time of mass unemployment in the cotton mills. John Barton is a mill worker who has lost his wife and a young son, and who has grown bitter watching the rich prosper while the poor starve. He's working short hours, and money is scarce in his own house.
 
 One evening his friend George Wilson knocks and asks if he has any money. Barton says he has none. Wilson explains: Ben Davenport, a worker from Carsons' mill, is down with fever, and his family has "ne'er a stick o' fire, nor a cowd potato in the house." Barton growls that he has no money. But then:

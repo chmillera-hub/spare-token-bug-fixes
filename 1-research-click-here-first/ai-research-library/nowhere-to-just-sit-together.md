@@ -1,5 +1,7 @@
 # Nowhere to just sit together
 
+**Emotional energy:** Lonely and searching, cities with no free places for people to simply be together.
+
 ## What the studies found in one breath:
 
 A 2025 study found that "third places," the gathering spots outside home and work such as diners, libraries, barbershops, and civic clubs, declined rapidly between 2019 and 2021, with the losses likely hitting majority-Black, lower-educated, and rural communities hardest. A 2024 survey found that 21 percent of Americans live in communities with nowhere to meet or talk with neighbors, and people without access to gathering places reported fewer friends and more trouble forming new relationships.

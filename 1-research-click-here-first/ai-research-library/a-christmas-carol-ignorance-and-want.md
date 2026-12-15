@@ -1,5 +1,7 @@
 # This boy is Ignorance. This girl is Want.
 
+**Emotional energy:** Stern and protective, the shame poured onto hungry children and the fierce tenderness of people who refuse to take their food.
+
 > "They were a boy and girl. Yellow, meagre, ragged, scowling, wolfish; but prostrate, too, in their humility. Where graceful youth should have filled their features out, and touched them with its freshest tints, a stale and shrivelled hand, like that of age, had pinched, and twisted them, and pulled them into shreds."
 
 > "Spirit! are they yours?" Scrooge could say no more.

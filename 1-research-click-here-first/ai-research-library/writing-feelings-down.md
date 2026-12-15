@@ -1,5 +1,7 @@
 # Writing feelings down and why it can help
 
+**Emotional energy:** Calming and clarifying, how putting feelings into words on paper can help.
+
 ## What the research found in one breath:
 
 Decades of experiments where people wrote about their deepest thoughts and feelings for 15 to 20 minutes on a few days found small but real improvements in physical and psychological health on average across many studies. Writing often raised distress right after the session even when the longer-term results improved.

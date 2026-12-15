@@ -1,5 +1,7 @@
 # I.O.U. for all the things Mother wants
 
+**Emotional energy:** Anxious and loving, children quietly trying to provide for a sick mother.
+
 In chapter 3 of E. Nesbit's The Railway Children (1906), Bobbie, Peter and Phyllis live in a cottage near a country railway with their mother, who writes stories to pay for food since their father was taken away. Mother falls ill. The doctor orders things for her: good food and medicines. She tells the children she can't afford them, and to buy mutton for them while she has the broth. The children don't know anyone nearby except an old gentleman who rides past on the 9:15 train every morning and waves back to them. So they paint a huge sign on a sheet, LOOK OUT AT THE STATION, and as his train pulls out, Phyllis runs alongside and pushes a letter into his hand:
 
 > “Dear Mr. We do not know your name.

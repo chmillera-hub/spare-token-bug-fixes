@@ -1,5 +1,7 @@
 # Is this not love?
 
+**Emotional energy:** Awakening and tender, discovering what love means through someone's patience.
+
 In chapter 6 of The Story of My Life (1903), Helen Keller, who lost her sight and hearing as a baby, remembers the morning she first asked what the word "love" meant. Her teacher, Anne Sullivan, had arrived only a few months before and was spelling words into Helen's hand with her fingers. Helen had picked a few early violets and brought them to her. Miss Sullivan tried to kiss her, but Helen didn't like to be kissed by anyone except her mother. So Miss Sullivan put her arm gently around her instead and spelled into her hand, "I love Helen."
 
 > “What is love?” I asked.

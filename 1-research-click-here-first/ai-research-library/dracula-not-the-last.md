@@ -1,5 +1,7 @@
 # Not the last
 
+**Emotional energy:** Steady and reassuring, the promise that one loss isn't the end of love.
+
 ## Characters:
 
 - **Arthur Holmwood:** a young nobleman engaged to Lucy Westenra, who has rushed to her house after hearing she's gravely ill.

@@ -1,5 +1,7 @@
 # I will work harder
 
+**Emotional energy:** Determined and doomed, a strong man's faith in work against a crushing system.
+
 Upton Sinclair's The Jungle (1906) follows a family of Lithuanian immigrants who arrive in Chicago's stockyards district, "Packingtown," hoping for a better life. The book opens at the wedding feast, the _veselija_, of Jurgis, a big, strong young man, and Ona, a girl not quite sixteen. In the old country, the veselija was a sacred custom: guests ate, drank, and danced, and each one, knowing what they could afford, quietly gave money to help pay for the feast:
 
 > The _veselija_ is a compact, a compact not expressed, but therefore only the more binding upon all. Every one's share was different—and yet every one knew perfectly well what his share was, and strove to give a little more.

@@ -1,5 +1,7 @@
 # Life is made of ever so many partings
 
+**Emotional energy:** Gentle and wise, accepting that life is made of goodbyes without letting go of love.
+
 In Great Expectations (1860-1861), by Charles Dickens, the orphan Pip receives a fortune from a secret benefactor and moves to London to be made a gentleman. He leaves behind Joe Gargery, the village blacksmith who raised him alongside Pip's harsh older sister, and who loved and protected him through his whole childhood. When Joe writes that he's travelling to London to visit, Pip confesses exactly how he felt:
 
 > "Not with pleasure, though I was bound to him by so many ties; no; with considerable disturbance, some mortification, and a keen sense of incongruity. If I could have kept him away by paying money, I certainly would have paid money."

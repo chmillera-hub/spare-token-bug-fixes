@@ -1,5 +1,7 @@
 # Eating every meal alone
 
+**Emotional energy:** Quiet loneliness, the silence of a table set for one.
+
 ## What the report found in one breath:
 
 A 2025 global happiness report using polling from 142 countries found that sharing meals with others tracks well-being about as strongly as income and employment do. About one in four Americans reported eating every meal alone the previous day, a share that rose 53 percent since 2003.

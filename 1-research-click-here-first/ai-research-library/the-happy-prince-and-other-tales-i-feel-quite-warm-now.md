@@ -1,5 +1,7 @@
 # I feel quite warm now
 
+**Emotional energy:** Tender sacrifice, giving warmth to others even as you grow cold.
+
 In Oscar Wilde's fairy tale "The Happy Prince" (1888), a gilded statue of a prince stands high above a city, covered in gold leaf, with sapphires for eyes and a great red ruby glowing on his sword-hilt. A little Swallow, late leaving for Egypt, stops to sleep between his feet and is startled by a drop of water: the statue is crying. From his height, the Prince can see every sorrow in the city. In one small house a seamstress is embroidering passion-flowers onto a satin gown for one of the Queen's maids-of-honor to wear at the next court ball, while her little boy lies in bed with a fever, asking for oranges she can't afford. The Prince begs the Swallow to carry the ruby from his sword to her.
 
 The Swallow flies over the palace, where a beautiful girl on a balcony says she hopes her dress will be ready for the ball, and complains that the seamstresses are so lazy. He slips into the poor house, where the mother has fallen asleep from exhaustion, lays the ruby beside her thimble, and flies circles around the bed, fanning the boy's hot forehead with his wings. "How cool I feel," the boy murmurs, "I must be getting better," and he sinks into a deep, delicious sleep. Then the Swallow flies back:

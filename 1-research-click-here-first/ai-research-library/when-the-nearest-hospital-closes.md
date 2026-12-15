@@ -1,5 +1,7 @@
 # When the nearest hospital closes
 
+**Emotional energy:** Anxious and far away, the danger of care moving out of reach.
+
 ## What the reporting found in one breath:
 
 Since 2005 about 195 rural hospitals in the United States have closed or stopped offering inpatient care, and more than 1000 have cut inpatient services. A 2025 analysis estimated that about 768 rural hospitals were at risk of closing, with 315 at immediate risk within three years.
