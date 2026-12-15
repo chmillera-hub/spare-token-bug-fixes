@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419461917,
+ "total_bytes": 419519468,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 78342,
+   "bytes": 80888,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2071,7 +2071,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md",
    "title": "My hair will grow again, but my teeth!",
-   "bytes": 8158,
+   "bytes": 14853,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md",
@@ -2098,7 +2098,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md",
    "title": "The child was not afraid",
-   "bytes": 8507,
+   "bytes": 15018,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md",
@@ -2116,7 +2116,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-there-was-nothing-in-this-wooden-shoe.md",
    "title": "There was nothing in this wooden shoe",
-   "bytes": 7345,
+   "bytes": 13711,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-there-was-nothing-in-this-wooden-shoe.md",
@@ -2125,7 +2125,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
    "title": "Whether he has a grief",
-   "bytes": 10770,
+   "bytes": 17458,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 84184,
+   "bytes": 84844,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4607799,
+   "bytes": 4635884,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

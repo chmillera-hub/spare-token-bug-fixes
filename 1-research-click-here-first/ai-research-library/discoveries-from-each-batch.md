@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 168: four Les Misérables conversations about selling plasma for medicine, a child carrying groceries alone, a child who wants nothing and a question at a church door:
+
+- **"I'm fine, just tired" can hide a mother selling pieces of her body for her child's medicine:** a pharmacy cashier sold plasma twice a week, with bruised, scarred veins under her sleeves and a near-faint behind the register, to pay for her six-year-old's inhaler and the cream for eczema that left blood on the pillowcase.
+- **One person who knows the system can free someone from selling herself to pay for it:** a retired pharmacist recognized the plasma bruise, wrote a drug company's assistance program and a university clinic on a receipt, and now the inhaler is free and the girl woke up dreaming she was a mermaid.
+- **"I can do it myself" can be a child keeping a family secret with purple fingers:** a nine-year-old carried eight grocery bags two miles every Saturday and refused every offer of help, because her mother feared anyone who knew would take her away.
+- **A hand on the handle can be passed down a generation:** an old woman who said "I'm going your way" every Saturday for two years, though she lived the other direction, taught the girl to say the same thing at forty to a child on her school bus route, adding "I know you can, baby, I could too, let me anyway."
+- **"I don't need anything, I'm good" from a child can mean she stopped hoping on purpose:** a nine-year-old who heard her mother crying over money through a bathroom door wrote that her Christmas wish was for her mom to stop crying, and stopped wanting anything at all.
+- **A parent saying "you're allowed to want things" can give a child her hoping back:** the girl whispered her secret wish for a twenty-four-dollar sketchbook, eleven of her mother's coworkers filled a gift bag "for Paz, who's allowed to want things," and her first drawing was her mother laughing with a crown on.
+- **"Are you a member? Who invited you?" can be a gate to someone who doesn't feel he belongs:** a mechanic fourteen months clean from opioids, sent by his sponsor to fill his worst night of the week, began backing out of a church supper at that cheerful question.
+- **A door that asks only whether you have a grief can keep someone in the room:** a ninety-one-year-old retired pastor took his elbow and said "sit by me," told him about his own son lost to alcohol, and five months later the mechanic walked a shaking newcomer eighteen days clean to the same corner table with the same words.
+
 ## Run 167: four research-page conversations about a cat and a shelter rule, unpredictable schedules, the vanished benches and remote work:
 
 - **"Pumpernickel likes the car" can hide a choice between a bed and the last living thing that knows you:** a widow refused a no-pets shelter bed because her sixteen-year-old cat was her late husband's rescue and his last wish, and the only heartbeat against her chest since he died.

@@ -1,6 +1,6 @@
 # Whether he has a grief
 
-**Emotional energy:** Open-hearted and welcoming, offering a stranger a place without asking his history.
+**Emotional energy:** Open-hearted and welcoming, a person in recovery nearly turned away by a question about membership, and a door that asks only whether you have a grief.
 
 In Victor Hugo's Les Misérables (1862), Jean Valjean is let out of the galleys, the brutal prison ships and labor yards of southern France, after nineteen years. He first went in for breaking a window and taking a loaf of bread when his widowed sister's seven children had nothing to eat. Escape attempts stretched five years into nineteen. When he walks out, the officials give him a yellow passport that marks him wherever he goes as a released convict, "a very dangerous man."
 
@@ -75,5 +75,41 @@ Jacquin Labarre and the tavern keeper, who had food and rooms and sent a paying,
 If you've just been released and have nowhere to sleep, in the United States you can call 211 and say plainly, "I just got out and I need a bed and food tonight." One risk is that some shelters refuse people with certain records, so ask the operator which ones don't. Reentry programs, which help people leaving prison with housing, ID and work, can sometimes be reached through your parole or probation officer or through churches; a risk with telling a parole officer you're homeless is that some officers treat missing a stable address as a violation, so you can ask a reentry program or a legal aid office first how to report a change in housing safely.
 
 If you have a door, you can ask yourself the bishop's question about the next stranger who knocks: not who they are, but whether they're suffering, hungry or cold, and whether you have a place to set at the table.
+
+## Bishop Myriel and Tobias, at the door that asks only whether you have a grief:
+
+*An imagined conversation. In Les Misérables, when the released convict Jean Valjean knocks at the door of Bishop Myriel in Digne, the bishop lets him in without asking anything. When Valjean blurts out that he's a convict, a dangerous man, turned away everywhere, the bishop answers that he didn't need to tell him who he was. This is not my house, the bishop says, it's the house of Jesus Christ. This door does not ask the one who enters whether he has a name, but whether he has a grief. You suffer; you are hungry and thirsty; be welcome. Tobias Achterberg-Nwosu is invented. He's forty-four and works as a mechanic at a tire shop. He's been in recovery from opioid addiction for fourteen months, after losing his marriage and his house to it. Last month, his sponsor encouraged him to try a Wednesday night community supper at a Lutheran church. At the door, a cheerful greeter with a name tag asked, "Welcome! Are you a member here? Who invited you?"*
+
+**Bishop Myriel:** He stood in my doorway in the lamplight with his sack and his stick, dusty from the road, and he shouted at me who he was. A galley slave. Nineteen years. A yellow passport. As if he wanted me to throw him out before I could change my mind. And I said to my sister, set another place. And I said to him, you needn't have told me. This door doesn't ask your name. It asks whether you have a grief.
+
+**Tobias:** "Welcome! Are you a member here? Who invited you?" Very nice lady. Name tag that said "Hi! I'm Carol!" with a smiley face. Big smile. And it was a perfectly normal question. But I stood there in the doorway, in my work jacket that still smelled like tire rubber, and I couldn't answer. Because the true answer was, "Nobody invited me. My sponsor told me to go somewhere with people on Wednesday nights because Wednesday nights are when I used to use. I'm not a member. I'm a guy fourteen months clean who doesn't know how to be in a room full of normal people."
+
+**Bishop Myriel:** And what did you say?
+
+**Tobias:** I said, "Oh, sorry, I'm not a member. I'll just, uh." And I started backing out. Literally backing toward the door. Because "are you a member?" sounded like a gate. Like, are you supposed to be here? And I knew the answer was no. I'm not the kind of guy who's supposed to be in church. Five years ago I stole my mother's pain pills from her medicine cabinet after her hip surgery. I'm not a "who invited you" guy.
+
+**Bishop Myriel:** But you were hungry.
+
+**Tobias:** I was hungry. And it smelled like ham and scalloped potatoes. And I was so lonely. That's the thing about recovery nobody tells you. You lose all your using friends, because you have to. And everybody else already gave up on you. My ex-wife, my brother, most of my cousins. So Wednesday nights I sit in my rented room above the tire shop and white-knuckle it, watching the clock. And my sponsor said, "Go be around people. Any people." So I went. And I got asked if I was a member.
+
+**Bishop Myriel:** The question at the door should be the other one. Not "who are you" but "what do you carry."
+
+**Tobias:** That's what happened, actually. Sort of. Because as I was backing out, an old man in a cardigan who was carrying a stack of paper plates saw me. Pastor emeritus, I found out later, ninety-one, named Halvard. And he walked right past Carol and put the plates down and took my elbow and said, "You look like you've had a long day. Sit by me." That's all. Didn't ask anything. Walked me to a table in the corner and sat me down and put a plate of ham in front of me. And then he sat down next to me with his own plate.
+
+**Bishop Myriel:** Set another place.
+
+**Tobias:** Exactly. And we ate. He talked about his tomato garden. He's ninety-one and still grows tomatoes. Asked if I knew anything about cars, his old Buick was making a noise. I said I'm a mechanic. He lit up. And somewhere in the middle of the scalloped potatoes, I said it. I don't know why. "I'm fourteen months clean from opioids. Wednesday's the worst night. My sponsor sent me." Out loud, at a church supper. And I waited for him to pull back.
+
+**Bishop Myriel:** And he didn't.
+
+**Tobias:** He put his fork down and put his old spotted hand on my arm and said, "Fourteen months. That's sixty-some Wednesdays you've won." And then he said, "My son was an alcoholic. He died of it in 1988. I'd give anything for him to have had fourteen months. You return every Wednesday. You sit by me." And then Carol, the greeter, came over, a little embarrassed I think, and brought me a slice of pie. And she said, "I'm sorry I asked if you were a member. That's a silly question. Of course you belong."
+
+**Bishop Myriel:** And did you return?
+
+**Tobias:** Every Wednesday. Five months now. I sit by Halvard. I fixed his Buick, the noise was a loose heat shield. He paid me in tomatoes. And last month, a new guy stood in the doorway, young, hood up, shaking a little, and Carol started to say "Are you a—" and stopped herself. And I got up. And I walked over and took his elbow and said, "You look like you've had a long day. Sit by me." And he sat. He's eighteen days clean.
+
+**What was underneath:** "Welcome! Are you a member here? Who invited you?" sounded like a warm greeter's ordinary friendly question, and Tobias's "oh, sorry, I'm not a member, I'll just" sounded like a polite visitor leaving, but under the question was a gate, and under his retreat was a man fourteen months clean from opioids, on the Wednesday night he used to use, so lonely after losing every using friend and everyone who'd given up on him that he was ready to leave a room full of food rather than admit he didn't belong. Like Bishop Myriel's door, which asked not for a name but for a grief, an old pastor's "sit by me" let him stay.
+
+*Afterward:* The innkeepers of Digne chose to check Valjean's yellow passport before seeing his hunger, and in Tobias's story nobody was cruel, but a greeting built around membership and invitations made a man in recovery feel he had to prove he belonged before he could eat. People recovering from addiction often lose nearly every relationship and face their loneliest hours alone, and a single question at a door can send them back out. Bishop Myriel's "you needn't have told me who you are," Halvard's hand on his elbow and "sit by me," a confession over scalloped potatoes, a Buick paid for in tomatoes, Carol's "of course you belong" and Tobias walking a shaking eighteen-days-clean newcomer to the corner table show a door that asks only whether a person has a grief.
 
 Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 1, Book 2, Chapters 1, 3, 6 and 12, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).

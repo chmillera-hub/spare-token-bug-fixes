@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 168: four Les Misérables conversations about selling plasma for medicine, a child carrying groceries alone, a child who wants nothing and a question at a church door:
+
+- **"I'm fine, just tired" can hide a mother selling pieces of her body for her child's medicine:** a pharmacy cashier sold plasma twice a week, with bruised, scarred veins under her sleeves and a near-faint behind the register, to pay for her six-year-old's inhaler and the cream for eczema that left blood on the pillowcase.
+- **One person who knows the system can free someone from selling herself to pay for it:** a retired pharmacist recognized the plasma bruise, wrote a drug company's assistance program and a university clinic on a receipt, and now the inhaler is free and the girl woke up dreaming she was a mermaid.
+- **"I can do it myself" can be a child keeping a family secret with purple fingers:** a nine-year-old carried eight grocery bags two miles every Saturday and refused every offer of help, because her mother feared anyone who knew would take her away.
+- **A hand on the handle can be passed down a generation:** an old woman who said "I'm going your way" every Saturday for two years, though she lived the other direction, taught the girl to say the same thing at forty to a child on her school bus route, adding "I know you can, baby, I could too, let me anyway."
+- **"I don't need anything, I'm good" from a child can mean she stopped hoping on purpose:** a nine-year-old who heard her mother crying over money through a bathroom door wrote that her Christmas wish was for her mom to stop crying, and stopped wanting anything at all.
+- **A parent saying "you're allowed to want things" can give a child her hoping back:** the girl whispered her secret wish for a twenty-four-dollar sketchbook, eleven of her mother's coworkers filled a gift bag "for Paz, who's allowed to want things," and her first drawing was her mother laughing with a crown on.
+- **"Are you a member? Who invited you?" can be a gate to someone who doesn't feel he belongs:** a mechanic fourteen months clean from opioids, sent by his sponsor to fill his worst night of the week, began backing out of a church supper at that cheerful question.
+- **A door that asks only whether you have a grief can keep someone in the room:** a ninety-one-year-old retired pastor took his elbow and said "sit by me," told him about his own son lost to alcohol, and five months later the mechanic walked a shaking newcomer eighteen days clean to the same corner table with the same words.
+
 ## Run 167: four research-page conversations about a cat and a shelter rule, unpredictable schedules, the vanished benches and remote work:
 
 - **"Pumpernickel likes the car" can hide a choice between a bed and the last living thing that knows you:** a widow refused a no-pets shelter bed because her sixteen-year-old cat was her late husband's rescue and his last wish, and the only heartbeat against her chest since he died.
@@ -22775,7 +22786,7 @@ Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Vo
 
 # My hair will grow again, but my teeth!
 
-**Emotional energy:** Devastating sacrifice, a mother selling parts of herself to feed her child.
+**Emotional energy:** Devastating sacrifice, a mother selling pieces of her body for her child's medicine and calling it tired, and the stranger who knows the system she was never told about.
 
 Fantine, in Victor Hugo's Les Misérables (1862), is a young working woman who was abandoned by the father of her little daughter, Cosette. To find work, she left Cosette in the care of an innkeeping couple, the Thénardiers, in a distant village, paying them every month for the child's keep. The Thénardiers mistreat Cosette badly and keep inventing new expenses to squeeze more money out of her mother. Fantine loses her factory job when gossip reveals she has a child out of wedlock. She sews shirts by candlelight for a pittance, coughing, cold, and alone. She has already sold her long, golden hair to a barber for ten francs, after the Thénardiers wrote that Cosette was shivering with nothing to wear, and sent her daughter a knitted petticoat. "My child is no longer cold," she thought. "I have clothed her with my hair." The Thénardiers, who wanted money rather than clothing, gave the petticoat to their own daughter.
 
@@ -22848,6 +22859,42 @@ The Thénardiers, who lied that her daughter was dying to get forty francs, and 
 ## For any parent selling pieces of themselves to keep a child safe:
 
 If you're giving up your health, your body, or your safety to pay for your child, you can say it plainly to someone: "I'm running out of ways to pay for my child and I'm hurting myself to do it." Food pantries, 211, legal aid, and local family assistance programs can sometimes help, though the operator might say there's a wait. If you receive a frightening message demanding money for a family member in danger, calling the person or their caregiver directly before paying can protect you from scams like the Thénardiers'.
+
+## Fantine and Yesica, who sold pieces of themselves and said they were fine:
+
+*An imagined conversation. In Les Misérables, Fantine is a young single mother who leaves her little daughter Cosette with an innkeeping couple, the Thénardiers, and goes to work in a factory to pay for the child's keep. When she's fired for having a child out of wedlock, the Thénardiers keep demanding more money, claiming Cosette is sick. Desperate, Fantine sells her long golden hair. Then a traveling dentist offers to buy her two front teeth, and she sells those too, and sends the money. She tells a friend she is content, because her child won't die for lack of help. Yesica Brandt-Okeke is invented. She's thirty-one and works as a cashier at a pharmacy. Her six-year-old daughter Lucía has severe eczema and asthma. Twice a week, before her shift, Yesica goes to a plasma donation center, where she's paid about fifty dollars a visit. When coworkers ask why she looks pale and why she has bandages on the inside of both elbows, she says, "Oh, I'm fine. Just tired."*
+
+**Fantine:** My hair. It was beautiful. Everyone said so. Golden, to my waist. The barber cut it off in the shop with big shears and I watched it fall on the floor in gold rings, and he gave me ten francs. And I sent them to the Thénardiers for Cosette's woolen skirt, because they wrote that she was cold. Then the dentist. Two front teeth, forty francs. And I smiled at my friend Marguerite with a black hole where my teeth had been, and I said, I'm content. My child will have her medicine.
+
+**Yesica:** "I'm fine. Just tired." With the bandages under my sleeves. The plasma center is in a strip mall between a nail salon and a tax place. Tuesday and Friday mornings at six-thirty, before my shift. You sit in a big reclining chair, about forty of us in a long row, with a needle in your arm, and the machine pulls your blood out, spins the plasma off, and pumps the rest back. It hums. You can feel the saline going back in cold up your arm. An hour and a half. Then I go stand at the register for eight hours.
+
+**Fantine:** And what's under "tired"?
+
+**Yesica:** Lucía's inhaler and her eczema cream. Her insurance has a deductible, and her controller inhaler is a hundred and thirty a month until we hit it, and the special cream is eighty. When her skin flares, she scratches in her sleep till her sheets have blood on them. Little spots on the pillowcase. And when her asthma flares, she wheezes at night and I sit up with her counting her breaths. So I sell plasma. A hundred dollars a week, give or take. That's the inhaler and the cream. "I'm fine, just tired" means "I'm selling my blood so my daughter can breathe and sleep without bleeding."
+
+**Fantine:** And the cost to you?
+
+**Yesica:** I get dizzy. At work, standing all day. Last Friday I almost fainted behind the register. I grabbed the counter and the room went gray at the edges. My manager, Tom, came over and said, "You okay, Yesica?" And I said, "I'm fine, just tired, I skipped breakfast." I hadn't skipped breakfast. I'd given blood two hours before. My veins are getting scarred. The nurse at the center says they're "getting tough." She has to dig some mornings.
+
+**Fantine:** No one at the factory knew about Cosette. When they found out I had a child, they turned me out. That's how it began. I'd kept her a secret so I could work.
+
+**Yesica:** I keep the plasma a secret too. Because if Tom knew I was nearly fainting because I sold plasma that morning, maybe he'd say I'm a liability on the register. So "just tired." Everybody's tired. Nobody fires you for tired.
+
+**Fantine:** Did anyone see the bandages?
+
+**Yesica:** A customer. An old man named Mr. Fairweather. He's a retired pharmacist, actually. Shops every Friday for his heart pills. Last Friday, when I almost fainted, he was next in line. And while I was ringing him up, my sleeve slid up, and he saw the bandage, and the bruise around it, purple and yellow. And he said, quiet, so nobody else could hear, "Plasma?" And I froze. And he said, "My wife sold plasma in 1979 to buy our son's shoes. I know that bruise. What are you buying?"
+
+**Fantine:** And you told him.
+
+**Yesica:** I told him. Inhaler and cream. And he didn't say "oh, how awful." He took out a pen and wrote on the back of his receipt. The name of the drug company's patient assistance program for Lucía's inhaler. He said, "With your income, you'll likely qualify. Ask the pharmacist to help you apply, she'll know the form." And a dermatology clinic at the university where residents see kids on a sliding scale. Then he said, "Sell plasma if you choose to. But you shouldn't have to sell it for medicine your daughter's doctor already prescribed."
+
+**Fantine:** That's what I needed. Someone to say I shouldn't have to sell my teeth.
+
+**Yesica:** The assistance program came through in three weeks. Inhaler's free now. The university clinic gave Lucía a new cream that costs nine dollars. I stopped going to the plasma center. My arms are healing. Lucía slept through the night last week, no blood on the pillowcase. In the morning she said, "Mama, I dreamed I was a mermaid." First dream she's told me about in months. She used to wake up scratching.
+
+**What was underneath:** "Oh, I'm fine, just tired" sounded like the everyday complaint of any working mother, but under it were bandages on both elbows, an hour and a half twice a week in a reclining chair with cold saline running up her arm, scarred veins the nurse had to dig for, and a near-faint behind the register, all to buy an inhaler and a cream for a six-year-old who bled onto her pillowcase in her sleep. Like Fantine smiling with a black gap where her teeth had been and saying "I'm content," Yesica was selling pieces of her body and calling it tired.
+
+*Afterward:* The Thénardiers chose to squeeze a desperate mother for invented debts, and the factory owners chose to fire her for having a child, and in Yesica's story the drug companies and insurers who set a hundred thirty dollars a month for a child's inhaler before a deductible is met chose the prices that sent a mother to sell plasma twice a week until she nearly fainted at work. Assistance programs often exist and go unclaimed because no one tells the parents who need them. Fantine's golden hair falling in rings on the barber's floor, Mr. Fairweather's "Plasma? What are you buying?", his receipt with the program name, a nine-dollar cream and a child who woke up dreaming she was a mermaid show what one person who knows the system can do for someone selling herself to pay for it.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Fifth, chapter X, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
 
@@ -23004,7 +23051,7 @@ Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood,
 
 # The child was not afraid
 
-**Emotional energy:** Fragile trust, a mistreated child finally safe with someone.
+**Emotional energy:** Fragile trust, a child carrying far too much alone and saying "I can do it myself," and the hand on the handle that gets passed down.
 
 Cosette, in Victor Hugo's Les Misérables (1862), is eight years old and lives with the Thénardiers, innkeepers in the village of Montfermeil who were paid by her mother to care for her. Instead they treat her as an unpaid servant, dressed in rags, beaten, sent barefoot on errands, while their own daughters play with dolls by the fire. Her mother, Fantine, has died, though Cosette doesn't know it.
 
@@ -23075,6 +23122,38 @@ Madame Thénardier sent an eight-year-old alone into a winter forest at night wi
 ## For any child carrying too much:
 
 If you're young and carrying something too heavy, chores, caring for others, or fear of an adult at home, you can tell a teacher, a counselor, or another adult you trust exactly what's happening. Some adults are required to report concerns about a child's safety to child protection agencies, which can lead to a caseworker visit, so asking first what would happen next can help you decide what to say. If you're an adult who sees a child struggling with a load too big for them, you can do what Valjean did: offer to carry it, and walk beside them.
+
+## Cosette and Lindiwe, carrying too much in the dark:
+
+*An imagined conversation. In Les Misérables, eight-year-old Cosette lives with the cruel Thénardiers, who make her do all the heavy work of their inn. On Christmas Eve, they send her alone, in the dark, into the forest to fetch a heavy bucket of water from a spring. She's terrified of the dark woods and the cold. She trudges back with the bucket, her spine curled forward like an old woman's, her thin arms stiff and numb from the iron handle, stopping every few steps to rest. Suddenly, the bucket weighs nothing. A big hand has taken the handle. It's a stranger, Jean Valjean, who has arrived to find her. She looks up, and she isn't afraid. Lindiwe Hargrove-Sato is invented. She's forty and works as a school bus driver. When she was nine, her mother worked nights and had no car, so Lindiwe walked two miles to the grocery store every Saturday and carried the week's groceries home alone in plastic bags that cut into her fingers. When neighbors asked if she needed help, she'd say, "No, thank you. I can do it myself."*
+
+**Cosette:** The bucket was bigger than me, almost. When it was full, I could barely lift it off the ground. And the forest was black, and the trees made noises, and I thought the night was full of beasts. And I'd walk ten steps and put it down and breathe, and my hands were frozen to the handle, and walk ten steps more. And then the bucket was light. Light as nothing. And I looked up and there was a tall man in a yellow coat holding it. And I wasn't afraid of him. I don't know why. I just wasn't.
+
+**Lindiwe:** "No, thank you. I can do it myself." I said that at nine years old. Every Saturday. Walking down Kessler Avenue with eight plastic grocery bags. Four in each hand. Milk, the gallon, was the worst. The handles would twist into thin ropes and cut into my fingers until they turned white and then purple. I'd stop every block. Set them down on the sidewalk. Shake my hands. Pick them up. A man at the bus stop asked me once, "Little girl, you need help?" And I said, "No, thank you. I can do it myself." Polite. Proud.
+
+**Cosette:** And under "I can do it myself"?
+
+**Lindiwe:** Under it was my mom's voice. "Don't you ever let strangers know our business." She was scared. If people knew a nine-year-old was walking two miles alone with groceries because her mom worked nights and had no car, somebody might call somebody. And then I might get taken. She'd seen it happen to a family in our building. So "I can do it myself" wasn't pride. It was me protecting my mom from losing me. A nine-year-old keeping the family secret with white fingers.
+
+**Cosette:** I was told I'd be beaten if I came back without the water. So I didn't stop. And I didn't tell anyone. Who would I tell?
+
+**Lindiwe:** And it stays with you. That's the thing. I'm forty and I still can't let anyone carry anything for me. My husband reaches for the laundry basket and I snatch it back. "I got it." At work, if a kid's mom offers to bring me a coffee, I say, "Oh, no thank you, I'm fine." I carry everything. Literally and the other way. My husband says I hold my whole life like those grocery bags. Fingers turning purple. Never setting it down.
+
+**Cosette:** Was there a Valjean for you? A hand on the handle?
+
+**Lindiwe:** One. When I was ten. The Saturday it rained. Freezing rain, November. I was halfway home, bags soaking, one of them split and the cans rolled into the gutter. Green beans and tomato soup, rolling. And I was on my knees in the wet chasing them, and crying. And a car pulled over. An old lady, Mrs. Abernathy-Kim, who lived three streets over. And she got out in the rain and picked up the cans with me and didn't say a word, and put them in her trunk. And then she said, "Get in, sweetheart. I'm going your way." She wasn't going my way. She lived the other direction. I found out later.
+
+**Cosette:** And after?
+
+**Lindiwe:** After, every Saturday, she was at the store when I got there. Every single Saturday, for two years, till my mom got a car. Her blue Buick in the parking lot. She never once said "you need help." She'd just say, "Oh, Lindiwe, I'm going your way." And pop the trunk. And she never asked my mom's business. Never called anybody. She just drove me home.
+
+**Cosette:** You weren't afraid of her.
+
+**Lindiwe:** Not for a second. And here's what I do now. I drive a school bus. Route 14. And there's a girl on my route, Destiny, eleven. She gets off at the last stop, by the apartments, and I see her walk to the corner store after, every Friday, and walk back with grocery bags, heavy ones, her little shoulders curled forward. Last month, I parked the bus after my route and drove my own car back to that corner store. And when she came out with the bags, I rolled down my window and said, "Hey, Destiny. I'm going your way." She said, "No thank you, I can do it myself." And I said, "I know you can, baby. I could too. Let me anyway." And she got in. Now it's every Friday. I'm going her way. And when I set her bags down on her doorstep, I always say, "Shake out your hands." She laughs. She knows exactly what I mean.
+
+**What was underneath:** "No, thank you, I can do it myself" sounded like a proud, polite nine-year-old's independence, but under it were two miles of plastic bags twisting into her fingers until they turned purple, and her mother's fear that anyone who knew would call someone and take her away, so a child kept the family secret by refusing every hand. Like Cosette straining under the bucket in the dark woods, she carried far more than her small arms were made for, and the habit of never setting it down followed her to forty.
+
+*Afterward:* The Thénardiers chose to send an eight-year-old alone into a black forest with a bucket she could barely lift, and in Lindiwe's story the employers who scheduled her mother on nights with wages too low for a car, and the fear of child welfare workers who might separate a family instead of helping it, left a nine-year-old carrying the week's groceries two miles alone. Children who carry their family's burdens in secret often grow into adults who can't let anyone carry anything for them. Valjean's hand on the handle, Mrs. Abernathy-Kim's "I'm going your way" and two years of her blue Buick in the parking lot, and Lindiwe telling Destiny "I know you can, baby, I could too, let me anyway" show how a hand on the handle can be passed down.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume II, Book Third, chapters V to VII, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
 
@@ -23166,7 +23245,7 @@ Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood,
 
 # There was nothing in this wooden shoe
 
-**Emotional energy:** Heartbreaking and tender, a child's empty Christmas shoe until someone fills it.
+**Emotional energy:** Heartbreaking and tender, a child who stops wanting things to protect a struggling parent, and the gift of giving her hoping back.
 
 In Victor Hugo's Les Misérables (1862), Cosette is a little girl of about eight whose mother, Fantine, left her with an innkeeping couple, the Thénardiers, and paid them to care for her. The Thénardiers took the money and made Cosette their servant instead: she sweeps, scrubs and fetches water in the dark, dressed in rags, while their own two daughters, Éponine and Azelma, are dressed prettily and play.
 
@@ -23232,6 +23311,46 @@ If you're young and the adults you live with treat you worse than the other chil
 
 If you're filling stockings or shoes for more than one child, especially a foster child, stepchild or guest, you can make sure every one of them holds something.
 
+## Cosette and Corazón, and the child who asked for nothing:
+
+*An imagined conversation. In Les Misérables, on Christmas Eve at the Thénardiers' inn, the innkeepers' own daughters, Éponine and Azelma, have put their pretty shoes by the fireplace for Christmas gifts. Cosette, the mistreated little servant girl, has also put out her shoe, a coarse, broken wooden clog covered in ashes and dried mud, with no real hope it will be filled. That night, the stranger Jean Valjean, who has been watching her, sees the empty wooden shoe in the corner of the chimney. He puts a gold coin, a louis d'or, inside it. The narrator says hope in a child who has known nothing but despair is a sweet and touching thing. Corazón Lindqvist-Abebe is invented. She's thirty-six and works as a hotel housekeeper. Last November, when she asked her nine-year-old daughter, Paz, what she wanted for Christmas, Paz said, "Nothing, Mama. I don't need anything. I'm good."*
+
+**Cosette:** I put my shoe out. My wooden shoe. It was ugly, split on one side, full of ashes. I knew nothing would be in it. Nothing was ever in it. But Éponine and Azelma put theirs out, their pretty little shoes, and I couldn't not put mine. I thought, maybe the Christ child will make a mistake. Maybe he'll see mine in the dark and think it's theirs.
+
+**Corazón:** "Nothing, Mama. I don't need anything. I'm good." Nine years old. That's what she said. We were in the kitchen. I was washing dishes, she was doing homework at the table. And I said, "Paz, what do you want for Christmas this year? Make me a list." Light, happy. And she looked up and said, "Nothing, Mama. I don't need anything. I'm good." And went back to her math.
+
+**Cosette:** A child who asks for nothing.
+
+**Corazón:** I was so proud for a second. My sweet girl, not greedy. Not like the kids on TV screaming for gaming systems. And then I dried my hands and looked at her, really looked. And she was sitting very straight. Like she'd practiced it. And I thought, no nine-year-old says that. Not for real.
+
+**Cosette:** What was under her "nothing"?
+
+**Corazón:** I found out two days later. Her teacher emailed me. They'd done a writing assignment in class, "My Christmas Wish." And the teacher said she was worried, and attached Paz's paper. And Paz had written, in pencil, in her big careful letters: "My Christmas wish is for my mom to not cry in the bathroom anymore about money. I heard her. I don't want presents so she won't have to buy them. I want her to be happy." I read it in the hotel supply closet on my break. I sat down on a box of toilet paper and couldn't breathe.
+
+**Cosette:** She'd heard you.
+
+**Corazón:** She'd heard me. In October. My hours got cut at the hotel, and the rent went up eighty dollars, and one night I sat on the edge of the bathtub with the water running so she wouldn't hear and cried with my face in a towel. And she heard anyway. And she decided, nine years old, that she'd stop wanting things. To protect me. "I'm good." Like your wooden shoe. She didn't put it out at all. She decided she was the kind of kid who doesn't get anything, so she'd stop hoping.
+
+**Cosette:** That's worse than the empty shoe. To stop putting it out.
+
+**Corazón:** That's exactly what broke me. She'd stopped hoping on purpose. For me.
+
+**Cosette:** The stranger filled my shoe. With a gold louis. I woke up and saw it shining in the ashes and I thought it was a star that had fallen down the chimney.
+
+**Corazón:** I didn't have a gold louis. But I did two things. First, I sat down with Paz that night on her bed. And I said, "Baby, I read your Christmas wish. You heard me crying. I'm sorry you heard that. Money's tight right now, and that's my job to worry about, not yours. You're allowed to want things. Wanting things doesn't hurt me." And she cried and said, "But you were so sad." And I said, "I was sad about money. I'm never sad about you wanting things." And then I said, "Now. What do you actually want?" And she whispered it, like a secret. "A sketchbook. The big kind with the good paper. And the pencils in a tin, the colored ones."
+
+**Cosette:** Something small.
+
+**Corazón:** Twenty-four dollars, both. That was all. Three months she'd been not-wanting a twenty-four-dollar sketchbook to protect me. And the second thing: I told my supervisor at the hotel, Mrs. Okonjo, about the essay. I don't know why, I was crying in the break room. And she told the other housekeepers. And on Christmas Eve, on my last shift, there was a gift bag in my locker. A sketchbook, the big kind. A tin of seventy-two colored pencils, the fancy ones. A gift card for groceries. And a card signed by eleven housekeepers. "For Paz, who's allowed to want things."
+
+**Cosette:** A gold louis in the shoe.
+
+**Corazón:** Christmas morning, Paz opened it and didn't say anything. She just held the tin of pencils against her chest. And then she drew all day. On the kitchen floor, on her stomach, tongue out. The first drawing she gave me was a picture of me. Laughing. With a crown on.
+
+**What was underneath:** "Nothing, Mama, I don't need anything, I'm good" sounded like a sweet, unselfish nine-year-old's answer, and her mother felt proud for a second, but under it was a child who had heard her mother crying on the edge of the bathtub with the water running and decided to stop wanting things so her mother wouldn't have to buy them. Like Cosette, who knew nothing would be in her wooden shoe, Paz did something even sadder: she stopped putting the shoe out at all.
+
+*Afterward:* The Thénardiers chose to let their own daughters' shoes be filled while Cosette's split clog sat empty in the ashes, and in Corazón's story the hotel's managers cut her hours and her landlord raised the rent eighty dollars, a squeeze that leaked through a bathroom door into a nine-year-old's Christmas wish. Children in families under money pressure often notice far more than adults think, and may quietly stop wanting things to protect their parents. Valjean's gold louis in the wooden shoe, a mother saying "you're allowed to want things, wanting things doesn't hurt me," a twenty-four-dollar sketchbook whispered like a secret, a gift bag from eleven housekeepers and a drawing of a mother laughing with a crown on show what it takes to give a child her hoping back.
+
 Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 2, Book 3, Chapter 8, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).
 
 
@@ -23241,7 +23360,7 @@ Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood,
 
 # Whether he has a grief
 
-**Emotional energy:** Open-hearted and welcoming, offering a stranger a place without asking his history.
+**Emotional energy:** Open-hearted and welcoming, a person in recovery nearly turned away by a question about membership, and a door that asks only whether you have a grief.
 
 In Victor Hugo's Les Misérables (1862), Jean Valjean is let out of the galleys, the brutal prison ships and labor yards of southern France, after nineteen years. He first went in for breaking a window and taking a loaf of bread when his widowed sister's seven children had nothing to eat. Escape attempts stretched five years into nineteen. When he walks out, the officials give him a yellow passport that marks him wherever he goes as a released convict, "a very dangerous man."
 
@@ -23316,6 +23435,42 @@ Jacquin Labarre and the tavern keeper, who had food and rooms and sent a paying,
 If you've just been released and have nowhere to sleep, in the United States you can call 211 and say plainly, "I just got out and I need a bed and food tonight." One risk is that some shelters refuse people with certain records, so ask the operator which ones don't. Reentry programs, which help people leaving prison with housing, ID and work, can sometimes be reached through your parole or probation officer or through churches; a risk with telling a parole officer you're homeless is that some officers treat missing a stable address as a violation, so you can ask a reentry program or a legal aid office first how to report a change in housing safely.
 
 If you have a door, you can ask yourself the bishop's question about the next stranger who knocks: not who they are, but whether they're suffering, hungry or cold, and whether you have a place to set at the table.
+
+## Bishop Myriel and Tobias, at the door that asks only whether you have a grief:
+
+*An imagined conversation. In Les Misérables, when the released convict Jean Valjean knocks at the door of Bishop Myriel in Digne, the bishop lets him in without asking anything. When Valjean blurts out that he's a convict, a dangerous man, turned away everywhere, the bishop answers that he didn't need to tell him who he was. This is not my house, the bishop says, it's the house of Jesus Christ. This door does not ask the one who enters whether he has a name, but whether he has a grief. You suffer; you are hungry and thirsty; be welcome. Tobias Achterberg-Nwosu is invented. He's forty-four and works as a mechanic at a tire shop. He's been in recovery from opioid addiction for fourteen months, after losing his marriage and his house to it. Last month, his sponsor encouraged him to try a Wednesday night community supper at a Lutheran church. At the door, a cheerful greeter with a name tag asked, "Welcome! Are you a member here? Who invited you?"*
+
+**Bishop Myriel:** He stood in my doorway in the lamplight with his sack and his stick, dusty from the road, and he shouted at me who he was. A galley slave. Nineteen years. A yellow passport. As if he wanted me to throw him out before I could change my mind. And I said to my sister, set another place. And I said to him, you needn't have told me. This door doesn't ask your name. It asks whether you have a grief.
+
+**Tobias:** "Welcome! Are you a member here? Who invited you?" Very nice lady. Name tag that said "Hi! I'm Carol!" with a smiley face. Big smile. And it was a perfectly normal question. But I stood there in the doorway, in my work jacket that still smelled like tire rubber, and I couldn't answer. Because the true answer was, "Nobody invited me. My sponsor told me to go somewhere with people on Wednesday nights because Wednesday nights are when I used to use. I'm not a member. I'm a guy fourteen months clean who doesn't know how to be in a room full of normal people."
+
+**Bishop Myriel:** And what did you say?
+
+**Tobias:** I said, "Oh, sorry, I'm not a member. I'll just, uh." And I started backing out. Literally backing toward the door. Because "are you a member?" sounded like a gate. Like, are you supposed to be here? And I knew the answer was no. I'm not the kind of guy who's supposed to be in church. Five years ago I stole my mother's pain pills from her medicine cabinet after her hip surgery. I'm not a "who invited you" guy.
+
+**Bishop Myriel:** But you were hungry.
+
+**Tobias:** I was hungry. And it smelled like ham and scalloped potatoes. And I was so lonely. That's the thing about recovery nobody tells you. You lose all your using friends, because you have to. And everybody else already gave up on you. My ex-wife, my brother, most of my cousins. So Wednesday nights I sit in my rented room above the tire shop and white-knuckle it, watching the clock. And my sponsor said, "Go be around people. Any people." So I went. And I got asked if I was a member.
+
+**Bishop Myriel:** The question at the door should be the other one. Not "who are you" but "what do you carry."
+
+**Tobias:** That's what happened, actually. Sort of. Because as I was backing out, an old man in a cardigan who was carrying a stack of paper plates saw me. Pastor emeritus, I found out later, ninety-one, named Halvard. And he walked right past Carol and put the plates down and took my elbow and said, "You look like you've had a long day. Sit by me." That's all. Didn't ask anything. Walked me to a table in the corner and sat me down and put a plate of ham in front of me. And then he sat down next to me with his own plate.
+
+**Bishop Myriel:** Set another place.
+
+**Tobias:** Exactly. And we ate. He talked about his tomato garden. He's ninety-one and still grows tomatoes. Asked if I knew anything about cars, his old Buick was making a noise. I said I'm a mechanic. He lit up. And somewhere in the middle of the scalloped potatoes, I said it. I don't know why. "I'm fourteen months clean from opioids. Wednesday's the worst night. My sponsor sent me." Out loud, at a church supper. And I waited for him to pull back.
+
+**Bishop Myriel:** And he didn't.
+
+**Tobias:** He put his fork down and put his old spotted hand on my arm and said, "Fourteen months. That's sixty-some Wednesdays you've won." And then he said, "My son was an alcoholic. He died of it in 1988. I'd give anything for him to have had fourteen months. You return every Wednesday. You sit by me." And then Carol, the greeter, came over, a little embarrassed I think, and brought me a slice of pie. And she said, "I'm sorry I asked if you were a member. That's a silly question. Of course you belong."
+
+**Bishop Myriel:** And did you return?
+
+**Tobias:** Every Wednesday. Five months now. I sit by Halvard. I fixed his Buick, the noise was a loose heat shield. He paid me in tomatoes. And last month, a new guy stood in the doorway, young, hood up, shaking a little, and Carol started to say "Are you a—" and stopped herself. And I got up. And I walked over and took his elbow and said, "You look like you've had a long day. Sit by me." And he sat. He's eighteen days clean.
+
+**What was underneath:** "Welcome! Are you a member here? Who invited you?" sounded like a warm greeter's ordinary friendly question, and Tobias's "oh, sorry, I'm not a member, I'll just" sounded like a polite visitor leaving, but under the question was a gate, and under his retreat was a man fourteen months clean from opioids, on the Wednesday night he used to use, so lonely after losing every using friend and everyone who'd given up on him that he was ready to leave a room full of food rather than admit he didn't belong. Like Bishop Myriel's door, which asked not for a name but for a grief, an old pastor's "sit by me" let him stay.
+
+*Afterward:* The innkeepers of Digne chose to check Valjean's yellow passport before seeing his hunger, and in Tobias's story nobody was cruel, but a greeting built around membership and invitations made a man in recovery feel he had to prove he belonged before he could eat. People recovering from addiction often lose nearly every relationship and face their loneliest hours alone, and a single question at a door can send them back out. Bishop Myriel's "you needn't have told me who you are," Halvard's hand on his elbow and "sit by me," a confession over scalloped potatoes, a Buick paid for in tomatoes, Carol's "of course you belong" and Tobias walking a shaking eighteen-days-clean newcomer to the corner table show a door that asks only whether a person has a grief.
 
 Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 1, Book 2, Chapters 1, 3, 6 and 12, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).
 

@@ -1,6 +1,6 @@
 # The child was not afraid
 
-**Emotional energy:** Fragile trust, a mistreated child finally safe with someone.
+**Emotional energy:** Fragile trust, a child carrying far too much alone and saying "I can do it myself," and the hand on the handle that gets passed down.
 
 Cosette, in Victor Hugo's Les Misérables (1862), is eight years old and lives with the Thénardiers, innkeepers in the village of Montfermeil who were paid by her mother to care for her. Instead they treat her as an unpaid servant, dressed in rags, beaten, sent barefoot on errands, while their own daughters play with dolls by the fire. Her mother, Fantine, has died, though Cosette doesn't know it.
 
@@ -71,5 +71,37 @@ Madame Thénardier sent an eight-year-old alone into a winter forest at night wi
 ## For any child carrying too much:
 
 If you're young and carrying something too heavy, chores, caring for others, or fear of an adult at home, you can tell a teacher, a counselor, or another adult you trust exactly what's happening. Some adults are required to report concerns about a child's safety to child protection agencies, which can lead to a caseworker visit, so asking first what would happen next can help you decide what to say. If you're an adult who sees a child struggling with a load too big for them, you can do what Valjean did: offer to carry it, and walk beside them.
+
+## Cosette and Lindiwe, carrying too much in the dark:
+
+*An imagined conversation. In Les Misérables, eight-year-old Cosette lives with the cruel Thénardiers, who make her do all the heavy work of their inn. On Christmas Eve, they send her alone, in the dark, into the forest to fetch a heavy bucket of water from a spring. She's terrified of the dark woods and the cold. She trudges back with the bucket, her spine curled forward like an old woman's, her thin arms stiff and numb from the iron handle, stopping every few steps to rest. Suddenly, the bucket weighs nothing. A big hand has taken the handle. It's a stranger, Jean Valjean, who has arrived to find her. She looks up, and she isn't afraid. Lindiwe Hargrove-Sato is invented. She's forty and works as a school bus driver. When she was nine, her mother worked nights and had no car, so Lindiwe walked two miles to the grocery store every Saturday and carried the week's groceries home alone in plastic bags that cut into her fingers. When neighbors asked if she needed help, she'd say, "No, thank you. I can do it myself."*
+
+**Cosette:** The bucket was bigger than me, almost. When it was full, I could barely lift it off the ground. And the forest was black, and the trees made noises, and I thought the night was full of beasts. And I'd walk ten steps and put it down and breathe, and my hands were frozen to the handle, and walk ten steps more. And then the bucket was light. Light as nothing. And I looked up and there was a tall man in a yellow coat holding it. And I wasn't afraid of him. I don't know why. I just wasn't.
+
+**Lindiwe:** "No, thank you. I can do it myself." I said that at nine years old. Every Saturday. Walking down Kessler Avenue with eight plastic grocery bags. Four in each hand. Milk, the gallon, was the worst. The handles would twist into thin ropes and cut into my fingers until they turned white and then purple. I'd stop every block. Set them down on the sidewalk. Shake my hands. Pick them up. A man at the bus stop asked me once, "Little girl, you need help?" And I said, "No, thank you. I can do it myself." Polite. Proud.
+
+**Cosette:** And under "I can do it myself"?
+
+**Lindiwe:** Under it was my mom's voice. "Don't you ever let strangers know our business." She was scared. If people knew a nine-year-old was walking two miles alone with groceries because her mom worked nights and had no car, somebody might call somebody. And then I might get taken. She'd seen it happen to a family in our building. So "I can do it myself" wasn't pride. It was me protecting my mom from losing me. A nine-year-old keeping the family secret with white fingers.
+
+**Cosette:** I was told I'd be beaten if I came back without the water. So I didn't stop. And I didn't tell anyone. Who would I tell?
+
+**Lindiwe:** And it stays with you. That's the thing. I'm forty and I still can't let anyone carry anything for me. My husband reaches for the laundry basket and I snatch it back. "I got it." At work, if a kid's mom offers to bring me a coffee, I say, "Oh, no thank you, I'm fine." I carry everything. Literally and the other way. My husband says I hold my whole life like those grocery bags. Fingers turning purple. Never setting it down.
+
+**Cosette:** Was there a Valjean for you? A hand on the handle?
+
+**Lindiwe:** One. When I was ten. The Saturday it rained. Freezing rain, November. I was halfway home, bags soaking, one of them split and the cans rolled into the gutter. Green beans and tomato soup, rolling. And I was on my knees in the wet chasing them, and crying. And a car pulled over. An old lady, Mrs. Abernathy-Kim, who lived three streets over. And she got out in the rain and picked up the cans with me and didn't say a word, and put them in her trunk. And then she said, "Get in, sweetheart. I'm going your way." She wasn't going my way. She lived the other direction. I found out later.
+
+**Cosette:** And after?
+
+**Lindiwe:** After, every Saturday, she was at the store when I got there. Every single Saturday, for two years, till my mom got a car. Her blue Buick in the parking lot. She never once said "you need help." She'd just say, "Oh, Lindiwe, I'm going your way." And pop the trunk. And she never asked my mom's business. Never called anybody. She just drove me home.
+
+**Cosette:** You weren't afraid of her.
+
+**Lindiwe:** Not for a second. And here's what I do now. I drive a school bus. Route 14. And there's a girl on my route, Destiny, eleven. She gets off at the last stop, by the apartments, and I see her walk to the corner store after, every Friday, and walk back with grocery bags, heavy ones, her little shoulders curled forward. Last month, I parked the bus after my route and drove my own car back to that corner store. And when she came out with the bags, I rolled down my window and said, "Hey, Destiny. I'm going your way." She said, "No thank you, I can do it myself." And I said, "I know you can, baby. I could too. Let me anyway." And she got in. Now it's every Friday. I'm going her way. And when I set her bags down on her doorstep, I always say, "Shake out your hands." She laughs. She knows exactly what I mean.
+
+**What was underneath:** "No, thank you, I can do it myself" sounded like a proud, polite nine-year-old's independence, but under it were two miles of plastic bags twisting into her fingers until they turned purple, and her mother's fear that anyone who knew would call someone and take her away, so a child kept the family secret by refusing every hand. Like Cosette straining under the bucket in the dark woods, she carried far more than her small arms were made for, and the habit of never setting it down followed her to forty.
+
+*Afterward:* The Thénardiers chose to send an eight-year-old alone into a black forest with a bucket she could barely lift, and in Lindiwe's story the employers who scheduled her mother on nights with wages too low for a car, and the fear of child welfare workers who might separate a family instead of helping it, left a nine-year-old carrying the week's groceries two miles alone. Children who carry their family's burdens in secret often grow into adults who can't let anyone carry anything for them. Valjean's hand on the handle, Mrs. Abernathy-Kim's "I'm going your way" and two years of her blue Buick in the parking lot, and Lindiwe telling Destiny "I know you can, baby, I could too, let me anyway" show how a hand on the handle can be passed down.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume II, Book Third, chapters V to VII, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).

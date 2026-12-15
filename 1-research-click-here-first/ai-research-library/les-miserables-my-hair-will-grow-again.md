@@ -1,6 +1,6 @@
 # My hair will grow again, but my teeth!
 
-**Emotional energy:** Devastating sacrifice, a mother selling parts of herself to feed her child.
+**Emotional energy:** Devastating sacrifice, a mother selling pieces of her body for her child's medicine and calling it tired, and the stranger who knows the system she was never told about.
 
 Fantine, in Victor Hugo's Les Misérables (1862), is a young working woman who was abandoned by the father of her little daughter, Cosette. To find work, she left Cosette in the care of an innkeeping couple, the Thénardiers, in a distant village, paying them every month for the child's keep. The Thénardiers mistreat Cosette badly and keep inventing new expenses to squeeze more money out of her mother. Fantine loses her factory job when gossip reveals she has a child out of wedlock. She sews shirts by candlelight for a pittance, coughing, cold, and alone. She has already sold her long, golden hair to a barber for ten francs, after the Thénardiers wrote that Cosette was shivering with nothing to wear, and sent her daughter a knitted petticoat. "My child is no longer cold," she thought. "I have clothed her with my hair." The Thénardiers, who wanted money rather than clothing, gave the petticoat to their own daughter.
 
@@ -73,5 +73,41 @@ The Thénardiers, who lied that her daughter was dying to get forty francs, and 
 ## For any parent selling pieces of themselves to keep a child safe:
 
 If you're giving up your health, your body, or your safety to pay for your child, you can say it plainly to someone: "I'm running out of ways to pay for my child and I'm hurting myself to do it." Food pantries, 211, legal aid, and local family assistance programs can sometimes help, though the operator might say there's a wait. If you receive a frightening message demanding money for a family member in danger, calling the person or their caregiver directly before paying can protect you from scams like the Thénardiers'.
+
+## Fantine and Yesica, who sold pieces of themselves and said they were fine:
+
+*An imagined conversation. In Les Misérables, Fantine is a young single mother who leaves her little daughter Cosette with an innkeeping couple, the Thénardiers, and goes to work in a factory to pay for the child's keep. When she's fired for having a child out of wedlock, the Thénardiers keep demanding more money, claiming Cosette is sick. Desperate, Fantine sells her long golden hair. Then a traveling dentist offers to buy her two front teeth, and she sells those too, and sends the money. She tells a friend she is content, because her child won't die for lack of help. Yesica Brandt-Okeke is invented. She's thirty-one and works as a cashier at a pharmacy. Her six-year-old daughter Lucía has severe eczema and asthma. Twice a week, before her shift, Yesica goes to a plasma donation center, where she's paid about fifty dollars a visit. When coworkers ask why she looks pale and why she has bandages on the inside of both elbows, she says, "Oh, I'm fine. Just tired."*
+
+**Fantine:** My hair. It was beautiful. Everyone said so. Golden, to my waist. The barber cut it off in the shop with big shears and I watched it fall on the floor in gold rings, and he gave me ten francs. And I sent them to the Thénardiers for Cosette's woolen skirt, because they wrote that she was cold. Then the dentist. Two front teeth, forty francs. And I smiled at my friend Marguerite with a black hole where my teeth had been, and I said, I'm content. My child will have her medicine.
+
+**Yesica:** "I'm fine. Just tired." With the bandages under my sleeves. The plasma center is in a strip mall between a nail salon and a tax place. Tuesday and Friday mornings at six-thirty, before my shift. You sit in a big reclining chair, about forty of us in a long row, with a needle in your arm, and the machine pulls your blood out, spins the plasma off, and pumps the rest back. It hums. You can feel the saline going back in cold up your arm. An hour and a half. Then I go stand at the register for eight hours.
+
+**Fantine:** And what's under "tired"?
+
+**Yesica:** Lucía's inhaler and her eczema cream. Her insurance has a deductible, and her controller inhaler is a hundred and thirty a month until we hit it, and the special cream is eighty. When her skin flares, she scratches in her sleep till her sheets have blood on them. Little spots on the pillowcase. And when her asthma flares, she wheezes at night and I sit up with her counting her breaths. So I sell plasma. A hundred dollars a week, give or take. That's the inhaler and the cream. "I'm fine, just tired" means "I'm selling my blood so my daughter can breathe and sleep without bleeding."
+
+**Fantine:** And the cost to you?
+
+**Yesica:** I get dizzy. At work, standing all day. Last Friday I almost fainted behind the register. I grabbed the counter and the room went gray at the edges. My manager, Tom, came over and said, "You okay, Yesica?" And I said, "I'm fine, just tired, I skipped breakfast." I hadn't skipped breakfast. I'd given blood two hours before. My veins are getting scarred. The nurse at the center says they're "getting tough." She has to dig some mornings.
+
+**Fantine:** No one at the factory knew about Cosette. When they found out I had a child, they turned me out. That's how it began. I'd kept her a secret so I could work.
+
+**Yesica:** I keep the plasma a secret too. Because if Tom knew I was nearly fainting because I sold plasma that morning, maybe he'd say I'm a liability on the register. So "just tired." Everybody's tired. Nobody fires you for tired.
+
+**Fantine:** Did anyone see the bandages?
+
+**Yesica:** A customer. An old man named Mr. Fairweather. He's a retired pharmacist, actually. Shops every Friday for his heart pills. Last Friday, when I almost fainted, he was next in line. And while I was ringing him up, my sleeve slid up, and he saw the bandage, and the bruise around it, purple and yellow. And he said, quiet, so nobody else could hear, "Plasma?" And I froze. And he said, "My wife sold plasma in 1979 to buy our son's shoes. I know that bruise. What are you buying?"
+
+**Fantine:** And you told him.
+
+**Yesica:** I told him. Inhaler and cream. And he didn't say "oh, how awful." He took out a pen and wrote on the back of his receipt. The name of the drug company's patient assistance program for Lucía's inhaler. He said, "With your income, you'll likely qualify. Ask the pharmacist to help you apply, she'll know the form." And a dermatology clinic at the university where residents see kids on a sliding scale. Then he said, "Sell plasma if you choose to. But you shouldn't have to sell it for medicine your daughter's doctor already prescribed."
+
+**Fantine:** That's what I needed. Someone to say I shouldn't have to sell my teeth.
+
+**Yesica:** The assistance program came through in three weeks. Inhaler's free now. The university clinic gave Lucía a new cream that costs nine dollars. I stopped going to the plasma center. My arms are healing. Lucía slept through the night last week, no blood on the pillowcase. In the morning she said, "Mama, I dreamed I was a mermaid." First dream she's told me about in months. She used to wake up scratching.
+
+**What was underneath:** "Oh, I'm fine, just tired" sounded like the everyday complaint of any working mother, but under it were bandages on both elbows, an hour and a half twice a week in a reclining chair with cold saline running up her arm, scarred veins the nurse had to dig for, and a near-faint behind the register, all to buy an inhaler and a cream for a six-year-old who bled onto her pillowcase in her sleep. Like Fantine smiling with a black gap where her teeth had been and saying "I'm content," Yesica was selling pieces of her body and calling it tired.
+
+*Afterward:* The Thénardiers chose to squeeze a desperate mother for invented debts, and the factory owners chose to fire her for having a child, and in Yesica's story the drug companies and insurers who set a hundred thirty dollars a month for a child's inhaler before a deductible is met chose the prices that sent a mother to sell plasma twice a week until she nearly fainted at work. Assistance programs often exist and go unclaimed because no one tells the parents who need them. Fantine's golden hair falling in rings on the barber's floor, Mr. Fairweather's "Plasma? What are you buying?", his receipt with the program name, a nine-dollar cream and a child who woke up dreaming she was a mermaid show what one person who knows the system can do for someone selling herself to pay for it.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Fifth, chapter X, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
