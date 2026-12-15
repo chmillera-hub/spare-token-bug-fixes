@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3226,
- "total_bytes": 413234276,
+ "file_count": 3230,
+ "total_bytes": 413263082,
  "files": [
   {
    "path": ".gitignore",
@@ -213,6 +213,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-the-happiness-he-gives.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-the-happiness-he-gives.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-why-wasnt-he-natural-in-his-lifetime.md",
+   "title": "Why wasn't he natural in his lifetime?",
+   "bytes": 6733,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-why-wasnt-he-natural-in-his-lifetime.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-why-wasnt-he-natural-in-his-lifetime.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-will-you-let-me-in.md",
@@ -1549,7 +1558,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 99735,
+   "bytes": 100846,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1943,6 +1952,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-dorrit-such-a-evnly-place.md",
+   "title": "Such a Ev'nly place",
+   "bytes": 6656,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-dorrit-such-a-evnly-place.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-dorrit-such-a-evnly-place.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-dorrit-talk-beef-into-him.md",
    "title": "Talk beef into him",
    "bytes": 7711,
@@ -2035,7 +2053,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 44254,
+   "bytes": 44657,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3554,6 +3572,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-sixteen-shillings-a-week.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-at-sea-in-a-dense-fog.md",
+   "title": "At sea in a dense fog",
+   "bytes": 6951,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-at-sea-in-a-dense-fog.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-at-sea-in-a-dense-fog.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-that-living-word-awakened-my-soul.md",
    "title": "That living word awakened my soul",
    "bytes": 7751,
@@ -3948,6 +3975,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-starving-and-houseless.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-starving-and-houseless.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/wuthering-heights-the-same-wind-to-twist-it.md",
+   "title": "The same wind to twist it",
+   "bytes": 6952,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-the-same-wind-to-twist-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-the-same-wind-to-twist-it.md"
   },
   {
    "path": "1-research-click-here-first/ai-video-conversations/README.md",

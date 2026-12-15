@@ -2719,6 +2719,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house.
+- [The lots declared](silas-marner-the-lots-declared.md): an open letter Silas Marner might have written years later to the chapel congregation that drew lots, declared him a thief, and offered him a way back only through confessing to a theft he didn't commit.
+- [No advice, no counsel, no encouragement](david-copperfield-no-advice-no-counsel-no-encouragement.md): a week's food log of ten-year-old David Copperfield, feeding himself on six or seven shillings while washing bottles in a London warehouse, with no adult help of any kind.
+- [Sevenpence-halfpenny per small head](oliver-twist-sevenpence-halfpenny-per-small-head.md): the weekly accounts of Mrs. Mann's baby farm in Oliver Twist, as she might have filed them and as the hungry children would have, after she keeps most of the money paid for their food.
 - [At sea in a dense fog](the-story-of-my-life-at-sea-in-a-dense-fog.md): Helen Keller's picture of her life before language, a ship lost in fog without compass or sounding-line, written out as an imagined ship's log of the years until a stranger took her hand on the porch.
 - [Such a Ev'nly place](little-dorrit-such-a-evnly-place.md): Maggy's memory of a charity hospital in Little Dorrit, the first place of peace she ever knew after a childhood of gin and beatings, written as an imagined five-star review.
 - [The same wind to twist it](wuthering-heights-the-same-wind-to-twist-it.md): a family tree of the harm handed down in Wuthering Heights, from Hindley degrading Heathcliff to Heathcliff deliberately keeping Hareton ignorant, to Catherine finally teaching Hareton to read.
