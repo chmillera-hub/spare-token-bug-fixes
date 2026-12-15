@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2971,
- "total_bytes": 382789141,
+ "file_count": 2976,
+ "total_bytes": 382832202,
  "files": [
   {
    "path": ".gitignore",
@@ -728,6 +728,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-five-hungry-babes.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-he-cannot-answer-me.md",
+   "title": "He is cold, he cannot answer me",
+   "bytes": 7997,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-he-cannot-answer-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-he-cannot-answer-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-her-mother-could-not-endure-her.md",
+   "title": "Her mother could not endure her",
+   "bytes": 8331,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-her-mother-could-not-endure-her.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-her-mother-could-not-endure-her.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-i-am-alone.md",
    "title": "I am alone and miserable",
    "bytes": 9485,
@@ -791,6 +809,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-my-only-nurse.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-no-father-had-watched.md",
+   "title": "No father had watched my infant days",
+   "bytes": 7899,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-no-father-had-watched.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-no-father-had-watched.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-procrastinate-my-feelings-of-affection.md",
    "title": "To procrastinate all that related to my feelings of affection",
    "bytes": 9053,
@@ -807,6 +834,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-so-easily-turned-from-your-design.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-so-easily-turned-from-your-design.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-take-possession-of-your-tenement.md",
+   "title": "Take possession of your tenement",
+   "bytes": 9337,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-take-possession-of-your-tenement.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-take-possession-of-your-tenement.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-the-monster-that-he-said-i-was.md",
@@ -834,6 +870,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-the-want-of-a-friend.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-the-want-of-a-friend.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-what-did-their-tears-imply.md",
+   "title": "What did their tears imply?",
+   "bytes": 7590,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-what-did-their-tears-imply.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-what-did-their-tears-imply.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-who-was-i.md",
@@ -910,7 +955,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 45122,
+   "bytes": 46389,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1099,7 +1144,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 26521,
+   "bytes": 26951,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1306,7 +1351,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 2133,
+   "bytes": 2343,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",

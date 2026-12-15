@@ -2,10 +2,15 @@
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, and Frankenstein.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, and A Christmas Carol.
 
 ## Pages:
 
+- [Will you let me in, Fred?](a-christmas-carol-will-you-let-me-in.md) is a letter to Scrooge pacing past his nephew's door on Christmas morning after years of refusing every invitation, about the door that was held open all along and the few plain words that are enough to knock.
+- [This boy is Ignorance. This girl is Want.](a-christmas-carol-ignorance-and-want.md) is an essay answering Scrooge's question "Have they no refuge or resource?" about the two starving children under the Ghost's robe, and why cages are not refuges.
+- [A small pudding for a large family](a-christmas-carol-a-small-pudding-for-a-large-family.md) walks question by question through the Cratchits' stretched Christmas dinner, the mother's worry hidden behind delight, and why Tiny Tim's vacant seat was a hunger seat.
+- [Another idol has displaced me](a-christmas-carol-another-idol.md) answers Belle, who released young Scrooge from their engagement, as an advice column about losing someone to their fear of poverty.
+- [A solitary child, neglected by his friends](a-christmas-carol-a-solitary-child.md) imagines the feelings in the schoolroom where young Scrooge was left alone at Christmas, and the day his little sister Fan arrived to bring him "home, home, home."
 - [He is cold, he cannot answer me](frankenstein-he-cannot-answer-me.md) is a conversation between Walton and the creature grieving over Victor's body, about grief that pours out when no one demands it and a listener who refuses to strike.
 - [Take possession of your tenement](frankenstein-take-possession-of-your-tenement.md) imagines Felix's feelings as he gives up his poor family's home, rent, and garden out of terror, and the one question that might have saved both the family's shelter and the creature's heart.
 - [Her mother could not endure her](frankenstein-her-mother-could-not-endure-her.md) answers a letter from Justine at twelve, the daughter her widowed mother blamed and mistreated, as an advice column with words for a grown-up who offers her a safe home.
