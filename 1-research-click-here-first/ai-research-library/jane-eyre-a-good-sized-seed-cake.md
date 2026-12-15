@@ -1,6 +1,6 @@
 # A good-sized seed-cake
 
-**Emotional energy:** Warm and welcomed, a teacher sharing cake with hungry girls.
+**Emotional energy:** Warm and welcomed, a kind adult feeding proud hungry young people without ever making them ask.
 
 ## The words:
 
@@ -76,6 +76,38 @@ The scene also shows how food and dignity arrive together. Miss Temple didn't ha
 
 - **"Kind teachers can fill the gap, so budgets don't matter":** someone could use Miss Temple's cake to argue that individual generosity is enough. What answers this is that she could only do it "this once," and the novel shows girls dying the next spring, so the gap needed fixing by the people in charge.
 - **"Hunger builds character":** a reader could echo Mr. Brocklehurst's claim that starving children is good for them. The answer is that the novel shows hunger weakening the girls until disease killed many, and shows Helen's mind glowing only once she was fed and warm.
+
+## Miss Temple and Dorotea, who kept seed cake in a locked drawer:
+
+*An imagined conversation. In Jane Eyre, Jane is sent to Lowood, a charity school where the girls are fed burnt porridge and tiny portions and are always hungry, under the stingy rule of Mr. Brocklehurst. The kind superintendent, Miss Temple, invites Jane and her friend Helen Burns to her room one evening. The servant brings only tea and a thin slice of toast, because Miss Temple isn't allowed more for them. So Miss Temple unlocks a drawer and takes out a parcel she's been keeping: a good-sized seed cake, which she slices with a generous hand and shares with the two starving girls, while the fire glows and she talks with Helen about books. Dorotea Lindqvist-Oyelaran is invented. She's fifty-two and has been a high school guidance counselor for twenty-four years, in a district where most students qualify for free lunch. The bottom drawer of her desk is full of granola bars, peanut butter crackers and juice boxes she buys with her own money. When a student shows up in her office looking pale and she asks if they've eaten, the answer is almost always, "I'm fine. I had a big lunch."*
+
+**Miss Temple:** The tea and the toast were all I was allowed to give them. One thin morsel each. And Helen coughing, so thin herself already. And Jane, the new girl, pale from the cold and the bad porridge. So I went to the drawer. I'd been saving the seed cake. I sliced it thick and put it on their plates and said, "I'll give you this, at least." And they ate like birds at a feeder.
+
+**Dorotea:** "I'm fine, I had a big lunch." I hear it four or five times a day. A kid walks in for a scheduling thing, or a referral, or they're just crying in the hallway. Pale, shaky, irritable, head on the desk. And I ask, "When did you eat last?" And they say, "I'm fine. I had a big lunch." Even at 8:15 in the morning. A big lunch. At 8:15.
+
+**Miss Temple:** And what is under it? When they say that?
+
+**Dorotea:** Shame. Teenagers would rather die than be the poor kid. Especially in front of an adult. So "I had a big lunch" means "Don't make me say there wasn't food at home last night." Last week a senior, a football player, six foot two, came in to talk about college applications. And in the middle of explaining his essay, he got dizzy and put his head down on my desk. I said, "Did you eat?" He said, "I'm good, I had a big breakfast." His hands were shaking.
+
+**Miss Temple:** What did you do?
+
+**Dorotea:** What you did. I don't argue. Arguing makes them double down. I just opened the bottom drawer. It's always unlocked for them. And I took out two packs of peanut butter crackers and a juice box and set them on the desk between us, and I said, "I'm starving. I'm going to have some. Help me out." And I opened one pack myself and started eating. And he looked at me, and then at the crackers, and then he ate the whole other pack in about four seconds. And then I pushed the juice box over. And then a granola bar. We finished his essay with crumbs all over the college application.
+
+**Miss Temple:** You made it so he didn't have to ask.
+
+**Dorotea:** That's the trick. Never make them ask. Never make them say "I'm hungry." Make it look like you're the hungry one and they're just helping. Like your seed cake. You didn't say, "You poor starving girls." You just unlocked the drawer and sliced.
+
+**Miss Temple:** And who pays for the drawer?
+
+**Dorotea:** Me. About sixty dollars a month. I buy in bulk at the warehouse store. My husband teases me that I'm running a gas station out of my desk. And here's what makes me angry. The district has a policy. No food in offices. "Liability." "Allergies." "Pest control." I got a memo about it two years ago. And I put the memo in the drawer underneath the crackers.
+
+**Miss Temple:** Mr. Brocklehurst would have had my drawer emptied too. He preached to us about mortifying the flesh while his own daughters wore velvet and ostrich feathers.
+
+**Dorotea:** That football player, though. He came back the next week, and the week after. Not hungry, just to talk. Turns out his mom has been working two jobs since his dad left, and he's been skipping breakfast so his little sisters can have the cereal. He told me that on the third visit, with a granola bar in his hand. I helped his mom sign up for the school's weekend backpack program, the one that sends kids home with food on Fridays. She hadn't known it existed. He got into the state university. Full ride. On his last day, he left a box of granola bars on my desk with a note in Sharpie. "For the drawer. Pay it forward."
+
+**What was underneath:** "I'm fine, I had a big lunch" sounded like an ordinary teenager's brush-off, even at 8:15 in the morning, but under it was a six-foot-two football player skipping breakfast so his little sisters could have the cereal, and under that was the shame of being the poor kid in front of an adult. Like Miss Temple unlocking the drawer for the seed cake, Dorotea answered by never making him ask and by pretending to be the hungry one herself.
+
+*Afterward:* Mr. Brocklehurst chose to feed charity girls burnt porridge while his own daughters wore velvet, and in Dorotea's story the district officials who issue "no food in offices" memos about liability make a counselor choose between policy and a dizzy student, while the employers paying a mother so little that she needs two jobs leave a teenager skipping breakfast for his sisters. Teenagers often hide hunger to avoid being labeled poor, which means asking "are you hungry?" rarely works. Miss Temple's seed cake, Dorotea's sixty-dollar drawer, "I'm starving, help me out," the weekend backpack program and a box of granola bars marked "for the drawer, pay it forward" show how to feed a proud young person without making them say the word.
 
 ## Source:
 

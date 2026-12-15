@@ -1,6 +1,6 @@
 # As much soul as you
 
-**Emotional energy:** Fierce and dignified, insisting that a poor person's heart is as full as anyone's.
+**Emotional energy:** Fierce and dignified, a worker treated as furniture insisting her heart is as full as anyone's and asking to be called by her name.
 
 ## The people in the scene:
 
@@ -71,6 +71,38 @@ Her words also speak to anyone who loves someone with more power, money, or stat
 
 - **"Poor people should know their place":** a critic might think Jane overstepped by speaking this way to her employer. A better reading is that the novel honors her speech as the truth about every person's worth, and Mr. Rochester himself answers by calling her his equal.
 - **"Love conquers every obstacle":** someone could read the proposal that follows as proof that passion should override everything. The fuller picture is that Rochester was hiding a living wife, and Jane later refuses to be used, so the novel shows love needing truth and fairness to be real.
+
+## Jane Eyre and Lucía, who both said "I'm just the help":
+
+*An imagined conversation. Jane Eyre works as a governess at Thornfield Hall, teaching Mr. Rochester's young ward, Adèle, for thirty pounds a year. Governesses lived in an awkward middle place, more educated than the servants but paid and treated as hired help, ignored at the rich guests' parties, sometimes mocked in front of them. When Rochester's grand guests visit, the beautiful Blanche Ingram talks loudly about how detestable governesses are while Jane sits in the corner of the room. Later, when Jane believes Rochester will marry Blanche and send her away, she bursts out to him: does he think that because she is poor, obscure, plain and little, she is soulless and heartless? She has as much soul as he, and full as much heart. Lucía Haddad-Moreno is invented. She's thirty-one and works as a live-in nanny for a wealthy family with two small children, in a big glass house with a heated pool. When she meets people outside work and they ask what she does, she says, "Oh, I'm just the help. I watch the kids."*
+
+**Jane:** At the parties I sat in the window seat, half hidden by the curtain, with my sewing. The ladies in their silks went past me like I was a chair. And Miss Ingram said, right there, loud enough for me to hear, that she'd had a dozen governesses and half of them were detestable and the rest ridiculous. Her mother agreed. Nobody looked at me. I was in the room, and I wasn't in the room.
+
+**Lucía:** "Just the help." I say it before they can. At a friend's birthday party, at the laundromat, on a first date. "Oh, I'm just the help." With a little laugh. My bosses don't say it, exactly. They say "our nanny." "Our nanny can handle it." Like "our car" or "our dishwasher." And at their dinner parties, I bring the kids down in their pajamas to say goodnight, and the guests say, "Oh, how adorable," to the kids. Not one of them has ever said hello to me in two years. I've stood in that dining room holding a sleeping three-year-old while they talked about their ski trips, and nobody's ever asked my name.
+
+**Jane:** And the children?
+
+**Lucía:** The children love me. That's the thing. Mila, she's three, she calls me "Lulu" and falls asleep on my chest every afternoon. When she got a fever at two in the morning last month, she cried for me, not her mom. Her mom was on a business trip in London. Her dad was asleep in the other wing with earplugs. I sat up all night with her in the rocking chair, a cold washcloth on her forehead, singing the songs my abuela sang me in Spanish. That's the job. Being the one she cries for. And then at the dinner party, "Our nanny will take them up."
+
+**Jane:** Did you ever say what I said? That you have as much soul?
+
+**Lucía:** Almost. A few weeks ago, there was a dinner. And one of the guests, a woman with very white teeth, was talking about how tough it is "to find good help these days." She said, "They either steal or they get too attached to the children. Either way, you have to let them go." And everyone laughed. And I was standing right there, holding Mila. Who was asleep on my shoulder with her fist in my hair. Too attached. Like loving the child I raise every day is a flaw in my product.
+
+**Jane:** What did you do?
+
+**Lucía:** I took Mila upstairs. And I sat on the floor of her nursery, with her asleep in the crib, and I cried into the stuffed giraffe. Not because of the woman. Because I realized I'd been saying "I'm just the help" for two years so that nobody could make me feel like what she said. And it didn't work. I still felt it.
+
+**Jane:** I didn't stay quiet with Mr. Rochester. I told him. I told him I had as much soul as him. That if God had given me some beauty and much wealth, I would make it as painful for him to leave me as it is now for me to leave him. It was the most frightening thing I ever said.
+
+**Lucía:** I said something too. The next morning. Mila's mom was in the kitchen, making her green smoothie, and I said, "Can I talk to you?" And I said, "At the dinner last night, your guest said nannies get too attached to the kids, and everyone laughed, and I was holding Mila. I love your daughter. I sat up all night with her when you were in London. I'm not just the help. I'm part of her life. I need you to know that, and I need to be introduced by my name."
+
+**Jane:** And she?
+
+**Lucía:** She was quiet a long time. The blender was still running and she turned it off. Then she said, "You're right. I'm sorry. Mila asks for you when she's sick, not me. I know that. It scares me, really, and I think I've been making you smaller so I don't have to feel it." And she started crying, in her yoga clothes, by the smoothie. And at the next dinner party, she put her hand on my shoulder when I brought the kids down and said to the whole table, "This is Lucía. She's the reason these two are such sweethearts." And a man at the end of the table actually stood up and shook my hand.
+
+**What was underneath:** "Oh, I'm just the help, I watch the kids" sounded like a modest worker's casual description of her job, but under it was a woman who sat up all night singing her abuela's songs to someone else's feverish child, was never once greeted at the dinner table and heard a guest call loving a child "a flaw." Like Jane sewing in the window seat while Blanche Ingram mocked governesses, she said "just the help" first so the insult couldn't land, and it landed anyway.
+
+*Afterward:* The Ingrams and their friends chose to talk about governesses as detestable while one sat in the room, and in Lucía's story the wealthy employers and dinner guests who never learned her name, and who joked about nannies "getting too attached," treated the woman raising their children as an appliance. Domestic workers who live with a family often give deep care with little recognition, and the "just the help" they say about themselves can be a shield against an insult they've heard too often. Jane's "I have as much soul as you," Lucía's "I need to be introduced by my name," the blender switched off mid-smoothie and a stranger standing to shake her hand show what changes when the person treated as furniture speaks plainly to someone who can listen.
 
 ## Source:
 

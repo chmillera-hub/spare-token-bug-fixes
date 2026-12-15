@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3281,
- "total_bytes": 414599577,
+ "file_count": 3282,
+ "total_bytes": 419014470,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 56341,
+   "bytes": 58844,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1729,7 +1729,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md",
    "title": "A discord in Gateshead Hall",
-   "bytes": 11189,
+   "bytes": 17222,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md",
@@ -1738,7 +1738,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-a-good-sized-seed-cake.md",
    "title": "A good-sized seed-cake",
-   "bytes": 10803,
+   "bytes": 16655,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-a-good-sized-seed-cake.md",
@@ -1747,7 +1747,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-as-much-soul-as-you.md",
    "title": "As much soul as you",
-   "bytes": 10512,
+   "bytes": 16797,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-as-much-soul-as-you.md",
@@ -1765,7 +1765,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-how-dare-i.md",
    "title": "How dare I?",
-   "bytes": 7323,
+   "bytes": 13400,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-how-dare-i.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 78031,
+   "bytes": 78678,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2544,6 +2544,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
+   "title": "The AI research library in one file",
+   "bytes": 4387496,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/othello-sing-willow-willow-willow.md",

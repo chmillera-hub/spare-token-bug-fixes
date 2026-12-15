@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 159: four Jane Eyre conversations about not fitting your family, feeding proud hungry students, being "just the help" and taking back the truth:
+
+- **"I don't fit with my family, it's whatever" can be armor over one small, specific wish:** a quiet poet raised among deer hunters and football coaches hid in the garage every holiday because being invisible on purpose hurt less, while all he'd wanted since twelve was for his father to read one poem.
+- **Two people can each believe the other doesn't want them:** when he finally read his father a poem about the foggy morning at the deer stand when he didn't have to shoot, his father wiped his eyes on an upturned bucket and said he'd thought his son was embarrassed of him.
+- **"I'm fine, I had a big lunch" at 8:15 in the morning can hide a teenager skipping breakfast so his sisters can eat:** a high school counselor keeps sixty dollars of crackers and juice boxes in a drawer, against a district memo, for students too ashamed to say they're hungry.
+- **Feeding a proud young person works best when they never have to ask:** she says "I'm starving, help me out," opens a pack herself, and lets the student eat, and a football player she fed went on to a full scholarship and left her a box marked "for the drawer, pay it forward."
+- **"I'm just the help" can be a worker saying the insult first so it can't land:** a live-in nanny who sat up all night singing her grandmother's songs to a feverish child was never greeted by name at the family's dinners, and heard a guest joke that nannies get "too attached."
+- **Asking to be introduced by your name can change how a whole room sees you:** she told the mother "I'm not just the help, I need to be introduced by my name," and the mother admitted she'd been making her smaller out of fear, then introduced her to the table as the reason her children are so kind.
+- **A reflex apology can take back the truest sentence a person ever spoke:** a daughter told her mother at Thanksgiving that she disappears every time she visits, then two minutes later said "sorry, I'm tired, I was out of line," because forty years had taught her that her mother's tears outranked her own truth.
+- **A person can stand by a true sentence even after wobbling:** her husband pulled onto the highway shoulder to say "the sorry was the lie," her mother called three weeks later asking about a surgery eight months past, and a sticky note on the mirror now reads "I wasn't out of line, I was telling the truth."
+
 ## Run 158: four Heidi conversations about shame keeping someone home, a hungry child's politeness, a jealous boy and hidden food:
 
 - **"I'm not much of a people person anymore" can hide shame a person has never tested:** a hardware store owner bankrupted by a big box store stayed home for five years, playing a movie in his head of the whole town whispering about the money he owed.

@@ -1,6 +1,6 @@
 # A discord in Gateshead Hall
 
-**Emotional energy:** Wronged and lonely, a child who doesn't fit in a family that doesn't want her.
+**Emotional energy:** Wronged and lonely, a person who doesn't fit their family saying "it's whatever" over a small, aching wish, and the moment a parent finally listens.
 
 ## The quote:
 
@@ -78,6 +78,42 @@ A plan that harms no one might start with a single adult in the house, the nurse
 
 - **"Some children are just unlovable":** someone might read Jane's description of herself as "useless" as fair. The truth underneath is that the novel shows Jane loved deeply by people who knew her, so "useless" was what the Reeds made her feel, never what she was.
 - **"She should have made more effort to fit in":** some people might blame Jane for being different. The answer is that a ten-year-old who was hit and locked in a dark room didn't fail to fit in, the adults failed to make room for her.
+
+## Jane Eyre and Wynn, discords in their own families:
+
+*An imagined conversation. When Jane Eyre is a little girl, she lives at Gateshead Hall with her aunt, Mrs. Reed, and her cousins after her parents die. The family treats her as an outsider: the cousins bully her, the servants call her a burden, and her aunt locks her in the terrifying red-room where her uncle died. Looking back as an adult, Jane writes that she was a discord in Gateshead Hall, like nobody there, with nothing in harmony with her aunt or cousins. Wynn Abernathy-Osei is invented. He's twenty-nine and works nights at a public library, shelving returns and quietly writing poems in a notebook on his breaks. He grew up the only quiet, bookish son in a big, loud family of deer hunters and high school football coaches. When friends ask how the holidays went, he says, "Fine. I just don't really fit with my family. It's whatever."*
+
+**Jane:** I sat in the window seat with the red curtain drawn, reading Bewick's book of birds, with the winter rain beating on the glass. That was my hiding place. On the other side of the curtain, my cousins were laughing around the fire with their mother. I could hear them. And I was always on the wrong side of the curtain.
+
+**Wynn:** My curtain's the garage. Thanksgiving, Christmas, Fourth of July. The whole family, twenty-some people, in my parents' living room with the game on loud, my uncles yelling at the refs, my brothers wrestling on the carpet. Everybody in camo or a team jersey. And I go out to the garage where it's cold and sit in my dad's old fishing chair with my notebook and write. Somebody always finds me eventually. "Wynn's out in the garage again, being weird."
+
+**Jane:** "Being weird." They said I was a discontented, sly, ill-tempered child. A thing to be put up with.
+
+**Wynn:** "Whatever." That's my sentence. "I just don't fit with my family. It's whatever." I've said it to every friend, every girlfriend, every coworker. Shrug, half a smile. Like it doesn't matter. Like I've made peace with it.
+
+**Jane:** Have you?
+
+**Wynn:** *(long pause)* No. Under "it's whatever" is this. I'm twenty-nine, and my own father has never once asked me what I write. Not once. He knows the stats of every Packers player since 1996. He doesn't know I had a poem published in a magazine last year. My mom found out from my aunt's Facebook and said, "Oh, that's nice, hon," and asked if I was still at "that library job." My brothers call me "the professor." Not in a nice way. I go home every holiday and sit in the garage because in the living room I'm invisible, and in the garage at least I'm invisible on purpose.
+
+**Jane:** I told myself, if they did not love me, as little did I love them. That was how I survived. Pretending I didn't care whether they loved me.
+
+**Wynn:** That's "it's whatever." Pretending. Because if I said what I actually wanted, it'd be so small and so huge at the same time. I want my dad to read one poem. One. And say one thing about it. Anything. That's it. That's all I've wanted since I was twelve.
+
+**Jane:** I found my family later. Not by blood. The Rivers sisters, Diana and Mary, who read German with me by the fire at Moor House and talked about books until midnight. I'd never had that. People who were like me.
+
+**Wynn:** I've got some of that. My writing group meets Tuesdays at a coffee shop. Six people, all weirdos like me. They read my stuff. They argue with me about line breaks. They're my Rivers sisters. But it doesn't fill the dad-shaped part.
+
+**Jane:** Did you ever ask him? Out loud?
+
+**Wynn:** This past Christmas. I was in the garage, in the fishing chair, and my dad came out to get more beer from the garage fridge. And instead of saying "Hey, professor," and leaving, he stopped. Stood there with a six-pack in his hand. And I don't know what happened, I just said it. "Dad. I had a poem published. It's about you. About the morning you took me to the deer stand when I was nine and I cried because I didn't want to shoot anything, and you didn't make me. You just let us sit there and watch the fog lift. Would you read it?"
+
+**Jane:** And?
+
+**Wynn:** He didn't say anything for a long time. Then he put the beer down on the workbench and said, "You remember that?" And I said, "It's my favorite morning of my whole life." And my dad, this huge guy, deer hunter, football coach, he sat down on an upturned bucket and said, "Read it to me." So I read it. Out loud. In the garage. With the game blaring through the wall. And when I finished, he was wiping his eyes with the back of his hand. And he said, "I didn't know you saw it like that. I thought you were embarrassed of me." He thought I was embarrassed of HIM. Twenty years. We both thought the other one didn't want us.
+
+**What was underneath:** "I just don't really fit with my family, it's whatever" sounded like a grown man's settled shrug about being the odd one out, but under it was a son who'd wanted for seventeen years for his father to read one poem, and who hid in the garage because being invisible on purpose hurt less than being invisible in the living room. Like Jane telling herself that if they didn't love her, she didn't love them either, "whatever" was armor over a very specific, very small wish.
+
+*Afterward:* Mrs. Reed chose to treat an orphaned niece as a burden and lock her in the red-room, and in Wynn's family nobody was cruel on purpose, but years of "the professor" jokes and silence about his writing left a quiet son on the wrong side of the garage door. Families can sort children by what they're like, the loud ones in the living room and the different one out in the cold, without anyone deciding it out loud. Jane's Rivers sisters and Wynn's Tuesday writing group show the chosen family that can hold a person who doesn't fit, and the poem read aloud to a father on an upturned bucket shows that sometimes the "whatever" is covering a door both people have been waiting outside of.
 
 ## Source:
 
