@@ -2,6 +2,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 148: four conversations about rusty love, constant apologies, a lonely driver and "crazy busy":
+
+- **"Proud of you, kid" and a handshake can stand in for a love a father never learned to say:** a mechanic who drove four hours to install his son's air conditioner and changed his daughter's brakes in the snow in church clothes still watched her face close a little when he offered his hand at her nursing pinning ceremony.
+- **The fear of saying it to a grave can finally push the rusty words out:** after a heart stent, the mechanic's daughter said "I know you love me, but I'd like to hear it, just once, before I'm fifty," and the words came out grinding like an old truck on a cold morning, then turned over.
+- **Constant apologizing can be a disabled person's way of saying "please don't leave":** a former line cook with multiple sclerosis said "sorry" a dozen times a day, because a disability check of eight hundred and eleven dollars couldn't cover rent alone, so every dropped glass felt like a step toward losing her home.
+- **A partner can only answer the real fear once it's spoken:** sitting on the floor in spilled rice, she said she was scared he'd leave, and he answered "I didn't marry a cook, I married you," then turned her into the Saturday teacher of forty dozen tamales she never touched.
+- **"I'm fine, I'm waiting for the bus" can hide a mother alone with a child who can't breathe:** a rideshare driver recognized the seal-bark of croup at two in the morning at a stop where the last bus had left at midnight, and drove her free with the windows cracked.
+- **A job full of people can leave a person lonely:** the driver carries thirty passengers a day and twenty-five of them wear earbuds, so the night a stranger needed him as a father was the first time in weeks anyone in his back seat saw him as a person, and a crayon drawing of his car now hangs on his dashboard.
+- **"Crazy busy" can be a mother working three jobs that each cover a third of the rent:** a bus driver who also stocks shelves and cleans offices learned her son had drawn his family with the grandmother, the neighbor and the cat, but not her, because "you're at work, Mama, I drew everyone who's home."
+- **Help that families qualify for can sit unclaimed because nobody tells them:** a night guard's wife, who keeps books for small businesses, found a childcare subsidy and three years of a working-parent tax credit worth almost four thousand dollars, which let the mother quit one job and keep her Sundays.
+
 ## Run 147: four conversations about hiding a car, refusing help, an echo of friends and "they meant well":
 
 - **"I'm in between apartments" can hide a person sleeping diagonally in a hatchback:** a barista did her makeup under the grocery store's buzzing bathroom light at five every morning, and the secret she guarded most wasn't the car but that nobody at the café knew, since the café crew was her whole social world.

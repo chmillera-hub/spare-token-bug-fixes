@@ -62,4 +62,32 @@ If you need to get yourself or a child to a hospital or doctor and can't afford 
 
 If you drive, and you see a stranger struggling to get a sick person somewhere, you can offer what Jerry offered: "Get in. I'll take you there for nothing."
 
+## Jerry Barker and Kwabena, two drivers who gave a free ride:
+
+*An imagined conversation. Jerry Barker is the kind London cab driver in Black Beauty, the horse who narrates the novel. One day Jerry sees a poor young woman carrying a heavy, sick child, asking the way to the hospital. She tells him she can't afford a cab, because she has only enough money to get home. Jerry says he has a wife and children at home and knows a father's feelings, and he'd be ashamed to let a woman and a sick child walk so far. He tells her to get in, and he'll take her for nothing. Kwabena Lindgren-Díaz is invented. He's fifty and drives for a rideshare app ten to twelve hours a day, his car smelling of the pine air freshener clipped to the vent. Most of his passengers wear earbuds the whole ride.*
+
+**Jerry:** She was hardly more than a girl. Carrying a boy of maybe four, heavy, all limp against her shoulder, his face hot and red. And she asked a man in the street the way to the hospital, and it was miles. And she said to me, no sir, I can't take a cab, I only have enough to get back home with. Please just tell me the way. And her voice was so small.
+
+**Kwabena:** "Please just tell me the way." Mine said almost the same thing. It was two in the morning. I'd just dropped someone at a bar. And I saw her at a bus stop, a woman with a toddler wrapped in a blanket, and the kid was making this sound. A bark. Like a seal. Croup. My daughter had it when she was two. And I rolled down the window and asked if she was okay, and she said, "I'm fine, I'm waiting for the 14, just, is this the right stop for Children's?" The 14 doesn't run at two in the morning. It stops at midnight.
+
+**Jerry:** And what did you do?
+
+**Kwabena:** I said, "Get in, I'll take you." And she said, "No, no, I can't pay, I don't have the app, my phone's dead." All those small sentences. "I'm fine." "I can't pay." "I'm waiting for the bus." And under every one of them was, my baby can't breathe and I'm alone at a stop that no bus will reach. I said, "I'm not asking you to pay. My daughter had croup. Get in." She got in. The kid barked all the way there. I drove with the windows cracked because cold air helps croup, my mother told me that. Twenty minutes. I pulled up to the emergency entrance and she got out with the kid, and she turned around and said "bless you, bless you," and ran inside.
+
+**Jerry:** When I told Polly that night, she said I'd done right, and that was pay enough for me. A cabman loses a fare now and then. A mother can't lose a child.
+
+**Kwabena:** Nobody paid me back for it either. I'd been offline, so it didn't know. But I lost forty minutes, which is about eighteen dollars, and my car payment's due the twentieth. That's real. I'm not saying it was nothing. But here's what nobody tells you about this job. Ten, twelve hours a day, I've got maybe thirty people in my back seat. And twenty-five of them put in earbuds before they shut the door. They look at their phones. I'm a voice that says "Hi, Kwabena?" when they get in, and that's it. I drive in silence. I get rated on a five-star scale by people who never looked at my face. I go home and my wife's asleep because she works days.
+
+**Jerry:** You were lonely in your own cab.
+
+**Kwabena:** I'm lonely in my own car every day. I'm surrounded by people all day and I'm alone. And that night, with the croup kid, that was the first time in weeks somebody in my back seat needed me as a person. Not as a driver. As a father who knew what that bark meant. I needed that ride as much as she did, maybe.
+
+**Jerry:** Did you ever see her again?
+
+**Kwabena:** Three weeks later. I was at a gas station. She walked up to my car window with the little boy on her hip, totally fine now, with a juice box. She'd memorized my plate. She'd been watching for my car. She said, "I wanted to thank you without being so scared." And then she said, "His name's Kofi. Same as my dad's." And the boy held out a drawing, crayons, a blue car with a big yellow sun and a stick-man driver with a huge smile. I've got it taped to my dashboard. Passengers ask me about it sometimes. The ones without earbuds.
+
+**What was underneath:** "I'm fine, I'm waiting for the 14" sounded like a calm, self-reliant answer, but under it was a mother alone at two in the morning with a toddler who couldn't breathe, at a stop no bus would reach. Under Kwabena's quiet "Hi, Kwabena?" every day was a driver surrounded by passengers and yet alone in his own car, without any chance to be seen as a person. The free ride met both needs at once.
+
+*Afterward:* The people who run the city's transit chose to stop the 14 bus at midnight, which left a mother with a sick toddler waiting at a stop where no bus would arrive, and the owners of rideshare apps choose rating systems and pay structures that make a free ride cost a driver eighteen dollars toward his car payment. Many gig drivers spend twelve hours a day among strangers who never look up, which shows how a job full of people can still leave a person lonely. Jerry's free cab ride and Kwabena's twenty minutes with the windows cracked, along with the crayon drawing on his dashboard, show a driver choosing to be a father to a stranger, and the stranger choosing to return and say his name.
+
 Source: Black Beauty, by Anna Sewell (1877), chapter 43, quoted from the [plain-text copy in the source texts folder](source-texts/black-beauty.txt).

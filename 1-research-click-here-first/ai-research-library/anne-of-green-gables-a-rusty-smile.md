@@ -74,4 +74,36 @@ People who were passed between homes as children, or rejected by family, or neve
 
 People who have lived alone for decades, like Marilla, sometimes feel their capacity for joy has stiffened from disuse. A new person in the house, a child, a lodger, a friend who visits weekly, can loosen it, and the page on [more generations under one roof](more-generations-under-one-roof.md) looks at families today who have opened their homes to people beyond the nuclear family. Neither path is quick. Both start with someone being let in on a night when it would have been easier to send them away.
 
+## Marilla Cuthbert and Clifford, two people with rusty smiles:
+
+*An imagined conversation. Marilla Cuthbert is the stern, practical woman in Anne of Green Gables who, with her brother Matthew, meant to adopt an orphan boy to help on the farm. When a talkative red-haired girl arrives instead, Anne bursts into tears and cries that they don't want her because she isn't a boy, that nobody ever wanted her, and that she might have known it was all too beautiful to last. Something like a reluctant smile, rusty from long disuse, softens Marilla's grim face. Clifford Haugen-Mbeki is invented. He's fifty-eight and runs a small auto repair shop with grease worked so deep into his knuckles that no soap reaches it. He has two adult children, and he has never once told either of them he loves them. When his daughter graduated from nursing school, he shook her hand and said, "Proud of you, kid."*
+
+**Marilla:** I didn't know what to do with her crying. She threw herself face down on the table and sobbed like her heart would break. And something happened to my mouth. It started to smile. I could feel how stiff it was, like a door that hadn't been opened all winter.
+
+**Clifford:** I know that door. Mine's been shut fifty-eight years. My old man never said it. Not once. "Love you" wasn't a thing men said in our house. He showed it by fixing your bike and checking your tire pressure. So I fix things. When my son Tyler moved into his first apartment, I drove four hours to install his window AC unit and rewire a bad outlet. Didn't say anything mushy. Just "there you go, bud." Shook his hand. Drove four hours home.
+
+**Marilla:** I was the same. I showed it in bread and in mended stockings and in keeping a clean house. I thought that was enough. I thought words were for people with time to waste.
+
+**Clifford:** "Proud of you, kid." That's my whole vocabulary. Small sentence. Sounds fine, right? My daughter Mara, at her pinning ceremony for nursing school, she walked off the stage in her white uniform and ran to her mother and hugged her and cried. Then she turned to me. And I put my hand out. And she looked at my hand for a second. Then she shook it. And I said, "Proud of you, kid." And she said, "Thanks, Dad." And something in her face closed a little. I saw it. I didn't know what to do about it.
+
+**Marilla:** Anne said, "You don't want me." And I couldn't say "I do," not then. I didn't know yet that I did. And when I did know, it took me years to say it. I said it to Matthew's grave, almost, before I said it to her.
+
+**Clifford:** That's what scares me. That I'll say it to a grave. My heart doctor told me in March I've got blockage. Two arteries. They put a stent in. I lay in that hospital bed with the monitor beeping and thought, if this had been the big one, the last thing I'd said to Mara was "proud of you, kid." The last thing I'd said to Tyler was "check your oil, it's been five thousand miles."
+
+**Marilla:** What did you do?
+
+**Clifford:** I tried. In the hospital. Mara came to visit in her scrubs, on her break from a different floor. She sat on the edge of the bed and held my hand, the one with the IV in it. And I opened my mouth to say it. And what came out was, "You're doing good work here. The nurses here are good." Rust. Pure rust. The words were right there and my mouth wouldn't make them.
+
+**Marilla:** That's how it was for me. The smile came out rusty. But it came out. And Anne saw it.
+
+**Clifford:** Mara saw something too. She's a nurse. She sees everything. She squeezed my hand and said, "Dad, I know." And I said, "Know what?" And she said, "I know you love me. You drove four hours to fix Tyler's AC. You changed my brakes in the snow in your church clothes. I know. But I'd like to hear it. Just once. Before I'm fifty." And I lay there, and my eyes did a thing they haven't done since my dad's funeral, and I said it. "I love you, Mara." It came out like an old truck starting on a cold morning. Grinding. Then it turned over.
+
+**Marilla:** And after?
+
+**Clifford:** After, it was easier. Not easy. Easier. I called Tyler from the hospital bed. He picked up and said "Dad? You okay?" and I said, "I'm okay. I love you, bud." Silence. Long silence. Then I heard him blowing his nose. He said, "Love you too, Dad." Thirty-one years old. First time either of us said it. Now we say it at the end of every call. Still sounds a little rusty. But it runs.
+
+**What was underneath:** "Proud of you, kid" and a handshake sounded like an ordinary, gruff father's praise, but under them was a man who had never learned to say "I love you," and his daughter's face closing a little at the handshake showed her quiet fear that she'd never hear it. The stent and the beeping monitor made Clifford afraid of saying it to a grave, which finally pushed the rusty words out.
+
+*Afterward:* Clifford's father chose silence about love, and Clifford inherited the silence along with his father's way of loving through repairs, which left both his children wondering for decades whether the love was there. Many men raised in houses where "love you" was never said carry the same rusty door, showing love through brakes, outlets and window units while their children wait for words. Marilla's stiff smile and Clifford's grinding "I love you, Mara" show that the rust breaks loose with use, and that a daughter who says "I know, but I'd like to hear it, just once" can give her father the push he needs.
+
 Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 3, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45. The full novel is kept at [source-texts/anne-of-green-gables.txt](source-texts/anne-of-green-gables.txt).

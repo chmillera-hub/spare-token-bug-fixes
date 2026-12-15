@@ -62,4 +62,40 @@ Skinner and the large cab-owners, who set the daily fees. The lawmakers who fixe
 
 If you're working every day and still can't make ends meet, you can say plainly to someone: "I haven't had a day off in months, and I still can't feed my family." A friend, a coworker, a workers' center, a union, a chatbot, or a warmline can hear that. Workers' rights organizations and legal aid can sometimes help with unfair fees, unpaid wages, or illegal hours. Food banks and 211 can help with food so that one day of rest doesn't mean hunger. If exhaustion turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Seedy Sam and Ximena, who both said they were just busy:
+
+*An imagined conversation. Seedy Sam is a worn-out London cab driver in Black Beauty. He has to pay the cab owner eighteen shillings a day for the use of a cab and two horses, so he works fourteen to sixteen hours a day, seven days a week, just to keep his family fed. He says there's a wrong somewhere when a man has never a day's rest and never a quiet hour with his wife and children, and that at forty-five he often feels like an old man. Soon after, he dies of overwork. His last words are that he never had a Sunday's rest. Ximena Achterberg-Kamau is invented. She's thirty-six and works three jobs: mornings as a school bus driver, afternoons stocking shelves at a pharmacy and weekends cleaning offices. Her twins are eight. When anyone asks how she's doing, she says, "Crazy busy, you know how it is."*
+
+**Sam:** Eighteen shillings a day before I've earned a farthing for myself. That's the rent on the cab and horses. So I have to make that back every day first. Fourteen hours, sixteen sometimes. The horses get worn out and so do I. I'd see the children asleep when I left in the dark and asleep when I came home in the dark. My littlest one asked his mother once if I was a real person or a story.
+
+**Ximena:** "Crazy busy, you know how it is." I say that to everybody. The teacher at the twins' parent conference, which I missed, and then she called me. "Crazy busy." My sister when she asks why I didn't call back. "Crazy busy." It sounds normal. Everybody's busy. It's almost like bragging, the way people say it now. "Oh, I'm slammed." Like busy means you matter.
+
+**Sam:** Is it bragging, for you?
+
+**Ximena:** No. *(She laughs, but not really.)* No. Here's my day. Four-forty alarm. Bus yard at five-thirty for the pre-trip inspection, I check the tires and the lights in the dark with a flashlight. Route till eight-fifteen. Second route home in the afternoon is someone else's, so I go straight to the pharmacy, stocking twelve to six. Pick up the twins from my neighbor's at six-fifteen. Dinner, which is usually cereal or eggs. Bed. Saturday and Sunday, I clean offices downtown from seven at night till one in the morning, while my mom watches the twins. That's my "crazy busy." That's not bragging. That's the rent. Rent's sixteen-fifty. Each job alone is about a third of it.
+
+**Sam:** Three masters. I had one, and he near killed me.
+
+**Ximena:** And the twins. That's what's under "crazy busy." Last month, Mateo, he's the quiet twin, he drew a picture at school for "My Family." And the teacher sent it home. It had him, his sister, my mom, our neighbor Mrs. Chen, and our cat. I wasn't in it. I asked him why. And he said, "You're at work, Mama. I drew everyone who's home."
+
+**Sam:** My boy asked if I was a story.
+
+**Ximena:** I sat in the bathroom with that drawing and ran the faucet so nobody would hear me. Everyone who's home. Our cat made the list. I didn't.
+
+**Sam:** I died telling my wife I'd never had a Sunday's rest. Jerry, a better-off cabman, heard my last words and talked to the other men about it. Later Jerry got a place where he could keep his Sundays.
+
+**Ximena:** I'm not going to die like that. I've decided. But I don't know how to get out. If I drop a job, we can't make rent. If we can't make rent, we're out. My mom's apartment is a one-bedroom. That's where we'd go, all four of us, on her floor.
+
+**Sam:** Did anyone see you? Under the busy?
+
+**Ximena:** The office building I clean on weekends. There's a security guard there at night, Mr. Abdi. Older guy. He saw me eating dinner out of a sandwich bag in the stairwell at eleven p.m. for like the fifth weekend in a row. And he said, "You have kids?" I said twins, eight. He said, "Who sees them on weekends?" And I don't know why, but I told him about the drawing. The cat made the list. And he didn't say anything for a minute. Then he said, "My wife and I run a home daycare. We're licensed. We have a slot for after school. And my wife does bookkeeping for small businesses. She can look at your budget." That was in September.
+
+**Sam:** And now?
+
+**Ximena:** His wife looked at everything. She found out I qualified for a childcare subsidy I'd never heard of. Nobody had ever told me. And a tax credit for working parents I hadn't claimed in three years. She helped me file. The back payment was almost four thousand dollars. With the subsidy covering after-school care, I quit the pharmacy. I still drive the bus. I still clean on Saturdays. But Sundays are mine now. Last Sunday the twins and I made pancakes shaped like cats. Mateo drew a new family picture. I'm in the middle. Holding the spatula.
+
+**What was underneath:** "Crazy busy, you know how it is" sounded like the most ordinary, even slightly proud, sentence in modern life, but under it was a mother of eight-year-old twins working three jobs that each covered only a third of the rent, and under that was the drawing where her son left her out because he only drew the people who were home. A guard who asked "who sees them on weekends?" gave her room to say the real sentence.
+
+*Afterward:* The cab owner in Black Beauty chose to charge Sam eighteen shillings a day, and in Ximena's story the landlords setting rent at sixteen hundred fifty dollars and the employers paying wages that cover only a third of it each push a mother into three jobs and out of her children's family drawings. Officials who run childcare subsidies and working-parent tax credits without telling eligible families about them leave money unclaimed while those families sit one missed job from sleeping on a grandmother's floor. Mr. Abdi's question in the stairwell and his wife's afternoon with the budget show how one person with specific knowledge can return a Sunday, and the cat-shaped pancakes and the new drawing with Mama holding the spatula show what a returned Sunday looks like.
+
 Source: Anna Sewell, Black Beauty (1877), chapters 36 and 39, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](source-texts/black-beauty.txt).

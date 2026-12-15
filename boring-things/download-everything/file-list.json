@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3281,
- "total_bytes": 414292886,
+ "total_bytes": 414318080,
  "files": [
   {
    "path": ".gitignore",
@@ -433,7 +433,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md",
    "title": "A rusty smile",
-   "bytes": 8581,
+   "bytes": 14026,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md",
@@ -469,7 +469,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-rather-than-a-dozen-boys.md",
    "title": "Rather than a dozen boys",
-   "bytes": 3880,
+   "bytes": 9199,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-rather-than-a-dozen-boys.md",
@@ -550,7 +550,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/black-beauty-ill-take-you-there-for-nothing.md",
    "title": "I'll take you there for nothing",
-   "bytes": 6935,
+   "bytes": 12208,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-ill-take-you-there-for-nothing.md",
@@ -559,7 +559,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/black-beauty-never-a-days-rest.md",
    "title": "Never a day's rest",
-   "bytes": 7745,
+   "bytes": 13656,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-never-a-days-rest.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 31531,
+   "bytes": 34047,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 70519,
+   "bytes": 71249,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
