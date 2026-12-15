@@ -1,6 +1,6 @@
 # I like to have you near me
 
-**Emotional energy:** Quiet longing, the plain wish to be near someone you care for.
+**Emotional energy:** Tender and grieving, a dying friend who wants company but tells you to go home, and the stranger who says go back in.
 
 ## The lines:
 
@@ -72,6 +72,38 @@ Helen's request, "I like to have you near me," may be the most basic thing a dyi
 
 - **"Children shouldn't be near the dying":** a person might think Jane should never have been in that crib. The reply is that Jane's presence gave Helen the closeness she asked for, and the memory of that night stayed with Jane as an act of love, not a trauma.
 - **"Faith alone is enough at the end":** someone could read Helen's calm as proof that human company doesn't matter to someone with faith. A caring answer is that Helen, with all her faith, still asked Jane not to leave, which shows a believer wanting human warmth too.
+
+## Jane Eyre and Marcelino, sitting up with a friend who said "go home":
+
+*An imagined conversation. At Lowood School, Jane's closest friend is Helen Burns, a gentle, wise, deeply religious girl a few years older than Jane, who suffers silently through the cruel teachers and is dying of consumption, the disease now called tuberculosis. One night, Jane sneaks into the room where Helen lies sick. Helen says how comfortable she is, that her last fit of coughing tired her, and she feels she could sleep. "But don't leave me, Jane," she says. "I like to have you near me." Jane promises no one will take her away. She climbs into bed with Helen, and they fall asleep together. In the morning, Helen is dead in Jane's arms. Marcelino Abiodun-Lund is invented. He's twenty-six and works as an electrician's apprentice. Last winter his best friend since second grade, Darius, was dying of leukemia in a hospital, and every time Marcelino visited, Darius told him, "You don't have to stay, man. Go home. Get some sleep. I'm good."*
+
+**Jane:** I crept through the dark corridors in my nightgown, barefoot on the cold boards, past the room where the teachers slept. They'd told me I mustn't see her, because the fever was catching. But I had to. And she was so small in that white bed, in Miss Temple's room, with the candle lit. And she was glad to see me. And she said, don't leave me. I like to have you near me.
+
+**Marcelino:** Darius said the opposite. "Go home, man. You don't have to stay." Every visit. And I'd sit there in that plastic visitor chair that squeaks every time you shift, and the machines beeping, his IV pole with the bags of the chemo stuff, and he'd say, "Seriously, Marco, you've got work at six, go home. I'm good." Thin. Bald. He'd always had this huge afro, and it was gone. "I'm good."
+
+**Jane:** And did you go?
+
+**Marcelino:** Usually. That's what kills me. I believed him. He was my best friend for twenty years, I figured he'd tell me if he needed me. And he said "I'm good," so I'd say, "Okay, see you Thursday," and fist-bump him real gentle because of the IV, and walk out to the parking garage. Usually I'd sit in my truck for a while before I could drive. But I left.
+
+**Jane:** What was under his "go home"?
+
+**Marcelino:** I found out from his mom. At the end. She told me after he passed. She said every night after I left, Darius would ask her, "Did Marco say when he'll be back?" Every night. And he'd make her move the visitor chair closer to the bed so it'd be ready. He told her, "I don't want him to see me like this. But I don't want him to go." Both. At the same time.
+
+**Jane:** Helen didn't hide it. She just said it. Don't leave me.
+
+**Marcelino:** Darius couldn't. He was the strong one. Always. In seventh grade, when my dad left, he walked me home from school every day for a month so I wouldn't have to walk into the empty apartment alone. He never once let me carry anything for him. So when he was dying, he couldn't say, "Marco, stay." It would've meant he was the one who needed carrying. So he said "go home," and hoped I'd stay anyway.
+
+**Jane:** Did you? At the end?
+
+**Marcelino:** The last week. A nurse, I'll never forget her, Nurse Okonkwo, she caught me in the hallway as I was leaving one night. And she said, "Young man. You're the friend, aren't you? Marco?" And I said yeah. And she said, "He watches the door after you go. Every night. I see him from the station. He watches it for an hour. Go back in there." And I stood in the hallway. And I went back in. And Darius looked up and said, "Bro, I told you to go home." And I said, "I know. I'm not going." And I pulled the chair right up next to the bed, all the way, the squeaky one, and sat down. And he didn't argue. He just reached out and held my wrist. His hand was so light. Like paper.
+
+**Jane:** I climbed into Helen's bed. We fell asleep with my arms around her.
+
+**Marcelino:** I didn't sleep. I stayed up all night. We talked a little, until he couldn't. About seventh grade. About the time we tried to build a go-kart out of a lawnmower and set his garage on fire. He laughed at that, and it made him cough. And around four a.m., he said, real quiet, "Thanks for not going home." And I said, "I should've stayed the whole time." And he said, "Nah. You're here now." He died two days later. I was there. Holding his wrist.
+
+**What was underneath:** "You don't have to stay, man, go home, I'm good" sounded like a generous friend sparing a busy one, but under it was a dying young man who asked his mother every night when Marco would be back, had her pull the chair close, and watched the door for an hour after his friend left. Being the strong one his whole life, he couldn't say what Helen Burns said plainly, "Don't leave me, I like to have you near me," so he said the opposite and hoped his friend would stay anyway.
+
+*Afterward:* Lowood's teachers forbade Jane to visit her dying friend, and in Marcelino's story no rule kept him out, only a dying friend's pride and a polite "go home" that his best friend believed. People who've always been the strong one can find it nearly impossible to ask to be stayed with, even at the end. Helen's "I like to have you near me," Nurse Okonkwo's "he watches the door after you go," the squeaky chair pulled all the way to the bed and "thanks for not going home" at four in the morning show what reaching through a dying person's "I'm good" can look like, and how much one watchful stranger can change.
 
 ## Source:
 

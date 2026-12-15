@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 160: four Jane Eyre conversations about a sensible marriage, a dying friend's "go home," calling yourself a ruin and a rule at the door:
+
+- **"It makes sense, on paper it's perfect" can hide a person marrying half of herself away:** an engineer engaged to a kind, organized man who made her a funeral-logistics list when her grandfather died had stopped sharing her midnight questions about death and God, because there was nothing for them to land on.
+- **Saying the true thing kindly can free two good people from quietly disappearing:** a seventy-year-old seamstress who had "married a good idea" in 1971 recognized the face in the three-way mirror, and when the bride told her fiancé, he admitted he'd felt he was disappointing her and didn't know why.
+- **"Go home, I'm good" from someone dying can mean "please stay":** a young man with leukemia told his best friend to leave every visit, then asked his mother every night when Marco would be back and had her pull the visitor chair close.
+- **People who have always been the strong one may be unable to ask to be stayed with, even at the end:** a nurse who saw him watch the door for an hour after each visit told the friend to go back in, and at four in the morning the dying man said "thanks for not going home."
+- **"You deserve someone whole" can be a test, pushing love away before it can leave:** a lineman who lost a leg on the power lines told his wife twice a week to find someone else, because he was terrified she'd get tired of him.
+- **Naming the parts of a person that aren't broken can answer the fear under the words:** she asked "tell me what whole means," listed his terrible-pun laughter and Merle Haggard over the eggs, and a week later he took her back to the honky-tonk where they slow danced to every song.
+- **"It's policy" lets a person feel the sign is saying no instead of them:** a shelter desk worker pointed to a laminated ten p.m. intake rule at a young woman with no socks on a minus-six-degree night, and watched her sit down on the sidewalk because she had nowhere left to walk.
+- **The person at the door can unwrite a rule that leaves someone in the cold:** remembering his mother's words that a person wrote the rule and a person can unwrite it, he brought her in, took the written warning, and pushed through three staff meetings until the sign gained a new line that no one is turned away below twenty degrees.
+
 ## Run 159: four Jane Eyre conversations about not fitting your family, feeding proud hungry students, being "just the help" and taking back the truth:
 
 - **"I don't fit with my family, it's whatever" can be armor over one small, specific wish:** a quiet poet raised among deer hunters and football coaches hid in the garage every holiday because being invisible on purpose hurt less, while all he'd wanted since twelve was for his father to read one poem.
@@ -18586,7 +18597,7 @@ Her words also speak to anyone who loves someone with more power, money, or stat
 
 # Half myself
 
-**Emotional energy:** Devoted and intimate, the feeling that another person is half of your own soul.
+**Emotional energy:** Devoted and torn, a sensible offer of a life that would leave half of you behind, and the kind courage to say so.
 
 Late in Charlotte Brontë's Jane Eyre (1847), Jane's cousin St. John Rivers, a stern and devoted clergyman, asks her to marry him and travel to India as a missionary's wife. He admires her strength and her work, and he says plainly that he wants her as a helper, not as someone he loves. Jane, who still loves Mr. Rochester and believes she has lost him forever, sits by a waterfall on the moors and argues with herself:
 
@@ -18641,6 +18652,38 @@ This reflection takes the form of a conversation between two people today. One o
 **The one deciding:** Thank you for not telling me what to choose.
 
 **The friend:** It's your whole self. You're the one who gets to decide which half you can't leave behind.
+
+## Jane Eyre and Henrike, both offered a sensible life that left half of them behind:
+
+*An imagined conversation. Late in Jane Eyre, Jane's cousin St. John Rivers, a cold, handsome, ambitious clergyman, asks her to marry him and go with him to India as a missionary's wife. He doesn't love her and admits it. He says she's formed for labor, not for love, and that their marriage would be a useful partnership in God's work. Jane, who would gladly go to India as his sister and helper, knows that as his wife she'd have to bury the part of her that loves and feels. If she joins St. John, she says, she abandons half herself, and if she goes to India, she goes to an early death. Henrike Osei-Paredes is invented. She's thirty-four and works as an environmental engineer, testing water quality at a county lab. She has been engaged for a year to a man named Bradley, a financial planner who is kind, stable and organized and has never once asked her how she feels. When friends ask about the engagement, she says, "It makes sense. He's a good guy. On paper, it's perfect."*
+
+**Jane:** St. John never raised his voice. That was the terrible part. He was calm and reasonable and good. He worked for the poor. He was handsome and principled. And he looked at me the way a man looks at a useful tool. He said I was formed for labor, not for love. And every argument he made was sensible. I could find no fault in his logic. Only in my heart.
+
+**Henrike:** "It makes sense." That's what I say. My mom loves him. My friends say, "He's so stable, Henrike, you're lucky." He has a retirement plan for both of us in a color-coded spreadsheet. He's never late. He brings me soup when I'm sick, the right kind, from the place I like. And when I cry about something, which I did once, when my grandfather died, he patted my back and said, "Let's make a plan for the funeral logistics." He made a list. A good list. And I sat on his couch with the list in my lap and felt like I was crying into a filing cabinet.
+
+**Jane:** Half yourself.
+
+**Henrike:** Exactly half. The half that writes in a journal at night. The half that cried at a documentary about whales. The half that wants to sit on a porch at midnight and talk about whether God is real and what happens after we die and whether my grandfather can see us. Bradley doesn't do midnight. He goes to bed at ten-fifteen. When I tried once, asking him what he thinks happens after we die, he said, "I don't really think about that stuff," and turned off the lamp.
+
+**Jane:** St. John wanted me to bury that half. He said love was a weakness. That my feeling heart was something to be mortified, like flesh.
+
+**Henrike:** Bradley's not like that. He's not cold on purpose. He just doesn't have that half himself. So when I bring it out, there's nothing for it to land on. And I've started keeping it in. Not talking about the whale documentary. Not mentioning my grandfather. I'm getting good at being the half he can see. And I'm scared that in ten years I won't remember the other half exists.
+
+**Jane:** What made you see it?
+
+**Henrike:** The wedding dress. I went for the final fitting last month. And I stood in the three-way mirror in this beautiful dress, ivory, with the little buttons down the back. And the seamstress, she's maybe seventy, pins in her mouth, said, "You look beautiful, honey. Are you happy?" Just like that. And I opened my mouth to say "yes," and I couldn't. I just stood there in the three mirrors, three of me, and I started crying. And she took the pins out of her mouth and said, "Oh, honey. I've fit four thousand brides. I know that face."
+
+**Jane:** What face?
+
+**Henrike:** "The face of a girl marrying a good idea." That's what she said. And then she sat down on her little stool and told me she married a good idea in 1971 and spent twenty-two years lonely in a nice house. She said, "He was a good man. I was alone every night of it."
+
+**Jane:** I fled. That night, after I heard, or thought I heard, Rochester's voice calling my name across the moors. I didn't go to India. I went back to the person who knew all of me.
+
+**Henrike:** I didn't flee. I went home and sat with Bradley on the couch. And I said, "Brad, I need to tell you something true. I love how steady you are. But there's a part of me that needs somebody to sit up with me at midnight and talk about whether my grandfather can see us. And I've been hiding that part from you because I don't think you have it, and I'm scared I'll disappear." And he was quiet a long time. Then he said, "I don't think I have it either. I've been feeling like I'm disappointing you and I didn't know why." We called off the wedding two weeks later. Kindly. We both cried. He still sends me a text on my grandfather's birthday. "Thinking of you today." He made a calendar reminder. That's how he loves.
+
+**What was underneath:** "It makes sense, he's a good guy, on paper it's perfect" sounded like a happily engaged woman's sensible description, but under it was a woman crying into a funeral-logistics list, putting away her midnight questions about death and God because there was nothing for them to land on, and afraid that in ten years she'd forget that half of her existed. Like Jane refusing St. John's reasonable, loveless proposal, she saw that a good idea isn't the same as being known.
+
+*Afterward:* St. John chose to treat a woman's feeling heart as a weakness to be buried for a useful marriage, and in Henrike's story nobody was cruel, but family and friends praising a "stable" match on paper made it easy for her to keep marrying half of herself away. Choosing a partner by how sensible the arrangement looks can leave a person lonely every night in a comfortable house, as the seamstress described. Jane's "I abandon half myself," the seamstress's "I know that face," Henrike's sentence on the couch and Bradley's calendar reminder on her grandfather's birthday show that saying the true thing kindly can free two good people from a life where both were quietly disappearing.
 
 ## Source:
 
@@ -18749,7 +18792,7 @@ Source: Charlotte Brontë, Jane Eyre (1847), chapter 4, Project Gutenberg ebook 
 
 # I like to have you near me
 
-**Emotional energy:** Quiet longing, the plain wish to be near someone you care for.
+**Emotional energy:** Tender and grieving, a dying friend who wants company but tells you to go home, and the stranger who says go back in.
 
 ## The lines:
 
@@ -18822,6 +18865,38 @@ Helen's request, "I like to have you near me," may be the most basic thing a dyi
 - **"Children shouldn't be near the dying":** a person might think Jane should never have been in that crib. The reply is that Jane's presence gave Helen the closeness she asked for, and the memory of that night stayed with Jane as an act of love, not a trauma.
 - **"Faith alone is enough at the end":** someone could read Helen's calm as proof that human company doesn't matter to someone with faith. A caring answer is that Helen, with all her faith, still asked Jane not to leave, which shows a believer wanting human warmth too.
 
+## Jane Eyre and Marcelino, sitting up with a friend who said "go home":
+
+*An imagined conversation. At Lowood School, Jane's closest friend is Helen Burns, a gentle, wise, deeply religious girl a few years older than Jane, who suffers silently through the cruel teachers and is dying of consumption, the disease now called tuberculosis. One night, Jane sneaks into the room where Helen lies sick. Helen says how comfortable she is, that her last fit of coughing tired her, and she feels she could sleep. "But don't leave me, Jane," she says. "I like to have you near me." Jane promises no one will take her away. She climbs into bed with Helen, and they fall asleep together. In the morning, Helen is dead in Jane's arms. Marcelino Abiodun-Lund is invented. He's twenty-six and works as an electrician's apprentice. Last winter his best friend since second grade, Darius, was dying of leukemia in a hospital, and every time Marcelino visited, Darius told him, "You don't have to stay, man. Go home. Get some sleep. I'm good."*
+
+**Jane:** I crept through the dark corridors in my nightgown, barefoot on the cold boards, past the room where the teachers slept. They'd told me I mustn't see her, because the fever was catching. But I had to. And she was so small in that white bed, in Miss Temple's room, with the candle lit. And she was glad to see me. And she said, don't leave me. I like to have you near me.
+
+**Marcelino:** Darius said the opposite. "Go home, man. You don't have to stay." Every visit. And I'd sit there in that plastic visitor chair that squeaks every time you shift, and the machines beeping, his IV pole with the bags of the chemo stuff, and he'd say, "Seriously, Marco, you've got work at six, go home. I'm good." Thin. Bald. He'd always had this huge afro, and it was gone. "I'm good."
+
+**Jane:** And did you go?
+
+**Marcelino:** Usually. That's what kills me. I believed him. He was my best friend for twenty years, I figured he'd tell me if he needed me. And he said "I'm good," so I'd say, "Okay, see you Thursday," and fist-bump him real gentle because of the IV, and walk out to the parking garage. Usually I'd sit in my truck for a while before I could drive. But I left.
+
+**Jane:** What was under his "go home"?
+
+**Marcelino:** I found out from his mom. At the end. She told me after he passed. She said every night after I left, Darius would ask her, "Did Marco say when he'll be back?" Every night. And he'd make her move the visitor chair closer to the bed so it'd be ready. He told her, "I don't want him to see me like this. But I don't want him to go." Both. At the same time.
+
+**Jane:** Helen didn't hide it. She just said it. Don't leave me.
+
+**Marcelino:** Darius couldn't. He was the strong one. Always. In seventh grade, when my dad left, he walked me home from school every day for a month so I wouldn't have to walk into the empty apartment alone. He never once let me carry anything for him. So when he was dying, he couldn't say, "Marco, stay." It would've meant he was the one who needed carrying. So he said "go home," and hoped I'd stay anyway.
+
+**Jane:** Did you? At the end?
+
+**Marcelino:** The last week. A nurse, I'll never forget her, Nurse Okonkwo, she caught me in the hallway as I was leaving one night. And she said, "Young man. You're the friend, aren't you? Marco?" And I said yeah. And she said, "He watches the door after you go. Every night. I see him from the station. He watches it for an hour. Go back in there." And I stood in the hallway. And I went back in. And Darius looked up and said, "Bro, I told you to go home." And I said, "I know. I'm not going." And I pulled the chair right up next to the bed, all the way, the squeaky one, and sat down. And he didn't argue. He just reached out and held my wrist. His hand was so light. Like paper.
+
+**Jane:** I climbed into Helen's bed. We fell asleep with my arms around her.
+
+**Marcelino:** I didn't sleep. I stayed up all night. We talked a little, until he couldn't. About seventh grade. About the time we tried to build a go-kart out of a lawnmower and set his garage on fire. He laughed at that, and it made him cough. And around four a.m., he said, real quiet, "Thanks for not going home." And I said, "I should've stayed the whole time." And he said, "Nah. You're here now." He died two days later. I was there. Holding his wrist.
+
+**What was underneath:** "You don't have to stay, man, go home, I'm good" sounded like a generous friend sparing a busy one, but under it was a dying young man who asked his mother every night when Marco would be back, had her pull the chair close, and watched the door for an hour after his friend left. Being the strong one his whole life, he couldn't say what Helen Burns said plainly, "Don't leave me, I like to have you near me," so he said the opposite and hoped his friend would stay anyway.
+
+*Afterward:* Lowood's teachers forbade Jane to visit her dying friend, and in Marcelino's story no rule kept him out, only a dying friend's pride and a polite "go home" that his best friend believed. People who've always been the strong one can find it nearly impossible to ask to be stayed with, even at the end. Helen's "I like to have you near me," Nurse Okonkwo's "he watches the door after you go," the squeaky chair pulled all the way to the bed and "thanks for not going home" at four in the morning show what reaching through a dying person's "I'm good" can look like, and how much one watchful stranger can change.
+
 ## Source:
 
 - Charlotte Brontë, Jane Eyre (1847), chapter 9, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
@@ -18833,7 +18908,7 @@ Helen's request, "I like to have you near me," may be the most basic thing a dyi
 
 # No lightning-struck tree
 
-**Emotional energy:** Healing and devoted, love that stays when a person has been broken.
+**Emotional energy:** Healing and devoted, a person who calls himself a ruin and pushes love away, and a partner who answers the fear underneath.
 
 Near the end of Charlotte Brontë's Jane Eyre (1847), Jane finds Mr. Rochester living in a lonely, half-wild house in the woods called Ferndean. A fire destroyed his great house at Thornfield, and trying to save the people inside, he lost one hand and the sight of both eyes. He believes no one could want him now. Sitting beside her, with a tear sliding from beneath his closed eyelid, he says:
 
@@ -18857,6 +18932,38 @@ Someone could twist this scene in a couple of ways. They might read Jane's devot
 
 If you feel like a lightning-struck tree, someone may already be leaning toward you in ways you can't see, and asking a person you trust to tell you what you still give can be a starting point. If you're losing a sense or an ability and feel that no one would want you now, saying that fear out loud to one person, a support group for people with the same loss where one exists, or a chatbot to start, can let someone answer the fear directly. If you're beside someone who calls themselves a ruin, you can do what Jane did: help with what they truly need, and tell them, in their own picture if you can, exactly what still grows around them because of who they are.
 
+## Jane Eyre and Saoirse, loving someone who called himself a ruin:
+
+*An imagined conversation. At the end of Jane Eyre, Jane returns to find Mr. Rochester living alone at a remote manor called Ferndean. His great house, Thornfield, burned down. He lost one hand and was blinded trying to save people from the fire. He's bitter and ashamed of his injuries. He compares himself to the old chestnut tree in the Thornfield orchard that was struck by lightning and split, and asks what right such a ruin has to ask a young growing vine to cover its decay with freshness. Jane answers that he's no ruin and no lightning-struck tree: he is green and vigorous, and plants will grow around his roots whether he asks them or not, because they take delight in his shade. Saoirse Delgado-Mensah is invented. She's thirty-six and works as a veterinary technician. Two years ago her husband, Gerrit, a lineman for the electric company, was badly burned and lost his left leg below the knee in an accident on a power line. Since then, he often says to her, "You deserve better than this. You should find somebody who's whole."*
+
+**Jane:** He'd grown wild. His hair long and his beard rough. He sat by the fire at Ferndean with his dog Pilot at his feet, and when I walked in carrying a glass of water, he didn't know me at first. Then he reached out and caught my hand, and I saw the stump of his arm, and his blind eyes. And he wouldn't let himself hope. He said, I'm a ruin. A tree struck by lightning. Why should you stay with a ruin?
+
+**Saoirse:** "You deserve better than this. You should find somebody who's whole." He says it maybe twice a week. In bed, at night, with the lights off, when I can't see his face. Or when I'm helping him put on his prosthetic in the morning, kneeling on the bedroom carpet with the liner and the sleeve. He says it like he's being generous. Like he's setting me free. "You're thirty-six, Saoirse. You've got time. You should find somebody whole."
+
+**Jane:** Mr. Rochester said I'd find a younger man. Someone handsome and whole who could see me and hold me with two hands.
+
+**Saoirse:** That's exactly what Gerrit says. "Someone who can take you dancing." We used to go two-stepping at this honky-tonk on Friday nights. He was the best dancer in the place. Big guy, light on his feet. Now he won't go near that bar. He drove past it with me once and turned his face to the window.
+
+**Jane:** And what's under his words? When he says you deserve better?
+
+**Saoirse:** I think it took me a year to hear it. At first I'd argue. "No, I don't, I love you, stop saying that." And it'd turn into a fight. Then I realized what "you should find somebody whole" actually means. It means "Please don't leave me. I'm so scared you'll leave me that I'm trying to push you out first so it doesn't hurt as much when you go." It's the opposite of what it sounds like. It's a test. He's asking, will you still stay if I tell you to go?
+
+**Jane:** Mr. Rochester was the same. He asked me to leave so he'd know whether I'd stay. And I told him the truth. You're no ruin. You're green and vigorous. Plants will grow round your roots whether you ask them or not, because they take delight in your shade.
+
+**Saoirse:** I didn't know how to say it like that. So I tried something different. Last spring. He said it again, "you deserve somebody whole," and instead of arguing, I said, "Okay. Tell me what whole means." And he couldn't answer. And I said, "Does whole mean two legs? Because the man who sat up three nights with me when my dad died had two legs, and that's the same man who's lying here now. Does whole mean you can climb a power pole? Because I didn't marry you for the poles. I married you because you're the only person who ever laughed at my terrible puns and because you hum Merle Haggard when you're cooking eggs. You still do both. You're the wholest person I know."
+
+**Jane:** And he?
+
+**Saoirse:** He didn't say anything. He just put his face in my shoulder and cried. In the dark. A long time. And then he said, "I'm so scared you'll get tired of this." And I said, "I'm scared too. Of a lot of things. That's not one of them." And then, a week later, he did something. On a Friday night, he put on his good jeans and his boots, the left boot on the prosthetic, and he said, "Let's go to the honky-tonk." And we went. And we couldn't two-step like before, he wobbles on turns. So we slow danced. Every song. Even the fast ones. People were staring a little. He didn't care. Some old cowboy at the bar raised his beer at us.
+
+**Jane:** Mr. Rochester's sight returned partly, in one eye, in time. He saw our first son.
+
+**Saoirse:** Gerrit's working again. Not on the poles. Training new linemen in the classroom, teaching safety. He says he tells every class about the day he got hurt, and what he wishes he'd checked. He says it's the most useful he's ever been. And he hasn't said "find somebody whole" in four months. Last week he said something new. He said, "I'm glad you stayed." That's all. Four words.
+
+**What was underneath:** "You deserve better than this, find somebody who's whole" sounded like a generous husband trying to set his wife free, but under it was a man so terrified she'd leave him after his injury that he was trying to push her out first, testing whether she'd stay if he told her to go. Like Rochester calling himself a lightning-struck ruin, Gerrit needed someone to name the parts of him that weren't broken: the puns, the Merle Haggard over the eggs, the man who sat up three nights when her father died.
+
+*Afterward:* The fire at Thornfield took Rochester's sight and hand, and Gerrit's injury came on the power lines his employer sent him up, and in both stories a man who equated wholeness with his body pushed away the person who loved him rather than wait to be left. People who are disabled as adults often fear being a burden and may say "you deserve better" to test whether they'll be abandoned. Jane's "plants will grow round your roots whether you ask them or not," Saoirse asking "tell me what whole means," the slow dance to the fast songs at the honky-tonk and "I'm glad you stayed" show what it looks like to answer the fear underneath instead of arguing with the words.
+
 Source: Charlotte Brontë, Jane Eyre (1847), chapter 37, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, and in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt) in this library.
 
 
@@ -18866,7 +18973,7 @@ Source: Charlotte Brontë, Jane Eyre (1847), chapter 37, Project Gutenberg ebook
 
 # Now let me do mine
 
-**Emotional energy:** Steady and reciprocal, taking a turn to care for someone who cared for you.
+**Emotional energy:** Cold rejection turned to welcome, a door shut because of a rule, and the person who decides they are the one who can open it.
 
 ## The quote:
 
@@ -18949,6 +19056,38 @@ The novel's own resolution is a model for caring for everyone. Jane names the ha
 
 - **"Hannah did nothing wrong, she was protecting the family":** a person might defend shutting the door because her fear was understandable. A fuller answer is that the woman she shut out was dying of hunger and cold, and St. John himself said the house had a second duty, to admit her, which Hannah's fear overlooked.
 - **"Only take in strangers who seem educated":** a critic might read St. John's "peculiar case" as meaning he only helped because Jane spoke like a lady. A fuller answer is that the library holds that every person dying at a door deserves to be let in, whatever their voice or clothes, and the novel later shows Jane telling Hannah the same.
+
+## Hannah and Ignatius, who both shut the door and then saw who was outside:
+
+*An imagined conversation. In Jane Eyre, after Jane flees Thornfield with almost nothing, she wanders the moors for days, starving, sleeping in the heather, begging for bread and being refused. Finally, at night, in the rain, she knocks at the door of a farmhouse called Moor House. The old servant, Hannah, looks at her through the door and refuses to let her in, telling her to move on, that beggars like her are probably part of a gang of thieves. Jane collapses on the doorstep, saying she can but die. Then St. John Rivers, the young clergyman who lives there, arrives home and says, "Hush, Hannah! You have done your duty in excluding, now let me do mine in admitting her." He brings her in, and Hannah feeds her. Later, Hannah is ashamed and asks Jane's forgiveness. Ignatius Owusu-Henriksen is invented. He's fifty-nine and works the overnight desk at an emergency shelter, which closes its doors to new arrivals at ten p.m. Last February, at eleven-forty on a night of minus six degrees, a young woman knocked on the glass, and he pointed to the sign on the door and said, "Sorry, ma'am. We stop intake at ten. It's policy. You'll have to return tomorrow."*
+
+**Hannah:** I'd lived in that house thirty years. I knew what came knocking on wet nights. Tinkers and thieves, gangs that send a girl to the door to see if it's opened, then rush in. So when I saw her through the crack, soaked and white and ragged, I said what I'd always said. Move on. You'll get nothing here. I thought I was doing my duty. Protecting the young ladies.
+
+**Ignatius:** "It's policy." That's my line. I've said it maybe a thousand times in eleven years. It's printed on a laminated sign on the door. "No intake after 10 PM. Return at 7 AM." I point at it through the glass. "Sorry, it's policy." Very polite. And the policy has a reason. After ten, it's one staff member for sixty beds. New intakes take forty minutes of paperwork. If somebody's in crisis, you need two staff. So they made a rule. And I enforce it.
+
+**Hannah:** And that night?
+
+**Ignatius:** She was maybe twenty-two. No coat. A sweatshirt with the hood up, soaked from the sleet, a backpack. And no socks. I noticed that later. Sneakers with no socks. Minus six. I pointed at the sign. "Sorry, ma'am, we stop intake at ten. It's policy. You'll have to return tomorrow." And she didn't argue. She just put her hand flat on the glass. Like she was trying to touch the warm air inside. And she said something I couldn't hear through the door. And she turned around and sat down on the sidewalk, against the wall, right outside.
+
+**Hannah:** She sat down. That's what Miss Jane did. Sat down on my step in the rain and said she could but die.
+
+**Ignatius:** That's what scared me. She didn't walk away. She sat down. Like she had nowhere left to walk to. And I stood behind the desk telling myself, "It's policy. It's not my call. I don't make the rules." And I watched her on the security monitor, a little gray shape against the wall, not moving. Ten minutes. Fifteen. "It's policy." That sentence is so easy. It means it's not me saying no. It's the sign saying no.
+
+**Hannah:** But it was you. As it was me. Mr. St. John told me so. "You've done your duty in excluding." It was my duty, he said, and I'd done it. And then he did his.
+
+**Ignatius:** There was no St. John at my shelter at midnight. Just me. And the voice in my head. My own mother, actually. She cleaned houses. She used to say, "Iggy, a rule that leaves a child on the sidewalk in the snow is a rule a person wrote, and a person can unwrite it." And I'm standing there at twelve-oh-five, looking at that gray shape on the monitor. And I thought, I'm the person. Right now, tonight, I'm the person.
+
+**Hannah:** What did you do?
+
+**Ignatius:** I unlocked the door. Went outside in my shirtsleeves. It was so cold it hurt my teeth. And I crouched down next to her and said, "I'm sorry. I was wrong. Step inside." And she looked up, and her lips were blue. And she said, "I thought you said it's policy." And I said, "It is. I'm breaking it." I brought her in, sat her by the radiator, gave her two pairs of socks from the donation bin and a cup of hot cocoa from the packets, and a cot in the hallway because the beds were full. I didn't do the paperwork till morning.
+
+**Hannah:** I fed Miss Jane bread and milk by the kitchen fire. And later, when she was well, I told her I was sorry, that I'd judged her wrong. And she forgave me. And we were friends after that.
+
+**Ignatius:** I got a written warning from my supervisor. "Violated intake policy." I signed it. Then I went to the next staff meeting, all eight of us and the director, and I said, "The policy is going to kill someone. The night it's minus six, somebody sitting on our sidewalk at midnight can lose their feet or their life. We need an exception for cold nights." The director said, "We don't have staffing." I said, "Then put a cot by the radiator and let the overnight person do intake in the morning." It took three meetings. Now there's a rule. Below twenty degrees, nobody gets turned away, whatever time it is. The sign on the door got a new laminated line. The girl's name was Alana. She's in transitional housing now. She sent me a card at Christmas. A drawing of a radiator with a heart on it.
+
+**What was underneath:** "Sorry, ma'am, we stop intake at ten, it's policy" sounded like a polite worker following a sensible rule, but under it was a man letting a laminated sign say no for him, watching a young woman with no socks sit down on a minus-six-degree sidewalk because she had nowhere left to walk to. Like Hannah, who believed she was doing her duty by shutting the door on a starving girl, he had to see that the sign didn't say no, he did.
+
+*Afterward:* Hannah chose to shut Moor House's door on a starving woman in the rain, and the people who wrote the ten p.m. intake rule at Ignatius's shelter chose staffing convenience over a closed door on a night when sitting outside can cost a person her feet or her life, and Ignatius chose to enforce it until he saw her sit down. A rule that turns people away in deadly cold is a choice living people make every night, and the person at the door owns that choice too. St. John's "you have done your duty in excluding, now let me do mine in admitting her," Ignatius's mother's "a person can unwrite it," the two pairs of socks by the radiator, three staff meetings and the new laminated line that no one gets turned away below twenty degrees show how one desk worker turned his no into a rule that keeps the door open.
 
 ## Source:
 

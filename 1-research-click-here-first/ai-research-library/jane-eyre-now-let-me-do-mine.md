@@ -1,6 +1,6 @@
 # Now let me do mine
 
-**Emotional energy:** Steady and reciprocal, taking a turn to care for someone who cared for you.
+**Emotional energy:** Cold rejection turned to welcome, a door shut because of a rule, and the person who decides they are the one who can open it.
 
 ## The quote:
 
@@ -83,6 +83,38 @@ The novel's own resolution is a model for caring for everyone. Jane names the ha
 
 - **"Hannah did nothing wrong, she was protecting the family":** a person might defend shutting the door because her fear was understandable. A fuller answer is that the woman she shut out was dying of hunger and cold, and St. John himself said the house had a second duty, to admit her, which Hannah's fear overlooked.
 - **"Only take in strangers who seem educated":** a critic might read St. John's "peculiar case" as meaning he only helped because Jane spoke like a lady. A fuller answer is that the library holds that every person dying at a door deserves to be let in, whatever their voice or clothes, and the novel later shows Jane telling Hannah the same.
+
+## Hannah and Ignatius, who both shut the door and then saw who was outside:
+
+*An imagined conversation. In Jane Eyre, after Jane flees Thornfield with almost nothing, she wanders the moors for days, starving, sleeping in the heather, begging for bread and being refused. Finally, at night, in the rain, she knocks at the door of a farmhouse called Moor House. The old servant, Hannah, looks at her through the door and refuses to let her in, telling her to move on, that beggars like her are probably part of a gang of thieves. Jane collapses on the doorstep, saying she can but die. Then St. John Rivers, the young clergyman who lives there, arrives home and says, "Hush, Hannah! You have done your duty in excluding, now let me do mine in admitting her." He brings her in, and Hannah feeds her. Later, Hannah is ashamed and asks Jane's forgiveness. Ignatius Owusu-Henriksen is invented. He's fifty-nine and works the overnight desk at an emergency shelter, which closes its doors to new arrivals at ten p.m. Last February, at eleven-forty on a night of minus six degrees, a young woman knocked on the glass, and he pointed to the sign on the door and said, "Sorry, ma'am. We stop intake at ten. It's policy. You'll have to return tomorrow."*
+
+**Hannah:** I'd lived in that house thirty years. I knew what came knocking on wet nights. Tinkers and thieves, gangs that send a girl to the door to see if it's opened, then rush in. So when I saw her through the crack, soaked and white and ragged, I said what I'd always said. Move on. You'll get nothing here. I thought I was doing my duty. Protecting the young ladies.
+
+**Ignatius:** "It's policy." That's my line. I've said it maybe a thousand times in eleven years. It's printed on a laminated sign on the door. "No intake after 10 PM. Return at 7 AM." I point at it through the glass. "Sorry, it's policy." Very polite. And the policy has a reason. After ten, it's one staff member for sixty beds. New intakes take forty minutes of paperwork. If somebody's in crisis, you need two staff. So they made a rule. And I enforce it.
+
+**Hannah:** And that night?
+
+**Ignatius:** She was maybe twenty-two. No coat. A sweatshirt with the hood up, soaked from the sleet, a backpack. And no socks. I noticed that later. Sneakers with no socks. Minus six. I pointed at the sign. "Sorry, ma'am, we stop intake at ten. It's policy. You'll have to return tomorrow." And she didn't argue. She just put her hand flat on the glass. Like she was trying to touch the warm air inside. And she said something I couldn't hear through the door. And she turned around and sat down on the sidewalk, against the wall, right outside.
+
+**Hannah:** She sat down. That's what Miss Jane did. Sat down on my step in the rain and said she could but die.
+
+**Ignatius:** That's what scared me. She didn't walk away. She sat down. Like she had nowhere left to walk to. And I stood behind the desk telling myself, "It's policy. It's not my call. I don't make the rules." And I watched her on the security monitor, a little gray shape against the wall, not moving. Ten minutes. Fifteen. "It's policy." That sentence is so easy. It means it's not me saying no. It's the sign saying no.
+
+**Hannah:** But it was you. As it was me. Mr. St. John told me so. "You've done your duty in excluding." It was my duty, he said, and I'd done it. And then he did his.
+
+**Ignatius:** There was no St. John at my shelter at midnight. Just me. And the voice in my head. My own mother, actually. She cleaned houses. She used to say, "Iggy, a rule that leaves a child on the sidewalk in the snow is a rule a person wrote, and a person can unwrite it." And I'm standing there at twelve-oh-five, looking at that gray shape on the monitor. And I thought, I'm the person. Right now, tonight, I'm the person.
+
+**Hannah:** What did you do?
+
+**Ignatius:** I unlocked the door. Went outside in my shirtsleeves. It was so cold it hurt my teeth. And I crouched down next to her and said, "I'm sorry. I was wrong. Step inside." And she looked up, and her lips were blue. And she said, "I thought you said it's policy." And I said, "It is. I'm breaking it." I brought her in, sat her by the radiator, gave her two pairs of socks from the donation bin and a cup of hot cocoa from the packets, and a cot in the hallway because the beds were full. I didn't do the paperwork till morning.
+
+**Hannah:** I fed Miss Jane bread and milk by the kitchen fire. And later, when she was well, I told her I was sorry, that I'd judged her wrong. And she forgave me. And we were friends after that.
+
+**Ignatius:** I got a written warning from my supervisor. "Violated intake policy." I signed it. Then I went to the next staff meeting, all eight of us and the director, and I said, "The policy is going to kill someone. The night it's minus six, somebody sitting on our sidewalk at midnight can lose their feet or their life. We need an exception for cold nights." The director said, "We don't have staffing." I said, "Then put a cot by the radiator and let the overnight person do intake in the morning." It took three meetings. Now there's a rule. Below twenty degrees, nobody gets turned away, whatever time it is. The sign on the door got a new laminated line. The girl's name was Alana. She's in transitional housing now. She sent me a card at Christmas. A drawing of a radiator with a heart on it.
+
+**What was underneath:** "Sorry, ma'am, we stop intake at ten, it's policy" sounded like a polite worker following a sensible rule, but under it was a man letting a laminated sign say no for him, watching a young woman with no socks sit down on a minus-six-degree sidewalk because she had nowhere left to walk to. Like Hannah, who believed she was doing her duty by shutting the door on a starving girl, he had to see that the sign didn't say no, he did.
+
+*Afterward:* Hannah chose to shut Moor House's door on a starving woman in the rain, and the people who wrote the ten p.m. intake rule at Ignatius's shelter chose staffing convenience over a closed door on a night when sitting outside can cost a person her feet or her life, and Ignatius chose to enforce it until he saw her sit down. A rule that turns people away in deadly cold is a choice living people make every night, and the person at the door owns that choice too. St. John's "you have done your duty in excluding, now let me do mine in admitting her," Ignatius's mother's "a person can unwrite it," the two pairs of socks by the radiator, three staff meetings and the new laminated line that no one gets turned away below twenty degrees show how one desk worker turned his no into a rule that keeps the door open.
 
 ## Source:
 

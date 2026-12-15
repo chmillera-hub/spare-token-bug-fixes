@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 160: four Jane Eyre conversations about a sensible marriage, a dying friend's "go home," calling yourself a ruin and a rule at the door:
+
+- **"It makes sense, on paper it's perfect" can hide a person marrying half of herself away:** an engineer engaged to a kind, organized man who made her a funeral-logistics list when her grandfather died had stopped sharing her midnight questions about death and God, because there was nothing for them to land on.
+- **Saying the true thing kindly can free two good people from quietly disappearing:** a seventy-year-old seamstress who had "married a good idea" in 1971 recognized the face in the three-way mirror, and when the bride told her fiancé, he admitted he'd felt he was disappointing her and didn't know why.
+- **"Go home, I'm good" from someone dying can mean "please stay":** a young man with leukemia told his best friend to leave every visit, then asked his mother every night when Marco would be back and had her pull the visitor chair close.
+- **People who have always been the strong one may be unable to ask to be stayed with, even at the end:** a nurse who saw him watch the door for an hour after each visit told the friend to go back in, and at four in the morning the dying man said "thanks for not going home."
+- **"You deserve someone whole" can be a test, pushing love away before it can leave:** a lineman who lost a leg on the power lines told his wife twice a week to find someone else, because he was terrified she'd get tired of him.
+- **Naming the parts of a person that aren't broken can answer the fear under the words:** she asked "tell me what whole means," listed his terrible-pun laughter and Merle Haggard over the eggs, and a week later he took her back to the honky-tonk where they slow danced to every song.
+- **"It's policy" lets a person feel the sign is saying no instead of them:** a shelter desk worker pointed to a laminated ten p.m. intake rule at a young woman with no socks on a minus-six-degree night, and watched her sit down on the sidewalk because she had nowhere left to walk.
+- **The person at the door can unwrite a rule that leaves someone in the cold:** remembering his mother's words that a person wrote the rule and a person can unwrite it, he brought her in, took the written warning, and pushed through three staff meetings until the sign gained a new line that no one is turned away below twenty degrees.
+
 ## Run 159: four Jane Eyre conversations about not fitting your family, feeding proud hungry students, being "just the help" and taking back the truth:
 
 - **"I don't fit with my family, it's whatever" can be armor over one small, specific wish:** a quiet poet raised among deer hunters and football coaches hid in the garage every holiday because being invisible on purpose hurt less, while all he'd wanted since twelve was for his father to read one poem.

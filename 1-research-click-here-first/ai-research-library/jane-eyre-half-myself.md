@@ -1,6 +1,6 @@
 # Half myself
 
-**Emotional energy:** Devoted and intimate, the feeling that another person is half of your own soul.
+**Emotional energy:** Devoted and torn, a sensible offer of a life that would leave half of you behind, and the kind courage to say so.
 
 Late in Charlotte Brontë's Jane Eyre (1847), Jane's cousin St. John Rivers, a stern and devoted clergyman, asks her to marry him and travel to India as a missionary's wife. He admires her strength and her work, and he says plainly that he wants her as a helper, not as someone he loves. Jane, who still loves Mr. Rochester and believes she has lost him forever, sits by a waterfall on the moors and argues with herself:
 
@@ -55,6 +55,38 @@ This reflection takes the form of a conversation between two people today. One o
 **The one deciding:** Thank you for not telling me what to choose.
 
 **The friend:** It's your whole self. You're the one who gets to decide which half you can't leave behind.
+
+## Jane Eyre and Henrike, both offered a sensible life that left half of them behind:
+
+*An imagined conversation. Late in Jane Eyre, Jane's cousin St. John Rivers, a cold, handsome, ambitious clergyman, asks her to marry him and go with him to India as a missionary's wife. He doesn't love her and admits it. He says she's formed for labor, not for love, and that their marriage would be a useful partnership in God's work. Jane, who would gladly go to India as his sister and helper, knows that as his wife she'd have to bury the part of her that loves and feels. If she joins St. John, she says, she abandons half herself, and if she goes to India, she goes to an early death. Henrike Osei-Paredes is invented. She's thirty-four and works as an environmental engineer, testing water quality at a county lab. She has been engaged for a year to a man named Bradley, a financial planner who is kind, stable and organized and has never once asked her how she feels. When friends ask about the engagement, she says, "It makes sense. He's a good guy. On paper, it's perfect."*
+
+**Jane:** St. John never raised his voice. That was the terrible part. He was calm and reasonable and good. He worked for the poor. He was handsome and principled. And he looked at me the way a man looks at a useful tool. He said I was formed for labor, not for love. And every argument he made was sensible. I could find no fault in his logic. Only in my heart.
+
+**Henrike:** "It makes sense." That's what I say. My mom loves him. My friends say, "He's so stable, Henrike, you're lucky." He has a retirement plan for both of us in a color-coded spreadsheet. He's never late. He brings me soup when I'm sick, the right kind, from the place I like. And when I cry about something, which I did once, when my grandfather died, he patted my back and said, "Let's make a plan for the funeral logistics." He made a list. A good list. And I sat on his couch with the list in my lap and felt like I was crying into a filing cabinet.
+
+**Jane:** Half yourself.
+
+**Henrike:** Exactly half. The half that writes in a journal at night. The half that cried at a documentary about whales. The half that wants to sit on a porch at midnight and talk about whether God is real and what happens after we die and whether my grandfather can see us. Bradley doesn't do midnight. He goes to bed at ten-fifteen. When I tried once, asking him what he thinks happens after we die, he said, "I don't really think about that stuff," and turned off the lamp.
+
+**Jane:** St. John wanted me to bury that half. He said love was a weakness. That my feeling heart was something to be mortified, like flesh.
+
+**Henrike:** Bradley's not like that. He's not cold on purpose. He just doesn't have that half himself. So when I bring it out, there's nothing for it to land on. And I've started keeping it in. Not talking about the whale documentary. Not mentioning my grandfather. I'm getting good at being the half he can see. And I'm scared that in ten years I won't remember the other half exists.
+
+**Jane:** What made you see it?
+
+**Henrike:** The wedding dress. I went for the final fitting last month. And I stood in the three-way mirror in this beautiful dress, ivory, with the little buttons down the back. And the seamstress, she's maybe seventy, pins in her mouth, said, "You look beautiful, honey. Are you happy?" Just like that. And I opened my mouth to say "yes," and I couldn't. I just stood there in the three mirrors, three of me, and I started crying. And she took the pins out of her mouth and said, "Oh, honey. I've fit four thousand brides. I know that face."
+
+**Jane:** What face?
+
+**Henrike:** "The face of a girl marrying a good idea." That's what she said. And then she sat down on her little stool and told me she married a good idea in 1971 and spent twenty-two years lonely in a nice house. She said, "He was a good man. I was alone every night of it."
+
+**Jane:** I fled. That night, after I heard, or thought I heard, Rochester's voice calling my name across the moors. I didn't go to India. I went back to the person who knew all of me.
+
+**Henrike:** I didn't flee. I went home and sat with Bradley on the couch. And I said, "Brad, I need to tell you something true. I love how steady you are. But there's a part of me that needs somebody to sit up with me at midnight and talk about whether my grandfather can see us. And I've been hiding that part from you because I don't think you have it, and I'm scared I'll disappear." And he was quiet a long time. Then he said, "I don't think I have it either. I've been feeling like I'm disappointing you and I didn't know why." We called off the wedding two weeks later. Kindly. We both cried. He still sends me a text on my grandfather's birthday. "Thinking of you today." He made a calendar reminder. That's how he loves.
+
+**What was underneath:** "It makes sense, he's a good guy, on paper it's perfect" sounded like a happily engaged woman's sensible description, but under it was a woman crying into a funeral-logistics list, putting away her midnight questions about death and God because there was nothing for them to land on, and afraid that in ten years she'd forget that half of her existed. Like Jane refusing St. John's reasonable, loveless proposal, she saw that a good idea isn't the same as being known.
+
+*Afterward:* St. John chose to treat a woman's feeling heart as a weakness to be buried for a useful marriage, and in Henrike's story nobody was cruel, but family and friends praising a "stable" match on paper made it easy for her to keep marrying half of herself away. Choosing a partner by how sensible the arrangement looks can leave a person lonely every night in a comfortable house, as the seamstress described. Jane's "I abandon half myself," the seamstress's "I know that face," Henrike's sentence on the couch and Bradley's calendar reminder on her grandfather's birthday show that saying the true thing kindly can free two good people from a life where both were quietly disappearing.
 
 ## Source:
 

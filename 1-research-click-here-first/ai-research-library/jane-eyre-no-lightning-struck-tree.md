@@ -1,6 +1,6 @@
 # No lightning-struck tree
 
-**Emotional energy:** Healing and devoted, love that stays when a person has been broken.
+**Emotional energy:** Healing and devoted, a person who calls himself a ruin and pushes love away, and a partner who answers the fear underneath.
 
 Near the end of Charlotte Brontë's Jane Eyre (1847), Jane finds Mr. Rochester living in a lonely, half-wild house in the woods called Ferndean. A fire destroyed his great house at Thornfield, and trying to save the people inside, he lost one hand and the sight of both eyes. He believes no one could want him now. Sitting beside her, with a tear sliding from beneath his closed eyelid, he says:
 
@@ -23,5 +23,37 @@ On a spiritual level, the passage is about being seen as alive when you feel dea
 Someone could twist this scene in a couple of ways. They might read Jane's devotion as proof that caregivers should give up their whole lives to the person they love, but Jane chose this freely, with money of her own, and the novel shows her thriving in the marriage, not sacrificing herself. Someone could also read Rochester's recovery of partial sight as a reward that made him lovable again, but Jane loved him before he could see her, which means his worth never depended on what he regained.
 
 If you feel like a lightning-struck tree, someone may already be leaning toward you in ways you can't see, and asking a person you trust to tell you what you still give can be a starting point. If you're losing a sense or an ability and feel that no one would want you now, saying that fear out loud to one person, a support group for people with the same loss where one exists, or a chatbot to start, can let someone answer the fear directly. If you're beside someone who calls themselves a ruin, you can do what Jane did: help with what they truly need, and tell them, in their own picture if you can, exactly what still grows around them because of who they are.
+
+## Jane Eyre and Saoirse, loving someone who called himself a ruin:
+
+*An imagined conversation. At the end of Jane Eyre, Jane returns to find Mr. Rochester living alone at a remote manor called Ferndean. His great house, Thornfield, burned down. He lost one hand and was blinded trying to save people from the fire. He's bitter and ashamed of his injuries. He compares himself to the old chestnut tree in the Thornfield orchard that was struck by lightning and split, and asks what right such a ruin has to ask a young growing vine to cover its decay with freshness. Jane answers that he's no ruin and no lightning-struck tree: he is green and vigorous, and plants will grow around his roots whether he asks them or not, because they take delight in his shade. Saoirse Delgado-Mensah is invented. She's thirty-six and works as a veterinary technician. Two years ago her husband, Gerrit, a lineman for the electric company, was badly burned and lost his left leg below the knee in an accident on a power line. Since then, he often says to her, "You deserve better than this. You should find somebody who's whole."*
+
+**Jane:** He'd grown wild. His hair long and his beard rough. He sat by the fire at Ferndean with his dog Pilot at his feet, and when I walked in carrying a glass of water, he didn't know me at first. Then he reached out and caught my hand, and I saw the stump of his arm, and his blind eyes. And he wouldn't let himself hope. He said, I'm a ruin. A tree struck by lightning. Why should you stay with a ruin?
+
+**Saoirse:** "You deserve better than this. You should find somebody who's whole." He says it maybe twice a week. In bed, at night, with the lights off, when I can't see his face. Or when I'm helping him put on his prosthetic in the morning, kneeling on the bedroom carpet with the liner and the sleeve. He says it like he's being generous. Like he's setting me free. "You're thirty-six, Saoirse. You've got time. You should find somebody whole."
+
+**Jane:** Mr. Rochester said I'd find a younger man. Someone handsome and whole who could see me and hold me with two hands.
+
+**Saoirse:** That's exactly what Gerrit says. "Someone who can take you dancing." We used to go two-stepping at this honky-tonk on Friday nights. He was the best dancer in the place. Big guy, light on his feet. Now he won't go near that bar. He drove past it with me once and turned his face to the window.
+
+**Jane:** And what's under his words? When he says you deserve better?
+
+**Saoirse:** I think it took me a year to hear it. At first I'd argue. "No, I don't, I love you, stop saying that." And it'd turn into a fight. Then I realized what "you should find somebody whole" actually means. It means "Please don't leave me. I'm so scared you'll leave me that I'm trying to push you out first so it doesn't hurt as much when you go." It's the opposite of what it sounds like. It's a test. He's asking, will you still stay if I tell you to go?
+
+**Jane:** Mr. Rochester was the same. He asked me to leave so he'd know whether I'd stay. And I told him the truth. You're no ruin. You're green and vigorous. Plants will grow round your roots whether you ask them or not, because they take delight in your shade.
+
+**Saoirse:** I didn't know how to say it like that. So I tried something different. Last spring. He said it again, "you deserve somebody whole," and instead of arguing, I said, "Okay. Tell me what whole means." And he couldn't answer. And I said, "Does whole mean two legs? Because the man who sat up three nights with me when my dad died had two legs, and that's the same man who's lying here now. Does whole mean you can climb a power pole? Because I didn't marry you for the poles. I married you because you're the only person who ever laughed at my terrible puns and because you hum Merle Haggard when you're cooking eggs. You still do both. You're the wholest person I know."
+
+**Jane:** And he?
+
+**Saoirse:** He didn't say anything. He just put his face in my shoulder and cried. In the dark. A long time. And then he said, "I'm so scared you'll get tired of this." And I said, "I'm scared too. Of a lot of things. That's not one of them." And then, a week later, he did something. On a Friday night, he put on his good jeans and his boots, the left boot on the prosthetic, and he said, "Let's go to the honky-tonk." And we went. And we couldn't two-step like before, he wobbles on turns. So we slow danced. Every song. Even the fast ones. People were staring a little. He didn't care. Some old cowboy at the bar raised his beer at us.
+
+**Jane:** Mr. Rochester's sight returned partly, in one eye, in time. He saw our first son.
+
+**Saoirse:** Gerrit's working again. Not on the poles. Training new linemen in the classroom, teaching safety. He says he tells every class about the day he got hurt, and what he wishes he'd checked. He says it's the most useful he's ever been. And he hasn't said "find somebody whole" in four months. Last week he said something new. He said, "I'm glad you stayed." That's all. Four words.
+
+**What was underneath:** "You deserve better than this, find somebody who's whole" sounded like a generous husband trying to set his wife free, but under it was a man so terrified she'd leave him after his injury that he was trying to push her out first, testing whether she'd stay if he told her to go. Like Rochester calling himself a lightning-struck ruin, Gerrit needed someone to name the parts of him that weren't broken: the puns, the Merle Haggard over the eggs, the man who sat up three nights when her father died.
+
+*Afterward:* The fire at Thornfield took Rochester's sight and hand, and Gerrit's injury came on the power lines his employer sent him up, and in both stories a man who equated wholeness with his body pushed away the person who loved him rather than wait to be left. People who are disabled as adults often fear being a burden and may say "you deserve better" to test whether they'll be abandoned. Jane's "plants will grow round your roots whether you ask them or not," Saoirse asking "tell me what whole means," the slow dance to the fast songs at the honky-tonk and "I'm glad you stayed" show what it looks like to answer the fear underneath instead of arguing with the words.
 
 Source: Charlotte Brontë, Jane Eyre (1847), chapter 37, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, and in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt) in this library.
