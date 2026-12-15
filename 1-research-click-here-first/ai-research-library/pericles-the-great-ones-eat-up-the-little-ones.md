@@ -26,7 +26,7 @@ This page is an essay on that shore, because in one short scene, three poor fish
 
 The fisherman's whale is one of the plainest descriptions of greed in Shakespeare. The rich miser "plays and tumbles," enjoying himself, while "driving the poor fry," the small fish, ahead of him, and then swallows them all at once. And on land, there are whales who "never leave gaping till they swallowed the whole parish, church, steeple, bells and all." The image reports a feeling poor people know well: watching the powerful swallow everything around them, even the church and its bells, the things meant to belong to everyone.
 
-This isn't a philosopher speaking. It's a working fisherman, cold and wet after a storm, mending his nets. His analysis comes from experience. He's watched the whales.
+This isn't a philosopher speaking. It's a working fisherman, cold and wet after a storm, mending his nets. His analysis grows from experience. He's watched the whales.
 
 Then a stranger walks out of the sea. A man who, he will turn out to be, is a prince, but right now has forgotten everything he was. "What I have been I have forgot to know; but what I am, want teaches me to think on." Want, need, has stripped him down to the truth: he's a cold man who barely has enough warmth left in him to ask for help. And he asks for so little: if you won't help me, at least bury me when I'm dead, "for that I am a man."
 
@@ -63,5 +63,23 @@ The fisherman names them himself: "rich misers," "whales" on land who swallow "c
 ## For anyone washed up cold with nothing:
 
 If you're cold and have nothing, shelters, warming centers, and meal programs are places to start, and 211 can list them, though the operator might say there's no room. If that happens, a hospital emergency room is warm and staffed all night, and saying plainly "I'm cold, I have nothing, and I need help" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket or a referral, can help. And sometimes, like Pericles, asking the people nearest you, plainly, is how help arrives.
+
+## Geppetto in the belly of the Dogfish, and a corner bookstore's last year:
+
+In The Adventures of Pinocchio, old Geppetto rows out to sea searching for his runaway wooden son and is swallowed whole, boat and all, by an enormous Dogfish, a sea monster so large that it swallows whole ships. Inside its belly, Geppetto lives for two years by candlelight on the supplies from a swallowed cargo ship, until Pinocchio, swallowed in turn, finds him and leads him out through the sleeping monster's mouth.
+
+Shakespeare's fishermen in Pericles had seen that monster on land. Shipwrecked Pericles, half-frozen on a beach, overhears three poor fishermen mending their nets. The youngest marvels at how fish live in the sea. The master answers: *Why, as men do a-land: the great ones eat up the little ones.* He compares rich misers to a whale that plays and tumbles, driving the poor fry before it, and at last devours them all at a mouthful. Such whales, he says, he's heard of on land, who never leave gaping till they've swallowed the whole parish, church, steeple, bells and all.
+
+Today the whales often have screens for mouths. A few enormous online stores and delivery apps have swallowed thousands of small shops, and a few platforms buy up their smaller rivals before those rivals can grow. Many small business owners describe watching their customers drift to a phone screen, one convenience at a time, until the doors close.
+
+**Geppetto answers the fishermen (imagined).** In the story, he's a poor, kind, white-haired woodcarver with a yellow wig, who sold his coat to buy his son a schoolbook and went to sea to find him.
+
+"Friends, I've lived in the belly of the great one. It's dark in there, and full of the wrecks of other boats. The monster didn't even notice it swallowed me; it was asleep half the time. That's the worst of it. The great fish don't hate the little ones. They just open their mouths. What got me out was my son finding me and the two of us swimming for the light together. Little fish have to find each other in the dark."
+
+**An original character answers the fishermen.** Meet Harold Nakamura-Okeke, sixty-eight, who ran a corner bookstore in a mid-sized city for thirty-one years. In its last year, he watched regular customers walk in, browse a book for half an hour, photograph the cover on their phones, and leave to order it online for four dollars less. He closed the store. A year later, three of those customers started a reading group that meets in his living room every month.
+
+"'The great ones eat up the little ones.' I never blamed my customers. They were tight on money too. The giant online store didn't walk in and set fire to my shop. It just made it four dollars easier not to walk in. That's how whales eat: one convenient mouthful at a time. Funny thing is, the reading group in my living room is the part of the store that mattered most all along: people sitting together arguing about a book. You can't order that."
+
+The fisherman's joke is one of Shakespeare's sharpest pieces of economics: the rich don't need malice to devour the poor, only appetite and size. The library's reading is that today's whales are often run by people who never see the little shops they swallow, and that the little fish survive the way Geppetto and Pinocchio did: by finding each other, in living rooms and church basements and reading circles, and swimming toward the light together.
 
 Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 2, Scene 1, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](source-texts/pericles.txt).

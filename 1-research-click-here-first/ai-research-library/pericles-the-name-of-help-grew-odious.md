@@ -56,7 +56,7 @@ Pericles: compassion for a starving city he heard about from far away, and perha
 
 ## What happens later, and why it matters:
 
-Cleon and Dionyza swear eternal gratitude. Years later, Pericles leaves his infant daughter Marina in their care. When she grows up more beautiful and gifted than their own daughter, Dionyza, in jealousy, plots to have her killed, and Cleon goes along with the lie. The city saved by Pericles's grain betrays his child. When the truth comes out, the people of Tarsus rise against them.
+Cleon and Dionyza swear eternal gratitude. Years later, Pericles leaves his infant daughter Marina in their care. When she grows up more beautiful and gifted than their own daughter, Dionyza, in jealousy, plots to have her killed, and Cleon goes along with the lie. The city saved by Pericles's grain betrays his child. When the truth surfaces, the people of Tarsus rise against them.
 
 That later betrayal doesn't cancel the gift of grain. It shows that gratitude has to be kept alive, and that pride and envy, the same sickness that made "help" an odious word, can return.
 
@@ -83,5 +83,23 @@ The rich of Tarsus, Cleon among them as its governor, who let poverty be scorned
 ## For anyone ashamed to ask for help:
 
 If you need food or shelter and feel ashamed to ask, you can say it plainly anyway: "I need help. I don't have enough to eat." Food banks, meal programs, community fridges, and 211 can point to food, and asking is not a failure. If you have more than you need, offering help openly, without shame or conditions, helps make "help" a word people can say again.
+
+## Oliver's bowl, and a fundraiser that reached fourteen dollars:
+
+In Oliver Twist, a starving orphan in a workhouse walks up to the master with his bowl and spoon and says, "Please, sir, I want some more." The master hits him with the ladle, and the board of gentlemen who run the workhouse declare the boy will be hanged someday. Asking for more food is treated as a crime. Dickens wrote the scene to make readers ashamed, not of the boy who asked, but of a society that made asking shameful.
+
+Cleon, governor of the city of Tarsus in Pericles, describes a city that once didn't need to ask. Tarsus was so rich, he says, that riches lay strewn in the streets; tables were piled with food more for show than for eating; the citizens wore their pride high. Now famine has struck. Mothers who once couldn't find enough dainty dishes for their children would eat the little ones they loved. And Cleon says something heartbreaking: those palates which, not two summers ago, needed inventions to delight the taste, would now be glad of bread and beg for it. Pride in plenty had made *the name of help grew odious* to repeat.
+
+Today, many people facing hunger or medical bills turn to online crowdfunding pages to ask strangers for help, posting their diagnoses, their eviction notices, their children's photographs, and waiting. Some pages go viral and raise far more than needed. Many raise almost nothing, and their owners feel the shame of asking in public with no one answering.
+
+**Oliver Twist answers Cleon (imagined).** In the novel, Oliver is a small, pale, gentle boy born in a workhouse, who asked for more food once and was treated as a criminal for it the rest of his childhood.
+
+"Sir, I asked for more once, and they hit me with a ladle and called me wicked. I learned what your Tarsus learned: that asking is the most dangerous thing a hungry person can do. But I'll tell you something. It wasn't my asking that was shameful. It was the gentlemen at the long table, eating their own big dinners, who called it shameful. If your city's people had made asking easy when they were rich, they'd have known how to ask when they were poor."
+
+**An original character answers Cleon.** Meet Tanisha Ofori-Lindqvist, thirty-nine, a hair stylist whose husband was diagnosed with a rare cancer. When their insurance denied a treatment, a friend talked her into starting an online fundraising page. She wrote and rewrote the description for two days, embarrassed by every word. After three weeks, the page had raised fourteen dollars, from two people. Then a woman from her church read the page aloud at a Sunday service, and a whole congregation, most of whom had never been on the internet page, brought casseroles, envelopes of cash and rides to the hospital for six months.
+
+"Writing that page was the most humiliated I've ever felt, and then watching it sit at fourteen dollars was worse. Cleon says 'the name of help grew odious.' That's how it feels: like asking is something dirty. What changed it wasn't the internet. It was one woman standing up in a room of people who knew us and reading our story out loud. The screen made asking lonely. The room made it human."
+
+Cleon's line describes a city that taught itself to despise asking while it was rich, and found itself unable to ask when famine came. The library hears it in every crowdfunding page that sits unanswered, and in every person too ashamed to ask at all. The answer the library keeps returning to is to make asking ordinary and answering ordinary, in rooms where people know each other's names, long before any famine arrives.
 
 Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 1, Scene 4, with references to Act 4, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](source-texts/pericles.txt).

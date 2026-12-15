@@ -22,7 +22,7 @@ He pushes her away. She thinks about giving up, and then says to herself:
 > But there is something glows upon my cheek,
 > And whispers in mine ear 'Go not till he speak.'
 
-She stays. He looks at her. She reminds him of his lost wife. He begins to ask questions, slowly. And piece by piece, the truth comes out, until Pericles, flooded with joy, calls her:
+She stays. He looks at her. She reminds him of his lost wife. He begins to ask questions, slowly. And piece by piece, the truth surfaces, until Pericles, flooded with joy, calls her:
 
 > PERICLES. Thou that beget'st him that did thee beget;
 > Thou that wast born at sea, buried at Tarsus,
@@ -50,7 +50,7 @@ Marina: nervousness, at being sent to an unknown silent king. Hurt, when he push
 
 ## How it lives today:
 
-Many people fall into a grief or depression so deep that they stop talking, stop eating well, stop caring for themselves. People around them try for a while and then give up, sometimes after being pushed away. Marina's "go not till he speak" names what such a person often needs: someone who stays through the pushing away, offers truthful company in grief rather than forced cheer, and keeps showing up until a word comes back. Sometimes the person who can reach them is the one who has suffered too.
+Many people fall into a grief or depression so deep that they stop talking, stop eating well, stop caring for themselves. People around them try for a while and then give up, sometimes after being pushed away. Marina's "go not till he speak" names what such a person often needs: someone who stays through the pushing away, offers truthful company in grief rather than forced cheer, and keeps showing up until a word drifts back. Sometimes the person who can reach them is the one who has suffered too.
 
 ## Spiritually:
 
@@ -71,5 +71,23 @@ Cleon and Dionyza, the friends in Tarsus who were trusted with a child and plott
 ## For anyone shut down by grief, or sitting beside someone who is:
 
 If grief has shut you down so far that you've stopped talking or eating, you can try to say even one sentence to someone: "I can't function since I lost them." A friend, a chatbot, or a warmline can hear that. If someone you love has gone silent in grief, staying close, offering your own truthful company, and not giving up after being pushed away might be what reaches them. If someone has stopped eating or drinking for days, a doctor or hospital can help with the body's needs; a hospital visit can involve being kept for observation, so asking at the start what will happen can help the person decide. If grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## The Lady of Shalott's mirror, and a mother outside a bedroom door:
+
+In an English poem first published in 1832, the Lady of Shalott lives alone in a tower on an island in a river near Camelot. A curse forbids her to look directly out the window, so she weaves day and night, watching the world go by only as reflections in a mirror: market girls, knights riding two by two, funerals, newlyweds. She says she is half sick of shadows. When the bright knight Lancelot rides past singing, she turns to look at the real world, the mirror cracks from side to side, and she floats down the river toward Camelot, singing, until she dies.
+
+Today many people live much of their lives through glowing glass. In Japan there's a word, hikikomori, for people, often young men, who withdraw into their bedrooms for months or years, seeing the world mostly through screens. Similar withdrawal shows up in many countries now: people who work, shop, game and socialize online and may not leave the house for weeks.
+
+Pericles, Prince of Tyre, withdraws without any screen at all. Believing his wife and daughter both dead, he sits on his ship in sackcloth, hair and beard uncut, and for three months has spoken to no one and eaten only enough to keep his grief alive. Then a young woman is brought aboard, Marina, a girl known in the town for her singing and her kindness, who doesn't know he's her father. She sings to him, then speaks: she has suffered too, she says, perhaps as much as he. He pushes her away. She doesn't leave. Slowly, word by word, their stories meet, and he realizes she is his daughter.
+
+**The Lady of Shalott answers Pericles (imagined).** In the poem, she's a pale weaver in a gray tower, who knows the whole world only by its reflection, and finally chooses one look at the real thing even though it costs everything.
+
+"My lord, I watched the world through a mirror for years, and I wove beautiful tapestries of things I never touched. I was half sick of shadows. You've sat on your ship three months looking at nothing at all. When I finally turned from the glass, it was a living voice that made me turn, a knight singing on the road. Your daughter sang to you too. Turn toward the singing. Shadows can't hold your hand."
+
+**An original character answers Marina.** Meet Keiko Tanaka-Holloway, fifty-four, whose son withdrew into his bedroom at nineteen after failing out of college and spent nearly three years there, gaming through the night, eating meals she left outside his door, speaking to her through the wall in single words. For a full year, Keiko sat on the floor outside his door every evening for an hour and talked to him about nothing: the weather, the neighbor's dog, a recipe she'd tried. She never asked him to come out.
+
+"Marina doesn't drag her father out of his grief. She sits down near it and sings, and then she tells her own story. That's what I did, without knowing it. One night, after almost a year, my son opened the door and sat down on the floor across from me. He didn't say anything for twenty minutes. Then he asked how the neighbor's dog was doing. He's working at a bike shop now. I still don't fully know what was wrong. I just know the door opened because someone kept sitting outside it."
+
+Pericles's three months of silence and the long withdrawals of today share a shape: a person so wounded they retreat behind a wall, a curtain or a glowing screen. The library's reading is that pulling them out by force rarely works. What reaches them, in this play and in Keiko's hallway, is a voice that keeps returning, sits close, asks for nothing, and tells its own story until the other person can't help answering.
 
 Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 5, Scene 1, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](source-texts/pericles.txt).

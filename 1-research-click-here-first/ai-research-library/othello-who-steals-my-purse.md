@@ -12,11 +12,11 @@ Othello, in Shakespeare's play (about 1603), is a Black general, a Moor, command
 
 He says this while he is stealing Desdemona's good name, and Cassio's, and soon Othello's. Within a few scenes, Othello, consumed by jealousy, kills his innocent wife. When he learns the truth, he kills himself.
 
-This page is an essay on Iago's speech, because the most eloquent defense of a person's good name in Shakespeare comes from the man destroying three of them, and because the way he does it is still the way reputations are destroyed today.
+This page is an essay on Iago's speech, because the most eloquent defense of a person's good name in Shakespeare is spoken by the man destroying three of them, and because the way he does it is still the way reputations are destroyed today.
 
 ---
 
-The speech itself is true. Money comes and goes. It was mine, now it's yours, it's passed through thousands of hands. But a person's good name, how others see them, whether they're trusted, is "the immediate jewel of their souls." Steal it, and you gain nothing, and the person is left "poor indeed."
+The speech itself is true. Money arrives and leaves. It was mine, now it's yours, it's passed through thousands of hands. But a person's good name, how others see them, whether they're trusted, is "the immediate jewel of their souls." Steal it, and you gain nothing, and the person is left "poor indeed."
 
 That's especially true for people without wealth or power, for whom reputation is all the security they have. A poor worker with a good name can find a job, a room to rent, a neighbor to help. A poor worker whose name has been ruined, by a rumor, an accusation, a label, may lose all three. Good name is a kind of shelter.
 
@@ -63,5 +63,23 @@ Iago, the trusted ensign everyone praised for his truthfulness, stole three good
 ## For anyone whose good name has been stolen:
 
 If someone has spread rumors that damaged your reputation, you can say plainly to the people who matter to you, "I've heard something is being said about me. I'd like to tell you what actually happened." A friend, a chatbot, or a warmline can help you find the words. If a rumor is costing you your job or housing, a legal aid office can sometimes explain your options, though legal steps can be slow and costly, so asking about free help first can protect you.
+
+## Jean Valjean's yellow passport, and a clip that went around the world:
+
+When Jean Valjean walks out of nineteen years in the galleys in Les Misérables, the law gives him a yellow passport, an identity paper that marks him as a former convict. Every innkeeper in the town of Digne learns who he is and turns him away, though he has money to pay. He tries to sleep in a dog kennel and the dog drives him out. The paper follows him everywhere, and the paper is all anyone sees.
+
+Iago, the most poisonous schemer in Shakespeare, knows the power of a name better than anyone. Pretending to be reluctant to speak ill of anyone, he tells Othello: *Good name in man and woman, dear my lord, is the immediate jewel of their souls. Who steals my purse steals trash... but he that filches from me my good name robs me of that which not enriches him and makes me poor indeed.* He says this while doing exactly that, stealing Desdemona's good name with hints and invented evidence until her husband kills her.
+
+Today the yellow passport has gone digital. A search engine shows an old arrest record or an old news story at the top of a person's name for decades. A thirty-second clip, cut from its context, can travel to millions of screens in a day, and strangers decide who someone is from a single worst moment.
+
+**Jean Valjean answers Iago (imagined).** In the novel, Valjean is a former convict of great strength who spent the rest of his life secretly doing good under a new name, always afraid his yellow passport past would catch up with him.
+
+"You call a good name the jewel of the soul, and you steal names for sport. I lost mine to a paper the law handed me at the prison gate. Every door read it before it read my face. The bishop was the only man in that town who didn't ask to see it. He set a place for me at his table and called me 'Monsieur.' That's how a name is given back: one person treats you as more than the worst thing written about you."
+
+**An original character answers Othello.** Meet Rosalind Achterberg-Nkemelu, thirty-four, a preschool teacher who, five years ago, was filmed losing her temper at a gas station attendant on the worst day of her life, the day her mother was diagnosed with cancer. A stranger posted the clip. It was viewed eleven million times. She was fired, received hundreds of threats, and had to move.
+
+"Iago's whole trick is the same one the internet plays: here's one moment, now decide who she is. Nobody who watched that clip knew my mom had just been told she had six months. Othello never asked Desdemona a single question; he just believed the handkerchief. Eleven million people never asked me. The one person who helped was a director at a new school who interviewed me, Googled me in front of me, and said, 'Okay. Tell me about that day.' I cried in her office. She hired me."
+
+Iago's speech is the most hypocritical in Shakespeare: he praises the very jewel he's stealing. The library hears in it a warning for an age of screenshots and viral clips: a person's name can be stolen in an afternoon by strangers who never ask a question, and the only cure is the bishop's and the school director's: look past the paper, and ask the person to tell you who they are.
 
 Source: William Shakespeare, Othello (about 1603), Act 3, Scene 3, and Act 5, Scene 2, Project Gutenberg ebook 1531 at https://www.gutenberg.org/ebooks/1531, with a local copy in [the source texts folder](source-texts/othello.txt).
