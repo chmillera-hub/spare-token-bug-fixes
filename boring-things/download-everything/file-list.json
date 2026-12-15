@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3185,
- "total_bytes": 410686302,
+ "file_count": 3192,
+ "total_bytes": 411416951,
  "files": [
   {
    "path": ".gitignore",
@@ -1450,7 +1450,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 89054,
+   "bytes": 90689,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1855,7 +1855,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 40050,
+   "bytes": 40549,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2159,6 +2159,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/please-sir-i-want-some-more.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/pollyanna-if-ye-has-a-home-ye-has-folks.md",
+   "title": "If ye has a home, ye has folks",
+   "bytes": 7245,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pollyanna-if-ye-has-a-home-ye-has-folks.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pollyanna-if-ye-has-a-home-ye-has-folks.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md",
+   "title": "Rather see Jimmy Bean grow than just a report",
+   "bytes": 8532,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/pollyanna-well-why-should-she.md",
+   "title": "Well, why should she?",
+   "bytes": 6890,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pollyanna-well-why-should-she.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pollyanna-well-why-should-she.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/posting-a-comment-safely.md",
    "title": "Posting a comment safely when online strangers feel frightening",
    "bytes": 10604,
@@ -2332,7 +2359,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 15470,
+   "bytes": 15758,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2753,6 +2780,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/persuasion.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/pollyanna.txt",
+   "title": "pollyanna.txt",
+   "bytes": 329342,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/pollyanna.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pollyanna.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt",
    "title": "romeo-and-juliet.txt",
    "bytes": 144669,
@@ -2823,6 +2859,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-people-of-the-abyss.txt",
+   "title": "the-people-of-the-abyss.txt",
+   "bytes": 358474,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-people-of-the-abyss.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-people-of-the-abyss.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt",
@@ -3138,6 +3183,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-carrying-the-banner.md",
+   "title": "Carrying the banner",
+   "bytes": 8359,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-carrying-the-banner.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-carrying-the-banner.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-o-dear-soft-people.md",
+   "title": "O dear, soft people",
+   "bytes": 9385,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-o-dear-soft-people.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-o-dear-soft-people.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md",
