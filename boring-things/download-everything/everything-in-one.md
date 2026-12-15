@@ -2719,6 +2719,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Five cents a spot](how-the-other-half-lives-five-cents-a-spot.md): an imagined postcard home from a lodger in Jacob Riis's How the Other Half Lives, read against the room where twelve people slept on a floor under thirteen feet across and the midnight count that drove a hundred and fifty lodgers out.
+- [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine.
+- [No money to buy a candle](andersens-fairy-tales-no-money-to-buy-a-candle.md): two report cards for Andersen's little Tuk, who minded his sister, read until the light ran out, and carried an old washerwoman's water instead of studying.
+- [You always make it all right](little-lord-fauntleroy-you-always-make-it-all-right.md): classified ads for the leaking cottages of Earl's Court in Little Lord Fauntleroy, which the Earl knew about all along and mended only because his grandson trusted him.
 - [A sort of warm, supported feeling](the-secret-garden-a-sort-of-warm-supported-feeling.md): a time-lapse of The Secret Garden from winter to late summer, ending when Susan Sowerby walks the garden between two lonely children and tells Colin his father must return home.
 - [So very, very lonely](andersens-fairy-tales-so-very-very-lonely.md): Andersen's "The Old House" retold as a picture book, one caption per page, about a little boy who sends his tin soldier across the street to a lonely old man everyone else avoided.
 - [What a pretty home ours is](silas-marner-what-a-pretty-home-ours-is.md): the toast Dolly Winthrop might have given at Eppie's wedding in Silas Marner, as the village that once avoided the lonely weaver gathers to wish him joy.

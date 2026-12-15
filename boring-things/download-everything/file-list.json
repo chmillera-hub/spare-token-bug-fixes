@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3250,
- "total_bytes": 413411739,
+ "file_count": 3254,
+ "total_bytes": 413440926,
  "files": [
   {
    "path": ".gitignore",
@@ -366,6 +366,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-so-very-very-lonely.md",
+   "title": "So very, very lonely",
+   "bytes": 7169,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-so-very-very-lonely.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-so-very-very-lonely.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-little-match-girl.md",
@@ -1621,7 +1630,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 106569,
+   "bytes": 107641,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1907,6 +1916,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-no-cause-no-cause.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-lear-nothing-will-come-of-nothing.md",
+   "title": "Nothing will come of nothing",
+   "bytes": 6837,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-lear-nothing-will-come-of-nothing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-nothing-will-come-of-nothing.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-lear-poor-naked-wretches.md",
    "title": "Poor naked wretches",
    "bytes": 7773,
@@ -2143,7 +2161,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 46519,
+   "bytes": 46945,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2715,6 +2733,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-the-lots-declared.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-the-lots-declared.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/silas-marner-what-a-pretty-home-ours-is.md",
+   "title": "What a pretty home ours is",
+   "bytes": 6396,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-what-a-pretty-home-ours-is.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-what-a-pretty-home-ours-is.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
@@ -3669,6 +3696,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-secret-garden-a-sort-of-warm-supported-feeling.md",
+   "title": "A sort of warm, supported feeling",
+   "bytes": 7287,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-a-sort-of-warm-supported-feeling.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-a-sort-of-warm-supported-feeling.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-as-well-as-dickons.md",
