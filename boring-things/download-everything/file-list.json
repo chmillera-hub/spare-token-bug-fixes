@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3180,
- "total_bytes": 408736920,
+ "file_count": 3185,
+ "total_bytes": 410686302,
  "files": [
   {
    "path": ".gitignore",
@@ -1450,7 +1450,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 87572,
+   "bytes": 89054,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1790,6 +1790,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-dorrit-the-child-of-the-marshalsea.md",
+   "title": "The Child of the Marshalsea",
+   "bytes": 7762,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-dorrit-the-child-of-the-marshalsea.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-dorrit-the-child-of-the-marshalsea.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-lord-fauntleroy-they-werent-beggars.md",
    "title": "They weren't beggars",
    "bytes": 7051,
@@ -1846,7 +1855,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 39600,
+   "bytes": 40050,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2323,7 +2332,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 14973,
+   "bytes": 15470,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2616,6 +2625,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/little-dorrit.txt",
+   "title": "little-dorrit.txt",
+   "bytes": 1916870,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/little-dorrit.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-dorrit.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/little-lord-fauntleroy.txt",
@@ -3023,6 +3041,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-creatures-emotional-family-after-the-cottage.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-four-million-the-cop-and-the-anthem.md",
+   "title": "Three months on the Island",
+   "bytes": 8198,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-four-million-the-cop-and-the-anthem.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-four-million-the-cop-and-the-anthem.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-four-million-the-gift-of-the-magi.md",
    "title": "Nobody could ever count my love for you",
    "bytes": 6499,
@@ -3030,6 +3057,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-four-million-the-gift-of-the-magi.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-four-million-the-gift-of-the-magi.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-the-devoted-friend.md",
+   "title": "When people are in trouble they should be left alone",
+   "bytes": 7625,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-the-devoted-friend.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-the-devoted-friend.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-the-selfish-giant.md",
+   "title": "It is your garden now, little children",
+   "bytes": 6498,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-the-selfish-giant.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-the-selfish-giant.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md",
