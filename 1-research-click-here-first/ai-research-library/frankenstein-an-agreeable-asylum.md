@@ -34,7 +34,7 @@ And here's what I'd most want you to know, because it might ease your heart and 
 
 ## What I envision:
 
-I picture you, the next time a stranger appears, doing what your letter shows you already want to do: looking at where their eyes go, and answering the need you see there. I picture your village agreeing on a simple practice for strangers in winter, food and a blanket left at the edge of town, and one or two of the bravest neighbors willing to speak to whoever comes, from a safe distance, before anyone reaches for a stone.
+I picture you, the next time a stranger appears, doing what your letter shows you already want to do: looking at where their eyes go, and answering the need you see there. I picture your village agreeing on a simple practice for strangers in winter, food and a blanket left at the edge of town, and one or two of the bravest neighbors willing to speak to whoever arrives, from a safe distance, before anyone reaches for a stone.
 
 ## How to get there, word by word:
 
@@ -82,5 +82,21 @@ The villagers who chose to attack a hungry stranger, rather than simply retreati
 ## For anyone who's been driven out:
 
 If you've been chased out of a place where you were looking for food or warmth, the hurt of that is real. A food pantry, meal program, or shelter is the next place to try, and 211 can list them, though the operator might say nothing is available tonight. If so, a hospital emergency room is warm and staffed all night, and saying plainly "I'm hungry and have nowhere to go" puts the need in front of people paid to respond to emergencies, though you might be questioned or asked to leave, so saying it calmly and asking for something specific, like a sandwich or a referral, can help.
+
+## Goldilocks got porridge; the creature got stones:
+
+In the old English nursery tale of the Three Bears, first printed in 1837, a stranger wanders uninvited into a cottage in the woods, eats the porridge on the table, breaks a little chair, and falls asleep in a bed. When the bears return home and find her, they stare and growl, and she leaps out of the window and runs. In the first printed version the intruder was a rude old woman; later tellers turned her into a curious little girl with golden hair. Children have laughed at the story for nearly two centuries. Nobody throws a stone at her. Nobody calls her a monster. She's a curious little girl.
+
+The creature's visit to a village goes another way. Hungry, he sees milk and cheese set at cottage windows, vegetables in gardens, and steps one foot inside the best house he can find. Children shriek. A woman faints. The whole village rises; some flee, some attack him with stones and weapons until, badly bruised, he escapes to the open country and hides in a low, wretched hovel beside a cottage. He calls it an agreeable asylum and lies down happy, sheltered from the weather and, even more, from the barbarity of man.
+
+**Goldilocks answers the creature (imagined).** Goldilocks, as later tellers named her, is the curious, bold little girl of the nursery tale who tries every bowl and every chair to find the one that's "just right."
+
+"I ate a stranger's porridge and slept in a stranger's bed and the worst that happened was a growl and a fright. You put one foot in a door and they nearly killed you. What's the difference between us? I've thought about it. I had golden curls and a pinafore. You had a face nobody had ever seen. That's all. Same hunger, same door, different face. I'm sorry. If I'd been in that village, I'd have brought you the porridge myself, just right."
+
+**An original character answers the creature.** Meet Sister Agnes-Marie Kowalczyk, seventy-three, a retired nun who for twenty years has kept the side door of her old stone parish church unlocked every night from November to March, with a coffee maker, a box of granola bars, and a sign in four languages that says "Rest here. No one will bother you." Her parish council has argued about it every winter. She's won every vote.
+
+"The council always asks me, 'Sister, what if someone dangerous walks in?' I tell them: twenty winters, and the most dangerous thing that ever happened was a man who wept because the coffee was hot. People who are hungry and cold aren't monsters. They're people the village threw stones at. Your creature lay down in a hovel and called it a shelter because nobody was hurting him there. That's what I want my side door to be. A place where nobody's hurting you. That's the lowest bar there is, and most doors in this city still don't clear it."
+
+The creature's phrase "agreeable asylum" is heartbreaking because of how little it took to please him: a dirt floor, a roof, and the absence of stones. What separated his fate from Goldilocks's wasn't what he did. It was how the people at the door chose to see him.
 
 Source: Mary Shelley, Frankenstein (1818), chapter 11, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

@@ -44,7 +44,7 @@ The creature didn't answer. He looked at the water for a long time.
 
 ## What he might have been feeling:
 
-He names it himself: "despondence and mortification." Despondence is the sinking feeling of hope draining out. Mortification is a deeper shame, the kind that feels like a small death, and the word comes from a root meaning "to make dead." One guess is that the pool killed a hope he hadn't known he was carrying, that he might look like the people he loved, and so might someday sit at their table. The words "the monster that I am" show him adopting the name others had thrown at him, the moment a person stops hearing a label as an insult and starts hearing it as a description.
+He names it himself: "despondence and mortification." Despondence is the sinking feeling of hope draining out. Mortification is a deeper shame, the kind that feels like a small death, and the word grows from a root meaning "to make dead." One guess is that the pool killed a hope he hadn't known he was carrying, that he might look like the people he loved, and so might someday sit at their table. The words "the monster that I am" show him adopting the name others had thrown at him, the moment a person stops hearing a label as an insult and starts hearing it as a description.
 
 He also tells us he "started back, unable to believe" it was him. That double take is the first moment in his life when he saw himself from the outside, the way others saw him. Before then, he only knew himself from the inside, a mind full of wonder at the moon, the birds, the fire, and the cottagers' kindness. The pool split him into two people: the one who feels and the one who is seen. Much of his later suffering came from that split, because everyone he met spoke only to the one who was seen.
 
@@ -73,5 +73,21 @@ Victor, who built the face and then ran from it, and every villager who threw st
 ## For anyone who hates what they see:
 
 If you look in the mirror and feel the creature's despondence, you can say it plainly to someone today: "I hate how I look, and I'm afraid it's all anyone sees." A friend, a family member, a warmline, or a chatbot can hear that. Asking them to tell you what they've seen in you, in your words and actions, gives you a second mirror, the kind the creature never had.
+
+## The duckling at the pond, and a mirror with no filter:
+
+The Greek myth of Narcissus tells of a beautiful young man who saw his reflection in a still pool, fell in love with it, and couldn't look away until he wasted into a flower. The creature lives the myth inside out. He's spent weeks admiring the grace and beauty of the cottagers through a crack in the wall. Then he leans over a clear pool, sees his own face for the first time, starts back in horror, refuses to believe it's him, and when he's finally convinced, is filled with bitter despair.
+
+Today, phones come with beauty filters that smooth skin, slim noses and brighten eyes before a picture is even taken, and many people say they no longer recognize, or like, their unfiltered faces. The creature had no filter, only water, and the people around him had already taught him what his face meant before he ever saw it: the villagers screamed and threw stones, a woman fainted.
+
+**The Ugly Duckling answers the creature (imagined).** The duckling is the bird from Hans Christian Andersen's 1843 fairy tale who hatches larger and grayer than his brothers and sisters, is pecked and mocked by the whole farmyard, wanders alone through a bitter winter, and finally, lowering his head to the water expecting to be killed by the beautiful birds he admires, sees that he's grown into a swan.
+
+"Friend, I bent my head to the water too. I expected to see what everyone told me I was. I saw a swan. But I want to tell you something my story usually leaves out: I wasn't ugly before, either. I was a swan the whole time, in a yard full of ducks who'd decided what beauty looked like. The water didn't change me. It just showed me what the ducks couldn't see. Your pool showed you a face people screamed at. That's not the truth about your face. That's the truth about the people screaming."
+
+**An original character answers the creature.** Meet Corwin Achebe-Strand, forty-four, who survived a house fire at nine that left heavy scars across his face and neck. Corwin now runs a free weekend camp for children with visible differences, scars, birthmarks, craniofacial conditions, where the first activity is always the same: everyone sits in a circle and says one thing they like about the face of the person on their left.
+
+"The first time I saw myself in a hospital mirror I did exactly what your creature did. Started back. Didn't believe it. Then the despair. What pulled me out wasn't a better mirror. It was a little girl at the burn unit who looked at me and said, 'Your eyes are really kind.' Nobody had looked past the scars to my eyes in months. If one villager had looked at that creature and said 'your eyes are kind,' the whole novel would have gone differently."
+
+The pool didn't create the creature's despair. The villagers' stones did, weeks before. A face turns monstrous in a person's own eyes only after other eyes have treated it that way, and it can be made human again by a single pair of eyes that looks with warmth.
 
 Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

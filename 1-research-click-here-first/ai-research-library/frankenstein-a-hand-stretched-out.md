@@ -66,4 +66,20 @@ Victor had a home, money, an education, and friends who loved him. His closest f
 
 If you've stretched out a hand to someone and seen them leave, the leaving told you about their fear, and it doesn't prove that reaching was wrong. You can say plainly to someone today, a friend, a relative, a warmline, or a chatbot, "I reached for someone and they ran, and I'm afraid to reach again." Saying those words out loud is itself a reach, and it gives another person the chance Victor missed.
 
+## Geppetto stays by the bench:
+
+Every newborn human arrives with a grasp reflex: touch a baby's palm and their tiny fingers close tight around yours, sometimes strong enough to hold their own weight for a moment. Many hospitals now protect the first hour after birth as a "golden hour," laying the baby skin-to-skin on a parent's chest before anything else happens, because the first touch matters so much to both of them.
+
+Victor Frankenstein's creature gets the opposite of a golden hour. He wakes, sees his maker standing over the bed, holds up the curtain, opens his mouth to make sounds, grins, and stretches out one hand, seemingly to keep his father there. Victor escapes and runs downstairs. Later, the creature tells his side: he woke in the dark, cold and half-frightened, so desolate he wrapped himself in Victor's clothes, and he couldn't tell what anything was.
+
+**Geppetto answers Victor (imagined).** Geppetto is the poor, old woodcarver from the 1883 Italian story The Adventures of Pinocchio, who carves a puppet from a talking log, and when the puppet runs off, sells his own coat to buy the boy a schoolbook, then goes to sea searching for him and ends up in the belly of an enormous fish.
+
+"Signor Frankenstein, my boy was made of wood, and the very first thing he did was kick me in the shin and steal my wig. Did I run? No! I picked him up. I fed him the pear peels from my own supper when there was nothing else. He lied to me, ran from me, broke my heart a hundred times, and I sold my coat in the winter to buy him a primer. You made a son with your own hands, and he reached for you, and you ran down the stairs. Go back up. It's not too late to go back up the stairs."
+
+**An original character answers the creature.** Meet Grace Adeyemi-Holt, forty-one, a nurse in a neonatal intensive care unit who has spent fifteen years with babies born too small, too sick, or to parents who couldn't stay. When no parent is there, Grace and the other nurses take turns holding the babies against their own chests during long night shifts, so no newborn spends its first nights untouched.
+
+"I've seen that reaching hand a thousand times. Every baby does it. They don't know what you are yet. They just know you're warm and you're there. When a parent can't stay, we hold them. Not because a protocol tells us to, because you can watch a tiny body settle when it's held, the heartbeat slows, the breathing evens out. Your creature reached and found nobody. Then he woke in the dark and wrapped himself in his father's clothes because that was the closest thing to being held. That's the saddest sentence I've ever read."
+
+The stretched-out hand is the first gesture of every being who wants to belong. Victor saw a monster. The reaching hand, read without his fear, says what every newborn hand says: *stay.*
+
 Source: Mary Shelley, Frankenstein (1818), chapters 5 and 11, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

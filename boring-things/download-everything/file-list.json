@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3270,
- "total_bytes": 413635354,
+ "file_count": 3273,
+ "total_bytes": 413691103,
  "files": [
   {
    "path": ".gitignore",
@@ -1090,7 +1090,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-a-dead-hare.md",
    "title": "A dead hare; eat and be refreshed",
-   "bytes": 8619,
+   "bytes": 11522,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-dead-hare.md",
@@ -1099,7 +1099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-a-fire-left-by-wandering-beggars.md",
    "title": "A fire left by wandering beggars",
-   "bytes": 8455,
+   "bytes": 11194,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-fire-left-by-wandering-beggars.md",
@@ -1108,7 +1108,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-a-hand-stretched-out.md",
    "title": "A hand stretched out",
-   "bytes": 9671,
+   "bytes": 12496,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-hand-stretched-out.md",
@@ -1117,7 +1117,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-a-hope-of-meeting-you.md",
    "title": "A hope of meeting you in another world",
-   "bytes": 8529,
+   "bytes": 11418,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-hope-of-meeting-you.md",
@@ -1126,7 +1126,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-a-transparent-pool.md",
    "title": "A transparent pool",
-   "bytes": 7523,
+   "bytes": 10518,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-transparent-pool.md",
@@ -1135,7 +1135,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-an-agreeable-asylum.md",
    "title": "An agreeable asylum",
-   "bytes": 8785,
+   "bytes": 11870,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-an-agreeable-asylum.md",
@@ -2224,7 +2224,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 50812,
+   "bytes": 51561,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3689,6 +3689,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-little-match-girl.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-master-list-of-excuses-for-keeping-the-door-shut.md",
+   "title": "The master list of excuses for keeping the door shut",
+   "bytes": 16729,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-master-list-of-excuses-for-keeping-the-door-shut.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-master-list-of-excuses-for-keeping-the-door-shut.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md",
    "title": "Hath not a Jew eyes?",
    "bytes": 8338,
@@ -3795,6 +3804,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-railway-children-nous-etre-bong-pour-vous.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-railway-children-nous-etre-bong-pour-vous.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-same-shut-door-across-the-centuries.md",
+   "title": "The same shut door across the centuries",
+   "bytes": 9527,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-same-shut-door-across-the-centuries.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-same-shut-door-across-the-centuries.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
@@ -4227,6 +4245,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-rent-eats-the-paycheck.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/when-rent-eats-the-paycheck.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/when-safety-is-the-word-on-the-lock.md",
+   "title": "When safety is the word on the lock",
+   "bytes": 11308,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/when-safety-is-the-word-on-the-lock.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/when-safety-is-the-word-on-the-lock.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/when-the-hospital-or-police-station-says-no.md",

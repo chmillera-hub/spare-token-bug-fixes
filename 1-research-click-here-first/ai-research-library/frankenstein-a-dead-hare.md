@@ -76,4 +76,20 @@ Both of them could have stopped at any point, and both chose to keep running. Vi
 
 If you're locked in hatred with someone, you can say plainly to a friend, a warmline, or a chatbot, "I hate this person and I can't stop thinking about them." Saying it out loud can loosen its grip. If the hatred is turning into thoughts of hurting them or yourself, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Ahab's whale, and groceries on a porch:
+
+In the 1851 American novel Moby-Dick, Captain Ahab chases a great white whale across every ocean on Earth, because the whale once took his leg. The hunt swallows his whole life, his ship and nearly his whole crew. Readers have argued for nearly two centuries about whether Ahab hated the whale or needed it, since without it he'd have had nothing to live for at all.
+
+Victor and his creature end up in the same chase, across the frozen north. The creature carves taunting messages into trees and rocks, *follow me, you will feel the cold I can't feel*, and then, beside the taunts, leaves food: a dead hare, *eat and be refreshed*. Victor, half-starved, finds meals set out for him in the wilderness and decides spirits must be feeding him. He never lets himself imagine the hand that set the table was the same one he was hunting.
+
+**Captain Ahab answers Victor (imagined).** Ahab is the grim, one-legged whaling captain of the novel, scarred by lightning, who walks the deck at night on a leg carved from whale bone and has sworn to kill the white whale or die.
+
+"Frankenstein, I know that ice. I chased my whale past every reason a man could give. And here's what nobody told me: the whale never chased me back. Yours did. Yours left you supper. Do you understand what that means? Your enemy didn't want you dead. He wanted you *following*. He wanted the only person who knew him to keep chasing him. That's not a hunt, man. That's a lonely creature dragging its maker across the world because being chased by you is the only company he has."
+
+**An original character answers the creature.** Meet Dorothea "Dot" Lindgren, fifty-eight, a cafeteria cook at a middle school, who hasn't spoken to her younger brother in nine years, after a fight over their father's house that neither of them can quite remember the start of. Every Sunday for nine years, Dot has driven to his street and left a bag of groceries on his porch, coffee, bread, his favorite pickled herring, and driven off before he opens the door. He's never mentioned it. She's never stopped.
+
+"I read about that monster leaving the hare and I had to set the book on the counter. That's me. I'm furious at my brother and I'd rather die than call him, and I can't stand the thought of him going hungry. So I leave the herring and drive away. People think hate is the opposite of love. It's not. Hate is love with a splinter in it you can't pull out by yourself. That creature kept his maker alive because he couldn't bear to lose the last person tied to him. Somebody should've told both of them to sit down and eat that hare together."
+
+The dead hare is the most tender object in the whole chase. A being who has every reason to want his maker dead keeps him fed. Under the threats in the trees, there's a plea nobody reads: *don't leave me, even if the only way you'll stay is by hunting me.*
+
 Source: Mary Shelley, Frankenstein (1818), chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

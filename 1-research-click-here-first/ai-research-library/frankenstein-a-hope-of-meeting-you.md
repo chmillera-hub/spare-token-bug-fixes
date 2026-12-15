@@ -58,4 +58,18 @@ Victor's father, his elders, and his teachers all watched a seventeen-year-old w
 
 If you're grieving, you can say it plainly to someone today, in words like "I lost my mother and I still listen for her voice. Can I tell you about her?" Friends, family, grief support groups, warmlines, and chatbots can all hear that. If the grief starts turning into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Demeter's search and a saved voicemail:
+
+In the Greek myth, when Demeter's daughter Persephone is carried off to the underworld, the goddess of the harvest wanders the earth with a torch for nine days, refusing to eat or bathe, searching for her child. In her grief, nothing grows; the fields go bare and the world nearly goes hungry. Every winter, the ancient story says, is a mother's mourning, and every spring is the reunion.
+
+Victor's mother, Caroline, dies the other way around: she catches scarlet fever while nursing her adopted daughter Elizabeth through it, insisting on staying at her bedside. On her deathbed she gathers her children, hands Elizabeth her place as the one who'll mother the younger boys, and asks, with a heartbreaking simplicity, whether it isn't painful to leave them all. Later, Victor tries to describe what grief does to the mind: it takes so long to believe that a person seen every day, whose existence seemed part of your own, is truly gone, that the brightness of a beloved eye has gone out and the sound of a familiar voice is hushed forever.
+
+**An original character answers Victor.** Meet Joaquín Teodoro Bell, twenty-nine, a bicycle mechanic who lost his mother to cancer three years ago. Joaquín has never deleted her last voicemail, a thirty-one-second message asking if he'd eaten, telling him she'd made too much rice, and ending with "Okay, mijo, love you, bye." Every year on her birthday he closes his shop early, sits in the back among the tire tubes, and plays it once.
+
+"Victor, the part about the voice got me. *The sound of a voice so familiar and dear to the ear, hushed, never more to be heard.* You didn't have a phone. I do, and I still can't believe she's gone, three years later. I play the message and for thirty-one seconds she's in the shop. Then it ends and she's gone all over again. People told me to delete it and 'move forward.' I won't. You know what helps? My cousin sat with me last year while I played it. Just sat there. She'd never heard it. She cried, I cried, and for once the grief had two people holding it instead of one."
+
+**Elizabeth, years after the deathbed (imagined):** "She caught the fever from me. She wouldn't leave my side, though they begged her to. I've raised her boys as she asked, and every day I wonder whether I took her from them. I've never said that out loud to Victor. I don't think he could bear it."
+
+Caroline's question, "is it not hard to quit you all?", turns death upside down: she isn't afraid of dying, she's grieving the people she has to leave. And Victor's words about the hushed voice describe the long, stubborn disbelief every grieving person knows. The novel suggests that Victor buried his grief in study instead of sharing it, and threw himself into the experiment that made the creature. Joaquín's way is gentler: let someone sit beside you while the voice plays.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 3, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
