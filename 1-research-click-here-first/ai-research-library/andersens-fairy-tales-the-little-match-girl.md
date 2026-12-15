@@ -76,4 +76,40 @@ The father who sent a small child out barefoot to sell matches and would beat he
 
 If you're outside in the cold with nowhere to go, shelters, warming centers, and 211 can point to a warm place, though 211 may say there's no room; a hospital emergency room is warm and open all night, and saying plainly "I'm freezing and have nowhere to go" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket or a referral, can help. If you're a child and an adult at home hurts you when you don't bring money, a teacher, school counselor, or children's helpline can help; some are required to report to child protection, so you can ask first what they'll do. If you see someone in the cold, stop, ask, and help them get warm.
 
+## The little match girl and Esperanza, who heard "no thank you" all night:
+
+*An imagined conversation. In Hans Christian Andersen's tale, a poor little girl walks barefoot through the snow on New Year's Eve, trying to sell matches from her apron. Nobody has bought anything from her all day, and nobody has given her a single coin. She is afraid to go home, because her father will beat her for selling nothing, and their home is nearly as cold as the street. Candles glow in every window, and the smell of roast goose drifts out. Esperanza Lindahl-Moyo is invented. She's fifty-two and sells single roses wrapped in cellophane, table to table, in restaurants and bars four nights a week. She walks about six miles a night carrying a bucket of roses on her hip.*
+
+**Match girl:** The snow was falling into my hair. Long yellow hair, curled at the neck, and I couldn't feel it anymore. I'd hold out the matches as people passed. Most of them didn't even turn their heads. Their coats brushed past my arm. A carriage nearly ran me down and I lost my slippers, my mother's slippers, too big for me.
+
+**Esperanza:** "No, thank you." I hear it maybe two hundred times a night. Very polite. Nobody's rude, mostly. I walk up to a table, a couple on a date, candle in the middle, wine glasses, and I say, "Roses? Five dollars, for the lady?" And the man says "No, thank you," without looking up. Or he looks up for half a second and then back at his plate. "No, thank you." Two hundred times. Each one so small.
+
+**Match girl:** Did they look at you?
+
+**Esperanza:** That's the thing I want to tell you. They don't look. Not in the eyes. They look at the roses, or at the bucket, or at the table. I've gone weeks, sometimes, without a stranger looking me in the eyes. And the funny part is, I'm in the warmest rooms in the city. Restaurants with fireplaces. Bars full of laughing. I smell the garlic bread and the steak, like you smelled the goose. I'm in the room with the candles. I'm just not at the table.
+
+**Match girl:** I was outside the window. You're inside and still outside.
+
+**Esperanza:** That's it exactly. Inside and outside at the same time.
+
+**Match girl:** Why do you keep going?
+
+**Esperanza:** Rent's nine hundred for a room. I clear maybe sixty dollars on a good night, after buying the roses wholesale. My hip hurts from the bucket. I've been doing it eleven years since my husband's back gave out at the construction site and the workers' comp ran out. I can't go home with nothing either. Not because anybody would beat me, I'm lucky there. Because my landlord doesn't take "no, thank you."
+
+**Match girl:** I lit my matches, one by one, to see the warm stove and the goose and my grandmother. Each one burned out and the cold came back.
+
+**Esperanza:** I do that with my phone. On my break, in the alley behind a restaurant, I look at photos of my grandkids in Monterrey. One photo, then the next. It warms me for a minute. Then I put the phone away and pick up the bucket.
+
+**Match girl:** Did anyone ever buy one? And look at you?
+
+**Esperanza:** There was a night in February. A table of four old women, maybe eighty years old, celebrating a birthday. And one of them, she had white hair in a braid, she said, "Sit down, honey. You look like your feet hurt." And I said I couldn't, I was working. And she said, "We're buying all your roses. All of them. So you're done working. Sit." She paid a hundred and forty dollars for the whole bucket. And they ordered me a plate of fettuccine, and I sat with them for an hour, and they gave each other the roses and put them in their water glasses. The one with the braid asked me about my grandkids, and I showed her the photos, and she showed me hers. We swapped photos at the table like two grandmas.
+
+**Match girl:** You were at the table.
+
+**Esperanza:** I was at the table. With a candle. That's the only time in eleven years. But I think about it every night when I hear "No, thank you." Somewhere there's a table that might say "sit down."
+
+**What was underneath:** "No, thank you" sounded like the most courteous refusal in the world, but two hundred of them a night, never with eye contact, left a woman feeling invisible in the warmest rooms in the city, inside and outside at the same time. One table of grandmothers who bought every rose and said "sit" turned her from a vendor into a guest.
+
+*Afterward:* The match girl froze to death beside windows full of candles, and in Esperanza's story the employers and insurers who let a construction worker's compensation run out pushed his wife into walking six miles a night with a bucket of roses to keep a nine-hundred-dollar room. Polite refusals without eye contact add invisibility to the cold, so a person can spend years beside warm tables without once being seen. The old woman's "Sit down, honey, you look like your feet hurt," the hundred and forty dollars and the fettuccine show how looking someone in the eye and inviting them to the table can undo a night, or a year, of "no, thank you."
+
 Source: Hans Christian Andersen, "The Little Match Girl," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).

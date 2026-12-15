@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3281,
- "total_bytes": 414385008,
+ "total_bytes": 414409439,
  "files": [
   {
    "path": ".gitignore",
@@ -379,7 +379,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md",
    "title": "I did not then know how happy I was",
-   "bytes": 7236,
+   "bytes": 12457,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md",
@@ -388,7 +388,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-no-money-to-buy-a-candle.md",
    "title": "No money to buy a candle",
-   "bytes": 6524,
+   "bytes": 12229,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-no-money-to-buy-a-candle.md",
@@ -397,7 +397,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-so-very-very-lonely.md",
    "title": "So very, very lonely",
-   "bytes": 7260,
+   "bytes": 12622,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-so-very-very-lonely.md",
@@ -406,7 +406,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-little-match-girl.md",
    "title": "Nobody had bought anything of her the whole livelong day",
-   "bytes": 7323,
+   "bytes": 12347,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-little-match-girl.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 36694,
+   "bytes": 39139,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 72338,
+   "bytes": 73012,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

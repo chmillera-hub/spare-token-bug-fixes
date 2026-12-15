@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 151: four Andersen conversations about polite refusals, cheerful Christmas cards, waiting for later and hiding poverty at school:
+
+- **Two hundred polite refusals a night can make a person invisible in the warmest rooms in the city:** a woman selling roses table to table hears "no, thank you" without eye contact, standing beside fireplaces and garlic bread, inside the room with the candles yet never at the table.
+- **Being looked in the eye and invited to sit can undo years of being passed by:** four grandmothers bought her whole bucket, ordered her fettuccine and swapped photos of grandchildren with her, the only time in eleven years she sat at the table.
+- **Cheerful reports like "Doing great! Keeping busy!" can hide days of silence:** a widowed chemistry teacher wrote exclamation points in eighty Christmas cards a year while saying good morning to his late wife's clock, and his voice cracked after three silent days when he finally spoke to a robocall.
+- **A child may ask the plain question no adult will:** a nine-year-old held up a purple sign reading "ARE YOU LONELY?" across the courtyard, and his answer, "A LITTLE. I'M HORACE," led to Saturday experiments for a girl missing a grandpa, a father missing his own father and an old man missing his wife.
+- **"Once things calm down" can quietly postpone a whole life:** a billing manager said it for thirty-four years about recitals, trips and visits, then retired into a calm with nobody left in it, like the Fir Tree telling its one happy story to the rats in the attic.
+- **It's possible to stop waiting for later while some people are still here:** she called her daughter to apologize for the missed recital, booked a flight to a granddaughter's recital in the same call, and now visits a sister with dementia who calls her "the girl who always worked so much."
+- **"I forgot to submit it" can hide a child doing homework on a parking lot curb:** a fifteen-year-old whose family's internet was shut off wrote an essay with her thumbs beside a drive-through speaker, and would rather be seen as the lazy kid than the poor kid.
+- **Telling one person the truth can reveal that many others share the secret:** an old man in the parking lot pointed her to free library hotspots and told her to give her teacher "a chance to be decent," and the teacher changed her zero to an A-minus, saying half of third period lacked internet and she was the only one who told him.
+
 ## Run 149: four conversations about a forced smile, being preached at, a parent saving the world and the oldest child:
 
 - **"I'm great, how are you?" can be a worker strapped into cheer like a horse in a bearing rein:** a cosmetics counter worker put on false lashes in her mother's hospice room every morning, then was written up for four minutes of crying on a box of moisturizers when a mystery shopper scored her on whether she "smiled genuinely."

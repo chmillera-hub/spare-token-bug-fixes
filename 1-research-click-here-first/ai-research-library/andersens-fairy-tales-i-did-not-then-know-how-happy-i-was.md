@@ -54,4 +54,36 @@ If you have a story you tell again and again because it holds your happiest memo
 
 If someone keeps telling you the same old story, you can lean in the way the mice did the first night, and ask, "What else do you remember about that forest?"
 
+## The Fir Tree and Lorna, who were always waiting for something better:
+
+*An imagined conversation. In Andersen's tale "The Fir Tree," a young fir in the forest is never content. It can't enjoy the sunshine or the hare leaping over it because it wants to be tall. Once cut down and decorated as a Christmas tree, it can't enjoy the candles and the children's laughter, because it's waiting for something even grander. Then it's dragged to the attic and forgotten. There it tells the mice and rats the one story it heard on its happiest evening, Christmas Eve, saying it didn't know then how happy it was. In spring, it's chopped up and burned. Lorna Quist-Abiola is invented. She's sixty-one and recently retired from thirty-four years as a hospital billing manager. For most of her working life, when anyone asked about weekends, vacations or her kids' games, she said, "Once things calm down."*
+
+**Fir Tree:** In the forest, the sunshine fell on me, the air was sweet, and the little hare jumped right over my head. I thought, I'm too small. I want to be tall like the others. When they cut me down, I thought, now my real life begins. And the candles and the children and the gingerbread, I thought, this is wonderful, but something even greater must be waiting tomorrow. Then the attic.
+
+**Lorna:** "Once things calm down." I said it to my daughter when she was seven and wanted me at her ballet recital on a Thursday. "Once things calm down at work, sweetie." I said it to my husband about the trip to the lake we always talked about. I said it to my sister about visiting her in Tucson. "Once things calm down." It's such a reasonable sentence. Everybody says it.
+
+**Fir Tree:** Did things calm down?
+
+**Lorna:** No. That's the joke, isn't it? They never calmed down. A new billing system. A merger. A new director. Then the pandemic. There was always a reason. Thirty-four years. And under "once things calm down" was this belief I didn't even know I had. That the real life starts later. When I get the promotion. When I pay off the house. When I retire. All of it later. The Thursday recital was always less important than the later.
+
+**Fir Tree:** I didn't know how happy I was. That's what I told the rats.
+
+**Lorna:** My retirement party was in May. Cake in the conference room, a card signed by forty people. Then I went home. And the next morning I woke up at five-thirty out of habit and lay there. The house was quiet. My husband died in 2021, before the lake trip. My daughter lives in Portland, she's forty now, she has two kids I've seen maybe six times. My sister in Tucson has dementia now. She doesn't always know who I am on the phone. And I lay there in the quiet and thought, it's calm now. Things have finally calmed down. And there's nobody left in the calm.
+
+**Fir Tree:** My attic was like that. Calm, dark, dusty. Just me and my story.
+
+**Lorna:** I've got my phone in my attic. I scroll through old photos at night. My husband at a barbecue in 1998, holding up a burnt hot dog and laughing. My daughter at eight in a tutu, a photo my husband took, because I wasn't there. I keep looking at that one. Her in the tutu, looking toward the audience, probably looking for me.
+
+**Fir Tree:** Is there a spring for you? Something besides the fire?
+
+**Lorna:** I'm trying to make one. Last month I called my daughter and said something I'd never said before. "I missed your recital when you were seven. I missed a lot of things. I kept saying once things calm down. I'm sorry. Things are calm now, and I want to know your kids before they're grown." There was a long silence. Then she said, "Mom, Ava has a recital in March." I booked the flight while we were still on the phone. Portland, March fourteenth. I'm going to sit in the front row.
+
+**Fir Tree:** And your sister?
+
+**Lorna:** I fly to Tucson every other month now. She doesn't always know my name. But last time she held my hand and said, "You're the girl who always worked so much." And I said, "Not anymore. Now I'm the girl who visits." And she smiled, like that made sense to her.
+
+**What was underneath:** "Once things calm down" sounded like the most sensible sentence a busy person can say, but under it was a lifelong belief that real life would start later, after the promotion or the paid-off house, which let thirty-four years of recitals, trips and visits slip by. Like the Fir Tree in the attic, Lorna found calm at last with almost nobody left in it, and found that the only way to rescue some of it was to say the plain sentence to the people still there.
+
+*Afterward:* The Fir Tree kept waiting for a greater moment until it was burned, and Lorna's employers, who kept piling on new systems and mergers without ever letting work slow down, helped teach her that a child's Thursday recital could always wait. Workplaces that reward people for never being calm can keep them from noticing their happiest evenings while they happen. The tutu photo her husband took, the apology on the phone and the flight booked for March fourteenth show what it looks like to stop waiting for later, and her sister's smile at "now I'm the girl who visits" shows that it's still possible to step into a life while there are people in it.
+
 Source: "The Fir Tree," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).
