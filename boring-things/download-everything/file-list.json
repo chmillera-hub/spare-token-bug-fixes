@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2966,
- "total_bytes": 382744146,
+ "file_count": 2971,
+ "total_bytes": 382789141,
  "files": [
   {
    "path": ".gitignore",
@@ -629,6 +629,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-a-dead-hare.md",
+   "title": "A dead hare; eat and be refreshed",
+   "bytes": 8619,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-dead-hare.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-a-dead-hare.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-a-fire-left-by-wandering-beggars.md",
    "title": "A fire left by wandering beggars",
    "bytes": 8455,
@@ -645,6 +654,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-hand-stretched-out.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-a-hand-stretched-out.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-a-hope-of-meeting-you.md",
+   "title": "A hope of meeting you in another world",
+   "bytes": 8529,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-hope-of-meeting-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-a-hope-of-meeting-you.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-a-transparent-pool.md",
@@ -674,6 +692,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-berries-nuts-and-roots.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-can-i-do-anything.md",
+   "title": "Can I do anything to make you more comfortable?",
+   "bytes": 8722,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-can-i-do-anything.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-can-i-do-anything.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-do-you-not-love-another.md",
+   "title": "Do you not love another?",
+   "bytes": 9014,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-do-you-not-love-another.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-do-you-not-love-another.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-each-beast-have-his-mate.md",
    "title": "And each beast have his mate",
    "bytes": 8968,
@@ -681,6 +717,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-each-beast-have-his-mate.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-each-beast-have-his-mate.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-five-hungry-babes.md",
+   "title": "Five hungry babes",
+   "bytes": 8431,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-five-hungry-babes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-five-hungry-babes.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-i-am-alone.md",
@@ -865,7 +910,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 43864,
+   "bytes": 45122,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1054,7 +1099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 26099,
+   "bytes": 26521,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
