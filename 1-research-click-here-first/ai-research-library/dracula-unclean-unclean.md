@@ -69,7 +69,7 @@ The plan the novel shows is the one worth borrowing: refuse the shameful label, 
 
 For centuries in medieval Europe, people with leprosy were made to carry a bell or a wooden clapper and cry out "Unclean!" as they walked, so that others could step aside before they passed. They were barred from towns, from churches, from wells, and from the touch of anyone they loved. The cry was meant to protect others. It turned living people into walking warnings.
 
-Mina takes that same cry into her own mouth. Van Helsing pressed a piece of sacred wafer to her forehead to protect her, and it burned a scar into her skin, a sign that the Count's blood in her had marked her as his. She falls to her knees crying "Unclean, unclean!" and says she must never touch or kiss her husband again, since she's now the one he should fear most.
+Mina takes that same cry into her own mouth, twice. The first time is the night the Count attacks her and forces her to drink his blood: when she rests her head on Jonathan's chest and lifts it to see his white nightshirt stained with blood where her lips touched, she draws back, wailing "Unclean, unclean!", and says she must never touch or kiss him again, since she's now the one he should fear most. The second time, the next day, Van Helsing presses a piece of sacred wafer to her forehead to protect her, and it burns a scar into her skin; she sinks to her knees, pulls her hair over her face like a leper's cloak, and cries out "Unclean!" again. Both times, Jonathan answers by holding her.
 
 **Hester Prynne answers Mina (imagined).** Hester is the young woman at the center of the 1850 American novel The Scarlet Letter, who was forced by the Puritan magistrates of her town to wear a scarlet letter "A" on her chest for the rest of her life as a mark of shame, and who lived on the edge of town with her small daughter, sewing for the very people who shunned her.
 
@@ -79,7 +79,17 @@ Mina takes that same cry into her own mouth. Van Helsing pressed a piece of sacr
 
 "I said 'unclean' to myself for three years. I wouldn't let my own nephew sit on my lap. Then one day a nurse at the clinic, a stranger, took both my hands in hers without gloves, looked me in the eye, and said, 'You're a person, not a danger.' I went home and cried for an hour and then called my nephew. Mina, the scar's real. The fear's real. But the people who love you get to decide whether to touch you. Don't take that choice away from them."
 
-Jonathan's answer in the novel is the same as the nurse's: he holds Mina, and swears that if she must ever be lost to the Count, he won't let her go alone. The cry of "unclean" asks the world to step aside. Love steps closer.
+Jonathan's answer in the novel is the same as the nurse's. The first night, he tells her it shames him to hear such a word, that he won't hear it said of her or by her, and he folds her into his arms; the second time, he throws himself down beside her and holds her tight. The cry of "unclean" asks the world to step aside. Love steps closer.
+
+## Whose choice the touch was:
+
+Touch belongs to each person who's part of it. Mina has every right to decide that she doesn't want to be touched, for any reason or no reason, and that boundary would deserve full respect. But listen to what she actually says: *I must touch him or kiss him no more.* She isn't saying "I don't want to be held." She's saying "he must not hold me, because I'm poison." In that sentence, shame makes a decision for two people. It hands Jonathan a verdict about his own risk without asking him, and takes away his choice to come close to his wife, to decide for himself whether he's willing to be stained, frightened or endangered for her sake.
+
+Jonathan answers by taking his choice back, out loud: he won't hear the word said of her, and he won't hear it from her, and he folds her into his arms, and she lets him, sobbing. The closeness happens because both of them choose it: his arms open, and her head stays on his chest.
+
+There's a darker layer underneath. Mina was attacked. The Count held her and forced her mouth to the wound in his chest. In one breath, shame turns the harm done *to* her into a belief that she *is* the harm: *it is I who am now his worst enemy.* And the first thing that belief does is push her away from the person who loves her most. Isolation is exactly what the Count would want; a woman alone is easier to reach. Shame, in this scene, finishes the attacker's work for him.
+
+Many people who've been harmed say something like Mina's cry: they feel dirty, contaminated, dangerous to love, and they pull away from partners, children and friends before anyone else can. The fuller way keeps both people's choices whole. The person who was harmed can say what they want: "I can't be touched tonight" deserves full respect, and so does "I want to be held, but I'm afraid I'll hurt you." And the person who loves them can say plainly, "I'm choosing to stay close. You don't have to protect me from you." Then they ask, rather than assume: *Do you want me to hold you right now?*
 
 ## Source:
 

@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3275,
- "total_bytes": 413742866,
+ "total_bytes": 413745813,
  "files": [
   {
    "path": ".gitignore",
@@ -991,7 +991,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-unclean-unclean.md",
    "title": "Unclean, unclean",
-   "bytes": 13255,
+   "bytes": 15737,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-unclean-unclean.md",
@@ -2233,7 +2233,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 52673,
+   "bytes": 53138,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
