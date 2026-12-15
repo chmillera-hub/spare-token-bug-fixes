@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3051,
- "total_bytes": 390739297,
+ "file_count": 3060,
+ "total_bytes": 391267965,
  "files": [
   {
    "path": ".gitignore",
@@ -375,6 +375,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/coming-home-from-service.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/coming-home-from-service.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/coriolanus-in-hunger-for-bread.md",
+   "title": "In hunger for bread, not in thirst for revenge",
+   "bytes": 7291,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/coriolanus-in-hunger-for-bread.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/coriolanus-in-hunger-for-bread.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/cut-off-from-family.md",
@@ -1225,7 +1234,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 61075,
+   "bytes": 62791,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1486,7 +1495,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 32292,
+   "bytes": 32733,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1664,6 +1673,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/payday-loans-and-the-debt-that-repeats.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/pericles-the-great-ones-eat-up-the-little-ones.md",
+   "title": "The great ones eat up the little ones",
+   "bytes": 6750,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pericles-the-great-ones-eat-up-the-little-ones.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pericles-the-great-ones-eat-up-the-little-ones.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",
    "title": "Phone calls that listen and the loneliness they eased",
    "bytes": 8320,
@@ -1727,6 +1745,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/schedules-that-change-every-week.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-my-outcast-state.md",
+   "title": "I all alone beweep my outcast state",
+   "bytes": 6583,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-my-outcast-state.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-my-outcast-state.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-precious-friends.md",
+   "title": "Precious friends hid in death's dateless night",
+   "bytes": 5955,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-precious-friends.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-precious-friends.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
    "title": "Shared housing that works like a village",
    "bytes": 9233,
@@ -1747,7 +1783,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 6701,
+   "bytes": 7707,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -1788,6 +1824,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/coriolanus.txt",
+   "title": "coriolanus.txt",
+   "bytes": 168649,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/coriolanus.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/coriolanus.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/dracula.txt",
@@ -1916,6 +1961,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/othello.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/pericles.txt",
+   "title": "pericles.txt",
+   "bytes": 111993,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/pericles.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pericles.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt",
    "title": "romeo-and-juliet.txt",
    "bytes": 144669,
@@ -1923,6 +1977,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/shakespeares-sonnets.txt",
+   "title": "shakespeares-sonnets.txt",
+   "bytes": 97780,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/shakespeares-sonnets.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/shakespeares-sonnets.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt",
@@ -1959,6 +2022,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-winters-tale.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-winters-tale.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/timon-of-athens.txt",
+   "title": "timon-of-athens.txt",
+   "bytes": 113410,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/timon-of-athens.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/timon-of-athens.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/twelfth-night.txt",
@@ -2202,6 +2274,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/three-days-to-grieve.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/three-days-to-grieve.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/timon-of-athens-mouth-friends.md",
+   "title": "You knot of mouth-friends",
+   "bytes": 7094,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/timon-of-athens-mouth-friends.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/timon-of-athens-mouth-friends.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/touch-starvation-and-why-affectionate-touch-matters.md",

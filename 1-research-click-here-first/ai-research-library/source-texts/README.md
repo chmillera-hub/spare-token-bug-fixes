@@ -32,4 +32,9 @@ This folder holds full plain-text copies of public domain books that the library
 - [coriolanus.txt](coriolanus.txt) holds William Shakespeare's play Coriolanus, from Project Gutenberg ebook 1535, quoted by the pages whose file names begin with "coriolanus-".
 - [timon-of-athens.txt](timon-of-athens.txt) holds William Shakespeare's play Timon of Athens, from Project Gutenberg ebook 1536, quoted by the pages whose file names begin with "timon-of-athens-".
 - [pericles.txt](pericles.txt) holds William Shakespeare's play Pericles, Prince of Tyre, from Project Gutenberg ebook 1537, quoted by the pages whose file names begin with "pericles-".
-- [shakespeares-sonnets.txt](shakespeares-sonnets.txt) holds William Shakespeare's Shakespeare's Sonnets, from Project Gutenberg ebook 1041, quoted by the pages whose file names begin with "shakespeares-sonnets-".
+- [shakespeares-sonnets.txt](shakespeares-sonnets.txt) holds William Shakespeare's sonnets (Shakespeare's Sonnets), from Project Gutenberg ebook 1041, quoted by the pages whose file names begin with "shakespeares-sonnets-".
+- [king-richard-ii.txt](king-richard-ii.txt) holds William Shakespeare's play King Richard II, from Project Gutenberg ebook 1512, quoted by the pages whose file names begin with "king-richard-ii-".
+- [king-john.txt](king-john.txt) holds William Shakespeare's play King John, from Project Gutenberg ebook 1511, quoted by the pages whose file names begin with "king-john-".
+- [king-henry-iv-part-1.txt](king-henry-iv-part-1.txt) holds William Shakespeare's play King Henry IV, Part 1, from Project Gutenberg ebook 1516, quoted by the pages whose file names begin with "king-henry-iv-part-1-".
+- [king-henry-iv-part-2.txt](king-henry-iv-part-2.txt) holds William Shakespeare's play King Henry IV, Part 2, from Project Gutenberg ebook 1518, quoted by the pages whose file names begin with "king-henry-iv-part-2-".
+- [king-henry-v.txt](king-henry-v.txt) holds William Shakespeare's play King Henry V, from Project Gutenberg ebook 1521, quoted by the pages whose file names begin with "king-henry-v-".
