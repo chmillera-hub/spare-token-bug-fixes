@@ -2717,6 +2717,11 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [There is no world without Verona walls](romeo-and-juliet-no-world-without-verona-walls.md) walks through Romeo's cry that banishment from everyone he loves is worse than death, the friar who called it mercy, and how a plan for staying connected could have kept him alive.
+- [In my heart's core](hamlet-in-my-hearts-core.md) is an essay on Hamlet's praise of Horatio, the poor friend with nothing to gain in a court full of flatterers and spies, and why that makes his friendship true.
+- [Mine would, sir, were I human](the-tempest-mine-would-sir-were-i-human.md) is an essay on the air spirit Ariel moving Prospero from vengeance to mercy by describing his prisoners' grief, and why "the rarer action is in virtue than in vengeance" lands differently in an age of AI.
+- [The quality of mercy is not strain'd](the-merchant-of-venice-the-quality-of-mercy.md) is an essay on Portia's famous plea for mercy and the court that, minutes later, strips Shylock of the means he lives by and forces his conversion.
+- [No cause, no cause](king-lear-no-cause-no-cause.md) walks through King Lear waking to find the daughter he banished weeping over him, expecting poison, and receiving two words that tear up the ledger.
 - [I have lost all my mirth](hamlet-i-have-lost-all-my-mirth.md) answers the question inside Hamlet's plea to his old friends to say whether they were sent to watch him, and what an open check-in on a grieving person could look like.
 - [What's in a name?](romeo-and-juliet-whats-in-a-name.md) answers Juliet's balcony question as an advice column, about love across an inherited feud and bringing it into the open slowly enough that no one dies.
 - [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again."

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3017,
- "total_bytes": 388750053,
+ "file_count": 3027,
+ "total_bytes": 389499475,
  "files": [
   {
    "path": ".gitignore",
@@ -1097,6 +1097,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/growing-old-with-no-one-to-call.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hamlet-i-have-lost-all-my-mirth.md",
+   "title": "I have lost all my mirth",
+   "bytes": 8560,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hamlet-i-have-lost-all-my-mirth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hamlet-i-have-lost-all-my-mirth.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md",
    "title": "Hearing loss and the shrinking circle",
    "bytes": 7510,
@@ -1180,7 +1189,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 55669,
+   "bytes": 56881,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1313,6 +1322,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jonathans-emotional-family-at-the-castle-window.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-lear-poor-naked-wretches.md",
+   "title": "Poor naked wretches",
+   "bytes": 7773,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-lear-poor-naked-wretches.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-poor-naked-wretches.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-dreadful-not-to-live.md",
    "title": "It is dreadful not to live",
    "bytes": 8472,
@@ -1414,7 +1432,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 30593,
+   "bytes": 30944,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1592,6 +1610,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/power-and-heat-shut-off.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/romeo-and-juliet-whats-in-a-name.md",
+   "title": "What's in a name?",
+   "bytes": 8124,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/romeo-and-juliet-whats-in-a-name.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/romeo-and-juliet-whats-in-a-name.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/schedules-that-change-every-week.md",
    "title": "Schedules that change every week",
    "bytes": 7265,
@@ -1673,6 +1700,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/hamlet.txt",
+   "title": "hamlet.txt",
+   "bytes": 180724,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/heidi.txt",
    "title": "heidi.txt",
    "bytes": 490724,
@@ -1689,6 +1725,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-lear.txt",
+   "title": "king-lear.txt",
+   "bytes": 157803,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-lear.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-lear.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt",
@@ -1709,6 +1754,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt",
+   "title": "romeo-and-juliet.txt",
+   "bytes": 144669,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt",
+   "title": "the-merchant-of-venice.txt",
+   "bytes": 122917,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
    "title": "the-secret-garden.txt",
    "bytes": 446379,
@@ -1716,6 +1779,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt",
+   "title": "the-tempest.txt",
+   "bytes": 100675,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt",
@@ -1808,6 +1880,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-little-match-girl.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md",
+   "title": "Hath not a Jew eyes?",
+   "bytes": 8338,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
    "title": "A bit of earth",
    "bytes": 3978,
@@ -1878,6 +1959,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-swallow-who-stayed-too-long.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-swallow-who-stayed-too-long.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-tempest-the-isle-is-full-of-noises.md",
+   "title": "The isle is full of noises",
+   "bytes": 8276,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-the-isle-is-full-of-noises.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-tempest-the-isle-is-full-of-noises.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-ugly-duckling.md",
