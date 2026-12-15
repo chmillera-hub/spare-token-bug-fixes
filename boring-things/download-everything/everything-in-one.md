@@ -2719,6 +2719,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Food for powder](king-henry-iv-part-1-food-for-powder.md): an imagined roll call of the ragged men Falstaff drafted in King Henry IV, Part 1 after selling exemptions to the comfortable, giving voices to the tapsters, stable hands and released prisoners he called food for powder, and to the three who survived to beg for life.
+- [Always writing for Ma](bleak-house-always-writing-for-ma.md): the diary entry Caddy Jellyby might write after a night with her head in Esther's lap in Bleak House, a girl who spends every day writing letters for her mother's faraway charity while her little brothers fall down the stairs.
+- [The coldest of all distresses](les-miserables-the-coldest-of-all-distresses.md): an inventory, item by item, of everything the old botanist Mabeuf gave up or sold in his last year in Les Misérables, from his meat and blankets to his books, while landlord, shopkeepers, dealers, neighbors and a government minister looked away.
 - [Nous etre bong pour vous](the-railway-children-nous-etre-bong-pour-vous.md): a guide to talking with a frightened stranger who shares none of your words, drawn step by step from Bobbie's broken French, open hand and stamp collection when a coughing Russian exile is cornered at the station in The Railway Children.
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar.
 - [Like looking at a picture](little-women-like-looking-at-a-picture.md): one winter evening in Little Women told from both sides of the glass, the lonely rich boy Laurie watching the Marches' lit window and the family who never knew he was there until Jo told him to stop peeping and come in.

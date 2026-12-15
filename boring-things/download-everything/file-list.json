@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3203,
- "total_bytes": 413051680,
+ "file_count": 3207,
+ "total_bytes": 413085775,
  "files": [
   {
    "path": ".gitignore",
@@ -249,6 +249,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-house-instead-of-a-locked-ward.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-house-instead-of-a-locked-ward.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-little-princess-as-poor-as-a-beggar.md",
+   "title": "As poor as a beggar",
+   "bytes": 7795,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-little-princess-as-poor-as-a-beggar.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-little-princess-as-poor-as-a-beggar.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md",
@@ -1486,7 +1495,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 93116,
+   "bytes": 94069,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1608,6 +1617,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-wealth-to-the-heart.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-wealth-to-the-heart.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-you-starve-their-immortal-souls.md",
+   "title": "You starve their immortal souls",
+   "bytes": 8809,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-you-starve-their-immortal-souls.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-you-starve-their-immortal-souls.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/jonathans-emotional-family-at-the-castle-window.md",
@@ -1862,6 +1880,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-women-bread-and-milk.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-women-like-looking-at-a-picture.md",
+   "title": "Like looking at a picture",
+   "bytes": 6754,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-women-like-looking-at-a-picture.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-women-like-looking-at-a-picture.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-women-love-casts-out-fear.md",
    "title": "Love casts out fear",
    "bytes": 5102,
@@ -1900,7 +1927,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 41804,
+   "bytes": 42161,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3300,6 +3327,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-railway-children-not-charity-friendliness.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-railway-children-not-charity-friendliness.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-railway-children-nous-etre-bong-pour-vous.md",
+   "title": "Nous etre bong pour vous",
+   "bytes": 9427,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-railway-children-nous-etre-bong-pour-vous.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-railway-children-nous-etre-bong-pour-vous.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
