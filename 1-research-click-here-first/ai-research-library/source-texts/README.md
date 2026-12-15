@@ -64,3 +64,6 @@ This folder holds full plain-text copies of public domain books that the library
 - [oliver-twist.txt](oliver-twist.txt) holds Charles Dickens's novel Oliver Twist (1838), from Project Gutenberg ebook 730, quoted by the pages whose file names begin with "oliver-twist-".
 - [north-and-south.txt](north-and-south.txt) holds Elizabeth Gaskell's novel North and South (1855), from Project Gutenberg ebook 4276, quoted by the pages whose file names begin with "north-and-south-".
 - [the-railway-children.txt](the-railway-children.txt) holds E. Nesbit's novel The Railway Children (1906), from Project Gutenberg ebook 1874, quoted by the pages whose file names begin with "the-railway-children-".
+- [mary-barton.txt](mary-barton.txt) holds Elizabeth Gaskell's novel Mary Barton (1848), from Project Gutenberg ebook 2153, quoted by the pages whose file names begin with "mary-barton-".
+- [the-story-of-my-life.txt](the-story-of-my-life.txt) holds Helen Keller's memoir The Story of My Life (1903), from Project Gutenberg ebook 2397, quoted by the pages whose file names begin with "the-story-of-my-life-".
+- [persuasion.txt](persuasion.txt) holds Jane Austen's novel Persuasion (1817), from Project Gutenberg ebook 105, quoted by the pages whose file names begin with "persuasion-".

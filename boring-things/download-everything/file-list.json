@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-14",
- "file_count": 3156,
- "total_bytes": 401170304,
+ "built_on": "2026-12-15",
+ "file_count": 3165,
+ "total_bytes": 404073799,
  "files": [
   {
    "path": ".gitignore",
@@ -1340,6 +1340,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hamlet-there-is-rosemary-for-remembrance.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hard-times-aw-a-muddle.md",
+   "title": "Aw a muddle",
+   "bytes": 7909,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-aw-a-muddle.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-aw-a-muddle.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md",
+   "title": "Unless I knew who had got the money",
+   "bytes": 7511,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md",
    "title": "Hearing loss and the shrinking circle",
    "bytes": 7510,
@@ -1423,7 +1441,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 83745,
+   "bytes": 84971,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1819,7 +1837,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 38534,
+   "bytes": 38921,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1961,6 +1979,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/north-and-south-theres-hot-pot-for-dinner.md",
+   "title": "Master, there's hot-pot for dinner to-day, win yo' come in?",
+   "bytes": 6967,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/north-and-south-theres-hot-pot-for-dinner.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/north-and-south-theres-hot-pot-for-dinner.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/nowhere-to-just-sit-together.md",
    "title": "Nowhere to just sit together",
    "bytes": 7176,
@@ -1977,6 +2004,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/nowhere-to-use-the-bathroom.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/nowhere-to-use-the-bathroom.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
+   "title": "None relieved him",
+   "bytes": 7574,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md",
@@ -2242,7 +2278,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 13179,
+   "bytes": 13764,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2391,6 +2427,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/hard-times.txt",
+   "title": "hard-times.txt",
+   "bytes": 595021,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/heidi.txt",
@@ -2573,6 +2618,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/much-ado-about-nothing.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt",
+   "title": "north-and-south.txt",
+   "bytes": 1015957,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/oliver-twist.txt",
+   "title": "oliver-twist.txt",
+   "bytes": 917502,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/oliver-twist.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/oliver-twist.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/othello.txt",
    "title": "othello.txt",
    "bytes": 156481,
@@ -2652,6 +2715,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-railway-children.txt",
+   "title": "the-railway-children.txt",
+   "bytes": 335905,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-railway-children.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-railway-children.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
@@ -2904,6 +2976,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-railway-children-not-charity-friendliness.md",
+   "title": "It wasn't charity. That was just friendliness.",
+   "bytes": 6951,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-railway-children-not-charity-friendliness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-railway-children-not-charity-friendliness.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
