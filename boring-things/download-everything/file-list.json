@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3117,
- "total_bytes": 394016481,
+ "file_count": 3122,
+ "total_bytes": 394050296,
  "files": [
   {
    "path": ".gitignore",
@@ -1196,6 +1196,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/growing-old-with-no-one-to-call.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hamlet-alas-poor-yorick.md",
+   "title": "Alas, poor Yorick",
+   "bytes": 6217,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hamlet-alas-poor-yorick.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hamlet-alas-poor-yorick.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hamlet-i-have-lost-all-my-mirth.md",
    "title": "I have lost all my mirth",
    "bytes": 8560,
@@ -1306,7 +1315,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 74795,
+   "bytes": 76316,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1529,6 +1538,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-john-have-you-the-heart.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-lear-each-man-have-enough.md",
+   "title": "So distribution should undo excess, and each man have enough",
+   "bytes": 6565,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-lear-each-man-have-enough.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-each-man-have-enough.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-lear-no-cause-no-cause.md",
    "title": "No cause, no cause",
    "bytes": 6404,
@@ -1675,7 +1693,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 36207,
+   "bytes": 36618,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1898,6 +1916,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pericles-the-great-ones-eat-up-the-little-ones.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/pericles-the-name-of-help-grew-odious.md",
+   "title": "The name of help grew odious to repeat",
+   "bytes": 6908,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pericles-the-name-of-help-grew-odious.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pericles-the-name-of-help-grew-odious.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",
    "title": "Phone calls that listen and the loneliness they eased",
    "bytes": 8320,
@@ -2004,6 +2031,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-precious-friends.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-precious-friends.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-thy-love-is-better-than-high-birth.md",
+   "title": "Thy love is better than high birth to me",
+   "bytes": 6033,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-thy-love-is-better-than-high-birth.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-thy-love-is-better-than-high-birth.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-tired-with-all-these.md",
@@ -2724,6 +2760,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-weaver-and-the-open-door.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-weaver-and-the-open-door.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-winters-tale-ill-take-it-up-for-pity.md",
+   "title": "I'll take it up for pity",
+   "bytes": 6160,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-winters-tale-ill-take-it-up-for-pity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-winters-tale-ill-take-it-up-for-pity.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-winters-tale-it-is-an-heretic-that-makes-the-fire.md",

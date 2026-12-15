@@ -1,0 +1,87 @@
+# The belly and the members
+
+Shakespeare's Coriolanus (about 1608) opens with Rome's citizens starving and armed, angry that the senators are hoarding grain while the people go hungry. Before they can march on the Capitol, an old senator named Menenius Agrippa, known for being friendly with the common people, steps out to calm them. He tells them a fable.
+
+Once, he says, all the parts of the body rebelled against the belly:
+
+> MENENIUS. There was a time when all the body's members
+> Rebelled against the belly, thus accused it:
+> That only like a gulf it did remain
+> I' th' midst o' th' body, idle and unactive,
+> Still cupboarding the viand, never bearing
+> Like labour with the rest,
+
+The belly, he says, smiled and answered that it does receive all the food first, but only because it's the storehouse, and it sends nourishment out through the blood to every part of the body:
+
+> MENENIUS. "Though all at once cannot
+> See what I do deliver out to each,
+> Yet I can make my audit up, that all
+> From me do back receive the flour of all,
+> And leave me but the bran." What say you to't?
+
+> MENENIUS. The senators of Rome are this good belly,
+> And you the mutinous members.
+
+The senators, he says, take in the grain so they can distribute benefits to everyone; the people just can't see it.
+
+This page is an essay on the belly fable, because it's one of the oldest and most persuasive stories told by people with plenty to people who are hungry, and it's worth looking closely at who tells it, and when.
+
+---
+
+Look at the story's shape. The belly takes in all the food first. The other parts of the body do the work: the eyes see, the hands work, the legs walk. The belly sits in the middle and "cupboards" the food, stores it away. When the other parts complain, the belly says: be patient, I'm sending it out to you through channels you can't see. In fact, I send you the best, the flour, and keep only the bran for myself.
+
+It's a clever story. In a real body, the stomach does feed every part. And it's told with charm, by a man who calls the hungry his "good friends."
+
+But look at when it's told: to a crowd of people who are starving, right now, while the grain sits in the senators' storehouses. The story asks the hungry to believe that the food is reaching them through invisible channels, even though they're not eating. It asks them to trust an audit they can't see. And it claims that the senators keep only "the bran," while everyone in the crowd can see who's thin and who's well fed.
+
+The First Citizen, the same man who said "I speak this in hunger for bread, not in thirst for revenge," pushes back. He lists the other parts of the body: the head, the eye, the heart, the arm, the leg, the tongue. Should all of them be "restrained" by "the cormorant belly," a greedy seabird of a belly, "the sink of the body"? He's turning the fable around: the belly in Rome isn't a faithful storehouse. It's a gulper.
+
+## What each might be feeling:
+
+Menenius, as best a reader can guess: a genuine wish to prevent violence, a fondness for the crowd, and a firm loyalty to his own class. He may believe his story.
+
+The First Citizen: hunger, frustration, and a sharp mind refusing to be talked out of what his own stomach is telling him.
+
+## What the fable leaves out:
+
+In a living body, if the stomach stopped sending food to the limbs, the limbs would wither and the whole body would die, stomach included. The fable assumes the belly is passing the food along. The citizens' hunger is the evidence that it isn't. A belly that hoards is not a good belly; it's a sickness.
+
+## How it lives today:
+
+Versions of the belly fable are still told: wealth held at the top, people are told, flows down to everyone; profits kept by owners create jobs; tax cuts for the richest feed the whole economy. Sometimes there's truth in parts of it. And still, many people who work long hours go hungry while storehouses are full, and they're told to be patient and trust channels they can't see. The test is the same one the First Citizen applied: are the people actually eating?
+
+## A different conversation:
+
+**Menenius:** "The senators are the belly. They feed all of Rome."
+
+**First Citizen:** "Then why are we starving?"
+
+**Menenius:** "The food reaches you in ways you can't see."
+
+**First Citizen:** "Then let's see them. Open the storehouses today and send the grain through the streets, where every member of the body can watch it arrive. If the belly feeds us, it won't mind being watched."
+
+**Menenius:** "And if the senators refuse?"
+
+**First Citizen:** "Then it was never a belly. It was a cupboard with a lock on it."
+
+## Spiritually:
+
+Many traditions describe a community as one body, where every member needs every other and when one part suffers, all suffer. They teach that the parts which seem weaker are indispensable and deserve special care. Menenius borrows the image of the body, but uses it to tell the hungry to be quiet. The traditions use it to say that no part of the body should go unfed.
+
+## The middle path:
+
+One extreme says leaders who hold resources should be trusted completely. The other says all leaders should be overthrown by force. The path between asks for open, visible distribution, so that every part of the body can see the food arrive, and so that no one is asked to starve on trust.
+
+## A misreading to watch for:
+
+Someone could read the fable as wisdom about social harmony. As a picture of a body, it holds some truth. As an answer to starving people at the gate of a full storehouse, it's a way of asking them to accept their hunger.
+
+## Who holds the grain:
+
+The senators of Rome, who hoarded grain during a famine, and Menenius, who used a charming story to defend them. Today, people who hold food, wealth, and housing while others go without, and those who tell stories to explain why the hungry should wait, are in the belly's position.
+
+## For anyone being told to wait while hungry:
+
+If you're hungry and being told to be patient while others have plenty, you can say plainly what the First Citizen said: "I speak this in hunger for bread." Food banks, meal programs, community fridges, and 211 can point to food now. If those are closed or 211 says nothing is available, a police station or hospital emergency room is open all night, and saying plainly "I haven't eaten and I have nothing" puts the need in front of people paid to respond; a police station also carries risks, like being questioned or searched, so asking calmly for something specific, like a meal or a referral, can help.
+
+Source: William Shakespeare, Coriolanus (about 1608), Act 1, Scene 1, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](source-texts/coriolanus.txt). The library's page on the citizens' hunger is [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md).
