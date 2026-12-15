@@ -6,6 +6,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Get him a new one](the-velveteen-rabbit-get-him-a-new-one.md): a lost-and-found notice for the worn Velveteen Rabbit, thrown in a sack to be burned after the Boy's scarlet fever while a doctor orders a new bunny, and the Rabbit's question about whether being loved was worth it.
+- [Girl number twenty unable to define a horse](hard-times-girl-number-twenty-unable-to-define-a-horse.md): two lesson plans for the hour in Hard Times when Gradgrind strips Sissy Jupe of her name and announces that the circus girl who has lived among horses all her life cannot define one.
+- [Lined with downy patience](silas-marner-lined-with-downy-patience.md): a checklist from Silas Marner's cottage for raising a small child safely without hurting her, after his one attempt at punishment in the coal-hole turns into Eppie's favorite game.
+- [Shut her out from your converse](jane-eyre-shut-her-out-from-your-converse.md): one smile in Jane Eyre slowed down frame by frame, the look Helen Burns gives Jane on the punishment stool just after Mr. Brocklehurst orders the whole school to avoid her and not speak to her.
 - [My Walworth sentiments](great-expectations-my-walworth-sentiments.md): a split screen of John Wemmick's two selves in Great Expectations, the clerk who tells Pip at the office that helping a friend is like throwing money in the Thames, and the man at his little castle in Walworth who arranges the help in secret.
 - [In language which painted your own horrors](frankenstein-in-language-which-painted-your-own-horrors.md): the notes the creature might have written in the margins of Victor Frankenstein's journal, reading in his maker's handwriting the disgust that was recorded as a description of him, before he resolves not to despair.
 - [Tell me something real about it](the-wind-in-the-willows-tell-me-something-real-about-it.md): a visitor's guide drawn from the jailer's daughter in The Wind in the Willows, who brings Toad hot buttered toast in his cell, comes back, and asks him to tell her something real about his home.
