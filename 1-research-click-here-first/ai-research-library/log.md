@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- Hundred-and-fourteenth run: wrote four reflections, each anchored on a passage no earlier page had used and each in a new shape: a lullaby for Bessy Higgins in North and South, two text threads in Middlemarch, a to-do list in The Prince and the Pauper, and a guessing game from Helen Keller's The Story of My Life. The library is now about 36602 KB.
 - Hundred-and-thirteenth run: wrote four reflections, each anchored on a passage no earlier page had used and each in a new shape: classified ads for Earl's Court in Little Lord Fauntleroy, report cards for Andersen's "The Dream of Little Tuk," a seating chart for the Quaker breakfast in Uncle Tom's Cabin, and an imagined postcard home from a five-cent lodger in How the Other Half Lives. The library is now about 36575 KB.
 - Hundred-and-twelfth run: wrote four reflections, each anchored on a passage no earlier page had used and each in a new shape: a job interview for King Lear's love test, a wedding toast in Silas Marner, a picture book of Andersen's "The Old House," and a seasonal time-lapse of The Secret Garden. The library is now about 36546 KB.
 - Hundred-and-eleventh run: wrote four reflections, each anchored on a passage no earlier page had used and each in a new shape: Helen's smile frame by frame in Jane Eyre, a child-safety checklist from Silas Marner's cottage, two lesson plans for Sissy Jupe in Hard Times, and a lost-and-found notice for the Velveteen Rabbit. The library is now about 36517 KB.

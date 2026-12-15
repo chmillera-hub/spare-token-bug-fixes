@@ -2719,6 +2719,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Is this not love?](the-story-of-my-life-is-this-not-love.md): Helen Keller's guesses at what love means, laid out as a guessing game (the violets, the sun, the clouds before the sun) until she feels invisible lines between her spirit and others'.
+- [If thou art truly the King](the-prince-and-the-pauper-if-thou-art-truly-the-king.md): the widow's to-do list for the ragged boy-king in The Prince and the Pauper, whom she first meant to feed in a corner like a dog, while her two little girls believed him for free.
+- [Not because there is no one to believe in you?](middlemarch-not-because-there-is-no-one-to-believe-in-you.md): two imagined text threads from Middlemarch, the town's gossip about Lydgate and Dorothea's message that she believes in him, the first such words he had heard.
+- [Hushed up to sleep by its mother's lullaby](north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md): the lullaby dying Bessy Higgins asked for in North and South, and why reading to her could not reach her until someone heard what was tormenting her.
 - [Five cents a spot](how-the-other-half-lives-five-cents-a-spot.md): an imagined postcard home from a lodger in Jacob Riis's How the Other Half Lives, read against the room where twelve people slept on a floor under thirteen feet across and the midnight count that drove a hundred and fifty lodgers out.
 - [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine.
 - [No money to buy a candle](andersens-fairy-tales-no-money-to-buy-a-candle.md): two report cards for Andersen's little Tuk, who minded his sister, read until the light ran out, and carried an old washerwoman's water instead of studying.
