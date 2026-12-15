@@ -62,4 +62,36 @@ Miss Minchin and the cook, who work a child servant from dawn to night, scold an
 
 If you're doing exhausting work for people who don't see you, and you're punished for resting, you can say it plainly to someone: "I'm worn out, and I'm treated like I don't exist." A friend, a coworker, a workers' center, a chatbot, or a warmline can hear that. Workers' rights organizations and legal aid can sometimes help with unpaid wages or unfair treatment. If you're on the other side, noticing the person who cleans or carries for you, learning their name, and letting them rest is a place to start.
 
+## Becky and Maribel, two workers caught resting:
+
+*An imagined conversation. Becky is the overworked scullery maid in A Little Princess, who hauls coal up the stairs at Miss Minchin's boarding school from dawn till night. One afternoon, exhausted, she sits down for a moment in the warm chair in Sara Crewe's beautiful room and falls asleep. Sara walks in and finds her. Becky wakes up terrified and begs her not to tell the mistress. Sara says of course she won't, that they're just the same, two little girls, and it's only an accident that Sara isn't Becky and Becky isn't Sara. Maribel Achterberg-Quintana is invented. She's forty-eight and has cleaned rooms at a downtown hotel for sixteen years. She cleans fifteen rooms a shift, and her lower back clicks when she tucks in a fitted sheet.*
+
+**Becky:** It was the fire. That's all. I'd carried the coal scuttle up five flights and my arms felt ready to drop off at the shoulders. And Miss Sara's room was so warm, with the fire going and that red chair, and I only meant to sit a minute. And then she was standing over me in her velvet and I thought, this is it, I'll be turned out.
+
+**Maribel:** Room 1412. Last room of my shift. The guest checked out at noon, so I thought it was empty. King bed, white duvet, the curtains open over the river. My feet were throbbing in my shoes. I sat on the edge of the bed to tie my shoe, just to tie my shoe, and I leaned back for one second. One second. And the door opened. The guest had forgotten her laptop charger.
+
+**Becky:** What did you say?
+
+**Maribel:** I jumped up so fast I knocked the lamp. I said, "I'm so sorry, ma'am, I'm so sorry, I'm so sorry." Over and over. "I'm so sorry." Like a broken record. Because in my head I was already doing the math. If she calls the front desk, they write me up. Two write-ups and you're out. I had one already from July, a guest said I moved her shoes. And if I'm out, there's my rent, and my daughter's community college, and the car payment. All that went through my head in the time it took her to pick up the charger.
+
+**Becky:** That's just what I did. "Don't tell the missus." Over and over.
+
+**Maribel:** And here's the thing. That's what it sounds like on the outside. "I'm so sorry, ma'am." Polite. Small. Nobody hearing it would think it was a big deal. But on the inside I was falling off a building.
+
+**Becky:** What did the lady do?
+
+**Maribel:** She stood there with her charger. She was young, maybe thirty, in a business suit. And she said, "Please don't apologize. Sit down. You look exhausted." And I said, "No, no, I'm fine." And she said, "Seriously. Sit. I'll sit too." And she sat in the desk chair across from me. And she asked how many rooms I clean in a day. And I told her fifteen. And she said, "My mom cleaned houses. Twenty years. She used to fall asleep in the car in the driveway before she came inside."
+
+**Becky:** Miss Sara said we were just the same. That it was an accident she wasn't me.
+
+**Maribel:** That's what that lady said too, almost. She said, "It's just luck that I'm the one in the suit." And then she wrote a note on the hotel notepad and left it on the desk for my manager. I was terrified to read it. I thought it might be a complaint. It said, "Maribel was kind and thorough. Please tell her she can sit down." And her name and her room number.
+
+**Becky:** Did your manager read it?
+
+**Maribel:** He put it on the break room bulletin board. With a thumbtack. It's still there, two years later, curling at the corners. Some of the newer girls read it on their first day. I tell them, "When you need to sit, sit. One second won't kill anybody."
+
+**What was underneath:** "I'm so sorry, ma'am" sounded like an ordinary polite apology, but under it a woman was calculating rent, a daughter's tuition and a car payment that could all disappear over one second of sitting down. Being seen as an equal for a few minutes, by someone who said "it's just luck," turned the hotel room from a place of danger into one of company.
+
+*Afterward:* Miss Minchin chose to work a child carrying coal up five flights until she fell asleep in a chair, and hotel managers who keep two-strike write-up rules and fifteen-room quotas choose to make a housekeeper's single second of rest a threat to her rent, her daughter's schooling and her car. Sara and the guest in the business suit both chose to say out loud that the worker and the person served are the same kind of human, separated by luck. The note pinned to the break room bulletin board, "please tell her she can sit down," shows how a few written words can protect a worker and teach the next new hires that resting isn't a crime.
+
 Source: Frances Hodgson Burnett, A Little Princess (1905), chapter 5, with references to later chapters, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](source-texts/a-little-princess.txt).

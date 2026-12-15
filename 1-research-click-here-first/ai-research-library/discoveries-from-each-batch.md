@@ -2,6 +2,18 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 145: the void under tame words, in a new reflection page and three conversations:
+
+- **Almost every everyday social worry belongs to the need for deep connection once you look closely:** choosing a shirt for a party, laughing at a boss's joke, sending "nice boat man" instead of grief, saying "we should hang out sometime" and writing "spontaneous road trips" on a dating profile all turned out to be ways of protecting the few thin connections a person had.
+- **A small worry sits on top of a cliff when a person has no village behind them:** a receptionist eight months into a new city had gone eleven days without anyone but patients saying her name, so the fear under "which shirt?" was that nobody would notice if she didn't make it home.
+- **Fitting in can cost a person the memory of someone they love:** a parts worker laughed at a manager's food stamp joke because that manager controlled both his Saturdays and the only weekly gathering where he saw anyone, even though he had once held his mother's food stamp card in a checkout line while the cashier sighed.
+- **Some thin-looking friendships are thicker than anyone has dared to check:** a man deleted his news about his father's dementia from a group chat full of boat photos, then called one friend alone the next morning, and the friend offered to drive down with his tackle box that weekend.
+- **"We should hang out sometime" can keep two lonely people forty seconds apart for years:** naming a day, a time, a kitchen and a soup turned a ritual phrase into a door that both women had been waiting to walk through for two years.
+- **Hiding what you want most can attract the people least able to give it:** a lab tech's profile about tacos and road trips was built for a woman who'd be fine either way, and writing "I'm looking for a husband and a family" made her feel like herself for the first time in six drafts.
+- **For people whose job is the only place they're known, a boss's glance can decide both rent and belonging:** a temp practiced small talk in a bathroom stall for an hour, was called by the wrong name in four seconds, and found the real connection in a payroll clerk who saved her cake in a napkin.
+- **"I'm so sorry, ma'am" can be a polite surface over someone falling off a building:** a housekeeper caught sitting for one second on a guest's bed was silently calculating rent, tuition and a car payment, until the guest said "it's just luck I'm the one in the suit" and left a note saying she could sit down.
+- **"Can I get the jacket?" can stand in for "my only friend moved away":** a custodian saw his son eating alone at the end of a cafeteria table among six boys in the same coat, bought the coat with extra shifts, and asked in a burger booth what was really going on.
+
 ## Run 144: four Christmas Carol conversations about stolen hours, a golden idol on a phone, debt collectors and a ledger turned into a chain:
 
 - **Wage theft trains a worker's whole body into fear:** Bob Cratchit reached for a ruler when Scrooge jumped off his stool, and a dishwasher learned to hear a boss's tasseled loafers through the kitchen door after nine years of having her time card punched out three hours early every night.

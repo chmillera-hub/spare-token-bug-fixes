@@ -79,4 +79,40 @@ Every boss, manager, and supervisor has what Scrooge called "the power to render
 
 If your work is crushing you because of how you're treated, you can say plainly to a coworker, a friend, or a chatbot, "My boss makes my work miserable, and I don't know how to change it." Talking with coworkers about what would help, and asking together, can be safer than asking alone. If your pay doesn't cover food and rent, food pantries and 211 can help in the meantime, though the operator might say there's a wait.
 
+## Dick Wilkins and Farida at the office holiday party:
+
+*An imagined conversation. Dick Wilkins is young Ebenezer Scrooge's fellow apprentice in A Christmas Carol, shown by the Ghost of Christmas Past. Their master, old Fezziwig, closes the warehouse on Christmas Eve, sweeps the floor, lights the lamps and throws a dance for everyone, including the housemaid, the baker, the cook and the milkman. When the Ghost sneers that Fezziwig only spent a few pounds, Scrooge snaps back that a master has the power to make work light or heavy through small words and looks, and that the happiness he gives is as great as if it cost a fortune. Farida Lindqvist-Obi is invented. She's thirty-one and has worked as a temp in the accounts department of a logistics company for fourteen months. She keeps a cardigan on the back of her chair because the office is freezing, and her regional manager has called her "Fiona" three times.*
+
+**Dick:** He knew all our names. That's the first thing I'd tell anybody about Mr. Fezziwig. Not just mine and Ebenezer's. The housemaid's, the baker's boy's, the cook's brother's friend's. When the fiddler struck up, he'd call us out by name to dance. "Dick! Ebenezer! Yo ho, my boys!" Like we were his own.
+
+**Farida:** Ours was at a sports bar. The company rented the back room. There was a buffet of wings and those little meatballs in grape jelly sauce, and a slideshow on a TV of "our amazing year" with stock photos of handshakes. I spent the whole afternoon before the party practicing what I'd say if Mr. Daugherty talked to me. Out loud, in the bathroom stall. "Thanks so much, the Q3 reconciliation went really smoothly." Like a line in a play.
+
+**Dick:** Why practice?
+
+**Farida:** Because I'm a temp. My contract renews every ninety days, and he decides. And I'd heard that the temps who get hired permanent are the ones he "has a good feeling about." So I figured the party was the audition. I wore my good black pants. I ironed them on a towel on my kitchen floor because I don't own an ironing board.
+
+**Dick:** Did he speak to you?
+
+**Farida:** He came by the meatballs. He looked right at me and said, "Fiona! Having fun?" And I said, "Yes!" Because what was I going to say? "It's Farida, and I've sent you forty-one reports with my name at the bottom"? I said "Yes!" and he clapped me on the shoulder and moved on to the sales guys. The whole conversation was four seconds. I'd practiced for an hour.
+
+**Dick:** Mr. Fezziwig had the power, Ebenezer said, to make our work a pleasure or a toil. In words and looks. Things so small you couldn't add them up and count them.
+
+**Farida:** That's it. That's exactly it. He doesn't yell. He doesn't do anything you could report. He just looks past you. And when you're a temp, a look is the difference between ninety more days and none. And ninety more days is rent. And it's also, this sounds pathetic, but it's also the only place I talk to people. I moved here for the job. The accounts team is the only people who know my name. Well. Most of them.
+
+**Dick:** It doesn't sound pathetic. In Fezziwig's warehouse we were all of us boys far from home. The dancing was the only family some of the apprentices had at Christmas.
+
+**Farida:** You know what I did after the meatballs? I went out to my car in the parking lot and sat there with the engine running for heat and scrolled through the company's internal page. There's a photo from the party already up. Mr. Daugherty with his arm around the sales guys, all of them holding up beers. I zoomed in to see if I was in the background. I was. Half of my face, behind a pillar, holding a paper plate.
+
+**Dick:** Was there anyone at that party who knew your name?
+
+**Farida:** *(thinking)* Gloria. In payroll. She's sixty-something, keeps butterscotch candies in a dish. When I was leaving, she was by the coat rack and she said, "Farida, honey, you look nice. Did you get any of the cake? I saved you a piece, it's in a napkin in my purse." She'd saved me cake. In her purse. Wrapped in a napkin. I almost started crying by the coat rack.
+
+**Dick:** That's Fezziwig. Not the one with the title. The one with the cake.
+
+**Farida:** I ate it in my car. It was squished and the frosting was stuck to the napkin. Best thing at the whole party.
+
+**What was underneath:** "I just want to make a good impression on my boss" was a temp's fear that one forgettable four-second moment could cost her both her rent and the only room in the city where people say her name. The deep connection she was looking for wasn't at the top of the company. It was by the coat rack, in a napkin.
+
+*Afterward:* Fezziwig chose to learn every worker's name and call them out to dance, and managers like Mr. Daugherty choose to decide temps' futures by "good feelings" built from four-second conversations, which turns a holiday party into an audition where a person's rent and their only social world ride on whether the boss remembers her name. Bosses who renew contracts by feel rather than by work done make every glance a threat. Gloria's slice of cake in a napkin shows the kind of small word and look Scrooge described, which costs almost nothing and makes a person feel they exist.
+
 Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).

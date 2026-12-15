@@ -6,6 +6,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [The void under wanting to look cool](the-void-under-wanting-to-look-cool.md): six conversations showing how everyday worries that sound tame, like picking a shirt for a party, laughing at a boss's joke or saying "we should hang out sometime," can sit on top of a deep fear of losing the few thin connections a person has, and how naming the real sentence underneath tests the floor.
 - [Discoveries from each batch](discoveries-from-each-batch.md): the emotional and spiritual lessons each run of reflections uncovered, newest first, such as why silence can wound more than cruelty, why being loved first makes a cage unbearable, and why read receipts turn waiting into a countdown.
 - [Hate posts from a room with food and a roof](hate-posts-from-a-room-with-food-and-a-roof.md): why someone fed and sheltered might spend nights posting hatred online, what needs may be aching underneath, how Mrs. Jellyby's telescope, Kay's splinter and Juliet's feud look through a screen, and how to answer the person instead of the opinion.
 - [The strength of twelve men](andersens-fairy-tales-the-strength-of-twelve-men.md): the Finland woman in Andersen's "The Snow Queen" scoffing at a strength potion because Gerda's power lies in her heart, set against super-soldier serums, with the Tin Woodman, the robber girl and an invented crisis negotiator who never carried a weapon.

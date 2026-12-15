@@ -90,4 +90,40 @@ If you're young and teased or left out because of your clothes, shoes or anythin
 
 If you notice a child who looks apart from the rest, you can do what Matthew did: think about what would help her belong, and if you can't manage it yourself, ask someone who can.
 
+## Matthew Cuthbert and Dwayne, two quiet men who noticed the sleeves:
+
+*An imagined conversation. Matthew Cuthbert is the painfully shy old farmer in Anne of Green Gables who, with his sister Marilla, adopts the orphan Anne. One evening Matthew watches Anne laughing with her schoolmates in the kitchen and suddenly sees what's wrong: Anne isn't dressed like the other girls. Marilla has made her plain, stiff dresses with tight sleeves, while every other girl wears puffed sleeves, which are in fashion. Matthew, who is terrified of talking to women, goes to a store, stammers through buying rakes and sugar he doesn't need, and finally asks a neighbor, Mrs. Lynde, to make Anne a dress with puffed sleeves for Christmas. Dwayne Hollister-Mensah is invented. He's forty-four and works as a school custodian, mopping halls at night, with a big ring of keys that jingles when he walks. His son Malik, fourteen, asked him in October for a particular brand of puffer jacket that costs two hundred and forty dollars.*
+
+**Matthew:** I wasn't much for noticing clothes. I'd never bought a dress in my life. But I saw Anne with those girls, all of them in a row with their sleeves puffed up like little balloons and their faces shining, and there was Anne in the middle of them in her plain brown. And something in me said, that shouldn't be. Not because of the sleeves. Because of how she held her arms. Like she was trying to make them smaller.
+
+**Dwayne:** Malik asked for the jacket at dinner. Real casual. "Hey Dad, can I get one of those black puffer jackets for winter? The kind with the patch on the arm?" And I said what any dad says. "Two hundred forty dollars for a coat? Your coat from last year still fits." And he said, "Yeah, okay," and went back to his spaghetti.
+
+**Matthew:** That's what Marilla said. Anne's dresses were good, sensible, made to last. She was right, in a way. But she wasn't watching the kitchen that evening.
+
+**Dwayne:** I wasn't watching either. Until about a week later. I work at his school. Nights, mostly, but that week I picked up a day shift. And at lunch I was wiping down a spill near the cafeteria and I saw him. At the end of a long table. Not with the other kids. By himself. Eating out of the paper boat with his hood up. Every boy at the table across from him had the jacket. Black, the patch on the arm. Six of them, like a team.
+
+**Matthew:** Did he see you?
+
+**Dwayne:** No. I backed out of the cafeteria with my mop bucket so he wouldn't. Because I knew if he saw his dad mopping while he sat alone, that'd be worse. I went in the supply closet and stood there with the door shut. Smelled like bleach and wet cardboard. And I thought about "yeah, okay." How he'd said it. So easy. Like it didn't matter.
+
+**Matthew:** Anne never asked me for the sleeves. Not once. She'd decided she wasn't the kind of girl who got puffed sleeves. And that's what broke my heart.
+
+**Dwayne:** Malik only asked once. That's the thing. Fourteen-year-olds learn to ask once and then pretend they didn't care. "Yeah, okay." Underneath that was, Dad, I'm eating lunch alone and I think the jacket is the reason, and if I say that out loud you'll think it's stupid. And under that, I think, was something worse. That maybe it wasn't the jacket at all, and the jacket was just the thing he could ask for.
+
+**Matthew:** What did you do?
+
+**Dwayne:** Two things. First, I bought the jacket. Picked up two extra Saturday shifts, stripping floors in the gym. I'm not saying a jacket fixes anything. But I'd seen those six boys, and I wasn't going to make my kid be the only one in a different coat while I figured the rest out. Second, I took him for burgers the night I gave it to him. And in the booth, with the jacket still in the bag between us, I said, "I saw you at lunch last week. By yourself. I'm not mad and you're not in trouble. I just want to know how it's going. For real."
+
+**Matthew:** I could never have said that. I just handed Anne the dress and fled to the barn.
+
+**Dwayne:** He didn't say anything for a long time. He dipped a fry in ketchup over and over until it was soggy. Then he said, "My friend Jaylen moved to Atlanta in August. He was the only one I ate with. Everybody else already had their group." Jaylen. I didn't even know Jaylen moved. I'd been working nights.
+
+**Matthew:** So the jacket was standing in for a friend.
+
+**Dwayne:** The jacket was standing in for Jaylen. He wore it the next day. Still ate alone for a while. But now he tells me stuff. Last week he said a kid from his science class asked him to play basketball at the rec center. He wore the jacket there too. I don't know if the jacket did it. I know the burgers did something.
+
+**What was underneath:** "Can I get the jacket?" and "yeah, okay" sounded like an ordinary teenage request and an ordinary shrug, but underneath them was a boy eating alone at the end of a long table after his only friend moved away. Matthew's puffed sleeves and Dwayne's burger booth both show a quiet parent noticing how a child holds their arms, and then asking about what the clothes were standing in for.
+
+*Afterward:* Marilla chose sensible plain dresses that marked Anne as different among girls who already knew she was an orphan, and in Dwayne's story the people who market two-hundred-forty-dollar jackets as the sign of belonging, and the schedules that keep a custodian on nights so he doesn't know his son's only friend has moved, make a parent's love show up too late or in the wrong shape. A coat can't make a friend, yet being the only boy in a different coat can push a lonely child further toward the end of the table. Dwayne's two extra Saturday shifts and his sentence in the booth, "I'm not mad and you're not in trouble, I just want to know how it's going," show a father buying the thing his son could ask for while also asking about the thing he couldn't.
+
 Source: Anne of Green Gables, by L. M. Montgomery (1908), chapter 25, quoted from the [plain-text copy in the source texts folder](source-texts/anne-of-green-gables.txt).
