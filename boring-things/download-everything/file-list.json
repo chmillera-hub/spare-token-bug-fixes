@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3273,
- "total_bytes": 413710551,
+ "file_count": 3275,
+ "total_bytes": 413742866,
  "files": [
   {
    "path": ".gitignore",
@@ -366,6 +366,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-hand-in-hand-in-the-vast-church.md",
+   "title": "Hand in hand in the vast church",
+   "bytes": 8047,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-hand-in-hand-in-the-vast-church.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-hand-in-hand-in-the-vast-church.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md",
@@ -2224,7 +2233,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 52218,
+   "bytes": 52673,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3691,7 +3700,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-master-list-of-excuses-for-keeping-the-door-shut.md",
    "title": "The master list of excuses for keeping the door shut",
-   "bytes": 16729,
+   "bytes": 33083,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-master-list-of-excuses-for-keeping-the-door-shut.md",
@@ -3804,6 +3813,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-railway-children-nous-etre-bong-pour-vous.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-railway-children-nous-etre-bong-pour-vous.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-railway-children-three-waves-arent-much.md",
+   "title": "Three waves aren't much",
+   "bytes": 7459,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-railway-children-three-waves-arent-much.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-railway-children-three-waves-arent-much.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-same-shut-door-across-the-centuries.md",
