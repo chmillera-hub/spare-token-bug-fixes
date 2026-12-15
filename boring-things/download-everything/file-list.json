@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2933,
- "total_bytes": 381601986,
+ "file_count": 2936,
+ "total_bytes": 381618122,
  "files": [
   {
    "path": ".gitignore",
@@ -213,6 +213,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-rather-than-a-dozen-boys.md",
+   "title": "Rather than a dozen boys",
+   "bytes": 3880,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-rather-than-a-dozen-boys.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-rather-than-a-dozen-boys.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/are-there-no-prisons.md",
@@ -676,7 +685,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 35694,
+   "bytes": 36433,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -818,6 +827,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-women-bread-and-milk.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-women-love-casts-out-fear.md",
+   "title": "Love casts out fear",
+   "bytes": 5102,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-women-love-casts-out-fear.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-women-love-casts-out-fear.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/little-women-my-one-beauty.md",
+   "title": "My one beauty",
+   "bytes": 5773,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-women-my-one-beauty.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-women-my-one-beauty.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/living-in-a-car.md",
    "title": "Living in a car",
    "bytes": 7753,
@@ -838,7 +865,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 22079,
+   "bytes": 22504,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1045,7 +1072,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 1731,
+   "bytes": 1948,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",

@@ -8,3 +8,4 @@ This folder holds full plain-text copies of public domain books that the library
 - [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
 - [little-women.txt](little-women.txt) holds Louisa May Alcott's novel Little Women (1868-1869), from Project Gutenberg ebook 514, quoted by the pages whose file names begin with "little-women-".
 - [anne-of-green-gables.txt](anne-of-green-gables.txt) holds L. M. Montgomery's novel Anne of Green Gables (1908), from Project Gutenberg ebook 45, quoted by the pages whose file names begin with "anne-of-green-gables-".
+- [the-secret-garden.txt](the-secret-garden.txt) holds Frances Hodgson Burnett's novel The Secret Garden (1911), from Project Gutenberg ebook 113, quoted by the pages whose file names begin with "the-secret-garden-".

@@ -2711,10 +2711,13 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, and Anne of Green Gables.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, and The Secret Garden.
 
 ## Pages:
 
+- [Forever and ever and ever](the-secret-garden-forever-and-ever.md) is a letter to anyone shut in one room for a long time, built on Colin Craven, a boy everyone expected to die, crying "I shall live forever and ever and ever!" the first time friends wheel him into the garden.
+- [A bit of earth](the-secret-garden-a-bit-of-earth.md) is a short note on a neglected girl asking her grieving uncle not for toys but for "a bit of earth" to make things grow, and the tenderness her request stirred in him.
+- [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along.
 - [Rather than a dozen boys](anne-of-green-gables-rather-than-a-dozen-boys.md) is a short reflection on shy Matthew Cuthbert telling Anne on the last evening of his life that he'd rather have her than a dozen boys, and on saying words like that while there's still time.
 - [My one beauty](little-women-my-one-beauty.md) is a scene among Jo March's emotions on the night she cries in secret over the hair she sold for her mother's train fare, about grieving a sacrifice you would make again.
 - [Love casts out fear](little-women-love-casts-out-fear.md) is a flowing essay on shy Beth March hugging the grieving old neighbor who gave her his dead granddaughter's piano, and on courage that moves before fear can stop it.
@@ -2860,6 +2863,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
 - [little-women.txt](little-women.txt) holds Louisa May Alcott's novel Little Women (1868-1869), from Project Gutenberg ebook 514, quoted by the pages whose file names begin with "little-women-".
 - [anne-of-green-gables.txt](anne-of-green-gables.txt) holds L. M. Montgomery's novel Anne of Green Gables (1908), from Project Gutenberg ebook 45, quoted by the pages whose file names begin with "anne-of-green-gables-".
+- [the-secret-garden.txt](the-secret-garden.txt) holds Frances Hodgson Burnett's novel The Secret Garden (1911), from Project Gutenberg ebook 113, quoted by the pages whose file names begin with "the-secret-garden-".
 
 
 ---
