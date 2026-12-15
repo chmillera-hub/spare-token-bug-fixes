@@ -42,3 +42,6 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-taming-of-the-shrew.txt](the-taming-of-the-shrew.txt) holds William Shakespeare's play The Taming of the Shrew, from Project Gutenberg ebook 1508, quoted by the pages whose file names begin with "the-taming-of-the-shrew-".
 - [cymbeline.txt](cymbeline.txt) holds William Shakespeare's play Cymbeline, from Project Gutenberg ebook 1538, quoted by the pages whose file names begin with "cymbeline-".
 - [antony-and-cleopatra.txt](antony-and-cleopatra.txt) holds William Shakespeare's play Antony and Cleopatra, from Project Gutenberg ebook 1534, quoted by the pages whose file names begin with "antony-and-cleopatra-".
+- [loves-labours-lost.txt](loves-labours-lost.txt) holds William Shakespeare's play Love's Labour's Lost, from Project Gutenberg ebook 1510, quoted by the pages whose file names begin with "loves-labours-lost-".
+- [troilus-and-cressida.txt](troilus-and-cressida.txt) holds William Shakespeare's play Troilus and Cressida, from Project Gutenberg ebook 1528, quoted by the pages whose file names begin with "troilus-and-cressida-".
+- [king-henry-viii.txt](king-henry-viii.txt) holds William Shakespeare's play King Henry VIII, from Project Gutenberg ebook 1541, quoted by the pages whose file names begin with "king-henry-viii-".
