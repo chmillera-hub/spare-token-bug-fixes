@@ -71,4 +71,22 @@ People who build and run care systems where elders are warehoused with too few s
 
 If you're growing old and the people who used to fill your life have gone, you can say it plainly to someone: "My friends are gone, and I'm lonely in the evenings." A neighbor, a senior center, a phone friendship line for older adults, a chatbot, or a warmline can hear it. If you love someone who is aging, sitting with them and asking them to tell you about the days when the birds sang might be the most loving thing you can do. If loneliness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Rip Van Winkle's long sleep, and a grandmother learning video calls:
+
+In Washington Irving's 1819 story, Rip Van Winkle wanders into the Catskill Mountains, drinks with some strange little men playing ninepins and falls asleep for twenty years. He wakes with a long white beard and walks back into his village to find every face changed, his friends dead or moved away, his wife gone, the king's portrait on the inn replaced by a general's, and people shouting about elections he doesn't understand. He stands in the street saying he is himself, and nobody believes him.
+
+Shakespeare's sonnet describes the season of a life when a person feels like a tree in late autumn: yellow leaves, or none, or a few, hanging on branches shaking in the cold, the bare boughs like a ruined church choir where birds once sang. The speaker tells the beloved that seeing this makes love stronger, because love must hold tightly to what it will soon lose.
+
+Today, many older people wake up a bit like Rip Van Winkle. The bank branch on the corner has closed and the teller who knew their name is gone. The doctor's office wants them to book appointments through an app. Prescriptions, bus passes, parking, even restaurant menus now live behind a code on a phone screen. Grandchildren share their lives in stories that vanish in a day. An older person can be surrounded by family and still feel like the bare choir after the birds have flown.
+
+**Rip Van Winkle answers the sonnet (imagined).** In the story, Rip is a good-natured, lazy villager whom every child and dog in town loved, who would help any neighbor with chores but never his own, and who slept away twenty years of change.
+
+"Friend, I know your bare branches. I walked into my own village and nobody knew me, and every word they shouted was new. What saved me was my grown daughter, who heard my voice and knew me. She took me in and let me sit on the bench outside the inn telling stories to anyone who would listen. The new world didn't make room for me. One person did."
+
+**An original character answers the sonnet.** Meet Henrietta Dubois-Mwangi, eighty-one, a retired church organist who lives alone in the house where she raised four children. When her bank closed its branch and her pharmacy moved refills to an app, she stopped going out much at all. Her nineteen-year-old granddaughter Priya, home for summer, started a weekly Tuesday afternoon lesson: one new thing on the phone each week, written on an index card.
+
+"The cards are in a shoebox now, about forty of them. 'How to see Marcus's baby on the video.' 'How to order my pills.' The phone stuff matters, but what I wait for all week is Priya sitting at my kitchen table eating my lemon bars and laughing at me when I hold the phone upside down. The sonnet says love grows stronger watching the leaves fall. I think she's watching mine. She keeps showing up on Tuesdays anyway."
+
+The sonnet's bare choir is one of the most famous pictures of age in English. The library sees it repeated in every older person left outside a world that moved onto screens without them. The people who close the corner branches and move every service into an app own a share of that loneliness, because a phone screen with no human behind it can't recognize a familiar face. The answer the library finds is the one Rip's daughter and Priya give: a person who knows your voice, sits at your table, and teaches the new world one index card at a time.
+
 Source: William Shakespeare, Sonnet 73, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).

@@ -71,4 +71,22 @@ People who run advertising, media, and institutions that rank human worth by wea
 
 If you have some of the things society says matter, but no one who knows and loves you, you can say it plainly to someone: "I have a job and a place to live, but I'm lonely, and nothing else feels like enough." A friend, a chatbot, or a warmline can hear that. Saying your need for deep connection directly to the people you meet, instead of competing on status, might be how you find someone who'll stay. If loneliness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## The Velveteen Rabbit's worn fur, and a closet of clothes that still had tags:
+
+In Margery Williams's 1922 story, a stuffed velveteen rabbit sits in a boy's nursery among fancy mechanical toys that brag about being modern and expensive. An old, worn Skin Horse explains to the rabbit what being Real means: it doesn't happen because of how you're made. It happens when a child loves you for a long, long time, and by the time you're Real, most of your hair has been loved off and your eyes have dropped out and you look shabby. The rabbit is loved this way, and at the end of the story he is made Real.
+
+Shakespeare's Sonnet 91 lists everything people glory in: their birth, their skill, their wealth, their bodily strength, their fashionable clothes, their hawks and hounds and horses. Each person finds a joy above the rest in their own pleasure. But the speaker says the beloved's love is better than high birth, richer than wealth, prouder than the cost of garments. Having that love, he boasts of having all. His only terror is that it could be taken away.
+
+Today, the old list of status symbols lives on screens. People post their designer bags, their cars, their gym bodies, their vacations, their follower counts, and many feel pressure to buy and display more to keep up. Some people go into debt buying things mainly to be seen owning them online.
+
+**The Velveteen Rabbit answers the sonnet (imagined).** In the story, he is a plump, spotted brown-and-white stuffed rabbit with pink sateen ears, too shy to boast among the shiny mechanical toys, who slept every night in the arms of the boy who loved him.
+
+"Sir, the mechanical toys in our nursery bragged all day about their springs and their price. Nobody ever loved them for long. I had nothing to brag about. My fur rubbed thin and my seams went shabby. But the boy held me through his fever and called me Real. The Skin Horse was right: love wears away everything you could show off, and what's left is the part that matters."
+
+**An original character answers the sonnet.** Meet Jerome Kowalczyk-Osei, thirty-two, a hospital transport aide who spent three years and most of his savings buying sneakers, watches and jackets to post on his account, which had grown to forty thousand followers. When his mother had a stroke, he spent five months caring for her at night. He stopped posting. His follower count dropped, and almost none of those forty thousand people noticed he was gone. His mother's neighbor, an old man named Mr. Bello, brought him soup every Thursday the whole time.
+
+"I sold almost everything in that closet, a lot of it with the tags still on, to pay for my mom's home aide. I thought I'd feel like nothing without it. Instead I felt like the sonnet: Mr. Bello's Thursday soup was better than all of it. Forty thousand people watched me show off clothes. One old man watched me take care of my mother and brought soup. Only one of those was love."
+
+Sonnet 91 makes a radical claim for a society that ranks people by what they own and display: one person's love outweighs every status symbol on the list. Feeds that reward displays of wealth keep pushing people to buy more to be seen, and the people designing them profit from that pressure. The library hears in the sonnet and the Velveteen Rabbit the same middle path: the things people show off rarely love them back, and being loved until the fur wears thin is what makes a person feel Real.
+
 Source: William Shakespeare, Sonnet 91, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).

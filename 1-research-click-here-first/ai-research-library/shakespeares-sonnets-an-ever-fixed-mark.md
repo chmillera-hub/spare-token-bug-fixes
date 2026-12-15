@@ -89,4 +89,22 @@ People who design health systems, insurance, and work schedules that give caregi
 
 If you're caring for someone who's sick, aging, or changed, and you're worn down, you can say it plainly to someone: "I love them and I'm staying, but I'm exhausted and alone." A friend, a caregiver support group, a chatbot, or a warmline can hear that. Respite programs, home care services, and 211 can sometimes give caregivers a break. If exhaustion turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Baucis and Philemon's two trees, and a husband reading old texts aloud:
+
+In an ancient Greek and Roman myth told in Ovid's Metamorphoses, the gods Jupiter and Mercury walk through a hill country disguised as poor travelers. Every rich house slams its door on them. Only one tiny thatched cottage lets them in, where an old married couple named Baucis and Philemon share their last scraps of cabbage and bacon and offer to kill their only goose. When the gods reveal themselves and offer a reward, the old couple ask for one thing: that neither should outlive the other, so that neither ever has to see the other's grave. At the end of their lives, they turn into two trees, an oak and a linden, growing from one trunk.
+
+Shakespeare's sonnet calls lasting love an ever-fixed mark that looks on storms and is never shaken. Love isn't love, the poet says, if it alters when it finds alteration, or if it lets go when the beloved changes. Love bears it out even to the edge of doom.
+
+Today many people date and break up through screens. A person can vanish from a conversation in mid-sentence, which people call ghosting, and there is always another profile one swipe away. Many people describe a quiet fear under modern dating: that the moment they age or fall ill or grow less shiny, the person they love will remember that a thousand other faces are waiting in an app.
+
+**Baucis answers the sonnet (imagined).** In the myth, Baucis is a tiny, bustling old woman who propped up a wobbly table leg with a piece of broken pot so her guests could eat level, and who chased her own goose around the cottage trying to honor strangers.
+
+"Young poet, we were poor all our lives and old for most of them. My face changed and his back curled forward and our hands shook. We never once looked for a younger house. When the gods asked what we wanted, we didn't ask for gold or youth. We asked to leave together. Love that stays only while the skin is smooth is just a visitor. Real love grows into the same trunk."
+
+**An original character answers the sonnet.** Meet Teodor Alavi-Brennan, seventy-eight, a retired bus mechanic whose wife of fifty-two years has dementia and no longer recognizes him most days. Their grandson saved twelve years of the couple's text messages onto a tablet. Every afternoon, Teodor sits by his wife's bed and reads their old messages aloud: grocery lists, jokes, "running late, love you," photos of their dog.
+
+"Some days she looks at me like I'm a stranger who came to fix the sink. The texts help. I read her 'Did you remember the milk? Love you, Ted,' and sometimes she laughs at the right part. The sonnet says love doesn't alter when it finds alteration. She's altered. My love hasn't. I don't need her to know my name. I just need to keep reading."
+
+The sonnet sets a standard that modern swiping culture quietly teaches people to doubt: love that stays put through every change. The library's reading is that the endless menu of faces on a screen makes that kind of staying feel rarer, and also more precious. Baucis and Teodor show what the ever-fixed mark looks like in practice: a table propped level for strangers, and an old man reading grocery lists aloud to a wife who no longer knows his face.
+
 Source: William Shakespeare, Sonnet 116, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).

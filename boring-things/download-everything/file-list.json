@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3278,
- "total_bytes": 413990114,
+ "file_count": 3279,
+ "total_bytes": 414021318,
  "files": [
   {
    "path": ".gitignore",
@@ -1592,6 +1592,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hate-posts-from-a-room-with-food-and-a-roof.md",
+   "title": "Hate posts from a room with food and a roof",
+   "bytes": 9889,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hate-posts-from-a-room-with-food-and-a-roof.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hate-posts-from-a-room-with-food-and-a-roof.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md",
    "title": "Hearing loss and the shrinking circle",
    "bytes": 7510,
@@ -2242,7 +2251,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 61342,
+   "bytes": 62177,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2701,7 +2710,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/romeo-and-juliet-whats-in-a-name.md",
    "title": "What's in a name?",
-   "bytes": 8124,
+   "bytes": 11534,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/romeo-and-juliet-whats-in-a-name.md",
@@ -2719,7 +2728,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-an-ever-fixed-mark.md",
    "title": "An ever-fixed mark",
-   "bytes": 6445,
+   "bytes": 9676,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-an-ever-fixed-mark.md",
@@ -2728,7 +2737,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-bare-ruined-choirs.md",
    "title": "Bare ruin'd choirs, where late the sweet birds sang",
-   "bytes": 6326,
+   "bytes": 9773,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-bare-ruined-choirs.md",
@@ -2737,7 +2746,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-my-outcast-state.md",
    "title": "I all alone beweep my outcast state",
-   "bytes": 6583,
+   "bytes": 10223,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-my-outcast-state.md",
@@ -2746,7 +2755,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-precious-friends.md",
    "title": "Precious friends hid in death's dateless night",
-   "bytes": 5955,
+   "bytes": 9275,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-precious-friends.md",
@@ -2755,7 +2764,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-thy-love-is-better-than-high-birth.md",
    "title": "Thy love is better than high birth to me",
-   "bytes": 6033,
+   "bytes": 9465,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-thy-love-is-better-than-high-birth.md",

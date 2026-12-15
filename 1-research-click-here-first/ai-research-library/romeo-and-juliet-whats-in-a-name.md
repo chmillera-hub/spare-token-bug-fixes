@@ -103,4 +103,22 @@ The heads of both households, with the power to end the feud at any time, chose 
 
 If you love someone your family is set against, you can tell one trusted adult plainly: "I love someone my family hates, and I need help figuring out what to do." A relative, a counselor, a teacher, a friend's parent, a chatbot, or a warmline can hear that. If you're feeling so trapped that dying seems like a way out, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Mulan's borrowed name, and two players who met under a flag icon:
+
+In the old Chinese poem called the Ballad of Mulan, a young woman hears that the emperor's draft list carries her aging father's name. She buys a horse and saddle at the markets, takes her father's place under a man's identity and fights for twelve years. Her fellow soldiers never learn who she is. When she finally returns home and puts on her own clothes and her own hair, her old comrades are stunned, because they had loved and trusted the person beside them for twelve years without the name that would have kept them apart.
+
+Juliet, alone on her balcony, sees the same truth from the other side. Romeo's name is Montague, the family her family has been taught to hate. A rose would smell as sweet by any other name, she says, so take away the name and keep the person. The feud lives in the label. The boy himself has done nothing to her family.
+
+Today many people meet each other first through a label. An online profile shows a flag, a political party, a religion, a sports team or a little emoji in the bio, and many readers decide in under a second whether the human behind it is friend or enemy. Some dating apps let people filter out everyone who checks the wrong box, which means two people who might have loved each other never see each other's faces.
+
+**Mulan answers Juliet (imagined).** In the poem, Mulan is a weaver's daughter who answered a war summons to spare her father, served twelve years in disguise and turned down every high office the emperor offered so she could go home to her family.
+
+"Juliet, my comrades marched beside me for twelve years and shared their rations with me and pulled me out of the mud, and none of them knew my name. When they learned it, they didn't stop loving me. They laughed and said they had never guessed. The name would have kept us apart on the first day. The years together made the name small. Learn Romeo first, so that the name has nothing left to do."
+
+**An original character answers Juliet.** Meet Oyelaran Brightwater-Kovac, thirty-one, a night-shift baker who spent two years playing an online farming game with a stranger named Wren. They built a whole virtual orchard together and talked every night through the game's chat about their mothers and their worst jobs and the songs they hummed while working. One day Wren's real social media account turned up, covered in posts for the political party Oyelaran had spent years arguing against.
+
+"My thumb hovered over the block button for a full minute. Two years of talking every night, and one little flag icon almost erased Wren for me. Then I thought of Juliet: that which we call a rose. I messaged Wren and said, 'I saw your page. I vote the other way. I still want to finish the orchard.' Wren wrote back, 'Me too.' We still disagree about almost every election. Wren drove four hours to my mother's funeral."
+
+Juliet's question asks whether a person can be separated from the label that a feud has stamped on them. The library hears it every time a profile icon decides a friendship before a single word is exchanged. The people who build feeds that sort users into warring camps own a share of that harm, because sorting keeps people watching. The middle path the library keeps finding is the one Mulan's comrades and Oyelaran walked: spend enough nights with the person that the label shrinks to its real size.
+
 Source: William Shakespeare, Romeo and Juliet (about 1595), Act 2, Scene 2, Project Gutenberg ebook 1513 at https://www.gutenberg.org/ebooks/1513, with a local copy in [the source texts folder](source-texts/romeo-and-juliet.txt).

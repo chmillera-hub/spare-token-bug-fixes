@@ -57,7 +57,7 @@ Many traditions describe the dead as resting and the living as called to comfort
 
 ## The middle path:
 
-One extreme says the grieving should move on and stop dwelling. The other says grief should consume a life forever. The sonnet shows the path between: let the memories come, feel them fully, and hold them in the company of a friend who's still alive.
+One extreme says the grieving should move on and stop dwelling. The other says grief should consume a life forever. The sonnet shows the path between: let the memories arrive, feel them fully, and hold them in the company of a friend who's still alive.
 
 ## A misreading to watch for:
 
@@ -66,5 +66,23 @@ Someone could read "all losses are restor'd and sorrows end" as saying a friend 
 ## For anyone whose old grief keeps reopening:
 
 If old losses keep returning in quiet moments, you can say plainly to someone, "I keep grieving people I lost years ago, and it feels new every time." A friend, a grief support group, a chatbot, or a warmline can hear that. And if there's someone who might be carrying their own old grief alone, an elderly neighbor, a widowed relative, a friend who's lost many people, you can be the "dear friend" they think of. If grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Orpheus looking back, and a voicemail saved for six years:
+
+In the ancient Greek myth, the singer Orpheus loses his young wife Eurydice to a snakebite soon after their wedding. Mad with grief, he walks down into the underworld and sings so beautifully that the king and queen of the dead agree to let her follow him home, on one condition: he must not look back at her until they reach daylight. Just before they reach the surface, unable to bear the silence behind him, he turns to make sure she is there, and she slips back into the dark forever.
+
+Shakespeare's Sonnet 30 sits in that same looking-back. In sweet silent thought, the speaker summons up remembrance of things past and weeps again for precious friends hid in death's dateless night, paying again the old debt of grief as if he had never paid it before. Then he thinks of his beloved friend, and all losses are restored and sorrows end.
+
+Today, screens hold the dead in ways no earlier generation knew. Social media pages of people who have died stay online for years, and friends leave messages on them on birthdays. Phones serve up "memories" from five years ago without warning: a photo of a father who has since died, a group picture with a friend who is gone. Many people keep a loved one's last voicemail and play it when the silence gets too loud.
+
+**Orpheus answers the sonnet (imagined).** In the myth, Orpheus is the greatest singer who ever lived, whose music could make trees lean closer and rivers pause, and who lost his wife twice because he loved her too much to stop looking.
+
+"Poet, I know summoning the past. I looked back once, just to see her face, and lost her a second time. But here's what the gods didn't tell me: looking back isn't the crime. Every grieving heart looks back. The sorrow grows sharpest when you look back alone. You found the answer in your last two lines: turn toward a living friend while you remember the dead, so the memory has somewhere warm to land."
+
+**An original character answers the sonnet.** Meet Adaeze Lindgren-Castillo, thirty-seven, a pharmacy delivery driver whose younger brother died of a heart condition at twenty-six. She has saved his last voicemail on three different phones over six years: twenty-two seconds of him saying he's running late for her birthday dinner and asking whether she wants him to bring the cake or the ice cream. Her phone's photo app sometimes shows his face on the anniversary without warning, and the grief arrives fresh, the way the sonnet says, as if it had never been paid.
+
+"I used to play it alone in my car. Then one night I played it for my brother's best friend, Tomás, at a diner, and we both cried into our pie and then laughed until we ached about the cake-or-ice-cream question, because my brother could never decide anything. Tomás and I meet every year on his birthday now. The sonnet's right. The friend doesn't erase the grief. The friend gives it somewhere to sit."
+
+Sonnet 30 shows grief returning again and again, as fresh as the first night. Modern phones bring the dead back to the screen on schedules no one chose, which can open the wound without warning. The library's reading is the one the sonnet and Orpheus share: looking back is how love grieves, and the looking hurts least when a living person sits beside you while you look.
 
 Source: William Shakespeare, Sonnet 30, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).

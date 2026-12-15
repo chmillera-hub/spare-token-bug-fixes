@@ -85,4 +85,22 @@ Someone could read the poem as saying a lonely person just needs to remember som
 
 If you're alone and crying and envying everyone with friends, you can say it plainly to someone: "I feel like an outcast, and I don't have anyone to think of when it gets bad." A friend, a chatbot, a warmline, or someone at a community gathering can hear that. If the self-hatred turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## The Ugly Duckling's mirror in the water, and a voice message at one in the morning:
+
+In Hans Christian Andersen's 1843 tale, a bird hatches in a duck's nest who looks nothing like his brothers and sisters. The ducks bite him, the hens peck him, the girl who feeds the poultry kicks him, and even his mother wishes him far away. He runs off and spends a whole winter alone, frozen into the ice at one point, thinking himself the ugliest creature alive. In spring, he swims toward three beautiful swans expecting them to kill him, bows his head, and sees his reflection in the water. He is a swan. He was always a swan.
+
+Shakespeare's speaker in Sonnet 29 is in his own winter. In disgrace with fortune and men's eyes, he weeps alone over his outcast state, troubles deaf heaven with useless cries, and curses his fate. He wishes he were like one man rich in hope, featured like another, with this man's skill and that man's range, and he takes the least pleasure in what he enjoys most. Then, by chance, he thinks of the person he loves, and his mood rises like a lark at daybreak singing hymns at heaven's gate.
+
+Today, that envious list runs on a loop in millions of pockets. A person lying awake at night can scroll past hundreds of other people's best moments in an hour: the vacation, the wedding, the promotion, the sculpted body, the perfect apartment. Every highlight reel is someone else's art and scope, carefully filtered, and the person scrolling compares those polished moments with their own unfiltered life at one in the morning.
+
+**The Ugly Duckling answers the sonnet (imagined).** In the tale, he is a gray, gangly, clumsy bird who spent a whole winter being told he was the ugliest thing alive, and who never became proud even after he saw his own reflection.
+
+"Poet, I spent a winter wishing to look like the ducks, swim like the hens, live like the cat in the old woman's cottage. Every creature I met told me how I fell short. What changed everything wasn't the comparing. It was swimming toward the swans, the ones I thought would kill me, and finding that they bowed to me. Stop measuring yourself against the ducks. Swim toward the ones who will love you."
+
+**An original character answers the sonnet.** Meet Marisol Engstrom-Adeyemi, twenty-four, a warehouse picker who spends most nights after her shift scrolling through the posts of her former college classmates: one in law school, one traveling through Portugal, one engaged on a beach. She lies in bed at one in the morning wishing for this one's career and that one's face, exactly like the sonnet. One night, in the middle of the scroll, a voice message arrives from her friend Dani, whom she has known since sixth grade: a four-minute ramble about a bad date, ending with "anyway I miss you, call me."
+
+"I played it twice. That's my lark at heaven's gate, a four-minute voice message about a guy who ordered for her at a restaurant. Nothing on the feed was mine. That message was mine. The sonnet's turn is the exact moment I put down the scrolling and called her back. We talked until three. I didn't think about Portugal once."
+
+Sonnet 29 is a four-hundred-year-old portrait of a mind comparing itself to everyone else at its lowest moment, and today feeds built to keep people scrolling deliver that comparison on demand. The people designing those feeds choose to show the most polished lives first, because envy keeps eyes on the screen, and those choices land on real people lying awake. The turn the sonnet offers is still the way out: one real person thought of, one real voice answered, and the whole list of other people's gifts falls quiet.
+
 Source: William Shakespeare, Sonnet 29, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
