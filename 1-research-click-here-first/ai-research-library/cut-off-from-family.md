@@ -1,6 +1,6 @@
 # Cut off from family
 
-**Emotional energy:** Grieving and estranged, the loneliness of losing family while they're still alive.
+**Emotional energy:** Grieving and estranged, "we're just not close" hiding shame and one true sentence, and a sibling who returns without waiting to be asked.
 
 ## What the survey found in one breath:
 
@@ -47,6 +47,42 @@ A careless view holds that families must always reconcile no matter what happene
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers finding people when family isn't there.
 - [After the door closes](after-the-door-closes.md) covers the hurt after reaching out and being turned away.
 - [More generations under one roof](more-generations-under-one-roof.md) covers families who share homes.
+
+## Cordelia and Dariusz, cut off and saying they just weren't close:
+
+*An imagined conversation. In King Lear, the old king asks his three daughters to say how much they love him, in exchange for shares of his kingdom. The two older sisters, Goneril and Regan, flatter him extravagantly. The youngest, Cordelia, who loves him most, refuses to put on a show and says simply that she loves him according to her bond, no more nor less. Furious, Lear disowns her and banishes her. She marries the King of France and leaves. Later, when her sisters betray their father and turn him out into a storm, Cordelia returns with an army to rescue him, and when he wakes and begs her pardon, she says there's "no cause, no cause." Dariusz Kowalczyk-Mbeki is invented. He's forty-five and an electrician. Seven years ago, after their father's death, he and his younger brother Tomasz had a bitter fight about selling the family house. They haven't spoken since. When people ask if he has siblings, Dariusz says, "One brother. We're just not close."*
+
+**Cordelia:** I couldn't heave my heart into my mouth. That's what I said. My sisters made speeches, all gold and air. "I love you more than eyesight, space and liberty." And I knew they were lying. And I wouldn't lie. And Father called me untender and threw me out. And I walked out of that hall thinking, he'll know. One day he'll know who loved him.
+
+**Dariusz:** "One brother. We're just not close." I've said it so many times it sounds like a fact about weather. To my coworkers. To my wife's family. To a guy at a bar who asked. "Just not close." Like we're two guys who never had much in common. We shared a bunk bed for fourteen years. Tomasz was on the bottom. He used to kick the slats under my mattress at night so I'd tell him ghost stories.
+
+**Cordelia:** And what broke it?
+
+**Dariusz:** Dad's house. After the funeral. Dad left it to both of us. I wanted to sell it, split the money. I had a kid starting college. Tomasz wanted to keep it, rent it out, keep it in the family. He said Mom would've wanted it kept. I said Mom's been dead twenty years. He said I only cared about money. I said he only cared about guilt. And he said, at the kitchen table where we ate every breakfast of our childhood, "You were always Dad's favorite and you never even visited him at the end." And I walked out. And that was seven years ago.
+
+**Cordelia:** Words said at a table can stand for a lifetime.
+
+**Dariusz:** They have. We sold the house through lawyers. Never in the same room. Each got a check. I paid for my son's college. And I've never told anyone that I didn't visit Dad at the end because I couldn't stand to see him like that. The oxygen tubes. Him not knowing my name. Tomasz was there every day. He was right. I wasn't there. That's the part under "we're just not close." I'm ashamed. And he said the true thing at the worst moment, and I couldn't forgive him for being right.
+
+**Cordelia:** I didn't wait for Father to apologize. When I heard my sisters had turned him out into the storm, an old man, half mad, with no roof, I came with an army from France. I didn't care what he'd said to me. He was my father and he was out in the rain.
+
+**Dariusz:** I had a storm, in a way. Last spring, my cousin texted me. Tomasz had a heart attack. Forty-one. He was in the cardiac ICU at the hospital across town. I sat in my truck in the driveway for an hour holding my phone. "Just not close." Was I going to go? We hadn't spoken in seven years. He might not want me there. He might say the thing again about Dad.
+
+**Cordelia:** Did you go?
+
+**Dariusz:** I went. Walked into the ICU. He was asleep, wires everywhere, the heart monitor beeping. He looked like Dad. Same nose, same gray creeping in at the temples. I sat down in the chair by his bed. And after a while, he opened his eyes and saw me. And he didn't say anything for a long time. Then he said, real weak, "Darek." My childhood name. Nobody's called me that in seven years.
+
+**Cordelia:** What did you say?
+
+**Dariusz:** I said, "You were right. About Dad. I didn't visit. I couldn't stand to see him like that. I'm sorry I left you alone with it." And Tomasz started crying, with the oxygen thing in his nose. And he said, "I'm sorry I said you were the favorite. I was so tired and you weren't there and I was mad." And I said, "There's no cause." I don't know where I got that. I think from that play, in high school English. "No cause, no cause." And he laughed and coughed and the monitor beeped faster and a nurse came running in.
+
+**Cordelia:** And now?
+
+**Dariusz:** Now he's out. Stents in. He's okay. We get breakfast every other Saturday at a diner near where the old house was. Same booth every time. Last time, he kicked me under the table. Just like the bunk bed. I asked him what he wanted. He said, "Tell me a ghost story." So I told him one. In a diner booth, forty-five and forty-one.
+
+**What was underneath:** "One brother, we're just not close" sounded like a neutral fact about two different men, but under it were fourteen years in a bunk bed with ghost stories, a kitchen-table fight over their father's house, and a shame Dariusz had never told anyone: he hadn't visited his dying father because he couldn't bear the oxygen tubes, and his brother had said so at the worst moment. Like Cordelia, cast out over words said in one terrible hour, he'd let a single sentence stand for seven years.
+
+*Afterward:* Lear chose flattery over his truest daughter and banished her with a curse, and in Dariusz's story nobody was a villain, but grief, money and one true sentence spoken in exhaustion split two brothers for seven years. Family estrangements often hide shame behind phrases like "we're just not close," so the real wound never gets named. Cordelia returning through the storm, Dariusz sitting by an ICU bed, "Darek," "you were right, I'm sorry I left you alone with it," "no cause, no cause" and a ghost story in a diner booth show that a person can return to a sibling without waiting to be asked, once one of them names the shame underneath.
 
 ## Sources:
 

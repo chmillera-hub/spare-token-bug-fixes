@@ -1,6 +1,6 @@
 # Aging out of foster care with no one to call
 
-**Emotional energy:** Untethered and scared, turning eighteen with a trash bag of clothes and no one to call.
+**Emotional energy:** Untethered and scared, a young person saying "I'm good, I'm grown" after aging out alone, and one adult who keeps a chair open.
 
 ## What the study found in one breath:
 
@@ -49,6 +49,42 @@ Some people say support should end at 18 because adults should take care of them
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) collects the steps for staying fed and housed, beginning with the offices that hold public money.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers a path from the street into a permanent home.
 - [Men losing close friends](men-losing-close-friends.md) covers what life looks like without people who know your heart.
+
+## Oliver Twist and Kiara, sent out on their own too young:
+
+*An imagined conversation. In Oliver Twist, Oliver is born in a workhouse, and his mother dies minutes after his birth. He's farmed out as a baby to Mrs. Mann's branch workhouse, where children are half-starved. On his ninth birthday, the beadle Mr. Bumble takes him from the only place he's known to the main workhouse, telling him he's going to be taught a useful trade. Oliver cries leaving, not because he loved the place, but because he's leaving the only little friends he had. Later he's sold as an apprentice, beaten, and runs away to London, alone, at about ten years old. Kiara Delgado-Osei is invented. She's nineteen and works at a fast-food drive-through. She spent eleven years in foster care, in seven placements. On her eighteenth birthday, she aged out, which means the state's custody ended. Her caseworker gave her a list of resources and a duffel bag. When anyone asks how she's doing on her own, she says, "I'm good. I'm grown now. I don't need anybody."*
+
+**Oliver:** Mr. Bumble said I was going to a better place, to learn a trade. And I walked out the gate holding his hand, and I looked back at the little ones, Dick and the others, at the window. And I cried. Not for the house, it was a cruel place. But they were the only ones who'd ever been kind to me. And I didn't know if I'd ever see a kind face again.
+
+**Kiara:** My caseworker came on my eighteenth birthday. Not to celebrate. To do the "transition meeting." In a conference room at the agency, with a box of tissues on the table that nobody touched. She gave me a folder with a list. Shelters, job centers, a food stamp application. A duffel bag with my clothes, a set of sheets, a toothbrush, some towels. She said, "You're an adult now. You're going to do great." And she shook my hand. And that was it. Eleven years in the system, and I was done in forty minutes.
+
+**Oliver:** Where did you go?
+
+**Kiara:** A girl I knew from my last group home, Jasmine, had aged out a year before me. She had a studio. I slept on her floor on the sheets from the duffel bag for four months. Then her landlord found out and said she'd lose her lease. So I moved into a room in a house with three guys I found online. Six hundred a month. I work drive-through, thirty hours a week, twelve-fifty an hour. Do the math. There's nothing left after rent and the bus pass.
+
+**Oliver:** I asked for more, once. In the workhouse. "Please, sir, I want some more." And they thought I was wicked.
+
+**Kiara:** "I'm good. I'm grown now. I don't need anybody." That's what I say. To my old foster mom, the one I liked, when she texts on my birthday. To my manager at the drive-through. To the guys in my house. "I'm good." Because you learn in the system that if you need something, you might get moved. You learn needing stuff is a problem. Every time I cried, every time I got sick, every time I got in trouble at school, there'd be a new placement, a new house, a new trash bag. So I learned to be no trouble. To be good. I'm really, really good at being good.
+
+**Oliver:** What's underneath being good?
+
+**Kiara:** *(pulling her sleeves over her hands)* Under it is my birthday. My nineteenth. Two months ago. I worked a double at the drive-through. Nobody at work knew it was my birthday. I didn't tell them. I bought myself a cupcake from the gas station on the way home, the chocolate one with the white squiggle, and I ate it sitting on the edge of my bed in my room, with my headset still around my neck, and I sang "Happy Birthday" to myself, quiet, so the guys wouldn't hear through the wall. And then I thought, nobody in the whole world knows I'm nineteen today. Except the state. And the state doesn't know where I am anymore.
+
+**Oliver:** I had Mr. Brownlow, in the end. A kind old gentleman who took me in. He was the first one who looked at my face like he wanted to know me.
+
+**Kiara:** I got a Mr. Brownlow. Sort of. At work. There's a regular, an older lady named Mrs. Ifeoma. She rolls through the drive-through every morning at six-forty for a black coffee and a hash brown. Every morning for a year. She calls me "baby." And the day after my birthday, she pulled up, and I guess I looked bad, because she said, "Baby, what's wrong?" And I said, "I'm good." And she said, "You're not good. Your eyes are red. Pull my coffee and lean out the window." And I don't know why, I told her. Through the drive-through window. That I'd had a birthday alone with a gas station cupcake. That I aged out. That nobody knew.
+
+**Oliver:** And she?
+
+**Kiara:** She got out of her car. Right there in the drive-through lane, with cars behind her honking. She walked up to the window and reached through and held my hand. And she said, "I'm a retired social worker. Thirty years. I know about aging out. I know about the trash bags. Sunday, you're eating dinner with us. My husband makes jollof. And we're having a cake, a real one, from the bakery, with your name on it. Kiara with a K?" I said yes. She said, "Kiara with a K. Nineteen candles. Sunday."
+
+**Oliver:** Did you go?
+
+**Kiara:** I went. Her house smelled like tomatoes and pepper and something sweet. Her husband hugged me at the door like he'd known me forever. The cake said "HAPPY 19TH KIARA" in blue icing. They sang. Loud. Off-key. Her husband did a bass part. And then Mrs. Ifeoma did something else. She knew the rules. She found out there's a program in our state that lets kids who aged out get help until twenty-one, money for school, help with rent. My caseworker never told me. She helped me sign up. I'm starting community college in January. And Sunday dinner's every week now. She calls it "Kiara's seat." There's a seat at their table that's mine.
+
+**What was underneath:** "I'm good, I'm grown now, I don't need anybody" sounded like a strong, independent young woman's confidence, but under it was a girl who learned in seven foster placements that needing anything got you moved with a trash bag, and who sang "Happy Birthday" to herself over a gas station cupcake so the roommates wouldn't hear. Like Oliver, who was called wicked for asking for more, she'd learned to be so good she was invisible.
+
+*Afterward:* The workhouse board chose to move a nine-year-old from the only kind faces he knew and sell him as an apprentice, and in Kiara's story the officials who run foster care chose to end her support with a forty-minute meeting, a duffel bag and a folder, and never told her about the extended help available until twenty-one, which left a nineteen-year-old making twelve-fifty an hour with nothing after rent. Children moved again and again in foster care can learn that needing help is dangerous, and carry "I'm good" into adulthood. Mr. Brownlow's kindness, Mrs. Ifeoma getting out of her car in the drive-through lane to hold her hand through the window, "Kiara with a K, nineteen candles," the extended care program and a seat at Sunday dinner called "Kiara's seat" show what a young person aging out alone needs: one adult who refuses "I'm good" and keeps a chair open.
 
 ## Sources:
 

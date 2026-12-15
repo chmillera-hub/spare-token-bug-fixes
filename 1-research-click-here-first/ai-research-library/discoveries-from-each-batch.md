@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 164: four research-page conversations about growing old alone, aging out, hospital discharge and family estrangement:
+
+- **"I don't want to be a bother" can hide a fall nobody knows about:** a retired mail carrier lay three hours on his kitchen floor watching his phone blink four feet above him, then hid the bruise from his doctor, staying cheerful so the few people who still waved would keep waving.
+- **Someone who learned noticing from you can notice you back:** the carrier who took over his old route saw two days without his eleven o'clock wave, said "you noticed every one of your people for thirty-four years, let me notice you," and put her own number in his phone as his emergency contact.
+- **"I'm good, I'm grown, I don't need anybody" can be what seven foster placements teach a child:** a nineteen-year-old who aged out with a duffel bag and a folder sang "Happy Birthday" to herself over a gas station cupcake, quietly, so her roommates wouldn't hear.
+- **One adult who refuses "I'm good" and keeps a chair open can change a young person's whole direction:** a retired social worker in the drive-through lane got out of her car to hold her hand through the window, threw her a cake reading "HAPPY 19TH KIARA" and found the extended care program her caseworker never mentioned.
+- **"I've got a place, my cousin's" at discharge can hide a car in an empty parking lot:** a roofer with pneumonia, released in nineteen degrees with his clothes in a "PATIENT BELONGINGS" bag, walked two miles to his Corolla because he feared bills, questions and a kind nurse's face changing.
+- **A direct, gentle question can make the truth safe to say:** back in the ER three days later, blue around the lips, he heard "Where have you been staying?" and "You're not leaving here to a car again," and a medical respite bed in an old convent led to a studio apartment.
+- **"We're just not close" can hide shame and one true sentence said at the worst moment:** two brothers who shared a bunk bed for fourteen years stopped speaking after a fight over their father's house, when the younger said what the elder couldn't forgive him for being right about.
+- **A sibling can return without waiting to be asked:** after a heart attack, the elder sat by the ICU bed, admitted he hadn't visited their dying father because he couldn't bear the oxygen tubes, and now they share a diner booth every other Saturday, where his brother asks for a ghost story.
+
 ## Run 163: four conversations on research pages about eating alone, sleepless nights, hearing loss and caregiving:
 
 - **"I just eat in front of the TV, it's easier" can hide a table a person can't bear to sit at:** a widow ate frozen dinners on a TV tray because her husband's chair, its arms worn pale from forty-six years of his elbows, looked at her across the eight-seat table, and a news anchor's "good evening" was the only greeting in her day.

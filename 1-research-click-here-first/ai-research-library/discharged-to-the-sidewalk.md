@@ -1,6 +1,6 @@
 # Discharged from the hospital to the sidewalk
 
-**Emotional energy:** Abandoned and cold, being sent out of a hospital with nowhere to go.
+**Emotional energy:** Abandoned and cold, a sick man naming a cousin's house that doesn't exist at discharge, and a question that makes the truth safe to say.
 
 ## What the research found in one breath:
 
@@ -48,6 +48,34 @@ Some people say hospitals should keep every patient without a home until they fi
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) has every step for staying fed and sheltered, including what to say at a hospital when no shelter has a bed.
 - [Freezing to death outside](freezing-to-death-outside.md) covers what a night outside does in cold weather.
 - [Medical debt and the fear of getting care](medical-debt-and-the-fear-of-getting-care.md) covers the bills that follow a hospital stay.
+
+## Jo and Reuben, released from care with nowhere to go:
+
+*An imagined conversation. In Bleak House, Jo, the homeless boy who sweeps a street crossing, falls sick with a fever. A kind young woman, Esther, and her maid Charley take him in, but he disappears in the night. Later, Jo turns up again, weaker, having been "moved on" by the police from place to place, and finally ordered out of London, with nowhere to rest even while gravely ill. He's taken in at last at a shooting gallery by a kind ex-soldier, and dies there, attended by a doctor who stays with him. Reuben Okafor-Lindahl is invented. He's fifty-eight and was a roofer until a fall wrecked his back, and he's been living in his car for a year. Last winter, he spent nine days in the hospital with pneumonia. On the morning of his discharge, a nurse asked where he'd be going, and he said, "Oh, I've got a place. My cousin's. I'll be fine."*
+
+**Jo:** I was burning hot all over and shivering, and my legs wouldn't hold me. And the lady took me in and gave me a bed in the loft, and that was the first bed I'd ever slept in. And then in the night, I got up and went. Somebody'd told me to keep moving, and I always kept moving. I didn't know I was allowed to stay.
+
+**Reuben:** "I've got a place. My cousin's. I'll be fine." That's what I said. Nine days in that hospital. Pneumonia. They had me on oxygen for four days. The bed had real sheets, the kind that crinkle, and a warm blanket they bring from a heated cabinet. Three meals on a tray. Jell-O. I hadn't slept flat in a bed in a year. I slept fourteen hours the first night. And on day nine, a nurse came in with the discharge papers and a clipboard. "Mr. Okafor-Lindahl, where are you going home to?"
+
+**Jo:** And there's no cousin.
+
+**Reuben:** My cousin's in Tucson and hasn't talked to me since 2011. There's my car. A Corolla in the parking lot of a closed-down Kmart. But I knew if I said "my car," a lot of things would happen. Maybe they'd keep me longer, which costs money I don't have. Maybe they'd send a social worker, and a social worker might start asking questions about my ex-wife and my disability claim. Maybe they'd look at me different. The nurse had been nice to me for nine days. I didn't want to watch her face change. So I said, "My cousin's."
+
+**Jo:** I always said I was going somewhere. When the constable told me move on, I'd say I was going. I never was going anywhere.
+
+**Reuben:** They wheeled me out in a wheelchair to the front doors at eleven a.m. Hospital rule, they take you to the door. And it was nineteen degrees. They'd given me back my clothes in a plastic bag that said "PATIENT BELONGINGS." My jacket was a windbreaker. And a bottle of antibiotics and an inhaler. And the nurse said, "Is your cousin picking you up?" And I said, "He's on his way." And she went back inside. And I stood on the sidewalk in the wind with the plastic bag, coughing, and I walked two miles to the Kmart lot. Stopping every block to cough. My lungs felt like wet paper.
+
+**Jo:** Did anyone see?
+
+**Reuben:** Not that day. That night it went down to eleven. I sat in the Corolla with the engine running for heat, but I had a quarter tank, so I'd run it twenty minutes and shut it off for an hour. Running and off, all night. Coughing. Day three, I was so short of breath I couldn't walk to the gas station bathroom. And a guy who also sleeps in that lot, Danny, in a van two rows over, knocked on my window. He'd heard the coughing for two nights. He said, "Man, you sound like death. You just get out of the hospital?" And I said, "I'm fine." And he said, "You're not fine. You're blue around the lips."
+
+**Jo:** And then?
+
+**Reuben:** He called an ambulance. Same hospital. And this time, the ER doctor looked at my chart and saw I'd been discharged three days before. And she asked, real gentle, "Mr. Okafor-Lindahl. Where have you been staying?" And I was too sick to lie. I said, "A Corolla behind the Kmart." And she put her hand on my arm and said, "Okay. Thank you for telling me. You're not leaving here to a car again." And she called the hospital's social worker herself. A guy named Leroy. And Leroy found me a bed at a medical respite program, a place where people without homes can recover after the hospital. Twelve beds in an old convent. A nurse on site. Real beds. I stayed five weeks. Leroy helped me finish my disability claim from there. I'm in a studio apartment now, with a radiator that clanks. I keep my plastic "PATIENT BELONGINGS" bag in my closet. Reminds me.
+
+**What was underneath:** "Oh, I've got a place, my cousin's, I'll be fine" sounded like an ordinary patient's answer at discharge, but under it was a man going back to a Corolla in a closed Kmart's lot in nineteen degrees with lungs like wet paper, who lied because he feared longer bills, prying questions and a nurse's face changing after nine kind days. Like Jo always saying he was moving on to somewhere, Reuben had nowhere, and said somewhere.
+
+*Afterward:* The police who kept moving Jo on chose to drive a dying child out of every resting place, and in Reuben's story the hospital leaders who discharge patients to the curb in a wheelchair without checking where they'll sleep chose a process that let a man with pneumonia walk two miles in nineteen degrees to a car, where he could have died. People without homes often hide that fact at discharge out of fear of bills and judgment, so a single kind, direct question can matter more than any form. Esther's loft bed, Danny's "you're blue around the lips," the ER doctor's "where have you been staying?" and "you're not leaving here to a car again," Leroy's medical respite bed in an old convent and the plastic belongings bag kept in a closet show what happens when someone asks the question that makes the truth safe to say.
 
 ## Sources:
 
