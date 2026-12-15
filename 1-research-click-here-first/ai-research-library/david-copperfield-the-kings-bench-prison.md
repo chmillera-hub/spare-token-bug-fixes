@@ -1,6 +1,6 @@
 # Annual income twenty pounds
 
-**Emotional energy:** Rueful and wry, debt that swallows a family and the arithmetic of misery.
+**Emotional energy:** Rueful and tender, debt that swallows a family behind a cheerful "something will turn up," and the relief when the secret is laid on the table.
 
 In Charles Dickens's David Copperfield (1850), ten-year-old David, sent by his stepfather to work in a London bottle warehouse, lodges with the family of Mr. Wilkins Micawber, a cheerful, grandly spoken, always-broke man who is forever waiting for "something to turn up." The Micawbers are in constant debt. Creditors bang on the door and shout up the stairs. But they're kind to David, the only kindness he has in London, and he loves them.
 

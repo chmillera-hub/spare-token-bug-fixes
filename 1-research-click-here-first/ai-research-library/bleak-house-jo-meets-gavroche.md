@@ -1,6 +1,6 @@
 # Jo meets Gavroche
 
-**Emotional energy:** Companionable sorrow, two street children from different books recognizing each other.
+**Emotional energy:** Companionable sorrow and brave joking, two street children recognizing each other, and a man who jokes about couch-surfing until a child asks for the truth.
 
 Two of the most famous homeless boys in nineteenth-century novels lived about twenty years and one sea apart.
 

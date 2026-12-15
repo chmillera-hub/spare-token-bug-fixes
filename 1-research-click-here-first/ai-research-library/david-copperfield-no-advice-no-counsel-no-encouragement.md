@@ -1,6 +1,6 @@
 # No advice, no counsel, no encouragement
 
-**Emotional energy:** Abandoned and small, a child sent to work with no one guiding him.
+**Emotional energy:** Abandoned and small, a child sent to work with no one guiding him, and a young night worker whose pride in being independent hides deep loneliness.
 
 In Charles Dickens's David Copperfield (1850), David's mother has died, and his cold stepfather, Mr. Murdstone, sends him at ten years old to work in a London warehouse owned by Murdstone and Grinby, washing and labeling wine bottles alongside rough working men and boys. He is paid six or seven shillings a week. He lodges with the debt-ridden Micawber family, and has to feed himself for the whole week out of his wages. In chapter 11, looking back as a grown man, he writes:
 
