@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3097,
- "total_bytes": 393144379,
+ "file_count": 3105,
+ "total_bytes": 393611387,
  "files": [
   {
    "path": ".gitignore",
@@ -303,6 +303,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/aging-out-of-foster-care.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md",
+   "title": "I say I am your mother",
+   "bytes": 7469,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-a-bosom-friend.md",
@@ -1279,7 +1288,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 70343,
+   "bytes": 71881,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1448,6 +1457,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-henry-vi-part-3-poor-harmless-lambs.md",
+   "title": "Poor harmless lambs",
+   "bytes": 7996,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-vi-part-3-poor-harmless-lambs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-vi-part-3-poor-harmless-lambs.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-henry-viii-naked-to-mine-enemies.md",
    "title": "Naked to mine enemies",
    "bytes": 8239,
@@ -1612,7 +1630,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 35003,
+   "bytes": 35386,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1799,6 +1817,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/payday-loans-and-the-debt-that-repeats.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/pericles-go-not-till-he-speak.md",
+   "title": "Go not till he speak",
+   "bytes": 6979,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pericles-go-not-till-he-speak.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pericles-go-not-till-he-speak.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/pericles-the-great-ones-eat-up-the-little-ones.md",
    "title": "The great ones eat up the little ones",
    "bytes": 6750,
@@ -1871,6 +1898,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/schedules-that-change-every-week.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-an-ever-fixed-mark.md",
+   "title": "An ever-fixed mark",
+   "bytes": 6445,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-an-ever-fixed-mark.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-an-ever-fixed-mark.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-bare-ruined-choirs.md",
    "title": "Bare ruin'd choirs, where late the sweet birds sang",
    "bytes": 6326,
@@ -1936,7 +1972,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 9874,
+   "bytes": 10093,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -1959,6 +1995,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/a-midsummer-nights-dream.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-midsummer-nights-dream.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/alls-well-that-ends-well.txt",
+   "title": "alls-well-that-ends-well.txt",
+   "bytes": 136722,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/alls-well-that-ends-well.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/alls-well-that-ends-well.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt",
@@ -2094,6 +2139,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-henry-vi-part-3.txt",
+   "title": "king-henry-vi-part-3.txt",
+   "bytes": 147512,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-vi-part-3.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-vi-part-3.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/king-henry-viii.txt",
@@ -2265,6 +2319,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-two-noble-kinsmen.txt",
+   "title": "the-two-noble-kinsmen.txt",
+   "bytes": 144828,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-two-noble-kinsmen.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-two-noble-kinsmen.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-winters-tale.txt",
@@ -2535,6 +2598,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-to-feed-my-innocent-people.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-tempest-to-feed-my-innocent-people.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-two-noble-kinsmen-in-one-another-families.md",
+   "title": "We are, in one another, families",
+   "bytes": 6917,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-two-noble-kinsmen-in-one-another-families.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-two-noble-kinsmen-in-one-another-families.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-ugly-duckling.md",
