@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419068869,
+ "total_bytes": 419123729,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 61260,
+   "bytes": 63644,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1801,7 +1801,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-shut-her-out-from-your-converse.md",
    "title": "Shut her out from your converse",
-   "bytes": 7201,
+   "bytes": 13021,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-shut-her-out-from-your-converse.md",
@@ -1810,7 +1810,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-solitary-and-hated.md",
    "title": "Solitary and hated",
-   "bytes": 11562,
+   "bytes": 17899,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-solitary-and-hated.md",
@@ -1819,7 +1819,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-t-pig-doesnt-want-it.md",
    "title": "T' pig doesn't want it",
-   "bytes": 9917,
+   "bytes": 16254,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-t-pig-doesnt-want-it.md",
@@ -1828,7 +1828,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-the-poor-orphan-child.md",
    "title": "The poor orphan child",
-   "bytes": 5525,
+   "bytes": 11797,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-the-poor-orphan-child.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 79321,
+   "bytes": 80025,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4414246,
+   "bytes": 4441252,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

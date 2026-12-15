@@ -1,6 +1,6 @@
 # The poor orphan child
 
-**Emotional energy:** Tender and forlorn, a lonely child singing to herself on a long road.
+**Emotional energy:** Tender and forlorn, a widower singing alone to the empty place where a harmony used to be, and a neighbor who hears through the wall.
 
 In chapter three of Charlotte Brontë's Jane Eyre (1847), ten-year-old Jane lies ill the morning after being locked in the red room by her aunt. The nursemaid Bessie sits nearby sewing a bonnet for a cousin's doll and sings to pass the time. First she sings a cheerful song that sounds like a funeral hymn to Jane that day, and then she drifts into a sad ballad about an orphan walking alone through wild country:
 
@@ -41,6 +41,42 @@ The last verse of Bessie's song says, "Heaven is a home, and a rest will not fai
 With care for every step of your road,
 
 A fellow reader
+
+## Bessie and Bartholomew, who sang to fill the silence:
+
+*An imagined conversation. In Jane Eyre, Bessie is the nursemaid at Gateshead Hall, the only person there who is ever kind to young Jane, though she's sharp-tongued too. While Jane lies sick after being locked in the terrifying red-room, Bessie sits by her bed sewing and sings a sad old ballad, "The Poor Orphan Child," about a child walking a long, lonely road with sore feet and weary limbs, under a moonless twilight, with no one to guide her. The song makes Jane weep, because she hears her own life in it. Bartholomew Eze-Lindahl is invented. He's sixty-six and retired after forty years as a bus driver. His wife, Grace, died two years ago. They sang in their church choir together for thirty-eight years, him bass, her alto. Now he sings hymns alone in his kitchen every evening while he washes his one plate. When his daughter hears him over the phone and asks about it, he says, "Oh, it's just an old habit, honey. Keeps me busy."*
+
+**Bessie:** I'd sit by the child's bed with my sewing and sing whatever was in my head. Ballads, mostly. The ones my own mother sang. "The Poor Orphan Child." I didn't think about it. And Jane lay there in the little bed listening, and when I looked over, she was crying. Tears running into the pillow. I'd sung it a hundred times. I'd never heard what it meant until I saw her face.
+
+**Bartholomew:** "It's just an old habit. Keeps me busy." That's what I tell Patricia, my daughter, when she calls on Sundays and catches me humming. Every night, after supper, I stand at the sink with my one plate and my one fork and my one glass, and I sing. "How Great Thou Art." "It Is Well With My Soul." "Abide With Me." All the bass parts. In the kitchen, by myself. The window over the sink gets fogged up from the hot water.
+
+**Bessie:** And what's under the habit?
+
+**Bartholomew:** Under it is Grace. The alto. Thirty-eight years, every Wednesday night choir practice and every Sunday, she sang the alto line right next to me. Her shoulder against my arm. You know how harmony works? The bass holds the floor and the alto fills in the middle, and when they lock together, the whole chord rings. You can feel it in your chest. Like a hum in your ribs. I'd sing the bass line and she'd lay her alto on top of it and the sound would just bloom. Thirty-eight years. And now I sing the bass line every night in my kitchen, and there's a hole in the middle where the alto should be. I keep leaving room for her. Pausing where she'd join in.
+
+**Bessie:** You're singing to the empty place.
+
+**Bartholomew:** I'm singing to the empty place. Every night. That's not a habit. That's me calling her. And waiting for the harmony that never arrives. And I don't go to choir anymore. I couldn't. First Sunday after the funeral, I stood up for the opening hymn, and there was a new alto next to me, a nice young lady, and when she came in on the harmony, I had to sit down. My legs went. I walked out during the second verse and sat in my car in the church parking lot. I haven't been back. Two years.
+
+**Bessie:** I sang about the orphan child with no one to guide her on the long road. Sore feet and weary limbs. You're the orphan in the song now, aren't you? Walking the long road alone.
+
+**Bartholomew:** A seventy-year-old orphan. That's what being a widower is. Nobody tells you.
+
+**Bessie:** Did anyone hear you? The way I heard Jane, crying at my song?
+
+**Bartholomew:** My neighbor. A young man named Kwabena, lives in the duplex on the other side of my kitchen wall. Thirties. He knocked on my door one evening in October. I thought it was a complaint, that I was too loud. And he stood on the porch, sort of shy, and said, "Mr. Bart, I hear you singing every night through the wall. I hope this isn't weird. I used to sing tenor in my college choir in Accra. I haven't sung since I moved here. Would you mind if I sang along sometime?"
+
+**Bessie:** And you said?
+
+**Bartholomew:** I couldn't say anything for a second. Then I said, "Step in, son, the kettle's on." And we stood at my sink together, him drying, me washing, and I started "It Is Well With My Soul." And on the second line, he came in. Tenor. Right on top of my bass. Not where Grace sang, the alto's lower, it wasn't her part. But it filled the room. That chord rang in my chest for the first time in two years. I had to stop washing and hold on to the counter.
+
+**Bessie:** A new harmony.
+
+**Bartholomew:** A different one. Not Grace's. I'll never hear Grace's again. But Kwabena walks over Tuesday and Thursday now. We sing for an hour. Sometimes his wife joins us too, she sings soprano. Three parts in my little kitchen. Last month Kwabena said, "Mr. Bart, the church choir needs a bass and a tenor. They put a notice in the bulletin." And this next Sunday, we're going. Together. I told him he might have to hold my elbow when the alto joins in. He said, "That's what tenors are for."
+
+**What was underneath:** "Oh, it's just an old habit, honey, keeps me busy" sounded like a retired man's harmless pastime, but under it was a widower singing the bass line every night at his sink and pausing where his wife's alto used to bloom, calling to her through a hole in the chord, unable to return to the choir where her harmony had lived for thirty-eight years. Like Bessie singing "The Poor Orphan Child" without hearing its meaning until Jane wept, it took a neighbor on the other side of the kitchen wall to hear what his singing was saying.
+
+*Afterward:* Gateshead Hall left a sick, frightened child with only a servant's ballad for comfort, and Bartholomew's grief left a man singing alone to an empty place every night for two years, because the room where his wife's voice had lived was too painful to enter. Many widows and widowers keep the rituals of a shared life going alone, and a habit can be grief calling out for an answer. Bessie's song by the sickbed, Kwabena's knock on the porch, the tenor line landing on the second line of "It Is Well With My Soul," three voices in a small kitchen and "that's what tenors are for" show how a stranger who hears through the wall can help a person walk back into the room where the harmony was.
 
 ## Source:
 

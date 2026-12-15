@@ -1,6 +1,6 @@
 # Solitary and hated
 
-**Emotional energy:** Bleak and enduring, feeling alone and disliked in a cold house.
+**Emotional energy:** Bleak and then held, someone piled on by strangers saying "I don't care what people think" while reading every word, and a friend who stays.
 
 ## Characters:
 
@@ -77,6 +77,38 @@ A plan that cares for everyone might begin with the step Helen took, one person 
 
 - **"Needing others' love is weakness":** someone might side with Helen's gentle rebuke and say Jane should rely on herself alone. The truth underneath is that the novel honors Jane's need for human love as part of who she is, and her search for it shapes every good thing that happens to her.
 - **"Love is worth any price":** someone could read Jane's willingness to be hurt as a model of devotion. A better reading is that the library holds no one should ever pay with their body to be loved, and the adult Jane herself learns to refuse love that would harm her.
+
+## Jane Eyre and Ruairi, who said they didn't care what anyone thought:
+
+*An imagined conversation. At Lowood, after Mr. Brocklehurst publicly shames her as a liar, Jane sobs on the floor to her friend Helen Burns. Helen gently tells her that if her own conscience approves her and she thinks well of herself, she shouldn't need others' approval. Jane answers that she knows she should think well of herself, but that isn't enough. If others don't love her, she says, she would rather die than live. She cannot bear to be solitary and hated. Helen holds her and tells her she thinks too much of the love of human beings, but she also stays with her, and Miss Temple soon clears Jane's name in front of the school. Ruairi Haddad-Lindgren is invented. He's thirty-one and owns a small food truck that sells Lebanese-Irish fusion, shawarma with colcannon. Last spring, after a customer posted an angry video calling his food "disgusting" and his attitude "rude," it spread across local social media, and hundreds of strangers left one-star reviews. When his friends ask how he's handling it, he says, "I'm fine. I don't care what people think."*
+
+**Jane:** Helen said I should think well of myself, and that should be enough. And I knew she was right in her way. But I said, it isn't enough. I can't bear it. If they don't love me, I'd rather die. To be solitary and hated, I couldn't stand it.
+
+**Ruairi:** "I don't care what people think." I say it with my arms crossed. Big smile. I said it to my mom, to my sister, to the guy who parks the taco truck next to mine. I even made a joke T-shirt for the truck staff, "Rated One Star By The Internet," like I was proud of it. Ha ha. I don't care.
+
+**Jane:** And under it?
+
+**Ruairi:** *(after a while)* Under it is that I read every single review. All of them. Four hundred and twelve. At two in the morning, in bed, scrolling. "Worst food I've ever eaten." I don't think most of them ever ate at my truck. "This guy is a jerk." "Hope this place closes." "Arrogant." Strangers. People who'd never met me, deciding what I am from a thirty-second video of me having a bad day. The guy in the video, he'd been yelling at my teenage employee about his order being wrong, and I told him to stop yelling at my kid. That's all. But the video started after the yelling.
+
+**Jane:** Mr. Brocklehurst told the whole school I was a liar, and none of them knew me either. And I felt every eye.
+
+**Ruairi:** Every eye. Four hundred and twelve pairs. And here's what nobody tells you. My business dropped by half. The lunch crowd from the office park stopped showing up. And the thing is, I put my mom's recipes on that truck. My mom's from Beirut, my dad's from Cork. The colcannon's my granny's. The garlic sauce is my mom's. When strangers write "disgusting," it isn't just me. It's my mom's kitchen. My granny's hands. So "I don't care what people think" is the biggest lie I've ever told.
+
+**Jane:** Helen told me I thought too much of the love of human beings. Maybe I did. But Helen also didn't leave me. She held me on the floor while I cried.
+
+**Ruairi:** That's what I needed. Not "don't care." Somebody to stay. And it turned out to be the taco truck guy. Hector. We park next to each other at the brewery on Fridays. One Friday he saw me sitting on my truck's back step at two in the afternoon, with zero customers, scrolling the reviews. And he walked over with two tacos al pastor and sat down on the step next to me and said, "You read them all, don't you?" And I said, "I don't care what people think." And he said, "Hermano, I got eighty-seven one-stars in 2019 because a food blogger said my salsa gave her food poisoning. It was the oysters she ate before. I read every one of them too. Twice."
+
+**Jane:** Someone who'd stood on the same stool.
+
+**Ruairi:** Exactly. And then he did something practical. He said, "Stop reading the internet. Start reading the line." And he meant my actual customers. The ones who return. So he made me keep a notebook in the truck. Every day, I write down one thing a real customer says to my face. "Best garlic sauce in the city." "My kid finally eats vegetables because of your colcannon." "Tell your mom thank you." That last one was from an old Lebanese lady who said my mom's garlic sauce tasted like her own mother's in Tripoli. She cried at the window. I've got four months of those now. Three notebooks.
+
+**Jane:** And the business?
+
+**Ruairi:** Back to about eighty percent. The brewery crowd never left, actually. And something weird happened. The guy who posted the video, a month later, somebody posted the full video, from before he started filming, with him screaming at my employee. And the comments flipped. People started apologizing. A few hundred showed up in a week, saying "sorry, we didn't know." Some of them even came to the truck. I didn't need the apologies as much, though. Because by then I had three notebooks.
+
+**What was underneath:** "I'm fine, I don't care what people think" sounded like a tough, unbothered business owner's shrug, but under it was a man reading all four hundred twelve one-star reviews at two in the morning, watching strangers call his mother's garlic sauce and his grandmother's colcannon disgusting, and losing half his business over a video that started after a customer screamed at his teenage employee. Like Jane telling Helen she couldn't bear to be solitary and hated, he needed someone to stay rather than tell him not to care.
+
+*Afterward:* Mr. Brocklehurst chose to brand a child a liar before a crowd that didn't know her, and the people who posted Ruairi's clipped video and piled on hundreds of one-star reviews without ever tasting his food chose to judge a man from thirty seconds, which cut his income in half and threatened the truck that held his family's recipes. Online pile-ons can make a person feel hated by a whole city of strangers, and "I don't care" can harden into armor that keeps the person alone at two a.m. Helen holding Jane on the floor, Hector sitting down on the back step with two tacos and "I read every one too, twice," and the three notebooks of what real customers said to his face show what replaces the internet's verdict: people who stay, and a record of the ones who came back.
 
 ## Source:
 

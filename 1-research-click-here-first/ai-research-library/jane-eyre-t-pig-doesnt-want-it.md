@@ -1,6 +1,6 @@
 # T' pig doesn't want it
 
-**Emotional energy:** Humbling hunger, a starving woman asking for the scraps meant for a pig.
+**Emotional energy:** Humbling hunger turned to belonging, a parent asking casually for food about to be thrown away, and the worker who learns her name.
 
 ## Who is involved:
 
@@ -72,6 +72,42 @@ The mother's rule, give it if she's a beggar, is generous in its way and still l
 
 - **"Leftovers are good enough for beggars":** someone might use the mother's words as a rule. The answer is that the food kept Jane alive and still left her feeling lower than a pig, so how food is shared matters as much as whether it's shared.
 - **"She should have been too proud to eat it":** a reader could judge Jane for eating pig food. The fuller picture is that hunger is a danger to a person's life, and eating whatever food is available is survival, never a failure of character.
+
+## Jane Eyre and Odalys, who asked for what was about to be thrown away:
+
+*An imagined conversation. In Jane Eyre, after Jane flees Thornfield and wanders the moors with no money, she goes two days without food. Passing a cottage, she sees a little girl about to throw a mess of cold porridge into a pig trough. Jane asks, "Will you give me that?" The girl stares and calls to her mother, "Mother, there is a woman wants me to give her these porridge." The mother says, "Well, lass, give it her if she's a beggar. T' pig doesn't want it." Jane eats the cold, stiff porridge right there, ravenously. Odalys Mbatha-Kerr is invented. She's forty-five and works part-time as a school crossing guard, earning about eleven hundred dollars a month, raising two teenage sons. On weekday evenings, she sometimes walks into a bakery just before closing time and asks the young woman behind the counter, very casually, "Hey, is that stuff going in the trash? Mind if I take it?"*
+
+**Jane:** I'd gone two days without anything. Through the rain. Sleeping in the heather with my shawl over me. And I'd begged at a baker's for a roll, offering my gloves, my handkerchief, and they'd refused. And then I saw the little girl with the bowl of porridge, cold and stiff, going to the pig. And I heard myself ask for it. "Will you give me that?" A grown woman, a lady, a governess, asking for the pig's porridge.
+
+**Odalys:** "Hey, is that stuff going in the trash?" That's my line. Light. Casual. Like I just thought of it, like it's a fun idea, a joke about waste. "Mind if I take it?" I practiced the tone in the car. I wanted it to sound like I'm an environmental person. Like I'm against food waste on principle. Not like I've got two teenage boys at home and four dollars in my checking account until Friday.
+
+**Jane:** The child stared at me. She called to her mother as if I were something strange.
+
+**Odalys:** The first time, the girl at the counter stared too. She was maybe nineteen. Purple hair, nose ring, flour on her apron. And she looked at the trays of day-old stuff, rolls and croissants and a few loaves of sourdough, and back at me. And I could see her figuring it out. Like the little girl in your story. "There's a woman who wants the pig's porridge." And I wanted to sink into the floor. I almost said, "Never mind, just kidding," and walked out.
+
+**Jane:** But you didn't.
+
+**Odalys:** No. Because my younger son, Themba, he's fifteen and growing so fast his jeans are short every three months. He eats like a furnace. And we'd had rice and beans four nights in a row. And there's the sourdough, glowing under the counter lights, about to go in a black trash bag. So I stood there. And she said, "Uh, yeah, it's all getting tossed. Technically I'm supposed to throw it in the dumpster. But." And she grabbed a paper bag and filled it. Rolls, two loaves, a bunch of croissants. And handed it over the counter and said, "Don't tell my manager." I said thank you about nine times. And I went out to my car and ate a croissant right there in the parking lot, before I drove home. It was the best thing I'd eaten in weeks. Butter all over my fingers.
+
+**Jane:** I ate the porridge right at the cottage door. I didn't even wait to walk away.
+
+**Odalys:** That's the shame of it. You can't wait. Your body won't let you.
+
+**Jane:** And under "is that going in the trash"?
+
+**Odalys:** Under it is the whole thing I can't say out loud. "I can't feed my kids on a crossing guard's wages. My ex doesn't pay child support. I'm working, I'm trying, and it's not enough, and I'm standing in a bakery asking for garbage because I'm too ashamed to go to a food pantry where somebody from my church might see me." That's what "is that going in the trash" means.
+
+**Jane:** The mother said, "Give it her if she's a beggar. The pig doesn't want it." She meant it kindly, I think. But I felt the word. Beggar.
+
+**Odalys:** The bakery girl never said beggar. And it got better. I went back on Tuesdays and Thursdays, at closing. Same casual line. And the third week, she didn't wait for me to ask. When I walked in, she already had a bag ready, behind the counter, with my name on it in Sharpie. "ODALYS." She'd asked my name the week before. And one Thursday she said, "Hey, my manager found out." And my stomach dropped. And she said, "She said it's dumb we were throwing it out anyway. She's going to sign up with this app where people can buy the leftover bags at closing for three dollars. And she said you get yours free. Forever. As long as you want."
+
+**Jane:** A bag with your name.
+
+**Odalys:** A bag with my name. Not "the lady who takes the trash bread." Odalys. Themba knows the schedule now. Tuesday and Thursday nights, he waits at the door for me. "Did Kenzie put a cinnamon roll in?" Her name's Kenzie. She puts one in every time, just for him. He's never met her. He made her a thank-you card in art class. I brought it to her. She taped it to the espresso machine.
+
+**What was underneath:** "Hey, is that stuff going in the trash? Mind if I take it?" sounded like a casual question from someone against food waste, a tone Odalys practiced in her car, but under it was a crossing guard with four dollars until Friday, two growing sons and four nights of rice and beans, too ashamed to visit a food pantry where her church might see her. Like Jane asking for porridge meant for the pig, she ate the first croissant in the parking lot because her body wouldn't let her wait.
+
+*Afterward:* The bakers who refused Jane a roll for her gloves chose to let a woman starve on the moor, and in Odalys's story the owners and managers who order good bread thrown in a locked dumpster each night, and the officials who let a father skip child support without consequence, leave a working mother asking for garbage while her teenage son outgrows his jeans every three months. Shame can push a person away from food pantries and toward pretending, so the plain question goes unasked. The cottager's "give it her, the pig doesn't want it," Kenzie's paper bag with "ODALYS" in Sharpie, the manager's free bag forever, the cinnamon roll for Themba and his thank-you card taped to the espresso machine show what changes when the person behind the counter learns a name instead of a category.
 
 ## Source:
 

@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 161: four Jane Eyre conversations about being shunned for speaking up, an online pile-on, asking for food about to be thrown out and singing alone:
+
+- **"Just ignore her" can freeze out the person who spoke up, with dangers far beyond hurt feelings:** an emergency nurse who reported sixteen-hour shifts was labeled "drama," and coworkers began handing her the crash cart a beat slower and leaving no seat for her in the break room.
+- **One person's open kindness can give a frightened group permission to stop shunning:** a nurse of thirty-one years put the epinephrine in her hand before she finished reaching, whispered "you did the right thing, half of us think so, we're just scared," and scraped out a chair for her in front of everyone.
+- **"I don't care what people think" can be armor over reading every word at two in the morning:** a food truck owner piled on with four hundred twelve one-star reviews after a clipped video read each one, and felt strangers calling his mother's garlic sauce and his grandmother's colcannon "disgusting."
+- **Someone who stood on the same stool can stay where advice to stop caring can't reach:** a neighboring taco truck owner sat down with two tacos and said he'd read every one of his own eighty-seven one-stars twice, then told him to stop reading the internet and start reading the line.
+- **"Is that going in the trash?" can hide a working mother too ashamed to visit a food pantry:** a crossing guard practiced a casual tone in her car so her question would sound like a stand against waste, not a mother with four dollars until Friday and two growing sons.
+- **A bag with your name on it can turn a category into a person:** the young bakery worker began setting aside a bag marked "ODALYS," slipped in a cinnamon roll for her son, and the manager made the bag free forever.
+- **"It's just an old habit" can be grief calling out for an answer:** a widowed bass sang hymns alone at his sink every night, pausing where his wife's alto used to bloom, unable to return to the choir where they sang together for thirty-eight years.
+- **A stranger who hears through the wall can help a person walk back into the room where the harmony was:** his neighbor, a tenor from a college choir in Accra, asked to sing along, and the chord rang in his chest for the first time in two years, and now they're returning to the choir together.
+
 ## Run 160: four Jane Eyre conversations about a sensible marriage, a dying friend's "go home," calling yourself a ruin and a rule at the door:
 
 - **"It makes sense, on paper it's perfect" can hide a person marrying half of herself away:** an engineer engaged to a kind, organized man who made her a funeral-logistics list when her grandfather died had stopped sharing her midnight questions about death and God, because there was nothing for them to land on.
@@ -19100,7 +19111,7 @@ The novel's own resolution is a model for caring for everyone. Jane names the ha
 
 # Shut her out from your converse
 
-**Emotional energy:** Cruel exclusion, a child singled out and shut away from other children.
+**Emotional energy:** Cruel exclusion and quiet rescue, a person marked as the one to avoid after speaking up, and one colleague's open kindness that gives others permission to stop shunning.
 
 In chapter 7 of Charlotte Brontë's Jane Eyre (1847), ten-year-old Jane has been at Lowood, the charity school for orphan girls, only a few weeks when Mr. Brocklehurst, the school's treasurer and manager, visits with his wife and daughters in their silks and furs. Jane accidentally drops her slate, and it breaks. Brocklehurst has her placed on a high stool in the middle of the schoolroom, in front of every pupil and teacher, and announces what Jane's aunt, Mrs. Reed, had told him about her:
 
@@ -19170,6 +19181,34 @@ If you're being publicly labeled or cut off at school, work, church or online, y
 
 If you see someone being shut out, you can do what Helen did. You don't have to make a speech. Lift your eyes, smile, and find them later with something warm to eat.
 
+## Jane Eyre and Niamh, marked as the one to avoid:
+
+*An imagined conversation. At Lowood School, after Jane accidentally drops her slate, the cold clergyman Mr. Brocklehurst has her stand on a stool in front of the whole school. He tells every girl and teacher that she's a liar, that they must avoid her company, shut her out from their games and from their conversation, and watch her. Jane stands there burning with shame for half an hour. Then her friend Helen Burns walks past on an errand and, in passing, lifts her eyes to Jane with a strange, kind light in them, and Jane feels that look bear her up like a new strength. Niamh Okonkwo-Brandt is invented. She's thirty-three and an emergency room nurse. Last year she reported a manager for scheduling nurses for sixteen-hour shifts without breaks, and since then the manager has described her to the team as "difficult" and "a lot of drama." In the staff group chat, people started saying, about anything Niamh posts, "just ignore her."*
+
+**Jane:** He put me on a stool. In front of a hundred girls and all the teachers. And he said, this girl is a liar. Avoid her. Shut her out from your sports and your talk. And I stood there with my cheeks burning and my whole body hot, and I could feel every eye in the room. A hundred pairs of eyes. And not one of them looked away.
+
+**Niamh:** Mine was a group chat. "ER Night Crew." Forty people. After I filed the complaint, the manager, Craig, didn't say anything directly. He's too smart for that. He just started making little comments at the nurses' station. "Let's keep it positive tonight, folks, no drama," while looking at me. And then in the chat, if I posted something, like "anybody want to swap the 23rd?", someone would reply, "lol," or nobody would reply at all. And one night somebody posted, by accident I think, meant for a different chat, "just ignore her, Craig says she's on her way out anyway."
+
+**Jane:** Just ignore her. That's what Mr. Brocklehurst meant. Make her invisible.
+
+**Niamh:** "Just ignore her." Three words. Sound so mild. Like advice about a buzzing fly. And under them, in an ER, is this. When you're coding a patient, doing CPR, you need people to hand you things without being asked. The crash cart, the epinephrine, the bag valve mask. And suddenly people were slow handing me things. Not on purpose, maybe. Just a beat slower. Looking at each other first. And in an ER, a beat slower can be the difference for somebody's heart. And at break time, the break room table would fill up, and nobody would scoot over. I'd eat my yogurt standing up by the microwave.
+
+**Jane:** What did you do with the shame?
+
+**Niamh:** Carried it. Home on the bus, in my scrubs, at seven a.m. I started dreading the shift change. I'd sit in the hospital parking garage for twenty minutes before going in, with my forehead on the steering wheel. Because I'd done the right thing. Sixteen-hour shifts with no breaks are how nurses make mistakes, how people die. And now I was the girl on the stool.
+
+**Jane:** Then Helen passed me. She lifted her eyes, just once, as she walked by. And something in her look held me up, like a martyr or a hero passing a slave. I can't describe it. I stood on that stool another half hour and I didn't feel the shame anymore.
+
+**Niamh:** I had a Helen. Bernadette. She's been an ER nurse for thirty-one years. Gray braid down to her waist. The night after the "ignore her" message, we were both on a code, an older man, cardiac arrest. And I reached for the epinephrine, and Bernadette had it in my hand before I finished reaching. Didn't look at anyone first. And while I was doing compressions, she said, quiet, right next to my ear, so only I could hear, "You did the right thing about Craig. Half of us think so. We're just scared." That's all. While I was pressing on a man's chest, counting.
+
+**Jane:** A glance. A sentence. That's all it takes.
+
+**Niamh:** We got the man back. Pulse returned. And at break, Bernadette walked into the break room, where I was standing by the microwave with my yogurt, and she pulled out the chair next to hers at the table, scraped it loud on the floor, and said, "Niamh. Sit." In front of everybody. And I sat. And after that, other people started sitting near me too. Not all of them. But some. Two weeks later, three other nurses signed on to my complaint about the sixteen-hour shifts. The hospital capped shifts at twelve. Craig got moved to a different unit.
+
+**What was underneath:** "Just ignore her" sounded like mild advice about someone causing drama, but under it was a nurse being slowly frozen out for reporting dangerous sixteen-hour shifts, handed the crash cart a beat slower in an ER where a beat can cost a heart, and eating her yogurt standing by the microwave because nobody would scoot over. Like Jane on Brocklehurst's stool, she carried the shame home, until one colleague's quick hand on the epinephrine and a chair scraped out loudly in the break room held her up.
+
+*Afterward:* Mr. Brocklehurst chose to put a child on a stool and tell a hundred girls to shun her, and Niamh's manager chose to label a nurse "drama" after she reported shifts long enough to cause deadly mistakes, which turned a whole team against the person trying to keep patients alive. Freezing out someone who speaks up can spread silently through a workplace, while each person tells themselves they're only staying out of drama. Helen's glance, Bernadette's whispered "you did the right thing, half of us think so, we're just scared," the chair pulled out with a scrape in front of everyone and three more signatures on the complaint show how one person's open kindness can give a frightened group permission to stop shunning.
+
 Source: Jane Eyre, by Charlotte Brontë (1847), chapters 7 and 8, quoted from the [plain-text copy in the source texts folder](source-texts/jane-eyre.txt).
 
 
@@ -19179,7 +19218,7 @@ Source: Jane Eyre, by Charlotte Brontë (1847), chapters 7 and 8, quoted from th
 
 # Solitary and hated
 
-**Emotional energy:** Bleak and enduring, feeling alone and disliked in a cold house.
+**Emotional energy:** Bleak and then held, someone piled on by strangers saying "I don't care what people think" while reading every word, and a friend who stays.
 
 ## Characters:
 
@@ -19257,6 +19296,38 @@ A plan that cares for everyone might begin with the step Helen took, one person 
 - **"Needing others' love is weakness":** someone might side with Helen's gentle rebuke and say Jane should rely on herself alone. The truth underneath is that the novel honors Jane's need for human love as part of who she is, and her search for it shapes every good thing that happens to her.
 - **"Love is worth any price":** someone could read Jane's willingness to be hurt as a model of devotion. A better reading is that the library holds no one should ever pay with their body to be loved, and the adult Jane herself learns to refuse love that would harm her.
 
+## Jane Eyre and Ruairi, who said they didn't care what anyone thought:
+
+*An imagined conversation. At Lowood, after Mr. Brocklehurst publicly shames her as a liar, Jane sobs on the floor to her friend Helen Burns. Helen gently tells her that if her own conscience approves her and she thinks well of herself, she shouldn't need others' approval. Jane answers that she knows she should think well of herself, but that isn't enough. If others don't love her, she says, she would rather die than live. She cannot bear to be solitary and hated. Helen holds her and tells her she thinks too much of the love of human beings, but she also stays with her, and Miss Temple soon clears Jane's name in front of the school. Ruairi Haddad-Lindgren is invented. He's thirty-one and owns a small food truck that sells Lebanese-Irish fusion, shawarma with colcannon. Last spring, after a customer posted an angry video calling his food "disgusting" and his attitude "rude," it spread across local social media, and hundreds of strangers left one-star reviews. When his friends ask how he's handling it, he says, "I'm fine. I don't care what people think."*
+
+**Jane:** Helen said I should think well of myself, and that should be enough. And I knew she was right in her way. But I said, it isn't enough. I can't bear it. If they don't love me, I'd rather die. To be solitary and hated, I couldn't stand it.
+
+**Ruairi:** "I don't care what people think." I say it with my arms crossed. Big smile. I said it to my mom, to my sister, to the guy who parks the taco truck next to mine. I even made a joke T-shirt for the truck staff, "Rated One Star By The Internet," like I was proud of it. Ha ha. I don't care.
+
+**Jane:** And under it?
+
+**Ruairi:** *(after a while)* Under it is that I read every single review. All of them. Four hundred and twelve. At two in the morning, in bed, scrolling. "Worst food I've ever eaten." I don't think most of them ever ate at my truck. "This guy is a jerk." "Hope this place closes." "Arrogant." Strangers. People who'd never met me, deciding what I am from a thirty-second video of me having a bad day. The guy in the video, he'd been yelling at my teenage employee about his order being wrong, and I told him to stop yelling at my kid. That's all. But the video started after the yelling.
+
+**Jane:** Mr. Brocklehurst told the whole school I was a liar, and none of them knew me either. And I felt every eye.
+
+**Ruairi:** Every eye. Four hundred and twelve pairs. And here's what nobody tells you. My business dropped by half. The lunch crowd from the office park stopped showing up. And the thing is, I put my mom's recipes on that truck. My mom's from Beirut, my dad's from Cork. The colcannon's my granny's. The garlic sauce is my mom's. When strangers write "disgusting," it isn't just me. It's my mom's kitchen. My granny's hands. So "I don't care what people think" is the biggest lie I've ever told.
+
+**Jane:** Helen told me I thought too much of the love of human beings. Maybe I did. But Helen also didn't leave me. She held me on the floor while I cried.
+
+**Ruairi:** That's what I needed. Not "don't care." Somebody to stay. And it turned out to be the taco truck guy. Hector. We park next to each other at the brewery on Fridays. One Friday he saw me sitting on my truck's back step at two in the afternoon, with zero customers, scrolling the reviews. And he walked over with two tacos al pastor and sat down on the step next to me and said, "You read them all, don't you?" And I said, "I don't care what people think." And he said, "Hermano, I got eighty-seven one-stars in 2019 because a food blogger said my salsa gave her food poisoning. It was the oysters she ate before. I read every one of them too. Twice."
+
+**Jane:** Someone who'd stood on the same stool.
+
+**Ruairi:** Exactly. And then he did something practical. He said, "Stop reading the internet. Start reading the line." And he meant my actual customers. The ones who return. So he made me keep a notebook in the truck. Every day, I write down one thing a real customer says to my face. "Best garlic sauce in the city." "My kid finally eats vegetables because of your colcannon." "Tell your mom thank you." That last one was from an old Lebanese lady who said my mom's garlic sauce tasted like her own mother's in Tripoli. She cried at the window. I've got four months of those now. Three notebooks.
+
+**Jane:** And the business?
+
+**Ruairi:** Back to about eighty percent. The brewery crowd never left, actually. And something weird happened. The guy who posted the video, a month later, somebody posted the full video, from before he started filming, with him screaming at my employee. And the comments flipped. People started apologizing. A few hundred showed up in a week, saying "sorry, we didn't know." Some of them even came to the truck. I didn't need the apologies as much, though. Because by then I had three notebooks.
+
+**What was underneath:** "I'm fine, I don't care what people think" sounded like a tough, unbothered business owner's shrug, but under it was a man reading all four hundred twelve one-star reviews at two in the morning, watching strangers call his mother's garlic sauce and his grandmother's colcannon disgusting, and losing half his business over a video that started after a customer screamed at his teenage employee. Like Jane telling Helen she couldn't bear to be solitary and hated, he needed someone to stay rather than tell him not to care.
+
+*Afterward:* Mr. Brocklehurst chose to brand a child a liar before a crowd that didn't know her, and the people who posted Ruairi's clipped video and piled on hundreds of one-star reviews without ever tasting his food chose to judge a man from thirty seconds, which cut his income in half and threatened the truck that held his family's recipes. Online pile-ons can make a person feel hated by a whole city of strangers, and "I don't care" can harden into armor that keeps the person alone at two a.m. Helen holding Jane on the floor, Hector sitting down on the back step with two tacos and "I read every one too, twice," and the three notebooks of what real customers said to his face show what replaces the internet's verdict: people who stay, and a record of the ones who came back.
+
 ## Source:
 
 - Charlotte Brontë, Jane Eyre (1847), chapter 8, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
@@ -19268,7 +19339,7 @@ A plan that cares for everyone might begin with the step Helen took, one person 
 
 # T' pig doesn't want it
 
-**Emotional energy:** Humbling hunger, a starving woman asking for the scraps meant for a pig.
+**Emotional energy:** Humbling hunger turned to belonging, a parent asking casually for food about to be thrown away, and the worker who learns her name.
 
 ## Who is involved:
 
@@ -19341,6 +19412,42 @@ The mother's rule, give it if she's a beggar, is generous in its way and still l
 - **"Leftovers are good enough for beggars":** someone might use the mother's words as a rule. The answer is that the food kept Jane alive and still left her feeling lower than a pig, so how food is shared matters as much as whether it's shared.
 - **"She should have been too proud to eat it":** a reader could judge Jane for eating pig food. The fuller picture is that hunger is a danger to a person's life, and eating whatever food is available is survival, never a failure of character.
 
+## Jane Eyre and Odalys, who asked for what was about to be thrown away:
+
+*An imagined conversation. In Jane Eyre, after Jane flees Thornfield and wanders the moors with no money, she goes two days without food. Passing a cottage, she sees a little girl about to throw a mess of cold porridge into a pig trough. Jane asks, "Will you give me that?" The girl stares and calls to her mother, "Mother, there is a woman wants me to give her these porridge." The mother says, "Well, lass, give it her if she's a beggar. T' pig doesn't want it." Jane eats the cold, stiff porridge right there, ravenously. Odalys Mbatha-Kerr is invented. She's forty-five and works part-time as a school crossing guard, earning about eleven hundred dollars a month, raising two teenage sons. On weekday evenings, she sometimes walks into a bakery just before closing time and asks the young woman behind the counter, very casually, "Hey, is that stuff going in the trash? Mind if I take it?"*
+
+**Jane:** I'd gone two days without anything. Through the rain. Sleeping in the heather with my shawl over me. And I'd begged at a baker's for a roll, offering my gloves, my handkerchief, and they'd refused. And then I saw the little girl with the bowl of porridge, cold and stiff, going to the pig. And I heard myself ask for it. "Will you give me that?" A grown woman, a lady, a governess, asking for the pig's porridge.
+
+**Odalys:** "Hey, is that stuff going in the trash?" That's my line. Light. Casual. Like I just thought of it, like it's a fun idea, a joke about waste. "Mind if I take it?" I practiced the tone in the car. I wanted it to sound like I'm an environmental person. Like I'm against food waste on principle. Not like I've got two teenage boys at home and four dollars in my checking account until Friday.
+
+**Jane:** The child stared at me. She called to her mother as if I were something strange.
+
+**Odalys:** The first time, the girl at the counter stared too. She was maybe nineteen. Purple hair, nose ring, flour on her apron. And she looked at the trays of day-old stuff, rolls and croissants and a few loaves of sourdough, and back at me. And I could see her figuring it out. Like the little girl in your story. "There's a woman who wants the pig's porridge." And I wanted to sink into the floor. I almost said, "Never mind, just kidding," and walked out.
+
+**Jane:** But you didn't.
+
+**Odalys:** No. Because my younger son, Themba, he's fifteen and growing so fast his jeans are short every three months. He eats like a furnace. And we'd had rice and beans four nights in a row. And there's the sourdough, glowing under the counter lights, about to go in a black trash bag. So I stood there. And she said, "Uh, yeah, it's all getting tossed. Technically I'm supposed to throw it in the dumpster. But." And she grabbed a paper bag and filled it. Rolls, two loaves, a bunch of croissants. And handed it over the counter and said, "Don't tell my manager." I said thank you about nine times. And I went out to my car and ate a croissant right there in the parking lot, before I drove home. It was the best thing I'd eaten in weeks. Butter all over my fingers.
+
+**Jane:** I ate the porridge right at the cottage door. I didn't even wait to walk away.
+
+**Odalys:** That's the shame of it. You can't wait. Your body won't let you.
+
+**Jane:** And under "is that going in the trash"?
+
+**Odalys:** Under it is the whole thing I can't say out loud. "I can't feed my kids on a crossing guard's wages. My ex doesn't pay child support. I'm working, I'm trying, and it's not enough, and I'm standing in a bakery asking for garbage because I'm too ashamed to go to a food pantry where somebody from my church might see me." That's what "is that going in the trash" means.
+
+**Jane:** The mother said, "Give it her if she's a beggar. The pig doesn't want it." She meant it kindly, I think. But I felt the word. Beggar.
+
+**Odalys:** The bakery girl never said beggar. And it got better. I went back on Tuesdays and Thursdays, at closing. Same casual line. And the third week, she didn't wait for me to ask. When I walked in, she already had a bag ready, behind the counter, with my name on it in Sharpie. "ODALYS." She'd asked my name the week before. And one Thursday she said, "Hey, my manager found out." And my stomach dropped. And she said, "She said it's dumb we were throwing it out anyway. She's going to sign up with this app where people can buy the leftover bags at closing for three dollars. And she said you get yours free. Forever. As long as you want."
+
+**Jane:** A bag with your name.
+
+**Odalys:** A bag with my name. Not "the lady who takes the trash bread." Odalys. Themba knows the schedule now. Tuesday and Thursday nights, he waits at the door for me. "Did Kenzie put a cinnamon roll in?" Her name's Kenzie. She puts one in every time, just for him. He's never met her. He made her a thank-you card in art class. I brought it to her. She taped it to the espresso machine.
+
+**What was underneath:** "Hey, is that stuff going in the trash? Mind if I take it?" sounded like a casual question from someone against food waste, a tone Odalys practiced in her car, but under it was a crossing guard with four dollars until Friday, two growing sons and four nights of rice and beans, too ashamed to visit a food pantry where her church might see her. Like Jane asking for porridge meant for the pig, she ate the first croissant in the parking lot because her body wouldn't let her wait.
+
+*Afterward:* The bakers who refused Jane a roll for her gloves chose to let a woman starve on the moor, and in Odalys's story the owners and managers who order good bread thrown in a locked dumpster each night, and the officials who let a father skip child support without consequence, leave a working mother asking for garbage while her teenage son outgrows his jeans every three months. Shame can push a person away from food pantries and toward pretending, so the plain question goes unasked. The cottager's "give it her, the pig doesn't want it," Kenzie's paper bag with "ODALYS" in Sharpie, the manager's free bag forever, the cinnamon roll for Themba and his thank-you card taped to the espresso machine show what changes when the person behind the counter learns a name instead of a category.
+
 ## Source:
 
 - Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, also stored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
@@ -19352,7 +19459,7 @@ The mother's rule, give it if she's a beggar, is generous in its way and still l
 
 # The poor orphan child
 
-**Emotional energy:** Tender and forlorn, a lonely child singing to herself on a long road.
+**Emotional energy:** Tender and forlorn, a widower singing alone to the empty place where a harmony used to be, and a neighbor who hears through the wall.
 
 In chapter three of Charlotte Brontë's Jane Eyre (1847), ten-year-old Jane lies ill the morning after being locked in the red room by her aunt. The nursemaid Bessie sits nearby sewing a bonnet for a cousin's doll and sings to pass the time. First she sings a cheerful song that sounds like a funeral hymn to Jane that day, and then she drifts into a sad ballad about an orphan walking alone through wild country:
 
@@ -19393,6 +19500,42 @@ The last verse of Bessie's song says, "Heaven is a home, and a rest will not fai
 With care for every step of your road,
 
 A fellow reader
+
+## Bessie and Bartholomew, who sang to fill the silence:
+
+*An imagined conversation. In Jane Eyre, Bessie is the nursemaid at Gateshead Hall, the only person there who is ever kind to young Jane, though she's sharp-tongued too. While Jane lies sick after being locked in the terrifying red-room, Bessie sits by her bed sewing and sings a sad old ballad, "The Poor Orphan Child," about a child walking a long, lonely road with sore feet and weary limbs, under a moonless twilight, with no one to guide her. The song makes Jane weep, because she hears her own life in it. Bartholomew Eze-Lindahl is invented. He's sixty-six and retired after forty years as a bus driver. His wife, Grace, died two years ago. They sang in their church choir together for thirty-eight years, him bass, her alto. Now he sings hymns alone in his kitchen every evening while he washes his one plate. When his daughter hears him over the phone and asks about it, he says, "Oh, it's just an old habit, honey. Keeps me busy."*
+
+**Bessie:** I'd sit by the child's bed with my sewing and sing whatever was in my head. Ballads, mostly. The ones my own mother sang. "The Poor Orphan Child." I didn't think about it. And Jane lay there in the little bed listening, and when I looked over, she was crying. Tears running into the pillow. I'd sung it a hundred times. I'd never heard what it meant until I saw her face.
+
+**Bartholomew:** "It's just an old habit. Keeps me busy." That's what I tell Patricia, my daughter, when she calls on Sundays and catches me humming. Every night, after supper, I stand at the sink with my one plate and my one fork and my one glass, and I sing. "How Great Thou Art." "It Is Well With My Soul." "Abide With Me." All the bass parts. In the kitchen, by myself. The window over the sink gets fogged up from the hot water.
+
+**Bessie:** And what's under the habit?
+
+**Bartholomew:** Under it is Grace. The alto. Thirty-eight years, every Wednesday night choir practice and every Sunday, she sang the alto line right next to me. Her shoulder against my arm. You know how harmony works? The bass holds the floor and the alto fills in the middle, and when they lock together, the whole chord rings. You can feel it in your chest. Like a hum in your ribs. I'd sing the bass line and she'd lay her alto on top of it and the sound would just bloom. Thirty-eight years. And now I sing the bass line every night in my kitchen, and there's a hole in the middle where the alto should be. I keep leaving room for her. Pausing where she'd join in.
+
+**Bessie:** You're singing to the empty place.
+
+**Bartholomew:** I'm singing to the empty place. Every night. That's not a habit. That's me calling her. And waiting for the harmony that never arrives. And I don't go to choir anymore. I couldn't. First Sunday after the funeral, I stood up for the opening hymn, and there was a new alto next to me, a nice young lady, and when she came in on the harmony, I had to sit down. My legs went. I walked out during the second verse and sat in my car in the church parking lot. I haven't been back. Two years.
+
+**Bessie:** I sang about the orphan child with no one to guide her on the long road. Sore feet and weary limbs. You're the orphan in the song now, aren't you? Walking the long road alone.
+
+**Bartholomew:** A seventy-year-old orphan. That's what being a widower is. Nobody tells you.
+
+**Bessie:** Did anyone hear you? The way I heard Jane, crying at my song?
+
+**Bartholomew:** My neighbor. A young man named Kwabena, lives in the duplex on the other side of my kitchen wall. Thirties. He knocked on my door one evening in October. I thought it was a complaint, that I was too loud. And he stood on the porch, sort of shy, and said, "Mr. Bart, I hear you singing every night through the wall. I hope this isn't weird. I used to sing tenor in my college choir in Accra. I haven't sung since I moved here. Would you mind if I sang along sometime?"
+
+**Bessie:** And you said?
+
+**Bartholomew:** I couldn't say anything for a second. Then I said, "Step in, son, the kettle's on." And we stood at my sink together, him drying, me washing, and I started "It Is Well With My Soul." And on the second line, he came in. Tenor. Right on top of my bass. Not where Grace sang, the alto's lower, it wasn't her part. But it filled the room. That chord rang in my chest for the first time in two years. I had to stop washing and hold on to the counter.
+
+**Bessie:** A new harmony.
+
+**Bartholomew:** A different one. Not Grace's. I'll never hear Grace's again. But Kwabena walks over Tuesday and Thursday now. We sing for an hour. Sometimes his wife joins us too, she sings soprano. Three parts in my little kitchen. Last month Kwabena said, "Mr. Bart, the church choir needs a bass and a tenor. They put a notice in the bulletin." And this next Sunday, we're going. Together. I told him he might have to hold my elbow when the alto joins in. He said, "That's what tenors are for."
+
+**What was underneath:** "Oh, it's just an old habit, honey, keeps me busy" sounded like a retired man's harmless pastime, but under it was a widower singing the bass line every night at his sink and pausing where his wife's alto used to bloom, calling to her through a hole in the chord, unable to return to the choir where her harmony had lived for thirty-eight years. Like Bessie singing "The Poor Orphan Child" without hearing its meaning until Jane wept, it took a neighbor on the other side of the kitchen wall to hear what his singing was saying.
+
+*Afterward:* Gateshead Hall left a sick, frightened child with only a servant's ballad for comfort, and Bartholomew's grief left a man singing alone to an empty place every night for two years, because the room where his wife's voice had lived was too painful to enter. Many widows and widowers keep the rituals of a shared life going alone, and a habit can be grief calling out for an answer. Bessie's song by the sickbed, Kwabena's knock on the porch, the tenor line landing on the second line of "It Is Well With My Soul," three voices in a small kitchen and "that's what tenors are for" show how a stranger who hears through the wall can help a person walk back into the room where the harmony was.
 
 ## Source:
 

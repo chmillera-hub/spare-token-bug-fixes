@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 161: four Jane Eyre conversations about being shunned for speaking up, an online pile-on, asking for food about to be thrown out and singing alone:
+
+- **"Just ignore her" can freeze out the person who spoke up, with dangers far beyond hurt feelings:** an emergency nurse who reported sixteen-hour shifts was labeled "drama," and coworkers began handing her the crash cart a beat slower and leaving no seat for her in the break room.
+- **One person's open kindness can give a frightened group permission to stop shunning:** a nurse of thirty-one years put the epinephrine in her hand before she finished reaching, whispered "you did the right thing, half of us think so, we're just scared," and scraped out a chair for her in front of everyone.
+- **"I don't care what people think" can be armor over reading every word at two in the morning:** a food truck owner piled on with four hundred twelve one-star reviews after a clipped video read each one, and felt strangers calling his mother's garlic sauce and his grandmother's colcannon "disgusting."
+- **Someone who stood on the same stool can stay where advice to stop caring can't reach:** a neighboring taco truck owner sat down with two tacos and said he'd read every one of his own eighty-seven one-stars twice, then told him to stop reading the internet and start reading the line.
+- **"Is that going in the trash?" can hide a working mother too ashamed to visit a food pantry:** a crossing guard practiced a casual tone in her car so her question would sound like a stand against waste, not a mother with four dollars until Friday and two growing sons.
+- **A bag with your name on it can turn a category into a person:** the young bakery worker began setting aside a bag marked "ODALYS," slipped in a cinnamon roll for her son, and the manager made the bag free forever.
+- **"It's just an old habit" can be grief calling out for an answer:** a widowed bass sang hymns alone at his sink every night, pausing where his wife's alto used to bloom, unable to return to the choir where they sang together for thirty-eight years.
+- **A stranger who hears through the wall can help a person walk back into the room where the harmony was:** his neighbor, a tenor from a college choir in Accra, asked to sing along, and the chord rang in his chest for the first time in two years, and now they're returning to the choir together.
+
 ## Run 160: four Jane Eyre conversations about a sensible marriage, a dying friend's "go home," calling yourself a ruin and a rule at the door:
 
 - **"It makes sense, on paper it's perfect" can hide a person marrying half of herself away:** an engineer engaged to a kind, organized man who made her a funeral-logistics list when her grandfather died had stopped sharing her midnight questions about death and God, because there was nothing for them to land on.
