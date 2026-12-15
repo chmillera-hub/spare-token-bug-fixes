@@ -60,4 +60,20 @@ If you were hurt doing dangerous work and can't work anymore, you can say plainl
 
 If you hire people for dangerous work, you can ask yourself whether you'd do the job for what you're paying, and whether you've planned for the person who gets hurt.
 
+## Feeble the tailor, and a recruiter in a rural high school:
+
+In Shakespeare's history plays, the people who die in battle are rarely the people who started the war. In Henry IV, Part 2, Falstaff holds a recruiting session in the countryside. The men brought before him have names like Mouldy, Shadow, Wart, Feeble and Bullcalf. Two of them, with a little money, bribe their way out. The ones too poor to pay are kept. One of the kept men, Feeble, a women's tailor, faces it with startling calm: *a man can die but once; we owe God a death.*
+
+In Part 1, Falstaff admits the same scheme even more plainly. He's taken money from well-off men to excuse them, and filled his company instead with the poorest, scarecrow men, prisoners and beggars. Asked if they're fit to fight, he says: *good enough to toss; food for powder, food for powder; they'll fill a pit as well as better.* After the battle he reports that hardly three of his hundred and fifty are left alive, and they're headed to the town's end to beg for the rest of their lives.
+
+**Feeble answers Falstaff (imagined).** In Part 2, Feeble is a thin, soft-spoken tailor of women's dresses, the gentlest-sounding name on the roster, who turns out to be the bravest man in the scene.
+
+"Sir John, I heard Mouldy and Bullcalf pay you to go home. I had no coins, so here I am. I'll go to the war; a man can die but once. But don't call me powder. I sew wedding gowns. I've stitched a hundred brides' sleeves by candlelight. If I'm good enough to fill a pit, I was good enough to be paid like the men who bought their way out. You didn't choose the strongest soldiers, sir. You chose the poorest ones, and pocketed the difference."
+
+**An original character answers the recruiters.** Meet Darnell Whitaker-Oyelowo, thirty-nine, who grew up in a small town where the factory had closed and the only steady paychecks belonged to the prison and the military. A recruiter set up a table in his high school cafeteria every month. Darnell signed up at seventeen, needing his mother's signature, for the college money and the health insurance. He served two tours. Several of his high school friends who signed up that same year didn't come home.
+
+"When I read 'food for powder,' I laughed and then I didn't. Nobody ever said those words to us. They said 'college money' and 'see the world' and 'serve your country.' But the recruiters came to my school, not to the private school across the county. The rich kids' parents bought their way out of the risk without even knowing they were doing it. Falstaff took bribes in a field. Ours were built into the whole map of who gets which school."
+
+Falstaff's cynicism is shocking because he says the quiet part out loud: the poor are chosen to fill the graves because they can't pay to avoid them. Survivors end up begging at the town's end. The library's call-out applies directly: the people who send others into danger owe them full pay, full care for every wound, and an end to any arrangement that lets the comfortable buy their way out at a poorer person's expense.
+
 Source: King Henry IV, Part 1, by William Shakespeare (around 1597), Act 4, Scene 2, and Act 5, Scene 3, quoted from the [plain-text copy in the source texts folder](source-texts/king-henry-iv-part-1.txt).

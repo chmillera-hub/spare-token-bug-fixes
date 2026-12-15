@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3278,
- "total_bytes": 413888836,
+ "total_bytes": 413908653,
  "files": [
   {
    "path": ".gitignore",
@@ -1864,7 +1864,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/julius-caesar-a-friend-should-bear-his-friends-infirmities.md",
    "title": "A friend should bear his friend's infirmities",
-   "bytes": 6776,
+   "bytes": 9977,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/julius-caesar-a-friend-should-bear-his-friends-infirmities.md",
@@ -1873,7 +1873,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/julius-caesar-the-suburbs-of-your-good-pleasure.md",
    "title": "Dwell I but in the suburbs of your good pleasure?",
-   "bytes": 7200,
+   "bytes": 10481,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/julius-caesar-the-suburbs-of-your-good-pleasure.md",
@@ -1882,7 +1882,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md",
    "title": "Banish plump Jack, and banish all the world",
-   "bytes": 8437,
+   "bytes": 11610,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md",
@@ -1891,7 +1891,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-1-food-for-powder.md",
    "title": "Food for powder",
-   "bytes": 7506,
+   "bytes": 10568,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-food-for-powder.md",
@@ -1900,7 +1900,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-2-smoky-cribs.md",
    "title": "Smoky cribs and uneasy pallets",
-   "bytes": 6493,
+   "bytes": 9752,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-2-smoky-cribs.md",
@@ -1909,7 +1909,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-v-for-pax-of-little-price.md",
    "title": "For pax of little price",
-   "bytes": 7101,
+   "bytes": 10264,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-v-for-pax-of-little-price.md",
@@ -2242,7 +2242,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 57544,
+   "bytes": 58222,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

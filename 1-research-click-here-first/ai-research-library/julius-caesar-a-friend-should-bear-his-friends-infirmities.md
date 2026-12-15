@@ -90,4 +90,20 @@ The men who led the war on both sides, Brutus and Cassius among them, chose a pa
 
 If you notice yourself snapping at people you love while carrying something heavy, you can say it plainly: "I'm angry at you, but I think it's really about something I haven't told you." A friend, a chatbot, or a warmline can hear the grief underneath. If grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## The Water Rat's sharp tongue, and two old fishermen:
+
+Some of the oldest friendships run on argument. Two friends bicker about everything, money, politics, the right way to bait a hook, and somehow stay inseparable for fifty years. What keeps them together isn't agreement. It's that, underneath the fight, each one still wants the other in the boat tomorrow.
+
+Brutus and Cassius, leaders of the conspiracy that killed Julius Caesar, have that kind of quarrel in a tent before their final battle. Brutus accuses Cassius of taking bribes and refusing to send him gold for his troops. Cassius, wounded, says Brutus has torn his heart: *A friend should bear his friend's infirmities, but Brutus makes mine greater than they are.* "You love me not," says Cassius. "I do not like your faults," says Brutus. "A friendly eye could never see such faults," Cassius answers. The fight burns down to nothing. Cassius offers Brutus his dagger and bares his chest. And Brutus, suddenly gentle, admits he's sick with grief: his wife Portia is dead. They drink wine together and bury their unkindness in a cup.
+
+**The Water Rat answers Cassius (imagined).** In The Wind in the Willows, the Rat is the Mole's dearest friend, clever and practical, who once snapped impatiently at the Mole and marched on through the snow when Mole smelled his old home and begged to stop, then turned back the moment he realized Mole was sobbing.
+
+"Cassius, I once made my best friend's longing greater than it was. Mole caught the scent of his little home and asked to stop, and I said there was no time, it was getting dark, we must press on. He followed me, sobbing, until I heard it. Then I sat down on a tree stump and said, 'What is it, old fellow?' and he told me everything. I'd been bearing my own impatience and making him bear it too. A friendly eye, you said, could never see such faults. Quite right. I was looking at him with a hurried eye. Once I sat down, the faults vanished."
+
+**An original character answers Brutus.** Meet Walt Osei-Lindgren, seventy-six, who has fished every Saturday for fifty-one years with his friend Gerald. They argue every single trip: about the weather, the bait, the price of gas, and one long fight in 1988 about whose fault it was that the boat ran aground. Gerald's wife died last spring. The Saturday after the funeral, Walt showed up at six in the morning as usual, and they didn't say a word for three hours.
+
+"That scene in the tent, where they scream at each other about money and then Brutus says 'Portia is dead,' I've been in that tent. Half our fights over the years, it turned out later, one of us was going through something and taking it out on the bait. The friend who bears your infirmities isn't the one who never fights you. It's the one who keeps showing up Saturday after the fight, and notices when you've gone quiet."
+
+The tent scene shows what grief and fear do to friendship: they shrink patience and magnify every flaw. Cassius's line asks for the gift every friendship needs to survive, an eye that sees the friend before the fault. And the scene's resolution shows the cure: one of them finally says the real thing, *my wife is dead*, and the quarrel melts.
+
 Source: William Shakespeare, Julius Caesar (about 1599), Act 4, Scene 3, Project Gutenberg ebook 1522 at https://www.gutenberg.org/ebooks/1522, with a local copy in [the source texts folder](source-texts/julius-caesar.txt).
