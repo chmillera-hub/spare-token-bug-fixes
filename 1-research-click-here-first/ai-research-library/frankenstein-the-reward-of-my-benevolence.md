@@ -24,7 +24,7 @@ Under the rage there seem to be three needs. His body needs care, since a shatte
 
 ## What was everyone else feeling?
 
-The girl was unconscious and never knew who saved her. The man, a guess, saw a huge, strange figure bending over a limp child at the river's edge and believed she was being attacked or killed. His terror for her was real, and he acted on it without asking a single question. Nothing excuses firing on someone who has just pulled a child from a river. The man's fear, however, was a different thing from hatred, and naming the difference matters, because the creature's vow of revenge against "all mankind" treated every frightened person as an enemy.
+The girl was unconscious and never knew who saved her. The man, a guess, saw a huge, strange figure leaning over a limp child at the river's edge and believed she was being attacked or killed. His terror for her was real, and he acted on it without asking a single question. Nothing excuses firing on someone who has just pulled a child from a river. The man's fear, however, was a different thing from hatred, and naming the difference matters, because the creature's vow of revenge against "all mankind" treated every frightened person as an enemy.
 
 ## A plan that harms no one:
 
@@ -71,5 +71,21 @@ The man who fired a gun at someone who had just saved a child holds the first sh
 ## For anyone punished for doing good:
 
 If you helped someone and were blamed, attacked, or misunderstood for it, the rage you feel makes sense, and it can be spoken out loud without turning it on anyone. You can tell a friend, a warmline, or a chatbot, "I did something good and got hurt for it, and now I'm so angry I want everyone to pay." Saying it to someone who listens gives the anger somewhere to go besides revenge. If the anger starts turning into plans to hurt someone or yourself, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if the counselor believes there's immediate danger, so you can decide what to share.
+
+## Androcles and the lion, and a man at a highway crash:
+
+In one of Aesop's oldest fables, a runaway slave named Androcles hides in a cave and finds a lion moaning in pain. Instead of fleeing, he pulls a huge thorn from the lion's swollen paw. Years later, captured and thrown into an arena to be torn apart, Androcles faces the very same lion, who recognizes him, and lies down at his feet like a dog. The fable's lesson, as it's usually told, is that kindness is never wasted, even on a beast.
+
+The creature's life tests that lesson and seems to break it. Hiding in a wood, he sees a girl laughing as she runs along a riverbank; she slips into the rushing water. He plunges in, drags her out with great effort, and tries to revive her on the bank. A man with a gun, perhaps the person she'd been running from in play, tears her from his arms, flees into the woods, and when the creature follows, shoots him. The creature writhes with a wound that shattered flesh and bone. *This was then the reward of my benevolence!*
+
+**Androcles answers the creature (imagined).** In the fable, Androcles is a frightened, kind-hearted young man who ran from a cruel master and still stopped to help a wounded lion.
+
+"I pulled a thorn from a lion's paw, and the lion spared me in the arena. You pulled a whole child from a river, and the man shot you. Brother, the fable lied a little. Kindness isn't always repaid. Sometimes the lion remembers and the man forgets. But here's the part that's true: the girl is alive. The man's bullet doesn't undo that. Nothing he did can ever un-save her. Your kindness was finished the moment she breathed."
+
+**An original character answers the man with the gun.** Meet Desmond Kirabo-Nyhus, forty, a long-haul trucker who pulled over at a highway crash one winter night, ran to an overturned car, and was dragging an unconscious driver out when the first officers arrived. They saw a big stranger leaning over a bleeding woman, shouted, pepper-sprayed him and pinned him to the frozen road. The woman's own statement, given at the hospital the next day, cleared him. He still stops at every crash.
+
+"The man in that book saw a huge stranger holding a wet girl and decided he knew what was happening. The officers who sprayed me did the same thing in about four seconds. I don't hate them, but I want everybody who carries a weapon to learn this: ask one question first. 'What's going on?' The creature would have told him. I would've told them. Four seconds of asking would've saved my eyes, and maybe your creature's whole life."
+
+The novel follows the creature's wound into a vow of revenge, and nothing in that wound excuses the harm he later does. But the scene marks the exact moment the book's last chance at a gentler story is shot down. A being who had just risked his life for a stranger's child was answered with a bullet by someone who decided on sight what a face like his must mean.
 
 Source: Mary Shelley, Frankenstein (1818), chapter 16, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

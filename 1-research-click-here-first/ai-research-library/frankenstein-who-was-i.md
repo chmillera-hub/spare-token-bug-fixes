@@ -4,7 +4,7 @@
 
 > "When I looked around I saw and heard of none like me. Was I, then, a monster, a blot upon the earth, from which all men fled and whom all men disowned?"
 
-These lines belong to the creature in Mary Shelley's Frankenstein (1818), the being the student Victor Frankenstein assembled and brought to life, then ran from in horror and never returned to. Hiding in a shed beside a poor cottage, the creature taught himself to speak and read by listening through a crack in the wall while Felix, the son of the family, taught his own sweetheart Safie the language. Later he found a leather case holding three books in the woods and read them alone. The second quote comes from the night he learned how people rank one another by money, birth, and looks, and found he had none of what they valued. The first comes after his reading, when he compared himself to every person in those books and found no one like himself.
+These lines belong to the creature in Mary Shelley's Frankenstein (1818), the being the student Victor Frankenstein assembled and brought to life, then ran from in horror and never returned to. Hiding in a shed beside a poor cottage, the creature taught himself to speak and read by listening through a crack in the wall while Felix, the son of the family, taught his own sweetheart Safie the language. Later he found a leather case holding three books in the woods and read them alone. The second quote is from the night he learned how people rank one another by money, birth, and looks, and found he had none of what they valued. The first follows his reading, when he compared himself to every person in those books and found no one like himself.
 
 This page is written as a letter to him, because his questions were addressed to the empty air, and an answer might be worth giving even two centuries late.
 
@@ -49,5 +49,21 @@ Victor had every answer the creature wanted and chose to run, then kept running 
 ## For anyone asking these questions tonight:
 
 If you're asking who you are and whether you're a monster, you can tell someone in plain words exactly what you're asking and why. A friend, a family member, a warmline, a chatbot, or a stranger in a public place can all hear the words "I feel like there's no one like me, and I want someone to tell me what they see when they look at me." If the questions start turning into wanting not to exist, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide how much to share and stay in charge of the conversation.
+
+## The Scarecrow who was made the day before yesterday:
+
+In The Wonderful Wizard of Oz (1900), Dorothy finds a Scarecrow stuck on a pole in a cornfield who can talk. He tells her his whole life story, which takes about a minute, because he was only made the day before yesterday. A farmer painted his face, stuffed him with straw and set him on a pole, and the first thing he remembers is the farmer's ear being painted on, so he could hear. The crows laughed at him. An old crow told him that if only he had brains, he'd be as good a man as any. So the Scarecrow joins Dorothy on the road to ask the Wizard for a brain, and spends the whole journey being the cleverest member of the party without ever realizing it.
+
+The creature's questions in Frankenstein sound like the Scarecrow's, but in a far darker key. *Who was I? What was I? Whence did I come? What was my destination?* He's gigantic and his face terrifies people; he's heard of no being like him anywhere. *Was I, then, a monster, a blot upon the earth, from which all men fled and whom all men disowned?*
+
+**The Scarecrow answers the creature (imagined).** In the book, the Scarecrow is a cheerful, floppy, straw-stuffed man with a painted face, who can't be hurt or tired, and who solves nearly every problem on the yellow brick road while insisting he's a fool.
+
+"Friend, I was made by a farmer too, and the first faces I saw laughed at me, and I believed every word the crows said about what I lacked. I thought I needed a brain from a wizard. Turns out I'd had one all along; I just needed friends who'd walk with me long enough to notice. You asked 'what am I?' and everyone around you answered 'monster.' They were wrong, same as the crows were wrong about me. You learned to read through a crack in a wall! I'd say you've got more brains than the whole Emerald City. You just never met anyone who'd walk the road beside you."
+
+**An original character answers the creature.** Meet Ines "Nessa" Okeke-Lund, thirty-three, a museum guide who was born with a rare craniofacial condition and spent her childhood asking her mother the creature's questions: why do people stare, what's wrong with me, is there anyone else like me? At fourteen, her mother drove her six hours to a conference for families of children with the same condition, and Nessa walked into a hotel ballroom full of faces like hers.
+
+"'When I looked around I saw and heard of none like me.' That was my whole childhood until that ballroom. I walked in and there were three hundred people with faces like mine, laughing, eating cake, arguing about a movie. I didn't need anyone to tell me I wasn't a monster after that. I'd seen it. The creature never got his ballroom. Victor could've given him one, of a kind, by staying and saying 'you're mine.' Nobody ever told him who he was, so the world told him, and the world was cruel."
+
+Every person asks the creature's questions at some point: who am I, where do I belong, is there anyone like me? Most people get early answers from faces that love them. The creature got his from people running away. The Scarecrow and Nessa point toward the same cure: a road walked with friends long enough to show you who you were all along, or a room full of people who look like you, laughing.
 
 Source: Mary Shelley, Frankenstein (1818), chapters 13 and 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

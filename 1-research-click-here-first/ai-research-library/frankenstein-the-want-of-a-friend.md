@@ -66,4 +66,20 @@ Walton calls his crew too rough, and that's partly his own prejudice talking. Pe
 
 If you're around people all day and nobody meets your eyes the way you need, you can say the need plainly to one person today, in words like "I want a friend I can talk to about what I'm really feeling. Would you want that?" The person might say no, and that no tells you about them, not about whether you deserve a friend. A warmline or a chatbot can also hear the words tonight while you keep looking.
 
+## Ishmael finds Queequeg:
+
+Moby-Dick opens with a lonely young man named Ishmael, who goes to sea whenever he finds himself grim about the mouth and following funerals in the street. Before he ever boards his ship, he checks into a crowded whalers' inn and is told he'll have to share a bed with a harpooner. The harpooner turns out to be Queequeg, a tattooed prince from a far Pacific island who arrives late, terrifies him, and then, by the next morning, has thrown his arm over him in sleep "in the most loving and affectionate manner." Within a day, the two are sharing a pipe, swapping stories, and pledging to be bosom friends. Ishmael writes that he felt his splintered heart and maddened hand were no longer turned against the wolfish world.
+
+Robert Walton, the young explorer whose letters frame Frankenstein, writes to his sister Margaret from a ship preparing for the Arctic, and his ache is Ishmael's before Queequeg: he has no friend. When he's glowing with success, there'll be no one to share his joy. When he's crushed by disappointment, no one will hold him up. He wants a man whose eyes would answer his. *You may deem me romantic, my dear sister, but I bitterly feel the want of a friend.*
+
+**Ishmael answers Walton (imagined).** In the novel, Ishmael is a restless, curious, funny schoolteacher turned sailor, prone to gloom, who survives the wreck of his ship clinging to his friend's coffin.
+
+"Captain, I wanted exactly what you want, and I found it in the last place I'd have looked: in a stranger I was afraid of, in a shared bed at a crowded inn, because there was no other bed to be had. My friend was a harpooner covered in tattoos from an island I'd never heard of, and I'd judged him a cannibal before he said a word. By morning his arm was around me. Don't wait for the perfect gentleman of education and refined taste. Look at your crew. One of them might be your Queequeg, and you've been too proud to notice."
+
+**An original character answers Walton.** Meet Teodor Brannigan-Achebe, fifty-five, a bridge engineer who, after his divorce at fifty, realized he hadn't had a close male friend since college. He had colleagues, and acquaintances at the gym, but no one he'd call at two in the morning. So he did something that felt ridiculous: he told a coworker, plainly, over lunch, "I don't have any close friends and I'd like one. Would you want to get dinner every Thursday and actually talk?" The coworker, after a stunned silence, said yes. They've had dinner thirty-one Thursdays in a row.
+
+"Walton writes to his sister because he can't say it to anyone on the ship. That's what most men do. We'll write it in a journal or type it into a search bar at midnight, 'how to make friends as an adult man,' but we won't say it to the guy at the next desk. The only thing that worked for me was saying it out loud to an actual person. It felt like jumping off a roof. It was the best thing I've done in ten years."
+
+Walton does find a friend, after a fashion: the dying Victor Frankenstein, pulled half-frozen onto his ship, whom he loves deeply within days. And in Victor he finds exactly the wrong friend, a man who tells his story mainly as a warning. Ishmael's luck, and Teodor's courage, point to a better path: look at the people already beside you, and say plainly, before the ship sails into the ice, "I want a friend. Would you be one?"
+
 Source: Mary Shelley, Frankenstein (1818), Walton's second letter, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

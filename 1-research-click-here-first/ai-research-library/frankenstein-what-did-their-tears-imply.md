@@ -58,4 +58,20 @@ The officials who took the De Lacey fortune and sent them into exile for helping
 
 If you're crying and people around you don't see why, because from outside it looks like you have enough, you can name what's missing plainly: "I know it looks like I'm fine, but we're short on food," or "I have people around me, but no one I can really talk to." A friend, a warmline, a chatbot, or a food pantry can hear that, and 211 can list food and housing help nearby, though the operator might say there's a wait or nothing available today.
 
+## Della's coins and a family that weeps in another room:
+
+In O. Henry's 1905 story "The Gift of the Magi," a young wife named Della counts her savings on Christmas Eve: one dollar and eighty-seven cents, sixty cents of it in pennies, saved one or two at a time by bargaining with the grocer and the butcher until her cheeks burned. She flops down on the shabby couch and howls. Then she sells her beautiful hair to buy her husband a watch chain. Readers remember the twist. What the story actually shows first is a loving couple crying alone over money.
+
+The creature, watching the De Lacey family through a crack in the cottage wall, sees the same scene and can't understand it. They're gentle, beautiful, loving. Yet the young man and his sister often go off by themselves and weep. If such lovely creatures were miserable, he thinks, it was less strange that he, alone and imperfect, should be wretched too. It takes him a long time to discover one of the causes: poverty, and they suffered it in a very distressing degree. The young people sometimes went hungry so their blind father could eat.
+
+**Della answers the De Lacey children (imagined).** In the story, Della is a young wife in a cheap furnished flat in New York, quick, tender and fiercely proud, whose two treasures are her hair and her husband.
+
+"Agatha, Felix, I cried on my couch too, over a dollar eighty-seven, where Jim wouldn't see. I didn't want him to know how scared I was. You two went off into the woods to cry where your father couldn't hear. That's love, isn't it? Hiding the tears to protect each other. But it's also lonely. I wonder what would've happened if Jim and I had just sat down that Christmas Eve and cried together. Maybe we'd have kept my hair and his watch both."
+
+**An original character answers the creature.** Meet Rosalind "Roz" Achterberg-Mensah, thirty-nine, a school bus driver and mother of two who, for three years after her husband was laid off, skipped dinners twice a week so the kids could eat seconds, and cried in the shower so they wouldn't hear. A school counselor finally noticed her daughter hoarding crackers in her backpack and gently asked.
+
+"That creature watching through the crack in the wall, wondering why such lovely people are crying: that's every neighbor who's ever looked at a struggling family and seen nice clothes, polite kids, a tidy yard, and assumed they're fine. Poverty hides behind good manners. My kids had clean shirts and perfect attendance. Nobody knew I was eating their crusts. The counselor didn't make a speech. She just put a grocery card in my daughter's folder with a note that said 'for the family, no need to say anything.' I cried in the shower again that night, but different."
+
+The creature's question, why would lovely people be miserable, is one many comfortable people still ask, and often answer wrongly: they must be ungrateful, or careless with money, or sad for some private reason. The De Laceys' tears had a plain cause, and the novel names it: hunger, in a family that loved each other completely. Love doesn't fill a bowl. It just makes people hide how empty theirs are.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

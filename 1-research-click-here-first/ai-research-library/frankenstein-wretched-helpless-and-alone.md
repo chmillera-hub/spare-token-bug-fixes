@@ -68,4 +68,20 @@ Victor, his maker, had every link the creature lacked: a father, siblings, a fia
 
 If you feel the bitter gall when you see people who belong to each other, you can name it to someone without shame: "I'm jealous of people who have family and friends, because I don't, and I want that." Saying it that way turns envy back into longing, and a friend, a warmline, a chatbot, or someone at a community meal can hear it. Asking someone directly, "Would you be willing to get to know me?" is the door the creature was looking for.
 
+## Mowgli between two worlds, and the day after eighteen:
+
+In Rudyard Kipling's The Jungle Book (1894), a human baby crawls into a wolf den and is raised by the wolves as one of their own, taught the jungle's law by a bear and a panther. But as Mowgli grows, the young wolves turn on him; he's too human to be fully a wolf. When he goes down to a human village, the villagers call him a wolf-child and a sorcerer and stone him out. He ends up belonging fully to neither world, and the stories follow him working out where his heart lives.
+
+The creature compares himself first to Adam, the first man, and finds the comparison breaks: Adam came forth perfect and happy, guarded by his Creator, allowed to talk with and learn from higher beings. *I was wretched, helpless, and alone.* So he turns to another figure from the same epic, Satan, the fallen angel, who looked at the joy of Eden and felt the bitter gall of envy rise in him. The creature, watching the happy De Lacey family through the wall, knows that feeling too.
+
+**Mowgli answers the creature (imagined).** In the stories, Mowgli is a quick, fearless, brown-skinned boy who can speak to every animal in the jungle and who cried for the first time the night the wolf pack cast him out, and didn't know what tears were.
+
+"I know what it is to watch a family through the trees and belong to none. The wolves said I was a man, and the men said I was a wolf. But I had Bagheera, who bought my life with a bull, and Baloo, who taught me every law, and Mother Wolf, who said 'man or no man, he is my cub.' Three creatures who chose me when the rest didn't. You had nobody who chose you, and so you compared yourself to the angel who fell. If you'd had even one Bagheera, you'd have compared yourself to me."
+
+**An original character answers the creature.** Meet Anabel "Ana" Ruiz-Halvorsen, twenty-six, who spent fourteen years in foster care across nine homes and turned eighteen in a group home, where the staff handed her two trash bags of clothes and a bus pass on her birthday because she had "aged out." That night she slept in a laundromat. Today Ana works for a program that pairs youth aging out of foster care with volunteer "lifelong connections," adults who commit to being a phone call away for good.
+
+"'Wretched, helpless, and alone.' That was my eighteenth birthday, exactly. Adam got a garden and a creator who visited. I got two trash bags. And yeah, I felt envy, the creature's envy, every time I saw a girl my age move into a dorm with her parents carrying the boxes. It's not evil to feel that. It's grief. What saved me was a woman named Carol from a church who took me to lunch once a week for four years, no strings, and answered every call. One Carol. That's all it takes to stop comparing yourself to Satan."
+
+The creature's lament splits the world into two kinds of beings: those guarded and chosen, like Adam, and those cast out and envious, like the fallen angel. Mowgli's life suggests a third kind: someone cast out by both worlds who was chosen anyway, by a few, and whose envy softened into belonging because those few never let go.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
