@@ -1,6 +1,6 @@
 # Food thrown away while people go hungry
 
-**Emotional energy:** Frustrated and sorrowful, good food locked in dumpsters while people nearby are hungry.
+**Emotional energy:** Frustrated and sorrowful, good food crushed in front of a hungry man because "it's policy," and a clerk who does the extra work to change it.
 
 ## What the report found in one breath:
 
@@ -50,6 +50,42 @@ One extreme says stores own their food and can throw it away however they like. 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) covers same-day food.
 - [Food stamp time limits and the adults who lose food money](food-stamp-time-limits.md) covers adults losing food stamps.
+
+## Jean Valjean and Tomás, about bread thrown away:
+
+*An imagined conversation. In Les Misérables, Jean Valjean is a poor tree-pruner who, in a harsh winter with no work, breaks a bakery window and steals a loaf of bread for his sister's seven starving children. For that loaf, he's sentenced to five years of forced labor in the prison galleys, extended to nineteen years for escape attempts. He walks out bitter and hardened, until a bishop's mercy changes his life. Tomás Achterberg-Kamau is invented. He's thirty-four and works as a produce clerk at a large supermarket. Every night at close, his job includes throwing away food that's past its sell-by date or a little bruised: bagged salad, bananas with brown spots, rotisserie chickens, bakery bread. The food goes into a locked compactor out back. When a homeless man once asked him at the back door if he could have some, Tomás said, "Sorry, man. It's policy. Everything goes in the compactor."*
+
+**Valjean:** Seven children. My sister's. The youngest was barely walking. It was winter, the harsh winter, and there was no work, and no bread in the house for three days. I walked past the bakery on the Church Square at night. And the loaves were in the window, golden, warm still, I could smell them through the glass. I put my fist through the glass and took one. One loaf. And they gave me five years in the galleys for it. Nineteen, in the end.
+
+**Tomás:** "Sorry, man. It's policy. Everything goes in the compactor." That's what I said. To a guy at the back loading dock. About my age, beard, a backpack with a sleeping bag strapped on it. He'd watched me wheel out two full carts of food to the compactor. Bananas, only a little spotted. Six rotisserie chickens, still warm in their plastic domes. Four loaves of sourdough from the bakery. Bagged salad, two days past the date, fine. And he said, real quiet, "Hey, you're throwing that out? Could I have one of those chickens?" And I said, "Sorry, man. It's policy." And I put the chickens in the compactor and pushed the button. And the machine crushed them. And he stood there and watched it.
+
+**Valjean:** You watched him watch it.
+
+**Tomás:** I watched him watch it. And then he just nodded and said "okay" and walked off. And I stood there by the compactor. The hum of it. The smell of rotisserie chicken leaking out of the steel. And I felt sick. Like I'd done something wrong. But I hadn't. I'd followed policy.
+
+**Valjean:** And what's under "it's policy"?
+
+**Tomás:** Under it is the manager. And the corporate handbook. If I give food from the back to somebody, I can get written up. Two write-ups, I'm fired. The store says it's about liability. If somebody gets sick from food past its date, they might sue. And the loss prevention people say if we give it away, people will stop buying it and wait for the free stuff. And the compactor's locked so people don't dig through it. So "it's policy" means: I need this job, I've got a daughter, and I can't risk it for a chicken. That's the true version.
+
+**Valjean:** They put me in chains for a loaf. A loaf of bread, that the baker would have thrown to the pigs by the next week anyway.
+
+**Tomás:** That's what gets me about your story. A loaf. And they gave you nineteen years. And here I am, throwing away a hundred loaves a week. Sometimes two hundred. And if a guy took one off the dock, he could get arrested for trespassing. The same bread. Going into the compactor. I looked it up. Our store throws out about forty thousand dollars of food a year. Just ours. One store.
+
+**Valjean:** The bishop changed my life. He gave me his silver candlesticks when I'd stolen his silver plates. And he told the police I hadn't stolen anything. That he'd given them to me.
+
+**Tomás:** I had a bishop, kind of. The night after the chicken guy, I couldn't sleep. I kept hearing the compactor. So the next day, I went to my manager, Denise. And I said, "Denise. Last night I crushed six rotisserie chickens in front of a hungry guy. I need to know if there's another way." And she was quiet for a minute, and then she said, "There is. There's a law, actually. A federal one. It protects stores from being sued if they donate food in good faith. Nobody at corporate ever set it up for our store, because it's extra work." Extra work. That was the whole reason.
+
+**Valjean:** And you did the extra work.
+
+**Tomás:** Denise and I did it together. On our own time, at first. She called a food rescue group in town. They send a volunteer driver every night at nine-thirty. Now, at close, instead of wheeling the carts to the compactor, I wheel them to the loading dock, and a woman named Bea in a minivan loads them up and drives them to a shelter and two family pantries. Bananas, chickens, the sourdough, all of it. Corporate signed off after Denise sent them the paperwork about the law. Took three months.
+
+**Valjean:** And the man? The one who watched the chickens crushed?
+
+**Tomás:** I saw him again. In March. At the shelter where Bea delivers. I volunteer there on Sundays now. He was in the dinner line. I recognized the backpack. And he had a plate with a rotisserie chicken leg on it, and a slice of our sourdough. I walked over and said, "Hey. I'm the guy from the loading dock. I owe you a chicken." And he looked at me for a second and laughed. A big laugh. And he said, "Man, you owe me six." His name's Rolando. We ate together. He's in a job training program now, food service. He wants to cook.
+
+**What was underneath:** "Sorry, man, it's policy, everything goes in the compactor" sounded like a worker politely following store rules, but under it was a produce clerk with a daughter who couldn't risk two write-ups, watching a hungry man watch six warm rotisserie chickens get crushed in a steel machine, and feeling sick in the hum and the smell. Like the bakery that sent Jean Valjean to the galleys for one loaf, his store was throwing away forty thousand dollars of food a year while hungry people stood at the dock.
+
+*Afterward:* The court that sent Jean Valjean to the galleys for nineteen years over one loaf chose cages for a hungry man, and in Tomás's story the corporate managers who never set up food donation because it was "extra work," and who locked the compactor and threatened write-ups, chose to crush good food in front of hungry people. A federal law already protects stores that donate food in good faith, so "it's policy" can hide a choice no one wanted to make the effort to change. The bishop's silver candlesticks, Tomás telling his manager "I crushed six chickens in front of a hungry guy," three months of paperwork, Bea's minivan at nine-thirty and "man, you owe me six" in the shelter dinner line show what happens when someone does the extra work.
 
 ## Sources:
 

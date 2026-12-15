@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419290156,
+ "total_bytes": 419347647,
  "files": [
   {
    "path": ".gitignore",
@@ -757,7 +757,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/disabled-and-left-out.md",
    "title": "Disabled and left out",
-   "bytes": 6275,
+   "bytes": 12398,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/disabled-and-left-out.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 70894,
+   "bytes": 73500,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1045,7 +1045,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dying-alone-behind-a-closed-door.md",
    "title": "Dying alone behind a closed door",
-   "bytes": 6955,
+   "bytes": 13702,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dying-alone-behind-a-closed-door.md",
@@ -1108,7 +1108,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md",
    "title": "Food thrown away while people go hungry",
-   "bytes": 7604,
+   "bytes": 14429,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md",
@@ -1396,7 +1396,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
    "title": "Freezing to death outside",
-   "bytes": 8866,
+   "bytes": 15382,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 82197,
+   "bytes": 82876,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4522957,
+   "bytes": 4550952,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

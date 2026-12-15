@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 165: four research-page conversations about being left at the bottom of the stairs, dying unnoticed, refusing shelter in the cold and food crushed by policy:
+
+- **"You guys go ahead, I'll just wait here" can keep a disabled person the easy friend and leave her out of her own social life:** a designer who uses a wheelchair sat out twenty-two outings in a year and keeps a folder of group photos she isn't in, because asking about an elevator brought a flicker of tired to her friends' faces.
+- **Asking first what someone wants can build the plan around the person instead of the stairs:** a new friend texted privately "what do YOU want to do?", pitched the accessible kayak trip as her own idea, and the photo of seven kayaks in a line with Yusra in the middle is her first group picture in eight years.
+- **"He kept to himself" can turn a whole building's silence into one man's personality:** a superintendent who said "morning" two thousand times to a tenant found a cello and Bach on a stand only after the man died and lay undiscovered four days behind a full mailbox.
+- **One person with a ring of keys can turn knowing about neighbors into knowing them:** he made a list of twenty-three older tenants living alone, knocks on three doors every morning with coffee and one real question, and found a man who'd fallen in the shower sixteen hours earlier because of a sign telling neighbors to knock.
+- **"I'm used to the cold" can hide frostbite and reasons that sound unreasonable until someone asks:** an unhoused landscaper refused the warming center at four below because it wouldn't take his two carts, his mother's Bible or his dog Biscuit, and he'd lost his boots there before.
+- **Answering the real reasons can bring someone indoors who refused every invitation:** an outreach worker knelt in the snow to ask "what's keeping you here?", had a church lock up his carts overnight, brought him and the dog to a pet-friendly motel room the county rented, and a nurse saved his frostbitten toe.
+- **"It's policy" can hide a choice nobody wanted to do the extra work to change:** a produce clerk crushed six warm rotisserie chickens in a compactor while a hungry man watched, at a store throwing out forty thousand dollars of food a year, though a federal law already protects stores that donate in good faith.
+- **Doing the extra work can turn a compactor into a delivery route:** he and his manager set up nightly pickups by a food rescue volunteer, and months later he met the same man in a shelter dinner line eating that store's chicken and sourdough, who laughed, "You owe me six."
+
 ## Run 164: four research-page conversations about growing old alone, aging out, hospital discharge and family estrangement:
 
 - **"I don't want to be a bother" can hide a fall nobody knows about:** a retired mail carrier lay three hours on his kitchen floor watching his phone blink four feet above him, then hid the bruise from his doctor, staying cheerful so the few people who still waved would keep waving.

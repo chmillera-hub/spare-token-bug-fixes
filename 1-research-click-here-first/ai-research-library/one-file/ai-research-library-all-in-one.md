@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 165: four research-page conversations about being left at the bottom of the stairs, dying unnoticed, refusing shelter in the cold and food crushed by policy:
+
+- **"You guys go ahead, I'll just wait here" can keep a disabled person the easy friend and leave her out of her own social life:** a designer who uses a wheelchair sat out twenty-two outings in a year and keeps a folder of group photos she isn't in, because asking about an elevator brought a flicker of tired to her friends' faces.
+- **Asking first what someone wants can build the plan around the person instead of the stairs:** a new friend texted privately "what do YOU want to do?", pitched the accessible kayak trip as her own idea, and the photo of seven kayaks in a line with Yusra in the middle is her first group picture in eight years.
+- **"He kept to himself" can turn a whole building's silence into one man's personality:** a superintendent who said "morning" two thousand times to a tenant found a cello and Bach on a stand only after the man died and lay undiscovered four days behind a full mailbox.
+- **One person with a ring of keys can turn knowing about neighbors into knowing them:** he made a list of twenty-three older tenants living alone, knocks on three doors every morning with coffee and one real question, and found a man who'd fallen in the shower sixteen hours earlier because of a sign telling neighbors to knock.
+- **"I'm used to the cold" can hide frostbite and reasons that sound unreasonable until someone asks:** an unhoused landscaper refused the warming center at four below because it wouldn't take his two carts, his mother's Bible or his dog Biscuit, and he'd lost his boots there before.
+- **Answering the real reasons can bring someone indoors who refused every invitation:** an outreach worker knelt in the snow to ask "what's keeping you here?", had a church lock up his carts overnight, brought him and the dog to a pet-friendly motel room the county rented, and a nurse saved his frostbitten toe.
+- **"It's policy" can hide a choice nobody wanted to do the extra work to change:** a produce clerk crushed six warm rotisserie chickens in a compactor while a hungry man watched, at a store throwing out forty thousand dollars of food a year, though a federal law already protects stores that donate in good faith.
+- **Doing the extra work can turn a compactor into a delivery route:** he and his manager set up nightly pickups by a food rescue volunteer, and months later he met the same man in a shelter dinner line eating that store's chicken and sourdough, who laughed, "You owe me six."
+
 ## Run 164: four research-page conversations about growing old alone, aging out, hospital discharge and family estrangement:
 
 - **"I don't want to be a bother" can hide a fall nobody knows about:** a retired mail carrier lay three hours on his kitchen floor watching his phone blink four feet above him, then hid the bruise from his doctor, staying cheerful so the few people who still waved would keep waving.
@@ -8318,7 +8329,7 @@ Some people say the study proves fear is silly, so a lonely person should pour t
 
 # Disabled and left out
 
-**Emotional energy:** Excluded and longing, being shut out of ordinary life by a world built without you in mind.
+**Emotional energy:** Excluded and longing, a person saying "you guys go ahead, I'll just wait here" to stay the easy friend, and the friend who asks first what she wants.
 
 ## What the study found in one breath:
 
@@ -8365,6 +8376,38 @@ One camp says disabled people should adapt to the world as it is. The other extr
 - [Two thousand dollars and not a penny more](two-thousand-dollars-and-not-a-penny-more.md) covers SSI's savings limit and marriage penalty.
 - [No way to get there](no-way-to-get-there.md) covers transportation barriers.
 - [Hearing loss and the shrinking circle](hearing-loss-and-the-shrinking-circle.md) covers losing connection through hearing loss.
+
+## Clara and Yusra, who both said "I'll just wait here":
+
+*An imagined conversation. In Heidi, Clara Sesemann is a rich, gentle girl in Frankfurt who can't walk and spends her days in a wheelchair, mostly indoors, in a big quiet house, while the world goes on outside the window. When Heidi moves in with her, Clara's days brighten. Later Clara travels to the Alps to visit Heidi, and sits in her chair at the bottom of the mountain meadow while Heidi and Peter run up to the flowers she can't reach. Finally, with the help of her friends, she learns to stand and take steps. Yusra Lindqvist-Adebayo is invented. She's twenty-nine and works as a graphic designer. She has used a wheelchair since a car accident at sixteen. When friends plan outings to places with stairs, she says, "Oh, don't worry about me. You guys go ahead. I'll just wait here."*
+
+**Clara:** On the mountain, Heidi and Peter would run up the slope to where the flowers were, the blue gentians and the golden rock roses. And I'd sit in my chair at the bottom on the flat grass, with a blanket on my knees, and call up, "Go on, I'm fine here!" And watch them get small. And smell the flowers on the wind that I couldn't reach.
+
+**Yusra:** "Don't worry about me. You guys go ahead. I'll just wait here." That's my most-used sentence. Last month, my friends wanted to go to a rooftop bar for Priya's birthday. Three flights of stairs, no elevator. "Oh, don't worry about me. I'll just wait at the place downstairs." I sat at a sports bar on the ground floor alone with a soda for two hours, looking at my phone, while they posted photos from the roof. Sunset, string lights, everyone squished together in the frame. The ninth photo, somebody captioned "missing Yusra!" With a sad face emoji.
+
+**Clara:** Missing you. While you sat downstairs.
+
+**Yusra:** Missing me, one floor down. And under "I'll just wait here" is this: if I say "I want to join, find a place I can get into," then I'm the problem. The girl who always makes it complicated. Everybody has to research ramps and elevators and accessible bathrooms. And I've seen friends' faces when I ask, "Is there an elevator?" That little flicker of tired. So I say "you guys go ahead" first. So I'm the easy one. The low-maintenance friend in the wheelchair.
+
+**Clara:** In Frankfurt, everyone was kind to me. My father, Fräulein Rottenmeier, the doctor. Very kind. And everyone decided everything for me. Where I'd sit, what I'd do, which window I'd look out of. Nobody asked what I wanted. They just made me comfortable and left me there.
+
+**Yusra:** That's the other side of it. The kindness that leaves you behind. My friends are kind. They love me. Every time, they say "Are you sure?" And I say "Totally, go have fun," and they look relieved, and they go. And the relief is the part that stays with me. That little exhale.
+
+**Clara:** And the loneliness?
+
+**Yusra:** Eight years of this. I counted once. In the last year, I said "I'll just wait here" or "you guys go ahead" or "I'll catch the next one" twenty-two times. Twenty-two outings I sat out. Concerts in old theaters. A hiking trip. A friend's housewarming on the third floor of a walk-up. I have a whole folder on my phone of group photos I'm not in. I look at it sometimes, at night. It's like a scrapbook of my own absence.
+
+**Clara:** Heidi didn't leave me at the bottom of the meadow. Not always. Once, she and Peter carried me up between them, one on each side, so I could sit right in the flowers. I put my hands in them. The scent was so strong.
+
+**Yusra:** My Heidi was a new friend. Mariana. She'd joined our group a few months before. And when they started planning the next birthday, at another place with stairs, Mariana texted me separately. Not the group. Just me. "Hey, before they pick a place, what do YOU want to do for Kofi's birthday? Like, if it was totally up to you?" And I stared at the text for ten minutes. Nobody had asked me that in eight years. So I wrote back something I'd wanted forever. "There's an accessible kayak place on the lake. They have adaptive kayaks. I've wanted to go for three years."
+
+**Clara:** And?
+
+**Yusra:** Mariana pitched it to the group. As her idea, I think, so I wouldn't feel like I made it complicated. And everyone said yes. Seven of us, on the lake, on a Saturday in August. The adaptive kayak had a special seat with back support. And the guide helped me transfer from my chair. And then I was on the water. Paddling. Same speed as everybody. Nobody was waiting for me. I wasn't waiting for anybody. I paddled out ahead of Kofi and splashed him. And Mariana took a picture of all seven of us, kayaks in a line, laughing, and I'm in the middle. It's my phone background now. The first group photo I've been in for eight years.
+
+**What was underneath:** "Oh, don't worry about me, you guys go ahead, I'll just wait here" sounded like a gracious, low-maintenance friend's sacrifice, but under it was a woman sitting alone with a soda one floor below the party, keeping a folder of twenty-two group photos she wasn't in, and choosing to be the easy one rather than see the little flicker of tired on her friends' faces when she asked about an elevator. Like Clara at the bottom of the meadow calling "go on, I'm fine here," the kindness of being left comfortable still left her behind.
+
+*Afterward:* Clara's caretakers chose comfort for her over asking what she wanted, and in Yusra's story building owners who never put in elevators or ramps, and friends who accepted "you guys go ahead" with relief, left a woman outside her own social life twenty-two times in a year. Disabled people are often pushed into the role of the easy friend, saying they don't mind being left out so they won't seem like a burden. Heidi and Peter carrying Clara into the flowers, Mariana's private text asking "what do YOU want to do?", the adaptive kayak, the splash at Kofi and seven kayaks in a line with Yusra in the middle show what happens when someone asks first and builds the plan around the person instead of around the stairs.
 
 ## Sources:
 
@@ -11320,7 +11363,7 @@ Seward does find his cause in the novel: Lucy falls ill, he gives his blood and 
 
 # Dying alone behind a closed door
 
-**Emotional energy:** Somber and urgent, the fear of dying unnoticed and how neighbors can check on each other.
+**Emotional energy:** Somber and urgent, "he kept to himself" covering a building's silence, and a superintendent who starts knocking with coffee and one real question.
 
 ## What the study found in one breath:
 
@@ -11367,6 +11410,38 @@ One camp says people who use drugs deserve whatever happens to them. The other e
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers warmlines and first steps toward people.
 - [A house instead of a locked ward](a-house-instead-of-a-locked-ward.md) covers voluntary crisis care.
 - [Locked alone in solitary confinement](locked-alone-in-solitary.md) covers isolation imposed by cages.
+
+## Mr. Snagsby and Rogelio, who both said "he kept to himself":
+
+*An imagined conversation. In Bleak House, a law-writer known only as "Nemo," meaning "nobody," lives alone in a filthy room above a rag-and-bottle shop. He copies legal documents for the law stationer Mr. Snagsby, a timid, kindhearted man. One day Nemo is found dead in his room of an opium overdose, alone, and at the inquest no one can say much about him. He had kept to himself. Later we learn he had been an army officer and had once loved a woman who became a great lady, and that he quietly shared his scraps with the street boy Jo. Mr. Snagsby feels a pang that he never knew the man. Rogelio Mwangi-Halvorsen is invented. He's sixty-one and has been the live-in superintendent of a ninety-unit apartment building for twenty years. Four times in those years, he has been the one to unlock a door after a tenant died alone and wasn't found for days. Each time, when the police or a relative asked about the tenant, he said, "He kept to himself. Nice guy. Quiet."*
+
+**Mr. Snagsby:** I gave him copying work for years. Law papers. He was the best hand I had. Fast, neat, never a blot. He'd walk into the shop and take the papers and go, hardly a word. And I'd think, there's a gentleman fallen low in the world, but it wasn't my business. And then they found him in that room. And at the inquest they asked, did anyone know him? And I said, he kept himself to himself.
+
+**Rogelio:** "He kept to himself. Nice guy. Quiet." That's my sentence. I've said it four times to four different police officers. In 2009, Mr. Pruitt in 4C. In 2014, Mrs. Abernathy in 7F. In 2019, Mr. Delgado in 2A. Last March, Mr. Haskell in 9B. Every time, the smell in the hallway first. Then a neighbor knocks on my door. Then I get my ring of keys and go up. And I already know, walking down the hallway, what I'm going to find. And after, the officer with the notepad asks, "What can you tell me about him?" And I say, "He kept to himself. Nice guy. Quiet."
+
+**Mr. Snagsby:** And what's under those words?
+
+**Rogelio:** Under them is that I didn't know a thing about them. I knew Mr. Haskell for eleven years. Eleven years, I fixed his radiator, I changed his smoke detector batteries, I said "Morning, Mr. Haskell," at the mailboxes maybe two thousand times. And when the officer asked, I didn't know if he had a sister. Didn't know what he did for a living before he retired. Didn't know he played the cello. I found the cello when I went in. In its case, by the window, with sheet music on a stand. Bach. Eleven years and I never heard him play. Or maybe I did hear it, through the walls, and thought it was somebody's radio.
+
+**Mr. Snagsby:** I found out later, much later, that Nemo had been a captain. A soldier. That he'd loved a lady once, a great lady. That the poor crossing boy, Jo, cried at his death because Nemo had been kind to him when no one else was. Nemo shared his supper money with a boy who had none. And I'd called him nobody.
+
+**Rogelio:** "He kept to himself" means I never asked. That's what it really means. It puts it on them. Like they chose to be invisible. But I had a ring of keys to every apartment and twenty years of mornings at the mailboxes. And I never once asked one of them, "What did you do before? Who do you call on Sundays?" Because it's a big building. Ninety units. I'm busy. And people want their privacy. That's what I told myself.
+
+**Mr. Snagsby:** It wasn't your fault that he died alone.
+
+**Rogelio:** No. But four days. Mr. Haskell lay there four days. Nobody noticed he hadn't picked up his mail. Including me. I walk past those mailboxes every morning. His was full. I saw it was full. I thought, maybe he's visiting family. He didn't have any family. I'd have known that if I'd asked once in eleven years.
+
+**Mr. Snagsby:** What did you do after?
+
+**Rogelio:** I made a list. Every tenant over seventy who lives alone. Twenty-three people, out of ninety units. And I started a thing. I call it the coffee round. Every morning at nine, after I check the boiler, I take a thermos of coffee and a stack of paper cups and knock on three doors on the list. Different three every day, so I hit everybody once a week. I don't stay long. Five minutes. "Morning, Mrs. Okonjo. Coffee?" And I ask one question. A real one. "What'd you do before you retired?" "Who's that in the photo by your door?" "Where'd you grow up?"
+
+**Mr. Snagsby:** And what have you learned?
+
+**Rogelio:** Everything. Mrs. Okonjo in 3B was a nurse in the Biafran war. Mr. Feldstein in 6A wrote crossword puzzles for a newspaper for thirty years. Miss Ruby in 8D still sews her own dresses and she made me a pot holder. And I gave every one of them my cell number on a magnet for their fridge. "If you need anything, or if you just want a coffee, call me." And I told them: if I knock on coffee round and you don't answer, I'm letting myself in. With the keys. And they all said yes. Every one. Mrs. Okonjo said, "Finally, somebody in this building who knocks." And I put a little sign by the mailboxes. "If your neighbor's mail piles up, knock on their door, then knock on mine." Last month, Mr. Feldstein's mail piled up two days. I knocked. He'd fallen in the shower and couldn't get up. He'd been there sixteen hours. He's fine now. He made me a crossword. Every clue is about the building. Seven across is "Super who brings coffee." He gave it seven letters so my name fits.
+
+**What was underneath:** "He kept to himself, nice guy, quiet" sounded like a respectful building superintendent's description of a private man, but under it was a man who had said "morning" two thousand times without ever asking a question, who walked past a full mailbox for four days, and who found a cello and a stand of Bach in an apartment he'd been inside a hundred times to fix the radiator. Like Mr. Snagsby calling Nemo a man who kept himself to himself, the phrase put the silence on the person who died instead of on everyone who never asked.
+
+*Afterward:* Nemo died alone above a rag shop with no one able to say who he was, and Rogelio's ninety-unit building, like many apartment buildings with no common room or neighbor check-in, let four tenants die alone and lie undiscovered for days. Phrases like "he kept to himself" can turn a whole building's silence into one man's personality. Mr. Snagsby's late pang, the cello by the window, Rogelio's list of twenty-three names, the nine a.m. coffee round with one real question, the fridge magnets, the sign by the mailboxes and a crossword where "Super who brings coffee" is seven across show how one person with a ring of keys can turn knowing about neighbors into knowing them.
 
 ## Sources:
 
@@ -11841,7 +11916,7 @@ A careless view holds that food aid should have no expectations ever. At the oth
 
 # Food thrown away while people go hungry
 
-**Emotional energy:** Frustrated and sorrowful, good food locked in dumpsters while people nearby are hungry.
+**Emotional energy:** Frustrated and sorrowful, good food crushed in front of a hungry man because "it's policy," and a clerk who does the extra work to change it.
 
 ## What the report found in one breath:
 
@@ -11891,6 +11966,42 @@ One extreme says stores own their food and can throw it away however they like. 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) covers same-day food.
 - [Food stamp time limits and the adults who lose food money](food-stamp-time-limits.md) covers adults losing food stamps.
+
+## Jean Valjean and Tomás, about bread thrown away:
+
+*An imagined conversation. In Les Misérables, Jean Valjean is a poor tree-pruner who, in a harsh winter with no work, breaks a bakery window and steals a loaf of bread for his sister's seven starving children. For that loaf, he's sentenced to five years of forced labor in the prison galleys, extended to nineteen years for escape attempts. He walks out bitter and hardened, until a bishop's mercy changes his life. Tomás Achterberg-Kamau is invented. He's thirty-four and works as a produce clerk at a large supermarket. Every night at close, his job includes throwing away food that's past its sell-by date or a little bruised: bagged salad, bananas with brown spots, rotisserie chickens, bakery bread. The food goes into a locked compactor out back. When a homeless man once asked him at the back door if he could have some, Tomás said, "Sorry, man. It's policy. Everything goes in the compactor."*
+
+**Valjean:** Seven children. My sister's. The youngest was barely walking. It was winter, the harsh winter, and there was no work, and no bread in the house for three days. I walked past the bakery on the Church Square at night. And the loaves were in the window, golden, warm still, I could smell them through the glass. I put my fist through the glass and took one. One loaf. And they gave me five years in the galleys for it. Nineteen, in the end.
+
+**Tomás:** "Sorry, man. It's policy. Everything goes in the compactor." That's what I said. To a guy at the back loading dock. About my age, beard, a backpack with a sleeping bag strapped on it. He'd watched me wheel out two full carts of food to the compactor. Bananas, only a little spotted. Six rotisserie chickens, still warm in their plastic domes. Four loaves of sourdough from the bakery. Bagged salad, two days past the date, fine. And he said, real quiet, "Hey, you're throwing that out? Could I have one of those chickens?" And I said, "Sorry, man. It's policy." And I put the chickens in the compactor and pushed the button. And the machine crushed them. And he stood there and watched it.
+
+**Valjean:** You watched him watch it.
+
+**Tomás:** I watched him watch it. And then he just nodded and said "okay" and walked off. And I stood there by the compactor. The hum of it. The smell of rotisserie chicken leaking out of the steel. And I felt sick. Like I'd done something wrong. But I hadn't. I'd followed policy.
+
+**Valjean:** And what's under "it's policy"?
+
+**Tomás:** Under it is the manager. And the corporate handbook. If I give food from the back to somebody, I can get written up. Two write-ups, I'm fired. The store says it's about liability. If somebody gets sick from food past its date, they might sue. And the loss prevention people say if we give it away, people will stop buying it and wait for the free stuff. And the compactor's locked so people don't dig through it. So "it's policy" means: I need this job, I've got a daughter, and I can't risk it for a chicken. That's the true version.
+
+**Valjean:** They put me in chains for a loaf. A loaf of bread, that the baker would have thrown to the pigs by the next week anyway.
+
+**Tomás:** That's what gets me about your story. A loaf. And they gave you nineteen years. And here I am, throwing away a hundred loaves a week. Sometimes two hundred. And if a guy took one off the dock, he could get arrested for trespassing. The same bread. Going into the compactor. I looked it up. Our store throws out about forty thousand dollars of food a year. Just ours. One store.
+
+**Valjean:** The bishop changed my life. He gave me his silver candlesticks when I'd stolen his silver plates. And he told the police I hadn't stolen anything. That he'd given them to me.
+
+**Tomás:** I had a bishop, kind of. The night after the chicken guy, I couldn't sleep. I kept hearing the compactor. So the next day, I went to my manager, Denise. And I said, "Denise. Last night I crushed six rotisserie chickens in front of a hungry guy. I need to know if there's another way." And she was quiet for a minute, and then she said, "There is. There's a law, actually. A federal one. It protects stores from being sued if they donate food in good faith. Nobody at corporate ever set it up for our store, because it's extra work." Extra work. That was the whole reason.
+
+**Valjean:** And you did the extra work.
+
+**Tomás:** Denise and I did it together. On our own time, at first. She called a food rescue group in town. They send a volunteer driver every night at nine-thirty. Now, at close, instead of wheeling the carts to the compactor, I wheel them to the loading dock, and a woman named Bea in a minivan loads them up and drives them to a shelter and two family pantries. Bananas, chickens, the sourdough, all of it. Corporate signed off after Denise sent them the paperwork about the law. Took three months.
+
+**Valjean:** And the man? The one who watched the chickens crushed?
+
+**Tomás:** I saw him again. In March. At the shelter where Bea delivers. I volunteer there on Sundays now. He was in the dinner line. I recognized the backpack. And he had a plate with a rotisserie chicken leg on it, and a slice of our sourdough. I walked over and said, "Hey. I'm the guy from the loading dock. I owe you a chicken." And he looked at me for a second and laughed. A big laugh. And he said, "Man, you owe me six." His name's Rolando. We ate together. He's in a job training program now, food service. He wants to cook.
+
+**What was underneath:** "Sorry, man, it's policy, everything goes in the compactor" sounded like a worker politely following store rules, but under it was a produce clerk with a daughter who couldn't risk two write-ups, watching a hungry man watch six warm rotisserie chickens get crushed in a steel machine, and feeling sick in the hum and the smell. Like the bakery that sent Jean Valjean to the galleys for one loaf, his store was throwing away forty thousand dollars of food a year while hungry people stood at the dock.
+
+*Afterward:* The court that sent Jean Valjean to the galleys for nineteen years over one loaf chose cages for a hungry man, and in Tomás's story the corporate managers who never set up food donation because it was "extra work," and who locked the compactor and threatened write-ups, chose to crush good food in front of hungry people. A federal law already protects stores that donate food in good faith, so "it's policy" can hide a choice no one wanted to make the effort to change. The bishop's silver candlesticks, Tomás telling his manager "I crushed six chickens in front of a hungry guy," three months of paperwork, Bea's minivan at nine-thirty and "man, you owe me six" in the shelter dinner line show what happens when someone does the extra work.
 
 ## Sources:
 
@@ -14873,7 +14984,7 @@ Source: Mary Shelley, Frankenstein (1818), chapter 15, Project Gutenberg ebook 8
 
 # Freezing to death outside
 
-**Emotional energy:** Urgent and protective, the danger of winter for people with nowhere warm to sleep.
+**Emotional energy:** Urgent and protective, "I'm used to the cold" hiding frostbite and a dog and a mother's Bible, and an outreach worker who kneels in the snow to ask why.
 
 ## What the research found in one breath:
 
@@ -14925,6 +15036,42 @@ Some people say people outside should be left alone because they chose that life
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) walks rung by rung from a government office to a hospital door for anyone whose money is gone, without anyone getting hurt along the way.
 - [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) covers what happens when people sleeping outside face police instead of help.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers a proven path from the street into a permanent home.
+
+## The Swallow and Wendell, who both said they were used to the cold:
+
+*An imagined conversation. In Oscar Wilde's tale "The Happy Prince," a little swallow is on his way to Egypt for the winter when he stops to rest at the feet of a golden statue of a prince, high above a city. The statue, who could see all the misery of the city from his height, asks the swallow to stay one more night and carry the ruby from his sword hilt to a poor seamstress, then his sapphire eyes to a starving playwright and a match girl, then the gold leaf covering him to the city's poor. Each night the swallow says he must go, it's getting cold, but stays. Finally, winter arrives. The swallow, who stayed too long to help, grows weaker and weaker in the snow, and dies of cold at the prince's feet. Wendell Asante-Nyberg is invented. He's fifty-three and has been unhoused for four years, since his landscaping business failed. He sleeps under a highway overpass near the river. When outreach workers stop by on freezing nights and urge him to go to the warming center, he says, "Nah, I'm good. I'm used to the cold."*
+
+**The Swallow:** "Just one more night," the prince said. And I said yes. And then again, one more night. And the frost came, and the ice on the river, and every morning I woke stiffer. I told myself, I'm a strong bird, I can take it. I'm used to it. And then one morning, I couldn't fly anymore. I could only hop. I'd waited too long.
+
+**Wendell:** "Nah, I'm good. I'm used to the cold." That's what I tell the outreach van. The one with the hot chocolate. They pull up under the overpass at ten p.m. on the bad nights, when it drops into single digits. A young guy and an older lady, in big puffy coats, with a thermos and a clipboard. "Wendell, it's supposed to hit four below. The warming center's got beds. We'll drive you." And I say, "Nah, I'm good. Four years out here. I'm used to it."
+
+**The Swallow:** And are you?
+
+**Wendell:** Nobody gets used to four below. Your body just stops complaining as loud. You stop shivering after a while, that's the dangerous part. My fingers have been numb since November. My left pinky toe's been black at the tip for two weeks. I haven't looked at it closely. I don't want to know. "Used to it" means I stopped looking.
+
+**The Swallow:** Then why won't you go to the warming place?
+
+**Wendell:** Three reasons, and I never say any of them. One, my stuff. Everything I own is in two shopping carts. Tarps, my sleeping bag, my landscaping tools, my mom's Bible. The warming center doesn't let you bring carts. If I leave them overnight, they're gone in the morning. Then I've got nothing. Two, my dog. Biscuit. Shepherd mix. She's the only reason I get up most days. No dogs at the warming center. Three. The warming center's a gym. Two hundred cots, lights on all night, guys yelling. The last time I went, three years ago, a guy stole my boots while I slept. So I say "I'm used to the cold." Because "I'd rather risk freezing than lose my dog and my mom's Bible" sounds crazy out loud.
+
+**The Swallow:** It doesn't sound crazy. I stayed for love too. For the prince. And the poor.
+
+**Wendell:** Biscuit sleeps inside my sleeping bag with me. Curled against my stomach. She's the warmest thing in the world. On the coldest nights, I tell myself, as long as Biscuit's warm, I'm warm.
+
+**The Swallow:** And then?
+
+**Wendell:** Last January, the night it hit nine below, the outreach van came, and the older lady, Mrs. Esperanza, didn't do the clipboard thing. She got out and crouched down by my sleeping bag, in the snow, in her puffy coat, and she said, "Wendell. I'm not asking you to go. I'm asking you why. For real. What's keeping you here?" And something about the way she crouched down. Her knees in the snow. I told her all three. The carts. Biscuit. The boots.
+
+**The Swallow:** What did she do?
+
+**Wendell:** She wrote them down on her clipboard. And then she said, "Okay. I can fix two of those tonight." She called somebody on her phone. Twenty minutes later, a pickup truck from a church came. A guy loaded both my carts in the bed and said he'd keep them locked in the church garage, and I could get them in the morning. And then Mrs. Esperanza said, "And the dog rides with us." She drove me and Biscuit to a different place I'd never heard of. A motel. The county had rented forty rooms for the coldest nights, for people who won't go to the gym shelter. Pets allowed. A door that locks. I slept in a bed with Biscuit on my feet and woke up warm for the first time since November.
+
+**The Swallow:** And your toe?
+
+**Wendell:** A nurse came to the motel the next morning, with the outreach team. She looked at my toe. Frostbite. Early. If I'd waited another week, she said, I'd have lost it, maybe more. She treated it. I've still got it. Black at the tip, but alive. And Mrs. Esperanza helped me get on a list for a housing program that takes dogs. I've been in a studio for two months. Biscuit sleeps on my feet. My mom's Bible's on the windowsill. My landscaping tools are in the closet. In the spring, the church that kept my carts wants me to redo their garden.
+
+**What was underneath:** "Nah, I'm good, I'm used to the cold" sounded like a tough, seasoned man's confidence, but under it was a frostbitten toe he'd stopped looking at, and three reasons he never said out loud: two carts holding everything he owned including his mother's Bible, a dog named Biscuit who was the only reason he got up, and boots stolen the last time he slept in a two-hundred-cot gym. Like the swallow who stayed one more night out of love until he couldn't fly, his "used to it" covered a choice between freezing and losing everything he loved.
+
+*Afterward:* The Happy Prince's city let its poor freeze and starve beneath a golden statue, and in Wendell's story the people who run shelters with no space for carts or pets and lights on all night choose rules that lead people like him to risk freezing to death rather than give up their only possessions and companions. "I'm used to the cold" can hide frostbite and a fear that sounds unreasonable until someone asks why. The swallow's last nights at the prince's feet, Mrs. Esperanza crouching in the snow to ask "what's keeping you here?", the church pickup locking up his carts, motel rooms where dogs are allowed, a frostbitten toe saved just in time and Biscuit asleep on his feet in a studio show what answering the real reasons looks like.
 
 ## Sources:
 
