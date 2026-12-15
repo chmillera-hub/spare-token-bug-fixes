@@ -70,4 +70,20 @@ The judges held the power over Justine's life and chose death. The confessor who
 
 If someone you love has been accused or punished for something you believe they didn't do, your grief and fear make sense, and you can say them plainly to a friend, a support group for families of incarcerated people, a chatbot, or a warmline. Writing to the person, visiting, and telling them "I believe you" is the gift Elizabeth gave Justine, and it mattered more to her than anything else at the end.
 
+## The bishop at the scaffold, and juror number seven:
+
+In Victor Hugo's Les Misérables, the gentle bishop of Digne agrees to sit with a condemned man through his last night and walk with him to the guillotine. He returns home shaken for days. Hugo writes that the scaffold is not a frame of wood and iron but a being with a terrible will of its own, built by people and devouring people, and that the bishop, who had been calm about capital punishment in the abstract, could never be calm about it again after he'd stood at its foot.
+
+Elizabeth Lavenza goes through the same change after Justine Moritz, an innocent servant girl she loved like a sister, is hanged for murdering Victor's little brother. Before, Elizabeth says, she'd read about injustice in books as tales of ancient times or imagined evils. Now she sees the world differently. She says she could never consent to the death of any human being, though she'd once have thought a real murderer unfit to live among others. But Justine was innocent. And she asks Victor how anyone can trust anything when falsehood can look so much like truth.
+
+**Bishop Myriel answers Elizabeth (imagined).** In the novel, the bishop is the old priest who gives away his silver to a starving ex-convict and tells the police it was a gift; he lives on almost nothing and keeps his door unlocked day and night.
+
+"My child, I too thought I knew what I believed about the gallows, until I walked a man to one. Then I learned what you learned in that courtroom: when people kill in the name of justice, they kill with the same certainty whether they're right or wrong, and a dead woman cannot be told she was innocent. There's no undoing a rope. That's reason enough never to tie one."
+
+**An original character answers Elizabeth.** Meet Arlen Peck-Nakamura, sixty-seven, a retired postal carrier who served as juror number seven in a murder trial in 1989. He voted guilty with the other eleven; the defendant was sentenced to life. Twenty-two years later, new evidence cleared the man completely. Arlen wrote him a letter. The man wrote back.
+
+"Elizabeth's line, 'falsehood can look so like the truth,' I've said those words almost exactly. The prosecutor was so sure. The witness was so sure. I was sure. And I was wrong, and a man lost twenty-two years. Our state didn't have the death penalty, or he'd have been dead before the truth caught up. I'm against it now for the plainest reason there is: you can apologize to a living man. I did. He forgave me. You can't apologize to a grave."
+
+Elizabeth's grief turns into a conviction many people reach only after a terrible mistake: no human being can be trusted with the power to kill another, because no human being can be sure enough. And the novel adds a crueler layer: Victor knew Justine was innocent and said nothing, because he feared no one would believe the truth about the creature.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 9, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

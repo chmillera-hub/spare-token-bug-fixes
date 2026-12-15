@@ -74,4 +74,20 @@ Felix struck a man clinging to his blind father, and in that moment his fear for
 
 If you're afraid that people will reject you the moment they see you, you can start where the creature did, with words first. A letter, a message, a phone call, or a warmline lets someone meet your heart before your face. Telling them plainly, "I'm afraid you'll see me differently once we meet, and here's why," gives them the chance to prepare, so the meeting has a better chance than the creature's did.
 
+## Tiresias, a screen on the stage, and a piano tuner:
+
+In the second half of the twentieth century, many symphony orchestras began holding blind auditions: the musician plays from behind a screen, so the judges hear only the music, not a face, a gender or a famous teacher's name. Orchestras that adopted the screen hired many more women than before. Televised singing contests later made the same idea famous, with judges sitting in chairs turned away from the stage until a voice moved them enough to turn around.
+
+Old De Lacey, the blind father in the cottage, gives the creature that screen without meaning to. The creature has finally gathered his courage and stepped inside while the children are out. He tells the old man he's a lonely traveler hoping to be accepted by friends who've never seen him, but who he fears will reject him on sight. And De Lacey answers that he's blind and can't judge a face, but there's something in the stranger's words that tells him he's sincere; he's poor and an exile himself, and it would be a real pleasure to help. The creature cries out that the old man is raising him from the dust.
+
+**Tiresias answers De Lacey (imagined).** In Greek myth, Tiresias is the blind prophet of Thebes, whose eyes were taken but who was given the power to see the truth that sighted people miss; he's the one who tells King Oedipus what everyone else is afraid to say.
+
+"Old friend, we see the same way. The sighted ones look at a face and think they know a heart. I lost my eyes and gained my sight. You heard that stranger's voice and knew he was in earnest. That's the truest seeing there is. The tragedy is that your children came home and believed their eyes over your ears."
+
+**An original character answers the creature.** Meet Mercy Abiodun-Larsen, sixty, a blind piano tuner who has worked in concert halls and living rooms for thirty-five years. Mercy says the hardest part of her job isn't tuning; it's being doubted at the door by clients who've never had a blind tradesperson in their house.
+
+"I've stood on a lot of doorsteps where people looked at my cane before they heard my name. I know what it is to be judged by what someone sees. So when a stranger talks to me, I listen for one thing: is this person telling me the truth? Your creature told the truth. The old man heard it. If his family had shut their eyes for one minute and listened, they'd have heard a gentle, frightened person asking to be loved. Instead they saw a face and grabbed a stick."
+
+In the novel, Felix and his sister burst in, Felix tears the creature away from his father's knees and beats him, and the family flees the cottage forever. That one scene holds the whole book: a moment of being heard without being seen, a moment of being raised from the dust, and then a door slammed by people who trusted their fear over a blind man's ears.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

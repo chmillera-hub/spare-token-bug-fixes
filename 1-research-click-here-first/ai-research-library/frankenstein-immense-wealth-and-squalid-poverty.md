@@ -50,4 +50,20 @@ The authorities who stripped the De Lacey family of everything for helping an in
 
 If you're in the creature's position, with nothing and no one, the most urgent needs are food and a warm place tonight. A food pantry, a meal program, or a shelter can help, and 211 can list them, though the operator might say there are no beds or nothing is open. If that happens, a hospital emergency room is warm and staffed all night, and saying plainly "I have nowhere to sleep and no food" there puts the need in front of people paid to respond, though you might be questioned or asked to leave, so saying it calmly and asking for something specific, like a sandwich or a referral, can help. For friendship, saying plainly to someone at a meal program or a library, "I don't have anyone and I'd like someone to talk to," is a real place to start.
 
+## The Landlord's Game, King Midas and a creature learning economics:
+
+The board game most people know as Monopoly began in 1904 as a game called The Landlord's Game, designed by an American woman to show players how land ownership lets a few people grow rich from everyone else's rent until all the money pools in one player's hands. It even came with a second set of rules in which wealth was shared and everybody prospered. The sharing version faded away. The version where one player bankrupts all the others became one of the best-selling games in history.
+
+The creature learns the same lesson through a crack in a cottage wall. Felix is teaching a young woman named Safie to read from a history book, and the creature listens along, and the strange system of human society is laid out before him: the division of property, immense wealth and squalid poverty, rank, descent and noble blood. Then he turns the lesson on himself. People esteem riches and high birth above all; a person with neither is considered a vagabond and a slave. He has no money, no family, no name, and a face that terrifies. What, then, is he?
+
+**King Midas answers the creature (imagined).** In the Greek myth, Midas is the king granted his wish that everything he touched would turn to gold, who then found that his bread, his wine and finally his own beloved daughter turned to cold metal in his hands.
+
+"You've learned that men worship gold, my friend. I worshipped it too. I begged the gods for it, and they gave it, and I nearly starved at my own feast, because a golden loaf can't be eaten. My daughter ran to hug me and turned to a statue. Here's what the history book didn't tell you: wealth that can't be shared turns to metal in the hand. The cottagers you're watching have nothing, and they're richer than I ever was. They share their last crust with their blind father. Count that in your ledger."
+
+**An original character answers the creature.** Meet Bartholomew "Bart" Quist-Okeke, seventy-one, a retired bank teller who spent forty years counting other people's money behind thick glass, and who now runs a weekly board-game night at a shelter, where the house rule for Monopoly is the old forgotten one: whenever any player gets rich, they have to share until nobody's broke.
+
+"I watched the line at my window for forty years. Same day, a man depositing ten thousand dollars without a thought, then a grandmother counting out coins to cover a bounced check. The creature read in one book what I watched every day: the world ranks people by money and family name, and if you've got neither, they treat you like a stray dog. At shelter game night, the guys always laugh at the sharing rule at first. Then the game ends with everyone still at the table, and nobody wants to stop playing."
+
+The creature's question, "what was I?", lands on every person society ranks at the bottom. The novel's answer, read through Midas and the forgotten rules of the Landlord's Game, is that the ranking itself is the sickness, and the poorest family in the book, sharing everything, is the healthiest thing in it.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 13, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

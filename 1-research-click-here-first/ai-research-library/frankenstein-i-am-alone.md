@@ -1,6 +1,6 @@
 # I am alone and miserable
 
-This time the letter to the column comes from the other side of the glacier. Victor Frankenstein, the young scientist in Mary Shelley's Frankenstein (1818) who built a living being and fled from it, has just heard that being's whole life story in a mountain hut. At the end of the story, the creature makes a demand:
+This time the letter to the column arrives from the other side of the glacier. Victor Frankenstein, the young scientist in Mary Shelley's Frankenstein (1818) who built a living being and fled from it, has just heard that being's whole life story in a mountain hut. At the end of the story, the creature makes a demand:
 
 > "I am alone and miserable; man will not associate with me; but one as deformed and horrible as myself would not deny herself to me. My companion must be of the same species and have the same defects. This being you must create."
 
@@ -92,5 +92,21 @@ Victor ran from a newborn being and then spent his life treating that being's ne
 ## For anyone who feels alone the way he did:
 
 If you believe no one will ever accept you, you can say it plainly to someone today, in words like "I feel completely alone and I need someone who will get to know me." A friend, a family member, a warmline, a chatbot, or a person at a community meal can hear those words. If the loneliness starts turning into wanting to hurt yourself or anyone else, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if the counselor sees immediate danger, so you can choose what to share.
+
+## Pygmalion's statue, and the bride who was never asked:
+
+In the old Roman story of Pygmalion, a sculptor carves a woman out of ivory so perfect that he falls in love with her, and the goddess of love brings the statue to life for him. Poets have retold the story for two thousand years. Few of them ever ask what the woman thought, waking up made to order for a man she'd never met.
+
+The creature asks Victor for exactly that kind of bride: a female being, as "deformed and horrible" as himself, so she won't refuse him, with whom he can share the sympathies a living mind needs. He demands it as a right Victor must not deny. Victor agrees, then, alone at his work in a hut on a remote Scottish island, he begins to think, and one of his fears is this: she might not want the creature at all. She would be a thinking, choosing being of her own, who might turn from him in disgust, or refuse a promise made before she existed. He tears the half-finished body apart.
+
+**The unmade bride answers the creature (imagined).** She never lived in the novel. Here, imagine her as she might have been: a mind just waking, curious, wary, and entirely her own.
+
+"You wanted someone who'd have no choice but to love you, because she'd look like you. I understand the wish. You'd been stoned and cursed by everyone who ever saw your face. But listen: if I had woken on that table, the first thing I'd have wanted is what you wanted on *your* first night: to understand where I was, and to choose for myself who to stay near. Maybe I'd have chosen you. Maybe I'd have run. You don't get to order a heart, brother. You only get to offer yours, and wait."
+
+**An original character answers the creature.** Meet Ezekiel "Zeke" Hollowell, thirty-eight, a software engineer who once spent two years building a dating app whose algorithm matched people by their "flaws," their scars, illnesses and quirks, on the theory that people who share the same pain would be kinder to each other. The app found plenty of matches. Most of them never wrote a second message.
+
+"Your monster had my exact theory. Find someone with the same defects and they can't reject you. What I learned is that shared scars get you a first hello. They don't get you a heart. A heart picks for reasons you can't program: a laugh, a question asked at the right moment, the feeling that someone actually listened. You can't build a person who's guaranteed to love you. But you can grow into a person someone would choose. That part, the creature could've done. He'd already done it, once, for a blind old man in a cottage."
+
+The creature's demand comes from unbearable loneliness, and that loneliness is real and deserves care. But every person who could love him would have needed what he had demanded and never received: the freedom to choose.
 
 Source: Mary Shelley, Frankenstein (1818), chapters 16, 17 and 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

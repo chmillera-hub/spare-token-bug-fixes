@@ -83,4 +83,20 @@ Neighbors, relatives, and the local church all watched a widow treat one child w
 
 If you grew up being blamed or treated worse than your siblings, you can say plainly to someone now, "My mother (or father) treated me worse than the others, and I still wonder what was wrong with me." A friend, a chatbot, a warmline, or a support group for adult children of difficult parents can hear that, and you deserve to hear back what Justine needed to hear at twelve: nothing was wrong with you.
 
+## Cinderella by the hearth, and the scapegoat child:
+
+In the 1697 French telling of Cinderella, a gentle girl is her father's darling until he remarries and, in effect, disappears from her life. Her stepmother and stepsisters make her sleep in the cinders, scrub the floors and serve them, and mock her as she does it. People who study troubled families today have a name for a child singled out like that: the scapegoat, the one member of a family who gets blamed for everything that goes wrong, so the rest of the household doesn't have to look at its own pain.
+
+Justine Moritz is a scapegoat in her own mother's house. Elizabeth tells Victor in a letter that Justine was her father's favorite, but that her mother, through what Elizabeth calls a strange perversity, couldn't stand her, and after the father died, treated her very badly. Victor's mother saw it and took Justine into the Frankenstein household. Later, after Justine's brothers and sister died, her mother called her home, sometimes begged her forgiveness, and much more often accused her of causing those deaths.
+
+**Cinderella answers Justine (imagined).** In the old tale, Cinderella is patient, kind and quietly sad, and when she rises to the palace, she forgives her stepsisters and finds husbands for them at court.
+
+"Dear Justine, I slept in the ashes too. But mine was a stepmother. Yours was your own mother, and I think that cut deeper. Here's what I'd tell you: the blame was never about you. Your mother needed somewhere to put her grief, and you were the one she'd never learned to love. Someone else took you in, a family that saw you. That's what the fairy godmother really is in my story: one person who looks at the girl in the cinders and sees someone worth dressing for the ball."
+
+**An original character answers Justine.** Meet Odile Brandvold-Akande, fifty-three, a hospice nurse who was the "difficult" one in her family from the time she was small, blamed for her parents' fights and her brother's troubles. When her mother was dying, Odile was the one who moved in to nurse her, as Justine did.
+
+"I read about Justine going home to a mother who called her a murderer, and I knew that walk. You go back because some small part of you still hopes that, at the end, she'll finally see you. Sometimes she says 'forgive me' on a Tuesday and 'this is your fault' on a Wednesday. What helped me wasn't my mother changing. It was my aunt, who called me every night while I was there and said, 'You're doing nothing wrong. You never were.' Every scapegoat needs one voice like that, repeating the truth until it sinks in."
+
+Justine is later hanged for a murder she didn't commit, after her confessor bullies her into a false confession. A girl blamed for her siblings' deaths by her own mother is blamed for William's death by a whole town. The novel shows, as plainly as anything in it, how a scapegoat can be made to carry one family's grief and then a city's, and how much depended on the one household, the Frankensteins, that took her in for a while and saw who she really was.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 6, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

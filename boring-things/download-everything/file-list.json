@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3275,
- "total_bytes": 413745813,
+ "total_bytes": 413764343,
  "files": [
   {
    "path": ".gitignore",
@@ -1207,7 +1207,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-her-mother-could-not-endure-her.md",
    "title": "Her mother could not endure her",
-   "bytes": 8331,
+   "bytes": 11398,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-her-mother-could-not-endure-her.md",
@@ -1216,7 +1216,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-i-am-alone.md",
    "title": "I am alone and miserable",
-   "bytes": 9485,
+   "bytes": 12285,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-i-am-alone.md",
@@ -1225,7 +1225,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-i-am-blind.md",
    "title": "I am blind and cannot judge of your countenance",
-   "bytes": 9206,
+   "bytes": 12065,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-i-am-blind.md",
@@ -1234,7 +1234,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-i-could-not-consent.md",
    "title": "I could not consent to the death of any human being",
-   "bytes": 8668,
+   "bytes": 11555,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-i-could-not-consent.md",
@@ -1243,7 +1243,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-immense-wealth-and-squalid-poverty.md",
    "title": "Immense wealth and squalid poverty",
-   "bytes": 8851,
+   "bytes": 11944,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-immense-wealth-and-squalid-poverty.md",
@@ -1252,7 +1252,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-in-language-which-painted-your-own-horrors.md",
    "title": "In language which painted your own horrors",
-   "bytes": 6831,
+   "bytes": 9638,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-in-language-which-painted-your-own-horrors.md",
@@ -1693,7 +1693,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 112403,
+   "bytes": 112698,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2233,7 +2233,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 53138,
+   "bytes": 53860,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

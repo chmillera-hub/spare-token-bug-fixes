@@ -28,13 +28,13 @@ This page imagines the notes the creature might have written in the margins of V
 
 ## What the margins show:
 
-Shelley's phrase is precise: Victor's language "painted your own horrors and rendered mine indelible." The journal describes Victor's feelings, his disgust and fear, but it records them as facts about the creature. Reading it, the creature learns to see himself through his maker's revulsion. As best a reader can guess, no other experience in the novel wounds him so deeply, because it comes from the one person who should have welcomed him.
+Shelley's phrase is precise: Victor's language "painted your own horrors and rendered mine indelible." The journal describes Victor's feelings, his disgust and fear, but it records them as facts about the creature. Reading it, the creature learns to see himself through his maker's revulsion. As best a reader can guess, no other experience in the novel wounds him so deeply, because it flows from the one person who should have welcomed him.
 
 And yet the passage doesn't end there. The creature turns back toward hope, choosing to believe that kind people won't turn away someone who asks for friendship. He prepares for months. He learns their language better. He plans his words. The tragedy that follows, when the cottagers' son beats him and drives him away the moment he's seen, is so devastating precisely because he had refused to despair.
 
 ## Feelings at the hovel, as best a reader can guess:
 
-Agony, sharp and sudden, reading his maker's disgust. Loneliness, Shelley's word is "solitary," deeper than before, because now he knows that even his creator abandoned him on purpose. Shame, the kind that comes from someone else's words about your body. And then, stubbornly, Hope, which he chooses even while it frightens him: "I resolved, at least, not to despair."
+Agony, sharp and sudden, reading his maker's disgust. Loneliness, Shelley's word is "solitary," deeper than before, because now he knows that even his creator abandoned him on purpose. Shame, the kind that grows from someone else's words about your body. And then, stubbornly, Hope, which he chooses even while it frightens him: "I resolved, at least, not to despair."
 
 ## Reading what was written about us, now:
 
@@ -57,5 +57,21 @@ Victor Frankenstein, who made a living being, recoiled from him on sight, fled, 
 If you've read something written about you, in a file, a report or a diary, that describes you as someone you don't recognize, you can say plainly to someone you trust, "Someone wrote this about me, and it isn't who I am." In many places you have the right to see and correct records kept about you, such as medical and school records; in the United States, you can ask a doctor's office or school in writing for a copy and to add your own statement. One risk is that some records can't be changed, only added to, so ask what your options are.
 
 If you write about other people as part of your work or life, you can ask yourself before each line whether you're describing them, or your own feelings about them.
+
+## The magic mirror and reading your own file:
+
+In the Grimm brothers' Snow White, a queen asks her enchanted mirror every day, "who is the fairest of them all?", and the mirror answers with cold certainty, ranking every face in the land. The mirror is never wrong in the story, and that's what makes it cruel: it judges, and its judgment drives a woman to try to kill a child.
+
+The creature finds his own mirror in the pocket of the clothes he took from Victor's lab the night he was made: Victor's journal of the four months before his creation. Once he learns to read, he reads it. Every step of his making is recorded, and his maker's disgust at the end, described, he tells Victor, in language that painted your own horrors. He learns, in his maker's handwriting, that the man who made him saw him as hideous from the first glance.
+
+**The mirror from Snow White answers the creature (imagined).** In the tale, the mirror is a talking glass on the queen's wall that can see every face in the kingdom and always tells the truth as the queen understands it.
+
+"Poor made-thing, I know what it is to be a book of judgments. I tell the queen who's fairest because that's what she asks. Nobody ever asks me who's kindest. Your maker's journal is a mirror like me: it answers only the question its owner asked, which was 'what do I feel when I look at him?' His fear is written there, not your soul. A mirror shows the face of the one looking into it as much as the one reflected."
+
+**An original character answers the creature.** Meet Rosalía Vance-Ochieng, forty-two, a librarian who, after a painful year in her twenties, requested her own medical and psychiatric records under the law that lets patients see them. She found herself described in clinicians' notes as "manipulative," "noncompliant," "poor historian." She'd been crying in most of those appointments, frightened and unheard.
+
+"Reading my own file was like reading about a stranger written by someone who didn't like her. I recognized every appointment and none of the descriptions. That's your creature with the journal. The words weren't wrong about what the doctor felt. They were wrong about who I was. What helped me was a nurse at a new clinic who read my file in front of me, set it down, and said, 'I'd rather hear it from you.' Then she just listened. The file stopped being the truest thing about me that day."
+
+Today, millions of people can request to read what doctors, schools, caseworkers or employers have written about them, and many find, as the creature did, a stranger's fear written down as fact. The creature's grief at the journal is the grief of being defined by the person who ran from you. The cure, if there is one, begins with someone who sets the file aside and asks to hear the story from the person themselves.
 
 Source: Frankenstein, by Mary Shelley (1818), chapter 15, quoted from the [plain-text copy in the source texts folder](source-texts/frankenstein.txt).
