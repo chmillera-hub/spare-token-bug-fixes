@@ -93,4 +93,20 @@ The great lords of York and Lancaster, the queen and generals who fought for Hen
 
 If you or your family have been harmed by war, as a soldier, a veteran, a refugee, or someone who lost a loved one, you can say plainly to someone: "I was sent into something I didn't choose, and I lost people." Veterans' services, refugee support groups, grief groups, chatbots, and warmlines can hear that. If you're facing hunger or homelessness after service or displacement, veterans' programs, refugee agencies, and 211 can point to help. If the grief or guilt turns into not wanting to live, 988 takes calls and texts (and veterans can press 1 for the Veterans Crisis Line), and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Mercutio's curse, and a family that stopped talking:
+
+Civil wars split families down the middle. In the American Civil War, brothers fought on opposite sides at the same battles, and some families sent sons to both armies. In England's Wars of the Roses, the subject of Shakespeare's Henry VI plays, noble houses intermarried and then slaughtered each other over a crown for thirty years, and ordinary men were pressed into whichever army reached their village first.
+
+King Henry VI, pushed off the battlefield by his own queen and generals, sits alone on a molehill during the battle of Towton and wishes he were a simple shepherd, carving sundials to count the minutes, the hours, the days of a quiet life. Then two figures stumble into view. A son drags in a man he's killed in battle, hoping to rob the body, and finds it's his own father. A father drags in a young man he's killed, and finds it's his own son. Both weep. And the king, who could end the war with a word and hasn't, weeps with them, and calls them, and himself, poor harmless lambs.
+
+**Mercutio answers the father and son (imagined).** In Romeo and Juliet, Mercutio is Romeo's quick-witted, wildly funny friend, belonging to neither the Montague nor the Capulet family, who is killed in their street fight and dies cursing both houses.
+
+"A plague on both your houses! That's what I said with a sword in my ribs, and I'd say it here too. I wasn't even family, and I died for their feud. You two were family and killed each other for two lords who'll never remember your names. The king sits on his molehill wishing he were a shepherd. He could be a king who stops the war instead. Shepherds can't do that. Kings can."
+
+**An original character answers King Henry.** Meet Evelyn Barros-Lindqvist, sixty-eight, whose two adult sons stopped speaking to each other for six years after a bitter fight over politics on social media, each convinced the other had turned into a stranger. No one was physically hurt. Their mother spent those six years carrying separate birthday cakes to two different houses.
+
+"My boys never picked up weapons, thank God. But I watched them pick sides the same way those poor men in the play did: because of loud people far away who'd never know their names. They let strangers on the internet turn them into enemies. What finally brought them back was their own sons, my grandsons, who met at a cousin's wedding, didn't care about any of it, and spent the whole night playing in the parking lot. Their fathers watched them and came over to talk. The kids had no side. That was the cure."
+
+The molehill scene is Shakespeare's starkest image of civil war: a father and son who never had a quarrel destroying each other for powerful men's ambitions, and a king weeping instead of ending it. The library's call-out names the people who hold power to stop such wars and don't. And its gentler answer is Evelyn's: when people with no stake in a feud refuse to take a side, they sometimes lead everyone else back across the field.
+
 Source: William Shakespeare, King Henry VI, Part 3 (about 1591), Act 2, Scene 5, Project Gutenberg ebook 1502 at https://www.gutenberg.org/ebooks/1502, with a local copy in [the source texts folder](source-texts/king-henry-vi-part-3.txt).

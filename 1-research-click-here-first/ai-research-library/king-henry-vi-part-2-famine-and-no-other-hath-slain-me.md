@@ -83,4 +83,20 @@ The King and lords, who put a price on a hungry man's head and paid for it. Iden
 
 If you haven't eaten and you have nothing, food banks, meal programs, community fridges, and 211 can point to food. If those are closed or 211 says nothing is available, a police station or hospital emergency room is open all night, and saying plainly "I haven't eaten in days and I have nothing" puts the need in front of people paid to respond; a police station also carries risks, like being questioned or searched, so asking calmly for something specific, like a meal or a referral, can help. Many store delis and hot bars discard food at night, and asking staff directly whether you can have some can work.
 
+## The Selfish Giant's wall, and two neighbors on the same street:
+
+In Oscar Wilde's 1888 fairy tale "The Selfish Giant," a giant returns from a long visit to find children playing in his garden, and builds a high wall with a sign: TRESPASSERS WILL BE PROSECUTED. Winter settles over his garden and stays there, year after year, while spring arrives everywhere else. Only when children creep back in through a hole in the wall does the frost melt, and the giant, finally seeing what he's done, knocks down his own wall.
+
+In Henry VI, Part 2, Jack Cade, the leader of a failed rebellion, has hidden in the woods for five days with a price on his head, so hungry he climbs into a gentleman's garden to eat grass and salad. *Fie on ambitions! Fie on myself, that have a sword and yet am ready to famish!* The garden belongs to Alexander Iden, who has just been praising his own modest life: the small inheritance his father left him is worth a monarchy to him, he says, and he seeks not to grow great by others' waning. Then he finds a starving man among his herbs. They fight. Iden kills him, and carries his head to the king for the reward.
+
+**The Selfish Giant answers Iden (imagined).** In Wilde's tale, the giant is a huge, gruff ogre who spent seven years visiting a friend, and who learns, too late almost, that his garden was only beautiful when the children were in it.
+
+"Master Iden, you said you didn't want to grow great by others' waning. Then a starving man climbed your wall and you grew a reward by his death. I built a wall too, and winter stayed in my garden for years. It was only when I let the hungry children back in that spring returned. A garden with a fed stranger in it is warmer than a garden with a head carried out of it. You were right that your small inheritance was enough. It was enough to share a salad."
+
+**An original character answers Iden.** Meet Marguerite Okonkwo-Tallis, seventy, who has lived on the same suburban street for forty years. Two summers ago, a man who'd been sleeping in a nearby park was found eating tomatoes in two different backyards on her block in the same week. One neighbor called the police; the man was arrested for trespassing. Marguerite, finding him in her own garden two days later, brought him out a sandwich and a glass of iced tea, and told him he could pick whatever was ripe on Thursdays.
+
+"Iden makes that lovely speech about being content with his little inheritance and not envying anybody, and then he kills a starving man in his own vegetable patch for a reward. That's not contentment, that's fear dressed up in nice words. My neighbor got a court date out of it. I got a friend who now fixes my fence and tells me about his daughter in Ohio. Same tomatoes. Different choice."
+
+Iden's speech about modest contentment is one of the most attractive in the play, and his act moments later is one of the most chilling. The library's reading is that the true test of contentment isn't what a person says about their small garden. It's what they do when a starving person is found in it.
+
 Source: William Shakespeare, King Henry VI, Part 2 (about 1591), Act 4, Scene 10 and Act 5, Scene 1, Project Gutenberg ebook 1501 at https://www.gutenberg.org/ebooks/1501, with a local copy in [the source texts folder](source-texts/king-henry-vi-part-2.txt).

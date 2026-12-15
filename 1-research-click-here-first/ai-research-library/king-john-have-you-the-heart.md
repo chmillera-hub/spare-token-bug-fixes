@@ -79,4 +79,20 @@ King John, who commanded his jailer to destroy a child's eyes and later his life
 
 If someone is about to harm you, the first step is distance and safety if you can get it: get away, and call 911 if you can, which sends police, who can be a protection or a risk depending on the situation. Speaking to the person's heart, as Arthur did, is something some people find they can do when distance isn't possible, and it's never your fault if it doesn't work. Afterward, you can say what happened plainly to someone you trust, a friend, a chatbot, a warmline, or a victim advocate, who can help you find safety.
 
+## The huntsman who couldn't, and a guard who put down the canister:
+
+In the Grimm brothers' Snow White, the jealous queen orders a huntsman to take the girl into the forest, kill her, and bring back her lungs and liver as proof. He leads her into the woods and draws his knife. Snow White begs for her life. The huntsman, moved by her beauty and her tears, lets her run, and brings the queen a young boar's organs instead.
+
+In King John, the king orders his loyal servant Hubert to burn out the eyes of the boy prince Arthur, the rival claimant to the throne, with red-hot irons. Hubert brings the irons and the executioners into the boy's cell. He's afraid to talk to the child, because Arthur's innocent chatter might wake the mercy in him he thinks is dead. And Arthur talks. *Have you the heart? When your head did but ache, I knit my handkercher about your brows, the best I had, a princess wrought it me, and I did never ask it you again.* He reminds Hubert of the nights he sat up with him through a headache. He begs, he reasons, he weeps. Hubert sets down the iron. He tells the boy he'll lie to the king and say it's done.
+
+**The huntsman answers Hubert (imagined).** In the tale, he's a rough, quiet man who has killed a thousand deer and couldn't kill one frightened girl.
+
+"Brother, I know the knife in your hand. My queen gave the order, and I took the child into the forest fully meaning to obey. She begged, and something in me that I thought the job had killed long ago woke up. I lied to my queen with a boar's heart. You'll lie to your king with a story. Good. There's no order from any throne worth putting out a child's eyes. The mercy you thought was dead was only sleeping until someone talked to it."
+
+**An original character answers Hubert.** Meet Lamar Achterberg-Nwosu, fifty-three, who worked for nineteen years as a correctional officer in a state prison. One night a supervisor ordered him to pepper spray a young man in his cell who was screaming and banging on the door after learning his grandmother had died. Lamar stood at the door with the canister raised. The young man looked at him and said, "My grandma just died, man. Please." Lamar lowered the canister, sat down on the floor outside the cell, and talked to him through the slot for forty minutes until he calmed. Lamar was written up for disobeying an order.
+
+"Hubert's afraid to talk to the boy because talking might wake his mercy. That's exactly why they tell you not to talk to the inmates. Keep it about orders. Don't see them as people. The second that kid said 'my grandma,' I saw my own grandmother's face. Arthur reminds Hubert of the handkerchief, the night he cared for him. That's what breaks the order: remembering you're two people. I'd take the write-up again a hundred times."
+
+The scene shows how cruelty is ordered from a distance and carried out up close, and how the person carrying it out can still choose. Arthur's handkerchief, the small gift remembered, is what reaches through Hubert's armor. The library's call-out names the king who gave the order. And it honors every guard, soldier and servant who, standing over another human being with the tool of harm in hand, lets the person in front of them speak, and sets the tool down.
+
 Source: William Shakespeare, King John (about 1596), Act 4, Scene 1, with a reference to Act 4, Scene 3, Project Gutenberg ebook 1511 at https://www.gutenberg.org/ebooks/1511, with a local copy in [the source texts folder](source-texts/king-john.txt).

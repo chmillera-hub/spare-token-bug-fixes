@@ -105,4 +105,20 @@ Wolsey himself, who used his position to gather riches and power over others, an
 
 If you've fallen from a job, a title, or a role you spent your life climbing toward, and found that the people around you are gone, you can say it plainly to someone: "I lost everything I worked for, and I'm realizing I don't have real friends." A friend, a faith community, a chatbot, or a warmline can hear that. Reaching out to the one person who stayed, even if it's someone you overlooked, might be where a new life begins. If the fall turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Ozymandias in the sand, and a vice president's first potluck:
+
+In an 1818 English sonnet, a traveler describes a shattered statue in the desert: two huge legs of stone, a half-buried face with a sneering lip, and on the pedestal the words "My name is Ozymandias, King of Kings: look on my works, ye Mighty, and despair!" Around it, nothing remains. The lone and level sands stretch far away.
+
+Cardinal Wolsey, in Henry VIII, was the Ozymandias of his court: the most powerful man in England after the king, rich beyond measure, building palaces and colleges in his own name. In a single scene, his enemies show the king Wolsey's secret inventory of his private wealth, and he falls. Alone, he says farewell to all his greatness: a man puts out tender leaves of hope, blossoms, bears blushing honors, and then a killing frost nips his root. Later he tells his loyal servant Cromwell that if he'd served God with half the zeal he served his king, God would not, in his age, have left him naked to his enemies.
+
+**Ozymandias answers Wolsey (imagined).** In the poem, he's only a ruined face in the desert with a cold sneer and a boast carved in stone, the remains of a king who thought his works would last forever.
+
+"Cardinal, I commanded that people look on my works and despair. Now the sand is all that looks at me. You and I made the same mistake: we built our worth out of what we owned and whom we commanded. When the frost came, it found nothing underneath. A man who's loved for what he gives away keeps those loves after his palaces fall. A man loved for what he controls finds, one morning, that he controls a desert."
+
+**An original character answers Wolsey.** Meet Graham Whitfield-Osei, sixty-four, who spent twenty-eight years as a vice president at a large insurance company, with an office on the top floor, a driver, and a full calendar of people who wanted his attention. He was pushed out in a reorganization at sixty. Within a month, his phone stopped ringing. At his wife's urging, he went to a neighborhood potluck, the first he'd attended in twenty years, and stood by the wall not knowing what to say when nobody asked what he did.
+
+"Wolsey's speech about the killing frost, I read it the week after my last day and felt like Shakespeare had been in my office. All those people who laughed at my jokes for twenty-eight years. Gone. At the potluck, an old man asked if I could help him carry folding chairs. That's all. I carried chairs. He told me about his late wife. I told him about my mother. Nobody there cared about my title. It was the first time in decades somebody talked to me who wanted nothing. I've carried the chairs every month since."
+
+Wolsey's regret, served the king, neglected God, has been read for centuries as a lesson about worldly ambition. The library hears something more specific: a man who built every bond on power found, when power vanished, that there were no other bonds left. Cromwell, the servant he wept with, stayed. That's the root the frost couldn't kill: the few people who loved him for himself.
+
 Source: William Shakespeare, King Henry VIII (about 1613), Act 3, Scene 2, with a reference to Act 4, Scene 2, Project Gutenberg ebook 1541 at https://www.gutenberg.org/ebooks/1541, with a local copy in [the source texts folder](source-texts/king-henry-viii.txt).

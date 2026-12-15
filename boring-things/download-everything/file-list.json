@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3278,
- "total_bytes": 413908653,
+ "total_bytes": 413928038,
  "files": [
   {
    "path": ".gitignore",
@@ -1918,7 +1918,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md",
    "title": "The King is but a man as I am",
-   "bytes": 8282,
+   "bytes": 11550,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md",
@@ -1927,7 +1927,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md",
    "title": "Famine and no other hath slain me",
-   "bytes": 7819,
+   "bytes": 10879,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md",
@@ -1936,7 +1936,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-vi-part-3-poor-harmless-lambs.md",
    "title": "Poor harmless lambs",
-   "bytes": 7996,
+   "bytes": 11018,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-vi-part-3-poor-harmless-lambs.md",
@@ -1945,7 +1945,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-viii-naked-to-mine-enemies.md",
    "title": "Naked to mine enemies",
-   "bytes": 8239,
+   "bytes": 11301,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-viii-naked-to-mine-enemies.md",
@@ -1954,7 +1954,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-john-grief-fills-the-room-up.md",
    "title": "Grief fills the room up of my absent child",
-   "bytes": 8923,
+   "bytes": 11925,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-john-grief-fills-the-room-up.md",
@@ -1963,7 +1963,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-john-have-you-the-heart.md",
    "title": "Have you the heart?",
-   "bytes": 7409,
+   "bytes": 10661,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-john-have-you-the-heart.md",
@@ -2242,7 +2242,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 58222,
+   "bytes": 58941,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

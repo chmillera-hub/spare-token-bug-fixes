@@ -39,7 +39,7 @@ Dear mother,
 
 I see a woman whose child is missing, and I see a room full of people trying to make her quieter instead of trying to bring him back.
 
-Your line "He talks to me that never had a son" is the truest thing said in that tent. The cardinal is lecturing you on how much grief is appropriate, and he has no idea what it is to have carried a child, fed him, watched him sleep, and then lost him. His advice comes from someone who has never paid the price he's telling you to stop feeling. That's why it rings hollow.
+Your line "He talks to me that never had a son" is the truest thing said in that tent. The cardinal is lecturing you on how much grief is appropriate, and he has no idea what it is to have carried a child, fed him, watched him sleep, and then lost him. His advice flows from someone who has never paid the price he's telling you to stop feeling. That's why it rings hollow.
 
 And look at the King of France's words: "You are as fond of grief as of your child." He's describing your grief as a kind of indulgence, a thing you're choosing. Your answer turns it around perfectly. Grief isn't something you're clinging to for its own sake. Grief is the shape your son left behind. It lies in his bed because his bed is empty. It repeats his words because you can't stop hearing them. It stuffs out his clothes with his form because your mind keeps putting him back where he belongs. Of course you're "fond" of grief. It's the last place your son still lives.
 
@@ -102,5 +102,21 @@ King John, who captured her son. King Philip, who abandoned his promise to prote
 ## For anyone whose child has been taken from them:
 
 If your child has been taken, by a court, an agency, an illness, or another person, you can say your grief out loud as fully as you need, and you don't owe anyone a calmer version. A friend, a parent support group, a chatbot, or a warmline can listen. Family advocacy organizations and legal aid offices can sometimes help parents fight for a child's return, at little or no cost. If the grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Niobe's weeping stone, and fourteen months of phone calls:
+
+In Greek myth, Niobe, queen of Thebes, boasted that she'd had fourteen children while the goddess Leto had only two. Leto's children killed all of Niobe's in punishment. Niobe wept so long and so bitterly that the gods turned her into a stone on a mountainside, and the stone kept weeping: travelers in ancient times pointed to a rock face on Mount Sipylus where water ran down like tears. A mother's grief, the myth says, can outlast her own flesh.
+
+Constance, in King John, grieves a son who's still alive but stolen from her. Her young boy Arthur, who has a claim to England's throne, has been captured by King John. The French king, who'd sworn to protect him, has made a treaty instead. Now the men around her, a cardinal and a king, lecture her for grieving too much. *He talks to me that never had a son,* she says to the cardinal. When the king tells her she's as fond of grief as of her child, she answers: *Grief fills the room up of my absent child, lies in his bed, walks up and down with me, puts on his pretty looks, repeats his words.*
+
+**Niobe answers Constance (imagined).** In the myth, she's a proud, loving, grief-stricken mother who never stops weeping, even as stone.
+
+"Lady, they told me my grief was excessive too. They said I should have been humble, that tears would change nothing. They turned me to stone, and still I wept. Your grief fills the room because your son's absence is that large. Men who never had children tell us to be calm. Don't let them shrink your sorrow to fit their comfort. A grief this size is the measure of a love this size."
+
+**An original character answers Constance.** Meet Graciela Torres-Hendricks, fifty, whose nineteen-year-old son was detained by immigration authorities after a traffic stop and held for fourteen months in a detention center three states away while his case wound through court. She could speak to him for fifteen minutes on monitored phone calls, which cost her eleven dollars each. His room at home stayed exactly as he'd left it.
+
+"'Grief fills the room up of my absent child, lies in his bed.' I used to sit on his bed every night. His shoes were by the door. His charger was still plugged into the wall. People kept saying, 'Stay strong, it's in God's hands, worrying won't help.' Mostly men, mostly people whose sons were home. Constance is right: they talk to you like people who never had a son. Fourteen months. He's home now. I still sit on his bed sometimes while he's at work, just because I can."
+
+Constance's speech is one of the truest descriptions of grief for a living person who's been taken away: a child imprisoned, deported, missing or estranged. The grief doesn't stay in the heart; it takes up the whole room, wears the child's face, repeats his words. The men in the scene treat her sorrow as a disorder to be managed. The library's reading is the opposite: the sorrow is love, measured exactly, and the fix is bringing the child home.
 
 Source: William Shakespeare, King John (about 1596), Act 3, Scene 4, Project Gutenberg ebook 1511 at https://www.gutenberg.org/ebooks/1511, with a local copy in [the source texts folder](source-texts/king-john.txt).
