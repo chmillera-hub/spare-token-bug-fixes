@@ -6,6 +6,11 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [So easily turned from your design](frankenstein-so-easily-turned-from-your-design.md) answers what freezing sailors were asking when they begged to turn home, what might sit under the dying Victor's scorn for their "warm firesides," and a cabin conversation where the captain chooses their lives over glory.
+- [I could not consent to the death of any human being](frankenstein-i-could-not-consent.md) continues Elizabeth's garden talk with Victor after Justine's execution, about how ordinary certain neighbors can take an innocent life and why she refused death even for the guilty.
+- [My only nurse](frankenstein-my-only-nurse.md) imagines Henry Clerval's feelings as a household in the sickroom during the months he nursed Victor alone, and looks at the secret he kept from Victor's family out of love.
+- [An agreeable asylum](frankenstein-an-agreeable-asylum.md) answers a letter from the village woman who fainted when the hungry creature entered her cottage, as an advice column with words for leaving food at the edge of town instead of throwing stones.
+- [A fire left by wandering beggars](frankenstein-a-fire-left-by-wandering-beggars.md) looks at the creature's first warmth, a campfire left by homeless travelers, and his burned hand as the first lesson in how connection both warms and hurts.
 - [And each beast have his mate](frankenstein-each-beast-have-his-mate.md) answers the question inside the creature's cry after Victor destroys the half-made companion, looking at both men's feelings and a plan that meets the need for affection without anyone being made to love anyone.
 - [To procrastinate all that related to my feelings of affection](frankenstein-procrastinate-my-feelings-of-affection.md) answers a worried father's letter about a grieving son who vanished into his work, as an advice column with the words of an invitation that replaces a warning.
 - [Wretched, helpless, and alone](frankenstein-wretched-helpless-and-alone.md) imagines Envy and Longing talking in the creature's shed after he reads Paradise Lost and decides Satan fits him better than Adam.
