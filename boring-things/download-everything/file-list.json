@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3282,
- "total_bytes": 420434825,
+ "file_count": 3286,
+ "total_bytes": 420535594,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 116011,
+   "bytes": 118575,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1720,7 +1720,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 115640,
+   "bytes": 116592,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 94096,
+   "bytes": 94704,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5101394,
+   "bytes": 5152018,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -3644,6 +3644,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-four-million-good-bye-billy-jackson.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-four-million-other-people-do-not-know-it-when-you-go-hungry.md",
+   "title": "Other people do not know it when you go hungry",
+   "bytes": 12164,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-four-million-other-people-do-not-know-it-when-you-go-hungry.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-four-million-other-people-do-not-know-it-when-you-go-hungry.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-four-million-the-cop-and-the-anthem.md",
    "title": "Three months on the Island",
    "bytes": 8302,
@@ -3669,6 +3678,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-feel-quite-warm-now.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-feel-quite-warm-now.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md",
+   "title": "I like hearing myself talk",
+   "bytes": 10541,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-the-devoted-friend.md",
@@ -3975,6 +3993,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-is-this-not-love.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-is-this-not-love.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-lifes-shut-gate.md",
+   "title": "Life's shut gate",
+   "bytes": 11924,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-lifes-shut-gate.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-lifes-shut-gate.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-that-living-word-awakened-my-soul.md",
@@ -4407,6 +4434,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-a-prince-in-disguise.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-a-prince-in-disguise.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/wuthering-heights-an-existence-of-yours-beyond-you.md",
+   "title": "An existence of yours beyond you",
+   "bytes": 11392,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-an-existence-of-yours-beyond-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-an-existence-of-yours-beyond-you.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/wuthering-heights-he-stayed-to-hear-no-further.md",
