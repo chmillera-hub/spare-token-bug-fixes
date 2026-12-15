@@ -68,4 +68,36 @@ Scrooge, as Bob's employer, held the wage that decided whether Tim could be prop
 
 If you've lost a child, the grief may pour out all at once, the way Bob's did, and that breaking is part of how close you were. You can say plainly to someone, "I lost my child and I can't hold it in." A friend, a family member, a support group for bereaved parents, a chatbot, or a warmline can hear that. If the grief starts turning into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Bob Cratchit and Lucien, back at work too soon after losing a child:
+
+*An imagined conversation. In the future the last Ghost shows Scrooge in A Christmas Carol, Tiny Tim has died. Bob Cratchit returns home from visiting the green place where his son is buried, and he tries to stay cheerful for his family. He tells his wife how green the place is, and that he promised Tim he'd walk there every Sunday. Then he breaks down all at once, crying, "My little, little child!" Lucien Abernathy-Okafor is invented. He's thirty-eight and works as a claims processor at an insurance office, in a gray cubicle with a photo pinned to the fabric wall. His daughter Iris died at three years old of a heart defect in March. His company gave him three days of bereavement leave.*
+
+**Bob:** I'd held it together all the way home. Up the street, past the shops with their holly. I'd told myself, they need you cheerful. Katie's crying and Peter's pale. Be the father. And I sat down and said how green the place was. And then my own voice said "my little child" and I couldn't stop.
+
+**Lucien:** Three days. Day one was the funeral home. Picking a box. They have small ones. White. I didn't know they made them that small. Day two was the service. Day three I slept twenty hours. Day four I badged in at 7:58 a.m. and sat down at my desk and the screensaver was still running. A photo of a beach. I sat there watching the beach fade into a mountain fade into a waterfall.
+
+**Bob:** What did your fellows say?
+
+**Lucien:** They said what people say. My manager stopped by and said, "We're so sorry for your loss. Let me know if you need anything." Four people said "let me know if you need anything." I counted. And I said "thanks, I'm doing okay." Every time. "Doing okay." Like I was answering whether I'd had lunch.
+
+**Bob:** Doing okay. I said that to Mrs. Cratchit's sister at the door.
+
+**Lucien:** And here's what I learned in that office. "Let me know if you need anything" is a door that only opens if I knock on it. And I couldn't knock. What was I going to say? "I need someone to say her name"? In a cubicle? With the printer going? So I said "doing okay," and they nodded and went back to their desks, relieved. You could see the relief. Like they'd done their part.
+
+**Bob:** Did anyone say her name?
+
+**Lucien:** For two weeks, nobody. Nobody said "Iris." People avoided the break room when I was in there. Somebody moved the office birthday calendar off the wall near my desk, I think so I wouldn't see the kids' birthdays. They meant it kindly. But it felt like they were erasing her. Like she was something embarrassing I'd brought in.
+
+**Bob:** I've walked with Tim on my shoulder, very fast. I said that to my family. I had to say his name and talk about him, or he'd vanish twice.
+
+**Lucien:** Then a woman from accounts payable. Dolores. I barely knew her. She came by on a Thursday with a cup of coffee for me, the way I take it, and she must have asked someone. And she didn't say "let me know." She said, "I lost my son when he was four. Thirty years ago. Nobody at my job said his name for a year. His name was Teddy. What was your daughter's name?" And I said "Iris" out loud in the office for the first time. And she said, "Tell me about Iris." And I told her about the purple rain boots Iris wore in July. And the way she called a spoon a "spoof." And Dolores laughed at "spoof," a real laugh, and I laughed too, and then I cried, and she just sat on the edge of my desk holding her coffee.
+
+**Bob:** She knew. She'd been in the green place.
+
+**Lucien:** She'd been in the green place. Now every Thursday she brings coffee and asks "How's Iris today?" Not "how are you." "How's Iris." Like Iris still has days. Some Thursdays I tell her something new I remembered. The spoof thing was the first. Last week it was how she'd sing "happy birthday" to the dog every morning.
+
+**What was underneath:** "Doing okay" and "let me know if you need anything" sounded like an ordinary exchange of politeness, but under Lucien's words was a father terrified his daughter would vanish if nobody said her name, and under his coworkers' words was a fear of grief so strong they moved a calendar rather than risk the subject. Dolores skipped the polite door entirely by naming her own son and asking for Iris's name.
+
+*Afterward:* The people who set Lucien's company policy chose three days of leave for the death of a three-year-old, which sent a grieving father back to a cubicle while he was still too stunned to knock on anyone's door. "Let me know if you need anything" puts all the work on the person least able to do it, because grief makes the knock nearly impossible. Bob saying Tim's name at his own table, and Dolores asking "What was your daughter's name?" and later "How's Iris today?", show the concrete thing that reaches a parent like this: saying the child's name out loud, often, and asking to hear more.
+
 Source: Charles Dickens, A Christmas Carol (1843), Stave Four, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).

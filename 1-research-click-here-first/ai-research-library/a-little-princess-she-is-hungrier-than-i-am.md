@@ -64,4 +64,36 @@ Miss Minchin, who withheld food from a child in her care as punishment. The peop
 
 If you're hungry, school meal programs, food banks, community fridges, meal programs, and 211 can point to food. If those are closed or 211 says nothing is available, a police station or hospital emergency room is open all night, and saying plainly "I haven't eaten and I have nothing" puts the need in front of people paid to respond; a police station also carries risks, like being questioned or searched, so asking calmly for something specific, like a meal or a referral, can help. Many bakeries and store hot bars discard food at closing time, and asking staff directly whether you can have some can work. If you're a child and an adult is keeping food from you, telling a teacher, school nurse, or another adult you trust can bring help, though some of them are required to report it to child protection, so you can ask first what they'll do.
 
+## Sara Crewe and Ofelia, who both said "I'm not hungry":
+
+*An imagined conversation. In A Little Princess, Sara Crewe has lost her fortune and works as an unpaid servant at Miss Minchin's school, sent out on errands in the cold with almost no food. One day she finds a fourpenny coin in the muddy gutter outside a bakery and buys hot buns, and the kind baker woman gives her six for the price of four. On the step outside sits a ragged child even hungrier than she is, with bare feet and a face hollow with hunger. Sara gives her one bun, then another, telling herself, "I'm not starving," and her hand trembles as she puts down the fourth bun and then the fifth, keeping one for herself. The baker woman watches through the window and later takes the beggar child, Anne, into her shop to live and work. Ofelia Marquez-Lindholm is invented. She's thirty-nine and works as a hotel laundry attendant, folding hot sheets out of a dryer the size of a car. She has three children, ages six, nine and twelve, and for about a year she has eaten after them, from whatever is left.*
+
+**Sara:** The buns were so hot I could feel them through the paper bag. That's what made it terrible. The warmth against my palm and the smell. And I looked at that child on the step with her bare feet purple from the cold and I thought, she's one of the populace, and she's hungrier than I am. And I said to myself, I'm not starving. Over and over. "I'm not starving." While my stomach was cramping like a fist.
+
+**Ofelia:** "I already ate." That's mine. I say it every night. I make the pot of rice and the beans, or the pasta, or the eggs, and I fill three plates, and my oldest, Gabriel, he's twelve, he says, "Mom, where's your plate?" And I say, "I already ate, mijo. I had something at work." And I didn't. I had a coffee from the break room machine at ten a.m. and a packet of saltines.
+
+**Sara:** Do they believe you?
+
+**Ofelia:** The little ones do. Gabriel used to. Now he watches. He's twelve. He notices I eat standing up at the stove, from the pot, after they're done. A spoonful of what's stuck to the bottom. He saw me one night. I was scraping the rice from the bottom of the pot with a wooden spoon, standing in the dark kitchen with only the stove light on, and he was in the doorway in his socks. He didn't say anything. He just went back to bed.
+
+**Sara:** My hand trembled when I put down the fourth bun. And the fifth. I couldn't stop it. My body knew what I was giving away even when I told it I wasn't hungry.
+
+**Ofelia:** My body knows too. I got dizzy at work last month. Folding sheets, and the room tilted, and I grabbed the edge of the folding table. My supervisor asked if I was okay, and I said, "I'm fine, I just stood up too fast." Another small sentence. "I'm fine." "I already ate." "I'm not hungry." All tiny words, the kind people say a hundred times a day. And under every one is a mother saying, if I eat, one of my kids eats less.
+
+**Sara:** And the people around you? Do they know?
+
+**Ofelia:** My sister doesn't. My church doesn't. That's the thing. I'm scared if I tell them, they'll look at me different. Like I'm a mom who can't feed her kids. People talk. At church there's this lady who always says, "Some families just don't plan." I can't be that family. So I say "I already ate" to my own sister on the phone too.
+
+**Sara:** The baker woman saw me through the window. She never said anything to me then. But she took the beggar child in. Gave her a room and work in the shop.
+
+**Ofelia:** Somebody saw me too. Gabriel. That night in the doorway. A week later, my sister called and said, "Ofelia, Gabriel called me. He asked me not to tell you he called. He said you don't eat dinner." And I sat on the edge of my bed with the phone and cried so loud the little ones woke up. My own son. Twelve years old. Calling my sister in secret because he was scared for me.
+
+**Sara:** He gave you away so you wouldn't starve.
+
+**Ofelia:** Yeah. He did. And my sister didn't look at me different at all. She drove over that Saturday with her trunk full of groceries, rice and chicken and a bag of oranges and a box of cereal for each kid, and she said, "You're my sister, you idiot. You call me." And then she showed me the food bank at the Lutheran church that doesn't ask any questions, you just walk in on Tuesdays with a bag. Now I eat at the table. With a plate. Gabriel checks. Every night he looks at my plate before he picks up his fork.
+
+**What was underneath:** "I already ate" and "I'm fine, I stood up too fast" sounded like the smallest everyday sentences, but under them was a mother skipping meals so her three children could eat, and under that was the fear that saying the truth would mark her as a failure in front of her sister and her church. Her twelve-year-old son broke the silence for her, because a child who watches his mother scrape the bottom of a pot in the dark knows exactly what "I already ate" means.
+
+*Afterward:* Miss Minchin chose to send a child into the cold on errands without enough food, and in Ofelia's story the hotel owners and managers who set laundry wages too low to feed a family of four choose the gap that a mother fills with her own hunger, until she gets dizzy beside a folding table at work. Remarks like "some families just don't plan" teach mothers to hide hunger behind "I already ate." Sara's trembling hand putting down the fifth bun, Gabriel's secret phone call and a sister's trunk full of oranges and cereal show what breaks the silence: someone who sees, says it out loud and shows up with food and the address of a pantry that asks no questions.
+
 Source: Frances Hodgson Burnett, A Little Princess (1905), chapters 13 and 19, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](source-texts/a-little-princess.txt).

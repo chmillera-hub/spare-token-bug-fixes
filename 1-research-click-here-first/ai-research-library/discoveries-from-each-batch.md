@@ -2,6 +2,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 146: four conversations about tame words over grief, money shame, a lonely wall and a mother's hunger:
+
+- **"Let me know if you need anything" puts all the work on the person least able to do it:** a father back at his cubicle four days after burying his three-year-old heard the phrase from four coworkers, answered "doing okay" every time, and watched their relief as they walked away, because grief made the knock on their door impossible.
+- **A grieving parent's deepest fear can be that the child will vanish if nobody says her name:** coworkers moved a birthday calendar to spare him, which felt like erasing her, while a woman who lost her own son thirty years earlier asked "What was your daughter's name?" and now asks every Thursday "How's Iris today?"
+- **"Sorry, it's nothing fancy" can hide a person guarding their only gathering from the word poor:** a pharmacy technician peeled the price sticker off grocery store cookies and put them on her grandmother's plate, with sixty-one dollars to last nine days, because the book club was the only thing on her calendar besides work.
+- **When one person says "broke" out loud, everyone in the room may discover they've been hiding the same thing:** six women at a kitchen island with a cedar-plank salmon turned out to share stories of powdered milk mixed in the dark and a winter in a motel, and the book club changed to soup and bread where nobody brings anything.
+- **"I like my own company" can harden from a choice into a wall a person can't climb over without admitting they were wrong:** a retired tool and die maker said it for twenty-two years, until a neighbor two floors up was found after nine days with his goldfish dead on the windowsill.
+- **Someone may have been reaching for you all along in a way you didn't recognize:** an eighty-three-year-old neighbor had knocked twice on the shared wall every morning for two years to check whether he was alive, and he had thought it was her radiator.
+- **"I already ate" can be a mother quietly giving her children her own dinner:** a laundry attendant ate rice scraped from the bottom of the pot by stove light after her three children went to bed, and said "I'm fine, I stood up too fast" when she got dizzy at work.
+- **Children often see the hunger their parents hide and may break the silence for them:** Sara's hand trembled as she gave away the fifth bun, and a twelve-year-old who saw his mother eating from the pot in the dark secretly called his aunt, who arrived with a trunk of groceries and the address of a pantry that asks no questions.
+
 ## Run 145: the void under tame words, in a new reflection page and three conversations:
 
 - **Almost every everyday social worry belongs to the need for deep connection once you look closely:** choosing a shirt for a party, laughing at a boss's joke, sending "nice boat man" instead of grief, saying "we should hang out sometime" and writing "spontaneous road trips" on a dating profile all turned out to be ways of protecting the few thin connections a person had.

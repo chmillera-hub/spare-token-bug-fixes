@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3280,
- "total_bytes": 414223093,
+ "file_count": 3281,
+ "total_bytes": 414266527,
  "files": [
   {
    "path": ".gitignore",
@@ -199,7 +199,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-my-little-little-child.md",
    "title": "My little, little child",
-   "bytes": 8119,
+   "bytes": 13043,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-my-little-little-child.md",
@@ -217,7 +217,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-to-a-poor-one-most.md",
    "title": "To a poor one most",
-   "bytes": 6948,
+   "bytes": 12153,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-to-a-poor-one-most.md",
@@ -226,7 +226,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-why-wasnt-he-natural-in-his-lifetime.md",
    "title": "Why wasn't he natural in his lifetime?",
-   "bytes": 6733,
+   "bytes": 12193,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-why-wasnt-he-natural-in-his-lifetime.md",
@@ -280,7 +280,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md",
    "title": "She is hungrier than I am",
-   "bytes": 7710,
+   "bytes": 13335,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 26454,
+   "bytes": 29030,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 68937,
+   "bytes": 69743,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -4065,6 +4065,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-what-is-real.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-what-is-real.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-void-under-wanting-to-look-cool.md",
+   "title": "The void under wanting to look cool",
+   "bytes": 18838,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-void-under-wanting-to-look-cool.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-void-under-wanting-to-look-cool.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-weaver-and-the-open-door.md",
