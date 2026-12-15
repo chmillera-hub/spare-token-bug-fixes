@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3111,
- "total_bytes": 393800957,
+ "file_count": 3117,
+ "total_bytes": 394016481,
  "files": [
   {
    "path": ".gitignore",
@@ -384,6 +384,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/as-you-like-it-thou-and-i-am-one.md",
+   "title": "Thou and I am one",
+   "bytes": 6593,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-thou-and-i-am-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/as-you-like-it-thou-and-i-am-one.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
@@ -1297,7 +1306,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 73320,
+   "bytes": 74795,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1457,6 +1466,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-2-smoky-cribs.md",
+   "title": "Smoky cribs and uneasy pallets",
+   "bytes": 6493,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-2-smoky-cribs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-2-smoky-cribs.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md",
    "title": "The King is but a man as I am",
    "bytes": 8282,
@@ -1545,6 +1563,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-richard-ii-i-live-with-bread-like-you.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-richard-ii-i-live-with-bread-like-you.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/king-richard-iii-if-sorrow-can-admit-society.md",
+   "title": "If sorrow can admit society",
+   "bytes": 7307,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-richard-iii-if-sorrow-can-admit-society.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-richard-iii-if-sorrow-can-admit-society.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-dreadful-not-to-live.md",
@@ -1648,7 +1675,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 35805,
+   "bytes": 36207,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2240,6 +2267,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-richard-ii.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-richard-iii.txt",
+   "title": "king-richard-iii.txt",
+   "bytes": 178038,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-richard-iii.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-richard-iii.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt",
    "title": "les-miserables.txt",
    "bytes": 3276493,
@@ -2627,6 +2663,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-taming-of-the-shrew-starved-for-meat.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md",
+   "title": "I have suffered with those that I saw suffer",
+   "bytes": 7073,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-tempest-mine-would-sir-were-i-human.md",
    "title": "Mine would, sir, were I human",
    "bytes": 7743,
@@ -2751,6 +2796,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/twelfth-night-i-am-not-mad.md",
+   "title": "I am no more mad than you are",
+   "bytes": 8143,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-i-am-not-mad.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twelfth-night-i-am-not-mad.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/twelfth-night-my-love-without-retention.md",
