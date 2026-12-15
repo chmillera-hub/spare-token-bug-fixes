@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419405140,
+ "total_bytes": 419461917,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 75963,
+   "bytes": 78342,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 83522,
+   "bytes": 84184,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2278,7 +2278,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/lonely-at-work.md",
    "title": "Lonely at work",
-   "bytes": 7078,
+   "bytes": 13717,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/lonely-at-work.md",
@@ -2485,7 +2485,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/nowhere-to-just-sit-together.md",
    "title": "Nowhere to just sit together",
-   "bytes": 7282,
+   "bytes": 13694,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/nowhere-to-just-sit-together.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4579769,
+   "bytes": 4607799,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -2737,7 +2737,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/schedules-that-change-every-week.md",
    "title": "Schedules that change every week",
-   "bytes": 7364,
+   "bytes": 13777,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/schedules-that-change-every-week.md",
@@ -4213,7 +4213,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
    "title": "Turned away from shelter for keeping a pet",
-   "bytes": 7722,
+   "bytes": 13964,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",

@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 167: four research-page conversations about a cat and a shelter rule, unpredictable schedules, the vanished benches and remote work:
+
+- **"Pumpernickel likes the car" can hide a choice between a bed and the last living thing that knows you:** a widow refused a no-pets shelter bed because her sixteen-year-old cat was her late husband's rescue and his last wish, and the only heartbeat against her chest since he died.
+- **Asking the pet's name before anything else can open the way to a real solution:** an outreach worker sat in the car while the cat sniffed her braid, then found a widowed veterinarian who rents rooms to people with pets, and now the cat purrs on her chest in a real bed.
+- **"I'm flexible!" can be a worker begging to be picked while her life slips away:** a retail worker with schedules posted three days ahead and closing-then-opening shifts carried her sleeping son from her mother's couch at midnight and canceled eleven Taco Tuesdays with her friend of eight years.
+- **A friend who shows up where you are can find the fix you didn't know existed:** her friend carried tacos into the break room at eleven-fifteen, then found the city's new scheduling law that her manager had left in his inbox for a month, and now they're at nine Tuesdays in a row.
+- **"We just walk around, it's good exercise" can hide a friendship group scattered by a sign:** six retired men lost their nine-year morning coffee when new mall owners removed the benches and called them loiterers, and an eighty-nine-year-old among them stopped leaving his apartment.
+- **A community can find a new place to sit when someone takes the old one away:** a pastor who'd prayed for someone to use her empty fellowship hall on weekdays gave them a key, and now eight men gather there in what they still call the Bench Club.
+- **"I'm more productive alone" can be a wall built one smiley at a time:** a remote analyst with the best metrics on her team faced a blank white wall for two years, went three days without speaking until her voice cracked on "hello," and grew more afraid of people with each skipped lunch.
+- **One message to one person can begin to take the wall down:** she wrote to the coworker who always typed "lol" at her jokes, learned the coworker had been just as afraid of her, and now they work at a coffee shop with laptops facing each other instead of walls.
+
 ## Run 166: four research-page conversations about men drifting from friends, being invisible at work, hiding what you want on dating apps and the felony checkbox:
 
 - **"We should grab a beer sometime" can be a door two men keep politely closed for years:** a claims adjuster said "definitely, I'll text you" about forty times in ten years to friends from his wedding party, each man assuming the other was too busy, until a heart procedure made him realize his oldest friends wouldn't hear if it went wrong.

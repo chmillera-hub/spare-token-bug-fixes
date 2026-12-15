@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 167: four research-page conversations about a cat and a shelter rule, unpredictable schedules, the vanished benches and remote work:
+
+- **"Pumpernickel likes the car" can hide a choice between a bed and the last living thing that knows you:** a widow refused a no-pets shelter bed because her sixteen-year-old cat was her late husband's rescue and his last wish, and the only heartbeat against her chest since he died.
+- **Asking the pet's name before anything else can open the way to a real solution:** an outreach worker sat in the car while the cat sniffed her braid, then found a widowed veterinarian who rents rooms to people with pets, and now the cat purrs on her chest in a real bed.
+- **"I'm flexible!" can be a worker begging to be picked while her life slips away:** a retail worker with schedules posted three days ahead and closing-then-opening shifts carried her sleeping son from her mother's couch at midnight and canceled eleven Taco Tuesdays with her friend of eight years.
+- **A friend who shows up where you are can find the fix you didn't know existed:** her friend carried tacos into the break room at eleven-fifteen, then found the city's new scheduling law that her manager had left in his inbox for a month, and now they're at nine Tuesdays in a row.
+- **"We just walk around, it's good exercise" can hide a friendship group scattered by a sign:** six retired men lost their nine-year morning coffee when new mall owners removed the benches and called them loiterers, and an eighty-nine-year-old among them stopped leaving his apartment.
+- **A community can find a new place to sit when someone takes the old one away:** a pastor who'd prayed for someone to use her empty fellowship hall on weekdays gave them a key, and now eight men gather there in what they still call the Bench Club.
+- **"I'm more productive alone" can be a wall built one smiley at a time:** a remote analyst with the best metrics on her team faced a blank white wall for two years, went three days without speaking until her voice cracked on "hello," and grew more afraid of people with each skipped lunch.
+- **One message to one person can begin to take the wall down:** she wrote to the coworker who always typed "lol" at her jokes, learned the coworker had been just as afraid of her, and now they work at a coffee shop with laptops facing each other instead of walls.
+
 ## Run 166: four research-page conversations about men drifting from friends, being invisible at work, hiding what you want on dating apps and the felony checkbox:
 
 - **"We should grab a beer sometime" can be a door two men keep politely closed for years:** a claims adjuster said "definitely, I'll text you" about forty times in ten years to friends from his wedding party, each man assuming the other was too busy, until a heart procedure made him realize his oldest friends wouldn't hear if it went wrong.
@@ -24285,7 +24296,7 @@ One extreme says loneliness is each person's own job to fix with more effort. On
 
 # Lonely at work
 
-**Emotional energy:** Surrounded and alone, spending all day around people without being known.
+**Emotional energy:** Surrounded and alone, a remote worker preferring her white wall until one message to one coworker begins to take the wall down.
 
 ## What the survey found in one breath:
 
@@ -24332,6 +24343,46 @@ At one end sits the view that work is only for work and feelings don't belong th
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers finding people outside work.
 - [Schedules that change every week](schedules-that-change-every-week.md) covers how unpredictable hours cut people off.
 - [Workplace wellness programs and who carries the burden](workplace-wellness-programs-and-who-carries-the-burden.md) covers how employers shift responsibility to workers.
+
+## Bartleby and Sigrún, who both said they preferred to be alone at work:
+
+*An imagined conversation. In Herman Melville's 1853 story "Bartleby, the Scrivener," a pale, quiet young man is hired as a copyist in a Wall Street law office. At first he copies tirelessly. But when the lawyer asks him to do anything else, he answers, mildly, "I would prefer not to." He eats nothing but ginger nuts, never leaves the office and stares for hours at a blank brick wall outside his window. The lawyer later learns that Bartleby once worked in the Dead Letter Office, sorting letters that never reached the people they were meant for, and wonders whether that loneliness hollowed him out. Bartleby withdraws further until he dies alone. Sigrún Adeyemi-Holt is invented. She's thirty-seven and works from home as a data analyst for an insurance company. In the two years since her company went fully remote, she has spoken to her coworkers only by chat and video calls with cameras off. When her manager offered a monthly in-person meetup, she said, "Oh, I prefer working from home. I'm more productive alone."*
+
+**Bartleby:** *(He is silent for a long time, looking at the wall. Then, mildly.)* I would prefer not to.
+
+**Sigrún:** That's my sentence too, in a nicer outfit. "I prefer working from home. I'm more productive alone." I said it when my manager, Devon, sent an email about a monthly team lunch in the city. "Optional! Pizza on the company!" And I replied, "Thanks! I prefer working remote, I'm more productive on my own. Have fun!" With a smiley. And everybody accepted that. Because it's true, I am productive. My metrics are the best on the team.
+
+**Bartleby:** *(after a pause)* And the wall?
+
+**Sigrún:** I have a wall. My desk faces a wall in my spare bedroom. White wall. I hung nothing on it because I thought it'd be less distracting. I sit there from eight to five, cameras off, headphones on. I type in chat all day. "Thx." "Got it." "Pushing the report now." "Sounds good!" Little emojis. Thumbs up. And I realized last month that I hadn't said a word out loud, to anyone, between Friday evening and Monday at noon. Three days. My voice cracked on Monday's call when I said "hello." Like an old door.
+
+**Bartleby:** I copied letters. Endless letters. I didn't read them.
+
+**Sigrún:** I process claims. Thousands of them. People's car crashes, house fires, broken hips. I know the details of a stranger's worst day every eleven minutes, and I type "approved" or "denied" and move to the next one. And there's nobody next to me to say, "Did you see that one? The family whose house burned down on Christmas?" I just close it and open the next one. Some days I feel like I'm sorting dead letters.
+
+**Bartleby:** *(quietly)* Dead letters.
+
+**Sigrún:** And under "I'm more productive alone"? Under it is that I got scared of people during the pandemic. I lived alone in a one-bedroom for two years and forgot how to be in a room. Small talk started to feel like climbing a mountain. And the longer I didn't go to the team lunch, the scarier it got. Now if I went, they'd all know each other and I'd be the strange one from the chat who never turns her camera on. So "I prefer it" is a wall I keep building one smiley at a time.
+
+**Bartleby:** *(silent)*
+
+**Sigrún:** I know. You can't answer. You preferred not to, all the way to the end. That's what scared me, really, when I read your story last month. My cousin sent it to me. She said, "Sigga, this guy is you." I read it in one sitting at my desk facing my white wall. And when Bartleby died alone in the prison yard, curled up against the wall, I closed my laptop and sat there and cried. I didn't want to prefer not to all the way to the end.
+
+**Bartleby:** *(after a long time, very quietly)* I would prefer not to be alone.
+
+**Sigrún:** *(she stops)* Did you just say that?
+
+**Bartleby:** *(He turns his face from the wall, for the first time.)*
+
+**Sigrún:** I'll tell you what I did. I messaged one coworker. Not the group. One person. Theodora, who always types "lol" at my jokes in the team chat. I wrote, "This is weird. I've been working alone for two years and I think it's been bad for me. Would you want to get coffee one time? No pressure." And she wrote back in about four seconds: "OMG YES. I live alone too and I've been dying to ask you but you seemed so private." She'd been afraid of me. I'd been afraid of her. We met at a coffee shop halfway between our apartments. I was so nervous my hands shook carrying the cups. We talked for three hours. About the claims. About the burned-house Christmas family. She'd processed the appeal. She'd cried too.
+
+**Bartleby:** *(He is looking at her now.)*
+
+**Sigrún:** Now we cowork twice a week at that coffee shop. Laptops facing each other instead of walls. And last month I went to the team lunch. Pizza on the company. I was so scared. And when I walked in, three people said "Sigrún! You exist!" And one guy said, "Your chat jokes are the best part of my day." I hung a picture on my white wall when I got home. A print of a lighthouse. My cousin sent it. She wrote on the back, "For when you forget there are other people out there."
+
+**What was underneath:** "Oh, I prefer working from home, I'm more productive alone" sounded like a confident, efficient worker's healthy preference, and her best-on-the-team metrics backed it up, but under it was a woman facing a blank white wall for two years, three days without speaking aloud until her voice cracked on "hello," processing strangers' worst days every eleven minutes with no one to turn to, and a fear of people that grew with every smiley. Like Bartleby's "I would prefer not to," the preference was a wall she kept building until she saw where it ended.
+
+*Afterward:* Bartleby's employer and the Dead Letter Office before it left a young man to sort undelivered letters and copy papers alone until he withdrew completely, and in Sigrún's story the company's choice to go fully remote with cameras off, and no regular way for coworkers to know each other, left an analyst handling thousands of tragedies with no human beside her. Remote work suits many people, and for some it can quietly cut off the last daily contact with other people, while productivity numbers hide the loneliness. Bartleby turning his face from the wall, a cousin's "this guy is you," a single message to one coworker who'd been just as afraid, two laptops facing each other in a coffee shop, "Sigrún! You exist!" and a lighthouse print on a white wall show how one small message can begin to take the wall down.
 
 ## Sources:
 
@@ -26235,7 +26286,7 @@ Source: Elizabeth Gaskell, North and South (1855), chapter 42, with references t
 
 # Nowhere to just sit together
 
-**Emotional energy:** Lonely and searching, cities with no free places for people to simply be together.
+**Emotional energy:** Lonely and searching, old friends scattered when the benches vanish, and the new garden they find behind a church door.
 
 ## What the studies found in one breath:
 
@@ -26282,6 +26333,38 @@ Some people say gathering places will survive only if they make money. The other
 - [Libraries as daytime shelter](libraries-as-daytime-shelter.md) covers libraries as one of the last free places to gather.
 - [Strangers on the same street](strangers-on-the-same-street.md) covers how few people know their neighbors.
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers finding people in places with no gathering spots.
+
+## The Selfish Giant and Abdi, who lost the place to sit:
+
+*An imagined conversation. In Oscar Wilde's tale "The Selfish Giant," children play every afternoon in a giant's lovely garden while he's away. When he returns, he builds a high wall around it and puts up a sign: TRESPASSERS WILL BE PROSECUTED. The children have nowhere to play and wander the dusty road. And in his garden, spring never returns. Snow and frost stay, and the north wind roars. Then one morning the children creep back through a hole in the wall, and spring returns with them. The giant's heart melts. He knocks down the wall with an axe and says, "It is your garden now, little children." Abdi Lindgren-Okonjo is invented. He's sixty-seven and a retired city bus mechanic. For nine years, he and five other retired men met every weekday morning on the benches in the food court of the local shopping mall, with coffee from the pretzel stand, to talk about soccer, their grandchildren and the old days. Last year, the mall's new owners removed the benches and posted a sign: "Seating for customers only, thirty-minute limit." When his daughter asks where he sees his friends now, he says, "Oh, we just walk around. It's good exercise."*
+
+**The Giant:** I came home after seven years and found children in my garden. Climbing my trees, playing on my grass. And I roared, "My own garden is my own garden!" And I built a high wall and put up a notice board. TRESPASSERS WILL BE PROSECUTED. And spring forgot my garden. Everywhere else, the blossoms came, but in my garden, only snow, and frost painting the trees silver, and the north wind roaring around the chimneys.
+
+**Abdi:** Our garden was six benches by the pretzel stand. Every morning at nine-thirty, nine years. Me, Hector, Gunnar, Ravi, Desmond and Old Tomasz. Six old men in jackets, each with a coffee. We'd argue about soccer. Hector and I would fight about Arsenal versus Barcelona till Ravi told us to shut up. Gunnar always brought his grandkid's report card to show off. When Desmond's wife died, we sat with him there every morning for a month. He didn't talk much. We didn't make him. We just sat. That was our garden.
+
+**The Giant:** And then a wall went up.
+
+**Abdi:** The mall got sold to a new company. They took out the benches over one weekend. Put in those tall tables you have to stand at, and a sign. "Seating for customers only. Thirty-minute limit. Loitering prohibited." Loitering. That's six old men with coffee. A security guard, a young kid, came over the second week and said, very polite, "Sir, you guys have been here over thirty minutes, you'll have to move along." To Old Tomasz, who's eighty-nine.
+
+**The Giant:** And what's under "we just walk around"?
+
+**Abdi:** *(rubbing his knee)* Under it is that we lost each other. We tried the public library, but you have to whisper, and Hector's deaf in one ear, he shouts. We tried McDonald's, but they put a twenty-minute limit on the dining room and the kids from the high school take all the tables at lunch. We tried the park, but it's January. Gunnar's got bad lungs. So now Hector and I walk the mall. Laps. No sitting allowed, so we walk. It's good exercise, I tell my daughter. But Ravi's knees can't do laps. Gunnar's lungs can't. Old Tomasz uses a walker. So it's just me and Hector now. Four of us gone, just because there's nowhere to sit.
+
+**The Giant:** In my garden, there was one corner where it was still winter even after the children came back. A little boy stood there crying because he was too small to climb the tree.
+
+**Abdi:** That's Old Tomasz. Eighty-nine. Lives alone. His kids are in Michigan. The benches were the only place he went. And Desmond told me in December, Tomasz hasn't left his apartment in six weeks. Doesn't answer his phone. When I finally knocked, he opened the door in his robe, and he'd lost so much weight. He said, "Abdi, I don't have anywhere to go anymore." Ninety years old, sitting in his recliner, nowhere to go.
+
+**The Giant:** What did you do?
+
+**Abdi:** I called around. A lot of calls. And I found out the Lutheran church on Fourth has a big fellowship hall that sits empty on weekday mornings. A woman named Pastor Ingrid. I asked if six old men could sit there with coffee. And she said, "Abdi, I've been praying for someone to use this room on weekdays." She gave us a key. Folding tables. A coffee maker that's older than Tomasz. No time limit. No "customers only." Pastor Ingrid drops in sometimes and sits with us and argues about Arsenal.
+
+**The Giant:** You knocked down the wall.
+
+**Abdi:** We found a new garden. And I drive Old Tomasz there myself, every morning, nine-fifteen. Help him in with his walker. And the first morning, all six of us back at a table, Tomasz sat down and put his coffee in front of him and just looked around at us. And then he started crying. Big old man tears. And Hector, who never knows when to be quiet, said, "Tomasz, you're getting your coffee salty," and everybody laughed, Tomasz too. Last month two more guys joined. Widowers from the church. There's eight of us now. We call it the Bench Club, even though there's no bench.
+
+**What was underneath:** "Oh, we just walk around, it's good exercise" sounded like a healthy retiree's cheerful routine, but under it were six old friends scattered after nine years of morning coffee, because new mall owners removed the benches and called them loiterers, and an eighty-nine-year-old man who hadn't left his apartment in six weeks because he had nowhere to go. Like the Selfish Giant's wall, a sign about seating for customers only froze a garden of friendship in winter.
+
+*Afterward:* The Selfish Giant chose a wall and a sign to keep children out of his garden, and the mall's new owners chose to remove the benches, post a thirty-minute limit and call six old men with coffee "loiterers," which cut off a ninety-year-old widower from the only place he went. Many towns have fewer and fewer free places where people can simply sit together without buying something, and older people, teenagers and unhoused people lose the most when the benches disappear. The Giant's axe and "it is your garden now," Abdi's calls, Pastor Ingrid's key to an empty fellowship hall, Tomasz's salty coffee and the Bench Club without a bench show how a community can find or make a place to sit together when someone else takes one away.
 
 ## Sources:
 
@@ -28498,7 +28581,7 @@ Source: William Shakespeare, Romeo and Juliet (about 1595), Act 2, Scene 2, Proj
 
 # Schedules that change every week
 
-**Emotional energy:** Unsettled and exhausted, never knowing when you'll work or see your family.
+**Emotional energy:** Unsettled and exhausted, a worker saying "I'm flexible!" to be picked while her friendships and evenings slip away, and a friend who brings Taco Tuesday to the break room.
 
 ## What the research found in one breath:
 
@@ -28545,6 +28628,38 @@ One extreme says businesses must schedule however they like to survive. The othe
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) shows which door to knock on first when a paycheck disappears and how to keep going after a no.
 - [Wages that can't reach rent](wages-that-cant-reach-rent.md) covers the gap between pay and rent.
 - [Eating every meal alone](eating-every-meal-alone.md) covers what happens when no one shares the table.
+
+## Jurgis and Nyambura, both told to be flexible:
+
+*An imagined conversation. In Upton Sinclair's 1906 novel The Jungle, Jurgis Rudkus is a strong young Lithuanian immigrant who arrives in Chicago full of hope and goes to work in the meatpacking plants. He believes that if he just puts in more effort, everything will be fine. "I will work harder," is his answer to every trouble. But the packing companies speed up the lines, cut hours when demand drops, lay men off without notice, and call them back for brutal sixteen-hour days when orders rise. Workers wait outside the plant gates at dawn, hoping to be picked, never knowing whether they'll work or eat that week. Nyambura Achterberg-Fofana is invented. She's thirty-four and works at a big chain clothing store. Her schedule changes every week and is posted on an app, often only three days ahead. Some weeks she gets thirty-six hours, some weeks eighteen. Sometimes she closes at eleven p.m. and opens again at six a.m. When her manager asks about availability, she says, "Oh, I'm flexible! I can work whenever you need me."*
+
+**Jurgis:** We stood at the gate at six in the morning, hundreds of us, in the cold. The boss would step out and point. "You. You. You." And the ones he didn't point at went home with nothing. Some days I'd be picked and work till midnight. Some days I'd stand there till noon and go home. I never knew. And I said, I will work harder. That's all I knew to say.
+
+**Nyambura:** "I'm flexible! I can work whenever you need me." With an exclamation point. That's my line. My manager, Chad, does the schedule on an app every Thursday for the next week. And the app sends me a little notification. "Your schedule for next week is ready." And my stomach drops every time, before I look. Because I never know. Last week: Monday closing till eleven, Tuesday opening at six. They call that a clopen. Wednesday off. Thursday four hours. Friday, ten hours. Saturday off. Sunday eight. Eighteen hours one week, thirty-six the next. No pattern.
+
+**Jurgis:** And why "flexible"?
+
+**Nyambura:** Because the ones who aren't flexible get fewer hours. That's the unspoken rule. Chad never says it. But Melissa told him she couldn't work Sundays because of church, and her hours dropped to twelve a week. So everybody learned. You say "I'm flexible!" and you smile. "Whenever you need me!" Like Jurgis at the gate. Pick me, pick me.
+
+**Jurgis:** And what does "flexible" cost you?
+
+**Nyambura:** Everything that isn't the store. My son, Kimani, is eight. I can't put him in a regular after-school program because I never know which days I'll be off. So my mom watches him, but she's seventy and tired, and some nights I pick him up at midnight asleep on her couch and carry him to the car. And my friend Ashanti. We used to have dinner every Tuesday. Taco Tuesday, eight years. At this little place with plastic tablecloths. Since this job, I've canceled on her eleven times. "Sorry, got scheduled, flexible life!" Eleven times. She stopped asking in August.
+
+**Jurgis:** We had no friends, after a while. Only the work and the dark and the long walk home. The men I'd crossed the ocean with, we'd see each other at the gate, and nod, and that was all.
+
+**Nyambura:** That's it. I see my coworkers more than I see anybody. And I still don't really know them, because we're all on different shifts, all flexible. Like ships. And at night I lie in bed after a clopen, knowing I have to be back in seven hours, and I think, I don't have a life. I have a schedule app.
+
+**Jurgis:** Did anyone stand with you?
+
+**Nyambura:** Ashanti. She didn't stop entirely, she just stopped asking. And then in October, she showed up at the store. At closing time. Ten-fifty-five p.m., on a Monday, when I was folding sweaters. She walked in with two takeout boxes from the taco place and two Jarritos and said, "If you can't make it to Taco Tuesday, Taco Tuesday visits you." And we ate tacos in the employee break room at eleven-fifteen at night on a folding table. And I cried into my carnitas and told her the real thing. Not "flexible life." "I'm drowning, Ash. I can't plan anything. I can't keep a single promise."
+
+**Jurgis:** And what did she do?
+
+**Nyambura:** She asked if our city had a scheduling law. I'd never heard of it. Turns out a few cities do, and ours had just passed one. It says big chain stores have to post schedules two weeks ahead, and pay you extra if they change your shift last minute, and give you rest between a closing and an opening shift. Ashanti printed it out and highlighted it in yellow. I brought it to Chad. Very nervous. And he read it and said, "Oh. Yeah. Corporate sent something about that." It had been in his inbox for a month. Now my schedule's posted two weeks ahead. No more clopens. I put Kimani in an after-school robotics club, Tuesdays and Thursdays. And on Tuesday nights, I'm at the plastic tablecloth again. Carnitas. Ashanti says she's keeping a tally of how many in a row I make. We're at nine.
+
+**What was underneath:** "Oh, I'm flexible! I can work whenever you need me!" sounded like an eager, cooperative employee's attitude, but under it was a mother picking up her sleeping eight-year-old at midnight from a tired seventy-year-old grandmother, eleven canceled Taco Tuesdays with an eight-year friendship fading, and the unspoken rule that workers who name limits lose hours. Like Jurgis at the packing gate saying "I will work harder," she said "flexible" so she'd be picked, and gave up every part of her life that wasn't the store.
+
+*Afterward:* The packing bosses in The Jungle chose to pick men at the gate each dawn and leave the rest to go hungry, and in Nyambura's story the chain store's managers chose app-posted schedules three days ahead, clopens and fewer hours for anyone who named limits, which cut a mother off from childcare, sleep and her closest friend. Workers on unpredictable schedules often lose their friendships and family time without anyone deciding it, just shift by shift. Jurgis's "I will work harder," Ashanti carrying Taco Tuesday into the break room at eleven-fifteen, "I'm drowning, I can't keep a single promise," a printed scheduling law highlighted in yellow and a tally of nine Tuesdays in a row show how a friend can find the law that gives a week its shape back.
 
 ## Sources:
 
@@ -36353,7 +36468,7 @@ Source: William Shakespeare, Troilus and Cressida (about 1602), Act 3, Scene 3, 
 
 # Turned away from shelter for keeping a pet
 
-**Emotional energy:** Heartbroken and torn, being told to choose between shelter and the animal you love.
+**Emotional energy:** Heartbroken and torn, a widow choosing a cold car over a bed because her cat is the last living thing that knows her, and helpers who make room for the whole family.
 
 ## What the research found in one breath:
 
@@ -36403,6 +36518,38 @@ One camp says shelters should ban all pets for safety. A fearful view holds that
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Freezing to death outside](freezing-to-death-outside.md) covers why people stay outside even when warming centers open.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers a proven path from the street into a permanent home.
+
+## Black Beauty and Lorelei, and the one who still loves you:
+
+*An imagined conversation. Black Beauty is the horse who tells his own life story in Anna Sewell's 1877 novel. Over the years he's sold from owner to owner, from a loving country home to cruel masters and an exhausting life pulling a London cab, and through it all, what keeps him going is the memory of the people and animals who loved him, and the hope of being known again. At the end, a kind groom recognizes him by a white star on his forehead and a white foot, and Beauty finds a last home where he's cared for. Lorelei Quist-Nwosu is invented. She's sixty-one and worked as a school bus driver until her back gave out. After her husband died and her savings ran out, she lost their apartment and has been sleeping in her car for five weeks with her elderly orange cat, Pumpernickel. When outreach workers tell her the shelter has a bed, but no pets, she says, "Oh, we're fine in the car. Pumpernickel likes the car."*
+
+**Black Beauty:** A horse doesn't choose his master. We're sold and led away, and we never see the people who loved us again. I lost Ginger, my friend, and Merrylegs, and my kind first master, all at once, sold apart. And I learned that the thing that makes a creature able to go on is knowing someone, somewhere, still knows your face.
+
+**Lorelei:** "Pumpernickel likes the car." That's what I tell the outreach people. Two of them stop by the Walmart lot at night. Nice girls, with a clipboard and granola bars. "Lorelei, there's a bed at the women's shelter. You'd have a shower and a locker." And I ask, "Can Pumpernickel stay with me?" And they look at each other. "No pets, I'm sorry. Maybe a friend could keep him?" And I say, "Oh, we're fine in the car. Pumpernickel likes the car."
+
+**Black Beauty:** Does he?
+
+**Lorelei:** He's sixteen. He has a thyroid problem. He likes his heated bed and his window seat in the sun at our old apartment. He doesn't like the car. He sleeps on my chest under the blanket in the back seat because it's the only warm place. And I lie there feeling his heart going fast, little purring motor, against my breastbone, and I think, you and me, Pumpernickel. And at night when it gets down to twenty, I run the engine for fifteen minutes every hour so he won't get too cold. Gas money I don't have.
+
+**Black Beauty:** And under "he likes the car"?
+
+**Lorelei:** Under it is my husband. Gerald. He brought Pumpernickel home sixteen years ago in a shoebox. Found him under a dumpster behind the bus garage, a tiny orange thing with one eye crusted shut. Gerald nursed him with an eyedropper. Named him after his favorite bread. And when Gerald was dying, in hospice, one of the last things he said to me was, "Take care of Pumpernickel." So Pumpernickel's not a pet. He's the last living thing that Gerald loved. He's the last living thing that knows me. If I give him to some stranger so I can have a bed, I'm alone in the world. Completely. And I've broken my husband's last wish.
+
+**Black Beauty:** People think an animal is a thing you can set down. But a creature who loves you is a home. When I found someone who knew my star and my white foot, I was home again, though I'd been in a hundred stables.
+
+**Lorelei:** And nobody understands that. A woman from my church said, "Lorelei, it's just a cat." Just a cat. It's the only heartbeat I've had against my chest since Gerald died.
+
+**Black Beauty:** Did anyone understand?
+
+**Lorelei:** One outreach worker. A new one. Older, gray hair in a braid, named Ines. She came by one night alone and asked about the cat first, not the shelter. She said, "What's his name?" And I said, "Pumpernickel." And she laughed and said, "Like the bread?" And I told her about Gerald and the shoebox and the eyedropper. And she sat in the passenger seat of my car for half an hour while Pumpernickel walked across her lap and sniffed her braid. And then she said, "Okay. The shelter's off the table. Let me make some calls."
+
+**Black Beauty:** And she found a place.
+
+**Lorelei:** Two days later. There's a program, she said, run by an animal rescue and a housing group together. They place people and their pets together. And a foster family keeps the pet temporarily only if you want, close by, you visit every day, while you look for a place. But Ines found something better: a room in a house owned by a retired veterinarian, a widow named Dr. Kemal, who rents rooms to people with pets who've lost their housing. Three hundred a month, utilities included. I've been there six weeks. Pumpernickel has a window seat again. And Dr. Kemal checked his thyroid for free and changed his medicine. He's gained a pound. Last night, he slept on my chest anyway, in a real bed, purring like a motor. Out of habit, I think. Or out of love. I can't tell the difference anymore.
+
+**What was underneath:** "Oh, we're fine in the car, Pumpernickel likes the car" sounded like a stubborn woman's excuse for refusing a shelter bed, but under it was a sixteen-year-old cat with a thyroid problem sleeping on her chest because it was the only warm place, the engine run fifteen minutes an hour on gas money she didn't have, and a husband's last wish, "take care of Pumpernickel." Like Black Beauty, who knew that a creature who loves you is a home, she couldn't give up the last heartbeat that knew her in exchange for a bed alone.
+
+*Afterward:* Black Beauty's owners sold him away from everyone he loved again and again, and the people who run shelters with no room for pets choose rules that force a grieving widow to pick between a bed and the last living thing her husband loved, so she risks a car at twenty degrees instead. Many unhoused people refuse shelter for the sake of an animal, and "it's just a cat" misses that a pet may be someone's only family. A groom who recognized Beauty's white star, Ines asking "what's his name?" before anything else, half an hour in the passenger seat with a cat sniffing her braid, a widowed vet who rents rooms to people with pets, a thyroid checked for free and a cat purring on her chest in a real bed show what happens when helpers make room for the whole family.
 
 ## Sources:
 

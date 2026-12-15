@@ -1,6 +1,6 @@
 # Nowhere to just sit together
 
-**Emotional energy:** Lonely and searching, cities with no free places for people to simply be together.
+**Emotional energy:** Lonely and searching, old friends scattered when the benches vanish, and the new garden they find behind a church door.
 
 ## What the studies found in one breath:
 
@@ -47,6 +47,38 @@ Some people say gathering places will survive only if they make money. The other
 - [Libraries as daytime shelter](libraries-as-daytime-shelter.md) covers libraries as one of the last free places to gather.
 - [Strangers on the same street](strangers-on-the-same-street.md) covers how few people know their neighbors.
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers finding people in places with no gathering spots.
+
+## The Selfish Giant and Abdi, who lost the place to sit:
+
+*An imagined conversation. In Oscar Wilde's tale "The Selfish Giant," children play every afternoon in a giant's lovely garden while he's away. When he returns, he builds a high wall around it and puts up a sign: TRESPASSERS WILL BE PROSECUTED. The children have nowhere to play and wander the dusty road. And in his garden, spring never returns. Snow and frost stay, and the north wind roars. Then one morning the children creep back through a hole in the wall, and spring returns with them. The giant's heart melts. He knocks down the wall with an axe and says, "It is your garden now, little children." Abdi Lindgren-Okonjo is invented. He's sixty-seven and a retired city bus mechanic. For nine years, he and five other retired men met every weekday morning on the benches in the food court of the local shopping mall, with coffee from the pretzel stand, to talk about soccer, their grandchildren and the old days. Last year, the mall's new owners removed the benches and posted a sign: "Seating for customers only, thirty-minute limit." When his daughter asks where he sees his friends now, he says, "Oh, we just walk around. It's good exercise."*
+
+**The Giant:** I came home after seven years and found children in my garden. Climbing my trees, playing on my grass. And I roared, "My own garden is my own garden!" And I built a high wall and put up a notice board. TRESPASSERS WILL BE PROSECUTED. And spring forgot my garden. Everywhere else, the blossoms came, but in my garden, only snow, and frost painting the trees silver, and the north wind roaring around the chimneys.
+
+**Abdi:** Our garden was six benches by the pretzel stand. Every morning at nine-thirty, nine years. Me, Hector, Gunnar, Ravi, Desmond and Old Tomasz. Six old men in jackets, each with a coffee. We'd argue about soccer. Hector and I would fight about Arsenal versus Barcelona till Ravi told us to shut up. Gunnar always brought his grandkid's report card to show off. When Desmond's wife died, we sat with him there every morning for a month. He didn't talk much. We didn't make him. We just sat. That was our garden.
+
+**The Giant:** And then a wall went up.
+
+**Abdi:** The mall got sold to a new company. They took out the benches over one weekend. Put in those tall tables you have to stand at, and a sign. "Seating for customers only. Thirty-minute limit. Loitering prohibited." Loitering. That's six old men with coffee. A security guard, a young kid, came over the second week and said, very polite, "Sir, you guys have been here over thirty minutes, you'll have to move along." To Old Tomasz, who's eighty-nine.
+
+**The Giant:** And what's under "we just walk around"?
+
+**Abdi:** *(rubbing his knee)* Under it is that we lost each other. We tried the public library, but you have to whisper, and Hector's deaf in one ear, he shouts. We tried McDonald's, but they put a twenty-minute limit on the dining room and the kids from the high school take all the tables at lunch. We tried the park, but it's January. Gunnar's got bad lungs. So now Hector and I walk the mall. Laps. No sitting allowed, so we walk. It's good exercise, I tell my daughter. But Ravi's knees can't do laps. Gunnar's lungs can't. Old Tomasz uses a walker. So it's just me and Hector now. Four of us gone, just because there's nowhere to sit.
+
+**The Giant:** In my garden, there was one corner where it was still winter even after the children came back. A little boy stood there crying because he was too small to climb the tree.
+
+**Abdi:** That's Old Tomasz. Eighty-nine. Lives alone. His kids are in Michigan. The benches were the only place he went. And Desmond told me in December, Tomasz hasn't left his apartment in six weeks. Doesn't answer his phone. When I finally knocked, he opened the door in his robe, and he'd lost so much weight. He said, "Abdi, I don't have anywhere to go anymore." Ninety years old, sitting in his recliner, nowhere to go.
+
+**The Giant:** What did you do?
+
+**Abdi:** I called around. A lot of calls. And I found out the Lutheran church on Fourth has a big fellowship hall that sits empty on weekday mornings. A woman named Pastor Ingrid. I asked if six old men could sit there with coffee. And she said, "Abdi, I've been praying for someone to use this room on weekdays." She gave us a key. Folding tables. A coffee maker that's older than Tomasz. No time limit. No "customers only." Pastor Ingrid drops in sometimes and sits with us and argues about Arsenal.
+
+**The Giant:** You knocked down the wall.
+
+**Abdi:** We found a new garden. And I drive Old Tomasz there myself, every morning, nine-fifteen. Help him in with his walker. And the first morning, all six of us back at a table, Tomasz sat down and put his coffee in front of him and just looked around at us. And then he started crying. Big old man tears. And Hector, who never knows when to be quiet, said, "Tomasz, you're getting your coffee salty," and everybody laughed, Tomasz too. Last month two more guys joined. Widowers from the church. There's eight of us now. We call it the Bench Club, even though there's no bench.
+
+**What was underneath:** "Oh, we just walk around, it's good exercise" sounded like a healthy retiree's cheerful routine, but under it were six old friends scattered after nine years of morning coffee, because new mall owners removed the benches and called them loiterers, and an eighty-nine-year-old man who hadn't left his apartment in six weeks because he had nowhere to go. Like the Selfish Giant's wall, a sign about seating for customers only froze a garden of friendship in winter.
+
+*Afterward:* The Selfish Giant chose a wall and a sign to keep children out of his garden, and the mall's new owners chose to remove the benches, post a thirty-minute limit and call six old men with coffee "loiterers," which cut off a ninety-year-old widower from the only place he went. Many towns have fewer and fewer free places where people can simply sit together without buying something, and older people, teenagers and unhoused people lose the most when the benches disappear. The Giant's axe and "it is your garden now," Abdi's calls, Pastor Ingrid's key to an empty fellowship hall, Tomasz's salty coffee and the Bench Club without a bench show how a community can find or make a place to sit together when someone else takes one away.
 
 ## Sources:
 
