@@ -76,4 +76,40 @@ The constable, who enforced the order by threat and force. The lawmakers, the "g
 
 If you're being told to move along and have nowhere to sleep, you can ask plainly, as Jo did: "Where can I go?" Some officers can point to shelters or outreach workers; asking calmly and directly sometimes helps. Shelters, drop-in centers, and 211 can point to beds and meals, though 211 may say there's no room; a hospital emergency room is warm and open all night, and saying plainly "I have nowhere to sleep" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket or a referral, can help. Street outreach teams and legal aid groups sometimes help people whose belongings were taken in sweeps.
 
+## Jo and Benedikta, on both sides of "you can't stay here":
+
+*An imagined conversation. In Bleak House, a police constable drags Jo, the homeless boy who sweeps a street crossing, into a shop doorway, complaining that the boy won't "move on" though he's been told to again and again. Jo cries that he's always moving on, that he's been moving on ever since he was born, and asks where he can possibly move to. The constable answers that his instructions don't go to that. His instructions are that the boy is to move on. Benedikta Osei-Fairfield is invented. She's forty-four and works as a security guard at a big downtown shopping mall, in a navy uniform with a radio on her shoulder that crackles every few minutes. Her supervisor's standing order is to ask anyone who seems homeless to leave the mall within ten minutes of being spotted.*
+
+**Jo:** The constable had his hand on my collar. He kept saying "move on, move on." And I wanted to know where. I'd been moved off the street crossing, out of the churchyard, away from the doorways. Every place I stopped, somebody said move on. Where's the place where nobody says it?
+
+**Benedikta:** I'm the one who says it. That's my job. "Sir, I'm going to have to ask you to move along." Very polite, the way they trained us. Calm voice, open hands, never touch them unless they refuse. "Sir, you can't stay here." I say it maybe fifteen times a shift. The benches by the food court fountain. The bathroom by the parking garage. The bench outside the bookstore where the heat vent blows. That's where most of them sit. The heat vent.
+
+**Jo:** And when they ask you where they should go?
+
+**Benedikta:** They do ask. Almost every time. "Where am I supposed to go?" It's twelve degrees out. And I say what you just quoted. Almost word for word. "I'm sorry, my instructions are to ask you to leave the property." My instructions. That sentence lets me not answer. It's the polite version of "that's not my problem."
+
+**Jo:** Does it feel like not your problem?
+
+**Benedikta:** *(rubbing her eyes)* It used to. First year. I'd say it and walk back to the security office and eat my sandwich. Then there was a woman in January. Older, maybe seventy, in a pink coat with a broken zipper, sitting at the bench by the heat vent with three bags. I said my line. "Ma'am, I'm going to have to ask you to move along." And she looked up at me and said, "Honey, I know. I'm just warming my hands. Five more minutes?" And her hands. They were red and cracked, the knuckles split. I gave her five minutes. Then my radio crackled. My supervisor watching on the camera. "Osei, status on the bench by Barnes?" And I had to go back and tell her.
+
+**Jo:** And she moved on.
+
+**Benedikta:** She picked up her three bags and walked out the automatic doors into the twelve degrees. I watched her through the glass, the pink coat getting smaller in the parking lot. And I went to the bathroom and sat in the stall and thought, I'm the constable. I'm the man with his hand on the boy's collar. My instructions don't go to that.
+
+**Jo:** But you could've said something else.
+
+**Benedikta:** I didn't think I could. That's the thing. If I don't move them, my supervisor writes me up. Three write-ups, I'm gone. I've got two kids and rent at fourteen-fifty. My job is the only thing between my own kids and that bench. So "my instructions" protects me. It's also a lie I tell myself, that I don't have a choice.
+
+**Jo:** What changed?
+
+**Benedikta:** The woman in the pink coat. She came back the next week. Same bench. And I didn't say my line. I sat down next to her on my break, in uniform, radio and all. And I said, "My name's Benedikta. What's yours?" She said, "Rosemary." I said, "Rosemary, I have to ask you to leave in ten minutes, and I hate it. But I'm on break for fifteen, so for ten minutes we're just two people on a bench." And I gave her my gloves, the fleece ones from my pocket. And I wrote down the address of the warming center on Seventh and the bus that goes there. Then I did something else. I went to my supervisor's office after my shift and said, "Twelve people a day sit at that heat vent. What if we put a sign by it with the warming center address and the bus number, so I'm sending them somewhere instead of nowhere?"
+
+**Jo:** Did he do it?
+
+**Benedikta:** He said no the first time. "We're not a social service." So I asked again with the mall manager there. And I said, "It's cheaper than calling police every day." That got him. There's a laminated sign by the heat vent now. Warming center address, bus number, a free meal on Tuesdays. Some of the other guards started carrying spare gloves too. I still say "move along." But now I can say where to.
+
+**What was underneath:** "Sir, I'm going to have to ask you to move along" sounded like a polite, professional request, but under it was a guard whose own rent and children depended on obeying, and under "my instructions" was a sentence that let her avoid the question every homeless person asked: where am I supposed to go? A woman in a pink coat asking for five more minutes to warm her cracked hands made the guard see she was the constable.
+
+*Afterward:* The constable in Bleak House and the supervisors and mall owners who write "move along within ten minutes" orders choose to push people with nowhere to go out into twelve-degree cold, which can lead to frostbite, pneumonia and death for someone sleeping outside. Write-up rules aimed at the guards make them choose between their own family's rent and a stranger's warmth. Benedikta sitting down on her break to learn Rosemary's name, her fleece gloves, and the laminated sign she pushed for twice show a person following an order while refusing to pretend the order answers the question "where?", and pressing the people above her until it partly does.
+
 Source: Charles Dickens, Bleak House (1853), chapter 19, Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023, with a local copy in [the source texts folder](source-texts/bleak-house.txt).

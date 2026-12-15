@@ -78,4 +78,36 @@ Fishing owners and employers whose workers die poor, leaving families with nothi
 
 If you're grieving or feeling everything more than others, and you think you're a burden to the people around you, you can say it plainly to one of them: "I feel like I'm making everyone miserable. Am I a burden?" Many people will answer the way Mr. Peggotty did. A friend, a grief group, a chatbot, or a warmline can also hear it. If feeling like a burden turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Mrs. Gummidge and Bernice, who complained about everything:
+
+*An imagined conversation. In David Copperfield, Mrs. Gummidge is a widow who lives with the kind fisherman Mr. Peggotty in his upturned-boat house on the beach at Yarmouth, because her husband, Mr. Peggotty's partner, drowned. She complains constantly. If the fire smokes, she says she feels it more than anyone. If the potatoes burn, she says everything goes contrary with her. She calls herself "a lone lorn creetur," says she feels more than other people do and shows it more, and that she goes contrary with everybody. Everyone sighs. Mr. Peggotty quietly explains to young David that she's "been thinking of the old 'un," her late husband, and he never once sends her away. Bernice Kowalczyk-Adair is invented. She's seventy-four and goes to the lunch program at a senior center three days a week. Everybody at her table knows Bernice as the complainer: the soup's too salty, the room's too cold, the bingo caller mumbles, her knees hurt.*
+
+**Mrs. Gummidge:** The fire smoked. I said I felt it more than other people. Everyone sighed at me. Dan'l never sighed, though. He'd say "There, there, Missis Gummidge," and put another log on, and pat my hand. But I'd hear the others in the next room. "Mrs. Gummidge has been at it again."
+
+**Bernice:** "The soup's too salty." That's my opening line every Tuesday. Then, "It's freezing in here, do they not pay the heating bill?" Then, "That girl calling bingo mumbles, I can't hear a word." Every lunch. I know what they call me. "Bernice is in a mood again." The ladies at my table roll their eyes. Last month one of them, Carol, moved to the window table. I heard her tell the coordinator she wanted "a more positive table."
+
+**Mrs. Gummidge:** A more positive table. That sounds like what they'd say about me, too.
+
+**Bernice:** The thing is, I know I'm doing it. I hear myself. "The soup's too salty," and I can see Carol's face tighten, and I keep going anyway. "My knee's killing me." "This weather." It's like I can't stop the words. They pour out of me like steam from a kettle.
+
+**Mrs. Gummidge:** What's under the soup? When you say it's too salty?
+
+**Bernice:** *(quiet for a long time, turning her cup)* My husband Stan made soup. Every Sunday for forty-four years. Chicken soup with dill and those wide egg noodles. Never salted it, because my blood pressure. He'd taste it and say, "Bernie, needs salt," and then not add any, because of me. Forty-four years of soup with no salt. He died two years ago this March. Every time I taste soup now, any soup, I'm tasting that it isn't his. So I say, "It's too salty." What I mean is, it's not Stan's.
+
+**Mrs. Gummidge:** Dan'l knew. He told little Davy I'd been thinking of the old 'un. That's all my complaining ever was. My husband went down with the boat and I couldn't say "I miss him" every day without the whole house tiring of it, so I said the fire was smoking.
+
+**Bernice:** And the cold? I say the room's freezing every time. It's sixty-eight in there. It's not freezing. But Stan used to put his big flannel shirt around my shoulders in the car. Every winter. He ran hot and I ran cold. Now I'm cold all the time and nobody puts a shirt on me. And the bingo girl mumbling. Stan used to repeat the numbers in my ear because my left ear's bad. "B-twelve, Bernie." Now nobody repeats them.
+
+**Mrs. Gummidge:** So every complaint is a piece of him that's missing.
+
+**Bernice:** Every single one. I didn't know it until I said it just now. I've been grieving Stan at a lunch table for two years and calling it soup.
+
+**Mrs. Gummidge:** Did anyone do what Dan'l did? Stay instead of moving to the window?
+
+**Bernice:** There's a man. Ernest. He sits two seats down. Widower, five years. Quiet guy, used to be a mail carrier. He never rolls his eyes when I complain. Last Tuesday I said, "This soup's too salty," and he said, without looking up, "Doesn't taste like your husband's, does it." And I put my spoon down. I couldn't say anything. And he said, "My Ruthie made a pot roast. Nothing in this place tastes like it. I don't complain because I'd never stop." And then he slid his chair over next to my left side. So he'd be on my good ear. And when the bingo started, he leaned over and said the numbers in my ear. "B-twelve, Bernice."
+
+**What was underneath:** "The soup's too salty" and "it's freezing in here" sounded like a cranky old woman's complaints, the kind that drive people to "a more positive table," but under them were forty-four years of unsalted Sunday soup, a flannel shirt around her shoulders and bingo numbers whispered into her good ear, all missing since her husband died. Every complaint turned out to be a piece of Stan she couldn't name out loud without tiring everyone, which is exactly what Mr. Peggotty understood about Mrs. Gummidge.
+
+*Afterward:* Grief that can't be spoken out loud every day often leaks out as complaints about smoke, salt and cold, and people who move to "a more positive table" can leave a grieving person more alone exactly when she most needs company. Senior lunch programs run by people who track attendance and cheerfulness, without making room for widows and widowers to talk about who they lost, can mistake mourning for a bad attitude. Mr. Peggotty's "There, there, Missis Gummidge" and Ernest's "Doesn't taste like your husband's, does it," followed by "B-twelve, Bernice," whispered on her good side, show what it looks like to hear the loss under the complaint and stay at the table.
+
 Source: Charles Dickens, David Copperfield (1850), chapter 3, with references to later chapters, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](source-texts/david-copperfield.txt).

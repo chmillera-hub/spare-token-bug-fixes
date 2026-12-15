@@ -54,4 +54,36 @@ If you're missing something important, a graduation, a job interview, a wedding,
 
 If you have clothes or shoes you don't need, you can give them to a closet that lets people keep what they take, so the next kid doesn't have to sprint back the boots before the bell.
 
+## The poor boy from "The Bell" and Tobiah, who both said they couldn't make it:
+
+*An imagined conversation. In Andersen's tale "The Bell," the people of a town hear a mysterious, beautiful bell ringing in the forest, and on their confirmation day a group of children set off to find it. One poor boy can't go with them, because he has to go home and return the jacket and boots he borrowed for the ceremony to the innkeeper's son. Later, alone, he goes into the forest anyway, and from the other side a king's son arrives, also alone. The two boys meet as the sun sets and stand together hand in hand in the vast church of nature and poetry, while the invisible holy bell rings over them. Tobiah Lindqvist-Okoro is invented. He's twenty-seven and drives a forklift at a lumberyard. For two years, whenever his old college friends planned trips, weddings or birthday dinners, he texted back, "Can't make it, work thing, have fun!"*
+
+**Poor boy:** The jacket wasn't mine. Neither were the boots. The innkeeper's son lent them so I'd look proper at the church. And when the other children set off for the bell, singing and laughing, I had to walk home in my stocking feet and give them back. Nobody asked why I stayed behind. I think they knew. And knowing was enough to make them not ask.
+
+**Tobiah:** "Can't make it, work thing, have fun!" That's my borrowed jacket. Three exclamation points worth of cheerful. I sent it for the Nashville bachelor party, which was eleven hundred dollars with the flight and the Airbnb split eight ways. I sent it for Kendra's birthday at the sushi place where dinner's eighty a head. I sent it for the ski weekend. Every time, "work thing." I work Monday to Friday at the lumberyard. There's no weekend work thing. There's just my checking account with two hundred and forty dollars in it the week before payday.
+
+**Poor boy:** Did they believe you?
+
+**Tobiah:** They acted like they did. That's the part that stings. Nobody ever said, "What work thing? You drive a forklift Monday to Friday." They just sent the thumbs-up and "next time!" And then the photos showed up in the group chat. All of them in cowboy hats on Broadway in Nashville. Kendra blowing out candles with sparklers in a sushi boat. I'd zoom in on the photos at night. Eight of them, then seven, then six. Each time I wasn't in it, the next invitation came a little later, a little less sure I'd say yes.
+
+**Poor boy:** Like returning the boots. Each time, one less person thinks to ask you.
+
+**Tobiah:** That's exactly what it is. Under "work thing" is, I can't afford to be your friend anymore. You all got jobs with salaries, and I got a forklift and a mom with a medical bill I'm helping pay. And if I say that, I'm the poor one in a group of eight. And then they're nice to me in that careful way. Or they offer to pay, which is worse, because then I'm the charity case at the sushi place. So I said "work thing." For two years. Until they mostly stopped asking.
+
+**Poor boy:** I went to the forest alone. After I'd returned the boots. Barefoot. Through the thorns and the deep moss. And on the other side of the forest, someone else was walking alone too. The king's son. He'd left the others because they turned back too soon.
+
+**Tobiah:** I had a king's son. Sort of. Marcus. He was in the group too, the guy with the fanciest job, a consultant. Last spring he texted me, just me, not the group. "Hey man, I hate the sushi place. I hate the trips. I'm always on my laptop at them anyway. Want to go fishing at the reservoir Saturday? I'll bring the worms, you bring sandwiches." And I just sat there looking at it. Marcus. The guy with the money. He hated the expensive stuff too. He'd been going to all of it, feeling alone in the middle of the cowboy hats.
+
+**Poor boy:** So you met in the middle of the forest.
+
+**Tobiah:** At the reservoir. Six in the morning, mist on the water. I made bologna sandwiches on white bread, like my grandpa used to. He brought cheap worms in a Styrofoam cup. We caught nothing for four hours. And somewhere in the second hour, I told him. "There's no work thing. I can't afford any of it. My mom has a medical bill." And he said, "I figured. I almost asked you a hundred times. I was scared you'd think I was looking down on you." And then he told me he's been lonely for years in that consulting job, flying to cities he never sees, eating hotel room service alone. Two lonely guys on a dock eating bologna.
+
+**Poor boy:** The bell rang over us. The holy invisible bell. That's what the story says.
+
+**Tobiah:** I didn't hear a bell. But a loon called across the water at sunrise, long and low, and we both stopped talking and listened. We go every other Saturday now. Still haven't caught a fish. Doesn't matter.
+
+**What was underneath:** "Can't make it, work thing, have fun!" sounded like an ordinary busy friend's polite regret, but under it was a man who couldn't afford eleven-hundred-dollar weekends and eighty-dollar dinners, and under that was the fear that saying so would turn him into the charity case in a group of eight. The friend with the most money turned out to be lonely in the middle of the expensive outings too, which shows that the costliest invitations can leave both the poor and the comfortable alone.
+
+*Afterward:* In "The Bell," the poor boy had to return borrowed boots while the others went singing to the forest, and in Tobiah's story, friendships organized around expensive trips and restaurants quietly sorted him out by income, until each declined invitation made the next one less likely. People set the price of belonging when they plan every gathering around eighty-dollar dinners, which can leave a person with two hundred forty dollars before payday outside the photos. Marcus's text, sent to one person instead of the group, the bologna sandwiches and worms in a Styrofoam cup and the loon calling at sunrise show two people meeting in the middle of the forest when the price of connection drops to almost nothing.
+
 Source: "The Bell," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).

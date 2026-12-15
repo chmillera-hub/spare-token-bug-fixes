@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 152: four conversations about the price of belonging, unrecognized grief, "move along" and complaints that carry a loss:
+
+- **"Can't make it, work thing" can hide a person who can't afford to keep their friends:** a forklift driver turned down eleven-hundred-dollar weekends and eighty-dollar dinners for two years, and each declined invitation made the next one arrive later and less sure, until the group mostly stopped asking.
+- **The friend with the most money can be lonely in the middle of the expensive outings too:** a consultant texted just one friend to say he hated the sushi place and the trips, and two lonely men met at a reservoir with bologna sandwiches and cheap worms, catching nothing for four hours and saying the real things.
+- **"He was just one of the regulars" can hide a friendship nobody thinks you're allowed to grieve:** a kiosk vendor who shared coffee every morning for six years with an unhoused man, who read headlines aloud in a radio announcer's voice, felt he had no right to call him a friend once he died in a parking ramp.
+- **Learning that the person who died talked about you can give you permission to mourn:** an outreach worker said the man always talked about the newspaper man with the coffee, and nine people who had loved him gathered by the parking ramp elevator to share stories over paper cups from the vendor's thermos.
+- **"My instructions are" lets the person enforcing a rule avoid the question "where am I supposed to go?":** a mall security guard who moved people away from a heat vent fifteen times a shift realized she had turned into the constable with his hand on Jo's collar when a seventy-year-old woman in a pink coat asked for five more minutes to warm her cracked hands.
+- **A person bound by an order can still sit down, learn a name and push the people above them:** the guard spent her break on the bench with the woman, gave her fleece gloves and asked twice for a sign by the heat vent with the warming center address, which now hangs there laminated.
+- **Constant complaining can be grief that has no permission to speak:** a widow who said "the soup's too salty" at every senior center lunch was tasting that it wasn't her husband's unsalted Sunday soup, and her "it's freezing" and "the bingo caller mumbles" were the missing flannel shirt and the numbers he used to repeat into her good ear.
+- **Staying at the table and naming the loss under the complaint can comfort where eye-rolling isolates:** a widower two seats down said "doesn't taste like your husband's, does it," moved to her good ear side and whispered "B-twelve, Bernice" when the bingo started.
+
 ## Run 151: four Andersen conversations about polite refusals, cheerful Christmas cards, waiting for later and hiding poverty at school:
 
 - **Two hundred polite refusals a night can make a person invisible in the warmest rooms in the city:** a woman selling roses table to table hears "no, thank you" without eye contact, standing beside fireplaces and garlic bread, inside the room with the candles yet never at the table.
