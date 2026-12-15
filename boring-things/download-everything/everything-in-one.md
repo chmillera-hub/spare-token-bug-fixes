@@ -2719,6 +2719,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [I wish there'd been a wheel](north-and-south-i-wish-thered-been-a-wheel.md): the petition Bessy Higgins's fellow workers might have carried to the mill masters in North and South, asking for the five-hundred-pound wheel that would have cleared the cotton fluff from the carding rooms that are killing her.
+- [I'll take you there for nothing](black-beauty-ill-take-you-there-for-nothing.md): a cab fare receipt for the election-day ride in Black Beauty when Jerry Barker drives a poor mother and her sick four-year-old to the hospital for free, after two party men try to take the cab from her.
+- [Which we are accustomed to call valueless](mary-barton-which-we-are-accustomed-to-call-valueless.md): a field guide to Old Alice Wilson's damp cellar in Mary Barton, the wild plants she gathers to doctor neighbors who can't pay, her broth for the sick, and Alice herself.
+- [I never drank any so good before](heidi-i-never-drank-any-so-good-before.md): Heidi's first supper with her grandfather written as a menu, course by course, from a bowl of goat's milk on his own chair to the three-legged stool he makes her afterward.
 - [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house.
 - [The lots declared](silas-marner-the-lots-declared.md): an open letter Silas Marner might have written years later to the chapel congregation that drew lots, declared him a thief, and offered him a way back only through confessing to a theft he didn't commit.
 - [No advice, no counsel, no encouragement](david-copperfield-no-advice-no-counsel-no-encouragement.md): a week's food log of ten-year-old David Copperfield, feeding himself on six or seven shillings while washing bottles in a London warehouse, with no adult help of any kind.

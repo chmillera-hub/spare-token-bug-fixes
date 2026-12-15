@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3230,
- "total_bytes": 413263082,
+ "file_count": 3234,
+ "total_bytes": 413294310,
  "files": [
   {
    "path": ".gitignore",
@@ -645,6 +645,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-i-should-wash-him.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/david-copperfield-i-should-wash-him.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/david-copperfield-no-advice-no-counsel-no-encouragement.md",
+   "title": "No advice, no counsel, no encouragement",
+   "bytes": 7617,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-no-advice-no-counsel-no-encouragement.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/david-copperfield-no-advice-no-counsel-no-encouragement.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/david-copperfield-the-kings-bench-prison.md",
@@ -1558,7 +1567,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 100846,
+   "bytes": 101972,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2053,7 +2062,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 44657,
+   "bytes": 45012,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2283,6 +2292,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-perhaps-she-has-sat-by-me.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/oliver-twist-perhaps-she-has-sat-by-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/oliver-twist-sevenpence-halfpenny-per-small-head.md",
+   "title": "Sevenpence-halfpenny per small head",
+   "bytes": 6833,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-sevenpence-halfpenny-per-small-head.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/oliver-twist-sevenpence-halfpenny-per-small-head.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md",
@@ -2580,6 +2598,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-the-gold-had-turned-into-the-child.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-the-gold-had-turned-into-the-child.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/silas-marner-the-lots-declared.md",
+   "title": "The lots declared",
+   "bytes": 8324,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-the-lots-declared.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-the-lots-declared.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/social-prescribing-and-the-people-who-connect-lonely-people.md",
@@ -3570,6 +3597,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-sixteen-shillings-a-week.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-sixteen-shillings-a-week.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-secret-garden-why-was-i-forgotten.md",
+   "title": "Why was I forgotten?",
+   "bytes": 6973,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-why-was-i-forgotten.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-why-was-i-forgotten.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-at-sea-in-a-dense-fog.md",
