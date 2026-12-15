@@ -1,6 +1,6 @@
 # Getting food fast when money runs out
 
-**Emotional energy:** Practical and steadying, concrete ways to find food quickly when the money is gone.
+**Emotional energy:** Ashamed and then fed, a caregiver hiding hunger behind a pretend cleanse while feeding others, and a coworker who knows every free meal and fast benefit in town.
 
 ## What the study found in one breath:
 
@@ -51,6 +51,50 @@ One camp says food help exists everywhere, so nobody truly goes hungry and nothi
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) gathers every step for keeping food on the table and a roof overhead, starting with requests to the people who hold the most resources.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+
+## Oliver Twist and Paulina, who said she was doing a cleanse:
+
+*An imagined conversation. In Charles Dickens's Oliver Twist (1838), nine-year-old Oliver lives in a workhouse where the boys are fed three meals of thin gruel a day, an onion twice a week and half a roll on Sundays. The boys grow so desperate with hunger that they draw lots, and Oliver loses. After supper he walks up to the master with his bowl and spoon and says, "Please, sir, I want some more." The master hits him with the ladle, and the board of gentlemen who run the workhouse are horrified and declare the boy will be hanged someday. Paulina Arceneaux-Takahashi is invented. She's twenty-nine and works as a certified nursing assistant at a nursing home. In November her paycheck was delayed eleven days because of a payroll system change, and she had eighteen dollars in her account. When a coworker noticed she hadn't eaten lunch in four days and asked, Paulina said, "Oh, I'm doing a cleanse. Just juice and water this week."*
+
+**Oliver:** The bowls never needed washing. We polished them with our spoons till they shone. And we'd sit there and look at the copper where the gruel was made, and suck our fingers, hoping some splash might have landed on them. And then I had to walk up. Everyone watching. The master in his white apron. And I said it. "Please, sir, I want some more." And the whole room went silent, and then he hit me with the ladle.
+
+**Paulina:** "Oh, I'm doing a cleanse. Just juice and water this week." I said it to Keisha, the other aide on my hall, in the break room. She'd noticed I just sat with a bottle of water at lunch, four days running. Everybody's doing a cleanse. It's a thing. Nobody asks questions about a cleanse.
+
+**Oliver:** And what was in the bottle?
+
+**Paulina:** Tap water. Refilled from the break room sink. No juice. The payroll company switched systems and my check didn't go through. Eleven days late, they said. Eighteen dollars in my account. Rent was due. I paid what I could of the rent so I wouldn't get the late fee and the letter. Then I had eighteen dollars. I spent it on gas so I could get to work. And then I had nothing. Peanut butter on crackers for three days, then just crackers, then nothing.
+
+**Oliver:** And you were caring for others.
+
+**Paulina:** That's the part. I lift people all day. Mr. Abernathy, two hundred and forty pounds, from bed to wheelchair with a gait belt. Mrs. Lindgren, who can't feed herself. I feed her lunch, spoonful by spoonful. Mashed potatoes, gravy, turkey, green beans. I hold the spoon up to her mouth and the smell hits me and my stomach makes this noise. And she says, "You hungry, honey?" And I laugh. "No, Mrs. Lindgren, I'm doing a cleanse." I'm feeding a ninety-one-year-old woman turkey with my own stomach cramping.
+
+**Oliver:** Why didn't you ask?
+
+**Paulina:** Because asking feels like walking up to the copper. Everybody watching. I'm a grown woman with a job. I'm not supposed to need food. If I say "I'm hungry," I'm saying "I'm poor," and then everybody looks at me different. The nurses, my supervisor. Like the gentlemen on the board. And I didn't know where to ask. I thought food pantries were for people without jobs. I thought you had to prove you were homeless or something. I didn't know anything.
+
+**Oliver:** Under the cleanse, then.
+
+**Paulina:** Under it is shame, and dizziness, and fear. Day five I nearly dropped Mr. Abernathy. The room tilted while I was transferring him and I had to grab the bed rail. If I'd dropped him, he could've broken his hip. I could've lost my job. So under "cleanse" is, I'm a danger to the people I take care of, because I'm too ashamed to say I'm hungry.
+
+**Oliver:** Did anyone give you more?
+
+**Paulina:** Keisha. She didn't buy the cleanse. Day five, after I grabbed the bed rail, she walked me into the supply closet and closed the door and said, "Girl, nobody cleanses with tap water. When's the last time you ate?" And I cried in the supply closet next to the adult diapers. And she said, "Okay. I've been there. Here's what we're going to do." And she knew everything. That's what I didn't expect.
+
+**Oliver:** What did she know?
+
+**Paulina:** First, she handed me her lunch. A whole container of red beans and rice. She said, "Eat it now, in here, I'll cover the hall." I ate it standing up in the supply closet with a plastic fork. Then she told me three things. One, the Sikh temple on Rosewood serves a free hot meal every day, langar, to anybody, no questions, you sit on the floor and they bring you food and nobody asks who you are. She said she went every Sunday for a year once. Two, the food pantry at Grace Church is open Thursday evenings and they don't ask for proof of anything, you just give your name. Three, she said I could apply for food stamps on my phone that night, and if I had almost no money, they had to get me benefits within seven days. Expedited, she called it.
+
+**Oliver:** In seven days.
+
+**Paulina:** She told me the catch too. She said the expedited part only works if you tell them how little you have, so write the eighteen dollars down and say the paycheck's late, and they'll probably call you for an interview, so answer unknown numbers that week. She said if they don't call, call them. I did it that night, in my car, with her on speaker helping me. The interview call was day three. The card worked on day six. And that Thursday I went to Grace Church. A man named Dennis gave me two bags of groceries and a frozen chicken and said, "See you next week." Like it was normal. Like I wasn't a criminal.
+
+**Oliver:** And the temple?
+
+**Paulina:** Sunday. Keisha went with me. We took off our shoes and covered our hair with the orange scarves they give you, and sat on the floor in a long row with maybe a hundred people. Old Punjabi grandmothers. A guy in a Home Depot apron. Two college kids. A family with a baby. Volunteers walked down the rows with buckets. Dal, rice, a vegetable curry, roti so hot it burned my fingers. They kept walking back with the buckets, and every time I said yes, they put more on my plate. Nobody hit me with a ladle. A young man with a turban, maybe sixteen, said "More?" and I started crying. Because I'd been saying no for so long. And I said, "Yes. Please. I want some more." And he gave me more.
+
+**What was underneath:** "Oh, I'm doing a cleanse, just juice and water this week" sounded like a trendy health choice that no one would question, but under it were a paycheck delayed eleven days by a payroll switch, eighteen dollars spent on gas to get to work, three days of crackers and then nothing, refilled tap water in a bottle, a stomach cramping while she spooned turkey and gravy into a ninety-one-year-old's mouth, a room that tilted while she lifted a two-hundred-and-forty-pound man, and a shame so deep that asking for food felt like walking up to the copper with the whole room watching. Like Oliver, who had to say "Please, sir, I want some more" and was struck for it, Paulina had learned that asking is dangerous, until a coworker handed her red beans and rice in a supply closet.
+
+*Afterward:* The workhouse board chose to feed children thin gruel and punish the boy who asked for more, and in Paulina's story the nursing home owners chose to switch payroll systems without making sure their aides got paid on time, leaving a woman who lifts and feeds the elderly with eighteen dollars and nothing to eat. Low-paid workers in caregiving jobs often go hungry in silence because they believe food help is only for people without jobs, and many don't know about free meals with no questions asked or that emergency food benefits must arrive within seven days. Oliver's polished bowl, tap water passed off as juice, Mrs. Lindgren asking "you hungry, honey?", a supply closet and a plastic fork, Thursday groceries handed over with "see you next week," orange scarves and a long row of people on a temple floor, and a sixteen-year-old with a bucket asking "More?" show what it means to be told yes when you finally ask.
 
 ## Sources:
 

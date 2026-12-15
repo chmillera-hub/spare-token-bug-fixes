@@ -1,6 +1,6 @@
 # Housing First keeps people housed
 
-**Emotional energy:** Hopeful and practical, the steadiness that grows from giving people a home first.
+**Emotional energy:** Weary and then home, a man told for nine years to earn a door by getting sober first, and a key held out before anything is asked.
 
 ## What the study found in one breath:
 
@@ -51,6 +51,46 @@ One extreme says housing should be earned through sobriety and good behavior fir
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers keeping people in the homes they already have.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+
+## Mr. Peggotty and Russell, who said he wasn't ready for housing:
+
+*An imagined conversation. In Charles Dickens's David Copperfield (1850), Mr. Peggotty is a big, kind fisherman who lives on the beach at Yarmouth in an old boat turned upside down and made into a cozy home, with a door and windows cut into its side. He has taken in his orphaned nephew Ham, his orphaned niece Little Emily and Mrs. Gummidge, the widow of his partner, who is always "a lone lorn creetur" and complains that everything goes contrary with her. He asks nothing of any of them before taking them in. When Emily later runs away and is lost to the family in shame, he leaves a candle burning in the boat's window every night, so she'll know she can always return. Russell Okafor-Lindquist is invented. He's forty-seven and has been homeless on and off for nine years. He drinks heavily. He's been through four shelter programs, and each one required him to be sober before he could get housing, and each time he relapsed and was put out. When a caseworker from a new program approached him under the overpass and said she had an apartment for him, Russell said, "I'm not ready for housing yet. I gotta get clean first."*
+
+**Mr. Peggotty:** I never asked Mrs. Gummidge to stop being a lone lorn creetur. Bless her, she'll never stop. She cried over the fire and said everything went contrary with her, and I'd say, "Cheer up, old Mawther," and put her tea by her. She had a place in the boat. That was the whole of it. A place. You don't earn your place in a family by stopping your sorrows. You get your place first, and then maybe the sorrows ease.
+
+**Russell:** "I'm not ready for housing yet. I gotta get clean first." I said it to the caseworker, a woman named Theresa. She stood under the overpass on Ninth Street with her clipboard, in the rain, and said, "Russell, I have an apartment for you." And I laughed and said that. Because I've heard it before. I know how it goes.
+
+**Mr. Peggotty:** How does it go?
+
+**Russell:** First program, 2016. You get a bed in a shelter if you're sober. They breathalyze you every night at the door. Ninety days sober, you get on the housing list. Day sixty-one, my brother died. I drank. They put me out. Second program, 2018, same thing, sober living. Day forty, I drank. Out. Third, 2020. Fourth, 2022. Every time, the same door. Sober first, then a home. And every time I lost it, I was back under a bridge, and every time took more out of me. So when Theresa said "apartment," I said I'm not ready. Because I figured she'd want ninety days. And I knew I'd fail. And I didn't want to fail a fifth time in front of somebody.
+
+**Mr. Peggotty:** And under "not ready"?
+
+**Russell:** Under it is, I'm forty-seven and I've been told for nine years I have to earn a door. And I keep failing to earn it. And I've started to believe it. That I'm the kind of man who doesn't get a door. Under that, I drink because it's thirty degrees under the overpass and the drinking is the only blanket I've got. You try being sober at three a.m. under a bridge in January with your feet wet and nobody on earth who'd notice if you died. The drinking keeps the dark away. So they're asking me to give up the blanket before they'll give me a roof. And I can't do it in that order.
+
+**Mr. Peggotty:** Emily left, and I put the candle in the window. Every night. Years. I never said, "You'll have to be better first." I said, "The light's there. The door's there."
+
+**Russell:** That's what Theresa said. Almost. She said, "Russell, this program is different. It's called housing first. You get the apartment first. No sobriety required. You get the keys, and then, if you want, we work on the drinking. Or not. The apartment's yours either way." I didn't believe her. I said, "What's the catch?" And she told me. She said you have to pay thirty percent of whatever income you have, so for me that's about a hundred and ten dollars from my disability. You have to follow a normal lease like anybody else, no destroying the place, no hurting neighbors. A caseworker visits once a week, you have to let her in. She said, "If you have a bad week, I won't take the key. Bad weeks are why I'm here."
+
+**Mr. Peggotty:** And you took it?
+
+**Russell:** Not that day. I couldn't. I said I'd think about it. She walked back under the overpass. Three more times, a week apart, in the rain, with the clipboard. The fourth time, she had a key. An actual key on a ring with a red tag. She held it out and said, "It's still yours." And I took it. And my hand was shaking so bad I dropped it in a puddle. She fished it out and wiped it on her coat and put it back in my hand and closed my fingers around it.
+
+**Mr. Peggotty:** And the place?
+
+**Russell:** A studio. Second floor. A bed with sheets still in the plastic. A little kitchen. A window facing the parking lot. The first night, I didn't sleep in the bed. I slept on the floor by the door, with my coat on, with my bag under my head, because that's how you sleep outside. Theresa told me later almost everybody does that the first week. On the fourth night I got in the bed. I lay there and looked at the ceiling and listened. No traffic overhead. No rain. No one kicking my feet to see if I was dead. And I cried like a little boy.
+
+**Mr. Peggotty:** And the drinking?
+
+**Russell:** I still drank, the first month. Theresa didn't take the key. She visited Thursdays, sat at my little table, asked how I was sleeping. Didn't lecture. In week six, I asked her. I said, "If I wanted to cut down, how would that go?" Because I didn't need the blanket as much. I had a real blanket. And a heater. And a door that locked. She set me up with a clinic that does medication for drinking. No ultimatums. I'm down to a couple of beers a few nights a week. Some weeks none. Eleven months in the apartment now. Longest I've had a door since 2015.
+
+**Mr. Peggotty:** Did you leave a light on for anyone?
+
+**Russell:** Funny you say that. My daughter, Shay. She's twenty-two. I hadn't seen her in six years. She didn't want to see me drunk under a bridge. Theresa helped me write her a letter. I put my address on it. My own address. Apartment 2B. I wrote, "I have a door now. It's open to you if you ever want to stop by. No pressure. The light's on." Two months later, there was a knock. Saturday. She stood in my doorway and looked around the room for a long time. At the bed with the sheets. The coffee maker. And she said, "Dad. You have a kitchen." And we sat at the table and I made her a grilled cheese, badly. She ate it anyway.
+
+**What was underneath:** "I'm not ready for housing yet, I gotta get clean first" sounded like a responsible man setting his own conditions for recovery, but under it were four programs in nine years that demanded sobriety before a door and put him out at day sixty-one, day forty and twice more, a brother's death that set off the first relapse, nights under an overpass at thirty degrees with wet feet where drinking was the only blanket, and a man who had started to believe he was the kind who doesn't get a door and refused to fail a fifth time in front of someone. Like Mr. Peggotty, who gave Mrs. Gummidge her place without asking her to stop her sorrows and kept a candle in the window for Emily, the housing first caseworker held out a key before asking anything, and the sorrows eased once he had a place.
+
+*Afterward:* Nobody in Mr. Peggotty's boat set conditions, and in Russell's story the shelter and program directors who chose for years to require sobriety before housing put a grieving man back under a bridge four times, each time he relapsed, though he had nowhere safe to get sober. Housing first programs, which give people a permanent home before asking them to be sober or in treatment, have kept most participants housed, and many people cut back on drinking once they have a door that locks. The candle in the boat's window, "cheer up, old Mawther," a caseworker walking back under the overpass four times in the rain, a key on a red tag dropped in a puddle and wiped on her coat, four nights sleeping on the floor by the door before the bed, Thursdays without lectures, a letter that said "the light's on," and a daughter saying "Dad, you have a kitchen" show what can grow when the door comes first.
 
 ## Sources:
 

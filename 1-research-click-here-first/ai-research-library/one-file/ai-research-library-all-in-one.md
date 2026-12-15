@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 176: four research-page conversations about camping tickets, food stamp hours, a pretend cleanse and a key held out first:
+
+- **"I'm fine, I just keep moving" can describe a law, not a choice:** a disabled former roofer in a city with a camping ban and forty-two shelter beds piled up six hundred forty dollars in tickets and a warrant for a missed court date, and city workers threw away his pills and his daughter's only photo.
+- **Six minutes in a courtroom with someone standing beside you can undo six months of fear:** a sandwich-line volunteer's nephew, a public defender, stood with him at a community court hearing that recalled the warrant and dismissed every ticket, and the volunteer found his daughter, who said "Daddy?" on the phone.
+- **"I don't need it, I'll figure it out" can hide a worker who lost food help because cash work leaves no proof:** a day laborer who sometimes works a hundred and forty hours a month lost his benefits over the new eighty-hour monthly rule and left a chicken on a checkout belt.
+- **A friend who splits his lunch and knows where hours get recorded can keep someone standing:** a man on the same corner shared his torta for twenty-six days and sent him to a day labor center that stamps every hour and runs night classes that count in the slow months.
+- **"I'm doing a cleanse" can hide a caregiver going hungry while she feeds others:** a nursing assistant whose paycheck was eleven days late drank tap water at lunch and nearly dropped a man she was lifting.
+- **A coworker who knows free meals and the seven-day emergency food benefit can end the hunger within a week:** she handed over her red beans and rice in a supply closet, named the temple meal and the church pantry, and helped apply for expedited benefits that arrived on day six.
+- **"I'm not ready for housing, I gotta get clean first" can be what nine years of sober-first programs teach a person to believe:** a man put out of four programs after relapses, including one after his brother died, believed he was the kind who doesn't get a door.
+- **A key held out before anything is asked can let the drinking ease once the blanket isn't needed:** a caseworker walked back under the overpass four times, he slept on the floor by the door for four nights before the bed, and later he cut down with help and his daughter visited and said "Dad, you have a kitchen."
+
 ## Run 175: four research-page conversations about a veteran who is adjusting, a nurse who hangs back, a man used to the heat and a mother whose apartments aren't a good fit:
 
 - **"I'm good, just adjusting" can hide a veteran hearing only his own breathing after eight years of never sleeping alone:** a former soldier drove around at two in the morning, sat frozen in his truck before every shift, and lost a squad brother who died alone after months of memes in a group chat where nobody said how they were.
@@ -12374,7 +12385,7 @@ Some people say families should handle caregiving entirely on their own. A fearf
 
 # Fines and cages for sleeping outside
 
-**Emotional energy:** Indignant and protective, people punished for sleeping when they have nowhere else to sleep.
+**Emotional energy:** Exhausted and hunted, then allowed to rest, a man ticketed and wanted on a warrant for sleeping outside when no beds exist, and the volunteer who lets him stop moving.
 
 ## What the reporting found in one breath:
 
@@ -12429,6 +12440,46 @@ At one end sits the view that encampments must be cleared by force with fines an
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers giving people a permanent home before requiring anything else.
 - [When rent eats the paycheck](when-rent-eats-the-paycheck.md) covers how high rents push people toward losing housing in the first place.
 
+## Little Nell and Earl, who just keeps moving:
+
+*An imagined conversation. In Charles Dickens's The Old Curiosity Shop (1841), Little Nell, about fourteen, flees London with her frail, gambling-addicted grandfather after they lose their shop and home to a moneylender. They wander the English countryside with nowhere to stay, sleeping in barns, under hedges and in the open, walking until her feet are blistered and bleeding. Wherever they stop, they're never sure whether they'll be welcome or driven off. Nell grows weaker and weaker on the road. Earl Tisdale-Mwangi is invented. He's fifty-eight, a former roofer who lost his apartment after a fall from a ladder left him unable to work. He sleeps in a tent in a small city that passed a camping ban after the 2024 Supreme Court ruling. He has three unpaid camping tickets totaling six hundred and forty dollars and a warrant for failing to appear. When a church volunteer asked if he was okay at a sandwich line, Earl said, "Oh, I'm fine. I just keep moving."*
+
+**Nell:** We walked and walked. My grandfather's hand in mine. Every evening the same fear: where will we lie down tonight? Will someone let us stay, or will they tell us to go on? Once we slept in a churchyard among the graves because no one would have us. My feet bled through my shoes. I'd tell him, "We're almost there," and I didn't know where there was.
+
+**Earl:** "I'm fine. I just keep moving." I said it at the sandwich line behind the Methodist church on a Thursday. The volunteer, a lady named Bonnie in a Christmas sweater, asked if I was okay, and I said that, and took my bologna and cheese and a banana and walked off. Because keep moving is the law now. Literally.
+
+**Nell:** What does keep moving mean for you?
+
+**Earl:** It means every night I pick a place, and every morning around five, a police cruiser rolls by with a spotlight. If they catch me, it's a ticket. Two hundred, two-forty, two hundred. Three tickets since March. "Prohibited camping." Six hundred and forty dollars. I get eight hundred and forty a month on disability, which I fought two years for, after my fall. I can't pay six-forty. I missed the court date for the second ticket because I didn't have a calendar or a phone, and they put out a warrant. So now if they stop me, they can take me to jail. For sleeping.
+
+**Nell:** We were always afraid of being sent on. You're afraid of being sent in.
+
+**Earl:** I'm afraid of both. The shelter has forty-two beds for the whole county. They're full every night by six. I've asked. I've stood in that line. And they ran me off the bridge in May, and the riverbank in July. Every time they clear a spot, they throw away whatever you can't carry. I lost my tent twice. Lost my blood pressure pills. Lost a photo of my daughter at her high school graduation, the only one I had. A city truck took it to the landfill with everything else.
+
+**Nell:** And under "I'm fine"?
+
+**Earl:** Under it, I'm so tired I could cry. My knee's shot from the fall and I walk four, five miles a day just to keep from being found. I sleep two, three hours a night because I'm listening for tires. And I'm ashamed. Twenty-six years I put roofs on people's houses. I roofed half the houses on Maple Street. And now the same city says I'm a criminal for lying down. So "I'm fine" is easier. Because if I tell somebody the truth, what are they going to do? Give me a bed? There aren't any.
+
+**Nell:** Was there anyone who let you stop?
+
+**Earl:** Bonnie, from the sandwich line. She didn't believe "I'm fine." The next Thursday, she was waiting for me. She said, "Earl, I asked around. Do you have tickets?" I said three. And a warrant. She didn't flinch. She said her nephew's a public defender, and the county started a thing this year called a community court. People with camping tickets can go in and the tickets get dismissed if they meet with a caseworker. No fines. She said she'd drive me.
+
+**Nell:** And you trusted her?
+
+**Earl:** I asked her the risk. A warrant means if I walk into a courthouse, they could hold me. She said her nephew told her the warrant could be recalled at the hearing if I showed up on my own, which is called a walk-in, and that it was rare for someone who walked in voluntarily on camping tickets to get held. But she said, "I won't tell you there's no chance. There's a small one." She said the way to protect myself was to call her nephew first, so he'd be there with me when I walked in. And he was. Mr. Kimathi. Young guy, tie too short. He stood beside me in the courtroom. The judge recalled the warrant and dismissed all three tickets in about six minutes.
+
+**Nell:** Six minutes.
+
+**Earl:** Six months of terror. Six minutes to undo it. And then the caseworker, a woman named Jolene, helped me get my disability paperwork into the housing list. She found out I qualify for a senior housing building that takes people at fifty-five if they're disabled. I'm on the list. She thinks spring. She also got me a replacement for my blood pressure pills the same day. Bonnie drives me to my appointments. And here's the thing. On the drive home from court, Bonnie asked about the photo. My daughter's graduation. I told her it went to the landfill. I didn't think about it again. Two weeks later, at the sandwich line, she handed me an envelope. She'd found my daughter. Called the high school, found the yearbook, found her on social media, wrote to her. My daughter, Kendra. She's thirty now. She sent a new copy of the photo. And a note. "Dad, I didn't know where you were. Please call me." And her phone number.
+
+**Nell:** Did you call?
+
+**Earl:** From Bonnie's phone, in her car, in the church parking lot. Kendra picked up and said "Daddy?" like she was twelve. We talked for an hour. She's driving up in January. Bonnie says when I get my apartment, she'll help me hang the photo. And I don't keep moving at night anymore. The church lets four of us sleep in the fellowship hall now, on cots. Bonnie fought her own church council for it for a month.
+
+**What was underneath:** "Oh, I'm fine, I just keep moving" sounded like a self-reliant drifter who liked the open road, but under it were a city law that made lying down a crime when the county's forty-two shelter beds filled by six, a spotlight at five every morning, six hundred and forty dollars in camping tickets against eight hundred and forty a month in disability, a warrant for a missed court date he had no way to track, a knee ruined in a fall from a roof, two or three hours of sleep listening for tires, and a daughter's graduation photo hauled to the landfill by a city truck. Like Little Nell, walking her grandfather from hedge to churchyard with bleeding feet, never sure who would let them stay, Earl had to keep moving because the law would not let him stop.
+
+*Afterward:* The moneylender Quilp chose to take Nell's home and drive her onto the road, and in Earl's story the Supreme Court justices who ruled in 2024 that cities may fine and jail people for sleeping outside even with no shelter beds, and the city council members who passed the camping ban, chose to make lying down a crime. The city workers who threw away his pills and his daughter's photo made it worse. People ticketed for sleeping outside often pile up fines they can't pay and warrants for missed court dates, which puts housing and work even further out of reach. Nell's blistered feet in a churchyard, a sandwich line volunteer who didn't believe "I'm fine," a public defender standing beside a frightened man for a six-minute hearing, a caseworker and a senior housing list, a yearbook photo found again, "Daddy?" on a phone in a church parking lot, and four cots in a fellowship hall show what can happen when someone lets a tired person stop.
+
 ## Sources:
 
 - OPB report on the 2024 Supreme Court ruling: https://opb.org/article/2024/06/28/supreme-court-grants-pass-punish-homeless
@@ -12446,7 +12497,7 @@ At one end sits the view that encampments must be cleared by force with fines an
 
 # Food stamp time limits and the adults who lose food money
 
-**Emotional energy:** Anxious and cut off, losing food money because of a countdown clock.
+**Emotional energy:** Proud and quietly hungry, a day laborer cut off from food help because cash work leaves no paper proof, and the friend who splits his lunch and shows him how to make the hours count.
 
 ## What the reporting found in one breath:
 
@@ -12494,6 +12545,46 @@ A careless view holds that food aid should have no expectations ever. At the oth
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
 - [Getting food fast when money runs out](getting-food-fast-when-money-runs-out.md) covers same-day food.
+
+## David Copperfield and Gustavo, counting hours to keep eating:
+
+*An imagined conversation. In Charles Dickens's David Copperfield (1850), ten-year-old David is sent by his cruel stepfather to work in a London warehouse, washing and labeling wine bottles for a few shillings a week. He has to feed himself. He describes carefully dividing his money, keeping a loaf and a bit of cheese on a shelf for supper, buying stale pastry at half price, sometimes going without dinner and staring into cookshop windows, and once, as a small boy, walking into a public house and ordering a glass of their very best ale, which the landlord's wife gives him kindly along with a kiss. He says no one gave him any counsel or encouragement. Gustavo Ilunga-Park is invented. He's fifty-two and has done day labor for eight years, landscaping, moving furniture, construction cleanup. His hours swing week to week, some weeks forty, some weeks ten. Under a federal law signed in 2025, adults like him without children at home get only three months of food stamps in three years unless they prove eighty hours a month of work, training or volunteering. In September he lost his benefits. When his friend at the day labor corner asked what happened, Gustavo said, "I don't need it. I'll figure it out."*
+
+**David:** I kept my bread and cheese on a particular shelf in a particular cupboard to make my supper when I returned at night. I would divide my money into little parcels on Saturday, each labeled with a day, so I'd have something every day. And some days, I'd see a pudding in a cookshop window and spend my dinner money on it, and then go hungry. I was a child. I didn't know how to make it last. Nobody taught me. I just counted, and counted wrong.
+
+**Gustavo:** "I don't need it. I'll figure it out." I said it to Héctor at the corner at six in the morning, by the hardware store where the trucks pick us up. Héctor's sixty. We've stood on that corner together for six years. He asked why I wasn't using my card at the market anymore. And I said that.
+
+**David:** What happened to the card?
+
+**Gustavo:** A letter. In August. From the state. It said I had to report eighty hours a month of work, or I'd lose my food stamps after three months. Eighty hours. I work more than eighty some months. Some months I work a hundred and sixty. But the problem is the proof. Day labor is cash. A guy pulls up in a truck, says "two guys for a fence job," you work eight hours, he pays you a hundred and twenty in cash and drives away. No pay stub. No company name sometimes. And some months, like January, there's no work. It rains, nobody's building. So January I work maybe thirty hours. August I work a hundred and forty. But the rule is every month, eighty. And then they wanted forms signed by employers. My employers are guys in trucks who don't give their last name.
+
+**David:** No one counseled you.
+
+**Gustavo:** No one. The letter was four pages. The phone number on it, I called seven times, waited on hold an hour each time, got hung up on twice. I gave up. September, the card stopped working. I was at the checkout at the Mercado with rice, beans, eggs, onions, a chicken. Forty-one dollars. "Declined." The girl at the register looked at me. A line behind me. I said "oh, sorry, wrong card," and left the groceries on the belt and walked out.
+
+**David:** And under "I'll figure it out"?
+
+**Gustavo:** Under it, I eat one meal a day now. Rice and beans, mostly, at night. I drink water from the hose at the job sites to fill my stomach. I've lost eighteen pounds since September. I carry eighty-pound bags of concrete on one meal. Last month I got dizzy on a roof. Under it, I'm ashamed. Fifty-two years old, worked since I was fourteen, and I left a chicken on a belt at the Mercado because I couldn't pay for it. And under that, I'm alone. My wife died in 2020. My kids are grown, in other cities. Nobody's home to notice I don't eat.
+
+**David:** The landlord's wife gave me the ale and a kiss. A stranger. I never forgot her.
+
+**Gustavo:** Héctor was my stranger. Not a stranger, my friend. But he didn't believe "I'll figure it out." He watched me on a moving job the next week. Saw me sit down on a box, gray in the face. And at lunch, he split his torta with me. Didn't ask. Just tore it in half and handed it over. Carnitas. And then he said, "Gustavo, the day labor center on Third Street keeps records. They write down every job you take through them, the hours, the employer. My nephew uses it for his food stamps. That's your proof."
+
+**David:** Someone who knew how to count.
+
+**Gustavo:** He knew how. I'd always avoided the center, because they pay a little less than the corner. But the center logs every hour, prints you a monthly sheet with your hours and a stamp. And the caseworker at the center, a woman named Fatima, sat with me for an hour. She told me the rule counts work, job training and volunteering together, as long as it adds up to eighty. She said, "In the slow months, the center runs an English and OSHA safety class, Tuesday and Thursday nights. Those hours count as training." And she helped me fill out the four-page form and fax it in. She told me the risk: it could take thirty days to restart, and if the state lost the fax, I'd have to send it again, so keep a copy and write down the date. She stamped my copy.
+
+**David:** And did they restart it?
+
+**Gustavo:** Twenty-six days. Héctor fed me half his lunch for twenty-six days. Every day. Never said a word about it. The day the card worked again, I went back to the Mercado. Same register girl. Rice, beans, eggs, onions, a chicken. Forty-one dollars. "Approved." She smiled at me. I don't think she remembered me. I remembered her. And I bought Héctor a torta at the truck at lunch. Carnitas. He laughed and said, "Now we're even." We're not even. He kept me standing up.
+
+**David:** And the slow months?
+
+**Gustavo:** January's coming. I signed up for the OSHA class. Tuesday and Thursday nights. Héctor's in it too. Sixty years old. He said, "If you're going to class, I'm going to class." We sit in the back. Fatima says if I finish, I can get a certificate and maybe a steady job with a contractor, on payroll, with stubs. Then I'll never have to prove anything with a fax again. And I cook the chicken on Sundays now and bring half to Héctor's apartment, because his wife has diabetes and he doesn't cook. We eat together. Sunday is our day.
+
+**What was underneath:** "I don't need it, I'll figure it out" sounded like a proud, self-sufficient worker shrugging off government help, but under it were eighty-pound bags of concrete carried on one meal a day, water from job-site hoses to fill his stomach, eighteen pounds lost, dizziness on a roof, a four-page letter and seven hours on hold, a rule requiring eighty documented hours every month from a man paid in cash by employers who didn't give their last names, groceries left on a checkout belt with "sorry, wrong card," and a widower with no one at home to notice he wasn't eating. Like young David dividing his few shillings into labeled parcels and counting wrong with no one to counsel him, Gustavo was alone with numbers that didn't fit his life, until a friend split his torta and showed him how to make the hours count.
+
+*Afterward:* David's stepfather, Mr. Murdstone, chose to send a ten-year-old to work in a warehouse and feed himself, and in Gustavo's story the members of Congress and the President who passed and signed the 2025 law chose to cut off food for adults without children at home unless they prove eighty hours a month, and the state officials chose to run a phone line that left him on hold for hours and hung up on him. Day laborers and others paid in cash often lose benefits not because they don't work, but because they can't prove it on paper, and many go hungry in silence rather than say so. David's bread and cheese on a shelf, a chicken left on a checkout belt, Héctor tearing his carnitas torta in half for twenty-six days, a day labor center that stamps every hour, Fatima's "keep a copy and write down the date," "Approved" at the same register, two men in the back row of a Tuesday night safety class and Sunday chicken split between two kitchens show how one person who knows how to count can keep another standing.
 
 ## Sources:
 
@@ -15682,7 +15773,7 @@ Some people say people outside should be left alone because they chose that life
 
 # Getting food fast when money runs out
 
-**Emotional energy:** Practical and steadying, concrete ways to find food quickly when the money is gone.
+**Emotional energy:** Ashamed and then fed, a caregiver hiding hunger behind a pretend cleanse while feeding others, and a coworker who knows every free meal and fast benefit in town.
 
 ## What the study found in one breath:
 
@@ -15733,6 +15824,50 @@ One camp says food help exists everywhere, so nobody truly goes hungry and nothi
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) gathers every step for keeping food on the table and a roof overhead, starting with requests to the people who hold the most resources.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+
+## Oliver Twist and Paulina, who said she was doing a cleanse:
+
+*An imagined conversation. In Charles Dickens's Oliver Twist (1838), nine-year-old Oliver lives in a workhouse where the boys are fed three meals of thin gruel a day, an onion twice a week and half a roll on Sundays. The boys grow so desperate with hunger that they draw lots, and Oliver loses. After supper he walks up to the master with his bowl and spoon and says, "Please, sir, I want some more." The master hits him with the ladle, and the board of gentlemen who run the workhouse are horrified and declare the boy will be hanged someday. Paulina Arceneaux-Takahashi is invented. She's twenty-nine and works as a certified nursing assistant at a nursing home. In November her paycheck was delayed eleven days because of a payroll system change, and she had eighteen dollars in her account. When a coworker noticed she hadn't eaten lunch in four days and asked, Paulina said, "Oh, I'm doing a cleanse. Just juice and water this week."*
+
+**Oliver:** The bowls never needed washing. We polished them with our spoons till they shone. And we'd sit there and look at the copper where the gruel was made, and suck our fingers, hoping some splash might have landed on them. And then I had to walk up. Everyone watching. The master in his white apron. And I said it. "Please, sir, I want some more." And the whole room went silent, and then he hit me with the ladle.
+
+**Paulina:** "Oh, I'm doing a cleanse. Just juice and water this week." I said it to Keisha, the other aide on my hall, in the break room. She'd noticed I just sat with a bottle of water at lunch, four days running. Everybody's doing a cleanse. It's a thing. Nobody asks questions about a cleanse.
+
+**Oliver:** And what was in the bottle?
+
+**Paulina:** Tap water. Refilled from the break room sink. No juice. The payroll company switched systems and my check didn't go through. Eleven days late, they said. Eighteen dollars in my account. Rent was due. I paid what I could of the rent so I wouldn't get the late fee and the letter. Then I had eighteen dollars. I spent it on gas so I could get to work. And then I had nothing. Peanut butter on crackers for three days, then just crackers, then nothing.
+
+**Oliver:** And you were caring for others.
+
+**Paulina:** That's the part. I lift people all day. Mr. Abernathy, two hundred and forty pounds, from bed to wheelchair with a gait belt. Mrs. Lindgren, who can't feed herself. I feed her lunch, spoonful by spoonful. Mashed potatoes, gravy, turkey, green beans. I hold the spoon up to her mouth and the smell hits me and my stomach makes this noise. And she says, "You hungry, honey?" And I laugh. "No, Mrs. Lindgren, I'm doing a cleanse." I'm feeding a ninety-one-year-old woman turkey with my own stomach cramping.
+
+**Oliver:** Why didn't you ask?
+
+**Paulina:** Because asking feels like walking up to the copper. Everybody watching. I'm a grown woman with a job. I'm not supposed to need food. If I say "I'm hungry," I'm saying "I'm poor," and then everybody looks at me different. The nurses, my supervisor. Like the gentlemen on the board. And I didn't know where to ask. I thought food pantries were for people without jobs. I thought you had to prove you were homeless or something. I didn't know anything.
+
+**Oliver:** Under the cleanse, then.
+
+**Paulina:** Under it is shame, and dizziness, and fear. Day five I nearly dropped Mr. Abernathy. The room tilted while I was transferring him and I had to grab the bed rail. If I'd dropped him, he could've broken his hip. I could've lost my job. So under "cleanse" is, I'm a danger to the people I take care of, because I'm too ashamed to say I'm hungry.
+
+**Oliver:** Did anyone give you more?
+
+**Paulina:** Keisha. She didn't buy the cleanse. Day five, after I grabbed the bed rail, she walked me into the supply closet and closed the door and said, "Girl, nobody cleanses with tap water. When's the last time you ate?" And I cried in the supply closet next to the adult diapers. And she said, "Okay. I've been there. Here's what we're going to do." And she knew everything. That's what I didn't expect.
+
+**Oliver:** What did she know?
+
+**Paulina:** First, she handed me her lunch. A whole container of red beans and rice. She said, "Eat it now, in here, I'll cover the hall." I ate it standing up in the supply closet with a plastic fork. Then she told me three things. One, the Sikh temple on Rosewood serves a free hot meal every day, langar, to anybody, no questions, you sit on the floor and they bring you food and nobody asks who you are. She said she went every Sunday for a year once. Two, the food pantry at Grace Church is open Thursday evenings and they don't ask for proof of anything, you just give your name. Three, she said I could apply for food stamps on my phone that night, and if I had almost no money, they had to get me benefits within seven days. Expedited, she called it.
+
+**Oliver:** In seven days.
+
+**Paulina:** She told me the catch too. She said the expedited part only works if you tell them how little you have, so write the eighteen dollars down and say the paycheck's late, and they'll probably call you for an interview, so answer unknown numbers that week. She said if they don't call, call them. I did it that night, in my car, with her on speaker helping me. The interview call was day three. The card worked on day six. And that Thursday I went to Grace Church. A man named Dennis gave me two bags of groceries and a frozen chicken and said, "See you next week." Like it was normal. Like I wasn't a criminal.
+
+**Oliver:** And the temple?
+
+**Paulina:** Sunday. Keisha went with me. We took off our shoes and covered our hair with the orange scarves they give you, and sat on the floor in a long row with maybe a hundred people. Old Punjabi grandmothers. A guy in a Home Depot apron. Two college kids. A family with a baby. Volunteers walked down the rows with buckets. Dal, rice, a vegetable curry, roti so hot it burned my fingers. They kept walking back with the buckets, and every time I said yes, they put more on my plate. Nobody hit me with a ladle. A young man with a turban, maybe sixteen, said "More?" and I started crying. Because I'd been saying no for so long. And I said, "Yes. Please. I want some more." And he gave me more.
+
+**What was underneath:** "Oh, I'm doing a cleanse, just juice and water this week" sounded like a trendy health choice that no one would question, but under it were a paycheck delayed eleven days by a payroll switch, eighteen dollars spent on gas to get to work, three days of crackers and then nothing, refilled tap water in a bottle, a stomach cramping while she spooned turkey and gravy into a ninety-one-year-old's mouth, a room that tilted while she lifted a two-hundred-and-forty-pound man, and a shame so deep that asking for food felt like walking up to the copper with the whole room watching. Like Oliver, who had to say "Please, sir, I want some more" and was struck for it, Paulina had learned that asking is dangerous, until a coworker handed her red beans and rice in a supply closet.
+
+*Afterward:* The workhouse board chose to feed children thin gruel and punish the boy who asked for more, and in Paulina's story the nursing home owners chose to switch payroll systems without making sure their aides got paid on time, leaving a woman who lifts and feeds the elderly with eighteen dollars and nothing to eat. Low-paid workers in caregiving jobs often go hungry in silence because they believe food help is only for people without jobs, and many don't know about free meals with no questions asked or that emergency food benefits must arrive within seven days. Oliver's polished bowl, tap water passed off as juice, Mrs. Lindgren asking "you hungry, honey?", a supply closet and a plastic fork, Thursday groceries handed over with "see you next week," orange scarves and a long row of people on a temple floor, and a sixteen-year-old with a bucket asking "More?" show what it means to be told yes when you finally ask.
 
 ## Sources:
 
@@ -19058,7 +19193,7 @@ Source: a conversation between the author of this repository and Claude on 14 De
 
 # Housing First keeps people housed
 
-**Emotional energy:** Hopeful and practical, the steadiness that grows from giving people a home first.
+**Emotional energy:** Weary and then home, a man told for nine years to earn a door by getting sober first, and a key held out before anything is asked.
 
 ## What the study found in one breath:
 
@@ -19109,6 +19244,46 @@ One extreme says housing should be earned through sobriety and good behavior fir
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers keeping people in the homes they already have.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+
+## Mr. Peggotty and Russell, who said he wasn't ready for housing:
+
+*An imagined conversation. In Charles Dickens's David Copperfield (1850), Mr. Peggotty is a big, kind fisherman who lives on the beach at Yarmouth in an old boat turned upside down and made into a cozy home, with a door and windows cut into its side. He has taken in his orphaned nephew Ham, his orphaned niece Little Emily and Mrs. Gummidge, the widow of his partner, who is always "a lone lorn creetur" and complains that everything goes contrary with her. He asks nothing of any of them before taking them in. When Emily later runs away and is lost to the family in shame, he leaves a candle burning in the boat's window every night, so she'll know she can always return. Russell Okafor-Lindquist is invented. He's forty-seven and has been homeless on and off for nine years. He drinks heavily. He's been through four shelter programs, and each one required him to be sober before he could get housing, and each time he relapsed and was put out. When a caseworker from a new program approached him under the overpass and said she had an apartment for him, Russell said, "I'm not ready for housing yet. I gotta get clean first."*
+
+**Mr. Peggotty:** I never asked Mrs. Gummidge to stop being a lone lorn creetur. Bless her, she'll never stop. She cried over the fire and said everything went contrary with her, and I'd say, "Cheer up, old Mawther," and put her tea by her. She had a place in the boat. That was the whole of it. A place. You don't earn your place in a family by stopping your sorrows. You get your place first, and then maybe the sorrows ease.
+
+**Russell:** "I'm not ready for housing yet. I gotta get clean first." I said it to the caseworker, a woman named Theresa. She stood under the overpass on Ninth Street with her clipboard, in the rain, and said, "Russell, I have an apartment for you." And I laughed and said that. Because I've heard it before. I know how it goes.
+
+**Mr. Peggotty:** How does it go?
+
+**Russell:** First program, 2016. You get a bed in a shelter if you're sober. They breathalyze you every night at the door. Ninety days sober, you get on the housing list. Day sixty-one, my brother died. I drank. They put me out. Second program, 2018, same thing, sober living. Day forty, I drank. Out. Third, 2020. Fourth, 2022. Every time, the same door. Sober first, then a home. And every time I lost it, I was back under a bridge, and every time took more out of me. So when Theresa said "apartment," I said I'm not ready. Because I figured she'd want ninety days. And I knew I'd fail. And I didn't want to fail a fifth time in front of somebody.
+
+**Mr. Peggotty:** And under "not ready"?
+
+**Russell:** Under it is, I'm forty-seven and I've been told for nine years I have to earn a door. And I keep failing to earn it. And I've started to believe it. That I'm the kind of man who doesn't get a door. Under that, I drink because it's thirty degrees under the overpass and the drinking is the only blanket I've got. You try being sober at three a.m. under a bridge in January with your feet wet and nobody on earth who'd notice if you died. The drinking keeps the dark away. So they're asking me to give up the blanket before they'll give me a roof. And I can't do it in that order.
+
+**Mr. Peggotty:** Emily left, and I put the candle in the window. Every night. Years. I never said, "You'll have to be better first." I said, "The light's there. The door's there."
+
+**Russell:** That's what Theresa said. Almost. She said, "Russell, this program is different. It's called housing first. You get the apartment first. No sobriety required. You get the keys, and then, if you want, we work on the drinking. Or not. The apartment's yours either way." I didn't believe her. I said, "What's the catch?" And she told me. She said you have to pay thirty percent of whatever income you have, so for me that's about a hundred and ten dollars from my disability. You have to follow a normal lease like anybody else, no destroying the place, no hurting neighbors. A caseworker visits once a week, you have to let her in. She said, "If you have a bad week, I won't take the key. Bad weeks are why I'm here."
+
+**Mr. Peggotty:** And you took it?
+
+**Russell:** Not that day. I couldn't. I said I'd think about it. She walked back under the overpass. Three more times, a week apart, in the rain, with the clipboard. The fourth time, she had a key. An actual key on a ring with a red tag. She held it out and said, "It's still yours." And I took it. And my hand was shaking so bad I dropped it in a puddle. She fished it out and wiped it on her coat and put it back in my hand and closed my fingers around it.
+
+**Mr. Peggotty:** And the place?
+
+**Russell:** A studio. Second floor. A bed with sheets still in the plastic. A little kitchen. A window facing the parking lot. The first night, I didn't sleep in the bed. I slept on the floor by the door, with my coat on, with my bag under my head, because that's how you sleep outside. Theresa told me later almost everybody does that the first week. On the fourth night I got in the bed. I lay there and looked at the ceiling and listened. No traffic overhead. No rain. No one kicking my feet to see if I was dead. And I cried like a little boy.
+
+**Mr. Peggotty:** And the drinking?
+
+**Russell:** I still drank, the first month. Theresa didn't take the key. She visited Thursdays, sat at my little table, asked how I was sleeping. Didn't lecture. In week six, I asked her. I said, "If I wanted to cut down, how would that go?" Because I didn't need the blanket as much. I had a real blanket. And a heater. And a door that locked. She set me up with a clinic that does medication for drinking. No ultimatums. I'm down to a couple of beers a few nights a week. Some weeks none. Eleven months in the apartment now. Longest I've had a door since 2015.
+
+**Mr. Peggotty:** Did you leave a light on for anyone?
+
+**Russell:** Funny you say that. My daughter, Shay. She's twenty-two. I hadn't seen her in six years. She didn't want to see me drunk under a bridge. Theresa helped me write her a letter. I put my address on it. My own address. Apartment 2B. I wrote, "I have a door now. It's open to you if you ever want to stop by. No pressure. The light's on." Two months later, there was a knock. Saturday. She stood in my doorway and looked around the room for a long time. At the bed with the sheets. The coffee maker. And she said, "Dad. You have a kitchen." And we sat at the table and I made her a grilled cheese, badly. She ate it anyway.
+
+**What was underneath:** "I'm not ready for housing yet, I gotta get clean first" sounded like a responsible man setting his own conditions for recovery, but under it were four programs in nine years that demanded sobriety before a door and put him out at day sixty-one, day forty and twice more, a brother's death that set off the first relapse, nights under an overpass at thirty degrees with wet feet where drinking was the only blanket, and a man who had started to believe he was the kind who doesn't get a door and refused to fail a fifth time in front of someone. Like Mr. Peggotty, who gave Mrs. Gummidge her place without asking her to stop her sorrows and kept a candle in the window for Emily, the housing first caseworker held out a key before asking anything, and the sorrows eased once he had a place.
+
+*Afterward:* Nobody in Mr. Peggotty's boat set conditions, and in Russell's story the shelter and program directors who chose for years to require sobriety before housing put a grieving man back under a bridge four times, each time he relapsed, though he had nowhere safe to get sober. Housing first programs, which give people a permanent home before asking them to be sober or in treatment, have kept most participants housed, and many people cut back on drinking once they have a door that locks. The candle in the boat's window, "cheer up, old Mawther," a caseworker walking back under the overpass four times in the rain, a key on a red tag dropped in a puddle and wiped on her coat, four nights sleeping on the floor by the door before the bed, Thursdays without lectures, a letter that said "the light's on," and a daughter saying "Dad, you have a kitchen" show what can grow when the door comes first.
 
 ## Sources:
 

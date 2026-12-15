@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419971410,
+ "total_bytes": 420041240,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 98317,
+   "bytes": 100700,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1090,7 +1090,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
    "title": "Fines and cages for sleeping outside",
-   "bytes": 10140,
+   "bytes": 17978,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
@@ -1099,7 +1099,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
    "title": "Food stamp time limits and the adults who lose food money",
-   "bytes": 8399,
+   "bytes": 16822,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
@@ -1405,7 +1405,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
    "title": "Getting food fast when money runs out",
-   "bytes": 9290,
+   "bytes": 17413,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
@@ -1684,7 +1684,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/housing-first-keeps-people-housed.md",
    "title": "Housing First keeps people housed",
-   "bytes": 8260,
+   "bytes": 16605,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/housing-first-keeps-people-housed.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 89448,
+   "bytes": 90102,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4856924,
+   "bytes": 4890988,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

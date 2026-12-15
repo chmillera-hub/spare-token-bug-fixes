@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 176: four research-page conversations about camping tickets, food stamp hours, a pretend cleanse and a key held out first:
+
+- **"I'm fine, I just keep moving" can describe a law, not a choice:** a disabled former roofer in a city with a camping ban and forty-two shelter beds piled up six hundred forty dollars in tickets and a warrant for a missed court date, and city workers threw away his pills and his daughter's only photo.
+- **Six minutes in a courtroom with someone standing beside you can undo six months of fear:** a sandwich-line volunteer's nephew, a public defender, stood with him at a community court hearing that recalled the warrant and dismissed every ticket, and the volunteer found his daughter, who said "Daddy?" on the phone.
+- **"I don't need it, I'll figure it out" can hide a worker who lost food help because cash work leaves no proof:** a day laborer who sometimes works a hundred and forty hours a month lost his benefits over the new eighty-hour monthly rule and left a chicken on a checkout belt.
+- **A friend who splits his lunch and knows where hours get recorded can keep someone standing:** a man on the same corner shared his torta for twenty-six days and sent him to a day labor center that stamps every hour and runs night classes that count in the slow months.
+- **"I'm doing a cleanse" can hide a caregiver going hungry while she feeds others:** a nursing assistant whose paycheck was eleven days late drank tap water at lunch and nearly dropped a man she was lifting.
+- **A coworker who knows free meals and the seven-day emergency food benefit can end the hunger within a week:** she handed over her red beans and rice in a supply closet, named the temple meal and the church pantry, and helped apply for expedited benefits that arrived on day six.
+- **"I'm not ready for housing, I gotta get clean first" can be what nine years of sober-first programs teach a person to believe:** a man put out of four programs after relapses, including one after his brother died, believed he was the kind who doesn't get a door.
+- **A key held out before anything is asked can let the drinking ease once the blanket isn't needed:** a caseworker walked back under the overpass four times, he slept on the floor by the door for four nights before the bed, and later he cut down with help and his daughter visited and said "Dad, you have a kitchen."
+
 ## Run 175: four research-page conversations about a veteran who is adjusting, a nurse who hangs back, a man used to the heat and a mother whose apartments aren't a good fit:
 
 - **"I'm good, just adjusting" can hide a veteran hearing only his own breathing after eight years of never sleeping alone:** a former soldier drove around at two in the morning, sat frozen in his truck before every shift, and lost a squad brother who died alone after months of memes in a group chat where nobody said how they were.

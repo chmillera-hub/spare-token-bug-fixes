@@ -1,6 +1,6 @@
 # Fines and cages for sleeping outside
 
-**Emotional energy:** Indignant and protective, people punished for sleeping when they have nowhere else to sleep.
+**Emotional energy:** Exhausted and hunted, then allowed to rest, a man ticketed and wanted on a warrant for sleeping outside when no beds exist, and the volunteer who lets him stop moving.
 
 ## What the reporting found in one breath:
 
@@ -54,6 +54,46 @@ At one end sits the view that encampments must be cleared by force with fines an
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) maps out where to ask for food and shelter, from food stamps to emergency rooms, while keeping everyone safe from harm.
 - [Housing First keeps people housed](housing-first-keeps-people-housed.md) covers giving people a permanent home before requiring anything else.
 - [When rent eats the paycheck](when-rent-eats-the-paycheck.md) covers how high rents push people toward losing housing in the first place.
+
+## Little Nell and Earl, who just keeps moving:
+
+*An imagined conversation. In Charles Dickens's The Old Curiosity Shop (1841), Little Nell, about fourteen, flees London with her frail, gambling-addicted grandfather after they lose their shop and home to a moneylender. They wander the English countryside with nowhere to stay, sleeping in barns, under hedges and in the open, walking until her feet are blistered and bleeding. Wherever they stop, they're never sure whether they'll be welcome or driven off. Nell grows weaker and weaker on the road. Earl Tisdale-Mwangi is invented. He's fifty-eight, a former roofer who lost his apartment after a fall from a ladder left him unable to work. He sleeps in a tent in a small city that passed a camping ban after the 2024 Supreme Court ruling. He has three unpaid camping tickets totaling six hundred and forty dollars and a warrant for failing to appear. When a church volunteer asked if he was okay at a sandwich line, Earl said, "Oh, I'm fine. I just keep moving."*
+
+**Nell:** We walked and walked. My grandfather's hand in mine. Every evening the same fear: where will we lie down tonight? Will someone let us stay, or will they tell us to go on? Once we slept in a churchyard among the graves because no one would have us. My feet bled through my shoes. I'd tell him, "We're almost there," and I didn't know where there was.
+
+**Earl:** "I'm fine. I just keep moving." I said it at the sandwich line behind the Methodist church on a Thursday. The volunteer, a lady named Bonnie in a Christmas sweater, asked if I was okay, and I said that, and took my bologna and cheese and a banana and walked off. Because keep moving is the law now. Literally.
+
+**Nell:** What does keep moving mean for you?
+
+**Earl:** It means every night I pick a place, and every morning around five, a police cruiser rolls by with a spotlight. If they catch me, it's a ticket. Two hundred, two-forty, two hundred. Three tickets since March. "Prohibited camping." Six hundred and forty dollars. I get eight hundred and forty a month on disability, which I fought two years for, after my fall. I can't pay six-forty. I missed the court date for the second ticket because I didn't have a calendar or a phone, and they put out a warrant. So now if they stop me, they can take me to jail. For sleeping.
+
+**Nell:** We were always afraid of being sent on. You're afraid of being sent in.
+
+**Earl:** I'm afraid of both. The shelter has forty-two beds for the whole county. They're full every night by six. I've asked. I've stood in that line. And they ran me off the bridge in May, and the riverbank in July. Every time they clear a spot, they throw away whatever you can't carry. I lost my tent twice. Lost my blood pressure pills. Lost a photo of my daughter at her high school graduation, the only one I had. A city truck took it to the landfill with everything else.
+
+**Nell:** And under "I'm fine"?
+
+**Earl:** Under it, I'm so tired I could cry. My knee's shot from the fall and I walk four, five miles a day just to keep from being found. I sleep two, three hours a night because I'm listening for tires. And I'm ashamed. Twenty-six years I put roofs on people's houses. I roofed half the houses on Maple Street. And now the same city says I'm a criminal for lying down. So "I'm fine" is easier. Because if I tell somebody the truth, what are they going to do? Give me a bed? There aren't any.
+
+**Nell:** Was there anyone who let you stop?
+
+**Earl:** Bonnie, from the sandwich line. She didn't believe "I'm fine." The next Thursday, she was waiting for me. She said, "Earl, I asked around. Do you have tickets?" I said three. And a warrant. She didn't flinch. She said her nephew's a public defender, and the county started a thing this year called a community court. People with camping tickets can go in and the tickets get dismissed if they meet with a caseworker. No fines. She said she'd drive me.
+
+**Nell:** And you trusted her?
+
+**Earl:** I asked her the risk. A warrant means if I walk into a courthouse, they could hold me. She said her nephew told her the warrant could be recalled at the hearing if I showed up on my own, which is called a walk-in, and that it was rare for someone who walked in voluntarily on camping tickets to get held. But she said, "I won't tell you there's no chance. There's a small one." She said the way to protect myself was to call her nephew first, so he'd be there with me when I walked in. And he was. Mr. Kimathi. Young guy, tie too short. He stood beside me in the courtroom. The judge recalled the warrant and dismissed all three tickets in about six minutes.
+
+**Nell:** Six minutes.
+
+**Earl:** Six months of terror. Six minutes to undo it. And then the caseworker, a woman named Jolene, helped me get my disability paperwork into the housing list. She found out I qualify for a senior housing building that takes people at fifty-five if they're disabled. I'm on the list. She thinks spring. She also got me a replacement for my blood pressure pills the same day. Bonnie drives me to my appointments. And here's the thing. On the drive home from court, Bonnie asked about the photo. My daughter's graduation. I told her it went to the landfill. I didn't think about it again. Two weeks later, at the sandwich line, she handed me an envelope. She'd found my daughter. Called the high school, found the yearbook, found her on social media, wrote to her. My daughter, Kendra. She's thirty now. She sent a new copy of the photo. And a note. "Dad, I didn't know where you were. Please call me." And her phone number.
+
+**Nell:** Did you call?
+
+**Earl:** From Bonnie's phone, in her car, in the church parking lot. Kendra picked up and said "Daddy?" like she was twelve. We talked for an hour. She's driving up in January. Bonnie says when I get my apartment, she'll help me hang the photo. And I don't keep moving at night anymore. The church lets four of us sleep in the fellowship hall now, on cots. Bonnie fought her own church council for it for a month.
+
+**What was underneath:** "Oh, I'm fine, I just keep moving" sounded like a self-reliant drifter who liked the open road, but under it were a city law that made lying down a crime when the county's forty-two shelter beds filled by six, a spotlight at five every morning, six hundred and forty dollars in camping tickets against eight hundred and forty a month in disability, a warrant for a missed court date he had no way to track, a knee ruined in a fall from a roof, two or three hours of sleep listening for tires, and a daughter's graduation photo hauled to the landfill by a city truck. Like Little Nell, walking her grandfather from hedge to churchyard with bleeding feet, never sure who would let them stay, Earl had to keep moving because the law would not let him stop.
+
+*Afterward:* The moneylender Quilp chose to take Nell's home and drive her onto the road, and in Earl's story the Supreme Court justices who ruled in 2024 that cities may fine and jail people for sleeping outside even with no shelter beds, and the city council members who passed the camping ban, chose to make lying down a crime. The city workers who threw away his pills and his daughter's photo made it worse. People ticketed for sleeping outside often pile up fines they can't pay and warrants for missed court dates, which puts housing and work even further out of reach. Nell's blistered feet in a churchyard, a sandwich line volunteer who didn't believe "I'm fine," a public defender standing beside a frightened man for a six-minute hearing, a caseworker and a senior housing list, a yearbook photo found again, "Daddy?" on a phone in a church parking lot, and four cots in a fellowship hall show what can happen when someone lets a tired person stop.
 
 ## Sources:
 
