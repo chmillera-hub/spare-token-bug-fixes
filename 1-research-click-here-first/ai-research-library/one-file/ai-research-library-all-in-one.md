@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 181: four conversations about a bathroom code, a payday loan, a trash bag and a church report:
+
+- **"I'm fine, I just hold it" can hide a sick woman who has stopped eating and going out because there is nowhere to use a bathroom:** a former bank teller with Crohn's disease was turned away with "customers only" and "your kind," didn't make it once on a sidewalk while a stranger filmed, and lost thirty pounds avoiding food.
+- **A code written on a napkin with "you don't have to ask" can restore dignity faster than any rule:** an outreach worker named the staffed all-night restroom and a medical access card with its limits, and a bakery owner gave her the bathroom code with no purchase needed and a croissant each morning.
+- **"It's just a little loan, just till payday" can hide nine rollovers and more in fees than was ever borrowed:** a home care aide who needed four hundred dollars by Friday to fix the car she drives to her clients paid seven hundred twenty dollars in fees and still owed the four hundred.
+- **Someone who knows about credit union alternatives can end a payday trap in one visit:** her ninety-year-old client, widow of a credit union manager, sent her to get a small loan at a capped rate paid over six months, and her sister called fixing the car to deliver insulin the most responsible thing she'd heard.
+- **"I don't care where I go" can be how a child protects himself after six moves with a black trash bag:** a fourteen-year-old in a group home lay awake wishing for a room with a door and someone who knew he hated onions while telling his caseworker he didn't care.
+- **Naming the fear and giving a bag of one's own can let a child risk hoping again:** his caseworker said "you care, you're scared, those are different," handed him a duffel bag, prepared the new family for the six moves, and they told him "we're not looking for an easy kid, we're looking for our kid."
+- **"We have a process for that" can be how a generous person says no to the need right in front of her:** a missions chair proud of forty-one thousand dollars a year for a faraway orphanage had let a local benevolence fund sit unused behind a confusing form.
+- **A child who says "since she's here" can move a committee to act that afternoon:** her eleven-year-old granddaughter walked into the meeting and described a classmate doing homework on a motel bathroom floor, the committee voted that day to pay for an apartment and changed the process to decide within a week.
+
 ## Run 180: four Oliver Twist and Persuasion conversations about a sermon before supper, a young man who aged out, a friend in a wheelchair and a love kept silent:
 
 - **"It's fine, it's their place" can hide hungry people afraid to object to a sermon before food:** a former trucker with a hurt back sat through forty minutes on sin and choices with the dining hall chained shut behind him, and saw a man threatened with losing his meal for leaving to use the bathroom.
@@ -28383,7 +28394,7 @@ Some people say gathering places will survive only if they make money. The other
 
 # Nowhere to use the bathroom
 
-**Emotional energy:** Undignified and urgent, the basic need for a bathroom denied to people outside.
+**Emotional energy:** Undignified and urgent and then respected, a sick woman outdoors who stops eating and hides from the world for lack of a bathroom, and a bakery owner who writes the code on a napkin.
 
 ## What the research found in one breath:
 
@@ -28431,6 +28442,46 @@ One camp says restrooms should be locked to prevent misuse. The other extreme ig
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) collects every step for food and shelter, from the government office first to the emergency room last.
 - [Libraries as daytime shelter](libraries-as-daytime-shelter.md) covers libraries as one of the last open public spaces.
 - [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) covers how basic needs get punished.
+
+## Eliza Doolittle and Nadia, who says she'll just hold it:
+
+*An imagined conversation. In George Bernard Shaw's play Pygmalion (1913), Eliza Doolittle is a poor young flower girl selling violets under the portico of St. Paul's Church in Covent Garden on a rainy night. When a gentleman starts writing down everything she says, she panics, thinking he's a police informer, and cries over and over that she's a good girl, she is, she's done nothing wrong, she has a right to be there. Being poor and outdoors in London means being suspected all the time, of everything, and having to defend her right simply to stand in a public place. Nadia Petrov-Okeke is invented. She's forty-eight, a former bank teller who lost her apartment last year. She has Crohn's disease, which sometimes means she has minutes to find a bathroom. She lives in a tent near downtown. Most businesses have "restrooms for customers only" signs, and the two public restrooms in the area are often locked. When an outreach worker asked how she manages, Nadia said, "Oh, I'm fine. I just hold it."*
+
+**Eliza:** I'm a good girl, I am! That's what I kept shouting. I hadn't done anything. I was just standing under the church roof out of the rain with my basket. But a poor girl outdoors, everybody thinks you're up to something. A thief, or worse. You have to keep saying you're good. You have to defend your right just to stand where you're standing.
+
+**Nadia:** "Oh, I'm fine. I just hold it." I said it to Jamal, the outreach worker, by the river. He asked how I manage the bathroom situation with my Crohn's. I'd told him about the Crohn's because he asked about medications. And I said that. And looked at the water.
+
+**Eliza:** And can you hold it?
+
+**Nadia:** That's the thing about Crohn's. Sometimes you can't. Sometimes you have three minutes. Your body decides, not you. When I had my apartment, I managed. Medication, a bathroom ten steps away. Then I lost the apartment, and I lost my insurance, and the medication got spotty. And downtown, a bathroom is the rarest thing to find. There's two public restrooms within a mile. One's locked half the time, broken. The other's in a park that closes at dusk.
+
+**Eliza:** And the shops?
+
+**Nadia:** "Restrooms for customers only." Every coffee shop, every fast-food place. Some have codes printed on receipts. Some keep the key behind the counter and you have to ask. And when you ask, they look at you. My clothes. My bag. And they say "customers only," even when I hold up a dollar to buy something. One manager at a sandwich place told me, "We don't let your kind use it." My kind. I was a bank teller for fourteen years. I used to help people open savings accounts.
+
+**Eliza:** I'm a good girl, I am.
+
+**Nadia:** That's exactly what I'm always saying, inside. I'm a good person, I'm clean, I'm just sick. And once, in August, I didn't make it. I had three minutes, and I ran to the coffee shop on Fifth, and the barista said customers only, and I said, "Please, I have a medical condition, please," and she said no, and I ran out the door and I didn't make it. On the sidewalk. In front of people. A man filmed it on his phone. I don't know if it's online. I sat behind a dumpster for two hours afterward and couldn't stop shaking.
+
+**Eliza:** And under "I just hold it"?
+
+**Nadia:** Under it is, I've stopped eating. Most days. Because if I don't eat, there's less risk. I eat a few crackers at night when I'm near my tent. I've lost thirty pounds since spring. Under it is, I'm so ashamed of August that I don't go downtown in the daytime anymore. I don't go to the library, I don't go to the food pantry, because they're both far from a bathroom I can count on. I'm hungry and alone because I'm scared of my own body in public.
+
+**Eliza:** Did anyone let you in?
+
+**Nadia:** Two people. First, Jamal. When I said "I just hold it," he didn't buy it. He said, "Nadia, with Crohn's? Nobody can just hold it." And I told him about August. He didn't flinch. He said he'd heard worse that week. And he said, "Okay. Here's what I know." He said the city opened a staffed public restroom in October, by the transit center. Open twenty-four hours. An attendant there all the time. Free, no purchase, nobody asks why. He said it's clean because somebody's always there. And he got me a medical card from his program, a little card that says I have a condition that requires urgent bathroom access, and he said some states have a law that stores have to let people with that kind of card use employee bathrooms. Ours does. He told me the risk: not every worker knows about the law, and some still say no, and I'd have to show it and stand there. He said, "If they say no, write down the store and the time and tell me. That's my job."
+
+**Eliza:** And the second?
+
+**Nadia:** A woman named Bernadette who owns a little bakery on Ninth. I walked in with the card in November, shaking, ready to be told no. She read it. And she said, "Honey, you don't need a card here." And she wrote down a code on a napkin. The code to the bathroom. She said, "This is yours. Any time we're open. You don't have to buy anything. You don't have to ask." And then she gave me a day-old croissant. And I started crying in her bakery. Over a code on a napkin.
+
+**Eliza:** A door that opens without having to say you're good.
+
+**Nadia:** Without having to prove anything. And then Jamal got me back on Medicaid, and I got back on my medication in December. It's calmer now. I can eat again. I've put back eleven pounds. I eat at the food pantry because the staffed restroom is two blocks away. I go to the library again. And every morning, I stop at Bernadette's. I don't always need the code. I just say good morning. She sets aside a croissant. She told the sandwich-place manager on Fifth about me, I think. He doesn't say "your kind" anymore. He nods.
+
+**What was underneath:** "Oh, I'm fine, I just hold it" sounded like a matter-of-fact woman managing a minor inconvenience, but under it was a disease that sometimes gives three minutes' warning, two public restrooms in a mile with one broken and one closed at dusk, "customers only" and "we don't let your kind use it" from managers who looked at her clothes, a day in August when she didn't make it on a sidewalk while a stranger filmed, two hours shaking behind a dumpster, and a woman who stopped eating and stopped going to the pantry and the library because she was afraid of her own body in public. Like Eliza Doolittle crying "I'm a good girl, I am" under the church portico, Nadia had to keep proving her right to exist in public, until a bakery owner wrote a code on a napkin and said she didn't need a card.
+
+*Afterward:* The gentlemen of Covent Garden chose to treat a flower girl as a suspect for standing out of the rain, and in Nadia's story the city officials who let public restrooms close or fall into disrepair for years, and the store managers who chose "customers only" rules and turned away a sick woman holding up a dollar, chose to leave her without a place to relieve herself with dignity. A barista chose to say no to "please, I have a medical condition." People living outside often lose access to basic sanitation, and those with medical conditions may stop eating or avoid services to cope. Eliza's basket of violets in the rain, a phone filming a woman on a sidewalk, thirty pounds lost from fear, Jamal's "nobody can just hold it," a staffed restroom open all night, a medical access card and the advice to write down every no, a code on a napkin with "you don't have to ask," and a croissant set aside each morning show what dignity looks like when someone simply opens a door.
 
 ## Sources:
 
@@ -29245,7 +29296,7 @@ One extreme says people with records should be shut out of housing forever. The 
 
 # Payday loans and the debt that repeats
 
-**Emotional energy:** Trapped and anxious, borrowing to survive and sinking deeper.
+**Emotional energy:** Trapped and anxious and then freed, a careful caregiver sinking under friendly payday rollovers, and the ninety-year-old client who sends her to a credit union.
 
 ## What the research found in one breath:
 
@@ -29292,6 +29343,46 @@ On one side, people argue that people should be free to take any loan they want 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) maps out where to ask for food and shelter, from food stamps to emergency rooms, while keeping everyone safe from harm.
 - [Power and heat shut off for unpaid bills](power-and-heat-shut-off.md) covers one of the emergencies that push people toward payday loans.
 - [Medical debt and the fear of getting care](medical-debt-and-the-fear-of-getting-care.md) covers another source of debt.
+
+## Emma Bovary and Darlene, and the loan that's just till payday:
+
+*An imagined conversation. In Gustave Flaubert's Madame Bovary (1856), Emma Bovary, a doctor's wife in a small French town, is drawn into debt by Monsieur Lheureux, a smooth, smiling draper and moneylender. He lets her buy on credit, then lends her money, then has her sign notes, and each time she can't pay, he cheerfully offers to renew the notes at higher interest. The debt grows and grows. He's always friendly, always reassuring, until the day he calls in everything at once and her household goods are seized. Darlene Okwu-Hargrove is invented. She's thirty-nine and works as a home care aide, paid every two weeks. In March, her car's transmission failed, and without the car she couldn't reach her clients. She took a four-hundred-dollar payday loan. By November she had renewed or re-borrowed it nine times and paid more than seven hundred dollars in fees, and still owed the four hundred. When her sister asked why she was always broke even after payday, Darlene said, "Oh, it's just a little loan. Just till payday."*
+
+**Emma:** Lheureux was so kind. That's what I remember. He'd arrive at the house with lengths of silk and say, "Madame needn't pay now. No hurry." And when I couldn't pay, he'd smile and say, "We'll renew the note. A small matter." And I'd sign. And sign again. Each time a little more. He never once raised his voice. Not until the end.
+
+**Darlene:** "Oh, it's just a little loan. Just till payday." I said it to my sister, Patrice, on the phone. She'd asked why I couldn't chip in for Mom's birthday dinner when I'd just gotten paid. And I said that. Like it was a small thing.
+
+**Emma:** And was it small?
+
+**Darlene:** It was four hundred dollars. In March. My transmission died on the highway on the way to Mrs. Kessler's house. She's ninety and diabetic, I give her insulin. No car, no job. The mechanic said eleven hundred. I had seven hundred in savings. I needed four hundred by Friday. So I went to the payday store on Western. Bright yellow sign. Nice lady behind the glass. Took my pay stub and my bank info and gave me four hundred in cash. She said, "Just pay four-sixty in two weeks." Easy.
+
+**Emma:** And in two weeks?
+
+**Darlene:** In two weeks I had my paycheck. Nine hundred and forty. Rent was six-fifty. Groceries, gas, the phone. If I paid the whole four-sixty, I couldn't make rent. So the nice lady said, "No problem. Just pay the sixty and we'll roll it over." Like your Lheureux. "A small matter." So I paid sixty. And I still owed four hundred. Two weeks later, same thing. Sixty. Then once I paid it all off and borrowed it back the same day, because I was short again. Nine times. Since March. I've paid seven hundred and twenty dollars in fees. And I still owe four hundred. I added it up on a napkin in my car in November and I just sat there.
+
+**Emma:** I never added it up. I was afraid to.
+
+**Darlene:** Under "just till payday" is, there is no payday. Payday is just the day they take sixty dollars out of my account before I can see it. Under it, I'm ashamed. I'm a careful person. I clip coupons. I don't eat out. I care for six elderly clients, I manage their medications, their schedules, I keep everybody's life in order but mine. And I fell for the oldest trick there is. Under that, I'm scared to tell anybody, because they'll say "why would you take a payday loan, everybody knows they're a scam." Like I didn't know. I knew. I needed a car by Friday.
+
+**Emma:** And at the end, Lheureux called it all in.
+
+**Darlene:** That's what I was waiting for. And in November, they started calling. The store. Then the collectors. My phone rang at work, at Mrs. Kessler's, while I was giving her insulin. Three times. She heard me in the hallway whispering, "I'll pay Friday, I promise." And when I walked back in, she looked at me over her glasses and said, "Darlene. Who's calling you like that?"
+
+**Emma:** And you told her?
+
+**Darlene:** I didn't want to. She's ninety. She's my client. But she wouldn't let it go. She said, "My husband ran a credit union for thirty years. Sit down." So I sat down on her bed and told her. And she listened, and then she said a word I'd never heard. "Darlene, those people are loan sharks with a bright yellow sign. Go to a credit union. Tomorrow." She told me lots of credit unions do something called a payday alternative loan. Small loans, a few hundred dollars, at a capped interest rate, like twenty-eight percent a year instead of three hundred. Paid back over months, not two weeks.
+
+**Emma:** No one ever told me there was another lender.
+
+**Darlene:** Nobody told me either. Mrs. Kessler gave me her husband's old credit union's name. I went on my day off. A young loan officer named Mr. Achterberg. He was kind, but kind different. He looked at my napkin math and said, "Ms. Okwu-Hargrove, you've paid this lender almost twice what you borrowed. Let's end it." He told me the risks: I had to join first, which was five dollars, and I'd have to wait a month as a member for some loans, but they could make an exception for refinancing a payday loan. And he said if I missed payments there, it would hurt my credit, so only borrow what I can pay. He gave me a five-hundred-dollar loan, paid back over six months, forty-nine dollars a month. I walked straight to the yellow sign and paid off the four hundred.
+
+**Emma:** You walked out free.
+
+**Darlene:** I walked out and sat in my car and laughed and cried. And then I told Patrice the truth. All of it. She drove over with Chinese food and said, "Why didn't you tell me in March? I'd have lent you the four hundred." And I said, "Because you'd have thought I was irresponsible." She said, "Darlene, you got your car fixed so you could give a ninety-year-old woman her insulin. That's the most responsible thing I've ever heard." And Mr. Achterberg set me up with a savings account too. Twenty dollars a paycheck, automatic. I've got three hundred and forty in it now. And Mrs. Kessler asks me every Tuesday, over her glasses, "How's your emergency fund, dear?" And I tell her.
+
+**What was underneath:** "Oh, it's just a little loan, just till payday" sounded like a minor short-term fix, but under it was a dead transmission on the way to give a ninety-year-old woman her insulin, a bright yellow sign and a friendly voice behind the glass, nine rollovers since March, seven hundred and twenty dollars in fees on a four-hundred-dollar loan still owed, a paycheck that arrived already sixty dollars short, collectors calling during her client's insulin, and the shame of a careful, coupon-clipping caregiver who knew it was a trap and took it because she needed a car by Friday. Like Emma Bovary signing note after note while Lheureux smiled and said "a small matter," Darlene sank under friendly renewals, until her own client told her about a lender that wouldn't bleed her.
+
+*Afterward:* Lheureux chose to lure Emma into renewing debt after debt at rising interest and then call it all in, and in Darlene's story the owners of the payday lending store chose to charge a sixty-dollar fee every two weeks on four hundred dollars and to roll the loan over nine times, and the lawmakers who chose to allow rates around three hundred percent a year let them. The home care agency that paid her too little to keep an emergency fund made the trap easier. Payday borrowers often spend months in debt, re-borrowing within days of paying off, and paying more in fees than they borrowed. Emma's silk on credit, a bright yellow sign on Western, a napkin with nine rollovers added up, collectors calling during an insulin dose, a ninety-year-old saying "those people are loan sharks, go to a credit union," a five-hundred-dollar loan at a capped rate, a sister saying "that's the most responsible thing I've ever heard," and an automatic twenty dollars a paycheck show what a fair loan and one person who knows can do.
 
 ## Sources:
 
@@ -30078,7 +30169,7 @@ Source: Pollyanna, by Eleanor H. Porter (1913), chapter 5, quoted from the [plai
 
 # If ye has a home, ye has folks
 
-**Emotional energy:** Warm and simple, home defined as the people who love you.
+**Emotional energy:** Warm and simple and hard-won, a foster teen who says he doesn't care after six moves with a trash bag, and the family who wants him even if he's too much.
 
 In chapter 11 of Eleanor H. Porter's novel Pollyanna (1913), a girl named Pollyanna finds a ragged ten-year-old boy sitting in a heap by the roadside. She asks where he lives. "Nowhere," he says. He is "huntin' up a new place." When she keeps asking, he finally tells her everything at once:
 
@@ -30144,6 +30235,46 @@ The people who ran the Orphans' Home and kept taking in more children than they 
 
 If you're a young person with no safe place, you can tell an adult plainly what you told yourself: "I don't have anyone, and I need somewhere to sleep." In the United States, the National Runaway Safeline (1-800-786-2929, or text) helps young people find shelter. One risk is that in some cases staff must contact child protective services or police, so you can ask at the start what they're required to report before you share details. Youth drop-in centers, school counselors and libraries are other places to say it out loud. If you're an adult with room in your house, host-home programs and foster agencies can tell you what taking in a young person would involve.
 
+## Jimmy Bean and Elijah, who says he doesn't care where he goes:
+
+*An imagined conversation. In Eleanor H. Porter's Pollyanna (1913), ten-year-old Jimmy Bean leaves the crowded Orphans' Home because he believes no one there ever wanted him. Pollyanna finds him in a heap by the roadside. He says he lives nowhere and is hunting up a new place. He'd like a home, just a common one, with a mother in it instead of a Matron. If you have a home, he says, you have folks, and he hasn't had folks since his father died. His voice breaks a little over the last sentences. He's knocked on four houses offering to work for a place, and been turned away at each. Elijah Townsend-Abe is invented. He's fourteen and has lived in four foster homes and two group homes since he was nine. He's now in a group home for teenage boys, sharing a room with two others. His caseworker told him a family might be interested in meeting him. When she asked how he felt about it, Elijah shrugged and said, "I don't care where I go."*
+
+**Jimmy:** I said it all at once, to Pollyanna, so I wouldn't have to say it twice. I'm Jimmy Bean, ten going on eleven. The Orphans' Home's got too many kids and I wasn't wanted anyhow. I'd like a home. A common one. With a mother in it instead of a Matron. And my voice broke at the end. I didn't mean for it to. I'd been telling myself for a year I didn't care.
+
+**Elijah:** "I don't care where I go." I said it to Ms. Florentino, my caseworker, at the McDonald's where she takes me for our monthly visits. She'd just said, "Elijah, there's a family, the Nakamura-Reeds, they might want to meet you." And I shrugged. Ate a fry. Said that.
+
+**Jimmy:** Did you mean it?
+
+**Elijah:** I meant it to sound true. Here's my record. Four foster homes, two group homes, since I was nine. The first family was nice and then the dad lost his job and they said they couldn't keep me. The second, the dad yelled. The third, they said I was "too much" because I got in a fight at school. The fourth, they moved to another state and couldn't take me. Every time, I packed my stuff in a black trash bag. Every time. Caseworker shows up, says "pack your things," and hands you a trash bag. I've carried my whole life in a trash bag six times.
+
+**Jimmy:** I had nothing to pack. Just a knife and a stick.
+
+**Elijah:** I'd rather have nothing sometimes. Then you don't have to watch it go in a trash bag. So when Ms. Florentino says there's a family, here's what I hear: here's the seventh trash bag. Get excited, start hoping, unpack, put a poster up, call them Mom and Dad maybe, and then one day they'll say "too much" or "we're moving" or "we can't afford it," and the bag gets pulled back out. So "I don't care where I go" means "if I don't care, it can't hurt."
+
+**Jimmy:** And underneath "don't care"?
+
+**Elijah:** Underneath, I care so much I can't sleep. I lie in the group home on the bottom bunk with Darnell snoring above me and Kevin playing games on his phone under his blanket, and I think about a house. A real one. Where I'd have my own room with a door. Where somebody would know I don't like onions. Where I could leave a drawing on the fridge and it'd still be there next week. I want what you wanted. Folks. Just folks. Somebody who'd notice if I didn't make it home.
+
+**Jimmy:** Pollyanna took me to the Ladies' Aid. She asked them straight out if anyone would like me. They said no. They had a report to send about boys far away. And then she went to Mr. Pendleton.
+
+**Elijah:** I didn't have a Pollyanna. I had Ms. Florentino. And she didn't believe "I don't care." She put down her coffee and said, "Elijah, I've known you five years. You drew me a picture of a house with a dog when you were nine. You still have that picture. I saw it taped inside your locker at the group home." I didn't know she'd seen that. And she said, "You care. You're scared. Those are different. Can you tell me what you're scared of?"
+
+**Jimmy:** And you told her?
+
+**Elijah:** I said, "The trash bag." That's all. Just "the trash bag." And she knew what I meant. Every caseworker knows. She went quiet. Then she said, "Okay. Here's what I'm going to do, and you tell me if it's okay." She said she'd tell the Nakamura-Reeds about the six moves before I met them, so they'd know what they were saying yes to. She said she'd ask them to meet me at a park, not their house, three times, before I ever went over. No pressure. And she reached into her bag and gave me something. A duffel bag. Black, with a zipper and handles. She said, "You're never carrying your stuff in a trash bag again. Whatever happens. This is yours."
+
+**Jimmy:** A bag that's yours.
+
+**Elijah:** A real bag. I cried in the McDonald's. Fourteen years old. And then I met them. Mr. Nakamura-Reed, he's a firefighter. His husband, Mr. Reed, is a middle school music teacher. They have a dog, a big old Lab named Biscuit. First visit, at the park, I didn't say anything for twenty minutes. Biscuit just sat on my feet. Then Mr. Reed said, "Ms. Florentino told us about the trash bags. We want you to know we're not looking for an easy kid. We're looking for our kid. If you get in a fight, we'll still be here. If you're too much, good. We like a lot."
+
+**Jimmy:** "If ye has a home, ye has folks."
+
+**Elijah:** I moved in in October. They gave me the room at the end of the hall. With a door. They'd painted it a color I picked at the park, a dark green. The first night, I didn't unpack the duffel. I slept with it next to the bed. Mr. Nakamura-Reed saw it in the morning and didn't say anything about it. He just said, "Pancakes or eggs?" Three weeks later I unpacked. Two months later I taped the house-and-dog picture from when I was nine on the fridge. It's still there. And Biscuit sleeps on my bed. And last week, I got in trouble at school, a fight, a dumb one. And they picked me up, and in the car Mr. Reed said, "We're mad, and you're grounded, and we love you, and you're not going anywhere." I didn't say anything. I just looked out the window so they wouldn't see my face. And then I said, "Okay." And I meant it.
+
+**What was underneath:** "I don't care where I go" sounded like a hardened fourteen-year-old's indifference, but under it were six moves since age nine, each one announced with "pack your things" and a black trash bag, families who said "too much," "we're moving" and "we can't keep you," a drawing of a house with a dog taped inside a group home locker, and a boy lying awake on a bottom bunk wishing for a room with a door and someone who knew he hated onions. Like Jimmy Bean, who insisted he didn't care and then broke his voice saying "if ye has a home, ye has folks," Elijah pretended not to care because caring had hurt every time, until a caseworker named the trash bag and gave him a duffel bag of his own.
+
+*Afterward:* The Ladies' Aid in Pollyanna chose to keep their money for an annual report about distant boys rather than take in Jimmy, and in Elijah's story the foster parents who chose to end placements when life got inconvenient, and the state officials who chose to move children with black trash bags, taught a boy that every home was temporary. Children in foster care often move many times, and many learn to say they don't care to protect themselves from the next loss. Jimmy's broken voice by the roadside, six trash bags, a house-and-dog picture taped inside a locker, "you care, you're scared, those are different," a black duffel bag with handles, a Lab named Biscuit sitting on his feet, "we're not looking for an easy kid, we're looking for our kid," a dark green room with a door, and "you're grounded, and we love you, and you're not going anywhere" show what folks can mean.
+
 Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11, 12 and 27, quoted from the [plain-text copy in the source texts folder](source-texts/pollyanna.txt).
 
 
@@ -30153,7 +30284,7 @@ Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11, 12 and 27, quoted f
 
 # Rather see Jimmy Bean grow than just a report
 
-**Emotional energy:** Caring over counting, choosing to love a real child rather than a statistic.
+**Emotional energy:** Caring over counting, a church committee chair proud of a faraway report who learns from her granddaughter to help the child who is here.
 
 In Eleanor H. Porter's novel Pollyanna (1913), an eleven-year-old orphan girl named Pollyanna Whittier meets a ten-year-old boy named Jimmy Bean sitting by the roadside, whittling a stick with a broken knife. He has left the Orphans' Home because it is full and he believes nobody there ever wanted him. He has knocked on four houses asking for a place, offering to work, and been turned away at every one. Pollyanna's own Aunt Polly says no to him too and calls him a little beggar.
 
@@ -30234,6 +30365,46 @@ The women of the Ladies' Aid, who heard the case of a homeless ten-year-old in t
 If you are a young person without a home, you can say it plainly to an adult at a church, school, library or community center: "I don't have a place to sleep tonight, and I'm hungry." Many towns have youth shelters and runaway hotlines that can find a bed. The National Runaway Safeline in the United States (1-800-786-2929) talks with young people about shelter options; one risk is that staff may contact child protective services or police in some situations, so you can ask at the start what they are required to report before sharing details.
 
 If you have a spare room and a heart that wants to fill it, foster care agencies, host-home programs for young people, and churches that run them can tell you what taking someone in would involve. And if you belong to a group that gives money, you can ask at the next meeting, out loud: "Is there anyone in our own town who needs a home or a meal right now, before we decide where the money goes?"
+
+## Pollyanna and Barbara, and the report that outranks the child down the street:
+
+*An imagined conversation. In Eleanor H. Porter's Pollyanna (1913), eleven-year-old Pollyanna walks into the Ladies' Aid meeting at the chapel and asks the women if any of them would take in Jimmy Bean, a ten-year-old who left the crowded orphanage and has nowhere to go. The women murmur that they can't. They're raising money to support boys in a faraway country, and it would look bad in their annual report if their contribution fell short this year. Pollyanna walks home puzzled. It seemed to her that they'd rather see their report grow than see a real boy grow right in their own town. Barbara Lindqvist-Oyelaran is invented. She's sixty-eight, a retired accountant who chairs the missions committee at her suburban church. For twenty years she's led the fundraising for an orphanage overseas, and she's proud of the annual numbers. In November, her granddaughter Maya, eleven, asked at Sunday dinner whether the church could help a classmate whose family was living in a motel. Barbara said, "Oh, honey, we have a process for that. The committee has to review requests."*
+
+**Pollyanna:** I just asked them. I didn't think it would be difficult. They were good women, I could see that, the kind who give to missions. And Jimmy was right there, in our town, with a broken knife and nowhere to sleep. And they said they couldn't, because of the report. The money for the boys far away. And I didn't understand. I still don't, quite. Why a boy you can't see would matter more than one you can.
+
+**Barbara:** "Oh, honey, we have a process for that. The committee has to review requests." I said it to Maya over pot roast. She'd been quiet all through dinner and then she put her fork down and said, "Grandma, my friend Aaliyah lives in a motel. With her mom and two brothers. One room. Can the church help?" And I said that. And patted her hand. And passed the green beans.
+
+**Pollyanna:** What's the process?
+
+**Barbara:** The truth? There isn't much of one. That's what I realized afterward, lying awake. Our missions committee raises about forty thousand dollars a year for the orphanage in Guatemala. I've run it for twenty years. I'm proud of it. I've been there twice. We built a dormitory. Every year in our church's annual report, there's a page with photos of the children and the number. Forty-one thousand three hundred, last year. Our best year. And for local requests? There's a form. It goes to the committee. We meet quarterly. We have a benevolence fund of two thousand dollars a year for local needs. Most years we don't spend it all, because the form's confusing and people don't know it exists.
+
+**Pollyanna:** So "the process" means waiting.
+
+**Barbara:** It means a family in a motel fills out a form, and in two or three months four retired people in a church basement look at it. Maybe. "We have a process" is how I said no without saying no. To my own granddaughter. About a girl in her class.
+
+**Pollyanna:** And under it?
+
+**Barbara:** Under it is, the Guatemala children are easy to love. That's terrible to say. But it's true. They're far away. I see their photos. They send thank-you drawings. They don't sit at my table. A family in a motel down the road, that's different. That's messy. Maybe the mother made bad choices, that's what I thought, and I'm ashamed of it. Maybe they'll keep needing help. Maybe they'll show up at church and people will be uncomfortable. The faraway children make me feel generous. The motel makes me feel scared.
+
+**Pollyanna:** Jimmy didn't make anyone feel generous. He made them feel like they'd have to do something.
+
+**Barbara:** That's it exactly. And Maya didn't let it go. Like you. The next Sunday, she showed up at the missions committee meeting. Walked into the church basement in her soccer uniform. Eleven years old. Four of us at a folding table with coffee and the Guatemala photos spread out. And she stood at the end of the table and said, "Excuse me. Aaliyah's mom works at the hospital cafeteria. She got evicted because the landlord sold the building. They've been in the Super 8 for two months. They eat cereal in the room. Aaliyah does her homework on the bathroom floor so she doesn't wake her brothers. I thought maybe you'd want to help her, since she's here."
+
+**Pollyanna:** Since she's here.
+
+**Barbara:** Since she's here. And the room was silent. And Harold, who's eighty-one and treasurer, cleared his throat and said, "Well, the benevolence fund is technically available." And Maya said, "What does technically mean?" And I started laughing. And then crying. Because she was right. And I was the one who'd let the fund sit there unused for years while I built a page of photos.
+
+**Pollyanna:** What did you do?
+
+**Barbara:** We voted that afternoon. Not quarterly. That afternoon. The benevolence fund paid the first month's rent and the deposit for an apartment. Twenty-four hundred dollars, more than the whole fund. I put in the other four hundred myself. And then I did something I hadn't done in twenty years of missions. I drove to the motel. With Maya. I knocked on the door of room 114 and met Aaliyah's mom, Tanisha. She was exhausted and suspicious, like anybody would be with a church lady at the door. I said, "My granddaughter is Aaliyah's friend. We'd like to help you move." And she looked at me for a long time and then she sat down on the motel bed and cried.
+
+**Pollyanna:** And the report?
+
+**Barbara:** We still support the orphanage in Guatemala. Those children are real too. But this year's annual report has a new page. No photos, because Tanisha asked for privacy. Just a line. "Local benevolence: one family housed. Twenty-eight hundred dollars." And we changed the process. No forms. If anyone in the congregation knows a local family in need, they tell any committee member, and we can decide in a week. And Aaliyah joins us for Sunday dinner at my house now, with Maya, every other week. She loves pot roast. She does her homework at my dining room table. Not on a bathroom floor.
+
+**What was underneath:** "Oh, honey, we have a process for that, the committee has to review requests" sounded like a responsible committee chair following proper procedure, but under it was a benevolence fund left mostly unspent for years behind a confusing form, a quarterly basement meeting that could leave a family in a motel for months, a page of orphanage photos and a forty-one-thousand-dollar total she was proud of, and her own shamed admission that faraway children made her feel generous while a family in a motel down the road made her feel scared. Like the Ladies' Aid who would rather see their report grow than see Jimmy Bean grow, Barbara had let the distant number crowd out the child at hand, until her eleven-year-old granddaughter walked into the meeting in a soccer uniform and said "since she's here."
+
+*Afterward:* The Ladies' Aid women chose their annual report over a boy in their own town, and in Barbara's story the landlord who sold the building and evicted Tanisha's family chose to push a hospital cafeteria worker and three children into a motel, and Barbara and her committee chose for years to let a local fund sit unused behind a form while they polished a report about children far away. Charitable groups often find it easier to give to distant causes with photos and thank-you notes than to a family nearby whose needs are messy and ongoing. Pollyanna walking into the chapel, Jimmy's broken knife, pot roast and a patted hand, Aaliyah doing homework on a motel bathroom floor, an eleven-year-old in a soccer uniform saying "I thought maybe you'd want to help her, since she's here," "what does technically mean?", a vote taken that same afternoon, a knock on room 114, and homework done at a grandmother's dining room table show what changes when the child down the street matters more than the report.
 
 Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11 and 12, quoted from the [plain-text copy in the source texts folder](source-texts/pollyanna.txt).
 

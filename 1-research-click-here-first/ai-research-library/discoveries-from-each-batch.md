@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 181: four conversations about a bathroom code, a payday loan, a trash bag and a church report:
+
+- **"I'm fine, I just hold it" can hide a sick woman who has stopped eating and going out because there is nowhere to use a bathroom:** a former bank teller with Crohn's disease was turned away with "customers only" and "your kind," didn't make it once on a sidewalk while a stranger filmed, and lost thirty pounds avoiding food.
+- **A code written on a napkin with "you don't have to ask" can restore dignity faster than any rule:** an outreach worker named the staffed all-night restroom and a medical access card with its limits, and a bakery owner gave her the bathroom code with no purchase needed and a croissant each morning.
+- **"It's just a little loan, just till payday" can hide nine rollovers and more in fees than was ever borrowed:** a home care aide who needed four hundred dollars by Friday to fix the car she drives to her clients paid seven hundred twenty dollars in fees and still owed the four hundred.
+- **Someone who knows about credit union alternatives can end a payday trap in one visit:** her ninety-year-old client, widow of a credit union manager, sent her to get a small loan at a capped rate paid over six months, and her sister called fixing the car to deliver insulin the most responsible thing she'd heard.
+- **"I don't care where I go" can be how a child protects himself after six moves with a black trash bag:** a fourteen-year-old in a group home lay awake wishing for a room with a door and someone who knew he hated onions while telling his caseworker he didn't care.
+- **Naming the fear and giving a bag of one's own can let a child risk hoping again:** his caseworker said "you care, you're scared, those are different," handed him a duffel bag, prepared the new family for the six moves, and they told him "we're not looking for an easy kid, we're looking for our kid."
+- **"We have a process for that" can be how a generous person says no to the need right in front of her:** a missions chair proud of forty-one thousand dollars a year for a faraway orphanage had let a local benevolence fund sit unused behind a confusing form.
+- **A child who says "since she's here" can move a committee to act that afternoon:** her eleven-year-old granddaughter walked into the meeting and described a classmate doing homework on a motel bathroom floor, the committee voted that day to pay for an apartment and changed the process to decide within a week.
+
 ## Run 180: four Oliver Twist and Persuasion conversations about a sermon before supper, a young man who aged out, a friend in a wheelchair and a love kept silent:
 
 - **"It's fine, it's their place" can hide hungry people afraid to object to a sermon before food:** a former trucker with a hurt back sat through forty minutes on sin and choices with the dining hall chained shut behind him, and saw a man threatened with losing his meal for leaving to use the bathroom.

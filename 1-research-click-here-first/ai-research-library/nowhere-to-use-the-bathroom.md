@@ -1,6 +1,6 @@
 # Nowhere to use the bathroom
 
-**Emotional energy:** Undignified and urgent, the basic need for a bathroom denied to people outside.
+**Emotional energy:** Undignified and urgent and then respected, a sick woman outdoors who stops eating and hides from the world for lack of a bathroom, and a bakery owner who writes the code on a napkin.
 
 ## What the research found in one breath:
 
@@ -48,6 +48,46 @@ One camp says restrooms should be locked to prevent misuse. The other extreme ig
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) collects every step for food and shelter, from the government office first to the emergency room last.
 - [Libraries as daytime shelter](libraries-as-daytime-shelter.md) covers libraries as one of the last open public spaces.
 - [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) covers how basic needs get punished.
+
+## Eliza Doolittle and Nadia, who says she'll just hold it:
+
+*An imagined conversation. In George Bernard Shaw's play Pygmalion (1913), Eliza Doolittle is a poor young flower girl selling violets under the portico of St. Paul's Church in Covent Garden on a rainy night. When a gentleman starts writing down everything she says, she panics, thinking he's a police informer, and cries over and over that she's a good girl, she is, she's done nothing wrong, she has a right to be there. Being poor and outdoors in London means being suspected all the time, of everything, and having to defend her right simply to stand in a public place. Nadia Petrov-Okeke is invented. She's forty-eight, a former bank teller who lost her apartment last year. She has Crohn's disease, which sometimes means she has minutes to find a bathroom. She lives in a tent near downtown. Most businesses have "restrooms for customers only" signs, and the two public restrooms in the area are often locked. When an outreach worker asked how she manages, Nadia said, "Oh, I'm fine. I just hold it."*
+
+**Eliza:** I'm a good girl, I am! That's what I kept shouting. I hadn't done anything. I was just standing under the church roof out of the rain with my basket. But a poor girl outdoors, everybody thinks you're up to something. A thief, or worse. You have to keep saying you're good. You have to defend your right just to stand where you're standing.
+
+**Nadia:** "Oh, I'm fine. I just hold it." I said it to Jamal, the outreach worker, by the river. He asked how I manage the bathroom situation with my Crohn's. I'd told him about the Crohn's because he asked about medications. And I said that. And looked at the water.
+
+**Eliza:** And can you hold it?
+
+**Nadia:** That's the thing about Crohn's. Sometimes you can't. Sometimes you have three minutes. Your body decides, not you. When I had my apartment, I managed. Medication, a bathroom ten steps away. Then I lost the apartment, and I lost my insurance, and the medication got spotty. And downtown, a bathroom is the rarest thing to find. There's two public restrooms within a mile. One's locked half the time, broken. The other's in a park that closes at dusk.
+
+**Eliza:** And the shops?
+
+**Nadia:** "Restrooms for customers only." Every coffee shop, every fast-food place. Some have codes printed on receipts. Some keep the key behind the counter and you have to ask. And when you ask, they look at you. My clothes. My bag. And they say "customers only," even when I hold up a dollar to buy something. One manager at a sandwich place told me, "We don't let your kind use it." My kind. I was a bank teller for fourteen years. I used to help people open savings accounts.
+
+**Eliza:** I'm a good girl, I am.
+
+**Nadia:** That's exactly what I'm always saying, inside. I'm a good person, I'm clean, I'm just sick. And once, in August, I didn't make it. I had three minutes, and I ran to the coffee shop on Fifth, and the barista said customers only, and I said, "Please, I have a medical condition, please," and she said no, and I ran out the door and I didn't make it. On the sidewalk. In front of people. A man filmed it on his phone. I don't know if it's online. I sat behind a dumpster for two hours afterward and couldn't stop shaking.
+
+**Eliza:** And under "I just hold it"?
+
+**Nadia:** Under it is, I've stopped eating. Most days. Because if I don't eat, there's less risk. I eat a few crackers at night when I'm near my tent. I've lost thirty pounds since spring. Under it is, I'm so ashamed of August that I don't go downtown in the daytime anymore. I don't go to the library, I don't go to the food pantry, because they're both far from a bathroom I can count on. I'm hungry and alone because I'm scared of my own body in public.
+
+**Eliza:** Did anyone let you in?
+
+**Nadia:** Two people. First, Jamal. When I said "I just hold it," he didn't buy it. He said, "Nadia, with Crohn's? Nobody can just hold it." And I told him about August. He didn't flinch. He said he'd heard worse that week. And he said, "Okay. Here's what I know." He said the city opened a staffed public restroom in October, by the transit center. Open twenty-four hours. An attendant there all the time. Free, no purchase, nobody asks why. He said it's clean because somebody's always there. And he got me a medical card from his program, a little card that says I have a condition that requires urgent bathroom access, and he said some states have a law that stores have to let people with that kind of card use employee bathrooms. Ours does. He told me the risk: not every worker knows about the law, and some still say no, and I'd have to show it and stand there. He said, "If they say no, write down the store and the time and tell me. That's my job."
+
+**Eliza:** And the second?
+
+**Nadia:** A woman named Bernadette who owns a little bakery on Ninth. I walked in with the card in November, shaking, ready to be told no. She read it. And she said, "Honey, you don't need a card here." And she wrote down a code on a napkin. The code to the bathroom. She said, "This is yours. Any time we're open. You don't have to buy anything. You don't have to ask." And then she gave me a day-old croissant. And I started crying in her bakery. Over a code on a napkin.
+
+**Eliza:** A door that opens without having to say you're good.
+
+**Nadia:** Without having to prove anything. And then Jamal got me back on Medicaid, and I got back on my medication in December. It's calmer now. I can eat again. I've put back eleven pounds. I eat at the food pantry because the staffed restroom is two blocks away. I go to the library again. And every morning, I stop at Bernadette's. I don't always need the code. I just say good morning. She sets aside a croissant. She told the sandwich-place manager on Fifth about me, I think. He doesn't say "your kind" anymore. He nods.
+
+**What was underneath:** "Oh, I'm fine, I just hold it" sounded like a matter-of-fact woman managing a minor inconvenience, but under it was a disease that sometimes gives three minutes' warning, two public restrooms in a mile with one broken and one closed at dusk, "customers only" and "we don't let your kind use it" from managers who looked at her clothes, a day in August when she didn't make it on a sidewalk while a stranger filmed, two hours shaking behind a dumpster, and a woman who stopped eating and stopped going to the pantry and the library because she was afraid of her own body in public. Like Eliza Doolittle crying "I'm a good girl, I am" under the church portico, Nadia had to keep proving her right to exist in public, until a bakery owner wrote a code on a napkin and said she didn't need a card.
+
+*Afterward:* The gentlemen of Covent Garden chose to treat a flower girl as a suspect for standing out of the rain, and in Nadia's story the city officials who let public restrooms close or fall into disrepair for years, and the store managers who chose "customers only" rules and turned away a sick woman holding up a dollar, chose to leave her without a place to relieve herself with dignity. A barista chose to say no to "please, I have a medical condition." People living outside often lose access to basic sanitation, and those with medical conditions may stop eating or avoid services to cope. Eliza's basket of violets in the rain, a phone filming a woman on a sidewalk, thirty pounds lost from fear, Jamal's "nobody can just hold it," a staffed restroom open all night, a medical access card and the advice to write down every no, a code on a napkin with "you don't have to ask," and a croissant set aside each morning show what dignity looks like when someone simply opens a door.
 
 ## Sources:
 
