@@ -1,6 +1,6 @@
 # Medical debt and the fear of getting care
 
-**Emotional energy:** Anxious and trapped, avoiding needed care out of fear of the bill.
+**Emotional energy:** Anxious and trapped and then relieved, a woman who hides thirty-one unopened bills and puts off a biopsy for fear of one more, until a friend sits on the floor with her and won't accept busy.
 
 ## What the surveys found in one breath:
 
@@ -48,6 +48,50 @@ On one side, people argue that people should avoid medical care they can't affor
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) walks rung by rung from a government office to a hospital door for anyone whose money is gone, without anyone getting hurt along the way.
 - [When rent eats the paycheck](when-rent-eats-the-paycheck.md) covers how little money many renters have left after paying for housing.
+
+## Bob Cratchit and Wen-Li, and the drawer full of unopened envelopes:
+
+*An imagined conversation. In Charles Dickens's A Christmas Carol (1843), Bob Cratchit is Scrooge's underpaid clerk, working in a cold office for fifteen shillings a week. His youngest son, Tiny Tim, is small and frail, carries a little crutch and has his limbs supported by an iron frame. The family can't afford what Tim needs. When Scrooge visits the future with a spirit, he sees the Cratchit home after Tim has died: the crutch in the corner without an owner, and Bob, trying to be cheerful, breaking down. Later, a changed Scrooge raises Bob's salary and acts as a second father to Tim, who does not die. Wen-Li Okoro-Strand is invented. She's forty-five and manages a dry cleaner. After her husband's two hospital stays last year, the family owes about thirty-eight thousand dollars in medical bills. She keeps them in a kitchen drawer, unopened. In August a mammogram showed a spot that needed a follow-up biopsy, and she hasn't scheduled it. When her friend asked about the follow-up, Wen-Li said, "I'll deal with it later. Things are just busy right now."*
+
+**Bob Cratchit:** I was cheerful. That was my job, at home. Whatever Mr. Scrooge said at the office, whatever the coal cost, I walked home and I was cheerful, and I carried Tim on my shoulder to church, and I said he'd get stronger. Because if I let the worry show, Mrs. Cratchit and the children would see it. So I smiled. And I didn't count what Tim needed, because I couldn't pay for it anyway.
+
+**Wen-Li:** "I'll deal with it later. Things are just busy right now." I said that to my friend Rosa at the dry cleaner counter. She'd brought in her husband's suits, and she asked, "Did you ever get the biopsy?" Because I'd told her about the mammogram in August, before I decided not to think about it. And I said that. And I rang her up. Eighteen fifty.
+
+**Bob Cratchit:** And what's in the drawer?
+
+**Wen-Li:** The second drawer by the stove, under the dish towels. Thirty-one envelopes. I counted once, then I stopped counting. Hospital bills, the ambulance, the anesthesiologist, the lab, the radiology group, all separate. Every bill is from somebody different. Some are red now. Some say "final notice." Some are from collection agencies I never heard of. My husband, Femi, had pneumonia in February, then a gallbladder surgery in May. We have insurance. Through my job. The deductible's seven thousand. And then the hospital was out of network for some of the doctors, even though the hospital was in network. Thirty-eight thousand. I make forty-six thousand a year.
+
+**Bob Cratchit:** And you stopped opening them.
+
+**Wen-Li:** I opened the first ten. Then I couldn't. My hands would shake. Collectors called eight times a day. I turned off the ringer. I put the envelopes in the drawer under the dish towels and I closed it and I was cheerful. Like you. I cook dinner every night and the kids don't know. Femi knows some of it. He thinks it's maybe twelve thousand. I didn't tell him.
+
+**Bob Cratchit:** And the biopsy?
+
+**Wen-Li:** That's what's really under "busy." The radiologist's letter said "suspicious finding, recommend biopsy." I called to schedule it, and the scheduling lady said the estimated cost with my deductible was three thousand two hundred. And I hung up. And I thought, I can't add one more envelope to the drawer. So I'll wait. Maybe it's nothing. It's been four months. I feel for it in the shower every morning. It's still there. And I put my clothes on and go to work and I'm cheerful at the counter. I'd rather maybe have cancer than definitely have one more bill. That's what "busy" means.
+
+**Bob Cratchit:** The spirit showed Mr. Scrooge an empty stool by our fire, and a crutch in the corner, carefully kept. That's what my cheerfulness would have bought, if no one had changed.
+
+**Wen-Li:** Rosa saw something like that in my face, I think. She didn't take "busy." She walked back in at closing time, seven p.m., when I was locking up, and she said, "Wen-Li, I'm not leaving until you tell me why you won't get the biopsy." And I sat down on the floor behind the counter, between the hanging plastic bags of shirts, and told her. The drawer. Thirty-one envelopes. Three thousand two hundred.
+
+**Bob Cratchit:** What did she do?
+
+**Wen-Li:** She sat on the floor with me. And she said she'd been through it with her mother. She said, "Here's what I learned, and I'm going to tell you all of it." First, most hospitals that are nonprofits have financial assistance programs. With our income and family size, we might qualify for a big discount or for having the bills forgiven, even the old ones, even ones already sent to collections. Second, the surprise out-of-network bills might be illegal under a federal law about surprise billing, and you can dispute them. Third, there's a nonprofit in our city that helps people go through medical bills for free, a patient advocate. Fourth, and this is the one she grabbed my hands for, the hospital's assistance program could apply to the biopsy before I got it, so I wouldn't have to wait.
+
+**Bob Cratchit:** Did she tell you what could go wrong?
+
+**Wen-Li:** She did. She said not every hospital is a nonprofit, some won't forgive bills already sold to collectors, and the paperwork is long and you might have to send things twice. She said the way to handle it is to keep copies of everything and write down every phone call, name and date, and not to pay any collector anything until the advocate has looked at it, because paying can sometimes restart the clock on old debt. Then she said, "And none of that matters as much as the biopsy. Call tomorrow. I'll sit with you."
+
+**Bob Cratchit:** And you called.
+
+**Wen-Li:** From the dry cleaner, at eight a.m., with Rosa standing next to me. I asked for the financial assistance application before scheduling. They emailed it. I filled it out that night. And then I did the other frightening thing. I opened the drawer in front of Femi. All thirty-one envelopes on the kitchen table. Thirty-eight thousand. He just looked at them for a long time. Then he said, "You've been carrying this alone for months?" And he pulled up a chair and started sorting them into piles by company. We sat up till two a.m. Together.
+
+**Bob Cratchit:** And the biopsy?
+
+**Wen-Li:** The biopsy. The assistance program approved us for a hundred percent discount. The biopsy was free. Three weeks ago. It was early-stage. Small. They caught it. My surgery is in January, and that's covered by the program too. The doctor said four more months, five, and it might've been a different conversation. And the advocate, a young man named Obinna, found that eleven of the thirty-one bills were surprise out-of-network charges that shouldn't have been sent. Nineteen thousand gone. The hospital's program is reviewing the rest. The drawer under the dish towels is empty. There are dish towels in it.
+
+**What was underneath:** "I'll deal with it later, things are just busy right now" sounded like an overworked manager putting off a routine appointment, but under it were thirty-one unopened envelopes hidden under dish towels, red final notices and collectors calling eight times a day, thirty-eight thousand dollars in bills against a forty-six-thousand-dollar income, a husband who thought it was twelve, and a suspicious spot she felt in the shower every morning for four months while refusing a three-thousand-two-hundred-dollar biopsy because she would rather maybe have cancer than definitely have one more bill. Like Bob Cratchit staying cheerful so his family wouldn't see the worry while Tiny Tim went without what he needed, Wen-Li was cheerful at the counter while she put off her own care.
+
+*Afterward:* Scrooge chose to pay Bob Cratchit fifteen shillings a week while Tiny Tim went without care, until he changed, and in Wen-Li's story the hospital executives who chose to staff an in-network hospital with out-of-network doctors, the insurer that set a seven-thousand-dollar deductible, and the collectors who called eight times a day chose to make a family afraid to open their mail and a woman afraid to get a biopsy. About a quarter of Americans say someone in their family owes medical debt, and fear of bills keeps many from needed care. The empty stool and the crutch kept in the corner, thirty-one envelopes under dish towels, a friend sitting on the floor between bags of pressed shirts, "call tomorrow, I'll sit with you," a husband sorting bills into piles until two a.m., a free biopsy that caught it early, nineteen thousand in illegal charges erased and a drawer with dish towels back in it show what opens when someone won't accept "busy."
 
 ## Sources:
 

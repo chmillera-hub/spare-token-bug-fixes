@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 420111399,
+ "total_bytes": 420183264,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 103221,
+   "bytes": 105686,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2251,7 +2251,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/locked-alone-in-solitary.md",
    "title": "Locked alone in solitary confinement",
-   "bytes": 6855,
+   "bytes": 15093,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/locked-alone-in-solitary.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 90765,
+   "bytes": 91460,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2359,7 +2359,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/medical-debt-and-the-fear-of-getting-care.md",
    "title": "Medical debt and the fear of getting care",
-   "bytes": 7782,
+   "bytes": 16623,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/medical-debt-and-the-fear-of-getting-care.md",
@@ -2431,7 +2431,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
    "title": "Naming a feeling out loud can calm the body",
-   "bytes": 7371,
+   "bytes": 15726,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/naming-a-feeling-out-loud-calms-the-body.md",
@@ -2449,7 +2449,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
    "title": "No way to get there",
-   "bytes": 6055,
+   "bytes": 14942,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4926100,
+   "bytes": 4960484,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

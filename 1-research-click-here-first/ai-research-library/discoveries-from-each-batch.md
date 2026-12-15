@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 178: four research-page conversations about a voice lost in solitary, a drawer of unopened bills, one feeling word and a cut bus run:
+
+- **"I'm just not much of a talker anymore" can hide a voice taken by solitary confinement:** a man held fourteen months in a seven-by-twelve cell stopped speaking even to himself, then sat silent at his sister's dinner table while his six-year-old niece whispered "why doesn't Uncle Tav talk?"
+- **Connection through the wall can keep a voice alive and help it return:** a seventy-two-year-old pen pal's weekly questions kept him using words, a four-page letter told his sister what he couldn't say aloud, and one true sentence at dinner each night led to him doing a troll voice for his niece.
+- **"I'll deal with it later, things are just busy" can hide a woman choosing a possible cancer over one more bill:** a dry cleaner manager hid thirty-one unopened medical bills under dish towels and put off a biopsy for four months over a three-thousand-two-hundred-dollar estimate.
+- **A friend who won't accept "busy" and knows the bill rules can turn a drawer of fear into a plan:** she sat on the floor and named financial assistance, surprise-billing protections, a free patient advocate and the paperwork risks, the biopsy was covered and caught the cancer early, and nineteen thousand dollars in improper charges were erased.
+- **"I'm just stressed, work stuff" can hide terror with no word, leaking out as anger:** a foreman who sat four days beside the machine breathing for his son went back to work after three days, then clenched his jaw for two months and screamed at his daughter over shoes.
+- **Saying one feeling word out loud can loosen what the body has been holding:** his wife asked for one word under "stressed," he said "scared" and his hands and jaw let go, he slept seven hours, and his whole family turned out to have been scared in silence.
+- **"I'll just reschedule, something popped up" can hide a person who has no way to reach the care that keeps her alive:** a dialysis patient missed four sessions when an early bus run was cut, until her ankles swelled and her potassium rose high enough to stop her heart.
+- **Someone who knows about free medical rides and knocks on the door can close an eleven-mile gap:** her nurse set up Medicaid rides from the kitchen table, named the late-van risks and how to log them, called her son, and a letter signed by twelve patients brought the bus run back.
+
 ## Run 177: four research-page conversations about a library chair, a Honda Pilot, a cul-de-sac and a room by the kitchen:
 
 - **"I just like to read" can hide a man whose library chair is his only home from nine to six:** a former machinist put out of the shelter at six a.m. walked and rode a bus loop until the library opened, then was publicly shamed for dozing after four hours of sleep beside a coughing man.
