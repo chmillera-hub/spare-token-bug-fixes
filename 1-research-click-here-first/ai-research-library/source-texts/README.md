@@ -50,3 +50,6 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-two-noble-kinsmen.txt](the-two-noble-kinsmen.txt) holds the play by William Shakespeare and John Fletcher The Two Noble Kinsmen, from Project Gutenberg ebook 1506, quoted by the pages whose file names begin with "the-two-noble-kinsmen-".
 - [king-henry-vi-part-2.txt](king-henry-vi-part-2.txt) holds William Shakespeare's play King Henry VI, Part 2, from Project Gutenberg ebook 1501, quoted by the pages whose file names begin with "king-henry-vi-part-2-".
 - [king-richard-iii.txt](king-richard-iii.txt) holds William Shakespeare's play King Richard III, from Project Gutenberg ebook 1503, quoted by the pages whose file names begin with "king-richard-iii-".
+- [silas-marner.txt](silas-marner.txt) holds George Eliot's novel Silas Marner (1861), from Project Gutenberg ebook 550, quoted by the pages whose file names begin with "silas-marner-".
+- [a-little-princess.txt](a-little-princess.txt) holds Frances Hodgson Burnett's novel A Little Princess (1905), from Project Gutenberg ebook 146, quoted by the pages whose file names begin with "a-little-princess-".
+- [the-velveteen-rabbit.txt](the-velveteen-rabbit.txt) holds Margery Williams's story The Velveteen Rabbit (1922), from Project Gutenberg ebook 11757, quoted by the pages whose file names begin with "the-velveteen-rabbit-".
