@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3070,
- "total_bytes": 392019748,
+ "file_count": 3079,
+ "total_bytes": 392591620,
  "files": [
   {
    "path": ".gitignore",
@@ -323,6 +323,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-rather-than-a-dozen-boys.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/antony-and-cleopatra-thou-mine-of-bounty.md",
+   "title": "Thou mine of bounty",
+   "bytes": 6688,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/antony-and-cleopatra-thou-mine-of-bounty.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/antony-and-cleopatra-thou-mine-of-bounty.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/are-there-no-prisons.md",
    "title": "Are there no prisons",
    "bytes": 9039,
@@ -393,6 +402,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/cut-off-from-family.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/cut-off-from-family.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/cymbeline-here-is-money-for-my-meat.md",
+   "title": "Here's money for my meat",
+   "bytes": 7465,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/cymbeline-here-is-money-for-my-meat.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/cymbeline-here-is-money-for-my-meat.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
@@ -1234,7 +1252,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 64314,
+   "bytes": 65869,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1531,7 +1549,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 33230,
+   "bytes": 33626,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1808,6 +1826,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-precious-friends.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-tired-with-all-these.md",
+   "title": "Tired with all these",
+   "bytes": 6698,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-tired-with-all-these.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-tired-with-all-these.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/shared-housing-that-works-like-a-village.md",
    "title": "Shared housing that works like a village",
    "bytes": 9233,
@@ -1862,6 +1889,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/antony-and-cleopatra.txt",
+   "title": "antony-and-cleopatra.txt",
+   "bytes": 154558,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/antony-and-cleopatra.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/antony-and-cleopatra.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt",
    "title": "as-you-like-it.txt",
    "bytes": 128423,
@@ -1878,6 +1914,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/coriolanus.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/coriolanus.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/cymbeline.txt",
+   "title": "cymbeline.txt",
+   "bytes": 164450,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/cymbeline.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/cymbeline.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/dracula.txt",
@@ -2078,6 +2123,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/shakespeares-sonnets.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-comedy-of-errors.txt",
+   "title": "the-comedy-of-errors.txt",
+   "bytes": 89540,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-comedy-of-errors.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-comedy-of-errors.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt",
    "title": "the-merchant-of-venice.txt",
    "bytes": 122917,
@@ -2094,6 +2148,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-taming-of-the-shrew.txt",
+   "title": "the-taming-of-the-shrew.txt",
+   "bytes": 125536,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-taming-of-the-shrew.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-taming-of-the-shrew.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt",
@@ -2184,6 +2247,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-bishops-candlesticks.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-bishops-candlesticks.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-comedy-of-errors-beg-thou-or-borrow.md",
+   "title": "Beg thou, or borrow, to make up the sum",
+   "bytes": 7187,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-comedy-of-errors-beg-thou-or-borrow.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-comedy-of-errors-beg-thou-or-borrow.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-counts-emotional-family-puts-on-a-play.md",
@@ -2310,6 +2382,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-swallow-who-stayed-too-long.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-swallow-who-stayed-too-long.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-taming-of-the-shrew-starved-for-meat.md",
+   "title": "Am starv'd for meat, giddy for lack of sleep",
+   "bytes": 7799,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-taming-of-the-shrew-starved-for-meat.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-taming-of-the-shrew-starved-for-meat.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-tempest-mine-would-sir-were-i-human.md",
