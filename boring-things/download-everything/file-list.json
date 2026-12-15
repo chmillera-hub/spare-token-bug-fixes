@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 420041240,
+ "total_bytes": 420111399,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 100700,
+   "bytes": 103221,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2134,7 +2134,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md",
    "title": "Libraries as daytime shelter",
-   "bytes": 9077,
+   "bytes": 16695,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md",
@@ -2242,7 +2242,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/living-in-a-car.md",
    "title": "Living in a car",
-   "bytes": 7845,
+   "bytes": 16013,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/living-in-a-car.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 90102,
+   "bytes": 90765,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2269,7 +2269,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md",
    "title": "Loneliness grows from the environment people live in",
-   "bytes": 9129,
+   "bytes": 17250,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/loneliness-is-an-environment-problem.md",
@@ -2413,7 +2413,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/more-generations-under-one-roof.md",
    "title": "More generations under one roof",
-   "bytes": 6505,
+   "bytes": 14461,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/more-generations-under-one-roof.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4890988,
+   "bytes": 4926100,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

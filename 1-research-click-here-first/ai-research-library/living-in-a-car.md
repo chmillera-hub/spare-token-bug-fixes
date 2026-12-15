@@ -1,6 +1,6 @@
 # Living in a car
 
-**Emotional energy:** Hidden and enduring, sleeping in a car while keeping up appearances.
+**Emotional energy:** Hidden and enduring, a working mother and her teenage son sleeping in a tidy car and calling it house hunting, and the coworker whose knock leads them to a safe lot and then a home.
 
 ## What the research found in one breath:
 
@@ -49,6 +49,46 @@ On one side, people argue that people sleeping in cars should be ticketed and to
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
 - [Wages that can't reach rent](wages-that-cant-reach-rent.md) covers why many working people can't afford rent.
 - [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) covers what happens when people sleeping outside face police instead of help.
+
+## Toad of Toad Hall and Lorena, house hunting from a Honda Pilot:
+
+*An imagined conversation. In Kenneth Grahame's The Wind in the Willows (1908), the wealthy, boastful Mr. Toad buys a canary-yellow caravan with red wheels and bunks and a little stove, and drags his friends Ratty and Mole off to "the open road," declaring it the only life: here today, up and off to somewhere else tomorrow. The first night, sleeping in the caravan in a field, Toad is thrilled. By the second day, he's tired of it, and when a motorcar sends the caravan crashing into a ditch, he forgets it entirely. For Toad, life on the road is a whim he can drop when he likes, with Toad Hall waiting behind him. Lorena Vasquez-Whitmore is invented. She's forty-four and works as a teacher's aide at an elementary school. Since her rent jumped six hundred dollars in March and she couldn't find anything she could afford, she's been sleeping in her Honda Pilot with her fifteen-year-old son, Mateo. When the teachers she works with ask about her move, she says, "Oh, we're between places. House hunting."*
+
+**Toad:** The open road! The dusty highway! Here today, off tomorrow! Travel, change, interest, excitement! I told Ratty it was the only life worth living. And then, one ditch, and I was bored of the whole business and wanted a motorcar. Poop-poop! The caravan was just a game. I had Toad Hall waiting. Forty rooms and a boathouse.
+
+**Lorena:** "Oh, we're between places. House hunting." I've said it for eight months. To Mrs. Bergstrom, the second-grade teacher I work with. To the principal. "House hunting." It sounds like an adventure. Like Sunday open houses and paint swatches. Nobody knows house hunting means a Honda Pilot with the third row folded down.
+
+**Toad:** You make it sound unpleasant. The caravan was delightful the first night.
+
+**Lorena:** The first night was the worst night of my life. I parked behind a twenty-four-hour gym because I have a membership, so I can shower there before work. Mateo was in the back with his knees pulled up, he's six feet tall now, fifteen, he doesn't fit. I lay in the driver's seat tilted back. At two a.m. somebody knocked on the window with a flashlight. Security. "You can't sleep here, ma'am." I moved to a Walmart. At four, another flashlight. I drove around till five and parked on a residential street and slept an hour. Then I went into the gym, showered, did my makeup in the locker room mirror, and at seven forty-five I was in Mrs. Bergstrom's classroom helping seven-year-olds sound out words. Smiling.
+
+**Toad:** Why not simply go home?
+
+**Lorena:** Because there's no Toad Hall. That's the difference. You could quit the road whenever you got bored. I can't. My landlord raised the rent from fourteen hundred to two thousand in one letter. I make two thousand a month. Every apartment in this city under fifteen hundred has fifty applicants and wants three times the rent in income. I've applied to twenty-three. I'm employed. I've never been evicted. I just can't make the numbers work. So we live in the car, and I keep it so clean. Mateo's clothes folded in bins. A cooler for food. A little battery fan. You'd look in the windows and think we were going camping.
+
+**Toad:** Keeping up appearances. I understand that perfectly.
+
+**Lorena:** You do it for fun. I do it because if the school finds out, I'm scared they'll think I'm unstable. And Mateo is so ashamed. He won't let his friends drive him home. He says his mom's picking him up and then walks two blocks to where I park so nobody sees the car. He does his homework on his phone in the backseat with a headlamp. His grades dropped from B's to D's. Under "house hunting" is, my son is fifteen and sleeping folded in half in the back of a car, and I'm teaching other people's kids to read every day and I can't give my own kid a bed.
+
+**Toad:** And did anyone see past the appearance?
+
+**Lorena:** Mrs. Bergstrom. In October. She found me asleep in the Pilot in the school parking lot at six forty-five a.m. I'd gotten there early to be safe. She knocked on the window. Not a flashlight. Just her knuckles, gently. I woke up with my hair everywhere and the seat tilted back and the blanket and Mateo's legs sticking out of the back. And she just looked at me. And I said, "We're between places." And she said, "Lorena. Honey. You're living in your car."
+
+**Toad:** Caught out.
+
+**Lorena:** Caught out. And I started crying in the school parking lot at six forty-five in the morning. And she got in the passenger seat. In her nice coat. And sat with me. And then she said, "My church has a safe parking program. I've never told you about it because I didn't know you needed it." She said the church lot is open to people sleeping in cars, from seven p.m. to seven a.m. Security there that's on your side. A bathroom left unlocked all night. A caseworker on Tuesdays. Nobody knocks with a flashlight. Twelve cars. They had one spot open.
+
+**Toad:** And were there rules?
+
+**Lorena:** She told me. You have to register, show ID and the car registration. No alcohol in the lot. You have to meet with the caseworker. She said a few people find the rules annoying, but they're there so neighbors don't shut the program down. And she said the program can't let you stay forever, the goal's getting you housed within six months. I said fine. That first night in the church lot, nobody knocked. I slept seven hours. In a car. Seven hours. Mateo used a real bathroom at two in the morning without being scared.
+
+**Toad:** And house hunting?
+
+**Lorena:** Real house hunting now. The caseworker, Mr. Delacroix, found us a rapid rehousing program that pays part of the deposit and first months for working families. He knew a landlord who'd take a two-to-one income ratio instead of three-to-one. Two-bedroom, small, ugly carpet. We moved in in December. The first night, Mateo stood in his own bedroom with the door closed for a long time. I didn't knock. Then he opened it and said, "Mom, can I have friends over?" His friends had never seen where he lived. Last week four boys walked over and played video games till midnight and I made them quesadillas. Mateo's back to B's. And on Monday, Mrs. Bergstrom asked how the new place was. And I said, "Home. It's home."
+
+**What was underneath:** "Oh, we're between places, house hunting" sounded like a busy aide's exciting transition, but under it were eight months in a Honda Pilot with the third row folded down, flashlights on the window at two and four a.m., showers and makeup in a gym locker room before teaching seven-year-olds to sound out words, twenty-three applications that all wanted three times the rent, a fifteen-year-old folded in half in the back seat doing homework by headlamp, his grades falling to D's, and a boy who walked two blocks so his friends wouldn't see the car. Like Toad playing at the open road in his canary-yellow caravan, Lorena kept her car so tidy it looked like a camping trip, but she had no Toad Hall to return to.
+
+*Afterward:* Mr. Toad chose the open road as a whim he could drop at any moment, and in Lorena's story her landlord chose to raise the rent six hundred dollars in a single letter, and the property companies chose rules requiring three times the rent in income, shutting out a working mother who had never been evicted. The security guards and store managers who chose to run sleeping families out of parking lots at night made sleep impossible. Many people living in vehicles are employed and early in homelessness, and safe parking programs, though few, can give them rest and a path back to housing. Toad's poop-poop, a gym locker room mirror at six a.m., a headlamp in a back seat, Mrs. Bergstrom's knuckles on the window instead of a flashlight, a church lot where nobody knocks, seven hours of sleep in a car, a bedroom door closed for a long time and then opened to ask "can I have friends over?", and four boys eating quesadillas at midnight show what the road looks like when you can't go home, and what home looks like when you finally can.
 
 ## Sources:
 

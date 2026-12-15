@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 177: four research-page conversations about a library chair, a Honda Pilot, a cul-de-sac and a room by the kitchen:
+
+- **"I just like to read" can hide a man whose library chair is his only home from nine to six:** a former machinist put out of the shelter at six a.m. walked and rode a bus loop until the library opened, then was publicly shamed for dozing after four hours of sleep beside a coughing man.
+- **A library social worker who asks "where are you sleeping?" can turn a sleeping-in-the-chair problem into housing:** she named the rule against sleeping, gave him a quiet room during her hours, found a shelter that let him sleep until eight and got him onto senior housing, and he later handed the man who shamed him the book he couldn't find.
+- **"We're between places, house hunting" can hide a working mother and her son sleeping in a car:** a teacher's aide whose rent jumped six hundred dollars kept their Honda Pilot spotless, showered at a gym before teaching second graders, and her son walked two blocks so friends wouldn't see the car.
+- **A knock with knuckles instead of a flashlight can lead from a parking lot to a home:** the teacher she worked with found her asleep in the school lot, told her about her church's safe parking program and its rules, and a caseworker there found a landlord who accepted a lower income ratio.
+- **"I'm kind of a homebody anyway" can hide loneliness that a place has built:** a remote worker in a cul-de-sac with no sidewalks, porches or anything within walking distance went eleven days without speaking to anyone in person and asked a smart speaker the weather just to hear a voice.
+- **Changing one small piece of the surroundings can let neighbors find each other:** he put a bench and free coffee at the edge of his driveway, a boy on a bike stopped on the third Saturday, and now a dozen neighbors meet weekly and brought food to a grieving nurse they had never known.
+- **"I don't want to be a burden" can be a lesson learned from a parent's complaints decades earlier:** a widowed grandmother who ate facing her husband's empty chair lay two hours on her back steps with a broken hip and still refused to move in with her daughter.
+- **Being told "I'm asking because I need you" can turn a burden into a place in the family:** her granddaughter drew her in a window saying "who wants tamales?", the family set rules out loud at the kitchen table, and her daughter canceled paid after-school care because grandma now meets the kids at three-fifteen.
+
 ## Run 176: four research-page conversations about camping tickets, food stamp hours, a pretend cleanse and a key held out first:
 
 - **"I'm fine, I just keep moving" can describe a law, not a choice:** a disabled former roofer in a city with a camping ban and forty-two shelter beds piled up six hundred forty dollars in tickets and a warrant for a missed court date, and city workers threw away his pills and his daughter's only photo.

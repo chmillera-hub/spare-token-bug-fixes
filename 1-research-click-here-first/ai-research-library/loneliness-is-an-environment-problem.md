@@ -1,6 +1,6 @@
 # Loneliness grows from the environment people live in
 
-**Emotional energy:** Clear-eyed and hopeful, seeing loneliness as something built by surroundings that can be rebuilt.
+**Emotional energy:** Clear-eyed and hopeful, a man who blamed himself for the loneliness of a cul-de-sac built with no sidewalks or porches, and the bench and coffee that rebuilt one corner of it.
 
 ## What the study found in one breath:
 
@@ -45,6 +45,54 @@ One extreme says loneliness is each person's own job to fix with more effort. On
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Shared housing that works like a village](shared-housing-that-works-like-a-village.md) describes research on cohousing communities and loneliness.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+
+## Robinson Crusoe and Haruto, who calls himself a homebody:
+
+*An imagined conversation. In Daniel Defoe's Robinson Crusoe (1719), a shipwrecked sailor lives alone on an island for twenty-eight years. He builds a fortified dwelling, keeps a calendar by cutting notches in a post, teaches a parrot to say his name, and in his loneliness, talks to himself. After many years, he finds a single footprint in the sand and is terrified. Later, he rescues a man he names Friday from captivity and, after long solitude, has a companion. His loneliness was made by the island: by water on every side and no one within reach. Haruto Lindgren-Adeyemi is invented. He's thirty-eight, an insurance claims adjuster who works from home. Three years ago he moved with his wife to a new subdivision outside the city, a cul-de-sac of large houses with attached garages, no sidewalks, no porch, no corner store within four miles. His wife works long hospital shifts. When his brother asked on the phone whether he'd met the neighbors, Haruto said, "Not really. I'm kind of a homebody anyway."*
+
+**Crusoe:** I cut a notch in a post every day. A longer one for Sundays, a longer still for the first of the month. It was the only way to keep track of anything. And I'd talk to my parrot, Poll, and Poll would say, "Poor Robin Crusoe. Where are you? Where have you been?" In my own voice. My own words, said back to me by a bird. That was all the conversation there was.
+
+**Haruto:** "Not really. I'm kind of a homebody anyway." I said it to my brother, Kenji, last Sunday. He lives in the city, in an apartment building where he knows half the people on his floor. And I said that like it was a personality.
+
+**Crusoe:** Is it?
+
+**Haruto:** It wasn't, before. In the city, I lived above a laundromat for six years. I knew the laundromat lady, Mrs. Oyelaran. I knew the guy at the bodega who saved me the last everything bagel. I'd walk to the bus and say hi to the same six people. I talked to maybe fifteen people a day without trying. Then we bought this house. Four bedrooms. Big yard. And I haven't had a real conversation with a neighbor in three years.
+
+**Crusoe:** How can that be? The neighbors are right there.
+
+**Haruto:** That's the island. Water on every side, except the water is lawn and asphalt. Here's how a day goes. I wake up. I walk thirty feet to my office. I'm on video calls with people in other states. At five, I go to the garage. The garage door opens. I drive out. I drive four miles to a grocery store where nobody knows me. I drive back. The garage door opens. I drive in. The garage door closes. I never step outside the front door. Neither does anybody else. Every house on this cul-de-sac does the same. You see the garage doors go up and down. Up and down. Like a tide. Never a person.
+
+**Crusoe:** No footprints in the sand.
+
+**Haruto:** No footprints. There are no sidewalks here. Did you know that? The developer didn't build any. So nobody walks. There's no porch on any house. The fronts are all garage. There's no place to sit outside where anyone would see you. No park within walking distance. No coffee shop. I counted once. I went eleven days without speaking to a human being in person, except my wife, Dana, and she works three twelve-hour shifts a week, nights, so mostly I saw her asleep.
+
+**Crusoe:** And under "homebody"?
+
+**Haruto:** Under it is, I'm so lonely I talk to the smart speaker. I ask it the weather when I know the weather. Just to hear a voice answer. Like your parrot. "Poor Haruto, where have you been?" Under it is, I'm scared it's me. That I'm not likable. That I'm boring. Three years and nobody's knocked on my door except packages. And I called it "homebody" because if I say "I'm lonely," people say, "Well, put yourself out there." Out where? There's no there. It's a cul-de-sac.
+
+**Crusoe:** I thought for years it was my sin that put me there. It was the sea.
+
+**Haruto:** That's what I learned. I read this thing, a national health advisory, that said loneliness is a lot about the environment. How places are built. Sidewalks, porches, places to sit, things to walk to. And I thought, oh. It's not me. It's the island. It's the garage doors. And then I thought, but I can change one piece of the island.
+
+**Crusoe:** What did you build?
+
+**Haruto:** A bench. That's all. In August, I bought a cheap wooden bench and put it at the edge of my driveway facing the street. And a little table. And every Saturday morning, from eight to ten, I sat on it with a big thermos of coffee and a stack of paper cups and a sign, hand-lettered on cardboard: "Free coffee. Sit a minute." My wife thought I'd lost it. The first two Saturdays, nobody stopped. Cars slowed down and looked and drove on. I felt like an idiot. I almost quit.
+
+**Crusoe:** The footprint is always terrifying at first.
+
+**Haruto:** The third Saturday, a kid on a bike stopped. Maybe eleven. He said, "Is it really free?" I said yes. He said, "I don't drink coffee." I said, "There's hot chocolate in the other thermos." I'd added that just in case. He sat. His name was Deshawn. He talked for forty-five minutes about Minecraft and his parents' divorce. Then he said, "Can I bring my grandpa?" The next Saturday, Deshawn brought his grandpa, Mr. Okafor, a retired bus mechanic who'd lived across the cul-de-sac for two years. I'd never seen his face. Only his garage door.
+
+**Crusoe:** My Friday.
+
+**Haruto:** Then it spread. Now, every Saturday, there are seven to twelve people. The woman two doors down, Priya, a nurse like my wife, it turns out they work the same hospital and never met. An old couple from the end of the street who walk their dog in a circle on the asphalt because there's no sidewalk. Somebody brings donuts. Mr. Okafor fixed my wife's car. We started a group text for the street. Last month, when Priya's father died in India, eight of us brought food to her door in one week. Three years of garage doors and nobody knew anybody. Now we know whose dad died.
+
+**Crusoe:** And the homebody?
+
+**Haruto:** My brother called last week and asked, "How are the neighbors?" And I said, "Kenji, I was never a homebody. I was on an island. I built a bench." And Dana, the Saturday after a night shift, walked out in her scrubs with a cup of coffee and sat with Priya on the bench, both of them exhausted, laughing. I watched them from the driveway. I've never felt richer in my life.
+
+**What was underneath:** "Not really, I'm kind of a homebody anyway" sounded like a contented introvert's choice, but under it were three years in a cul-de-sac with no sidewalks, no porches and nothing within walking distance, garage doors rising and falling like a tide with never a person in sight, eleven days without speaking to anyone in person, a smart speaker asked for weather he already knew just to hear a voice, and a fear that his loneliness meant he was boring and unlikable. Like Robinson Crusoe, cutting notches in a post on an island he did not choose, Haruto had blamed himself for loneliness that the place had made, until he changed one piece of it with a bench.
+
+*Afterward:* The sea put Crusoe on his island, but in Haruto's story the developer chose to build a subdivision with no sidewalks, no porches, no parks and no shops within walking distance, and the county planning officials who approved it chose that design, leaving dozens of families who never saw each other's faces. Loneliness is often shaped by surroundings like these, which make chance meetings almost impossible, and people living in them often blame themselves. Crusoe's notched post and his parrot saying his name, a smart speaker asked about the weather, a cheap bench at the edge of a driveway, a cardboard sign reading "free coffee, sit a minute," two empty Saturdays, a boy on a bike asking "is it really free?", a grandfather whose face had only been a garage door, eight neighbors bringing food to a grieving nurse and two women in scrubs laughing on a bench show what can grow when one person rebuilds a small part of the island.
 
 ## Sources:
 
