@@ -56,3 +56,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [bleak-house.txt](bleak-house.txt) holds Charles Dickens's novel Bleak House (1853), from Project Gutenberg ebook 1023, quoted by the pages whose file names begin with "bleak-house-".
 - [black-beauty.txt](black-beauty.txt) holds Anna Sewell's novel Black Beauty (1877), from Project Gutenberg ebook 271, quoted by the pages whose file names begin with "black-beauty-".
 - [the-prince-and-the-pauper.txt](the-prince-and-the-pauper.txt) holds Mark Twain's novel The Prince and the Pauper (1881), from Project Gutenberg ebook 1837, quoted by the pages whose file names begin with "the-prince-and-the-pauper-".
+- [the-jungle.txt](the-jungle.txt) holds Upton Sinclair's novel The Jungle (1906), from Project Gutenberg ebook 140, quoted by the pages whose file names begin with "the-jungle-".
+- [little-lord-fauntleroy.txt](little-lord-fauntleroy.txt) holds Frances Hodgson Burnett's novel Little Lord Fauntleroy (1886), from Project Gutenberg ebook 479, quoted by the pages whose file names begin with "little-lord-fauntleroy-".
+- [the-wind-in-the-willows.txt](the-wind-in-the-willows.txt) holds Kenneth Grahame's novel The Wind in the Willows (1908), from Project Gutenberg ebook 289, quoted by the pages whose file names begin with "the-wind-in-the-willows-".
+- [david-copperfield.txt](david-copperfield.txt) holds Charles Dickens's novel David Copperfield (1850), from Project Gutenberg ebook 766, quoted by the pages whose file names begin with "david-copperfield-".

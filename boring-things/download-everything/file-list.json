@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3135,
- "total_bytes": 394914666,
+ "file_count": 3142,
+ "total_bytes": 397643888,
  "files": [
   {
    "path": ".gitignore",
@@ -420,6 +420,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/black-beauty-never-a-days-rest.md",
+   "title": "Never a day's rest",
+   "bytes": 7745,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-never-a-days-rest.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-never-a-days-rest.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md",
+   "title": "He wos wery good to me",
+   "bytes": 7404,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/bleak-house-move-on.md",
+   "title": "Where can I possibly move to?",
+   "bytes": 6898,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-move-on.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-move-on.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/cash-with-no-strings-and-what-people-did-with-it.md",
@@ -1351,7 +1378,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 79122,
+   "bytes": 80765,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1738,7 +1765,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 37368,
+   "bytes": 37782,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2152,7 +2179,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 11530,
+   "bytes": 12389,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2220,6 +2247,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/black-beauty.txt",
+   "title": "black-beauty.txt",
+   "bytes": 307701,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/black-beauty.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/black-beauty.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/bleak-house.txt",
+   "title": "bleak-house.txt",
+   "bytes": 1985345,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/bleak-house.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/bleak-house.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/coriolanus.txt",
@@ -2510,6 +2555,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-merchant-of-venice.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt",
+   "title": "the-prince-and-the-pauper.txt",
+   "bytes": 404075,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-prince-and-the-pauper.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
    "title": "the-secret-garden.txt",
    "bytes": 446379,
@@ -2724,6 +2778,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md",
+   "title": "Kings should go to school to their own laws",
+   "bytes": 7138,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
