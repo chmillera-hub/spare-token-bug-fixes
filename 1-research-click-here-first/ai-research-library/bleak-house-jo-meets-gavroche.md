@@ -84,4 +84,36 @@ If you're young and have nowhere safe to sleep, in the United States you can cal
 
 If you're an adult who notices a young person hiding or sleeping outside, you can offer something concrete first, such as food or a warm drink, and then ask what they need, the way Gavroche asked the two little ones what was wrong before he took them home.
 
+## Gavroche and Dashiell, who both joked about having no home:
+
+*An imagined conversation. Gavroche is the cheeky street boy of Paris in Les Misérables, who lives inside a giant plaster elephant statue and jokes about everything. When he takes in two little boys who are lost and freezing, he leads them into the elephant like a grand host and announces, "Let's begin by telling the porter that we are not at home." Dashiell Okonkwo-Varga is invented. He's thirty-four and works as a line cook at a sports bar, and he has burns up both forearms from the flat-top grill. For eight months he has slept on a rotation of friends' couches, and he jokes about it constantly: "I'm on my world tour of the finest couches in the tri-county area."*
+
+**Gavroche:** You make a joke first, before anyone else can make you small. That's the rule of the street. If you're laughing, you're the one in charge. I'd bow and wave my arm at the elephant like it was a palace. "Welcome to my house, gentlemen!" The little ones laughed. And the laughing kept them from crying, which kept me from crying.
+
+**Dashiell:** "World tour of the finest couches in the tri-county area." I've got a whole routine. "Tonight I'm staying at the Marriott Kowalski. Lumpy cushions, two stars, but the cat's a great roommate." My buddies laugh. Everybody laughs. I post it too, a photo of whatever couch I'm on, with a little rating. "Day 193 of the couch tour. Pull-out at Jen's. Four stars. Spring in the kidney area." I get likes. People comment "lmao Dash living the dream."
+
+**Gavroche:** And when the laughing stops? At night?
+
+**Dashiell:** *(quiet)* At night I lie on whoever's couch and listen to their house. Their fridge humming. Their kid's nightlight in the hallway. Them laughing at something on TV behind their bedroom door. Every house sounds different at night and none of them sound like mine, because I don't have one. And I count. How many nights I've been here. Three nights at Kowalski's before his wife starts doing the thing where she sighs when she sees my duffel bag. Four at Jen's. Two at my cousin's because her landlord doesn't allow guests. I keep a calendar in my head of how long I can stay before I'm a burden.
+
+**Gavroche:** I never stayed anywhere long enough to be a burden. That was my trick. The elephant didn't sigh.
+
+**Dashiell:** That's the thing under the jokes. If I'm funny, I'm a guest. If I'm sad, I'm a problem. Couch tour is a guest. A guy who got evicted because his roommate stopped paying his half and left, who's thirty-four and can't scrape together a deposit and first month on a line cook's wages, that's a problem. Nobody wants a problem on their couch. So I'm the funny guy with the duffel bag.
+
+**Gavroche:** I told the porter we weren't at home. A joke. But it was true. We weren't at home anywhere.
+
+**Dashiell:** Exactly. "Not at home." That's me in a sentence.
+
+**Gavroche:** Did anyone ever see past the joke?
+
+**Dashiell:** Jen's kid. Mateo, he's ten. I was on night four at Jen's, and he came out to get water at like eleven, and I was lying there awake on the pull-out with the spring in my kidney. And he stood there in his dinosaur pajamas and said, "Do you have a bedroom anywhere?" Just like that. Kids. And I started to do a bit, "Well, my good sir, the couch tour," and he said, "No, for real. Do you?" And I said, "No, buddy. I don't." And he said, "That's sad." And went and got his water. And I lay there and cried for the first time since the eviction, quietly, into Jen's throw pillow so I wouldn't wake anybody.
+
+**Gavroche:** A child said the true thing.
+
+**Dashiell:** And then the next morning, Jen asked me at breakfast. Over toast. "Mateo said you were crying. What's actually going on, Dash? Not the couch tour. The real thing." So I told her. The roommate, the deposit, the twenty-four hundred I'd need for first month and deposit at anywhere decent. And she said, "Okay. Stop doing four nights. Stay here till you've saved it. And I'm putting a real bed in the office." She did. It's a twin with a headboard. I've got a lamp. A lamp of my own on a nightstand. I've been there seven weeks. I'm at eighteen hundred saved. I still do the couch jokes online sometimes. But now I tell Mateo they're jokes.
+
+**What was underneath:** "World tour of the finest couches in the tri-county area" sounded like a funny guy making the best of a rough patch, but under it was a man counting nights in his head to avoid becoming a burden, listening to other families' fridges hum in the dark, and believing that if he stopped being funny he would turn from a guest into a problem nobody wanted on their couch. A ten-year-old's "No, for real, do you?" cut straight through the routine.
+
+*Afterward:* Gavroche joked to keep himself and two lost boys from crying, and in Dashiell's story the landlords who demand twenty-four hundred dollars in deposit and first month's rent before a line cook can have a door choose the barrier that keeps him rotating among couches. Humor can protect a person's place as a welcome guest while hiding how close they are to sleeping outside, which leaves friends laughing instead of helping. Mateo's question in dinosaur pajamas and Jen's "not the couch tour, the real thing" over toast, followed by a twin bed and a lamp of his own, show what happens when someone refuses the joke and asks for the truth.
+
 Sources: Bleak House, by Charles Dickens (1853), chapters 11 and 16, quoted from the [plain-text copy in the source texts folder](source-texts/bleak-house.txt); and Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 4, Book 6, Chapter 2, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).

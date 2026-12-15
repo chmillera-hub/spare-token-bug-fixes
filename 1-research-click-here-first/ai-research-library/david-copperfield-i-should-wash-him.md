@@ -70,4 +70,36 @@ Mr. and Miss Murdstone, who mistreated David and sent a ten-year-old to factory 
 
 If you're young and have run from a home where you were mistreated, you can say plainly to a trusted adult or a runaway and homeless youth hotline: "I ran away because I was being hurt, and I need a safe place." Youth shelters can help with food, a bed, and next steps; some services are required to contact parents or child protection in certain situations, so asking at the start what they'll share can help you decide. If a child arrives at your door, a bath, food, clothes, and the words "you can stay tonight" are where to start.
 
+## Mr. Dick and Gideon, the plain-spoken men everyone talked down to:
+
+*An imagined conversation. Mr. Dick is a gentle, childlike man in David Copperfield who lives with David's aunt, Betsey Trotwood. His own family wanted to put him in an asylum, and Aunt Betsey took him in instead. People treat him as simple. When young David arrives on her doorstep, ragged, filthy and starving after walking miles to escape a cruel stepfather and a factory job, Aunt Betsey asks Mr. Dick what she should do with the boy. Mr. Dick considers him for a moment and says, "I should wash him!" Aunt Betsey turns around in quiet triumph and says Mr. Dick sets them all right, and tells her maid to heat the bath. Gideon Mensah-Lindgren is invented. He's thirty-two, has Down syndrome and has worked as a bagger at a grocery store for eleven years. People speak to him slowly and loudly, as if he were a small child, though he's read every Harry Potter book three times and knows the price of every item on aisle seven.*
+
+**Mr. Dick:** Everyone was talking about the boy. What would happen to him. Should we write to his stepfather. What's to be done. And I looked at him. He was covered in dust from the road. His shoes were split. His face was gray. He smelled. And I thought, well, before anything, he needs washing. So I said it.
+
+**Gideon:** I love that. That's me. People do a lot of talking at the store. The managers have meetings about "customer experience." There's a poster in the break room about "going above and beyond." And then a lady rolls through my line crying, with a baby in the cart, and a little girl hanging off her coat, and she's short nine dollars on her groceries. And the cashier says, "Ma'am, do you want to put something back?" Very nicely. And the lady's crying. And I just say, "Put back the ice cream. The baby needs the formula."
+
+**Mr. Dick:** That's setting things right.
+
+**Gideon:** But here's the thing. The cashier looked at me like I'd said something weird. And the manager, Tom, came over and said, slowly, loud, "Gideon, buddy, let's let Jessica handle the customers." Slow. Loud. Like I'm a toddler. Every day, people talk to me like that. "Good JOB, Gideon!" in a high voice when I bag the eggs on top. Like I'm a puppy.
+
+**Mr. Dick:** They talked to me like that too. They called me Babley. Mr. Richard Babley. My brother wanted to lock me away. Aunt Betsey called me Mr. Dick and treated me like a man of sense. She asked my opinion. Every time. She'd say, "Mr. Dick, what shall I do?" And then she'd do what I said.
+
+**Gideon:** Nobody asks my opinion. They say, "How's it going, Gideon, buddy?" and walk away before I finish answering. Last week I started telling my manager an idea, a good one, about the carts. People leave them in the handicapped spaces and old people can't park. And he said, "That's great, buddy," and patted my shoulder and walked off mid-sentence. I was in the middle of the sentence.
+
+**Mr. Dick:** It's a lonely thing, being patted.
+
+**Gideon:** Yeah. That's the word. Lonely. Everybody's nice to me. Everybody smiles. And nobody's my friend. I have coworkers who've worked next to me for six years who don't know I love Harry Potter. Who don't know I live in a group home with three other guys and one of them snores so loud I wear headphones. They know "Gideon, buddy." That's all.
+
+**Mr. Dick:** Did anyone ever ask you, the way Aunt Betsey asked me?
+
+**Gideon:** Teresa. New cashier. Fifty-something. Started in September. The first week, at lunch, she sat down across from me in the break room and said, "Gideon, I've been watching you. You know more about this store than the manager. What would you fix if you ran it?" And I told her. The carts in the handicapped spaces. The baby formula being on the top shelf where short moms can't reach. The ice cream freezer door that sticks. She wrote it all down on a napkin. Then she said, "Let's go tell Tom together. You talk, I'll just stand there."
+
+**Mr. Dick:** Did you talk?
+
+**Gideon:** I talked. Tom started to do the "buddy" thing, and Teresa said, "Tom. Let him finish." And I finished. All three things. And he actually listened. The formula's on the middle shelf now. There's a sign about the carts. And Teresa eats lunch with me every day. She's reading Harry Potter now because I told her she had to. She's on book two. She texts me at night, "Gideon, Dobby is breaking my heart." I tell her, "Wait till book seven."
+
+**What was underneath:** "Good job, Gideon, buddy!" in a high voice sounded like friendly encouragement, but under it was a grown man with eleven years of store knowledge being patted on the shoulder and walked away from mid-sentence, and under his cheerful answers was the loneliness of being smiled at by everyone and known by no one. Teresa asking "what would you fix if you ran it?" and then saying "Tom, let him finish" treated him the way Aunt Betsey treated Mr. Dick: as a man of sense.
+
+*Afterward:* Mr. Dick's brother tried to have him locked away, and in Gideon's story a manager who speaks slowly and loudly and walks off mid-sentence teaches a whole workplace to treat a disabled man as a mascot rather than a coworker with ideas, which keeps him lonely among people who see him every day. Many adults with intellectual disabilities are surrounded by friendly faces and still have no one who knows their heart. Aunt Betsey's "Mr. Dick, what shall I do?", Gideon's "put back the ice cream, the baby needs the formula" and Teresa's napkin list and her texts about Dobby show what changes when someone asks a dismissed person for his wisdom and stays to hear the whole sentence.
+
 Source: Charles Dickens, David Copperfield (1850), chapters 13 and 14, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](source-texts/david-copperfield.txt).

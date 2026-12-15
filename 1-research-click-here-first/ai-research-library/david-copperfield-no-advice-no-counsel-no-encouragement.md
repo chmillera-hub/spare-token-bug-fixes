@@ -64,4 +64,36 @@ If you're young and buying or finding your own food with little money, you can t
 
 If you're an adult who sees a child eating alone, or not eating, you can do the opposite of the waiter: don't stare, and don't take their halfpenny. Ask if they've had enough, and buy them a meal.
 
+## Young David and Jalen, eating supper alone at the cupboard:
+
+*An imagined conversation. In David Copperfield, when David is ten, his cruel stepfather sends him to London to work in a warehouse washing and labeling wine bottles. He lives alone in a rented room and has to buy his own food with tiny wages. He keeps a penny loaf and a pennyworth of milk for breakfast, and a small loaf and a bit of cheese on one particular shelf of one particular cupboard for supper when he gets home at night. He later writes that no one gave him advice, counsel, encouragement, consolation or support of any kind. Jalen Achterberg-Nwosu is invented. He's nineteen and works the overnight sanitation shift at a meat-packing plant, hosing down the floors and machines after the day crew leaves. He moved three hours from home for the job and lives alone in a rented room above a laundromat. When his mother calls on Sundays, he says, "I'm doing great, Ma. I'm independent now."*
+
+**David:** I had my own exclusive breakfast. That's how I put it, like it was grand. A penny loaf and a pennyworth of milk. And at night I'd return and open that cupboard and there would be the small loaf and the cheese, on that one shelf. I'd eat it standing up in the dark. Nobody asked how I was. Nobody at all. I was ten.
+
+**Jalen:** I've got a shelf. In the mini fridge. Top shelf's for the Lunchables, I buy them in a twelve-pack at the store. Bottom shelf's energy drinks. I get home at like seven a.m. after my shift, the sun's rising, and I eat a Lunchable on my bed with the blinds closed. The laundromat dryers downstairs are already going. The whole floor vibrates. It's like eating breakfast on a washing machine.
+
+**David:** And your mother? What do you tell her?
+
+**Jalen:** "I'm doing great, Ma. I'm independent now." Every Sunday. That's my line. She was so proud when I got this job. Twenty-two dollars an hour, overnight differential, benefits. Nobody in my family ever had benefits. She told everybody at church. "My son's at the plant now. He's independent." So I can't call her and say what it's actually like.
+
+**David:** What is it actually like?
+
+**Jalen:** Lonely. *(He laughs, but not really.)* That's the whole thing. I work alone, basically. Overnight sanitation. Six of us spread across a building the size of a football field, everybody in a white suit and goggles and rubber boots, hosing the floors. It's loud. The hoses, the drains, the fans. You can't talk. I go eight hours without a word sometimes. Then I go home and sleep all day while the world's awake. I wake up at four p.m. and the sky's already getting dark in winter. I haven't had a real conversation with anyone my age in five months. I scroll my old friends' stories. Party at Kevin's. Somebody's birthday. College stuff. I watch them all at four in the afternoon eating cereal.
+
+**David:** I gave a halfpenny once to the boy at the coffee shop, the waiter. I was so lonely I tipped him, a child tipping. And I wished he hadn't taken it, because it was all I had and I gave it away only so someone would look at me kindly.
+
+**Jalen:** I do something like that. I tip the guy at the gas station when I buy my energy drinks at six a.m. Two dollars every morning, on a five-dollar purchase. Just so he'll say "Thanks, man, have a good one." That "have a good one" is sometimes the only thing anyone says to me all day. I pay two dollars for it.
+
+**David:** Did anyone ever offer you counsel? Or consolation?
+
+**Jalen:** An old guy on my crew. Mr. Haskins. Sixty-something, been on overnight sanitation twenty-six years. One morning, at the end of shift, we were both peeling off our wet suits in the locker room, and he said, "You don't talk much, kid." And I said, "There's nobody to talk to." And he said, "That's the job. Overnight eats people. I've seen young guys arrive and leave. They get lonely and they quit, or worse." And then he said, "My wife makes breakfast at seven-thirty every morning for me. Grits and eggs and sausage. You're eating with us."
+
+**David:** And you went?
+
+**Jalen:** I went. His wife, Miss Dolores, opens the door in a bathrobe and gives me a hug like she's known me forever. Their kitchen smells like coffee and sausage grease and the radio's playing gospel. Three days a week now I eat grits at their table at seven-thirty a.m. and then go home and sleep. Miss Dolores asks about my mom, and about the girl I like from back home, and whether I'm eating vegetables, which I'm not. She sends me home with Tupperware. Last Sunday I told my mom the truth. "Ma, it's lonely here. But I found people." And she cried on the phone and said, "Baby, why didn't you tell me?" And I said, "Because you were so proud." And she said, "I'm proud of you either way. I'd rather you be lonely and tell me than lonely and lie."
+
+**What was underneath:** "I'm doing great, Ma, I'm independent now" sounded like a proud young man's report, but under it was a nineteen-year-old eating Lunchables on a vibrating floor at seven a.m. who hadn't had a real conversation in five months, and under that was the fear of disappointing a mother who had told her whole church about his job. Paying two dollars every morning just to hear "have a good one" showed how deep the loneliness had sunk, the same way young David tipped a waiter with his last halfpenny.
+
+*Afterward:* David's stepfather sent a ten-year-old to work alone in London with no one to advise or comfort him, and in Jalen's story the plant's managers chose an overnight sanitation shift where workers spread across a football-field floor can't hear each other speak for eight hours, then go home to sleep through every daylight hour others share. Night-shift work can cut a young person off from the whole waking world, and the pride of finally being "independent" can make loneliness feel like failure. Mr. Haskins in the locker room saying "you're eating with us," Miss Dolores's bathrobe hug and grits, and a mother saying "I'd rather you be lonely and tell me than lonely and lie" show the counsel and consolation David never got.
+
 Source: David Copperfield, by Charles Dickens (1850), chapter 11, quoted from the [plain-text copy in the source texts folder](source-texts/david-copperfield.txt).

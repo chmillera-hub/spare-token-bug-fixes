@@ -74,4 +74,36 @@ The lawmakers and courts that allowed people to be imprisoned for debt, and the 
 
 If you're drowning in debt, or facing jail, eviction, or license loss over fines or fees you can't pay, you can say it plainly to someone: "I owe money I can't pay and I'm afraid of losing everything." Legal aid, public defenders, nonprofit credit counselors, and tenant unions can sometimes reduce, delay, or challenge what you owe, often for free. Food banks and 211 can help with food so that money can go to rent. If the weight turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Mr. Micawber and Reggie, who both said something would turn up:
+
+*An imagined conversation. Mr. Wilkins Micawber, in David Copperfield, is a warm, flowery-speaking, always-broke man who rents young David a room. He's forever sure that "something will turn up," even as his family slides deeper into debt. Finally he's thrown into the King's Bench debtors' prison. When David visits him there, Micawber weeps and solemnly tells him the secret of life: annual income twenty pounds, annual spending nineteen pounds nineteen shillings and sixpence, result happiness; annual income twenty pounds, annual spending twenty pounds and sixpence, result misery. His loyal wife, Emma, declares again and again that she will never desert Mr. Micawber. Reggie Fontaine-Adebayo is invented. He's forty-six and sells cars at a used car lot, paid by commission. He has three children and a mortgage that's four months behind, and every time his wife Nkiru asks about the bills, he says, "Something'll turn up, babe. Next month's gonna be big."*
+
+**Micawber:** Something will turn up! It's not mere foolishness. It's the only thing a man can hold when there's nothing in his hands. I'd say it with my chest out and my collar starched, and for a moment, saying it, I believed it, and my family believed it, and we'd have a little supper of hot kidney pudding on credit and laugh.
+
+**Reggie:** "Next month's gonna be big." I've said it every month for a year. And some months I almost believe it. The lot's got a tax refund rush due in February. A guy came in last week, looked at the Silverado for an hour, said he'd be back. Something'll turn up. It's my whole personality at work. Positive energy. Shake hands, big smile, "Let's get you into something today!" I can't turn it off at home.
+
+**Micawber:** And underneath the big smile?
+
+**Reggie:** *(rubbing his face)* Underneath is a drawer. In the kitchen, the one by the stove with the takeout menus. That's where I put the envelopes. The ones from the mortgage company with "FINAL NOTICE" printed in red. Four of them now. And one last week that says "NOTICE OF DEFAULT." I put them under the takeout menus so Nkiru won't see them when she's cooking. I check that drawer every night after she goes to bed. Like it's going to change. I stand there in the dark kitchen with the fridge light on, reading the same letters.
+
+**Micawber:** I wrote letters too. Grand letters, to everyone, full of fine phrases. And I hid the bills in my pockets. Mrs. Micawber knew, of course. Wives know. She said she'd never desert me.
+
+**Reggie:** That's the part that scares me. That Nkiru knows and she's just not saying. Or that she doesn't know, and she's going to find out from a man in a uniform taping a paper to our front door. And the kids. Zuri's eleven. She asked me last month why we stopped going out for pizza on Fridays. I said, "We're eating healthier, princess." She looked at me like she didn't believe it. Eleven-year-olds know.
+
+**Micawber:** Annual income twenty pounds. Annual expenditure twenty pounds and sixpence. Result misery. Sixpence. That's all it takes. A tiny gap, every year, and the whole house sinks.
+
+**Reggie:** For me it's about six hundred a month. That's my sixpence. Commission's been down since the dealership up the highway started advertising zero percent financing. Six hundred a month short, for a year. That's how you get four red envelopes.
+
+**Micawber:** What will you do? Wait for something to turn up?
+
+**Reggie:** I'll tell you what happened, because something did turn up. Not the Silverado guy. Nkiru. Two weeks ago, I came home and she was sitting at the kitchen table with all five envelopes spread out in a row, like a hand of cards. The takeout menus stacked next to them. And she didn't yell. She looked up at me and said, "How long have you been carrying this by yourself?" And I just broke. Right there. Forty-six years old, standing in my kitchen in my salesman tie, crying. And I said, "A year. I thought I'd fix it before you had to know."
+
+**Micawber:** And she?
+
+**Reggie:** She said, "Reg, we're married. You don't get to drown alone." And then she said the thing your wife said. "I'm not going anywhere." And then she got practical, because she's a dental office manager and she's practical. She found a housing counselor through a nonprofit, free, who called the mortgage company with us on speakerphone. They set up a modification. Payments lower, past-due tacked on the end. And Nkiru picked up Saturday shifts at a second office. And we told the kids, all three, at dinner. "Money's tight. We're figuring it out together." Zuri said, "I knew it wasn't about eating healthy." And then she offered us her birthday money. Forty dollars in a Hello Kitty envelope. I didn't take it. But I kept the envelope.
+
+**What was underneath:** "Something'll turn up, next month's gonna be big" sounded like a cheerful salesman's optimism, but under it was a drawer of red envelopes hidden beneath takeout menus, checked every night by fridge light, and under that was a husband's fear that his wife and children would see him as a failure. Like Mr. Micawber, he carried the debt alone behind a starched smile, until his wife spread the envelopes on the table and asked how long he'd been carrying them by himself.
+
+*Afterward:* The creditors who had Mr. Micawber locked in a debtors' prison chose cages for a six-pence gap, and in Reggie's story the dealership owners who pay salespeople only by commission let a father's income swing six hundred dollars short for a year, and the mortgage company's red notices pushed his family toward the day deputies could tape an eviction to their door. "Something will turn up" can keep a family laughing over supper while the gap grows in the dark. Mrs. Micawber's "I will never desert Mr. Micawber," Nkiru's "you don't get to drown alone," the free housing counselor on speakerphone and an eleven-year-old's forty dollars in a Hello Kitty envelope show what turns up once the secret is laid on the kitchen table.
+
 Source: Charles Dickens, David Copperfield (1850), chapters 11 and 12, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](source-texts/david-copperfield.txt).

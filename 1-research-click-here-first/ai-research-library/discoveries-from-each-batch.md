@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 153: four conversations about joking about homelessness, being talked down to, a lonely night shift and "something will turn up":
+
+- **A joke can keep a person a welcome guest while hiding how close they are to sleeping outside:** a line cook on his two-hundredth night of friends' couches rated each one online like a hotel, believing that if he stopped being funny he'd turn from a guest into a problem nobody wanted.
+- **A child's plain question can cut through a whole comedy routine:** a ten-year-old in dinosaur pajamas asked "Do you have a bedroom anywhere? No, for real," and the next morning his mother asked for "the real thing, not the couch tour" and put a twin bed and a lamp in her office.
+- **Friendly talk-down can leave a person smiled at by everyone and known by no one:** a grocery bagger with Down syndrome who knows every price on aisle seven heard "Good JOB, buddy!" in a high voice every day and was patted on the shoulder and walked away from in the middle of his sentences.
+- **Asking a dismissed person for their wisdom can change a whole workplace:** a new cashier asked him what he'd fix if he ran the store, then told the manager "let him finish," and the baby formula moved to a shelf short mothers can reach.
+- **The pride of being "independent" can make loneliness feel like failure:** a nineteen-year-old on overnight sanitation went eight hours a shift without speaking, ate Lunchables on a vibrating laundromat floor at sunrise and paid two dollars every morning just to hear a gas station clerk say "have a good one."
+- **A parent may prefer the truth about loneliness to a proud lie:** an older coworker brought him to grits at his wife's table three mornings a week, and his mother told him "I'd rather you be lonely and tell me than lonely and lie."
+- **"Something will turn up" can keep a family laughing while the gap grows in the dark:** a car salesman hid five red mortgage notices under the takeout menus and checked them every night by the light of the open fridge, telling his wife "next month's gonna be big."
+- **A secret debt breaks open when someone asks how long you've been carrying it alone:** his wife laid the envelopes on the table like a hand of cards, said "you don't get to drown alone," found a free housing counselor and told the children together, and his daughter offered forty dollars in a Hello Kitty envelope.
+
 ## Run 152: four conversations about the price of belonging, unrecognized grief, "move along" and complaints that carry a loss:
 
 - **"Can't make it, work thing" can hide a person who can't afford to keep their friends:** a forklift driver turned down eleven-hundred-dollar weekends and eighty-dollar dinners for two years, and each declined invitation made the next one arrive later and less sure, until the group mostly stopped asking.
