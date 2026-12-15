@@ -2719,6 +2719,10 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Nous etre bong pour vous](the-railway-children-nous-etre-bong-pour-vous.md): a guide to talking with a frightened stranger who shares none of your words, drawn step by step from Bobbie's broken French, open hand and stamp collection when a coughing Russian exile is cornered at the station in The Railway Children.
+- [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar.
+- [Like looking at a picture](little-women-like-looking-at-a-picture.md): one winter evening in Little Women told from both sides of the glass, the lonely rich boy Laurie watching the Marches' lit window and the family who never knew he was there until Jo told him to stop peeping and come in.
+- [You starve their immortal souls](jane-eyre-you-starve-their-immortal-souls.md): the reply Miss Temple might have given if she'd been free to speak, after Mr. Brocklehurst scolds her in Jane Eyre for feeding hungry orphans bread and cheese instead of burnt porridge.
 - [Jo meets Gavroche](bleak-house-jo-meets-gavroche.md): two homeless boys from different novels, Jo from Bleak House, who feels he has no business anywhere and yet is somehow here, and Gavroche from Les Misérables, who sleeps inside a hollow plaster elephant and takes in two crying little boys, meet on a bridge between their books.
 - [A-talkin to us](bleak-house-a-talkin-to-us.md): a eulogy for Jo, the crossing sweeper in Bleak House, spoken at the locked gate of the burying ground, after Jo says the preachers who came to his slum talked to themselves and never to him.
 - [The rules of the spike](the-people-of-the-abyss-the-rules-of-the-spike.md): the rules of a London workhouse casual ward in 1902, written out as a sign the way Jack London's companions lived them, next to a second sign for a place built to help, and Ginger running out the gate with an armful of ribs looking for someone to give them to.
