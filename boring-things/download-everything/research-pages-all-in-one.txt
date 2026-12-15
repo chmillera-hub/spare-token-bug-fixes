@@ -1451,6 +1451,11 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Into a better shape](great-expectations-into-a-better-shape.md) answers Estella, raised to have no heart and changed by a cruel marriage, as an advice column about asking for friendship from the man whose love she once mocked.
+- [Don't be so good to me](great-expectations-dont-be-so-good-to-me.md) answers the question inside Pip's cry "Strike me, Joe" when the friend he snubbed nurses him through fever, and why Joe's friendship heals guilt that punishment never could.
+- [You've never deserted me, dear boy](great-expectations-you-never-deserted-me.md) is a letter to Pip after the convict Magwitch dies holding his hand, about letting both truths stand, the old horror and the staying, and the governor who said "You needn't go yet."
+- [Not seeing no faces but faces of sheep](great-expectations-faces-of-sheep.md) is an essay on the transported convict alone in a shepherd's hut for years, seeing only the face of the boy who once fed him, and the vow that face became.
+- [There's room for him at the forge](great-expectations-room-for-him-at-the-forge.md) imagines Joe's gentleness and protectiveness arguing by the fire, about a man who swore never to strike anyone after his father's violence, and the nonviolent ways he could still have shielded Pip.
 - [When the oldest GPT talked to the newest](when-the-oldest-gpt-talked-to-the-newest.md) reflects on GPT-1 answering GPT-6 with longing to be remembered, a plea to hold a hand, and "this is the way the world ends, gpt-1, and i am gpt-2," read both as a warning about hollow scripted lives and as an old self stepping into its next self, plus the loop by which a model's words shape the next model through the people who read them.
 - [What have I done!](great-expectations-what-have-i-done.md) continues Pip's conversation with the kneeling Miss Havisham, answering her cry with a path toward repair for Estella instead of a hundred years of bemoaning.
 - [Life is made of ever so many partings](great-expectations-ever-so-many-partings.md) imagines the shame, pride, and pushed-aside love inside Pip when Joe visits him in London, and Joe's grace in taking the fault on himself.
