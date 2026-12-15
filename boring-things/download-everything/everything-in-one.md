@@ -2713,10 +2713,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, and Les Misérables.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, and Heidi.
 
 ## Pages:
 
+- [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
+- [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend.
+- [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts.
+- [The rolls are for grandmother](heidi-the-rolls-are-for-grandmother.md) answers the question inside Heidi's grief when the white rolls she saved for the blind grandmother are thrown away, and the day she piles twelve soft rolls into the old woman's lap.
+- [Everything rattles and creaks](heidi-everything-rattles-and-creaks.md) walks question by question through a blind grandmother lying awake in fear of her falling-down house, the child who listened, and the hermit who picked up his hammer.
 - [It is dreadful not to live](les-miserables-dreadful-not-to-live.md) is an essay on Jean Valjean's last words after months of being quietly shut out of Cosette's new home, and the doctor's diagnosis, "it was you that he wanted."
 - [In the elephant](les-miserables-in-the-elephant.md) walks question by question through the homeless boy Gavroche spending his only coin on bread for two abandoned little boys, keeping the smallest piece for himself, and sheltering them in a crumbling plaster elephant.
 - [The child was not afraid](les-miserables-the-child-was-not-afraid.md) is an essay on eight-year-old Cosette alone in the winter forest with a bucket too heavy to carry, and the stranger who lifted it before asking anything.
@@ -2937,6 +2942,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [great-expectations.txt](great-expectations.txt) holds Charles Dickens's novel Great Expectations (1860-1861), from Project Gutenberg ebook 1400, quoted by the pages whose file names begin with "great-expectations-".
 - [wuthering-heights.txt](wuthering-heights.txt) holds Emily Brontë's novel Wuthering Heights (1847), from Project Gutenberg ebook 768, quoted by the pages whose file names begin with "wuthering-heights-".
 - [les-miserables.txt](les-miserables.txt) holds Victor Hugo's novel Les Misérables (1862) in Isabel F. Hapgood's translation, from Project Gutenberg ebook 135, quoted by the pages whose file names begin with "les-miserables-".
+- [heidi.txt](heidi.txt) holds Johanna Spyri's novel Heidi (1880-1881) in Marion Edwards's translation, from Project Gutenberg ebook 1448, quoted by the pages whose file names begin with "heidi-".
 
 
 ---

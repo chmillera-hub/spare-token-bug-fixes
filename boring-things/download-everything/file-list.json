@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3005,
- "total_bytes": 384897431,
+ "file_count": 3011,
+ "total_bytes": 388216360,
  "files": [
   {
    "path": ".gitignore",
@@ -1135,7 +1135,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 53318,
+   "bytes": 54535,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1268,6 +1268,51 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jonathans-emotional-family-at-the-castle-window.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/les-miserables-dreadful-not-to-live.md",
+   "title": "It is dreadful not to live",
+   "bytes": 8472,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-dreadful-not-to-live.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-dreadful-not-to-live.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/les-miserables-in-the-elephant.md",
+   "title": "In the elephant",
+   "bytes": 7857,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-in-the-elephant.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-in-the-elephant.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md",
+   "title": "My hair will grow again, but my teeth!",
+   "bytes": 8059,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/les-miserables-seven-heads.md",
+   "title": "Seven heads of unequal heights",
+   "bytes": 7795,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-seven-heads.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-seven-heads.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md",
+   "title": "The child was not afraid",
+   "bytes": 8423,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md",
    "title": "Libraries as daytime shelter",
    "bytes": 8988,
@@ -1324,7 +1369,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 29755,
+   "bytes": 30171,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1531,7 +1576,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 2998,
+   "bytes": 3195,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -1590,6 +1635,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt",
+   "title": "les-miserables.txt",
+   "bytes": 3276493,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/little-women.txt",
