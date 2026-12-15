@@ -6,6 +6,11 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Buy another coal-scuttle before you dot another i](a-christmas-carol-another-coal-scuttle.md) is an essay on what Scrooge's change actually consisted of, the raise, the coal, the turkey, and the "back-payments," and why repair shown in warmth and food outlasts any speech.
+- [My little, little child](a-christmas-carol-my-little-little-child.md) imagines the feelings in the Cratchit home after Tiny Tim's death, each family member hiding grief to protect the others until Bob's breaks through, and the stranger whose kind way helped.
+- [We may sleep to-night with light hearts, Caroline](a-christmas-carol-light-hearts-caroline.md) walks question by question through a poor family's guilty relief at the death of the merciless creditor about to ruin them, and what mercy over debt could have looked like.
+- [The happiness he gives](a-christmas-carol-the-happiness-he-gives.md) answers a small employer's letter as an advice column, using old Fezziwig's Christmas party and Scrooge's own words about a boss's power, while insisting kindness never replaces a living wage.
+- [Mankind was my business](a-christmas-carol-mankind-was-my-business.md) imagines the links of Marley's chain speaking to him, and reflects on his cry that the common welfare, not his trade, was his real business.
 - [Will you let me in, Fred?](a-christmas-carol-will-you-let-me-in.md) is a letter to Scrooge pacing past his nephew's door on Christmas morning after years of refusing every invitation, about the door that was held open all along and the few plain words that are enough to knock.
 - [This boy is Ignorance. This girl is Want.](a-christmas-carol-ignorance-and-want.md) is an essay answering Scrooge's question "Have they no refuge or resource?" about the two starving children under the Ghost's robe, and why cages are not refuges.
 - [A small pudding for a large family](a-christmas-carol-a-small-pudding-for-a-large-family.md) walks question by question through the Cratchits' stretched Christmas dinner, the mother's worry hidden behind delight, and why Tiny Tim's vacant seat was a hunger seat.
