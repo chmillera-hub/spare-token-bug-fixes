@@ -74,4 +74,36 @@ The people who hunted the convict across the marshes and the system of prison hu
 
 If you're hungry, food pantries, meal programs, and soup kitchens are places to start, and 211 can list them, though the operator might say nothing is open tonight. If that happens, a hospital emergency room is staffed all night, and saying plainly "I'm hungry and I have no food" there puts the need in front of people paid to respond to emergencies, though you might be questioned or asked to leave, so saying it calmly and asking for something specific, like a sandwich or a referral, can help.
 
+## Pip and Yolanda, who both met a snarl in the cold:
+
+*An imagined conversation. Great Expectations opens with young Pip in a marsh churchyard on Christmas Eve, when an escaped convict springs up from among the graves, soaked and muddy, with an iron on his leg, and threatens to cut Pip's throat unless he brings food. The next morning, terrified, Pip steals bread, cheese, mincemeat and a pork pie from his sister's pantry and brings them to the marshes. The convict eats like a dog, snapping and looking over his shoulder, and Pip, watching him, says, "I am glad you enjoy it." The man softens and thanks him. Yolanda Beaumont-Osei is invented. She's thirty-eight and works on a street outreach team, walking the riverwalk and the underpasses at night with a backpack of sandwiches, socks and hand warmers. Many of the people she meets snarl at her first.*
+
+**Pip:** He grabbed me by the chin and turned me upside down. His voice was like a rusty gate. "Keep still, you little devil, or I'll cut your throat." I thought he'd kill me. And all the while his teeth were chattering. His whole body was shaking with cold. I didn't think about that until later. The threat was loud. The shivering was quiet.
+
+**Yolanda:** That's the first lesson of outreach. The loud part is almost never the real part. Last January there was a man under the Ninth Street overpass, in a nest of cardboard and a sleeping bag with the stuffing spilling out. I walked up with my backpack and said, "Hey, I'm Yolanda, I've got food and socks." And he sat up and screamed, "Get the hell away from me! I don't need nothing from you people! Leave me alone!" Spit flying. Fists up.
+
+**Pip:** What did you do?
+
+**Yolanda:** I stepped back. You always step back, give them space. I said, "Okay. I'm leaving a sandwich and socks right here on this rock. I'll be back Thursday." And I walked off. I could feel him watching me the whole way. On Thursday, the sandwich wrapper was gone. Socks too. He screamed at me again, but less. "Told you I don't need nothing." But he didn't put his fists up.
+
+**Pip:** The convict ate like a dog. Snapping his food. Looking over his shoulder. Like someone would take it from him any second. And I said, "I'm glad you enjoy it." I don't know why. I was so scared of him. But he looked so hungry. And when I said it, something changed in his face.
+
+**Yolanda:** That's the magic line. "I'm glad you enjoy it." Because it's not "you're welcome." It's not "you owe me." It's just, I'm glad you're eating. I said almost exactly that to the overpass man in February. Third week. He finally took the sandwich from my hand instead of the rock, and he ate it right there, fast, tearing it, with his shoulders hunched up like a wall around it. And I said, "Glad you like it. It's turkey, there's more." And he stopped chewing. And he looked at me for the first time. Really looked.
+
+**Pip:** Did he say anything?
+
+**Yolanda:** He said, "Why do you keep showing up?" Not snarling. Just asking. And I said, "Because you're worth showing up for." And he started crying. This big man, maybe sixty, with a gray beard full of crumbs. He said, "Nobody returns. They show up once and take a picture for their church newsletter and never return. I yell so they'll leave before they can leave on their own."
+
+**Pip:** He yelled so they'd leave first.
+
+**Yolanda:** So it wouldn't hurt when they left. That's what the snarl was. Under "get away from me, I don't need nothing" was "everybody leaves, so I'll make you leave fast." His name's Harlan. He told me that in March. Fourth month. He'd been a long-haul trucker. His wife died, and he lost the house in the hospital bills, and he couldn't stand to be inside four walls without her. So he walked out.
+
+**Pip:** The convict and I met again, years later. He'd remembered that pie all his life. It was the one time anyone had given him something and been glad of it.
+
+**Yolanda:** Harlan's in a studio apartment now, through a housing program. He took it in June. He still can't sleep in the bed. He sleeps in a recliner by the window so he can see the sky. I visit Thursdays. He makes me turkey sandwiches. Terrible ones, too much mustard. Every time he hands me one he says, "Glad you enjoy it." With this little smile like it's our secret.
+
+**What was underneath:** "Get the hell away from me, I don't need nothing" sounded like a dangerous man's refusal, but under it was a grieving widower who'd learned that helpers leave after one visit and a photo, so he chased them off before they could abandon him. The convict's threats in the churchyard came from a body shaking with cold, and in both stories the snarl softened when someone said "I'm glad you enjoy it," which asked for nothing back.
+
+*Afterward:* The convict's jailers and the people hunting him left him soaked and starving among the graves, and in Harlan's story the hospital owners who took his house over his dying wife's bills pushed a grieving man under an overpass. Helpers who visit once for a photo and never return can teach a person to snarl at everyone, because a person who has been left again and again might choose to chase people off first. Pip's stolen pork pie, Yolanda stepping back and leaving a sandwich on a rock, returning every Thursday and saying "glad you like it, there's more," show the patience that lets a snarl turn into a name, a story and a turkey sandwich with too much mustard.
+
 Source: Charles Dickens, Great Expectations (1860-1861), chapters 1 and 3, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).

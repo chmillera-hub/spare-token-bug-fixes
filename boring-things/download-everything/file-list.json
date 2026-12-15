@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3281,
- "total_bytes": 414489529,
+ "total_bytes": 414511706,
  "files": [
   {
    "path": ".gitignore",
@@ -1450,7 +1450,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-glad-you-enjoy-it.md",
    "title": "I am glad you enjoy it",
-   "bytes": 8278,
+   "bytes": 13694,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-glad-you-enjoy-it.md",
@@ -1468,7 +1468,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-my-walworth-sentiments.md",
    "title": "My Walworth sentiments",
-   "bytes": 6968,
+   "bytes": 12877,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-my-walworth-sentiments.md",
@@ -1477,7 +1477,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-poor-miserable-fellow-creatur.md",
    "title": "Poor miserable fellow-creatur",
-   "bytes": 6676,
+   "bytes": 12102,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-poor-miserable-fellow-creatur.md",
@@ -1486,7 +1486,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-room-for-him-at-the-forge.md",
    "title": "There's room for him at the forge",
-   "bytes": 7865,
+   "bytes": 13291,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-room-for-him-at-the-forge.md",

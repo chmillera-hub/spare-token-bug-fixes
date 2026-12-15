@@ -66,4 +66,40 @@ Someone might read Joe's passivity as the model of a good man. His gentleness wa
 
 If you're a child being hit at home, you can tell a teacher, a school counselor, a doctor, or another adult you trust exactly what's happening. Many of those adults are required to report it to child protection agencies, which can lead to a caseworker visit and sometimes to children being moved from their home, so asking first what would happen next can help you decide what to say. If you're an adult who knows a child is being hit, you can tell the child plainly that it isn't their fault, stay with them when you can, and reach out to people or agencies who can help, knowing those agencies can involve caseworkers or officers.
 
+## Joe Gargery and Leopold, who both said "bring the child":
+
+*An imagined conversation. In Great Expectations, Joe Gargery tells young Pip how he came to marry Pip's harsh older sister, who was raising the orphaned Pip "by hand," meaning with slaps and a cane. When Joe asked her to marry him, he said, "And bring the poor little child. God bless the poor little child, there's room for him at the forge!" Pip breaks out crying and hugs Joe around the neck. Joe also explains why he puts up with his wife's temper: he saw his own mother worked to the bone and beaten by his father, a woman who drudged and slaved and broke her honest heart and never got any peace, and he's terrified of doing wrong by a woman the way his father did. Leopold Mwangi-Strand is invented. He's fifty and works as a roofer, with sunburn creases around his eyes. Sixteen years ago, when he married his wife Tamsin, she had a two-year-old son, Eli, from a relationship that had ended badly. Leopold said, "Of course the kid comes too. No big deal." Last month Eli, now eighteen, asked him a question.*
+
+**Joe:** I said it plain. "Bring the poor little child. There's room for him at the forge." It wasn't a speech. I didn't think about it twice. A little boy needed a home and I had a forge with a warm fire. So.
+
+**Leopold:** "No big deal. Of course the kid comes too." That's what I said to Tamsin when I proposed. In my truck, outside the Applebee's. She'd asked, all nervous, picking at the label on her beer bottle, "You know Eli's part of the deal, right?" And I said, "Of course the kid comes too. No big deal." Like it was nothing.
+
+**Joe:** Was it nothing?
+
+**Leopold:** It was everything, I guess. But I didn't know that then. I just liked him. He was two, and he used to fall asleep on my chest watching baseball. He'd drool on my shirt. He called me "Leo" until he was five, then one day at the grocery store he called me "Dad" by accident and looked scared, like he'd broken something. And I said, "That's okay, bud." And it stuck.
+
+**Joe:** And now he's grown. What did he ask you?
+
+**Leopold:** He's eighteen. Graduated in June. Last month we were up on a roof together, he's been working summers with me, tearing off old shingles on a house in the heat. And during the water break, sitting on the ridge, he said, out of nowhere, "Why did you take me? I wasn't yours. You could've just married Mom and left me at Grandma's. Lots of guys would've."
+
+**Joe:** What did you say?
+
+**Leopold:** I started to say "no big deal." Out of habit. That's my line. "No big deal, bud." But I looked at him, and his face. He wasn't asking casual. He'd been carrying that question for a long time. Up on that roof, with the shingles hot through our jeans, I could see he'd been wondering his whole life if I just tolerated him. If he was part of a package deal. So I told him the real thing.
+
+**Joe:** The real thing.
+
+**Leopold:** My dad. My dad wasn't my dad either. Stepdad. He married my mom when I was four. And he never once let me forget I wasn't his. Separate shelf in the fridge for "his kids' food." I had my own shelf, the bottom one, with generic cereal. His kids got Christmas presents from the store. I got stuff from the church drive with the tags cut off. He'd say, "You're lucky I let you live here." Every time I messed up. "You're lucky I let you live here." I was nine, ten, eleven, hearing that. And I decided, on my bottom shelf, that if I ever got the chance, I'd never let a kid feel like that.
+
+**Joe:** I saw my mother broken. So I swore I'd never be my father.
+
+**Leopold:** That's it. That's why "no big deal." It wasn't no big deal. It was the biggest deal of my life. It was me fixing the bottom shelf. So I told Eli, up on that roof, "I didn't take you. I picked you. The day I proposed to your mom, I was proposing to you too. I just didn't know how to say it without crying in an Applebee's parking lot."
+
+**Joe:** And Eli?
+
+**Leopold:** He didn't say anything for a while. Just looked out over the neighborhood. Then he put his water bottle down and leaned over and hugged me. On a roof. Twenty-six feet up. Both of us sweating. And he said, "I always wondered if I was a deal." And I said, "You were never a deal. You were the whole reason." Then we finished tearing off the north side. He's starting an apprenticeship with the roofers' union in September. He told his instructor, "My dad taught me."
+
+**What was underneath:** "Of course the kid comes too, no big deal" sounded like an easygoing man's casual agreement, but under it was a stepson raised on the bottom shelf with generic cereal and the words "you're lucky I let you live here," who had sworn never to make a child feel like a package deal. And under Eli's question on the roof was an eighteen-year-old who'd wondered his whole life whether he'd been chosen or tolerated.
+
+*Afterward:* Joe's father beat his mother, and Leopold's stepfather chose a separate shelf and "you're lucky I let you live here," teaching a boy he could be put out at any moment for any mistake. Children raised under the threat of losing their home can carry the question "was I chosen or tolerated?" into adulthood. Joe's "there's room for him at the forge," Leopold's "I didn't take you, I picked you," the hug twenty-six feet up on a roof and "my dad taught me" show what it looks like when a stepparent turns his own wound into a vow and finally says the vow out loud.
+
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 7, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).

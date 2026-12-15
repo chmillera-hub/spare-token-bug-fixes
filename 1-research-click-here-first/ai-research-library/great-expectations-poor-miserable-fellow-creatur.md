@@ -60,4 +60,36 @@ The prison ship system of Dickens's time kept men in chains on rotting hulks, po
 
 If you've taken food because you were hungry, you're not alone, and hunger is not a crime against your worth. Food pantries, meal programs, and 211 can help you find food without risk, though the operator might say there's a wait or nothing open today. If you're facing a charge for taking food, a public defender or legal aid office can explain your options, and many courts look differently at cases where someone was hungry.
 
+## Magwitch and Kwesi, who both braced for punishment and were met with mercy:
+
+*An imagined conversation. In Great Expectations, after soldiers recapture the escaped convict Magwitch on the marshes, he sees Pip with the blacksmith Joe in the crowd. To protect the boy who stole food for him, Magwitch tells everyone he broke into the forge and stole the food himself. "So you're the blacksmith, are you?" he says to Joe. "Then I'm sorry to say, I've eat your pie." Joe answers that the convict is welcome to it, as far as it was ever his. "We don't know what you have done," Joe says, "but we wouldn't have you starved to death for it, poor miserable fellow-creatur." Something clicks in the convict's throat, and he turns his back so no one can see his face. Kwesi Lindahl-Moreau is invented. He's twenty-nine and works part-time loading trucks at a lumberyard. Last winter, after his hours were cut, he walked out of a grocery store with two cans of baby formula hidden under his coat for his three-month-old daughter.*
+
+**Magwitch:** I said it to protect the boy. "I've eat your pie." But I expected the blacksmith to spit at me. Or to curse me. They were all standing round with lanterns and muskets, the soldiers and the townsfolk, and I'd have deserved it in their eyes. And instead he said I was welcome.
+
+**Kwesi:** I made it to the sliding doors. Two cans of the gentle formula, the purple ones, for babies with sensitive stomachs, because my daughter Ama throws up the regular kind. Thirty-eight dollars each. I had nine dollars in my account. And the alarm at the door went off, that loud beep-beep-beep, and everybody in the checkout lines turned around. And a manager came walking fast toward me. Older guy, gray hair, store fleece vest.
+
+**Magwitch:** And you waited for the blow.
+
+**Kwesi:** I put my hands up. Not to fight. Just up, open. Like for police. Because that's what I thought was next. Police, handcuffs, a record, losing my job at the lumberyard, everything. And I said, really fast, before he could talk, "I'm sorry, I'm sorry, it's for my baby, she's three months, I'll put it back, I'm sorry." Saying sorry over and over. Like you said "I've eat your pie." Confessing so fast because I was so scared.
+
+**Magwitch:** And what did he say?
+
+**Kwesi:** He looked at me. Looked at the two purple cans in my hand. Looked at my face. I'd been crying, I think, in the parking lot before I went in. And he said, quiet, so the people in line couldn't hear, "Sensitive stomach?" And I nodded. And he said, "My granddaughter had that. Projectile, every feeding." And then he said, "Put your hands down, son. Follow me."
+
+**Magwitch:** Where did he take you?
+
+**Kwesi:** To the customer service counter. And he scanned the two cans himself, and then he took a card out of his vest pocket and paid for them. Seventy-six dollars. And he handed me the bag and a receipt and said, "This way nobody can say you stole anything." And then he wrote a phone number on the back of the receipt. The WIC office, for formula for babies. He said, "Call them Monday. They'll cover this formula. You shouldn't have to choose between your baby and a record." And I couldn't say anything. My throat did a thing. A click. Like it closed.
+
+**Magwitch:** The same thing happened in mine. Something clicked in my throat, and I turned my back so they wouldn't see.
+
+**Kwesi:** I turned my back too. Walked out fast. Sat in my car in the parking lot and cried into the steering wheel for a long time. Not because I was sad. Because I'd been ready for handcuffs, and a man in a fleece vest called me son.
+
+**Magwitch:** "We wouldn't have you starved to death for it." The blacksmith said that. I carried that sentence with me across the sea. Twenty years.
+
+**Kwesi:** I carry his. "You shouldn't have to choose between your baby and a record." I called WIC on Monday. They covered the formula. Ama's eleven months now, eating mashed sweet potatoes and screaming at the dog. And every couple weeks, when I'm at that store, I stop by the manager. Mr. Petrakis. I bring him a picture of Ama on my phone. He shows me pictures of his granddaughter. We stand by the customer service counter, two guys in work clothes, showing each other baby pictures.
+
+**What was underneath:** "I'm sorry, I'm sorry, it's for my baby, I'll put it back" sounded like a frightened shoplifter's confession, but under it was a father with nine dollars and a three-month-old who couldn't keep regular formula down, bracing for handcuffs, a record and a lost job. Like the convict blurting "I've eat your pie," he confessed fast because he expected cruelty, and the mercy he received instead made something click shut in his throat.
+
+*Afterward:* Magwitch's captors met hunger with muskets and chains, and in Kwesi's story the lumberyard managers who cut his hours and the formula makers who price a can at thirty-eight dollars left a father choosing between his daughter's stomach and a criminal record, a record that can cost a man his job and his apartment for years. A store manager who calls police over two cans of formula can set that whole chain in motion. Joe's "we wouldn't have you starved to death for it, poor miserable fellow-creatur" and Mr. Petrakis's "put your hands down, son," his seventy-six dollars, the WIC number on a receipt and the baby pictures they still trade by the counter show mercy turning a moment of terror into a friendship.
+
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 5, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
