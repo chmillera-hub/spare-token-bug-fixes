@@ -20,3 +20,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-tempest.txt](the-tempest.txt) holds William Shakespeare's play The Tempest, from Project Gutenberg ebook 1540, quoted by the pages whose file names begin with "the-tempest-".
 - [romeo-and-juliet.txt](romeo-and-juliet.txt) holds William Shakespeare's play Romeo and Juliet, from Project Gutenberg ebook 1513, quoted by the pages whose file names begin with "romeo-and-juliet-".
 - [hamlet.txt](hamlet.txt) holds William Shakespeare's play Hamlet, from Project Gutenberg ebook 1524, quoted by the pages whose file names begin with "hamlet-".
+- [as-you-like-it.txt](as-you-like-it.txt) holds William Shakespeare's play As You Like It, from Project Gutenberg ebook 1523, quoted by the pages whose file names begin with "as-you-like-it-".
+- [macbeth.txt](macbeth.txt) holds William Shakespeare's play Macbeth, from Project Gutenberg ebook 1533, quoted by the pages whose file names begin with "macbeth-".
+- [othello.txt](othello.txt) holds William Shakespeare's play Othello, from Project Gutenberg ebook 1531, quoted by the pages whose file names begin with "othello-".
+- [twelfth-night.txt](twelfth-night.txt) holds William Shakespeare's play Twelfth Night, from Project Gutenberg ebook 1526, quoted by the pages whose file names begin with "twelfth-night-".

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3027,
- "total_bytes": 389499475,
+ "file_count": 3032,
+ "total_bytes": 389538411,
  "files": [
   {
    "path": ".gitignore",
@@ -1106,6 +1106,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hamlet-i-have-lost-all-my-mirth.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hamlet-in-my-hearts-core.md",
+   "title": "In my heart's core",
+   "bytes": 7308,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hamlet-in-my-hearts-core.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hamlet-in-my-hearts-core.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md",
    "title": "Hearing loss and the shrinking circle",
    "bytes": 7510,
@@ -1189,7 +1198,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 56881,
+   "bytes": 58149,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1322,6 +1331,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jonathans-emotional-family-at-the-castle-window.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-lear-no-cause-no-cause.md",
+   "title": "No cause, no cause",
+   "bytes": 6404,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-lear-no-cause-no-cause.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-no-cause-no-cause.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-lear-poor-naked-wretches.md",
    "title": "Poor naked wretches",
    "bytes": 7773,
@@ -1432,7 +1450,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 30944,
+   "bytes": 31356,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1610,6 +1628,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/power-and-heat-shut-off.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/romeo-and-juliet-no-world-without-verona-walls.md",
+   "title": "There is no world without Verona walls",
+   "bytes": 7173,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/romeo-and-juliet-no-world-without-verona-walls.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/romeo-and-juliet-no-world-without-verona-walls.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/romeo-and-juliet-whats-in-a-name.md",
    "title": "What's in a name?",
    "bytes": 8124,
@@ -1648,7 +1675,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 4141,
+   "bytes": 4857,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -1889,6 +1916,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md",
+   "title": "The quality of mercy is not strain'd",
+   "bytes": 7912,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-a-bit-of-earth.md",
    "title": "A bit of earth",
    "bytes": 3978,
@@ -1959,6 +1995,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-swallow-who-stayed-too-long.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-swallow-who-stayed-too-long.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-tempest-mine-would-sir-were-i-human.md",
+   "title": "Mine would, sir, were I human",
+   "bytes": 7743,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-mine-would-sir-were-i-human.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-tempest-mine-would-sir-were-i-human.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-tempest-the-isle-is-full-of-noises.md",
