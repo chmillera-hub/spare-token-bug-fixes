@@ -14,7 +14,7 @@
 
 ## What is happening in this moment:
 
-Jane learns from a nurse that Helen is very ill and not expected to live. Late at night, after everyone is asleep, she slips barefoot from her bed, through the dark school, to Miss Temple's room, where Helen lies in a crib. Helen greets her calmly and says Jane is there "just in time probably" to say goodbye. When Helen sees Jane's bare feet, she tells her to lie down under the quilt, and puts her arm around her. They talk about heaven and God. Helen says she's happy and that Jane mustn't grieve. Then come these words, and they fall asleep together. Jane wakes in a nurse's arms being carried back to the dormitory. A day or two later she learns that Miss Temple found her at dawn asleep with her arms around Helen's neck, and Helen dead.
+Jane learns from a nurse that Helen is very ill and not expected to live. Late at night, after everyone is asleep, she slips barefoot from her bed, through the dark school, to Miss Temple's room, where Helen lies in a crib. Helen greets her calmly and says Jane is there "just in time probably" to say goodbye. When Helen sees Jane's bare feet, she tells her to lie down under the quilt, and puts her arm around her. They talk about heaven and God. Helen says she's happy and that Jane mustn't grieve. Then she speaks these words, and they fall asleep together. Jane wakes in a nurse's arms being carried back to the dormitory. A day or two later she learns that Miss Temple found her at dawn asleep with her arms around Helen's neck, and Helen dead.
 
 ## Reading the quote with nothing else:
 
