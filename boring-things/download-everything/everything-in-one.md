@@ -2713,6 +2713,9 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Wealth to the heart](jane-eyre-wealth-to-the-heart.md) is a deep dive on Jane learning that the family who saved her are her own cousins, a discovery she calls "wealth to the heart" and values far above her new fortune, which she splits four ways, with an imagined continuation where she opens a village kitchen.
+- [I like to have you near me](jane-eyre-i-like-to-have-you-near-me.md) is a deep dive on the last night of Helen Burns, who notices her friend's bare feet are cold, pulls her under the quilt, and asks her not to leave, with an imagined continuation where Miss Temple helps Jane say goodbye.
+- [A good-sized seed-cake](jane-eyre-a-good-sized-seed-cake.md) is a deep dive on a kind head teacher unlocking a drawer to feed two hungry schoolgirls when the housekeeper sends up too little toast, with an imagined continuation where she shows the trustees the girls' plates.
 - [As much soul as you](jane-eyre-as-much-soul-as-you.md) is a deep dive on Jane telling the wealthy man she loves that being poor, plain, and little doesn't make her soulless or heartless, with an imagined continuation where he answers her claim of equality with the truth he was hiding.
 - [Solitary and hated](jane-eyre-solitary-and-hated.md) is a deep dive on ten-year-old Jane telling her only friend that thinking well of herself isn't enough and she can't bear to be solitary and hated, with an imagined continuation where her friend quietly gathers a whole dormitory around her.
 - [A discord in Gateshead Hall](jane-eyre-a-discord-in-gateshead-hall.md) is a deep dive on the adult Jane explaining why the family who raised her never loved her, a child who was "like nobody there," with an imagined continuation where the nursemaid unlocks the red room and holds her.

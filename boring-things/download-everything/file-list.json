@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2919,
- "total_bytes": 379987212,
+ "file_count": 2922,
+ "total_bytes": 380022429,
  "files": [
   {
    "path": ".gitignore",
@@ -658,11 +658,29 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 32385,
+   "bytes": 33271,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/index.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md",
+   "title": "A discord in Gateshead Hall",
+   "bytes": 11024,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-as-much-soul-as-you.md",
+   "title": "As much soul as you",
+   "bytes": 11474,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-as-much-soul-as-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-as-much-soul-as-you.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-now-let-me-do-mine.md",
@@ -672,6 +690,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-now-let-me-do-mine.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-now-let-me-do-mine.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-solitary-and-hated.md",
+   "title": "Solitary and hated",
+   "bytes": 11475,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-solitary-and-hated.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-solitary-and-hated.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-t-pig-doesnt-want-it.md",
@@ -730,7 +757,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 19621,
+   "bytes": 19979,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
