@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3207,
- "total_bytes": 413085775,
+ "file_count": 3210,
+ "total_bytes": 413111826,
  "files": [
   {
    "path": ".gitignore",
@@ -483,6 +483,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-a-talkin-to-us.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-a-talkin-to-us.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/bleak-house-always-writing-for-ma.md",
+   "title": "Always writing for Ma",
+   "bytes": 8221,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-always-writing-for-ma.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-always-writing-for-ma.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md",
@@ -1495,7 +1504,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 94069,
+   "bytes": 95250,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1662,6 +1671,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-1-food-for-powder.md",
+   "title": "Food for powder",
+   "bytes": 7506,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-food-for-powder.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-food-for-powder.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-2-smoky-cribs.md",
@@ -1835,6 +1853,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/les-miserables-the-coldest-of-all-distresses.md",
+   "title": "The coldest of all distresses",
+   "bytes": 8776,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-the-coldest-of-all-distresses.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-the-coldest-of-all-distresses.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
    "title": "Whether he has a grief",
    "bytes": 10663,
@@ -1927,7 +1954,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 42161,
+   "bytes": 42528,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
