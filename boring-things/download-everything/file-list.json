@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3032,
- "total_bytes": 389538411,
+ "file_count": 3041,
+ "total_bytes": 390085841,
  "files": [
   {
    "path": ".gitignore",
@@ -321,6 +321,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/are-there-no-prisons.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/are-there-no-prisons.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/as-you-like-it-five-hundred-crowns.md",
+   "title": "I have five hundred crowns",
+   "bytes": 6842,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-five-hundred-crowns.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/as-you-like-it-five-hundred-crowns.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/as-you-like-it-sit-down-and-feed.md",
+   "title": "Sit down and feed, and welcome to our table",
+   "bytes": 7112,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sit-down-and-feed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/as-you-like-it-sit-down-and-feed.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
@@ -1198,7 +1216,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 58149,
+   "bytes": 59434,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1450,7 +1468,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 31356,
+   "bytes": 31856,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1482,6 +1500,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/looked-at-as-though-air.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/looked-at-as-though-air.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/macbeth-more-needs-she-the-divine.md",
+   "title": "More needs she the divine than the physician",
+   "bytes": 7720,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/macbeth-more-needs-she-the-divine.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/macbeth-more-needs-she-the-divine.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/medical-debt-and-the-fear-of-getting-care.md",
@@ -1572,6 +1599,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/one-dollar-and-eighty-seven-cents.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/othello-who-steals-my-purse.md",
+   "title": "Who steals my purse steals trash",
+   "bytes": 6939,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/othello-who-steals-my-purse.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/othello-who-steals-my-purse.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/out-of-prison-with-nowhere-to-go.md",
@@ -1675,7 +1711,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 4857,
+   "bytes": 5925,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -1698,6 +1734,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt",
+   "title": "as-you-like-it.txt",
+   "bytes": 128423,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/as-you-like-it.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/dracula.txt",
@@ -1781,6 +1826,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/macbeth.txt",
+   "title": "macbeth.txt",
+   "bytes": 106625,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/macbeth.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/macbeth.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/othello.txt",
+   "title": "othello.txt",
+   "bytes": 156481,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/othello.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/othello.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt",
    "title": "romeo-and-juliet.txt",
    "bytes": 144669,
@@ -1815,6 +1878,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-tempest.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/twelfth-night.txt",
+   "title": "twelfth-night.txt",
+   "bytes": 117244,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/twelfth-night.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/twelfth-night.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt",
@@ -2058,6 +2130,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md",
+   "title": "She never told her love",
+   "bytes": 7191,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/two-thousand-dollars-and-not-a-penny-more.md",

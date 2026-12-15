@@ -24,3 +24,8 @@ This folder holds full plain-text copies of public domain books that the library
 - [macbeth.txt](macbeth.txt) holds William Shakespeare's play Macbeth, from Project Gutenberg ebook 1533, quoted by the pages whose file names begin with "macbeth-".
 - [othello.txt](othello.txt) holds William Shakespeare's play Othello, from Project Gutenberg ebook 1531, quoted by the pages whose file names begin with "othello-".
 - [twelfth-night.txt](twelfth-night.txt) holds William Shakespeare's play Twelfth Night, from Project Gutenberg ebook 1526, quoted by the pages whose file names begin with "twelfth-night-".
+- [measure-for-measure.txt](measure-for-measure.txt) holds William Shakespeare's play Measure for Measure, from Project Gutenberg ebook 1530, quoted by the pages whose file names begin with "measure-for-measure-".
+- [much-ado-about-nothing.txt](much-ado-about-nothing.txt) holds William Shakespeare's play Much Ado About Nothing, from Project Gutenberg ebook 1519, quoted by the pages whose file names begin with "much-ado-about-nothing-".
+- [a-midsummer-nights-dream.txt](a-midsummer-nights-dream.txt) holds William Shakespeare's play A Midsummer Night's Dream, from Project Gutenberg ebook 1514, quoted by the pages whose file names begin with "a-midsummer-nights-dream-".
+- [julius-caesar.txt](julius-caesar.txt) holds William Shakespeare's play Julius Caesar, from Project Gutenberg ebook 1522, quoted by the pages whose file names begin with "julius-caesar-".
+- [the-winters-tale.txt](the-winters-tale.txt) holds William Shakespeare's play The Winter's Tale, from Project Gutenberg ebook 1539, quoted by the pages whose file names begin with "the-winters-tale-".

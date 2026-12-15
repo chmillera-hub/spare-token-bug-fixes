@@ -1447,10 +1447,15 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, and nine plays by Shakespeare.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, and fourteen plays by Shakespeare.
 
 ## Pages:
 
+- [It is an heretic that makes the fire](the-winters-tale-it-is-an-heretic-that-makes-the-fire.md) answers the question inside King Leontes's baseless jealous rage, and honors Paulina, who carried his newborn daughter into his chamber and named his cruelty without calling him a name.
+- [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like.
+- [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
+- [Call me a fool](much-ado-about-nothing-call-me-a-fool.md) walks through Hero's public shaming at the altar, abandoned even by her father, and the friar who believed her because he watched her face instead of listening to the powerful.
+- [Dressed in a little brief authority](measure-for-measure-a-little-brief-authority.md) answers the question inside Isabella's speech to the deputy who would execute her brother under a long-ignored law, about ordinary people handed power over lives.
 - [She never told her love](twelfth-night-she-never-told-her-love.md) imagines the feelings inside Viola, disguised as a boy and in love with the Duke she serves, as she describes a "sister" who "sat like patience on a monument, smiling at grief," and the cost of love kept secret.
 - [Who steals my purse steals trash](othello-who-steals-my-purse.md) is an essay on Iago's speech about the value of a good name, spoken while he steals three of them through hints and pretended reluctance, and how reputations are still destroyed that way.
 - [More needs she the divine than the physician](macbeth-more-needs-she-the-divine.md) answers the question inside Lady Macbeth's nightly hand-washing, a person drowning in guilt who tells her secrets only to her pillow, and what a companion who stayed might have done.
@@ -1699,6 +1704,11 @@ This folder holds full plain-text copies of public domain books that the library
 - [macbeth.txt](macbeth.txt) holds William Shakespeare's play Macbeth, from Project Gutenberg ebook 1533, quoted by the pages whose file names begin with "macbeth-".
 - [othello.txt](othello.txt) holds William Shakespeare's play Othello, from Project Gutenberg ebook 1531, quoted by the pages whose file names begin with "othello-".
 - [twelfth-night.txt](twelfth-night.txt) holds William Shakespeare's play Twelfth Night, from Project Gutenberg ebook 1526, quoted by the pages whose file names begin with "twelfth-night-".
+- [measure-for-measure.txt](measure-for-measure.txt) holds William Shakespeare's play Measure for Measure, from Project Gutenberg ebook 1530, quoted by the pages whose file names begin with "measure-for-measure-".
+- [much-ado-about-nothing.txt](much-ado-about-nothing.txt) holds William Shakespeare's play Much Ado About Nothing, from Project Gutenberg ebook 1519, quoted by the pages whose file names begin with "much-ado-about-nothing-".
+- [a-midsummer-nights-dream.txt](a-midsummer-nights-dream.txt) holds William Shakespeare's play A Midsummer Night's Dream, from Project Gutenberg ebook 1514, quoted by the pages whose file names begin with "a-midsummer-nights-dream-".
+- [julius-caesar.txt](julius-caesar.txt) holds William Shakespeare's play Julius Caesar, from Project Gutenberg ebook 1522, quoted by the pages whose file names begin with "julius-caesar-".
+- [the-winters-tale.txt](the-winters-tale.txt) holds William Shakespeare's play The Winter's Tale, from Project Gutenberg ebook 1539, quoted by the pages whose file names begin with "the-winters-tale-".
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-video-conversations/README.md
