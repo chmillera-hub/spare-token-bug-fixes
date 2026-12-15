@@ -1,6 +1,6 @@
 # The coldest of all distresses
 
-**Emotional energy:** Cold and isolated, the misery of poverty endured alone.
+**Emotional energy:** Cold and isolated and then warmed, an old widower selling his wife's poems to pay the rent, and the bookseller who reads the margins.
 
 In Victor Hugo's Les Misérables (1862), Monsieur Mabeuf is a gentle old botanist in Paris, about eighty years old, who spent his life studying plants and collecting rare books. He once published a book on the wildflowers around a mountain town in the Pyrenees, with colored plates. He lives alone, and his only companion is his elderly housekeeper, Mother Plutarque.
 
@@ -71,5 +71,41 @@ His landlord, who threatened to turn an eighty-year-old out to sleep. The baker,
 If you're older and running out of money for food, heat or medicine, in the United States you can call 211 or the Eldercare Locator (1-800-677-1116) and say plainly, "I'm old, I live alone, and I can't afford food and heat." They can point you to meal delivery, heating help and senior centers. One risk is long waiting lists, so ask what you can get this week, not only what you can sign up for.
 
 If you live near an older person who lives alone, you can knock, introduce yourself, and offer something concrete: "I'm making soup on Sunday, can I bring you some?" And then keep visiting, because the coldest part of Mabeuf's distress was the silence.
+
+## Monsieur Mabeuf and Harold, selling the shelves one book at a time:
+
+*An imagined conversation. In Les Misérables, Monsieur Mabeuf is a gentle old botanist of about eighty who lives with his elderly housekeeper and owns a beloved collection of rare books. As his money runs out and the rent goes unpaid, he sells his books one at a time to buy bread, until his shelves are bare and he sells his last treasure. A homeless boy hiding under his hedge overhears him and his housekeeper on the garden bench talking about the three quarters of rent they owe. The narrator calls poverty endured in old age and alone the coldest of all distresses. Harold Wendt-Mbatha is invented. He's eighty-one, a retired school librarian and a widower of three years. He lives alone in the one-bedroom apartment he and his wife Ruth rented for thirty years. Every Saturday he carries a bag of books to the used bookstore downtown. When the young owner asks why he's selling so many, he says, "Oh, just decluttering. Getting rid of things before my kids have to."*
+
+**Mabeuf:** I sold them one by one. First the ones I loved least. Then the ones I loved. Then the Diogenes Laërtius, my great treasure, with its rare edition, I'd held it in my hands every evening for thirty years. A bookseller gave me a few francs for it. I bought bread with it. And I went home and looked at the empty space on the shelf, the shape where it had stood, a darker line in the dust.
+
+**Harold:** "Just decluttering." Everybody understands decluttering. Old people do it. There are whole books about it. And I'm careful, I put on a cardigan and comb my hair, I look like a nice old man clearing out his shelves. Not a man paying rent with his wife's poetry.
+
+**Mabeuf:** Whose poetry?
+
+**Harold:** Ruth's. Her collection. She was a high school English teacher. Forty years of poetry books with her pencil notes in the margins. Little stars next to lines she loved. Exclamation points. "Yes!" in the margin of a Mary Oliver poem. I started selling them in March. The rent went up a hundred and forty dollars in January, and my Social Security went up twenty-two. The used bookstore gives me two or three dollars each, more for first editions. Every Saturday, a grocery bag of Ruth's books, maybe forty dollars. That's the difference. That's the hundred and forty.
+
+**Mabeuf:** The shape in the dust.
+
+**Harold:** The shapes. Her whole shelf by the window. It's half empty now. In the evenings I sit in her chair and look at the gaps. It's like watching her disappear a second time, on a schedule. And I don't have anyone to say it to. My son's in Phoenix, my daughter's in Ohio. They call Sundays. "How you doing, Dad?" "Oh, fine. Doing some decluttering." My daughter said, "Good for you, Dad, that's healthy." And I said, "Yes. Very healthy."
+
+**Mabeuf:** Why not tell them?
+
+**Harold:** Because they have kids and mortgages and I don't want to be a bill. And because I'm a librarian. I'm supposed to know where to look things up. I'm supposed to be the one who helps. And I'm too proud to stand in a government office at eighty-one with a number on a paper. So I sell her poems.
+
+**Mabeuf:** I was proud too. I hid it from everyone but my old housekeeper. We sat on the bench and whispered about the rent so the street wouldn't hear. But a boy under the hedge heard.
+
+**Harold:** My boy under the hedge was the bookstore owner. Young woman, Priya, maybe thirty. Nose ring, very kind. On the fourth Saturday, she opened one of Ruth's books to price it, and she saw the margins. The stars and the "Yes!" And she looked up at me and asked, "Who wrote in these?" I said, "My wife." And she closed the book very gently and said, "Mr. Wendt, these aren't clutter. Why are you really selling them?"
+
+**Mabeuf:** And you said?
+
+**Harold:** I said, "The rent." Two words. And she walked around the counter and pulled up a stool for me. She said her grandmother had been through the same thing. She said there's a state rent rebate for seniors on fixed incomes I'd never heard of, filed with your taxes, and her grandmother got about eight hundred dollars a year back from it. And there's a county program that helps with utilities. She looked them up on the store computer right there and printed them. I'm a librarian and a bookstore girl had to look it up for me. I laughed at that, and then I cried a little, in a bookstore, at eighty-one.
+
+**Mabeuf:** And Ruth's books?
+
+**Harold:** That's the part. Priya said, "I'm not selling these. I'll hold them for you behind the counter. When you're able, you buy them back at what I paid. No rush." She had a box of them. She'd been setting them aside for a month because of the margin notes. She hadn't put a single one on the shelf. The rebate was approved. The utility help was approved. I've bought back eleven of Ruth's books so far, a few dollars at a time. And Saturdays I still go. Not to sell. Priya makes tea in the back, and I read her the lines Ruth starred, and she tells me which ones she'd have starred. She stars different ones. Ruth would've liked her.
+
+**What was underneath:** "Oh, just decluttering, getting rid of things before my kids have to" sounded like a tidy, healthy old man preparing for the end, and his daughter even praised him for it, but under it was a rent increase of a hundred and forty dollars against a Social Security raise of twenty-two, a widower selling his late wife's poetry with her pencil stars in the margins at two or three dollars a book, and a half-empty shelf by the window where he sat each evening watching her disappear a second time. Like Mabeuf staring at the shape of his last treasure in the dust, Harold was paying to stay housed with the most precious thing he had left.
+
+*Afterward:* Mabeuf's landlord chose to press an eighty-year-old for three quarters of rent until he sold every book, and in Harold's story his landlord chose to raise the rent a hundred and forty dollars on a widower whose only income was a fixed check, while help programs for older renters sat unclaimed because no one told him about them. Older people living alone often sell what they love most, quietly, rather than tell their children they can't keep up. Mabeuf's darker line in the dust, Priya closing a book of starred poems and asking "why are you really selling them?", a stool pulled up to the counter, a printout of a senior rent rebate, a box held behind the counter and tea in the back on Saturdays show what happens when the person behind the counter reads the margins.
 
 Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 4, Book 4, Chapter 2, and Book 9, Chapter 3, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).

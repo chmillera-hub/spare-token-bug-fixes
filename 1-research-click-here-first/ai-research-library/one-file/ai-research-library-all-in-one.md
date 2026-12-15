@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 169: four Les Misérables conversations about a father on the porch, a teenager raising cousins in a car, an uncle who eats last and a widower selling his wife's books:
+
+- **"They're newlyweds, I don't want to be in the way" can hide a parent disappearing in silence:** a retired mechanic whose son-in-law learned about his prison time at nineteen watched Sunday dinners shrink to coffee on the porch, then let groceries sour on his counter for four days because he couldn't eat.
+- **A person standing in the doorway can make two people who miss each other each think the other pulled away:** the son-in-law told the daughter her father wanted space, and she spent months hurt, until a neighbor asked "who are you missing?" and sat at the kitchen table while he said the true sentence on the phone.
+- **"I was up late gaming" can cover a seventeen-year-old raising two little cousins in a car:** a high school junior slept in a dented Corolla in a lit Walmart parking lot, told his six-year-old cousin the car was a spaceship, and hid it all because he feared one true sentence would split the children up.
+- **Naming the risk of asking for help, and how to protect against it, can let a frightened person trust the helper:** a teacher who knew the smell of a car heater told him a report to child services was possible and that a plan showing the children safe with their mother's signature was the protection, and the district's housing liaison got the three of them a room with a locking door.
+- **"I already ate at work" can mean a young man silently counting the pot so there's enough on Thursday:** a night-shift warehouse loader chewed ice from the soda machine and stayed away from the table so his sister wouldn't have to watch the rice run low, until he passed out under a forty-pound box.
+- **A coworker who asks "when did you eat?" and then splits his own food can end the secret:** the supervisor's wife sat at the kitchen table for two hours with pay stubs to get food assistance approved, and the supervisor now shares a container at two in the morning every night.
+- **"Just decluttering" can hide an old widower paying rent with his late wife's poetry:** a retired librarian sold her starred and margin-noted poetry books two or three dollars at a time to cover a rent increase his Social Security raise didn't touch.
+- **The person behind the counter who reads the margins can return what was being sold off:** a young bookstore owner held his wife's books in a box behind the counter instead of shelving them, looked up a senior rent rebate on the store computer, and now makes tea while he reads her the starred lines.
+
 ## Run 168: four Les Misérables conversations about selling plasma for medicine, a child carrying groceries alone, a child who wants nothing and a question at a church door:
 
 - **"I'm fine, just tired" can hide a mother selling pieces of her body for her child's medicine:** a pharmacy cashier sold plasma twice a week, with bruised, scarred veins under her sleeves and a near-faint behind the register, to pay for her six-year-old's inhaler and the cream for eczema that left blood on the pillowcase.
@@ -22620,7 +22631,7 @@ Source: William Shakespeare, King Richard III (about 1593), Act 4, Scene 4, Proj
 
 # It is dreadful not to live
 
-**Emotional energy:** Despairing and urgent, the horror of a life without what makes it worth living.
+**Emotional energy:** Despairing and then tender, an old man disappearing in silence because of a chair moved toward the door, and one direct question that brings him back to the middle of the table.
 
 At the end of Victor Hugo's Les Misérables (1862), Jean Valjean, the former convict who raised Cosette as his daughter, has given her away in marriage to the young man she loves, Marius. On the night after the wedding, Valjean tells Marius the truth he has hidden all his life: that he was a galley-slave, number 24601, and that he broke his parole long ago. He tells it because he won't let Cosette's new family rest on a lie.
 
@@ -22696,6 +22707,42 @@ Marius, who moved the chairs and let the visits fade, held the most power in the
 
 If you've withdrawn from people you love because you feel unwanted, you can tell one of them plainly, "I've been staying away because I thought you didn't want me, and I miss you." If you've noticed someone you love withdrawing, you can go to them and say, "I miss you. Can I visit?" If someone is no longer eating or caring for themselves because they feel they have nothing left to live for, a doctor or clinic can help with their body, and 988 takes calls and texts for the despair, though you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Jean Valjean and Augustin, and the chairs moved toward the door:
+
+*An imagined conversation. Near the end of Les Misérables, Jean Valjean confesses his convict past to his new son-in-law, Marius, and Marius quietly pushes him away. Valjean may visit Cosette only in a cold ground-floor room. One evening the fire is out. The next evening the two armchairs have been moved to the far end of the room, near the door. Valjean understands. He stops visiting, stops going out, stops eating his potatoes, and lies in a small room on a street where no one passes, dying of the absence of the one person he loves. Augustin Ferreira-Holm is invented. He's sixty-eight, a retired bus mechanic and a widower. A year ago, at his daughter's engagement dinner, he told her fiancé that he'd spent two years in prison at nineteen for stealing a car. Since the wedding, his visits have shrunk. When his neighbor across the hall asks if he'll see his daughter for the holidays, he says, "Oh, they're newlyweds. They're busy. I don't want to be in the way."*
+
+**Valjean:** The armchairs. That's how I knew. Nobody said a word to me. One night the fire was out and I told myself the servants forgot. The next night the fire was lit, and my chair and Cosette's chair had been carried to the far wall, by the door. A chair by the door says, you may sit, but not for long. I put on my hat and I never went back.
+
+**Augustin:** Mine was the porch. "Oh, they're busy, I don't want to be in the way." I've said that sentence so many times this year it sounds true. Before the wedding, I had Sunday dinner at my daughter Inés's apartment every week. Pot roast. She'd make it the way her mother did, with the carrots cut in coins. After I told her fiancé, Brent, about the car and the two years, things got smaller. First, dinners turned into lunches. Then lunches turned into coffee. Then in August, I drove forty minutes with a bag of tomatoes from my garden, and Brent met me on the porch. He said, "Inés is resting. I'll give her these." He took the bag and stood in the doorway with his hand on the door. Never said I wasn't welcome. Just stood there with his hand on the door.
+
+**Valjean:** The hand on the door is the chair by the door.
+
+**Augustin:** It's the same thing. And I'm a proud man, so I did what you did. I stopped calling first. I'd wait for her to call. And she's busy, she's a nurse, she works twelve-hour shifts. So the calls got further apart. Last one was October.
+
+**Valjean:** And under "I don't want to be in the way"?
+
+**Augustin:** Under it, I'm forty-nine years past that stolen car and it still decides who sits by the fire. I paid for it. Two years. I got out and worked thirty-eight years fixing buses, never missed a shift, raised her, buried her mother. And one sentence at an engagement dinner and I'm a man on the porch. Under "busy" is, my only child might be ashamed of me, and I'm too scared to ask her, because if I ask and she says yes, I'll have nothing left.
+
+**Valjean:** The woman who kept my building scolded me for my potatoes. I'd leave them on the plate. I wasn't trying to die. I just couldn't swallow.
+
+**Augustin:** The neighbor across the hall, Mrs. Odunsi, noticed that. She's seventy-four. She brings in my mail when I forget it. In November she saw my grocery bags, the same ones, sitting on my counter for four days. Milk going sour. And she knocked and said, "Augustin, you're not eating." I said, "I'm fine, I'm just not hungry." She looked at me a long time. Then she said, "My husband said 'not hungry' the whole last winter of his life. I'm not doing that twice. Who are you missing?"
+
+**Valjean:** And you told her.
+
+**Augustin:** I told her everything. The car, the dinner, the porch, the tomatoes. And she didn't tell me to cheer up. She said, "Does your daughter know you're not eating?" I said no. She said, "Then she doesn't know what's happening. You're both guessing. Call her and say the true sentence." And she sat at my kitchen table while I dialed.
+
+**Valjean:** What was the true sentence?
+
+**Augustin:** I said, "Inés, it's Papá. I think you and Brent are ashamed of me since I told him about prison, and I've been too scared to ask, and I'm so lonely I stopped eating." And the line was quiet. And then she was crying. She said she had no idea. Brent had told her I'd said I wanted space after the wedding. She'd thought I was the one pulling away. She'd been hurt for months, thinking her father didn't want to be around her new life.
+
+**Valjean:** Marius never told Cosette why I stopped visiting either. She thought I'd grown cold.
+
+**Augustin:** That's what nearly killed me. Two people missing each other on either side of a door, and the one man standing in the doorway deciding what each of us heard. Inés drove up that night. Forty minutes. She walked into my kitchen and saw the sour milk and sat on the floor and held my knees. The next Sunday, pot roast. Carrots in coins. Brent was there. He was stiff. Inés had talked to him. At the end of dinner, he said, "I was wrong about you. I was scared for her and I made you smaller than you are." We're not friends yet. But my chair's at the table now. In the middle.
+
+**What was underneath:** "Oh, they're newlyweds, they're busy, I don't want to be in the way" sounded like a considerate father giving a young couple room, but under it were shrinking dinners, a bag of tomatoes taken at the porch by a man with his hand on the door, four days of groceries souring on the counter, and the terror that a stolen car at nineteen still decided whether his only child wanted him. Like Valjean, who read the armchairs moved to the door and quietly stopped visiting and eating, Augustin was disappearing in silence, while his daughter on the other side believed he was the one who wanted space.
+
+*Afterward:* Marius chose to push Valjean out without a word to Cosette, and in Augustin's story his son-in-law Brent chose to tell Inés her father wanted space, and stood in the doorway deciding what each of them heard. People who once served time often find that a single sentence about their past can shrink their place at a family's table decades later, and an older person who stops eating out of loneliness can slide toward illness in weeks. Valjean's untouched potatoes, Mrs. Odunsi asking "who are you missing?", the true sentence said aloud on the phone, a daughter on the kitchen floor holding her father's knees and a chair moved back to the middle of the table show how one direct question can open a door that one person had been holding shut.
+
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume V, Book Ninth, chapters II and V, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
 
 
@@ -22705,7 +22752,7 @@ Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Vo
 
 # In the elephant
 
-**Emotional energy:** Scrappy and protective, a street child making a home inside a giant statue for two little boys.
+**Emotional energy:** Scrappy, protective and frightened, a child sheltering younger children alone and hiding it behind an easy lie, and the adults who help him set the weight down.
 
 Gavroche, in Victor Hugo's Les Misérables (1862), is a boy of about eleven or twelve who lives on the streets of Paris. His parents, the cruel innkeepers the Thénardiers, have thrown him out, and he survives by his wits, cheerful, quick-tongued, and barefoot. He sleeps inside a strange shelter: a huge, crumbling plaster model of an elephant, forty feet tall, built in the square where the Bastille prison once stood as a monument Napoleon never finished. Gavroche has found a hole between its front legs and climbs up into its belly every night.
 
@@ -22776,6 +22823,42 @@ The Thénardiers, who threw out their eldest son and gave away their youngest, a
 ## For any young person without a home tonight:
 
 If you're young and have nowhere to sleep, youth shelters, drop-in centers, and runaway hotlines can help, and 211 can list them, though the operator might say there are no beds. Some youth programs are required to contact parents or child protection agencies, so asking what they're required to do before giving details can help you decide what to share. If you're older and see a young person on the street, offering food first and questions later, as Gavroche did, is a real place to start.
+
+## Gavroche and Deshawn, hiding two little cousins in a car:
+
+*An imagined conversation. In Les Misérables, Gavroche is a street boy of about eleven or twelve whose parents threw him out. He sleeps inside a giant crumbling plaster elephant in the old Bastille square. One rainy night he finds two small boys crying in the street after a barber shoved them out the door. They've eaten nothing since morning. Gavroche buys them bread with his last sou, leads them through a hole into the elephant's belly, rolls them up in a blanket behind a wire screen he's rigged to keep out the rats, and tells them jokes until they sleep. He doesn't know they're his own little brothers. Deshawn Okafor-Lindgren is invented. He's seventeen and a high school junior. Since his mother's eviction last spring, he's been sleeping in her old Corolla with his two little cousins, Malik, nine, and Tay, six, whose own mother is in the hospital. When his teacher asks why he keeps falling asleep in first period, he says, "Sorry, I was just up late gaming."*
+
+**Gavroche:** I gave them the bread. My whole sou. The little one got the bigger half because the little one always cries more. Then I took them to my elephant. You climb a ladder and slip in through a crack in the belly. Inside it's dark and smells of plaster and bats, and there are rats. Big ones. So I'd made a screen of brass wire, from a menagerie, and we slept behind it. The rats ran all over the outside of the wire all night, scratching, and the little one woke and screamed, and I said, "Don't be afraid, it's the rats, they can't get in." And I told them stories till they slept.
+
+**Deshawn:** "I was up late gaming." That's what I tell Ms. Hadley in first period. She laughs and says, "Turn it off at eleven, Deshawn." Everybody believes gaming. Every seventeen-year-old games. Nobody thinks, maybe he slept in a Walmart parking lot with his knees against the steering wheel.
+
+**Gavroche:** What's your elephant?
+
+**Deshawn:** A 2009 Corolla. Silver, dented passenger door. The back seat folds down partway into the trunk, so Malik and Tay sleep back there in two sleeping bags I bought with my Popeyes paychecks. I sleep in the driver's seat tilted back. We park at the twenty-four-hour Walmart because it's lit up and there's a security guard who drives by. My rats are cops knocking on the window with a flashlight at three in the morning. And the cold. In November the windows fog up from our breathing and then the fog freezes on the inside. Tay draws faces in the frost with her finger.
+
+**Gavroche:** And the little ones? Do they cry?
+
+**Deshawn:** Tay cries for her mom. Malik doesn't cry. That scares me more. He just stares out the window. So I do what you did. I tell stories. I made up this whole thing, that the Corolla is a spaceship and the Walmart is a space station and we're just refueling. Every night, "Commander Tay, are the shields up?" And she pulls the sleeping bag over her head and says, "Shields up." Then she falls asleep.
+
+**Gavroche:** Why does no one know?
+
+**Deshawn:** Because if anybody knows, somebody calls somebody. And then Malik and Tay go to foster care, and maybe not the same house. Their mom's in the hospital, she's getting better, she's going to want her kids back. And me, I'm seventeen. I'm not their legal anything. So "gaming." I'd rather be the lazy kid who games than the kid whose cousins got taken because he said the truth.
+
+**Gavroche:** So you carry them alone.
+
+**Deshawn:** Alone. And I'm failing chemistry. I fall asleep with my face on the desk. Last week, I fell asleep in first period and Ms. Hadley didn't laugh. She waited till everyone left, and she said, "Deshawn, gamers don't smell like car heater." I didn't know what to say. She said, "My brother lived in his truck for a year in high school. I know the smell. Where are you sleeping?"
+
+**Gavroche:** Did you lie?
+
+**Deshawn:** I started to. And then I just put my head down on the desk and said "Walmart." And then I told her I'd run if she called anybody about Malik and Tay. And she said, "I believe you. So I'm going to tell you exactly what I'm going to do, and you tell me if it scares you." She told me every school district has a person whose whole job is kids without housing. A federal law makes them do it. That person can get us free meals at school, bus rides, help with the car stuff, and can connect families to housing help. She told me the risk too, straight: if a staff member thinks a child is in danger, they have to report it, and that could mean a call to child services. She said, "The way you protect against that is, you have a plan for Malik and Tay that shows they're safe and cared for, and their mom is part of the plan. You don't hide them. You show them off."
+
+**Gavroche:** And you trusted her.
+
+**Deshawn:** Barely. But I did. The district's housing liaison, Mr. Paredes, met with me in the library. He called Malik and Tay's mom at the hospital with me sitting there. She cried on the phone. She said she'd thought they were with a friend of mine's family. I'd lied to her too, so she'd rest. Mr. Paredes got us into a family shelter that lets cousins stay together with a guardian's signed note, which their mom signed from the hospital bed. It's a room with two bunk beds. It's not home. But there's a heater and a door that locks, and nobody knocks with a flashlight. Malik talks again. Last night Tay said, "Is this the space station?" And I said, "Yeah. We docked."
+
+**What was underneath:** "Sorry, I was just up late gaming" sounded like the most ordinary excuse a seventeen-year-old could give, but under it was a dented Corolla in a Walmart parking lot, two little cousins in sleeping bags in the folded-down back seat, frost on the inside of the windows, flashlights at three in the morning and the terror that one true sentence would split the children up while their mother lay in a hospital bed. Like Gavroche rolling two little boys into a blanket behind a wire screen inside a plaster elephant, Deshawn was a child sheltering children alone, and the lie protected all three.
+
+*Afterward:* The Thénardiers chose to throw Gavroche into the street and the barber chose to shove two hungry little boys out his door, and in Deshawn's story the landlord and the deputies who carried out his mother's eviction left a seventeen-year-old raising two children in a car, afraid that asking for help would get them taken. Students without housing often hide it behind an easy lie like gaming because the fear of being separated outweighs the exhaustion. Gavroche's brass-wire screen against the rats, "Commander Tay, are the shields up?", Ms. Hadley's "gamers don't smell like car heater," a teacher naming the reporting risk and how to protect against it, a district liaison on the phone with a mother in a hospital bed and a room with a locking door show how a child carrying children can set some of the weight down.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume IV, Book Sixth, chapter II, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
 
@@ -22905,7 +22988,7 @@ Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Vo
 
 # Seven heads of unequal heights
 
-**Emotional energy:** Stark and heartbreaking, a family's hunger measured in seven small heads.
+**Emotional energy:** Stark and quietly loving, the one who eats last in secret so the children can eat, and the coworker who asks when he last ate.
 
 Before Jean Valjean becomes the convict who steals the bishop's silver in Victor Hugo's Les Misérables (1862), he's a tree-pruner in the village of Faverolles in France. His parents died when he was small, and his older sister raised him. When her husband dies, leaving her with seven children, the oldest eight and the youngest one, Valjean, then twenty-five, takes the father's place and supports them all. Hugo describes the household:
 
@@ -22966,6 +23049,38 @@ The baker had loaves on his shelves. The village had a baker, a church, and farm
 ## If your family has no food:
 
 If your family is out of food, food pantries, meal programs, school meal programs, and places of worship are places to start, and 211 can list them, though the operator might say nothing is open today. If that happens, a hospital emergency room is staffed all night, and saying plainly "my family has no food" there puts the need in front of people paid to respond, though you might be questioned or asked to leave, and some staff are required to report concerns about children to child protection agencies, so asking calmly for something specific, like food or a referral, can help you stay in charge of what happens.
+
+## Jean Valjean and Tomás, the one who eats last:
+
+*An imagined conversation. Before he's a convict in Les Misérables, Jean Valjean is a young tree-pruner who supports his widowed sister and her seven children. He returns home tired and eats his broth in silence, and his sister often takes the best part from his bowl, a bit of meat, the heart of the cabbage, to give to one of her children. He keeps eating with his head over the bowl and his hair falling over it, as if he sees nothing, and lets her. Then a terrible winter arrives with no work and no bread for seven children, and he breaks a bakery window and takes a loaf, and is sent to the galleys for it. Tomás Rivera-Ekström is invented. He's twenty-six and works at a warehouse loading trucks on night shift. He lives with his older sister Lupe and her four kids, nine, seven, five and two, and gives her most of his paycheck. When Lupe asks if he wants a plate of dinner when he wakes up at four in the afternoon, he says, "Nah, I already ate at work."*
+
+**Valjean:** I saw her take it. Every time. The bit of bacon. The heart of the cabbage. She'd reach over my shoulder with her spoon while I ate, and lift it out, and pass it to one of the little ones. And I'd keep my head down and my hair over my face so she'd think I hadn't noticed. Because if I'd looked up, she'd have had to stop. Or she'd have been ashamed. So I ate the broth and the bread and said nothing.
+
+**Tomás:** "I already ate at work." I didn't eat at work. There's a vending machine in the break room. A bag of chips is two dollars. I don't buy them. I drink water from the fountain and I chew ice from the soda machine because ice feels like food for about ten seconds. Then I drive home at six in the morning and sleep till four, and when Lupe says, "Tomás, there's arroz con pollo, you want a plate?" I say, "Nah, I already ate at work."
+
+**Valjean:** And under it?
+
+**Tomás:** Under it, I counted. There's one pot. Seven cups of rice, a whole chicken cut small, and there are five people who need to eat it for two days. If I take a plate, that's one less plate on Thursday. Lupe works at a daycare, twelve-fifty an hour. I make seventeen. Her ex doesn't pay anything. I give her six hundred every two weeks, I keep a hundred for gas. And then the end of the month arrives and the fridge has a jar of mayonnaise and some tortillas and that's it. So I don't take a plate. If I'm not there at dinner, nobody has to see the pot get light.
+
+**Valjean:** You keep your head down so she won't have to stop.
+
+**Tomás:** Same thing. If I sat at the table and ate, she'd see me eating. And she'd give me more than her, because I'm the one lifting boxes all night. And then she'd eat less. She already eats last. I've seen her eat the kids' crusts standing at the sink. So I'm gone. I'm at work. I "already ate."
+
+**Valjean:** Then the winter found me.
+
+**Tomás:** It almost found me too. In March, I passed out loading a truck. Fully passed out. One second I was lifting a box of dog food, forty pounds, the next I was on the concrete with my supervisor, Darnell, kneeling over me and my cheek bleeding. In the break room he gave me a honey bun and a Gatorade and asked, "When did you eat?" And I didn't have it in me to lie. I said, "Tuesday, I think." It was Friday.
+
+**Valjean:** No one asked me. They asked me about the loaf. Never about the bowl.
+
+**Tomás:** Darnell asked about the bowl. He sat down next to me, a big guy, older, and said, "I grew up with six brothers. My oldest brother used to say he ate at work. He was lying too." And then he didn't lecture me. He asked me how many kids, how old, does Lupe get food stamps. I said she tried once and got confused by the form and gave up. Darnell said his wife does SNAP applications for people at their church for free. He said the two-year-old and the five-year-old could get WIC too, which I'd never even heard of. He wrote his wife's number on my hand in Sharpie, because I'd lose a paper.
+
+**Valjean:** And?
+
+**Tomás:** His wife, Mrs. Yvette, sat with Lupe at our kitchen table on a Sunday for two hours with all the pay stubs. They got approved. It's not huge. But the fridge doesn't go down to mayonnaise anymore. The kids get free breakfast at school now too, Lupe didn't know they qualified. And Darnell does a thing now. At lunch break, at two in the morning, he sits by me with a container from home and splits it. Every night. Says his wife cooks too much. I don't know if that's true. Last week at dinner, a real dinner, at the table at four in the afternoon with everybody, Lupe put a piece of chicken on my plate. The good piece. The thigh. And I didn't give it back.
+
+**What was underneath:** "Nah, I already ate at work" sounded like a busy young man who'd grabbed something on his shift, but under it were ice chewed from a soda machine, a pot of rice and chicken he silently counted out for five people across two days, his sister eating her children's crusts at the sink, and a forty-pound box of dog food and a cheek split on warehouse concrete after three days without food. Like Valjean keeping his head over his bowl so his sister could take the best part without shame, Tomás made himself absent from the table so no one would have to watch the pot get light.
+
+*Afterward:* In Valjean's France, the landowners and bakers who let seven children go breadless through a winter, and the judges who sent a young man to the galleys for one loaf, chose that harm. In Tomás's story it was a daycare owner paying twelve-fifty an hour, an ex-partner who chose not to pay support, and food-assistance forms confusing enough that a working mother gave up. Adults who quietly skip meals so the children in their household can eat often hide it until their body gives out. Valjean's hair falling over the bowl, Darnell's "when did you eat?", a phone number written on a hand in Sharpie, two hours at a kitchen table with pay stubs, a container split at two in the morning and a thigh on the plate that Tomás didn't give back show the way out of eating last in secret.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Second, chapter VI, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
 
@@ -23164,7 +23279,7 @@ Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Vo
 
 # The coldest of all distresses
 
-**Emotional energy:** Cold and isolated, the misery of poverty endured alone.
+**Emotional energy:** Cold and isolated and then warmed, an old widower selling his wife's poems to pay the rent, and the bookseller who reads the margins.
 
 In Victor Hugo's Les Misérables (1862), Monsieur Mabeuf is a gentle old botanist in Paris, about eighty years old, who spent his life studying plants and collecting rare books. He once published a book on the wildflowers around a mountain town in the Pyrenees, with colored plates. He lives alone, and his only companion is his elderly housekeeper, Mother Plutarque.
 
@@ -23235,6 +23350,42 @@ His landlord, who threatened to turn an eighty-year-old out to sleep. The baker,
 If you're older and running out of money for food, heat or medicine, in the United States you can call 211 or the Eldercare Locator (1-800-677-1116) and say plainly, "I'm old, I live alone, and I can't afford food and heat." They can point you to meal delivery, heating help and senior centers. One risk is long waiting lists, so ask what you can get this week, not only what you can sign up for.
 
 If you live near an older person who lives alone, you can knock, introduce yourself, and offer something concrete: "I'm making soup on Sunday, can I bring you some?" And then keep visiting, because the coldest part of Mabeuf's distress was the silence.
+
+## Monsieur Mabeuf and Harold, selling the shelves one book at a time:
+
+*An imagined conversation. In Les Misérables, Monsieur Mabeuf is a gentle old botanist of about eighty who lives with his elderly housekeeper and owns a beloved collection of rare books. As his money runs out and the rent goes unpaid, he sells his books one at a time to buy bread, until his shelves are bare and he sells his last treasure. A homeless boy hiding under his hedge overhears him and his housekeeper on the garden bench talking about the three quarters of rent they owe. The narrator calls poverty endured in old age and alone the coldest of all distresses. Harold Wendt-Mbatha is invented. He's eighty-one, a retired school librarian and a widower of three years. He lives alone in the one-bedroom apartment he and his wife Ruth rented for thirty years. Every Saturday he carries a bag of books to the used bookstore downtown. When the young owner asks why he's selling so many, he says, "Oh, just decluttering. Getting rid of things before my kids have to."*
+
+**Mabeuf:** I sold them one by one. First the ones I loved least. Then the ones I loved. Then the Diogenes Laërtius, my great treasure, with its rare edition, I'd held it in my hands every evening for thirty years. A bookseller gave me a few francs for it. I bought bread with it. And I went home and looked at the empty space on the shelf, the shape where it had stood, a darker line in the dust.
+
+**Harold:** "Just decluttering." Everybody understands decluttering. Old people do it. There are whole books about it. And I'm careful, I put on a cardigan and comb my hair, I look like a nice old man clearing out his shelves. Not a man paying rent with his wife's poetry.
+
+**Mabeuf:** Whose poetry?
+
+**Harold:** Ruth's. Her collection. She was a high school English teacher. Forty years of poetry books with her pencil notes in the margins. Little stars next to lines she loved. Exclamation points. "Yes!" in the margin of a Mary Oliver poem. I started selling them in March. The rent went up a hundred and forty dollars in January, and my Social Security went up twenty-two. The used bookstore gives me two or three dollars each, more for first editions. Every Saturday, a grocery bag of Ruth's books, maybe forty dollars. That's the difference. That's the hundred and forty.
+
+**Mabeuf:** The shape in the dust.
+
+**Harold:** The shapes. Her whole shelf by the window. It's half empty now. In the evenings I sit in her chair and look at the gaps. It's like watching her disappear a second time, on a schedule. And I don't have anyone to say it to. My son's in Phoenix, my daughter's in Ohio. They call Sundays. "How you doing, Dad?" "Oh, fine. Doing some decluttering." My daughter said, "Good for you, Dad, that's healthy." And I said, "Yes. Very healthy."
+
+**Mabeuf:** Why not tell them?
+
+**Harold:** Because they have kids and mortgages and I don't want to be a bill. And because I'm a librarian. I'm supposed to know where to look things up. I'm supposed to be the one who helps. And I'm too proud to stand in a government office at eighty-one with a number on a paper. So I sell her poems.
+
+**Mabeuf:** I was proud too. I hid it from everyone but my old housekeeper. We sat on the bench and whispered about the rent so the street wouldn't hear. But a boy under the hedge heard.
+
+**Harold:** My boy under the hedge was the bookstore owner. Young woman, Priya, maybe thirty. Nose ring, very kind. On the fourth Saturday, she opened one of Ruth's books to price it, and she saw the margins. The stars and the "Yes!" And she looked up at me and asked, "Who wrote in these?" I said, "My wife." And she closed the book very gently and said, "Mr. Wendt, these aren't clutter. Why are you really selling them?"
+
+**Mabeuf:** And you said?
+
+**Harold:** I said, "The rent." Two words. And she walked around the counter and pulled up a stool for me. She said her grandmother had been through the same thing. She said there's a state rent rebate for seniors on fixed incomes I'd never heard of, filed with your taxes, and her grandmother got about eight hundred dollars a year back from it. And there's a county program that helps with utilities. She looked them up on the store computer right there and printed them. I'm a librarian and a bookstore girl had to look it up for me. I laughed at that, and then I cried a little, in a bookstore, at eighty-one.
+
+**Mabeuf:** And Ruth's books?
+
+**Harold:** That's the part. Priya said, "I'm not selling these. I'll hold them for you behind the counter. When you're able, you buy them back at what I paid. No rush." She had a box of them. She'd been setting them aside for a month because of the margin notes. She hadn't put a single one on the shelf. The rebate was approved. The utility help was approved. I've bought back eleven of Ruth's books so far, a few dollars at a time. And Saturdays I still go. Not to sell. Priya makes tea in the back, and I read her the lines Ruth starred, and she tells me which ones she'd have starred. She stars different ones. Ruth would've liked her.
+
+**What was underneath:** "Oh, just decluttering, getting rid of things before my kids have to" sounded like a tidy, healthy old man preparing for the end, and his daughter even praised him for it, but under it was a rent increase of a hundred and forty dollars against a Social Security raise of twenty-two, a widower selling his late wife's poetry with her pencil stars in the margins at two or three dollars a book, and a half-empty shelf by the window where he sat each evening watching her disappear a second time. Like Mabeuf staring at the shape of his last treasure in the dust, Harold was paying to stay housed with the most precious thing he had left.
+
+*Afterward:* Mabeuf's landlord chose to press an eighty-year-old for three quarters of rent until he sold every book, and in Harold's story his landlord chose to raise the rent a hundred and forty dollars on a widower whose only income was a fixed check, while help programs for older renters sat unclaimed because no one told him about them. Older people living alone often sell what they love most, quietly, rather than tell their children they can't keep up. Mabeuf's darker line in the dust, Priya closing a book of starred poems and asking "why are you really selling them?", a stool pulled up to the counter, a printout of a senior rent rebate, a box held behind the counter and tea in the back on Saturdays show what happens when the person behind the counter reads the margins.
 
 Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 4, Book 4, Chapter 2, and Book 9, Chapter 3, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).
 

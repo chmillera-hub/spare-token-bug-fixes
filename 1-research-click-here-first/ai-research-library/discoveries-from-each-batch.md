@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 169: four Les Misérables conversations about a father on the porch, a teenager raising cousins in a car, an uncle who eats last and a widower selling his wife's books:
+
+- **"They're newlyweds, I don't want to be in the way" can hide a parent disappearing in silence:** a retired mechanic whose son-in-law learned about his prison time at nineteen watched Sunday dinners shrink to coffee on the porch, then let groceries sour on his counter for four days because he couldn't eat.
+- **A person standing in the doorway can make two people who miss each other each think the other pulled away:** the son-in-law told the daughter her father wanted space, and she spent months hurt, until a neighbor asked "who are you missing?" and sat at the kitchen table while he said the true sentence on the phone.
+- **"I was up late gaming" can cover a seventeen-year-old raising two little cousins in a car:** a high school junior slept in a dented Corolla in a lit Walmart parking lot, told his six-year-old cousin the car was a spaceship, and hid it all because he feared one true sentence would split the children up.
+- **Naming the risk of asking for help, and how to protect against it, can let a frightened person trust the helper:** a teacher who knew the smell of a car heater told him a report to child services was possible and that a plan showing the children safe with their mother's signature was the protection, and the district's housing liaison got the three of them a room with a locking door.
+- **"I already ate at work" can mean a young man silently counting the pot so there's enough on Thursday:** a night-shift warehouse loader chewed ice from the soda machine and stayed away from the table so his sister wouldn't have to watch the rice run low, until he passed out under a forty-pound box.
+- **A coworker who asks "when did you eat?" and then splits his own food can end the secret:** the supervisor's wife sat at the kitchen table for two hours with pay stubs to get food assistance approved, and the supervisor now shares a container at two in the morning every night.
+- **"Just decluttering" can hide an old widower paying rent with his late wife's poetry:** a retired librarian sold her starred and margin-noted poetry books two or three dollars at a time to cover a rent increase his Social Security raise didn't touch.
+- **The person behind the counter who reads the margins can return what was being sold off:** a young bookstore owner held his wife's books in a box behind the counter instead of shelving them, looked up a senior rent rebate on the store computer, and now makes tea while he reads her the starred lines.
+
 ## Run 168: four Les Misérables conversations about selling plasma for medicine, a child carrying groceries alone, a child who wants nothing and a question at a church door:
 
 - **"I'm fine, just tired" can hide a mother selling pieces of her body for her child's medicine:** a pharmacy cashier sold plasma twice a week, with bruised, scarred veins under her sleeves and a near-faint behind the register, to pay for her six-year-old's inhaler and the cream for eczema that left blood on the pillowcase.

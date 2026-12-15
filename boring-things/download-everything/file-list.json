@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419519468,
+ "total_bytes": 419577985,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 80888,
+   "bytes": 83535,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2053,7 +2053,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-dreadful-not-to-live.md",
    "title": "It is dreadful not to live",
-   "bytes": 8575,
+   "bytes": 15241,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-dreadful-not-to-live.md",
@@ -2062,7 +2062,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-in-the-elephant.md",
    "title": "In the elephant",
-   "bytes": 7976,
+   "bytes": 14972,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-in-the-elephant.md",
@@ -2080,7 +2080,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-seven-heads.md",
    "title": "Seven heads of unequal heights",
-   "bytes": 7892,
+   "bytes": 14027,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-seven-heads.md",
@@ -2107,7 +2107,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-the-coldest-of-all-distresses.md",
    "title": "The coldest of all distresses",
-   "bytes": 8855,
+   "bytes": 15455,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-the-coldest-of-all-distresses.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 84844,
+   "bytes": 85511,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4635884,
+   "bytes": 4664690,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

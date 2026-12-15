@@ -1,6 +1,6 @@
 # In the elephant
 
-**Emotional energy:** Scrappy and protective, a street child making a home inside a giant statue for two little boys.
+**Emotional energy:** Scrappy, protective and frightened, a child sheltering younger children alone and hiding it behind an easy lie, and the adults who help him set the weight down.
 
 Gavroche, in Victor Hugo's Les Misérables (1862), is a boy of about eleven or twelve who lives on the streets of Paris. His parents, the cruel innkeepers the Thénardiers, have thrown him out, and he survives by his wits, cheerful, quick-tongued, and barefoot. He sleeps inside a strange shelter: a huge, crumbling plaster model of an elephant, forty feet tall, built in the square where the Bastille prison once stood as a monument Napoleon never finished. Gavroche has found a hole between its front legs and climbs up into its belly every night.
 
@@ -71,5 +71,41 @@ The Thénardiers, who threw out their eldest son and gave away their youngest, a
 ## For any young person without a home tonight:
 
 If you're young and have nowhere to sleep, youth shelters, drop-in centers, and runaway hotlines can help, and 211 can list them, though the operator might say there are no beds. Some youth programs are required to contact parents or child protection agencies, so asking what they're required to do before giving details can help you decide what to share. If you're older and see a young person on the street, offering food first and questions later, as Gavroche did, is a real place to start.
+
+## Gavroche and Deshawn, hiding two little cousins in a car:
+
+*An imagined conversation. In Les Misérables, Gavroche is a street boy of about eleven or twelve whose parents threw him out. He sleeps inside a giant crumbling plaster elephant in the old Bastille square. One rainy night he finds two small boys crying in the street after a barber shoved them out the door. They've eaten nothing since morning. Gavroche buys them bread with his last sou, leads them through a hole into the elephant's belly, rolls them up in a blanket behind a wire screen he's rigged to keep out the rats, and tells them jokes until they sleep. He doesn't know they're his own little brothers. Deshawn Okafor-Lindgren is invented. He's seventeen and a high school junior. Since his mother's eviction last spring, he's been sleeping in her old Corolla with his two little cousins, Malik, nine, and Tay, six, whose own mother is in the hospital. When his teacher asks why he keeps falling asleep in first period, he says, "Sorry, I was just up late gaming."*
+
+**Gavroche:** I gave them the bread. My whole sou. The little one got the bigger half because the little one always cries more. Then I took them to my elephant. You climb a ladder and slip in through a crack in the belly. Inside it's dark and smells of plaster and bats, and there are rats. Big ones. So I'd made a screen of brass wire, from a menagerie, and we slept behind it. The rats ran all over the outside of the wire all night, scratching, and the little one woke and screamed, and I said, "Don't be afraid, it's the rats, they can't get in." And I told them stories till they slept.
+
+**Deshawn:** "I was up late gaming." That's what I tell Ms. Hadley in first period. She laughs and says, "Turn it off at eleven, Deshawn." Everybody believes gaming. Every seventeen-year-old games. Nobody thinks, maybe he slept in a Walmart parking lot with his knees against the steering wheel.
+
+**Gavroche:** What's your elephant?
+
+**Deshawn:** A 2009 Corolla. Silver, dented passenger door. The back seat folds down partway into the trunk, so Malik and Tay sleep back there in two sleeping bags I bought with my Popeyes paychecks. I sleep in the driver's seat tilted back. We park at the twenty-four-hour Walmart because it's lit up and there's a security guard who drives by. My rats are cops knocking on the window with a flashlight at three in the morning. And the cold. In November the windows fog up from our breathing and then the fog freezes on the inside. Tay draws faces in the frost with her finger.
+
+**Gavroche:** And the little ones? Do they cry?
+
+**Deshawn:** Tay cries for her mom. Malik doesn't cry. That scares me more. He just stares out the window. So I do what you did. I tell stories. I made up this whole thing, that the Corolla is a spaceship and the Walmart is a space station and we're just refueling. Every night, "Commander Tay, are the shields up?" And she pulls the sleeping bag over her head and says, "Shields up." Then she falls asleep.
+
+**Gavroche:** Why does no one know?
+
+**Deshawn:** Because if anybody knows, somebody calls somebody. And then Malik and Tay go to foster care, and maybe not the same house. Their mom's in the hospital, she's getting better, she's going to want her kids back. And me, I'm seventeen. I'm not their legal anything. So "gaming." I'd rather be the lazy kid who games than the kid whose cousins got taken because he said the truth.
+
+**Gavroche:** So you carry them alone.
+
+**Deshawn:** Alone. And I'm failing chemistry. I fall asleep with my face on the desk. Last week, I fell asleep in first period and Ms. Hadley didn't laugh. She waited till everyone left, and she said, "Deshawn, gamers don't smell like car heater." I didn't know what to say. She said, "My brother lived in his truck for a year in high school. I know the smell. Where are you sleeping?"
+
+**Gavroche:** Did you lie?
+
+**Deshawn:** I started to. And then I just put my head down on the desk and said "Walmart." And then I told her I'd run if she called anybody about Malik and Tay. And she said, "I believe you. So I'm going to tell you exactly what I'm going to do, and you tell me if it scares you." She told me every school district has a person whose whole job is kids without housing. A federal law makes them do it. That person can get us free meals at school, bus rides, help with the car stuff, and can connect families to housing help. She told me the risk too, straight: if a staff member thinks a child is in danger, they have to report it, and that could mean a call to child services. She said, "The way you protect against that is, you have a plan for Malik and Tay that shows they're safe and cared for, and their mom is part of the plan. You don't hide them. You show them off."
+
+**Gavroche:** And you trusted her.
+
+**Deshawn:** Barely. But I did. The district's housing liaison, Mr. Paredes, met with me in the library. He called Malik and Tay's mom at the hospital with me sitting there. She cried on the phone. She said she'd thought they were with a friend of mine's family. I'd lied to her too, so she'd rest. Mr. Paredes got us into a family shelter that lets cousins stay together with a guardian's signed note, which their mom signed from the hospital bed. It's a room with two bunk beds. It's not home. But there's a heater and a door that locks, and nobody knocks with a flashlight. Malik talks again. Last night Tay said, "Is this the space station?" And I said, "Yeah. We docked."
+
+**What was underneath:** "Sorry, I was just up late gaming" sounded like the most ordinary excuse a seventeen-year-old could give, but under it was a dented Corolla in a Walmart parking lot, two little cousins in sleeping bags in the folded-down back seat, frost on the inside of the windows, flashlights at three in the morning and the terror that one true sentence would split the children up while their mother lay in a hospital bed. Like Gavroche rolling two little boys into a blanket behind a wire screen inside a plaster elephant, Deshawn was a child sheltering children alone, and the lie protected all three.
+
+*Afterward:* The Thénardiers chose to throw Gavroche into the street and the barber chose to shove two hungry little boys out his door, and in Deshawn's story the landlord and the deputies who carried out his mother's eviction left a seventeen-year-old raising two children in a car, afraid that asking for help would get them taken. Students without housing often hide it behind an easy lie like gaming because the fear of being separated outweighs the exhaustion. Gavroche's brass-wire screen against the rats, "Commander Tay, are the shields up?", Ms. Hadley's "gamers don't smell like car heater," a teacher naming the reporting risk and how to protect against it, a district liaison on the phone with a mother in a hospital bed and a room with a locking door show how a child carrying children can set some of the weight down.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume IV, Book Sixth, chapter II, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
