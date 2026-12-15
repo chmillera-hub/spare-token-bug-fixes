@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3234,
- "total_bytes": 413294310,
+ "file_count": 3238,
+ "total_bytes": 413322052,
  "files": [
   {
    "path": ".gitignore",
@@ -483,6 +483,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/awake-at-3-in-the-morning-and-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/black-beauty-ill-take-you-there-for-nothing.md",
+   "title": "I'll take you there for nothing",
+   "bytes": 6935,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-ill-take-you-there-for-nothing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-ill-take-you-there-for-nothing.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/black-beauty-never-a-days-rest.md",
@@ -1511,6 +1520,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-everything-rattles-and-creaks.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/heidi-i-never-drank-any-so-good-before.md",
+   "title": "I never drank any so good before",
+   "bytes": 6804,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-i-never-drank-any-so-good-before.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-i-never-drank-any-so-good-before.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/heidi-peter-and-the-chair.md",
    "title": "One must be fair to him",
    "bytes": 8587,
@@ -2141,6 +2159,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/mary-barton-which-we-are-accustomed-to-call-valueless.md",
+   "title": "Which we are accustomed to call valueless",
+   "bytes": 6961,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-which-we-are-accustomed-to-call-valueless.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/mary-barton-which-we-are-accustomed-to-call-valueless.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/measure-for-measure-a-little-brief-authority.md",
    "title": "Dressed in a little brief authority",
    "bytes": 7593,
@@ -2238,6 +2265,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/north-and-south-i-wish-thered-been-a-wheel.md",
+   "title": "I wish there'd been a wheel",
+   "bytes": 7042,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/north-and-south-i-wish-thered-been-a-wheel.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/north-and-south-i-wish-thered-been-a-wheel.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/north-and-south-theres-hot-pot-for-dinner.md",

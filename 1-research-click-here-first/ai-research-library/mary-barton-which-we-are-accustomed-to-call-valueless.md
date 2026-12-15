@@ -4,7 +4,7 @@ In chapter 2 of Elizabeth Gaskell's Mary Barton (1848), set among the cotton wor
 
 > As the cellar window looked into an area in the street, down which boys might throw stones, it was protected by an outside shelter, and was oddly festooned with all manner of hedge-row, ditch, and field plants, which we are accustomed to call valueless, but which have a powerful effect either for good or for evil, and are consequently much used among the poor.
 
-In her little cupboard are coals, a loaf, oatmeal, a frying pan, a teapot, and a small tin saucepan that serves as a kettle and for cooking the delicate little messes of broth Alice sometimes makes for a sick neighbor. That evening, young Mary Barton knocks with an invitation from her mother to tea, and to bring your own cup and saucer, most likely because the Bartons don't have enough for all their guests. Alice, tired as she is, picks out some nettles for Mary's mother and walks over.
+In her little cupboard are coals, a loaf, oatmeal, a frying pan, a teapot, and a small tin saucepan that serves as a kettle and for cooking the delicate little messes of broth Alice sometimes makes for a sick neighbor. That evening, young Mary Barton knocks with an invitation from her mother to tea, asking Alice to bring her own cup and saucer, most likely because the Bartons don't have enough for all their guests. Alice, tired as she is, picks out some nettles for Mary's mother and walks over.
 
 This page is a field guide, the kind that lists plants and what they're good for, written to Alice's cellar, because Gaskell's phrase "which we are accustomed to call valueless" applies not only to the weeds on Alice's walls but to Alice herself.
 
