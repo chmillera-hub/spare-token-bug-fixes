@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 180: four Oliver Twist and Persuasion conversations about a sermon before supper, a young man who aged out, a friend in a wheelchair and a love kept silent:
+
+- **"It's fine, it's their place" can hide hungry people afraid to object to a sermon before food:** a former trucker with a hurt back sat through forty minutes on sin and choices with the dining hall chained shut behind him, and saw a man threatened with losing his meal for leaving to use the bathroom.
+- **Two people standing up to ask to eat first can change how a meal is served for everyone:** the pastor unchained the doors, sat at a table with a bowl of chili for the first time in eleven years, and moved the service after the meal and made it optional, and more people stayed for the hymns on full stomachs.
+- **"I'm good, I'm just traveling" can hide an eighteen-year-old whom the foster care system simply ended:** a young man given sixty dollars and a backpack walked and hitched two hundred miles toward a foster brother, slept under an overpass and stopped asking for anything because people looked at him as dangerous.
+- **One person who knows about extended foster care and youth drop-in centers can turn the road into a roof:** a gas station cashier whose grandson had aged out fed him, explained he could sign back into care until twenty-one along with its rules, drove him ninety miles, and his caseworker found his foster brother.
+- **"Everyone's busy, I understand" can hide a disabled woman abandoned by friends frightened of her wheelchair:** a former teacher whose eight-woman lunch group shrank to one visitor talked to the radio and booked extra doctor's appointments for the touch of a hand, then was left out of a party held up a flight of stairs "so she wouldn't feel bad."
+- **A faithful friend who refuses to trade her day for a grander invitation can bring the others back:** the one friend kept her Thursday, told her to "stop understanding," and called the retiring friend, who moved her party to the ground-floor community room and apologized for letting her fear of the wheelchair win.
+- **"We're just friends, it's better this way" can hide a man choosing half of someone forever over the risk of none:** an X-ray technician who had loved his closest friend for ten years carried another man's boxes and told her "that's great, you should take it" when she mentioned moving away.
+- **A letter that says the whole true thing can reveal that the other person has been waiting in silence too:** he left four pages in her school mailbox, and she called to say she had loved him since 2017 and had mentioned the move to see if he would ask her to stay.
+
 ## Run 179: four conversations about a crossing guard, a lead-painted windowsill, a boss behind glass and a pawned guitar:
 
 - **"I'm just a crossing guard, I don't do anything important" can hide a life whose good is nearly invisible to the one living it:** a woman who said three hundred children's names every morning for nineteen years and kept dollar-store gloves in her car believed her life had been small.

@@ -1,6 +1,6 @@
 # A long grace over the short commons
 
-**Emotional energy:** Hungry and ironic, a long prayer over too little food.
+**Emotional energy:** Hungry and ironic and then fed, people made to sit through a long sermon before a locked dining hall, and the night two men stand up and ask to eat first.
 
 In chapter 2 of Charles Dickens's Oliver Twist (1838), nine-year-old Oliver lives in a workhouse, the place where poor people without homes were sent in Victorian England. The board of gentlemen who run it has decided the poor will get three meals a day of thin gruel, an onion twice a week, and half a roll on Sundays. The boys eat in a big stone hall. Each gets one small bowl. When it's gone, they polish their bowls with their spoons until the bowls shine, and then sit staring at the copper pot with eager eyes, sucking their fingers in case a splash of gruel landed there. After three months of this, Dickens writes, they are wild with hunger. They draw lots for who will ask for more, and it falls to Oliver.
 
@@ -63,5 +63,45 @@ The board of the workhouse, the gentlemen in high chairs who set the diet of thr
 If you're hungry, you can say Oliver's words to a person who might help: "Please, I need more food." In the United States, 211 can point you to food pantries and meal programs, and many schools offer free breakfast and lunch to every student; you can ask a teacher or school office plainly, "Can I get more to eat?" One risk is that some pantries limit visits or ask for ID or proof of address, so you can ask the 211 operator which nearby places have the fewest requirements.
 
 If you're the one serving or setting a budget, you can try one of Oliver's meals yourself, and ask the people eating it whether it's enough, and believe them.
+
+## Oliver Twist and Corwin, and the forty-minute sermon before the soup:
+
+*An imagined conversation. In Charles Dickens's Oliver Twist (1838), the workhouse boys, fed three meals of thin gruel a day, sit in a big stone hall with one small bowl each. Before supper, Dickens notes, a long grace was said over the short commons: a long prayer, a little food. The men who said the long grace were well fed. Corwin Mbatha-Lindqvist is invented. He's fifty, a former long-haul trucker who's been homeless for a year since a back injury. The downtown mission serves the only free hot dinner in walking distance, but first everyone must sit through a forty-minute service with a sermon. The doors to the dining room stay locked until it's over. When a younger man in line complained about the wait, Corwin said, "It's fine. It's their place. They can do what they want."*
+
+**Oliver:** The gruel steamed in the copper, and we could smell it. We stood at our places with our bowls and our spoons and our stomachs aching. And then the master or the chaplain would begin the grace. And it went on and on. Thank you for this bounty. Make us grateful. Make us humble. And the gruel was cooling, and we were so hungry we shook, and we had to stand there with our heads bowed and be grateful for what we hadn't eaten yet.
+
+**Corwin:** "It's fine. It's their place. They can do what they want." I said it to a kid named Tre, nineteen, in line outside the mission at five-fifteen. He'd said, "Why do we gotta sit through church to eat? I'm starving, man." And I said that. And put my hand on his shoulder. Like an old man telling a young man to be grateful.
+
+**Oliver:** And were you grateful?
+
+**Corwin:** I was hungry. Here's how it goes. You line up at five. Doors open at five-thirty into the chapel. Folding chairs. Sixty, seventy of us. The doors to the dining hall are right there, at the back, and you can smell it through them. Chili, cornbread, sometimes chicken. And the double doors are locked with a chain. And a man in a nice sweater gets up at the podium and preaches for forty minutes. About sin. About choices. About how we got here. Then an altar call. Then a song. Then they unlock the chain. Forty minutes of being told we're sinners with chili on the other side of a locked door.
+
+**Oliver:** A long grace over short commons.
+
+**Corwin:** Exactly that. And I'm not against faith. My mama took me to church every Sunday in Alabama. I know the hymns. I like the hymns. But there's something about being preached at while you're hungry. With the food locked behind you. It makes the faith feel like a toll booth. Pay forty minutes of shame, get chili.
+
+**Oliver:** And under "it's their place"?
+
+**Corwin:** Under it, I'm scared. If I complain, if I walk out of the sermon, they might not let me eat. I saw a man get up during the sermon once, he had to use the bathroom, and an usher made him sit back down and said he'd lose his meal if he left. Under it is, there's nowhere else. Four other places serve meals in this city, all of them breakfast or lunch, and I work day labor when my back lets me. Five-thirty dinner, that's the only one. Under it, I'm a fifty-year-old man who drove eighteen-wheelers across forty-eight states and now I sit in a folding chair and get told I made bad choices. My back made the choice. A pallet of drywall made the choice. And I can't say that, because I need the chili.
+
+**Oliver:** I asked for more. They hit me.
+
+**Corwin:** That's why I didn't ask. But Tre did. A week later. In the middle of the sermon, Tre stood up and said, loud, "Can we eat first and then you preach? Please? Some of us haven't eaten since yesterday." And the room went silent. And the preacher, the man in the nice sweater, his name's Pastor Whitcomb, he stopped. And an usher started walking toward Tre. And I stood up. I don't know why. My back screamed. I stood up next to Tre and said, "Pastor, he's right. And I'm not saying it to be disrespectful. My mama raised me in church. But you're preaching to hungry people with the food locked behind us. The Bible my mama read me has the crowd fed on the hillside, five thousand of them, bread and fish passed out, with nobody asked to earn it first."
+
+**Oliver:** And what did he do?
+
+**Corwin:** He didn't throw us out. That's what I want people to know. He looked at Tre and me for a long time. Then he looked at the locked doors behind us. Then he closed his Bible. He said, "Unchain the doors." And we ate. That night, he didn't finish the sermon. After dinner, he walked into the dining hall with a bowl of chili and sat down at our table. Sat next to Tre. And said, "How long since you ate, son?" And Tre said, "Tuesday." It was Thursday.
+
+**Oliver:** He ate with you.
+
+**Corwin:** He ate with us. And he asked me about trucking. Forty-eight states. My back. The pallet. And then he said something I'll never forget. He said, "Corwin, I've been preaching at that podium for eleven years. I've never once sat at this table. I didn't know a single man's name." And the next week, the mission changed it. Doors open at five-thirty straight into the dining hall. Food first. Then, after, for anybody who wants it, a short talk and the hymns in the chapel. Optional. Nobody's meal depends on it.
+
+**Oliver:** And do people go? To the chapel after?
+
+**Corwin:** More than went before, if you can believe it. Maybe thirty of us. Full stomachs. Pastor Whitcomb doesn't preach about bad choices anymore. He asks somebody to share something. Last week, Tre sang. "His Eye Is on the Sparrow." Nineteen years old, sang it like an old church lady. The whole room cried. And I stay and sing the hymns. My mama's hymns. With chili in my stomach. They sound different full.
+
+**What was underneath:** "It's fine, it's their place, they can do what they want" sounded like an older man's patient acceptance of how a charity runs, but under it was a forty-minute sermon on sin and choices preached to seventy hungry people while chili and cornbread waited behind double doors locked with a chain, an usher threatening a man with losing his meal for leaving to use the bathroom, the only dinner in walking distance for someone doing day labor, and a former trucker who'd crossed forty-eight states and hurt his back on a pallet of drywall being told he'd made bad choices. Like the workhouse boys standing over cooling gruel through a long grace, Corwin had learned to be grateful for food he hadn't been allowed to eat yet, until a nineteen-year-old stood up and asked to eat first.
+
+*Afterward:* The workhouse board chose to say long graces over too little food, and in Corwin's story the mission's leaders, including Pastor Whitcomb, chose for eleven years to lock the dining hall until hungry people sat through a sermon about their sins, until two men stood up and Whitcomb chose to change it. Meal programs that make food conditional on a service can make faith feel like a toll and keep the most desperate people silent out of fear of losing their only meal. The workhouse gruel cooling under a long prayer, a chain on the dining hall doors, a nineteen-year-old asking "can we eat first?", a fifty-year-old standing up beside him on a bad back, "unchain the doors," a pastor sitting down with a bowl of chili for the first time in eleven years, food first and the chapel after, and "His Eye Is on the Sparrow" sung on full stomachs show what changes when the meal arrives before the sermon.
 
 Source: Oliver Twist, by Charles Dickens (1838), chapters 2 and 3, quoted from the [plain-text copy in the source texts folder](source-texts/oliver-twist.txt).

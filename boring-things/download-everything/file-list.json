@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 420255275,
+ "total_bytes": 420325958,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 108250,
+   "bytes": 110902,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 92124,
+   "bytes": 92784,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2503,7 +2503,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md",
    "title": "A long grace over the short commons",
-   "bytes": 7240,
+   "bytes": 14789,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md",
@@ -2512,7 +2512,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
    "title": "None relieved him",
-   "bytes": 7672,
+   "bytes": 16260,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4997270,
+   "bytes": 5031831,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -2620,7 +2620,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/persuasion-a-mere-mrs-smith.md",
    "title": "A mere Mrs Smith",
-   "bytes": 7337,
+   "bytes": 15454,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/persuasion-a-mere-mrs-smith.md",
@@ -2629,7 +2629,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/persuasion-half-agony-half-hope.md",
    "title": "I am half agony, half hope",
-   "bytes": 7328,
+   "bytes": 15884,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/persuasion-half-agony-half-hope.md",
