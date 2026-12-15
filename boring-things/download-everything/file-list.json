@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3279,
- "total_bytes": 414069691,
+ "file_count": 3280,
+ "total_bytes": 414103509,
  "files": [
   {
    "path": ".gitignore",
@@ -771,6 +771,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discharged-to-the-sidewalk.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/discharged-to-the-sidewalk.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
+   "title": "Discoveries from each batch",
+   "bytes": 12537,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/doors-doors-doors-everywhere.md",
@@ -2251,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 64576,
+   "bytes": 65300,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -4024,7 +4033,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-two-noble-kinsmen-in-one-another-families.md",
    "title": "We are, in one another, families",
-   "bytes": 6917,
+   "bytes": 11839,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-two-noble-kinsmen-in-one-another-families.md",
@@ -4114,7 +4123,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-winters-tale-ill-take-it-up-for-pity.md",
    "title": "I'll take it up for pity",
-   "bytes": 6160,
+   "bytes": 11294,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-winters-tale-ill-take-it-up-for-pity.md",
@@ -4123,7 +4132,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-winters-tale-it-is-an-heretic-that-makes-the-fire.md",
    "title": "It is an heretic that makes the fire",
-   "bytes": 6909,
+   "bytes": 11956,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-winters-tale-it-is-an-heretic-that-makes-the-fire.md",
@@ -4132,7 +4141,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-winters-tale-the-child-bed-privilege-denied.md",
    "title": "The child-bed privilege denied",
-   "bytes": 7506,
+   "bytes": 12960,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-winters-tale-the-child-bed-privilege-denied.md",

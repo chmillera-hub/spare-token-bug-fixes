@@ -2,6 +2,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 140: four conversations about babies in the cold, mothers hurried back to work, chosen family and refusing to hold the torch:
+
+- **A newborn's whole estate can fit in a bag meant for one pair of shoes:** a foster mother picked up a baby at 2:17 a.m. with two diapers, a duck onesie and an inked footprint card in a hospital bag, and seven months later packed the same baby's life into three laundry baskets, so the growth of a child's belongings measures how much warmth reached her.
+- **Being angry at the circumstances instead of the struggling parent keeps the heart open to everyone:** the foster mother refused to hate a sixteen-year-old sleeping in a car and aimed her anger at the shelter rule that turned the girl away, which let her keep loving the mother and the baby at once.
+- **A mother sent back to work too soon ends up making food for her baby while looking at photos of someone else holding her:** a warehouse worker pumped milk in a supply closet that smelled of floor cleaner, staring at daycare app pictures so her body would let down, which shows how a leave policy can split a mother's mind and body from her child in two different buildings.
+- **Quiet gifts left outside a door can carry a person through what they can't say aloud:** a coworker left granola bars, water with "Drink. You're making milk" on a sticky note, and five twenties marked "Diapers. Don't argue," never once mentioning the crying she had seen.
+- **Chosen families can break with a thumbs-up emoji as easily as with swords:** two cousins in a prison cell swore to be each other's whole family and turned on each other over one glimpse of a woman, while four young men who aged out of foster care lost their family through one message about rent and a silence nobody broke for fourteen months.
+- **The longer a silence lasts, the stranger it feels to break it, and that strangeness is what keeps lonely people apart:** a single goodnight wolf emoji sat unanswered on a phone for fourteen months, and the only thing standing between two friends was the awkwardness of answering late.
+- **The person who refuses to carry out a cruel order often pays with their own livelihood, while the people who wrote the order keep theirs:** a nurse who kept a man in hospital socks inside on a minus-eleven night lost her job and her pension match, and a time-stamped note naming who said what made the people building that fire sign their names to it.
+- **One act of refusal can spread into a fire people sit around:** the nurse's story grew into coat closets by ambulance doors in forty-one hospitals, and the man she protected still wears her hand-knitted gray socks with sandals in November.
+
 ## Run 138: four conversations about shunning, quiet sadness, control and unspeakable images:
 
 - **Silence can wound more than cruelty, because the person keeps waiting for the silence to end:** an aunt shunned by her sisters' group chat could have absorbed an angry reply and moved on, but a message marked "Read by 4" with no answer keeps her picking up her phone every twelve minutes for five months, since a silence never announces that it's finished.
