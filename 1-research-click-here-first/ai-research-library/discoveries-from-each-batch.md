@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 156: four conversations about teaching a child not to feel, visiting a father in prison, coldness named years later and being shunned in the middle:
+
+- **"Toughen up, nobody likes a crybaby" can be armor that turns into a cage with no door:** a mother abandoned while holding her four-year-old taught her daughter never to need anyone, and at thirty-six the daughter had broken off two engagements and said she didn't remember ever laughing the way she did at three on her father's shoulders.
+- **A parent unlearning a lesson out loud gives a grown child permission to unlearn it too:** the mother cried in front of her daughter for the first time in decades and said "you're allowed to need me," and now her daughter calls on Wednesdays and says "I'm scared, Mom" about a new love.
+- **"It's no trouble" can hide both the real cost of showing up and the guilt of once almost stopping:** a daughter driving two and a half hours each Saturday to her father in a prison hospice remembered the six months she stopped answering his letters, every time he thanked her for never leaving.
+- **A dying parent and a grown child can grow closer once nobody is pretending:** a pencil drawing of an old swing set captioned "I'm sorry I stopped pushing" brought her back, and lemon drops and Cubs box scores carried them to "I wasted so much, but I didn't waste you."
+- **"We grew apart" can hide years of withholding yourself on purpose:** a divorced man had sat in his garage with talk radio to avoid his wife, and nineteen years later, in the bleachers at their daughter's graduation, told her during the reading of the M's that it wasn't that they grew apart, he pushed her out.
+- **A long-delayed apology can free the person who blamed herself:** his ex-wife said "I always thought it was me, that I wasn't enough," and their daughter stopped mid-stage in her cap and gown when she saw her parents happy at the same time.
+- **"It's complicated" can hide a reason a person fears no one will care about:** a forklift driver refused both the union petition and the manager's request for names because his disabled son's wheelchair and medicines depended on his insurance, and was shunned by both sides.
+- **Shared crisis can reveal how much a shunned person was still loved:** the friend who had stopped fishing with him did CPR on the warehouse floor, and once he heard why, said "your son's everybody's problem" and fought dependent coverage into the contract.
+
 ## Run 155: four Great Expectations conversations about a snarl in the cold, a stone face at work, mercy for a theft of formula and a stepfather's vow:
 
 - **A snarl can be a person chasing helpers away before they can leave on their own:** a grieving former trucker under an overpass screamed "I don't need nothing from you people" because every helper before had visited once for a church newsletter photo and never returned.

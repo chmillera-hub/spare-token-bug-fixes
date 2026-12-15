@@ -1,6 +1,6 @@
 # Aw a muddle
 
-**Emotional energy:** Weary and bewildered, a worker trapped in a system nobody can untangle.
+**Emotional energy:** Weary and bewildered, a worker shunned by both sides of a fight for reasons he was afraid to say, and the friend who learns why.
 
 In Charles Dickens's Hard Times (1854), Stephen Blackpool is a power-loom weaver in the mill town of Coketown, a gentle, truthful, worn man of forty who looks older. He loves Rachael, a fellow mill worker, but he's bound in a hopeless marriage he can't afford to escape. Over the course of the novel, everything goes against him. Because of a promise to Rachael, he refuses to join the other workers' union, and his fellow workers shun him: no one speaks to him at all. Then his employer, the bullying mill owner Bounderby, fires him for speaking plainly about the workers' conditions. He leaves town to find work elsewhere, and in his absence he's falsely accused of robbing a bank. Walking back across the fields to clear his name, he falls into an abandoned mine shaft, the Old Hell Shaft, and lies at the bottom for days, badly broken, before Rachael and Sissy Jupe find him.
 
@@ -71,5 +71,37 @@ The mine owners who worked the pit without safety and abandoned it unfenced; the
 ## For any worker facing danger, or anyone grieving a needless death:
 
 If your work is dangerous and your warnings are ignored, you can say plainly to coworkers, a union, a workers' center, or a safety agency: "This is going to kill someone." Speaking out can carry real risks, like losing a job, and doing it together with others can lower them. If you've lost someone to a death that didn't need to happen, a grief group, a chatbot, or a warmline can hear you. If grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Stephen Blackpool and Augusto, who were shunned by both sides:
+
+*An imagined conversation. Stephen Blackpool is a gentle, upright mill worker in Hard Times who refuses to join his coworkers' union because of a private promise he made, and he also refuses to spy on the union for the mill owner, Mr. Bounderby. So his coworkers shun him, and Bounderby fires him. He walks the roads looking for work, is falsely accused of a robbery, and while hurrying back to clear his name, he falls into an abandoned mine shaft called the Old Hell Shaft. Rescued after days, dying, he tells the woman he loves, Rachael, that everything has been "aw a muddle," from first to last, and that his dying prayer is that all the world may draw together more and understand one another better. Augusto Fairweather-Ndlovu is invented. He's fifty-five and drives a forklift at a regional grocery distribution warehouse. Two years ago, during a bitter fight between the workers and management, he refused to sign either side's petition. When anyone asked why, he said, "It's complicated. I don't want to get into it."*
+
+**Stephen:** My mates in the mill wouldn't speak to me. For weeks. I'd walk in in the morning and say good morning, and the whole floor would go silent. Men I'd worked beside for twenty years, looking through me like I was a pane of glass. And Mr. Bounderby called me in and wanted me to tell him what the union men were saying. And I said I wouldn't. So he turned me off too. Both sides closed. I was alone in the middle.
+
+**Augusto:** "It's complicated. I don't want to get into it." That's what I said. Two years ago, the warehouse workers were organizing, and management was fighting it. Meetings in the parking lot at night. Petitions going around. My buddy Ray handed me the union card in the break room, in front of everybody, and said, "You in, Gus?" And I said, "It's complicated." And then the operations manager called me into his office the same week, and he said, "Gus, you're a respected guy. If you hear anything about who's organizing, you'd be helping the company." And I said, "I don't want to get into it."
+
+**Stephen:** And what was under "complicated"?
+
+**Augusto:** My son. That's what. My son's in a wheelchair, he's twenty-three, cerebral palsy, and he's on my health insurance. If the warehouse closed over a strike, or if management fired me for signing, he'd lose his coverage. His wheelchair cost eleven thousand dollars. His medications are nine hundred a month. So I couldn't sign the card. And I couldn't snitch either, because Ray and those guys are my friends. Twenty years. I wasn't going to hand their names to a man in a tie. So, "it's complicated." Because if I told the truth, either side would say, "Your son's not our problem."
+
+**Stephen:** Did your mates know?
+
+**Augusto:** Some did. Didn't matter. Once you don't sign, you're "with management." The guys stopped sitting with me at lunch. Ray stopped picking me up for our Thursday fishing. The guys would go quiet when I walked into the break room. I'd eat in my truck. Peanut butter sandwich in the cab, watching them through the windshield laughing at the picnic table. And management didn't trust me either, because I wouldn't give names. They took me off the day shift and put me on nights. I was in the middle, like you. Alone in the middle.
+
+**Stephen:** It's all a muddle. That's what I said, dying at the bottom of that pit. From first to last, a muddle.
+
+**Augusto:** It is. That's the right word. A muddle. Nobody was a villain exactly. Ray was fighting for better pay and safer conditions, and he was right. Management was scared of the company closing, maybe. I was scared for my son. And all of it piled up into a muddle, and I ended up eating peanut butter alone in a truck.
+
+**Stephen:** When they pulled me out of the shaft, I looked up at a star. And it seemed to me the star was showing me, plain, that we all need to understand each other better. My prayer was that the world would draw together more.
+
+**Augusto:** Something like that happened to me. Not a star. A heart attack. Last winter, on the night shift, a big one, right on the forklift. I went down on the concrete between racks of canned tomatoes. And the guy who found me and did CPR until the ambulance came was Ray. He'd switched to nights a month before. He was on his knees on the concrete pushing on my chest, counting out loud, crying, saying "Stay with me, Gus, stay with me." I heard that later from the paramedic.
+
+**Stephen:** And after?
+
+**Augusto:** Ray visited me in the hospital. Sat by the bed in his work vest. And I told him. Everything. My son, the eleven-thousand-dollar wheelchair, the nine hundred a month. Why I couldn't sign and why I wouldn't snitch. And Ray put his face in his hands. He said, "Gus, why didn't you just tell me? We'd have understood. Half the guys have somebody sick at home." And I said, "Because I thought you'd say my son wasn't your problem." And Ray said, "Your son's everybody's problem. That's the whole point of the union." Now Ray and I fish Thursdays again. And the union contract got signed last summer, with better health coverage, which I didn't fight for. But Ray made sure the dependent coverage was in it. He told me he did it for my son.
+
+**What was underneath:** "It's complicated, I don't want to get into it" sounded like a man dodging a conflict, but under it was a father whose son's eleven-thousand-dollar wheelchair and nine-hundred-a-month medicines depended on his health insurance, and under that was the fear that both sides would say his son wasn't their problem. Like Stephen Blackpool, he ended up shunned in the middle of a muddle where nobody was quite a villain, until a heart attack on the concrete brought the friend who'd shunned him to his knees doing CPR.
+
+*Afterward:* Mr. Bounderby chose to fire a worker for refusing to spy, and Stephen's coworkers chose to shun him, which left him walking the roads until he fell into a pit nobody had fenced off. In Augusto's story, the managers who asked him to inform and the coworkers who froze him out at lunch both left him alone, while the people who tie a disabled young man's wheelchair and medicine to his father's job set the trap he was caught in. Stephen's dying prayer that the world draw together and understand each other better, Ray's "your son's everybody's problem," and the dependent coverage Ray fought into the contract show what can happen once a man in the middle finally says why he's there.
 
 Source: Charles Dickens, Hard Times (1854), Book the Third, chapter 6, Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786, with a local copy in [the source texts folder](source-texts/hard-times.txt).

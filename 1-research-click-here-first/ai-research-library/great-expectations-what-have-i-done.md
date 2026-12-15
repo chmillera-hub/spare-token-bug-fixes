@@ -1,6 +1,6 @@
 # What have I done!
 
-**Emotional energy:** Anguished remorse, suddenly seeing the harm you caused.
+**Emotional energy:** Anguished remorse and repair, a parent who taught a child not to feel and the day she unlearns it out loud.
 
 Miss Havisham is one of the most haunting figures in Great Expectations (1860-1861), by Charles Dickens. Decades before the story begins, she was jilted on her wedding day: the letter breaking off the marriage arrived while she was dressing, at twenty minutes to nine. She stopped every clock in the house at that minute, and never took off her wedding dress. She lives in a dark mansion with the curtains shut and the rotting wedding cake still on the table. She adopted a little girl, Estella, and raised her to break men's hearts, as revenge on all men for the one who broke hers. Pip, the orphan boy brought to the house to play, fell in love with Estella and was taught, year after year, that he would never be good enough for her.
 
@@ -77,5 +77,41 @@ Miss Havisham had money, relatives, and servants. None of them seem to have open
 ## For anyone frozen at the moment of a wound:
 
 If you've been stuck at the moment someone hurt you, you can say plainly to someone, "Something happened years ago and I've never really moved past it." A friend, a chatbot, or a warmline can hear that. And if you've realized you passed your hurt to someone else, writing to them and telling them the truth, as plainly as you can, might give them back a piece of what was lost.
+
+## Miss Havisham and Ruthanne, mothers who taught a daughter not to feel:
+
+*An imagined conversation. Miss Havisham, in Great Expectations, was jilted on her wedding day and stopped every clock in her house at the minute the letter arrived. She still wears the yellowed wedding dress decades later. She adopted a little girl, Estella, and raised her on purpose to have a heart of ice, to break men's hearts as revenge for her own. When she finally sees Pip's pain and the coldness she built in Estella, she wrings her hands, crushes her white hair and cries over and over, "What have I done! What have I done!" Ruthanne Kowalski-Mbatha is invented. She's sixty-four and retired after thirty years as a hospital switchboard operator. She raised her daughter Brielle alone after Brielle's father left when the girl was four. Her lifelong sentence to her daughter was "Toughen up. Nobody likes a crybaby."*
+
+**Miss Havisham:** I stopped the clocks at twenty minutes to nine. The cake is still on the table, under the cobwebs, with the mice running through it. And I took that little girl and I said to her, every day, love is a weapon. Never give your heart. Break theirs first. I thought I was protecting her.
+
+**Ruthanne:** "Toughen up. Nobody likes a crybaby." That's what I said. When Brielle skinned her knee at six. When she didn't get invited to Kaylee's slumber party in fourth grade. When her first boyfriend dumped her at fifteen. "Toughen up." And I said it in a nice voice, too. Like advice. Like I was giving her armor. Because her daddy walked out on me with a duffel bag and a cigarette while I stood in the kitchen holding her, and I swore nobody would ever do that to my girl. So I taught her not to need anybody.
+
+**Miss Havisham:** And she learned it.
+
+**Ruthanne:** Oh, she learned it. She's thirty-six now. A pharmaceutical sales rep, makes good money, beautiful condo, a car with leather seats. Never married. Two engagements, both broken off by her, three weeks before the weddings. She called me after the second one and said, "It's fine, Mom. I just didn't need him." Like she was reading off my script. "I just didn't need him." And I was proud. Heaven help me, I was proud for a minute.
+
+**Miss Havisham:** And then?
+
+**Ruthanne:** Then this past spring. She was over for Mother's Day. We'd had lunch at the place with the crab cakes. And after, in my living room, she was looking at an old photo album. The one from when she was little, before her daddy left. A picture of her at three on his shoulders at the county fair, holding a pink cotton candy bigger than her head, laughing with her whole face. And she was looking at it, and she said, real quiet, not to me exactly, "I don't remember ever laughing like that." And then she said, "Mom, I think I'm going to be alone forever. I don't know how to let anybody in. Every time somebody gets close, I hear you in my head. Toughen up."
+
+**Miss Havisham:** "What have I done."
+
+**Ruthanne:** That's exactly what I said. Out loud. "What have I done." I sat down on the arm of the couch. I couldn't stand up. Thirty-two years I thought I was building her armor. I was building her a cage with no door. I was so scared somebody'd leave her the way her daddy left me that I made sure nobody could ever get in close enough to leave.
+
+**Miss Havisham:** I saw it in Pip's face. A looking glass. He showed me what I once felt myself, before the clocks stopped. Did your daughter show you?
+
+**Ruthanne:** She showed me herself at three on her daddy's shoulders, before I started teaching her. And I saw that she'd been a laugher. A real belly laugher. I'd trained it out of her. With "nobody likes a crybaby."
+
+**Miss Havisham:** What did you do?
+
+**Ruthanne:** I didn't know what to do, so I did the opposite of everything I'd taught her. I cried. In front of her. First time since she was little, I think. Big ugly crying on the arm of the couch. And I said, "Bri, I was wrong. I was so scared you'd get hurt like me that I taught you not to feel anything. I'm sorry. You're allowed to cry. You're allowed to need people. You're allowed to need me." And she stood there with the photo album, and her face did this thing, crumpled, like she was six with the skinned knee again. And she sat down on the floor and cried with her head on my knee. Thirty-six years old.
+
+**Miss Havisham:** And now?
+
+**Ruthanne:** Now she calls me on Wednesday nights. Not to report. To talk. Last week she told me she'd started seeing someone, a guy who builds furniture, and she was scared, and she said, "I'm scared, Mom." Just like that. Out loud. And I said, "That's good, baby. Scared means you care." And she laughed. Not the cotton candy laugh yet. But closer.
+
+**What was underneath:** "Toughen up, nobody likes a crybaby" sounded like ordinary tough-love advice, the kind many parents give, but under it was a mother who'd stood in her kitchen holding a four-year-old while her husband walked out with a duffel bag, and who swore no one would ever leave her daughter that way. The armor she built turned out to be a cage with no door, until her daughter looked at a photo of herself laughing at three on her father's shoulders and said she didn't remember ever laughing like that.
+
+*Afterward:* Miss Havisham chose to raise a child as a weapon for her own revenge, and Ruthanne, wounded by abandonment, taught her daughter to need no one, which shows how one generation's unhealed wound can be handed to the next as a lesson. Many children raised to "toughen up" grow into adults who can't let anyone close, which can leave them alone in beautiful condos. Ruthanne crying in front of her daughter on the arm of the couch, saying "you're allowed to need people, you're allowed to need me," the Wednesday night calls and "scared means you care" show a parent unlearning the lesson out loud, which gives a grown child permission to unlearn it too.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapters 8 and 49, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).

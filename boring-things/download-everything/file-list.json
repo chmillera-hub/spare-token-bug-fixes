@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3281,
- "total_bytes": 414514962,
+ "total_bytes": 414542227,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 48995,
+   "bytes": 51455,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1459,7 +1459,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-into-a-better-shape.md",
    "title": "Into a better shape",
-   "bytes": 7076,
+   "bytes": 12942,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-into-a-better-shape.md",
@@ -1495,7 +1495,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-what-have-i-done.md",
    "title": "What have I done!",
-   "bytes": 8006,
+   "bytes": 13961,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-what-have-i-done.md",
@@ -1504,7 +1504,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-you-never-deserted-me.md",
    "title": "You've never deserted me, dear boy",
-   "bytes": 7045,
+   "bytes": 12716,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-you-never-deserted-me.md",
@@ -1558,7 +1558,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hard-times-aw-a-muddle.md",
    "title": "Aw a muddle",
-   "bytes": 8004,
+   "bytes": 14570,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-aw-a-muddle.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 75805,
+   "bytes": 76552,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

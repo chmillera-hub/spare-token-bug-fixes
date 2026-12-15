@@ -1,6 +1,6 @@
 # You've never deserted me, dear boy
 
-**Emotional energy:** Faithful and grateful, love that stayed through disgrace.
+**Emotional energy:** Faithful and guilty, a daughter visiting a dying father in prison while remembering she once meant to let him go.
 
 Near the end of Great Expectations (1860-1861), by Charles Dickens, the transported convict Magwitch, who secretly made the orphan Pip a gentleman, has been caught trying to escape England. He was badly injured in the capture, tried, and sentenced to death. He lies in the prison infirmary, dying before the sentence can be carried out. Pip, who once recoiled from him in horror, now visits every day. On the last day:
 
@@ -64,5 +64,37 @@ Someone might read Magwitch's death sentence as justice done. The novel shows a 
 ## For anyone sitting with someone dying:
 
 If you're with someone near death, you don't have to fix the past. Holding their hand, telling them good news, and staying past when you're supposed to leave can be the whole gift. If you can't be there, you can ask the staff plainly, "Can someone sit with them, and can I call?" And if you're grieving afterward, a friend, a chatbot, a hospice grief group, or a warmline can hear you.
+
+## Pip and Damaris, who almost stopped visiting:
+
+*An imagined conversation. At the end of Great Expectations, the convict Magwitch, who secretly made Pip a gentleman, is captured and badly injured, and sentenced to death. He lies dying in the prison infirmary. Pip, who was once so ashamed of him that he meant to abandon him, visits every day and holds his hand. Magwitch thanks him, saying "You've never deserted me, dear boy," and that best of all, Pip has been more comfortable with him under a dark cloud than when the sun shone. Pip presses his hand in silence, remembering that he once meant to desert him. Damaris Achterberg-Fofana is invented. She's thirty-three and works as a medical assistant at a pediatric clinic. Her father has been in prison since she was eleven and is now dying of liver failure in the prison's hospice unit. Every Saturday she drives two and a half hours to sit with him, and every time he thanks her, she says, "It's no trouble, Dad."*
+
+**Pip:** He looked so small in that infirmary bed. This man who'd frightened me among the graves. His hand was thin now, the veins standing out. And every day when I came, he'd turn his eyes to the door, and when he saw it was me, his whole face eased.
+
+**Damaris:** My dad's face does that too. The hospice unit's behind three sets of doors that buzz. You sign in, you put your phone in a locker, a guard walks you down a hallway that smells like floor wax and boiled vegetables. And there's his room, with a window that has wire inside the glass. He's yellow now, from the liver. His eyes are yellow. And when I walk in, he lights up like a little kid. "Mari! You came!" Every Saturday, like it's a surprise.
+
+**Pip:** And when he thanks you?
+
+**Damaris:** "Thank you for driving all this way, baby. I know it's a long drive." And I say, "It's no trouble, Dad." Every week. "It's no trouble." It's two and a half hours each way. I take off from a second job I picked up on Saturdays. Gas is sixty dollars. It's trouble. But "it's no trouble" is what you say.
+
+**Pip:** What's under it?
+
+**Damaris:** *(quiet)* Under it is that I almost stopped. Three years ago. I was so angry. Angry at him for what he did that put him there, angry that he missed my eighth-grade graduation and my high school graduation and my nursing assistant pinning, angry that I had to explain to every boyfriend why my dad was "away." I stopped answering his letters. I let his calls go to voicemail. Six months. I told myself he chose this life. I'd done enough. I was going to let him go.
+
+**Pip:** I was going to let Magwitch go too. When I first learned it was him who'd given me my fortune, I was horrified. I wanted to run. I thought of fleeing abroad and leaving him to his fate.
+
+**Damaris:** So when he says, "You never left me, baby," I can't stand it. Because I did leave. For six months. And he doesn't know, or he forgot, or he decided not to remember. And every Saturday I sit there and press his hand and don't say anything, like you said, because I remember I meant to desert him.
+
+**Pip:** What brought you back?
+
+**Damaris:** A letter. He kept writing even when I didn't answer. Every week, a letter on that lined prison paper, in pencil, because they don't let them have pens. And one week it wasn't a letter. It was a drawing. He'd drawn, in pencil, the swing set in our old backyard, when I was little, before. Every detail. The rusty chain. The tire swing. The crabapple tree with the little crabapples. And underneath, he'd written, "I think about pushing you on this every night before I sleep. You'd yell higher Daddy higher. I'm sorry I stopped pushing." I sat on my kitchen floor holding that drawing for an hour.
+
+**Pip:** And the dark cloud? Magwitch said I was more comfortable with him under the cloud than in the sunshine.
+
+**Damaris:** That's the strange part. We're closer now than we've ever been. Now that he's dying. Now that there's no more pretending, no parole hearings to hope for, no "when I get out." We just sit there. I bring him lemon drops because the medicine makes his mouth taste like metal. I read him the box scores from the Cubs. He tells me stories about his own dad that he never told me. Last week, he said, "Mari, I wasted so much. But I didn't waste you." And I said, "No, Dad. You didn't." And I held his yellow hand, and it was the first time in my whole life that I didn't feel angry and I didn't feel ashamed. I just felt like his daughter.
+
+**What was underneath:** "It's no trouble, Dad" sounded like a dutiful daughter's polite reply, but under it were two and a half hours each way, sixty dollars of gas and a skipped shift, and under that was the guilty memory of six months when she had stopped answering his letters and meant to let him go. Like Pip pressing Magwitch's hand in silence, she sat each Saturday with a father who thanked her for never leaving, knowing she once had.
+
+*Afterward:* The court's verdict left Magwitch dying in a prison infirmary, and in Damaris's story the officials who keep a dying man behind three buzzing doors, two and a half hours from his daughter, and who allow pencils but not pens, make every visit cost a working daughter a shift, a tank of gas and a day. Children of incarcerated parents often carry anger, shame and love tangled together, and some stop visiting for a while to survive. A pencil drawing of a swing set with "I'm sorry I stopped pushing," lemon drops for a metal-tasting mouth, Cubs box scores and "I didn't waste you" show how a grown daughter and a dying father found each other under the dark cloud, once neither of them was pretending.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 56, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).

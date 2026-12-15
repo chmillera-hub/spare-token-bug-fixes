@@ -1,6 +1,6 @@
 # Into a better shape
 
-**Emotional energy:** Remorseful and hopeful, wanting to reshape a broken relationship.
+**Emotional energy:** Remorseful and hopeful, coldness named at last years later, and two people who hurt each other finding a gentle friendship.
 
 Estella was adopted as a small child by Miss Havisham, the jilted bride of Great Expectations (1860-1861), by Charles Dickens, who raised her to break men's hearts as revenge for her own. Pip loved Estella from boyhood and was taught by both of them that he was common and coarse and would never be enough. Estella married a cruel man, Bentley Drummle, who mistreated her. Now, eleven years later, he has died, and Pip, visiting the ruins of Miss Havisham's house one evening, finds Estella walking there alone. She says:
 
@@ -76,5 +76,37 @@ Someone might read Estella's words as proof that suffering is good for people, o
 ## For anyone wanting to reach back to someone they hurt:
 
 If you hurt someone long ago and now understand their heart, you can reach out plainly: "I understand now what I didn't then. I'd like to be friends, if you're willing." That leaves them free to answer, and many people are glad to hear it. If they say no, a friend, a chatbot, or a warmline can help you hold that grief.
+
+## Estella and Thaddeus, two people who said "good to see you" to someone they'd hurt:
+
+*An imagined conversation. At the very end of Great Expectations, years after Estella broke Pip's heart and married a cruel man who treated her brutally, Pip meets her again by chance in the ruined garden of Miss Havisham's old house. Her husband is dead. She has suffered, and she tells Pip that suffering has been stronger than all other teaching and has taught her to understand what Pip's heart used to be, and that she has been broken into a better shape. She asks him to tell her they are friends. He says, "We are friends," and takes her hand. Thaddeus Okoro-Lindqvist is invented. He's fifty-two and an insurance adjuster. He divorced his wife, Marguerite, nineteen years ago after years of coldness on his part: long silences, working late on purpose, staring at his phone at dinner. At their daughter's college graduation last spring, they found themselves side by side in the bleachers. He said, "Hey. Good to see you, Margie."*
+
+**Estella:** The garden was all overgrown. Ivy over the old brewery walls. The house was gone, torn down, and the moon was rising through the mist. And there was Pip. And I thought, he'll be cold to me now, and he'd have every right. I was so cold to him for so many years. Cold on purpose, because I'd been raised to be.
+
+**Thaddeus:** "Good to see you, Margie." That's what came out. Bleacher seats, aluminum, hot from the sun, a few rows up from the stage. Thousands of people fanning themselves with programs. And there was my ex-wife, two seats down. Nineteen years. We'd seen each other maybe five times, all at Jasmine's events, always across rooms. And now we were stuck next to each other for three hours. And I said, "Good to see you, Margie." Like we were old coworkers.
+
+**Estella:** And what was under it?
+
+**Thaddeus:** Under it was nineteen years of being sorry and never saying so. I was a terrible husband. Not violent. Cold. Like you. I'd get home and go straight to the garage and sit in my car listening to talk radio for an hour so I wouldn't have to talk to her. At dinner I'd scroll my phone. When she cried, I'd say, "I don't know what you want from me." I made her lonely in her own marriage for eight years. And she left. And I told everybody, "We grew apart." "We grew apart." That's another tame little sentence. What happened was I kept myself from her. On purpose. Because I didn't know how to be close to anybody. My father was the same.
+
+**Estella:** Suffering taught me. My husband was cruel, and it taught me what cruelty feels like from the other side. What I'd done to Pip.
+
+**Thaddeus:** My suffering was quieter. I've lived alone in a one-bedroom for nineteen years. I eat dinner standing at the counter. I've dated a little. Every woman eventually said the same thing Margie said. "I can't reach you." I'm fifty-two and I finally figured out the problem was the man in the mirror.
+
+**Estella:** Did you tell her? There, in the bleachers?
+
+**Thaddeus:** Not right away. We sat through the speeches. Then they started reading the names. Hundreds of names. And during the M's, still a long way from Jasmine's name, I turned to Margie and I said, "I was cold to you. For eight years. On purpose, because I was scared of being close. It wasn't that we grew apart. I pushed you out. I'm sorry." Just like that, in the middle of the M's. And she didn't say anything for a while. The names kept going. "Madison Mitchell. Mateo Molina."
+
+**Estella:** And then?
+
+**Thaddeus:** And then she said, "I waited nineteen years for that." And she took my hand. Like your story. In the bleachers, holding my ex-wife's hand while strangers' names got read. Not to get back together. She's remarried, happily, a good guy. But she held my hand and said, "Thank you. I always thought it was me. That I wasn't enough." And I said, "You were always enough. I just didn't know how to be in the room."
+
+**Estella:** We are friends, Pip said. And he took my hand.
+
+**Thaddeus:** When they called "Jasmine Okoro-Lindqvist," we stood up together and screamed our heads off. Both of us. Jasmine looked up from the stage and saw us standing next to each other, waving like idiots, and she stopped walking for a second. Right there on the stage, in her cap and gown. Later at the restaurant she said, "That was the first time I ever saw you two happy at the same time." Margie and I get coffee now, every couple of months. Like friends. She tells me about her grandkids from her husband's side. I tell her about the one-bedroom. It's okay. It's better than okay.
+
+**What was underneath:** "Good to see you, Margie" and "we grew apart" sounded like an ordinary divorced man's polite greeting and his tidy explanation for a marriage that ended, but under them were eight years of hiding in the garage with talk radio and nineteen years of unspoken regret, and under her side was a woman who had spent nineteen years believing she hadn't been enough. Like Estella broken into a better shape by suffering, Thaddeus finally named his coldness in the middle of the M's, and her hand reached his.
+
+*Afterward:* Miss Havisham chose to raise Estella cold, and Thaddeus inherited coldness from a father who was the same, which shows how emotional distance can be handed down through generations until someone breaks the chain. "We grew apart" can protect a person from naming the harm of withholding themselves, while leaving the other person blaming herself for decades. Pip taking Estella's hand in the ruined garden, Thaddeus's apology during the M's, Margie's "I always thought it was me" and their daughter stopping mid-stage to see her parents happy at the same time show that a long-delayed sentence can still free two people, even when it doesn't bring them back together.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapter 59, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
