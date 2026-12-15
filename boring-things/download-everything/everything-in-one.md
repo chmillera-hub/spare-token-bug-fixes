@@ -2717,6 +2717,11 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [A dead hare; eat and be refreshed](frankenstein-a-dead-hare.md) looks at the creature leaving food for the man hunting him across the frozen north, and what the hare says about the bond hidden inside a long hatred.
+- [Can I do anything to make you more comfortable?](frankenstein-can-i-do-anything.md) sets the prison nurse who told the grieving Victor he'd be better off dead beside the magistrate who pulled up a chair and asked what would help.
+- [Do you not love another?](frankenstein-do-you-not-love-another.md) answers Elizabeth's letter offering Victor his freedom as an advice column, with words for asking him to share his secret before the wedding instead of after.
+- [A hope of meeting you in another world](frankenstein-a-hope-of-meeting-you.md) is an essay on Victor's mother's deathbed words and his account of grief, and how grief that goes unspoken can find another shape.
+- [Five hungry babes](frankenstein-five-hungry-babes.md) imagines the feelings of Elizabeth's poor foster mother on the night before she let the child go to a rich family, and asks why sharing food wasn't offered instead.
 - [So easily turned from your design](frankenstein-so-easily-turned-from-your-design.md) answers what freezing sailors were asking when they begged to turn home, what might sit under the dying Victor's scorn for their "warm firesides," and a cabin conversation where the captain chooses their lives over glory.
 - [I could not consent to the death of any human being](frankenstein-i-could-not-consent.md) continues Elizabeth's garden talk with Victor after Justine's execution, about how ordinary certain neighbors can take an innocent life and why she refused death even for the guilty.
 - [My only nurse](frankenstein-my-only-nurse.md) imagines Henry Clerval's feelings as a household in the sickroom during the months he nursed Victor alone, and looks at the secret he kept from Victor's family out of love.

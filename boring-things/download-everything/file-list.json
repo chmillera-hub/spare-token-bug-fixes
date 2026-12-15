@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2961,
- "total_bytes": 382699523,
+ "file_count": 2966,
+ "total_bytes": 382744146,
  "files": [
   {
    "path": ".gitignore",
@@ -629,6 +629,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-a-fire-left-by-wandering-beggars.md",
+   "title": "A fire left by wandering beggars",
+   "bytes": 8455,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-fire-left-by-wandering-beggars.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-a-fire-left-by-wandering-beggars.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-a-hand-stretched-out.md",
    "title": "A hand stretched out",
    "bytes": 9671,
@@ -645,6 +654,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-a-transparent-pool.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-a-transparent-pool.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-an-agreeable-asylum.md",
+   "title": "An agreeable asylum",
+   "bytes": 8785,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-an-agreeable-asylum.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-an-agreeable-asylum.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-berries-nuts-and-roots.md",
@@ -683,6 +701,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-i-am-blind.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-i-could-not-consent.md",
+   "title": "I could not consent to the death of any human being",
+   "bytes": 8668,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-i-could-not-consent.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-i-could-not-consent.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-immense-wealth-and-squalid-poverty.md",
    "title": "Immense wealth and squalid poverty",
    "bytes": 8851,
@@ -710,6 +737,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-my-only-nurse.md",
+   "title": "My only nurse",
+   "bytes": 9090,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-my-only-nurse.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-my-only-nurse.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-procrastinate-my-feelings-of-affection.md",
    "title": "To procrastinate all that related to my feelings of affection",
    "bytes": 9053,
@@ -717,6 +753,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-procrastinate-my-feelings-of-affection.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-procrastinate-my-feelings-of-affection.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-so-easily-turned-from-your-design.md",
+   "title": "So easily turned from your design",
+   "bytes": 8092,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-so-easily-turned-from-your-design.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-so-easily-turned-from-your-design.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-the-monster-that-he-said-i-was.md",
@@ -820,7 +865,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 42749,
+   "bytes": 43864,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1009,7 +1054,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 25681,
+   "bytes": 26099,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
