@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3264,
- "total_bytes": 413543003,
+ "file_count": 3266,
+ "total_bytes": 413573104,
  "files": [
   {
    "path": ".gitignore",
@@ -368,6 +368,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md",
+   "title": "I did not then know how happy I was",
+   "bytes": 7131,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-no-money-to-buy-a-candle.md",
    "title": "No money to buy a candle",
    "bytes": 6434,
@@ -411,6 +420,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md",
+   "title": "As long as the sun and moon shall endure",
+   "bytes": 7528,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-nobody-wanted-me-even-then.md",
@@ -847,7 +865,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-mine-own-boy.md",
    "title": "Mine own boy",
-   "bytes": 10083,
+   "bytes": 12524,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-mine-own-boy.md",
@@ -856,7 +874,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-neither-chick-nor-child.md",
    "title": "Neither chick nor child",
-   "bytes": 10757,
+   "bytes": 13331,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-neither-chick-nor-child.md",
@@ -865,7 +883,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-never-see-your-sweet-face-again.md",
    "title": "Never see your sweet face again",
-   "bytes": 10863,
+   "bytes": 13205,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-never-see-your-sweet-face-again.md",
@@ -874,7 +892,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-not-into-that-land-alone.md",
    "title": "Not into that land alone",
-   "bytes": 9229,
+   "bytes": 11397,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-not-into-that-land-alone.md",
@@ -883,7 +901,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-not-the-last.md",
    "title": "Not the last",
-   "bytes": 10889,
+   "bytes": 13256,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-not-the-last.md",
@@ -892,7 +910,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-nothing-in-the-wide-world.md",
    "title": "Nothing in the wide world",
-   "bytes": 11666,
+   "bytes": 14157,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-nothing-in-the-wide-world.md",
@@ -1648,7 +1666,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 109828,
+   "bytes": 110346,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2188,7 +2206,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 48750,
+   "bytes": 49291,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

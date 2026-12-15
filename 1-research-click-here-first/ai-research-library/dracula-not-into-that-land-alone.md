@@ -17,7 +17,7 @@ The group has just knelt together around Mina, held hands, and sworn to be true 
 
 Jonathan's first sentence is one of the most loving things anyone writes in the novel. He can't bear the thought of Mina facing the unknown alone, and he would rather share her fate than leave her there. People today who love someone sinking into something terrible often feel the same pull, such as a partner of someone deep in addiction, a parent of a child in crisis, or a friend of someone who has given up. The love says, "If you're going down, I'm going with you," because abandoning the person feels unbearable.
 
-His second sentence is where the novel turns wise. Jonathan realizes that this is how the darkness spreads, that one vampire becomes many because the people who love them follow them in. He names it with a striking phrase, "the holiest love was the recruiting sergeant." The love that refuses to abandon someone can become the very thing that pulls a second person under, and then a third. People today see this pattern when a whole family gets drawn into one member's crisis until everyone is exhausted, broke, or sick, and nobody is left standing to reach back in.
+His second sentence is where the novel turns wise. Jonathan realizes that this is how the darkness spreads, that one vampire turns into many because the people who love them follow them in. He names it with a striking phrase, "the holiest love was the recruiting sergeant." The love that refuses to abandon someone can turn into the very thing that pulls a second person under, and then a third. People today see this pattern when a whole family gets drawn into one member's crisis until everyone is exhausted, broke, or sick, and nobody is left standing to reach back in.
 
 ## A deeper reflection:
 
@@ -53,6 +53,20 @@ What might each of them have needed? Jonathan's fear needed a plan that kept bot
 
 - **"True love means going down together":** a critic might read Jonathan's first sentence alone as the highest form of love. The fuller picture is that Jonathan himself called it the recruiting sergeant for the darkness in the very next sentence, and the novel's answer is a whole village staying close, not one more person lost.
 - **"Protect yourself by leaving":** some people might read the passage as permission to abandon a person in crisis. The truth underneath is that the novel never leaves Mina alone, and its whole point is staying close with enough people that nobody has to be destroyed to keep the person company.
+
+## Orpheus goes down, and comes back up:
+
+The oldest story of a husband following his wife into the land of the dead belongs to Orpheus, the singer of Greek myth whose music could charm stones and stop rivers. When his young wife Eurydice died of a snakebite, he walked down into the underworld with his lyre and sang until the king and queen of the dead wept and agreed to let her follow him back to the light, on one condition: he mustn't look back until they'd both reached the sun. He looked back, an instant too soon, and lost her. But notice which direction his love walked. He went down to bring her *up*.
+
+Jonathan's vow points the other way. If Mina must turn into what the Count is, he says, she shall not go into that unknown and terrible land alone. He'll follow. And then, writing in his journal, Jonathan sees with a shudder what he's just said: in the old days, he supposes, one vampire meant many, because the holiest love was the "recruiting sergeant" for their ranks.
+
+**Orpheus answers Jonathan (imagined).** In the myth, Orpheus is a gentle, grief-wild musician who never stopped mourning and wandered the hills singing only of her.
+
+"Brother, I know the vow you made. I made it with every step down those black stairs. But hear me: I didn't go to stay. I went to sing her back. If you follow her into the dark to stay there with her, the dark wins twice. Go down with your song. Fight for every step back toward the sun. And if you must look back, look back because you love her, not because you've given up."
+
+**Mina, if she'd read his journal that night (imagined):** "My love, I don't want company in that land. I want you on this side of the door, holding it open, calling my name until I can find my way back to it."
+
+Jonathan's own phrase catches the danger: "the holiest love was the recruiting sergeant." Love that says "I'll never leave you alone" can walk a person into darkness behind someone they adore. The novel's answer, which arrives later when the friends fight to free Mina rather than join her, sits right beside Orpheus: the most faithful love goes into the dark with a lantern, and keeps turning it toward the way out.
 
 ## Source:
 

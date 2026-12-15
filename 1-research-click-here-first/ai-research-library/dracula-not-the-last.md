@@ -90,6 +90,22 @@ The plan cares for both of them, since it asks Arthur for something he can give 
 - **"True love means giving everything":** someone might hold up Arthur's offer as the ideal. The fuller picture is that the wisest character in the room answered "not the last," and the novel shows love working best when several people share the giving.
 - **"Joking in a crisis is disrespectful":** a person might read Van Helsing's humor as callous. A fuller answer is that his joke kept Arthur's dignity intact while gently protecting his life, which is humor serving care.
 
+## Don Quixote's vow and Sancho's supper:
+
+In 1605 a Spanish novel introduced the world to a skinny old gentleman who read so many tales of knights that he put on rusty armor, renamed his bony horse, and rode out to defend damsels and fight giants, which turned out to be windmills. His squire was a round, practical farmer named Sancho Panza, who followed his master into every absurd adventure and mostly wanted to know when they'd eat.
+
+Arthur's offer in Lucy's dining room sounds like it came straight from a knight's mouth: *my life is hers, and I would give the last drop of blood in my body for her.* And Van Helsing, who has watched many young men make grand vows at sickbeds, answers with a twinkle: *I do not ask so much as that--not the last!* Then, after the transfusion, he gives Arthur the least knightly instruction in the whole book: go home, sleep much, and eat much, so you can make back what you've given.
+
+**Don Quixote answers Arthur (imagined).** Don Quixote is the gaunt, gallant, deluded old knight-errant of the novel, who believes every innkeeper's daughter is a princess and every windmill a giant, and whose heart is sincerely, ridiculously noble.
+
+"Bravely spoken, young sir! The last drop! Nothing less is worthy of a lady! I have pledged my blood to my lady Dulcinea a hundred times, though she has never once asked for it, nor, between us, does she know my name."
+
+**Sancho Panza answers both of them (imagined).** Sancho is the knight's short, sensible, food-loving squire, who tags along for the promised governorship of an island and keeps getting tossed in blankets.
+
+"With respect, master, the old foreign doctor's the wisest man in the room. A dead lover's no use to a sick lady. Give her a good cupful, then go eat a whole roast chicken and a loaf of bread and sleep till noon, and return tomorrow with red in your cheeks, ready to give again. That's how a man really gives his life for someone: a meal at a time, a night's sleep at a time, a visit at a time."
+
+Today, blood donors are handed juice and cookies before they leave the chair, and told to drink water and eat iron-rich food: the modern version of Van Helsing's joke. The sacrifice that keeps someone alive usually isn't a single dramatic last drop. It's the repeated, ordinary gift, given by a person who takes care to stay alive and fed enough to keep giving it.
+
 ## Source:
 
 - Bram Stoker, Dracula (1897), chapter 10, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](source-texts/dracula.txt)

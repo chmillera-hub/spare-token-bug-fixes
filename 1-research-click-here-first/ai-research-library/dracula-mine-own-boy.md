@@ -42,7 +42,7 @@ Imagine Van Helsing's emotions inside the closed carriage, the blinds pulled dow
 
 This moment changes how a reader sees every other scene with Van Helsing. Earlier, when he gave his own blood to Lucy in a transfusion, and when he sat up night after night beside her bed, he was a father who had already lost one child, pouring everything into saving another young person. When he tells Mina later that his life has been barren and lonely, the reader now knows what emptied it.
 
-The thread also connects to how he treats Arthur throughout the novel. He's gentle with Arthur in ways he isn't with others, explaining terrible truths slowly and holding him through grief. The novel suggests that Van Helsing's leadership isn't only knowledge and courage. It grows from a grieving father's love spread across a group of young people, each of whom becomes a little like the family he lost.
+The thread also connects to how he treats Arthur throughout the novel. He's gentle with Arthur in ways he isn't with others, explaining terrible truths slowly and holding him through grief. The novel suggests that Van Helsing's leadership isn't only knowledge and courage. It grows from a grieving father's love spread across a group of young people, each of whom grows a little like the family he lost.
 
 ## What if:
 
@@ -68,6 +68,20 @@ Van Helsing's confession also shows how grief for a child doesn't fade with time
 
 - **"Laughing at a funeral is disrespectful":** someone could judge Van Helsing's laughter. The answer is that his laughter was carrying grief too great to hold any other way, and it led him to share the deepest losses of his life with a friend.
 - **"Helpers don't need help":** some people might assume the strong leader of a group is fine. What answers this is that the novel's strongest character turns out to be one of its loneliest, and his strength grew partly out of losses nobody knew about.
+
+## King Laugh and the Fool who stayed:
+
+Van Helsing has his own name for what grabbed him in that carriage: *King Laugh*. In the same speech, he says King Laugh barges in uninvited at the worst moments, shouting "Here I am! here I am!" in his ear, and makes bleeding hearts, churchyard bones and burning tears all dance together to his music. People, he says, are like ropes pulled tight; tears are rain that shrinks them tighter until they might snap, and King Laugh is the sunshine that loosens them again so people can keep going.
+
+Stage traditions have known this king for centuries. In an 1892 Italian opera, a traveling clown sings while putting on his white face paint, knowing his heart has just been broken, because the show must go on and the crowd has paid to laugh. Circus clowns paint a single tear under one eye. Funeral wakes in Ireland have always had storytelling and laughter by the coffin, and the mourners say it's how you honor someone: you laugh about them until you cry, and cry until you laugh.
+
+**The Fool from King Lear answers Van Helsing (imagined).** In Shakespeare's tragedy, the Fool is the old king's jester, a sharp-witted, sad-eyed truth-teller who keeps cracking jokes as Lear loses his kingdom and his mind, and follows him out into a howling storm when everyone else abandons him.
+
+"Doctor, you and I serve the same king. I made jests on the heath with rain in my teeth and my old master raving, because if I'd wept, he'd have had no one left who could laugh at him gently. The court thought me cruel. I was holding the rope loose. And your boy, the one you let slip in the carriage? I'd wager King Laugh visits you most on the days you'd otherwise think of him. That's his kindness. He doesn't let you forget. He lets you breathe while you remember."
+
+**Arthur, if he'd learned what Van Helsing confided that day (imagined):** "He loved me because I looked like his son. I never knew. I thought he was just a stern old foreigner. He was a father who'd lost his boy and found him again for a month in a stranger's grief."
+
+The deepest thing in Van Helsing's laughter isn't the laughing. It's the confession tucked inside it: a dead son with Arthur's hair and eyes, a wife whose mind is gone, a man who poured his skill and sleep into a stranger's daughter because some part of him was finally getting to be a father again. King Laugh didn't hide that grief. He shook it loose so it could finally be said.
 
 ## Source:
 

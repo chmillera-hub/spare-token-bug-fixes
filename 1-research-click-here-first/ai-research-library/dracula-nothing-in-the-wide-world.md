@@ -44,7 +44,7 @@ Overwhelm has been holding the whole family together all day, her arms stretched
 
 This scene connects to Arthur's later breakdown on Mina's shoulder, when he tells her he hadn't been able to speak with anyone for days. Here, on the day of Lucy's death, he does speak, to Seward, which suggests that his grief found one listener and then went silent again for weeks afterward, until Mina opened her arms. A single moment of being held doesn't end grief, and the novel shows that grieving people need to be held again and again.
 
-The scene also links the three men who proposed to Lucy. Each one later gives his blood to save her, and in this moment two of them hold each other over her body. The novel quietly builds a brotherhood out of rivals, men who all loved the same woman and who, instead of resenting each other, end up carrying the same grief together. That brotherhood becomes the core of the group that later protects Mina.
+The scene also links the three men who proposed to Lucy. Each one later gives his blood to save her, and in this moment two of them hold each other over her body. The novel quietly builds a brotherhood out of rivals, men who all loved the same woman and who, instead of resenting each other, end up carrying the same grief together. That brotherhood turns into the core of the group that later protects Mina.
 
 Arthur's despair, "nothing in the wide world for me to live for," is also answered by the novel. Within weeks he finds something to live for, the fight to free Lucy's soul and to protect Mina, and he does it alongside the very friends he wept with here.
 
@@ -92,6 +92,20 @@ That's the plan: grief shared at a table, with friends who knew the person who d
 
 - **"Men shouldn't cry in front of each other":** someone might read Arthur's breakdown as a weakness he should have hidden. A fuller answer is that his tears let Seward finally grieve too, and the novel shows their shared grief growing into lifelong loyalty.
 - **"He'll get over it":** a critic might brush off Arthur's despair as temporary. The answer is that despair in grief deserves to be taken seriously and met with company, since the novel shows him finding a reason to live only because friends stayed beside him.
+
+## Achilles and Priam, and two men in a dead girl's room:
+
+At the end of the ancient Greek epic of the Trojan War, the old king Priam sneaks at night into the camp of Achilles, the warrior who killed his son Hector, and kneels and kisses the hands that did it, begging for his son's body. Achilles, thinking of his own old father far away, begins to weep, and Priam weeps for Hector, and the two enemies sit together in the tent crying, each for his own dead, until Achilles lifts the old man up and they share a meal. Thousands of years later, that scene still undoes readers, because it shows grief doing something war can't: making two rivals into two mourners in one room.
+
+Arthur and Seward weren't enemies, but they were rivals of a kind. Both proposed to Lucy on the same day; she said yes to Arthur and gently no to Seward. And now, standing at the door of her room, Arthur does something astonishing: he takes Seward's arm and brings him in too. "You loved her too, old fellow." Then he breaks completely, throwing his arms around the man she refused, and sobs into his chest that the whole of life is gone and there's nothing in the wide world left to live for.
+
+**Achilles answers Arthur (imagined).** In the epic, Achilles is the fiercest Greek warrior, proud, swift and furious, who withdrew from battle in rage and returned only when his dearest friend was killed.
+
+"I wept like that once, with my face in the dust beside my friend's body. I swore I had nothing left to live for. Later, an old man knelt to me in the night and we cried together over two different graves, and I learned that a man can hold another man's grief in his arms and somehow his own grows lighter. You chose well, Englishman. You chose the one man who loved her as much as you did. Grief is lighter with a witness who knows exactly what was lost."
+
+**Seward, writing in his diary that night, beyond what the novel records (imagined):** "He thanked me for loving her. He held onto me as though I were the only solid thing in the house. I'd envied him for months. I think that ended tonight, in her room."
+
+Many men today are taught to grieve alone, to stand stiff at funerals and shake hands, and many hold themselves together exactly the way Arthur did on the stairs, polite to everyone, until one person is let close enough. Arthur's open arms rewrote the rivalry into a brotherhood of grief, and Seward's silent embrace kept a man who felt he had nothing left from being alone with that feeling.
 
 ## Source:
 
