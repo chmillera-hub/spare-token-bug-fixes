@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2946,
- "total_bytes": 382150782,
+ "file_count": 2951,
+ "total_bytes": 382610256,
  "files": [
   {
    "path": ".gitignore",
@@ -629,6 +629,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-berries-nuts-and-roots.md",
+   "title": "Berries, nuts, and roots",
+   "bytes": 8707,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-berries-nuts-and-roots.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-berries-nuts-and-roots.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-i-am-alone.md",
+   "title": "I am alone and miserable",
+   "bytes": 9485,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-i-am-alone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-i-am-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-make-me-happy.md",
+   "title": "Make me happy, and I shall again be virtuous",
+   "bytes": 9686,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-make-me-happy.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-make-me-happy.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md",
    "title": "Malicious because miserable",
    "bytes": 6108,
@@ -636,6 +663,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-who-was-i.md",
+   "title": "Who was I? What was I?",
+   "bytes": 8093,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-who-was-i.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-who-was-i.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
@@ -694,7 +730,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 39008,
+   "bytes": 40226,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -883,7 +919,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 24398,
+   "bytes": 24844,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1113,6 +1149,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/dracula.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/dracula.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/frankenstein.txt",
+   "title": "frankenstein.txt",
+   "bytes": 421839,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/frankenstein.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/frankenstein.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt",

@@ -6,6 +6,11 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded.
+- [I am blind and cannot judge of your countenance](frankenstein-i-am-blind.md) imagines the creature's emotions as a household around the fire while blind old De Lacey becomes the first person to hear his heart before seeing his face.
+- [The monster that he said I was](frankenstein-the-monster-that-he-said-i-was.md) walks question by question through Justine's false confession, forced by a priest's threats of hell, and what pressure to confess does to an innocent mind.
+- [The want of a friend](frankenstein-the-want-of-a-friend.md) answers the explorer Walton's letter "I have no friend, Margaret" as an advice column, with word-by-word dialogue for asking a shipmate plainly to be a friend.
+- [A hand stretched out](frankenstein-a-hand-stretched-out.md) reads the creature's first night twice, from Victor's bed and from the cold forest where the newborn "sat down and wept," and imagines what one turn back at the stairs could have changed.
 - [I am alone and miserable](frankenstein-i-am-alone.md) imagines Victor writing to an advice column the night the creature demands a companion, and answers with what each heart might need and role-play dialogue for meeting the creature's need for someone who knows his heart without anyone being harmed.
 - [Make me happy, and I shall again be virtuous](frankenstein-make-me-happy.md) answers the creature's plea on the glacier as an advice column, with what the columnist sees in both him and Victor, what a better outcome could look like, and word-by-word dialogue for getting there.
 - [Who was I? What was I?](frankenstein-who-was-i.md) is a letter answering the five questions the creature asked alone in his shed, including whether he was "a monster, a blot upon the earth."
