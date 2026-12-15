@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3280,
- "total_bytes": 414103509,
+ "total_bytes": 414128357,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 12537,
+   "bytes": 15400,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 65300,
+   "bytes": 66018,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -4006,7 +4006,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-tempest-mine-would-sir-were-i-human.md",
    "title": "Mine would, sir, were I human",
-   "bytes": 7743,
+   "bytes": 12763,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-mine-would-sir-were-i-human.md",
@@ -4159,7 +4159,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/timon-of-athens-mouth-friends.md",
    "title": "You knot of mouth-friends",
-   "bytes": 7094,
+   "bytes": 12721,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/timon-of-athens-mouth-friends.md",
@@ -4168,7 +4168,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/timon-of-athens-we-are-fellows-still.md",
    "title": "We are fellows still",
-   "bytes": 7603,
+   "bytes": 12717,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/timon-of-athens-we-are-fellows-still.md",
@@ -4186,7 +4186,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/troilus-and-cressida-alms-for-oblivion.md",
    "title": "Alms for oblivion",
-   "bytes": 7629,
+   "bytes": 13135,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/troilus-and-cressida-alms-for-oblivion.md",

@@ -76,4 +76,44 @@ The lords who took his gifts for years and refused him in his need are the play'
 
 If you gave generously and found that the people you helped abandoned you, that hurt is real, and you can say it plainly: "Everyone I helped left when I needed them." A friend, a chatbot, or a warmline can hear that. Looking for the person who stayed, even quietly, can be a first step. If the bitterness turns into hating everyone, or into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Timon and Desmond, two men whose friends ate and vanished:
+
+*An imagined conversation. Timon is the wealthy lord of Athens who opens his play throwing lavish feasts and handing out gifts to every friend who visits. His steward warns him the money is gone. When Timon's creditors close in, he sends servants to the friends he fed, and every one of them refuses him with a fresh excuse. Timon throws one last banquet for them, uncovers the dishes, and inside is only steaming water and stones. Then he walks out of the city into the woods. Desmond Alvarado-Nyström is invented. He's forty-three and used to be a regional sales manager. For eight years he was the guy whose house had the big TV and the patio heater, where everybody watched the game every Sunday. He covered the wings, the drinks and the bar tab on birthdays. Then he lost his job in a round of layoffs.*
+
+**Desmond:** Sundays at my place. Every week, eight years. Twelve guys, sometimes fifteen. I'd buy a hundred and twenty wings from Buffalo Phil's, the hot and the honey garlic, because Rick couldn't do spicy. I had a cooler in the garage with four kinds of beer. I bought a second couch just so nobody had to sit on the floor.
+
+**Timon:** I filled my hall with lords. I gave a horse to the man who admired my horse. I paid the debt of a friend in prison so he'd walk free. I said that a man is born to do good to his friends, and what better thing could we call our own than our friends' riches, all of us like brothers commanding one another's fortunes.
+
+**Desmond:** And the group chat. "Desmond's Den, Sunday Funday 🏈🍗." Sixty messages a game. Memes, trash talk, "Des you the GOAT for these wings." I'd read "you're the GOAT" in the chat on Monday mornings at my desk and feel like a king.
+
+**Timon:** And then the money ended.
+
+**Desmond:** They laid off four hundred people in one Zoom call. Eleven minutes. Cameras off. Some VP I'd never met reading from a script about "realignment." I watched my laptop screen go gray when they cut my access in the middle of the call.
+
+**Timon:** Then you asked your friends for help.
+
+**Desmond:** Not even for money at first. I just said in the chat, "Hey guys, got laid off today. Gonna have to scale back Sundays for a bit. Maybe we do potluck?" And they all said "damn bro" and "sorry man" and a couple of praying-hands emojis. And then that Sunday, three guys showed up. Three. And none of them brought food. We split a frozen pizza.
+
+**Timon:** I sent my servants to Lucullus, whom I'd given silver basins. He said he'd warned me to be careful with money. I sent to Lucius, whom I'd given horses. He said he was so sorry, he'd just spent everything on a small purchase. Sempronius said he was insulted that I hadn't asked him first.
+
+**Desmond:** Rick was the one I asked for money. Four months in, when my severance was gone. I needed nine hundred for my car payment, because if the car goes, the job interviews go. Rick, who I'd bought maybe a thousand honey garlic wings over eight years. I texted him. He left me on read for two days. Then: "Man I wish I could, things are tight with the kitchen remodel." Kitchen remodel. He posted the backsplash on Instagram that same week. Subway tile. Gray grout.
+
+**Timon:** Smoke and lukewarm water. That's what I served them at the end. I invited them all back for one last feast, and they came running, thinking I was rich again, and I lifted the lids and threw the water in their faces. Mouth-friends, I called them. Friends of the mouth.
+
+**Desmond:** I didn't throw water at anybody. I just left the chat. Quietly. "Desmond left the group." Nobody messaged me to ask why. Not one.
+
+**Timon:** I went into the woods and cursed all mankind.
+
+**Desmond:** I didn't curse mankind. But I went to the woods in my own way. I stopped answering my sister. Stopped going to my nephew's games. Lay on that second couch I bought for those guys, the one with the Buffalo Phil's stain on the arm, and watched games alone with the sound off.
+
+**Timon:** Did anyone follow you out of the city?
+
+**Desmond:** My neighbor. Mr. Vang. Older Hmong guy who never once came to a Sunday, because I never invited him. He used to wave from his garden. After about a month of my car not moving, he knocked on my door with a whole tray of egg rolls and said, "I see your car stay. You okay?" I said I was fine. He said, "No. Your grass is long. You're not fine." He came back every Wednesday. Egg rolls, then pho once, then he had me help him build a trellis for his bitter melon. Never asked me about money. Just had me hold boards.
+
+**Timon:** My steward Flavius followed me into the woods. The only man in Athens who loved me without wanting anything. He wept to see me and offered me what was left of his own money. I told him I'd hated every man alive, and he made me make an exception.
+
+**Desmond:** Mr. Vang's my exception. Guy I never fed once. Feeding me every Wednesday.
+
+*Afterward:* Timon's friends and Desmond's friends both chose to take the feast and walk away when the giver ran dry, and their excuses, a warning given earlier, a small purchase, a kitchen remodel, all served to keep their own tables full. The executives who cut four hundred jobs in an eleven-minute call with the cameras off made the decision that left Desmond facing a lost car, then lost interviews and then the risk of losing his home. Mr. Vang's Wednesday egg rolls and his trellis boards show the kind of friend who never sat at the feast and still showed up at the door, and the difference between friends of the mouth and friends of the heart is who knocks when the grass grows long.
+
 Source: William Shakespeare, Timon of Athens (about 1606), Act 1, Scene 2, Act 3, Scene 6, and Act 4, Scene 3, Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536, with a local copy in [the source texts folder](source-texts/timon-of-athens.txt).

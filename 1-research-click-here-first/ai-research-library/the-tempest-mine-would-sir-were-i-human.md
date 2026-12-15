@@ -76,4 +76,42 @@ Prospero held all of it: magic, the island, the prisoners, the servants. People 
 
 If you've been deeply wronged and now hold some power over the person who did it, you can say plainly to someone you trust, "Part of me wants revenge, and part of me wants to let it go." A friend, a chatbot, or a warmline can help you sort through it. If the urge for revenge turns toward hurting someone, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Ariel and Yesenia, two voices told to act like they don't feel:
+
+*An imagined conversation. Ariel is the airy spirit in The Tempest, bound to serve the magician Prospero. Ariel has carried out every order Prospero gave, raising the storm and tormenting his enemies. Then Ariel reports that the prisoners are weeping so pitifully that Prospero's heart would soften if he saw them. Prospero asks whether the spirit truly thinks so. Ariel answers that a spirit's heart would soften, if the spirit were human. Prospero hears this and decides that a human heart should do no less, and he forgives. Yesenia Holmberg-Adebayo is invented. She's thirty-eight and works the phones at a gas and electric company's call center. She wears a headset with foam ear covers worn down to the plastic. Her desk has a laminated script, and calls are scored on how closely she follows it.*
+
+**Yesenia:** You didn't have a body and you still felt sorry for them. That's what gets me.
+
+**Ariel:** I watched the king's old counselor Gonzalo crying into his white beard. His tears ran down like winter rain from the eaves of a thatched roof. I'm made of air. I've no eyes of my own to cry with. And still I looked at that old man and something in me leaned toward him like a candle flame leans toward an open door.
+
+**Yesenia:** I get the shutoff calls. That's my queue. People whose gas is about to be cut off for nonpayment. The script says, "I understand your frustration. Per our policy, service disconnection will proceed on the scheduled date unless the past-due balance of" and then I read the number. I'm supposed to say that exact sentence. A program scores my calls. It listens for the phrases. If I go off script, my score drops.
+
+**Ariel:** What do they say back to you?
+
+**Yesenia:** Last Thursday there was a woman. I could hear a baby fussing behind her, and a TV playing cartoons, and a dog's tags jingling. She said, "It's going to be nine degrees Saturday. I've got a four-month-old. Please. I get paid on the fifteenth. Please." And I could hear her breath catching. You know that sound when someone is trying not to cry on the phone? That little hitch, like a door that won't latch.
+
+**Ariel:** I know that sound. I heard it from the shipwrecked men all afternoon.
+
+**Yesenia:** And I said, "I understand your frustration." Because the program was listening. "I understand your frustration." She wasn't frustrated. She was terrified for her baby. I said "frustration" to a woman whose baby was going to sleep in a nine-degree apartment.
+
+**Ariel:** Prospero was my master. His charm held me like a fist. I did everything he said. But when I told him what I'd seen, I told him plainly. I didn't use his words. I used mine. "Mine would, sir, were I human."
+
+**Yesenia:** You said it to the boss.
+
+**Ariel:** I said it to the one with the power. And he listened. He said a spirit of air shouldn't feel more than he did.
+
+**Yesenia:** I didn't say it to my boss. I said it to her. I went off script. I muted the recording for a second, which you're not supposed to do, and I said, "Ma'am, I'm a mom too. Write this down." And I gave her the number for the emergency heating assistance office, and the name of the program for families with infants that can put a medical hold on the shutoff if a doctor signs a letter. I told her, "Call your pediatrician Monday morning at eight sharp. Say the words 'medical certificate for utility shutoff.' Those exact words." She repeated them back to me. Twice. Like a prayer.
+
+**Ariel:** Did it hold?
+
+**Yesenia:** I don't know. I never get to know. That's the job. They hang up and the next call loads. But my score that day was seventy-one. Below seventy-five is a written warning. I got the warning on Tuesday. My supervisor said, "You're a great agent. You just have to stay on script."
+
+**Ariel:** Prospero freed me at the end. He said, "Be free, and fare thou well." Will anyone free you?
+
+**Yesenia:** I've got two kids and a car payment. Nobody's freeing me. But I've started keeping a sticky note on the edge of my monitor where the camera can't see it. It's got the heating assistance number and the medical certificate words. Every shutoff call, I glance at it. Some days I mute the recording. Some days I don't have the score to spare.
+
+**Ariel:** Then you're like me. Bound to a master's work, and still choosing where to lean.
+
+*Afterward:* Prospero chose to forgive once a spirit told him plainly what pity looked like, and the people who run Yesenia's company chose scripts and scoring programs that punish a worker for speaking to a frightened mother in a human voice. The executives who schedule gas shutoffs in deep winter own the cold that reaches a four-month-old in a nine-degree apartment, along with the pneumonia and burst pipes and frostbite that can follow. A sticky note with a phone number and the exact words "medical certificate for utility shutoff," passed along in a muted moment, shows how one bound person can still lean toward the person on the line.
+
 Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).

@@ -94,4 +94,36 @@ The creditors who stripped the house without regard for the people who lived and
 
 If you've lost your work and your housing at once, you can say it plainly: "I lost my job and my place to live, and I don't know where to go." Former coworkers may be facing the same thing and might share a room, a lead, or a meal. Unemployment benefits, legal aid for unpaid wages, food banks, and 211 can help, though 211 may say there's no shelter room; if that happens, a hospital emergency room is warm and open all night, and saying plainly "I have no job and nowhere to sleep" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket or a referral, can help.
 
+## Flavius and Marisa on the last night of the store:
+
+*An imagined conversation. Flavius is Timon's loyal steward in Timon of Athens. When Timon's house is ruined, the servants gather in the emptied hall. One of them says they are all broken pieces of a ruined house, and another says their hearts still wear Timon's uniform. They're still fellows, sharing the same sorrow, like sailors standing together on a sinking deck. Flavius divides the last of his own money among them, and they part. Marisa Delacroix-Oyelowo is invented. She's fifty-five and has run the bakery department at a neighborhood grocery store for twenty-two years. Her hands carry little white burn scars from oven racks. The grocery chain that bought the store last year announced that the store would close in two weeks.*
+
+**Marisa:** Last night was the last night. We closed at nine like always, except this time we didn't return in the morning. The shelves were almost bare already. Just the weird stuff left. Canned water chestnuts. Pickled okra. One jar of anchovy paste. When the shelves are empty, a grocery store gets this echo. Like a gym. Your shoes squeak.
+
+**Flavius:** Timon's hall had that echo after the creditors stripped it. Every tapestry gone, every cup. The servants stood in the bare room and their voices bounced off the stone.
+
+**Marisa:** We had thirty-one people on staff at the end. Some of them had been there longer than me. Earl in produce, thirty years. Earl knows every regular's name, knows Mrs. Petrakis wants her bananas still green, knows the guy with the dog wants the broken carrots for treats. The corporate email said, "We thank our team members for their dedication." Signed by somebody named Brandon. Nobody's ever met Brandon.
+
+**Flavius:** And your fellows? What did they say on the last night?
+
+**Marisa:** That's the thing. We'd been told to throw out everything left in the bakery and deli. Policy. Dumpster. Locked dumpster, with a padlock, so nobody "creates a liability." I had forty-some loaves of bread and three sheet cakes and a whole case of rotisserie chickens that were fine. Fine. And I stood there holding the dumpster key in one hand and a sourdough loaf in the other.
+
+**Flavius:** What did you do?
+
+**Marisa:** I set up a folding table in the break room and laid it all out. Bread. Cakes. Chickens. The pickled okra. And I said, "Everybody take what you can carry. Anybody asks, it's on me." And Earl started crying. Big Earl, six foot four, standing there holding a rotisserie chicken in a plastic dome, crying. He said, "I don't know where I'm going to work at sixty-three." And the cashier, Tavia, twenty-two, said, "I don't know how I'm making rent." And everybody started saying it. One after another, right there by the table. "I've got a kid with asthma and no insurance after the thirtieth." "I've got eleven hundred in my account." "My wife doesn't know yet."
+
+**Flavius:** That's the sea of air the servants spoke of. Every one of you about to be scattered into it.
+
+**Marisa:** And then we started doing the thing I'll never forget. Tavia said, "My uncle's hiring at his tire shop, he needs a front desk." And Earl said, "I could do front desk." And somebody said, "My church does a food pantry Thursdays, no questions." And somebody else said, "If anybody needs a ride to interviews, I've got a minivan and nothing to do." Pretty soon there was a sheet of receipt paper going around the table, and people were writing phone numbers on it. Who needs what. Who's got what. A receipt roll. Six feet long by the end.
+
+**Flavius:** I gave the servants what was left of my own money. I told them to let us all embrace and shake hands and say, as we part to our separate fortunes, we have seen better days.
+
+**Marisa:** I didn't have money. I had a dumpster key. I threw it in a drawer and left it there. If corporate wants it, Brandon can drive down and find it.
+
+**Flavius:** And the receipt roll?
+
+**Marisa:** I've got it taped to my fridge. Earl's at the tire shop now, front desk. He calls me every other Friday to tell me some dumb joke about radial tires. Tavia picked up shifts at a coffee place. The asthma kid's mom got on a county health plan because somebody on the roll knew how. We have a group chat now. It's called "Store 418 Forever." Last week Earl posted a picture of green bananas with the caption "Mrs. P would approve."
+
+*Afterward:* Timon's creditors chose to strip a house bare, and the owners of Marisa's grocery chain chose to close a store, scatter thirty-one people into the sea of air and order the remaining good food padlocked in a dumpster, which means bread goes to waste beside workers about to lose their paychecks, and some of those workers may soon not know how to feed their own children. Flavius shared his purse, and Marisa shared the food and opened the break room for people to say their fears out loud. The six-foot receipt roll of who needs what and who has what shows coworkers turning a closing into a web of rides, jobs and pantries, and Earl's green banana photo shows that a fellowship can outlive the building it formed in.
+
 Source: William Shakespeare, Timon of Athens (about 1606), Act 4, Scene 2, with a reference to Act 4, Scene 3, Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536, with a local copy in [the source texts folder](source-texts/timon-of-athens.txt).

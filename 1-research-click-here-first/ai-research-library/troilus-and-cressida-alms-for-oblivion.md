@@ -100,4 +100,38 @@ Ulysses, who designed the snub, and the generals, who carried it out, all to pus
 
 If you feel that everything you did has been forgotten and people walk past you now, you can say plainly to someone: "I gave years of my life, and now no one even looks at me." A friend, a former colleague, a chatbot, or a warmline can hear that. Reaching out to one person who knew you before, and asking to be known as you are now rather than for what you did, can be a start. If feeling forgotten turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Achilles and Halima, two people walked past on purpose:
+
+*An imagined conversation. Achilles is the greatest Greek warrior in Troilus and Cressida, who has stopped fighting and sulks in his tent. The cunning Greek general Ulysses devises a plan to break his pride: all the Greek commanders will walk past Achilles's tent while he stands in the doorway, and they'll treat him as if he were forgotten. They do. Achilles says they passed him the way misers pass beggars. Ulysses then gives him a speech about how Time carries a sack on his back where he stuffs every good deed as alms for oblivion, because the world forgets yesterday's heroes. Halima Johansson-Reyes is invented. She's forty-one and an accounts-payable clerk at a mid-sized insurance office. She keeps a jade plant on her desk that she's had for nine years. For three months after she filed a complaint about a manager's comments, her whole team quietly stopped speaking to her.*
+
+**Achilles:** They walked by me in a line. Agamemnon first, then Nestor, then the others. Each one looked at me the way you'd look at a fence post. One of them nodded, barely. One didn't even turn his head. I stood in the door of my tent and felt my face go hot like I'd leaned over a forge.
+
+**Halima:** It was lunch for me. Every day at 12:05 the team walks to the taco truck on Grand together. Eight people. My desk is by the door. For six years I walked with them. Then, the Monday after I filed the complaint, they walked past my desk at 12:05 with their jackets on. Nobody said "Halima, tacos?" Somebody's lanyard brushed my shoulder. I watched the door click shut behind them through the little window.
+
+**Achilles:** Did you know it was planned?
+
+**Halima:** Not at first. I thought, maybe they forgot. Then it happened Tuesday. Wednesday. By Thursday I could feel it in my chest at 11:58. I'd start pretending to be busy around noon so I wouldn't have to watch them pass. Clicking on spreadsheets that were already finished. Then I found out there's a separate team chat now. The old chat, the one I'm in, went dead. Just a calendar reminder bot posting "Team meeting 9 AM" every Monday. Like a radio station that only plays the time.
+
+**Achilles:** Ulysses planned mine. A clever man with power, deciding that the best way to break me was to make me feel forgotten. He knew a proud man can bear a sword cut sooner than being ignored.
+
+**Halima:** I don't know who planned mine. The manager I complained about, probably. He's the one who used to call me "the quiet one" in meetings with a little smile, and asked whether my headscarf was "a summer thing or a year-round thing." I filed the complaint and HR said they'd "look into it." Two weeks later he got promoted. And everybody on the team could read that promotion as easily as I could. Being friendly to me suddenly looked risky.
+
+**Achilles:** After they passed me, Ulysses came and gave me a speech. He told me that no matter how great my deeds, the world forgets. Time carries a wallet on his back, and every good deed goes in it as alms for oblivion. Yesterday's hero is today's rusted armor hung on a nail.
+
+**Halima:** That's what it felt like. Six years of covering for people's vacations. Bringing in samosas for every birthday, the potato ones that everybody fought over. I set up the office fridge cleaning rotation, for crying out loud. Then one complaint and it's all in that wallet. Gone. Nobody wants a samosa from the quiet one anymore.
+
+**Achilles:** What did you do with your days?
+
+**Halima:** I ate at my desk. Lentil soup from a thermos. I'd sit there at 12:20 with the whole floor empty, just me and the hum of the copier and my jade plant. And I'd scroll through photos on my phone. Old office birthday parties. There's one of me and Dana from claims with cake frosting on our noses. Dana walks past me at 12:05 too now.
+
+**Achilles:** Was there anyone who didn't pass by?
+
+**Halima:** The night janitor. Vusi. He rolls through at six, and I'd started staying late because the office was easier when it was empty. One night he stopped his cart and said, "You're here every night now. Something happen?" Just like that. I told him everything. The headscarf comment, the promotion, the taco walk. He leaned on his mop handle for twenty minutes and listened. Then he said, "They do this to the cleaning crew every day. Walk past like we're furniture. You learn something. The ones who walk past, they are scared. You are not the one who should be scared." Then he gave me his cousin's number, an employment lawyer who does free consults.
+
+**Achilles:** Did you call?
+
+**Halima:** I called. I'm still there for now, because I can't afford to quit. But Vusi and I eat dinner together on Thursdays now in the break room at six. He brings his wife's chakalaka in a margarine tub. I bring samosas. The potato ones.
+
+*Afterward:* Ulysses chose to organize a coordinated silence to break a man's pride, and in Halima's office a manager who was promoted after a complaint helped make friendliness toward her look dangerous. Leaders who reward the person accused rather than examine the complaint teach a whole team that walking past the person who complained is the safe choice, and some people pushed out that way lose their jobs and with them their rent and health coverage. Vusi stopping his cart, leaning on his mop and listening for twenty minutes shows what reaches a person walked past on purpose: one person who has been treated as furniture too, and who chooses to stop.
+
 Source: William Shakespeare, Troilus and Cressida (about 1602), Act 3, Scene 3, Project Gutenberg ebook 1528 at https://www.gutenberg.org/ebooks/1528, with a local copy in [the source texts folder](source-texts/troilus-and-cressida.txt).
