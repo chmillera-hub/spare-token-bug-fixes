@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3011,
- "total_bytes": 388216360,
+ "file_count": 3017,
+ "total_bytes": 388750053,
  "files": [
   {
    "path": ".gitignore",
@@ -1106,6 +1106,51 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/heidi-alm-uncle-is-in-church.md",
+   "title": "Alm-Uncle is in church!",
+   "bytes": 7950,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-alm-uncle-is-in-church.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-alm-uncle-is-in-church.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/heidi-consumed-with-homesickness.md",
+   "title": "Consumed with homesickness",
+   "bytes": 8761,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-consumed-with-homesickness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-consumed-with-homesickness.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/heidi-everything-rattles-and-creaks.md",
+   "title": "Everything rattles and creaks",
+   "bytes": 7583,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-everything-rattles-and-creaks.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-everything-rattles-and-creaks.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/heidi-peter-and-the-chair.md",
+   "title": "One must be fair to him",
+   "bytes": 8587,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-peter-and-the-chair.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-peter-and-the-chair.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/heidi-the-rolls-are-for-grandmother.md",
+   "title": "The rolls are for grandmother",
+   "bytes": 7586,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-the-rolls-are-for-grandmother.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-the-rolls-are-for-grandmother.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hello-world-the-first-words-of-a-chatbot.md",
    "title": "Hello world: the first words of a chatbot",
    "bytes": 16718,
@@ -1135,7 +1180,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 54535,
+   "bytes": 55669,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1369,7 +1414,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 30171,
+   "bytes": 30593,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1576,7 +1621,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 3195,
+   "bytes": 4141,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -1626,6 +1671,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/heidi.txt",
+   "title": "heidi.txt",
+   "bytes": 490724,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/heidi.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/heidi.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt",

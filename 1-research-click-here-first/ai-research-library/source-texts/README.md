@@ -15,3 +15,8 @@ This folder holds full plain-text copies of public domain books that the library
 - [wuthering-heights.txt](wuthering-heights.txt) holds Emily Brontë's novel Wuthering Heights (1847), from Project Gutenberg ebook 768, quoted by the pages whose file names begin with "wuthering-heights-".
 - [les-miserables.txt](les-miserables.txt) holds Victor Hugo's novel Les Misérables (1862) in Isabel F. Hapgood's translation, from Project Gutenberg ebook 135, quoted by the pages whose file names begin with "les-miserables-".
 - [heidi.txt](heidi.txt) holds Johanna Spyri's novel Heidi (1880-1881) in Marion Edwards's translation, from Project Gutenberg ebook 1448, quoted by the pages whose file names begin with "heidi-".
+- [king-lear.txt](king-lear.txt) holds William Shakespeare's play King Lear, from Project Gutenberg ebook 1532, quoted by the pages whose file names begin with "king-lear-".
+- [the-merchant-of-venice.txt](the-merchant-of-venice.txt) holds William Shakespeare's play The Merchant of Venice, from Project Gutenberg ebook 1515, quoted by the pages whose file names begin with "the-merchant-of-venice-".
+- [the-tempest.txt](the-tempest.txt) holds William Shakespeare's play The Tempest, from Project Gutenberg ebook 1540, quoted by the pages whose file names begin with "the-tempest-".
+- [romeo-and-juliet.txt](romeo-and-juliet.txt) holds William Shakespeare's play Romeo and Juliet, from Project Gutenberg ebook 1513, quoted by the pages whose file names begin with "romeo-and-juliet-".
+- [hamlet.txt](hamlet.txt) holds William Shakespeare's play Hamlet, from Project Gutenberg ebook 1524, quoted by the pages whose file names begin with "hamlet-".

@@ -2,10 +2,15 @@
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, and Heidi.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, and five plays by Shakespeare.
 
 ## Pages:
 
+- [I have lost all my mirth](hamlet-i-have-lost-all-my-mirth.md) answers the question inside Hamlet's plea to his old friends to say whether they were sent to watch him, and what an open check-in on a grieving person could look like.
+- [What's in a name?](romeo-and-juliet-whats-in-a-name.md) answers Juliet's balcony question as an advice column, about love across an inherited feud and bringing it into the open slowly enough that no one dies.
+- [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again."
+- [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge.
+- [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
 - [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend.
 - [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts.
