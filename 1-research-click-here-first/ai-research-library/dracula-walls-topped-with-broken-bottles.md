@@ -60,6 +60,14 @@ Cities today are full of modern versions of broken-glass walls, built not for wo
 
 Bilder's way of seeing is worth borrowing. When someone gets hurt getting over a wall, he blames the wall and the people who chose to build it that way, not the one who was hurt. People today who see someone sleeping in a doorway, or someone cut and bruised from a night outside, can ask the same question he asked: who decided to build it like this, and why is that allowed?
 
+## What Bilder's anger is asking:
+
+"It's a shyme that people are allowed to top their walls with broken bottles," Bilder says, and his anger seems to ask: who decided it was fine to wound anything that tries to cross a wall? What he might be angry at are the homeowners who put the glass there and the people who allow it. His anger doesn't reach for revenge. It reaches for the walls to change.
+
+The homeowners, not in the scene, might feel fear of intruders, the same fear that lies behind spikes in doorways today. The frightened Londoners might feel terror of the escaped wolf, and the wolf himself, cut and exhausted, might simply feel pain and relief at being home.
+
+A plan that harms no one might be the one the library keeps pointing to: name the harm and the people who allowed it, and ask them to change it, as Bilder does with a single sentence. Homeowners afraid of intruders could choose plain walls, locks, or lights instead of glass that cuts children, animals, and people with nowhere to sleep. Bilder's way of blaming the wall instead of the wounded creature might be the most caring part of his anger.
+
 ## For a reader living this now:
 
 - **When the places around you are built to keep you out:** calling 211 can reach lists of shelters, day centers, and warming or cooling centers, and if none have room, a hospital emergency room or police station is open all night, as [when the money runs out](when-the-money-runs-out.md) lays out. A hospital bill is never a reason to stay outside, as [this page about hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains.

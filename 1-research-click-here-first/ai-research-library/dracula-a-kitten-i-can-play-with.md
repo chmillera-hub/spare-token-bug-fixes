@@ -59,6 +59,14 @@ People in locked wards, prisons, care homes, and shelters today often ask for pe
 
 The scene also shows how a doctor or caretaker can study a person instead of listening to them. Seward's diary is full of careful observations and almost no questions to Renfield about what he feels or wants. People today in care often describe feeling like a case rather than a person, and Renfield's plea shows what can be missed when the longing inside a strange request goes unasked.
 
+## Answering the look that "meant killing":
+
+When Seward refuses the kitten, he sees in Renfield's face "a sudden fierce, sidelong look which meant killing," and the look seems to ask: why is every small comfort taken from me? What Renfield might hate in that moment is being refused something soft to love while locked alone in a bare room, and being treated as a specimen rather than a man. Under the rage, there might be loneliness and a fear of death that he believes only more life can ease.
+
+Seward, for his part, feels wariness and scientific curiosity, and maybe a protective concern for the sparrows. His label "homicidal maniac" might be his fear speaking, since he has been attacked by Renfield before.
+
+A plan that harms no one might start by asking Renfield what he wants the kitten for, all of it, without anger, which could separate the loneliness from the compulsion. Supervised time with an animal, with someone beside him, could meet the loneliness while keeping the creature safe. For Seward's fear, the plan might include another staff member present during visits, so his caution has a place without becoming the only answer.
+
 ## If this is your life right now:
 
 - **When you're lonely in a locked or restricted place and long for an animal:** a person can ask staff whether the facility has animal visits or a therapy animal program, and can explain plainly what they hope for, such as "I'd feel less alone if I could sit with an animal sometimes." If there's nothing, a person can ask for more time with people, such as a peer visitor or chaplain.

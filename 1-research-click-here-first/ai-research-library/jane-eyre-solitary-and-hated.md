@@ -56,6 +56,14 @@ Many people today, children and adults, hear the advice "you need to love yourse
 
 The scene also shows public humiliation's power to isolate. Children today who are shamed in front of a class, online, or in a group chat often believe that everyone now hates them, and pull away. A single classmate who stays, as Helen did, can change that belief.
 
+## Answering "solitary and hated":
+
+Jane says she "cannot bear to be solitary and hated," and the question underneath might be: does everyone in this school now hate me because one man called me a liar? What she might be feeling hated for is a lie her aunt told, repeated by Mr. Brocklehurst before the whole school. She isn't angry at the other girls. She's terrified they'll turn on her, and her loneliness is speaking louder than any other feeling.
+
+Helen's answer might be worth examining. She tells Jane that most people would offer sympathy "if they dared," which might be true, since many students and teachers likely disliked Mr. Brocklehurst too. Their silence might grow from fear of him, not hatred of Jane. Mr. Brocklehurst, for his part, might believe he's protecting the school from a dangerous child, since he heard only Mrs. Reed's side.
+
+A plan that cares for everyone might begin with the step Helen took, one person sitting beside Jane and staying. Another step might be asking a few girls directly whether they believe the charge, since a person who feels hated by everyone often learns that many were simply afraid to speak. Miss Temple does the final step in the novel, writing to the man who knew Jane's history and clearing her name before the whole school, which shows how someone with power can undo a public harm out loud.
+
 ## If someone reading this is in the same place:
 
 - **When you feel you'd rather die than live without love:** that feeling deserves to be spoken out loud, and 988 answers calls and texts from anyone in emotional crisis, including deep loneliness. a counselor could send emergency help if they fear for someone's life, which a caller can ask about first. Warmlines, where someone simply listens, also answer in many areas, as [when there is nobody to call](when-there-is-nobody-to-call.md) describes.

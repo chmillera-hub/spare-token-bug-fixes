@@ -63,6 +63,14 @@ People today who knock on doors at night, ask for help at a shelter that's full,
 
 St. John's sentence offers a different way of seeing the gatekeeper's job. A person guarding a door has a duty to protect, and also a duty to admit, and the second duty is just as real. When the person at the door says "I'll die if I'm turned away," the duty to admit should win, and anyone with the power to open a door can be the voice that says "now let me do mine."
 
+## What Hannah's threat might be asking:
+
+When Hannah tells Jane "we have a gentleman, and dogs, and guns" and bolts the door, the threat seems to ask: is this stranger here to harm the girls I'm protecting? What Hannah might fear and hate is the idea of robbers, since she says she suspects "ill plans" and "housebreakers." She has just lost her master, and the young ladies are alone in the house, so her protective love seems to have turned into hostility toward anyone at the door in the dark.
+
+Jane, on the step, feels "banishment from my kind," a loneliness so complete it feels like the end of her life. She isn't angry at Hannah in the moment. She's past anger and close to despair. Later, though, when she's recovered, she does confront Hannah, telling her she "ought not to consider poverty a crime."
+
+The novel's own resolution is a model for caring for everyone. Jane names the harm plainly and without insult, Hannah listens, admits "I wor wrang," explains that she was thinking of the children, and the two shake hands. For anyone guarding a door today, the plan that harms no one might be the one St. John chose: admit the stranger, feed them, and let the questions wait until morning, while keeping whatever reasonable protections help the guardian feel safe, such as a dog indoors or a second person nearby.
+
 ## If someone reading this is in the same place:
 
 - **When the last door closes and you think you'll die outside:** a person can call 911 if they're in danger of freezing, starving, or collapsing, and ask for an ambulance or for officers to help find shelter, saying plainly that they have nowhere to go and are not safe outside. Officers might question them or move them along, so a person can ask the dispatcher for medical help specifically and can go to a hospital emergency room, which is open all night. The full pathway is on [when the money runs out](when-the-money-runs-out.md), and a hospital bill is never a reason to stay outside, as [this page about hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains.

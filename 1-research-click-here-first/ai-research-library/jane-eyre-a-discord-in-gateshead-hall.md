@@ -58,6 +58,14 @@ Many children today grow up in homes where they're "like nobody there," because 
 
 The adult Jane's way of looking back is also worth noticing. She doesn't pretend the family loved her, and she doesn't pretend she loved them, and she names exactly why she was treated the way she was. People today who grew up as the discord in their homes often find healing in naming the pattern plainly, and in finding, later, people they are in harmony with.
 
+## The question under "as little did I love them":
+
+"If they did not love me, in fact, as little did I love them," the adult Jane writes, and the line might hold a quiet hatred that the child felt toward the family. The question underneath might be: why was I the one nobody wanted? What she might hate is being treated as "a useless thing," being punished for her cousin's violence, and being shut out of the family's warmth while her cousins were indulged.
+
+The Reeds deserve a look too. Mrs. Reed might carry resentment and guilt, since she broke a promise to her dying husband to raise Jane as her own. Her children might have learned their contempt from her, since children often copy the adults around them, and John Reed's violence might be the loudest version of a coldness the whole house shared.
+
+A plan that harms no one might start with a single adult in the house, the nursemaid Bessie for example, telling Jane plainly that she isn't useless and that John was wrong to hit her. For Mrs. Reed, the plan might have been admitting, even privately, that she couldn't love the child and asking someone else in the family to take her in, rather than keeping her and resenting her. For Jane, as she grew, the plan became leaving and finding people she was in harmony with, which the novel lets her do.
+
 ## For a reader living this now:
 
 - **When you feel like nobody in your family is like you:** a person can look for even one person outside the home who shares their way of seeing things, such as a teacher, a librarian, an online group, or a chatbot to start, and say plainly, "I feel like nobody at home understands me."

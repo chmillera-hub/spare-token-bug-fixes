@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2943,
- "total_bytes": 382099169,
+ "file_count": 2946,
+ "total_bytes": 382137263,
  "files": [
   {
    "path": ".gitignore",
@@ -208,7 +208,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md",
    "title": "A rusty smile",
-   "bytes": 7531,
+   "bytes": 8581,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md",
@@ -226,7 +226,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/are-there-no-prisons.md",
    "title": "Are there no prisons",
-   "bytes": 7691,
+   "bytes": 9039,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/are-there-no-prisons.md",
@@ -307,7 +307,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-a-kitten-i-can-play-with.md",
    "title": "A kitten I can play with",
-   "bytes": 10866,
+   "bytes": 12014,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-a-kitten-i-can-play-with.md",
@@ -523,7 +523,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-unclean-unclean.md",
    "title": "Unclean, unclean",
-   "bytes": 9264,
+   "bytes": 10455,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-unclean-unclean.md",
@@ -532,7 +532,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-walls-topped-with-broken-bottles.md",
    "title": "Walls topped with broken bottles",
-   "bytes": 10849,
+   "bytes": 11970,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-walls-topped-with-broken-bottles.md",
@@ -550,7 +550,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-work-work.md",
    "title": "Work! work!",
-   "bytes": 9102,
+   "bytes": 10171,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-work-work.md",
@@ -629,6 +629,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/food-thrown-away-while-people-go-hungry.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md",
+   "title": "Malicious because miserable",
+   "bytes": 6108,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frankenstein-malicious-because-miserable.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/freezing-to-death-outside.md",
    "title": "Freezing to death outside",
    "bytes": 8760,
@@ -694,7 +703,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md",
    "title": "A discord in Gateshead Hall",
-   "bytes": 9777,
+   "bytes": 11087,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md",
@@ -728,6 +737,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-half-myself.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/jane-eyre-how-dare-i.md",
+   "title": "How dare I?",
+   "bytes": 7235,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-how-dare-i.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/jane-eyre-how-dare-i.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-i-like-to-have-you-near-me.md",
    "title": "I like to have you near me",
    "bytes": 9867,
@@ -748,7 +766,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-now-let-me-do-mine.md",
    "title": "Now let me do mine",
-   "bytes": 11684,
+   "bytes": 13010,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-now-let-me-do-mine.md",
@@ -757,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-solitary-and-hated.md",
    "title": "Solitary and hated",
-   "bytes": 10124,
+   "bytes": 11475,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-solitary-and-hated.md",
@@ -865,7 +883,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 23337,
+   "bytes": 23815,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1018,7 +1036,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/please-sir-i-want-some-more.md",
    "title": "Please, sir, I want some more",
-   "bytes": 12880,
+   "bytes": 14209,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/please-sir-i-want-some-more.md",
@@ -1162,7 +1180,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-bishops-candlesticks.md",
    "title": "The bishop's candlesticks",
-   "bytes": 10037,
+   "bytes": 11216,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-bishops-candlesticks.md",
@@ -1180,7 +1198,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-creature-at-the-cottage-door.md",
    "title": "The creature at the cottage door",
-   "bytes": 8024,
+   "bytes": 9445,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-creature-at-the-cottage-door.md",
@@ -1223,6 +1241,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-as-well-as-dickons.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-secret-garden-everybody-hates-you.md",
+   "title": "\"Everybody hates you!\"",
+   "bytes": 6102,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-everybody-hates-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-everybody-hates-you.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-forever-and-ever.md",
    "title": "Forever and ever and ever",
    "bytes": 5474,
@@ -1243,7 +1270,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-secret-garden-im-lonely.md",
    "title": "\"I'm lonely\"",
-   "bytes": 5539,
+   "bytes": 6230,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-im-lonely.md",
@@ -1270,7 +1297,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-ugly-duckling.md",
    "title": "The ugly duckling",
-   "bytes": 14953,
+   "bytes": 16309,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-ugly-duckling.md",
@@ -1333,7 +1360,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/what-men-live-by.md",
    "title": "What men live by",
-   "bytes": 13590,
+   "bytes": 14871,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/what-men-live-by.md",

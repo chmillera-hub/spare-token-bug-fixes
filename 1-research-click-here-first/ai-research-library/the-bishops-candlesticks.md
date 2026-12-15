@@ -41,6 +41,14 @@ The bishop's feelings seem steady, and love appears to be his ground. One possib
 - **Read the person before the paper:** innkeepers and landlords could have asked Valjean what happened and listened, because a record tells what someone did on their worst day and nothing about what they need tonight.
 - **Point to the door that opens:** the woman on the street did the smallest thing that saved a life, and anyone who knows which places in town still feed or shelter people can share that knowledge with a stranger who looks lost.
 
+## The question inside Valjean's hostility:
+
+Valjean arrives at the bishop's door with a growl and a scowl, telling the bishop at once that he's a convict, as if daring him to throw him out like everyone else. The hostility seems to ask: will you shut the door too? What he might hate is every innkeeper who read his yellow passport, every guard of nineteen years, and the world that caged him for bread. His anger might be grief and loneliness wearing armor.
+
+The bishop's sister and housekeeper, in the novel, are frightened of the stranger, which is reasonable, and the bishop himself seems to feel only compassion. Even after the theft, his feeling toward Valjean seems to be sorrow, not anger.
+
+The bishop's plan might be the clearest answer to hostility in any novel. He doesn't argue with Valjean's armor. He answers the question underneath, "will you shut the door too?", by setting the table with the good silver and calling him "monsieur." For the frightened women in the house, the plan includes keeping them close and safe while still opening the door, which shows that caring for a hostile stranger and caring for your own household can happen in the same evening.
+
 ## For a reader living this now:
 
 - **When every door has said no because of a record:** the page on [being out of prison with nowhere to go](out-of-prison-with-nowhere-to-go.md) covers reentry programs and the words to use with landlords. Calling 211 can reach local food and shelter lists, and if 211 has nothing and a person is starving or freezing, a hospital emergency room or police station is open all night, as [when the money runs out](when-the-money-runs-out.md) lays out step by step, including what to do if staff there are dismissive.

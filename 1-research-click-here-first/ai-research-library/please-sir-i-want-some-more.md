@@ -78,6 +78,14 @@ The board members might be feeling a self-satisfied frugality, and maybe a doubt
 - **Answer a request for food with food:** the master could have refilled Oliver's bowl, which would have cost a spoonful of oatmeal and taught the boys that asking for what they need is safe.
 - **Sit with the dying child:** someone might have held Dick's hand and talked with him about his dreams, so a dying boy didn't have to say goodbye only to another runaway child at a gate.
 
+## Answering the hostility in the boardroom:
+
+The gentleman in the white waistcoat says "That boy will be hung" about a nine-year-old who asked for more porridge, and his certainty sounds like hatred. The question underneath might be: why does a hungry child's request feel like a threat to the men in charge? One possibility is that the board members fear the poor, fear that any softness will bring crowds of hungry people to their doors and drain the parish funds they control, and that fear has turned into contempt for the people they're supposed to feed.
+
+Oliver, meanwhile, isn't angry at all in the quote. He's hungry and frightened, and his "Please, sir" is as gentle as a request can be. The master's blow with the ladle might spring from shock and fear of what the board would say, more than from hatred of the boy.
+
+A plan that harms no one would start by answering the hunger, a second ladle of gruel, which costs almost nothing. For the board's fear, the answer might be the truth spoken plainly at the meeting: the boys are starving, and a boy who asks for food is asking to live, not threatening anyone. People with power who are afraid of the poor might be helped by sitting at the same table and eating what the boys eat for a week, which would turn their abstract fear into something they could feel and fix.
+
 ## If this sounds like you:
 
 - **When you're afraid to ask for more food:** a person can call 211 for food pantry lists, apply for food stamps, and ask any food pantry for more if they're still hungry, since asking for enough is never wrong. If 211 has nothing and a person is starving, a hospital emergency room or police station is open all night, as [when the money runs out](when-the-money-runs-out.md) lays out step by step.

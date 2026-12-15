@@ -42,6 +42,14 @@ The family's feelings matter too. The son and daughters might have felt terror a
 - **Never meet a knock with force:** fear of a stranger can be real, and a family can close the door gently and ask the stranger to leave without striking them, which keeps everyone's mind and body safe.
 - **Notice the quiet helpers:** someone who helps quietly without asking for anything might be someone longing to belong, and noticing them can open a door before loneliness turns bitter.
 
+## The question under the rejection:
+
+When the family drives the creature away, his later rage seems to ask a question he can't yet put into words: why does kindness given in secret earn a beating the moment I'm seen? Read closely, what he might grow to hate isn't the family itself so much as the moment of being judged by his face after months of quiet care, the firewood he gathered, the snow he cleared, and the words he practiced in the dark. Under the hatred, the need might be the one he names to the blind father, a hope that someone will hear him before they see him.
+
+Felix, the son who strikes him, deserves a look too. He walked into his home and found a giant stranger clutching his blind father's knees, and his fear for his father seems to have acted before any question could form. Neither the creature's pain nor Felix's fear makes the blow right, and both feelings are real.
+
+A plan that harms no one might start with the creature asking the blind father, on that first visit, to explain to his children before they returned, so that the family would meet his story before his face. If that failed, a letter left at the door, describing the months of firewood and the hope behind them, could carry his heart to them without his face in the way, and if they still said no, he could carry that same letter to another door. The rage that followed in the novel was what grew when no such path was offered.
+
 ## If someone reading this is in the same place:
 
 - **When it feels like watching life through a crack in the wall:** a person can start with the steps on [when there is nobody to call](when-there-is-nobody-to-call.md), such as a warmline tonight and saying plainly to someone what they're looking for.

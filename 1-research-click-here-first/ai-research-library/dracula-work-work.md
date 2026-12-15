@@ -46,6 +46,14 @@ What might Seward have done to care for himself? His sadness might want comfort 
 
 Readers who bury grief in long hours might listen for boredom under the busyness. When work fills the day and leaves the heart restless, that restlessness could be asking for meaning and company, not more tasks.
 
+## Answering "I cannot be angry":
+
+Seward insists "I cannot be angry with you, nor can I be angry with my friend," and the refusal itself might be a question: am I allowed to feel anything at all when nobody did anything wrong? What he might be angry at isn't Lucy or Arthur but the loss itself, a future he pictured and now can't have. Anger that's forbidden to speak often goes underground, and his "Work! work!" might be where it went.
+
+Lucy and Arthur, for their part, might feel tenderness and some guilt toward him, since Lucy writes that she cried after turning him down, and Arthur, his friend, may sense his pain without knowing how to name it.
+
+A plan that cares for everyone might let Seward say the anger out loud without blaming anyone, something like "I'm angry that I lost her, and nobody did anything wrong," which honors the feeling and harms no one. Telling Quincey, who was also turned down that same day, might give them both a listener. For Lucy and Arthur, the plan might simply be to keep Seward close as a friend, which the novel lets them do.
+
 ## Where to turn:
 
 - **When you're drowning heartbreak in work:** a person can keep working and still set aside one conversation a week where they say the real feeling out loud to someone, such as a friend, a warmline, or a chatbot, so the work isn't the only place the grief goes.

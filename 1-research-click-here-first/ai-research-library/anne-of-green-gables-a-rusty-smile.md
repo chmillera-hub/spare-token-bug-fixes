@@ -60,6 +60,14 @@ The quote that matters most here might be the one about Marilla, not Anne. "A re
 
 In the novel, Marilla does decide to keep Anne, and over the years she grows to love her fiercely, though she rarely says so. Near the end, she finally tells Anne she loves her "as dear as if you were my own flesh and blood." The rusty smile on the first night was the beginning of that.
 
+## Answering "Nobody ever did want me":
+
+Anne's cry "You don't want me because I'm not a boy!" seems to ask the question she has carried her whole life: is there anywhere I'm wanted? What she might feel rejected for this time is her sex, something she can't change, which might make the rejection feel even more total. She isn't angry so much as devastated, and her sharp reply to Marilla, "You would cry, too," might be her anger rising to make her grief heard.
+
+Marilla might feel irritation at the mistake, embarrassment at the crying child, and the stirring of an old loneliness. Matthew, silent, seems to feel tenderness he can't yet say aloud.
+
+The plan that cares for everyone might be the one the novel slowly reaches: let the child stay the night, listen to her story, and decide together rather than in front of her. Marilla's first small step, "We're not going to turn you out-of-doors tonight," might be the most important sentence in the book, since it answers Anne's question for one night, and one night was enough for love to start.
+
 ## For anyone who has felt unwanted, or has grown rusty:
 
 People who were passed between homes as children, or rejected by family, or never chosen, often carry Anne's sentence silently into adulthood. If that's you, saying it out loud to one person, or writing it down, can be the first step toward being heard, and the page on [cut off from family](cut-off-from-family.md) honors both the grief and the courage of finding family elsewhere.

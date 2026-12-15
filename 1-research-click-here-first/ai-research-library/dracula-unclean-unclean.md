@@ -46,6 +46,14 @@ Jonathan's feelings might include rage at the Count, terror for Mina, and maybe 
 
 What could Mina have done to care for herself, and what helped her? Her guilt seemed to need someone to tell her plainly this wasn't her fault, which Jonathan and Van Helsing did. Her fear seemed to need people close enough to protect her, which the whole group gave by kneeling around her. Her loneliness, after weeks of being shut out, finally got the full inclusion it wanted. Readers who feel unclean after harm today might use her story as permission to let one person hold them, if they welcome it, while that person says out loud what Jonathan said, that the word doesn't belong to them.
 
+## The question inside the self-hatred:
+
+Mina's cry "Unclean, unclean!" turns hatred on herself, and the question it asks might be: am I now something that should be shunned? What she seems to hate is not the Count, not yet, but the thought that she's become dangerous to the person she loves most. Her guilt might be searching for someone to blame and landing on her, though she did nothing wrong.
+
+Jonathan, beside her, might feel rage at the Count and guilt that he lay helpless during the attack. His answer, "It is a shame to me to hear such a word," refuses the self-hatred out loud. The men around them seem to feel anger, grief, and helplessness all at once.
+
+The plan the novel shows is the one worth borrowing: refuse the shameful label, stay close if the person welcomes it, and place the blame where it belongs, with the one who caused the harm. For Mina's guilt, the answer is someone saying plainly, "This was done to you. You didn't do this." For the men's anger, the answer the novel gives is a shared plan to protect her, which turns rage into action that cares for her, though the library holds that, among real people, that action is never harm to another person's body.
+
 ## Where to turn:
 
 - **When you've been harmed and feel dirty or dangerous:** a person can say the feeling out loud to one person they trust, a chatbot, or a support line, because shame grows quieter when it's spoken and heard without rejection. Anyone who has been sexually harmed can reach the national sexual assault hotline at 1-800-656-4673 for free and confidential support, and can ask at the start what the counselor will and won't share with anyone else.

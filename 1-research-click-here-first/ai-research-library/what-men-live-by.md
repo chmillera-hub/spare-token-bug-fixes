@@ -88,6 +88,14 @@ The stranger, Michael, might be feeling cold, hunger, despair, and the shock of 
 - **Unlock the shrine:** the people who kept that holy building locked could have left it open on winter nights, so anyone stranded in the cold had a door that opened.
 - **Take in orphans the way the stranger woman did:** a neighbor with a heart and a home to share could raise a child whose parents died, which is exactly how the twins survived.
 
+## The question inside Matryona's anger:
+
+"I have no supper for you. We can't feed all the naked drunkards in the world," Matryona shouts, and her anger seems to ask: who is going to protect my children's bread? What she might be angry at isn't the stranger so much as everything at once, a husband who came home without the coat, the smell of vodka, the last batch of flour, and a winter without warm clothing. Under the anger, there might be fear for her children and exhaustion from years of stretching too little to cover too much.
+
+Simon, in the same scene, is feeling something too, maybe guilt about the twenty kopeks he drank, and a stubborn conviction that he did right by the freezing stranger. The stranger sits silent, eyes closed, perhaps feeling the shame of being the cause of the quarrel.
+
+The plan that works in the story is one worth borrowing. Simon doesn't argue about money. He reminds her "we all must die one day," and asks her to look, and when she looks at the stranger's face, her love meets her fear and agrees on a new plan: feed him now with the last bread, and trust tomorrow. A modern version might add one step, finding out where to get more flour the next day, such as a pantry or a neighbor, so that her fear for the children gets an answer too.
+
 ## If this sounds like you:
 
 - **When you see someone freezing and feel afraid:** a person can call 911 for someone outside in dangerous cold and stay at a distance that feels safe, which gets help to the person without asking the caller to carry them alone. Officers might arrive with the ambulance, so a caller can say plainly that the person needs warmth and medical care. The page on [freezing to death outside](freezing-to-death-outside.md) covers more.
