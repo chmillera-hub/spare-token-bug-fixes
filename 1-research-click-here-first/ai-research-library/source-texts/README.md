@@ -38,3 +38,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [king-henry-iv-part-1.txt](king-henry-iv-part-1.txt) holds William Shakespeare's play King Henry IV, Part 1, from Project Gutenberg ebook 1516, quoted by the pages whose file names begin with "king-henry-iv-part-1-".
 - [king-henry-iv-part-2.txt](king-henry-iv-part-2.txt) holds William Shakespeare's play King Henry IV, Part 2, from Project Gutenberg ebook 1518, quoted by the pages whose file names begin with "king-henry-iv-part-2-".
 - [king-henry-v.txt](king-henry-v.txt) holds William Shakespeare's play King Henry V, from Project Gutenberg ebook 1521, quoted by the pages whose file names begin with "king-henry-v-".
+- [the-comedy-of-errors.txt](the-comedy-of-errors.txt) holds William Shakespeare's play The Comedy of Errors, from Project Gutenberg ebook 1504, quoted by the pages whose file names begin with "the-comedy-of-errors-".
+- [the-taming-of-the-shrew.txt](the-taming-of-the-shrew.txt) holds William Shakespeare's play The Taming of the Shrew, from Project Gutenberg ebook 1508, quoted by the pages whose file names begin with "the-taming-of-the-shrew-".
+- [cymbeline.txt](cymbeline.txt) holds William Shakespeare's play Cymbeline, from Project Gutenberg ebook 1538, quoted by the pages whose file names begin with "cymbeline-".
+- [antony-and-cleopatra.txt](antony-and-cleopatra.txt) holds William Shakespeare's play Antony and Cleopatra, from Project Gutenberg ebook 1534, quoted by the pages whose file names begin with "antony-and-cleopatra-".

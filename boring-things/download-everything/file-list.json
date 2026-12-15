@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3060,
- "total_bytes": 391267965,
+ "file_count": 3070,
+ "total_bytes": 392019748,
  "files": [
   {
    "path": ".gitignore",
@@ -1234,7 +1234,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 62791,
+   "bytes": 64314,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1376,6 +1376,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/julius-caesar-the-suburbs-of-your-good-pleasure.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md",
+   "title": "Banish plump Jack, and banish all the world",
+   "bytes": 8437,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md",
+   "title": "The King is but a man as I am",
+   "bytes": 8282,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-henry-v-the-king-is-but-a-man.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/king-john-grief-fills-the-room-up.md",
+   "title": "Grief fills the room up of my absent child",
+   "bytes": 8923,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-john-grief-fills-the-room-up.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-john-grief-fills-the-room-up.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-lear-no-cause-no-cause.md",
    "title": "No cause, no cause",
    "bytes": 6404,
@@ -1392,6 +1419,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-lear-poor-naked-wretches.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-poor-naked-wretches.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/king-richard-ii-i-live-with-bread-like-you.md",
+   "title": "I live with bread like you",
+   "bytes": 7753,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-richard-ii-i-live-with-bread-like-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-richard-ii-i-live-with-bread-like-you.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-dreadful-not-to-live.md",
@@ -1495,7 +1531,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 32733,
+   "bytes": 33230,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1745,6 +1781,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/schedules-that-change-every-week.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-bare-ruined-choirs.md",
+   "title": "Bare ruin'd choirs, where late the sweet birds sang",
+   "bytes": 6326,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-bare-ruined-choirs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/shakespeares-sonnets-bare-ruined-choirs.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/shakespeares-sonnets-my-outcast-state.md",
    "title": "I all alone beweep my outcast state",
    "bytes": 6583,
@@ -1783,7 +1828,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 7707,
+   "bytes": 8547,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -1898,6 +1943,42 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/julius-caesar.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-1.txt",
+   "title": "king-henry-iv-part-1.txt",
+   "bytes": 143402,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-1.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-1.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-2.txt",
+   "title": "king-henry-iv-part-2.txt",
+   "bytes": 155271,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-2.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-iv-part-2.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt",
+   "title": "king-henry-v.txt",
+   "bytes": 155111,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-henry-v.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-john.txt",
+   "title": "king-john.txt",
+   "bytes": 123022,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-john.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-john.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/king-lear.txt",
    "title": "king-lear.txt",
    "bytes": 157803,
@@ -1905,6 +1986,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-lear.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-lear.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/king-richard-ii.txt",
+   "title": "king-richard-ii.txt",
+   "bytes": 132396,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/king-richard-ii.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/king-richard-ii.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt",

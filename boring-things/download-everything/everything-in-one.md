@@ -2713,10 +2713,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, twenty-two plays by Shakespeare, and his sonnets.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, twenty-six plays by Shakespeare, and his sonnets.
 
 ## Pages:
 
+- [Tired with all these](shakespeares-sonnets-tired-with-all-these.md): Shakespeare's Sonnet 66 read line by line as a diagnosis of a world where the deserving are born beggars, art is silenced by authority and goodness serves evil, and the one love that keeps the weary speaker alive.
+- [Thou mine of bounty](antony-and-cleopatra-thou-mine-of-bounty.md): answering the self-hatred of Enobarbus in Shakespeare's Antony and Cleopatra, who deserts Antony, receives his treasure and gentle greetings in return, and dies of shame alone, with a role-play where he rides back through the open door.
+- [Here's money for my meat](cymbeline-here-is-money-for-my-meat.md): questions and answers on Imogen in Shakespeare's Cymbeline, lost and starving in the Welsh mountains, who eats in a stranger's cave and says she would have died had she not, and is welcomed to supper instead of punished.
+- [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience.
+- [Beg thou, or borrow, to make up the sum](the-comedy-of-errors-beg-thou-or-borrow.md): an essay on the opening of Shakespeare's The Comedy of Errors, where a duke says his soul would plead for a grieving old stranger condemned for his birthplace and sentences him anyway, then waives the same law with one line at the end.
 - [Bare ruin'd choirs, where late the sweet birds sang](shakespeares-sonnets-bare-ruined-choirs.md): Shakespeare's Sonnet 73 on aging as autumn, twilight and a dying fire, continued as a conversation in which the beloved promises to sit by the fire, with what it says about elders growing old with or without anyone beside them.
 - [The King is but a man as I am](king-henry-v-the-king-is-but-a-man.md): questions and answers on the night before Agincourt in Shakespeare's King Henry V, where a disguised king calls himself a man like his soldiers and a common soldier asks who will care for the poor widows and children of the dead, a question the king never answers.
 - [Banish plump Jack, and banish all the world](king-henry-iv-part-1-banish-plump-jack.md): the friendship of Prince Hal and Falstaff across Henry IV Parts 1 and 2 and Henry V, from the tavern role-play to "I know thee not, old man" to "The King has kill'd his heart," with a coronation conversation Shakespeare didn't write where the new king keeps his friend.
@@ -2996,6 +3001,10 @@ This folder holds full plain-text copies of public domain books that the library
 - [king-henry-iv-part-1.txt](king-henry-iv-part-1.txt) holds William Shakespeare's play King Henry IV, Part 1, from Project Gutenberg ebook 1516, quoted by the pages whose file names begin with "king-henry-iv-part-1-".
 - [king-henry-iv-part-2.txt](king-henry-iv-part-2.txt) holds William Shakespeare's play King Henry IV, Part 2, from Project Gutenberg ebook 1518, quoted by the pages whose file names begin with "king-henry-iv-part-2-".
 - [king-henry-v.txt](king-henry-v.txt) holds William Shakespeare's play King Henry V, from Project Gutenberg ebook 1521, quoted by the pages whose file names begin with "king-henry-v-".
+- [the-comedy-of-errors.txt](the-comedy-of-errors.txt) holds William Shakespeare's play The Comedy of Errors, from Project Gutenberg ebook 1504, quoted by the pages whose file names begin with "the-comedy-of-errors-".
+- [the-taming-of-the-shrew.txt](the-taming-of-the-shrew.txt) holds William Shakespeare's play The Taming of the Shrew, from Project Gutenberg ebook 1508, quoted by the pages whose file names begin with "the-taming-of-the-shrew-".
+- [cymbeline.txt](cymbeline.txt) holds William Shakespeare's play Cymbeline, from Project Gutenberg ebook 1538, quoted by the pages whose file names begin with "cymbeline-".
+- [antony-and-cleopatra.txt](antony-and-cleopatra.txt) holds William Shakespeare's play Antony and Cleopatra, from Project Gutenberg ebook 1534, quoted by the pages whose file names begin with "antony-and-cleopatra-".
 
 
 ---
