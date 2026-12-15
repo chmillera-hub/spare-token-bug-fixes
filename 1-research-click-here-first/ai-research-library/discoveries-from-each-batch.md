@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 155: four Great Expectations conversations about a snarl in the cold, a stone face at work, mercy for a theft of formula and a stepfather's vow:
+
+- **A snarl can be a person chasing helpers away before they can leave on their own:** a grieving former trucker under an overpass screamed "I don't need nothing from you people" because every helper before had visited once for a church newsletter photo and never returned.
+- **"I'm glad you enjoy it" asks for nothing back, which is why it can reach a person who expects to be abandoned:** an outreach worker left sandwiches on a rock, returned every Thursday and said "glad you like it, there's more," until he told her his name and his wife's death, and now he makes her turkey sandwiches with too much mustard.
+- **"I keep work and personal separate" can hide a caregiver afraid one kind question will flood her with tears:** an accountant called "the Terminator" fed her father with Parkinson's pierogi and danced him around the kitchen by his elbows every night, telling no one at the office he existed.
+- **One person who knows both halves of you can make the whole day lighter:** a night guard who had fed his own mother for ten years asked "Your father?" by the elevator, and thirty seconds of "How's Tata?" every night let water into the moat without flooding it.
+- **A fast confession can come from someone bracing for cruelty:** a father with nine dollars who walked out with two cans of sensitive-stomach formula put his hands up and said "I'm sorry, it's for my baby," expecting handcuffs, a record and a lost job.
+- **Mercy in place of punishment can make something click shut in a person's throat:** the store manager said "put your hands down, son," paid seventy-six dollars himself and wrote the WIC number on the receipt, and now the two men trade baby pictures by the customer service counter.
+- **A casual "no big deal" can hide the biggest vow of a person's life:** a roofer who grew up on the bottom shelf of a stepfather's fridge, hearing "you're lucky I let you live here," swore no child of his would feel like a package deal.
+- **A child raised by a stepparent may wonder for years whether they were chosen or tolerated:** on a roof twenty-six feet up, the eighteen-year-old asked "why did you take me?", and his stepfather answered "I didn't take you, I picked you."
+
 ## Run 154: four Great Expectations conversations about a hungry child's label, shame of a loving parent, stepping back from a grown child and providing from far away:
 
 - **A label written about a hungry child can harden into the person it predicted:** a second grader who stole peanut butter sandwiches from cubbies because the free breakfast closed at seven-forty-five was tested twice for behavior disorders and called "defiant," and decided he might as well be the problem kid since the other kids liked him when he was bad.

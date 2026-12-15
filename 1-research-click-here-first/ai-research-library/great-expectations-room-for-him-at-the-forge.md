@@ -1,6 +1,6 @@
 # There's room for him at the forge
 
-**Emotional energy:** Welcoming and loyal, a home kept open for someone who might return.
+**Emotional energy:** Welcoming and loyal, a home kept open for a child who wasn't yours, and the vow behind a casual "no big deal."
 
 Early in Great Expectations (1860-1861), by Charles Dickens, the small orphan Pip sits by the kitchen fire with Joe Gargery, the village blacksmith married to Pip's much older sister. Mrs. Joe raised Pip "by hand," which in her house means with a cane she calls "Tickler" and a quick slap for anything. Pip asks Joe why he never stands up to her. Joe, slowly, with the poker in his hand, tells his own story. His father drank, and beat Joe's mother, and beat Joe. His mother tried to run away with him again and again, and his father kept bringing them back. Joe went to work at the forge, kept his father until his father died, and then cared for his mother until she died too. Then, lonely, he met Pip's sister. And here's what he said when he asked her to marry him:
 
@@ -68,11 +68,11 @@ If you're a child being hit at home, you can tell a teacher, a school counselor,
 
 ## Joe Gargery and Leopold, who both said "bring the child":
 
-*An imagined conversation. In Great Expectations, Joe Gargery tells young Pip how he came to marry Pip's harsh older sister, who was raising the orphaned Pip "by hand," meaning with slaps and a cane. When Joe asked her to marry him, he said, "And bring the poor little child. God bless the poor little child, there's room for him at the forge!" Pip breaks out crying and hugs Joe around the neck. Joe also explains why he puts up with his wife's temper: he saw his own mother worked to the bone and beaten by his father, a woman who drudged and slaved and broke her honest heart and never got any peace, and he's terrified of doing wrong by a woman the way his father did. Leopold Mwangi-Strand is invented. He's fifty and works as a roofer, with sunburn creases around his eyes. Sixteen years ago, when he married his wife Tamsin, she had a two-year-old son, Eli, from a relationship that had ended badly. Leopold said, "Of course the kid comes too. No big deal." Last month Eli, now eighteen, asked him a question.*
+*An imagined conversation. In Great Expectations, Joe Gargery tells young Pip how he came to marry Pip's harsh older sister, who was raising the orphaned Pip "by hand," meaning with slaps and a cane. When Joe asked her to marry him, he said, "And bring the poor little child. God bless the poor little child, there's room for him at the forge!" Pip breaks out crying and hugs Joe around the neck. Joe also explains why he puts up with his wife's temper: he saw his own mother worked to the bone and beaten by his father, a woman who drudged and slaved and broke her honest heart and never got any peace, and he's terrified of doing wrong by a woman the way his father did. Leopold Mwangi-Strand is invented. He's fifty and works as a roofer, with sunburn creases around his eyes. Sixteen years ago, when he married his wife Tamsin, she had a two-year-old son, Eli, from a relationship that had ended badly. Leopold said, "Of course the kid's in too. No big deal." Last month Eli, now eighteen, asked him a question.*
 
 **Joe:** I said it plain. "Bring the poor little child. There's room for him at the forge." It wasn't a speech. I didn't think about it twice. A little boy needed a home and I had a forge with a warm fire. So.
 
-**Leopold:** "No big deal. Of course the kid comes too." That's what I said to Tamsin when I proposed. In my truck, outside the Applebee's. She'd asked, all nervous, picking at the label on her beer bottle, "You know Eli's part of the deal, right?" And I said, "Of course the kid comes too. No big deal." Like it was nothing.
+**Leopold:** "No big deal. Of course the kid's in too." That's what I said to Tamsin when I proposed. In my truck, outside the Applebee's. She'd asked, all nervous, picking at the label on her beer bottle, "You know Eli's part of the deal, right?" And I said, "Of course the kid's in too. No big deal." Like it was nothing.
 
 **Joe:** Was it nothing?
 
@@ -98,7 +98,7 @@ If you're a child being hit at home, you can tell a teacher, a school counselor,
 
 **Leopold:** He didn't say anything for a while. Just looked out over the neighborhood. Then he put his water bottle down and leaned over and hugged me. On a roof. Twenty-six feet up. Both of us sweating. And he said, "I always wondered if I was a deal." And I said, "You were never a deal. You were the whole reason." Then we finished tearing off the north side. He's starting an apprenticeship with the roofers' union in September. He told his instructor, "My dad taught me."
 
-**What was underneath:** "Of course the kid comes too, no big deal" sounded like an easygoing man's casual agreement, but under it was a stepson raised on the bottom shelf with generic cereal and the words "you're lucky I let you live here," who had sworn never to make a child feel like a package deal. And under Eli's question on the roof was an eighteen-year-old who'd wondered his whole life whether he'd been chosen or tolerated.
+**What was underneath:** "Of course the kid's in too, no big deal" sounded like an easygoing man's casual agreement, but under it was a stepson raised on the bottom shelf with generic cereal and the words "you're lucky I let you live here," who had sworn never to make a child feel like a package deal. And under Eli's question on the roof was an eighteen-year-old who'd wondered his whole life whether he'd been chosen or tolerated.
 
 *Afterward:* Joe's father beat his mother, and Leopold's stepfather chose a separate shelf and "you're lucky I let you live here," teaching a boy he could be put out at any moment for any mistake. Children raised under the threat of losing their home can carry the question "was I chosen or tolerated?" into adulthood. Joe's "there's room for him at the forge," Leopold's "I didn't take you, I picked you," the hug twenty-six feet up on a roof and "my dad taught me" show what it looks like when a stepparent turns his own wound into a vow and finally says the vow out loud.
 

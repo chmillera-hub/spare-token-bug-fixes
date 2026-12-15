@@ -1,6 +1,6 @@
 # My Walworth sentiments
 
-**Emotional energy:** Split and protective, a person who keeps his warm self hidden at work.
+**Emotional energy:** Split and protective, a person who keeps a warm home self hidden behind a stone face at work, and the small crack that lets company in.
 
 In Charles Dickens's Great Expectations (1861), John Wemmick is the clerk of Mr. Jaggers, a powerful, intimidating London criminal lawyer. At the office, Wemmick is dry and tight-lipped, a man whose mouth Pip compares to the slot of a post-office, who advises everyone to collect "portable property" and never to get involved. But in chapter 25 Pip visits Wemmick's home in the suburb of Walworth and finds a tiny wooden cottage built like a castle, with a drawbridge, a flag, a little cannon he fires every evening, a garden, pigs and rabbits, and Wemmick's very old, very deaf father, whom Wemmick calls "the Aged" and cares for with great tenderness. Pip asks whether Mr. Jaggers admires the place:
 
