@@ -2713,10 +2713,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, and A Christmas Carol.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, and Great Expectations.
 
 ## Pages:
 
+- [What have I done!](great-expectations-what-have-i-done.md) continues Pip's conversation with the kneeling Miss Havisham, answering her cry with a path toward repair for Estella instead of a hundred years of bemoaning.
+- [Life is made of ever so many partings](great-expectations-ever-so-many-partings.md) imagines the shame, pride, and pushed-aside love inside Pip when Joe visits him in London, and Joe's grace in taking the fault on himself.
+- [Poor miserable fellow-creatur](great-expectations-poor-miserable-fellow-creatur.md) walks question by question through Joe's words to the captured convict, "we wouldn't have you starved to death for it," and why the crime and the hunger are separate questions.
+- [I am glad you enjoy it](great-expectations-glad-you-enjoy-it.md) is an essay on the terrified boy Pip feeding the starving convict on the marshes, and how one kind sentence to a hungry man grows into the root of the whole novel.
 - [Buy another coal-scuttle before you dot another i](a-christmas-carol-another-coal-scuttle.md) is an essay on what Scrooge's change actually consisted of, the raise, the coal, the turkey, and the "back-payments," and why repair shown in warmth and food outlasts any speech.
 - [My little, little child](a-christmas-carol-my-little-little-child.md) imagines the feelings in the Cratchit home after Tiny Tim's death, each family member hiding grief to protect the others until Bob's breaks through, and the stranger whose kind way helped.
 - [We may sleep to-night with light hearts, Caroline](a-christmas-carol-light-hearts-caroline.md) walks question by question through a poor family's guilty relief at the death of the merciless creditor about to ruin them, and what mercy over debt could have looked like.
@@ -2913,6 +2917,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-secret-garden.txt](the-secret-garden.txt) holds Frances Hodgson Burnett's novel The Secret Garden (1911), from Project Gutenberg ebook 113, quoted by the pages whose file names begin with "the-secret-garden-".
 - [frankenstein.txt](frankenstein.txt) holds Mary Shelley's novel Frankenstein (1818), from Project Gutenberg ebook 84, quoted by the pages whose file names begin with "frankenstein-".
 - [a-christmas-carol.txt](a-christmas-carol.txt) holds Charles Dickens's novella A Christmas Carol (1843), from Project Gutenberg ebook 46, quoted by the pages whose file names begin with "a-christmas-carol-".
+- [great-expectations.txt](great-expectations.txt) holds Charles Dickens's novel Great Expectations (1860-1861), from Project Gutenberg ebook 1400, quoted by the pages whose file names begin with "great-expectations-".
 
 
 ---

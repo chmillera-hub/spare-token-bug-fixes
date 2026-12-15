@@ -11,3 +11,4 @@ This folder holds full plain-text copies of public domain books that the library
 - [the-secret-garden.txt](the-secret-garden.txt) holds Frances Hodgson Burnett's novel The Secret Garden (1911), from Project Gutenberg ebook 113, quoted by the pages whose file names begin with "the-secret-garden-".
 - [frankenstein.txt](frankenstein.txt) holds Mary Shelley's novel Frankenstein (1818), from Project Gutenberg ebook 84, quoted by the pages whose file names begin with "frankenstein-".
 - [a-christmas-carol.txt](a-christmas-carol.txt) holds Charles Dickens's novella A Christmas Carol (1843), from Project Gutenberg ebook 46, quoted by the pages whose file names begin with "a-christmas-carol-".
+- [great-expectations.txt](great-expectations.txt) holds Charles Dickens's novel Great Expectations (1860-1861), from Project Gutenberg ebook 1400, quoted by the pages whose file names begin with "great-expectations-".

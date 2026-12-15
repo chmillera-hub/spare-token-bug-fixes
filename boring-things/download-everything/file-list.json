@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2982,
- "total_bytes": 383033811,
+ "file_count": 2987,
+ "total_bytes": 383073516,
  "files": [
   {
    "path": ".gitignore",
@@ -152,6 +152,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-a-solitary-child.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-another-coal-scuttle.md",
+   "title": "Buy another coal-scuttle before you dot another i",
+   "bytes": 7876,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-another-coal-scuttle.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-another-coal-scuttle.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-another-idol.md",
    "title": "Another idol has displaced me",
    "bytes": 8233,
@@ -168,6 +177,42 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-ignorance-and-want.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-ignorance-and-want.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-light-hearts-caroline.md",
+   "title": "We may sleep to-night with light hearts, Caroline",
+   "bytes": 7454,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-light-hearts-caroline.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-light-hearts-caroline.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-mankind-was-my-business.md",
+   "title": "Mankind was my business",
+   "bytes": 7060,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-mankind-was-my-business.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-mankind-was-my-business.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-my-little-little-child.md",
+   "title": "My little, little child",
+   "bytes": 8119,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-my-little-little-child.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-my-little-little-child.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-the-happiness-he-gives.md",
+   "title": "The happiness he gives",
+   "bytes": 7647,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-the-happiness-he-gives.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-the-happiness-he-gives.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-will-you-let-me-in.md",
@@ -1000,7 +1045,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 47678,
+   "bytes": 48641,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1189,7 +1234,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 27331,
+   "bytes": 27698,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1396,7 +1441,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 2343,
+   "bytes": 2562,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",

@@ -1,0 +1,75 @@
+# I am glad you enjoy it
+
+Great Expectations (1860-1861), by Charles Dickens, opens in a graveyard on the marshes of Kent on a cold Christmas Eve. Pip, a small orphan boy raised by his harsh older sister and her gentle husband Joe, the village blacksmith, is visiting his parents' graves when a man leaps up from among the stones:
+
+> "Hold your noise!" cried a terrible voice, as a man started up from among the graves at the side of the church porch. "Keep still, you little devil, or I'll cut your throat!"
+
+> A fearful man, all in coarse grey, with a great iron on his leg. A man with no hat, and with broken shoes, and with an old rag tied round his head. A man who had been soaked in water, and smothered in mud, and lamed by stones, and cut by flints, and stung by nettles, and torn by briars; who limped, and shivered, and glared, and growled; and whose teeth chattered in his head as he seized me by the chin.
+
+He's an escaped convict, later known as Magwitch, and he's starving. He terrifies Pip into bringing him food and a file for his leg iron the next morning. Pip, shaking with guilt, steals bread, cheese, mincemeat, brandy, a meat bone, and a whole pork pie from his sister's pantry before dawn, and runs back across the marshes. Then he watches the man eat:
+
+> "Well," said he, "I believe you. You'd be but a fierce young hound indeed, if at your time of life you could help to hunt a wretched warmint hunted as near death and dunghill as this poor wretched warmint is!"
+
+> Something clicked in his throat as if he had works in him like a clock, and was going to strike. And he smeared his ragged rough sleeve over his eyes.
+
+> Pitying his desolation, and watching him as he gradually settled down upon the pie, I made bold to say, "I am glad you enjoy it."
+
+> "Did you speak?"
+
+> "I said I was glad you enjoyed it."
+
+> "Thankee, my boy. I do."
+
+This page is an essay on that small exchange, because a terrified child, alone on the marsh with a man who threatened to cut his throat, chose to say something kind to him, and that kindness grows into the root of the whole novel.
+
+---
+
+The man's first words were a threat, and the threat was real enough to make Pip sick with fear all night. But look at how Dickens describes him in the same breath: soaked, smothered in mud, lamed by stones, cut, stung, torn, limping, shivering, teeth chattering. Every word in that list is something done to him by cold, by the land, and by the people hunting him. The threats arrive from a man in the last extremity of hunger and exposure. One possibility is that his violence of speech was the only power he had left, a starving man trying to make a child afraid enough to help him, because he had no other way to ask.
+
+When Pip returns with the food, the man eats like a dog, Pip says: "strong sharp sudden bites," swallowing "too soon and too fast," looking sideways "as if he thought there was danger in every direction of somebody's coming to take the pie away." That comparison can sound like contempt. Read closely, it's a child's precise observation of what extreme hunger does to a person. People who have gone hungry long enough, and who have had food taken from them, eat fast and watch the edges, because experience has taught them the meal might not last. It isn't a sign that they're less than human. It's a sign of what they've survived.
+
+Then the man asks whether Pip brought anyone to catch him. Pip says no, and the man believes him, and calls himself "a wretched warmint hunted as near death and dunghill" as a warmint can be. Something clicks in his throat, Pip says, "as if he had works in him like a clock," and the man wipes his eyes with his sleeve. A hunted man had just been trusted by a child, and had chosen to trust back, and the feeling seems to have caught in his throat like a sob he wouldn't let out.
+
+And Pip, "pitying his desolation," says the simplest thing a host can say: "I am glad you enjoy it."
+
+The man doesn't hear the first time, or can't believe it. "Did you speak?" So Pip says it again. And the man answers like any guest at any table: "Thankee, my boy. I do."
+
+In that moment, the fear between them softened into something else. A child and a criminal on a freezing marsh became, for a few seconds, a host and a guest.
+
+## What each might have been feeling:
+
+Pip had been terrified, guilty about stealing from his sister, and frightened of being caught. But watching the man eat, another feeling rose above the fear: pity. He saw "desolation," a man utterly alone. And a child who has himself been treated harshly at home, raised "by hand," as his sister put it, often meaning with her hand across his ears, might recognize desolation when he sees it.
+
+Magwitch, as best we can guess from what follows, felt hunger first, overwhelming and urgent. Then suspicion. Then, when the boy said he'd brought no one, something like being believed in, which might have been rare in his life. And then, when the boy said he was glad he enjoyed it, maybe the first kind words anyone had said to him in a very long time.
+
+## What grew from it:
+
+Years later, Pip receives a fortune from a mysterious benefactor and is made a gentleman in London. Much later, he learns the benefactor was the convict, who was transported to Australia, worked as a shepherd, grew rich, and spent everything making Pip a gentleman, all because of a boy who brought him food on the marsh and was glad he enjoyed it. The convict tells him he never forgot it.
+
+The whole plot of the novel grows from one stolen pie and one kind sentence.
+
+## How it lives today:
+
+People who are hungry, hunted, and sleeping outside still sometimes speak roughly, eat fast, and watch the edges of every room. Their roughness often frightens people into walking away, which leaves them hungrier and more alone. And sometimes someone, often someone young, or someone who has known poverty too, stops long enough to hand them food and say something kind. Those moments can matter far more than the giver ever learns.
+
+## Spiritually:
+
+Many traditions teach that when you feed the hungry, you feed the divine. Some teach that you might be entertaining angels unawares. Pip fed a convict who threatened him, and said "I am glad you enjoy it," words that carry the grace of a host blessing a guest. The novel suggests that this small grace rippled through decades.
+
+## The middle path:
+
+One extreme says a child should give anything to a threatening stranger, which can put children in real danger. The other says a threatening stranger deserves nothing. The novel's scene, read gently, suggests the path between: the man's hunger was real and deserved food, and the best protection for a child is adults who make sure no one is left starving on a marsh, so no child has to steal to feed them.
+
+## A misreading to watch for:
+
+Someone might read this page as saying children should meet strangers who threaten them. That's not the point. Pip was forced into it by threats. The point is what grew in him once he was there: pity, and kindness, in place of only fear.
+
+## Who left the man starving:
+
+The people who hunted the convict across the marshes and the system of prison hulks he escaped from left him half-dead in the mud. People today who chase hungry and unhoused people out of every warm place, and fine or jail them for sleeping outside, leave them as desperate as Magwitch, frightening the very people who might feed them.
+
+## For anyone hungry tonight:
+
+If you're hungry, food pantries, meal programs, and soup kitchens are places to start, and 211 can list them, though the operator might say nothing is open tonight. If that happens, a hospital emergency room is staffed all night, and saying plainly "I'm hungry and I have no food" there puts the need in front of people paid to respond to emergencies, though you might be questioned or asked to leave, so saying it calmly and asking for something specific, like a sandwich or a referral, can help.
+
+Source: Charles Dickens, Great Expectations (1860-1861), chapters 1 and 3, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
