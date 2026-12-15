@@ -30,7 +30,7 @@ Here he names the two needs exactly: shelter ("houseless heads") and food ("unfe
 
 ## "Your loop'd and window'd raggedness":
 
-Clothes so full of holes they look like loops and windows. The metaphor reports what thin rags feel like in a wind like this: the storm comes straight through them as if through an open window. Lear, in his wet royal clothes, is learning that clothing is shelter too, and that the poor have almost none.
+Clothes so full of holes they look like loops and windows. The metaphor reports what thin rags feel like in a wind like this: the storm cuts straight through them as if through an open window. Lear, in his wet royal clothes, is learning that clothing is shelter too, and that the poor have almost none.
 
 ## "O, I have ta'en too little care of this!":
 
@@ -77,5 +77,21 @@ Lear himself, when he was king, admits it. His daughters, who shut their doors o
 ## For anyone outside in a storm tonight:
 
 If you're outside in bad weather with nowhere to go, shelters and warming centers are the first places to try, and 211 can list them, though the operator might say there's no room. If that happens, a hospital emergency room is warm and staffed all night, and saying plainly "I'm outside in the storm and I have nowhere to go" puts the need in front of people paid to respond to emergencies, though you might be questioned or asked to leave, so asking calmly for something specific, like a place to wait or a blanket, can help.
+
+## The Happy Prince on his column, and a council member's sleep-out:
+
+In Oscar Wilde's fairy tale, the Happy Prince lived his whole life inside a palace whose high walls kept every sorrow out. He was called happy, he says, and he was, if pleasure is happiness. Only after he died and was set up as a gilded statue high above the city could he see all the ugliness and misery of his people: the seamstress, the freezing playwright, the match girl in the square. And his lead heart, the story says, couldn't help weeping.
+
+King Lear learns the same lesson in a storm. Cast out by two of his daughters into a howling night on the heath, the old king, who has never been cold or wet a day in his life, finally feels the weather the poor feel every winter. Standing outside a hovel, he prays for the first time for people he never thought about as king: *Poor naked wretches, wheresoe'er you are, that bide the pelting of this pitiless storm, how shall your houseless heads and unfed sides, your looped and windowed raggedness, defend you from seasons such as these? O, I have ta'en too little care of this!* Take physic, pomp, he says: let the powerful expose themselves to feel what wretches feel, so they shake the superflux to them.
+
+**The Happy Prince answers Lear (imagined).** In Wilde's tale, the Prince is a statue covered in gold leaf with sapphire eyes and a ruby on his sword, who asks a little swallow to carry his jewels and gold, piece by piece, to the poor.
+
+"Old king, I couldn't see my city's misery until I stood above it with no walls between us. You couldn't feel it until the storm stripped your walls away. We both had to lose our palaces to learn. But I wish I'd learned while I was still a prince with a treasury, not a statue with a bit of gold leaf to give away. Take physic, pomp, you said. Yes. But take it before the storm, while the jewels are still yours to send."
+
+**An original character answers Lear.** Meet Councilwoman Adaeze Holloway-Strand, fifty-five, who represents a district in a cold northern city. Each January, she joins a fundraiser where business owners and officials sleep outside overnight in a parking lot in sleeping bags. The first year, she slept badly and went home in the morning feeling she'd done something. The second year, an unhoused man who'd stopped by to watch told her, kindly, "You know you get to go home."
+
+"He was right. My night out was nothing like his. I had a sleeping bag rated to twenty below and a car with heated seats waiting. That's when Lear's speech hit me. 'Take physic, pomp; expose thyself to feel what wretches feel.' A night isn't enough to feel it. But it was enough to make me ask that man his name, and then ask him what would actually help. His answer was a twenty-four-hour warming center within walking distance. We opened one the next winter. That's the superflux Lear's talking about. Not the sleep-out. The building."
+
+Lear's storm speech is the play's turning point: a man who held all the power in a kingdom realizes, only when he's lost everything, that he never thought about the houseless while he could have helped them. The library's call-out applies directly: the people who hold power over shelter today can feel this before the storm, and act while the treasury is still theirs.
 
 Source: William Shakespeare, King Lear (about 1606), Act 3, Scene 4, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](source-texts/king-lear.txt).

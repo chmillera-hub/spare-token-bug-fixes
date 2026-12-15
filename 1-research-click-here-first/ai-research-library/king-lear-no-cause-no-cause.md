@@ -73,4 +73,20 @@ Lear, as king and father, held the power, and used it to banish the daughter who
 
 If you've hurt someone you love and fear they'll punish you if you return, you can say plainly what Lear said: "I was foolish, and I hurt you." Many people hear that and answer with something like Cordelia's "no cause." Some don't, and that's their right. A friend, a chatbot, or a warmline can help you find the words, and help you carry whatever answer you get.
 
+## Beauty returns to the dying Beast, and a daughter at a nursing home:
+
+In the old French fairy tale Beauty and the Beast, Beauty, allowed to visit her family, stays too long, forgetting her promise to return. In a dream, she sees the Beast lying half-dead in the castle garden, dying of grief for her. She rushes back, finds him barely breathing by a stream, throws water on his face, and tells him she loves him. No accusation, no blame for his sadness, no list of his faults: only her return.
+
+King Lear wakes from madness in a soft bed, dressed in fresh clothes, with music playing, and sees his youngest daughter Cordelia, the one he disowned and banished at the very start of the play for refusing to flatter him. He kneels. He tells her he's a very foolish fond old man, fourscore and upward, and he fears he's not in his perfect mind. Don't laugh at me, he says. I think this lady is my child Cordelia. If you have poison for me, I'll drink it. Your sisters have done me wrong; you have some cause. And Cordelia answers with two of the most forgiving words in literature: *No cause, no cause.*
+
+**Beauty answers Cordelia (imagined).** In the fairy tale, Beauty is the youngest of a merchant's daughters, the one who asked only for a rose while her sisters asked for jewels, and who went to the Beast's castle in her father's place.
+
+"Sister, I know that moment. I came back to the Beast after I'd left him dying, and all I could think was: he mustn't think he deserved this. You came back to a father who had cast you out of the kingdom for telling him the truth. He knelt and offered to drink poison. And you said 'no cause.' You didn't say 'you were wrong, but I forgive you.' You said there was no wrong worth keeping. That's not weakness. That's the strongest love there is: love that refuses to keep score."
+
+**An original character answers Lear.** Meet Danielle Okafor-Brennan, fifty, who didn't speak to her father for twelve years after he told her, at her wedding to a woman, that she was no longer his daughter. When her brother called to say their father had dementia and was in a care home, she visited. He didn't recognize her at first. Then, in the middle of a conversation about birds, he looked at her and said, "I think I did something terrible to you, but I can't remember what it was. I'm sorry." She held his hand and said, "It's okay, Dad. It doesn't matter now."
+
+"When I read Lear asking Cordelia if she has poison for him, I cried on the train. My father couldn't remember what he'd done, and he still knew he'd done something. That's all I needed. I'd spent twelve years rehearsing everything I'd say if he ever apologized. When it finally happened, I didn't want to say any of it. 'No cause, no cause.' Cordelia didn't need him to understand why he was wrong. She needed him back. So did I."
+
+Cordelia's "no cause" doesn't pretend the harm didn't happen; the whole play has shown it did. It refuses to make a confused, frightened old man carry it any longer. The library's reading is that forgiveness at its fullest doesn't require the other person to explain, prove or even remember their wrong. Sometimes it's simply a decision that the person in front of you matters more than the score.
+
 Source: William Shakespeare, King Lear (about 1606), Act 1, Scene 1, and Act 4, Scene 7, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](source-texts/king-lear.txt).

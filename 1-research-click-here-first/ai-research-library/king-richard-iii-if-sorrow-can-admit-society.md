@@ -88,4 +88,20 @@ Richard, who murdered children and kinsmen to take the crown. And the lords of b
 
 If you've lost someone to violence, war, or injustice, you can say it plainly and as fully as you need, to someone who'll let it have scope: "I need to talk about them, for as long as it takes." Friends, grief support groups, groups for families of victims, faith communities, chatbots, and warmlines can listen. If the grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Hecuba among the Trojan women, and mothers who walk in a circle:
+
+In an ancient Greek tragedy called The Trojan Women, written in 415 BC, the old queen Hecuba sits in the ashes of her burned city after the war is lost. Her husband is dead, her sons are dead, her daughters are being handed out to Greek soldiers as slaves, and her baby grandson is about to be thrown from the city walls. The play has almost no plot. It's simply women grieving together, one loss after another, and refusing to let the sorrow be silent.
+
+In Richard III, three women sit down together in the same kind of grief. Queen Margaret, widow of the murdered King Henry VI, whose son was killed by the House of York. Queen Elizabeth, whose two young sons have just been murdered in the Tower of London on the orders of their uncle Richard. And the Duchess of York, Richard's own mother. These women have cursed each other for decades. Now Margaret says: *If ancient sorrow be most reverend, give mine the benefit of seigniory... If sorrow can admit society, tell o'er your woes again by viewing mine.* They take turns naming their dead, and the old enemies turn, for one scene, into a circle of mothers.
+
+**Hecuba answers the queens (imagined).** In the tragedy, she's an old, broken, defiant queen who has lost everything and refuses to stop speaking the names of her dead.
+
+"Sisters, I sat in the ashes of Troy with every woman I'd ever quarreled with, and our sons were all dead alike. Greek or Trojan, Lancaster or York, it doesn't matter once the boys are in the ground. The men made the wars. We were left to count the graves. Margaret asks if sorrow can admit society. Yes. It's the only society left to us. Tell your woes again; tell them to each other. A grief told among women who know it is less heavy than a grief carried alone in a palace."
+
+**An original character answers Queen Elizabeth.** Meet Cassandra "Cassie" Mbeki-Thornton, fifty-eight, whose seventeen-year-old son was killed by gunfire on a city street twelve years ago. For eleven years, she has belonged to a circle of mothers who have lost children to violence, from every neighborhood and background, including, in one case, the mother of a young man who was convicted in another mother's son's death. They meet every other Tuesday. Each meeting begins with every woman saying her child's name.
+
+"When the three queens start reciting their dead, I recognize that. That's our circle. Those women hated each other's families, and they still sat on the ground and named their sons together. In our group, two of the mothers are on opposite sides of the same case. The first time they sat in the same room, nobody breathed. Then one of them said, 'I'm sorry about your boy,' and the other said, 'I'm sorry about yours.' Sorrow can admit society. It's the only thing that does, sometimes."
+
+Margaret's question, if sorrow can admit society, has a quiet, astonishing answer in this scene: grief can make enemies into company, when it's told aloud among people who share it. The library sees in it one of the oldest forms of healing: mothers sitting together to say their children's names, across every line the men drew between them.
+
 Source: William Shakespeare, King Richard III (about 1593), Act 4, Scene 4, Project Gutenberg ebook 1503 at https://www.gutenberg.org/ebooks/1503, with a local copy in [the source texts folder](source-texts/king-richard-iii.txt).
