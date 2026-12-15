@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3286,
- "total_bytes": 420535594,
+ "file_count": 3289,
+ "total_bytes": 420617877,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 118575,
+   "bytes": 120881,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1583,6 +1583,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-how-yo-are-awlus-right.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hard-times-the-garden-that-should-have-bloomed.md",
+   "title": "The garden that should have bloomed",
+   "bytes": 12053,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-the-garden-that-should-have-bloomed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-the-garden-that-should-have-bloomed.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md",
    "title": "Turtle soup and venison with a gold spoon",
    "bytes": 12496,
@@ -1720,7 +1729,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 116592,
+   "bytes": 117252,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2260,7 +2269,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 94704,
+   "bytes": 95215,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2557,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5152018,
+   "bytes": 5193438,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -3635,6 +3644,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-creatures-emotional-family-after-the-cottage.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-four-million-every-door-was-painted-green.md",
+   "title": "Every door in the house was painted green",
+   "bytes": 12043,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-four-million-every-door-was-painted-green.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-four-million-every-door-was-painted-green.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-four-million-good-bye-billy-jackson.md",
    "title": "Good-bye, Billy Jackson",
    "bytes": 7626,
@@ -3804,6 +3822,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-o-dear-soft-people.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-o-dear-soft-people.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md",
+   "title": "The large white jug and corkscrew",
+   "bytes": 13290,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-rules-of-the-spike.md",

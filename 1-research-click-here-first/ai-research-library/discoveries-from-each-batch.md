@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 184: two new Gutenberg reflections about an emperor's invisible clothes and a father in prison:
+
+- **A crowd can praise what isn't there because each person is alone with the fear of being the only fool:** in Andersen's "The Emperor's New Clothes," the faithful old minister stared at empty looms and thought "I will never confess that I could not see the stuff," and every compliment made the next person more afraid to say what they saw.
+- **One plain voice repeated by one other person can show everyone they were never alone:** the child said the Emperor had nothing on, his father repeated it, and the truth spread through the crowd in a whisper because every person was already carrying it.
+- **"Fine, it was a good meeting" can hide someone who clapped for a layoff while feeling sick:** an imagined new employee posted a heart while the founder said "we're a family" on the day forty people were let go, including the woman who trained her.
+- **Asking one trusted person "is it just me?" can turn a room of lonely clappers into a group that acts:** her single text grew into twenty-two coworkers who called each of the forty people let go and passed them job leads.
+- **"My head aches, rather" can hide a child who just learned her parent is in prison:** Bobbie in The Railway Children read her father's sentence on a newspaper wrapper and then had to sit at tea while her brother kept asking for bread and butter because he didn't know what else to say.
+- **Keeping a parent's imprisonment secret to protect children can leave each family member carrying it alone:** Bobbie's mother said "we two must help each other to be brave," and an imagined thirteen-year-old told classmates "he travels for work" for two years while missing the father who used to braid her hair.
+- **An adult who says "you won't shock me" can be the first safe place outside the family:** her softball coach, whose own brother had been in prison, offered a ride to a group for children of incarcerated parents, named that some people will be cruel, and said she gets to choose who knows.
+- **Letters, groups of children like them and a parent's drawings can keep love close across prison walls:** the girl now writes her father every night, he mails step-by-step braiding diagrams, and her mother practices on her.
+
 ## Run 183: three new Gutenberg reflections about a green door, a dying docker's jug and a garden that never bloomed:
 
 - **When any door could hide hunger, finding it by chance means most hunger stays hidden:** in O. Henry's "The Green Door," a young man knocked on a door he thought was a secret summons and found a shop girl who hadn't eaten in three days, then learned the cards were theater ads and every door in the building was green.

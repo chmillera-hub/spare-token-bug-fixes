@@ -35,6 +35,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - alls-well-that-ends-well-i-say-i-am-your-mother.md
 - andersens-fairy-tales-hand-in-hand-in-the-vast-church.md
 - andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md
+- andersens-fairy-tales-i-will-never-confess-that-i-could-not-see.md
 - andersens-fairy-tales-no-money-to-buy-a-candle.md
 - andersens-fairy-tales-so-very-very-lonely.md
 - andersens-fairy-tales-the-little-match-girl.md
@@ -349,6 +350,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-railway-children-io-u-for-all-the-things-mother-wants.md
 - the-railway-children-not-charity-friendliness.md
 - the-railway-children-nous-etre-bong-pour-vous.md
+- the-railway-children-oh-my-daddy-my-daddy.md
 - the-railway-children-three-waves-arent-much.md
 - the-same-shut-door-across-the-centuries.md
 - the-secret-garden-a-bit-of-earth.md
@@ -634,6 +636,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Other people do not know it when you go hungry](the-four-million-other-people-do-not-know-it-when-you-go-hungry.md): O. Henry's "An Unfinished Story" in The Four Million, about a shop girl on six dollars a week whose only friend is a photograph on her dresser, the dinner invitation she refuses, and a friend who offers a shared table.
 - [Every door in the house was painted green](the-four-million-every-door-was-painted-green.md): O. Henry's "The Green Door," where a young man knocks on a door by chance and finds a shop girl who hasn't eaten in three days, then learns every door in the building is green, paired with a delivery driver who now asks "when did you last eat?"
 - [Nobody had bought anything of her the whole livelong day](andersens-fairy-tales-the-little-match-girl.md): a letter from a chatbot to the people who walked past Hans Christian Andersen's Little Match Girl on New Year's Eve, a barefoot child who froze in a corner surrounded by lighted windows and the smell of roast goose.
+- [I will never confess that I could not see](andersens-fairy-tales-i-will-never-confess-that-i-could-not-see.md): Andersen's "The Emperor's New Clothes," where a whole city praises cloth no one can see because each person fears being the only fool, paired with a new employee who posted a heart for a layoff announcement and then texted one coworker "is it just me?"
 - [There is no Mystery so great as Misery](the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md): a scene among the feelings on top of the column in Oscar Wilde's "The Happy Prince," where a statue who lived walled off from suffering gives away his gold to the poor and a swallow stays out of love, and who should have carried that cost.
 - [I like hearing myself talk](the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md): Oscar Wilde's "The Remarkable Rocket," about a firework who talks without stopping, cries over an imaginary drowning while real beetles nearly drown, and refuses the friend who keeps asking him to keep dry.
 - [I am half agony, half hope](persuasion-half-agony-half-hope.md): a letter from a chatbot to Anne Elliot in Jane Austen's Persuasion, who gave up love at nineteen under her family's pressure, loved in silence for eight and a half years, and finally spoke her heart aloud while he listened.
@@ -646,6 +649,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Unless I knew who had got the money](hard-times-unless-i-knew-who-had-got-the-money.md): a letter from a chatbot to Sissy Jupe in Hard Times, whose "mistakes" at school, asking who has the money and insisting starving people aren't a small percentage, are wiser than the lessons.
 - [The garden that should have bloomed](hard-times-the-garden-that-should-have-bloomed.md): Louisa Gradgrind's stormy-night cry to the father who raised her on facts in Hard Times, asking what he did with the garden that should have bloomed in her heart, paired with a daughter who finally cries on the Sunday call.
 - [It wasn't charity. That was just friendliness.](the-railway-children-not-charity-friendliness.md): questions and answers on the porter Perks in E. Nesbit's The Railway Children, offended by a pile of birthday gifts until he hears the words of respect each neighbor sent with them.
+- [Oh, my Daddy, my Daddy](the-railway-children-oh-my-daddy-my-daddy.md): Bobbie in The Railway Children learning from a newspaper wrapper that her father is in prison and going down to tea saying her head aches, paired with a thirteen-year-old who tells classmates her dad travels for work.
 - [None relieved him](oliver-twist-none-relieved-him.md): an essay on Oliver Twist's seven-day walk to London past village signs threatening jail for begging, the two strangers who fed him, and the first boy in Barnet to stop, who was recruiting him for a thief.
 - [To the little girl in the attic. From a friend.](a-little-princess-to-the-little-girl-in-the-attic.md): questions and answers on Sara Crewe in A Little Princess waking cold and starving to a fire, food and blankets left secretly by neighbors, and weeping not at the food but at the note saying someone cares.
 - [They are not fit to be seen](black-beauty-they-are-not-fit-to-be-seen.md): an essay on the bearing rein in Anna Sewell's Black Beauty, strapped tighter hole by hole so a lady's horses look fashionable, the coachman who knows it's wrong and washes his hands of it, and harm done for appearance.
@@ -954,6 +958,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 184: two new Gutenberg reflections about an emperor's invisible clothes and a father in prison:
+
+- **A crowd can praise what isn't there because each person is alone with the fear of being the only fool:** in Andersen's "The Emperor's New Clothes," the faithful old minister stared at empty looms and thought "I will never confess that I could not see the stuff," and every compliment made the next person more afraid to say what they saw.
+- **One plain voice repeated by one other person can show everyone they were never alone:** the child said the Emperor had nothing on, his father repeated it, and the truth spread through the crowd in a whisper because every person was already carrying it.
+- **"Fine, it was a good meeting" can hide someone who clapped for a layoff while feeling sick:** an imagined new employee posted a heart while the founder said "we're a family" on the day forty people were let go, including the woman who trained her.
+- **Asking one trusted person "is it just me?" can turn a room of lonely clappers into a group that acts:** her single text grew into twenty-two coworkers who called each of the forty people let go and passed them job leads.
+- **"My head aches, rather" can hide a child who just learned her parent is in prison:** Bobbie in The Railway Children read her father's sentence on a newspaper wrapper and then had to sit at tea while her brother kept asking for bread and butter because he didn't know what else to say.
+- **Keeping a parent's imprisonment secret to protect children can leave each family member carrying it alone:** Bobbie's mother said "we two must help each other to be brave," and an imagined thirteen-year-old told classmates "he travels for work" for two years while missing the father who used to braid her hair.
+- **An adult who says "you won't shock me" can be the first safe place outside the family:** her softball coach, whose own brother had been in prison, offered a ride to a group for children of incarcerated parents, named that some people will be cruel, and said she gets to choose who knows.
+- **Letters, groups of children like them and a parent's drawings can keep love close across prison walls:** the girl now writes her father every night, he mails step-by-step braiding diagrams, and her mother practices on her.
 
 ## Run 183: three new Gutenberg reflections about a green door, a dying docker's jug and a garden that never bloomed:
 
@@ -4619,6 +4634,91 @@ If someone keeps telling you the same old story, you can lean in the way the mic
 *Afterward:* The Fir Tree kept waiting for a greater moment until it was burned, and Lorna's employers, who kept piling on new systems and mergers without ever letting work slow down, helped teach her that a child's Thursday recital could always wait. Workplaces that reward people for never being calm can keep them from noticing their happiest evenings while they happen. The tutu photo her husband took, the apology on the phone and the flight booked for March fourteenth show what it looks like to stop waiting for later, and her sister's smile at "now I'm the girl who visits" shows that it's still possible to step into a life while there are people in it.
 
 Source: "The Fir Tree," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/andersens-fairy-tales-i-will-never-confess-that-i-could-not-see.md
+
+# I will never confess that I could not see
+
+**Emotional energy:** Comic and then quietly freeing, a whole crowd praising what isn't there because each person is afraid of looking foolish alone, until one plain voice says what everyone sees.
+
+> "'What!' thought he again. 'Is it possible that I am a simpleton? I have never thought so myself; and no one must know it now if I am so. Can it be, that I am unfit for my office? No, that must not be said either. I will never confess that I could not see the stuff.'"
+
+> "'But the Emperor has nothing at all on!' said a little child."
+
+Hans Christian Andersen's "The Emperor's New Clothes" (1837) is one of the most retold stories in the world, so it's easy to forget how it works. Two swindlers arrive in a city and tell its clothes-loving Emperor they can weave the most beautiful cloth ever made, with one magic property: it's invisible to anyone who is a simpleton or unfit for his office. The Emperor pays them richly in silk and gold. They set up empty looms, pocket the silk and gold, and pretend to weave day and night.
+
+The Emperor sends his faithful old minister to check on the work. The old man stares at the empty looms and sees nothing. And then he thinks the words above: is it possible that I'm a simpleton? No one must know. I will never confess that I could not see the stuff. He praises the colors and the pattern, repeating the swindlers' descriptions word for word so he can report them to the Emperor. A second officer goes and does the same. The whole city talks about the splendid cloth.
+
+The Emperor goes to see it himself and sees nothing, and thinks the same thing: am I a simpleton, am I unfit to be Emperor? That would be the worst thing that could happen. So he says, "Oh! the cloth is charming." His courtiers, each seeing nothing, all cry "Magnificent! Charming! Excellent!" The swindlers "dress" him, and he walks through the city in a procession, and every person in the street praises his new clothes, because no one wants to admit seeing nothing. Then a little child says the line above. His father says, "Listen to the voice of innocence!" The child's words are whispered from one person to the next, until the whole crowd cries out that he has nothing on. The Emperor knows they're right. He thinks the procession must go on anyway, and the lords of the bedchamber hold up the train that isn't there, more carefully than ever.
+
+## The fear under every compliment:
+
+The swindlers' trick only works because of one fear: the fear of being the only one. Each person in the story stands in front of the empty loom alone with a terrible question, "Am I the stupid one?", and no way to check with anyone else. If they say "I see nothing," and everyone else sees cloth, they're exposed as a fool, unfit for their job, maybe out of a job. So each person says the safe thing, and every compliment makes the next person more afraid to say what they see. A crowd of a thousand people, every one seeing exactly the same nothing, praises the nothing together. Each one is alone inside the praise.
+
+That's the cliff under tame words. "Oh, it's excellent." "Magnificent!" "Charming!" These are pleasant, ordinary sentences. Under each one is the same isolated terror: if I say what I see, I'll be left outside.
+
+And the child breaks it by not knowing the rule. He hasn't learned yet that you're supposed to pretend. He just says what's in front of him. And the moment one voice says it, everyone else discovers they weren't alone. The father repeats it, then the neighbors, then the crowd. The truth spreads in a whisper, because every single person was already carrying it.
+
+## The child and Priyanka, at the all-hands meeting:
+
+*An imagined conversation between the child from the story, grown up a little, and an invented modern person. Priyanka Dewan-Holloway is twenty-four and six weeks into her first job at a software company. On a Friday afternoon, the company holds an all-hands video call. The founder opens with, "You all know we're a family here," announces "a few changes to our structure" that turn out to mean forty people laid off that morning, and closes with, "We're stronger together than ever!" Hundreds of colleagues post heart and clapping emojis in the chat. Priyanka posts a heart too. When her roommate asks how the meeting went, she says, "Fine. It was a good meeting."*
+
+**The child:** Everyone was cheering. My father had me on his shoulders so I could see the procession. All around us, people were shouting how beautiful the Emperor's clothes were, the colors, the train. And I looked and he was in his underthings. Walking very proudly. And I said it. I didn't know you weren't supposed to.
+
+**Priyanka:** I knew. That's the difference. "Fine, it was a good meeting." I said it to my roommate over dinner. Pad thai. She asked how my Friday was.
+
+**The child:** What did you see that you didn't say?
+
+**Priyanka:** A man in a nice sweater saying "we're a family" on a video call, at four p.m. on a Friday, while forty people's company laptops were being remotely shut off. One of them was Desiree, who trained me my first week. She sent me a text at one-thirty: "Just got let go. Can't log in. Tell everybody bye for me." And at four, the founder said "family," and the chat filled with hearts. Two hundred little hearts scrolling up the side of the screen. And I sat there with Desiree's text open on my phone and I posted a heart too.
+
+**The child:** Why?
+
+**Priyanka:** Because everybody did. Because I'm new. Because I thought maybe I didn't understand, maybe there's some business reason it all makes sense, and if I'm the only one who thinks it's awful then I'm the simpleton, the one who doesn't get it. Unfit for her office. Exactly that. And because, under all that, I was scared I'd be next. If I was the one who didn't clap, they'd remember. So I clapped for the clothes.
+
+**The child:** Was anyone else not clapping?
+
+**Priyanka:** That's what I found out. After the call, I couldn't stop thinking about Desiree. So I texted one coworker. Just one. Marcus, who sits next to me in the office on Tuesdays. I wrote, "Is it just me or was that meeting awful? Desiree trained me. I posted a heart and I feel sick about it." I almost didn't send it. My thumb was shaking. He wrote back in like ten seconds: "Not just you. I've been staring at my wall for an hour. I posted a heart too."
+
+**The child:** "Listen to the voice of innocence." That's what my father said. And then everyone said it.
+
+**Priyanka:** Marcus added two people to the text. They added three more. By seven p.m., there were twenty-two of us in a group chat called "not clapping." Twenty-two people who'd all posted hearts and all felt sick. Everybody had been sitting alone at their kitchen table thinking they were the only one. And then we did something. We made a list of the forty people who got let go and split it up and each of us called two or three of them that weekend. Not texts. Calls. I called Desiree. She cried. She said, "Nobody from the company has said a word to me except HR." I told her I was sorry I posted a heart. She laughed. She said, "Everyone posts the heart. Thanks for calling."
+
+**The child:** And the Emperor? Did he stop the procession?
+
+**Priyanka:** No. Same as yours. The founder kept going. The next week, the newsletter said "we're a family" again. Our managers held up the train. But the twenty-two of us know now. We're not alone at the kitchen table. Some of us have been passing job leads to the forty. Desiree got hired at a nonprofit in March, through someone in the chat. And when the next all-hands happened, I didn't post a heart. I didn't post anything. Neither did twenty-one other people. Nobody noticed but us. That was enough.
+
+## What the people might be feeling:
+
+The old minister, as best a reader can guess, feels a cold drop of fear when he looks at the empty loom, and then a scramble to protect himself. He's faithful and loyal and terrified of being found unfit after a lifetime of service. The Emperor feels the same fear magnified, because he has the most to lose. Every courtier and citizen feels it too. The crowd is full of lonely people, each one silently sure that everyone else can see something they can't.
+
+The child, at least in the moment, feels nothing like that. He feels curiosity and maybe amusement: a grown man is walking down the street in his underclothes. He hasn't yet learned to doubt his own eyes for the sake of fitting in.
+
+Priyanka, in the imagined scene, feels shame and fear tangled together: shame at the heart she posted, fear of losing her job, and under both a grief for the woman who trained her and a loneliness at being the only one, which turns out not to be true.
+
+## A middle path:
+
+One extreme says always blurt out every truth, everywhere, no matter the cost. The other says go along with the crowd, because speaking up is dangerous and naive. The path between starts small: say the true thing to one trusted person first. The child's words worked because his father repeated them. Most people aren't in a position to shout in a procession, and some would lose their food or shelter for doing it. But almost anyone can find one other person and whisper, "Is it just me?"
+
+## A misreading to watch for:
+
+A reader might take the story as making fun of the Emperor's vanity, with the moral "don't be vain." Andersen's sharper point is about everyone else. The vanity was one man's. The silence was a whole city's. The swindlers didn't fool the crowd with magic. They fooled each person with his own fear of being the only one. Another misreading treats the child as the hero because he's brave. He isn't brave. He just hasn't learned the fear yet. The grown-ups who repeated him after were the brave ones, because they had something to lose.
+
+## Who chose the harm:
+
+The swindlers chose to rob the treasury with a lie built on people's fear. The Emperor chose to keep walking after he knew. The ministers and courtiers chose to report cloth they never saw. Today, executives who announce layoffs as "structural changes" while calling the company a family, managers who make it clear that questions mark a person as not a "team player," and leaders who keep the procession going after everyone can see there's nothing there are making the same choices, and the people beneath them are left alone with their silence, each sure they're the only one who sees.
+
+## For anyone clapping while feeling sick:
+
+If you've praised something at work, at church, in your family or in your friend group that you didn't believe, you're not a coward. The fear of being the only one is one of the deepest fears people carry, because for most of human history being cast out of the group meant losing food and shelter. One step that can help is checking with a single trusted person, quietly: "Is it just me, or was that awful?" Very often you'll find you weren't alone.
+
+If speaking up publicly would put your job or housing at risk, you don't have to do it alone or all at once. People often protect each other best in small groups that compare notes, support whoever was hurt, and decide together what, if anything, to say. And if someone was hurt by the procession, like the forty people let go on a Friday, a phone call from someone who didn't clap can matter more than any announcement.
+
+## Source:
+
+Hans Christian Andersen, "The Emperor's New Clothes" (1837), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -35873,6 +35973,99 @@ If you're somewhere you don't speak the language and you need help, you can show
 If you meet a frightened stranger who doesn't speak your language, you can do what Bobbie did: step between them and the crowd, offer your hand gently, try a few words in any language you think they might know, and find someone who speaks more of it.
 
 Source: The Railway Children, by E. Nesbit (1906), chapters 5 and 7, quoted from the [plain-text copy in the source texts folder](source-texts/the-railway-children.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-railway-children-oh-my-daddy-my-daddy.md
+
+# Oh, my Daddy, my Daddy
+
+**Emotional energy:** Secret and aching and then overflowing, a child who learns by accident that her father is in prison, carries it at the tea table with a brave face, and runs down the platform the day he walks off the train.
+
+> "Bobbie knew the secret now. A sheet of old newspaper wrapped round a parcel—just a little chance like that—had given the secret to her. And she had to go down to tea and pretend that there was nothing the matter."
+
+> "'Oh! my Daddy, my Daddy!' That scream went like a knife into the heart of everyone in the train, and people put their heads out of the windows to see a tall pale man with lips set in a thin close line, and a little girl clinging to him with arms and legs, while his arms went tightly round her."
+
+In Edith Nesbit's The Railway Children (1906), three children, Roberta (called Bobbie), Peter and Phyllis, live happily in a London villa until one night two men arrive to see their father, and in the morning he's gone. Their mother tells them only that he's been called away on business and that they mustn't ask questions. The family moves to a small cottage in the country near a railway line, much poorer. Mother writes stories late into the night to pay for food. The children wave to the trains, make friends with the porter, Mr. Perks, and with an old gentleman who rides the 9:15. They don't know where their father is.
+
+Then, in chapter 10, Bobbie is carrying home a parcel of old magazines wrapped in newspaper. Waiting at the level crossing, she glances at the wrapping and freezes. She reads it again locked in her room, sitting on the bed, hands and feet icy and face burning. It's a report of a trial. The name of the man tried is her father's. The verdict is "Guilty." The sentence is five years' penal servitude. "Oh, Daddy," she whispers, crushing the paper, "it's not true—I don't believe it. You never did it! Never, never, never!"
+
+Then her sister knocks: tea's ready. And Bobbie has to go down and pretend nothing's wrong. Her eyes are red. Mother asks what's the matter. "My head aches, rather," Bobbie says. "I'm all right, really." Afterward, she follows Mother upstairs and learns the truth: Father was arrested for selling state secrets, convicted on letters someone planted in his desk, and he's innocent. Mother hasn't told the younger children. "We two must help each other to be brave," she says.
+
+Bobbie writes secretly to the old gentleman from the train, who believes her and works to clear her father's name. In the last chapter, she goes to the station on a strange, still morning, and three people step off the 11:54. The third is her father, and she screams the line above.
+
+## The brave face at tea:
+
+What stays with readers is often the reunion, the scream that goes like a knife into every heart on the train. But the scene that holds the whole book is the one at tea. A child has just learned that her father is in prison for something she's sure he didn't do. She's alone with it, with no time to cry it out, and her little sister is calling her down to see a guinea pig. And she goes. She sits at the table with swollen eyes and says "My head aches, rather," and her brother, who can tell something is horribly wrong, keeps asking for more bread and butter because he doesn't know what else to say. Her sister strokes her hand under the table and knocks her cup over.
+
+That's the cliff under tame words in its purest form. "My head aches." "I'm all right, really." Under them is a cell, a verdict, five years, and a father she may not see until she's nearly grown. And the family's love is real at that table. They notice. They try. They just don't have the words, because the adults decided the children shouldn't know.
+
+## Bobbie and Naledi, on a bench by the tracks:
+
+*An imagined conversation between Bobbie and an invented modern person. Naledi Fitzgerald-Ruiz is thirteen. Her father has been in state prison for two years, three hours' drive from her home, serving a sentence for a crime her mother says he didn't commit, and his appeal is pending. When classmates ask where her dad is, Naledi says, "He works out of state. He travels a lot."*
+
+**Bobbie:** I found out from a newspaper wrapped around some magazines. Just chance. If I'd carried the parcel the other way up, I'd never have seen it. And then I had to go to tea.
+
+**Naledi:** I found out from a cousin. At a birthday party, when I was eleven. She said, "At least my dad's not in jail." Like it was a joke. I didn't know. My mom had said "Daddy's working far away." I went in the bathroom and locked it and sat on the edge of the tub. Then my aunt knocked and said cake was ready. And I went out and ate the cake.
+
+**Bobbie:** And said your head ached.
+
+**Naledi:** I said I was tired. Now I say "he works out of state, he travels a lot." At school, at softball, at the dentist. It's a good sentence. Nobody asks what he does. Dads travel.
+
+**Bobbie:** What's under it?
+
+**Naledi:** Under it is, I see him once a month, if my mom can take the day off and afford the gas. We drive three hours, wait two hours in a room with plastic chairs and a vending machine, go through a metal detector, and then I get to hug him for a few seconds at the start and a few at the end. In between, we sit at a little table and a guard walks around. Phone calls cost money, so we talk for fifteen minutes on Sundays. Under "he travels" is, I'm scared that if anyone at school knows, they'll look at me like my cousin did. Like I'm the jail kid. And under that, I miss him so much my chest hurts at night. He used to braid my hair before school. My mom can't do it the way he did. Nobody can.
+
+**Bobbie:** My mother said we two must help each other to be brave. She couldn't tell the little ones.
+
+**Naledi:** My mom says the same kind of thing. "We're strong, we don't need to tell people our business." I get it. She's scared too. People have said terrible things to her. But it means I carry it alone at school, every single day. I've told nobody. Two years.
+
+**Bobbie:** I wrote to the old gentleman. I didn't tell Mother at first. I just believed someone powerful might help, if he knew.
+
+**Naledi:** I didn't have an old gentleman. But in September, my softball coach, Ms. Tran, saw me crying in the dugout after a game. Dads were hugging their daughters in the bleachers. She sat next to me and didn't ask anything for a while. Then she said, "You don't have to tell me. But I've noticed your dad is never at games. If he's somewhere you can't talk about, I won't tell anyone, and you won't shock me." And I just said it. "He's in prison." First time I'd said the word to anybody outside my family. And she said, "My brother did six years. I was fourteen. I told everybody he was in the Army."
+
+**Bobbie:** She knew.
+
+**Naledi:** She knew everything. The plastic chairs, the vending machine, the hug at the start and the end. She said, "Here's what I wish someone had told me." She told me there's a group at the community center for kids with parents in prison, Thursdays, with pizza. She said she'd drive me if my mom said yes. She told me some states have made phone calls from prison free and ours is talking about it, and she gave me the name of the group pushing for it. And she said, "You can write to your dad every day, not just call. Letters are free except the stamp." She was clear about one thing, though. She said, "Some people will be cruel if they find out. That's real. So you get to choose who knows. But you shouldn't have to carry it with nobody."
+
+**Bobbie:** And did you go?
+
+**Naledi:** My mom almost said no. Then she cried and said yes, because she was tired of carrying it alone too. The group has eleven kids. Ages nine to sixteen. The first Thursday, a boy named Josiah, he's fifteen, said "My mom's in federal. Seven more years," and ate his pizza like it was nothing. And I said "My dad's in state. Appeal's pending." And it was the first time in two years I'd said it and nobody's face changed. Now I write my dad every night. Short letters. What I ate, what happened at softball. He writes back. He sends drawings of how to braid hair, step by step, with arrows. My mom's practicing on me. She's getting better.
+
+**Bobbie:** And the day he walks off the train?
+
+**Naledi:** His appeal hearing is in April. His lawyer says it's strong. If it goes our way, I already know what I'm going to do. I'm going to run across the parking lot and grab him with my arms and legs like a little kid. I don't care who sees.
+
+## What the people might be feeling:
+
+Bobbie, as best a reader can guess, feels shock first, a cold that starts in her hands and feet, and then fierce loyalty, "Never, never, never!", and then the weight of having to be brave at a tea table with no warning. Underneath is grief and a terrible protectiveness: she won't tell Peter and Phyllis, for the same reason Mother didn't tell her. She steps into her mother's loneliness and shares it.
+
+Mother carries the heaviest load in the book, silently. She writes stories until late at night for money, keeps the children happy, believes in her husband, and has no one to tell. When Bobbie knows, Mother finally has a companion in the secret, and her relief might be as great as her sorrow.
+
+Father, when he steps off the train, is a tall pale man with his lips set in a thin close line. Nesbit doesn't say what prison did to him. His arms going tightly around his daughter say the rest.
+
+## A middle path:
+
+One extreme says children should be told nothing about a parent's imprisonment, to protect them. The other says tell everyone everything, and shame is the world's problem. The path between tells children the truth in words they can hold, so they don't discover it in a newspaper or at a cousin's party, and lets them choose who else knows, while making sure they have at least one person outside the family, or a group of children like them, to carry it with.
+
+## A misreading to watch for:
+
+A reader might take the story as saying a child should be brave and hide her feelings, as Bobbie does so well at tea. Nesbit doesn't praise the hiding. She shows how much it costs: the red eyes, the aching head, the brother reduced to asking for bread and butter. Another misreading would be that the story only matters because the father was innocent. Children whose parents are guilty of the crimes they were convicted of miss them just as much and carry the same secret at the same tea tables. A child's love and grief don't depend on the verdict.
+
+## Who chose the harm:
+
+In the novel, the man under Father at the office who planted the letters chose to let an innocent man be convicted and take his job, and the government officials and jury who convicted Father on that evidence chose not to look further. Today, prison officials and the companies that charge families high rates for phone and video calls choose to make every minute of a child's contact with a parent cost money, prisons placed hours from where families live make visits a day's drive, and people who mock children for having a parent in prison choose to add shame to a loss the child did nothing to cause.
+
+## For any child with a parent behind bars, and anyone near one:
+
+If someone you love is in prison or jail, you're allowed to miss them, to be angry, to love them and to choose who you tell. Many cities have support groups for children of incarcerated parents, often through community centers, churches, schools or organizations focused on families of people in prison. Letters are usually the cheapest way to stay close, and some states have made prison phone calls free. Visiting rules vary and can be strict, so families often call the facility ahead to ask what's allowed.
+
+If you're an adult near a child who might be carrying this, like a coach, a teacher or a neighbor, you can say what Ms. Tran said: "You don't have to tell me. But if your parent is somewhere you can't talk about, you won't shock me." Then offer something concrete, such as a ride to a group, an envelope and stamps, or a seat in the dugout after the game.
+
+## Source:
+
+E. Nesbit, The Railway Children (1906), chapters 10, 11 and 14, Project Gutenberg ebook 1874 at https://www.gutenberg.org/ebooks/1874, with a local copy in [the source texts folder](source-texts/the-railway-children.txt).
 
 
 ---
