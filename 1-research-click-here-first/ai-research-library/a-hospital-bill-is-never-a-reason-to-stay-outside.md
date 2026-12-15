@@ -1,6 +1,6 @@
 # A hospital bill is never a reason to stay outside
 
-**Emotional energy:** Urgent and reassuring, fear of a bill weighed against a body in danger and permission to seek care.
+**Emotional energy:** Urgent and reassuring, a man having a heart attack forty feet from the emergency room door who stays in his car out of fear of the bill, and the sister who talks him inside.
 
 ## What the research found in one breath:
 
@@ -49,6 +49,46 @@ One camp says a person must pay every bill no matter what, even if it means goin
 - [Medical debt and the fear of getting care](medical-debt-and-the-fear-of-getting-care.md) covers how common medical debt is and who it falls on.
 - [When the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) covers what to do if staff are dismissive.
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) has the full food and shelter steps.
+
+## Jo the crossing sweeper and Ray, sitting in the car outside the emergency room:
+
+*An imagined conversation. In Charles Dickens's Bleak House (1853), Jo is a ragged, illiterate boy who sweeps a street crossing in London for pennies. Everywhere he stops, a constable tells him to move on. He's never allowed to rest anywhere. When he falls sick with a fever, he keeps moving on, sleeping in doorways and brick kilns, afraid to stay anywhere he'll be chased from. By the time kind people find him and give him shelter, he's too ill to recover, and he dies. Ray Kowalczyk-Boateng is invented. He's fifty-two and drives for a ride-share app full time. He has no health insurance. Last March, at eleven at night, he had a crushing pressure in his chest and pain down his left arm. He drove himself to the hospital, parked in the emergency room lot, and sat in his car for two hours. When his sister called and asked where he was, he said, "It's probably just heartburn. I'm heading home."*
+
+**Jo:** Move on. That's all anybody ever said to me. Move on, move on. The constable, the shopkeepers, the gentlemen. I'd sit down on a doorstep with the fever making me cold and hot at once, and somebody'd say move on. So I moved on. I never stopped anywhere long enough to get help, because I was always being sent along. And then by the time somebody let me stay, it was too late.
+
+**Ray:** "It's probably just heartburn. I'm heading home." I said that to my sister, Danuta, at one in the morning, from the emergency room parking lot. I could see the red EMERGENCY sign through my windshield. Forty feet away. The automatic doors opening and closing. And I sat there with my hand on my chest.
+
+**Jo:** Why didn't you go in?
+
+**Ray:** Because of a number. Two years ago I went to that same ER for a kidney stone. No insurance. I was there six hours. They gave me a CT scan and some medicine. The bill was eleven thousand four hundred dollars. I'm still paying it. Hundred dollars a month. A collector used to call me nine times a day. So I sat in the car doing math. A heart thing. That's not six hours. That's days. That's fifty thousand, a hundred thousand. And I drive for a living. If I owe a hundred thousand dollars, they'll take my car. I'll lose my job. So I sat there with the pressure in my chest and told myself, it's heartburn, it's the gas station burrito, drive home, sleep it off.
+
+**Jo:** The bill told you to move on.
+
+**Ray:** The bill was my constable. It sat in the passenger seat and said "move on." Every time I reached for the door handle. Two hours. I reached for it maybe six times. My arm was numb. I was sweating through my shirt in March. And then I'd think "a hundred thousand dollars" and take my hand off the handle.
+
+**Jo:** And underneath "heartburn"?
+
+**Ray:** Underneath, I was sure I was having a heart attack. My dad died of one at fifty-four. I knew the signs. Under "heading home" was, I'd rather maybe die in my car than definitely lose everything. And under that, I was so alone. Fifty-two, divorced, my kids are grown in another state. Danuta's the only one who calls. And I couldn't even tell her the truth because she'd drive over and make me go in, and then the bill would be her fault too.
+
+**Jo:** Did she know?
+
+**Ray:** She knew. She's a lunch lady at an elementary school. She's not dumb. She heard my breathing on the phone. She said, "Ray, where are you, exactly?" And I said, "I told you, heading home." And she said, "I can hear the ambulance doors beeping. You're at the hospital. You're sitting in your car, aren't you?" And I couldn't say anything. And she said, "Ray. Listen to me. I looked this up after your kidney stone. That hospital's a nonprofit. They have to have a financial assistance program. With your income they might have to forgive most of the bill, or all of it. And they can't turn you away from the ER for not having money, it's the law. You get out of that car right now, and I'm staying on the phone till you're inside."
+
+**Jo:** Nobody ever stayed on with me.
+
+**Ray:** She stayed on. She talked to me the whole forty feet. "Open the door. Okay. Stand up. Lean on the car if you need to. Now walk. Talk to me, Ray, what color is the sign?" "Red." "Good, walk toward the red." I walked in holding my phone with her voice in my ear and the nurse at triage took one look at me and I was in a bed in ninety seconds. It was a heart attack. A blocked artery. They put in a stent that night. The cardiologist said if I'd waited till morning, I probably wouldn't have woken up.
+
+**Jo:** And the bill?
+
+**Ray:** That's the part I want people to hear. The bill was ninety-one thousand dollars. I nearly had a second heart attack opening it. But Danuta drove to my apartment with a printed copy of the hospital's financial assistance policy from their website. We filled out the application at my kitchen table. Pay stubs, tax return. Because I make under a certain amount, the hospital had to forgive it. All of it. Ninety-one thousand down to zero. And Danuta found out they should've screened me for that same program for the kidney stone two years ago and never did. We applied for that too, and they wrote off what was left and refunded part of what I'd paid. Fourteen hundred dollars back.
+
+**Jo:** Somebody let you stay.
+
+**Ray:** Somebody let me stay. And now I tell my passengers. Not all of them. But when somebody in the back seat mentions a pain they're not getting checked, because of money, I say, "Look up the hospital's financial assistance policy. If it's a nonprofit, they have to have one. And the ER can't turn you away. Don't sit in the parking lot. I sat in the parking lot for two hours and almost died forty feet from the door." I've said it maybe thirty times. One woman texted the company to tell me she went in.
+
+**What was underneath:** "It's probably just heartburn, I'm heading home" sounded like a man brushing off indigestion, but under it were two hours in an emergency room parking lot with crushing chest pain and a numb arm, sweating through his shirt in March, reaching for the door handle six times and letting go each time at the thought of a hundred-thousand-dollar bill, an eleven-thousand-dollar kidney stone still being paid off a hundred dollars a month, a father dead of a heart attack at fifty-four, and a man alone enough to prefer maybe dying in his car over losing his job. Like Jo, who kept moving on until it was too late, Ray had a constable in his passenger seat, the bill, telling him to keep going.
+
+*Afterward:* The constables and gentlemen of Dickens's London chose to keep a sick boy moving until his fever killed him, and in Ray's story the hospital's billing executives chose to bill an uninsured driver eleven thousand dollars for a kidney stone without screening him for the financial assistance he qualified for, and let collectors call him nine times a day, so that fear of the next bill nearly kept him in his car through a heart attack. Uninsured people often delay emergency care out of fear of the bill, even though emergency rooms must treat them and nonprofit hospitals must offer financial assistance. Jo hearing "move on" on every doorstep, a red EMERGENCY sign forty feet away, a lunch lady sister saying "I can hear the ambulance doors beeping," her voice walking him toward the red, a stent placed that night, ninety-one thousand dollars forgiven at a kitchen table and a driver telling his passengers not to sit in the parking lot show what happens when someone lets a person stop moving on.
 
 ## Sources:
 

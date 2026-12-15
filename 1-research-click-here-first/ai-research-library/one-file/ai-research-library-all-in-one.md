@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 173: four research-page conversations about eviction court, an emergency room parking lot, a locked ward and a crisis call:
+
+- **"I'll just explain it to the judge myself, it's simple" can hide a tenant about to sign her home away in a hallway:** a home health aide with forty-one photos of a heatless apartment nearly signed a thirty-day move-out deal offered by her landlord's lawyer, because sixty tenants faced four landlord lawyers who knew the clerk by name.
+- **A free lawyer standing beside a tenant can turn jargon into a name for what she did:** a legal aid attorney told her she had exercised her right to a livable home, named the risk that judges don't always rule for tenants, and got the heat fixed in four days plus two months' rent credited.
+- **"It's probably just heartburn" can hide a man having a heart attack forty feet from the door:** an uninsured ride-share driver still paying off an eleven-thousand-dollar kidney stone bill sat in the emergency room parking lot for two hours, reaching for the door handle six times.
+- **Someone who stays on the phone and knows the hospital's assistance rules can walk a person inside:** his sister talked him toward the red sign, a stent was placed that night, and the hospital's financial assistance program forgave a ninety-one-thousand-dollar bill.
+- **"I'm just in a funk" can hide someone who needs help and is more afraid of the help than of the dark:** a nursery worker who once called a crisis line and ended up with police at her door and a locked unit stopped sleeping and eating and blamed the time change.
+- **A door you can open from your own side can make help bearable:** a coworker told her about a peer respite house with an unlocked door, named the rare moments staff might still call emergency services, and she slept six hours her first night there.
+- **"We handle it in the family" can mean a family too afraid of armed police to call for help:** a mother slept on the couch by the front door for weeks and her electrician son bandaged his brother's cut hands at the sink rather than risk police meeting a six-foot-four Black man in crisis.
+- **A counselor who sits down instead of standing over can calm a crisis without a weapon:** a neighbor gave them the words to ask for the mobile crisis team, a counselor sat on the cold back steps until the brother sat too, and he stayed home and later painted her a cardinal.
+
 ## Run 172: four conversations about a badge number in a corporate lobby, a neighbor with nothing to spare, a record year at a grocery chain and a yellow notice with a grandfather's name on it:
 
 - **"To them I'm just a badge number" can hide a worker who watched a catered lunch through glass while asking for help to bury a coworker:** a warehouse packer waited three hours and ten minutes at regional headquarters and got a business card from an HR woman who had to ask which warehouse he died in.
@@ -2751,7 +2762,7 @@ Source: Charles Dickens, A Christmas Carol (1843), Staves Three and Five, Projec
 
 # A free lawyer in eviction court keeps families housed
 
-**Emotional energy:** Steady and protective, the relief of having someone stand beside you when a judge decides whether you keep your home.
+**Emotional energy:** Steady and protective, a frightened tenant with a strong case about to sign her home away in a courthouse hallway, and the relief of a free lawyer who stands beside her.
 
 ## What the study found in one breath:
 
@@ -2801,6 +2812,42 @@ Some people say a lawyer fixes everything, so a city can pass a right to counsel
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
 
+## Miss Flite and Charmaine, who planned to explain it to the judge herself:
+
+*An imagined conversation. In Charles Dickens's Bleak House (1853), Miss Flite is a tiny, elderly woman who has attended the Court of Chancery every day for years, carrying a bag of papers, waiting for a judgment in a lawsuit that never ends. In her small room she keeps birds in cages, which she says she'll release on the Day of Judgment. She has named them Hope, Joy, Youth, Peace, Rest, Life, and then Dust, Ashes, Waste, Want, Ruin, Despair, Madness, Death, Cunning, Folly, Words, Wigs, Rags, Sheepskin, Plunder, Precedent, Jargon, Gammon and Spinach. When the case finally collapses with the money all eaten by lawyers' costs, she sets the birds free. Charmaine Okonkwo-Lindahl is invented. She's thirty-seven, a home health aide and a mother of two. In September her landlord filed to evict her after she withheld rent because the apartment's heat and hot water had been broken for six weeks. When a friend asked if she had a lawyer, Charmaine said, "No, I'll just explain it to the judge myself. It's simple. They didn't fix the heat."*
+
+**Miss Flite:** I walked into the court so young. I had a bag of papers and I thought, it's simple, it's just, the judge will see. And the judge did not see. The lawyers in their wigs talked over my head in words I didn't know. Year after year. I named my birds after what the court took and what it used. Wigs. Jargon. Gammon. Spinach. I kept them in cages till judgment. I'm still waiting.
+
+**Charmaine:** "I'll just explain it to the judge myself. It's simple." I had a folder. A blue plastic folder from the dollar store. Forty-one photos printed at the drugstore. The radiator cold. My kids in their coats at the kitchen table. The texts to the property manager, eleven of them, "heat still out," "hot water still out," "my daughter is sick." I thought, a judge sees this, it's over. Six weeks with no heat in October and they want to evict me for withholding rent. Simple.
+
+**Miss Flite:** And the morning of the hearing?
+
+**Charmaine:** Room 1B at the county courthouse. Housing court. Nine a.m. calendar. There were maybe sixty of us in that hallway. Tenants on benches with folders and kids and babies, nobody talking. And on the other side of the room, the landlords' lawyers. Four of them. Handling all sixty cases. Joking with each other. One of them had a coffee and a rolling cart of files. They knew the clerk by name. And I started shaking. Because I realized I didn't know anything. I didn't know where to stand. I didn't know what a "stipulation" was. A lawyer for my landlord walked up to me with a paper and said, "Ms. Okonkwo, we can settle this. Sign this and you'll have thirty days to move out and we'll waive the back rent." And I almost signed it. In the hallway. Because thirty days and no debt sounded like mercy.
+
+**Miss Flite:** Words. Jargon. Gammon. They talk until you're too tired to fight.
+
+**Charmaine:** I had the pen in my hand. And under "I'll explain it myself" was, I'm terrified. I'm a home health aide. I know how to turn a man in bed so he doesn't get sores. I don't know how to talk to a judge. And if I lose, I have thirty days, and my kids sleep where? My sister has a one-bedroom. So I almost signed away my home in a hallway, to make the fear stop.
+
+**Miss Flite:** Did someone stop your hand?
+
+**Charmaine:** A woman with a lanyard. She'd been walking the hallway the whole time, asking people, "Do you have a lawyer? Are you here for an eviction?" Our city passed a right to counsel two years ago. Free lawyer for tenants under a certain income. I didn't know. Nobody told me. It was on a paper in my eviction notice, I found out later, page four, tiny print. She saw me with the pen and said, "Ma'am, don't sign anything yet. Have you talked to a lawyer? You have the right to one, free." Her name was Ms. Adeyemi. She was a tenant attorney with the legal aid office.
+
+**Miss Flite:** I never had anyone stand beside me. In all those years.
+
+**Charmaine:** She stood beside me. That's the thing I didn't expect. Not just legal stuff. She sat on the bench next to me and looked through my blue folder, all forty-one photos, and said, "This is good. This is very good." And then she said a sentence I'll never forget. "You didn't withhold rent. You exercised your right to a warranty of habitability. There's a name for what you did." There was a name. I wasn't a deadbeat. And then she told me the risks straight: judges don't always rule for tenants, even with photos, and if we lost I might owe the back rent. But she said with a lawyer most tenants in our city stay housed, and she thought my case was strong.
+
+**Miss Flite:** And the judge?
+
+**Charmaine:** We didn't even see the judge that day. Ms. Adeyemi walked over to the landlord's lawyer, the one with the coffee, and talked to him for ten minutes. I watched his face change. Then they asked for an adjournment. And three weeks later, the landlord's lawyer offered a new deal. I stay. The heat gets fixed within seven days or the city inspector gets called in. And they credit me two months' rent for the six weeks without heat. The heat was fixed in four days. A man with a toolbox finally walked in and fixed it in forty minutes. Six weeks of my kids in coats, forty minutes.
+
+**Miss Flite:** I let my birds go when my case ended. All of them, out the window.
+
+**Charmaine:** I thought about that. After it was over, I went home and turned on the hot water and let it run over my hands in the kitchen sink till it was too hot to hold. And my daughter, Ada, she's eight, she took off her coat at the table for the first time since September. Just took it off and hung it on the chair. Like letting a bird out. And now when anybody at work says "they're taking me to housing court," I don't say "just explain it yourself." I say, "Don't sign anything in the hallway. Look for the lanyard. Ask for a lawyer, it might be free."
+
+**What was underneath:** "No, I'll just explain it to the judge myself, it's simple, they didn't fix the heat" sounded like a confident tenant with a strong case, but under it was a woman who knew how to turn a bedbound patient and didn't know what a stipulation was, sixty tenants on benches against four landlord lawyers who knew the clerk by name, two children in winter coats at a kitchen table for six weeks, and a pen in her hand in a hallway about to trade her home for thirty days and no debt just to make the fear stop. Like Miss Flite, who carried her papers into Chancery believing the judge would see, Charmaine nearly lost her home to the words and jargon she didn't know, until someone stood beside her.
+
+*Afterward:* The Chancery lawyers chose to let a case drag on until its money was eaten by their costs while Miss Flite aged on the benches, and in Charmaine's story her landlord chose to leave a family without heat and hot water for six weeks and then file to evict them, and his lawyer chose to offer a move-out deal in a hallway to a frightened tenant with no lawyer. The city officials who printed the right to a free lawyer on page four in tiny print made it easy to miss. Tenants who face eviction without a lawyer often settle in the hallway out of fear, even with a strong case, and many cities that guarantee counsel still don't have enough lawyers for everyone eligible. Miss Flite's birds named Wigs and Jargon, forty-one drugstore photos in a blue folder, a woman with a lanyard saying "don't sign anything yet," "there's a name for what you did," a forty-minute repair after six weeks, hot water running over a mother's hands and an eight-year-old hanging her coat on a chair show what it means to have someone stand beside you.
+
 ## Sources:
 
 - New York City Comptroller report "Evictions Up, Representation Down" (May 2025): https://comptroller.nyc.gov/reports/evictions-up-representation-down/
@@ -2820,7 +2867,7 @@ Some people say a lawyer fixes everything, so a city can pass a right to counsel
 
 # A hospital bill is never a reason to stay outside
 
-**Emotional energy:** Urgent and reassuring, fear of a bill weighed against a body in danger and permission to seek care.
+**Emotional energy:** Urgent and reassuring, a man having a heart attack forty feet from the emergency room door who stays in his car out of fear of the bill, and the sister who talks him inside.
 
 ## What the research found in one breath:
 
@@ -2870,6 +2917,46 @@ One camp says a person must pay every bill no matter what, even if it means goin
 - [When the hospital or police station says no](when-the-hospital-or-police-station-says-no.md) covers what to do if staff are dismissive.
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) has the full food and shelter steps.
 
+## Jo the crossing sweeper and Ray, sitting in the car outside the emergency room:
+
+*An imagined conversation. In Charles Dickens's Bleak House (1853), Jo is a ragged, illiterate boy who sweeps a street crossing in London for pennies. Everywhere he stops, a constable tells him to move on. He's never allowed to rest anywhere. When he falls sick with a fever, he keeps moving on, sleeping in doorways and brick kilns, afraid to stay anywhere he'll be chased from. By the time kind people find him and give him shelter, he's too ill to recover, and he dies. Ray Kowalczyk-Boateng is invented. He's fifty-two and drives for a ride-share app full time. He has no health insurance. Last March, at eleven at night, he had a crushing pressure in his chest and pain down his left arm. He drove himself to the hospital, parked in the emergency room lot, and sat in his car for two hours. When his sister called and asked where he was, he said, "It's probably just heartburn. I'm heading home."*
+
+**Jo:** Move on. That's all anybody ever said to me. Move on, move on. The constable, the shopkeepers, the gentlemen. I'd sit down on a doorstep with the fever making me cold and hot at once, and somebody'd say move on. So I moved on. I never stopped anywhere long enough to get help, because I was always being sent along. And then by the time somebody let me stay, it was too late.
+
+**Ray:** "It's probably just heartburn. I'm heading home." I said that to my sister, Danuta, at one in the morning, from the emergency room parking lot. I could see the red EMERGENCY sign through my windshield. Forty feet away. The automatic doors opening and closing. And I sat there with my hand on my chest.
+
+**Jo:** Why didn't you go in?
+
+**Ray:** Because of a number. Two years ago I went to that same ER for a kidney stone. No insurance. I was there six hours. They gave me a CT scan and some medicine. The bill was eleven thousand four hundred dollars. I'm still paying it. Hundred dollars a month. A collector used to call me nine times a day. So I sat in the car doing math. A heart thing. That's not six hours. That's days. That's fifty thousand, a hundred thousand. And I drive for a living. If I owe a hundred thousand dollars, they'll take my car. I'll lose my job. So I sat there with the pressure in my chest and told myself, it's heartburn, it's the gas station burrito, drive home, sleep it off.
+
+**Jo:** The bill told you to move on.
+
+**Ray:** The bill was my constable. It sat in the passenger seat and said "move on." Every time I reached for the door handle. Two hours. I reached for it maybe six times. My arm was numb. I was sweating through my shirt in March. And then I'd think "a hundred thousand dollars" and take my hand off the handle.
+
+**Jo:** And underneath "heartburn"?
+
+**Ray:** Underneath, I was sure I was having a heart attack. My dad died of one at fifty-four. I knew the signs. Under "heading home" was, I'd rather maybe die in my car than definitely lose everything. And under that, I was so alone. Fifty-two, divorced, my kids are grown in another state. Danuta's the only one who calls. And I couldn't even tell her the truth because she'd drive over and make me go in, and then the bill would be her fault too.
+
+**Jo:** Did she know?
+
+**Ray:** She knew. She's a lunch lady at an elementary school. She's not dumb. She heard my breathing on the phone. She said, "Ray, where are you, exactly?" And I said, "I told you, heading home." And she said, "I can hear the ambulance doors beeping. You're at the hospital. You're sitting in your car, aren't you?" And I couldn't say anything. And she said, "Ray. Listen to me. I looked this up after your kidney stone. That hospital's a nonprofit. They have to have a financial assistance program. With your income they might have to forgive most of the bill, or all of it. And they can't turn you away from the ER for not having money, it's the law. You get out of that car right now, and I'm staying on the phone till you're inside."
+
+**Jo:** Nobody ever stayed on with me.
+
+**Ray:** She stayed on. She talked to me the whole forty feet. "Open the door. Okay. Stand up. Lean on the car if you need to. Now walk. Talk to me, Ray, what color is the sign?" "Red." "Good, walk toward the red." I walked in holding my phone with her voice in my ear and the nurse at triage took one look at me and I was in a bed in ninety seconds. It was a heart attack. A blocked artery. They put in a stent that night. The cardiologist said if I'd waited till morning, I probably wouldn't have woken up.
+
+**Jo:** And the bill?
+
+**Ray:** That's the part I want people to hear. The bill was ninety-one thousand dollars. I nearly had a second heart attack opening it. But Danuta drove to my apartment with a printed copy of the hospital's financial assistance policy from their website. We filled out the application at my kitchen table. Pay stubs, tax return. Because I make under a certain amount, the hospital had to forgive it. All of it. Ninety-one thousand down to zero. And Danuta found out they should've screened me for that same program for the kidney stone two years ago and never did. We applied for that too, and they wrote off what was left and refunded part of what I'd paid. Fourteen hundred dollars back.
+
+**Jo:** Somebody let you stay.
+
+**Ray:** Somebody let me stay. And now I tell my passengers. Not all of them. But when somebody in the back seat mentions a pain they're not getting checked, because of money, I say, "Look up the hospital's financial assistance policy. If it's a nonprofit, they have to have one. And the ER can't turn you away. Don't sit in the parking lot. I sat in the parking lot for two hours and almost died forty feet from the door." I've said it maybe thirty times. One woman texted the company to tell me she went in.
+
+**What was underneath:** "It's probably just heartburn, I'm heading home" sounded like a man brushing off indigestion, but under it were two hours in an emergency room parking lot with crushing chest pain and a numb arm, sweating through his shirt in March, reaching for the door handle six times and letting go each time at the thought of a hundred-thousand-dollar bill, an eleven-thousand-dollar kidney stone still being paid off a hundred dollars a month, a father dead of a heart attack at fifty-four, and a man alone enough to prefer maybe dying in his car over losing his job. Like Jo, who kept moving on until it was too late, Ray had a constable in his passenger seat, the bill, telling him to keep going.
+
+*Afterward:* The constables and gentlemen of Dickens's London chose to keep a sick boy moving until his fever killed him, and in Ray's story the hospital's billing executives chose to bill an uninsured driver eleven thousand dollars for a kidney stone without screening him for the financial assistance he qualified for, and let collectors call him nine times a day, so that fear of the next bill nearly kept him in his car through a heart attack. Uninsured people often delay emergency care out of fear of the bill, even though emergency rooms must treat them and nonprofit hospitals must offer financial assistance. Jo hearing "move on" on every doorstep, a red EMERGENCY sign forty feet away, a lunch lady sister saying "I can hear the ambulance doors beeping," her voice walking him toward the red, a stent placed that night, ninety-one thousand dollars forgiven at a kitchen table and a driver telling his passengers not to sit in the parking lot show what happens when someone lets a person stop moving on.
+
 ## Sources:
 
 - Federal Trade Commission on debt collection rights: https://www.consumer.ftc.gov/debtcollection
@@ -2886,7 +2973,7 @@ One camp says a person must pay every bill no matter what, even if it means goin
 
 # A house instead of a locked ward
 
-**Emotional energy:** Gentle and dignified, choosing a home with a door you can open over a locked room for people in crisis.
+**Emotional energy:** Gentle and dignified, a woman more afraid of the help than of her own darkness after a locked ward, and a house with a door she can open from her side.
 
 ## What the studies found in one breath:
 
@@ -2934,6 +3021,46 @@ A careless view holds that every person in crisis should be locked in for safety
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers warmlines and other first steps toward people.
 - [Discharged from the hospital to the sidewalk](discharged-to-the-sidewalk.md) covers medical respite after a hospital stay.
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out food and shelter steps for a person whose money is gone.
+
+## Renfield and Talia, who said she was just in a funk:
+
+*An imagined conversation. In Bram Stoker's Dracula (1897), Renfield is a patient locked in a cell in Dr. Seward's private asylum. Seward observes him, records him, and keeps him behind a locked door and, at times, in a straitjacket. Renfield is sometimes lucid and pleads to be released, speaking calmly and reasonably, and Seward refuses. He's alone in his cell with flies and spiders. Talia Moreau-Nakashima is invented. She's twenty-six and works at a plant nursery. Two years ago, during a severe depression, she called a crisis line, and the call ended with police at her door and a seventy-two-hour involuntary hold on a locked psychiatric unit, where her shoelaces were taken and a man screamed all night in the next room. This November, she hasn't slept more than three hours a night in two weeks, can't stop crying at work and has stopped eating much. When her coworker asks if she's okay, she says, "Yeah, I'm just in a funk. It's the time change."*
+
+**Renfield:** The door. That's what I remember. Not the doctor, not the questions. The sound of the key on the other side of the door, and that I could not open it from mine. I would speak to them so calmly. I would say, I am sane, I am well, let me go to my own home. And they would write in their notebook and turn the key.
+
+**Talia:** "I'm just in a funk. It's the time change." My coworker, Benji, said, "You've been crying in the greenhouse." And I said that. Funk. Time change. Everybody hates the time change. Nobody's going to call anyone over the time change.
+
+**Renfield:** What's under the funk?
+
+**Talia:** Two weeks of lying awake staring at my ceiling fan from midnight to four. Everything feels like it's behind glass. I water the poinsettias at work and cry onto them. I eat a few crackers a day. And I'm scared, because I know this place, I've been here before, and last time it got so dark I couldn't see out. And the only thing I'm more scared of than the dark is what happened when I asked for help last time.
+
+**Renfield:** Tell me.
+
+**Talia:** I called a crisis line two years ago at two in the morning. I said I couldn't stop crying and I didn't feel safe in my own head. I didn't say I'd hurt myself. I just said I didn't feel safe. And forty minutes later there were two police officers at my apartment door. With guns on their belts. They were polite. But they put me in the back of a police car. In my pajamas. My neighbors watching from their windows. And then seventy-two hours on a locked unit. They took my shoelaces and my phone. A metal bed bolted to the floor. A man in the next room screamed all night, every night. A nurse checked on me every fifteen minutes with a flashlight. I walked out of there with a twelve-hundred-dollar ambulance bill and more afraid than when I went in.
+
+**Renfield:** The key on the other side.
+
+**Talia:** The key on the other side. So now, "I'm in a funk." Because if I say the real thing, I'm scared somebody will turn the key again. That's what's under it. I need help and I'm terrified of the help.
+
+**Renfield:** Was there another door? One you could open?
+
+**Talia:** Benji asked me that, kind of. He didn't believe the time change. He waited till we were alone in the back, potting succulents, and he said, "Talia, I had a really bad winter three years ago. I'm not going to call anybody on you. But I want to tell you about a place." And I froze. And he said, "It's a house. Not a hospital. A peer respite. It's on Elm Street. It's an old Victorian house with a porch. The people who work there have all been through their own breakdowns. You go voluntarily. You can stay up to a week. The door isn't locked. You can leave anytime. You keep your phone and your shoelaces. I stayed there four nights."
+
+**Renfield:** A door you can open from your side.
+
+**Talia:** That's exactly what I asked. "Is the door locked?" And he said, "No. They locked nothing. You can walk out to the porch at three in the morning and sit there, and somebody will bring you tea and sit with you if you want." And then he told me the risks too, because he knew I'd ask. He said even there, if staff believed someone was in immediate danger of dying, they might call emergency services, and that's rare, and they tell you upfront exactly when they would. He said the way to manage it is to tell them on intake what happened last time, so they know, and ask them what would make them call. He said they answered him straight.
+
+**Renfield:** And you went.
+
+**Talia:** I called the next day. A woman named Odette answered. She said, "Is this your first time with us?" I said yes. I told her about the police and the locked unit. She was quiet and said, "I'm so sorry that happened to you. I had a hold once too. Here, nobody's going to take your shoelaces." I cried on the phone. Then I packed a bag and walked there. Four blocks. It had a porch swing. A cat. A kitchen where somebody was making soup. A room with a quilt and a window that opened.
+
+**Renfield:** What did they do with you?
+
+**Talia:** Nothing like the hospital. Nobody checked me with a flashlight. The first night I slept six hours, first time in two weeks, because I knew the door wasn't locked. In the morning, a staff member named Gus, who told me he'd heard voices for ten years, sat with me on the porch swing and just talked. About his garden. About what helped him. About the glass feeling, he knew exactly what I meant. I stayed five nights. I ate soup. I helped Odette bake bread. I called my doctor from the kitchen and got a new appointment and a medication change. And when I left, I walked out the front door on my own legs, with my shoelaces, and nobody signed me out.
+
+**What was underneath:** "Yeah, I'm just in a funk, it's the time change" sounded like the most ordinary seasonal grumble, but under it were two weeks of staring at a ceiling fan from midnight to four, tears falling onto poinsettias, a few crackers a day, the familiar dark returning, and a terror of asking for help that had been carved by a crisis call ending with police at her door, a ride in pajamas past her neighbors' windows, a locked unit with no shoelaces, a man screaming all night and a twelve-hundred-dollar ambulance bill. Like Renfield, who heard the key turn on the other side of his door, Talia needed help and was more afraid of the help than of the dark, until a coworker told her about a door she could open from her own side.
+
+*Afterward:* Dr. Seward chose to keep Renfield locked and restrained, recording him in a notebook while ignoring his calm pleas, and in Talia's story the officials who chose to route crisis-line calls to armed police and to run a locked unit where a frightened woman was stripped of her shoelaces left her afraid to ask for help ever again. People who've been held involuntarily often hide new crises behind small words like a funk, because the help they got last time felt like punishment. Peer respites, run by people who've lived through crises, are voluntary, unlocked and homelike, though even there staff may call emergency services in rare moments of immediate danger, which a person can ask about upfront. Renfield's key turning, Benji saying "I'm not going to call anybody on you" while potting succulents, "is the door locked?" "No," Odette's "nobody's going to take your shoelaces," six hours of sleep, a porch swing at dawn beside a man who knew the glass, and a woman walking out the front door with her shoelaces on show what a house with an unlocked door can give a person in crisis.
 
 ## Sources:
 
@@ -3389,7 +3516,7 @@ Source: Frances Hodgson Burnett, A Little Princess (1905), chapter 5, with refer
 
 # A medic and a counselor instead of a gun
 
-**Emotional energy:** Calm and protective, meeting a person in crisis with care instead of a weapon.
+**Emotional energy:** Calm and protective, a family too frightened of armed police to call for help during a brother's crisis, and the counselor who sits down on the cold back steps.
 
 ## What the research found in one breath:
 
@@ -3435,6 +3562,50 @@ One extreme says every call should get armed police. The other extreme ignores t
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) covers what to do when a person has no food or shelter, including asking police and hospitals for help.
 - [Fines and cages for sleeping outside](fines-and-cages-for-sleeping-outside.md) covers police responses to people without homes.
 - [A house instead of a locked ward](a-house-instead-of-a-locked-ward.md) covers voluntary crisis care.
+
+## Mr. Dick and Leon, whose family never calls anyone:
+
+*An imagined conversation. In Charles Dickens's David Copperfield (1850), Mr. Dick is a gentle, kindly man who lives with David's great-aunt, Betsey Trotwood. He's thought mad. He spends his days writing a Memorial that keeps getting interrupted by thoughts of King Charles the First's head, and he flies an enormous kite pasted with his old pages. Miss Betsey tells David that Mr. Dick's own brother had wanted to shut him up in an asylum for life, and that she took him out and gave him a home, and that he's been the most amenable and friendly creature ever since. In the end, Mr. Dick's simple kindness heals a broken marriage that clever people couldn't. Leon Fairbanks-Oduya is invented. He's thirty-four and an electrician. His younger brother, Andre, twenty-nine, has schizophrenia and lives with their mother. When Andre is unwell, he sometimes paces, shouts at voices and once broke a window. When a neighbor asked if they'd ever called for help, Leon said, "No. We don't call anyone. We handle it in the family."*
+
+**Mr. Dick:** My brother wanted me shut away. For life. Behind walls. Because I was strange. Because the thoughts in my head ran off in their own directions, like my kite pulling on its string. And Miss Trotwood said no. She said, I'll take him. And she gave me a room with a window and a desk for my Memorial and the open hill to fly my kite on. And I was quiet and happy for years. Nobody understood that all I needed was a home and somebody who wasn't afraid of me.
+
+**Leon:** "We don't call anyone. We handle it in the family." That's what I told Mrs. Palacios next door. After the window. Andre broke the front window in September with his hand, not at anybody, at the voices, he said they were in the glass. He cut his knuckles. We bandaged him at the kitchen sink. The neighbors heard the shouting. Mrs. Palacios asked over the fence if we'd ever called somebody. And I said that.
+
+**Mr. Dick:** And why not call?
+
+**Leon:** Because of what calling means where we live. When you call 911 for a mental health crisis in our city, they send police. And Andre is six-four. He's Black. When he's unwell he paces and talks loud and doesn't answer questions right away. I've read too many stories. A man like my brother, in a crisis, with police who see a big Black man shouting and not following commands. I'm an electrician. I fix circuits. I know what happens when the wrong current hits the wrong wire. So we don't call. I'd rather bandage his hands at the sink a hundred times than call and have my brother shot in my mother's living room.
+
+**Mr. Dick:** So you carry him yourselves.
+
+**Leon:** My mom does, mostly. She's sixty-one. She sleeps on the couch by the front door when he's bad, so she'll hear if he leaves the house at night. She hasn't slept in her own bed in weeks some months. I drive over after work and sit with him. I talk him down. I'm good at it. I talk to him about the Bulls, about our dad, about anything, and slowly the voices get quieter. But I can't be there all the time. And Mom's getting tired. Under "we handle it in the family" is, my mom is wearing out, and I'm scared one night something'll happen when I'm not there, and the only number we know sends guns.
+
+**Mr. Dick:** Miss Trotwood wasn't afraid of me. That was the medicine.
+
+**Leon:** Andre's best when people aren't afraid of him. That's the whole secret. He's the gentlest person I know when he's well. He paints. Birds, mostly. He's painted every bird that lands at my mom's feeder. When he's unwell, fear makes it worse. Somebody yells at him, he gets louder. Somebody talks to him soft and sits down, he sits down too.
+
+**Mr. Dick:** Did you find someone who would sit down?
+
+**Leon:** In October. Mrs. Palacios didn't drop it. She's seventy and she raised a son with bipolar. She walked over with a casserole, and she told my mom about a mobile crisis team the county started this year. You call the crisis number, 988, or the county line, and you ask specifically for the mobile crisis team. They send a counselor and a medic. No guns. No uniforms. Regular clothes, a van with no lights. Mrs. Palacios said they'd been out for her son twice.
+
+**Mr. Dick:** And you believed her?
+
+**Leon:** I didn't believe anybody. I made her tell me the risks. And she did, straight. She said in some situations, if the team thinks somebody's in danger of being badly hurt, they can still call police for backup, and that the team isn't available every hour in every part of the county. She said the way you manage it is, when you call, you say clearly, "This is a mental health crisis, no weapons are involved, we're requesting the mobile crisis team, not police." And you tell them about Andre ahead of time, what calms him, what scares him. She said she'd sat with her son's team before and they'd listened. And she gave me the number written on the back of a church bulletin.
+
+**Mr. Dick:** And did they arrive?
+
+**Leon:** November. Bad night. Andre was pacing in the backyard at eleven p.m. in a T-shirt, thirty-eight degrees, shouting at the bird feeder. I was there. I couldn't reach him. Mom was crying in the doorway. And I called. My hands were shaking. I said exactly what Mrs. Palacios told me. No weapons, mental health crisis, mobile crisis team, not police. The woman on the phone said, "I hear you. The team is twenty-five minutes away. Can you keep him warm?" I took my coat out to him.
+
+**Mr. Dick:** And when they arrived?
+
+**Leon:** A gray minivan. Two people got out. A woman, Rosa, counselor, maybe fifty, in a fleece jacket. And a guy, Kwabena, medic, with a backpack. No guns. They didn't run. They walked slow into the backyard. And Rosa didn't stand over Andre. She sat down on the cold back steps. And she said, "Hi, Andre. I'm Rosa. It's freezing out here. Those voices sound loud tonight." And Andre stopped pacing. And after a while he sat down on the steps too. Like you said. Somebody sits down, he sits down. They talked for an hour. Kwabena checked his hand, his old cuts. And Rosa asked Andre what he wanted. He said he wanted to sleep and he wanted the voices to be quieter. She helped him call his doctor's after-hours line and they set up a medication change and an appointment the next morning. Nobody took him anywhere he didn't want to go.
+
+**Mr. Dick:** He stayed home.
+
+**Leon:** He stayed home. Went to bed at one a.m. Slept twelve hours. My mom slept in her own bed for the first time in a month. And the next week, Andre painted a picture and gave it to Rosa when she followed up. A cardinal. Red against snow. He wrote on the back, "Thank you for sitting down."
+
+**What was underneath:** "No, we don't call anyone, we handle it in the family" sounded like a private family taking care of its own, but under it were a brother's bandaged knuckles at the kitchen sink, a sixty-one-year-old mother sleeping on the couch by the front door for weeks so she'd hear him leave, an electrician's dread that the only number he knew would send armed officers who might see a six-foot-four Black man shouting at a bird feeder and shoot him in his mother's living room, and a family wearing out. Like Mr. Dick, whose brother wanted him locked away until Betsey Trotwood took him home and wasn't afraid of him, Andre needed people who would sit down instead of stand over.
+
+*Afterward:* Mr. Dick's brother chose to try to shut him in an asylum for life, and in Leon's story the city officials who chose for years to send armed police as the only answer to a mental health crisis call left a family too frightened to ask for help, so a mother slept by the door and a brother's cut hands were bandaged at a sink. People with serious mental illness, especially Black men, face real danger in police encounters during a crisis, and families often hide those crises rather than risk calling. Mobile crisis teams of counselors and medics without weapons exist in many places now, though not everywhere and not every hour, and a caller can ask for them by name and say clearly that no weapons are involved. Mr. Dick's kite on the open hill, Mrs. Palacios's number on the back of a church bulletin, "mental health crisis, no weapons, mobile crisis team, not police," a coat carried out to a pacing brother, Rosa sitting down on cold back steps, a mother in her own bed for the first time in a month and a red cardinal painted with "thank you for sitting down" show what help without a gun can look like.
 
 ## Sources:
 

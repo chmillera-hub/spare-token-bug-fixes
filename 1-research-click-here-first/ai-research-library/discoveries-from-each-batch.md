@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 173: four research-page conversations about eviction court, an emergency room parking lot, a locked ward and a crisis call:
+
+- **"I'll just explain it to the judge myself, it's simple" can hide a tenant about to sign her home away in a hallway:** a home health aide with forty-one photos of a heatless apartment nearly signed a thirty-day move-out deal offered by her landlord's lawyer, because sixty tenants faced four landlord lawyers who knew the clerk by name.
+- **A free lawyer standing beside a tenant can turn jargon into a name for what she did:** a legal aid attorney told her she had exercised her right to a livable home, named the risk that judges don't always rule for tenants, and got the heat fixed in four days plus two months' rent credited.
+- **"It's probably just heartburn" can hide a man having a heart attack forty feet from the door:** an uninsured ride-share driver still paying off an eleven-thousand-dollar kidney stone bill sat in the emergency room parking lot for two hours, reaching for the door handle six times.
+- **Someone who stays on the phone and knows the hospital's assistance rules can walk a person inside:** his sister talked him toward the red sign, a stent was placed that night, and the hospital's financial assistance program forgave a ninety-one-thousand-dollar bill.
+- **"I'm just in a funk" can hide someone who needs help and is more afraid of the help than of the dark:** a nursery worker who once called a crisis line and ended up with police at her door and a locked unit stopped sleeping and eating and blamed the time change.
+- **A door you can open from your own side can make help bearable:** a coworker told her about a peer respite house with an unlocked door, named the rare moments staff might still call emergency services, and she slept six hours her first night there.
+- **"We handle it in the family" can mean a family too afraid of armed police to call for help:** a mother slept on the couch by the front door for weeks and her electrician son bandaged his brother's cut hands at the sink rather than risk police meeting a six-foot-four Black man in crisis.
+- **A counselor who sits down instead of standing over can calm a crisis without a weapon:** a neighbor gave them the words to ask for the mobile crisis team, a counselor sat on the cold back steps until the brother sat too, and he stayed home and later painted her a cardinal.
+
 ## Run 172: four conversations about a badge number in a corporate lobby, a neighbor with nothing to spare, a record year at a grocery chain and a yellow notice with a grandfather's name on it:
 
 - **"To them I'm just a badge number" can hide a worker who watched a catered lunch through glass while asking for help to bury a coworker:** a warehouse packer waited three hours and ten minutes at regional headquarters and got a business card from an HR woman who had to ask which warehouse he died in.
