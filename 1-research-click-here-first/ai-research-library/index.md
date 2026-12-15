@@ -6,6 +6,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [The strength of twelve men](andersens-fairy-tales-the-strength-of-twelve-men.md): the Finland woman in Andersen's "The Snow Queen" scoffing at a strength potion because Gerda's power lies in her heart, set against super-soldier serums, with the Tin Woodman, the robber girl and an invented crisis negotiator who never carried a weapon.
 - [That I and my heirs may sit](the-prince-and-the-pauper-that-i-and-my-heirs-may-sit.md): Miles Hendon waiting on a ragged boy who insists he's king, then asking for the right to sit, read through improv's "yes, and," memory care, Alice's failed corrections in Wonderland and an invented night aide.
 - [But a banging of the door](the-wind-in-the-willows-but-a-banging-of-the-door.md): the Sea Rat's call south and the Mole throwing his friend to the floor to stop him, read beside Odysseus asking to be tied to the mast, advance directives, and an invented sailor whose father hid her passport.
 - [Hand in hand in the vast church](andersens-fairy-tales-hand-in-hand-in-the-vast-church.md): Andersen's "The Bell," where a prince and a poor boy who had to return his borrowed boots reach the cliff at the same moment, answered by the legend of Siddhartha and an invented janitor who runs a free prom-clothes closet.

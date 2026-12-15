@@ -97,4 +97,20 @@ Oberon, the fairy king, who meddled with people's hearts using a potion, and Puc
 
 If a lifelong friendship broke over one confused, angry night, you can say it plainly to the friend: "I said things out of fear. I remember everything we built. Can we talk?" If that feels too painful to start alone, a chatbot, a warmline, or another friend can help you think it through first. If losing the friend turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Diana Barry reads Helena's lament, and a shoebox of letters:
+
+Many people can name the friend they had at nine or ten whom they thought they'd know forever: the one they shared a bunk at camp with, sewed matching bracelets with, swore oaths with. And many can name the season it quietly ended, without a fight, because of a move, a new school, or a romance that pulled one of them away.
+
+Helena in A Midsummer Night's Dream grieves that loss in one of the most beautiful speeches in the play. In the moonlit wood, confused and furious, she believes her childhood friend Hermia has joined two men in mocking her. She reminds Hermia of everything they shared: the counsel, the sister-vows, the hours they scolded time for parting them, school-days' friendship, childhood innocence. They used to sit together sewing one flower on one cushion, singing one song, like a double cherry, seeming parted but joined on one stem. *Is all forgot?*
+
+**Diana Barry answers Helena (imagined).** In Anne of Green Gables, Diana is Anne's dark-haired, laughing bosom friend from next door, who swore an oath of friendship with her over an imaginary stream, and who was later forbidden by her mother to see Anne for a long season after a mistake with currant wine.
+
+"Helena, Anne and I were parted for months, and it wasn't by any choice of ours. My mother forbade it, and I cried at my window across the field while Anne cried at hers. But here's what I learned: a friendship from childhood doesn't die when you're apart. It goes underground, like a bulb in winter. The double cherry is still on its stem, even when a storm sways it. Ask Hermia straight out, 'Are you mocking me?' I'd wager she's as lost in this wood as you are."
+
+**An original character answers Helena.** Meet Josephine "Joey" Lindqvist-Owusu, forty-seven, a hospital chaplain who found a shoebox of letters in her mother's attic last year, written to her by her childhood best friend Tamsin between ages ten and fourteen, after Tamsin's family moved across the country. Joey hadn't spoken to Tamsin in thirty years. She found her online and mailed her a photocopy of the first letter. Tamsin called the next day, crying.
+
+"We drifted the way kids drift: boys, high school, my mom getting sick. No fight. Just silence that got too big to cross. When I read Helena's double cherry speech, I thought of us sitting on her bedroom floor sewing friendship bracelets with the same thread. We talk every Sunday now. The cherry was still on the stem. It just needed someone to pick up the phone first."
+
+In the play, the misunderstanding is untangled by morning: Hermia hadn't betrayed her at all; fairy magic had scrambled the men's hearts. Helena's lament is a gift to anyone grieving an old friendship, because it names exactly what's precious about it, the shared hours, the shared thread, before asking the only question that can save it: *is all forgot?* Often, it isn't. Someone just needs to ask out loud.
+
 Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 2, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).

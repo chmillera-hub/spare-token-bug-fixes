@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3277,
- "total_bytes": 413823084,
+ "total_bytes": 413842407,
  "files": [
   {
    "path": ".gitignore",
@@ -316,7 +316,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-i-am-your-spaniel.md",
    "title": "I am your spaniel",
-   "bytes": 7388,
+   "bytes": 10334,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-i-am-your-spaniel.md",
@@ -325,7 +325,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-like-to-a-double-cherry.md",
    "title": "Like to a double cherry",
-   "bytes": 7464,
+   "bytes": 10425,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-like-to-a-double-cherry.md",
@@ -361,7 +361,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md",
    "title": "I say I am your mother",
-   "bytes": 7469,
+   "bytes": 10516,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/alls-well-that-ends-well-i-say-i-am-your-mother.md",
@@ -469,7 +469,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/antony-and-cleopatra-thou-mine-of-bounty.md",
    "title": "Thou mine of bounty",
-   "bytes": 6688,
+   "bytes": 9706,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/antony-and-cleopatra-thou-mine-of-bounty.md",
@@ -487,7 +487,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/as-you-like-it-five-hundred-crowns.md",
    "title": "I have five hundred crowns",
-   "bytes": 6842,
+   "bytes": 9873,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-five-hundred-crowns.md",
@@ -496,7 +496,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/as-you-like-it-sit-down-and-feed.md",
    "title": "Sit down and feed, and welcome to our table",
-   "bytes": 7112,
+   "bytes": 10367,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sit-down-and-feed.md",
@@ -1693,7 +1693,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 112999,
+   "bytes": 113338,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2233,7 +2233,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 55443,
+   "bytes": 56169,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

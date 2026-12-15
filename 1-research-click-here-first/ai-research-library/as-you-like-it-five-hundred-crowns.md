@@ -79,4 +79,20 @@ Oliver, who inherited the estate and plotted to burn his brother, held everythin
 
 If you're about to give away savings you'll need, to help someone you love, you can say plainly to them, "I want to help, and I also need to keep enough for myself. Can we figure out how much I can give and still be safe?" A friend, a chatbot, or a nonprofit financial counselor can help you think it through. If you're the one in need, food pantries, shelters, and 211 can help, though the operator might say there's a wait, which can ease the pressure on the people who love you.
 
+## Sam Weller in the debtors' prison, and a grandmother's savings bond:
+
+In Dickens's first novel, The Pickwick Papers (1836), the cheerful, quick-tongued manservant Sam Weller follows his kindly master, Mr. Pickwick, into everything. When Pickwick stubbornly refuses to pay an unjust court judgment and is sent to the Fleet debtors' prison, Sam arranges to have himself arrested for a debt of his father's on purpose, so he can be locked up too and keep looking after his master. Loyalty, for Sam, isn't a feeling. It's following someone through a prison gate.
+
+Old Adam in As You Like It does the same. A servant of nearly eighty, he warns young Orlando that his cruel older brother plans to burn his lodging with him inside. Orlando, penniless, despairs: should he beg for food, or rob travelers on the road? Adam answers with an offer that's both tender and staggering: he has five hundred crowns saved from a lifetime of thrifty wages, set aside to support himself when his limbs fail him. *Take that.* And then he asks to go with Orlando, old as he is, to be his servant still.
+
+**Sam Weller answers Adam (imagined).** In the novel, Sam is a sharp, funny Londoner who used to clean boots at an inn, full of comic sayings and unshakable loyalty.
+
+"Well, old gen'l'man, that's a proper thing you done. Five hundred crowns, every penny you put by for your old bones, and you hand it over like it's a bag o' peppermints. I got myself locked in the Fleet to stay near my guv'nor, so I won't preach at you. But I'll say this, as one servant to another: you mind and keep a bit back for your own supper. Young master'd never forgive himself if you went hungry on his account."
+
+**An original character answers Adam.** Meet Bernadette "Bernie" Akinyemi-Coles, eighty-two, a retired school cafeteria worker who, when her grandson lost his apartment after a factory closed, cashed the savings bonds she'd kept for thirty years as her "burial money" and paid his deposit and first month's rent on a new place. Then, at his insistence, she moved in with him.
+
+"Adam's my man. Everybody asks me, 'Bernie, wasn't that your funeral money?' Yes, it was. And now I've got a grandson making me breakfast every morning instead of a nice casket. I'll take the breakfast. But I'll tell you what my grandson did that Orlando did too: he took me with him. He didn't just take the money and run. An old person giving their savings is one thing. A young person saying 'live with me' is the other half, and it matters just as much."
+
+The scene shows love running in both directions across generations: an old man gives everything he saved for his own old age, and a young man, in return, takes him along and later carries him through the forest when he collapses from hunger. The library notes the hidden cost plainly: nobody should hand over the savings that keep a roof over their own head. Adam could only give safely because Orlando promised to share whatever came, and kept the promise, carrying the old man to the Duke's table in his own arms.
+
 Source: William Shakespeare, As You Like It (about 1599), Act 2, Scenes 3 and 6, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).

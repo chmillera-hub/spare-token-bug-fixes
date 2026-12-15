@@ -97,4 +97,20 @@ The King, who forced a marriage on Bertram, and Bertram, who used his rank to sc
 
 If you've been lonely and weeping over something no one knows about, you can say it plainly to someone who cares about you: "I've been lonely for a while, and here's why." A parent, a chosen parent, a friend, a chatbot, or a warmline can hear that. If you're raising or caring for someone else's child, noticing their tears and asking gently what's underneath can be one of the most loving things you do. If loneliness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Susan Sowerby, bonus moms, and the word that frightened Helena:
+
+Some families today use the phrase "bonus mom" or "bonus dad" for a stepparent or chosen parent, someone who wasn't there at the start but has decided to love a child as their own. Cultures all over the world have their own versions: godmothers, aunties who aren't related by blood, the neighbor whose kitchen every child on the street ran to.
+
+In All's Well That Ends Well, the Countess of Rousillon has raised Helena, the orphaned daughter of her late physician, in her own household. Discovering that Helena loves her son Bertram, the Countess tests her, gently: *I am a mother to you.* Helena flinches. "Mine honourable mistress," she answers. The Countess presses: Nay, a mother. Why not a mother? When I said "a mother," you looked as if you'd seen a snake. Helena's fear, it turns out, is that if the Countess is her mother, Bertram is her brother, and her love is impossible. The Countess sees straight through it, and blesses her love.
+
+**Susan Sowerby answers the Countess (imagined).** In The Secret Garden, Susan Sowerby is the moorland mother of twelve, poor as dirt and rich in warmth, who sends milk and buns to two lonely children at the great house and finally walks into their garden and mothers them both in an afternoon.
+
+"Your ladyship, I've mothered a fair few children that weren't mine to bear, and I'll tell you the word 'mother' scares them all at first. Little Mary and Colin looked at me sideways till I put my hands on their shoulders. A child who's lost a mother thinks taking a new one means betraying the old, or losing something else. Your girl was afraid of losing your son. You did right: you said the word plain, watched her face, and found out what she was really afraid of. That's mothering."
+
+**An original character answers Helena.** Meet Gabriela Nwosu-Hartmann, fifty-six, who married a widower when his daughter was eleven. For four years the girl called her by her first name only, and stiffened every time anyone said "your stepmother." At fifteen, after a long night in an emergency room with a broken wrist, she called Gabriela "Mom" in front of the nurse, then turned bright red and stared at the wall.
+
+"The Countess says, 'When I said a mother, methought you saw a serpent.' I saw that serpent face for four years. It wasn't hatred. My daughter was terrified that loving me meant forgetting her first mom, or that I'd leave too. I never pushed the word. I just kept showing up with the snacks and the rides. When she finally said it in the ER, I pretended not to notice so she wouldn't be embarrassed. Then I cried in the parking garage."
+
+The scene shows how charged the word "mother" can be for a child who has lost one: it carries love, fear, loyalty and grief all at once. The Countess's wisdom is to say the word plainly, watch what it does, and then ask about the fear underneath, rather than taking offense. Every bonus parent today faces that same serpent face, and the same chance to wait it out with snacks and rides.
+
 Source: William Shakespeare, All's Well That Ends Well (about 1604), Act 1, Scene 3 and Act 2, Scene 3, Project Gutenberg ebook 1529 at https://www.gutenberg.org/ebooks/1529, with a local copy in [the source texts folder](source-texts/alls-well-that-ends-well.txt).

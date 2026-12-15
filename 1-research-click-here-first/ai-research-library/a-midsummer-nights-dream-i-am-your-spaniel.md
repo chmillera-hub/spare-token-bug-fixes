@@ -92,4 +92,20 @@ Demetrius held Helena's heart and used his rejection cruelly, adding threats. Pe
 
 If you're holding onto someone who has left you, and accepting cruelty to stay near them, you can say plainly to a friend, a chatbot, or a warmline: "I can't let go of someone who doesn't want me, and I'm letting them treat me badly." If someone is threatening or hurting you, a domestic violence hotline can help you plan for safety, and you can ask what they would do with what you tell them before sharing details. If the pain turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## The Little Mermaid's bargain, and a dog at a train station:
+
+In Tokyo in the 1920s, a dog named Hachikō met his owner at Shibuya Station every evening. When the owner died suddenly at work, the dog kept returning to the station every evening for nearly ten years, waiting for a man who would never step off the train. People built him a statue. Loyalty that outlives all reason moves human beings deeply, maybe because so many of them have waited on a platform for someone who wasn't coming.
+
+Helena in A Midsummer Night's Dream offers that loyalty to a man who doesn't want it. Demetrius tells her flatly that he does not and cannot love her. She answers that this only makes her love him more: *I am your spaniel; the more you beat me, I will fawn on you.* She asks only to be allowed to follow him, to be treated as his dog, spurned, struck, neglected, as long as she's not sent away.
+
+**The Little Mermaid answers Helena (imagined).** In Hans Christian Andersen's 1837 fairy tale, the youngest daughter of the sea king trades her beautiful voice to a sea witch for human legs, though every step will feel like walking on knives, all to be near a prince who loves her as a pet and marries someone else.
+
+"Sister, I gave up my voice to follow a man. He let me sleep on a cushion outside his door, like a little dog. He called me his dear foundling, and danced with me, and married a princess, and I couldn't even tell him what I'd given up, because my tongue was gone. Don't give him your voice, Helena. You're using it to beg to be his spaniel. Use it to ask yourself why you've decided that's all you deserve. A creature that waits at the station forever deserves a statue. A woman deserves someone who steps off the train."
+
+**An original character answers Helena.** Meet Mirela Constantin-Abara, forty-one, a pharmacy technician who spent her twenties loving a man who told her, often, that he'd never love her back, and who let her cook for him, drive him, and wait for his calls. She describes those years without bitterness and without excuse.
+
+"Helena's speech was my inner monologue for six years: the less he loves me, the more I'll try. I thought loyalty would earn love eventually, like a savings account. It doesn't work like that. What finally shifted for me was a coworker who asked one question: 'What would you tell your little sister if she said this?' I would never let my little sister call herself a spaniel. That was the night I started saving my love for people who answered the phone."
+
+Helena's devotion is fierce and real, and the play eventually turns it into a happy ending only through fairy magic, by enchanting Demetrius's eyes. Without the potion, her spaniel speech is a picture of a person who has learned that being scorned is the price of being near anyone. The library's reading: the hunger to be close is beautiful, and it deserves a person who chooses you back, with open eyes and no spell required.
+
 Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 2, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).

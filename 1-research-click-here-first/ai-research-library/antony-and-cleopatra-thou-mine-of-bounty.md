@@ -88,4 +88,20 @@ Caesar, the powerful man Enobarbus fled to, treated deserters coldly: he placed 
 
 If you've hurt or left someone and you're carrying shame you can't put down, you can say it plainly to someone: "I betrayed someone who was good to me, and I can't forgive myself." A friend, a faith community, a chatbot, or a warmline can hear that. If the person you left has shown any kindness, it may be a door you can walk back through. If the shame turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## The father who ran down the road, and a business partner's check:
+
+One of the most retold stories of forgiveness is an old parable about a younger son who demands his inheritance, leaves home, squanders it, and finally trudges back, rehearsing a speech about being unworthy to be called a son. While he's still far off, his father sees him, runs down the road, throws his arms around him, and calls for a feast before the son can finish his apology.
+
+Antony does something like that father, but in the other direction: he forgives the one who's leaving. On the eve of battle, his oldest and most loyal officer, Enobarbus, deserts to the enemy, Octavius Caesar, believing Antony's cause is lost. When Antony learns of it, he doesn't curse him. He orders his steward Eros to send Enobarbus's treasure after him, every last bit, with gentle farewells and greetings, and adds a wish that Enobarbus never find cause to change masters again. *O, my fortunes have corrupted honest men!* The treasure arrives at Caesar's camp, and Enobarbus, overwhelmed, calls Antony a "mine of bounty" and says this kindness has broken his heart.
+
+**The father from the old parable answers Antony (imagined).** In the story, he's an old man with two sons, who watches the road every day after his younger son leaves, and who runs, an undignified thing for an old man to do, the moment he sees him returning.
+
+"General, you did something even I never had to do: you blessed him on his way out the door, not just on his way back in. Most men curse a deserter. You sent him his savings and a kind word. That's the bravest kind of love: love with no guarantee of return. My son came home. Yours might have too, if he'd had the time. Kindness like yours doesn't always bring a person back, but it leaves the road open."
+
+**An original character answers Enobarbus.** Meet Rafael Okonkwo-Brandt, fifty-one, who left the small construction business he'd co-founded with his oldest friend, Teddy, during a bad year, taking a safer job with a bigger company. Teddy didn't argue. Two weeks later, Rafael found an envelope in his mailbox: a check for his full share of the company's equipment, more than he'd asked for, and a note that said, "Go well. Door's always open."
+
+"I sat in my truck with that check and felt like the worst man alive. Enobarbus says Antony's kindness 'blows my heart.' That's exactly it. If he'd cursed me, I'd have felt justified. His generosity made me see what I'd done. I went back eight months later and asked if he'd take me on again. He did. I don't think I'd have had the courage if he'd sent me away angry."
+
+In the play, Enobarbus dies of grief and shame that very night, before he can return, and Shakespeare lets the tragedy sit there: some kindnesses arrive too late, or land on a heart already breaking. But Antony's choice remains one of the most generous acts in all the plays: answering betrayal not with revenge but with a full purse and a blessing, and leaving the road home open as wide as it would go.
+
 Source: William Shakespeare, Antony and Cleopatra (about 1607), Act 4, Scenes 5, 6 and 9, Project Gutenberg ebook 1534 at https://www.gutenberg.org/ebooks/1534, with a local copy in [the source texts folder](source-texts/antony-and-cleopatra.txt).
