@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3165,
- "total_bytes": 404073799,
+ "file_count": 3172,
+ "total_bytes": 406201657,
  "files": [
   {
    "path": ".gitignore",
@@ -1441,7 +1441,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 84971,
+   "bytes": 86327,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1837,7 +1837,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 38921,
+   "bytes": 39327,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1896,6 +1896,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/macbeth-more-needs-she-the-divine.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/macbeth-more-needs-she-the-divine.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md",
+   "title": "I don't pretend to know the names of the men I employ",
+   "bytes": 7924,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md",
+   "title": "We mun do summut for 'em",
+   "bytes": 8049,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/measure-for-measure-a-little-brief-authority.md",
@@ -2085,6 +2103,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pericles-the-name-of-help-grew-odious.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/pericles-the-name-of-help-grew-odious.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/persuasion-half-agony-half-hope.md",
+   "title": "I am half agony, half hope",
+   "bytes": 7240,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/persuasion-half-agony-half-hope.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/persuasion-half-agony-half-hope.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",
@@ -2278,7 +2305,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 13764,
+   "bytes": 14780,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -2600,6 +2627,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/macbeth.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/mary-barton.txt",
+   "title": "mary-barton.txt",
+   "bytes": 882647,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/mary-barton.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/mary-barton.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/measure-for-measure.txt",
    "title": "measure-for-measure.txt",
    "bytes": 127643,
@@ -2652,6 +2688,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/pericles.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pericles.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/persuasion.txt",
+   "title": "persuasion.txt",
+   "bytes": 469648,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/persuasion.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/persuasion.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/romeo-and-juliet.txt",
@@ -2733,6 +2778,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/the-story-of-my-life.txt",
+   "title": "the-story-of-my-life.txt",
+   "bytes": 741821,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-story-of-my-life.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-story-of-my-life.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/the-taming-of-the-shrew.txt",
@@ -3048,6 +3102,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-secret-garden-sixteen-shillings-a-week.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-sixteen-shillings-a-week.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-that-living-word-awakened-my-soul.md",
+   "title": "That living word awakened my soul",
+   "bytes": 7751,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-that-living-word-awakened-my-soul.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-that-living-word-awakened-my-soul.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-swallow-who-stayed-too-long.md",
