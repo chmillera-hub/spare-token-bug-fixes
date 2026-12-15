@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 3079,
- "total_bytes": 392591620,
+ "file_count": 3084,
+ "total_bytes": 392631855,
  "files": [
   {
    "path": ".gitignore",
@@ -267,6 +267,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-i-am-your-spaniel.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-i-am-your-spaniel.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-like-to-a-double-cherry.md",
+   "title": "Like to a double cherry",
+   "bytes": 7464,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-like-to-a-double-cherry.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-midsummer-nights-dream-like-to-a-double-cherry.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md",
@@ -1169,6 +1178,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hamlet-in-my-hearts-core.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hamlet-there-is-rosemary-for-remembrance.md",
+   "title": "There's rosemary, that's for remembrance",
+   "bytes": 7941,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hamlet-there-is-rosemary-for-remembrance.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hamlet-there-is-rosemary-for-remembrance.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md",
    "title": "Hearing loss and the shrinking circle",
    "bytes": 7510,
@@ -1252,7 +1270,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 65869,
+   "bytes": 67361,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1439,6 +1457,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-poor-naked-wretches.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-lear-reason-not-the-need.md",
+   "title": "O, reason not the need",
+   "bytes": 8053,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-lear-reason-not-the-need.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-reason-not-the-need.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-richard-ii-i-live-with-bread-like-you.md",
    "title": "I live with bread like you",
    "bytes": 7753,
@@ -1549,7 +1576,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 33626,
+   "bytes": 34091,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2303,6 +2330,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-i-know-not-why-i-am-so-sad.md",
+   "title": "I know not why I am so sad",
+   "bytes": 6837,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-i-know-not-why-i-am-so-sad.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-i-know-not-why-i-am-so-sad.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md",
    "title": "The quality of mercy is not strain'd",
    "bytes": 7912,
@@ -2472,6 +2508,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/turned-away-for-keeping-a-pet.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/twelfth-night-my-love-without-retention.md",
+   "title": "My love, without retention or restraint",
+   "bytes": 7983,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-my-love-without-retention.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twelfth-night-my-love-without-retention.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md",
