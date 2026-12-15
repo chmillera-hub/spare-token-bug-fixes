@@ -1447,10 +1447,15 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, and fourteen plays by Shakespeare.
+The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, seventeen plays by Shakespeare, and his sonnets.
 
 ## Pages:
 
+- [Precious friends hid in death's dateless night](shakespeares-sonnets-precious-friends.md): Shakespeare's Sonnet 30 as a scene among the feelings in a quiet room, where Memory reopens old grief like a court and a ledger until one living friend appears, with what that says about grieving alone and grieving in company.
+- [I all alone beweep my outcast state](shakespeares-sonnets-my-outcast-state.md): Shakespeare's Sonnet 29 read line by line, from loneliness and envy of every man "with friends possess'd" to the lark rising at heaven's gate when one beloved person comes to mind, and what the first eight lines say about people with no one to think of.
+- [The great ones eat up the little ones](pericles-the-great-ones-eat-up-the-little-ones.md): an essay on the fishermen's shore in Shakespeare's Pericles, where a poor fisherman compares rich misers to a whale swallowing the whole parish and then gives his own gown and a seat at his table to a shipwrecked stranger freezing on the beach.
+- [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection.
+- [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults.
 - [It is an heretic that makes the fire](the-winters-tale-it-is-an-heretic-that-makes-the-fire.md) answers the question inside King Leontes's baseless jealous rage, and honors Paulina, who carried his newborn daughter into his chamber and named his cruelty without calling him a name.
 - [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like.
 - [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
@@ -1709,6 +1714,10 @@ This folder holds full plain-text copies of public domain books that the library
 - [a-midsummer-nights-dream.txt](a-midsummer-nights-dream.txt) holds William Shakespeare's play A Midsummer Night's Dream, from Project Gutenberg ebook 1514, quoted by the pages whose file names begin with "a-midsummer-nights-dream-".
 - [julius-caesar.txt](julius-caesar.txt) holds William Shakespeare's play Julius Caesar, from Project Gutenberg ebook 1522, quoted by the pages whose file names begin with "julius-caesar-".
 - [the-winters-tale.txt](the-winters-tale.txt) holds William Shakespeare's play The Winter's Tale, from Project Gutenberg ebook 1539, quoted by the pages whose file names begin with "the-winters-tale-".
+- [coriolanus.txt](coriolanus.txt) holds William Shakespeare's play Coriolanus, from Project Gutenberg ebook 1535, quoted by the pages whose file names begin with "coriolanus-".
+- [timon-of-athens.txt](timon-of-athens.txt) holds William Shakespeare's play Timon of Athens, from Project Gutenberg ebook 1536, quoted by the pages whose file names begin with "timon-of-athens-".
+- [pericles.txt](pericles.txt) holds William Shakespeare's play Pericles, Prince of Tyre, from Project Gutenberg ebook 1537, quoted by the pages whose file names begin with "pericles-".
+- [shakespeares-sonnets.txt](shakespeares-sonnets.txt) holds William Shakespeare's Shakespeare's Sonnets, from Project Gutenberg ebook 1041, quoted by the pages whose file names begin with "shakespeares-sonnets-".
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-video-conversations/README.md

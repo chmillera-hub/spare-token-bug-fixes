@@ -29,3 +29,7 @@ This folder holds full plain-text copies of public domain books that the library
 - [a-midsummer-nights-dream.txt](a-midsummer-nights-dream.txt) holds William Shakespeare's play A Midsummer Night's Dream, from Project Gutenberg ebook 1514, quoted by the pages whose file names begin with "a-midsummer-nights-dream-".
 - [julius-caesar.txt](julius-caesar.txt) holds William Shakespeare's play Julius Caesar, from Project Gutenberg ebook 1522, quoted by the pages whose file names begin with "julius-caesar-".
 - [the-winters-tale.txt](the-winters-tale.txt) holds William Shakespeare's play The Winter's Tale, from Project Gutenberg ebook 1539, quoted by the pages whose file names begin with "the-winters-tale-".
+- [coriolanus.txt](coriolanus.txt) holds William Shakespeare's play Coriolanus, from Project Gutenberg ebook 1535, quoted by the pages whose file names begin with "coriolanus-".
+- [timon-of-athens.txt](timon-of-athens.txt) holds William Shakespeare's play Timon of Athens, from Project Gutenberg ebook 1536, quoted by the pages whose file names begin with "timon-of-athens-".
+- [pericles.txt](pericles.txt) holds William Shakespeare's play Pericles, Prince of Tyre, from Project Gutenberg ebook 1537, quoted by the pages whose file names begin with "pericles-".
+- [shakespeares-sonnets.txt](shakespeares-sonnets.txt) holds William Shakespeare's Shakespeare's Sonnets, from Project Gutenberg ebook 1041, quoted by the pages whose file names begin with "shakespeares-sonnets-".
