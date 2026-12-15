@@ -1,6 +1,6 @@
 # We mun do summut for 'em
 
-**Emotional energy:** Urgent compassion, poor neighbors insisting they must help a family worse off.
+**Emotional energy:** Urgent compassion, a frightened neighbor on a fixed income who says she has nothing to spare and then measures out what she can give while keeping what she needs.
 
 Elizabeth Gaskell's Mary Barton (1848) is set in Manchester during the "hungry forties," a time of mass unemployment in the cotton mills. John Barton is a mill worker who has lost his wife and a young son, and who has grown bitter watching the rich prosper while the poor starve. He's working short hours, and money is scarce in his own house.
 
@@ -67,5 +67,41 @@ The mill owners who laid workers off and paid wages that left families with noth
 ## For anyone in a cellar with nothing, or anyone who could help:
 
 If you and your family have no food, heat, or light, food banks, meal programs, energy assistance programs, and 211 can help, though 211 may say there's nothing available; a hospital emergency room is warm and open all night, and saying plainly "My family has no food or heat" puts the need in front of people paid to respond, though you might be questioned, so asking calmly for something specific, like a referral, can help. If you know a family in that situation, food, light, and warmth first, as Barton said.
+
+## John Barton and Gloria, who said she had nothing to spare and then got her coat:
+
+*An imagined conversation. In Mary Barton, John Barton, a bitter, struggling mill worker who has lost his wife and son, is asked by his friend George Wilson for money for the Davenports, a family sick with fever in a cellar with no fire and not a cold potato in the house. Barton growls that he has no money. Then, despite himself, he goes to the cupboard, wraps the bread and cold bacon he'd saved for his own supper in his handkerchief, puts it in the crown of his hat, and goes with Wilson down into the wet, dark cellar, where the starving children tear the food from his hands. Gloria Petrakis-Mensah is invented. She's sixty-three, a retired bus dispatcher living on Social Security in a senior apartment building. When a woman from the building's tenant group knocked last February asking if anyone could help a young family on the second floor whose father was sick, Gloria said through the half-open door, "I'm sorry, I don't have anything to spare."*
+
+**John Barton:** I meant it when I said it. "I've no money." I didn't. I was on short time at the mill, my wife was dead, my boy was dead, I was sour at the whole world. And then Wilson stood there in my doorway saying, "Ne'er a stick o' fire nor a cowd potato," and I sat with it, and I couldn't sit with it, and I went to the cupboard. My supper. Bread and a bit of cold bacon. Into the hat.
+
+**Gloria:** "I'm sorry, I don't have anything to spare." Through a door open four inches with the chain on. And it was true. Fourteen hundred a month from Social Security, six-forty for rent, my blood pressure pills, my electric. I count it on the kitchen table every first of the month in envelopes. I shut the door and went back to my crossword.
+
+**John Barton:** And what was under it?
+
+**Gloria:** Under it was fear. Not of the family. Fear of the bottom of my own envelopes. I'd run out once, in 2019, the year my husband died, before I figured out the budget, and I ate oatmeal with water for eleven days at the end of the month. You don't forget that. So "I don't have anything to spare" means "if I give, I might be the one eating oatmeal with water again." And under that, I'd shut myself in. My husband was the friendly one. Since he died, I don't know anybody in this building. I keep the chain on.
+
+**John Barton:** But you went.
+
+**Gloria:** I sat in my chair with my crossword for about forty minutes. I couldn't fill in a single word. The tenant lady, Yolanda, had said, "The dad's been in bed with pneumonia a week, the mom works at a nail salon, she can't miss shifts, there's three little kids, they've been eating cereal with no milk." Cereal with no milk. And I kept seeing three little kids eating dry cereal with their fingers. And I got up and opened my fridge. I'd made a big pot of avgolemono, chicken lemon soup, my mother's recipe, on Sunday. I'd planned to eat it all week. And I stood there and did the math out loud. "I have three more days of soup. I'll keep two quarts for me. That's enough for me till Thursday. The rest can go."
+
+**John Barton:** You kept your supper and gave the rest.
+
+**Gloria:** I kept what I needed. I put the rest, about three quarts, in an old ice cream tub, and a sleeve of saltines, and half a gallon of milk from my fridge, because I'd bought a full gallon and I only use a splash in my coffee. And my winter coat over my housecoat. And I went down to the second floor and knocked.
+
+**John Barton:** What was it like inside?
+
+**Gloria:** Dark. They'd turned the lights off to save electric. One lamp in the bedroom where the dad was coughing, a deep wet cough you could hear through the walls. Three kids on the couch under a comforter watching a cartoon on a phone. Littlest one, a girl, maybe three, had dry cereal in her fist. And the mom, Thuy, she opened the door in her nail salon smock, she'd just got home, and she looked so tired her eyes didn't focus. And I said, "Hi, I'm Gloria from the fourth floor, I made too much soup." That's a lie. I said it so she wouldn't feel like charity.
+
+**John Barton:** The children tore the bread from my hands.
+
+**Gloria:** They didn't tear. Thuy put the milk on the cereal for them, and the three of them ate it so fast. The middle boy drank the milk from the bottom of the bowl. Thuy heated the soup and took a bowl in to her husband, and I heard him say something in Vietnamese, and her laugh, a tired little laugh. And then she returned and sat down at the table across from me and put her face in her hands and cried. And I sat there in my winter coat over my housecoat and held her hand.
+
+**John Barton:** And after?
+
+**Gloria:** I didn't give them my money. I want to say that. I couldn't. But I knew things. I worked thirty years at the transit authority. I know how to call offices. I helped Thuy apply for emergency food stamps the next day on my phone, I read her the questions, she got them in four days. I knew the clinic on Fifth does sliding-scale visits, and the doctor saw the dad and changed his antibiotic. And I go down Tuesdays now. Thuy works late Tuesdays. I sit with the kids for three hours. We do crosswords. The middle boy, Minh, he's eight, he's better at them than me. He calls me Bà Gloria. That means grandma. I took the chain off my door in March.
+
+**What was underneath:** "I'm sorry, I don't have anything to spare" sounded like a fixed-income retiree's reasonable refusal through a chained door, but under it were eleven days of oatmeal and water she'd once lived through at the bottom of her envelopes, the fear of reliving them, and a widow so shut in since her husband died that she knew no one in her building. Like John Barton growling that he had no money and then wrapping his own supper in his handkerchief, Gloria said no, sat forty minutes unable to fill in a crossword, and then measured out what she could give and what she needed to keep.
+
+*Afterward:* The Manchester mill owners who laid off workers in the hungry forties chose to leave the Davenports with no fire and no food, and in Gloria's story the nail salon owner who wouldn't let a mother miss shifts and the landlord's high rents left a family of five eating dry cereal in the dark while a father coughed through the walls. Neighbors on tight fixed incomes often say no first out of fear of the bottom of their own budget, and many can give something real once they work out what they need to keep: give what you can spare, keep what you need, and share what you know. Barton's bread in his hat, Gloria's avgolemono measured into "two quarts for me," half a gallon of milk poured on dry cereal, a hand held across a kitchen table, emergency food stamps applied for on a phone, Tuesday crosswords with an eight-year-old who calls her Bà Gloria and a chain taken off a door show what a no that turns into a yes can look like.
 
 Source: Elizabeth Gaskell, Mary Barton (1848), chapter 6, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](source-texts/mary-barton.txt).

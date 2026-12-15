@@ -1,6 +1,6 @@
 # They weren't beggars
 
-**Emotional energy:** Warm and fair, a child insisting poor people deserve respect.
+**Emotional energy:** Warm and fair, a child who learns her beloved grandfather's name is on her best friend's eviction notice and carries the truth across the breakfast table.
 
 In Frances Hodgson Burnett's Little Lord Fauntleroy (1886), Cedric Errol is a seven-year-old boy growing up with his widowed mother in a modest New York street. His best friends are the grocer, a bootblack, and the apple-woman on the corner. Then he learns that his late father was the son of an English earl, and that Cedric is now heir to the title. He's sent to England to live near his grandfather, the Earl of Dorincourt, a proud, bitter, selfish old man whose tenants fear and dislike him.
 
@@ -71,5 +71,45 @@ The Earl, who owns the land, and his agent Newick, who carries out evictions. To
 ## For any family falling behind:
 
 If you've fallen behind on rent because of illness, injury, or low pay, you can say plainly to your landlord, in writing if possible: "My family has been sick and I've fallen behind. I want to stay and catch up. Can we work out a plan?" Tenant unions, legal aid, and rental assistance programs, which 211 can help find, can sometimes stop an eviction or help pay back rent. Food banks can help free up money for rent. You're not a beggar for asking.
+
+## Cedric and Noor, the child who asked her grandfather about the Delgados:
+
+*An imagined conversation. In Little Lord Fauntleroy, seven-year-old Cedric, newly heir to a proud, bitter old English earl, sits in the Earl's library while the village rector pleads for a tenant farmer named Higgins, who has fallen behind on his rent after fever in his family and is about to be put off his farm. Cedric, who in New York spent his money helping the grocer, the bootblack and a sick bricklayer's family, asks his grandfather to help Higgins. The Earl, curious what the boy will do, lets him write the letter himself telling the agent to leave Higgins alone, and Cedric does. He says of his poor friends in New York, they weren't beggars. Noor Hadley-Rahimi is invented. She's nine. Her grandfather, Richard, owns four apartment buildings in her city, including the one where her best friend, Sofi Delgado, lives. In October, Sofi told Noor at recess, "We're moving, it's no big deal."*
+
+**Cedric:** I didn't understand why it was difficult. Mr. Higgins was sick, his children were sick, and he couldn't pay. And my grandfather had so much. A castle. Horses. So I just asked him. "Couldn't you let him stay?" And he looked at me a long time, and then he said I could write the letter myself. So I did. With a big pen, and blots.
+
+**Noor:** "We're moving, it's no big deal." That's what Sofi said. At recess, on the swings. She was swinging really high and not looking at me. And I said, "Where?" And she said, "Don't know yet. My mom says maybe my tía's in Fresno." Fresno is four hours away. And she said "no big deal" again and jumped off the swing at the top and landed and walked away.
+
+**Cedric:** And it was a big deal.
+
+**Noor:** It was the biggest deal. Sofi's been my best friend since kindergarten. And I knew it was a big deal because Sofi never jumps off at the top. She's scared of that. She did it so I wouldn't see her face. And then at lunch she didn't eat her lunch. She gave me her pudding, and she never gives anyone her pudding.
+
+**Cedric:** What was under it?
+
+**Noor:** I asked her on the bus. Quietly. And she told me. Her dad drives a delivery truck and he hurt his back, a disk thing, in the summer. He was off work three months. His work didn't pay him while he was off. Her mom cleans houses. They got behind on the rent. Three months. And they got a paper on their door, a yellow paper, from the building. Sofi said her mom sat on the floor in the hallway and read it and cried. And Sofi read it too. It said "notice to pay or quit." And at the bottom of the paper, it said the name of the company. And it was my grandpa's company. Hadley Property Group. Our name.
+
+**Cedric:** Your grandfather.
+
+**Noor:** My grandpa. Who takes me for pancakes every Saturday and calls me Noodle. He owns Sofi's building. I didn't know he was the one who sends the yellow papers. I thought the papers just appeared. Like weather. But they have his name at the bottom.
+
+**Cedric:** I didn't know my grandfather sent the agent either. I thought Newick did it all by himself.
+
+**Noor:** So on Saturday, at pancakes, I asked him. I put my fork down and said, "Grandpa, are you making Sofi move to Fresno?" And he didn't know who Sofi was. He said, "Who's Sofi, Noodle?" And I said, "Sofi Delgado. My best friend. Apartment 3C, in your building on Alvarado. Her dad hurt his back and couldn't work and they got the yellow paper with your name on it." And he got quiet. And he said, "That's handled by my property manager, sweetheart. I don't know the individual tenants." And I said, "But it's your name."
+
+**Cedric:** That's what I said to my grandfather. In a different way.
+
+**Noor:** And then I said the thing that made him put his coffee down. I said, "They're not bad people, Grandpa. Her dad's back broke. They're not trying to cheat you." Like you said, they weren't beggars. And I started crying in the pancake place. And he looked at me for a long time, the way you said your grandfather did. And then he took out his phone and called somebody right there, on a Saturday. His property manager, Mr. Voss. And he said, "Pull the notice on 3C Alvarado." And then he hung up, and he said to me, "Noodle, what do you think we should do?"
+
+**Cedric:** He let you decide. Mine let me write the letter.
+
+**Noor:** I said, "Let them stay. And let them pay a little at a time when her dad gets better." And he said, "That's called a payment plan. And we can drop the late fees." And then he said something I didn't expect. He said, "Do you want to walk over with me to tell them?" So we did. On Sunday. I'd never been to Sofi's apartment with my grandpa before. He knocked. Mr. Delgado opened the door, holding his back, and saw my grandpa and went pale, because he knew who he was. And my grandpa said, "Mr. Delgado, I'm Richard Hadley. My granddaughter tells me your daughter is her best friend. I didn't know. I'm sorry about the notice. You're not going anywhere."
+
+**Cedric:** And Sofi?
+
+**Noor:** Sofi screamed and grabbed me and we jumped up and down in the hallway, and her mom cried again, but different crying. And my grandpa did one more thing after. He told Mr. Voss that before any yellow paper goes on any door in his buildings, Mr. Voss has to call him first and tell him the family's name and what happened. Every single one. He said, "I don't want to find out from a nine-year-old again." And now at pancakes on Saturday, sometimes Sofi joins us. Grandpa calls her Noodle Two.
+
+**What was underneath:** "We're moving, it's no big deal" sounded like a nine-year-old's casual news on the swings, but under it was a father with an injured back who went three months without pay, a mother sitting on the hallway floor crying over a yellow "pay or quit" notice, a girl who jumped off the swing at the top so her best friend wouldn't see her face and gave away her pudding, and a company name at the bottom of the notice that belonged to her best friend's beloved grandfather. Like Cedric asking the Earl to let Higgins stay because "they weren't beggars," Noor carried the truth across the table, and the man with the power learned it had his name on it.
+
+*Afterward:* The Earl of Dorincourt chose to let his agent put a sick farmer's family off their land, and in Noor's story her grandfather Richard Hadley chose to own four buildings without knowing his tenants' names, and his property manager chose to post an eviction notice on a family whose father was injured. The delivery company also chose not to pay a driver while his back healed. Landlords who leave tenants to a manager often never learn who is behind the doors their notices go on, and families often hide an eviction behind "it's no big deal." Cedric's letter with ink blots, Sofi jumping off the swing at the top, a fork put down at Saturday pancakes, "but it's your name," a phone call to pull the notice, a payment plan with the late fees dropped, a grandfather knocking to say "you're not going anywhere" and a new rule to call him before any yellow paper goes up show what can happen when the person whose name is on the notice finally sees who it is for.
 
 Source: Frances Hodgson Burnett, Little Lord Fauntleroy (1886), chapters 2, 3 and 6, Project Gutenberg ebook 479 at https://www.gutenberg.org/ebooks/479, with a local copy in [the source texts folder](source-texts/little-lord-fauntleroy.txt).

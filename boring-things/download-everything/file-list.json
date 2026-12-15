@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419701353,
+ "total_bytes": 419766899,
  "files": [
   {
    "path": ".gitignore",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 88326,
+   "bytes": 90898,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1594,7 +1594,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md",
    "title": "Unless I knew who had got the money",
-   "bytes": 7599,
+   "bytes": 14665,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md",
@@ -2170,7 +2170,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/little-lord-fauntleroy-they-werent-beggars.md",
    "title": "They weren't beggars",
-   "bytes": 7136,
+   "bytes": 14372,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-lord-fauntleroy-they-werent-beggars.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 86808,
+   "bytes": 87519,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2323,7 +2323,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md",
    "title": "I don't pretend to know the names of the men I employ",
-   "bytes": 8027,
+   "bytes": 16184,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md",
@@ -2332,7 +2332,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md",
    "title": "We mun do summut for 'em",
-   "bytes": 8151,
+   "bytes": 15118,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4723829,
+   "bytes": 4756666,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

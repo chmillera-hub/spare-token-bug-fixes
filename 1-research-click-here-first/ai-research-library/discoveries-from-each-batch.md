@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 172: four conversations about a badge number in a corporate lobby, a neighbor with nothing to spare, a record year at a grocery chain and a yellow notice with a grandfather's name on it:
+
+- **"To them I'm just a badge number" can hide a worker who watched a catered lunch through glass while asking for help to bury a coworker:** a warehouse packer waited three hours and ten minutes at regional headquarters and got a business card from an HR woman who had to ask which warehouse he died in.
+- **The names are kept by the people beside you, not the people above you:** a receptionist brought her a sandwich and told her about county burial help and itemized funeral price lists, coworkers filled a coffee can with three thousand one hundred dollars, and the widow knew every coworker's name because her husband had talked about them for nine years.
+- **"I don't have anything to spare" can be fear of the bottom of one's own envelopes:** a retired dispatcher on Social Security who once ate oatmeal with water for eleven days refused through a chained door, then sat forty minutes unable to fill in her crossword.
+- **Measuring out what you need to keep can turn a no into a yes:** she kept two quarts of soup for herself, carried the rest and half a gallon of milk to a family eating dry cereal in the dark, applied for emergency food assistance with the mother on her phone, and now does Tuesday crosswords with an eight-year-old who calls her grandma.
+- **"They say the economy's doing great" can make a worker who isn't thriving believe it's her own fault:** an overnight grocery stocker ate ramen under a "record year" banner while throwing twelve unsold rotisserie chickens in the dumpster each night.
+- **Laying pay stubs on the table can show whose record it was:** coworkers found a new hire earned more than a man with sixteen years, wrote a letter together and got everyone raised to the new-hire rate, and five of them now eat breakfast after shift on Fridays.
+- **"We're moving, it's no big deal" from a child can hide an eviction notice:** a nine-year-old jumped off the swing at the top so her best friend wouldn't see her face, after her injured father's family got a yellow pay-or-quit notice.
+- **A landlord can learn from a child whose name is on the notice:** a girl asked her grandfather at Saturday pancakes whether he was making her best friend move, he called his manager to pull the notice, set up a payment plan with no late fees, knocked on the family's door himself and now requires a call naming the family before any notice goes up.
+
 ## Run 171: four Little Women conversations about a woman who isn't a baby person, a man who likes his own space, a widower with his programs and an artist who barely used her tablet:
 
 - **"I'm just not a baby person" can hide decades of grief over a baby who died in her arms:** a cafeteria worker had held her neighbor's feverish three-month-old all night at twenty-four, because his mother feared an eight-hundred-dollar ER bill, and she never held a baby again.

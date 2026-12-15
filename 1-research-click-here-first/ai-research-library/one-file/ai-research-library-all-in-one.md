@@ -941,6 +941,17 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 172: four conversations about a badge number in a corporate lobby, a neighbor with nothing to spare, a record year at a grocery chain and a yellow notice with a grandfather's name on it:
+
+- **"To them I'm just a badge number" can hide a worker who watched a catered lunch through glass while asking for help to bury a coworker:** a warehouse packer waited three hours and ten minutes at regional headquarters and got a business card from an HR woman who had to ask which warehouse he died in.
+- **The names are kept by the people beside you, not the people above you:** a receptionist brought her a sandwich and told her about county burial help and itemized funeral price lists, coworkers filled a coffee can with three thousand one hundred dollars, and the widow knew every coworker's name because her husband had talked about them for nine years.
+- **"I don't have anything to spare" can be fear of the bottom of one's own envelopes:** a retired dispatcher on Social Security who once ate oatmeal with water for eleven days refused through a chained door, then sat forty minutes unable to fill in her crossword.
+- **Measuring out what you need to keep can turn a no into a yes:** she kept two quarts of soup for herself, carried the rest and half a gallon of milk to a family eating dry cereal in the dark, applied for emergency food assistance with the mother on her phone, and now does Tuesday crosswords with an eight-year-old who calls her grandma.
+- **"They say the economy's doing great" can make a worker who isn't thriving believe it's her own fault:** an overnight grocery stocker ate ramen under a "record year" banner while throwing twelve unsold rotisserie chickens in the dumpster each night.
+- **Laying pay stubs on the table can show whose record it was:** coworkers found a new hire earned more than a man with sixteen years, wrote a letter together and got everyone raised to the new-hire rate, and five of them now eat breakfast after shift on Fridays.
+- **"We're moving, it's no big deal" from a child can hide an eviction notice:** a nine-year-old jumped off the swing at the top so her best friend wouldn't see her face, after her injured father's family got a yellow pay-or-quit notice.
+- **A landlord can learn from a child whose name is on the notice:** a girl asked her grandfather at Saturday pancakes whether he was making her best friend move, he called his manager to pull the notice, set up a payment plan with no late fees, knocked on the family's door himself and now requires a call naming the family before any notice goes up.
+
 ## Run 171: four Little Women conversations about a woman who isn't a baby person, a man who likes his own space, a widower with his programs and an artist who barely used her tablet:
 
 - **"I'm just not a baby person" can hide decades of grief over a baby who died in her arms:** a cafeteria worker had held her neighbor's feverish three-month-old all night at twenty-four, because his mother feared an eight-hundred-dollar ER bill, and she never held a baby again.
@@ -17352,7 +17363,7 @@ Source: Hard Times, by Charles Dickens (1854), Book 1, Chapter 11, and Book 2, C
 
 # Unless I knew who had got the money
 
-**Emotional energy:** Skeptical and pointed, numbers used to hide who is going hungry.
+**Emotional energy:** Skeptical and pointed and then emboldened, a worker ashamed she isn't thriving in a record year, until coworkers lay their pay stubs on the table and ask whose record it is.
 
 In Charles Dickens's Hard Times (1854), Sissy Jupe is the daughter of a circus clown. When her father disappears, ashamed that he can no longer make people laugh, the wealthy Mr. Gradgrind takes her into his house and enrolls her in his model school, where children are taught nothing but "Facts" and are called by numbers. Sissy is "girl number twenty." She is warm, loyal, and imaginative, and at this school, she is considered stupid.
 
@@ -17431,6 +17442,42 @@ Mr. Gradgrind and Mr. M'Choakumchild, who built a school around facts without fe
 ## For anyone told they don't understand because they care too much:
 
 If you've been told your questions about people are naïve, that you should just look at the numbers, you can say plainly: "I want to know who has the money, and who's behind that number." Others ask the same questions, in mutual aid groups, workers' groups, and communities that care for each other. If you feel stupid or ashamed for thinking in people rather than figures, a friend, a chatbot, or a warmline can hear that. If shame turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Sissy Jupe and Brianna, stocking shelves under a banner about record profits:
+
+*An imagined conversation. In Hard Times, Sissy Jupe, a circus clown's daughter taken into Mr. Gradgrind's school of facts, is called "girl number twenty." Her teacher tells the class to imagine the schoolroom is a nation with fifty millions of money, and asks her whether it isn't a prosperous nation and whether she isn't in a thriving state. Sissy says she didn't know. She couldn't know whether it was prosperous, or whether she was thriving, unless she knew who had got the money and whether any of it was hers. That wasn't in the figures at all, she says, wiping her eyes. Brianna Kowalski-Adeyemi is invented. She's thirty and stocks shelves at a big grocery chain, overnight shift. In the break room there's a TV that plays company news, and a banner announcing the chain's record-breaking year. When her mom asks on the phone how things are, Brianna says, "Good, I guess. They say the economy's doing great."*
+
+**Sissy:** He kept asking me. "Girl number twenty, isn't this a prosperous nation?" And all the other children knew to say yes. And I said I didn't know. Because how could I know, unless I knew who had the money, and if any of it was mine? And everybody laughed, and he marked it a mistake. And I cried, because I thought I was stupid.
+
+**Brianna:** "They say the economy's doing great." I say that to my mom because she watches the news and that's what the news says. Unemployment's low, stocks are up. And there's a banner over the break room microwave that says "RECORD YEAR! THANK YOU TEAM!" with balloons printed on it. And under it, at three in the morning, I'm eating a packet of ramen I brought from home because I can't afford the deli sandwiches I stock.
+
+**Sissy:** Who has the money?
+
+**Brianna:** That's what I started asking. Like you. The TV in the break room plays the company channel on a loop. Last month it showed the CEO at a shareholder meeting, in a blue suit, saying "record profits" and "historic returns to our shareholders." I looked it up on my phone. He got paid twenty-two million dollars last year. I make sixteen-forty an hour. I did the math on a napkin. He makes in one day what I make in a year and a half.
+
+**Sissy:** And is any of it yours?
+
+**Brianna:** A pizza party. That was our share of the record year. Two pizzas for forty people on the overnight crew, and the banner. And a "Team Member Appreciation" email. Meanwhile I stock the baby formula and have to lock it in a plastic case because people steal it, because they can't afford it. I stock steaks I've never bought. I stock the rotisserie chickens at eleven p.m. and throw the unsold ones in the dumpster at six a.m. We're not allowed to take them home. I throw away twelve chickens a night. That's in the figures somewhere too.
+
+**Sissy:** And under "good, I guess"?
+
+**Brianna:** Under it is, I'm thirty and I live with two roommates in a two-bedroom and I sleep on a mattress in what's supposed to be the dining room, with a curtain. Under it is, I skipped a dentist for two years and I have a tooth that throbs when I drink cold water. Under it is, I feel stupid. Like you did. Because everybody says the economy's great, so if I'm not doing great, it must be me. I must be doing something wrong. And I'm ashamed to tell my mom, because she'd worry, or she'd say "maybe you should go back to school," and I have eleven thousand dollars of student loans from the first time.
+
+**Sissy:** Did anyone tell you it wasn't you?
+
+**Brianna:** A coworker. Fernando. He's been there sixteen years. One night at three a.m. he saw me looking at the banner while my ramen got cold. And he said, "You know what I think when I look at that banner?" And I said what. And he said, "I think, whose record?" Like your question. Then he showed me his pay stub. Right there, on the break room table. Sixteen years, seventeen-ten an hour. And then he said, "Show me yours." I didn't want to. Everybody says you're not supposed to talk about pay. But I showed him. Sixteen-forty. And then the new guy, Josh, hired in September, he leaned over and said, "Wait, I make seventeen-fifty. They started me at seventeen-fifty."
+
+**Sissy:** The new boy got more.
+
+**Brianna:** The new hire made more than Fernando with sixteen years. Because they raised starting pay to get people in the door but never raised the rest of us. Nobody knew, because nobody talked. Fernando said, "This is why they tell us not to talk about pay. It's legal for us to talk about pay. They just hope we don't." So we talked. Twelve of us, on that crew, put our stubs on the table that week. Then we wrote a letter, all of us signed, asking the store manager to raise everybody to at least the new-hire rate. Fernando walked it in.
+
+**Sissy:** And?
+
+**Brianna:** It took six weeks and a lot of being told "we'll look into it." But they did it. Everybody's at least seventeen-fifty now. It's not twenty-two million. It's about eighteen hundred more a year for me. I'm using it for the tooth. And something else changed. Fernando and me and three others go to breakfast after shift on Fridays now, at a diner at seven a.m., in our work vests. We talk about everything. Fernando's daughter's quinceañera, my mattress behind the curtain. And when my mom called last week and asked how things are, I said, "Ma, the economy's doing great for somebody. It's not me yet. But I found out I'm not stupid for asking whose it is."
+
+**What was underneath:** "Good, I guess, they say the economy's doing great" sounded like a young worker repeating the news to reassure her mother, but under it were ramen at three in the morning under a "RECORD YEAR!" banner, deli sandwiches she stocked and couldn't afford, twelve rotisserie chickens a night thrown in the dumpster, a mattress behind a curtain in a dining room, a throbbing tooth left two years, and a shame that told her that if the economy was great and she wasn't, it must be her own fault. Like Sissy marked wrong for asking who had the money, Brianna had swallowed the figures until a coworker asked "whose record?"
+
+*Afterward:* Mr. Gradgrind and his teachers chose to drill children in national prosperity figures while hiding who held the money, and in Brianna's story the grocery chain's executives, who paid their CEO twenty-two million dollars, chose to hand overnight workers two pizzas and a banner during a record year, raise starting pay for new hires while leaving sixteen-year workers below them, and make staff throw away food they couldn't afford. Workers told the economy is booming often blame themselves for not feeling it, especially when no one compares pay. Sissy wiping her eyes, Fernando's "whose record?", twelve pay stubs laid on a break room table, a letter signed by a whole crew, a tooth finally fixed and Friday breakfast at seven a.m. in work vests show what can follow from asking who got the money and whether any of it is yours.
 
 Source: Charles Dickens, Hard Times (1854), Book One, chapter 9, Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786, with a local copy in [the source texts folder](source-texts/hard-times.txt).
 
@@ -24012,7 +24059,7 @@ Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 7, "The C
 
 # They weren't beggars
 
-**Emotional energy:** Warm and fair, a child insisting poor people deserve respect.
+**Emotional energy:** Warm and fair, a child who learns her beloved grandfather's name is on her best friend's eviction notice and carries the truth across the breakfast table.
 
 In Frances Hodgson Burnett's Little Lord Fauntleroy (1886), Cedric Errol is a seven-year-old boy growing up with his widowed mother in a modest New York street. His best friends are the grocer, a bootblack, and the apple-woman on the corner. Then he learns that his late father was the son of an English earl, and that Cedric is now heir to the title. He's sent to England to live near his grandfather, the Earl of Dorincourt, a proud, bitter, selfish old man whose tenants fear and dislike him.
 
@@ -24083,6 +24130,46 @@ The Earl, who owns the land, and his agent Newick, who carries out evictions. To
 ## For any family falling behind:
 
 If you've fallen behind on rent because of illness, injury, or low pay, you can say plainly to your landlord, in writing if possible: "My family has been sick and I've fallen behind. I want to stay and catch up. Can we work out a plan?" Tenant unions, legal aid, and rental assistance programs, which 211 can help find, can sometimes stop an eviction or help pay back rent. Food banks can help free up money for rent. You're not a beggar for asking.
+
+## Cedric and Noor, the child who asked her grandfather about the Delgados:
+
+*An imagined conversation. In Little Lord Fauntleroy, seven-year-old Cedric, newly heir to a proud, bitter old English earl, sits in the Earl's library while the village rector pleads for a tenant farmer named Higgins, who has fallen behind on his rent after fever in his family and is about to be put off his farm. Cedric, who in New York spent his money helping the grocer, the bootblack and a sick bricklayer's family, asks his grandfather to help Higgins. The Earl, curious what the boy will do, lets him write the letter himself telling the agent to leave Higgins alone, and Cedric does. He says of his poor friends in New York, they weren't beggars. Noor Hadley-Rahimi is invented. She's nine. Her grandfather, Richard, owns four apartment buildings in her city, including the one where her best friend, Sofi Delgado, lives. In October, Sofi told Noor at recess, "We're moving, it's no big deal."*
+
+**Cedric:** I didn't understand why it was difficult. Mr. Higgins was sick, his children were sick, and he couldn't pay. And my grandfather had so much. A castle. Horses. So I just asked him. "Couldn't you let him stay?" And he looked at me a long time, and then he said I could write the letter myself. So I did. With a big pen, and blots.
+
+**Noor:** "We're moving, it's no big deal." That's what Sofi said. At recess, on the swings. She was swinging really high and not looking at me. And I said, "Where?" And she said, "Don't know yet. My mom says maybe my tía's in Fresno." Fresno is four hours away. And she said "no big deal" again and jumped off the swing at the top and landed and walked away.
+
+**Cedric:** And it was a big deal.
+
+**Noor:** It was the biggest deal. Sofi's been my best friend since kindergarten. And I knew it was a big deal because Sofi never jumps off at the top. She's scared of that. She did it so I wouldn't see her face. And then at lunch she didn't eat her lunch. She gave me her pudding, and she never gives anyone her pudding.
+
+**Cedric:** What was under it?
+
+**Noor:** I asked her on the bus. Quietly. And she told me. Her dad drives a delivery truck and he hurt his back, a disk thing, in the summer. He was off work three months. His work didn't pay him while he was off. Her mom cleans houses. They got behind on the rent. Three months. And they got a paper on their door, a yellow paper, from the building. Sofi said her mom sat on the floor in the hallway and read it and cried. And Sofi read it too. It said "notice to pay or quit." And at the bottom of the paper, it said the name of the company. And it was my grandpa's company. Hadley Property Group. Our name.
+
+**Cedric:** Your grandfather.
+
+**Noor:** My grandpa. Who takes me for pancakes every Saturday and calls me Noodle. He owns Sofi's building. I didn't know he was the one who sends the yellow papers. I thought the papers just appeared. Like weather. But they have his name at the bottom.
+
+**Cedric:** I didn't know my grandfather sent the agent either. I thought Newick did it all by himself.
+
+**Noor:** So on Saturday, at pancakes, I asked him. I put my fork down and said, "Grandpa, are you making Sofi move to Fresno?" And he didn't know who Sofi was. He said, "Who's Sofi, Noodle?" And I said, "Sofi Delgado. My best friend. Apartment 3C, in your building on Alvarado. Her dad hurt his back and couldn't work and they got the yellow paper with your name on it." And he got quiet. And he said, "That's handled by my property manager, sweetheart. I don't know the individual tenants." And I said, "But it's your name."
+
+**Cedric:** That's what I said to my grandfather. In a different way.
+
+**Noor:** And then I said the thing that made him put his coffee down. I said, "They're not bad people, Grandpa. Her dad's back broke. They're not trying to cheat you." Like you said, they weren't beggars. And I started crying in the pancake place. And he looked at me for a long time, the way you said your grandfather did. And then he took out his phone and called somebody right there, on a Saturday. His property manager, Mr. Voss. And he said, "Pull the notice on 3C Alvarado." And then he hung up, and he said to me, "Noodle, what do you think we should do?"
+
+**Cedric:** He let you decide. Mine let me write the letter.
+
+**Noor:** I said, "Let them stay. And let them pay a little at a time when her dad gets better." And he said, "That's called a payment plan. And we can drop the late fees." And then he said something I didn't expect. He said, "Do you want to walk over with me to tell them?" So we did. On Sunday. I'd never been to Sofi's apartment with my grandpa before. He knocked. Mr. Delgado opened the door, holding his back, and saw my grandpa and went pale, because he knew who he was. And my grandpa said, "Mr. Delgado, I'm Richard Hadley. My granddaughter tells me your daughter is her best friend. I didn't know. I'm sorry about the notice. You're not going anywhere."
+
+**Cedric:** And Sofi?
+
+**Noor:** Sofi screamed and grabbed me and we jumped up and down in the hallway, and her mom cried again, but different crying. And my grandpa did one more thing after. He told Mr. Voss that before any yellow paper goes on any door in his buildings, Mr. Voss has to call him first and tell him the family's name and what happened. Every single one. He said, "I don't want to find out from a nine-year-old again." And now at pancakes on Saturday, sometimes Sofi joins us. Grandpa calls her Noodle Two.
+
+**What was underneath:** "We're moving, it's no big deal" sounded like a nine-year-old's casual news on the swings, but under it was a father with an injured back who went three months without pay, a mother sitting on the hallway floor crying over a yellow "pay or quit" notice, a girl who jumped off the swing at the top so her best friend wouldn't see her face and gave away her pudding, and a company name at the bottom of the notice that belonged to her best friend's beloved grandfather. Like Cedric asking the Earl to let Higgins stay because "they weren't beggars," Noor carried the truth across the table, and the man with the power learned it had his name on it.
+
+*Afterward:* The Earl of Dorincourt chose to let his agent put a sick farmer's family off their land, and in Noor's story her grandfather Richard Hadley chose to own four buildings without knowing his tenants' names, and his property manager chose to post an eviction notice on a family whose father was injured. The delivery company also chose not to pay a driver while his back healed. Landlords who leave tenants to a manager often never learn who is behind the doors their notices go on, and families often hide an eviction behind "it's no big deal." Cedric's letter with ink blots, Sofi jumping off the swing at the top, a fork put down at Saturday pancakes, "but it's your name," a phone call to pull the notice, a payment plan with the late fees dropped, a grandfather knocking to say "you're not going anywhere" and a new rule to call him before any yellow paper goes up show what can happen when the person whose name is on the notice finally sees who it is for.
 
 Source: Frances Hodgson Burnett, Little Lord Fauntleroy (1886), chapters 2, 3 and 6, Project Gutenberg ebook 479 at https://www.gutenberg.org/ebooks/479, with a local copy in [the source texts folder](source-texts/little-lord-fauntleroy.txt).
 
@@ -25469,7 +25556,7 @@ Source: William Shakespeare, Macbeth (about 1606), Act 2, Scene 2, and Act 5, Sc
 
 # I don't pretend to know the names of the men I employ
 
-**Emotional energy:** Cold distance, an employer who doesn't know the names of the people he employs.
+**Emotional energy:** Cold distance and warm solidarity, a worker waiting hungry in a corporate lobby for help burying a coworker, and the coworkers who knew his name all along.
 
 In Elizabeth Gaskell's Mary Barton (1848), Ben Davenport, a cotton-mill worker in Manchester, lies dying of fever in a cellar with his wife and small children, during a time of mass unemployment and hunger. His friends George Wilson and John Barton have sat up all night with him. At dawn, Wilson walks to the grand house of Mr. Carson, the owner of the mill where Davenport worked, to ask for an "infirmary order," a note from a subscriber that would get Davenport admitted to the hospital's fever wards.
 
@@ -25551,6 +25638,50 @@ Mr. Carson and the mill owners, who laid off workers and didn't know their names
 
 If you or someone you love is seriously ill and has been told to wait days for an appointment, a hospital emergency room will see people the same day, even without money or insurance in many places, though you may face bills afterward and should ask about financial assistance or charity care. Community health centers, free clinics, and 211 can also help. You can say plainly: "He's very sick and we can't wait until Monday." If you have power over others' work, knowing their names is a place to start.
 
+## George Wilson and Marisela, waiting in the rich man's lobby:
+
+*An imagined conversation. In Mary Barton, George Wilson, a Manchester mill worker, walks at dawn to the grand house of the mill owner, Mr. Carson, to ask for a note that would get his dying friend, Ben Davenport, a worker from Carson's own mill, into the hospital. Wilson hasn't eaten since the day before. He waits in the kitchen while the cook broils steaks and toasts bread and the coffee steams, and no one offers him a bite, because, the narrator says, the servants weren't hungry themselves and forgot that another might be. Upstairs, Mr. Carson, at a well-spread breakfast table, says he doesn't pretend to know the names of the men he employs. Marisela Ortega-Brandvold is invented. She's forty-seven and has worked eleven years packing boxes at a distribution warehouse. Her coworker of nine years, Lonnie, collapsed on the floor in August and died. His widow couldn't afford a funeral. Marisela took a day off without pay and drove two hours to the company's regional headquarters to ask for help. When her daughter asked how it went, she said, "It's whatever. To them I'm just a badge number."*
+
+**Wilson:** The smell of it. That's what I remember. I'd had nothing since the day before, and I stood in that warm kitchen with my cap in my hands, and the steaks sizzling, and the toast, and the coffee, and the cook bustling past me like I was a coat stand. Nobody meant me harm. They just weren't hungry, so they forgot I could be.
+
+**Marisela:** "It's whatever. I'm just a badge number." Badge 40417. That's what the system calls me. Eleven years. The scanners know me. My manager knows my rate, a hundred and eighty units an hour. He's never said my last name right.
+
+**Wilson:** And Lonnie?
+
+**Marisela:** Lonnie Haskins. Fifty-eight. Packed at the station next to mine for nine years. He hummed Motown all shift. The Temptations, every day, "My Girl" like forty times. In August, it was ninety-four degrees inside the building. The big fans don't reach the back stations. He'd been saying for a week his chest felt tight. He didn't go home because he'd used up his unpaid time off and one more absence was a write-up. And on a Tuesday afternoon he just folded down onto the concrete next to his station. I held his head. Somebody called 911. The paramedics took twenty minutes to get through security. He died at the hospital.
+
+**Wilson:** Ben Davenport died in a cellar while I was waiting in that kitchen.
+
+**Marisela:** His wife, Doreen, she called me two days later. They had nothing. The funeral home wanted seven thousand dollars. The life insurance through work was a one-time payment of ten thousand, but it takes sixty to ninety days to process. Doreen couldn't wait ninety days to bury her husband. So I said, I'll go ask the company. They'll front it. They'll do something. Eleven years, nine years. We're the ones who built that building's numbers.
+
+**Wilson:** So you went to the big house.
+
+**Marisela:** The regional headquarters. A glass building with a fountain in the lobby. I drove two hours. I took the day off without pay. Lost a hundred and forty dollars. I walked in in my good blouse with a folder: Lonnie's obituary, a picture of him at the company picnic in 2019, Doreen's funeral quote. The receptionist was nice. She said, "Do you have an appointment?" I said no, I said, "A worker died on your warehouse floor and his widow can't bury him." She called upstairs. They told me to wait.
+
+**Wilson:** How long?
+
+**Marisela:** Three hours and ten minutes. In a white leather chair in the lobby. People in nice clothes walking past with coffee cups. There was a catered lunch in a conference room I could see through the glass. Sandwich platters, a fruit tray, those little cookies. I'd left at five a.m. I hadn't eaten. I watched them eat for an hour through the glass. Nobody was mean. Nobody even looked. Like you said. They weren't hungry.
+
+**Wilson:** And the man upstairs?
+
+**Marisela:** Never walked downstairs. A woman from HR walked down at the end. Very polite. She said, "We're so sorry for your loss. Unfortunately, we can't advance benefits outside the standard process. I'd encourage the family to contact the benefits line." And she gave me a business card with a phone number on it. That's it. And then she said, "Remind me, which facility are you with?" She didn't know which warehouse he died in. And I got in my car and sat in their parking garage and cried till my mascara was on my good blouse.
+
+**Wilson:** And under "it's whatever"?
+
+**Marisela:** Under it is, I could die at my station like Lonnie and they'd send someone downstairs with a business card who has to ask which building. Eleven years and I'm a number in a system and the people who own the system ate cookies while I watched. And under that, I'm so ashamed I couldn't get Doreen anything. I promised her.
+
+**Wilson:** Did anyone give you bread? Anyone at all?
+
+**Marisela:** The receptionist. Her name was Tasha. When the HR lady left, Tasha walked around her desk and walked out to the parking garage after me. She'd seen me leave crying. She knocked on my car window and handed me a sandwich and a bag of cookies from the catered lunch, wrapped in a napkin. She said, "I'm sorry. I watched you sitting there all day. I should have fed you at noon." And then she said, quietly, "My cousin's husband died last year. The county has a burial assistance program for families who can't afford a funeral. And funeral homes have to give you an itemized price list by law, and you can choose just what you need. Tell his wife to ask for the itemized list."
+
+**Wilson:** Bread and a door.
+
+**Marisela:** And then the floor. My coworkers. When I got back and told them, Big Teo at receiving put a coffee can by the time clock with Lonnie's picture taped on it. Three hundred and some people on our shift. Five dollars, ten, twenty. People who make seventeen an hour. The can got three thousand one hundred dollars in a week. Doreen asked for the itemized list and got the funeral down to forty-two hundred. The county paid twelve hundred. The can paid the rest. We buried Lonnie on a Saturday. Fifty of us from the warehouse went, in our work boots, a lot of us. And at the end, Teo played "My Girl" off his phone over the grave and everybody sang. Doreen hugged every single one of us by name. She knew all our names. Lonnie had told her about all of us for nine years.
+
+**What was underneath:** "It's whatever, to them I'm just a badge number" sounded like a tired worker's shrug, but under it were eleven years at a hundred and eighty units an hour, a coworker who hummed Motown folding onto hot concrete in a ninety-four-degree building because one more absence meant a write-up, a widow who couldn't wait ninety days to bury him, three hours and ten minutes in a white leather lobby chair watching a catered lunch through glass on an empty stomach, and an HR woman who had to ask which warehouse he died in. Like George Wilson waiting in Carson's kitchen beside the broiling steaks, Marisela learned that the people who weren't hungry had forgotten she could be.
+
+*Afterward:* Mr. Carson chose not to know the names of the men who worked his mill, and in Marisela's story the warehouse company's executives chose to run a ninety-four-degree building whose fans didn't reach the back stations, an attendance policy that kept a man with a tight chest at his station, and a benefits process that left a widow waiting three months to bury him, then sent a business card downstairs. Workers in large companies often find that the people at the top don't know which building a coworker died in, while the people beside them knew every song he hummed. Wilson's empty stomach in a kitchen full of steaks, Tasha's sandwich wrapped in a napkin and her tip about the itemized price list, a coffee can by the time clock that filled to three thousand one hundred dollars, fifty people in work boots singing "My Girl" over a grave, and a widow who knew every coworker's name show where the names were kept.
+
 Source: Elizabeth Gaskell, Mary Barton (1848), chapter 6, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](source-texts/mary-barton.txt). The library's page on the night in the cellar is [We mun do summut for 'em](mary-barton-we-mun-do-summut-for-em.md).
 
 
@@ -25560,7 +25691,7 @@ Source: Elizabeth Gaskell, Mary Barton (1848), chapter 6, Project Gutenberg eboo
 
 # We mun do summut for 'em
 
-**Emotional energy:** Urgent compassion, poor neighbors insisting they must help a family worse off.
+**Emotional energy:** Urgent compassion, a frightened neighbor on a fixed income who says she has nothing to spare and then measures out what she can give while keeping what she needs.
 
 Elizabeth Gaskell's Mary Barton (1848) is set in Manchester during the "hungry forties," a time of mass unemployment in the cotton mills. John Barton is a mill worker who has lost his wife and a young son, and who has grown bitter watching the rich prosper while the poor starve. He's working short hours, and money is scarce in his own house.
 
@@ -25627,6 +25758,42 @@ The mill owners who laid workers off and paid wages that left families with noth
 ## For anyone in a cellar with nothing, or anyone who could help:
 
 If you and your family have no food, heat, or light, food banks, meal programs, energy assistance programs, and 211 can help, though 211 may say there's nothing available; a hospital emergency room is warm and open all night, and saying plainly "My family has no food or heat" puts the need in front of people paid to respond, though you might be questioned, so asking calmly for something specific, like a referral, can help. If you know a family in that situation, food, light, and warmth first, as Barton said.
+
+## John Barton and Gloria, who said she had nothing to spare and then got her coat:
+
+*An imagined conversation. In Mary Barton, John Barton, a bitter, struggling mill worker who has lost his wife and son, is asked by his friend George Wilson for money for the Davenports, a family sick with fever in a cellar with no fire and not a cold potato in the house. Barton growls that he has no money. Then, despite himself, he goes to the cupboard, wraps the bread and cold bacon he'd saved for his own supper in his handkerchief, puts it in the crown of his hat, and goes with Wilson down into the wet, dark cellar, where the starving children tear the food from his hands. Gloria Petrakis-Mensah is invented. She's sixty-three, a retired bus dispatcher living on Social Security in a senior apartment building. When a woman from the building's tenant group knocked last February asking if anyone could help a young family on the second floor whose father was sick, Gloria said through the half-open door, "I'm sorry, I don't have anything to spare."*
+
+**John Barton:** I meant it when I said it. "I've no money." I didn't. I was on short time at the mill, my wife was dead, my boy was dead, I was sour at the whole world. And then Wilson stood there in my doorway saying, "Ne'er a stick o' fire nor a cowd potato," and I sat with it, and I couldn't sit with it, and I went to the cupboard. My supper. Bread and a bit of cold bacon. Into the hat.
+
+**Gloria:** "I'm sorry, I don't have anything to spare." Through a door open four inches with the chain on. And it was true. Fourteen hundred a month from Social Security, six-forty for rent, my blood pressure pills, my electric. I count it on the kitchen table every first of the month in envelopes. I shut the door and went back to my crossword.
+
+**John Barton:** And what was under it?
+
+**Gloria:** Under it was fear. Not of the family. Fear of the bottom of my own envelopes. I'd run out once, in 2019, the year my husband died, before I figured out the budget, and I ate oatmeal with water for eleven days at the end of the month. You don't forget that. So "I don't have anything to spare" means "if I give, I might be the one eating oatmeal with water again." And under that, I'd shut myself in. My husband was the friendly one. Since he died, I don't know anybody in this building. I keep the chain on.
+
+**John Barton:** But you went.
+
+**Gloria:** I sat in my chair with my crossword for about forty minutes. I couldn't fill in a single word. The tenant lady, Yolanda, had said, "The dad's been in bed with pneumonia a week, the mom works at a nail salon, she can't miss shifts, there's three little kids, they've been eating cereal with no milk." Cereal with no milk. And I kept seeing three little kids eating dry cereal with their fingers. And I got up and opened my fridge. I'd made a big pot of avgolemono, chicken lemon soup, my mother's recipe, on Sunday. I'd planned to eat it all week. And I stood there and did the math out loud. "I have three more days of soup. I'll keep two quarts for me. That's enough for me till Thursday. The rest can go."
+
+**John Barton:** You kept your supper and gave the rest.
+
+**Gloria:** I kept what I needed. I put the rest, about three quarts, in an old ice cream tub, and a sleeve of saltines, and half a gallon of milk from my fridge, because I'd bought a full gallon and I only use a splash in my coffee. And my winter coat over my housecoat. And I went down to the second floor and knocked.
+
+**John Barton:** What was it like inside?
+
+**Gloria:** Dark. They'd turned the lights off to save electric. One lamp in the bedroom where the dad was coughing, a deep wet cough you could hear through the walls. Three kids on the couch under a comforter watching a cartoon on a phone. Littlest one, a girl, maybe three, had dry cereal in her fist. And the mom, Thuy, she opened the door in her nail salon smock, she'd just got home, and she looked so tired her eyes didn't focus. And I said, "Hi, I'm Gloria from the fourth floor, I made too much soup." That's a lie. I said it so she wouldn't feel like charity.
+
+**John Barton:** The children tore the bread from my hands.
+
+**Gloria:** They didn't tear. Thuy put the milk on the cereal for them, and the three of them ate it so fast. The middle boy drank the milk from the bottom of the bowl. Thuy heated the soup and took a bowl in to her husband, and I heard him say something in Vietnamese, and her laugh, a tired little laugh. And then she returned and sat down at the table across from me and put her face in her hands and cried. And I sat there in my winter coat over my housecoat and held her hand.
+
+**John Barton:** And after?
+
+**Gloria:** I didn't give them my money. I want to say that. I couldn't. But I knew things. I worked thirty years at the transit authority. I know how to call offices. I helped Thuy apply for emergency food stamps the next day on my phone, I read her the questions, she got them in four days. I knew the clinic on Fifth does sliding-scale visits, and the doctor saw the dad and changed his antibiotic. And I go down Tuesdays now. Thuy works late Tuesdays. I sit with the kids for three hours. We do crosswords. The middle boy, Minh, he's eight, he's better at them than me. He calls me Bà Gloria. That means grandma. I took the chain off my door in March.
+
+**What was underneath:** "I'm sorry, I don't have anything to spare" sounded like a fixed-income retiree's reasonable refusal through a chained door, but under it were eleven days of oatmeal and water she'd once lived through at the bottom of her envelopes, the fear of reliving them, and a widow so shut in since her husband died that she knew no one in her building. Like John Barton growling that he had no money and then wrapping his own supper in his handkerchief, Gloria said no, sat forty minutes unable to fill in a crossword, and then measured out what she could give and what she needed to keep.
+
+*Afterward:* The Manchester mill owners who laid off workers in the hungry forties chose to leave the Davenports with no fire and no food, and in Gloria's story the nail salon owner who wouldn't let a mother miss shifts and the landlord's high rents left a family of five eating dry cereal in the dark while a father coughed through the walls. Neighbors on tight fixed incomes often say no first out of fear of the bottom of their own budget, and many can give something real once they work out what they need to keep: give what you can spare, keep what you need, and share what you know. Barton's bread in his hat, Gloria's avgolemono measured into "two quarts for me," half a gallon of milk poured on dry cereal, a hand held across a kitchen table, emergency food stamps applied for on a phone, Tuesday crosswords with an eight-year-old who calls her Bà Gloria and a chain taken off a door show what a no that turns into a yes can look like.
 
 Source: Elizabeth Gaskell, Mary Barton (1848), chapter 6, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](source-texts/mary-barton.txt).
 
