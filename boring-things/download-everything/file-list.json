@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3192,
- "total_bytes": 411416951,
+ "file_count": 3198,
+ "total_bytes": 411951130,
  "files": [
   {
    "path": ".gitignore",
@@ -366,6 +366,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-a-rusty-smile.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-nobody-wanted-me-even-then.md",
+   "title": "Nobody wanted me even then",
+   "bytes": 8379,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-nobody-wanted-me-even-then.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-nobody-wanted-me-even-then.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-rather-than-a-dozen-boys.md",
@@ -1439,6 +1448,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/housing-first-keeps-people-housed.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/how-the-other-half-lives-such-as-we.md",
+   "title": "Such as we",
+   "bytes": 8008,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/how-the-other-half-lives-such-as-we.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/how-the-other-half-lives-such-as-we.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/i-would-prefer-not-to.md",
    "title": "I would prefer not to",
    "bytes": 7840,
@@ -1450,7 +1468,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 90689,
+   "bytes": 90765,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1781,6 +1799,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
+   "title": "Whether he has a grief",
+   "bytes": 10532,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md",
    "title": "Libraries as daytime shelter",
    "bytes": 8988,
@@ -1855,7 +1882,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 40549,
+   "bytes": 40684,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2049,6 +2076,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/nowhere-to-use-the-bathroom.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/nowhere-to-use-the-bathroom.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md",
+   "title": "A long grace over the short commons",
+   "bytes": 7055,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
@@ -2535,6 +2571,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/heidi.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/heidi.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/how-the-other-half-lives.txt",
+   "title": "how-the-other-half-lives.txt",
+   "bytes": 480456,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/how-the-other-half-lives.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/how-the-other-half-lives.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt",
@@ -3525,6 +3570,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/what-men-live-by.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/what-men-live-by.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/what-the-gutenberg-reflections-show-about-the-human-condition.md",
+   "title": "What the Gutenberg reflections show about the human condition",
+   "bytes": 19538,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/what-the-gutenberg-reflections-show-about-the-human-condition.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/what-the-gutenberg-reflections-show-about-the-human-condition.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/when-rent-eats-the-paycheck.md",
