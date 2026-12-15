@@ -68,4 +68,42 @@ Scrooge, and every comfortable person who answered the poor with prisons and wor
 
 If you're young and hungry or without a safe place, school counselors, teachers, youth shelters, and meal programs for kids are places to start, and 211 can list them, though the operator might say a program is full. A trusted adult who hears "I'm hungry and I don't have anywhere safe to sleep" can sometimes act fast. Some adults who hear that are required to report it to child protection agencies, which can lead to a caseworker or officer getting involved, so asking first whether they'd have to report it can help you decide what to say.
 
+## Want and Wilhelmina at the cafeteria register:
+
+*An imagined conversation. Near the end of his visit, the Ghost of Christmas Present opens his robe and shows Scrooge two children clinging to his feet: a boy and a girl, yellow, thin, ragged and wolfish, with hands like old people's pinched and twisted. The Ghost says the boy is Ignorance and the girl is Want, and that they belong to all humanity. Scrooge asks whether they have no refuge, and the Ghost throws Scrooge's own words back at him: "Are there no prisons? Are there no workhouses?" Wilhelmina Castellanos-Berg is invented. She's sixty-one and has worked the register in an elementary school cafeteria for twenty-three years. She wears a hairnet, reading glasses on a beaded chain and a lanyard heavy with keys. For six years her district had a rule that a child with unpaid lunch debt over twenty dollars got a cold cheese sandwich and milk instead of the hot meal.*
+
+**Want:** I don't remember a hot meal. I remember the smell of them. Drifting out of the cook shops on the corners, onions and roasting meat, and people walking past with their arms full, and I'd stand in the doorway with my brother and breathe it in like it could fill me.
+
+**Wilhelmina:** That's my whole register line. Smell. You can always tell which kids didn't eat breakfast. They walk through the line on tiptoe, practically, leaning over the steam table with their noses. The chicken nugget days, oh my. They lean so far in I have to say "careful, honey, it's hot."
+
+**Want:** And the ones who can't pay?
+
+**Wilhelmina:** That's what my computer screen is for. Kid punches in their number on the keypad and their account pops up on my screen. Green if they're fine. Red if they're over twenty in debt. For six years, red meant I had to take the hot tray off them. Right there in front of everybody. Take the tray with the nuggets and the corn and the fruit cup, dump it in the trash, and hand them a cheese sandwich in a plastic sleeve. Two slices of white bread and one slice of orange cheese. And a carton of milk.
+
+**Want:** In front of everyone.
+
+**Wilhelmina:** In front of the whole line. And kids aren't stupid. Everybody knew what the cheese sandwich meant. They called it "the broke sandwich." There was a little girl, first grade. Kaylee. Pink light-up sneakers. Her screen went red in October. I took her tray and dumped those nuggets in the trash while she watched, and she didn't cry, she just looked at the trash can. And then she put her cheese sandwich inside her coat. Didn't eat it at lunch. I found out later she took it home for her little brother.
+
+**Want:** The Spirit hid us under his robe. Because we were shameful to look at.
+
+**Wilhelmina:** The district didn't hide them. They made a show of them. Somebody in an office downtown decided that the cold sandwich would "encourage families to pay." Like a six-year-old has a checkbook. Like Kaylee could walk home and say "Mom, write a check." Her mom was cleaning motel rooms on a split shift. I looked her up later. Eleven dollars an hour.
+
+**Want:** What did you do?
+
+**Wilhelmina:** Three things. First, I started paying. My own money. Five dollars here, ten there, into the red accounts before the kids got to my register. I kept a little notebook in my apron pocket. By the end of that year I'd put in four hundred and eleven dollars. My husband said, "Willa, we're not rich," and I said, "I know, Hector, that's how I know what it feels like."
+
+**Want:** And the second?
+
+**Wilhelmina:** I stopped dumping the trays. I'd look at the red screen, and I'd say, "Oh, the system's acting up again," and hit the button that cleared the error, and hand them the nuggets. My supervisor caught me twice. Wrote me up twice. Third time, she stood next to me at the register and watched a little boy's screen go red, and she looked at me, and she looked at the boy, and she reached over and hit the button herself. Never said a word about it.
+
+**Want:** And the third?
+
+**Wilhelmina:** I posted. I'm not a big internet person. But I wrote it all down in a parents' group on my phone one night at the kitchen table. Kaylee's sneakers, the broke sandwich, the trash can. No names. Four thousand shares. People started an online fund to wipe out the lunch debt at our school. Then the whole district. Then the school board voted to end the cheese sandwich rule. A dad stood up at the meeting and read my post out loud. I was sitting in the back row in my hairnet because I'd driven straight from work.
+
+**Want:** Are there no prisons, the Spirit asked. Are there no workhouses.
+
+**Wilhelmina:** I know. "Are there no cheese sandwiches." That's what the people downtown were really saying. Kaylee's in fourth grade now. She still walks through my line. Last week she got the hot lasagna and looked at me and said, "Ms. Willa, this is the best day." It was a Tuesday. It was just lasagna.
+
+*Afterward:* The Ghost of Christmas Present threw Scrooge's own words, "are there no prisons, are there no workhouses," back at him, and Wilhelmina's district officials chose a rule that took hot food from children in front of their classmates to pressure parents earning eleven dollars an hour, which sent children like Kaylee home with a cold sandwich hidden in her coat for a hungrier brother. Wilhelmina's notebook of four hundred and eleven dollars, the "system error" button and her supervisor's silent hand on that button show workers refusing to take food from children. And her post, read aloud by a dad at a board meeting, shows how one woman's account of pink sneakers and a trash can moved a room full of adults to end the rule.
+
 Source: Charles Dickens, A Christmas Carol (1843), Stave Three, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).

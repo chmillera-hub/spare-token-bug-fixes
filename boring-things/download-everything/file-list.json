@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3280,
- "total_bytes": 414153324,
+ "total_bytes": 414178168,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-a-small-pudding-for-a-large-family.md",
    "title": "A small pudding for a large family",
-   "bytes": 8805,
+   "bytes": 14435,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-a-small-pudding-for-a-large-family.md",
@@ -145,7 +145,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-a-solitary-child.md",
    "title": "A solitary child, neglected by his friends",
-   "bytes": 7569,
+   "bytes": 12991,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-a-solitary-child.md",
@@ -172,7 +172,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-ignorance-and-want.md",
    "title": "This boy is Ignorance. This girl is Want.",
-   "bytes": 8972,
+   "bytes": 14608,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-ignorance-and-want.md",
@@ -235,7 +235,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-christmas-carol-will-you-let-me-in.md",
    "title": "Will you let me in, Fred?",
-   "bytes": 7674,
+   "bytes": 12654,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-will-you-let-me-in.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 18501,
+   "bytes": 20976,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 66751,
+   "bytes": 67452,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

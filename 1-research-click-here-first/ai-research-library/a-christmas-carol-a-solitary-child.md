@@ -70,4 +70,38 @@ His father, who held the power over where his son spent Christmas, chose to leav
 
 If you were left alone at holidays as a child and still feel the ache, you can say it plainly to someone: "I spent a lot of holidays alone as a kid, and they still hurt." A friend, a chatbot, or a warmline can hear that. And if someone keeps inviting you somewhere, saying yes once, even for an hour, might be the coach Fan sent.
 
+## Young Ebenezer and Danny, the boys left behind at Christmas:
+
+*An imagined conversation. In A Christmas Carol, the Ghost of Christmas Past shows Scrooge himself as a boy, left alone at a boarding school over the Christmas holidays while every other boy rides home in a cart, singing. Young Ebenezer sits reading by a feeble fire in a long, bare, cold schoolroom. One year his little sister Fan bursts in, clapping her hands, saying she is here to bring him home for good, because their father has grown kinder. Danny Lindqvist-Ortiz is invented. He's twenty-nine and works the overnight shift stocking shelves at a big-box store, and he listens to old radio mysteries in one earbud while he works. From age thirteen to seventeen, he lived in a group home for boys in foster care, and every Christmas he was the last one left.*
+
+**Young Ebenezer:** You can hear the cart wheels for a long time after they leave. That's the part nobody tells you. The other boys go off shouting "Merry Christmas" and you hear the wheels on the frozen road for three, four minutes, getting smaller and smaller. And then the only sound is the fire ticking and the wind in the chimney.
+
+**Danny:** For me it was car doors. Christmas Eve at the group home, the parking lot full of the cars of moms and grandmas and aunts picking kids up for the holiday. Ka-thunk, ka-thunk, all afternoon. Every door slam was another kid gone. I'd sit on the stairs by the front window counting. Seven boys lived there. By four o'clock it was six car doors. Then just me and the night staff guy, Reggie, eating a microwave turkey dinner off a paper plate with a plastic fork that buckled when you stabbed the turkey.
+
+**Young Ebenezer:** Did anyone ever show up for you?
+
+**Danny:** My caseworker said my mom might. Every year. "She's working on it, Danny." One year I put on my good shirt and sat on those stairs from noon till dark. My sneakers were all laced up. Reggie finally sat down next to me around six and said, "Hey bud, want to play Uno?" That's how I knew.
+
+**Young Ebenezer:** I read stories. Ali Baba, Robinson Crusoe. They'd spring to life in that empty room, the characters standing there by the desks, and for a few hours I wasn't alone. Years later, as an old man, I wept to see them again.
+
+**Danny:** I had a phone by the last year. A cracked one Reggie got me from a pawn shop. I'd scroll through everybody's Christmas pictures. Kids from school in matching pajamas in front of a tree. Somebody's grandpa carving a ham. A golden retriever in a Santa hat. I scrolled for hours. Like reading your stories, I guess, except the characters in mine were real kids, and I knew they'd return to school in January and say "How was your Christmas?" and I'd say "Good."
+
+**Young Ebenezer:** And now?
+
+**Danny:** Now it's still kind of like that. I'm twenty-nine. I volunteer for Christmas Eve shifts at work so I don't have to be home. Then Christmas morning I sit in my apartment and scroll everybody's pictures again. Coworkers, guys from high school. Same matching pajamas. Their kids now. I've got a sentence I tell myself, "At least you're not on the stairs anymore." But some years I think the apartment's just a bigger staircase.
+
+**Young Ebenezer:** My sister found me. Little Fan. She burst into the schoolroom clapping her hands and laughing, and said, "I'm here to bring you home, dear brother! Home for good and all!" She was so small she had to stand on tiptoe to hug me.
+
+**Danny:** I had a sister too. Half-sister, Jessenia. Three years older. We got split up when I was eight. Different placements. I didn't know where she was for twelve years. And then two Christmases ago, at three in the morning on the overnight shift, I got a message request on my phone. A picture of the two of us, me in a Spider-Man shirt, her holding me up on her hip. "Is this you? I've been looking for you since I aged out. I'm Jessenia."
+
+**Young Ebenezer:** What did you do?
+
+**Danny:** I sat down right in the middle of aisle eleven. On the floor, between the paper towels and the toilet paper. My manager came around the corner and saw me crying on the floor holding my phone, and I just held it up so he could see the picture. He read it and said, "Go. I'll cover your aisle." I sat in my car in the parking lot writing back to her till the sun came up.
+
+**Young Ebenezer:** And last Christmas?
+
+**Danny:** Last Christmas I drove six hours to her place in Ohio. She's got two little kids and a husband who makes terrible jokes. She bought me matching pajamas. Moose on them. I wore them and sat in front of the tree and her daughter climbed on my lap and called me Uncle Danny. Her husband took a picture. I didn't post it. I've got it as my lock screen.
+
+*Afterward:* Scrooge's father chose to leave a boy alone at school over Christmas, and in Danny's story the adults who placed two siblings in different homes chose to split a brother and sister for twelve years, and nobody in the system was told to help them find each other again. A child left on the stairs while car doors slam learns a sentence like "at least you're not on the stairs anymore" and carries it into adult apartments that feel like bigger staircases. Fan's clapping hands and Jessenia's three-in-the-morning message both show the same rescue: a sibling who never stopped looking, and a manager who said "go, I'll cover your aisle" so the reunion could start that same night.
+
 Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).

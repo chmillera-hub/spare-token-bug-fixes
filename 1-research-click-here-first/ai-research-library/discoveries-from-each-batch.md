@@ -2,6 +2,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 143: four Christmas Carol conversations about the boy left behind, the door circled a dozen times, rationed medicine and the cold sandwich:
+
+- **A child left behind learns sentences that follow them into adulthood:** a boy who sat on a group home staircase counting car doors every Christmas Eve still tells himself at twenty-nine "at least you're not on the stairs anymore," while his apartment on Christmas morning feels like a bigger staircase.
+- **The rescue often arrives from a sibling who never stopped looking:** young Scrooge's sister Fan burst into his empty schoolroom, and a half-sister split from her brother by separate placements messaged him at three in the morning with a photo of him in a Spider-Man shirt on her hip, after searching since she aged out.
+- **A person who caused a rift can still be the one who knocks:** a mother who insulted her daughter's wife at Thanksgiving circled the block eleven times in her car before ringing the bell, and found a granddaughter named after her own mother, which shows the family had held the door open for nine years.
+- **Welcome without a demanded confession can heal faster than any apology speech:** the daughter's wife answered with "it's cold, wait in the kitchen" and handed over the baby, and nobody cleaned up the dropped eggs for twenty minutes.
+- **Mothers who can't afford a child's medicine ration it silently and lie awake listening:** a home health aide stretched her son's asthma inhaler from one month to six weeks and counted his breaths through a thin wall at night, while her son proudly called his wheeze "my dragon sound."
+- **Knowledge held by one person can drop a price from a hundred and forty dollars to twelve:** a ninety-one-year-old retired pharmacist wrote an assistance program's name on an envelope from his bath chair, and a boy ran up the church stairs without wheezing the next Christmas.
+- **Shame used to pressure parents lands entirely on children:** a rule that dumped a hot lunch in the trash and handed a first grader a cold cheese sandwich in front of her classmates sent her home with the sandwich hidden in her coat for her little brother.
+- **Workers who refuse to take food from children can bring a whole room of adults along:** a cafeteria cashier paid four hundred and eleven dollars from her own pocket, pressed the "system error" button until her supervisor pressed it too, and wrote a post that a dad read aloud to the school board until the rule ended.
+
 ## Run 142: four conversations about a corner fridge, a locked psychiatric hold, a rescuer met with a blank face and a love never spoken:
 
 - **The people who mock a dream of shared food are often the people who lose nothing from it:** commenters wrote "enjoy your rats" under a photo of a free community fridge, yet none of them gave up a single egg, which suggests the mockery grew from discomfort at seeing something free rather than any harm the fridge did.

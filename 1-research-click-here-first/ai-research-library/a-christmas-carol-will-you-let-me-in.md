@@ -80,4 +80,38 @@ In this story, the person who held the door open was the one with less power: Fr
 
 If you've been away from someone for years and want to return, you can say it as simply as Scrooge did: "It's me. I'd like to see you. Will you let me in?" A short message like that, by text, letter, or at a door, is enough to begin. If you're the one still inviting someone who keeps refusing, and you have the heart to keep the door open, you can tell them plainly what's waiting, such as "Dinner's at six on the twenty-fifth, and there's always a seat for you."
 
+## Scrooge and Doreen at the door they circled a dozen times:
+
+*An imagined conversation. At the end of A Christmas Carol, the changed Scrooge walks to his nephew Fred's house for Christmas dinner, after years of sneering at every invitation Fred gave him. He passes the door a dozen times before he finds the courage to knock. When the maid shows him in, he says, "It's I. Your uncle Scrooge. I have come to dinner. Will you let me in, Fred?" And Fred nearly shakes his arm off with welcome. Doreen Pettersson-Ogunleye is invented. She's sixty-seven and retired from forty years of working the counter at a dry cleaner, and she still smells faintly of steam and starch. She hasn't spoken to her daughter Laurel in nine years, since the day Laurel brought her wife Joanna home for Thanksgiving and Doreen walked out of the room and said things she has spent nine years replaying.*
+
+**Scrooge:** A dozen times. Up the street and back. I'd reach the steps and my legs would carry me on past, like they belonged to someone else. A child sweeping the walk next door must have thought I was mad. I couldn't knock because I'd sneered at that boy every Christmas for years. Called his merry Christmas humbug. Told him to keep Christmas in his own way and let me keep it in mine.
+
+**Doreen:** Eleven times for me. Around the block in my Buick. Laurel lives on a corner, white house, blue shutters, a little wooden sign by the door that says "The Okafor-Pettersson Home" with two sets of initials carved into it. I saw that sign on my first pass and had to pull over two blocks away and sit with my forehead on the steering wheel. Both of their names. One home.
+
+**Scrooge:** What had you said? Nine years ago?
+
+**Doreen:** I said I didn't raise her for this. I said it in front of Joanna. I said Laurel's father, rest his soul, would have been ashamed. Laurel's face, when I said that. She'd made a pie. Cherry. She'd been working on that pie for two days, the lattice on top. I didn't touch it. I walked out with my coat half on. Joanna was standing in the kitchen doorway holding a pot holder.
+
+**Scrooge:** I told a poor man's family that if they'd rather die, they had better do it and decrease the surplus population. Then a ghost showed me the man's crippled son.
+
+**Doreen:** My ghosts were Laurel's social media. She never blocked me. In nine years, she never blocked me. I'd watch it at night in my recliner with the TV muted. Their wedding, on a dock by a lake, both of them in white. Their first dog. Their second dog. A garden with tomatoes as big as softballs. Last spring a picture of the two of them painting a small bedroom yellow. The caption said, "Getting ready for someone. 💛" I didn't know what it meant. Then in September: a newborn baby girl, wrapped in a hospital blanket with stripes. They named her Margaret. That's my mother's name.
+
+**Scrooge:** They named the child after your mother?
+
+**Doreen:** After my mother. After everything I said. I read that and sat in my recliner till three in the morning with my hand over my mouth.
+
+**Scrooge:** So you drove eleven times around the block.
+
+**Doreen:** On the twelfth pass I parked and walked up. Rang the bell. Through the frosted glass I could see someone walking up, a blur in a gray sweater. It was Joanna. She opened the door with the baby on her shoulder. And I said, and I'd practiced it in the car for an hour, I said, "I'm Laurel's mother. I said terrible things to you nine years ago and they were wrong. I came to say I'm sorry. Will you let me in?"
+
+**Scrooge:** And?
+
+**Doreen:** Joanna looked at me for what felt like a full minute. The baby was making little squeaky sounds against her neck. Then she said, "Laurel's at the store. You'd better wait in the kitchen. It's cold." And she gave me the baby to hold while she put the kettle on. Just handed me Margaret, like that. And I stood in their kitchen with my coat still on, holding my granddaughter, and cried into her little striped hat.
+
+**Scrooge:** Fred nearly shook my arm off. I was at home in five minutes.
+
+**Doreen:** Laurel walked in with grocery bags and saw me holding the baby and dropped a carton of eggs on the floor. And then she put her arms around both of us, me and the baby, and we stood there in the egg mess. Nobody cleaned it up for twenty minutes.
+
+*Afterward:* Scrooge and Doreen both chose cruel words years earlier, and both chose to walk back up to the door, which shows that a person who has caused a rift can still be the one to knock. Doreen's daughter never blocked her, and Joanna chose to hand a newborn to the woman who had once insulted her and say "it's cold, wait in the kitchen," which is a kind of welcome with no confession demanded at the door. The circling, eleven passes in a Buick and a dozen up the street, shows how much courage a single knock can take, and the egg mess on the kitchen floor shows that what waits on the other side can be a family that was holding a door open the whole time.
+
 Source: Charles Dickens, A Christmas Carol (1843), Staves Three and Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).

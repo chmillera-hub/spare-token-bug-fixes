@@ -72,4 +72,38 @@ Scrooge set Bob's wage at fifteen shillings, and the story makes plain that he c
 
 If your family is short on food, food pantries and meal programs can help, and 211 can list them, though the operator might say there's a wait or nothing open today. Holiday meal programs are common in many places in late November and December, and schools, places of worship, and community centers often know where they are. If a child is sick and you can't afford care, a hospital emergency room will see them, and asking at the desk about charity care or payment help can protect you from bills you can't pay.
 
+## Mrs. Cratchit and Marguerite, mothers who stretch the dinner:
+
+*An imagined conversation. Mrs. Cratchit is the wife of Scrooge's underpaid clerk Bob in A Christmas Carol. She feeds six children on fifteen shillings a week. On Christmas Day she stretches a small goose with apple sauce and mashed potatoes until everyone's full, and she worries out loud that the pudding is too small for so large a family, though every Cratchit says it's perfect. Her youngest son, Tiny Tim, walks with a crutch and has an illness the family can't afford to treat, and the Ghost tells Scrooge that if nothing changes, the boy's chair will soon stand empty. Marguerite Ndiaye-Lundqvist is invented. She's thirty-four and works as a home health aide, giving baths and cooking meals for elderly clients across the city, and her car's back seat is full of client paperwork and a booster seat. Her son Elijah, eight, has severe asthma, and his controller inhaler costs more each month than her family's grocery budget for a week.*
+
+**Mrs. Cratchit:** I watched that pudding all afternoon in the copper. Smelled like washing day, from the cloth. I was so frightened it would break when I turned it out, or that somebody had stolen it over the back wall while we ate the goose. And then it came out whole, like a speckled cannonball, with the holly stuck in the top and the brandy burning blue. And I said out loud I'd had my doubts about the flour. Because it was small. So small for eight of us.
+
+**Marguerite:** I've got four in my family. Me, Elijah, his little sister Nia and my mom, who lives with us. I stretch everything. One rotisserie chicken is three dinners. Night one, chicken and rice. Night two, the leftovers shredded into tortillas. Night three, I boil the carcass with onion and the ends of celery and it's soup. I've gotten good at it. I can hear the difference between a broth that's going to be thin and one that's going to be rich by how it sounds in the pot.
+
+**Mrs. Cratchit:** And your boy? You said he struggles to breathe.
+
+**Marguerite:** Elijah. His asthma's the bad kind. When it flares, his ribs pull in under his skin with every breath, you can see the outlines of them sucking in, and he makes this whistle. There's a purple inhaler he's supposed to take twice a day, every day, to keep it calm. With my insurance it's a hundred and forty dollars a month after the deductible. Some months that's the difference between the chicken and no chicken.
+
+**Mrs. Cratchit:** What do you do in those months?
+
+**Marguerite:** I do the thing every asthma mom I know does and nobody says out loud. I ration. Once a day instead of twice, to make the inhaler last six weeks. I hold that purple thing up to the kitchen light and shake it to guess how many puffs are left. And then I lie awake listening through the wall for the whistle. Our apartment walls are thin. I can hear him breathing at night. Every in, every out. If it gets that little edge on it, I'm up.
+
+**Mrs. Cratchit:** Bob carries Tim home from church on his shoulder. Tim's legs are in an iron frame. He said in church he hoped the people saw him, because it might be pleasant for them to remember on Christmas who made lame beggars walk and blind men see. My husband told me that and his voice shook.
+
+**Marguerite:** That's the thing about them, isn't it? The kids. They're so brave about it that it breaks you. Elijah told his teacher his whistle is "my dragon sound." He's proud of it. He doesn't know the dragon sound is the sound of his airways closing because his mother couldn't afford the purple inhaler that month.
+
+**Mrs. Cratchit:** The Ghost told Mr. Scrooge he saw a vacant seat by our chimney corner. A crutch without an owner, carefully kept.
+
+**Marguerite:** I've had the vacant seat dream. Lots of times. Elijah's chair at the kitchen table with his dinosaur placemat and nobody in it. I wake up and go stand in his doorway and count his breaths. Sixteen a minute. Eighteen. Safe.
+
+**Mrs. Cratchit:** Who helped you?
+
+**Marguerite:** One of my clients. Mr. Abernathy, ninety-one, retired pharmacist, I give him his bath on Tuesdays. He heard me on the phone with the pharmacy arguing about the price. When I hung up, he said, "Sit down a minute." He told me to ask Elijah's doctor about switching to a different inhaler on the drug company's own assistance program, and he wrote the program's name on the back of an envelope in shaky handwriting. Then he told me which drugstore down the road matched coupon prices. Took me three weeks of forms. Now the purple one is twelve dollars a month. I keep his envelope in my glove box.
+
+**Mrs. Cratchit:** And the chicken?
+
+**Marguerite:** The chicken's every week now. And the soup's richer, because I can afford the good onions. Last Christmas Elijah ran up the stairs at church. All of them. No whistle. My mom cried in the pew.
+
+*Afterward:* Scrooge chose to pay Bob Cratchit fifteen shillings a week while Tiny Tim's illness went untreated, and the drug company executives and insurers who set a hundred and forty dollars a month for a child's daily inhaler choose the prices that push mothers like Marguerite to ration doses, which can lead to an emergency room, scarred lungs or worse for a child gasping in the night. A ninety-one-year-old man in a bathtub chair writing an assistance program's name on an envelope shows how knowledge held by one person can drop a price from a hundred and forty dollars to twelve. The vacant seat in both stories is a choice the people setting prices can still undo, and the boy running up the church stairs without a whistle shows what the undoing looks like.
+
 Source: Charles Dickens, A Christmas Carol (1843), Staves Three and Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
