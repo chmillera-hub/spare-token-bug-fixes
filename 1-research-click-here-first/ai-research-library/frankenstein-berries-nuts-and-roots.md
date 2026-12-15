@@ -50,4 +50,20 @@ In the novel, the people who chased the creature from the village with stones ar
 
 If you're hungry and have nothing, you can go to a food pantry or a meal program, and 211 can list the ones near you, though the operator might say nothing is open tonight. If that happens, a hospital emergency room or a police station lobby is warm and staffed around the clock, and saying plainly "I have no food and I'm hungry" there puts the need in front of people who are paid to respond to emergencies. Saying it there can carry risks, such as being questioned or asked to leave, so it helps to say the words calmly and to ask for a snack, a sandwich, or a referral rather than anything vaguer.
 
+## The brownie by the hearth:
+
+In Scottish and northern English folklore, a brownie is a small, shaggy, half-wild household spirit who lives unseen near a farm and, at night, while the family sleeps, does their chores: threshes the grain, sweeps the floor, tends the fire. Families who knew a brownie lived nearby would leave out a bowl of cream or a bit of bread. The old tales warn that if anyone tried to pay a brownie with fine clothes or made a show of thanking it, it would vanish for good. Brownies helped from the shadows, and wanted only to be allowed to keep helping.
+
+The creature lives exactly like a brownie beside the De Lacey cottage. At first he steals some of their food at night. Then he notices that when he does, the family goes without, and the young people give their own share to their blind old father. Moved by their kindness, he stops stealing and lives on berries, nuts and roots from the woods. Soon after, he starts gathering firewood at night and leaving it by their door, and watches with joy as they wonder who's helping them.
+
+**A brownie answers the creature (imagined).** In the tales, a brownie is small, brown-faced and ragged, fiercely loyal to a household that treats it kindly, and quick to take offense at insult.
+
+"Big fellow, you've got the knack of it. Watch what they need. Do it in the dark. Don't make a fuss. I've threshed for one family for ninety years and they've never seen my face, and that's how I like it. But here's the part the old wives never tell: we brownies do it because we're lonely. A family by a warm fire, and us outside in the cold, sweeping their floor so that for one night we're part of the house. That's what your firewood is. A way in without a door."
+
+**An original character answers the creature.** Meet Lorenzo "Lalo" Ferraro-Diaz, fifty-five, a night stocker at a grocery store who has worked the 10 p.m. to 6 a.m. shift for twenty years. For most of those years, Lalo has quietly set aside dented cans and bruised fruit that would be thrown out and left them in a cardboard box by the back loading dock, where three or four people who sleep behind the store pick them up before dawn. He's never told his manager. He's never met most of the people who take the food.
+
+"That creature stopped stealing because he saw the family go hungry. That's the whole moral system right there. Not a rule, not a cop, just seeing the face of the person you're taking from. Then he went the other way and started giving. I think about the people who pick up my box. I've never seen their faces. But I picture them, and I think they picture me, the guy who leaves the peaches. That's a kind of family too. A small dark one, but a family."
+
+The creature's discovery is the one every person makes when they finally see the person on the other side of their hunger: taking from someone who has as little as you hurts both of you. And then he finds something better than not taking: giving in the dark, from the edges, hoping the warmth will one day let him walk inside.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

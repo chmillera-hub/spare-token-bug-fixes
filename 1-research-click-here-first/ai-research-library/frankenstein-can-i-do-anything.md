@@ -64,4 +64,20 @@ Kirwin held the most power in the story: he could have sent Victor to trial for 
 
 If someone caring for you speaks to you with contempt, you can ask plainly for someone else, or say, "I need you to treat me as a person while you care for me." If you're feeling, as Victor did, that death couldn't be any worse than this, you can say that to someone too, a visitor, a chaplain, a nurse who seems kind, or 988 by phone if you have one, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## Sairey Gamp, the public defender and a chair pulled close:
+
+Dickens gave the world one of literature's most famous bad nurses in his 1844 novel Martin Chuzzlewit: Mrs. Sairey Gamp, who hires herself out to sit with the sick and the dying, drinks from a teapot that holds gin, sleeps in her patients' chairs, takes their pillows for herself, and recites her own cheerfulness while barely noticing the person in the bed. Victor meets a nurse cut from the same cloth in an Irish jail. Accused of murdering his friend Henry Clerval, feverish and half-mad with grief, he's nursed by an old woman who tells him to his face that if he's guilty, it'd be better if he were dead, since it'll go badly for him, but that's none of her business: she's sent to nurse him, she does her duty with a safe conscience, and it'd be well if everybody did the same.
+
+Then Mr. Kirwin, the magistrate who holds Victor's fate in his hands, walks in, draws a chair close beside him, and asks in French, Victor's own language, whether he's finding the place very shocking, and whether there's anything he can do to make him more comfortable.
+
+**Sairey Gamp answers the old nurse (imagined).** In the novel, Mrs. Gamp is round, red-nosed, cheerfully selfish, forever quoting an imaginary friend named Mrs. Harris who agrees with everything she says.
+
+"Well! I've sat by many a bed, my dear, and I always say, as Mrs. Harris says to me, 'Sairey, do your duty and let the rest go hang.' You and me, we're the same cloth. Feed 'em, turn 'em, take the wages. What's it to us if they're murderers or martyrs? Though between you and me, a kind word costs nothing, and I never gave one either. Maybe that's why nobody sat by *my* bed at the end."
+
+**An original character answers Kirwin.** Meet Rosalind Ibe-Morrow, forty-six, a public defender who carries about a hundred and twenty cases at a time and often meets her clients for the first time in a jail interview room minutes before a hearing. Rosalind keeps a small habit she learned from an older attorney: before she says a word about the case, she pulls her chair around to the same side of the table as her client and asks, "Have you eaten today? Do you need anything right now?"
+
+"That magistrate is my hero. He had the power to send that man to the gallows and the first thing he did was pull a chair close and ask what he could do. The old nurse did her duty with a safe conscience. That phrase makes my skin crawl. Half the people who've harmed my clients said exactly that: I did my job. Doing your job is the floor. Asking 'can I do anything' is the whole house. My clients remember the chair. Years later, some of them still tell me, 'You sat next to me. Nobody sat next to me.'"
+
+Two caregivers stood by the same bed. One did her duty and wished him dead. One asked a question. The novel shows which one gave Victor the strength to keep living. A person's legal fate, illness or guilt doesn't decide which kind of caregiver stands beside them; the caregiver decides that, every time they walk into the room.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 21, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

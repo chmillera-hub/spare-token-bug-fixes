@@ -62,4 +62,20 @@ The Frankensteins were among the wealthiest families in Geneva. Wealthy families
 
 If you're struggling to feed your children, food pantries, school meal programs, and food assistance programs can help, and 211 can list what's nearby, though the operator might say there's a waiting list or nothing open today. If that happens, saying plainly to a school, a clinic, or a place of worship, "My children are hungry and I need food today," puts the need in front of people who can sometimes act fast. Some places that receive that request are required to report concerns to child protection agencies, which can lead to a caseworker visit, so asking first whether they're required to report, and asking for food specifically, can help you stay in charge of what happens.
 
+## Gretel's parents, and a mother with no heat:
+
+The Grimm brothers' 1812 tale of Hansel and Gretel opens with a famine. A poor woodcutter and his wife have no bread left, and the children's mother, turned into a stepmother in later editions, convinces the father to lead their two children deep into the forest and leave them, because otherwise all four will starve. The father agrees with a broken heart. The story everyone remembers is the gingerbread house and the witch. The story underneath is older and sadder: parents giving up their children because poverty left them nothing to feed them with.
+
+Victor's mother finds a gentler version of the same choice in an Italian cottage: a peasant couple, worn and bowed by care and labor, sharing a scanty meal with five hungry little ones, and among them a golden-haired orphan girl, Elizabeth, left in their care. The couple love her. Her presence has felt like a blessing. But they decide it would be unfair to keep her in poverty when a rich family can offer her so much, and they let the Frankensteins take her.
+
+**Gretel answers the peasant couple (imagined).** In the tale, Gretel is the younger sister, frightened at first, then brave enough to trick the witch and lead her brother home.
+
+"Our father cried when he left us in the woods. I heard him through the wall the night before. He didn't hate us. There was no bread. You gave your girl away too, didn't you, to a rich lady in a carriage, because you loved her? I understand you better than I want to. I just wish somebody in your village had left a sack of flour at your door instead of letting it reach that point. Nobody should have to choose between their child and their child's supper."
+
+**An original character answers the couple.** Meet Inés Valderrama-Shaw, thirty-seven, a home health aide and mother of three, whose children were placed in foster care for four months after a neighbor reported that her apartment had no heat in January. The landlord had let the boiler break and wouldn't fix it. The case file called it "neglect." Inés got her children back after a legal aid lawyer showed the court the landlord's ignored repair requests.
+
+"They took my kids because I was poor, and they called it neglect. I loved my babies as much as any rich mother. What I didn't have was heat. That Italian couple, they made the choice themselves, at least. Nobody pried the little girl out of their arms. But it's the same sickness: the world will pay a rich family to raise a poor child, and won't pay a poor family enough to keep their own. You know what it would've cost to keep my kids home? A space heater and a landlord who did his job."
+
+The Frankensteins gave Elizabeth comfort and love, and the novel calls her a blessing in their house. But the choice the peasant couple faced, love with hunger or comfort without them, was built by everyone who could have shared bread with five hungry babes and didn't. Today, families still lose children over poverty that a little shared money, a fixed boiler or a bag of groceries could have prevented.
+
 Source: Mary Shelley, Frankenstein (1818), chapter 1, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

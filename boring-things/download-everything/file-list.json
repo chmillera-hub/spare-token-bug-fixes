@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3273,
- "total_bytes": 413691103,
+ "total_bytes": 413710551,
  "files": [
   {
    "path": ".gitignore",
@@ -1144,7 +1144,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-berries-nuts-and-roots.md",
    "title": "Berries, nuts, and roots",
-   "bytes": 8707,
+   "bytes": 11734,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-berries-nuts-and-roots.md",
@@ -1153,7 +1153,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-can-i-do-anything.md",
    "title": "Can I do anything to make you more comfortable?",
-   "bytes": 8722,
+   "bytes": 11766,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-can-i-do-anything.md",
@@ -1162,7 +1162,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-do-you-not-love-another.md",
    "title": "Do you not love another?",
-   "bytes": 9014,
+   "bytes": 12002,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-do-you-not-love-another.md",
@@ -1171,7 +1171,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-each-beast-have-his-mate.md",
    "title": "And each beast have his mate",
-   "bytes": 8968,
+   "bytes": 12068,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-each-beast-have-his-mate.md",
@@ -1180,7 +1180,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-five-hungry-babes.md",
    "title": "Five hungry babes",
-   "bytes": 8431,
+   "bytes": 11499,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-five-hungry-babes.md",
@@ -1189,7 +1189,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-he-cannot-answer-me.md",
    "title": "He is cold, he cannot answer me",
-   "bytes": 7997,
+   "bytes": 10950,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-he-cannot-answer-me.md",
@@ -1684,7 +1684,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 111792,
+   "bytes": 112403,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2224,7 +2224,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 51561,
+   "bytes": 52218,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

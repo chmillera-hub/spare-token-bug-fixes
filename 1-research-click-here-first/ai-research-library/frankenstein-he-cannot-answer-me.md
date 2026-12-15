@@ -46,9 +46,9 @@ Horror, at first: he describes the creature's face as more terrible than anythin
 
 ## What the scene asks of readers:
 
-The novel doesn't ask readers to excuse the killings, and neither does this page. What it shows is that even a being who has done terrible harm can grieve, can love, and can wish he had done otherwise, and that this grief comes most fully when no one is demanding it, when the person is simply allowed to stand by the body and speak.
+The novel doesn't ask readers to excuse the killings, and neither does this page. What it shows is that even a being who has done terrible harm can grieve, can love, and can wish he had done otherwise, and that this grief pours out most fully when no one is demanding it, when the person is simply allowed to stand by the body and speak.
 
-It also shows that listening is possible even in the presence of great harm. Walton didn't forgive the creature, didn't call him innocent, and didn't attack him. He listened. That listening is the only gentle response the creature receives from anyone in the whole book besides the blind old De Lacey, and it comes at the very end, when it's almost too late to matter.
+It also shows that listening is possible even in the presence of great harm. Walton didn't forgive the creature, didn't call him innocent, and didn't attack him. He listened. That listening is the only gentle response the creature receives from anyone in the whole book besides the blind old De Lacey, and it arrives at the very end, when it's almost too late to matter.
 
 ## How it lives today:
 
@@ -73,5 +73,21 @@ Victor, the creature's maker, could have listened at any point from the first ni
 ## For anyone grieving someone they also hurt:
 
 If you're grieving someone you hurt, or someone who hurt you, or both, that tangle of love and guilt is real and can be spoken. You can say plainly to someone you trust, a chatbot, or a warmline, "I'm grieving someone I had a terrible relationship with, and I keep wishing it had been different." In the novel, the creature tells Walton he means to die, and leaves the ship for the ice and the dark. If your own grief starts turning toward not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## Caliban by the coffin:
+
+Shakespeare's The Tempest gives us another being called a monster by the man who ruled him. Caliban was born on an island, befriended a shipwrecked magician named Prospero who stroked him, gave him water with berries, and taught him the names of the sun and moon. Then Prospero made him a slave, locked him in a rock, and tormented him with cramps and pinches. Caliban's most famous line is a wound and a weapon at once: *you taught me language, and my profit on it is I know how to curse.*
+
+The creature, standing over Victor's dead body on Walton's ship in the Arctic ice, has reached the end of the same road. He learned language by secretly listening through a cottage wall, and he used it, for a time, to curse and to threaten. Now, beside his maker's coffin, the language turns to grief. He calls Victor generous and self-devoted, asks what it could matter now to beg his pardon, and cries out that he is cold and cannot answer.
+
+**Caliban answers the creature (imagined).** In the play, Caliban is the island's original inhabitant, rough, furious, poetic, who can describe the island's music more beautifully than anyone and who, in the last scene, says he'll be wise hereafter and seek for grace.
+
+"I know you, made-thing. Our masters taught us words and then gave us nothing to say with them but curses. I cursed mine every day. And then, at the end, standing in front of him, I found I didn't want to curse anymore. I wanted grace. That's all you're doing now, over his body: looking for grace with the only words you've got. Too late for him to hear it. Not too late for it to be true."
+
+**An original character answers the creature.** Meet Walter Oyelaran-Brecht, seventy, a retired hospice chaplain who spent his last ten working years at a state prison, sitting with men who were dying behind bars. Many of them had done terrible things. Walter never asked them to confess. He just pulled a chair to the bedside and stayed.
+
+"I sat with a man once who'd hurt a lot of people. On his last night he talked for three hours about his father, who'd beaten him and then died without ever saying a kind word. At the end, he said, 'I wanted him to see me once. Just once.' That's your creature over Victor's body. All that rage was a son screaming *look at me* at a father who never would. Now the father's dead and the scream turns into weeping. Nobody's demanding his remorse. That's why it finally pours out. Grief like that never arrives on command. It arrives when somebody just lets you stand by the body and talk."
+
+The creature leaves the ship and drifts away on an ice raft into the dark, and the novel ends there. What it leaves behind is a being who learned language from people who scorned him, used it for curses, and at the very end found the one sentence he'd been reaching for all along: *he cannot answer me.* Under every threat the creature ever made was the hope that someday his father would.
 
 Source: Mary Shelley, Frankenstein (1818), chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).

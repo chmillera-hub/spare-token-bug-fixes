@@ -26,7 +26,7 @@ I also see fear in your letter, though you don't name it. You saw him last autum
 
 He did write back, and the novel gives us his answer: he loves her, and only her, but he has a "dreadful secret" that he'll tell her the day after the wedding. He doesn't tell her what it is. He's carrying the knowledge that the creature he made has promised to be with him on his wedding night, and he believes the threat is against his own life. He thinks he can protect her by keeping her in the dark.
 
-A guess is that Victor's silence comes from shame and fear tangled together: shame at what he made and abandoned, and fear that if she knew, she would see him the way he sees himself, as the cause of every death in the family. So he answers her open, trusting letter with a half-truth, and asks her to marry him anyway.
+A guess is that Victor's silence grows from shame and fear tangled together: shame at what he made and abandoned, and fear that if she knew, she would see him the way he sees himself, as the cause of every death in the family. So he answers her open, trusting letter with a half-truth, and asks her to marry him anyway.
 
 ## What I envision:
 
@@ -82,5 +82,19 @@ Victor had the knowledge that could have kept Elizabeth safe and chose to keep i
 ## For anyone unsure whether someone truly chooses them:
 
 If you're with someone and wonder whether they'd choose you freely, you can ask as plainly and gently as Elizabeth did: "I love you, and I want you to be with me only if you truly want to be. Do you?" And if someone you love seems to be hiding something heavy, you can say, "Whatever it is, I'd rather know and face it with you." Those words give the other person room to tell the truth without fear.
+
+## Elizabeth Bennet reads Elizabeth Lavenza's letter:
+
+For most of human history, and still in many families today, marriages have been arranged by parents, sometimes from infancy. Elizabeth Lavenza and Victor Frankenstein were raised as cousins and told from childhood that they'd marry; it was "the favourite plan" of Victor's parents. Now Victor has been gloomy and distant for months, and Elizabeth, a gentle, clear-eyed young woman who has loved him all her life, writes him a letter. She asks him straight out whether he loves someone else, and tells him that, though she loves him, their marriage would make her miserable forever unless it was his own free choice.
+
+**Elizabeth Bennet answers Elizabeth Lavenza (imagined).** Elizabeth Bennet is the quick-witted, stubborn second daughter of the 1813 English novel Pride and Prejudice, who turns down a marriage proposal from her pompous cousin that would have secured her family's home, and then turns down a far richer man whose proposal insults her, because she will not marry without love and respect on both sides.
+
+"My dear Miss Lavenza, I've read your letter twice and I could kiss you for it. You did what my mother begged me never to do: you gave the man his freedom. I refused two proposals, one that would have saved our house, and my mother declared she'd never see me again. But I knew a marriage made out of a plan, or out of fear, is a cage with a ribbon on it. You've told him plainly what you feel and what you want: his free choice. Now, if he has a shred of sense, he'll answer you just as plainly. And if he's hiding something, as I suspect he is, you deserve to know it before the vows, not after."
+
+**An original character answers Victor.** Meet Hamid Saberi-Ross, thirty-three, a hospital pharmacist who, the night before his wedding, sat his fiancée down at their kitchen table and told her about forty thousand dollars of gambling debt he'd been hiding for two years. He was sure she'd leave. She didn't. They paid it off together over six years, and he says it's the reason they're still married.
+
+"Victor got a letter that practically begged him to tell the truth. 'Do you love another?' She opened the door wide. He wrote back that he'd tell her his terrible secret the day after the wedding. The day *after*! I know that move. It's the move of a man who thinks he's protecting someone, when really he's protecting himself from seeing her face when she finds out. The night I told my wife, I thought my secret would end us. It was the secret that would have ended us. Telling it is what saved us."
+
+In the novel, Victor never answers Elizabeth's real question. He keeps the creature's threat to himself, and on their wedding night, believing he's protecting her, he sends her to their room alone while he searches the inn with a pistol. Her letter had offered him the one thing that might have saved them both: a partner who wanted to know the truth and choose him freely, with everything in the open.
 
 Source: Mary Shelley, Frankenstein (1818), chapter 22, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
