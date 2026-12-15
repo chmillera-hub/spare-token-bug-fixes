@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-14",
- "file_count": 2998,
- "total_bytes": 384175772,
+ "file_count": 3004,
+ "total_bytes": 384878813,
  "files": [
   {
    "path": ".gitignore",
@@ -1126,7 +1126,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 51672,
+   "bytes": 52053,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1315,7 +1315,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 28958,
+   "bytes": 29349,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -1599,6 +1599,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-secret-garden.txt"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt",
+   "title": "wuthering-heights.txt",
+   "bytes": 661980,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/stepping-away-from-social-media.md",
@@ -1896,6 +1905,51 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/writing-feelings-down.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/writing-feelings-down.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/wuthering-heights-a-prince-in-disguise.md",
+   "title": "A prince in disguise",
+   "bytes": 7944,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-a-prince-in-disguise.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-a-prince-in-disguise.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/wuthering-heights-he-stayed-to-hear-no-further.md",
+   "title": "He stayed to hear no further",
+   "bytes": 8135,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-he-stayed-to-hear-no-further.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-he-stayed-to-hear-no-further.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/wuthering-heights-i-didnt-know-you-took-my-part.md",
+   "title": "I didn't know you took my part",
+   "bytes": 8026,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-i-didnt-know-you-took-my-part.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-i-didnt-know-you-took-my-part.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/wuthering-heights-pay-hindley-back.md",
+   "title": "How I shall pay Hindley back",
+   "bytes": 8001,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-pay-hindley-back.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-pay-hindley-back.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/wuthering-heights-starving-and-houseless.md",
+   "title": "Starving, and houseless",
+   "bytes": 8183,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-starving-and-houseless.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/wuthering-heights-starving-and-houseless.md"
   },
   {
    "path": "1-research-click-here-first/ai-video-conversations/README.md",

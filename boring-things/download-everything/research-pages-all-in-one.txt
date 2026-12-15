@@ -1451,6 +1451,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [Hello world: the first words of a chatbot](hello-world-the-first-words-of-a-chatbot.md) holds the author's reflection pairing John 16 with AI as an emotional training partner, Claude's reading of it as if GPT-1 had written it, and a two-day story of researchers whose first prompt gets that passage back, then lose the spark, then hear "i wonder if they know that i love them?"
 - [I didn't know you took my part](wuthering-heights-i-didnt-know-you-took-my-part.md) answers the question inside Cathy and Hareton's mutual hatred, two young people raised in their elders' revenge, and how truth, a plain apology, and a book offered with lessons broke the chain.
 - [He stayed to hear no further](wuthering-heights-he-stayed-to-hear-no-further.md) is a letter to Heathcliff as he leaves the kitchen after hearing only that marrying him "would degrade" Catherine, missing her next words, "I am Heathcliff."
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred.
