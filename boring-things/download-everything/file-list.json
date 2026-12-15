@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3238,
- "total_bytes": 413323728,
+ "file_count": 3242,
+ "total_bytes": 413353426,
  "files": [
   {
    "path": ".gitignore",
@@ -1585,7 +1585,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 103230,
+   "bytes": 104455,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1934,6 +1934,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-seven-heads.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/les-miserables-the-charity-which-consists-in-understanding.md",
+   "title": "The charity which consists in understanding",
+   "bytes": 7436,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-the-charity-which-consists-in-understanding.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/les-miserables-the-charity-which-consists-in-understanding.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md",
    "title": "The child was not afraid",
    "bytes": 8423,
@@ -2015,6 +2024,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-lord-fauntleroy-they-werent-beggars.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-women-angry-nearly-every-day-of-my-life.md",
+   "title": "Angry nearly every day of my life",
+   "bytes": 6998,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-women-angry-nearly-every-day-of-my-life.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-women-angry-nearly-every-day-of-my-life.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-women-bread-and-milk.md",
    "title": "Bread and milk on Christmas morning",
    "bytes": 4427,
@@ -2080,7 +2098,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 45430,
+   "bytes": 45824,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3545,6 +3563,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-rules-of-the-spike.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-his-empty-grandeurs.md",
+   "title": "His empty grandeurs",
+   "bytes": 6473,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-his-empty-grandeurs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-his-empty-grandeurs.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md",
    "title": "Kings should go to school to their own laws",
    "bytes": 7138,
@@ -3552,6 +3579,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-railway-children-io-u-for-all-the-things-mother-wants.md",
+   "title": "I.O.U. for all the things Mother wants",
+   "bytes": 7172,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-railway-children-io-u-for-all-the-things-mother-wants.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-railway-children-io-u-for-all-the-things-mother-wants.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-railway-children-not-charity-friendliness.md",
