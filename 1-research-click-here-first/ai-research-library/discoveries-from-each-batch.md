@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 175: four research-page conversations about a veteran who is adjusting, a nurse who hangs back, a man used to the heat and a mother whose apartments aren't a good fit:
+
+- **"I'm good, just adjusting" can hide a veteran hearing only his own breathing after eight years of never sleeping alone:** a former soldier drove around at two in the morning, sat frozen in his truck before every shift, and lost a squad brother who died alone after months of memes in a group chat where nobody said how they were.
+- **"How's the quiet?" from someone who has been there can reach what "thank you for your service" never does:** a Vietnam veteran wrote "coffee, Tuesday, 7 a.m., no speeches" on a receipt, knocked on the truck window when he froze outside the diner, and a Marine at the table left a hand on his shoulder.
+- **"I'm not good at small talk, I'll just hang back" can hide someone who is lonely for the real thing:** a hospice nurse who hears true confessions at bedsides all week sat alone at a wedding rather than watch strangers flinch at her work and turn to the shrimp.
+- **Asking a stranger "can I ask you something real?" often lands better than either person expects:** a widower at her table told her he couldn't watch the dancing since his wife died, they talked for two hours, and she now opens with her needs and gets told true things back.
+- **"I'm used to the heat" can hide a person who fears losing his only ID and being shamed for how he smells:** an unhoused veteran refused a cooling center that wouldn't let in his cart holding his mother's Bible, then collapsed with a body temperature of a hundred and six.
+- **Figuring out the real reason a person says no can turn a refusal into a yes:** the outreach worker kept his cart safe for four days, found a heat relief site with lockers and showers, and learned he qualified for veterans' housing help because she asked about his papers.
+- **"Not a good fit" can hide fourteen rejections for an eviction case the tenant won:** a dental assistant whose landlord filed against her after she reported mold paid five hundred sixty dollars in screening fees to be denied because the report said "eviction filing" and never said dismissed.
+- **Sealing a dismissed case and telling your story before the record does can reopen doors:** her legal aid lawyer got the record sealed, explained that old copies might need dispute letters, and a cover note with the mold report won over a landlord whose own mother had been punished over a broken furnace.
+
 ## Run 174: four research-page conversations about a dead phone, a lost group chat, a landlord's programs and a thousand dollars a month:
 
 - **"My phone's acting up, email is best!" can hide a person slowly turning unreachable:** a laid-off line cook whose service was cut over a hundred and sixty dollars lost three jobs to voicemails she couldn't hear, and her five-year-old waited three hours in the nurse's office because the school couldn't reach her.

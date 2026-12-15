@@ -1,6 +1,6 @@
 # Deep conversation with strangers and why hesitation makes sense
 
-**Emotional energy:** Nervous then encouraged, the fear of going deep with someone new and how often it lands well.
+**Emotional energy:** Nervous then encouraged, a hospice nurse who would rather sit alone than pretend at small talk, and the stranger who answers her real question with his whole heart.
 
 ## What the study found in one breath:
 
@@ -45,6 +45,46 @@ Some people say the study proves fear is silly, so a lonely person should pour t
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
 - [The emotional framework folder](../emotional-framework) describes what fear and loneliness and other emotions signal and what each emotion needs.
 - [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+
+## Mr. Darcy and Ingrid, who said she'd just hang back:
+
+*An imagined conversation. In Jane Austen's Pride and Prejudice (1813), at an evening gathering, Elizabeth Bennet teases the proud, reserved Mr. Darcy for having danced only four dances at a ball where gentlemen were scarce. Darcy answers that he hasn't the talent some people have of conversing easily with strangers. He can't catch their tone of conversation, or seem interested in their concerns, as he often sees done. Elizabeth replies that her fingers don't play the piano as well as other women's, but she's always supposed that to be her own fault for not practicing. Ingrid Solheim-Abara is invented. She's forty-two, a hospice nurse and divorced. At her cousin's wedding reception in October, she sat alone at table eleven while everyone else mingled. When her cousin's husband asked if she wanted to join a group by the bar, she said, "Oh, no thanks. I'm not good at small talk. I'll just hang back."*
+
+**Darcy:** I said it as if it were simply a fact about me, like the color of my eyes. "I have not the talent." And Miss Bennet turned it back on me. She said she didn't play the piano well, and she supposed it was her own fault for not practicing. I didn't like that answer. It was too near the truth. But it wasn't the whole truth, either.
+
+**Ingrid:** "I'm not good at small talk, I'll just hang back." Table eleven, by the kitchen door, with the centerpiece of white roses and the little card with my name. I watched everybody else through the doorway of my own shyness. Clusters of people by the bar. Laughter. "So how do you know the bride?" "Oh, college!" "And what do you do?" Two hundred people saying the same four sentences.
+
+**Darcy:** And why did you hang back?
+
+**Ingrid:** Because small talk makes me feel like I'm drowning in a shallow pool. I can't do it. "What do you do?" "I'm a hospice nurse." And then their face does the thing. The little flinch. "Oh wow, that must be so sad," and then they turn to the shrimp. So I've learned not to say it. Or I say it and change the subject. And then we're on to the weather and the open bar and the DJ, and I'm smiling and nodding and screaming inside.
+
+**Darcy:** So it isn't that you lack the talent for conversation.
+
+**Ingrid:** No. And this is the thing I've never said to anyone. I'm lonely for real conversation. I sit with dying people all week. I hold their hands while they tell me the true things. Who they never forgave. The baby they gave up in 1962. What they're scared of. Real things, every day. And then I go to a party and the rule is you can't say anything real. And I'm so lonely for the real thing outside of work that I'd rather sit alone at table eleven than pretend for two hours.
+
+**Darcy:** I believe that's what I meant too, though I'd never have admitted it. It wasn't strangers I disliked. It was the tone. The empty tone.
+
+**Ingrid:** That's it. I'm not bad at talking. I'm bad at pretending. And then something happened at the wedding. An older man sat down at table eleven. Maybe seventy. Grey suit, a cane, hearing aids. Everybody else had left the table to dance. He said, "Mind if I hide here too?" And I laughed. And he sat. And there was silence. And I thought, here we go. "So how do you know the bride?" And instead I did something I never do. I asked him a real question. I said, "Can I ask you something real instead of small talk?" And he said, "Oh, please, yes."
+
+**Darcy:** And what did you ask?
+
+**Ingrid:** I'd read about it, actually, a study. That strangers enjoy deep conversations more than they expect to, and they think the other person won't care, but the other person does. I'd never tried it. So I asked him, "What's something you're still carrying that nobody at this wedding knows about?" And he went quiet. I thought I'd ruined it. And then he said, "My wife died eleven months ago. This is the first wedding I've been to without her. She loved to dance. I can't watch them dance."
+
+**Darcy:** He told a stranger.
+
+**Ingrid:** He told a stranger. Because she asked. And I told him what I do. And his face didn't flinch. He leaned in. He said, "Were you with anyone who was scared?" And I said yes, almost everyone, at the end. And he asked what they were scared of. And we talked for two hours. About his wife, Margit, how she died, what the hospice nurse said to her, which he'd never told anyone. About my divorce. About why I do the work I do. About his son who doesn't call. About my dad. Two hours at table eleven, while the DJ played "Shout" and two hundred people jumped up and down.
+
+**Darcy:** And it wasn't awkward.
+
+**Ingrid:** It was the least awkward conversation I'd had in a year. I'd spent two hours dreading the four sentences and the real thing was easy. Like slipping into warm water. At the end, he took my hand and said, "This is the first time since Margit died that I've felt like a person instead of a widower people are being careful around." And then his daughter walked over to take him home, and he introduced me as "my friend Ingrid, who asks the real questions."
+
+**Darcy:** Miss Bennet was right that it wants practice. But practice of what, she didn't say.
+
+**Ingrid:** Practice of saying the real thing first. That's what I'm practicing now. Not small talk. The opposite. At my book club last month, a new woman sat down next to me, and I said, "Hi, I'm Ingrid, I'm a hospice nurse, I'm lonely for real conversation, and I'd love to know what's actually going on with you." She stared at me for a second. Then she laughed and said, "Oh thank goodness. My husband has dementia and I haven't said that out loud to anyone in this room." We get coffee on Thursdays now. And the old man from the wedding, Henrik, his daughter gave me his number. I call him on Sundays. He's teaching me Norwegian swear words. And he still asks me, every call, "Who was scared this week?"
+
+**What was underneath:** "Oh, no thanks, I'm not good at small talk, I'll just hang back" sounded like an introvert's polite refusal to mingle, but under it was a hospice nurse who heard true confessions at dying people's bedsides all week, watched strangers flinch and turn to the shrimp when she named her work, and was so lonely for real conversation outside her job that she chose a solitary table by the kitchen door over two hours of pretending. Like Mr. Darcy, who blamed himself for lacking the talent for conversing with strangers when what he truly couldn't bear was the empty tone, Ingrid wasn't bad at talking. She was bad at pretending.
+
+*Afterward:* No one in Pride and Prejudice forced Darcy into silence, and in Ingrid's story no single person chose her loneliness, but the hosts and guests at gatherings who follow the rule that nothing real may be said, and the people who flinch and change the subject at the word hospice, made real conversation feel forbidden. Many people underestimate how much strangers will enjoy a deep conversation and how much the other person will care about their answers. Darcy's four dances, Elizabeth's unpracticed piano, table eleven by the kitchen door, "can I ask you something real instead of small talk?", a widower saying "I can't watch them dance," two hours under "Shout," "my friend Ingrid, who asks the real questions," and Sunday calls that end with "who was scared this week?" show what can happen when someone says the real thing first.
 
 ## Sources:
 

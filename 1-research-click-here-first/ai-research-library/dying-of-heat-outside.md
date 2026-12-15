@@ -1,6 +1,6 @@
 # Dying of heat outside
 
-**Emotional energy:** Urgent and protective, the danger of heat to people with nowhere cool to go.
+**Emotional energy:** Urgent and protective, a man nearly killed by heat because the cooling center couldn't hold his belongings or his dignity, and the outreach worker who figured out it was the cart.
 
 ## What the reports found in one breath:
 
@@ -51,6 +51,50 @@ At one end sits the view that people outside during heat waves are responsible f
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Freezing to death outside](freezing-to-death-outside.md) covers the danger of cold for people sleeping outside.
 - [Power and heat shut off for unpaid bills](power-and-heat-shut-off.md) covers shutoffs that leave homes without cooling.
+
+## Jurgis and Albert, who says he's used to the heat:
+
+*An imagined conversation. In Upton Sinclair's The Jungle (1906), Jurgis Rudkus is a strong young Lithuanian immigrant who arrives in Chicago's Packingtown sure that he can work his way to a good life. Instead, the stockyards grind his family down. One summer he's reduced to working in the fertilizer plant, where the heat is stifling and the dust of ground bones and waste fills his mouth and lungs, and the stench clings to him so that people move away from him on the streetcar. Through it all he tells himself, "I will work harder," as the novel has him say. Later he loses his job, his home and his family and wanders the city with nowhere to go. Albert Washington-Ruiz is invented. He's sixty-three and has been unhoused for three years since his apartment building was sold and torn down. He sleeps behind a strip mall in a desert city. This July, the temperature hit 116 degrees. When an outreach worker offered him a ride to a cooling center, Albert said, "Nah, I'm good. I'm used to the heat."*
+
+**Jurgis:** The fertilizer plant in summer. The air was so thick with dust and heat you couldn't see across the room. It burned in your nose and your eyes. Men would faint and be carried out. And I told myself every day, "I will work harder," I'm strong, I'm young. Until I wasn't. The heat doesn't care how strong you are.
+
+**Albert:** "Nah, I'm good, I'm used to the heat." I said it to a young outreach worker named Celeste. July twelfth. A hundred and sixteen. She pulled up in a white van with a cooler full of water bottles and said, "Albert, there's a cooling center at the rec center till eight. I can drive you." And I said that. And took two waters. And she drove away.
+
+**Jurgis:** And were you used to it?
+
+**Albert:** Nobody's used to a hundred and sixteen. I laid out on a piece of cardboard in the shade behind the dumpsters, and the shade moved, and I'd scoot with it. By three o'clock there was no shade. The asphalt was so hot it burned through the cardboard. I put my shoes on my hands to touch the ground. My lips cracked and bled. My head pounded like somebody was hitting it with a mallet. I stopped sweating around four. I know enough to know that's bad.
+
+**Jurgis:** Then why not go?
+
+**Albert:** That's what's under "I'm used to it." Three things. First, my stuff. Everything I own is in a shopping cart and two bags. My mother's Bible. My Army discharge papers. My ID. The cooling center doesn't let you bring the cart in. Last time I went, in June, I left it outside, and when I walked out at eight, it was gone. Everything. Took me two months to replace my ID. Without ID, you can't get anything. Second, they close at eight. And at eight it's still a hundred and five outside, and then I walk back two miles in that. Third. Third's the real one.
+
+**Jurgis:** Tell me the real one.
+
+**Albert:** The people. At the cooling center. The staff are fine. It's the looks. The other folks there, regular people waiting out the heat, a mom with kids, an old lady. They move their chairs. Like you said, on the streetcar. They smell me. Three years outside, you smell. I know I smell. And I sat there in June with my bag on my lap, and a little boy pointed at me and his mother pulled his arm down and moved them to the other side of the room. I'd rather cook behind a dumpster than sit in a cold room and watch a mother move her child away from me.
+
+**Jurgis:** People moved away from me too. On the streetcar. I smelled of the fertilizer. I'd sit and the whole car would empty around me.
+
+**Albert:** Then you know. So "I'm used to the heat" is easier than "I'm ashamed of how I smell and I'm scared somebody'll steal my mother's Bible."
+
+**Jurgis:** What happened that day?
+
+**Albert:** About five o'clock, I couldn't stand up. I tried. My legs wouldn't. And I got confused. I thought I was back in the Army, in the desert, waiting on a truck. I was talking to somebody named Pruitt. Pruitt's been dead since 1991. And Celeste returned. She'd been worried. She'd driven her whole route and then circled back. She found me talking to Pruitt. And she called 911 and poured her own water on my head and my neck and put ice packs from her cooler in my armpits. The ambulance took me. Heat stroke. My body temperature was a hundred and six. The ER doctor said one more hour and I'd have died.
+
+**Jurgis:** And after?
+
+**Albert:** Here's the part I want people to hear. When I got out of the hospital, Celeste was there. In the lobby. She'd kept my cart. She'd driven it to her office in the van and kept it in a storage room for four days. My mother's Bible. My discharge papers. My ID. All of it. She said, "Albert, I figured out why you won't go. It's the cart, isn't it." And I cried right there in the hospital lobby. And she said, "Okay. Here's what I've got." She'd found a different cooling place. A church that runs a heat relief site with lockers. You can lock up your stuff. They stay open till ten. They have showers. She said, "You can shower first, if you want. Nobody'll know."
+
+**Jurgis:** A place where you could be clean before you were seen.
+
+**Albert:** That's exactly what it was. I went the next day. A hundred and twelve. I locked my cart in a locker, a big one, there's a man there named Pastor Lyle who holds the keys. I took a shower. Forty minutes. Hot water, soap, a clean towel. They had donated clothes. I put on a clean T-shirt and sat in a cold room with a cup of ice water and nobody moved their chair. A man at my table asked if I played checkers. I hadn't played checkers since my grandfather. We played till ten.
+
+**Jurgis:** And the Army papers?
+
+**Albert:** Celeste saw them in the cart. She asked about them. I told her I'm a vet. She said, "Albert, veterans have a whole separate housing program. You might qualify for a voucher." I didn't know. Three years outside and nobody asked if I served. She set up an appointment. I'm on the list. A caseworker visits me at the church on Thursdays. I'm not inside yet. But I'm not cooking behind a dumpster anymore. And every afternoon at the church, I play checkers. I'm up eleven games to nine.
+
+**What was underneath:** "Nah, I'm good, I'm used to the heat" sounded like a tough old man who'd adapted to the desert, but under it was cardboard burning through to his skin, shoes worn on his hands to touch the asphalt, bleeding lips and a pounding head, sweating that stopped at four o'clock, a shopping cart holding his mother's Bible and his only ID that a cooling center wouldn't let him bring inside, a two-mile walk back at a hundred and five degrees, and a mother pulling her child to the other side of the room because of how he smelled. Like Jurgis, who smelled of the fertilizer plant and watched streetcars empty around him, Albert would rather risk death than face that shame, until an outreach worker figured out it was the cart.
+
+*Afterward:* The Packingtown owners chose to run a fertilizer plant whose heat and dust broke the men who worked in it, and in Albert's story the developers who bought and demolished his apartment building chose to put a sixty-three-year-old veteran on the street, and the officials who designed a cooling center with no place for belongings and an eight o'clock closing time made it a place he couldn't safely use. People living outside often refuse cooling centers for reasons that look small from outside, like the fear of losing their only ID or of being shamed for how they smell, and heat stroke can kill them within hours. Jurgis's fertilizer dust, cardboard melting on the asphalt, a dead friend named Pruitt in a heat-struck mind, an outreach worker who circled back, ice packs in the armpits, a cart kept safe for four days in a storage room, a locker and a forty-minute shower before anyone could see him, and checkers until ten show what it takes to make a cool room someone can actually walk into.
 
 ## Sources:
 

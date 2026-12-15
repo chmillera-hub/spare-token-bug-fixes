@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
  "file_count": 3282,
- "total_bytes": 419902437,
+ "total_bytes": 419971410,
  "files": [
   {
    "path": ".gitignore",
@@ -649,7 +649,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/coming-home-from-service.md",
    "title": "Coming home from service",
-   "bytes": 6208,
+   "bytes": 14100,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/coming-home-from-service.md",
@@ -748,7 +748,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
    "title": "Deep conversation with strangers and why hesitation makes sense",
-   "bytes": 9910,
+   "bytes": 17368,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 95800,
+   "bytes": 98317,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1054,7 +1054,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dying-of-heat-outside.md",
    "title": "Dying of heat outside",
-   "bytes": 7908,
+   "bytes": 15928,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dying-of-heat-outside.md",
@@ -1072,7 +1072,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/eviction-records-follow-people.md",
    "title": "Eviction records follow people even when they win",
-   "bytes": 7432,
+   "bytes": 15609,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/eviction-records-follow-people.md",
@@ -2260,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 88819,
+   "bytes": 89448,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 4822644,
+   "bytes": 4856924,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

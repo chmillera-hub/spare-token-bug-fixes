@@ -1,6 +1,6 @@
 # Coming home from service
 
-**Emotional energy:** Disoriented and longing, returning from service to a world that doesn't know how to hold you.
+**Emotional energy:** Disoriented and longing, a veteran who has never slept alone for eight years now hearing only his own breathing at night, and an old soldier who asks how the quiet is.
 
 ## What the studies found in one breath:
 
@@ -47,6 +47,46 @@ One extreme says veterans should toughen up and move on. The other extreme treat
 - [Men losing close friends](men-losing-close-friends.md) covers why many people learn to guard their hearts.
 - [When there is nobody to call](when-there-is-nobody-to-call.md) covers first steps toward people.
 - [Awake at 3 in the morning and alone](awake-at-3-in-the-morning-and-alone.md) covers the night hours.
+
+## The Steadfast Tin Soldier and Dominic, who says he's just adjusting:
+
+*An imagined conversation. In Hans Christian Andersen's "The Steadfast Tin Soldier" (1838), a little toy soldier with only one leg, because he was cast last and the tin ran out, stands guard on a table and falls in love with a paper ballerina. He tumbles out a window onto the street, is put in a paper boat by two boys and swept down a gutter into a dark drain, where a rat demands his passport, and then into a canal, where a fish swallows him. By chance the fish is bought at market and cut open in the same house he fell from. He's put back on the same table, among the same toys, unchanged on the outside, staring at the same ballerina. But nobody asks where he's been. Soon a boy throws him into the stove. Dominic Ferraro-Asante is invented. He's thirty-one and left the Army two years ago after eight years, including two deployments. He works at a hardware store and lives alone in an apartment near his parents. When his mother or his coworkers ask how he's doing, he says, "I'm good, just adjusting."*
+
+**The Tin Soldier:** I stood very straight the whole time. In the gutter, in the dark drain, in the belly of the fish. I didn't cry out. A soldier doesn't. And then the fish was opened and light poured in and I was back on the same table in the same room. The same toys. The same little dancer on one leg. And everybody said, how remarkable, he's back. And then they went on with their games. Nobody asked about the drain. Nobody asked about the rat.
+
+**Dominic:** "I'm good, just adjusting." Two years. My mom asks every Sunday at dinner. My manager, Carla, asks. "Adjusting." It's the perfect word. It means "temporary" and "normal" and "don't worry." Everybody nods. "Of course, of course, it takes time." And they pass the potatoes.
+
+**The Tin Soldier:** What's the drain? What's under "adjusting"?
+
+**Dominic:** For eight years I was never alone. Not for one night. Barracks, a tent, a vehicle with four guys whose breathing I could hear in my sleep. My squad. Ortiz, Kemper, Big Lou, Sanchez. I knew their kids' names, their blood types, what they were scared of. Ortiz was scared of birds. Big Lou cried at the end of every movie. We ate together three times a day. And then I signed a form, they handed me a folder, and I drove home. And now I live in a one-bedroom where the only breathing I hear at night is mine. Two years and nobody's touched my shoulder in a way that means "I've got you."
+
+**The Tin Soldier:** Back on the same table.
+
+**Dominic:** Exactly. Same town, same parents, same church, same pizza place. All the same. And I'm standing on the table on one leg and nobody knows I've been in the drain. I'm not even talking about anything dramatic. I'm talking about loneliness so big it has a sound. At night. A hum. I drive around at two a.m. just to be moving. I sit in the hardware store parking lot before my shift and I can't get out of the truck for twenty minutes.
+
+**The Tin Soldier:** Did you try to tell anyone?
+
+**Dominic:** Once. At Thanksgiving last year. My uncle asked, "So did you see any action over there?" with this excited face, like a movie. And I said "a little," and he said "bet that was something," and turned to watch the football. That's what people want. A movie or "adjusting." There's nothing in between. My dad tried. He sat me down and said, "You know you can talk to me." But he said it like a door you have to push open from your side. And I didn't know how. So I said, "I'm good, Dad. Just adjusting."
+
+**The Tin Soldier:** And your squad?
+
+**Dominic:** Scattered. Ortiz is in Texas, Kemper's in Oregon. We have a group chat. It's memes, mostly. Nobody says how they're really doing. We're all "adjusting." Then in August, Big Lou stopped answering the chat. Three weeks. And then his sister posted. He'd died. In his apartment in Ohio, alone. They found him four days later. Thirty-three years old. The guy who cried at movies. Nobody knew how he was really doing. We were all in the chat saying lol at memes.
+
+**The Tin Soldier:** And then the stove.
+
+**Dominic:** That's what I was scared of. After Big Lou, I couldn't feel anything for a while. Went to work, went home, slept in my clothes. I'm telling you this straight: I wasn't planning to die. But I understood how a guy ends up four days alone in an apartment. And then something happened at work. An old guy walked in for deck screws. Vietnam hat. Maybe seventy-five. Name's Walt. I rang him up and he looked at my forearm, at my unit tattoo, and said, "Eighty-second?" And I said yeah. And he didn't say "thank you for your service." He said, "How long you been out?" I said two years. And he said, "How's the quiet?"
+
+**The Tin Soldier:** How's the quiet.
+
+**Dominic:** Three words and I almost lost it at the register. Because that's it. The quiet. He knew. Not "adjusting." The quiet. And I said, "It's loud, man." And he nodded like he'd heard that answer a thousand times. And then he wrote on the back of his receipt. "Coffee. Tuesday. 7 a.m. Rosie's Diner. Bunch of us old guys and a couple young ones. No speeches. Just coffee." And then he said one more thing. He said the vet center downtown has counselors who are mostly vets themselves, it's free, it's separate from the VA hospital, and what you say there stays there. He said, "I went for two years after I got home. Wish I'd gone sooner."
+
+**The Tin Soldier:** Did you go?
+
+**Dominic:** I sat in my truck outside Rosie's for fifteen minutes that first Tuesday. Same as the parking lot thing. And then Walt knocked on my window with a coffee cup and said, "You walking in or am I drinking this out here?" Eight guys at a long table in the back. Ages twenty-six to eighty-one. Navy, Marines, Army. A woman named Deb who was a medic in Iraq. No speeches. They teased each other about their teams. And then, without anybody announcing it, somebody would say a real thing. Deb said she still can't stand the smell of diesel. A young guy said he sleeps on his couch because the bed's too big. And I said Big Lou's name out loud. First time. And the guy next to me, a Marine, put his hand on my shoulder. Just left it there.
+
+**What was underneath:** "I'm good, just adjusting" sounded like a young veteran settling patiently back into civilian life, but under it were eight years of never sleeping alone and two years of hearing only his own breathing at night, a loneliness so big it hummed, two a.m. drives, twenty minutes frozen in his truck before every shift, an uncle who wanted a war movie, a group chat of memes where nobody said how they were, and a squad brother who cried at movies found dead four days after dying alone in his apartment. Like the Tin Soldier set back on the same table among the same toys while no one asked about the drain, Dominic was home and unchanged on the outside, until an old man asked, "How's the quiet?"
+
+*Afterward:* The Tin Soldier's journey was set off by chance and careless boys, and in Dominic's story the military leaders who chose to discharge soldiers with a folder and a drive home, and the people who built transition programs that most veterans never hear about or use, left a man who had never slept alone for eight years suddenly alone in a one-bedroom apartment. Many veterans feel lonely after service, and few use programs meant to help them connect. A group chat of memes can hide how every member is really doing until one of them goes silent. The soldier standing straight in the dark drain, Big Lou crying at movies, a Vietnam veteran asking "how's the quiet?" instead of "thank you for your service," a receipt that said "coffee, Tuesday, 7 a.m., no speeches," a knock on a truck window and a Marine's hand left on a shoulder show how one person who has been in the drain can reach another.
 
 ## Sources:
 
