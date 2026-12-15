@@ -44,19 +44,19 @@ London points out that the night made no sense even on its own terms. If the peo
 
 London calls the policemen "ubiquitous," moving people along every few minutes. One possibility is that some of them felt nothing, after years of nights like this one, because waking a soaked old woman for the sixth time had worn smooth into a habit. Another possibility is that some felt a pang and told themselves the order wasn't theirs. But every officer who woke the old woman stood over her with his own eyes and his own hands, and each one chose to send her on into the rain rather than let her rest on his beat. The order passed through him, and he carried it out.
 
-## How it lives today:
+## Moved on in our own century:
 
 Much of what London saw in 1902 is still done in cities across the world. Benches are built with armrests in the middle or sloped seats so no one can lie down. Doorways get metal spikes, sprinklers or loud music. Officers wake people sleeping in cars, under bridges and in parks, and order them to move on, sometimes many times a night. Crews sent by city officials throw away tents, blankets and medicine during "sweeps." In 2024, United States Supreme Court justices ruled in the Grants Pass case that city officials may fine and jail people for sleeping outside with a blanket, even in towns without enough shelter beds for everyone. A person kept awake night after night can't think clearly, gets sick more easily, and walks into a job interview the next morning swaying from exhaustion, which keeps them on the street longer.
 
-## The middle path:
+## Where a tired person may rest:
 
-One extreme says public spaces must be cleared of anyone sleeping, whatever happens to them. The other says nobody may ever ask a sleeper to move, even from a doorway someone needs to walk through. The path between lets people who have nowhere else rest safely through the night, and if someone must be moved, offers them an actual bed to move to, because a person with no bed can't vanish just because an officer says "move on."
+Some city officials say public spaces must be cleared of anyone sleeping, whatever happens to them. A few people say nobody may ever ask a sleeper to move, even from a doorway someone needs to walk through. A city that read this chapter would let people who have nowhere else rest safely through the night, and if someone must be moved, offers them an actual bed to move to, because a person with no bed can't vanish just because an officer says "move on."
 
-## A misreading to watch for:
+## The men in Green Park were never lazy:
 
 Someone could read this chapter as a portrait of lazy men who would rather sleep than work, which is exactly the reading London warns against in his last paragraph. Every person in this chapter was walking all night because they were forbidden to sleep, and many of them were looking for work by day. The sleep in the park was what their bodies took back after a night of being driven on.
 
-## Who made the choice:
+## The people who kept the homeless walking:
 
 The police commissioners and officials of London in 1902 who set the rules that kept the homeless walking, and the officers who woke them, every few minutes, in the rain. The park authorities who locked the gates at night and threatened months in jail for sleeping in the bushes. Today, the same choices are made by mayors, city council members and police chiefs who order sweeps and pass sleeping bans, the architects and property owners who install spikes and sloped benches, and the justices who ruled that people may be jailed for sleeping outside when there are not enough beds.
 

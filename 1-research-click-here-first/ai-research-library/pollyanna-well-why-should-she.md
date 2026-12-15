@@ -40,17 +40,17 @@ Anger lives in John Pendleton when he snaps, "Well, why should she?" One possibi
 
 Love lives in Nancy, who keeps trying because she can't bear to watch her friend suffer and do nothing.
 
-## The middle path:
+## Grief and gladness, side by side:
 
-One extreme insists on gladness always, so sorrow turns into a failure to be fixed. The other says hope is an insult to anyone in pain, so nobody should ever point toward anything good. The path between lets the person in pain say everything they're losing, for as long as they need, without being hurried, and lets gladness arrive later, if it does, through people showing up and staying, rather than through a rule the sufferer is told to follow.
+Cheerful advice insists on gladness always, so sorrow turns into a failure to be fixed. Bitter advice says hope is an insult to anyone in pain, so nobody should ever point toward anything good. The way Pollyanna's town finally found lets the person in pain say everything they're losing, for as long as they need, without being hurried, and lets gladness arrive later, if it does, through people showing up and staying, rather than through a rule the sufferer is told to follow.
 
-## A misreading to watch for:
+## The cheap Pollyanna and the real one:
 
 The phrase "Pollyanna" in everyday speech now means someone who refuses to see anything bad, or someone who tells suffering people to smile. That reading misses the most important scene in the book. Porter wrote a chapter where her heroine cannot be glad, where a grown man defends her right not to be, and where what helps her is a whole town showing up at the door. The novel itself refuses the cheap version of the glad game.
 
 A second misreading: someone might take the story as proof that gladness will heal any wound. At the very end, Pollyanna is sent to a special hospital and learns to walk again, which the reader shouldn't treat as a promise. Many people in pain don't get their legs back. What they're owed either way is the same: company, voice, and nobody demanding they be glad.
 
-## Who made the choice:
+## Whose cheerfulness did the harm:
 
 The driver of the automobile that struck a child in the road. And in everyday life now, the people who tell those suffering from loss, illness, poverty or loneliness to "look on the bright side" or "be grateful for what you have," which can silence a person's voice exactly when they most need to use it. When that silence leaves someone without help for hunger, a bed, or a person to talk to, the cheerful words did real harm.
 

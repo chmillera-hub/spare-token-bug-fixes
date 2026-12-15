@@ -37,19 +37,19 @@ Anne, with an e
 
 The narrator says Pity stirred suddenly in Marilla's heart as she listened. One possibility is that Anne's cheerful way of telling it made it worse for Marilla to hear, not better: a child chattering about twins three times over while describing years in which no one held her. Marilla had planned to send the girl back to the asylum that afternoon. By the end of the drive, the question has quietly changed in her mind from "how do I return her" to "what if I let her stay."
 
-## How it lives today:
+## Children passed along now:
 
 Many children in foster care today move from placement to placement, sometimes a dozen times or more before they're grown, and some leave care at eighteen with no family and nowhere to live. Many are asked to care for younger children in their placements, and many are quietly kept apart from the household's own children. And many, like Anne, protect the adults in their story by saying "they meant well," because they've learned that complaining can mean being moved again.
 
-## The middle path:
+## Honoring the open door and asking what's behind it:
 
-One extreme calls every foster family and orphanage cruel. The other praises anyone who takes a child in, whatever that child's life is like inside the house. The path between honors the people who open their homes, and also asks of every placement whether the child has enough food, a safe bed, time to be a child, and at least one adult who wants to know her heart, because a roof without those still leaves a child as lonely as Anne in the Hammond clearing.
+Angry readers sometimes call every foster family and orphanage cruel. Grateful readers sometimes praise anyone who takes a child in, whatever that child's life is like inside the house. Marilla's way honors the people who open their homes, and also asks of every placement whether the child has enough food, a safe bed, time to be a child, and at least one adult who wants to know her heart, because a roof without those still leaves a child as lonely as Anne in the Hammond clearing.
 
-## A misreading to watch for:
+## The danger in Anne's generosity:
 
 A reader might take Anne's "they meant to be good" as the lesson: always assume the best and never complain. Anne's generosity is beautiful, and the novel shows Marilla seeing straight through it to the neglect underneath. The point is that a child shouldn't have to defend the adults who failed her in order to be safe.
 
-## Who made the choice:
+## The people who passed Anne along:
 
 Mrs. Thomas's mother-in-law, who took her son's family and left the orphan girl out. Mrs. Hammond, who took Anne for her usefulness and later left her when the household broke up. The asylum managers who said they were overcrowded. Today, the same choices are made by officials who run overcrowded foster systems and move children again and again, and by families who take in children mainly for the help or the payment and give them no one to talk to.
 

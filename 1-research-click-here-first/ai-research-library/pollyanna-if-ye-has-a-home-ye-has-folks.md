@@ -44,19 +44,19 @@ The column's guess turns out to be right in the novel. The Ladies' Aid at church
 
 Grief for his father sits underneath everything, and it's the part that cracks his voice. Loneliness is what sends him walking down the road: he has a bed at the Orphans' Home and still has nobody who knows him. Pride rises up when Aunt Polly calls him a beggar, and it's a healthy pride, because it's protecting his dignity. And under the scowl he gives Pollyanna at first, there's Hope, small enough that he's half ashamed of it, which is why he looks away when she smiles.
 
-## How it lives today:
+## Children hunting for folks now:
 
 Many young people today live in group homes, foster placements and shelters that have a roof and staff but no one who is theirs. Many leave, and some end up sleeping on couches, in cars or outside. Adults often call this "running away," as if the child were the problem. Jimmy's words name what many of them are actually doing: hunting for folks.
 
-## The middle path:
+## A bed and folks, both:
 
-One extreme says a child is fine as long as there's a bed and a meal, so a crowded institution is enough. The other says a child must earn a home by being useful and grateful. The path between gives every child food and a safe bed without conditions, and also keeps searching until that child has a few particular people who know his heart, because a bed without folks still leaves him alone.
+Some officials act as if a child is fine as long as there's a bed and a meal, so a crowded institution is enough. Some households act as if a child must earn a home by being useful and grateful. What Jimmy asked for gives every child food and a safe bed without conditions, and also keeps searching until that child has a few particular people who know his heart, because a bed without folks still leaves him alone.
 
-## A misreading to watch for:
+## Jimmy's offer to work was never the price:
 
 A reader might hear Jimmy's offer to work as a sign he's a model boy who deserves help because he's willing to earn it. The story goes the other way. He deserved a home before he offered anything. His offer to work is what a child says when he has learned the world won't take him for free.
 
-## Who made the choice:
+## The people who sent Jimmy down the road:
 
 The people who ran the Orphans' Home and kept taking in more children than they had room or love for. The four households who heard a ten-year-old ask for a place and shut the door. Aunt Polly, who had a big house and called him a beggar. Today, the same choice is made by officials and directors who run overcrowded group homes and shelters, and by neighbors with spare rooms who send a homeless child down the road.
 

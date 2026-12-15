@@ -42,19 +42,19 @@ The baby can't tell us anything, and it would be wrong to pretend to know. What 
 
 Put the eyes together and one thing grows plain. Everyone inside the room is doing what they can: the mother is holding, the father is protecting, the neighbor is scrubbing. The person whose choices shaped the room most is the one who isn't there. Riis wrote that the dark bedroom killed the child. The fuller way to say it is that the people who built rooms with no air and rented them to families with no other choice, and the city officials who let them, chose an arrangement that took this baby's half a chance away.
 
-## How it lives today:
+## Dark rooms in today's cities:
 
 Many families today still live in apartments with black mold, peeling lead paint, broken heat, rats, and too many people sleeping in too few rooms, because that's what they can afford. Children in those homes have higher rates of asthma and lead poisoning, which damages the brain for life. Many tenants are afraid to complain, because a landlord may raise the rent or refuse to renew the lease, which means eviction by armed deputies and a family sleeping in a car or outside. "Need we complain--such as we?" is still heard, in other words, in buildings across the world.
 
-## The middle path:
+## What every rented room owes the family inside:
 
-One extreme says tenants who can't afford better must accept whatever they're given and be grateful for a roof. The other says no one may rent out anything less than perfect. The path between lets every family rent a home with air, heat, light, clean water and no poison in the walls, at a price that leaves money for food, and lets tenants complain about dangerous conditions without fear of losing their home.
+Some owners argue that tenants who can't afford better must accept whatever they're given and be grateful for a roof. Some critics reply that no one may rent out anything less than perfect. A fair arrangement lets every family rent a home with air, heat, light, clean water and no poison in the walls, at a price that leaves money for food, and lets tenants complain about dangerous conditions without fear of losing their home.
 
-## A misreading to watch for:
+## What "such as we" does not mean:
 
 A reader might hear the father's words as fatalism, or as a sign that poor people in those days didn't love their children as fiercely. Riis makes clear the opposite: he hears no unkindness, the mother's hands tremble, and the neighbor scrubs all week long. "Such as we" is not a lack of love. It's what a man says when he has been taught that his love doesn't count for anything with the people who decide how he lives.
 
-## Who made the choice:
+## The people who built and rented the dark rooms:
 
 The owners and agents of New York's tenements, who built and rented rooms without fresh air or light and packed families into them, and the city officials of the time who allowed it. Today, the same choices are made by landlords who leave mold, lead and broken heat unrepaired while collecting rent, and by officials who don't enforce housing rules or who let rents rise beyond what working families can pay.
 

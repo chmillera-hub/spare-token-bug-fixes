@@ -103,11 +103,11 @@ The same books are just as consistent about what changes things. In almost every
 
 These books suggest the work is the same now as it was then: going toward the door instead of away from it, saying needs out loud instead of swallowing them, and naming the people who decide, so their choices can't hide behind paper.
 
-## The middle path:
+## Despair, quick fixes, and the work between:
 
-One extreme reads these books as proof that suffering is permanent and nothing can change. The other reads them as proof that one kind act is enough and the people writing the rules can be left alone. The path between takes both lessons the books keep teaching: every person can open the door in front of them, and the people setting rents, rules and budgets far from the suffering are making choices that can be named, questioned out loud, and changed.
+A reader in despair might take these books as proof that suffering is permanent and nothing can change. A reader in a hurry might take them as proof that one kind act is enough and the people writing the rules can be left alone. A steadier reading takes both lessons the books keep teaching: every person can open the door in front of them, and the people setting rents, rules and budgets far from the suffering are making choices that can be named, questioned out loud, and changed.
 
-## A misreading to watch for:
+## The poor in these books are never only victims:
 
 Someone could read this page as saying that the poor in these books are only victims. The books show the opposite again and again: the poorest characters are often the wisest, the most generous and the most clear-eyed about what's wrong. London's Carpenter understood his trap better than any official who designed it. Valjean, Sara, Jo, Jimmy and Anne all name their needs with more truth than anyone above them.
 

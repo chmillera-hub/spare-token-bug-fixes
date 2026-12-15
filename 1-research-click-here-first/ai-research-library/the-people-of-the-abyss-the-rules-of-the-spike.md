@@ -54,19 +54,19 @@ Nothing in the second sign costs a great deal more than the first, in money. A d
 
 And Ginger shows what's possible on the inside. A man so poor that he had to sort through hospital garbage for scraps still ran through the gate with his arms full, looking for someone to give the meat to. London wrote that the charities of his day could take a lesson from him.
 
-## How it lives today:
+## Shelter rules in our own century:
 
 Many shelters today still post rules much like the first sign: line up by a set time or lose your bed, couples separated by gender, curfews that clash with evening work shifts, limits on how many nights you may stay, required chores or services, bans for leaving early or breaking a rule. Some people choose to sleep outside rather than accept rules like these, and are then blamed for "refusing help." Other shelters have rewritten their rules, letting couples, pets and belongings in and keeping their doors open at night, and some report that more people come inside.
 
-## The middle path:
+## Which rules a bed truly needs:
 
-One extreme says a shelter with no rules at all is best, even if people inside aren't safe from one another. The other says harsh rules keep people from "taking advantage." The path between keeps only the rules that protect the people sleeping there, such as no violence, and drops every rule that exists to make the night miserable or to control how a homeless person spends their day, because a bed meant to help shouldn't punish.
+Some would argue that a shelter with no rules at all is best, even if people inside aren't safe from one another. Others hold that harsh rules keep people from "taking advantage." A shelter built like the second sign keeps only the rules that protect the people sleeping there, such as no violence, and drops every rule that exists to make the night miserable or to control how a homeless person spends their day, because a bed meant to help shouldn't punish.
 
-## A misreading to watch for:
+## Why London's early escape proves less than it seems:
 
 A reader might take London's escape after one night as proof that anyone could just leave and do better. He could leave because he had a room, a change of clothes and money waiting a few streets away. The men he left behind had none of those. That's why they stayed for the second night, and why they warned him he could never return.
 
-## Who made the choice:
+## The people who wrote the first sign:
 
 The members of the Whitechapel Board of Guardians and the workhouse superintendent in 1902, who set the line-up hours, the twenty-two-bed limit, the shared bathwater, the canvas beds, the forced labor and the two-night rule, and who separated an older couple at the door. Today, the same choices are made by shelter directors, funders and city officials who set curfews, line-up times, stay limits and separation rules, and who could rewrite them.
 

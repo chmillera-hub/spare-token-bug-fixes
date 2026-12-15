@@ -50,21 +50,21 @@ Shame lives in Valjean as he blurts out his whole record at the door, because he
 
 Peace lives in the bishop. One possibility is that he's never afraid of a stranger because he has already decided that his house and silver belong to whoever needs them, so there's nothing left to guard.
 
-## How it lives today:
+## Yellow passports today:
 
 Many people leaving prison today carry their own yellow passport: a record that landlords, employers and shelters check, and that closes door after door. Many are released with little money and nowhere to go, and some sleep outside within days. Many housing programs refuse people with records, and many job applications ask about them first. A person turned away from every door is pushed toward exactly the choices that send them back.
 
-## The middle path:
+## Fear at the door, and the door still open:
 
-One extreme says a person's past must follow them forever, so every door has a right to ask and refuse. The other says nobody may ever feel afraid of a stranger. The path between lets fear be felt and spoken, as the bishop's housekeeper did, while still opening the door to anyone hungry or cold, because a person's record never changes the fact that they need to eat and sleep tonight.
+Many landlords and employers act as if a person's past must follow them forever, so every door has a right to ask and refuse. A few people answer that nobody may ever feel afraid of a stranger. The bishop's household shows a third way, which lets fear be felt and spoken, as the bishop's housekeeper did, while still opening the door to anyone hungry or cold, because a person's record never changes the fact that they need to eat and sleep tonight.
 
-## A misreading to watch for:
+## Two ways to shrink the bishop's lesson:
 
 A reader might take the bishop as a saint so rare that no ordinary person could ever do what he did. Hugo's chain of doors says the opposite: the innkeeper, the tavern keeper and the jailer were ordinary people who could each have set one more place. And the old woman who pointed the way did something any passerby could do.
 
 A second misreading: someone might say the bishop's mercy proves that mercy works only when its target turns out well. The bishop gave the candlesticks before he knew what Valjean would do with his life, and he would have welcomed him either way, because the door asked only about grief.
 
-## Who made the choice:
+## The people who closed their doors that night:
 
 Jacquin Labarre and the tavern keeper, who had food and rooms and sent a paying, starving man back into the night. The father who answered a plea for a glass of water by threatening to shoot. The turnkey, who said the only way in was to commit a crime. The officials who designed the yellow passport to shut released men out of every inn. Today, the same choices are made by landlords, employers, shelter directors and officials who turn away people with records and leave them no door but a prison's.
 

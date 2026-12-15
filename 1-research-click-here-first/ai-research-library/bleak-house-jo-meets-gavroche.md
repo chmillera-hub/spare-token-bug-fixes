@@ -60,19 +60,19 @@ And Hugo's cruel twist, that the two strays Gavroche shelters are his own brothe
 
 In Jo, Weariness, and a Bewilderment that never leaves him, because every grown-up gives him an order no one could obey. In Gavroche, Pride, which protects him like his oversized jacket, and under it a fierce Tenderness that shows itself the moment he meets someone smaller and colder than he is. And between the two, maybe for the first time for either of them, the Relief of meeting someone who understands without needing it explained.
 
-## How it lives today:
+## Visible and hidden children now:
 
 Many young people sleeping outside today use one of the two boys' strategies. Some stay visible, in doorways, transit stations and busy streets, and are moved on by security guards and officers again and again. Others hide: in abandoned buildings, under bridges, in cars, in woods at the edge of town, where they're safer from being moved but farther from help. And many young people on the streets share what they have with each other, food, blankets, phone chargers and warnings, the way Gavroche shared his elephant.
 
-## The middle path:
+## A place no child has to hide to find:
 
-One extreme leaves homeless children alone to fend for themselves wherever they can hide. The other hunts them out of every hiding place without offering anything better. The path between offers every child a warm, safe place to sleep that doesn't depend on hiding or on staying invisible, together with any brothers, sisters and friends they've gathered, because a child shouldn't need a plaster elephant to sleep in peace.
+Some towns leave homeless children alone to fend for themselves wherever they can hide. Others hunt them out of every hiding place without offering anything better. Something better offers every child a warm, safe place to sleep that doesn't depend on hiding or on staying invisible, together with any brothers, sisters and friends they've gathered, because a child shouldn't need a plaster elephant to sleep in peace.
 
-## A misreading to watch for:
+## The armor in Gavroche's jokes:
 
 A reader might find Gavroche's cheerful swagger proof that street children are tough and happy enough. Hugo makes clear that his cheerfulness is armor: he is a child of eleven who has been cast off by his own parents. The jokes are how he keeps going, and how he keeps two smaller boys from being afraid of the dark.
 
-## Who made the choice:
+## The grown-ups who left two boys to the streets:
 
 In Bleak House, the constables who told Jo to move on and the officials who gave them that order, and the owners of Tom-all-Alone's who let it rot during an endless lawsuit. In Les Misérables, Gavroche's own parents, the Thénardiers, who threw him out and gave away his little brothers, and the officials of Paris who left children sleeping in a monument. Today, the same choices are made by officials who order homeless young people moved along without offering a bed, and by parents and guardians who put children out.
 

@@ -38,19 +38,19 @@ Woodcourt does what the preachers didn't. He sits close, puts his mouth near Jo'
 
 In Jo, Fear of the dark and of being taken back to Tom-all-Alone's, and under the fear a steady Love for the one man who was kind to him, strong enough to be the last wish he makes. In Woodcourt, Grief, and maybe Anger, which Dickens lets out at the end in his own voice, aimed straight at the people with the most power: the Queen, the lords, the reverends of every kind.
 
-## How it lives today:
+## Jo's streets today:
 
 Many people living on the streets today hear plenty of words aimed at them: sermons on the sidewalk, flyers, outreach scripts, rules read aloud, people arguing on the news about what should be done with "the homeless." Far fewer get a person who sits down beside them, asks what they want, and waits for the answer. And many people still die alone outside, and are buried by the county in unmarked graves with no one there to speak for them.
 
-## The middle path:
+## Bread and words together:
 
-One extreme says the poor need only food and shelter, and talk is a luxury. The other says words of comfort or faith are enough without bread or a bed. The path between brings the food and the bed, and also sits down and talks with the person, not at them or about them, because Jo needed a roof and also needed someone to talk to him.
+A hurried helper might say the poor need only food and shelter, and talk is a luxury. A preacher on the corner might say words of comfort or faith are enough without bread or a bed. Woodcourt's way brings the food and the bed, and also sits down and talks with the person, not at them or about them, because Jo needed a roof and also needed someone to talk to him.
 
-## A misreading to watch for:
+## What Jo was and wasn't saying about prayer:
 
 A reader might take Jo's words as an attack on prayer itself. Jo welcomes the prayer Woodcourt offers, saying he knows it's good. His complaint is about prayers that weren't spoken to him at all, from people who used his slum as a place to argue with each other.
 
-## Who made the choice:
+## The people whose power could have changed Jo's life:
 
 The constables who ordered Jo to move on every day of his life, and the officials who told them to. The owners of Tom-all-Alone's, which was tied up in a long lawsuit while its buildings rotted with fever. The preachers who came to argue over the poor instead of talking to them. The people who turned Woodcourt away when he looked for a place to lay a sick boy down. And the "lords and gentlemen" and "right reverends" Dickens names, whose power could have changed Jo's life and didn't.
 

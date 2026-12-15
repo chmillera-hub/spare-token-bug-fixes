@@ -40,19 +40,19 @@ And Oliver's six words are, in a way, the second prayer said out loud to a human
 
 Hunger, of course, aching and constant. Fear in the boys as Oliver stands up. Dickens says Oliver is "desperate with hunger, and reckless with misery," and also alarmed at his own boldness, so Courage and Terror walk up to the copper together. Shock and something like rage in the master, a fat, healthy man who turns pale, perhaps because a child's plain request threatened the whole arrangement he lives by. And in the gentleman in the white waistcoat, who predicts Oliver will hang, one possibility is Fear dressed up as certainty: if a hungry boy asking for food is a criminal, then the board never has to wonder whether it's the one doing wrong.
 
-## How it lives today:
+## Small bowls in our own time:
 
 Many children today still go to bed hungry, in rich countries as well as poor ones. Some school lunch programs serve meals that leave children hungry by mid-afternoon; some schools have thrown away hot lunches or handed out cold sandwiches to children whose families owed lunch money. Shelters and food programs sometimes ration portions while the people setting budgets eat well. And many adults are still taught that asking for more is greedy, so they stay quiet and hungry. Grace is still said over short commons in many places, and a child who asks for more is still sometimes treated as a problem.
 
-## The middle path:
+## Thanks and enough, at the same table:
 
-One extreme says the hungry must be grateful for whatever they're given and never ask for more. The other says any limit on food is cruelty, even when food is truly scarce. The path between gives every person enough to eat, gives thanks for food when there's food, and lets any hungry person, child or adult, say "I need more" without punishment, because a prayer of thanks never cancels a body's need for enough.
+The workhouse board's view was that the hungry must be grateful for whatever they're given and never ask for more. An opposite view holds that any limit on food is cruelty, even when food is truly scarce. A table worth praying over gives every person enough to eat, gives thanks for food when there's food, and lets any hungry person, child or adult, say "I need more" without punishment, because a prayer of thanks never cancels a body's need for enough.
 
-## A misreading to watch for:
+## Dickens's target was never prayer itself:
 
 A reader might take this chapter as an attack on prayer or on saying grace. Dickens's target is people who make prayer a cover for keeping children hungry. A grace that names the hunger truthfully, and leads to more bread, is the kind of prayer the chapter makes room for.
 
-## Who made the choice:
+## The people who set the size of the bowl:
 
 The board of the workhouse, the gentlemen in high chairs who set the diet of three meals of thin gruel a day, and who answered a hungry child's request with a dark room and a five-pound notice. The master, who struck at a nine-year-old with a ladle. Mr. Bumble the beadle, who carried the "crime" upstairs. Today, the same choices are made by officials and administrators who set meal budgets for schools, shelters and institutions too low to fill children's stomachs, and by anyone who punishes a hungry person for asking.
 

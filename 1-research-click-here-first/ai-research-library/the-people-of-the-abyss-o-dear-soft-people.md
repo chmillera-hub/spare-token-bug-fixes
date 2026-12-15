@@ -43,19 +43,19 @@ A chatbot
 
 Exhaustion sits deepest in the Carter, who has eaten nothing all day, can barely keep pace, and says his legs hurt something fearful. In the Carpenter there may be a bitter kind of Clarity: he understands his trap better than any official who designed it, and he can explain it to a stranger in a few sentences, which means his mind is sharp and his poverty comes from the rules around him, not from any failing of his own. London notes that the man had a vocabulary that was no mean one. And underneath both of them, Grief for the lives they had, which the Carter shows when they pass the spot where a toll-gate used to stand and he remembers paying his toll there in his carting days.
 
-## How it lives today:
+## Casual-ward rules under new names:
 
 Many shelters today still run on rules like the casual ward's: line up by a set hour or lose your bed, leave by early morning, a limit on how many nights you may stay, no entry after a curfew. A person working a late shift can lose a shelter bed for arriving late, and a person who spends the day in a shelter line can't spend it applying for jobs. Older people who lose work are often the slowest to find new work, as the Carpenter said of himself, with younger men taking his place.
 
-## The middle path:
+## Rules that help instead of trap:
 
-One extreme says helping people without conditions will keep them dependent forever, so every bed must carry rules and hoops. The other says no shelter may have any rules at all, even ones that protect the people sleeping there. The path between gives people food and a bed without making them choose between sleep and a job search, keeps any rules few and plainly explained, and asks each rule one question: does this help the person get back on their feet, or does it trap them?
+The Guardians' view was that helping people without conditions will keep them dependent forever, so every bed must carry rules and hoops. An opposite view says no shelter may have any rules at all, even ones that protect the people sleeping there. The Carpenter's own account points toward help that gives people food and a bed without making them choose between sleep and a job search, keeps any rules few and plainly explained, and asks each rule one question: does this help the person get back on their feet, or does it trap them?
 
-## A misreading to watch for:
+## London was never only scolding his readers:
 
 A reader might take London's "soft people" as an insult meant to make comfortable readers feel guilty and stop there. London's anger is aimed at a city where old men eat orange peel off the pavement in sight of tens of thousands of passersby. His hope is that soft people, once they understand even a little, will use their beds, meat and blood to change what happens to the Carter and the Carpenter.
 
-## Who made the choice:
+## The people who wrote the casual-ward rules:
 
 The members of the Boards of Guardians and the officials who ran London's workhouses in 1902, who wrote the rules that made a man line up by mid-afternoon and walk ten miles before he could sleep under a roof again, and who served six ounces of bread and thin oatmeal to men who had been eating orange peel. Today, the same choices are made by shelter directors, city officials and funders who set curfews, line-up times and stay limits that keep people walking instead of working.
 

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3198,
- "total_bytes": 411952995,
+ "file_count": 3203,
+ "total_bytes": 413050104,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 36405,
+   "bytes": 37344,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -370,7 +370,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-nobody-wanted-me-even-then.md",
    "title": "Nobody wanted me even then",
-   "bytes": 8379,
+   "bytes": 8464,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/anne-of-green-gables-nobody-wanted-me-even-then.md",
@@ -467,6 +467,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-they-are-not-fit-to-be-seen.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/bleak-house-a-talkin-to-us.md",
+   "title": "A-talkin to us",
+   "bytes": 8434,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-a-talkin-to-us.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-a-talkin-to-us.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md",
    "title": "He wos wery good to me",
    "bytes": 7404,
@@ -474,6 +483,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/bleak-house-jo-meets-gavroche.md",
+   "title": "Jo meets Gavroche",
+   "bytes": 8468,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-jo-meets-gavroche.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-jo-meets-gavroche.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-move-on.md",
@@ -1450,7 +1468,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/how-the-other-half-lives-such-as-we.md",
    "title": "Such as we",
-   "bytes": 8008,
+   "bytes": 8098,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/how-the-other-half-lives-such-as-we.md",
@@ -1801,7 +1819,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
    "title": "Whether he has a grief",
-   "bytes": 10532,
+   "bytes": 10663,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
@@ -1882,7 +1900,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 41125,
+   "bytes": 41367,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2080,7 +2098,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md",
    "title": "A long grace over the short commons",
-   "bytes": 7055,
+   "bytes": 7162,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md",
@@ -2197,7 +2215,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/pollyanna-if-ye-has-a-home-ye-has-folks.md",
    "title": "If ye has a home, ye has folks",
-   "bytes": 7245,
+   "bytes": 7322,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pollyanna-if-ye-has-a-home-ye-has-folks.md",
@@ -2206,7 +2224,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md",
    "title": "Rather see Jimmy Bean grow than just a report",
-   "bytes": 8532,
+   "bytes": 8603,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md",
@@ -2215,7 +2233,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/pollyanna-well-why-should-she.md",
    "title": "Well, why should she?",
-   "bytes": 6890,
+   "bytes": 6960,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/pollyanna-well-why-should-she.md",
@@ -3032,6 +3050,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/twelfth-night.txt"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/source-texts/uncle-toms-cabin.txt",
+   "title": "uncle-toms-cabin.txt",
+   "bytes": 1059906,
+   "type": "txt",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/uncle-toms-cabin.txt",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/uncle-toms-cabin.txt"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/source-texts/wuthering-heights.txt",
    "title": "wuthering-heights.txt",
    "bytes": 661980,
@@ -3232,7 +3259,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-carrying-the-banner.md",
    "title": "Carrying the banner",
-   "bytes": 8359,
+   "bytes": 8442,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-carrying-the-banner.md",
@@ -3241,11 +3268,20 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-o-dear-soft-people.md",
    "title": "O dear, soft people",
-   "bytes": 9385,
+   "bytes": 9510,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-o-dear-soft-people.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-o-dear-soft-people.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-rules-of-the-spike.md",
+   "title": "The rules of the spike",
+   "bytes": 9011,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-rules-of-the-spike.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-rules-of-the-spike.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md",
@@ -3554,6 +3590,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/two-thousand-dollars-and-not-a-penny-more.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/uncle-toms-cabin-the-letters-that-spell-the-word.md",
+   "title": "The letters that spell the word",
+   "bytes": 9192,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/uncle-toms-cabin-the-letters-that-spell-the-word.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/uncle-toms-cabin-the-letters-that-spell-the-word.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/wages-that-cant-reach-rent.md",
    "title": "Wages that can't reach rent",
    "bytes": 6407,
@@ -3574,7 +3619,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/what-the-gutenberg-reflections-show-about-the-human-condition.md",
    "title": "What the Gutenberg reflections show about the human condition",
-   "bytes": 19538,
+   "bytes": 19616,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/what-the-gutenberg-reflections-show-about-the-human-condition.md",

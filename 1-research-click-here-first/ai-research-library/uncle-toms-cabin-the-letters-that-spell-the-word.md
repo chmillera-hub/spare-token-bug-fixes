@@ -44,21 +44,21 @@ And notice who held the keys in that house. The law the senator passed was a key
 
 In Mary Bird, a gentle nature that turns fierce only at cruelty, and Grief that has been sitting in a locked drawer since Henry died and opens for a stranger's child. In Eliza, a numbness past tears, and under it Terror for her son, so that her first words on waking are "O, my Harry! Have they got him?" In the senator, Shame he can't let anyone see, so he looks out the window and wipes his glasses; and then, under the shame, something like relief, as he chooses to drive the carriage himself instead of defending his speech.
 
-## How it lives today:
+## Kitchens and laws now:
 
 Laws and rules that make it an offense to share food or shelter with people in need still appear in many places. Some cities have banned or restricted feeding homeless people in parks and public spaces. In 2014, police in Fort Lauderdale, Florida, cited a ninety-year-old man for handing out meals to homeless people under such a rule. Many of the officials who pass these rules have never eaten a meal in a soup line or slept in the park where the meal is served.
 
-## The middle path:
+## Between the statehouse and the stove:
 
-One extreme says lawmakers' decisions must never be questioned by private people's feelings. The other says no rule about public space or shared resources should ever exist. The path between asks lawmakers to meet face to face the people their rules govern before voting, and never makes it a crime to give a hungry person food or a cold person a bed, because no public interest outweighs a person's need to eat and stay warm tonight.
+Some lawmakers would insist that their decisions must never be questioned by private people's feelings. Some of their critics would answer that no rule about public space or shared resources should ever exist. Mary Bird's own way asks lawmakers to meet face to face the people their rules govern before voting, and never makes it a crime to give a hungry person food or a cold person a bed, because no public interest outweighs a person's need to eat and stay warm tonight.
 
-## A misreading to watch for:
+## Where the senator's change could be misread:
 
 A reader might take the senator's change as proof that everyone with power would do right if they only met the people they harm, so there's nothing to do but wait. Stowe doesn't let her readers off that easily: before Eliza ever arrived, Mary Bird, Cudjoe and Dinah had already decided they would feed and shelter anyone who knocked, law or no law. The senator's heart opened in his kitchen, but the people who kept that kitchen open made it possible.
 
 A second misreading: someone might read Mary Bird's anger at her husband as cruelty. She never threatens or harms him; she asks him a question he can't answer and then shows him the person his law was about.
 
-## Who made the choice:
+## The people who wrote and carried out the law:
 
 Senator John Bird and the other legislators of Ohio in the novel, who passed a law making it a crime to feed or shelter people escaping slavery, and the Kentucky slaveholders and traders whose buying and selling of human beings sent Eliza across the ice. In the real United States, members of Congress passed the Fugitive Slave Act of 1850, which punished people who helped those escaping slavery with fines and prison, and which Stowe was writing against. Today, the same kind of choice is made by officials who pass rules forbidding food sharing in public places or punishing people for giving someone a place to sleep.
 

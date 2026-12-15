@@ -58,19 +58,19 @@ Nobody writes this meeting up in any report. Jimmy Bean grows anyway, which was 
 
 In the novel, Jimmy does find a home, but not from the Ladies' Aid. A lonely, wealthy man named John Pendleton, who lives alone in a big house, later adopts him. The boy the church women passed over ends up filling a house that had been empty of love for years. Porter seems to be saying that the people who looked least charitable on paper were sometimes the ones with room in their hearts, and the people with the finest giving record sometimes had no room at all.
 
-## How it lives today:
+## Reports and doorsteps today:
 
 A great deal of giving today is still measured by reports: donation totals, matching campaigns, names on plaques, ranked lists of the most generous churches and companies. A report can be a good thing, because it shows where money goes. But a report can also pull givers toward what looks impressive on a page and away from the child, the neighbor, or the man sleeping behind the church who needs a room tonight and will never appear in any total. Many towns raise money for faraway causes while a person in their own parking lot has no bed.
 
-## The middle path:
+## Faraway children and the boy by the road:
 
-One extreme gives only to those far away, where giving is clean, counted and admired. The other refuses to give beyond the town line at all. The path between keeps sending help far away when there is help to spare, and first asks who is sitting by the road right here, hungry or without a roof, and makes room for that person, because a faraway gift never replaces a home for the child in front of you.
+Some givers send help only to those far away, where giving is clean, counted and admired. Some neighbors refuse to give beyond the town line at all. Pollyanna's way keeps sending help far away when there is help to spare, and first asks who is sitting by the road right here, hungry or without a roof, and makes room for that person, because a faraway gift never replaces a home for the child in front of you.
 
-## A misreading to watch for:
+## Pollyanna was never against the India boys:
 
 Someone could read this chapter as an attack on missionaries or on helping people in other countries. Pollyanna says the opposite herself: it's good to send money to faraway children, and she wouldn't want them to stop sending some. Her grief is only that a real boy standing in their own town counted for less than a line in a report.
 
-## Who made the choice:
+## The people who turned Jimmy away:
 
 The women of the Ladies' Aid, who heard the case of a homeless ten-year-old in their own town and chose the society's standing in a printed report over his home. Aunt Polly, who had a large house and called him a beggar. And the four households who turned him away at the door when he offered to work for a place. Today, the same choice is made by church boards, charity directors and donors who fund what earns recognition while turning away the person at their own door.
 
