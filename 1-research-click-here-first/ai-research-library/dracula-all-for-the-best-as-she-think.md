@@ -37,7 +37,7 @@ Van Helsing might be living in a storm of guilt, sadness, fear, and anger with n
 
 Imagine Van Helsing's emotions crowding into the dining-room behind the closed door.
 
-Sadness is the first to collapse into a chair, her face in her hands. Guilt paces in front of the cold fireplace. "We should have told her. We should have found a way. We hid it to save her heart and it cost the child." Fear grabs him by the sleeve. "If we'd told her, the shock might have killed her. You know her heart. Both of them would be lost." Anger slams his palm on the table. "Then who do I shout at? The mother? She meant well. The night? The flowers? Somebody, something, did this!" Doubt speaks quietly from the doorway. "Nobody did this on purpose. The secret did it. Secrets need someone to hold them, and we put this one where she couldn't reach it." Loneliness sits beside Sadness. "I can't even tell her why I'm crying. I have to smile at her at breakfast." Love stands up last, already pulling on her coat. "The girl is upstairs, and she's still alive. Grieve on the stairs. Come." And they all follow her out.
+Sadness is the first to collapse into a chair, her face in her hands. Guilt paces in front of the cold fireplace. "We should have told her. We should have found a way. We hid it to save her heart and it cost the child." Fear grabs him by the sleeve. "If we'd told her, the shock might have killed her. You know her heart. Both of them would be lost." Anger slams his palm on the table. "Then who do I shout at? The mother? She meant well. The night? The flowers? Somebody, something, did this!" Doubt speaks quietly from the doorway. "Nobody did this on purpose. The secret did it. Secrets need someone to hold them, and we put this one where she couldn't reach it." Loneliness sits beside Sadness. "I can't even tell her why I'm crying. I have to smile at her at breakfast." Love stands up last, already pulling on her coat. "The girl is upstairs, and she's still alive. Grieve on the stairs. Let's go." And they all follow her out.
 
 ## Threads across the novel:
 
@@ -49,7 +49,7 @@ The novel seems to be asking again and again whether protecting someone by keepi
 
 This part leaves the novel behind and can be borrowed by any writer as a story seed.
 
-Suppose that after his breakdown, Van Helsing doesn't just rush upstairs. Once Lucy is stable, he sits down with Mrs. Westenra in her morning room, holds her hands, and tells her a careful version of the truth. He doesn't say "vampire." He says, "Madam, the flowers are a medicine. I can't explain all of why, and I'm asking you to trust me. If you take them away, she gets worse. I didn't tell you before because I feared for your heart, and that was wrong of me. You're her mother. You deserve to know what helps her." Mrs. Westenra cries, and then she asks to help. From that night on, she sits beside Lucy's bed with the flowers in her own lap, guarding them, and she becomes part of the circle protecting her daughter instead of the outsider who accidentally harmed her.
+Suppose that after his breakdown, Van Helsing doesn't just rush upstairs. Once Lucy is stable, he sits down with Mrs. Westenra in her morning room, holds her hands, and tells her a careful version of the truth. He doesn't say "vampire." He says, "Madam, the flowers are a medicine. I can't explain all of why, and I'm asking you to trust me. If you take them away, she gets worse. I didn't tell you before because I feared for your heart, and that was wrong of me. You're her mother. You deserve to know what helps her." Mrs. Westenra cries, and then she asks to help. From that night on, she sits beside Lucy's bed with the flowers in her own lap, guarding them, and she joins the circle protecting her daughter instead of the outsider who accidentally harmed her.
 
 **Why this continuation:** it meets the mother's loneliness, her need to be included in her own child's care, and it answers Van Helsing's guilt with the plan it was asking for, telling her as much truth as her heart could carry. It shows a middle path between telling everything and telling nothing, which is what most families facing serious illness today need. It also keeps every emotion's need in view: the mother's fear gets a job, the doctor's fear for her heart gets a gentle telling, and love gets one more guardian at the bedside.
 
@@ -69,6 +69,37 @@ The page on [family caregivers carrying it alone](family-caregivers-carrying-it-
 
 - **"The mother was to blame":** a reader could blame Mrs. Westenra for Lucy's decline. A better reading is that she acted on the only information she had, with love, and Van Helsing himself refused to blame her.
 - **"Never tell sick people bad news":** a reader could read the scene as proof that hiding the truth from frail people is necessary. A fuller answer is that the secret is exactly what let the harm happen, and the novel keeps showing that people kept in the dark can't protect anyone.
+
+## A chorus of garlic flowers:
+
+In ancient Greek tragedy, a chorus stood at the edge of the stage and sang what the characters couldn't see. The audience always knew more than the people on stage, and the chorus voiced that knowing out loud, mourning the mistakes before they were made. Here is a chorus for Lucy's bedroom, sung by the very flowers Mrs. Westenra will gather up and throw away (imagined).
+
+*We are the white flowers, sharp-smelling and plain,*
+*Hung at the window, wound round the frame,*
+*Laid on her pillow, looped at her throat,*
+*A wall made of petals, a fortress, a moat.*
+
+*Now comes the mother, soft-slippered, in fear,*
+*Thinking the air in this room is too queer;*
+*She opens the window to let the night in,*
+*She lifts us like dust from her daughter's pale skin.*
+
+*She does it for love, and she does it for air,*
+*She doesn't know what is waiting out there;*
+*No one has told her, for fear that her heart,*
+*Already so frail, would fly all apart.*
+
+*So love unlocks what the love didn't see,*
+*And silence, meant gently, swings wide as the sea;*
+*O mothers, O doctors, O people who keep*
+*A secret to spare someone's heart in their sleep:*
+
+*The truth you won't tell her to keep her from harm*
+*Is the window she opens with her own trembling arm.*
+
+The chorus lands on the knot in this moment. Van Helsing kept a secret to protect a sick woman's heart, and the secret left her stumbling around in the dark, doing the exact thing that would hurt her daughter. An old proverb says the road to ruin is paved with good intentions. This bedroom shows something more tender and more painful: two good intentions, a doctor's silence and a mother's fresh air, colliding in the dark because nobody found a gentle way to share what they knew.
+
+**What Lucy might have said to her mother the next morning, if she'd known everything (imagined):** "Mama, you didn't do anything wrong. You did what anyone who loves me would do with what you knew. Next time, ask me why the flowers are there. And I'll ask the professor why nobody told you."
 
 ## Source:
 

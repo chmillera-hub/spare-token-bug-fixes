@@ -6,6 +6,8 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 ## Pages:
 
+- [I feel quite warm now](the-happy-prince-and-other-tales-i-feel-quite-warm-now.md): Wilde's Swallow fans a feverish boy and feels warm on a freezing night, read through firebirds, anime power-ups and mountain monks, with a parody of the Professor's letter that missed the whole miracle.
+- [Where heroes could fitly feast](the-wind-in-the-willows-where-heroes-could-fitly-feast.md): the Badger's living, grinning kitchen in The Wind in the Willows, set beside mead-halls, Harvest Home, hygge and cozy video games, with the lost hedgehogs who knocked "as everyone knows."
 - [Is this not love?](the-story-of-my-life-is-this-not-love.md): Helen Keller's guesses at what love means, laid out as a guessing game (the violets, the sun, the clouds before the sun) until she feels invisible lines between her spirit and others'.
 - [If thou art truly the King](the-prince-and-the-pauper-if-thou-art-truly-the-king.md): the widow's to-do list for the ragged boy-king in The Prince and the Pauper, whom she first meant to feed in a corner like a dog, while her two little girls believed him for free.
 - [Not because there is no one to believe in you?](middlemarch-not-because-there-is-no-one-to-believe-in-you.md): two imagined text threads from Middlemarch, the town's gossip about Lydgate and Dorothea's message that she believes in him, the first such words he had heard.

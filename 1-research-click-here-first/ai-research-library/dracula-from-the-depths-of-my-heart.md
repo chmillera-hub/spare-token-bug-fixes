@@ -37,7 +37,7 @@ Renfield says he speaks "from the depths of my heart--of my very soul." He isn't
 
 Most of what follows sits between the lines, which makes every line here a possibility rather than a fact informed by the [emotional framework](../emotional-framework/emotional-framework.md).
 
-Renfield might be living in terror and guilt at the same time. His guilt may be screaming that he's about to become the doorway for harm to Mina, a kind woman who treated him gently when she visited him, and his fear may be shouting that nothing he says will be believed. His overwhelm seems to rise until it breaks through every polite word he planned, and he ends up on his knees, which might be overwhelm demanding that its boundary be respected fully.
+Renfield might be living in terror and guilt at the same time. His guilt may be screaming that he's about to turn into the doorway for harm to Mina, a kind woman who treated him gently when she visited him, and his fear may be shouting that nothing he says will be believed. His overwhelm seems to rise until it breaks through every polite word he planned, and he ends up on his knees, which might be overwhelm demanding that its boundary be respected fully.
 
 One guess at what was running through the mind of Renfield after Seward orders him to bed: *"They didn't hear me. They heard a lunatic. I told them from my heart and they wrote it down as a symptom. He'll be here tonight. She was kind to me. I can't stop him. I can't tell them why. God, why won't anyone listen to me?"* That might be the hollowness of having a truth inside that no one will receive, the void that opens when a person wants to speak suffering aloud and everyone around them has decided in advance that their words mean nothing.
 
@@ -55,6 +55,22 @@ When Renfield later refuses the Count and is fatally hurt, his guilt might have 
 
 - **"Patients in distress can't be trusted":** someone could use Renfield's earlier strange behavior to excuse the doctors. The fuller picture is that Renfield was right that night, and the doctors' refusal to listen let the harm he feared take place.
 - **"Locking people up keeps everyone safe":** a person might argue the locked asylum was the safe choice. A better reading is that the Count reached Mina inside the asylum through the very patient begging to be moved, which shows a locked door gave no safety without listening.
+
+## Cassandra in a locked room:
+
+In the old Greek myth, Cassandra, a princess of Troy, was given the gift of seeing the future and the curse that no one would ever believe her. She saw the wooden horse for what it was. She told them. They laughed and dragged it inside the walls. Her name has lasted three thousand years as the word for a person who tells the truth to a room that has already decided not to listen.
+
+Renfield is Dracula's Cassandra. Picture his plea told the way a black-and-white detective film would tell it, rain on the window, a voice low and tired (imagined):
+
+*They came in four of them, polished shoes, good coats, the kind of men who decide things. I talked to them like a gentleman, because I was one once. I told them I needed out. Tonight. Not tomorrow. Tonight. Put me in irons, put me in a cell across town, put me in a straitjacket, I didn't care. They looked at each other the way men do when a clock strikes thirteen. The doctor wrote something down. I got on my knees. I'm not proud of it and I'm not ashamed of it. I knew what was going to walk through that window, and I knew who it was looking for down the hall. I couldn't say the name. He had his hand around my tongue. So I said the only true thing I could: you don't know whom you wrong. They said goodnight.*
+
+The genre fits because film noir is about people trapped inside a story they can see the shape of and can't get out of. Renfield could see the shape. He just couldn't say it, and the men holding the keys had long ago filed everything he said under symptom.
+
+**What an asylum attendant might have said, mopping the hall that night (imagined):** "I've worked this ward eleven years. Mad men beg all the time. They don't beg to be taken *away* from somewhere. They beg to be let *out*. That one wanted to be anywhere but here. I'd have told the doctor if anybody asked me."
+
+**What Mina might have said, if she'd been in the room (imagined):** "He's not asking for anything for himself. Listen to him. He's warning us."
+
+The myth and the madhouse teach the same lesson. When a person the room has labeled mad suddenly speaks calmly, kneels, and begs, the most loving thing the people holding the keys can do is ask one more question before saying goodnight.
 
 ## Source:
 

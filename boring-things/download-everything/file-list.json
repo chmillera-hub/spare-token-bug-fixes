@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3258,
- "total_bytes": 413469222,
+ "file_count": 3262,
+ "total_bytes": 413511525,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 37344,
+   "bytes": 38964,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -739,7 +739,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-a-kitten-i-can-play-with.md",
    "title": "A kitten I can play with",
-   "bytes": 12014,
+   "bytes": 13986,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-a-kitten-i-can-play-with.md",
@@ -748,7 +748,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
    "title": "A stranger in a strange land",
-   "bytes": 13402,
+   "bytes": 15606,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
@@ -757,7 +757,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-all-for-the-best-as-she-think.md",
    "title": "All for the best as she think",
-   "bytes": 10341,
+   "bytes": 12390,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-all-for-the-best-as-she-think.md",
@@ -766,7 +766,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-as-many-as-want-her.md",
    "title": "As many as want her",
-   "bytes": 9776,
+   "bytes": 12521,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-as-many-as-want-her.md",
@@ -775,7 +775,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-for-your-mothers-sake.md",
    "title": "For your mother's sake",
-   "bytes": 7991,
+   "bytes": 10166,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-for-your-mothers-sake.md",
@@ -784,7 +784,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-from-the-depths-of-my-heart.md",
    "title": "From the depths of my heart",
-   "bytes": 8620,
+   "bytes": 10880,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-from-the-depths-of-my-heart.md",
@@ -1648,7 +1648,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 108694,
+   "bytes": 109266,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2188,7 +2188,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 47297,
+   "bytes": 48081,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2312,6 +2312,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/middlemarch-not-because-there-is-no-one-to-believe-in-you.md",
+   "title": "Not because there is no one to believe in you?",
+   "bytes": 6977,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/middlemarch-not-because-there-is-no-one-to-believe-in-you.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/middlemarch-not-because-there-is-no-one-to-believe-in-you.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/middlemarch-the-evils-which-lie-under-our-own-hands.md",
    "title": "The evils which lie under our own hands",
    "bytes": 7857,
@@ -2373,6 +2382,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md",
+   "title": "Hushed up to sleep by its mother's lullaby",
+   "bytes": 6274,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/north-and-south-i-wish-thered-been-a-wheel.md",
@@ -3680,6 +3698,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-his-empty-grandeurs.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-if-thou-art-truly-the-king.md",
+   "title": "If thou art truly the King",
+   "bytes": 6269,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-if-thou-art-truly-the-king.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-if-thou-art-truly-the-king.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md",
    "title": "Kings should go to school to their own laws",
    "bytes": 7138,
@@ -3804,6 +3831,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-at-sea-in-a-dense-fog.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-at-sea-in-a-dense-fog.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-is-this-not-love.md",
+   "title": "Is this not love?",
+   "bytes": 6402,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-is-this-not-love.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-is-this-not-love.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-that-living-word-awakened-my-soul.md",

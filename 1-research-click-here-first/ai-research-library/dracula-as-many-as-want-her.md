@@ -72,6 +72,36 @@ That last sentence is the part most people skip, because they're afraid of givin
 - **"Lucy was just being greedy":** some people might read the wish as wanting too much. A fuller answer is that her wish came from not wanting to hurt good people who loved her, which is a caring wish, not a greedy one.
 - **"Loving many means loving none deeply":** someone might argue that only one bond can be deep. The reply is that the men around Lucy each gave her their blood, which shows several people can care for one person deeply at the same time.
 
+## The writers' room pitches "Three Proposals, One Tuesday":
+
+Picture a sitcom writers' room, takeout cartons everywhere, a whiteboard that says EPISODE 4 in red marker (imagined).
+
+"Okay, cold open: Lucy's at breakfast. Doorbell. It's the doctor. He's so nervous he keeps fiddling with a surgical knife while he proposes."
+
+"That's in the book?"
+
+"That's in the book. She says no, gently. He says, if I ever need a friend, count on me. She cries. Doorbell again."
+
+"The Texan."
+
+"The Texan! Big hat energy. Cowboy slang, asks her to hitch up in double harness. She laughs it off. Then he turns serious and pours out his whole heart, and asks if there's anyone else, and promises to be a faithful friend either way. She cries again. She tells him there's someone she loves who hasn't said anything yet, and the Texan says that other fellow had better find out his happiness soon."
+
+"And the guy she loves does propose, before the day is out."
+
+"And the tag scene: Lucy at her desk, writing the whole day to her best friend Mina, and right in the middle of the Texan part she writes: why can't a girl marry three men, or as many as want her, and save all this trouble?"
+
+"Laugh track?"
+
+"No. Hold on her face. Because she's joking and she isn't."
+
+That's the line the whole room keeps circling back to. Reality dating shows have built two decades of prime time on a ritual where one person stands holding flowers and someone always goes home sobbing in the back of a limo. Lucy, in 1897, felt the ache of that ritual from the inside. She didn't want to be the person who sends anyone home. She'd been offered three hearts in one day, all three kind, and the rules she lived under said she could keep exactly one and had to break two. Her "heresy" isn't greed. As best a reader can guess, it's grief at a rule that turns every yes into two no's.
+
+**Quincey Morris answers the quote, years later in Texas, by a fire (imagined):** "She wrote that? Well, I'll be. I'd have said yes. I'd have said yes to standing at the back of the church, if that's what it took to stay in her life. I didn't need to be the one. I needed not to lose her."
+
+**Mina writes back (imagined):** "Dearest Lucy, it is heresy, and I love you for it. You've always had more love in you than one house can hold. Whatever happens, there will be a place at our table for all three of them, and they can quarrel over who carves."
+
+The library defines the kind of closeness Lucy is grieving here as people who choose to stay in each other's daily lives, share meals and know each other's hearts. Lucy wanted all three of those good men to keep that place with her. In the novel, all three do: they stand together by her side to the very end, which is its own answer to her joke.
+
 ## Source:
 
 - Bram Stoker, Dracula (1897), chapter 5, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)

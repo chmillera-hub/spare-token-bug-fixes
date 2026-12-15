@@ -54,6 +54,30 @@ Readers might notice how often embarrassment keeps people from asking the questi
 - **"Superstition beats education":** a critic might use the moment to dismiss all learning. The answer is that the moment asks people to listen to everyone, especially those with less power, not to stop learning.
 - **"Force people to stay safe":** someone might argue the old woman should have locked Jonathan in. The answer is that taking away someone's freedom causes its own harm, so the old woman's way of pleading, then giving and letting go, is the one the library holds up.
 
+## Item card: the rosary from Bistritz:
+
+Dark fantasy video games have a quiet art form hidden in their menus: the item description. A player picks up a ring or a scrap of cloth, opens the inventory, and finds three or four hushed sentences telling the story of whoever owned it before, often the saddest story in the game. Here is the old woman's gift written up that way (imagined).
+
+**Rosary of the Innkeeper's Wife**
+
+*A rosary, pressed into a traveler's hand at an inn in Bistritz on the eve of St. George's Day.*
+
+*The giver did not know the traveler's name, or his faith, or his mother.*
+
+*She knew only where he was going, and that she could not stop him.*
+
+*Grants no armor. Grants no strength. Grants the memory that a stranger once feared for you as if you were her own.*
+
+In the game, an item like that is useless in a fight and priceless in every other way. The players who read those descriptions late at night know the feeling: a whole life folded into a few lines, and a kindness that outlives the person who gave it.
+
+That's what the old woman did. She couldn't keep Jonathan from the castle. She'd begged him not to go, and he'd brushed her off as superstitious. So she reached past his doubt to the one person she was sure he loved, a mother she'd never met, and tied that love around his neck in beads.
+
+**The innkeeper's wife, that night, telling her husband (imagined):** "He looked at it like it was a toy for children. Let him. I didn't give it to the Englishman with his notebooks. I gave it to the boy whose mother is waiting for a letter. Somewhere there's a woman who'll never know I tried to send her son home."
+
+**Jonathan's mother, if she'd heard (imagined):** "I don't know your name. I don't know your town. But you put your hands where mine couldn't reach. Bless you for that, whoever you are."
+
+Jonathan, a Protestant Englishman, writes that he doesn't know whether he should take it, since he's been taught to see such things as idolatrous. Then, alone in the castle, he finds it gives him comfort. The beads didn't change. His loneliness did, and it taught him what the old woman already knew: love from a stranger still counts as love.
+
 ## Source:
 
 - Bram Stoker, Dracula (1897), chapter 1, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
