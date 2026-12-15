@@ -76,4 +76,20 @@ Duke Frederick, who seized his brother's throne, banished his niece on suspicion
 
 If you've been forced out of your home or community, you can say it plainly to someone you trust: "I've been thrown out, and I don't know where to go. Will you go with me, or help me?" Asking a friend or family member to share the burden isn't selfish. If you're the friend, offering to go along, take them in, or help them plan can be the thing that makes survival possible. Shelters, legal aid, and 211 can point to help, though 211 may say there's no room; a hospital emergency room is warm and open all night, and saying plainly "I've been put out and have nowhere to go" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket or a referral, can help.
 
+## Damon and Pythias, and a roommate who broke her own lease:
+
+An ancient Greek legend tells of two friends, Damon and Pythias, in the city of Syracuse. Pythias is condemned to death by a tyrant and begs for a few days to go home and put his family's affairs in order. The tyrant laughs: who would ever return? Damon steps forward and offers to stay in prison in his place, to die if Pythias doesn't return. Pythias is delayed by a storm and barely makes it back as Damon is led out to die. The tyrant, astonished that friendship like that exists, frees them both and asks to be made a third friend.
+
+Celia's devotion to her cousin Rosalind has that same unconditional fire. Celia's father, the usurping Duke Frederick, banishes Rosalind from court on suspicion, simply because she's her exiled father's daughter, and tells Celia she'll shine brighter alone. Celia refuses to accept it. If Rosalind is banished, she's banished too. *Rosalind lacks then the love which teacheth thee that thou and I am one. Shall we be sundered? Shall we part, sweet girl? No, let my father seek another heir.* She gives up a duchy to walk into the forest with her friend.
+
+**Damon answers Celia (imagined).** In the legend, Damon is a quiet, steady philosopher who never doubts for a second that his friend will return.
+
+"Lady, I offered my neck so my friend could see his family, and the tyrant thought me a fool. You've offered your whole inheritance so your friend won't walk into the forest alone. Tyrants never understand this. They think love can be bought or banished, and they're always surprised when it can't. Your father thought he could split you two apart with a decree. He made you closer than blood."
+
+**An original character answers Celia.** Meet Priscilla "Cilla" Moreau-Asante, thirty-two, a dental hygienist whose roommate and childhood friend, Dee, was evicted after their landlord refused to renew Dee's name on the lease when she fell behind during a medical leave. Cilla's name was on the lease too, and she could have stayed. She broke the lease, lost her deposit, and moved with Dee into a cramped two-room place across town.
+
+"Everyone told me I was being dramatic. 'It's her problem, not yours, keep the nice apartment.' But I kept thinking: we'd been friends since we were six. Where she goes, I go. When I read Celia's 'let my father seek another heir,' I laughed out loud on the bus. That's exactly the energy. You can keep the duchy. I'll take my friend."
+
+Celia's line "thou and I am one" breaks grammar on purpose: two people, one verb. She doesn't say "we are one" or "you and I are close." She says the two of them share a single "am." Many modern people use phrases like "my person" or "ride or die" for this kind of friendship. Shakespeare gave it to a young woman who chose exile in a forest over a throne, because a home without her friend wasn't a home at all.
+
 Source: William Shakespeare, As You Like It (about 1599), Act 1, Scene 3, with a reference to Act 5, Scene 4, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).

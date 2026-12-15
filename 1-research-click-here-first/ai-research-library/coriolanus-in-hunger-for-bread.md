@@ -26,7 +26,7 @@ The library never accepts violence as an answer, including from the starving. Ki
 
 ## What were the patricians feeling?
 
-The play shows two attitudes. Menenius, an old patrician, comes out to calm the crowd with a famous fable: the body's members rebelled against the belly for taking all the food, and the belly answered that it sends the nourishment out to every part. His point is that the rulers feed everyone in the end. The citizens aren't fed by fables. Martius arrives next and simply despises them, calls them curs and scabs, and wishes he could kill them by the thousands. Their contempt seems to rise from fear, pride, and a belief that common people don't deserve to be fed.
+The play shows two attitudes. Menenius, an old patrician, steps out to calm the crowd with a famous fable: the body's members rebelled against the belly for taking all the food, and the belly answered that it sends the nourishment out to every part. His point is that the rulers feed everyone in the end. The citizens aren't fed by fables. Martius arrives next and simply despises them, calls them curs and scabs, and wishes he could kill them by the thousands. Their contempt seems to rise from fear, pride, and a belief that common people don't deserve to be fed.
 
 ## A plan that cares for everyone:
 
@@ -54,7 +54,7 @@ One extreme says the poor must wait patiently and accept whatever the rulers giv
 
 ## A misreading to watch for:
 
-Someone could read the opening scene as showing that the poor are a dangerous mob. The citizen himself corrects that: it's hunger speaking, and he says so. The danger in the scene comes from the full storehouses.
+Someone could read the opening scene as showing that the poor are a dangerous mob. The citizen himself corrects that: it's hunger speaking, and he says so. The danger in the scene grows from the full storehouses.
 
 ## Who held the grain:
 
@@ -63,5 +63,21 @@ The patricians who held Rome's storehouses, and Martius who despised the hungry,
 ## For anyone hungry and angry tonight:
 
 If you're hungry and furious about it, that anger makes sense, and it can be spoken without anyone getting hurt. Food pantries, meal programs, and 211 can help, though the operator might say nothing is open today. If that happens, a hospital emergency room is staffed all night, and saying plainly "I'm hungry and have no food" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so saying it calmly and asking for something specific can help. If the anger turns toward hurting someone, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
+
+## The Little Red Hen changes her mind:
+
+Many children learn an old American folk tale about a Little Red Hen who finds some grains of wheat and asks the other barnyard animals, the cat, the dog, the duck, who will help her plant it, cut it, grind it and bake the bread. "Not I," says each one. When the bread slides out of the oven warm and smelling wonderful, and she asks who will help her eat it, they all say "I will!" And she says, "No, I'll eat it myself," and does. For generations the tale has been told as a lesson about laziness and earned rewards.
+
+The hungry citizens of Rome in Coriolanus describe the hen's logic turned into government. The patricians, the wealthy ruling class, have granaries full of grain while the people starve. "What authority surfeits on would relieve us," says the First Citizen: if the rich would hand over only their surplus, what they have beyond their own need, while it's still wholesome, the people could live. But the patricians think the people "too dear," and even the poverty of the poor serves as a kind of inventory that makes the rich feel richer.
+
+**The Little Red Hen answers the First Citizen (imagined).** In the folk tale, she's a brisk, hardworking hen who planted, harvested, threshed and baked her bread alone.
+
+"Citizen, I've been held up for a hundred years as the hen who wouldn't share, and I've had time to think. When I baked my loaf and ate it all, the cat and dog and duck weren't lazy rich lords; they were my neighbors, and some of them were hungry. I had one loaf. Your patricians have warehouses. I said 'no' to animals who hadn't helped. They're saying 'no' to the people who plowed their fields and baked their bread and fought their wars. If I'd had a whole granary and they'd been starving at my door, I'd like to think I'd have cut the loaf."
+
+**An original character answers the patricians.** Meet Dmitri Oyelaran-Haugen, forty-four, an overnight manager at a big grocery store who, for eleven years, oversaw the nightly tossing of food past its sell-by date into locked dumpsters behind the store, while people who slept in the alley behind it went through the trash on nights the lock was broken. Dmitri finally set up a daily pickup with a food rescue group, after confirming with the company's lawyers that a federal law protects donors.
+
+"The First Citizen says, 'If they would yield us but the superfluity while it were wholesome.' That's exactly what I was throwing away. Wholesome food. Bread one day old. Bagged salad with a date on it. Every night I watched it go into a locked bin while a guy I knew by name waited for me to leave so he could try the lock. The surplus was already there. It didn't cost the company a dime to give it. It just took somebody deciding to."
+
+The hungry Romans in the play never asked for the patricians' own dinners, only their leftovers while still edible. That's the plainest request in the library, and the patricians' refusal is its plainest cruelty. Today, food that's still wholesome is thrown away in huge quantities around the world while people go hungry nearby, and the fix the First Citizen named four hundred years ago still works: yield the surplus while it's good.
 
 Source: William Shakespeare, Coriolanus (about 1608), Act 1, Scene 1, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](source-texts/coriolanus.txt).

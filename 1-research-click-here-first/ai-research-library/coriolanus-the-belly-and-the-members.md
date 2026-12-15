@@ -84,4 +84,20 @@ The senators of Rome, who hoarded grain during a famine, and Menenius, who used 
 
 If you're hungry and being told to be patient while others have plenty, you can say plainly what the First Citizen said: "I speak this in hunger for bread." Food banks, meal programs, community fridges, and 211 can point to food now. If those are closed or 211 says nothing is available, a police station or hospital emergency room is open all night, and saying plainly "I haven't eaten and I have nothing" puts the need in front of people paid to respond; a police station also carries risks, like being questioned or searched, so asking calmly for something specific, like a meal or a referral, can help.
 
+## The Hands file a grievance against the Belly:
+
+Menenius's fable is far older than Shakespeare. A version appears in Aesop, and an ancient Roman history reports that a senator told it to calm a real strike of the common people in Rome around 494 BC: once, the members of the body, the hands, mouth and teeth, rebelled against the belly, which seemed to sit idle in the middle and eat everything they worked for. They refused to feed it. And the whole body wasted away, because the belly, it turned out, was sending nourishment back to all of them. The moral, as the senators told it: the rich are the belly; leave them their grain, and the nourishment will flow back to you in time.
+
+In Coriolanus, Menenius tells the fable charmingly to a crowd of starving citizens while the granaries stay full. The library's master list of excuses calls it "the belly feeds the whole body, be patient." Here, let the members answer.
+
+**The Hands answer Menenius (imagined).** Picture them as an old pair of hands: cracked knuckles, rope burns, dirt in every crease, the hands that plowed the fields and carried the grain to the patricians' storehouses.
+
+"Sir, we've heard your story many times. Here's ours. We planted the wheat. We cut it. We carried it into the storehouses on our own backs. And the Belly, as you call him, locked the door and told us the nourishment would trickle back down someday. It's been a long time, sir. Our children are thin. If the Belly were really feeding the body, we'd be fat. A belly that keeps everything and sends nothing back isn't a belly. It's a tumor."
+
+**An original character answers Menenius.** Meet Ruthanne Gutiérrez-Okafor, fifty-three, a union steward at a meatpacking plant who has heard managers tell workers versions of the belly fable for thirty years: profits now mean raises later, sacrifices now mean security later, the company's success is your success.
+
+"Every contract negotiation, somebody from management tells the belly story. They don't use the word belly. They say 'competitiveness' and 'shareholder value' and 'investing for the future.' And it's a charming story, just like Menenius's. What I ask is simple: show me the numbers. Show me when the nourishment flowed back last time. How much did the top people make this year, and how much did the line workers? When the belly fable is true, the numbers prove it. When it's a story to keep us quiet, they won't show you the numbers."
+
+The fable survives two and a half thousand years because it contains a real truth: a body does need every part, and a society does need people who store and distribute. Its lie is the idea that storing is the same as distributing, and that the hungry should wait patiently for a flow that never arrives. The fix the library offers on its excuses page applies here: let the belly keep running, and set a floor beneath everyone so no member starves while the storehouse is full.
+
 Source: William Shakespeare, Coriolanus (about 1608), Act 1, Scene 1, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](source-texts/coriolanus.txt). The library's page on the citizens' hunger is [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md).

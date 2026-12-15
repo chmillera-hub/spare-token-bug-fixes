@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3277,
- "total_bytes": 413842407,
+ "file_count": 3278,
+ "total_bytes": 413869749,
  "files": [
   {
    "path": ".gitignore",
@@ -413,6 +413,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-little-match-girl.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-strength-of-twelve-men.md",
+   "title": "The strength of twelve men",
+   "bytes": 8860,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-strength-of-twelve-men.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-the-strength-of-twelve-men.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/anne-of-green-gables-a-bosom-friend.md",
    "title": "A bosom friend",
    "bytes": 7902,
@@ -505,7 +514,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md",
    "title": "Sweep on, you fat and greasy citizens",
-   "bytes": 7587,
+   "bytes": 10443,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweep-on-you-fat-and-greasy-citizens.md",
@@ -514,7 +523,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/as-you-like-it-sweet-are-the-uses-of-adversity.md",
    "title": "Sweet are the uses of adversity",
-   "bytes": 6385,
+   "bytes": 9227,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-sweet-are-the-uses-of-adversity.md",
@@ -523,7 +532,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/as-you-like-it-thou-and-i-am-one.md",
    "title": "Thou and I am one",
-   "bytes": 6593,
+   "bytes": 9478,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/as-you-like-it-thou-and-i-am-one.md",
@@ -649,7 +658,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/coriolanus-in-hunger-for-bread.md",
    "title": "In hunger for bread, not in thirst for revenge",
-   "bytes": 7291,
+   "bytes": 10489,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/coriolanus-in-hunger-for-bread.md",
@@ -658,7 +667,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/coriolanus-o-mother-mother-what-have-you-done.md",
    "title": "O mother, mother! What have you done?",
-   "bytes": 6668,
+   "bytes": 9754,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/coriolanus-o-mother-mother-what-have-you-done.md",
@@ -667,7 +676,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/coriolanus-the-belly-and-the-members.md",
    "title": "The belly and the members",
-   "bytes": 6896,
+   "bytes": 9812,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/coriolanus-the-belly-and-the-members.md",
@@ -2233,7 +2242,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 56169,
+   "bytes": 56868,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",

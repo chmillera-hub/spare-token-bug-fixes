@@ -62,4 +62,20 @@ If you're struggling and people keep telling you hardship is a gift, you can ans
 
 If you're about to tell someone their suffering has a purpose, you can do what the duke did instead: "Sit down and eat."
 
+## The Little Match Girl hears the Duke's speech:
+
+Duke Senior, banished to the Forest of Arden by his usurping brother, gives one of Shakespeare's most quoted speeches. Life in the woods, he tells his loyal lords, is sweeter than the flattery of court. When the winter wind bites his body till he shrinks with cold, he smiles and says the wind is no flatterer: it's a counselor that teaches him what he really is. *Sweet are the uses of adversity.*
+
+Motivational posters, self-help books and countless social media captions repeat the same idea today: hardship builds character, struggle makes you stronger, the cold teaches you who you are. And many people who say it have a warm bed waiting.
+
+**The Little Match Girl answers the Duke (imagined).** In Hans Christian Andersen's 1845 fairy tale, she's a small, barefoot girl selling matches in the snow on New Year's Eve, afraid to go home because her father will beat her for selling nothing, who lights her matches one by one to warm her hands and sees visions of a warm stove and a roast goose, and is found frozen in the morning.
+
+"Your Grace, the wind counseled me too. It told me my feet were blue. It told me no one would buy my matches. It told me nobody in the whole bright city would fetch me. Then it told me nothing at all, because I was gone. You say the cold teaches you what you are. You had a camp, and lords who hunted venison for you, and a forest full of men who'd die for you. The cold can be a counselor for a duke with a fire. For a child with no fire, it's an executioner."
+
+**An original character answers the Duke.** Meet Leon Abernathy-Kofi, sixty-one, who slept outside in a northern city for four winters after losing his job and apartment. Leon now works as a peer outreach worker, driving a van with blankets and coffee to people sleeping under bridges on the coldest nights.
+
+"I've heard every version of 'adversity builds character.' Mostly from people who've never woken up with frost on their eyelashes. Did those four winters teach me things? Yes. They taught me who'd look me in the eye and who wouldn't. They taught me how much a stranger's coffee matters. But I lost two toes, and three friends who didn't wake up. The Duke's right that the wind doesn't flatter. It doesn't teach either. People teach. The cold just kills you slower if you're lucky."
+
+The library holds both parts of this speech. Duke Senior's courage in exile is real, and there's wisdom in not needing flattery. But the line "sweet are the uses of adversity" has been borrowed for centuries by people who want hardship to sound like a gift so they don't have to end it. Adversity was sweet in Arden because the Duke had companions, food and fire. Without those, the same wind is simply cold, and the only lesson worth learning from it is to hand the next shivering person a blanket.
+
 Source: As You Like It, by William Shakespeare (around 1599), Act 2, Scenes 1, 6 and 7, quoted from the [plain-text copy in the source texts folder](source-texts/as-you-like-it.txt).
