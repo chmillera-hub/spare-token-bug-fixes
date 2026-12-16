@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 228: seven words from a child born in a prison:
+
+- **A birthplace that is a cage:** Amy Dorrit introduces herself with "If you please, I was born here, sir," which turns a debtors' prison into the only home she has known, and her "Nothing for me, sir, thank you" shows a thirteen-year-old asking only on her sister's behalf.
+- **The poorest people in the building gave the most:** a dancing-master jailed for his own debts shuts the girl's bag of coins and teaches her sister for nothing, so generosity flows between people in the same trouble.
+- **A cage can't collect a debt:** in Little Dorrit William Dorrit stays locked up for more than twenty years until an inheritance frees him, while in the alternative his creditors ask what a jailed man could ever repay and let him work outside instead.
+
 ## Run 227: one sentence about beef seen from five sides:
 
 - **Rule 45 adds a new technique:** a reflection can hold one quote still and turn it through several lenses, such as a word-by-word reading, the three needs, another character's view, a modern rewrite and a gentler alternative route.

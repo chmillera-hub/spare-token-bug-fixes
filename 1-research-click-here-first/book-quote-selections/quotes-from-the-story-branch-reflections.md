@@ -579,3 +579,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > 'Here's the Stop,' said Pancks, 'that sets the tune to be ground. And there is but one tune, and its name is Grind, Grind, Grind! Here's the Proprietor, and here's his Grubber.'
 
 > Quick as lightning, Mr Pancks, who, for some moments, had had his right hand in his coat pocket, whipped out a pair of shears, swooped upon the Patriarch behind, and snipped off short the sacred locks that flowed upon his shoulders.
+
+### Book 1 chapter 7, the Child of the Marshalsea:
+
+> At thirteen, she could read and keep accounts, that is, could put down in words and figures how much the bare necessaries that they wanted would cost, and how much less they had to buy them with.
+
+> but she knew well—no one better—that a man so broken as to be the Father of the Marshalsea, could be no father to his own children.
+
+> 'If you please, I was born here, sir.'
+
+> 'Nothing for me, sir, thank you,' anxiously undrawing the strings of the little bag; 'but if, while you stay here, you could be so kind as to teach my sister cheap—'
+
+> 'My child, I'll teach her for nothing,' said the dancing-master, shutting up the bag.
+
+> 'I beg your pardon, ma'am,' she said, looking timidly round the door of the milliner, whom she found in tears and in bed: 'but I was born here.'
