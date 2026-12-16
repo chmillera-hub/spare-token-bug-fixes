@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 210: one admission on the court steps and one question at a kitchen table:
+
+- **A fight can end the day one person owns their part:** in Bleak House Gridley is jailed again and again and dies worn out while hiding from a warrant, while in the alternative the solicitor who drew fees from his case admits the fees passed the farm's worth and offers a one-page settlement.
+- **Searching with a child and searching for a confession end in the same fact and opposite lives:** Helen Keller's school court split four to four and the family friend's reading was found afterward, yet Helen spent years spelling her letters over and over in fear, while in the alternative the same discovery arrives through curiosity and leaves her free to write again.
+
 ## Run 209: a borrowed arithmetic book and a coach fare in a final wage:
 
 - **The cage repeated the school's lesson:** in David Copperfield the charity school rewarded Uriah's bowing, and years later the visiting gentlemen at the model prison admire the same performed humility in "Number Twenty Seven," so the cage taught him nothing the school hadn't already drilled in. In the alternative one teacher's question, "What would you build if nobody made you bow?", names his wish to stand up straight instead of punishing it.

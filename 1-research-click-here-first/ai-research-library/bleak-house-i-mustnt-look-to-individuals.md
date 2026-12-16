@@ -80,6 +80,16 @@ You can ask, plainly and calmly, "Who decided this?" and write down the names of
 
 You can then send that record to places where living people read it: a court's complaint office, a licensing board for lawyers, elected officials who oversee courts, or local reporters. The risk is that many complaints get ignored. You can manage that by keeping copies, sending to more than one place and posting a plain version publicly, so the names and costs are on the record even if no one answers.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a ruined farmer shouts that everyone tells him to blame "the system" and not the individuals who profit from his case. A first guess might be that his rage lands him in more trouble with the court, and that he never sees his three hundred pounds settled.
+
+**An alternative route:** one afternoon the solicitor who has drawn fees from Gridley's case for years stops him on the court steps. Instead of hurrying past, the solicitor says, "Mr Gridley, I've added it up. My firm has charged more than your whole farm was worth." He offers to stop charging, to ask his brother's family directly how much of the three hundred they consider already paid in board and lodging, and to put the agreement in a single page for both sides to sign. Gridley stares at him for a long moment, then sits down on the step and weeps, because for the first time a living person has admitted to a choice.
+
+**What really happened:** Gridley keeps fighting. Again and again he's jailed in the Fleet prison for contempt of court, and lawyers swear complaints against him "two or three times a week." In the end he hides in a shooting gallery from a warrant a lawyer has taken out against him, and when the detective Mr Bucket arrives, he finds Gridley dying. Gridley tells Mr Jarndyce, "I thought, boastfully, that they never could break my heart," and "But I am worn out." He asks that the court officials be told he died defying them, and he dies holding the hand of Miss Flite, a woman broken by the same court, the only tie "Chancery has not broken."
+
+**The emotional energies side by side:** the real path runs through years of rage, cells and warrants, ending in a worn-out man in a shooting gallery begging that his enemies never learn he broke. The alternative path runs through a single admission from one of the individuals Gridley was told never to blame, and the case shrinks from a lifetime of fees to one page. The book shows how long a fight can last when every person involved hides behind "the system," and the alternative shows that the same fight might end the day one person owns their part.
+
 ## Source:
 
 Charles Dickens, *Bleak House*, chapter 15. Project Gutenberg ebook 1023. The full text is in [source-texts/bleak-house.txt](source-texts/bleak-house.txt).

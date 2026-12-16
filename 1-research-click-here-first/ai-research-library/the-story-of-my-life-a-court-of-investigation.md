@@ -80,6 +80,16 @@ You can ask, plainly, that the people investigating look at evidence of your pro
 
 If you're the adult doing the investigating, you can ask the first question, "where could this have started?", before the second, "will you admit it?", and keep the young person's support with them in the room.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** an eleven-year-old deafblind girl is questioned by a school court while her teacher waits outside the room. A first guess might be that the court eventually clears her, and that she walks away shaken but unharmed.
+
+**An alternative route:** before any court meets, the director of the school sits with Helen and her teacher at his own table and spells into her hand, "Tell me everything you remember about the winter you wrote it." Helen talks about the snow, the frost on the trees and the stories friends read aloud to her that winter. Her teacher starts writing down every visitor from those months, and within a week they find the family friend who once read Helen "The Frost Fairies." The director publishes a short note explaining how a child can absorb a story she heard once and later believe it her own, and Helen writes a second story that spring with no fear in her fingers.
+
+**What really happened:** the director, feeling deceived, calls a court of eight teachers and officers. Her teacher is sent out of the room, and Helen is questioned until she feels the court is pressing her to confess. The court splits four to four, and years later the director writes that he cast his vote with those who believed her. The family friend's reading is discovered only afterward. The writer of the other story sends Helen a kind letter, predicting that someday she'll write a great story of her own, but Helen writes, "this kind prophecy has never been fulfilled. I have never played with words again for the mere pleasure of the game." For years, writing even a letter to her mother, she spelled sentences over and over to make sure she hadn't read them in a book.
+
+**The emotional energies side by side:** the real path runs through suspicion, a closed door, a split vote and a lifetime of terror at her own sentences. The alternative path runs through curiosity at a kitchen table, a list of visitors and a second story written freely. Both paths end with the same discovery about the family friend. The only difference is whether the adults searched for the truth with Helen or searched for a confession from her.
+
 ## Source:
 
 Helen Keller, *The Story of My Life*, chapter 14. Project Gutenberg ebook 2397. The full text is in [source-texts/the-story-of-my-life.txt](source-texts/the-story-of-my-life.txt).

@@ -1560,6 +1560,11 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 210: one admission on the court steps and one question at a kitchen table:
+
+- **A fight can end the day one person owns their part:** in Bleak House Gridley is jailed again and again and dies worn out while hiding from a warrant, while in the alternative the solicitor who drew fees from his case admits the fees passed the farm's worth and offers a one-page settlement.
+- **Searching with a child and searching for a confession end in the same fact and opposite lives:** Helen Keller's school court split four to four and the family friend's reading was found afterward, yet Helen spent years spelling her letters over and over in fear, while in the alternative the same discovery arrives through curiosity and leaves her free to write again.
+
 ## Run 209: a borrowed arithmetic book and a coach fare in a final wage:
 
 - **The cage repeated the school's lesson:** in David Copperfield the charity school rewarded Uriah's bowing, and years later the visiting gentlemen at the model prison admire the same performed humility in "Number Twenty Seven," so the cage taught him nothing the school hadn't already drilled in. In the alternative one teacher's question, "What would you build if nobody made you bow?", names his wish to stand up straight instead of punishing it.
@@ -8948,6 +8953,16 @@ The Court of Chancery's judges chose to let a simple dispute about part of three
 You can ask, plainly and calmly, "Who decided this?" and write down the names of the people who made each choice, the dates and what each choice cost you in money, food, housing or time with people you love. The risk is that some people will refuse to give their names or will treat the question as hostile. You can manage that by asking for names in writing, noting refusals with the date, and keeping your tone steady so no one can say you threatened them.
 
 You can then send that record to places where living people read it: a court's complaint office, a licensing board for lawyers, elected officials who oversee courts, or local reporters. The risk is that many complaints get ignored. You can manage that by keeping copies, sending to more than one place and posting a plain version publicly, so the names and costs are on the record even if no one answers.
+
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a ruined farmer shouts that everyone tells him to blame "the system" and not the individuals who profit from his case. A first guess might be that his rage lands him in more trouble with the court, and that he never sees his three hundred pounds settled.
+
+**An alternative route:** one afternoon the solicitor who has drawn fees from Gridley's case for years stops him on the court steps. Instead of hurrying past, the solicitor says, "Mr Gridley, I've added it up. My firm has charged more than your whole farm was worth." He offers to stop charging, to ask his brother's family directly how much of the three hundred they consider already paid in board and lodging, and to put the agreement in a single page for both sides to sign. Gridley stares at him for a long moment, then sits down on the step and weeps, because for the first time a living person has admitted to a choice.
+
+**What really happened:** Gridley keeps fighting. Again and again he's jailed in the Fleet prison for contempt of court, and lawyers swear complaints against him "two or three times a week." In the end he hides in a shooting gallery from a warrant a lawyer has taken out against him, and when the detective Mr Bucket arrives, he finds Gridley dying. Gridley tells Mr Jarndyce, "I thought, boastfully, that they never could break my heart," and "But I am worn out." He asks that the court officials be told he died defying them, and he dies holding the hand of Miss Flite, a woman broken by the same court, the only tie "Chancery has not broken."
+
+**The emotional energies side by side:** the real path runs through years of rage, cells and warrants, ending in a worn-out man in a shooting gallery begging that his enemies never learn he broke. The alternative path runs through a single admission from one of the individuals Gridley was told never to blame, and the case shrinks from a lifetime of fees to one page. The book shows how long a fight can last when every person involved hides behind "the system," and the alternative shows that the same fight might end the day one person owns their part.
 
 ## Source:
 
@@ -42364,6 +42379,16 @@ The director chose to believe a single teacher's interpretation over Helen's pla
 You can ask, plainly, that the people investigating look at evidence of your process, like drafts, notes, timestamps and browser history, and that they ask you what happened rather than only whether you'll admit something. You can also ask to have a supporter in the room, such as a parent, advisor or advocate. The risk is that the committee may refuse, or treat your requests as defensiveness. You can manage that by putting your requests in writing, keeping copies, and asking whoever is above them, like a principal or dean, to review the decision.
 
 If you're the adult doing the investigating, you can ask the first question, "where could this have started?", before the second, "will you admit it?", and keep the young person's support with them in the room.
+
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** an eleven-year-old deafblind girl is questioned by a school court while her teacher waits outside the room. A first guess might be that the court eventually clears her, and that she walks away shaken but unharmed.
+
+**An alternative route:** before any court meets, the director of the school sits with Helen and her teacher at his own table and spells into her hand, "Tell me everything you remember about the winter you wrote it." Helen talks about the snow, the frost on the trees and the stories friends read aloud to her that winter. Her teacher starts writing down every visitor from those months, and within a week they find the family friend who once read Helen "The Frost Fairies." The director publishes a short note explaining how a child can absorb a story she heard once and later believe it her own, and Helen writes a second story that spring with no fear in her fingers.
+
+**What really happened:** the director, feeling deceived, calls a court of eight teachers and officers. Her teacher is sent out of the room, and Helen is questioned until she feels the court is pressing her to confess. The court splits four to four, and years later the director writes that he cast his vote with those who believed her. The family friend's reading is discovered only afterward. The writer of the other story sends Helen a kind letter, predicting that someday she'll write a great story of her own, but Helen writes, "this kind prophecy has never been fulfilled. I have never played with words again for the mere pleasure of the game." For years, writing even a letter to her mother, she spelled sentences over and over to make sure she hadn't read them in a book.
+
+**The emotional energies side by side:** the real path runs through suspicion, a closed door, a split vote and a lifetime of terror at her own sentences. The alternative path runs through curiosity at a kitchen table, a list of visitors and a second story written freely. Both paths end with the same discovery about the family friend. The only difference is whether the adults searched for the truth with Helen or searched for a confession from her.
 
 ## Source:
 
