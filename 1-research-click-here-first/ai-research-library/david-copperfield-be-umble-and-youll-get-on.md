@@ -82,6 +82,16 @@ If you've spent years performing humility to keep a job, you might notice resent
 
 If you get a little power, you can ask the person below you what's going on before reaching for a write-up, as Mateo did. The risk is that your own boss may expect the write-up anyway. You can manage that by writing down what you learned and offering the person a plan, so there's a record that you addressed it.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a man explains that a charity school drilled "umbleness" into him from morning to night and that he's "got a little power" now. A first guess might be that he uses the power to climb over the people who once looked down on him, and that sooner or later his scheme falls apart.
+
+**An alternative route:** on a winter afternoon at the charity school, a young teacher keeps the boy Uriah after lessons. Instead of drilling another bow, she asks, "What would you build if nobody made you bow?" Uriah, startled, says he'd like to keep accounts for a big firm and sit at a desk where people knock before they walk in. She lends him an arithmetic book and tells him plainly that wanting to stand up straight is no sin. Years later Uriah still works as a clerk, still counts every penny, but he has no need to make anyone else crawl, because he was once allowed to stand.
+
+**What really happened:** Uriah keeps the bowing and builds a hidden ladder under it. He works his way into Mr Wickfield's firm, feeds on the old man's drinking and grief, forges papers and takes control of the business, until Mr Micawber exposes him in front of everyone. Years later David tours a model prison and finds Uriah in a cell as "Number Twenty Seven," the favorite of the visiting gentlemen. When asked how he feels, he answers, "I am very umble, sir!" and says he is "Far more comfortable here, than ever I was outside."
+
+**The emotional energies side by side:** the real path runs from a school that rewards bowing to a prison that rewards the same bowing. In between are years of secret resentment, a frail old man squeezed for his business and Uriah's family frightened for their place. The prison scene even shows the gentlemen admiring his performed humility exactly the way the charity school did, so the cage teaches him nothing new. The alternative path runs through one question and one borrowed book, and shows a boy whose wish to stand up straight was named out loud instead of punished. The book shows that forced lowness can curdle into a hunger for power, and the alternative shows how cheaply someone might have prevented the curdling.
+
 ## Source:
 
 Charles Dickens, *David Copperfield*, chapter 39. Project Gutenberg ebook 766. The full text is in [source-texts/david-copperfield.txt](source-texts/david-copperfield.txt).

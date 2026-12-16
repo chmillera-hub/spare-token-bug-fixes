@@ -84,6 +84,16 @@ You can ask your family plainly what they'd want: the money, or you at the table
 
 If a trip isn't possible, regular video calls at a set time can keep a face in front of a face. The risk is that calls can feel thin compared to being there. Doing something together during the call, cooking the same dish, looking at old photos or praying together, can help it carry more of who you are.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** an old washerwoman remembers her mother watching her leave down the lane "as long as she could see me," and calls it the last look she ever had on her. A first guess from those words is that Alice never made it home again and that the story ends in grief.
+
+**An alternative route:** the winter Alice finishes the patchwork quilt, her master falls ill and dies, and her mistress prepares to leave Manchester. Before the mistress goes, the cook who shared the kitchen with Alice for three years asks her, "When did you last see your mother?" Alice says not since she was a girl. The cook tells the mistress, who adds the coach fare to Alice's last wages and writes her a reference to show any household near Burton. Alice arrives at the cottage in early spring with the quilt over her arm, and her mother, older and thinner, shades her eyes at the end of the same lane and then runs.
+
+**What really happened:** Alice decides to stay in Manchester because she can't bear to arrive home "a burden" with no place lined up. Toward spring her brother George walks in one evening to tell her their mother has died. Her new mistress "was terrible strict" and "would not hearken to my going to th' funeral," and George, setting off that same night by coach, arrives to find "the burial all over." Alice says it might have been better to go, "for then I should ha' seen mother again," and looks puzzled even decades later.
+
+**The emotional energies side by side:** the real path runs through quiet duty and a pride that won't let a daughter arrive empty-handed, then a letter too late, a funeral missed and an old woman still puzzled by her own choice sixty years on. The alternative path runs through one kitchen question, a coach fare added to a final wage and a mother running down a lane. The difference between the two paths is small in money and huge in a life, and the difference rested with the people who paid Alice's wages and set her working hours.
+
 ## Source:
 
 Elizabeth Gaskell, *Mary Barton*, chapter 4. Project Gutenberg ebook 2153. The full text is in [source-texts/mary-barton.txt](source-texts/mary-barton.txt).

@@ -1560,6 +1560,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 209: a borrowed arithmetic book and a coach fare in a final wage:
+
+- **The cage repeated the school's lesson:** in David Copperfield the charity school rewarded Uriah's bowing, and years later the visiting gentlemen at the model prison admire the same performed humility in "Number Twenty Seven," so the cage taught him nothing the school hadn't already drilled in. In the alternative one teacher's question, "What would you build if nobody made you bow?", names his wish to stand up straight instead of punishing it.
+- **A small sum from an employer can decide whether a daughter sees her mother again:** in Mary Barton Alice stays in Manchester rather than arrive home a burden, her strict mistress refuses leave for the funeral and the mother dies unseen, while in the alternative a cook's question and a coach fare added to a final wage bring Alice home in time.
+- **The deciding choices sat with the people holding the money:** in both stories the gentler branch costs very little, a book or a fare, and the people with wages and keys were the ones who could have given it.
+
 ## Run 208: a handshake at the mill gate and a question in a Roman apartment:
 
 - **A shunning holds only while every person keeps it:** in Hard Times nobody speaks as Stephen walks out, and the silence leads to firing, exile and a fatal fall, while in the alternative one weaver asks about Stephen's promise, keeps his own view of the union and still offers a daily nod that others copy.
@@ -10350,6 +10356,16 @@ The people who ran the foundation schools chose to teach poor children bowing an
 If you've spent years performing humility to keep a job, you might notice resentment under the smile, and that's a signal worth listening to, not a flaw. You can name it to someone you trust, like "I've been bowing for years and I'm furious," which can let some of it out before it turns into the urge to squeeze someone else. The risk is that some people will tell you to be grateful. You can manage that by choosing listeners who've worn the same mask.
 
 If you get a little power, you can ask the person below you what's going on before reaching for a write-up, as Mateo did. The risk is that your own boss may expect the write-up anyway. You can manage that by writing down what you learned and offering the person a plan, so there's a record that you addressed it.
+
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a man explains that a charity school drilled "umbleness" into him from morning to night and that he's "got a little power" now. A first guess might be that he uses the power to climb over the people who once looked down on him, and that sooner or later his scheme falls apart.
+
+**An alternative route:** on a winter afternoon at the charity school, a young teacher keeps the boy Uriah after lessons. Instead of drilling another bow, she asks, "What would you build if nobody made you bow?" Uriah, startled, says he'd like to keep accounts for a big firm and sit at a desk where people knock before they walk in. She lends him an arithmetic book and tells him plainly that wanting to stand up straight is no sin. Years later Uriah still works as a clerk, still counts every penny, but he has no need to make anyone else crawl, because he was once allowed to stand.
+
+**What really happened:** Uriah keeps the bowing and builds a hidden ladder under it. He works his way into Mr Wickfield's firm, feeds on the old man's drinking and grief, forges papers and takes control of the business, until Mr Micawber exposes him in front of everyone. Years later David tours a model prison and finds Uriah in a cell as "Number Twenty Seven," the favorite of the visiting gentlemen. When asked how he feels, he answers, "I am very umble, sir!" and says he is "Far more comfortable here, than ever I was outside."
+
+**The emotional energies side by side:** the real path runs from a school that rewards bowing to a prison that rewards the same bowing. In between are years of secret resentment, a frail old man squeezed for his business and Uriah's family frightened for their place. The prison scene even shows the gentlemen admiring his performed humility exactly the way the charity school did, so the cage teaches him nothing new. The alternative path runs through one question and one borrowed book, and shows a boy whose wish to stand up straight was named out loud instead of punished. The book shows that forced lowness can curdle into a hunger for power, and the alternative shows how cheaply someone might have prevented the curdling.
 
 ## Source:
 
@@ -30234,6 +30250,16 @@ The landowners and employers around Burton who let work dry up chose to push you
 You can ask your family plainly what they'd want: the money, or you at the table for a while. The risk is that they might feel obligated to say "visit" when they really need the money, or say "send the money" when they really need you. You can manage that by asking more than one family member, saying clearly that either answer is okay, and listening for what they say about each other's health and spirits, not just the budget.
 
 If a trip isn't possible, regular video calls at a set time can keep a face in front of a face. The risk is that calls can feel thin compared to being there. Doing something together during the call, cooking the same dish, looking at old photos or praying together, can help it carry more of who you are.
+
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** an old washerwoman remembers her mother watching her leave down the lane "as long as she could see me," and calls it the last look she ever had on her. A first guess from those words is that Alice never made it home again and that the story ends in grief.
+
+**An alternative route:** the winter Alice finishes the patchwork quilt, her master falls ill and dies, and her mistress prepares to leave Manchester. Before the mistress goes, the cook who shared the kitchen with Alice for three years asks her, "When did you last see your mother?" Alice says not since she was a girl. The cook tells the mistress, who adds the coach fare to Alice's last wages and writes her a reference to show any household near Burton. Alice arrives at the cottage in early spring with the quilt over her arm, and her mother, older and thinner, shades her eyes at the end of the same lane and then runs.
+
+**What really happened:** Alice decides to stay in Manchester because she can't bear to arrive home "a burden" with no place lined up. Toward spring her brother George walks in one evening to tell her their mother has died. Her new mistress "was terrible strict" and "would not hearken to my going to th' funeral," and George, setting off that same night by coach, arrives to find "the burial all over." Alice says it might have been better to go, "for then I should ha' seen mother again," and looks puzzled even decades later.
+
+**The emotional energies side by side:** the real path runs through quiet duty and a pride that won't let a daughter arrive empty-handed, then a letter too late, a funeral missed and an old woman still puzzled by her own choice sixty years on. The alternative path runs through one kitchen question, a coach fare added to a final wage and a mother running down a lane. The difference between the two paths is small in money and huge in a life, and the difference rested with the people who paid Alice's wages and set her working hours.
 
 ## Source:
 

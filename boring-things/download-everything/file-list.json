@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
  "file_count": 3352,
- "total_bytes": 422385977,
+ "total_bytes": 422396713,
  "files": [
   {
    "path": ".gitignore",
@@ -811,7 +811,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/david-copperfield-be-umble-and-youll-get-on.md",
    "title": "\"Be umble, and you'll get on\"",
-   "bytes": 9786,
+   "bytes": 12020,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-be-umble-and-youll-get-on.md",
@@ -892,7 +892,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 157926,
+   "bytes": 159013,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2503,7 +2503,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 108594,
+   "bytes": 108923,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2584,7 +2584,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/mary-barton-the-last-look-i-ever-had-on-her.md",
    "title": "The last look I ever had on her",
-   "bytes": 9523,
+   "bytes": 11577,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-the-last-look-i-ever-had-on-her.md",
@@ -2872,7 +2872,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 6001210,
+   "bytes": 6006242,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

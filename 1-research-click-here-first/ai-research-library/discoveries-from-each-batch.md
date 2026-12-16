@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 209: a borrowed arithmetic book and a coach fare in a final wage:
+
+- **The cage repeated the school's lesson:** in David Copperfield the charity school rewarded Uriah's bowing, and years later the visiting gentlemen at the model prison admire the same performed humility in "Number Twenty Seven," so the cage taught him nothing the school hadn't already drilled in. In the alternative one teacher's question, "What would you build if nobody made you bow?", names his wish to stand up straight instead of punishing it.
+- **A small sum from an employer can decide whether a daughter sees her mother again:** in Mary Barton Alice stays in Manchester rather than arrive home a burden, her strict mistress refuses leave for the funeral and the mother dies unseen, while in the alternative a cook's question and a coach fare added to a final wage bring Alice home in time.
+- **The deciding choices sat with the people holding the money:** in both stories the gentler branch costs very little, a book or a fare, and the people with wages and keys were the ones who could have given it.
+
 ## Run 208: a handshake at the mill gate and a question in a Roman apartment:
 
 - **A shunning holds only while every person keeps it:** in Hard Times nobody speaks as Stephen walks out, and the silence leads to firing, exile and a fatal fall, while in the alternative one weaver asks about Stephen's promise, keeps his own view of the union and still offers a daily nod that others copy.
