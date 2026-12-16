@@ -4,6 +4,14 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 195: two Gutenberg reflections on a law taken off the wall and toys that boast:
+
+- **A law can hang unused for decades like rusty armour until one official straps it on to make a name:** in Measure for Measure, Claudio was sentenced to death under a law unused for nineteen years while Juliet, his wife in all but ceremony, awaited their baby.
+- **A revived law usually lands on the people least able to defend themselves:** an imagined line cook saving for a deposit with his pregnant fiancée was arrested under an old ordinance against sleeping in a car that a new prosecutor began enforcing, and the arresting officer admitted they didn't used to bother.
+- **Status talk leaves the plain and shy feeling like nothing:** in The Velveteen Rabbit, the mechanical toys looked down on everyone and pretended to be real, and the Rabbit learned that sawdust should never be mentioned in modern circles.
+- **Shine fades and being held lasts:** the Skin Horse had watched a long line of boastful toys break their mainsprings and vanish, and his own bald patches were the record of being loved.
+- **One plain sentence can open a door in a room full of gadget talk:** an imagined thrift store worker grieving his grandmother decided to tell one guest at a housewarming that she had died, instead of answering another question about what he drives.
+
 ## Run 194: two Gutenberg reflections on good company and a lonely castle:
 
 - **A welcome based on rank is a welcome to the rank, not the person:** in Persuasion, Anne Elliot told her cousin that good company means clever people with a great deal of conversation, and refused to enjoy a welcome that depended entirely on place, while her family chased titled cousins with nothing to say.

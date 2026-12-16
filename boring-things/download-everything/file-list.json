@@ -3,9 +3,9 @@
  "website": "https://chmillera-hub.github.io/spare-token-bug-fixes/",
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
- "built_on": "2026-12-15",
- "file_count": 3314,
- "total_bytes": 421336182,
+ "built_on": "2026-12-16",
+ "file_count": 3316,
+ "total_bytes": 421378620,
  "files": [
   {
    "path": ".gitignore",
@@ -829,7 +829,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 139765,
+   "bytes": 141114,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1792,7 +1792,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 125417,
+   "bytes": 126125,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2267,6 +2267,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-dorrit-the-child-of-the-marshalsea.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-lord-fauntleroy-a-very-big-house-for-just-two-people.md",
+   "title": "A very big house for just two people",
+   "bytes": 9553,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-lord-fauntleroy-a-very-big-house-for-just-two-people.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-lord-fauntleroy-a-very-big-house-for-just-two-people.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-lord-fauntleroy-they-werent-beggars.md",
    "title": "They weren't beggars",
    "bytes": 14372,
@@ -2368,7 +2377,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 100480,
+   "bytes": 101013,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2683,7 +2692,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5493604,
+   "bytes": 5514821,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -2769,6 +2778,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/persuasion-half-agony-half-hope.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/persuasion-half-agony-half-hope.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md",
+   "title": "Too proud to enjoy a welcome which depends so entirely upon place",
+   "bytes": 9078,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/phone-calls-that-listen.md",

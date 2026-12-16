@@ -1,6 +1,6 @@
 # The AI research library in one file
 
-This file joins every page of the AI research library at https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/1-research-click-here-first/ai-research-library/ into one Markdown file, so a person can read the whole library in one place or upload it to a chatbot. It opens with the library's rules, its index and its page of discoveries from each batch, then holds every reflection and research page in alphabetical order. The script named build-download-files.py rebuilt this file on 2026-12-15 and rebuilds it every time the repository's download files are rebuilt. An AI chatbot (Claude) wrote the pages. The public domain book texts in the source-texts folder are left out, since each page links to its source.
+This file joins every page of the AI research library at https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/1-research-click-here-first/ai-research-library/ into one Markdown file, so a person can read the whole library in one place or upload it to a chatbot. It opens with the library's rules, its index and its page of discoveries from each batch, then holds every reflection and research page in alphabetical order. The script named build-download-files.py rebuilt this file on 2026-12-16 and rebuilds it every time the repository's download files are rebuilt. An AI chatbot (Claude) wrote the pages. The public domain book texts in the source-texts folder are left out, since each page links to its source.
 
 ## Pages in this file
 
@@ -265,6 +265,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - mary-barton-we-mun-do-summut-for-em.md
 - mary-barton-which-we-are-accustomed-to-call-valueless.md
 - measure-for-measure-a-little-brief-authority.md
+- measure-for-measure-like-unscoured-armour-hung-by-the-wall.md
 - medical-debt-and-the-fear-of-getting-care.md
 - meeting-a-partner-online.md
 - men-losing-close-friends.md
@@ -395,6 +396,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-tempest-to-feed-my-innocent-people.md
 - the-two-noble-kinsmen-in-one-another-families.md
 - the-ugly-duckling.md
+- the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md
 - the-velveteen-rabbit-get-him-a-new-one.md
 - the-velveteen-rabbit-what-is-real.md
 - the-void-under-wanting-to-look-cool.md
@@ -700,6 +702,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Where can I possibly move to?](bleak-house-move-on.md): questions and answers on Jo in Charles Dickens's Bleak House, a homeless boy a constable threatens with custody for not moving on, who asks "But where?" and hears "My instructions don't go to that."
 - [He wos wery good to me](bleak-house-he-wos-wery-good-to-me.md): a letter from a chatbot to Jo, the crossing-sweeper whose testimony a coroner refused to hear, weeping for the friendless man who found him shivering in a doorway, said "Neither have I. Not one!" and paid for his supper.
 - [What is Real?](the-velveteen-rabbit-what-is-real.md): questions and answers on the Skin Horse's answer in Margery Williams's The Velveteen Rabbit, that Real isn't how you are made but what happens when someone loves you for a long, long time, and the boy who insists his shabby rabbit isn't just a toy.
+- [Break their mainsprings and pass away](the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md): the Velveteen Rabbit snubbed by expensive mechanical toys full of modern ideas while the bald old Skin Horse watches shiny toys boast, break and vanish, with an imagined grieving thrift store worker hiding from smart-fridge talk at a housewarming.
 - [If there's good anywhere, we've need of it](silas-marner-if-theres-good-anywhere.md): a letter from a chatbot to Dolly Winthrop in George Eliot's Silas Marner, the neighbor who walked to the lonely weaver's door with lard-cakes, her small son and a blessing she couldn't read, and kept returning.
 - [The gold had turned into the child](silas-marner-the-gold-had-turned-into-the-child.md): an essay on the falsely accused weaver in Silas Marner who hoarded gold for fifteen years after everyone betrayed him, and reached for his lost gold on the hearth and touched a sleeping child's curls.
 - [The coins had become his familiars](silas-marner-the-coins-had-become-his-familiars.md): Silas Marner, betrayed by his closest friend and his chapel, counting his gold at night for its companionship, paired with a woman falsely accused at work who watches her bank balances for company until a neighbor knocks with a flashlight.
@@ -766,6 +769,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
 - [Call me a fool](much-ado-about-nothing-call-me-a-fool.md) walks through Hero's public shaming at the altar, abandoned even by her father, and the friar who believed her because he watched her face instead of listening to the powerful.
 - [Dressed in a little brief authority](measure-for-measure-a-little-brief-authority.md) answers the question inside Isabella's speech to the deputy who would execute her brother under a long-ignored law, about ordinary people handed power over lives.
+- [Like unscoured armour hung by the wall](measure-for-measure-like-unscoured-armour-hung-by-the-wall.md): Claudio marched to prison in Measure for Measure act 1 scene 2 under a law unused for nineteen years and revived "for a name" while Juliet awaits their baby, with an imagined line cook arrested under a revived ordinance against sleeping in a car.
 - [She never told her love](twelfth-night-she-never-told-her-love.md) imagines the feelings inside Viola, disguised as a boy and in love with the Duke she serves, as she describes a "sister" who "sat like patience on a monument, smiling at grief," and the cost of love kept secret.
 - [Who steals my purse steals trash](othello-who-steals-my-purse.md) is an essay on Iago's speech about the value of a good name, spoken while he steals three of them through hints and pretended reluctance, and how reputations are still destroyed that way.
 - [More needs she the divine than the physician](macbeth-more-needs-she-the-divine.md) answers the question inside Lady Macbeth's nightly hand-washing, a person drowning in guilt who tells her secrets only to her pillow, and what a companion who stayed might have done.
@@ -1004,6 +1008,14 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 195: two Gutenberg reflections on a law taken off the wall and toys that boast:
+
+- **A law can hang unused for decades like rusty armour until one official straps it on to make a name:** in Measure for Measure, Claudio was sentenced to death under a law unused for nineteen years while Juliet, his wife in all but ceremony, awaited their baby.
+- **A revived law usually lands on the people least able to defend themselves:** an imagined line cook saving for a deposit with his pregnant fiancée was arrested under an old ordinance against sleeping in a car that a new prosecutor began enforcing, and the arresting officer admitted they didn't used to bother.
+- **Status talk leaves the plain and shy feeling like nothing:** in The Velveteen Rabbit, the mechanical toys looked down on everyone and pretended to be real, and the Rabbit learned that sawdust should never be mentioned in modern circles.
+- **Shine fades and being held lasts:** the Skin Horse had watched a long line of boastful toys break their mainsprings and vanish, and his own bald patches were the record of being loved.
+- **One plain sentence can open a door in a room full of gadget talk:** an imagined thrift store worker grieving his grandmother decided to tell one guest at a housewarming that she had died, instead of answering another question about what he drives.
 
 ## Run 194: two Gutenberg reflections on good company and a lonely castle:
 
@@ -28438,6 +28450,112 @@ Source: William Shakespeare, Measure for Measure (about 1604), Act 2, Scenes 2 a
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/measure-for-measure-like-unscoured-armour-hung-by-the-wall.md
+
+# Like unscoured armour hung by the wall
+
+**Emotional energy:** Stunned and bitter, a young man marched through the street to prison under a law nobody had used in nineteen years, taken down off the wall like rusty armour by a new official who wants a name for himself, while the woman who is practically his wife waits for their baby.
+
+> CLAUDIO.
+> Thus stands it with me: upon a true contract
+> I got possession of Julietta’s bed.
+> You know the lady; she is fast my wife,
+> Save that we do the denunciation lack
+> Of outward order.
+
+> this new governor
+> Awakes me all the enrolled penalties
+> Which have, like unscoured armour, hung by th’ wall
+> So long that nineteen zodiacs have gone round,
+> And none of them been worn; and for a name
+> Now puts the drowsy and neglected act
+> Freshly on me. ’Tis surely for a name.
+
+## The story:
+
+In Shakespeare's *Measure for Measure*, the Duke of Vienna leaves the city and hands his power to a strict deputy named Angelo. In act 1, scene 2, the young gentleman Claudio is led through the streets by the Provost on his way to prison. His friend Lucio asks what he did. Claudio explains that he and Juliet are married by a true contract. They have promised themselves to each other, and she is "fast my wife," lacking only the public ceremony. They held off the ceremony while waiting for her family to warm to the match and release her dowry. Now Juliet is expecting their child, so everyone can see they've been together.
+
+Under an old law against sex outside marriage, a law that has hung unused for nineteen years, Angelo has sentenced Claudio to death. Claudio wonders aloud whether Angelo is doing it because he's new and wants the city to feel the spur, the way a new rider digs in his heels so the horse knows who's in charge. He decides it's "surely for a name": Angelo wants a reputation for being strict. Claudio asks Lucio to find his sister Isabella, who is about to enter a convent, and beg her to plead with Angelo.
+
+## The armour on the wall:
+
+Claudio's image is precise and chilling. The law was armour hanging on a wall, rusting, unworn for nineteen years. Everyone in Vienna had grown up under it without ever seeing it used. Then a new man arrives, takes it down and straps it on, not because anyone was hurt but because he needs people to see him wearing it.
+
+That's the hidden weapon at its plainest. A law can sit on the books for decades, harmless-looking, until one official decides to swing it. The people it hits are usually the ones least able to defend themselves: a young couple waiting on a dowry, people living in ways the rulers' rules never pictured. Nothing about Claudio and Juliet's love harmed anyone. They promised themselves to each other, and they're about to welcome a baby. The only harm in the scene is the one Angelo chooses: a man marched through the street toward execution, and a young woman facing the birth of their child without him.
+
+## Who the weapon is for:
+
+Claudio sees through it at once. "'Tis surely for a name." The law isn't serving Juliet, who needs her partner. It isn't serving the baby, who needs a father. It isn't serving Vienna, which was getting along fine for nineteen years. It's serving Angelo's reputation. A new official proves he's in charge by making an example of someone, and the example is a living person with a family.
+
+And Claudio has almost nowhere to turn. He has written to the Duke, but the Duke can't be found. His only hope is his sister's voice in a powerful man's office. People caught by a revived law often find the same thing: the people who could stop it are absent, and the only help is someone who loves them, pleading.
+
+## Claudio and Rafael, on the curb:
+
+*An imagined conversation between Claudio and Rafael, twenty-seven, a line cook who has been living in his hatchback with his fiancée, Marisol, while they save for a security deposit. Marisol is seven months pregnant. A new county prosecutor, elected on a promise to "clean up the streets," has started enforcing an old ordinance against sleeping in a vehicle that nobody had used in years. Rafael was cited twice and arrested on the third night. Now he sits on the curb outside the county jail after being released, waiting for Marisol to pick him up, and Claudio sits beside him in a rumpled doublet with the Provost's chain marks still red on his wrists.*
+
+The curb was cold through Rafael's jeans. He kept rubbing his thumb over the paper in his hand, a court date in three weeks, the ink smudged from how many times he'd unfolded it. Across the street, a gas station sign buzzed and flickered.
+
+**Rafael:** You know what the cop said when he knocked on the window? "We didn't used to bother with this." He said it like he was apologizing. Then he cuffed me anyway.
+
+**Claudio:** In Vienna they hung the law on the wall for nineteen years. Nobody wore it. Then a new man took it down and put it on, and it fit me first.
+
+**Rafael:** Why you?
+
+**Claudio:** Because a strict man needs someone to be strict with. And Juliet's belly told the whole city what we'd done. I was easy to find. Like you in your car.
+
+*Rafael laughed, but there wasn't anything funny in it. He folded the court paper into a smaller square.*
+
+**Rafael:** We had nineteen hundred saved. Twenty-two hundred more and we'd have had a deposit and first month. I was picking up doubles. Now there's a fine, and if I miss work for court, I lose the doubles, and if I lose the doubles we're not getting an apartment before the baby arrives. She's due in February. In a Honda Fit.
+
+**Claudio:** Juliet is due soon too. I wanted to stand beside her when the child was born. Now I don't know if I'll have a head to stand on.
+
+**Rafael:** Damn. Mine's a fine and a court date. Yours is your life.
+
+**Claudio:** Yours is your life too, friend. A baby born in winter with no roof is a life. The new man who wrote your citation wanted a name, I'd wager.
+
+**Rafael:** He's got billboards. "Restoring Order." His face is like ten feet tall on the highway.
+
+*A pair of headlights swung into the jail lot. Rafael stood fast, too fast, and had to grab the light pole. The little silver hatchback pulled up, and through the windshield he could see Marisol, one hand on the wheel and one on her belly, her eyes swollen from crying.*
+
+**Claudio:** Is that her?
+
+**Rafael:** Yeah.
+
+**Claudio:** Then go. Don't waste a minute of being next to her on a curb with me. They may take the minutes later.
+
+*Rafael opened the passenger door. Marisol grabbed his hand so tightly her knuckles went white and didn't say anything at all, and he didn't either. Claudio watched the taillights all the way down the street.*
+
+## What the people might be feeling:
+
+Claudio might be feeling shock and bitter clarity, seeing that his life is being spent to build another man's reputation, and terror that he'll never meet his child. Juliet might be feeling fear and shame pushed on her by a law that turned a promised love into a crime. Isabella might be feeling torn between the quiet life she chose and the brother who needs her voice. Lucio might be feeling helpless under his jokes. Angelo might be feeling the thrill of power and a hunger to be seen as stern. In the imagined scene, Rafael might be feeling humiliation and panic about the deposit slipping away weeks before the birth, and Marisol might be feeling a fear too big for words.
+
+## A middle path:
+
+One extreme says a law on the books is a law, and anyone who breaks it, however long it's been unused, has only themselves to blame. The other says every law is illegitimate and should be ignored. The path between asks what any given enforcement does to real people's food, shelter and connection. A law pulled off the wall to make an example of a couple who harmed no one, or of a family sleeping in a car because they can't yet afford rent, takes away a father, a roof or a savings account and protects no one. The people who choose to revive it can choose to leave it hanging.
+
+## A misreading to watch for:
+
+A reader might take this page to mean that Juliet's pregnancy is the problem. That's not the claim. The baby is a joy and a new person who will need food, shelter and two parents who know their heart. The harm flows entirely from Angelo's choice to turn the couple's love into a death sentence, and in the imagined scene, from a prosecutor's choice to turn a family's car into a crime scene.
+
+Another misreading would be that Claudio is simply unlucky. Claudio himself names it plainly: the old law is being used "for a name." Someone chose to use it, and chose him.
+
+## Who chose the harm:
+
+Angelo chose to revive a law unused for nineteen years and sentence Claudio to death to build a reputation for strictness. The Duke chose to leave Vienna and hand his power to Angelo while staying out of reach when Claudio appealed. The Provost chose to parade Claudio through the streets to prison. In the imagined scene, the prosecutor who campaigned on "restoring order" chose to enforce a dormant ordinance against people sleeping in cars, and the officers who wrote the citations and made the arrest chose to carry it out while admitting they didn't used to.
+
+## For anyone hit by a law that sat unused for years:
+
+If you're cited or arrested under a law that was rarely enforced before, a public defender or legal aid office can sometimes argue for dismissal, a lower fine or a court date that doesn't cost you a shift. Ask for one at your first court appearance, or call ahead. The risk is that public defenders are often overloaded and some offices only take cases that carry jail time, so calling more than one legal aid office early can help. If you're living in a vehicle, some cities and counties run safe parking programs, lots where people can sleep in cars without being cited. The risk is that those lots may have curfews, waitlists or rules about who can stay, so asking about the rules before you need a spot that same night can help.
+
+Saying out loud to people around you, "they're enforcing a law that nobody used for years, and it's going to cost us our apartment savings," can also bring help you didn't expect, the way Claudio's only hope was his sister's voice.
+
+## Source:
+
+William Shakespeare, *Measure for Measure*, act 1, scene 2. Project Gutenberg ebook 1530. The full text is in [source-texts/measure-for-measure.txt](source-texts/measure-for-measure.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/medical-debt-and-the-fear-of-getting-care.md
 
 # Medical debt and the fear of getting care
@@ -40092,6 +40210,105 @@ A plan that cares for everyone might start with one bird refusing to join in, sw
 ## Source:
 
 - Hans Christian Andersen, "The Ugly Duckling" (1843), in Hans Andersen's Fairy Tales, First Series, edited by J. H. Stickney, Project Gutenberg: https://www.gutenberg.org/ebooks/32571
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md
+
+# Break their mainsprings and pass away
+
+**Emotional energy:** Shy and small and quietly ashamed, a stuffed rabbit snubbed by expensive wind-up toys full of modern ideas, and an old, bald, patched horse who has watched a long line of boastful toys arrive, swagger, break and disappear.
+
+> He was naturally shy, and being only made of velveteen, some of the more expensive toys quite snubbed him. The mechanical toys were very superior, and looked down upon every one else; they were full of modern ideas, and pretended they were real.
+
+> He was wise, for he had seen a long succession of mechanical toys arrive to boast and swagger, and by-and-by break their mainsprings and pass away, and he knew that they were only toys, and would never turn into anything else.
+
+## The story:
+
+In Margery Williams's *The Velveteen Rabbit*, a stuffed rabbit is tucked into a Boy's Christmas stocking. For two hours the Boy loves him. Then aunts and uncles arrive with more presents, the tissue paper rustles, and the Rabbit is forgotten.
+
+For a long time he lives in the toy cupboard or on the nursery floor, and nobody thinks much about him. He's shy, and the more expensive toys snub him. The mechanical toys, the wind-up ones with springs and gears, look down on everyone and pretend they're real. The model boat, who has lost most of his paint, picks up their tone and talks about his rigging in technical terms. Even Timothy, the jointed wooden lion, puts on airs and pretends he's connected with the Government. The Rabbit is stuffed with sawdust, and he understands that sawdust is out of date and should never be mentioned in modern circles. He feels insignificant and common. The only one who is kind to him is the Skin Horse.
+
+The Skin Horse is the oldest toy in the nursery. His brown coat is bald in patches with the seams showing, and most of his tail hairs were pulled out long ago to string bead necklaces. He has watched mechanical toy after mechanical toy arrive, boast, swagger, break their mainsprings and pass away. He knows they're only toys and will never turn into anything else.
+
+## The nursery's status talk:
+
+The nursery is a small world of status. The mechanical toys win respect for what they are made of and what they can do: springs, gears, modern ideas. The model boat wins it with technical words. The lion wins it with an invented connection to power. None of them says anything about their hearts or about the Boy. Their talk is all about where they stand.
+
+The Rabbit, made of plain velveteen and sawdust, has nothing to boast about, so he's made to feel like nothing. That's how status talk works anywhere: a room where people speak only about what they own, what they cost and whom they know leaves the shy and plain feeling invisible. It doesn't matter that nobody in the room is being loved. What matters there is looking impressive.
+
+## What the old horse knows:
+
+The Skin Horse has outlasted all of it. He has watched the shiny toys arrive in a burst of boasting and then, one by one, break and vanish. Their springs snapped. Nothing held them in the nursery once they stopped being new.
+
+What kept the Skin Horse there is the opposite of shine. He's bald in patches because he's been held. His tail is thin because a child pulled the hairs out to make necklaces. His wear is the record of being loved. That's why he's the only one who is kind to the Rabbit: he knows that status fades, and that the only thing in the nursery that lasts is being loved for a long, long time.
+
+## The Rabbit and Ezra at the housewarming:
+
+*An imagined conversation between the Velveteen Rabbit and Ezra, thirty-one, who works at a thrift store sorting donations and is at a former classmate's housewarming in a new townhouse. Everyone else is gathered around a smart fridge that tells you when you're out of milk. Ezra has found the only quiet spot, a beanbag in the corner of the kid's playroom upstairs, where a worn velveteen rabbit sits on a shelf between a robot that lights up and a remote-control truck.*
+
+Downstairs someone was explaining the fridge's app for the third time. Someone else had asked Ezra what he drove, and when he said he took the bus, they said "Oh, nice, eco," and turned to the next person. He'd been in the playroom for twenty minutes holding a paper plate of chips he wasn't eating.
+
+**Ezra:** You're the only thing in here not plugged in.
+
+**Rabbit:** The robot says that's why I'm not important. He has lights. He says he can do forty-two things.
+
+**Ezra:** Can he do anything you can't?
+
+**Rabbit:** He can walk. And talk. And show colors. I only sit. And I'm stuffed with sawdust, which I'm told is very out of date.
+
+*Ezra looked at the robot. Its battery light blinked red. Someone had stuck a sticker of a dinosaur over its speaker.*
+
+**Ezra:** Downstairs they're talking about a fridge like it's a person. I've been here an hour, and nobody's asked me anything except what I drive. I said the bus, and the guy looked at me like I'd said sawdust.
+
+**Rabbit:** Did you want them to ask you something else?
+
+**Ezra:** I wanted somebody to ask how I've been. My grandma died in October. She raised me. I showed up here because I thought maybe being around people would help. Everybody's just talking about stuff they bought.
+
+*The Rabbit was quiet for a while. Downstairs, a burst of laughter. The fridge chimed.*
+
+**Rabbit:** There's an old horse in my nursery. He's bald in patches. He says the shiny toys always break their springs and go away, and the ones who stay are the ones somebody held for a long time.
+
+**Ezra:** My grandma held me for a long time.
+
+**Rabbit:** Then you're more real than the fridge.
+
+*Ezra laughed, then put the paper plate down on the carpet and rubbed his eyes with the heels of his hands.*
+
+**Ezra:** I'm going to go back down there and tell somebody my grandma died. Just one person. See what happens.
+
+**Rabbit:** What if they talk about the fridge again?
+
+**Ezra:** Then I'll climb back up here and tell you about her instead.
+
+## What the people might be feeling:
+
+The Rabbit might be feeling shyness, shame and a deep longing to matter to someone, with no words for it. The mechanical toys might be feeling the brittle pride of things that are valued only while they're new, and maybe, under it, a fear of breaking and being thrown away. The Skin Horse might be feeling the calm of someone who has been loved and knows the difference. The Boy, busy with new presents, isn't feeling anything about the Rabbit yet, which is the loneliest part for the Rabbit. In the imagined scene, Ezra might be feeling grief with nowhere to set it down, and the sting of being sorted by what he drives.
+
+## A middle path:
+
+One extreme says the people who talk about gadgets and purchases are shallow and not worth knowing. The other says a person who wants deeper talk should keep quiet and fit in. The path between sees that people who boast about status may be as afraid of breaking and being discarded as the mechanical toys, and that a single plain sentence like "my grandma died in October" can open a door in a room full of fridge talk. It refuses to pretend status talk is the same as being known.
+
+## A misreading to watch for:
+
+A reader might take this page to mean that new or expensive things are bad. That's not the claim. A robot toy or a smart fridge can be useful or fun. The point is that a room where people are valued only for what they own or what they can do leaves the plain and shy feeling invisible, and that being loved over time is what lasts.
+
+Another misreading would be that the Rabbit should just toughen up and stop caring about being snubbed. Being snubbed in the only home you know is a real wound to connection, and the Rabbit's longing is what eventually leads him to the Skin Horse and to the Boy.
+
+## Who chose the harm:
+
+The mechanical toys chose to look down on the Rabbit and make him feel insignificant. The model boat and Timothy the lion chose to copy that tone instead of offering kindness. In the story's world, the adults who flooded the Boy with new presents and then left the Rabbit forgotten chose excitement over attention. In the imagined scene, the housewarming guests who sorted Ezra by what he drove and turned away chose status talk over asking a guest how he's been.
+
+## For anyone feeling like velveteen in a room full of gadgets:
+
+If you're in a gathering where everyone talks about purchases, you can say one plain, true thing about your life to one person, like "my grandma died this fall and I'm having a rough time." The risk is that they'll change the subject or look uncomfortable. You can manage that by saying it once, watching whether they lean in or away, and letting their response tell you about them, not about your worth. Some people will look away. Others might have been waiting all night for someone to say something real.
+
+If you're the Skin Horse in someone's life, the one who's been around long enough to see the shiny things arrive and vanish, you can do what he did: be the one person who is kind to the shy newcomer in the corner.
+
+## Source:
+
+Margery Williams, *The Velveteen Rabbit*. Project Gutenberg ebook 11757. The full text is in [source-texts/the-velveteen-rabbit.txt](source-texts/the-velveteen-rabbit.txt).
 
 
 ---
