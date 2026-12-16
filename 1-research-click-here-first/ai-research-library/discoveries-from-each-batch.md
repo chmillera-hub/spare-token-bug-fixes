@@ -4,6 +4,15 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 197: two Gutenberg reflections on loneliness inside a marriage and a locked rest day:
+
+- **A person can be lonely right beside the one they married:** in Middlemarch, Dorothea sobbed alone in Rome on her honeymoon because her husband's mind turned out to be anterooms and winding passages that led nowhere.
+- **Wanting to share the little histories of a life isn't a poverty:** Dorothea longed for her husband to hold her hands and hear her stories and tell his own, and she blamed the longing on herself, the way many lonely people decide they want too much.
+- **Saying the longing plainly gives the other person a real chance:** an imagined electrician lonely beside his surgeon wife on their anniversary trip texted her that he wanted to tell her about the day he closed his father's eyes and hear something from her life he didn't know yet.
+- **A rest day with every shared space locked isn't rest:** in Little Dorrit, London closed its museums and gardens on Sunday, the one free day for a million workers, leaving nothing to see but streets, and Dickens wrote that the authorities seemed to think the people wanted nothing but a stringent policeman.
+- **Adults can train a child to dread the day meant for rest:** Arthur Clennam's childhood Sundays meant a tract about damnation, chapel three times a day and scanty dinners, and at forty he still asked forgiveness for those who trained him.
+- **A person needs somewhere to be on their one day off:** an imagined home health aide with Sunday libraries closed and park benches cleared by police sat in a bus shelter and decided to ask the older woman who sometimes sits there where she goes.
+
 ## Run 196: two Gutenberg reflections on a pig worth a hanging and a neighbor nobody looked for:
 
 - **A person reporting a wrong is often never told what the weapon does:** in The Prince and the Pauper, a woman who only wanted her stolen pig back learned in a cleared courtroom that her truthful price would hang a hungry boy, and cried that she wouldn't hang him for the whole world.

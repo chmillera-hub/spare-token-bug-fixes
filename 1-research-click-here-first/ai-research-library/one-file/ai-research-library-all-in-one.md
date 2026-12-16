@@ -240,6 +240,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - les-miserables-whether-he-has-a-grief.md
 - libraries-as-daytime-shelter.md
 - little-dorrit-it-was-nobodys-weakness.md
+- little-dorrit-nothing-for-the-spent-toiler-to-do.md
 - little-dorrit-such-a-evnly-place.md
 - little-dorrit-talk-beef-into-him.md
 - little-dorrit-the-child-of-the-marshalsea.md
@@ -270,6 +271,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - medical-debt-and-the-fear-of-getting-care.md
 - meeting-a-partner-online.md
 - men-losing-close-friends.md
+- middlemarch-anterooms-and-winding-passages.md
 - middlemarch-not-because-there-is-no-one-to-believe-in-you.md
 - middlemarch-that-involuntary-palpitating-life.md
 - middlemarch-the-evils-which-lie-under-our-own-hands.md
@@ -631,6 +633,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison-with-a-gold-spoon.md): a translation table of what Coketown's workers asked for in Hard Times and how the mill owner Bounderby turned every request into a fantasy of eating with a gold spoon.
 - [The evils which lie under our own hands](middlemarch-the-evils-which-lie-under-our-own-hands.md): an imagined exhibition catalogue of the pleasant paintings in Mr. Brooke's drawing room in Middlemarch and the scenes nobody painted on his own rotting farms, after Dorothea tells her reformer uncle to fix the wrongs within his reach first.
 - [Talk beef into him](little-dorrit-talk-beef-into-him.md): Plornish's puzzle in Little Dorrit, that he can tell you who suffers in Bleeding Heart Yard but not whose fault it is, followed as a mystery until the rent collector Pancks names the smiling landlord who ordered him to squeeze the tenants dry.
+- [Nothing for the spent toiler to do](little-dorrit-nothing-for-the-spent-toiler-to-do.md): Arthur Clennam alone at a coffee-house window on a London Sunday in Little Dorrit book 1 chapter 3, every museum and garden locked while workers stare at soot, with an imagined home health aide whose only day off has nowhere left to go.
 - [A mere Mrs Smith](persuasion-a-mere-mrs-smith.md): two evenings in Bath side by side in Persuasion, Sir Walter's at a viscountess's and Anne's with a poor, crippled widow he scorns, who knits small goods to support families poorer than herself.
 - [They had better a measured my stomach](great-expectations-better-a-measured-my-stomach.md): an imagined prison visitor's notebook set beside the boy Magwitch's own record of the same years in Great Expectations, a hungry child measured, lectured and labeled hardened, and never fed.
 - [Food for powder](king-henry-iv-part-1-food-for-powder.md): an imagined roll call of the ragged men Falstaff drafted in King Henry IV, Part 1 after selling exemptions to the comfortable, giving voices to the tapsters, stable hands and released prisoners he called food for powder, and to the three who survived to beg for life.
@@ -663,6 +666,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [It is your garden now, little children](the-happy-prince-and-other-tales-the-selfish-giant.md): a scene among the feelings in Oscar Wilde's "The Selfish Giant," a garden that freezes when its owner walls it off and blooms when he knocks the wall down for the children.
 - [Three months on the Island](the-four-million-the-cop-and-the-anthem.md): questions and answers on O. Henry's "The Cop and the Anthem," a homeless man who prefers jail to humiliating charity, can't get arrested when he tries, and is arrested for standing still at the very moment he decides to change his life.
 - [The growing good of the world is partly dependent on unhistoric acts](middlemarch-unhistoric-acts.md): an essay on the closing lines of George Eliot's Middlemarch, that much of the world's good rests on people who lived faithfully a hidden life, and the challenge to change the conditions that narrow people's lives.
+- [Anterooms and winding passages](middlemarch-anterooms-and-winding-passages.md): Dorothea sobbing alone on her honeymoon in Rome in Middlemarch chapter 20, longing for her husband to hold her hands and share the little histories of their lives, with an imagined electrician lonely beside his surgeon wife on their anniversary trip.
 - [That involuntary, palpitating life](middlemarch-that-involuntary-palpitating-life.md): Dorothea Brooke opening her curtains at dawn after a night of grief on the floor in Middlemarch and refusing to be a spectator or hide in complaint, paired with a woman who scrolled disasters at three a.m. until she asked what she could do that very day.
 - [Nobody could ever count my love for you](the-four-million-the-gift-of-the-magi.md): questions and answers on O. Henry's "The Gift of the Magi," where a poor couple each sell their one treasure to buy the other a present, and what the real gift was.
 - [Other people do not know it when you go hungry](the-four-million-other-people-do-not-know-it-when-you-go-hungry.md): O. Henry's "An Unfinished Story" in The Four Million, about a shop girl on six dollars a week whose only friend is a photograph on her dresser, the dinner invitation she refuses, and a friend who offers a shared table.
@@ -1012,6 +1016,15 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 197: two Gutenberg reflections on loneliness inside a marriage and a locked rest day:
+
+- **A person can be lonely right beside the one they married:** in Middlemarch, Dorothea sobbed alone in Rome on her honeymoon because her husband's mind turned out to be anterooms and winding passages that led nowhere.
+- **Wanting to share the little histories of a life isn't a poverty:** Dorothea longed for her husband to hold her hands and hear her stories and tell his own, and she blamed the longing on herself, the way many lonely people decide they want too much.
+- **Saying the longing plainly gives the other person a real chance:** an imagined electrician lonely beside his surgeon wife on their anniversary trip texted her that he wanted to tell her about the day he closed his father's eyes and hear something from her life he didn't know yet.
+- **A rest day with every shared space locked isn't rest:** in Little Dorrit, London closed its museums and gardens on Sunday, the one free day for a million workers, leaving nothing to see but streets, and Dickens wrote that the authorities seemed to think the people wanted nothing but a stringent policeman.
+- **Adults can train a child to dread the day meant for rest:** Arthur Clennam's childhood Sundays meant a tract about damnation, chapel three times a day and scanty dinners, and at forty he still asked forgiveness for those who trained him.
+- **A person needs somewhere to be on their one day off:** an imagined home health aide with Sunday libraries closed and park benches cleared by police sat in a bus shelter and decided to ask the older woman who sometimes sits there where she goes.
 
 ## Run 196: two Gutenberg reflections on a pig worth a hanging and a neighbor nobody looked for:
 
@@ -25930,6 +25943,107 @@ Charles Dickens, Little Dorrit (1857), Book the First, chapters 16 and 28, Proje
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/little-dorrit-nothing-for-the-spent-toiler-to-do.md
+
+# Nothing for the spent toiler to do
+
+**Emotional energy:** Gray and suffocating, a man just home from twenty years abroad sitting alone at a coffee-house window on a London Sunday, every museum and garden locked, bells hammering, remembering a childhood of Sundays spent scared and hungry, while a million worn-out workers have nowhere to rest but the same soot-black streets.
+
+> Nothing to see but streets, streets, streets. Nothing to breathe but streets, streets, streets. Nothing to change the brooding mind, or raise it up. Nothing for the spent toiler to do, but to compare the monotony of his seventh day with the monotony of his six days, think what a weary life he led, and make the best of it—or the worst, according to the probabilities.
+
+> ‘Heaven forgive me,’ said he, ‘and those who trained me. How I have hated this day!’
+
+## The story:
+
+In Charles Dickens's *Little Dorrit*, Arthur Clennam returns to London after twenty years working in China for his family's business. In chapter 3, he arrives on a Sunday evening and sits in the window of a coffee-house on Ludgate Hill.
+
+Dickens describes the city with fury. Church bells of every pitch clang through the brick streets like a plague bell. Everything that might give an overworked people some relief is locked: no pictures, no animals, no rare plants or flowers, no wonders of the ancient world. All of it is closed on Sunday by law. Around Clennam stand ten thousand gloomy houses, and fifty thousand cramped, airless rooms where people live so crowded that clean water left out on Saturday night is foul by Sunday morning. A sewer runs through the heart of the city where a river should be. The million or so people who work six days a week among these streets get one day off, and on that day there's nothing to do but look at the same streets. Dickens adds, bitterly, that the authorities seem to think these people could want nothing on their seventh day except "a stringent policeman."
+
+Clennam counts a nearby bell until it stops. Its sound brings back every miserable Sunday of his life: as a small child, scared out of his wits by a tract asking why he was going to Perdition; as a boy, marched to chapel three times a day by teachers, longing for more of the thin mutton at his scanty dinner; and as a young man, under his stern mother's eye. "Heaven forgive me," he says, "and those who trained me. How I have hated this day!"
+
+## A rest day with the doors locked:
+
+The seventh day was supposed to be a gift: rest for people worn down by six days of labor. In Clennam's London, the people who made the rules turned it into a locked box. The museums, gardens and exhibits, the places a tired worker might have wandered on their one free day to see something new and lift their spirits, were closed by law. A day meant for rest became a day of staring out of a soot-blackened window.
+
+That matters for connection, not just boredom. Places where people can wander together, a museum hall, a garden, an exhibit of strange animals, are places where strangers stand side by side and wonder at the same thing, where a family can talk about something other than the rent. Locking all of them on the only day working people are free cuts off one of the few shared spaces a crowded city had.
+
+## The Sunday that trained a child to dread:
+
+Clennam's hatred of Sunday didn't begin with the bells. It began with a childhood where the day meant fear: a tract about damnation thrust at a small boy, chapel three times a day, a stern mother and scanty food. People who were supposed to show him love and rest showed him terror and hunger instead. Now, at forty, home after twenty years, the bell still drags him back. He even asks forgiveness for "those who trained me," as if he knows the dread was put into him on purpose.
+
+## Arthur and Nkechi at the bus shelter:
+
+*An imagined conversation between Arthur Clennam and Nkechi, thirty-six, a home health aide who works six days a week, twelve hours a day, caring for three clients. Sunday is her only day off. Her city recently cut library hours so every branch is closed on Sundays, the community center closed its doors on weekends, and the park near her apartment put up "no loitering" signs after the police started clearing benches. They sit in a bus shelter on a gray Sunday afternoon, because the shelter is the only place with a roof where nobody tells her to move along.*
+
+Nkechi had her shoes off. Her feet were swollen from Saturday's double. She held a gas-station coffee in both hands for the warmth more than the taste. The bus she wasn't going to take pulled up, opened its doors, waited, and left.
+
+**Arthur:** Where are you going?
+
+**Nkechi:** Nowhere. That's the problem. I've got one day off a week, and every place I used to go is closed. The library used to be open Sundays. I'd sit in the big chair by the window with a magazine and just breathe. Now it's closed. Budget.
+
+**Arthur:** In my city they closed the museums and gardens on Sundays too. They said it was for our souls. I sat in a coffee-house window and listened to the bells and thought I'd lose my mind.
+
+**Nkechi:** At least you had a coffee-house.
+
+**Arthur:** I had the money for one. A million people around me didn't. They sat in rooms so crowded the water went bad overnight, and looked out at soot.
+
+*Nkechi laughed tiredly and stretched her toes.*
+
+**Nkechi:** My apartment's a studio over a laundromat. On Sunday it smells like dryer sheets and somebody's old socks. I can hear my neighbor's TV through the wall. I go out to get away from that, and there's nowhere to go. The park's got signs. A cop told me last week I couldn't sit on the bench too long. Too long. I was there twenty minutes.
+
+**Arthur:** What would you do, if everything were open?
+
+**Nkechi:** Truly? The library. Then the park, if it was nice. Maybe I'd talk to somebody. I don't talk to anybody all week except my clients, and two of them don't remember my name by Thursday. Sunday's my day to be a person. But a person needs somewhere to be.
+
+**Arthur:** When I was a boy, Sunday was a day of being frightened and hungry. I thought it would be different when I was grown. It isn't, much.
+
+**Nkechi:** Who decides this stuff?
+
+**Arthur:** In my day, men in Parliament who had their own gardens and libraries at home. They locked the public ones and called it virtue.
+
+**Nkechi:** Same now. City council. They all have backyards.
+
+*A pigeon walked into the shelter, looked at them, and walked out again. Nkechi put her shoes back on, wincing.*
+
+**Nkechi:** There's a woman who sits at the other end of this shelter some Sundays. Older lady. We nod. I keep thinking I should say something.
+
+**Arthur:** What would you say?
+
+**Nkechi:** "This is the only place I can go on my day off. Where do you go?"
+
+**Arthur:** Then say that. It's a better sermon than any I heard as a boy.
+
+## What the people might be feeling:
+
+Clennam might be feeling a heavy, old dread, raw grief for a childhood stolen by fear, and loneliness in a city where he knows almost no one after twenty years away. The million workers in Dickens's London might be feeling the flat exhaustion of a rest day with nowhere to rest. In the imagined scene, Nkechi might be feeling weariness in her mind and body, frustration at being shooed from benches, and a quiet hunger to be a person among people on her one free day.
+
+## A middle path:
+
+One extreme says public spaces should close on rest days so workers stay home, rest quietly or attend worship. The other says rest days don't matter and every place should run nonstop. The path between keeps the shared spaces where tired people can wander, breathe and meet each other, libraries, parks, museums, gardens and benches, open on the days working people are actually free, and lets each person decide what rest means for them.
+
+## A misreading to watch for:
+
+A reader might take this page to mean that worship or a rest day is the harm. That's not the claim. Clennam isn't angry at rest. He's angry that the people who made the rules locked away everything that could make rest restful, and that the adults who raised him used the day to frighten and underfeed a child.
+
+Another misreading would be that Nkechi should just stay home on Sundays. A studio over a laundromat with a TV through the wall isn't rest, and a person who spends six days caring for others needs somewhere to be among people on the seventh.
+
+## Who chose the harm:
+
+The lawmakers of Dickens's London chose to close museums, gardens and exhibits to the public on Sundays, the only day working people were free. Clennam's mother and the teachers who marched him to chapel chose to fill a child's Sundays with fear of damnation and scanty food. In the imagined scene, the city council members who cut Sunday library hours and closed the community center on weekends chose to remove the only free indoor spaces open to working people on their day off, and the police officers who cleared park benches chose to treat a tired woman sitting for twenty minutes as a problem to remove.
+
+## For anyone with a day off and nowhere to go:
+
+If your free day falls when public spaces are closed, you can look for places that stay open, like some public libraries in neighboring towns, transit stations, hospital lobbies, community gardens or houses of worship that offer open hours to anyone. The risk is that some of those spaces may expect you to be a customer, a patient or a member, or may ask you to move along after a while. You can manage that by checking hours and posted rules ahead of time, and by asking staff plainly whether it's okay to sit for a while.
+
+If you see the same person in the same place on your day off, you can say what you'd want to hear: "This is the only place I can go on my day off. Where do you go?" They might not answer. They might have been waiting for someone to ask.
+
+## Source:
+
+Charles Dickens, *Little Dorrit*, book 1, chapter 3. Project Gutenberg ebook 963. The full text is in [source-texts/little-dorrit.txt](source-texts/little-dorrit.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/little-dorrit-such-a-evnly-place.md
 
 # Such a Ev'nly place
@@ -28955,6 +29069,101 @@ At one end sits the view that men just need to toughen up and stop needing peopl
 - Survey Center on American Life commentary on the friendship recession: https://www.americansurveycenter.org/commentary/american-men-suffer-a-friendship-recession/
 - The Week coverage of the survey (2021): https://theweek.com/us/1001987/men-losing-close-friends
 - Fox News coverage of the survey (July 2021): https://www.foxnews.com/lifestyle/american-men-friendship-recession-report
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/middlemarch-anterooms-and-winding-passages.md
+
+# Anterooms and winding passages
+
+**Emotional energy:** Stifled and aching, a young bride sobbing alone in a handsome apartment in Rome on her honeymoon, longing to share every little story of her life with her husband and finding instead a polite man who reaches her a chair and goes back to his notes.
+
+> How was it that in the weeks since her marriage, Dorothea had not distinctly observed but felt with a stifling depression, that the large vistas and wide fresh air which she had dreamed of finding in her husband’s mind were replaced by anterooms and winding passages which seemed to lead nowhither.
+
+> if he would have held her hands between his and listened with the delight of tenderness and understanding to all the little histories which made up her experience, and would have given her the same sort of intimacy in return, so that the past life of each could be included in their mutual knowledge and affection
+
+## The story:
+
+In George Eliot's *Middlemarch*, Dorothea Brooke is a passionate, searching young woman who longs to do some great good in the world. She marries Mr Casaubon, a much older scholar, believing his mind will open wide new views for her and that she can help with his great work, a book meant to find the key to all the world's myths.
+
+In chapter 20 they are on their honeymoon in Rome. Two hours after one of their outings, Dorothea sits alone in an inner room of their apartment on the Via Sistina, sobbing with an abandon she only allows herself when she's sure no one will see. Casaubon is away at the Vatican for the day. She can't even name a grievance. She blames herself, calling her feeling of desolation her own spiritual poverty.
+
+Eliot explains what she can't. In the weeks since the wedding, Dorothea has felt, without quite seeing it, that the wide air she expected to find in her husband's mind is instead a maze of anterooms and winding passages that lead nowhere. She has plenty of warmth for the person nearest her. She would have kissed his coat sleeve if he had shown any sign of welcoming it. What she longs for most is simple: that he would hold her hands and listen with tenderness to all the little stories that make up her life, and tell her his in return, so that each of their pasts could live in the other's knowing. Instead he calls her "of a most affectionate and truly feminine nature," politely reaches a chair for her, and treats her affection as a little crude and startling.
+
+## Lonely inside a marriage:
+
+Dorothea has the food and shelter questions settled. She's comfortable, even wealthy, staying in a handsome apartment in the most famous city in Europe. She's married, which is supposed to settle the connection question too. And she's sobbing alone in a back room because the man she married has never once asked her who she is.
+
+That's one of the loneliest places a person can be: right next to someone, in a relationship that looks complete from outside, with the door to the other person's heart closed. The anterooms and winding passages are an exact picture of a mind that keeps you in the hallway. You can walk and walk and never reach a room where he actually lives.
+
+## Dorothea blames herself:
+
+The most painful part of the scene is that Dorothea turns the loneliness on herself. She decides her desolation is her own "spiritual poverty," as if wanting to be known were a flaw. Many people do this when connection fails: they decide they want too much, feel too much, need too much. But what Dorothea longs for, holding hands and sharing the little histories of a life, isn't excessive. It's the basic exchange that lets two people know each other's hearts and minds. Calling that a poverty is how loneliness hides inside people who are doing nothing wrong.
+
+## Dorothea and Joaquín on the hotel balcony:
+
+*An imagined conversation between Dorothea and Joaquín, forty-two, an electrician who married his wife, Tess, eleven months ago. Tess is a surgeon, brilliant and kind in public, who walks in the door and goes straight to her laptop for research papers. They're at a resort in Cancún for their first anniversary, and Tess has gone to a medical conference session in the hotel ballroom. Joaquín sits on the balcony of their room in a hotel robe, with a cold room-service coffee and the sound of the ocean below.*
+
+The resort had left rose petals on the bed in the shape of a heart. Joaquín had stepped around them. Down at the pool somebody's speaker was playing a song he and Tess had danced to at the wedding, and he'd turned his chair so he faced away from it.
+
+**Joaquín:** She's in a session on cardiac imaging. Three hours. She asked if I minded. I said no.
+
+**Dorothea:** Did you mind?
+
+**Joaquín:** I minded so much I couldn't say it. I don't even know what I'd say. "Please skip the thing you love to sit with me"? She'd do it. And she'd be thinking about the session the whole time.
+
+**Dorothea:** My husband was at the Vatican. I was in a handsome room in Rome, sobbing so violently I couldn't stop, and I couldn't name a single thing he had done wrong. He'd never been unkind. He reached me chairs.
+
+*Joaquín laughed, short and surprised.*
+
+**Joaquín:** Tess reaches me chairs. She remembers I take cream. She bought me boots for work that cost three hundred dollars. But I tried to tell her about my dad's funeral, how I was the one who closed his eyes, and she nodded and said, "That must have been difficult," and then she checked her pager.
+
+**Dorothea:** I wanted to tell my husband the little things. What I was afraid of as a girl. What I prayed for. Which windows I liked to sit by. I wanted him to tell me his. I thought marriage would be a big open country. It was a hallway.
+
+**Joaquín:** And you thought it was your fault.
+
+**Dorothea:** I called it my spiritual poverty. That I wanted too much.
+
+**Joaquín:** I've been telling myself I'm needy. That a normal man would be proud of his wife and go golf.
+
+*Below them a wave broke heavily on the sand, then slid back with a hiss.*
+
+**Dorothea:** It isn't needy to want the person beside you to know your heart. It's the whole thing. Have you told her? Not in a hinting way. Plainly.
+
+**Joaquín:** No. I'm scared she'll hear it as a complaint. Or worse, she'll fix it like a procedure, schedule fifteen minutes of feelings every Tuesday.
+
+**Dorothea:** Then say that too. Say "I'm scared you'll schedule it." I never told my husband anything plainly. I wept in back rooms. I don't know if he could have changed. I know he never had the chance to hear it from me.
+
+*Joaquín picked up his phone. He typed, deleted, typed again: "When you're out of the session, can we sit on the balcony? I want to tell you about the day I closed my dad's eyes. And I want to hear about something from your life I don't know yet." He looked at it a long time, then sent it.*
+
+## What the people might be feeling:
+
+Dorothea might be feeling a smothering loneliness she can't name, shame at wanting more than she's getting, and grief for the wide country she thought marriage would open. Casaubon might be feeling his own quiet dread, buried under his notes and his fear that his great work will never be finished, and perhaps a stiffness that leaves him unable to receive affection at all. In the imagined scene, Joaquín might be feeling heartache, fear of being seen as needy and a flicker of courage. Tess, at her session, might be feeling absorbed and perhaps unaware that her husband is lonely beside her.
+
+## A middle path:
+
+One extreme says a person in a comfortable marriage has no right to be lonely, so they should be grateful and keep quiet. The other says a spouse who doesn't share their heart is cold and the marriage is a failure. The path between names loneliness inside a relationship as a real ache in the need for deep connection, and says it plainly to the other person, as a longing rather than an accusation. It gives the partner a real chance to answer, without assuming they can't.
+
+## A misreading to watch for:
+
+A reader might take this page to mean Casaubon is a villain. Eliot is careful: he isn't cruel or a liar, and he's lost in his own fears. The harm is in the closed door, and in a world that told Dorothea her longing was a flaw.
+
+Another misreading would be that Dorothea should just accept what she has. Her longing to share the little histories of a life is the very thing connection is made of, and wanting it isn't a poverty.
+
+## Who chose the harm:
+
+Casaubon chose to treat his young wife's affection as crude and startling and to spend their honeymoon at the Vatican, keeping her in the anterooms of his mind. Dorothea's uncle, Mr Brooke, chose to let a nineteen-year-old marry a man nearly thirty years older with little effort to learn whether he could open his heart to her. The society around her chose to teach women that wanting closeness was a flaw to be blamed on themselves.
+
+## For anyone lonely next to the person they love:
+
+If you're in a relationship where your partner is kind and dependable but never asks who you are inside, you can say it plainly, as a longing, not a complaint: "I want to tell you about something that shaped me, and I want to hear one of yours." The risk is that they'll answer politely and change the subject, or feel criticized. You can manage that by naming your fear out loud, like "I'm scared this sounds like a complaint, and it isn't," and by starting with one small story instead of a talk about the whole relationship.
+
+If they still can't open the door, that tells you something painful and real, and you can look for other people in your life who welcome that kind of talk without leaving the relationship you have, so your need for deep connection doesn't go unmet while you figure out what to do.
+
+## Source:
+
+George Eliot, *Middlemarch*, chapter 20. Project Gutenberg ebook 145. The full text is in [source-texts/middlemarch.txt](source-texts/middlemarch.txt).
 
 
 ---
