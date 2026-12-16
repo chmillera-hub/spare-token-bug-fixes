@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 207: two more branches beside the real endings:
+
+- **Scrooge's real change runs on terror and the alternative runs on a question:** in the book he gives only after ghosts, chains and an unmourned grave, while in the alternative a collector asks where he will eat Christmas dinner, a memory of his little sister surfaces and a smaller gift arrives before any fear.
+- **One person asking to see a letter could have saved Fantine's teeth:** in the book her neighbor answers only questions about fever and Fantine sells two teeth for a sick child who was never sick, while in the alternative the neighbor reads the letter, writes to the village priest and learns the demand was a lie.
+- **Each real ending turns on a missed question:** in both books someone close at hand answered what was asked instead of asking what was underneath, which suggests that the gentlest branch in many stories starts with one curious question.
+
 ## Run 206: predict, branch and compare:
 
 - **Rule 44 adds a new technique:** a reflection can predict what follows a quote or write a gentler alternative route, then set the book's real path beside it and compare the emotional energy of each, which shows that every turn in a story was a choice some character made.

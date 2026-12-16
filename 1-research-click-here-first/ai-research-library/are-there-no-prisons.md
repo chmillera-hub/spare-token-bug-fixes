@@ -99,6 +99,16 @@ A plan that cares for everyone might begin with someone asking Scrooge what he's
 
 *Afterward:* Scrooge chose to hoard his money and dismiss the poor until the spirits showed him what it cost, and in Gerald's story Gerald himself chose to evict a family with two children into the rain in 2011, to wall himself off from his son and to plan a two-hundred-dollar rent increase while saying the poor had programs. Rehousing programs for families leaving shelters often depend on private landlords agreeing to rent to them, and many landlords who say "there are programs for that" never learn that the program needs their yes. Scrooge's one coal, a crib on a lawn in the rain, a girl in a coat with sleeves rolled up three times asking "does it have a tree?", a two a.m. call that begins "I'm not dying, I've been a fool," a son explaining that the program needs landlords like him, a child with both arms around a maple, and a dead woman's recliner about to be sat in again show what can open when one person stops pointing to the program and joins it.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "Are there no prisons?" A rich man answers two charity collectors by pointing at cages and workhouses. A first guess might be that he stays cold, the collectors leave empty-handed and he dies years later rich and alone.
+
+**An alternative route:** the younger collector doesn't leave. He sets down his ledger and asks Scrooge, "Where will you eat your dinner tomorrow?" Scrooge says alone, as every year. The collector asks who he used to eat with. Scrooge, caught off guard, remembers a little sister who once arrived at his school to bring him home, and goes quiet. Before the collectors reach the door, Scrooge calls them back and writes a sum, small but real, with no ghosts involved.
+
+**What really happened:** the collectors leave with nothing, and Scrooge spends the night facing ghosts. Late in the night the Spirit of Christmas Present shows him two starving children named Ignorance and Want, and when Scrooge asks whether they have no refuge, the Spirit throws his own words back: "Are there no prisons? Are there no workhouses?" A hooded Phantom then shows him a death nobody mourns. On Christmas morning Scrooge finds the same collector in the street and whispers a sum that takes the man's breath away: "Not a farthing less. A great many back-payments are included in it."
+
+**The emotional energies side by side:** the real path runs on terror. Scrooge changes after a night of chains, a grave and his own cruel words hurled back at him, and his gift arrives with joy and a flood of guilt. The alternative path runs on a soft surprise: a question about dinner, a memory of a sister and a modest gift given before any fear. The real path gives the bigger donation, and the alternative gives the earlier one. The alternative suggests that a cold man might sometimes be reached by someone who asks about his loneliness instead of only his money.
+
 ## Source:
 
 - Charles Dickens, A Christmas Carol (1843), public domain text at Project Gutenberg: https://www.gutenberg.org/ebooks/46

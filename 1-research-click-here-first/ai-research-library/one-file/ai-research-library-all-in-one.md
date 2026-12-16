@@ -1560,6 +1560,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 207: two more branches beside the real endings:
+
+- **Scrooge's real change runs on terror and the alternative runs on a question:** in the book he gives only after ghosts, chains and an unmourned grave, while in the alternative a collector asks where he will eat Christmas dinner, a memory of his little sister surfaces and a smaller gift arrives before any fear.
+- **One person asking to see a letter could have saved Fantine's teeth:** in the book her neighbor answers only questions about fever and Fantine sells two teeth for a sick child who was never sick, while in the alternative the neighbor reads the letter, writes to the village priest and learns the demand was a lie.
+- **Each real ending turns on a missed question:** in both books someone close at hand answered what was asked instead of asking what was underneath, which suggests that the gentlest branch in many stories starts with one curious question.
+
 ## Run 206: predict, branch and compare:
 
 - **Rule 44 adds a new technique:** a reflection can predict what follows a quote or write a gentler alternative route, then set the book's real path beside it and compare the emotional energy of each, which shows that every turn in a story was a choice some character made.
@@ -7396,6 +7402,16 @@ A plan that cares for everyone might begin with someone asking Scrooge what he's
 **What was underneath:** "There are programs for that, that's what I pay taxes for" sounded like a reasonable retired landlord pointing to the safety net, but under it were four years alone with his dead wife's empty recliner, eight years of silence with a son over words about his son's husband, a turkey club with no tomato at the same diner booth every night, and a family's crib set on a lawn in the rain in 2011 that he had never once checked on, so that letting one shelter family in would mean looking at the one he put out. Like Scrooge asking "are there no prisons?" to close the door on the collectors and on his own buried grief, Gerald used the programs as a wall, until a ten-year-old asked if his house had a tree.
 
 *Afterward:* Scrooge chose to hoard his money and dismiss the poor until the spirits showed him what it cost, and in Gerald's story Gerald himself chose to evict a family with two children into the rain in 2011, to wall himself off from his son and to plan a two-hundred-dollar rent increase while saying the poor had programs. Rehousing programs for families leaving shelters often depend on private landlords agreeing to rent to them, and many landlords who say "there are programs for that" never learn that the program needs their yes. Scrooge's one coal, a crib on a lawn in the rain, a girl in a coat with sleeves rolled up three times asking "does it have a tree?", a two a.m. call that begins "I'm not dying, I've been a fool," a son explaining that the program needs landlords like him, a child with both arms around a maple, and a dead woman's recliner about to be sat in again show what can open when one person stops pointing to the program and joins it.
+
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "Are there no prisons?" A rich man answers two charity collectors by pointing at cages and workhouses. A first guess might be that he stays cold, the collectors leave empty-handed and he dies years later rich and alone.
+
+**An alternative route:** the younger collector doesn't leave. He sets down his ledger and asks Scrooge, "Where will you eat your dinner tomorrow?" Scrooge says alone, as every year. The collector asks who he used to eat with. Scrooge, caught off guard, remembers a little sister who once arrived at his school to bring him home, and goes quiet. Before the collectors reach the door, Scrooge calls them back and writes a sum, small but real, with no ghosts involved.
+
+**What really happened:** the collectors leave with nothing, and Scrooge spends the night facing ghosts. Late in the night the Spirit of Christmas Present shows him two starving children named Ignorance and Want, and when Scrooge asks whether they have no refuge, the Spirit throws his own words back: "Are there no prisons? Are there no workhouses?" A hooded Phantom then shows him a death nobody mourns. On Christmas morning Scrooge finds the same collector in the street and whispers a sum that takes the man's breath away: "Not a farthing less. A great many back-payments are included in it."
+
+**The emotional energies side by side:** the real path runs on terror. Scrooge changes after a night of chains, a grave and his own cruel words hurled back at him, and his gift arrives with joy and a flood of guilt. The alternative path runs on a soft surprise: a question about dinner, a memory of a sister and a modest gift given before any fear. The real path gives the bigger donation, and the alternative gives the earlier one. The alternative suggests that a cold man might sometimes be reached by someone who asks about his loneliness instead of only his money.
 
 ## Source:
 
@@ -26718,6 +26734,16 @@ The Thénardiers, who lied that her daughter was dying to get forty francs, and 
 ## For any parent selling pieces of themselves to keep a child safe:
 
 If you're giving up your health, your body, or your safety to pay for your child, you can say it plainly to someone: "I'm running out of ways to pay for my child and I'm hurting myself to do it." Food pantries, 211, legal aid, and local family assistance programs can sometimes help, though the operator might say there's a wait. If you receive a frightening message demanding money for a family member in danger, calling the person or their caregiver directly before paying can protect you from scams like the Thénardiers'.
+
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "My hair will grow again, but my teeth!" A young mother cries out in horror at the idea of selling her front teeth. A first guess might be that she refuses and finds the money some other way, since the line sounds like a line she won't cross.
+
+**An alternative route:** when Fantine asks her old neighbor Marguerite what a miliary fever is, Marguerite asks to see the letter first. She notices the letter names no doctor and asks for an exact round sum by the end of the week. She offers to write that night to the priest in Montfermeil and ask him to visit the inn and see the child with his own eyes. Fantine waits four days with her teeth. The priest writes back that the little girl is thin and overworked but has no fever, which means the money was a lie, and the two women start planning how to bring Cosette home.
+
+**What really happened:** Marguerite answers only the questions asked, ending with "They may." That evening Fantine walks toward the inns on the Rue de Paris, and the next morning, "The two teeth had been extracted." She sends the forty francs to Montfermeil. The book then says plainly, "After all it was a ruse of the Thénardiers to obtain money. Cosette was not ill." Fantine throws her mirror out of the window and moves into a cheaper attic.
+
+**The emotional energies side by side:** the real path runs through panic, a bloody smile and a mirror shattered in the street, all spent on a lie. The alternative path runs through suspicion turned into care: a neighbor reading over a shoulder, a letter to a priest and four tense days that end with a mother whole and a plan. The only change between the two paths is one person asking to see the letter before answering the questions about fever.
 
 ## Fantine and Yesica, who sold pieces of themselves and said they were fine:
 
