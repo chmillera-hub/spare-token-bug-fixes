@@ -4,6 +4,17 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 198: four reflections from conversation and two Gutenberg pages on leaving home for wages and a child's court of investigation:
+
+- **A cage can feed the person inside while their family goes hungry outside:** paychecks stop the morning of booking, jail phone calls cost milk money and a child is told "Daddy's at work."
+- **Purchase talk might be a safe way to say "I'm okay":** a new couch can mean "I have a home," and the desert of styrofoam conversation might be people reassuring each other that their food and shelter are holding, while nobody gets known.
+- **Guarding the last twenty dollars doesn't touch a fifteen-hundred-dollar rent:** a warning that sits on the one percent while ignoring the ninety-nine percent emergency polices a person's voice instead of the threat to their home.
+- **Holding a victim's property until they name someone turns their hunger into a lever:** a person who just wanted their pig back can end up pointing at a boy they're not sure about, and the town feels clean while a scapegoat pays.
+- **A closed-case scoreboard points toward whoever can't afford a defense:** people held on bail they can't pay often plead guilty to get home, and a chart of rising numbers hides every face.
+- **Leaving home for wages costs connection nobody writes on the contract:** in Mary Barton, Alice Wilson's mother stood at the end of the lane shading her eyes, and Alice never saw her again because a visit always cost more than a servant could save.
+- **Poverty can keep people from going home at all:** Alice wouldn't go home empty-handed for fear of being a burden, and an imagined nail technician decided to ask her parents whether they'd rather have two months of money or her at the table for New Year.
+- **A court that has already decided only asks for a confession:** in The Story of My Life, eleven-year-old Helen Keller was questioned by a school court pressing her to admit copying a story, with her teacher sent out of the room, and the truth was found later by someone who asked where the story could have started.
+
 ## Run 197: two Gutenberg reflections on loneliness inside a marriage and a locked rest day:
 
 - **A person can be lonely right beside the one they married:** in Middlemarch, Dorothea sobbed alone in Rome on her honeymoon because her husband's mind turned out to be anterooms and winding passages that led nowhere.

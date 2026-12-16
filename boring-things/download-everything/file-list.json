@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3320,
- "total_bytes": 421468073,
+ "file_count": 3322,
+ "total_bytes": 421515290,
  "files": [
   {
    "path": ".gitignore",
@@ -829,7 +829,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 144390,
+   "bytes": 146448,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1801,7 +1801,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 127499,
+   "bytes": 129461,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2249,6 +2249,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-dorrit-it-was-nobodys-weakness.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-dorrit-nothing-for-the-spent-toiler-to-do.md",
+   "title": "Nothing for the spent toiler to do",
+   "bytes": 10050,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-dorrit-nothing-for-the-spent-toiler-to-do.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-dorrit-nothing-for-the-spent-toiler-to-do.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-dorrit-such-a-evnly-place.md",
    "title": "Such a Ev'nly place",
    "bytes": 6760,
@@ -2386,7 +2395,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 102042,
+   "bytes": 102672,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2526,6 +2535,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/men-losing-close-friends.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/middlemarch-anterooms-and-winding-passages.md",
+   "title": "Anterooms and winding passages",
+   "bytes": 9910,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/middlemarch-anterooms-and-winding-passages.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/middlemarch-anterooms-and-winding-passages.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/middlemarch-not-because-there-is-no-one-to-believe-in-you.md",
@@ -2710,7 +2728,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5559282,
+   "bytes": 5581889,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
