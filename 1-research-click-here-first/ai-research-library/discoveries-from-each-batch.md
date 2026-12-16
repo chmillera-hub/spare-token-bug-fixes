@@ -4,6 +4,15 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 188: two new Gutenberg reflections about empty hands under an umbrella and a man who wouldn't be a catcher:
+
+- **Waiting until you have something to give can leave two people alone for years:** Little Women's Professor Bhaer stayed away from Jo because he was poor and about forty and couldn't bear to ask her to share his nothing, while she thought he didn't care.
+- **The person you love may want your full heart more than your savings:** Jo said she was glad he was poor, that she had lost her dread of poverty, and that she would carry her share and help earn the home, then put her hands in his and whispered "not empty now."
+- **Fear of repeating a parent's poverty can keep a person from asking someone to share their life:** an imagined apprentice who watched deputies put his family's things on the curb kept saying "when we're financially ready" while he and his partner paid two rents to live apart, until she underlined "I'm to carry my share" and wrote "ME TOO" in the margin.
+- **Refusing to be part of a hunt is a choice almost anyone can make:** in Uncle Tom's Cabin, Mr. Symmes pulled Eliza up the Ohio bank after she crossed the river ice with bleeding feet, promised silence, pointed her toward help and said he saw no reason to be "hunter and catcher for other folks," defying a law that ordered citizens to help capture people who escaped slavery.
+- **A pursuer can sound reasonable and worried, and the bystander's refusal still matters:** an imagined mechanic hid a woman with a black eye and her four-year-old in his back office, told her calm boyfriend "been here alone all afternoon," and drove them to a shelter in his tow truck that night.
+- **Individual decency doesn't excuse the people who write and enforce cruel laws:** the page keeps slavery's horror distinct from the modern story and names the lawmakers who ordered ordinary people to become catchers.
+
 ## Run 187: two new Gutenberg reflections about love sent in hints and love disowned as nobody's:
 
 - **A whole heart can be squeezed into three words so tame nobody hears the cliff underneath:** Dickens's Mr. Barkis sent "Barkis is willin'" to Peggotty through a child's letter, then waited months for an answer to a question he never asked aloud, because he'd never said six words to her himself.

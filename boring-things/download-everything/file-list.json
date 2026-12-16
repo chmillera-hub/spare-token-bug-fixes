@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3297,
- "total_bytes": 420900236,
+ "file_count": 3299,
+ "total_bytes": 420956370,
  "files": [
   {
    "path": ".gitignore",
@@ -755,6 +755,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/david-copperfield-no-advice-no-counsel-no-encouragement.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/david-copperfield-that-mans-been-a-waitin-for-a-answer.md",
+   "title": "That man's been a-waitin' for a answer",
+   "bytes": 12795,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/david-copperfield-that-mans-been-a-waitin-for-a-answer.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/david-copperfield-that-mans-been-a-waitin-for-a-answer.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/david-copperfield-the-kings-bench-prison.md",
    "title": "Annual income twenty pounds",
    "bytes": 13859,
@@ -793,7 +802,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 127020,
+   "bytes": 128916,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1747,7 +1756,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 119249,
+   "bytes": 119898,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2177,6 +2186,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/libraries-as-daytime-shelter.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-dorrit-it-was-nobodys-weakness.md",
+   "title": "It was nobody's weakness",
+   "bytes": 12322,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-dorrit-it-was-nobodys-weakness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-dorrit-it-was-nobodys-weakness.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-dorrit-such-a-evnly-place.md",
    "title": "Such a Ev'nly place",
    "bytes": 6760,
@@ -2296,7 +2314,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 96593,
+   "bytes": 97085,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2593,7 +2611,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5275914,
+   "bytes": 5303894,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
