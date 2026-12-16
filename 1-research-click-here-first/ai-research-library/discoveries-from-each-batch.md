@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 204: a public journal and the creature who stayed:
+
+- **A public repository can work as a journal that outlives its writer:** readers once copied quotes into notebooks that ended up thrown out after the writer died, and company leaders later deleted whole blog sites, while a public repository under CC0 can be copied by anyone and read by any AI agent in seconds.
+- **The coding words were the wall, and a chatbot removes the wall:** one sentence such as "upload that to my repository" replaces every command a programmer would type, so anyone who can write a message can keep a public journal.
+- **Care with no price attached answers a question that words can't:** in the owner's alternative Frankenstein story the old man never forgives, the creature keeps caring until the grave, and the creature's own memories of every act of care tell him he is no monster.
+
 ## Run 203: four reflections from conversation and a collection grown to fifteen:
 
 - **Three questions can separate protecting someone from handing them to a machine:** is anyone being attacked, touched against their will or facing death right now, and if not, a report may only start a chain that ends in eviction or a cage.

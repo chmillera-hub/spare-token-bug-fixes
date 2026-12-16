@@ -33,6 +33,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-midsummer-nights-dream-i-am-your-spaniel.md
 - a-midsummer-nights-dream-like-to-a-double-cherry.md
 - a-phone-as-a-lifeline.md
+- a-public-journal-in-a-library-that-never-closes.md
 - a-workplace-that-holds-every-key.md
 - after-the-door-closes.md
 - aging-out-of-foster-care.md
@@ -357,6 +358,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-comedy-of-errors-not-know-my-voice.md
 - the-counts-emotional-family-puts-on-a-play.md
 - the-creature-at-the-cottage-door.md
+- the-creature-who-stayed-until-the-grave.md
 - the-creatures-emotional-family-after-the-cottage.md
 - the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md
 - the-four-million-every-door-was-painted-green.md
@@ -489,8 +491,10 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by the day each page was first added, in Chicago time, with the newest pages at the top so a returning reader can see what is new since the last visit. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 16 December 2026 (29 pages):
+### Added 16 December 2026 (31 pages):
 
+- [A public journal in a library that never closes](a-public-journal-in-a-library-that-never-closes.md): a reflection on keeping a journal, art, book reflections and fan fiction in a public GitHub repository through one sentence to a chatbot, how notebooks and deleted websites lost centuries of private writing, how AI agents and future employers might read such a journal, and how to manage the risks of writing in public.
+- [The creature who stayed until the grave](the-creature-who-stayed-until-the-grave.md): a reflection on the library owner's alternative Frankenstein story, in which the blind old man survives, his son dies by accident, and the creature asks for forgiveness, cares for the old man with no price attached until his death, digs his grave and finally knows in his own heart that he is no monster.
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - ["Keep it in your pants" and the enforced distance at work](keep-it-in-your-pants-and-the-enforced-distance-at-work.md): a reflection on advice to never get close to coworkers, the firing threat behind surface-only workplace talk and an imagined dock worker finally asked about her sister.
 - [Reporting only when someone is being hurt](reporting-only-when-someone-is-being-hurt.md): a reflection on a three-question test before reporting anyone to a boss or police, with long lunch breaks, a pocketed candy bar and an imagined shift lead who asks a stocker why his lunches run long.
@@ -1516,6 +1520,8 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [The threat scale and the witness who holds a key](the-threat-scale-and-the-witness-who-holds-a-key.md): a reflection rating how much danger different sights pose to a bystander, why consensual closeness rates zero, how rules backed by cages turn every witness into a possible key to someone's cell, and an imagined laundromat talk about whether to call.
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - ["Keep it in your pants" and the enforced distance at work](keep-it-in-your-pants-and-the-enforced-distance-at-work.md): a reflection on advice to never get close to coworkers, the firing threat behind surface-only workplace talk and an imagined dock worker finally asked about her sister.
+- [A public journal in a library that never closes](a-public-journal-in-a-library-that-never-closes.md): a reflection on keeping a journal, art, book reflections and fan fiction in a public GitHub repository through one sentence to a chatbot, how notebooks and deleted websites lost centuries of private writing, how AI agents and future employers might read such a journal, and how to manage the risks of writing in public.
+- [The creature who stayed until the grave](the-creature-who-stayed-until-the-grave.md): a reflection on the library owner's alternative Frankenstein story, in which the blind old man survives, his son dies by accident, and the creature asks for forgiveness, cares for the old man with no price attached until his death, digs his grave and finally knows in his own heart that he is no monster.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 - [Library statistics](library-statistics.md): a running record of the library's size, page counts, runs and growth, with dated snapshots and how each number was counted.
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) starts from research showing there is no federal cash safety net for adults without children and that General Assistance pays as little as 79 dollars a month, and lays out a step-by-step pathway that asks government offices and hospitals for help first and shows how a person can stay nonviolent and avoid a cage.
@@ -1546,6 +1552,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 204: a public journal and the creature who stayed:
+
+- **A public repository can work as a journal that outlives its writer:** readers once copied quotes into notebooks that ended up thrown out after the writer died, and company leaders later deleted whole blog sites, while a public repository under CC0 can be copied by anyone and read by any AI agent in seconds.
+- **The coding words were the wall, and a chatbot removes the wall:** one sentence such as "upload that to my repository" replaces every command a programmer would type, so anyone who can write a message can keep a public journal.
+- **Care with no price attached answers a question that words can't:** in the owner's alternative Frankenstein story the old man never forgives, the creature keeps caring until the grave, and the creature's own memories of every act of care tell him he is no monster.
 
 ## Run 203: four reflections from conversation and a collection grown to fifteen:
 
@@ -5146,6 +5158,92 @@ One camp says phones are luxuries poor people don't need. The other extreme igno
 - Federal Communications Commission on Lifeline: https://www.fcc.gov/lifeline-consumer
 - USA.gov on help paying for phone and internet service: https://usa.gov/help-with-phone-internet-bills
 - USAC on Lifeline partners and discounts: https://www.usac.org/lifeline/resources/state-and-federal-partners/
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/a-public-journal-in-a-library-that-never-closes.md
+
+# A public journal in a library that never closes
+
+**Emotional energy:** Startled delight, the feeling of a person who opened a toolbox looking for a wrench and found a library inside, mixed with grief for the centuries of notebooks that ended up in attics and fires with nobody left to read them.
+
+## A room with the wrong sign on the door:
+
+GitHub is a website where programmers store code. Every file keeps a dated history of each change, and a public folder can be read and copied by anyone in the world. The labels the site's designers picked, words like repository and commit and pull request, tell a visitor that the place is only for software. So most people never imagine a journal living there.
+
+The owner of this library found the other use by accident. A chatbot stored a small game there, then a list of bug fixes, and then the owner asked whether other people could see the folder. Once the answer was yes, the next thought followed quickly: if strangers can read a bug fix here, strangers can read anything here. Quotes from a public domain book, reflections on those quotes, an alternative story where a lonely creature cares for a blind old man until the grave, imagined conversations and small games can all sit side by side in plain text files that anyone can copy.
+
+The whole workflow fits in one sentence to a chatbot: "that was a good output, upload it to my repository." The coding words stop being a wall, because the chatbot handles them.
+
+## What people did before:
+
+People have always kept something like this. For centuries readers copied favorite passages from books into a notebook by hand and wrote their own thoughts underneath, which is the same quotes-then-reflections shape. Those notebooks usually lived in one desk drawer, and when the writer died the notebook was often thrown out or lost, so a lifetime of thinking reached a handful of relatives at most.
+
+Fans once typed alternative stories on typewriters and photocopied them into small stapled magazines mailed to a few hundred readers, and every extra copy cost someone paper and postage. Later, millions of people kept public journals on blogs and personal websites owned by companies. When the leaders of those companies decided a site no longer paid, they shut the site down, and years of personal writing were deleted in one business decision. Volunteers saved some of the pages, and the rest are gone.
+
+## What changes with a public repository:
+
+- **No skill wall:** a person who can type a message can keep the journal, since the chatbot does the uploading.
+- **No ownership wall:** a public domain dedication such as CC0 lets anyone copy the writing and keep the writing alive, even if the original account disappears someday. Writing that defaults to "all rights reserved" can die with its author, because copying without permission risks a lawsuit.
+- **A reader that never sleeps:** an AI agent can copy a whole public repository in seconds and read every file as plain text, while posts on social media often sit behind sign-in walls and get buried in feeds. So a public repository might be one of the easiest places on the internet for a future agent to read a person's heart and mind in full.
+- **A window for a future employer:** programmers already send employers a link to their code so the employer sees what the person loves doing. A repository of reflections and stories can show the same thing for a person who loves grief work, caregiving, teaching or writing.
+
+## How far the idea might spread:
+
+A link posted on social media probably won't explode overnight. A stranger who clicks lands on a page of folder names that looks like a filing cabinet, and the stories sit several clicks deep. Most people scrolling leave within seconds if nothing grabs them, and most of them don't have an account on the site anyway.
+
+The method itself is another matter. Trying the method costs almost nothing, so the idea could spread steadily from one curious person to the next, the way a recipe passes between kitchens. Linking straight to one heart-grabbing page instead of the folder list, or saying the method in one sentence inside the post, could help a stranger feel the idea in the first few seconds.
+
+## Lucia and Anselm on the back steps:
+
+*Late afternoon behind an apartment building. A recycling bin, a cracked step, mud on both of their boots. Lucia scrolls a phone with a thumb gone pink from the cold. Anselm holds a paper bag of day-old bagels from his shift.*
+
+**Lucia:** I wrote something last night. About my grandma's hands. How they always smelled like onions and lotion. It's three pages.
+
+**Anselm:** Where'd you put it?
+
+**Lucia:** Notes app. Where everything goes to die. My last phone took four years of notes with it when the screen cracked.
+
+**Anselm:** Four years. Gone.
+
+**Lucia:** Gone. Like Grandma's recipe cards. My aunt threw the box out when she cleared the house.
+
+**Anselm:** My cousin keeps everything on that code website. Not code. Poems. A whole folder about his dog. He just tells the chatbot "save this" and it shows up there forever. Anybody can read it.
+
+**Lucia:** Anybody? That's kind of terrifying.
+
+**Anselm:** He made two folders. One he'd show a boss. One that's just for whoever finds it.
+
+**Lucia:** So the onion hands could be the first page.
+
+**Anselm:** Read me the onion part first. Before any website.
+
+*She reads. He holds out the bag of bagels while she reads, and she takes one without looking up.*
+
+## What the people might be feeling:
+
+Here's a possibility. Lucia carries grief over every page she has already lost, since a cracked screen and a cleared-out house took writing she can't get back. Anselm wants to hear her words before any stranger does, which is the deep connection both of them are after: one person knowing another person's heart and mind.
+
+## A middle path:
+
+A public repository and a living listener can work together. The repository keeps the words safe from cracked phones, deleted websites and cleared-out houses. A person reading aloud on the back steps gives the words a human ear right now.
+
+## A misreading to watch for:
+
+This page isn't saying everyone should publish every private thought. A person can keep one folder for writing they'd gladly show anyone and another folder for writing they want public but not tied to job hunting, and some writing can stay off the internet entirely. Each person decides which part of their heart goes where.
+
+## Who chose the harm:
+
+The writing lost on deleted websites didn't vanish by itself. Company leaders chose to shut those sites down and delete the pages instead of handing the files back to the people who wrote them. And the people who set copyright defaults to "all rights reserved" chose a rule under which copying a dead writer's notebook can bring a lawsuit, which is part of why so much private writing never reached anyone.
+
+## For anyone starting a public journal:
+
+You can ask a chatbot that can use a GitHub account to make a public repository and save a piece of writing there as a markdown file, which is a plain text file with simple formatting. The risk is that anything public can be read by a future employer, a family member or a stranger who disagrees. A person who disagrees could quietly pass on hiring you, and a lost job can mean lost rent and food. You can manage that risk by keeping separate repositories for different audiences, by leaving out names, addresses, workplaces and health details, and by choosing which link goes on a job application. A second risk is that a chatbot might upload something you meant to keep private. You can manage that by asking the chatbot to show you the exact file before it uploads anything.
+
+## Source:
+
+This page is a reflection, written from conversation with the library's owner about discovering that a public GitHub repository can hold a journal, art, reflections and fan fiction free for anyone to read and copy. The alternative Frankenstein story mentioned above lives in the [book quote selections](../book-quote-selections/frankenstein.md) folder.
 
 
 ---
@@ -37801,6 +37899,83 @@ A plan that harms no one might start with the creature asking the blind father, 
 ## Source:
 
 - Mary Shelley, Frankenstein (1818), public domain text at Project Gutenberg: https://www.gutenberg.org/ebooks/84
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-creature-who-stayed-until-the-grave.md
+
+# The creature who stayed until the grave
+
+**Emotional energy:** Grief and terror sharing one small cottage with a giant who keeps his hands flat on his knees, slowly turning into a quiet warmth beside a fresh grave, the warmth of a creature who stops waiting for the world's verdict because his own heart has already spoken.
+
+## An alternative story:
+
+In Mary Shelley's book the creature, whom this library calls Frankenstein, gets only a few minutes with the blind old man De Lacey. The old man's children burst in, his son beats the creature with a stick, and the family flees. The old man never answers the question the creature brought to him, whether this stranger is a monster.
+
+The library's owner imagined another path. In the owner's version the son dies by accident from the creature's panicked strength. The blind old man survives, and the creature stays near the cottage to ask for forgiveness.
+
+## The giant who asks:
+
+The person in the room who could end the conversation with his fists is the same person begging to be let into the other man's heart. The old man knows how strong those arms are, so every soft word reaches his ears with a second sound under it: the memory of how fast a person's mind and body can be broken. A request for forgiveness from someone who could kill you sounds like a toll, even when the person asking means it as a prayer.
+
+Forgiveness is the one thing the creature's strength can't take. He could steal food, seize a shelter or force silence with a raised arm. But being known as someone who never chose the son's death has to be given freely by the old man's heart. So the weakest person in the story holds the only key the strongest person wants.
+
+## Care with no price attached:
+
+The creature announces where his hands are every time he enters, since a blind man can't see whether the hands are raised. He gives the old man the door, so one word sends the creature out into the snow for the night. He stacks firewood and leaves bread whether forgiveness arrives or not, so the old man is never cold or hungry as the price of his anger. This echoes the book, where the creature secretly gathered wood for the family fire at night before anyone knew he existed.
+
+In the owner's ending the old man may never forgive. The creature keeps spooning broth and tucking the blanket anyway, sits by the bed on the last night and digs the grave beside the son's grave. Since the care keeps going all the way to a grave that can never thank him, nobody can read the wood and the bread as a bill to be paid later.
+
+## No monster to himself:
+
+Nobody ever tells the creature that he isn't a monster. But winters of broth and blankets give his own heart thousands of pieces of evidence, and he was there for every act of care himself. So the voice that finally answers his question is a voice he can trust, his own, speaking from the deepest part of his soul. When villagers shout the old word at him on the road, the word has nothing left to grab onto inside him.
+
+## Junia and Oriel at the laundromat:
+
+*Evening. Dryers thumping. Snowmelt and grit on the tile floor. Oriel folds towels for a neighbor who can't lift a basket anymore. Junia, the neighbor's granddaughter, watches from a plastic chair.*
+
+**Junia:** You do Grandpa's laundry every week. He still won't say your name.
+
+**Oriel:** I know.
+
+**Junia:** You were driving. The ice. My uncle.
+
+**Oriel:** I know.
+
+**Junia:** So why keep folding?
+
+**Oriel:** Because his hands shake too much for the basket now. And because I want him to know who was in that car. Not to make him say anything. He can tell me to stop any day and the towels still get folded. I'd just bring them to the door instead.
+
+**Junia:** What if he never forgives you?
+
+**Oriel:** Then the towels still get folded.
+
+*Junia picks up the other end of a bedsheet. They fold the sheet together, corners meeting in the middle.*
+
+## What the people might be feeling:
+
+Here's a possibility. Junia might feel torn between grief for her uncle and confusion at the gentleness in front of her, since the person she has reason to resent is the one carrying her grandfather's laundry. Oriel might feel a heavy sorrow that no amount of folding will undo, and keeps folding anyway because the grandfather's hands still shake.
+
+## A middle path:
+
+A person who caused a harm can offer care without demanding forgiveness, and the person harmed can accept the care without owing anything back. The harmed person keeps the power to say "stop" or "bring it to the door instead," and the care keeps flowing either way.
+
+## A misreading to watch for:
+
+This page isn't saying a grieving person should accept a visitor who frightens them, or that care erases a death. Care that keeps showing up gently can open a path between two people. The old man in the story and the grandfather in the laundromat still decide whether to walk that path.
+
+## Who chose the harm:
+
+In the book the harm to the creature flows from the people who chose to beat him and drive him away, and the creature himself chose to burn the cottage and later to kill. In the owner's version the son's death grows out of panic and strength, not choice, and every choice after the death is a choice of care.
+
+## For anyone carrying a harm they caused:
+
+You can offer care to a person you harmed and make clear the care has no price, for example by saying "the food stays at your door whether you ever forgive me or not." The risk is that your presence could frighten the person or reopen their grief. You can manage that by giving them an easy way to send you away, such as one word or a note on the door, and by leaving gifts at the door instead of stepping inside when they prefer.
+
+## Source:
+
+This page is a reflection, written from conversation with the library's owner about an alternative ending to Mary Shelley's *Frankenstein* (Project Gutenberg ebook 84, in this library's [source texts](source-texts/)). The full alternative story, with the owner's own words for each part and the book quotes it grew from, lives in the [book quote selections](../book-quote-selections/frankenstein.md) folder.
 
 
 ---

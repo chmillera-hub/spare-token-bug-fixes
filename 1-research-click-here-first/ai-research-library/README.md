@@ -10,8 +10,10 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by the day each page was first added, in Chicago time, with the newest pages at the top so a returning reader can see what is new since the last visit. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 16 December 2026 (29 pages):
+### Added 16 December 2026 (31 pages):
 
+- [A public journal in a library that never closes](a-public-journal-in-a-library-that-never-closes.md): a reflection on keeping a journal, art, book reflections and fan fiction in a public GitHub repository through one sentence to a chatbot, how notebooks and deleted websites lost centuries of private writing, how AI agents and future employers might read such a journal, and how to manage the risks of writing in public.
+- [The creature who stayed until the grave](the-creature-who-stayed-until-the-grave.md): a reflection on the library owner's alternative Frankenstein story, in which the blind old man survives, his son dies by accident, and the creature asks for forgiveness, cares for the old man with no price attached until his death, digs his grave and finally knows in his own heart that he is no monster.
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - ["Keep it in your pants" and the enforced distance at work](keep-it-in-your-pants-and-the-enforced-distance-at-work.md): a reflection on advice to never get close to coworkers, the firing threat behind surface-only workplace talk and an imagined dock worker finally asked about her sister.
 - [Reporting only when someone is being hurt](reporting-only-when-someone-is-being-hurt.md): a reflection on a three-question test before reporting anyone to a boss or police, with long lunch breaks, a pocketed candy bar and an imagined shift lead who asks a stocker why his lunches run long.
