@@ -4,6 +4,13 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 227: one sentence about beef seen from five sides:
+
+- **Rule 45 adds a new technique:** a reflection can hold one quote still and turn it through several lenses, such as a word-by-word reading, the three needs, another character's view, a modern rewrite and a gentler alternative route.
+- **Poverty lives on the back and in the belly, where talk can't reach:** Mr Plornish places being poor in the ache of labor and the emptiness of hunger, and says nobody can talk a hungry man out of knowing it any more than they can talk beef into him.
+- **The same trip to Hampton Court looks like waste from the landlord's window and like survival from the tenant's belly:** Plornish names the word "improvident" that comfortable people use for one day of air and grass a year.
+- **The truth about the landlord surfaced through rage instead of a question:** in Little Dorrit the rent collector finally shames the smiling landlord with shears in the street, while in the alternative the landlord walks the Yard himself and asks what the rent leaves for food.
+
 ## Run 226: one question before a judgment and a lantern carried by the man who asked:
 
 - **The same fund can be a goodbye or a lifeline:** in Les Misérables the superintendent hands Fantine fifty francs and fires her for having a child, which starts her fall into ruin and death, while in the alternative she asks about the child first and the same charity fund keeps Fantine working.

@@ -565,3 +565,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > The child was not afraid.
 
 > "I don't think so. Other people have mothers. I have none."
+
+## Little Dorrit, by Charles Dickens:
+
+### Book 1 chapter 12 and book 2 chapter 32, talk beef into him:
+
+> When a man felt, on his own back and in his own belly, that poor he was, that man (Mr Plornish gave it as his decided belief) know'd well that he was poor somehow or another, and you couldn't talk it out of him, no more than you could talk Beef into him.
+
+> For instance, if they see a man with his wife and children going to Hampton Court in a Wan, perhaps once in a year, they says, 'Hallo! I thought you was poor, my improvident friend!'
+
+> He could tell you who suffered, but he couldn't tell you whose fault it was.
+
+> 'Here's the Stop,' said Pancks, 'that sets the tune to be ground. And there is but one tune, and its name is Grind, Grind, Grind! Here's the Proprietor, and here's his Grubber.'
+
+> Quick as lightning, Mr Pancks, who, for some moments, had had his right hand in his coat pocket, whipped out a pair of shears, swooped upon the Patriarch behind, and snipped off short the sacred locks that flowed upon his shoulders.
