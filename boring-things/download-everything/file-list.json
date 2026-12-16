@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3304,
- "total_bytes": 421099990,
+ "file_count": 3306,
+ "total_bytes": 421159217,
  "files": [
   {
    "path": ".gitignore",
@@ -791,6 +791,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/deep-conversation-with-strangers-goes-better-than-expected.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/defending-the-last-thread-why-people-try-to-silence-and-shame.md",
+   "title": "Defending the last thread: why people try to silence and shame",
+   "bytes": 11321,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/defending-the-last-thread-why-people-try-to-silence-and-shame.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/defending-the-last-thread-why-people-try-to-silence-and-shame.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/disabled-and-left-out.md",
    "title": "Disabled and left out",
    "bytes": 12398,
@@ -811,7 +820,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 134455,
+   "bytes": 137121,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1774,7 +1783,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 121766,
+   "bytes": 123921,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2350,7 +2359,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 98755,
+   "bytes": 99508,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2418,6 +2427,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md",
+   "title": "We donnot want dainties, we want bellyfuls",
+   "bytes": 13838,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md",
@@ -2647,7 +2665,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5375104,
+   "bytes": 5403598,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

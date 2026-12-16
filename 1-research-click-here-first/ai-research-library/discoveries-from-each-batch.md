@@ -4,6 +4,19 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 192: four reflections from conversation and two Gutenberg pages on a jail cell at Christmas and a hungry child next door:
+
+- **A chatbot is built from words, so it can only answer with words:** food, shelter and touch still need hands, and a posted AI wish list for youth, hair, art that pays, healthy parents and immortal dogs reads as a prayer to keep eating, keep a home and keep the people and animals who know you.
+- **The machine answers every time someone types, and never shows up at the funeral:** an imagined retired mechanic offered Tuesday rides to dialysis in exchange for a drawing of a dog, because the machine never met the dog.
+- **Near the bottom of a need, each drop matters most:** going from one deep conversation a month to two is a doubling, and a connection bar near zero can pull down sleep, work and then rent, the way one empty bar in The Sims drags down the whole Sim.
+- **A chatbot can be a practice room that points toward people:** an imagined night-shift worker practiced "I'm lonely in a way that scares me" until it stopped catching, then said it across a break room table and learned his coworker's husband had left in March.
+- **The psychopath label works like another accusation that names no events:** people hurt by false accusations can reach for the strongest word they were handed, and both accusers and accused may be frightened for the same food, shelter and friendships.
+- **Friendly words like "file a claim" and "your day in court" hide armed people at the end of the paperwork:** deputies at an eviction, a garnished paycheck and a cage, and the person filing usually never learns what the paper does after it leaves their hand.
+- **A cage can punish the people outside it most:** in The Jungle, Jurgis lay warm and fed in a cell on Christmas Eve while three women and six children lost his wages, and the judge who said "thirty days and costs" told him he should have thought of his family first.
+- **Being uncounted while everyone celebrates is its own cold:** the Christmas bells weren't ringing for Jurgis, and an imagined man jailed over unpaid fines heard that his daughter had been told "Daddy's at work."
+- **A hungry child drains a father's whole heart, not just a stomach:** in North and South, John Boucher remembered little Jack waking him by kissing his rough face for a smooth spot, and now the boy lay too weak to cry.
+- **Neighbours who are pressed themselves can still refuse to look away:** dying Bessy Higgins said her family would never let the Bouchers go hungry, and an imagined night cleaner gave a bag of pasta from a skipped week of coffee while saying plainly that she was short too.
+
 ## Run 191: a reflection on silencing and shaming as defending the last thread, and a Gutenberg page on a caricature of starving men:
 
 - **Reporting a political opponent to their employer can be a bet to protect the only room where a lonely person belongs:** a man whose social life lives in one online group may feel each report adds a brick to the walls of his only home, while the stranger he reports can end up facing eviction.
