@@ -495,3 +495,27 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Confound these check-reins!" he said to himself; "I thought we should have some mischief soon. Master will be sorely vexed."
 
 > York might have known, and very likely did know, how that rein harassed me; but I suppose he took it as a matter of course that it could not be helped; at any rate, nothing was done to relieve me.
+
+## Les Misérables, volume 1, book 2, by Victor Hugo:
+
+### Chapter 6, seven heads of unequal heights:
+
+> A very hard winter came. Jean had no work. The family had no bread. No bread literally. Seven children!
+
+> He arrived in time to see an arm passed through a hole made by a blow from a fist, through the grating and the glass. The arm seized a loaf of bread and carried it off.
+
+> Jean Valjean was condemned to five years in the galleys.
+
+> he wept, his tears stifled him, they impeded his speech; he only managed to say from time to time, "I was a tree-pruner at Faverolles." Then still sobbing, he raised his right hand and lowered it gradually seven times, as though he were touching in succession seven heads of unequal heights
+
+### Chapters 3 and 12, whether he has a grief:
+
+> This is not my house; it is the house of Jesus Christ. This door does not demand of him who enters whether he has a name, but whether he has a grief.
+
+> Three men were holding a fourth man by the collar. The three men were gendarmes; the other was Jean Valjean.
+
+> "Ah! here you are!" he exclaimed, looking at Jean Valjean. "I am glad to see you. Well, but how is this? I gave you the candlesticks too, which are of silver like the rest, and for which you can certainly get two hundred francs. Why did you not carry them away with your forks and spoons?"
+
+> "Now," said the Bishop, "go in peace. By the way, when you return, my friend, it is not necessary to pass through the garden. You can always enter and depart through the street door. It is never fastened with anything but a latch, either by day or by night."
+
+> "Jean Valjean, my brother, you no longer belong to evil, but to good."

@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 224: day-old loaves at a baker's door and silver offered at supper:
+
+- **Nineteen years in chains began with one unasked question:** in Les Misérables Jean Valjean smashes a bakery window for bread for seven children and is sentenced to the galleys, while in the alternative the baker notices the hungry face at his window and asks how many mouths are waiting at home.
+- **A gift offered before the night can spare a man the collar:** the bishop's generosity saves Jean from prison only after gendarmes drag him back, while in the alternative the bishop asks at supper what Jean will need to start over and hands him the silver openly.
+
 ## Run 223: a hug in the stairwell and a rein placed in the lady's hand:
 
 - **Shame can answer the door before love does:** in Great Expectations Pip dreads Joe's visit, Joe stiffens into calling him "sir" and leaves taking the blame on himself, while in the alternative one memory of the forge and a hug in the stairwell turn the same visit into an easy afternoon.
