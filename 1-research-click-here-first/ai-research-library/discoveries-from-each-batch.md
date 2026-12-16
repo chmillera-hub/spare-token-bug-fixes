@@ -4,6 +4,14 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 189: two new Gutenberg reflections about a cabman in the sleet and a groom at a prison door, plus a word sweep:
+
+- **The people inside a warm room can forget the person waiting outside is a person:** in Black Beauty, two gentlemen kept Jerry Barker waiting two hours and a quarter in New Year's sleet outside a card party, never said sorry and were angry at the charge, and the cold turned his cough into bronchitis that ended his cab work.
+- **A lantern at home is love, and fewer hours in the sleet is the answer:** his wife Polly sat up every night with a lantern and asked no questions, and an imagined ride-share driver kept forty-one minutes in freezing rain found a wife with tea in a thermos, a sliding-scale clinic and a group of two hundred drivers pushing for pay for waiting time.
+- **Love can reach a fallen person from the last place he looked:** Richard II, alone in his cell, called love for him "a strange brooch in this all-hating world," and the only visitor who traveled to see him was a poor groom from his stables.
+- **Caring for someone who did harm can go together with telling them the truth:** an imagined forklift driver laid off when his boss closed the plant now visits that boss in a nursing home every other Sunday, cuts his chicken because his hands shake, and also told him which coworkers lost their homes.
+- **A word sweep after this run caught banned words near the starts of lines that earlier scans missed, because the earlier scan pattern needed thirty characters before each word:** the sweep fixed them in this session's pages and in some older research-page bullets.
+
 ## Run 188: two new Gutenberg reflections about empty hands under an umbrella and a man who wouldn't be a catcher:
 
 - **Waiting until you have something to give can leave two people alone for years:** Little Women's Professor Bhaer stayed away from Jo because he was poor and about forty and couldn't bear to ask her to share his nothing, while she thought he didn't care.
@@ -11,7 +19,7 @@ This page gathers the deep emotional and spiritual discoveries found while writi
 - **Fear of repeating a parent's poverty can keep a person from asking someone to share their life:** an imagined apprentice who watched deputies put his family's things on the curb kept saying "when we're financially ready" while he and his partner paid two rents to live apart, until she underlined "I'm to carry my share" and wrote "ME TOO" in the margin.
 - **Refusing to be part of a hunt is a choice almost anyone can make:** in Uncle Tom's Cabin, Mr. Symmes pulled Eliza up the Ohio bank after she crossed the river ice with bleeding feet, promised silence, pointed her toward help and said he saw no reason to be "hunter and catcher for other folks," defying a law that ordered citizens to help capture people who escaped slavery.
 - **A pursuer can sound reasonable and worried, and the bystander's refusal still matters:** an imagined mechanic hid a woman with a black eye and her four-year-old in his back office, told her calm boyfriend "been here alone all afternoon," and drove them to a shelter in his tow truck that night.
-- **Individual decency doesn't excuse the people who write and enforce cruel laws:** the page keeps slavery's horror distinct from the modern story and names the lawmakers who ordered ordinary people to become catchers.
+- **Individual decency doesn't excuse the people who write and enforce cruel laws:** the page keeps slavery's horror distinct from the modern story and names the lawmakers who ordered ordinary people to act as catchers.
 
 ## Run 187: two new Gutenberg reflections about love sent in hints and love disowned as nobody's:
 
@@ -34,7 +42,7 @@ This page gathers the deep emotional and spiritual discoveries found while writi
 
 ## Run 185: two new Gutenberg reflections about coins for company and a window at dawn:
 
-- **When people betray you, objects that can't betray you can take over the job of companionship:** Silas Marner, framed by his closest friend and cast out by his chapel, came to feel his gold coins were conscious of him and drew them out at night to enjoy "their companionship," his life narrowing into desire and satisfaction with no relation to any other being.
+- **When people betray you, objects that can't betray you can take over the job of companionship:** Silas Marner, framed by his closest friend and cast out by his chapel, grew to feel his gold coins were conscious of him and drew them out at night to enjoy "their companionship," his life narrowing into desire and satisfaction with no relation to any other being.
 - **Watching balances at night can stand in for the people who hurt you:** an imagined credit union worker falsely accused by her best friend of nine years watched her bank apps for an hour each night and said "I just like knowing my numbers, it's peaceful."
 - **Being useful to one person can feel safer than asking for closeness, and closeness can grow from it:** an old neighbor knocked with a flashlight about his shut-off power, she fixed his bills, found charges he never agreed to, and now does the building's statements at Sunday supper for pierogi.
 - **Grief allowed to be felt in full can turn outward by morning:** Dorothea Brooke lay sobbing on the floor all night believing she had lost the man she loved, then asked what she should do that very day if she could hold her pain still and think of the others involved.
@@ -367,7 +375,7 @@ This page gathers the deep emotional and spiritual discoveries found while writi
 - **"I'm glad you enjoy it" asks for nothing back, which is why it can reach a person who expects to be abandoned:** an outreach worker left sandwiches on a rock, returned every Thursday and said "glad you like it, there's more," until he told her his name and his wife's death, and now he makes her turkey sandwiches with too much mustard.
 - **"I keep work and personal separate" can hide a caregiver afraid one kind question will flood her with tears:** an accountant called "the Terminator" fed her father with Parkinson's pierogi and danced him around the kitchen by his elbows every night, telling no one at the office he existed.
 - **One person who knows both halves of you can make the whole day lighter:** a night guard who had fed his own mother for ten years asked "Your father?" by the elevator, and thirty seconds of "How's Tata?" every night let water into the moat without flooding it.
-- **A fast confession can come from someone bracing for cruelty:** a father with nine dollars who walked out with two cans of sensitive-stomach formula put his hands up and said "I'm sorry, it's for my baby," expecting handcuffs, a record and a lost job.
+- **A fast confession can arrive from someone bracing for cruelty:** a father with nine dollars who walked out with two cans of sensitive-stomach formula put his hands up and said "I'm sorry, it's for my baby," expecting handcuffs, a record and a lost job.
 - **Mercy in place of punishment can make something click shut in a person's throat:** the store manager said "put your hands down, son," paid seventy-six dollars himself and wrote the WIC number on the receipt, and now the two men trade baby pictures by the customer service counter.
 - **A casual "no big deal" can hide the biggest vow of a person's life:** a roofer who grew up on the bottom shelf of a stepfather's fridge, hearing "you're lucky I let you live here," swore no child of his would feel like a package deal.
 - **A child raised by a stepparent may wonder for years whether they were chosen or tolerated:** on a roof twenty-six feet up, the eighteen-year-old asked "why did you take me?", and his stepfather answered "I didn't take you, I picked you."

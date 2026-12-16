@@ -66,13 +66,13 @@ If you have a friend who has fallen into hardship, you can do what Anne did: go,
 
 **Mrs. Smith:** And do you understand?
 
-**Pilar:** I understand the facts. Eight of us. Teachers at Roosevelt High. For twenty years we ate lunch together every day in Bea's classroom. Friday happy hour at the Mexican place on Archer. Each other's weddings. Baby showers. When Gloria's husband left her, we took turns sleeping on her couch for a month. Eight women. And then I got sick, and I retired, and I went from a walker to a wheelchair, and I moved to this building because it's the only place I can afford with grab bars and a roll-in shower. And the visits stopped. First every week. Then every month. Then Christmas cards. Now, one. Only Yolanda still comes.
+**Pilar:** I understand the facts. Eight of us. Teachers at Roosevelt High. For twenty years we ate lunch together every day in Bea's classroom. Friday happy hour at the Mexican place on Archer. Each other's weddings. Baby showers. When Gloria's husband left her, we took turns sleeping on her couch for a month. Eight women. And then I got sick, and I retired, and I went from a walker to a wheelchair, and I moved to this building because it's the only place I can afford with grab bars and a roll-in shower. And the visits stopped. First every week. Then every month. Then Christmas cards. Now, one. Only Yolanda still visits.
 
 **Mrs. Smith:** And the others?
 
 **Pilar:** They don't know what to say, I think. A wheelchair makes people strange. They talk to me loud and slow, like I lost my mind instead of my legs. Or they look at the walls of my apartment, the grab bars, the hospital bed, and I can see them thinking, this could be me. And it scares them. So they stop. Last time Bea visited, two years ago, she stayed twenty minutes, looked at her phone the whole time, and said, "We should do this more often!" on the way out. That was the last time. And under "I understand" is, I'm so lonely I talk to the radio. I'm so lonely I schedule extra doctor's appointments to have somebody touch my arm and ask how I am. Under it, I'm ashamed of being the friend nobody visits.
 
-**Mrs. Smith:** Anne came. When everyone else in her family preferred Lady Dalrymple.
+**Mrs. Smith:** Anne visited. When everyone else in her family preferred Lady Dalrymple.
 
 **Pilar:** Yolanda's my Anne. She visits every Thursday. She taught English down the hall from me. She brings me the gossip from Roosevelt and a pan dulce from the bakery on Cermak and she does my hair. She wheels me to the window and we watch the people at the bus stop and make up stories about them. Every Thursday, eleven years, since I got sick. And here's what happened last month.
 

@@ -46,7 +46,7 @@ Wilson goes the next morning to the mill owner, Mr. Carson, to ask for a hospita
 
 ## How it lives today:
 
-Much of the help poor people receive still comes from other poor people: neighbors who share their last groceries, coworkers who chip in, people who pawn or sell their few good things to help someone worse off. Families still live in damp, mold-filled basements and overcrowded rooms they pay too much for. Many people still avoid government help out of fear of consequences, like losing housing, being deported, or having children taken. Barton's "we mun do summut for 'em" is still how most mutual aid begins.
+Much of the help poor people receive still arrives from other poor people: neighbors who share their last groceries, coworkers who chip in, people who pawn or sell their few good things to help someone worse off. Families still live in damp, mold-filled basements and overcrowded rooms they pay too much for. Many people still avoid government help out of fear of consequences, like losing housing, being deported, or having children taken. Barton's "we mun do summut for 'em" is still how most mutual aid begins.
 
 ## Spiritually:
 

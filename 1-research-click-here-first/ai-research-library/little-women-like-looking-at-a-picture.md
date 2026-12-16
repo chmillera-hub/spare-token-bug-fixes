@@ -18,7 +18,7 @@ This page tells the same winter evening twice, first from Laurie's side of the g
 
 The mansion is quiet. Dinner was served at the long table to one boy and an old man who said little. Laurie's tutor has gone to his own room. The fire in Laurie's room is fine and large, and nobody is sitting beside it but him.
 
-Across the snow, a lamp comes on in the little house. Through the window where the flowers are, he can see a round table, a fire smaller than his own, and four girls crowded around their mother. One is laughing so much she doubles over a letter; one is reading aloud; the smallest is pouting about something; the shy one has a kitten on her lap. The mother looks up at each one in turn. Laurie can't hear any words. He doesn't need to. He can see that every face in that room is being looked at by someone who loves it.
+Across the snow, a lamp glows on in the little house. Through the window where the flowers are, he can see a round table, a fire smaller than his own, and four girls crowded around their mother. One is laughing so much she doubles over a letter; one is reading aloud; the smallest is pouting about something; the shy one has a kitten on her lap. The mother looks up at each one in turn. Laurie can't hear any words. He doesn't need to. He can see that every face in that room is being looked at by someone who loves it.
 
 Then someone remembers the curtain, and the picture goes dark.
 

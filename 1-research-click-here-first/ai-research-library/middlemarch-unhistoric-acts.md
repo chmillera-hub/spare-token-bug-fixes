@@ -4,7 +4,7 @@
 
 George Eliot's Middlemarch (1871–1872) is a long novel about the people of a provincial English town in the years around 1830. At its center is Dorothea Brooke, a young woman full of passionate longing to do great good in the world. As a girl she draws up plans for better cottages for the poor tenants on her uncle's land. She marries an elderly scholar, Mr. Casaubon, believing she'll help him with a great work; the marriage is lonely, and the work turns out to be empty. After his death she gives up much of her inheritance to marry a man she loves, Will Ladislaw, of whom her family disapproves.
 
-She never becomes famous. She never founds a great movement or writes a great book. Her life is spent in a home, a family, and the lives of the people around her. And Eliot ends the whole enormous novel with this:
+She never grows famous. She never founds a great movement or writes a great book. Her life is spent in a home, a family, and the lives of the people around her. And Eliot ends the whole enormous novel with this:
 
 > Her finely touched spirit had still its fine issues, though they were not widely visible. Her full nature, like that river of which Cyrus broke the strength, spent itself in channels which had no great name on the earth. But the effect of her being on those around her was incalculably diffusive: for the growing good of the world is partly dependent on unhistoric acts; and that things are not so ill with you and me as they might have been, is half owing to the number who lived faithfully a hidden life, and rest in unvisited tombs.
 
@@ -42,7 +42,7 @@ Many people feel their lives are too small to matter: no fame, no great achievem
 
 **Someone:** "I guess."
 
-**A friend:** "Middlemarch says half the good in the world comes from people like him. Like you, when you sat with me after my dad died. That mattered to me more than anything famous."
+**A friend:** "Middlemarch says half the good in the world grows from people like him. Like you, when you sat with me after my dad died. That mattered to me more than anything famous."
 
 ## Spiritually:
 

@@ -24,9 +24,9 @@ That refusal is something almost anyone can do. Most people won't be the ones wh
 
 *An imagined conversation between Mr. Symmes and an invented modern person. Dale Whitcombe-Asante is fifty-eight and owns a small auto repair shop in a rural town. In February, a young woman he knew slightly, Krystal, who'd brought her car in for brakes, ran into his shop at closing time with her four-year-old daughter, a black eye and no coat. She said her boyfriend had locked her in a room and she'd gotten out a window. Ten minutes later, the boyfriend's truck pulled up outside. When the boyfriend walked in and asked if Dale had seen Krystal, Dale said, "Nope. Been here alone all afternoon."*
 
-**Symmes:** She came up out of that river like nothing I ever saw. Ice cakes the size of a barn door, groaning and grinding. And her jumping from one to the next with that boy in her arms. I pulled her up the bank. Her feet were cut to ribbons.
+**Symmes:** She climbed up out of that river like nothing I ever saw. Ice cakes the size of a barn door, groaning and grinding. And her jumping from one to the next with that boy in her arms. I pulled her up the bank. Her feet were cut to ribbons.
 
-**Dale:** Krystal came in my side door at five-forty. I was washing my hands at the sink. Her eye was swelling shut, purple already. No coat, in February. Her little girl, Kayleigh, in pajamas with a winter hat on, no shoes, wrapped in a towel. Krystal said, "Please. He locked us in. I went out the window. He'll be here any minute. Please don't tell him."
+**Dale:** Krystal ran in my side door at five-forty. I was washing my hands at the sink. Her eye was swelling shut, purple already. No coat, in February. Her little girl, Kayleigh, in pajamas with a winter hat on, no shoes, wrapped in a towel. Krystal said, "Please. He locked us in. I went out the window. He'll be here any minute. Please don't tell him."
 
 **Symmes:** "You've got a little boy," she said to me. That was what did it. I did. I thought of him.
 
@@ -50,7 +50,7 @@ That refusal is something almost anyone can do. Most people won't be the ones wh
 
 **Symmes:** You've got it right there.
 
-**Dale:** He came back to my shop twice that week. Asking. I said the same thing. Then he stopped. Krystal got the protective order in March. She and Kayleigh live in an apartment in the county seat now. Kayleigh drew me a picture of my tow truck with the two of them in it and the words "Mr. Dale's Truck." It's on my shop fridge. Right next to the hotline magnet.
+**Dale:** He returned to my shop twice that week. Asking. I said the same thing. Then he stopped. Krystal got the protective order in March. She and Kayleigh live in an apartment in the county seat now. Kayleigh drew me a picture of my tow truck with the two of them in it and the words "Mr. Dale's Truck." It's on my shop fridge. Right next to the hotline magnet.
 
 ## What the people might be feeling:
 

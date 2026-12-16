@@ -48,7 +48,7 @@ And then she trades it for money. Not because she stops loving Heathcliff, but b
 
 **Nelly:** I don't know, Miss. But I know you can't do either one by pretending the other need isn't there.
 
-Outside, the storm splits a tree at the corner of the house. Heathcliff doesn't come home.
+Outside, the storm splits a tree at the corner of the house. Heathcliff doesn't return home.
 
 ## The tame version today:
 

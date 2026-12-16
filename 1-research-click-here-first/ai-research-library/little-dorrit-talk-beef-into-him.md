@@ -22,7 +22,7 @@ Who is to blame for the hunger in Bleeding Heart Yard? Plornish knows only who s
 
 **The word "improvident."** The first clue is the favorite word of the comfortable. Calling poor people improvident, meaning careless with money, shifts the blame onto the people suffering. If the Yard is poor because it spends badly, then nobody else has to answer for the rents, the wages or the lack of work. One trip to Hampton Court a year is held up as proof that the poor deserve their poverty.
 
-**"They all say that."** The second clue comes from Pancks himself, early on. When Clennam asks if the people in the Yard are really so poor, Pancks snorts that you can't tell; they say they are, but "they all say that," and anyway, you'd be poor yourself if you didn't get your rents. That sentence teaches a rent collector to disbelieve every person who tells him they can't pay.
+**"They all say that."** The second clue arrives from Pancks himself, early on. When Clennam asks if the people in the Yard are really so poor, Pancks snorts that you can't tell; they say they are, but "they all say that," and anyway, you'd be poor yourself if you didn't get your rents. That sentence teaches a rent collector to disbelieve every person who tells him they can't pay.
 
 **The Patriarch's head.** The third clue is Casby's famous face. Painters stop him in the street and ask him to sit as their model for a patriarch. He drifts through the Yard smiling, and the tenants bring him their complaints about the cruel collector, Pancks, as if the kind old man might protect them from his own agent.
 

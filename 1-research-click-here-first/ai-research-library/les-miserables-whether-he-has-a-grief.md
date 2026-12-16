@@ -26,7 +26,7 @@ This page maps that one evening as a chain of choice points: every door Valjean 
 
 **The open fields and the stone bench.** He tries to sleep under the stars, but there are no stars, and rain is threatening. He goes back into town and lies down on a stone bench outside a printing shop in the cathedral square.
 
-**A good woman.** An old woman, a marquise, comes out of the cathedral and asks what he's doing. "I have had a mattress of wood for nineteen years," he says; "to-day I have a mattress of stone." She gives him the four sous in her purse, all she has with her. He tells her he has knocked at every door. She points to a small, low house across the street. Has he knocked at that one? No. "Knock there," she says. She didn't open her own door to him, but she gave what she carried and she pointed.
+**A good woman.** An old woman, a marquise, steps out of the cathedral and asks what he's doing. "I have had a mattress of wood for nineteen years," he says; "to-day I have a mattress of stone." She gives him the four sous in her purse, all she has with her. He tells her he has knocked at every door. She points to a small, low house across the street. Has he knocked at that one? No. "Knock there," she says. She didn't open her own door to him, but she gave what she carried and she pointed.
 
 **The bishop.** He sets a place, lights the silver candlesticks, calls a convict "sir," and gives him a bed with white sheets, the first bed Valjean has slept in for nineteen years.
 
@@ -102,7 +102,7 @@ If you have a door, you can ask yourself the bishop's question about the next st
 
 **Bishop Myriel:** And he didn't.
 
-**Tobias:** He put his fork down and put his old spotted hand on my arm and said, "Fourteen months. That's sixty-some Wednesdays you've won." And then he said, "My son was an alcoholic. He died of it in 1988. I'd give anything for him to have had fourteen months. You return every Wednesday. You sit by me." And then Carol, the greeter, came over, a little embarrassed I think, and brought me a slice of pie. And she said, "I'm sorry I asked if you were a member. That's a silly question. Of course you belong."
+**Tobias:** He put his fork down and put his old spotted hand on my arm and said, "Fourteen months. That's sixty-some Wednesdays you've won." And then he said, "My son was an alcoholic. He died of it in 1988. I'd give anything for him to have had fourteen months. You return every Wednesday. You sit by me." And then Carol, the greeter, walked over, a little embarrassed I think, and brought me a slice of pie. And she said, "I'm sorry I asked if you were a member. That's a silly question. Of course you belong."
 
 **Bishop Myriel:** And did you return?
 

@@ -2,7 +2,7 @@
 
 **Emotional energy:** Stark and quietly loving, the one who eats last in secret so the children can eat, and the coworker who asks when he last ate.
 
-Before Jean Valjean becomes the convict who steals the bishop's silver in Victor Hugo's Les Misérables (1862), he's a tree-pruner in the village of Faverolles in France. His parents died when he was small, and his older sister raised him. When her husband dies, leaving her with seven children, the oldest eight and the youngest one, Valjean, then twenty-five, takes the father's place and supports them all. Hugo describes the household:
+Before Jean Valjean is the convict who steals the bishop's silver in Victor Hugo's Les Misérables (1862), he's a tree-pruner in the village of Faverolles in France. His parents died when he was small, and his older sister raised him. When her husband dies, leaving her with seven children, the oldest eight and the youngest one, Valjean, then twenty-five, takes the father's place and supports them all. Hugo describes the household:
 
 > "He returned at night weary, and ate his broth without uttering a word. His sister, mother Jeanne, often took the best part of his repast from his bowl while he was eating,—a bit of meat, a slice of bacon, the heart of the cabbage,—to give to one of her children. As he went on eating, with his head bent over the table and almost into his soup, his long hair falling about his bowl and concealing his eyes, he had the air of perceiving nothing and allowing it."
 

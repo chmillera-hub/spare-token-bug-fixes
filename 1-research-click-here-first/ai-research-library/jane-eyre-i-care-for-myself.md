@@ -14,7 +14,7 @@ And from somewhere deep inside her rises the second quote: I care for myself. Th
 
 ## The loneliness argument:
 
-The question that tears at Jane, "Who in the world cares for you?", is one of the most dangerous questions anyone can be asked. It turns a person's loneliness into a reason to accept whatever is offered. You have no family, no friends, no money, so who are you protecting by saying no? Take what love you can get, even on terms that will hurt you, because nothing else is coming.
+The question that tears at Jane, "Who in the world cares for you?", is one of the most dangerous questions anyone can be asked. It turns a person's loneliness into a reason to accept whatever is offered. You have no family, no friends, no money, so who are you protecting by saying no? Take what love you can get, even on terms that will hurt you, because nothing else is on the way.
 
 Jane's answer is astonishing because it's so lonely. She doesn't say "my friends care" or "my family cares." She has neither. She says she cares for herself, and that the more alone she is, the more her self-respect matters. Because when nobody else is guarding a person's worth, she's the last guard left.
 

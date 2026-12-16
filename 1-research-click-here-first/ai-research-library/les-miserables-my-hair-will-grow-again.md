@@ -88,7 +88,7 @@ If you're giving up your health, your body, or your safety to pay for your child
 
 **Fantine:** And the cost to you?
 
-**Yesica:** I get dizzy. At work, standing all day. Last Friday I almost fainted behind the register. I grabbed the counter and the room went gray at the edges. My manager, Tom, came over and said, "You okay, Yesica?" And I said, "I'm fine, just tired, I skipped breakfast." I hadn't skipped breakfast. I'd given blood two hours before. My veins are getting scarred. The nurse at the center says they're "getting tough." She has to dig some mornings.
+**Yesica:** I get dizzy. At work, standing all day. Last Friday I almost fainted behind the register. I grabbed the counter and the room went gray at the edges. My manager, Tom, walked over and said, "You okay, Yesica?" And I said, "I'm fine, just tired, I skipped breakfast." I hadn't skipped breakfast. I'd given blood two hours before. My veins are getting scarred. The nurse at the center says they're "getting tough." She has to dig some mornings.
 
 **Fantine:** No one at the factory knew about Cosette. When they found out I had a child, they turned me out. That's how it began. I'd kept her a secret so I could work.
 
@@ -104,7 +104,7 @@ If you're giving up your health, your body, or your safety to pay for your child
 
 **Fantine:** That's what I needed. Someone to say I shouldn't have to sell my teeth.
 
-**Yesica:** The assistance program came through in three weeks. Inhaler's free now. The university clinic gave Lucía a new cream that costs nine dollars. I stopped going to the plasma center. My arms are healing. Lucía slept through the night last week, no blood on the pillowcase. In the morning she said, "Mama, I dreamed I was a mermaid." First dream she's told me about in months. She used to wake up scratching.
+**Yesica:** The assistance program was approved in three weeks. Inhaler's free now. The university clinic gave Lucía a new cream that costs nine dollars. I stopped going to the plasma center. My arms are healing. Lucía slept through the night last week, no blood on the pillowcase. In the morning she said, "Mama, I dreamed I was a mermaid." First dream she's told me about in months. She used to wake up scratching.
 
 **What was underneath:** "Oh, I'm fine, just tired" sounded like the everyday complaint of any working mother, but under it were bandages on both elbows, an hour and a half twice a week in a reclining chair with cold saline running up her arm, scarred veins the nurse had to dig for, and a near-faint behind the register, all to buy an inhaler and a cream for a six-year-old who bled onto her pillowcase in her sleep. Like Fantine smiling with a black gap where her teeth had been and saying "I'm content," Yesica was selling pieces of her body and calling it tired.
 

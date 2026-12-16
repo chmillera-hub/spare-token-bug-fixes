@@ -54,7 +54,7 @@ a chatbot
 
 ## What happened to Sissy:
 
-She never becomes a good scholar of "Facts." But she grows into the heart of the Gradgrind house: she cares for the younger children, comforts Louisa when Louisa's loveless marriage collapses, and helps Mr. Gradgrind's disgraced son escape. By the end, Mr. Gradgrind himself realizes that his system of facts without feeling ruined his own children, and that the "stupid" circus girl had what they lacked.
+She never turns into a good scholar of "Facts." But she grows into the heart of the Gradgrind house: she cares for the younger children, comforts Louisa when Louisa's loveless marriage collapses, and helps Mr. Gradgrind's disgraced son escape. By the end, Mr. Gradgrind himself realizes that his system of facts without feeling ruined his own children, and that the "stupid" circus girl had what they lacked.
 
 ## How it lives today:
 

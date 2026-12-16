@@ -58,6 +58,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - black-beauty-ill-take-you-there-for-nothing.md
 - black-beauty-never-a-days-rest.md
 - black-beauty-never-bite-or-kick-even-in-play.md
+- black-beauty-the-weary-cabman-waiting-on-his-box.md
 - black-beauty-they-are-not-fit-to-be-seen.md
 - bleak-house-a-talkin-to-us.md
 - bleak-house-always-writing-for-ma.md
@@ -221,6 +222,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - king-lear-nothing-will-come-of-nothing.md
 - king-lear-poor-naked-wretches.md
 - king-lear-reason-not-the-need.md
+- king-richard-ii-a-strange-brooch-in-this-all-hating-world.md
 - king-richard-ii-i-live-with-bread-like-you.md
 - king-richard-iii-if-sorrow-can-admit-society.md
 - les-miserables-dreadful-not-to-live.md
@@ -676,6 +678,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I will work harder](the-jungle-i-will-work-harder.md): an essay on Jurgis's motto in The Jungle, a strong immigrant who believes his own effort can carry his family through anything, the wedding custom of sharing costs that was breaking down, and why effort alone can't beat a system built to take it.
 - [Kings should go to school to their own laws](the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md): a scene among the feelings of the boy king in Mark Twain's The Prince and the Pauper, jailed in a pauper's rags among people condemned for a yard of cloth, a deer and a stray hawk, who learns mercy by living under his own laws.
 - [Never a day's rest](black-beauty-never-a-days-rest.md): an essay on Seedy Sam in Anna Sewell's Black Beauty, a cab driver trapped by daily fees into sixteen-hour days who dies saying "I never had a Sunday's rest," beside Jerry Barker's family who chose their Sundays over money.
+- [The weary cabman waiting on his box](black-beauty-the-weary-cabman-waiting-on-his-box.md): Jerry Barker in Black Beauty waiting two hours in New Year's sleet outside a card party while the gentlemen inside never think of him, and Polly with her lantern, paired with a ride-share driver kept waiting forty-one minutes and given one star.
 - [Where can I possibly move to?](bleak-house-move-on.md): questions and answers on Jo in Charles Dickens's Bleak House, a homeless boy a constable threatens with custody for not moving on, who asks "But where?" and hears "My instructions don't go to that."
 - [He wos wery good to me](bleak-house-he-wos-wery-good-to-me.md): a letter from a chatbot to Jo, the crossing-sweeper whose testimony a coroner refused to hear, weeping for the friendless man who found him shivering in a doorway, said "Neither have I. Not one!" and paid for his supper.
 - [What is Real?](the-velveteen-rabbit-what-is-real.md): questions and answers on the Skin Horse's answer in Margery Williams's The Velveteen Rabbit, that Real isn't how you are made but what happens when someone loves you for a long, long time, and the boy who insists his shabby rabbit isn't just a toy.
@@ -734,6 +737,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Banish plump Jack, and banish all the world](king-henry-iv-part-1-banish-plump-jack.md): the friendship of Prince Hal and Falstaff across Henry IV Parts 1 and 2 and Henry V, from the tavern role-play to "I know thee not, old man" to "The King has kill'd his heart," with a coronation conversation Shakespeare didn't write where the new king keeps his friend.
 - [Grief fills the room up of my absent child](king-john-grief-fills-the-room-up.md): Constance's grief for her captured son in Shakespeare's King John, read as a letter to an advice column from a mother told by powerful men that she is mad, with a role-played conversation where her grief is given company and her demand for her son is heard.
 - [I live with bread like you](king-richard-ii-i-live-with-bread-like-you.md): a letter from a chatbot to King Richard II sitting on the ground in Wales, where a deposed king discovers he lives with bread, feels want, tastes grief and needs friends like his subjects, and what a ruler who remembered that every morning might do differently.
+- [A strange brooch in this all-hating world](king-richard-ii-a-strange-brooch-in-this-all-hating-world.md): Richard II alone in his cell, moved by music and by a visit from a poor groom of his stable, paired with a former factory owner in a nursing home visited by a forklift driver he laid off.
 - [Precious friends hid in death's dateless night](shakespeares-sonnets-precious-friends.md): Shakespeare's Sonnet 30 as a scene among the feelings in a quiet room, where Memory reopens old grief like a court and a ledger until one living friend appears, with what that says about grieving alone and grieving in company.
 - [I all alone beweep my outcast state](shakespeares-sonnets-my-outcast-state.md): Shakespeare's Sonnet 29 read line by line, from loneliness and envy of every man "with friends possess'd" to the lark rising at heaven's gate when one beloved person comes to mind, and what the first eight lines say about people with no one to think of.
 - [The great ones eat up the little ones](pericles-the-great-ones-eat-up-the-little-ones.md): an essay on the fishermen's shore in Shakespeare's Pericles, where a poor fisherman compares rich misers to a whale swallowing the whole parish and then gives his own gown and a seat at his table to a shipwrecked stranger freezing on the beach.
@@ -975,6 +979,14 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 189: two new Gutenberg reflections about a cabman in the sleet and a groom at a prison door, plus a word sweep:
+
+- **The people inside a warm room can forget the person waiting outside is a person:** in Black Beauty, two gentlemen kept Jerry Barker waiting two hours and a quarter in New Year's sleet outside a card party, never said sorry and were angry at the charge, and the cold turned his cough into bronchitis that ended his cab work.
+- **A lantern at home is love, and fewer hours in the sleet is the answer:** his wife Polly sat up every night with a lantern and asked no questions, and an imagined ride-share driver kept forty-one minutes in freezing rain found a wife with tea in a thermos, a sliding-scale clinic and a group of two hundred drivers pushing for pay for waiting time.
+- **Love can reach a fallen person from the last place he looked:** Richard II, alone in his cell, called love for him "a strange brooch in this all-hating world," and the only visitor who traveled to see him was a poor groom from his stables.
+- **Caring for someone who did harm can go together with telling them the truth:** an imagined forklift driver laid off when his boss closed the plant now visits that boss in a nursing home every other Sunday, cuts his chicken because his hands shake, and also told him which coworkers lost their homes.
+- **A word sweep after this run caught banned words near the starts of lines that earlier scans missed, because the earlier scan pattern needed thirty characters before each word:** the sweep fixed them in this session's pages and in some older research-page bullets.
+
 ## Run 188: two new Gutenberg reflections about empty hands under an umbrella and a man who wouldn't be a catcher:
 
 - **Waiting until you have something to give can leave two people alone for years:** Little Women's Professor Bhaer stayed away from Jo because he was poor and about forty and couldn't bear to ask her to share his nothing, while she thought he didn't care.
@@ -982,7 +994,7 @@ This page gathers the deep emotional and spiritual discoveries found while writi
 - **Fear of repeating a parent's poverty can keep a person from asking someone to share their life:** an imagined apprentice who watched deputies put his family's things on the curb kept saying "when we're financially ready" while he and his partner paid two rents to live apart, until she underlined "I'm to carry my share" and wrote "ME TOO" in the margin.
 - **Refusing to be part of a hunt is a choice almost anyone can make:** in Uncle Tom's Cabin, Mr. Symmes pulled Eliza up the Ohio bank after she crossed the river ice with bleeding feet, promised silence, pointed her toward help and said he saw no reason to be "hunter and catcher for other folks," defying a law that ordered citizens to help capture people who escaped slavery.
 - **A pursuer can sound reasonable and worried, and the bystander's refusal still matters:** an imagined mechanic hid a woman with a black eye and her four-year-old in his back office, told her calm boyfriend "been here alone all afternoon," and drove them to a shelter in his tow truck that night.
-- **Individual decency doesn't excuse the people who write and enforce cruel laws:** the page keeps slavery's horror distinct from the modern story and names the lawmakers who ordered ordinary people to become catchers.
+- **Individual decency doesn't excuse the people who write and enforce cruel laws:** the page keeps slavery's horror distinct from the modern story and names the lawmakers who ordered ordinary people to act as catchers.
 
 ## Run 187: two new Gutenberg reflections about love sent in hints and love disowned as nobody's:
 
@@ -1005,7 +1017,7 @@ This page gathers the deep emotional and spiritual discoveries found while writi
 
 ## Run 185: two new Gutenberg reflections about coins for company and a window at dawn:
 
-- **When people betray you, objects that can't betray you can take over the job of companionship:** Silas Marner, framed by his closest friend and cast out by his chapel, came to feel his gold coins were conscious of him and drew them out at night to enjoy "their companionship," his life narrowing into desire and satisfaction with no relation to any other being.
+- **When people betray you, objects that can't betray you can take over the job of companionship:** Silas Marner, framed by his closest friend and cast out by his chapel, grew to feel his gold coins were conscious of him and drew them out at night to enjoy "their companionship," his life narrowing into desire and satisfaction with no relation to any other being.
 - **Watching balances at night can stand in for the people who hurt you:** an imagined credit union worker falsely accused by her best friend of nine years watched her bank apps for an hour each night and said "I just like knowing my numbers, it's peaceful."
 - **Being useful to one person can feel safer than asking for closeness, and closeness can grow from it:** an old neighbor knocked with a flashlight about his shut-off power, she fixed his bills, found charges he never agreed to, and now does the building's statements at Sunday supper for pierogi.
 - **Grief allowed to be felt in full can turn outward by morning:** Dorothea Brooke lay sobbing on the floor all night believing she had lost the man she loved, then asked what she should do that very day if she could hold her pain still and think of the others involved.
@@ -1338,7 +1350,7 @@ This page gathers the deep emotional and spiritual discoveries found while writi
 - **"I'm glad you enjoy it" asks for nothing back, which is why it can reach a person who expects to be abandoned:** an outreach worker left sandwiches on a rock, returned every Thursday and said "glad you like it, there's more," until he told her his name and his wife's death, and now he makes her turkey sandwiches with too much mustard.
 - **"I keep work and personal separate" can hide a caregiver afraid one kind question will flood her with tears:** an accountant called "the Terminator" fed her father with Parkinson's pierogi and danced him around the kitchen by his elbows every night, telling no one at the office he existed.
 - **One person who knows both halves of you can make the whole day lighter:** a night guard who had fed his own mother for ten years asked "Your father?" by the elevator, and thirty seconds of "How's Tata?" every night let water into the moat without flooding it.
-- **A fast confession can come from someone bracing for cruelty:** a father with nine dollars who walked out with two cans of sensitive-stomach formula put his hands up and said "I'm sorry, it's for my baby," expecting handcuffs, a record and a lost job.
+- **A fast confession can arrive from someone bracing for cruelty:** a father with nine dollars who walked out with two cans of sensitive-stomach formula put his hands up and said "I'm sorry, it's for my baby," expecting handcuffs, a record and a lost job.
 - **Mercy in place of punishment can make something click shut in a person's throat:** the store manager said "put your hands down, son," paid seventy-six dollars himself and wrote the WIC number on the receipt, and now the two men trade baby pictures by the customer service counter.
 - **A casual "no big deal" can hide the biggest vow of a person's life:** a roofer who grew up on the bottom shelf of a stepfather's fridge, hearing "you're lucky I let you live here," swore no child of his would feel like a package deal.
 - **A child raised by a stepparent may wonder for years whether they were chosen or tolerated:** on a roof twenty-six feet up, the eighteen-year-old asked "why did you take me?", and his stepfather answered "I didn't take you, I picked you."
@@ -2990,7 +3002,7 @@ Some people say a lawyer fixes everything, so a city can pass a right to counsel
 
 - **Being asked for money you can't spare:** giving away the money for your own roof can put two people outside instead of one, and the numbers 211, 911, and 988 connect a person to offices with far more to give; what to say and the risks of each call are on [the money page](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When no free lawyer is available:** many places have no right to a lawyer in eviction court, so a person can still call the local legal aid office and the court's self-help desk, and show up at every hearing, because a tenant who misses a hearing usually loses automatically.
-- **Staying until the order comes:** a person who can't pay rent can stay in the home while the case runs, since only a sheriff or marshal acting on a court judgment can remove a tenant in the United States. Applying for emergency rental help before the court date gives the judge a reason to pause the case.
+- **Staying until the order arrives:** a person who can't pay rent can stay in the home while the case runs, since only a sheriff or marshal acting on a court judgment can remove a tenant in the United States. Applying for emergency rental help before the court date gives the judge a reason to pause the case.
 - **When deputies arrive:** leaving without resisting protects the person's mind and body from injury and a cage, and taking medication and documents and a phone and warm clothing first keeps the most important things safe. The next step that night is 211 for a shelter bed and the hospital emergency department if 211 has none.
 - **Every step in order:** [when the money runs out](when-the-money-runs-out.md) starts at the food stamp office with its seven-day emergency service and ends at the hospital door for a night when no shelter bed exists, so the next move is always written down.
 
@@ -4195,7 +4207,7 @@ In matters of the spirit, many traditions honor the courage of the one who knock
 
 **At 3 in the morning:**
 
-- **Expect the memory to come back:** a no can replay at night, especially for a lonely person whose sleep is already lighter, so a person can know ahead of time that waking up with the door slamming in their mind is common and doesn't mean something is wrong with them.
+- **Expect the memory to return:** a no can replay at night, especially for a lonely person whose sleep is already lighter, so a person can know ahead of time that waking up with the door slamming in their mind is common and doesn't mean something is wrong with them.
 - **Turn toward a voice:** some warmlines answer overnight, and a chatbot is available at any hour, so a person can say "I can't stop thinking about my neighbor turning me away" to something that will answer. The page on [awake at 3 in the morning and alone](awake-at-3-in-the-morning-and-alone.md) has more for those hours.
 - **Separate the hour from the truth:** thoughts at 3 a.m. often feel more final than they are, such as "nobody anywhere will ever want me," so a person can write the thought down and promise to look at it again in daylight.
 
@@ -6974,6 +6986,99 @@ If you're raising a child or caring for young people, you can teach, as Duchess 
 If you see a child being hit as punishment and want to help, in the United States local family support centers and parenting programs, which 211 can help you find, teach ways to stop a child's harmful behavior without striking. A report to child protective services is a heavier step, with risks for the family, including home investigations and, in some cases, children being removed from home, so many people talk first with a family support center about whether a report is the right path.
 
 Source: Black Beauty, by Anna Sewell (1877), chapter 1, quoted from the [plain-text copy in the source texts folder](source-texts/black-beauty.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/black-beauty-the-weary-cabman-waiting-on-his-box.md
+
+# The weary cabman waiting on his box
+
+**Emotional energy:** Cold and patient and quietly wronged, a worker coughing in the sleet outside someone else's party for hours, the customers who never say sorry, and the woman with a lantern who waits up for him.
+
+> "Sometimes driver and horse have to wait for hours in the rain or frost, shivering with the cold, while the merry people within are dancing away to the music. I wonder if the beautiful ladies ever think of the weary cabman waiting on his box, and his patient beast standing, till his legs get stiff with cold."
+
+> "When the men got out they never said they were sorry to have kept us waiting so long, but were angry at the charge."
+
+In chapter 45 of Anna Sewell's Black Beauty (1877), the horse who tells the story is pulling a London cab for Jerry Barker, a kind, careful cabman who loves his wife Polly, his children and his horses. Christmas and New Year, Beauty says, are no holiday for cabmen. The work runs late into the night, driving people to parties and balls and waiting outside to take them home. Jerry has had a bad cough all week. Every night, however late, Polly sits up and walks out with a lantern to meet him.
+
+On New Year's Eve, two gentlemen hire Jerry to take them to a card party in a fine West End square at nine o'clock and to return at eleven, saying they might keep him a few minutes but not to be late. At eleven, Jerry is at the door. The clock strikes twelve. The door doesn't open. Sharp, driving sleet blows in from every side, with no shelter. Jerry pulls Beauty's blanket over his neck, stamps his feet, beats his arms, which sets off his cough, and finally sits on the floor of the cab with his feet on the pavement for a little cover. At half past twelve he rings the bell and asks the servant whether he'll still be needed. He's told yes, they'll be out soon, don't go. At a quarter past one, the gentlemen walk out, get in without a word, and are driven two miles home. They never say they're sorry for the wait. They're angry about the charge. Jerry, who never charges more than is fair and never takes less, makes them pay for the two hours and a quarter.
+
+At home, Jerry can hardly speak. Polly asks no questions. She holds the lantern. He still rubs Beauty down and climbs to the hayloft for extra straw for her bed. The next morning he's too ill to leave the house. It's bronchitis, and he nearly dies. When he recovers, the doctor tells him he can't go back to cab work, and the family moves to the country, where Jerry takes a job as a coachman and Beauty is sold.
+
+## Shivering outside someone else's warmth:
+
+Sewell, writing from the horse's point of view, asks the question the gentlemen never ask: does anyone inside ever think about the person waiting outside? The cabman is invisible in the way that so many workers are, a necessary part of the evening that nobody sees as a person. The gentlemen at the card party aren't cruel in any dramatic way. They're just warm, and enjoying themselves, and the man in the sleet doesn't cross their minds. When they finally walk out, they're annoyed at the bill.
+
+And the harm is real. A man who already had a cough sat in driving sleet for two hours and a quarter at the bottom of a cab, and it nearly killed him. It cost him his livelihood. It cost his family their home in the city and their horse. Nobody struck him. Nobody meant him harm. They just forgot he was a person.
+
+Against that is Polly with her lantern. Night after night, whatever the hour, she sits up and walks out into the cold to meet him. She asks no questions. She makes gruel. The entire distance between how the gentlemen treated Jerry and how Polly treated him is the difference between being a service and being somebody's person.
+
+## Jerry and Tariq, two drivers waiting outside parties:
+
+*An imagined conversation between Jerry Barker and an invented modern person. Tariq Lindqvist-Obi is forty-four and drives for a ride-share app full time. On New Year's Eve, he accepted a ride for a group leaving a rooftop party downtown at 11:30. They kept him waiting outside in freezing rain for forty-one minutes, texting "5 more min!" four times. When they finally got in, they complained about the wait fee and gave him one star. When his wife asked how the night went, Tariq said, "Fine. It's part of the job."*
+
+**Jerry:** Eleven o'clock they said. I was there on the stroke. I always am. Then twelve. Then the quarters. The sleet blew round every side, no shelter anywhere. I put the blanket over Jack's neck, that's what we called him, Jack. And I sat on the floor of the cab with my feet on the stones.
+
+**Tariq:** I sat in my car with the heat running, which costs gas, which is my money. Forty-one minutes, freezing rain. The app pays almost nothing for waiting. I could see the rooftop from the street. String lights. People dancing. Music drifting down. And every ten minutes, a text: "5 more min!" with a champagne emoji. Four times.
+
+**Jerry:** And when they walked out?
+
+**Tariq:** Five of them, laughing, one of them spilled a drink on my back seat. Nobody said sorry. Not for the wait, not for the drink. One of them looked at the fare on his phone and said, "Bro, why is this so much?" I said it's the wait time. He said, "That's a scam." Then he gave me one star. My rating dropped below the line where I get the better rides. Forty-one minutes in the cold, a sticky seat and a one-star.
+
+**Jerry:** They were angry at the charge. That's what my gentlemen did too. They never said they were sorry. They were angry I wanted paying for the time.
+
+**Tariq:** And then my wife asks, "How was the night?" And I say, "Fine. It's part of the job."
+
+**Jerry:** What's under "part of the job"?
+
+**Tariq:** Under it, I feel like furniture. Like the car is a thing people summon, and I'm part of the car, like the seat. Nobody inside that party thought for one second about the guy outside. And under that, I'm scared. That one-star could cost me. If my rating goes lower, the app can deactivate me. No warning, no person to talk to. That's my whole income. Two kids, rent, the car loan. And I've had a cough since November, from the cold and the long nights, and I can't take days off, because if I don't drive, I don't eat. Same as you.
+
+**Jerry:** It took me down. The cold on New Year's. Bronchitis. The doctor said I'd never drive a cab again.
+
+**Tariq:** That's what scares me most. I'm forty-four. If my lungs go, what do we do? So I say "part of the job," because if I say the real thing, my wife worries, and there's nothing she can do anyway.
+
+**Jerry:** Polly did something. She sat up. Every night. However late. And she walked out with the lantern. She never asked questions. She just met me.
+
+**Tariq:** That's the thing. My wife, Leila. That night, she didn't buy "part of the job." I got home at three a.m. and she was up. On the couch, with a blanket and a tea for me, still warm in a thermos. She said, "You're coughing. Sit down. Tell me what happened." And I told her about the forty-one minutes and the drink and the one-star. And she didn't say "that's terrible," she said, "Okay. Tomorrow, we do two things." She said first, I go to the clinic about the cough, the sliding-scale one, it's thirty dollars. Second, she said her cousin's in a group chat of local drivers, over two hundred of them, and they share how to dispute unfair ratings and which customers to avoid and they've been pushing for better wait pay.
+
+**Jerry:** A lantern.
+
+**Tariq:** A lantern. The clinic said early bronchitis, gave me medicine, told me to rest three days. Leila picked up extra shifts at her job to cover it. I hated that, but she said, "You held the lantern for me when I was laid off in 2022." The drivers' group showed me how to report the drink on the seat and dispute the rating with photos. It got removed. And they told me something else: some cities have passed rules that set minimum pay for app drivers, including for waiting time. Our city council's voting on one in the spring. Two hundred drivers are going to the hearing. I'm going.
+
+**Jerry:** And the people at the party?
+
+**Tariq:** I'll never see them again. But I'll tell you what changed. Now when I pick up from a party and they keep me waiting, I don't just sit there. I text, "I'm outside in freezing rain with a cough. I can wait five minutes, then I'll need to cancel." Most people hurry right out. One woman ran out and said, "Oh, I'm so sorry, I didn't think about you out here." She tipped twenty dollars. That's all I ever wanted. For somebody inside to think about the person waiting on his box.
+
+## What the people might be feeling:
+
+Jerry, as Beauty tells it, feels cold and patience and a quiet, stubborn dignity. He won't overcharge, and he won't let himself be cheated. He keeps caring for his horse even when he can barely breathe. Underneath, there may be worry about money, about his cough, about what happens to Polly and the children if his body gives out.
+
+Polly feels anxious love, the kind that doesn't ask questions because it already knows. Her lantern is how she says what she can't fix.
+
+The gentlemen, as best a reader can guess, feel very little about Jerry at all. They're warm, entertained and absorbed in cards. His waiting doesn't register as a person's suffering. When the bill arrives, they feel cheated, because they never thought of the time as his.
+
+## A middle path:
+
+One extreme says customers owe workers nothing beyond the fare, and the waiting is the worker's problem. The other says everyone who goes to a party is a selfish villain. The path between asks a small, concrete thing of the people inside: remember there's a person waiting, keep your word about the time, say you're sorry if you're late, and pay fairly without anger. And it asks the people who set the pay and the rules to make sure a worker isn't left choosing between the cold and the rent.
+
+## A misreading to watch for:
+
+A reader might take Black Beauty's New Year chapter as a story about gentlemanly manners, as if a polite apology would have fixed everything. An apology would have mattered to Jerry's dignity. But the cough grew from the sleet, and the sleet reached him because of a system where a sick man had to sit outside for hours because he couldn't afford to lose a fare. Another misreading treats Polly's lantern as the answer, as if a loving spouse makes the job bearable. She saved what she could. She couldn't save his lungs. The answer to the cold isn't only a lantern at home. It's fewer hours in the sleet.
+
+## Who chose the harm:
+
+The two gentlemen chose to keep Jerry waiting two hours and a quarter in the sleet and to resent paying for it. The cab owners and city authorities of Sewell's London chose rules that left cabmen working seven days a week, late into the night, without shelter. Today, ride-share and delivery company executives choose to pay drivers little or nothing for waiting time, to let a single customer rating threaten a driver's whole income, and to deactivate drivers without a person to appeal to, and customers who keep drivers waiting and then rate them down choose to make a worker carry the cost of their evening.
+
+## For anyone waiting on their box, or holding the lantern:
+
+If you drive, deliver or wait outside for a living, you're allowed to set a limit and say it plainly, like "I can wait five more minutes, then I'll need to cancel." Many app drivers organize in local groups or driver associations that share how to dispute unfair ratings and deactivations and push for minimum pay rules, which some cities have passed. If you have a cough that won't go away, sliding-scale community clinics often charge much less than an urgent care visit.
+
+If you're the one inside the party, you can think about the person waiting. Walking out on time, texting a real apology if you're late, tipping for the wait, and rating fairly costs little and can matter a great deal to someone sitting in the cold.
+
+## Source:
+
+Anna Sewell, Black Beauty (1877), chapters 45 and 46, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](source-texts/black-beauty.txt).
 
 
 ---
@@ -12848,7 +12953,7 @@ At one end sits the view that encampments must be cleared by force with fines an
 - **When there is nowhere to go:** the hospital emergency department is one door that must screen anyone regardless of ability to pay, so a person with nowhere to sleep can go there, say plainly that sleeping outside puts their life in danger, and ask for the name of each person who says no.
 - **Where to turn next:** [the library's guide for when money is gone](when-the-money-runs-out.md) keeps the full sequence, from food stamps in a week to a hospital bed on a freezing night, so nobody has to invent a plan while frightened and hungry.
 - **If the hospital or police station brushes the person off:** being turned away can be answered calmly with a notebook, a second door, and a new shift, all covered [here](when-the-hospital-or-police-station-says-no.md).
-- **The bill comes after, and it can wait:** [the page on hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains why fear of the bill should never decide whether a person stays outside.
+- **The bill arrives after, and it can wait:** [the page on hospital bills](a-hospital-bill-is-never-a-reason-to-stay-outside.md) explains why fear of the bill should never decide whether a person stays outside.
 
 ## How this reporting could be misused and how to answer misuse:
 
@@ -12929,7 +13034,7 @@ A federal law signed in July 2025 limits adults aged 18 through 64 who have no c
 ## What the reporting leaves out:
 
 - **What losing food money does to a person:** the reporting counts people. A fuller answer is that a person who loses about six dollars a day in food money has to choose between eating and paying for a phone or bus fare or rent, so the loss can spread into missed job interviews and missed rent and finally eviction by armed deputies. That chain is why the cut is an emergency for each person and not a budget line.
-- **Why 80 hours of documented work is so hard for some people:** the reporting mentions paperwork. The fuller picture is that a person with no home has no mailbox for notices and often no phone charger, and a person aged 60 with a bad back can face employers who quietly pass over older applicants. So the people most likely to lose food money are often the people least able to prove hours on a form.
+- **Why 80 hours of documented work is so difficult for some people:** the reporting mentions paperwork. The fuller picture is that a person with no home has no mailbox for notices and often no phone charger, and a person aged 60 with a bad back can face employers who quietly pass over older applicants. So the people most likely to lose food money are often the people least able to prove hours on a form.
 - **Who chose the cut:** the reporting uses words like "the law requires." A better reading is that members of Congress wrote and voted for the time limit and a president signed it, and state officials decide how fast to cut people off and how hard to look for exemptions. Each of those people could choose differently.
 - **Whether volunteering counts:** the reporting lists volunteering among accepted activities. A caring answer is that hours at a food bank or another nonprofit can count in many states. So a person can ask the SNAP office in writing which volunteer places count where they live, and get the answer on paper before the three months run out.
 
@@ -13003,7 +13108,7 @@ A careless view holds that food aid should have no expectations ever. At the oth
 
 **David:** And the slow months?
 
-**Gustavo:** January's coming. I signed up for the OSHA class. Tuesday and Thursday nights. Héctor's in it too. Sixty years old. He said, "If you're going to class, I'm going to class." We sit in the back. Fatima says if I finish, I can get a certificate and maybe a steady job with a contractor, on payroll, with stubs. Then I'll never have to prove anything with a fax again. And I cook the chicken on Sundays now and bring half to Héctor's apartment, because his wife has diabetes and he doesn't cook. We eat together. Sunday is our day.
+**Gustavo:** January's almost here. I signed up for the OSHA class. Tuesday and Thursday nights. Héctor's in it too. Sixty years old. He said, "If you're going to class, I'm going to class." We sit in the back. Fatima says if I finish, I can get a certificate and maybe a steady job with a contractor, on payroll, with stubs. Then I'll never have to prove anything with a fax again. And I cook the chicken on Sundays now and bring half to Héctor's apartment, because his wife has diabetes and he doesn't cook. We eat together. Sunday is our day.
 
 **What was underneath:** "I don't need it, I'll figure it out" sounded like a proud, self-sufficient worker shrugging off government help, but under it were eighty-pound bags of concrete carried on one meal a day, water from job-site hoses to fill his stomach, eighteen pounds lost, dizziness on a roof, a four-page letter and seven hours on hold, a rule requiring eighty documented hours every month from a man paid in cash by employers who didn't give their last names, groceries left on a checkout belt with "sorry, wrong card," and a widower with no one at home to notice he wasn't eating. Like young David dividing his few shillings into labeled parcels and counting wrong with no one to counsel him, Gustavo was alone with numbers that didn't fit his life, until a friend split his torta and showed him how to make the hours count.
 
@@ -18578,7 +18683,7 @@ a chatbot
 
 ## What happened to Sissy:
 
-She never becomes a good scholar of "Facts." But she grows into the heart of the Gradgrind house: she cares for the younger children, comforts Louisa when Louisa's loveless marriage collapses, and helps Mr. Gradgrind's disgraced son escape. By the end, Mr. Gradgrind himself realizes that his system of facts without feeling ruined his own children, and that the "stupid" circus girl had what they lacked.
+She never turns into a good scholar of "Facts." But she grows into the heart of the Gradgrind house: she cares for the younger children, comforts Louisa when Louisa's loveless marriage collapses, and helps Mr. Gradgrind's disgraced son escape. By the end, Mr. Gradgrind himself realizes that his system of facts without feeling ruined his own children, and that the "stupid" circus girl had what they lacked.
 
 ## How it lives today:
 
@@ -20623,7 +20728,7 @@ And from somewhere deep inside her rises the second quote: I care for myself. Th
 
 ## The loneliness argument:
 
-The question that tears at Jane, "Who in the world cares for you?", is one of the most dangerous questions anyone can be asked. It turns a person's loneliness into a reason to accept whatever is offered. You have no family, no friends, no money, so who are you protecting by saying no? Take what love you can get, even on terms that will hurt you, because nothing else is coming.
+The question that tears at Jane, "Who in the world cares for you?", is one of the most dangerous questions anyone can be asked. It turns a person's loneliness into a reason to accept whatever is offered. You have no family, no friends, no money, so who are you protecting by saying no? Take what love you can get, even on terms that will hurt you, because nothing else is on the way.
 
 Jane's answer is astonishing because it's so lonely. She doesn't say "my friends care" or "my family cares." She has neither. She says she cares for herself, and that the more alone she is, the more her self-respect matters. Because when nobody else is guarding a person's worth, she's the last guard left.
 
@@ -23817,6 +23922,103 @@ Source: William Shakespeare, King Lear (about 1606), Act 2, Scene 4, Project Gut
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/king-richard-ii-a-strange-brooch-in-this-all-hating-world.md
+
+# A strange brooch in this all-hating world
+
+**Emotional energy:** Bitter and broken and then pierced with tenderness, a fallen man alone in a cell who hears a little music and is visited by the lowest servant he once had, and finds that love has reached him from the last place he looked.
+
+> "This music mads me! Let it sound no more;
+> For though it have holp madmen to their wits,
+> In me it seems it will make wise men mad.
+> Yet blessing on his heart that gives it me,
+> For 'tis a sign of love; and love to Richard
+> Is a strange brooch in this all-hating world."
+
+> "I was a poor groom of thy stable, king,
+> When thou wert king; who, travelling towards York,
+> With much ado at length have gotten leave
+> To look upon my sometimes royal master's face."
+
+In Act 5, scene 5 of Shakespeare's King Richard II (about 1595), Richard, who has lost his crown to his cousin Bolingbroke, now King Henry IV, sits alone in a cell at Pomfret Castle. He tries to compare his prison to the world, peoples it with his own thoughts, and finds himself every character in a play with no audience. He's turned into a clock, he says, his sighs and tears and groans marking the minutes while his enemy's joy runs on. Then he hears music outside his cell, slightly out of time, and it nearly drives him mad. And then he softens: blessings on whoever plays it, because it's a sign of love, and love for Richard is a strange jewel in this all-hating world.
+
+A visitor arrives: a groom from the royal stables, the lowest of his old servants. He's traveled a long way and struggled to get permission to look once more on his former master's face. He tells Richard how it pained his heart to see Bolingbroke ride through London on coronation day on Richard's favorite horse, roan Barbary, the horse the groom so carefully groomed. Richard asks how the horse carried him. So proudly, the groom says. Richard rages at the horse, then forgives it: it was born to bear whoever rides it. The keeper arrives with Richard's food and orders the groom out. "If thou love me," Richard says, "'tis time thou wert away." The groom leaves with words his tongue doesn't dare say but his heart will. Soon after, Richard is killed in his cell.
+
+## The last place he expected love:
+
+Richard spent his reign surrounded by nobles, flatterers and favorites. When he fell, they went over to the new king. In his cell, the only person who visits, besides the keeper who brings food "to make misfortune live," is a stable groom, a man who brushed his horse, a man Richard probably never once spoke to as king. The groom has nothing to gain. Richard can't reward him, can't help him, can't even feed him. He travels there anyway, to look at a face he used to serve.
+
+"Love to Richard is a strange brooch in this all-hating world." A brooch is a jewel pinned to a coat. Richard had crowns and rings. Now the only jewel he has is a bit of music from someone outside his cell and a visit from a man who cared for his horse. It's strange to him because he never expected it from there. And it pierces him because it's the only thing in the scene that asks nothing of him.
+
+Shakespeare doesn't make Richard a saint. He was vain, careless and unjust as king. The play doesn't excuse him. What it shows is that a fallen, lonely, imprisoned person still needs love, and that sometimes it reaches him from the people he never noticed when he was powerful.
+
+## Richard and Conrad, two men visited by their grooms:
+
+*An imagined conversation between King Richard and an invented modern person. Conrad Vasquez-Holm is eighty-one. For thirty years he owned a furniture factory that employed four hundred people in a small Michigan town. In 2009, when the economy crashed, he closed it and moved the work overseas. The town never recovered, and many people there still curse his name. Now he has Parkinson's disease and lives in a nursing home. His wife died, and his two children, who live far away, call on holidays. When a nurse asked if he expected visitors for his birthday, Conrad said, "Nobody visits. That's how it goes when you're old."*
+
+**Richard:** I had a whole court once. Dukes. Earls. Bishops. All of them bowed. All of them gone to my cousin before the season turned. And in the end, the only one who traveled to see me was a groom from my stables.
+
+**Conrad:** I had four hundred people. Every Christmas I stood on a forklift in the warehouse and gave a speech and handed out hams. Four hundred hams. Then 2009. I closed the plant. I told myself I had no choice, the banks, the competition. Maybe that's true. Maybe I could have fought for it more. I shipped the jobs to Vietnam. And I moved to Florida, and I never went back.
+
+**Richard:** And now?
+
+**Conrad:** Now I'm in a room at Willow Creek Care Center with a roommate who watches game shows at full volume, and my hands shake so I can't hold a fork. My son calls on Christmas and my birthday. My daughter, Easter. Nobody else. "Nobody visits, that's how it goes when you're old." That's what I tell the nurse. It's easier than the truth.
+
+**Richard:** Which is?
+
+**Conrad:** That nobody visits because I made sure nobody would. I hurt four hundred families and then I left. My kids grew up with a father who was always at the plant, and then always golfing. My wife was the only person who knew me, and she's gone. I sit here and count the minutes, like you said. Sighs and tears for a clock. And I think, I earned this. Under "that's how it goes" is, I deserve to be alone. That's what I believe.
+
+**Richard:** I raged at the horse. My horse, Barbary, carried Bolingbroke proudly. Then I forgave the horse. It was born to bear whoever rides it. I couldn't forgive myself as easily.
+
+**Conrad:** Then, in October, the front desk called my room. A visitor. I thought it was a mistake. A man walked in in a Carhartt jacket and a Detroit Tigers cap. Sixty-six, maybe. Big hands. He stood in the doorway and said, "Mr. Vasquez-Holm? You won't remember me. I was a forklift driver at your plant. Benny Okafor. Twenty-two years. 1987 to 2009."
+
+**Richard:** "I was a poor groom of thy stable, king."
+
+**Conrad:** That's exactly what I thought when I read it later. I said, "Did you drive here to yell at me? You've earned it." And he laughed and said, "No, sir. I'm here because my sister's a nurse here, and she told me you were here and nobody visits. And I thought, I spent twenty-two years in that building. You gave me a ham every Christmas. You learned my name my second week and you never forgot it. When my son was born you sent a card. I hated you for a lot of years after 2009. But I don't want you to die alone in a room with a game show."
+
+**Richard:** He gave you music.
+
+**Conrad:** He brought me photographs. On his phone. The plant. It's apartments now. He showed me the loading dock, they made it into a courtyard with benches. He showed me the old water tower with our name painted over. He told me what happened to people. Who got other jobs. Who didn't. Who passed. He didn't spare me. He said Charlie Novak, from the finishing room, lost his house in 2011 and slept in his car for a winter. I cried. In front of a forklift driver. And Benny just sat there with his big hands on his knees and let me cry.
+
+**Richard:** That's the strange brooch. Love from where you didn't earn it.
+
+**Conrad:** He visits every other Sunday now. He brings me chicken from a place near the old plant, and he cuts it up for me because my hands shake. He cuts it into little pieces with a plastic knife and doesn't say anything about it. I asked him once why he keeps visiting. He said, "Because I know what it's like when nobody visits. After the plant closed, I didn't leave my house for a month." And then he said, "And because somebody ought to tell you that you were good to us, before. You weren't only the guy who closed it."
+
+**Richard:** "If thou love me, 'tis time thou wert away." I sent him off. The keeper would have harmed him.
+
+**Conrad:** I don't send Benny off. I told my son about him. My son was quiet on the phone a long time. Then he said, "Dad, a guy you laid off visits you, and I call twice a year?" He's flying in for my birthday. First time in four years. And I wrote a letter to the town paper. Benny helped me type it, my hands can't. It's an apology. Not an excuse. I said I was wrong to leave the way I did, and I'm sorry for the families. Benny said some people will still hate me. That's fair. But some people wrote him to say they were glad I said it. Charlie Novak's daughter wrote one.
+
+## What the people might be feeling:
+
+Richard, as best a reader can guess, swings between bitterness, self-pity, wild grief and moments of startling tenderness. Alone in his cell, he's been stripped of every role that told him who he was. The music and the groom touch something in him that the crown never did: the experience of being loved by someone with nothing to gain.
+
+The groom feels a loyalty and grief that he can barely put into words. "My tongue dares not, that my heart shall say," he says on leaving. He loved the horse and the master both, in the quiet way of a person who did the daily work of care, and he's heartsick to see them in other hands.
+
+## A middle path:
+
+One extreme says people who once held power and used it badly deserve to be left alone in their cells. The other says their harm should be forgotten once they're old and sick. The path between, which Benny walks, holds both truths: the harm was real, and the person still needs food, care and a face at the door. Benny visits, cuts up the chicken, and also tells Conrad exactly who lost their homes. Love that tells the truth is different from both punishment and forgetting.
+
+## A misreading to watch for:
+
+A reader might take the groom's visit as proof that Richard deserved loyalty, or that his reign wasn't so bad. The play doesn't say that. Richard was a careless king who seized his exiled cousin's inheritance and taxed his people heavily. The groom's love isn't a verdict on Richard's rule. It's a gift. Another misreading would treat the groom as foolish, loving a master who never noticed him. Shakespeare gives the groom the most generous heart in the scene. Caring for a fallen person is not the same as approving what they did.
+
+## Who chose the harm:
+
+Bolingbroke, as King Henry IV, chose to imprison his cousin, and the men who killed Richard in his cell chose that violence, which no wrong Richard had done as king could justify. In Conrad's story, Conrad chose to close the plant and move the jobs overseas, leaving four hundred families without wages, some of whom lost their homes. The bank and investor executives who pressed him to cut costs chose their part too. Today, nursing home owners who staff too thin for residents to get visits, help eating or conversation, and families and towns who leave old people alone because of what they once did, make loneliness the last sentence many people serve.
+
+## For anyone alone in a cell of their own making, or anyone thinking of visiting one:
+
+If you're old or ill and believe you deserve to be alone because of harm you did, that belief may keep away people who'd still visit. Saying the true sentence, "I did harm, I'm sorry, and I'm lonely," to one person, or writing it, can open a door that pride or shame kept closed. An apology that names the harm without excuses, as Conrad's letter did, may not be accepted by everyone, and doesn't need to be.
+
+If you're thinking of visiting someone who once hurt you or your community, you don't owe it to them. If you choose to go, you can go as Benny did, bringing care and the truth together. Many nursing homes welcome regular visitors, and some have programs pairing volunteers with residents who get none.
+
+## Source:
+
+William Shakespeare, King Richard II (about 1595), Act 5, scene 5, Project Gutenberg ebook 1512 at https://www.gutenberg.org/ebooks/1512, with a local copy in [the source texts folder](source-texts/king-richard-ii.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/king-richard-ii-i-live-with-bread-like-you.md
 
 # I live with bread like you
@@ -24364,7 +24566,7 @@ If you're giving up your health, your body, or your safety to pay for your child
 
 **Fantine:** And the cost to you?
 
-**Yesica:** I get dizzy. At work, standing all day. Last Friday I almost fainted behind the register. I grabbed the counter and the room went gray at the edges. My manager, Tom, came over and said, "You okay, Yesica?" And I said, "I'm fine, just tired, I skipped breakfast." I hadn't skipped breakfast. I'd given blood two hours before. My veins are getting scarred. The nurse at the center says they're "getting tough." She has to dig some mornings.
+**Yesica:** I get dizzy. At work, standing all day. Last Friday I almost fainted behind the register. I grabbed the counter and the room went gray at the edges. My manager, Tom, walked over and said, "You okay, Yesica?" And I said, "I'm fine, just tired, I skipped breakfast." I hadn't skipped breakfast. I'd given blood two hours before. My veins are getting scarred. The nurse at the center says they're "getting tough." She has to dig some mornings.
 
 **Fantine:** No one at the factory knew about Cosette. When they found out I had a child, they turned me out. That's how it began. I'd kept her a secret so I could work.
 
@@ -24380,7 +24582,7 @@ If you're giving up your health, your body, or your safety to pay for your child
 
 **Fantine:** That's what I needed. Someone to say I shouldn't have to sell my teeth.
 
-**Yesica:** The assistance program came through in three weeks. Inhaler's free now. The university clinic gave Lucía a new cream that costs nine dollars. I stopped going to the plasma center. My arms are healing. Lucía slept through the night last week, no blood on the pillowcase. In the morning she said, "Mama, I dreamed I was a mermaid." First dream she's told me about in months. She used to wake up scratching.
+**Yesica:** The assistance program was approved in three weeks. Inhaler's free now. The university clinic gave Lucía a new cream that costs nine dollars. I stopped going to the plasma center. My arms are healing. Lucía slept through the night last week, no blood on the pillowcase. In the morning she said, "Mama, I dreamed I was a mermaid." First dream she's told me about in months. She used to wake up scratching.
 
 **What was underneath:** "Oh, I'm fine, just tired" sounded like the everyday complaint of any working mother, but under it were bandages on both elbows, an hour and a half twice a week in a reclining chair with cold saline running up her arm, scarred veins the nurse had to dig for, and a near-faint behind the register, all to buy an inhaler and a cream for a six-year-old who bled onto her pillowcase in her sleep. Like Fantine smiling with a black gap where her teeth had been and saying "I'm content," Yesica was selling pieces of her body and calling it tired.
 
@@ -24397,7 +24599,7 @@ Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Vo
 
 **Emotional energy:** Stark and quietly loving, the one who eats last in secret so the children can eat, and the coworker who asks when he last ate.
 
-Before Jean Valjean becomes the convict who steals the bishop's silver in Victor Hugo's Les Misérables (1862), he's a tree-pruner in the village of Faverolles in France. His parents died when he was small, and his older sister raised him. When her husband dies, leaving her with seven children, the oldest eight and the youngest one, Valjean, then twenty-five, takes the father's place and supports them all. Hugo describes the household:
+Before Jean Valjean is the convict who steals the bishop's silver in Victor Hugo's Les Misérables (1862), he's a tree-pruner in the village of Faverolles in France. His parents died when he was small, and his older sister raised him. When her husband dies, leaving her with seven children, the oldest eight and the youngest one, Valjean, then twenty-five, takes the father's place and supports them all. Hugo describes the household:
 
 > "He returned at night weary, and ate his broth without uttering a word. His sister, mother Jeanne, often took the best part of his repast from his bowl while he was eating,—a bit of meat, a slice of bacon, the heart of the cabbage,—to give to one of her children. As he went on eating, with his head bent over the table and almost into his soup, his long hair falling about his bowl and concealing his eyes, he had the air of perceiving nothing and allowing it."
 
@@ -24657,7 +24859,7 @@ If you're young and carrying something too heavy, chores, caring for others, or 
 
 **Lindiwe:** Under it was my mom's voice. "Don't you ever let strangers know our business." She was scared. If people knew a nine-year-old was walking two miles alone with groceries because her mom worked nights and had no car, somebody might call somebody. And then I might get taken. She'd seen it happen to a family in our building. So "I can do it myself" wasn't pride. It was me protecting my mom from losing me. A nine-year-old keeping the family secret with white fingers.
 
-**Cosette:** I was told I'd be beaten if I came back without the water. So I didn't stop. And I didn't tell anyone. Who would I tell?
+**Cosette:** I was told I'd be beaten if I returned without the water. So I didn't stop. And I didn't tell anyone. Who would I tell?
 
 **Lindiwe:** And it stays with you. That's the thing. I'm forty and I still can't let anyone carry anything for me. My husband reaches for the laundry basket and I snatch it back. "I got it." At work, if a kid's mom offers to bring me a coffee, I say, "Oh, no thank you, I'm fine." I carry everything. Literally and the other way. My husband says I hold my whole life like those grocery bags. Fingers turning purple. Never setting it down.
 
@@ -24671,7 +24873,7 @@ If you're young and carrying something too heavy, chores, caring for others, or 
 
 **Cosette:** You weren't afraid of her.
 
-**Lindiwe:** Not for a second. And here's what I do now. I drive a school bus. Route 14. And there's a girl on my route, Destiny, eleven. She gets off at the last stop, by the apartments, and I see her walk to the corner store after, every Friday, and walk back with grocery bags, heavy ones, her little shoulders curled forward. Last month, I parked the bus after my route and drove my own car back to that corner store. And when she came out with the bags, I rolled down my window and said, "Hey, Destiny. I'm going your way." She said, "No thank you, I can do it myself." And I said, "I know you can, baby. I could too. Let me anyway." And she got in. Now it's every Friday. I'm going her way. And when I set her bags down on her doorstep, I always say, "Shake out your hands." She laughs. She knows exactly what I mean.
+**Lindiwe:** Not for a second. And here's what I do now. I drive a school bus. Route 14. And there's a girl on my route, Destiny, eleven. She gets off at the last stop, by the apartments, and I see her walk to the corner store after, every Friday, and walk back with grocery bags, heavy ones, her little shoulders curled forward. Last month, I parked the bus after my route and drove my own car back to that corner store. And when she walked out with the bags, I rolled down my window and said, "Hey, Destiny. I'm going your way." She said, "No thank you, I can do it myself." And I said, "I know you can, baby. I could too. Let me anyway." And she got in. Now it's every Friday. I'm going her way. And when I set her bags down on her doorstep, I always say, "Shake out your hands." She laughs. She knows exactly what I mean.
 
 **What was underneath:** "No, thank you, I can do it myself" sounded like a proud, polite nine-year-old's independence, but under it were two miles of plastic bags twisting into her fingers until they turned purple, and her mother's fear that anyone who knew would call someone and take her away, so a child kept the family secret by refusing every hand. Like Cosette straining under the bucket in the dark woods, she carried far more than her small arms were made for, and the habit of never setting it down followed her to forty.
 
@@ -24944,7 +25146,7 @@ This page maps that one evening as a chain of choice points: every door Valjean 
 
 **The open fields and the stone bench.** He tries to sleep under the stars, but there are no stars, and rain is threatening. He goes back into town and lies down on a stone bench outside a printing shop in the cathedral square.
 
-**A good woman.** An old woman, a marquise, comes out of the cathedral and asks what he's doing. "I have had a mattress of wood for nineteen years," he says; "to-day I have a mattress of stone." She gives him the four sous in her purse, all she has with her. He tells her he has knocked at every door. She points to a small, low house across the street. Has he knocked at that one? No. "Knock there," she says. She didn't open her own door to him, but she gave what she carried and she pointed.
+**A good woman.** An old woman, a marquise, steps out of the cathedral and asks what he's doing. "I have had a mattress of wood for nineteen years," he says; "to-day I have a mattress of stone." She gives him the four sous in her purse, all she has with her. He tells her he has knocked at every door. She points to a small, low house across the street. Has he knocked at that one? No. "Knock there," she says. She didn't open her own door to him, but she gave what she carried and she pointed.
 
 **The bishop.** He sets a place, lights the silver candlesticks, calls a convict "sir," and gives him a bed with white sheets, the first bed Valjean has slept in for nineteen years.
 
@@ -25020,7 +25222,7 @@ If you have a door, you can ask yourself the bishop's question about the next st
 
 **Bishop Myriel:** And he didn't.
 
-**Tobias:** He put his fork down and put his old spotted hand on my arm and said, "Fourteen months. That's sixty-some Wednesdays you've won." And then he said, "My son was an alcoholic. He died of it in 1988. I'd give anything for him to have had fourteen months. You return every Wednesday. You sit by me." And then Carol, the greeter, came over, a little embarrassed I think, and brought me a slice of pie. And she said, "I'm sorry I asked if you were a member. That's a silly question. Of course you belong."
+**Tobias:** He put his fork down and put his old spotted hand on my arm and said, "Fourteen months. That's sixty-some Wednesdays you've won." And then he said, "My son was an alcoholic. He died of it in 1988. I'd give anything for him to have had fourteen months. You return every Wednesday. You sit by me." And then Carol, the greeter, walked over, a little embarrassed I think, and brought me a slice of pie. And she said, "I'm sorry I asked if you were a member. That's a silly question. Of course you belong."
 
 **Bishop Myriel:** And did you return?
 
@@ -25330,7 +25532,7 @@ Who is to blame for the hunger in Bleeding Heart Yard? Plornish knows only who s
 
 **The word "improvident."** The first clue is the favorite word of the comfortable. Calling poor people improvident, meaning careless with money, shifts the blame onto the people suffering. If the Yard is poor because it spends badly, then nobody else has to answer for the rents, the wages or the lack of work. One trip to Hampton Court a year is held up as proof that the poor deserve their poverty.
 
-**"They all say that."** The second clue comes from Pancks himself, early on. When Clennam asks if the people in the Yard are really so poor, Pancks snorts that you can't tell; they say they are, but "they all say that," and anyway, you'd be poor yourself if you didn't get your rents. That sentence teaches a rent collector to disbelieve every person who tells him they can't pay.
+**"They all say that."** The second clue arrives from Pancks himself, early on. When Clennam asks if the people in the Yard are really so poor, Pancks snorts that you can't tell; they say they are, but "they all say that," and anyway, you'd be poor yourself if you didn't get your rents. That sentence teaches a rent collector to disbelieve every person who tells him they can't pay.
 
 **The Patriarch's head.** The third clue is Casby's famous face. Painters stop him in the street and ask him to sit as their model for a patriarch. He drifts through the Yard smiling, and the tenants bring him their complaints about the cruel collector, Pancks, as if the kind old man might protect them from his own agent.
 
@@ -25934,7 +26136,7 @@ The girls hesitate for a minute, and then Jo says she's glad Marmee told them be
 
 Marmee's plan keeps something for her own daughters. She says, "when we come back we will have bread and milk for breakfast, and make it up at dinnertime." The girls give away the feast, not their survival, which is exactly the line the library draws whenever it talks about sharing food: give what you can spare and keep what you need, so that nobody ends up hungry because they were generous. The March girls go home a little hungrier, and nobody in either house goes without a meal that day.
 
-The giving also comes with presence. Marmee doesn't send a basket with a servant. The whole household walks over, builds the fire, patches the windows, holds the baby, and laughs with the children over their broken English. The Hummels get breakfast and also company, a morning when someone saw their cold room and decided to sit in it with them. Food delivered with warmth and time feeds two needs at once, the stomach and the loneliness.
+The giving also arrives with presence. Marmee doesn't send a basket with a servant. The whole household walks over, builds the fire, patches the windows, holds the baby, and laughs with the children over their broken English. The Hummels get breakfast and also company, a morning when someone saw their cold room and decided to sit in it with them. Food delivered with warmth and time feeds two needs at once, the stomach and the loneliness.
 
 ## What the pictures in the passage might carry:
 
@@ -26124,7 +26326,7 @@ This page tells the same winter evening twice, first from Laurie's side of the g
 
 The mansion is quiet. Dinner was served at the long table to one boy and an old man who said little. Laurie's tutor has gone to his own room. The fire in Laurie's room is fine and large, and nobody is sitting beside it but him.
 
-Across the snow, a lamp comes on in the little house. Through the window where the flowers are, he can see a round table, a fire smaller than his own, and four girls crowded around their mother. One is laughing so much she doubles over a letter; one is reading aloud; the smallest is pouting about something; the shy one has a kitten on her lap. The mother looks up at each one in turn. Laurie can't hear any words. He doesn't need to. He can see that every face in that room is being looked at by someone who loves it.
+Across the snow, a lamp glows on in the little house. Through the window where the flowers are, he can see a round table, a fire smaller than his own, and four girls crowded around their mother. One is laughing so much she doubles over a letter; one is reading aloud; the smallest is pouting about something; the shy one has a kitten on her lap. The mother looks up at each one in turn. Laurie can't hear any words. He doesn't need to. He can see that every face in that room is being looked at by someone who loves it.
 
 Then someone remembers the curtain, and the picture goes dark.
 
@@ -26433,7 +26635,7 @@ On one side, people argue that people sleeping in cars should be ticketed and to
 - **If someone asks for food or rent money:** handing over your last dollars can leave you facing eviction too, since 211, 911, and 988 lead to people with budgets no single neighbor has; the words to use and the risks to know are gathered [here](when-the-money-runs-out.md#when-someone-asks-you-for-money-or-food-or-shelter).
 - **When a person is living in a car now:** a person can call 211 and ask whether any safe parking program exists nearby, and ask about emergency rental help that could pay a deposit on a new place.
 - **When a car is about to be towed:** a person can ask the officer or tow company in writing where the car is going and what it costs to get back, and contact a free legal aid office, since some places have programs that reduce towing fees for people without homes.
-- **When the cold or heat becomes dangerous:** a person sleeping in a car can go to a warming or cooling center or a hospital emergency department, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order.
+- **When the cold or heat turns dangerous:** a person sleeping in a car can go to a warming or cooling center or a hospital emergency department, and the page on [when the money runs out](when-the-money-runs-out.md) lays out every step in order.
 - **When staff shrug or hand over a list that already failed:** being turned away can be answered calmly with a notebook, a second door, and a new shift, all covered [here](when-the-hospital-or-police-station-says-no.md).
 - **If fear of a hospital bill is holding the person back:** cost can wait until after care, since a person with nothing has little a collector can take, and [this guide](a-hospital-bill-is-never-a-reason-to-stay-outside.md) covers the details.
 
@@ -27431,7 +27633,7 @@ Wilson goes the next morning to the mill owner, Mr. Carson, to ask for a hospita
 
 ## How it lives today:
 
-Much of the help poor people receive still comes from other poor people: neighbors who share their last groceries, coworkers who chip in, people who pawn or sell their few good things to help someone worse off. Families still live in damp, mold-filled basements and overcrowded rooms they pay too much for. Many people still avoid government help out of fear of consequences, like losing housing, being deported, or having children taken. Barton's "we mun do summut for 'em" is still how most mutual aid begins.
+Much of the help poor people receive still arrives from other poor people: neighbors who share their last groceries, coworkers who chip in, people who pawn or sell their few good things to help someone worse off. Families still live in damp, mold-filled basements and overcrowded rooms they pay too much for. Many people still avoid government help out of fear of consequences, like losing housing, being deported, or having children taken. Barton's "we mun do summut for 'em" is still how most mutual aid begins.
 
 ## Spiritually:
 
@@ -28227,7 +28429,7 @@ Source: Middlemarch, by George Eliot (1872), chapter 39, quoted from the [plain-
 
 George Eliot's Middlemarch (1871–1872) is a long novel about the people of a provincial English town in the years around 1830. At its center is Dorothea Brooke, a young woman full of passionate longing to do great good in the world. As a girl she draws up plans for better cottages for the poor tenants on her uncle's land. She marries an elderly scholar, Mr. Casaubon, believing she'll help him with a great work; the marriage is lonely, and the work turns out to be empty. After his death she gives up much of her inheritance to marry a man she loves, Will Ladislaw, of whom her family disapproves.
 
-She never becomes famous. She never founds a great movement or writes a great book. Her life is spent in a home, a family, and the lives of the people around her. And Eliot ends the whole enormous novel with this:
+She never grows famous. She never founds a great movement or writes a great book. Her life is spent in a home, a family, and the lives of the people around her. And Eliot ends the whole enormous novel with this:
 
 > Her finely touched spirit had still its fine issues, though they were not widely visible. Her full nature, like that river of which Cyrus broke the strength, spent itself in channels which had no great name on the earth. But the effect of her being on those around her was incalculably diffusive: for the growing good of the world is partly dependent on unhistoric acts; and that things are not so ill with you and me as they might have been, is half owing to the number who lived faithfully a hidden life, and rest in unvisited tombs.
 
@@ -28265,7 +28467,7 @@ Many people feel their lives are too small to matter: no fame, no great achievem
 
 **Someone:** "I guess."
 
-**A friend:** "Middlemarch says half the good in the world comes from people like him. Like you, when you sat with me after my dad died. That mattered to me more than anything famous."
+**A friend:** "Middlemarch says half the good in the world grows from people like him. Like you, when you sat with me after my dad died. That mattered to me more than anything famous."
 
 ## Spiritually:
 
@@ -28346,7 +28548,7 @@ The number of Americans living in homes with two or more adult generations quadr
 
 - **What a shared home can give that an apartment alone can't:** the research measures reasons. The answer is that a home with a grandparent, a parent, and an adult child can mean someone is always around to talk with at dinner, help with a sick day, or notice when another person is struggling, which is a small version of the village many people are missing.
 - **Why money pushes people together:** the research names finances first. The fuller picture is that rising rents and stagnant wages mean many adults can't afford to live alone, so moving back with family can be the difference between a roof and the street. That choice deserves respect rather than the shame often attached to adults living with parents.
-- **What makes a shared home harder:** the research notes stress. The fuller picture is that crowding, old family conflicts, and different ideas about money and privacy can make shared homes tense, especially when no one chose the arrangement freely. Stress in a shared home can be real even when the home also keeps everyone housed.
+- **What makes a shared home more difficult:** the research notes stress. The fuller picture is that crowding, old family conflicts, and different ideas about money and privacy can make shared homes tense, especially when no one chose the arrangement freely. Stress in a shared home can be real even when the home also keeps everyone housed.
 - **What about people with no family to move in with:** the research counts families. The fuller picture is that many people have no relatives with space or no safe relationship with family, so they can't use this option at all. For them shared housing with non-relatives, which [shared housing that works like a village](shared-housing-that-works-like-a-village.md) covers, might fill a similar role.
 
 ## Sitting with it longer:
@@ -28547,7 +28749,7 @@ Brain scanning research from 2007 and later studies found that putting a feeling
 
 ## What the study leaves out:
 
-- **What happens when the feeling comes from real danger:** the studies used pictures in a lab. A fuller answer is that naming fear of a real eviction can still calm the body enough to think clearly, though the danger itself remains. So naming works best as the first step that clears the mind for action, such as calling legal aid.
+- **What happens when the feeling grows from real danger:** the studies used pictures in a lab. A fuller answer is that naming fear of a real eviction can still calm the body enough to think clearly, though the danger itself remains. So naming works best as the first step that clears the mind for action, such as calling legal aid.
 - **What happens after a feeling is named:** the studies stop at the label. A caring answer is that being heard after naming a feeling deepens the relief, because a listener who says "that sounds really frightening" tells the person they aren't alone. A named feeling met with silence or dismissal can leave a person feeling worse, so the presence of a caring listener matters.
 - **Why people were taught to hide feelings:** the studies don't ask. The fuller picture is that many families, schools, and workplaces reward a calm face and punish visible distress, often because the adults around a child were themselves taught to hide feelings. So hiding becomes a survival habit passed down, and naming feelings is a way to break that chain.
 - **How naming can be misused as a cheap fix:** the studies never warn. The reply is that employers or officials could offer feeling-naming exercises instead of fixing pay, housing, or dangerous conditions, so naming must never replace action on the danger behind the feeling.
@@ -28775,8 +28977,8 @@ A 2022 national survey found that 19 percent of American adults had experienced 
 
 ## What the study leaves out:
 
-- **How a missing ride becomes a missing meal:** the study shows the two hardships travel together. A fuller answer is that a person without a car or bus line can't reach the food pantry, the grocery store with cheaper prices, or the food stamp office, so food that exists a few miles away might as well not exist at all.
-- **How a missing ride becomes loneliness:** the study links transportation insecurity to depressive symptoms. The answer is that a person who can't get anywhere can't reach a friend's house, a support group, a community meal, or a place of worship, so isolation can grow even when people nearby would welcome them.
+- **How a missing ride turns into a missing meal:** the study shows the two hardships travel together. A fuller answer is that a person without a car or bus line can't reach the food pantry, the grocery store with cheaper prices, or the food stamp office, so food that exists a few miles away might as well not exist at all.
+- **How a missing ride turns into loneliness:** the study links transportation insecurity to depressive symptoms. The answer is that a person who can't get anywhere can't reach a friend's house, a support group, a community meal, or a place of worship, so isolation can grow even when people nearby would welcome them.
 - **Why every piece of advice to "go somewhere" depends on a ride:** the study doesn't address advice. A better reading is that most help, from a 211 referral to a hospital social worker, asks a person to travel, so a person without transportation can follow every step on paper and still not arrive.
 - **Who decides where buses run:** the study notes many places lack options. What answers this is that transit board members and local officials decide where buses run and how often, and developers and planners decide whether homes are built near stores and services. Each choice decides who can get where.
 
@@ -29229,7 +29431,7 @@ Research finds that public restroom availability in the United States has been d
 ## What the research leaves out:
 
 - **What it's like to need a bathroom with nowhere to go:** the research counts facilities. The fuller picture is that a person without a home might walk from store to store being told "customers only," hold it for hours until their stomach cramps, skip drinking water to avoid needing a restroom, and finally face the humiliation of going outside. That humiliation can cut into a person's sense of their own dignity more deeply than hunger.
-- **How a missing toilet becomes a disease:** the research mentions a hepatitis A outbreak in San Diego, where lack of restroom access was a key factor in the hospitalizations and deaths among people without homes. The reply is that without toilets and handwashing, illnesses spread from person to person, so a closed restroom can become a death.
+- **How a missing toilet turns into a disease:** the research mentions a hepatitis A outbreak in San Diego, where lack of restroom access was a key factor in the hospitalizations and deaths among people without homes. The reply is that without toilets and handwashing, illnesses spread from person to person, so a closed restroom can turn into a death.
 - **What women face managing periods:** a New York study found public toilets didn't meet the needs of women experiencing homelessness for cleanliness, privacy, or supplies. The answer is that a woman with no restroom and no money for pads faces bleeding through clothes she can't wash, which can keep her hiding from people for days.
 - **Who decides whether restrooms stay open:** the research says cities neglected facilities. A better reading is that city council members set maintenance budgets and decide whether to open restrooms at night, and store owners decide whether to post "customers only" signs. Each closed door is a choice by someone with keys.
 
@@ -29472,7 +29674,7 @@ Then Barnet. A whole town walking past a boy with bleeding feet on a doorstep. "
 
 And then the Dodger. He's the first person in town to stop, to ask what's wrong, to feed him. He spends his own last coins on ham and bread. He's friendly, funny, generous. He's also bringing Oliver to Fagin, who will try to make a thief of him.
 
-Here's the hard lesson of the scene: when the respectable people refuse to feed a hungry child, the people who will feed him are sometimes the ones who want something from him. A town full of people who wouldn't spare a crust left the field open to Fagin. The Dodger himself is a child Fagin has already drawn in, maybe in exactly the same way.
+Here's the painful lesson of the scene: when the respectable people refuse to feed a hungry child, the people who will feed him are sometimes the ones who want something from him. A town full of people who wouldn't spare a crust left the field open to Fagin. The Dodger himself is a child Fagin has already drawn in, maybe in exactly the same way.
 
 ## What each might be feeling:
 
@@ -30598,13 +30800,13 @@ If you have a friend who has fallen into hardship, you can do what Anne did: go,
 
 **Mrs. Smith:** And do you understand?
 
-**Pilar:** I understand the facts. Eight of us. Teachers at Roosevelt High. For twenty years we ate lunch together every day in Bea's classroom. Friday happy hour at the Mexican place on Archer. Each other's weddings. Baby showers. When Gloria's husband left her, we took turns sleeping on her couch for a month. Eight women. And then I got sick, and I retired, and I went from a walker to a wheelchair, and I moved to this building because it's the only place I can afford with grab bars and a roll-in shower. And the visits stopped. First every week. Then every month. Then Christmas cards. Now, one. Only Yolanda still comes.
+**Pilar:** I understand the facts. Eight of us. Teachers at Roosevelt High. For twenty years we ate lunch together every day in Bea's classroom. Friday happy hour at the Mexican place on Archer. Each other's weddings. Baby showers. When Gloria's husband left her, we took turns sleeping on her couch for a month. Eight women. And then I got sick, and I retired, and I went from a walker to a wheelchair, and I moved to this building because it's the only place I can afford with grab bars and a roll-in shower. And the visits stopped. First every week. Then every month. Then Christmas cards. Now, one. Only Yolanda still visits.
 
 **Mrs. Smith:** And the others?
 
 **Pilar:** They don't know what to say, I think. A wheelchair makes people strange. They talk to me loud and slow, like I lost my mind instead of my legs. Or they look at the walls of my apartment, the grab bars, the hospital bed, and I can see them thinking, this could be me. And it scares them. So they stop. Last time Bea visited, two years ago, she stayed twenty minutes, looked at her phone the whole time, and said, "We should do this more often!" on the way out. That was the last time. And under "I understand" is, I'm so lonely I talk to the radio. I'm so lonely I schedule extra doctor's appointments to have somebody touch my arm and ask how I am. Under it, I'm ashamed of being the friend nobody visits.
 
-**Mrs. Smith:** Anne came. When everyone else in her family preferred Lady Dalrymple.
+**Mrs. Smith:** Anne visited. When everyone else in her family preferred Lady Dalrymple.
 
 **Pilar:** Yolanda's my Anne. She visits every Thursday. She taught English down the hall from me. She brings me the gossip from Roosevelt and a pan dulce from the bakery on Cermak and she does my hair. She wheels me to the window and we watch the people at the bus stop and make up stories about them. Every Thursday, eleven years, since I got sick. And here's what happened last month.
 
@@ -41001,9 +41203,9 @@ That refusal is something almost anyone can do. Most people won't be the ones wh
 
 *An imagined conversation between Mr. Symmes and an invented modern person. Dale Whitcombe-Asante is fifty-eight and owns a small auto repair shop in a rural town. In February, a young woman he knew slightly, Krystal, who'd brought her car in for brakes, ran into his shop at closing time with her four-year-old daughter, a black eye and no coat. She said her boyfriend had locked her in a room and she'd gotten out a window. Ten minutes later, the boyfriend's truck pulled up outside. When the boyfriend walked in and asked if Dale had seen Krystal, Dale said, "Nope. Been here alone all afternoon."*
 
-**Symmes:** She came up out of that river like nothing I ever saw. Ice cakes the size of a barn door, groaning and grinding. And her jumping from one to the next with that boy in her arms. I pulled her up the bank. Her feet were cut to ribbons.
+**Symmes:** She climbed up out of that river like nothing I ever saw. Ice cakes the size of a barn door, groaning and grinding. And her jumping from one to the next with that boy in her arms. I pulled her up the bank. Her feet were cut to ribbons.
 
-**Dale:** Krystal came in my side door at five-forty. I was washing my hands at the sink. Her eye was swelling shut, purple already. No coat, in February. Her little girl, Kayleigh, in pajamas with a winter hat on, no shoes, wrapped in a towel. Krystal said, "Please. He locked us in. I went out the window. He'll be here any minute. Please don't tell him."
+**Dale:** Krystal ran in my side door at five-forty. I was washing my hands at the sink. Her eye was swelling shut, purple already. No coat, in February. Her little girl, Kayleigh, in pajamas with a winter hat on, no shoes, wrapped in a towel. Krystal said, "Please. He locked us in. I went out the window. He'll be here any minute. Please don't tell him."
 
 **Symmes:** "You've got a little boy," she said to me. That was what did it. I did. I thought of him.
 
@@ -41027,7 +41229,7 @@ That refusal is something almost anyone can do. Most people won't be the ones wh
 
 **Symmes:** You've got it right there.
 
-**Dale:** He came back to my shop twice that week. Asking. I said the same thing. Then he stopped. Krystal got the protective order in March. She and Kayleigh live in an apartment in the county seat now. Kayleigh drew me a picture of my tow truck with the two of them in it and the words "Mr. Dale's Truck." It's on my shop fridge. Right next to the hotline magnet.
+**Dale:** He returned to my shop twice that week. Asking. I said the same thing. Then he stopped. Krystal got the protective order in March. She and Kayleigh live in an apartment in the county seat now. Kayleigh drew me a picture of my tow truck with the two of them in it and the words "Mr. Dale's Truck." It's on my shop fridge. Right next to the hotline magnet.
 
 ## What the people might be feeling:
 
@@ -42429,7 +42631,7 @@ And then she trades it for money. Not because she stops loving Heathcliff, but b
 
 **Nelly:** I don't know, Miss. But I know you can't do either one by pretending the other need isn't there.
 
-Outside, the storm splits a tree at the corner of the house. Heathcliff doesn't come home.
+Outside, the storm splits a tree at the corner of the house. Heathcliff doesn't return home.
 
 ## The tame version today:
 

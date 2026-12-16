@@ -12,7 +12,7 @@ The girls hesitate for a minute, and then Jo says she's glad Marmee told them be
 
 Marmee's plan keeps something for her own daughters. She says, "when we come back we will have bread and milk for breakfast, and make it up at dinnertime." The girls give away the feast, not their survival, which is exactly the line the library draws whenever it talks about sharing food: give what you can spare and keep what you need, so that nobody ends up hungry because they were generous. The March girls go home a little hungrier, and nobody in either house goes without a meal that day.
 
-The giving also comes with presence. Marmee doesn't send a basket with a servant. The whole household walks over, builds the fire, patches the windows, holds the baby, and laughs with the children over their broken English. The Hummels get breakfast and also company, a morning when someone saw their cold room and decided to sit in it with them. Food delivered with warmth and time feeds two needs at once, the stomach and the loneliness.
+The giving also arrives with presence. Marmee doesn't send a basket with a servant. The whole household walks over, builds the fire, patches the windows, holds the baby, and laughs with the children over their broken English. The Hummels get breakfast and also company, a morning when someone saw their cold room and decided to sit in it with them. Food delivered with warmth and time feeds two needs at once, the stomach and the loneliness.
 
 ## What the pictures in the passage might carry:
 

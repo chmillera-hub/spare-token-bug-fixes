@@ -36,7 +36,7 @@ Then Barnet. A whole town walking past a boy with bleeding feet on a doorstep. "
 
 And then the Dodger. He's the first person in town to stop, to ask what's wrong, to feed him. He spends his own last coins on ham and bread. He's friendly, funny, generous. He's also bringing Oliver to Fagin, who will try to make a thief of him.
 
-Here's the hard lesson of the scene: when the respectable people refuse to feed a hungry child, the people who will feed him are sometimes the ones who want something from him. A town full of people who wouldn't spare a crust left the field open to Fagin. The Dodger himself is a child Fagin has already drawn in, maybe in exactly the same way.
+Here's the painful lesson of the scene: when the respectable people refuse to feed a hungry child, the people who will feed him are sometimes the ones who want something from him. A town full of people who wouldn't spare a crust left the field open to Fagin. The Dodger himself is a child Fagin has already drawn in, maybe in exactly the same way.
 
 ## What each might be feeling:
 

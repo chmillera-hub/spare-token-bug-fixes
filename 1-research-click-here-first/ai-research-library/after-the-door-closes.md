@@ -37,7 +37,7 @@ In matters of the spirit, many traditions honor the courage of the one who knock
 
 **At 3 in the morning:**
 
-- **Expect the memory to come back:** a no can replay at night, especially for a lonely person whose sleep is already lighter, so a person can know ahead of time that waking up with the door slamming in their mind is common and doesn't mean something is wrong with them.
+- **Expect the memory to return:** a no can replay at night, especially for a lonely person whose sleep is already lighter, so a person can know ahead of time that waking up with the door slamming in their mind is common and doesn't mean something is wrong with them.
 - **Turn toward a voice:** some warmlines answer overnight, and a chatbot is available at any hour, so a person can say "I can't stop thinking about my neighbor turning me away" to something that will answer. The page on [awake at 3 in the morning and alone](awake-at-3-in-the-morning-and-alone.md) has more for those hours.
 - **Separate the hour from the truth:** thoughts at 3 a.m. often feel more final than they are, such as "nobody anywhere will ever want me," so a person can write the thought down and promise to look at it again in daylight.
 

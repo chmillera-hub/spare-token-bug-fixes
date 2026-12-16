@@ -8,8 +8,8 @@ A 2022 national survey found that 19 percent of American adults had experienced 
 
 ## What the study leaves out:
 
-- **How a missing ride becomes a missing meal:** the study shows the two hardships travel together. A fuller answer is that a person without a car or bus line can't reach the food pantry, the grocery store with cheaper prices, or the food stamp office, so food that exists a few miles away might as well not exist at all.
-- **How a missing ride becomes loneliness:** the study links transportation insecurity to depressive symptoms. The answer is that a person who can't get anywhere can't reach a friend's house, a support group, a community meal, or a place of worship, so isolation can grow even when people nearby would welcome them.
+- **How a missing ride turns into a missing meal:** the study shows the two hardships travel together. A fuller answer is that a person without a car or bus line can't reach the food pantry, the grocery store with cheaper prices, or the food stamp office, so food that exists a few miles away might as well not exist at all.
+- **How a missing ride turns into loneliness:** the study links transportation insecurity to depressive symptoms. The answer is that a person who can't get anywhere can't reach a friend's house, a support group, a community meal, or a place of worship, so isolation can grow even when people nearby would welcome them.
 - **Why every piece of advice to "go somewhere" depends on a ride:** the study doesn't address advice. A better reading is that most help, from a 211 referral to a hospital social worker, asks a person to travel, so a person without transportation can follow every step on paper and still not arrive.
 - **Who decides where buses run:** the study notes many places lack options. What answers this is that transit board members and local officials decide where buses run and how often, and developers and planners decide whether homes are built near stores and services. Each choice decides who can get where.
 

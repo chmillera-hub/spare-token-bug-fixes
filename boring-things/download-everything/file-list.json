@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3299,
- "total_bytes": 420956370,
+ "file_count": 3301,
+ "total_bytes": 421010112,
  "files": [
   {
    "path": ".gitignore",
@@ -244,7 +244,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-free-lawyer-in-eviction-court-keeps-families-housed.md",
    "title": "A free lawyer in eviction court keeps families housed",
-   "bytes": 16591,
+   "bytes": 16593,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-free-lawyer-in-eviction-court-keeps-families-housed.md",
@@ -343,7 +343,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/after-the-door-closes.md",
    "title": "After the door closes",
-   "bytes": 16835,
+   "bytes": 16832,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/after-the-door-closes.md",
@@ -802,7 +802,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 128916,
+   "bytes": 130535,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1117,7 +1117,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
    "title": "Fines and cages for sleeping outside",
-   "bytes": 17978,
+   "bytes": 17980,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
@@ -1126,7 +1126,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
    "title": "Food stamp time limits and the adults who lose food money",
-   "bytes": 16822,
+   "bytes": 16832,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
@@ -1630,7 +1630,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md",
    "title": "Unless I knew who had got the money",
-   "bytes": 14665,
+   "bytes": 14668,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-unless-i-knew-who-had-got-the-money.md",
@@ -1756,7 +1756,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 119898,
+   "bytes": 120535,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1810,7 +1810,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-i-care-for-myself.md",
    "title": "I care for myself",
-   "bytes": 12814,
+   "bytes": 12818,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-i-care-for-myself.md",
@@ -2116,7 +2116,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md",
    "title": "My hair will grow again, but my teeth!",
-   "bytes": 14853,
+   "bytes": 14855,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md",
@@ -2125,7 +2125,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-seven-heads.md",
    "title": "Seven heads of unequal heights",
-   "bytes": 14027,
+   "bytes": 14022,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-seven-heads.md",
@@ -2143,7 +2143,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md",
    "title": "The child was not afraid",
-   "bytes": 15018,
+   "bytes": 15019,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-the-child-was-not-afraid.md",
@@ -2170,7 +2170,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
    "title": "Whether he has a grief",
-   "bytes": 17458,
+   "bytes": 17460,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-whether-he-has-a-grief.md",
@@ -2206,7 +2206,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/little-dorrit-talk-beef-into-him.md",
    "title": "Talk beef into him",
-   "bytes": 14697,
+   "bytes": 14699,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-dorrit-talk-beef-into-him.md",
@@ -2240,6 +2240,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-lord-fauntleroy-you-always-make-it-all-right.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/little-women-a-full-heart-and-these-empty-hands.md",
+   "title": "A full heart and these empty hands",
+   "bytes": 11518,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-women-a-full-heart-and-these-empty-hands.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/little-women-a-full-heart-and-these-empty-hands.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/little-women-angry-nearly-every-day-of-my-life.md",
    "title": "Angry nearly every day of my life",
    "bytes": 14037,
@@ -2251,7 +2260,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/little-women-bread-and-milk.md",
    "title": "Bread and milk on Christmas morning",
-   "bytes": 11307,
+   "bytes": 11309,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/little-women-bread-and-milk.md",
@@ -2296,7 +2305,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/living-in-a-car.md",
    "title": "Living in a car",
-   "bytes": 16013,
+   "bytes": 16011,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/living-in-a-car.md",
@@ -2314,7 +2323,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 97085,
+   "bytes": 97736,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2386,7 +2395,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md",
    "title": "We mun do summut for 'em",
-   "bytes": 15118,
+   "bytes": 15120,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-we-mun-do-summut-for-em.md",
@@ -2467,7 +2476,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/middlemarch-unhistoric-acts.md",
    "title": "The growing good of the world is partly dependent on unhistoric acts",
-   "bytes": 14659,
+   "bytes": 14657,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/middlemarch-unhistoric-acts.md",
@@ -2476,7 +2485,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/more-generations-under-one-roof.md",
    "title": "More generations under one roof",
-   "bytes": 14461,
+   "bytes": 14469,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/more-generations-under-one-roof.md",
@@ -2512,7 +2521,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
    "title": "No way to get there",
-   "bytes": 14942,
+   "bytes": 14948,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/no-way-to-get-there.md",
@@ -2557,7 +2566,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/nowhere-to-use-the-bathroom.md",
    "title": "Nowhere to use the bathroom",
-   "bytes": 14670,
+   "bytes": 14676,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/nowhere-to-use-the-bathroom.md",
@@ -2575,7 +2584,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
    "title": "None relieved him",
-   "bytes": 16260,
+   "bytes": 16263,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
@@ -2611,7 +2620,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5303894,
+   "bytes": 5330731,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -2683,7 +2692,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/persuasion-a-mere-mrs-smith.md",
    "title": "A mere Mrs Smith",
-   "bytes": 15454,
+   "bytes": 15458,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/persuasion-a-mere-mrs-smith.md",
@@ -4391,6 +4400,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/two-thousand-dollars-and-not-a-penny-more.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md",
+   "title": "Hunter and catcher for other folks",
+   "bytes": 12431,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/uncle-toms-cabin-i-spect-i-growd.md",
    "title": "I spect I grow'd",
    "bytes": 7552,
@@ -4537,7 +4555,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/wuthering-heights-an-existence-of-yours-beyond-you.md",
    "title": "An existence of yours beyond you",
-   "bytes": 11392,
+   "bytes": 11394,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-an-existence-of-yours-beyond-you.md",
