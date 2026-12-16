@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
  "file_count": 3353,
- "total_bytes": 422750874,
+ "total_bytes": 422765524,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 311783,
+   "bytes": 313197,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -307,7 +307,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md",
    "title": "She is hungrier than I am",
-   "bytes": 13469,
+   "bytes": 15495,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-little-princess-she-is-hungrier-than-i-am.md",
@@ -640,7 +640,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/black-beauty-never-bite-or-kick-even-in-play.md",
    "title": "Never bite or kick even in play",
-   "bytes": 7718,
+   "bytes": 9510,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-never-bite-or-kick-even-in-play.md",
@@ -892,7 +892,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 164192,
+   "bytes": 164838,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1891,7 +1891,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 139513,
+   "bytes": 139785,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2503,7 +2503,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 112357,
+   "bytes": 112757,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2872,7 +2872,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 6170777,
+   "bytes": 6177238,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -5545,7 +5545,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 18023,
+   "bytes": 19662,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

@@ -327,3 +327,27 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Chapter 14:
 
 > In old days there were angels who came and took men by the hand and led them away from the city of destruction. We see no white-winged angels now. But yet men are led away from threatening destruction: a hand is put into theirs, which leads them forth gently towards a calm and bright land, so that they look no more backward; and the hand may be a little child's.
+
+## Black Beauty, chapter 1, by Anna Sewell:
+
+> I hope you will grow up gentle and good, and never learn bad ways; do your work with a good will, lift your feet up well when you trot, and never bite or kick even in play.
+
+> When he had eaten all he wanted he would have what he called fun with the colts, throwing stones and sticks at them to make them gallop.
+
+> over the hedge he jumped in a snap, and catching Dick by the arm, he gave him such a box on the ear as made him roar with the pain and surprise.
+
+> "Bad boy!" he said, "bad boy! to chase the colts. This is not the first time, nor the second, but it shall be the last. There—take your money and go home; I shall not want you on my farm again." So we never saw Dick any more.
+
+## A Little Princess, by Frances Hodgson Burnett:
+
+### Chapter 13:
+
+> "This," she said to herself, with a little sigh, "is one of the populace—and she is hungrier than I am."
+
+> "She is hungrier than I am," she said to herself. "She's starving." But her hand trembled when she put down the fourth bun. "I'm not starving," she said—and she put down the fifth.
+
+### Chapter 19:
+
+> "You see," said the woman, "I told her to come when she was hungry, and when she'd come I'd give her odd jobs to do; an' I found she was willing, and somehow I got to like her; and the end of it was, I've given her a place an' a home, and she helps me, an' behaves well, an' is as thankful as a girl can be. Her name's Anne. She has no other."
+
+> "Perhaps Mrs. Brown will let you be the one to give the buns and bread to the children. Perhaps you would like to do it because you know what it is to be hungry, too."

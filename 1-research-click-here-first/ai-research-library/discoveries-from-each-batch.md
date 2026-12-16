@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 217: a halter for the stone-thrower and a bun waiting for the giver:
+
+- **A gentle master can still strike:** in Black Beauty the mare teaches her foal never to bite or kick even in play, while the master the horses call gentle boxes a plowboy's ear and fires him, and in the alternative the same master asks why the boy throws stones and hands him a halter.
+- **Kindness can land on the hungriest-looking child and miss the giver:** in A Little Princess the baker woman takes in the beggar child Sara fed, while Sara walks back to her attic unseen and unfed, and in the alternative one question to Sara keeps both girls fed that winter.
+
 ## Run 216: a magic pot turned toward cold hearths and a knock before the theft:
 
 - **The same window into the city's kitchens can show feasts or empty tables:** in The Swineherd the princess and her ladies giggle over who has soup and cutlets, and the story ends in a father's slipper, exile and a slammed door, while in the alternative one lady notices the hearths where nothing cooks and the pot turns into a map for delivering bread.

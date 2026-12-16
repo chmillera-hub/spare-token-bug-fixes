@@ -50,4 +50,14 @@ If you're raising a child or caring for young people, you can teach, as Duchess 
 
 If you see a child being hit as punishment and want to help, in the United States local family support centers and parenting programs, which 211 can help you find, teach ways to stop a child's harmful behavior without striking. A report to child protective services is a heavier step, with risks for the family, including home investigations and, in some cases, children being removed from home, so many people talk first with a family support center about whether a report is the right path.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a mare tells her foal to "never bite or kick even in play." A first guess might be that the gentle farm around her practices what she teaches, and that the humans there answer rough behavior without striking.
+
+**An alternative route:** the master sees the plowboy Dick throwing stones at the colts after eating his fill of blackberries. He jumps the hedge, but instead of grabbing the boy's arm, he crouches beside him and asks, "What's the fun in it, Dick?" Dick shrugs and says there's nothing else to do between the plowing and supper. The master hands him a halter and shows him how to walk the colts to the brook, so the boy who threw stones turns into the one who brings the colts water, and the colts learn to trot toward him instead of away.
+
+**What really happened:** "over the hedge he jumped in a snap, and catching Dick by the arm, he gave him such a box on the ear as made him roar with the pain and surprise." The master says, "Bad boy! to chase the colts. This is not the first time, nor the second, but it shall be the last. There—take your money and go home; I shall not want you on my farm again." The narrator adds, "So we never saw Dick any more," and calls the master gentle.
+
+**The emotional energies side by side:** the real path runs through a blow to a boy's head, a roar of pain and a firing that takes away the boy's wages, all from a man the horses call gentle. The alternative path runs through one question about why a boy throws stones and one halter handed over, which turns the boy into the colts' caretaker. The mare's rule, never bite or kick even in play, is honored by the horses in both paths. Only in the alternative does the human honor it too.
+
 Source: Black Beauty, by Anna Sewell (1877), chapter 1, quoted from the [plain-text copy in the source texts folder](source-texts/black-beauty.txt).
