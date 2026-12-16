@@ -351,3 +351,31 @@ Quotes from public domain books that the AI research library revisited with a se
 > "You see," said the woman, "I told her to come when she was hungry, and when she'd come I'd give her odd jobs to do; an' I found she was willing, and somehow I got to like her; and the end of it was, I've given her a place an' a home, and she helps me, an' behaves well, an' is as thankful as a girl can be. Her name's Anne. She has no other."
 
 > "Perhaps Mrs. Brown will let you be the one to give the buns and bread to the children. Perhaps you would like to do it because you know what it is to be hungry, too."
+
+## Anne of Green Gables, by L. M. Montgomery:
+
+### Chapters 3, 5 and 6:
+
+> You see, nobody wanted me even then. It seems to be my fate.
+
+> "Oh, they meant to be—I know they meant to be just as good and kind as possible. And when people mean to be good to you, you don't mind very much when they're not quite—always."
+
+> "We might be some good to her," said Matthew suddenly and unexpectedly.
+
+> "Humph! You don't look as if there was much to you. But you're wiry. I don't know but the wiry ones are the best after all. Well, if I take you you'll have to be a good girl, you know—good and smart and respectful. I'll expect you to earn your keep, and no mistake about that."
+
+> Marilla looked at Anne and softened at sight of the child's pale face with its look of mute misery—the misery of a helpless little creature who finds itself once more caught in the trap from which it had escaped.
+
+## Heidi, by Johanna Spyri:
+
+### The Frankfurt chapters:
+
+> She had also understood that Herr Sesemann would think it ungrateful of her if she wished to leave, and she believed that the grandmother and Clara would think the same. So there was nobody to whom she dared confide her longing to go home
+
+> But the weight of trouble on the little heart grew heavier and heavier; she could no longer eat her food, and every day she grew a little paler.
+
+> And Heidi would often lay her face down on the pillow and weep long and quietly so that no one might hear her.
+
+> "Sesemann," he said, "let me first tell you that your little charge is a sleep-walker; she is the ghost who has nightly opened the front door and put your household into this fever of alarm. Secondly, the child is consumed with homesickness, to such an extent that she is nearly a skeleton already,
+
+> "What!" he exclaimed, "the child a sleep-walker and ill! Home-sick, and grown emaciated in my house! All this has taken place in my house and no one seen or known anything about it!"

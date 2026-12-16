@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 218: a question on the first night and a question on the front steps:
+
+- **A child shouldn't have to stand before a stranger who measures her usefulness:** in Anne of Green Gables Anne is nearly handed to a woman who says "I'll expect you to earn your keep," and only Marilla's sight of her "mute misery" turns the carriage home, while in the alternative one question on the first night skips the terror entirely.
+- **Calling longing ingratitude can make a child hide it until her mind and body break down:** in Heidi a scolding on the front steps teaches Heidi that wanting to go home is wicked, so she stops eating and walks in her sleep, while in the alternative the first adult asks where she was going and writes a letter that evening.
+
 ## Run 217: a halter for the stone-thrower and a bun waiting for the giver:
 
 - **A gentle master can still strike:** in Black Beauty the mare teaches her foal never to bite or kick even in play, while the master the horses call gentle boxes a plowboy's ear and fires him, and in the alternative the same master asks why the boy throws stones and hands him a halter.

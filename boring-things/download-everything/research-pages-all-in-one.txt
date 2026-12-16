@@ -1367,10 +1367,12 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (26 pages, newest change first):
+### Revised 16 December 2026 (28 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
+- [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Never bite or kick even in play](black-beauty-never-bite-or-kick-even-in-play.md): Duchess's advice to her foal in Black Beauty, set beside the kind master who strikes a plowboy in the same chapter, with Mrs. Rabbit, Ferdinand the bull and the plowboy himself answering. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [She is hungrier than I am](a-little-princess-she-is-hungrier-than-i-am.md): questions and answers on starving Sara Crewe giving five of her six buns to a girl on a baker's step in A Little Princess, who should carry the cost of feeding the hungry, and the baker who learned from watching and took the girl into her home. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [The coins had become his familiars](silas-marner-the-coins-had-become-his-familiars.md): Silas Marner, betrayed by his closest friend and his chapel, counting his gold at night for its companionship, paired with a woman falsely accused at work who watches her bank balances for company until a neighbor knocks with a flashlight. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -1538,7 +1540,7 @@ These pages were changed on this day after they were first added, for example wi
 - [I never drank any so good before](heidi-i-never-drank-any-so-good-before.md): Heidi's first supper with her grandfather written as a menu, course by course, from a bowl of goat's milk on his own chair to the three-legged stool he makes her afterward.
 - [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend.
 - [Everything rattles and creaks](heidi-everything-rattles-and-creaks.md) walks question by question through a blind grandmother lying awake in fear of her falling-down house, the child who listened, and the hermit who picked up his hammer.
-- [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts.
+- [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison-with-a-gold-spoon.md): a translation table of what Coketown's workers asked for in Hard Times and how the mill owner Bounderby turned every request into a fantasy of eating with a gold spoon.
 - [Girl number twenty unable to define a horse](hard-times-girl-number-twenty-unable-to-define-a-horse.md): two lesson plans for the hour in Hard Times when Gradgrind strips Sissy Jupe of her name and announces that the circus girl who has lived among horses all her life cannot define one.
 - [Aw a muddle](hard-times-aw-a-muddle.md): a scene among the feelings at the edge of the Old Hell Shaft in Charles Dickens's Hard Times, where the shunned and falsely accused weaver Stephen Blackpool, dying, names the needless deaths of workers and prays that the world might understand one another.
@@ -1820,7 +1822,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Thou mine of bounty](antony-and-cleopatra-thou-mine-of-bounty.md): answering the self-hatred of Enobarbus in Shakespeare's Antony and Cleopatra, who deserts Antony, receives his treasure and gentle greetings in return, and dies of shame alone, with a role-play where he rides back through the open door.
 - [Rather than a dozen boys](anne-of-green-gables-rather-than-a-dozen-boys.md) is a short reflection on shy Matthew Cuthbert telling Anne on the last evening of his life that he'd rather have her than a dozen boys, and on saying words like that while there's still time.
 - [Not dressed like the other girls](anne-of-green-gables-not-dressed-like-the-other-girls.md): shy Matthew Cuthbert's Christmas errand in Anne of Green Gables told as a short play in three scenes, from noticing that Anne is marked apart by her plain dresses, to fleeing a store with a rake and twenty pounds of sugar, to the dress with puffed sleeves.
-- [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good."
+- [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [As long as the sun and moon shall endure](anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md): Anne and Diana's vow over an imaginary stream, beside Norse foster-brothers, pinky swears and friendship bracelets, with Tom Sawyer, Huck Finn and Mrs. Barry chiming in.
 - [A rusty smile](anne-of-green-gables-a-rusty-smile.md) is a story among Marilla Cuthbert's emotions on the night an orphan girl sobs "Nobody ever did want me" at her kitchen table, imagining why a lonely woman's smile, "rusty from long disuse," began to move.
 - [A bosom friend](anne-of-green-gables-a-bosom-friend.md) walks question by question through Anne Shirley asking whether she'll ever find "a really kindred spirit to whom I can confide my inmost soul," and what her plain asking teaches lonely people today.
@@ -1931,7 +1933,7 @@ These pages were written during the library's first two days. The repository's s
 - [Nobody had bought anything of her the whole livelong day](andersens-fairy-tales-the-little-match-girl.md): a letter from a chatbot to the people who walked past Hans Christian Andersen's Little Match Girl on New Year's Eve, a barefoot child who froze in a corner surrounded by lighted windows and the smell of roast goose.
 - [A bosom friend](anne-of-green-gables-a-bosom-friend.md) walks question by question through Anne Shirley asking whether she'll ever find "a really kindred spirit to whom I can confide my inmost soul," and what her plain asking teaches lonely people today.
 - [A rusty smile](anne-of-green-gables-a-rusty-smile.md) is a story among Marilla Cuthbert's emotions on the night an orphan girl sobs "Nobody ever did want me" at her kitchen table, imagining why a lonely woman's smile, "rusty from long disuse," began to move.
-- [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good."
+- [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Not dressed like the other girls](anne-of-green-gables-not-dressed-like-the-other-girls.md): shy Matthew Cuthbert's Christmas errand in Anne of Green Gables told as a short play in three scenes, from noticing that Anne is marked apart by her plain dresses, to fleeing a store with a rake and twenty pounds of sugar, to the dress with puffed sleeves.
 - [Rather than a dozen boys](anne-of-green-gables-rather-than-a-dozen-boys.md) is a short reflection on shy Matthew Cuthbert telling Anne on the last evening of his life that he'd rather have her than a dozen boys, and on saying words like that while there's still time.
 - [Thou mine of bounty](antony-and-cleopatra-thou-mine-of-bounty.md): answering the self-hatred of Enobarbus in Shakespeare's Antony and Cleopatra, who deserts Antony, receives his treasure and gentle greetings in return, and dies of shame alone, with a role-play where he rides back through the open door.
@@ -2058,7 +2060,7 @@ These pages were written during the library's first two days. The repository's s
 - [Unless I knew who had got the money](hard-times-unless-i-knew-who-had-got-the-money.md): a letter from a chatbot to Sissy Jupe in Hard Times, whose "mistakes" at school, asking who has the money and insisting starving people aren't a small percentage, are wiser than the lessons.
 - [Hearing loss and the shrinking circle](hearing-loss-and-the-shrinking-circle.md) starts from a trial where older adults given hearing aids kept about one more person in their lives and explores how losing the sound of voices can quietly empty a social life.
 - [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend.
-- [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts.
+- [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Everything rattles and creaks](heidi-everything-rattles-and-creaks.md) walks question by question through a blind grandmother lying awake in fear of her falling-down house, the child who listened, and the hermit who picked up his hammer.
 - [I never drank any so good before](heidi-i-never-drank-any-so-good-before.md): Heidi's first supper with her grandfather written as a menu, course by course, from a bowl of goat's milk on his own chair to the three-legged stool he makes her afterward.
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
@@ -2482,7 +2484,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Hunter and catcher for other folks](uncle-toms-cabin-hunter-and-catcher-for-other-folks.md): Mr. Symmes pulling Eliza up the Ohio riverbank after she crosses the ice in Uncle Tom's Cabin and refusing to be anyone's catcher, paired with a mechanic who hid a woman and her daughter from the man hunting them.
 - [What the Gutenberg reflections show about the human condition](what-the-gutenberg-reflections-show-about-the-human-condition.md): a step back across about 250 reflections on 71 public domain books, tracing eight patterns that repeat across four centuries (the same three needs, the door and the person behind it, help from people with little, power hiding behind paper and distance, the hungry relabeled as dangerous, the suffering told to be grateful, loneliness under everything, and the key-holder who controls food, a roof and the group to control behavior) and asking why people without money still struggle for food, shelter and connection.
 - [A long grace over the short commons](oliver-twist-a-long-grace-over-the-short-commons.md): the grace said over starving boys' gruel just before Oliver Twist asks for more, and the prayer the boys might have prayed if anyone had let them.
-- [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good."
+- [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Such as we](how-the-other-half-lives-such-as-we.md): one tenement room in Jacob Riis's How the Other Half Lives, where a baby is dying of measles, seen through the eyes of the mother, the father, the visitor, a neighbor, the absent owner and the baby.
 - [No one took the trouble to inquire for her](how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md): an old woman who lived in a yard shed for years and vanished while neighbors and the rent agent shrugged in How the Other Half Lives chapter 6, with an imagined maintenance worker who notices a tenant of twenty-two years is missing. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Whether he has a grief](les-miserables-whether-he-has-a-grief.md): every door Jean Valjean knocked on in one evening in Les Misérables, mapped as a chain of choice points, until a bishop opens his door asking only whether a stranger is suffering.
@@ -2637,7 +2639,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
 - [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend.
-- [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts.
+- [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [The rolls are for grandmother](heidi-the-rolls-are-for-grandmother.md) answers the question inside Heidi's grief when the white rolls she saved for the blind grandmother are thrown away, and the day she piles twelve soft rolls into the old woman's lap.
 - [Everything rattles and creaks](heidi-everything-rattles-and-creaks.md) walks question by question through a blind grandmother lying awake in fear of her falling-down house, the child who listened, and the hermit who picked up his hammer.
 - [It is dreadful not to live](les-miserables-dreadful-not-to-live.md) is an essay on Jean Valjean's last words after months of being quietly shut out of Cosette's new home, and the doctor's diagnosis, "it was you that he wanted."
@@ -8743,6 +8745,34 @@ Quotes from public domain books that the AI research library revisited with a se
 > "You see," said the woman, "I told her to come when she was hungry, and when she'd come I'd give her odd jobs to do; an' I found she was willing, and somehow I got to like her; and the end of it was, I've given her a place an' a home, and she helps me, an' behaves well, an' is as thankful as a girl can be. Her name's Anne. She has no other."
 
 > "Perhaps Mrs. Brown will let you be the one to give the buns and bread to the children. Perhaps you would like to do it because you know what it is to be hungry, too."
+
+## Anne of Green Gables, by L. M. Montgomery:
+
+### Chapters 3, 5 and 6:
+
+> You see, nobody wanted me even then. It seems to be my fate.
+
+> "Oh, they meant to be—I know they meant to be just as good and kind as possible. And when people mean to be good to you, you don't mind very much when they're not quite—always."
+
+> "We might be some good to her," said Matthew suddenly and unexpectedly.
+
+> "Humph! You don't look as if there was much to you. But you're wiry. I don't know but the wiry ones are the best after all. Well, if I take you you'll have to be a good girl, you know—good and smart and respectful. I'll expect you to earn your keep, and no mistake about that."
+
+> Marilla looked at Anne and softened at sight of the child's pale face with its look of mute misery—the misery of a helpless little creature who finds itself once more caught in the trap from which it had escaped.
+
+## Heidi, by Johanna Spyri:
+
+### The Frankfurt chapters:
+
+> She had also understood that Herr Sesemann would think it ungrateful of her if she wished to leave, and she believed that the grandmother and Clara would think the same. So there was nobody to whom she dared confide her longing to go home
+
+> But the weight of trouble on the little heart grew heavier and heavier; she could no longer eat her food, and every day she grew a little paler.
+
+> And Heidi would often lay her face down on the pillow and weep long and quietly so that no one might hear her.
+
+> "Sesemann," he said, "let me first tell you that your little charge is a sleep-walker; she is the ghost who has nightly opened the front door and put your household into this fever of alarm. Secondly, the child is consumed with homesickness, to such an extent that she is nearly a skeleton already,
+
+> "What!" he exclaimed, "the child a sleep-walker and ill! Home-sick, and grown emaciated in my house! All this has taken place in my house and no one seen or known anything about it!"
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md
