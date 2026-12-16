@@ -271,3 +271,31 @@ Quotes from public domain books that the AI research library revisited with a se
 ### Chapter 17:
 
 > "Westgate Buildings!" said he, "and who is Miss Anne Elliot to be visiting in Westgate Buildings? A Mrs Smith. A widow Mrs Smith; and who was her husband? One of five thousand Mr Smiths whose names are to be met with everywhere. And what is her attraction? That she is old and sickly. Upon my word, Miss Anne Elliot, you have the most extraordinary taste! Everything that revolts other people, low company, paltry rooms, foul air, disgusting associations are inviting to you."
+
+## The Prince and the Pauper, by Mark Twain:
+
+### Chapter 23:
+
+> "Three shillings and eightpence, your worship—I could not abate a penny and set forth the value honestly."
+
+> "'Tis a poor ignorant lad, and mayhap was driven hard by hunger, for these be grievous times for the unfortunate; mark you, he hath not an evil face—but when hunger driveth—Good woman! dost know that when one steals a thing above the value of thirteenpence ha'penny the law saith he shall hang for it?"
+
+> "Oh, good lack, what have I done! God-a-mercy, I would not hang the poor thing for the whole world! Ah, save me from this, your worship—what shall I do, what can I do?"
+
+> "Then in God's name call the pig eightpence, and heaven bless the day that freed my conscience of this awesome thing!"
+
+> "Stands the wind in that quarter? Thou wast under oath, and so swore falsely when thou saidst the value was but eightpence. Come straightway back with me before his worship, and answer for the crime!—and then the lad will hang."
+
+> "There, there, dear heart, say no more, I am content. Give me the eightpence, and hold thy peace about the matter."
+
+## Andersen's Fairy Tales, by Hans Christian Andersen:
+
+### The Emperor's New Clothes:
+
+> "Is it possible that I am a simpleton? I have never thought so myself; and no one must know it now if I am so. Can it be, that I am unfit for my office? No, that must not be said either. I will never confess that I could not see the stuff."
+
+> "But the Emperor has nothing at all on!" said a little child.
+
+> "Listen to the voice of innocence!" exclaimed his father; and what the child had said was whispered from one to another.
+
+> The Emperor was vexed, for he knew that the people were right; but he thought the procession must go on now! And the lords of the bedchamber took greater pains than ever, to appear holding up a train, although, in reality, there was no train to hold.

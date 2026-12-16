@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 215: a purse opened in a closed courtroom and an Emperor who laughs:
+
+- **A threshold in the law drove every choice in the courtroom:** in The Prince and the Pauper the woman lowers her pig's price to save the hungry boy from hanging, the constable turns her mercy into a robbery and the boy is still sentenced to jail and a flogging, while in the alternative the judge asks when the boy last ate and pays for the pig himself.
+- **Hearing the truth and marching on anyway:** in The Emperor's New Clothes the Emperor knows the crowd is right and keeps walking while servants pretend to carry a train, while in the alternative he laughs, borrows an apron and turns the shared pretending into a supper of confessions.
+
 ## Run 214: a plate from a full table and a door in Westgate Buildings:
 
 - **The same complaint can be heard two ways:** in Oliver Twist the overseer takes back the potatoes when a ragged man says raw food is useless to him, the man dies in the street and the officials laugh over tea, while in the alternative one question about where the man will sleep leads to a hot plate and a paid bed.

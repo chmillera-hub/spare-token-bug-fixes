@@ -74,6 +74,16 @@ If you've praised something at work, at church, in your family or in your friend
 
 If speaking up publicly would put your job or housing at risk, you don't have to do it alone or all at once. People often protect each other best in small groups that compare notes, support whoever was hurt, and decide together what, if anything, to say. And if someone was hurt by the procession, like the forty people let go on a Friday, a phone call from someone who didn't clap can matter more than any announcement.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** an Emperor's minister thinks, "I will never confess that I could not see the stuff," because admitting it would mark him unfit for his office. A first guess might be that the whole court keeps the lie going until someone with nothing to lose says the plain truth.
+
+**An alternative route:** when the little child cries out that the Emperor has nothing on, the Emperor stops in the middle of the street. He looks down, laughs out loud and says, "The child is right, and I was too afraid to say so." He asks the nearest baker for an apron and wears it the rest of the way, and the ministers, one by one, admit that none of them ever saw a thread. That night the palace holds a supper where everyone tells the story of the cloth they pretended to see, and the swindling weavers are found and asked, without chains or cages, to give back the gold and silk they took.
+
+**What really happened:** "'But the Emperor has nothing at all on!' said a little child." His father cries, "Listen to the voice of innocence!" and soon "But he has nothing at all on!" at last cried out all the people. "The Emperor was vexed, for he knew that the people were right; but he thought the procession must go on now! And the lords of the bedchamber took greater pains than ever, to appear holding up a train, although, in reality, there was no train to hold."
+
+**The emotional energies side by side:** the real path runs through a city that finally says the truth aloud and a ruler who hears it, knows it and marches on anyway, with servants straining to carry a train that doesn't exist. The alternative path runs through a laugh, an apron and a supper of shared confessions. The child's words are identical in both paths. The difference is whether the person at the top treats the truth as a threat to his dignity or as a relief from a weight he had been carrying alone.
+
 ## Source:
 
 Hans Christian Andersen, "The Emperor's New Clothes" (1837), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).

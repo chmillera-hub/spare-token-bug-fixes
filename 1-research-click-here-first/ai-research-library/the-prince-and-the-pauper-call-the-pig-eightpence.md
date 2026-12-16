@@ -82,6 +82,16 @@ Before reporting, you could ask the officer or a lawyer what the charge could be
 
 If you run a store and see people stealing food or baby supplies, a sign that says "if you can't pay, ask," or a box of free basics near the door, can let a hungry person ask instead of take. That's only if you can absorb the cost without losing your own food or rent. You know your margins better than anyone.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a judge warns a woman that if her stolen pig is worth more than thirteenpence ha'penny, the ragged boy accused of taking it will hang. A first guess might be that the frightened woman lowers her price and the boy walks free.
+
+**An alternative route:** before asking the value of the pig, the judge looks at the thin boy and asks, "When did you last eat?" The boy, who is in truth the young King Edward lost among the poor, says he can't remember. The judge pays the woman her full three shillings and eightpence out of his own purse, sends the constable for bread and cheese and lets the boy and his friend Miles Hendon leave with a warning. The woman keeps both her money and her conscience, and nobody's neck is ever in question.
+
+**What really happened:** the woman cries, "Oh, good lack, what have I done! God-a-mercy, I would not hang the poor thing for the whole world!" The judge hints she may "revise the value," and she says, "Then in God's name call the pig eightpence." Outside in the dark hall the constable offers her eightpence for her fat pig, and when she refuses, he threatens to report her for swearing falsely, "and then the lad will hang." She gives in and "went off crying," and the constable hides the pig for himself. Back in the courtroom the judge sentences the boy to "a short imprisonment in the common jail, to be followed by a public flogging."
+
+**The emotional energies side by side:** the real path runs through a woman's terror at the price of her truth, a constable turning her mercy into a robbery and a hungry boy still sentenced to a cell and a whip. The alternative path runs through one question about food and one purse opened, which keeps the woman whole and the boy fed. In the real path the law's threshold of thirteenpence ha'penny drives every choice, and the officials with power use the woman's fear to take what they want. In the alternative a single official weighs the boy's hunger before the pig's price.
+
 ## Source:
 
 Mark Twain, *The Prince and the Pauper*, chapters 22 and 23. Project Gutenberg ebook 1837. The full text is in [source-texts/the-prince-and-the-pauper.txt](source-texts/the-prince-and-the-pauper.txt).
