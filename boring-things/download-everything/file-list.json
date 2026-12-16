@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3306,
- "total_bytes": 421159217,
+ "file_count": 3312,
+ "total_bytes": 421295934,
  "files": [
   {
    "path": ".gitignore",
@@ -240,6 +240,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-christmas-carol-will-you-let-me-in.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-will-you-let-me-in.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-few-drops-in-an-empty-connection-bar.md",
+   "title": "A few drops in an empty connection bar",
+   "bytes": 9604,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-few-drops-in-an-empty-connection-bar.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-few-drops-in-an-empty-connection-bar.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/a-free-lawyer-in-eviction-court-keeps-families-housed.md",
@@ -820,7 +829,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 137121,
+   "bytes": 138318,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1783,7 +1792,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 123921,
+   "bytes": 124668,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2359,7 +2368,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 99508,
+   "bytes": 99908,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2591,6 +2600,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/north-and-south-i-wish-thered-been-a-wheel.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/north-and-south-if-neighbours-doesnt-see-after-neighbours.md",
+   "title": "If neighbours doesn't see after neighbours",
+   "bytes": 11401,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/north-and-south-if-neighbours-doesnt-see-after-neighbours.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/north-and-south-if-neighbours-doesnt-see-after-neighbours.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/north-and-south-theres-hot-pot-for-dinner.md",
    "title": "Master, there's hot-pot for dinner to-day, win yo' come in?",
    "bytes": 15511,
@@ -2665,7 +2683,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5403598,
+   "bytes": 5473708,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -3851,6 +3869,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-hidden-weapon-behind-use-the-system.md",
+   "title": "The hidden weapon behind \"just use the system\"",
+   "bytes": 9906,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-hidden-weapon-behind-use-the-system.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-hidden-weapon-behind-use-the-system.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-jungle-he-had-to-drink-to-stay-in-them.md",
    "title": "He had to drink to stay in them",
    "bytes": 7531,
@@ -3876,6 +3903,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-jungle-their-home.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-jungle-their-home.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-jungle-they-were-simply-not-counting-him-at-all.md",
+   "title": "They were simply not counting him at all",
+   "bytes": 12186,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-jungle-they-were-simply-not-counting-him-at-all.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-jungle-they-were-simply-not-counting-him-at-all.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-little-match-girl.md",
@@ -3921,6 +3957,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-the-quality-of-mercy.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-nearest-weapon-false-accusations-and-the-labels-that-answer-them.md",
+   "title": "The nearest weapon: false accusations and the labels that answer them",
+   "bytes": 10831,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-nearest-weapon-false-accusations-and-the-labels-that-answer-them.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-nearest-weapon-false-accusations-and-the-labels-that-answer-them.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-carrying-the-banner.md",
@@ -4344,6 +4389,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-winters-tale-the-child-bed-privilege-denied.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-winters-tale-the-child-bed-privilege-denied.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-wish-list-typed-into-a-server-farm.md",
+   "title": "The wish list typed into a server farm: why a chatbot can't cook dinner yet",
+   "bytes": 10335,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-wish-list-typed-into-a-server-farm.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-wish-list-typed-into-a-server-farm.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/three-days-to-grieve.md",

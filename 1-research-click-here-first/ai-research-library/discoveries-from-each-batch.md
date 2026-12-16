@@ -4,6 +4,14 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 193: a reflection on the fortress lifestyle and a collection of six recent reflections:
+
+- **Some comfortable people keep their needs full by slamming the gate on anyone awkward:** the strategy may grow from old chaos they fought to escape, and each slammed gate still costs a lonely person one more thread.
+- **"Shut up about your loneliness" might mean "stop reminding me of something I've worked to not feel":** loneliness talk can stir fears that friends drift, game nights turn heavy or a buried loneliness wakes up.
+- **A boundary is about what a person does with their own mind and body, not another person's voice:** leaving, scrolling, muting and blocking all belong to the comfortable person, so the lonely person can keep describing their own life on their own page.
+- **An ambiguous post about Christ can freeze believers and cynics at once:** neither side can tell whether a like would cosign mockery or earnest faith, so a usually popular poster gets near silence.
+- **A lie that matters threatens someone's needs, like sending a hungry person toward food that isn't there:** calling someone's chosen political label a lie waters the word down into a club for tribal purity.
+
 ## Run 192: four reflections from conversation and two Gutenberg pages on a jail cell at Christmas and a hungry child next door:
 
 - **A chatbot is built from words, so it can only answer with words:** food, shelter and touch still need hands, and a posted AI wish list for youth, hair, art that pays, healthy parents and immortal dogs reads as a prayer to keep eating, keep a home and keep the people and animals who know you.
