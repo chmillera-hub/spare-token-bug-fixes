@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 223: a hug in the stairwell and a rein placed in the lady's hand:
+
+- **Shame can answer the door before love does:** in Great Expectations Pip dreads Joe's visit, Joe stiffens into calling him "sir" and leaves taking the blame on himself, while in the alternative one memory of the forge and a hug in the stairwell turn the same visit into an easy afternoon.
+- **Knowledge kept in the stable can't protect anyone:** in Black Beauty the coachman York knows the tight check-rein will cause trouble but grumbles only to himself, and Ginger crashes over the carriage pole, while in the alternative he places the rein in the lady's own hand so she can feel what she's asking for.
+
 ## Run 222: a question before a lesson and thank you before never:
 
 - **A lesson about forgiveness can land before anyone hears the pain:** in Wuthering Heights a flogged and hungry boy is told "we should learn to forgive" and answers that planning revenge stops him feeling pain, while in the alternative Nelly asks what Hindley did to him and names the cruelty out loud.

@@ -112,4 +112,14 @@ If you're required to do something at work that hurts you or others for the sake
 
 *Afterward:* The lady at Earlshall chose to strap horses' heads up until their mouths bled, so her carriage would look fashionable, and the department store's managers choose rules like "full face," "approachable energy" and mystery shoppers scoring "smiled genuinely," which force workers to perform cheer through grief or risk write-ups that can end with a lost paycheck and the rent that rides on it. Precious going to the manager, taking Lourdes's hours and naming the threat of a complaint shows one worker loosening another's rein, and ten seconds of her mother's open eyes show what the polished smile would have cost.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a lady on the steps of a grand house tells her coachman, "York, you must put those horses' heads higher; they are not fit to be seen." A first guess might be that the coachman obeys, and the horses pay for her fashion with pain.
+
+**An alternative route:** York steps down and says respectfully, "My lady, I'll do as you ask, but first may I show you something?" He holds the check-rein in his own hand, lets her feel how tight one more hole would pull against the horse's mouth, and explains that it strains the neck and back until the horses can't pull with their full strength. The lady, who has never once handled a rein, frowns and says, "Leave them as they are today." York loosens the reins by one hole on the drive home, and nobody gets hurt.
+
+**What really happened:** York warns gently that "my lord said it would be safer to bring them to it by degrees," but when the lady says "Do so," he shortens the rein. Day by day the reins grow tighter, until Ginger rears and kicks "right over the carriage pole and fell down," bruising herself and giving Black Beauty a painful kick on the leg. Afterward York mutters, "Confound these check-reins! I thought we should have some mischief soon," but says it only to himself, never before the lady. Ginger is never put in the carriage again, and Black Beauty later says, "York might have known, and very likely did know, how that rein harassed me... nothing was done to relieve me."
+
+**The emotional energies side by side:** the real path runs through an imperious command, a coachman's private grumbling, two horses straining against leather for weeks and a crash in the carriage yard. The alternative path runs through one rein placed in the lady's own hand so she can feel what she's asking for. York's knowledge is the same in both paths. The difference is whether he speaks that knowledge to the person giving the orders or keeps it to himself in the stable.
+
 Source: Anna Sewell, Black Beauty (1877), chapters 10, 22 and 23, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](source-texts/black-beauty.txt).

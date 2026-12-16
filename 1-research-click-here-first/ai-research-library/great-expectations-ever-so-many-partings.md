@@ -100,4 +100,14 @@ If you feel ashamed of your family or hometown, you can say it to someone you tr
 
 *Afterward:* Joe and Teodoro each saw a son's embarrassment and chose to step back, which can leave a parent crying behind sunglasses and a grown child alone among friends who don't know where he came from. Social circles built around expensive restaurants and polished talk can make people raised in working families feel they must choose between their old life and their new one. The garage creeper, Mrs. Ortega's mower, the menudo, the open garage door with the street light buzzing and a promise of the taquería instead of the fish place show that a son can return to the forge, and that a father can visit in his work shirt.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a young man in London admits that if he could have kept his oldest friend away "by paying money, I certainly would have paid money." A first guess might be that the visit goes badly, and that the friend senses the shame and leaves early.
+
+**An alternative route:** on the morning Joe is due, Pip remembers the forge, the warm kitchen and Joe sneaking him extra gravy at dinner when his sister wasn't looking. When the knock sounds, he opens the door himself, hugs Joe in the stairwell and says, "Take your hat off and sit by the fire, Joe, the way you do at home." Joe relaxes, calls him "Pip" instead of "sir," and drops nothing. They talk for hours about the village and the marshes, and Joe walks home promising to visit again at Christmas.
+
+**What really happened:** Pip dreads the visit "with considerable disturbance, some mortification, and a keen sense of incongruity." Joe arrives stiff, calls Pip "sir," juggles his hat and drops crumbs. Pip later writes, "I had neither the good sense nor the good feeling to know that this was all my fault, and that if I had been easier with Joe, Joe would have been easier with me." Joe refuses to stay for dinner and leaves with a gentle speech: "Pip, dear old chap, life is made of ever so many partings welded together... If there's been any fault at all to-day, it's mine." He touches Pip's forehead and walks out, and when Pip runs after him into the streets, Joe is gone.
+
+**The emotional energies side by side:** the real path runs through dread, stiffness, a hat that won't sit still and a kind man taking the blame for a coldness that wasn't his. The alternative path runs through one memory of the forge and one hug in the stairwell, and turns the same visit into an afternoon of easy talk. Joe's love is the same in both paths. The difference is whether Pip's shame about where he came from gets to answer the door before his love does.
+
 Source: Charles Dickens, Great Expectations (1860-1861), chapters 27 and 57, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).

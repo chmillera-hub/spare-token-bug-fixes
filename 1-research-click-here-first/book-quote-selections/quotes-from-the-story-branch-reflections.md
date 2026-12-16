@@ -473,3 +473,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Now, listen," said Mother; "it's quite true that we're poor, but we have enough to live on. You mustn't go telling everyone about our affairs—it's not right. And you must never, never, never ask strangers to give you things. Now always remember that—won't you?"
 
 > "It's YOU I don't approve of, my darlings, not the old gentleman. He was as kind as ever he could be."
+
+## Great Expectations, chapter 27, by Charles Dickens:
+
+> Not with pleasure, though I was bound to him by so many ties; no; with considerable disturbance, some mortification, and a keen sense of incongruity. If I could have kept him away by paying money, I certainly would have paid money.
+
+> I had neither the good sense nor the good feeling to know that this was all my fault, and that if I had been easier with Joe, Joe would have been easier with me.
+
+> "Pip, dear old chap, life is made of ever so many partings welded together, as I may say, and one man's a blacksmith, and one's a whitesmith, and one's a goldsmith, and one's a coppersmith. Diwisions among such must come, and must be met as they come. If there's been any fault at all to-day, it's mine."
+
+> He touched me gently on the forehead, and went out. As soon as I could recover myself sufficiently, I hurried out after him and looked for him in the neighbouring streets; but he was gone.
+
+## Black Beauty, chapters 22 and 23, by Anna Sewell:
+
+> "York, you must put those horses' heads higher; they are not fit to be seen."
+
+> "I beg your pardon, my lady, but these horses have not been reined up for three years, and my lord said it would be safer to bring them to it by degrees; but if your ladyship pleases I can take them up a little more."
+
+> At last she kicked right over the carriage pole and fell down, after giving me a severe blow on my near quarter.
+
+> "Confound these check-reins!" he said to himself; "I thought we should have some mischief soon. Master will be sorely vexed."
+
+> York might have known, and very likely did know, how that rein harassed me; but I suppose he took it as a matter of course that it could not be helped; at any rate, nothing was done to relieve me.
