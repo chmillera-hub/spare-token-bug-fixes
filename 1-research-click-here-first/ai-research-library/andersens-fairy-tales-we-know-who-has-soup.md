@@ -76,6 +76,16 @@ If you spend hours watching other people's dinners, homes and families, you're n
 
 If you're the one with the rose and the bird, the friend who keeps inviting, a concrete invitation, like "chicken and dumplings Friday at seven, bring bread if you want," is easier to say yes to than "we should hang out sometime." And if someone keeps saying no, one gentle, direct question, like "is it the dinner or is it nerves? Either way the door's open," can sometimes open what months of invitations haven't.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a princess and her court ladies sniff a magic pot's steam and giggle, "We know who has soup, and who has pancakes for dinner to-day, who has cutlets, and who has eggs. How interesting!" A first guess might be that the game stays a game, and the palace learns the city's dinners without ever learning the city's hunger.
+
+**An alternative route:** on the second evening, one of the court ladies holds her finger in the smoke and frowns. "There's a hearth by the tannery where nothing is cooking at all," she says. "And another one by the river." The princess, curious, sends the lady with a basket of bread and cutlets to each cold chimney the pot reveals. By the end of the week the pot that started as a toy has turned into a map of every empty table in the city, and the princess stops trading kisses for it, because she has found a use for it worth more than any tune.
+
+**What really happened:** the princess pays the disguised prince ten kisses for the pot, and the court ladies stand around her to hide the trade. The pot boils "the whole evening, and the whole of the following day," and the ladies dance and clap at their window into other people's kitchens. Then she pays far more kisses for a musical rattle, until the Emperor, her father, sees the crowd by the pigsty, "boxed the Princess's ears with his slipper," and throws both her and the swineherd out of the city into the rain. The swineherd washes off his disguise, tells her she was ready to kiss a swineherd "for the sake of a trumpery plaything," and shuts the door of his palace in her face.
+
+**The emotional energies side by side:** the real path runs through giggling curiosity, a father's slipper, rain, a scolding and a slammed door, with no single meal reaching any hungry home. The alternative path runs through the same steam and the same curiosity, turned toward the cold hearths instead of the full ones. The pot is identical in both paths. The difference is whether the people watching the city's dinners ask who has none.
+
 ## Source:
 
 Hans Christian Andersen, "The Swineherd" (1841), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).

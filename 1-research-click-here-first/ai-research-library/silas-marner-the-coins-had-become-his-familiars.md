@@ -78,6 +78,16 @@ If you check your balances many times a night, or count possessions, or watch an
 
 If you were falsely accused at work and lost your job, a labor or employment lawyer, a legal aid office or your state's labor department may be able to tell you whether you have options, and some lawyers take such cases for free or for a share of any recovery. Time limits can be short, so asking early matters. If an older relative or neighbor seems confused by bills, sitting with them and their statements, with their permission, can catch charges they never agreed to.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a lonely weaver handles his gold coins until they feel like companions, "his familiars," while his life narrows to "a mere pulsation of desire and satisfaction." A first guess might be that Silas dies alone and rich, and the village finds the iron pot under his floor.
+
+**An alternative route:** years before anything is stolen, Dolly Winthrop, the wheelwright's wife, knocks on Silas's door with a plate of lard-cakes and her little boy Aaron hiding behind her skirt. Silas lets them in. Aaron asks about the loom, and Silas shows him how the shuttle flies. Dolly starts bringing the boy every Sunday afternoon, and Silas, without noticing, begins counting the hours until Sunday instead of counting the guineas each night. The coins stay in the pot, but they stop being his only faces.
+
+**What really happened:** Silas's gold is stolen one night by the squire's son Dunstan. Grief opens a small door: villagers drop in with advice, and Dolly arrives with her lard-cakes only after the theft. Then on New Year's Eve, a little child wanders through his open door out of the snow, after her mother collapsed outside. Silas sees "gold on the floor in front of the hearth. Gold!—his own gold—brought back to him as mysteriously as it had been taken away!" But "instead of the hard coin with the familiar resisting outline, his fingers encountered soft warm curls." He raises the child, Eppie, as his own, and the book says the hand that leads a man away from destruction "may be a little child's."
+
+**The emotional energies side by side:** the real path runs through fifteen years of shrinking, a theft that shatters him and a child who arrives by accident on the coldest night of the year. The alternative path runs through one neighbor's plate of cakes, offered while Silas still had his gold, and a boy's question about a loom. Both paths end with Silas's heart held by another person. The real path needed loss and a miracle, while the alternative needed a knock on the door before the loss.
+
 ## Source:
 
 George Eliot, Silas Marner (1861), chapter 2, with references to chapters 1, 5 and 14, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](source-texts/silas-marner.txt).

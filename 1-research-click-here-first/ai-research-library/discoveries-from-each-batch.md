@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 216: a magic pot turned toward cold hearths and a knock before the theft:
+
+- **The same window into the city's kitchens can show feasts or empty tables:** in The Swineherd the princess and her ladies giggle over who has soup and cutlets, and the story ends in a father's slipper, exile and a slammed door, while in the alternative one lady notices the hearths where nothing cooks and the pot turns into a map for delivering bread.
+- **A loss and a miracle, or a knock on the door:** in Silas Marner the weaver's heart opens only after his gold is stolen and a child wanders in from the snow, while in the alternative a neighbor's plate of lard-cakes and a boy's question about the loom start the same opening years earlier.
+
 ## Run 215: a purse opened in a closed courtroom and an Emperor who laughs:
 
 - **A threshold in the law drove every choice in the courtroom:** in The Prince and the Pauper the woman lowers her pig's price to save the hungry boy from hanging, the constable turns her mercy into a robbery and the boy is still sentenced to jail and a flogging, while in the alternative the judge asks when the boy last ate and pays for the pig himself.

@@ -299,3 +299,31 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Listen to the voice of innocence!" exclaimed his father; and what the child had said was whispered from one to another.
 
 > The Emperor was vexed, for he knew that the people were right; but he thought the procession must go on now! And the lords of the bedchamber took greater pains than ever, to appear holding up a train, although, in reality, there was no train to hold.
+
+### The Swineherd:
+
+> "We know who has soup, and who has pancakes for dinner to-day, who has cutlets, and who has eggs. How interesting!"
+
+> "What is all this?" said he, when he saw what was going on, and he boxed the Princess's ears with his slipper, just as the swineherd was taking the eighty-sixth kiss.
+
+> The Princess now stood and wept, the swineherd scolded, and the rain poured down.
+
+> He then went back to his own little kingdom, and shut the door of his palace in her face.
+
+## Silas Marner, by George Eliot:
+
+### Chapter 2:
+
+> He began to think it was conscious of him, as his loom was, and he would on no account have exchanged those coins, which had become his familiars, for other coins with unknown faces.
+
+> So, year after year, Silas Marner had lived in this solitude, his guineas rising in the iron pot, and his life narrowing and hardening itself more and more into a mere pulsation of desire and satisfaction that had no relation to any other being.
+
+### Chapter 12:
+
+> Gold!—his own gold—brought back to him as mysteriously as it had been taken away!
+
+> He leaned forward at last, and stretched forth his hand; but instead of the hard coin with the familiar resisting outline, his fingers encountered soft warm curls.
+
+### Chapter 14:
+
+> In old days there were angels who came and took men by the hand and led them away from the city of destruction. We see no white-winged angels now. But yet men are led away from threatening destruction: a hand is put into theirs, which leads them forth gently towards a calm and bright land, so that they look no more backward; and the hand may be a little child's.
