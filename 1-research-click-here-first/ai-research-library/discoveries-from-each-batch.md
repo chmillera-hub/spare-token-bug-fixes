@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 229: a fever ward remembered as heaven:
+
+- **A hospital called heavenly is a verdict on the homes around it:** Maggy remembers the fever ward's beds, lemonade, oranges, broth and chicken as the best place she ever lived, because it was the first place she had "ever been at peace."
+- **Speaking about someone who was hurt without making them smaller:** Little Dorrit tells Maggy's story in a child's storytelling tone, claps Maggy's hands at the happy parts and ends with the proud fact that Maggy supports herself.
+- **Kindness that stops at the ward door:** in Little Dorrit Maggy leaves the hospital and returns to years of her grandmother's cruelty, while in the alternative one nurse notices nobody has arrived to fetch her and asks where she will sleep.
+
 ## Run 228: seven words from a child born in a prison:
 
 - **A birthplace that is a cage:** Amy Dorrit introduces herself with "If you please, I was born here, sir," which turns a debtors' prison into the only home she has known, and her "Nothing for me, sir, thank you" shows a thirteen-year-old asking only on her sister's behalf.

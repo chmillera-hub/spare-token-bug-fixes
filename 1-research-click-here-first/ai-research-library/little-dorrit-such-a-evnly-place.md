@@ -62,4 +62,24 @@ If you're living with someone who hurts you, or you have no safe place to stay, 
 
 If you care for someone like Maggy, a person who will need help all their life, the things she loved are a guide: a clean bed, warm food, kind voices, and nobody with a broom handle.
 
+## More lenses on one quote:
+
+The quote at the center of this section is Maggy's cry about the hospital where she lay sick with a fever at ten years old: "But what a nice hospital! So comfortable, wasn't it? Oh so nice it was. Such a Ev'nly place!" Each lens below looks at that one sentence from a different angle.
+
+**Word by word:** "Ev'nly" is Maggy's way of saying heavenly, and she spends that word on a hospital ward. "Nice," "comfortable" and "so nice" pile up because she can't find enough words for a place where nobody hurt her. The question "wasn't it?" reaches for someone to agree with her, as if she needs another person to confirm that the good memory was real. For most people a fever ward is a place of fear. For Maggy it is the best place she has ever been.
+
+**Through food, shelter and deep connection:** her next words list every need the ward met: "Such beds there is there! Such lemonades! Such oranges! Such d'licious broth and wine! Such Chicking!" Beds are shelter. Lemonade, oranges, broth and chicken are food, maybe the first full meals she remembered. And Little Dorrit explains the third need in a low voice: "She had never been at peace before, sir." The nurses who brought the broth gave her the only gentle attention she had known, so the ward met all three needs at once for the first time in her life.
+
+**From Little Dorrit's side:** Amy tells Maggy's story "in her former tone of telling a child's story; the tone designed for Maggy's ear," clapping Maggy's big hands together at the happy parts. Amy is protecting Maggy's dignity in front of a stranger. She says Maggy "earns her own living entirely" in "a lower and triumphant tone," so Arthur hears a person with skills and pride, not only a person with a sad history. Amy's whole telling is a lesson in how to speak about someone who was hurt without making them smaller.
+
+**As a message today:** someone might post: "For real the best week of my life was when I got admitted. Clean sheets, three meals, nurses who asked how I slept." Readers might laugh or wince. But that post would carry the same message as Maggy's cry: when a hospital bed is the safest and warmest place a person has known, it says more about the places they lived than about the hospital.
+
+**Prediction from the quote alone:** a first guess might be that Maggy is sent back to the same home that hurt her as soon as the fever breaks, and that the hospital stays a lost paradise in her memory.
+
+**An alternative route:** on the day Maggy is ready to leave the hospital, one of the nurses who brought her broth notices that nobody has arrived to fetch her. The nurse asks her where she'll go and who will feed her. When Maggy mimes a gin bottle and a broom handle, the nurse goes to the parish visitor that afternoon. A neighbor woman who takes in washing agrees to give Maggy a bed by her stove and teach her to fold sheets for a few pennies a week. Maggy leaves the ward holding the nurse's hand instead of walking back alone to the grandmother she feared.
+
+**What really happened:** "Maggy stopped there as long as she could... and at last, when she could stop there no longer, she came out." Her fever left her mind at ten years old for the rest of her life. When she was asked about her grandmother, she "made a drinking vessel of her clenched left hand, drank out of it, and said, 'Gin.' Then beat an imaginary child, and said, 'Broom-handles and pokers.'" Little Dorrit says her grandmother "did not know what to do with her, and for some years was very unkind to her indeed." Only slowly, through her own effort and Amy's friendship, does Maggy reach a life where she "does support herself."
+
+**The emotional energies side by side:** the real path runs through a few weeks of clean beds and broth, then years back under a grandmother's gin and broom handles, softened only much later by Amy's tenderness. The alternative path runs through one nurse who noticed that nobody arrived to collect a child and asked where she would sleep. The hospital's kindness is the same in both paths. The difference is whether that kindness ended at the ward door or followed her out of it.
+
 Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/little-dorrit.txt).

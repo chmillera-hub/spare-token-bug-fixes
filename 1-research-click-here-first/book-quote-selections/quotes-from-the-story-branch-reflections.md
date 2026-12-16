@@ -593,3 +593,15 @@ Quotes from public domain books that the AI research library revisited with a se
 > 'My child, I'll teach her for nothing,' said the dancing-master, shutting up the bag.
 
 > 'I beg your pardon, ma'am,' she said, looking timidly round the door of the milliner, whom she found in tears and in bed: 'but I was born here.'
+
+### Book 1 chapter 9, such a Ev'nly place:
+
+> Maggy shook her head, made a drinking vessel of her clenched left hand, drank out of it, and said, 'Gin.' Then beat an imaginary child, and said, 'Broom-handles and pokers.'
+
+> 'Ten years old,' said Maggy, nodding her head. 'But what a nice hospital! So comfortable, wasn't it? Oh so nice it was. Such a Ev'nly place!'
+
+> 'She had never been at peace before, sir,' said Little Dorrit, turning towards Arthur for an instant and speaking low, 'and she always runs off upon that.'
+
+> 'Such beds there is there!' cried Maggy. 'Such lemonades! Such oranges! Such d'licious broth and wine! Such Chicking! Oh, AIN'T it a delightful place to go and stop at!'
+
+> 'She earns her own living entirely. Entirely, sir!' said Little Dorrit, in a lower and triumphant tone. 'Really does!'
