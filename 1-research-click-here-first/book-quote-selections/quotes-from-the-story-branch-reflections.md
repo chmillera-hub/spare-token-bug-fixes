@@ -249,3 +249,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > The "old man," who lived in the corner coop, with barely room to crouch beside the stove—there would not have been room for him to sleep had not age crooked his frame to fit his house—had been taken to the "crazy-house," and the woman who was his neighbor and had lived in her shed for years had simply disappeared.
 
 > The agent and the other tenants "guessed," doubtless correctly, that she might be found on the "island," but she was decrepit anyhow from rheumatism, and "not much good," and no one took the trouble to inquire for her. They had all they could do attending to their own business and raising the rent.
+
+## Oliver Twist, chapter 23, by Charles Dickens:
+
+> As he wouldn't go away, and shocked the company very much, our overseer sent him out a pound of potatoes and half a pint of oatmeal. 'My heart!' says the ungrateful villain, 'what's the use of this to me? You might as well give me a pair of iron spectacles!' 'Very good,' says our overseer, taking 'em away again, 'you won't get anything else here.' 'Then I'll die in the streets!' says the vagrant. 'Oh no, you won't,' says our overseer.
+
+> "Ha! ha! That was very good! So like Mr. Grannett, wasn't it?" interposed the matron.
+
+> "Well, ma'am," rejoined the beadle, "he went away; and he did die in the streets. There's a obstinate pauper for you!"
+
+> "The great principle of out-of-door relief is, to give the paupers exactly what they don't want; and then they get tired of coming."
+
+## Persuasion, by Jane Austen:
+
+### Chapter 16:
+
+> "My idea of good company, Mr Elliot, is the company of clever, well-informed people, who have a great deal of conversation; that is what I call good company."
+
+> "Well," said Anne, "I certainly am proud, too proud to enjoy a welcome which depends so entirely upon place."
+
+### Chapter 17:
+
+> "Westgate Buildings!" said he, "and who is Miss Anne Elliot to be visiting in Westgate Buildings? A Mrs Smith. A widow Mrs Smith; and who was her husband? One of five thousand Mr Smiths whose names are to be met with everywhere. And what is her attraction? That she is old and sickly. Upon my word, Miss Anne Elliot, you have the most extraordinary taste! Everything that revolts other people, low company, paltry rooms, foul air, disgusting associations are inviting to you."

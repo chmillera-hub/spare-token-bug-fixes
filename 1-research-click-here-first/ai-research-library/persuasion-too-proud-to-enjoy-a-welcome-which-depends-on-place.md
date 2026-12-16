@@ -84,6 +84,16 @@ Sir Walter and Elizabeth chose to spend their energy courting titled cousins whi
 
 If you're in a gathering where the talk stays on purchases and plans, you can ask one person one question that reaches deeper, like "what's been weighing on you lately?" or "who are you missing this year?" You can also say something true about yourself first, like "my dad's sick and I'm having a rough month," which gives the other person permission to answer from the same place. The risk is that they'll change the subject, look uncomfortable or repeat what you said to others. You can manage that by saying it once, not pressing if they turn away, and choosing what you share based on what you'd be okay with others knowing. Most people may stay on the surface. One person at a window might not.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "I certainly am proud, too proud to enjoy a welcome which depends so entirely upon place." A first guess might be that Anne keeps choosing her company by conversation instead of rank, and that her family scorns her for it.
+
+**An alternative route:** when Anne says she's spending the evening with a poor, sick widow named Mrs Smith in Westgate Buildings, her father sets down his newspaper and asks, "What does she talk about, that you go so often?" Anne tells him Mrs Smith laughs more than anyone in Bath, even with her bad legs, and knows half the stories in the city. Sir Walter, curious despite himself, takes the carriage with Anne that evening and spends two hours in a cramped parlour learning that a woman with nothing can still hold a room.
+
+**What really happened:** Sir Walter explodes: "Westgate Buildings! and who is Miss Anne Elliot to be visiting in Westgate Buildings? A Mrs Smith. A widow Mrs Smith; and who was her husband? One of five thousand Mr Smiths whose names are to be met with everywhere." He calls her choice "low company, paltry rooms, foul air, disgusting associations." Anne keeps her visit anyway. Later in the book that same scorned friend tells Anne the truth about Mr Elliot, the polished cousin her family admires: he had been close friends with her husband and then refused to help the widow settle her husband's affairs, leaving her poor and alone. The person Sir Walter called low company turns out to hold the knowledge that protects Anne from the man her family most wanted her to marry.
+
+**The emotional energies side by side:** the real path runs through contempt at the breakfast table, a quiet act of loyalty and a hidden truth revealed by the friend no one else respected. The alternative path runs through one curious question and a father discovering warmth in a cramped room. In both paths Mrs Smith's worth stays the same. The only change is whether the man with the title ever walks through her door to find it.
+
 ## Source:
 
 Jane Austen, *Persuasion*, chapter 16. Project Gutenberg ebook 105. The full text is in [source-texts/persuasion.txt](source-texts/persuasion.txt).

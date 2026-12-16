@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 214: a plate from a full table and a door in Westgate Buildings:
+
+- **The same complaint can be heard two ways:** in Oliver Twist the overseer takes back the potatoes when a ragged man says raw food is useless to him, the man dies in the street and the officials laugh over tea, while in the alternative one question about where the man will sleep leads to a hot plate and a paid bed.
+- **The friend called low company held the protecting truth:** in Persuasion Sir Walter scorns Anne's visits to a poor sick widow, yet that widow later reveals how Mr Elliot refused to act as her husband's executor and left her in distress, which protects Anne from the man her family admired.
+
 ## Run 213: bread handed out first and a cold stove noticed:
 
 - **Bread used as a key or bread handed over first:** in The People of the Abyss the adjutant threatens to send exhausted men away with no breakfast, then feeds them only after a sermon, while in the alternative the same bread is carried out first and the service is offered to anyone who wants to stay.

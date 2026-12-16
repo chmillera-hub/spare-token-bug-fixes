@@ -86,6 +86,16 @@ If a benefits office requires something you can't do, like a weekday appointment
 
 If you work inside one of those offices, you can write down what you see, as Yvette did: who couldn't complete a step and why. A plain count of barriers can be tougher for supervisors to celebrate away.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "The great principle of out-of-door relief is, to give the paupers exactly what they don't want; and then they get tired of coming." A first guess might be that the poor who ask for help simply stop asking, and the officials count the empty doorstep as a success.
+
+**An alternative route:** a man with hardly a rag on his back knocks at the overseer's door while guests are arriving for dinner. The overseer hands him a pound of potatoes and some oatmeal, and the man cries out that he has no fire and no pot, so raw potatoes are no use to him. The overseer pauses, then asks, "Where are you sleeping tonight?" The man says the street. The overseer carries out a plate from his own dinner table, sends his servant with the man to a lodging house with a shilling for the bed and tells him to return in the morning to talk about work. The dinner guests wait ten minutes for their soup.
+
+**What really happened:** in Mr Bumble's telling, the man said, "what's the use of this to me? You might as well give me a pair of iron spectacles!" The overseer took the food back, saying "you won't get anything else here." The man said he'd die in the streets, and the overseer answered, "Oh no, you won't." Mr Bumble finishes the story over tea with the workhouse matron, Mrs Corney: "he went away; and he did die in the streets. There's a obstinate pauper for you!" The matron laughs, "Ha! ha! That was very good!"
+
+**The emotional energies side by side:** the real path runs through a dinner party protected from a ragged man, food snatched back after a complaint, a death in the street and two officials laughing about it by a warm fire. The alternative path runs through one question about where the man would sleep, a plate from a full table and a shilling for a bed, and the only cost is ten minutes of delay for the guests. The man's words were the same in both paths. What changed is whether the person holding the food heard a complaint about useless help or heard a man telling the truth about having no fire.
+
 ## Source:
 
 Charles Dickens, *Oliver Twist*, chapter 23. Project Gutenberg ebook 730. The full text is in [source-texts/oliver-twist.txt](source-texts/oliver-twist.txt).
