@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3339,
- "total_bytes": 421849464,
+ "file_count": 3341,
+ "total_bytes": 422022939,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 44868,
+   "bytes": 177611,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -2467,7 +2467,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 105006,
+   "bytes": 105374,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2780,6 +2780,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/oliver-twist-give-the-paupers-exactly-what-they-dont-want.md",
+   "title": "Give the paupers exactly what they don't want",
+   "bytes": 9465,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-give-the-paupers-exactly-what-they-dont-want.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/oliver-twist-give-the-paupers-exactly-what-they-dont-want.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md",
    "title": "None relieved him",
    "bytes": 16263,
@@ -2818,7 +2827,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5750269,
+   "bytes": 5771601,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -4191,6 +4200,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-rules-of-the-spike.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-the-rules-of-the-spike.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md",
+   "title": "You may eat or go hungry, as I elect",
+   "bytes": 9567,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-call-the-pig-eightpence.md",
