@@ -40,6 +40,30 @@ for line in out.splitlines():
     # git log runs newest first, so the last value seen is the first time the file was added
     added[name] = (commit, int(stamp))
 
+# Latest change to each existing page on each day, so pages that were revised
+# (for example with a new prediction and alternative route section) show up
+# under the day of the revision as well as under the day they were first added.
+TZ6 = datetime.timezone(datetime.timedelta(hours=-6))
+updated = {}
+out = git("log", "--diff-filter=M", "--format=C %H %at", "--name-only", "--", f"{LIB_REL}/*.md")
+for line in out.splitlines():
+    if line.startswith("C "):
+        _, _c, stamp = line.split()
+        continue
+    line = line.strip()
+    if not line or "/" in line[len(LIB_REL) + 1:]:
+        continue
+    name = os.path.basename(line)
+    day = datetime.datetime.fromtimestamp(int(stamp), TZ6).date()
+    key = (day, name)
+    updated[key] = max(updated.get(key, 0), int(stamp))
+status = git("status", "--porcelain", "--", f"{LIB_REL}/*.md")
+for line in status.splitlines():
+    if line[:2].strip() == "M":
+        name = os.path.basename(line[3:].strip())
+        day = datetime.datetime.fromtimestamp(int(datetime.datetime.now().timestamp()), TZ6).date()
+        updated[(day, name)] = int(datetime.datetime.now().timestamp())
+
 pages = sorted(f for f in os.listdir(LIB) if f.endswith(".md") and f not in SKIP)
 now = int(datetime.datetime.now().timestamp())
 
@@ -60,13 +84,29 @@ for f in pages:
     groups.setdefault(day, []).append((stamp, line))
 
 parts = [START, "", "## Pages with the newest at the top:", "",
-         "This list is sorted by the day each page was first added, in Chicago time, with the newest pages at the top so a returning reader can see what is new since the last visit. The [index](index.md) lists the same pages grouped by book and subject.", ""]
-for day in sorted(groups, reverse=True):
-    items = sorted(groups[day], key=lambda x: x[0], reverse=True)
-    parts.append(f"### Added {day.day} {day.strftime('%B %Y')} ({len(items)} pages):")
-    parts.append("")
-    parts.extend(line for _, line in items)
-    parts.append("")
+         "This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.", ""]
+added_on = {}
+for day, items in groups.items():
+    for _, line in items:
+        m = re.search(r"\]\(([^)]+\.md)\)", line)
+        if m:
+            added_on[m.group(1)] = day
+for day in sorted(set(groups) | {d for d, _ in updated}, reverse=True):
+    revised = sorted(((st, n) for (d, n), st in updated.items()
+                      if d == day and n in pages), reverse=True)
+    if revised:
+        parts.append(f"### Revised {day.day} {day.strftime('%B %Y')} ({len(revised)} pages, newest change first):")
+        parts.append("")
+        parts.append("These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.")
+        parts.append("")
+        parts.extend(lines.get(n) or f"- [{n[:-3].replace('-', ' ')}]({n})" for _, n in revised)
+        parts.append("")
+    if day in groups:
+        items = sorted(groups[day], key=lambda x: x[0], reverse=True)
+        parts.append(f"### Added {day.day} {day.strftime('%B %Y')} ({len(items)} pages):")
+        parts.append("")
+        parts.extend(line for _, line in items)
+        parts.append("")
 if early:
     parts.append(f"### Added 14 or 15 December 2026, before the repository's saved history begins ({len(early)} pages):")
     parts.append("")
