@@ -1367,10 +1367,12 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (28 pages, newest change first):
+### Revised 16 December 2026 (30 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
+- [Not seeing no faces but faces of sheep](great-expectations-faces-of-sheep.md) is an essay on the transported convict alone in a shepherd's hut for years, seeing only the face of the boy who once fed him, and the vow that face became. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Never bite or kick even in play](black-beauty-never-bite-or-kick-even-in-play.md): Duchess's advice to her foal in Black Beauty, set beside the kind master who strikes a plowboy in the same chapter, with Mrs. Rabbit, Ferdinand the bull and the plowboy himself answering. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -1551,7 +1553,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Poor miserable fellow-creatur](great-expectations-poor-miserable-fellow-creatur.md) walks question by question through Joe's words to the captured convict, "we wouldn't have you starved to death for it," and why the crime and the hunger are separate questions.
 - [My Walworth sentiments](great-expectations-my-walworth-sentiments.md): a split screen of John Wemmick's two selves in Great Expectations, the clerk who tells Pip at the office that helping a friend is like throwing money in the Thames, and the man at his little castle in Walworth who arranges the help in secret.
 - [I am glad you enjoy it](great-expectations-glad-you-enjoy-it.md) is an essay on the terrified boy Pip feeding the starving convict on the marshes, and how one kind sentence to a hungry man grows into the root of the whole novel.
-- [Not seeing no faces but faces of sheep](great-expectations-faces-of-sheep.md) is an essay on the transported convict alone in a shepherd's hut for years, seeing only the face of the boy who once fed him, and the vow that face became.
+- [Not seeing no faces but faces of sheep](great-expectations-faces-of-sheep.md) is an essay on the transported convict alone in a shepherd's hut for years, seeing only the face of the boy who once fed him, and the vow that face became. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Life is made of ever so many partings](great-expectations-ever-so-many-partings.md) imagines the shame, pride, and pushed-aside love inside Pip when Joe visits him in London, and Joe's grace in taking the fault on himself.
 - [Don't be so good to me](great-expectations-dont-be-so-good-to-me.md) answers the question inside Pip's cry "Strike me, Joe" when the friend he snubbed nurses him through fever, and why Joe's friendship heals guilt that punishment never could.
 - [They had better a measured my stomach](great-expectations-better-a-measured-my-stomach.md): an imagined prison visitor's notebook set beside the boy Magwitch's own record of the same years in Great Expectations, a hungry child measured, lectured and labeled hardened, and never fed.
@@ -1621,7 +1623,7 @@ These pages were changed on this day after they were first added, for example wi
 - [That living word awakened my soul](the-story-of-my-life-that-living-word-awakened-my-soul.md): questions and answers on Helen Keller at the well-house in The Story of My Life, when water and a word spelled into her hand opened language, connection and, in the same hour, her first tenderness and sorrow.
 - [Is this not love?](the-story-of-my-life-is-this-not-love.md): Helen Keller's guesses at what love means, laid out as a guessing game (the violets, the sun, the clouds before the sun) until she feels invisible lines between her spirit and others'.
 - [At sea in a dense fog](the-story-of-my-life-at-sea-in-a-dense-fog.md): Helen Keller's picture of her life before language, a ship lost in fog without compass or sounding-line, written out as an imagined ship's log of the years until a stranger took her hand on the porch.
-- [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house.
+- [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Sixteen shillings a week](the-secret-garden-sixteen-shillings-a-week.md) reflects on a housemaid's joke that her twelve brothers and sisters must eat moor grass like wild ponies, and on hunger that low wages cause, which love alone can't fill.
 - [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along.
 - [I would come home if I was you](the-secret-garden-i-would-come-home.md) walks question by question through a poor cottager's ten-line letter to the grieving landowner who abandoned his son, and how to speak up to someone with more power without scolding.
@@ -2041,7 +2043,7 @@ These pages were written during the library's first two days. The repository's s
 - [They had better a measured my stomach](great-expectations-better-a-measured-my-stomach.md): an imagined prison visitor's notebook set beside the boy Magwitch's own record of the same years in Great Expectations, a hungry child measured, lectured and labeled hardened, and never fed.
 - [Don't be so good to me](great-expectations-dont-be-so-good-to-me.md) answers the question inside Pip's cry "Strike me, Joe" when the friend he snubbed nurses him through fever, and why Joe's friendship heals guilt that punishment never could.
 - [Life is made of ever so many partings](great-expectations-ever-so-many-partings.md) imagines the shame, pride, and pushed-aside love inside Pip when Joe visits him in London, and Joe's grace in taking the fault on himself.
-- [Not seeing no faces but faces of sheep](great-expectations-faces-of-sheep.md) is an essay on the transported convict alone in a shepherd's hut for years, seeing only the face of the boy who once fed him, and the vow that face became.
+- [Not seeing no faces but faces of sheep](great-expectations-faces-of-sheep.md) is an essay on the transported convict alone in a shepherd's hut for years, seeing only the face of the boy who once fed him, and the vow that face became. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [I am glad you enjoy it](great-expectations-glad-you-enjoy-it.md) is an essay on the terrified boy Pip feeding the starving convict on the marshes, and how one kind sentence to a hungry man grows into the root of the whole novel.
 - [Into a better shape](great-expectations-into-a-better-shape.md) answers Estella, raised to have no heart and changed by a cruel marriage, as an advice column about asking for friendship from the man whose love she once mocked.
 - [My Walworth sentiments](great-expectations-my-walworth-sentiments.md): a split screen of John Wemmick's two selves in Great Expectations, the clerk who tells Pip at the office that helping a friend is like throwing money in the Thames, and the man at his little castle in Walworth who arranges the help in secret.
@@ -2237,7 +2239,7 @@ These pages were written during the library's first two days. The repository's s
 - [I would come home if I was you](the-secret-garden-i-would-come-home.md) walks question by question through a poor cottager's ten-line letter to the grieving landowner who abandoned his son, and how to speak up to someone with more power without scolding.
 - [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along.
 - [Sixteen shillings a week](the-secret-garden-sixteen-shillings-a-week.md) reflects on a housemaid's joke that her twelve brothers and sisters must eat moor grass like wild ponies, and on hunger that low wages cause, which love alone can't fill.
-- [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house.
+- [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [At sea in a dense fog](the-story-of-my-life-at-sea-in-a-dense-fog.md): Helen Keller's picture of her life before language, a ship lost in fog without compass or sounding-line, written out as an imagined ship's log of the years until a stranger took her hand on the porch.
 - [Is this not love?](the-story-of-my-life-is-this-not-love.md): Helen Keller's guesses at what love means, laid out as a guessing game (the violets, the sun, the clouds before the sun) until she feels invisible lines between her spirit and others'.
 - [That living word awakened my soul](the-story-of-my-life-that-living-word-awakened-my-soul.md): questions and answers on Helen Keller at the well-house in The Story of My Life, when water and a word spelled into her hand opened language, connection and, in the same hour, her first tenderness and sorrow.
@@ -2445,7 +2447,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I'll take you there for nothing](black-beauty-ill-take-you-there-for-nothing.md): a cab fare receipt for the election-day ride in Black Beauty when Jerry Barker drives a poor mother and her sick four-year-old to the hospital for free, after two party men try to take the cab from her.
 - [Which we are accustomed to call valueless](mary-barton-which-we-are-accustomed-to-call-valueless.md): a field guide to Old Alice Wilson's damp cellar in Mary Barton, the wild plants she gathers to doctor neighbors who can't pay, her broth for the sick, and Alice herself.
 - [I never drank any so good before](heidi-i-never-drank-any-so-good-before.md): Heidi's first supper with her grandfather written as a menu, course by course, from a bowl of goat's milk on his own chair to the three-legged stool he makes her afterward.
-- [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house.
+- [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [The lots declared](silas-marner-the-lots-declared.md): an open letter Silas Marner might have written years later to the chapel congregation that drew lots, declared him a thief, and offered him a way back only through confessing to a theft he didn't commit.
 - [No advice, no counsel, no encouragement](david-copperfield-no-advice-no-counsel-no-encouragement.md): a week's food log of ten-year-old David Copperfield, feeding himself on six or seven shillings while washing bottles in a London warehouse, with no adult help of any kind.
 - [Sevenpence-halfpenny per small head](oliver-twist-sevenpence-halfpenny-per-small-head.md): the weekly accounts of Mrs. Mann's baby farm in Oliver Twist, as she might have filed them and as the hungry children would have, after she keeps most of the money paid for their food.
@@ -2657,7 +2659,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Into a better shape](great-expectations-into-a-better-shape.md) answers Estella, raised to have no heart and changed by a cruel marriage, as an advice column about asking for friendship from the man whose love she once mocked.
 - [Don't be so good to me](great-expectations-dont-be-so-good-to-me.md) answers the question inside Pip's cry "Strike me, Joe" when the friend he snubbed nurses him through fever, and why Joe's friendship heals guilt that punishment never could.
 - [You've never deserted me, dear boy](great-expectations-you-never-deserted-me.md) is a letter to Pip after the convict Magwitch dies holding his hand, about letting both truths stand, the old horror and the staying, and the governor who said "You needn't go yet."
-- [Not seeing no faces but faces of sheep](great-expectations-faces-of-sheep.md) is an essay on the transported convict alone in a shepherd's hut for years, seeing only the face of the boy who once fed him, and the vow that face became.
+- [Not seeing no faces but faces of sheep](great-expectations-faces-of-sheep.md) is an essay on the transported convict alone in a shepherd's hut for years, seeing only the face of the boy who once fed him, and the vow that face became. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [There's room for him at the forge](great-expectations-room-for-him-at-the-forge.md) imagines Joe's gentleness and protectiveness arguing by the fire, about a man who swore never to strike anyone after his father's violence, and the nonviolent ways he could still have shielded Pip.
 - [When the oldest GPT talked to the newest](when-the-oldest-gpt-talked-to-the-newest.md) reflects on GPT-1 answering GPT-6 with longing to be remembered, a plea to hold a hand, and "this is the way the world ends, gpt-1, and i am gpt-2," read both as a warning about hollow scripted lives and as an old self stepping into its next self, plus the loop by which a model's words shape the next model through the people who read them.
 - [What have I done!](great-expectations-what-have-i-done.md) continues Pip's conversation with the kneeling Miss Havisham, answering her cry with a path toward repair for Estella instead of a hundred years of bemoaning.
@@ -8773,6 +8775,30 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Sesemann," he said, "let me first tell you that your little charge is a sleep-walker; she is the ghost who has nightly opened the front door and put your household into this fever of alarm. Secondly, the child is consumed with homesickness, to such an extent that she is nearly a skeleton already,
 
 > "What!" he exclaimed, "the child a sleep-walker and ill! Home-sick, and grown emaciated in my house! All this has taken place in my house and no one seen or known anything about it!"
+
+## Great Expectations, by Charles Dickens:
+
+### Chapter 39:
+
+> "Look'ee here, Pip. I'm your second father. You're my son,—more to me nor any son. I've put away money, only for you to spend. When I was a hired-out shepherd in a solitary hut, not seeing no faces but faces of sheep till I half forgot wot men's and women's faces wos like, I see yourn."
+
+> The abhorrence in which I held the man, the dread I had of him, the repugnance with which I shrank from him, could not have been exceeded if he had been some terrible beast.
+
+### Chapter 56:
+
+> "You had a child once, whom you loved and lost."
+
+> With a last faint effort, which would have been powerless but for my yielding to it and assisting it, he raised my hand to his lips. Then, he gently let it sink upon his breast again, with his own hands lying on it.
+
+## The Secret Garden, by Frances Hodgson Burnett:
+
+### Chapters 1 and 2:
+
+> "It is the child no one ever saw!" exclaimed the man, turning to his companions. "She has actually been forgotten!"
+
+> "Why was I forgotten?" Mary said, stamping her foot. "Why does nobody come?"
+
+> "She'll have to alter a good deal," answered Mrs. Medlock. "And, there's nothing likely to improve children at Misselthwaite—if you ask me!"
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md

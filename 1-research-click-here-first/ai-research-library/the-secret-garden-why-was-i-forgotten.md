@@ -67,4 +67,14 @@ If you're young and feel like nobody notices you, at home or anywhere, you can s
 
 If you know a child everyone calls disagreeable, you can ask the question the officer asked, "Who is she?", and then be one of the people who sees her.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a little girl, found alone in a silent bungalow after a cholera outbreak, stamps her foot and asks, "Why was I forgotten? Why does nobody come?" A first guess might be that the grown-ups who find her rush to comfort her and that from then on someone always remembers her.
+
+**An alternative route:** the officer who finds Mary kneels down instead of exclaiming over her. "You must be very hungry, and very frightened," he says. He carries her to his own house, and his wife sits beside her while she eats, asking what stories her nurse used to tell. When the day arrives to send Mary to her uncle in England, the officer's wife writes a long letter to the housekeeper describing what Mary likes, what frightens her and how she was found, so the people at Misselthwaite meet a child with a history instead of a stranger with a sour face.
+
+**What really happened:** the officer cries, "It is the child no one ever saw! She has actually been forgotten!" Mary is sent first to a poor clergyman's crowded house, where the children taunt her with the rhyme "Mistress Mary, quite contrary." Then she's shipped to England, where her uncle's housekeeper, Mrs Medlock, looks her over and says, "She'll have to alter a good deal," adding that "there's nothing likely to improve children at Misselthwaite—if you ask me!" Mary overhears every word. Her uncle avoids her, and she's left alone for days in a house of a hundred locked rooms.
+
+**The emotional energies side by side:** the real path runs through being forgotten in a house of the dead, mocked in a stranger's garden and judged by a housekeeper on sight, all before anyone asks Mary a single question about herself. The alternative path runs through a kneeling officer, a plate of food and one letter that carries her story ahead of her. In both paths Mary ends up at Misselthwaite. The difference is whether she walks in as a child people already know a little or as a child everyone has already decided needs fixing.
+
 Source: The Secret Garden, by Frances Hodgson Burnett (1911), chapters 1 and 2, quoted from the [plain-text copy in the source texts folder](source-texts/the-secret-garden.txt).

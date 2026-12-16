@@ -379,3 +379,27 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Sesemann," he said, "let me first tell you that your little charge is a sleep-walker; she is the ghost who has nightly opened the front door and put your household into this fever of alarm. Secondly, the child is consumed with homesickness, to such an extent that she is nearly a skeleton already,
 
 > "What!" he exclaimed, "the child a sleep-walker and ill! Home-sick, and grown emaciated in my house! All this has taken place in my house and no one seen or known anything about it!"
+
+## Great Expectations, by Charles Dickens:
+
+### Chapter 39:
+
+> "Look'ee here, Pip. I'm your second father. You're my son,—more to me nor any son. I've put away money, only for you to spend. When I was a hired-out shepherd in a solitary hut, not seeing no faces but faces of sheep till I half forgot wot men's and women's faces wos like, I see yourn."
+
+> The abhorrence in which I held the man, the dread I had of him, the repugnance with which I shrank from him, could not have been exceeded if he had been some terrible beast.
+
+### Chapter 56:
+
+> "You had a child once, whom you loved and lost."
+
+> With a last faint effort, which would have been powerless but for my yielding to it and assisting it, he raised my hand to his lips. Then, he gently let it sink upon his breast again, with his own hands lying on it.
+
+## The Secret Garden, by Frances Hodgson Burnett:
+
+### Chapters 1 and 2:
+
+> "It is the child no one ever saw!" exclaimed the man, turning to his companions. "She has actually been forgotten!"
+
+> "Why was I forgotten?" Mary said, stamping her foot. "Why does nobody come?"
+
+> "She'll have to alter a good deal," answered Mrs. Medlock. "And, there's nothing likely to improve children at Misselthwaite—if you ask me!"

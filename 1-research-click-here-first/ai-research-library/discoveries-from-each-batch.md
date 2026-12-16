@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 219: a chair pulled to the fire and a letter carried ahead of a child:
+
+- **Shame can cost months of company:** in Great Expectations Pip shrinks from Magwitch "as if he had been some terrible beast" and only softens in a prison infirmary near the end, while in the alternative a chair pulled to the fire on the first night gives the two men months of open company instead of days.
+- **A child can arrive somewhere already judged:** in The Secret Garden Mary is forgotten in a house of the dead, mocked at a clergyman's house and judged on sight by a housekeeper, while in the alternative a kneeling officer, a meal and one letter carry her story ahead of her.
+
 ## Run 218: a question on the first night and a question on the front steps:
 
 - **A child shouldn't have to stand before a stranger who measures her usefulness:** in Anne of Green Gables Anne is nearly handed to a woman who says "I'll expect you to earn your keep," and only Marilla's sight of her "mute misery" turns the carriage home, while in the alternative one question on the first night skips the terror entirely.
