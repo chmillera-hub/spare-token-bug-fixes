@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3346,
- "total_bytes": 422261603,
+ "file_count": 3348,
+ "total_bytes": 422286700,
  "files": [
   {
    "path": ".gitignore",
@@ -5487,6 +5487,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-of-mormon-readings/mosiah-3.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/book-of-mormon-readings/mosiah-3.md"
+  },
+  {
+   "path": "1-research-click-here-first/book-quote-selections/README.md",
+   "title": "Book quote selections",
+   "bytes": 1165,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/book-quote-selections/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/book-quote-selections/frankenstein.md",
+   "title": "Frankenstein quotes",
+   "bytes": 23932,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/frankenstein.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/book-quote-selections/frankenstein.md"
   },
   {
    "path": "1-research-click-here-first/book-storage/README.md",
