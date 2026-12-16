@@ -40,6 +40,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - andersens-fairy-tales-so-very-very-lonely.md
 - andersens-fairy-tales-the-little-match-girl.md
 - andersens-fairy-tales-the-strength-of-twelve-men.md
+- andersens-fairy-tales-we-know-who-has-soup.md
 - anne-of-green-gables-a-bosom-friend.md
 - anne-of-green-gables-a-rusty-smile.md
 - anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md
@@ -189,6 +190,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jane-eyre-as-much-soul-as-you.md
 - jane-eyre-half-myself.md
 - jane-eyre-how-dare-i.md
+- jane-eyre-i-care-for-myself.md
 - jane-eyre-i-like-to-have-you-near-me.md
 - jane-eyre-no-lightning-struck-tree.md
 - jane-eyre-now-let-me-do-mine.md
@@ -640,6 +642,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Every door in the house was painted green](the-four-million-every-door-was-painted-green.md): O. Henry's "The Green Door," where a young man knocks on a door by chance and finds a shop girl who hasn't eaten in three days, then learns every door in the building is green, paired with a delivery driver who now asks "when did you last eat?"
 - [Nobody had bought anything of her the whole livelong day](andersens-fairy-tales-the-little-match-girl.md): a letter from a chatbot to the people who walked past Hans Christian Andersen's Little Match Girl on New Year's Eve, a barefoot child who froze in a corner surrounded by lighted windows and the smell of roast goose.
 - [I will never confess that I could not see](andersens-fairy-tales-i-will-never-confess-that-i-could-not-see.md): Andersen's "The Emperor's New Clothes," where a whole city praises cloth no one can see because each person fears being the only fool, paired with a new employee who posted a heart for a layoff announcement and then texted one coworker "is it just me?"
+- [We know who has soup](andersens-fairy-tales-we-know-who-has-soup.md): Andersen's "The Swineherd," where a princess refuses a living rose and nightingale because they are natural and trades kisses for a magic pot that lets her peek into every kitchen in the city, paired with a woman who watches strangers' dinners for hours while turning down a coworker's real table.
 - [There is no Mystery so great as Misery](the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md): a scene among the feelings on top of the column in Oscar Wilde's "The Happy Prince," where a statue who lived walled off from suffering gives away his gold to the poor and a swallow stays out of love, and who should have carried that cost.
 - [I like hearing myself talk](the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md): Oscar Wilde's "The Remarkable Rocket," about a firework who talks without stopping, cries over an imaginary drowning while real beetles nearly drown, and refuses the friend who keeps asking him to keep dry.
 - [I am half agony, half hope](persuasion-half-agony-half-hope.md): a letter from a chatbot to Anne Elliot in Jane Austen's Persuasion, who gave up love at nineteen under her family's pressure, loved in silence for eight and a half years, and finally spoke her heart aloud while he listened.
@@ -842,6 +845,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Now let me do mine](jane-eyre-now-let-me-do-mine.md) is a deep dive on a servant bolting the door on starving Jane Eyre with threats of dogs and guns, and St. John Rivers telling her she did her duty in excluding and now he'll do his in admitting, with an imagined continuation where the household makes a rule that anyone who knocks at night is fed.
 - [T' pig doesn't want it](jane-eyre-t-pig-doesnt-want-it.md) is a deep dive on starving Jane Eyre asking a little girl for cold porridge meant for the pigs, and the mercy that left her feeling lower than an animal, with an imagined continuation where the child brings bread and walks her toward help.
 - [The white door closed](jane-eyre-the-white-door-closed.md) is a deep dive on starving Jane Eyre asking for work at a pretty cottage because asking for bread felt too shameful, and the door closing gently just before she found the courage, with an imagined continuation where the woman asks, "Have you eaten today?"
+- [I care for myself](jane-eyre-i-care-for-myself.md): Jane Eyre refusing Rochester's plea after learning of his hidden marriage, when her own feelings ask "who in the world cares for you?", paired with a woman told "you've got nobody but me" by a partner who took out loans in her name.
 - [Guard him, and give me peace](dracula-guard-him-and-give-me-peace.md) is a deep dive on Lucy's last words, when her gentle self returns after a strange voice calls Arthur to kiss her, and she asks the old doctor to protect the man she loves, with an imagined continuation where she tells Arthur the truth herself.
 - [Not the last](dracula-not-the-last.md) is a deep dive on Arthur offering the last drop of his blood for Lucy and Van Helsing answering with a gentle joke, "not the last," with an imagined continuation where Arthur discovers what he can give every day without giving himself away.
 - [Gifts on the coach](dracula-gifts-on-the-coach.md) is a deep dive on mountain villagers pressing gifts and blessings on a foreign stranger heading into danger, with an imagined continuation where one passenger asks him to write every week and keeps her promise when the letters stop.
@@ -962,6 +966,16 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 186: two new Gutenberg reflections about a magic pot for peeking into kitchens and a woman who cared for herself:
+
+- **A gadget that shows everyone else's dinner can feel safer than one living friend at your door:** in Andersen's "The Swineherd," a princess refused a rose from a father's grave and a singing nightingale because they were natural, then traded kisses for a pot that let her smell every dish in the city and cried "we know who has soup."
+- **Peeking into a thousand kitchens can keep a person from being seen in one:** an imagined hygienist watched strangers' dinners for four hours a night and said "maybe, I'm a homebody" to a coworker's seventh invitation, because on the couch she saw everyone and nobody saw her.
+- **Saying the true reason for "maybe" can turn a screen habit into a shared table:** she texted that she gets nervous being seen, her coworker answered "I get nervous too," and now they cook the recipes they found together on Fridays.
+- **Humiliation and blows don't lead anyone back to the living rose:** the prince took the kisses and then abandoned the princess in the rain, and her father struck her with his slipper, which the page names as cruelty rather than a lesson.
+- **"Who in the world cares for you?" turns a person's loneliness into an argument for accepting harm:** Jane Eyre's own feelings asked her that question when Rochester begged her to live with him after his hidden marriage was revealed.
+- **Self-respect can be the last guard on a person's worth when no one else is guarding it:** Jane answered "I care for myself" and left before dawn with twenty shillings, and an imagined phlebotomist told "you've got nobody but me" by a partner who took loans in her name left at five a.m. after reading a note she wrote while calm.
+- **Leaving needs both a self that refuses and people who open a door:** Jane nearly died on the moor until strangers took her in, and the imagined woman slept in her car until her supervisor noticed the same sweater, named financial abuse, and connected her to a program, with its rules and police questions laid out plainly.
 
 ## Run 185: two new Gutenberg reflections about coins for company and a window at dawn:
 
@@ -5139,6 +5153,93 @@ If everything has started to look ugly and worthless to you, the way it did to K
 If someone you love has gone cold toward you, you can keep showing up, say plainly that you miss who they were, and let them see you care, even if they sneer at first, the way Kay did.
 
 Source: "The Snow Queen," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/andersens-fairy-tales-we-know-who-has-soup.md
+
+# We know who has soup
+
+**Emotional energy:** Giddy and hollow, the thrill of peeking into everyone's kitchen through a magic pot while turning away the living rose and the singing bird, and the cold rain at the end when the people who could have loved you are gone.
+
+> "'We know who has soup, and who has pancakes for dinner to-day, who has cutlets, and who has eggs. How interesting!'"
+
+> "'Fie, papa!' said she. 'It is not made at all, it is natural!'"
+
+Hans Christian Andersen's "The Swineherd" (1841) begins with a poor prince who wants to marry an emperor's daughter. He sends her the two most precious things he owns: a rose from the tree that grows on his father's grave, which blooms once every five years and smells so sweet that anyone who breathes it forgets every care, and a nightingale whose throat holds every sweet melody. The princess claps her hands for the silver caskets and opens the first. When she touches the rose, she nearly cries. It isn't made at all, she complains. It's natural. The nightingale sings so beautifully that the old Emperor weeps, remembering his late wife's music box. The princess hopes it isn't a real bird. When told it is, she says to let it fly away, and refuses to see the prince.
+
+So the prince smears his face with dirt, pulls his cap over his ears, and takes a job at the palace as the Imperial Swineherd. In his little room by the pigsty, he builds a kitchen-pot hung with bells that play a tune when it boils. And it has a magic property: whoever holds a finger in its steam can smell every dish cooking on every hearth in the city. The princess wants it. He asks ten kisses for it. She gives them, behind a screen of court ladies holding out their skirts. Then she and her ladies spend a whole day around the pot, delighted, crying out the line above: we know who has soup, who has pancakes, who has cutlets, who has eggs. "How interesting!"
+
+The swineherd builds a rattle that plays every tune ever written, and asks a hundred kisses. She pays. The Emperor catches them at kiss number eighty-six, strikes his daughter with his slipper, and throws both her and the swineherd out of the city into the rain. The princess weeps that she should have married the handsome prince. The swineherd washes his face, steps out in his royal robes, and tells her coldly that she wouldn't prize the rose and the nightingale but was ready to kiss a swineherd for a trumpery plaything. He goes back to his own little kingdom and shuts the palace door in her face. She's left outside, and well might she sing the bell-pot's song: "Ah, dear Augustine, all is gone, gone, gone."
+
+## A pot for peeking into every kitchen:
+
+Andersen wrote this in 1841, and it reads like a story about a phone. The princess turns down a living rose that grew from a father's grave and a living bird whose song moves an old man to tears, because they're natural, not made. Then she trades her kisses for a gadget that lets her peek into everyone's kitchen in the city. She and her ladies gather around the steam, thrilled, narrating other people's dinners. They never visit a single one of those hearths. They never taste the soup. They just know who has it.
+
+That's what so much scrolling feels like. Thousands of glimpses into other people's kitchens, vacations, weddings, fights and dinners, a constant hum of "how interesting," while the living people near us, who might offer a rose from a grave they tend or a song that makes us cry, get told "let the bird fly." A real nightingale is inconvenient. It needs feeding, it sings when it wants, you can't put it in a drawer. A pot that plays your one tune and shows you everyone else's dinner is easier to love.
+
+## The princess and Lacey, after the rain:
+
+*An imagined conversation between the princess, outside the city gate in the rain, and an invented modern person. Lacey Okoro-Lindgren is twenty-six and works as a dental hygienist. Most evenings she spends three or four hours on her phone, watching other people's dinners, apartment tours and day-in-my-life videos. Her coworker Hannah, who's tried to get close to her for a year, invites her to dinner at her apartment every couple of months. When Hannah invited her again last week, Lacey said, "Aw, maybe! I'm kind of a homebody, I'll let you know."*
+
+**The princess:** I knew what everyone in the city was eating. The chamberlain had cutlets. The cobbler had soup. I knew more about that city's kitchens than anyone alive. And I'd never once eaten at any of them.
+
+**Lacey:** "Aw, maybe, I'm kind of a homebody." I've said that to Hannah six times this year. She asks so nicely. "I'm making my grandma's chicken and dumplings Friday, want to join?" And I say maybe. And Friday I'm on my couch watching a woman in Seoul make kimchi jjigae for her husband. Then a family in Texas doing taco night. Then a girl in London showing her fridge. Four hours. I know what a thousand strangers had for dinner. "How interesting."
+
+**The princess:** And Hannah's dumplings?
+
+**Lacey:** I've never had them. That's the thing. She's offered seven times. It's right there. A real dinner. A real person who wants me at her table. And I keep picking the steam.
+
+**The princess:** Why? I'll tell you why I did. The rose and the bird were real, and real things frightened me. A real bird might stop singing. A real rose would wilt. A real prince might look at me and see a girl who could only play one tune with one finger. The pot never looked at me.
+
+**Lacey:** That's it. That's exactly it. Under "homebody" is, if I go to Hannah's, she'll see me. Up close, for three hours. She'll ask me things. She'll find out I'm not that interesting, that I don't have hobbies, that I spend my nights watching other people eat. On the couch, nobody sees me. I see everybody. I'm the one peeking. It's safe.
+
+**The princess:** And lonely?
+
+**Lacey:** So lonely. That's what I don't say. I'll be watching a video of a big family laughing around a table and I'll get this ache under my ribs. And then I'll scroll to the next one so I don't feel it. I'll do that for four hours. And then I'll go to bed and lie there and think, nobody knows me. I know a thousand kitchens and nobody knows mine.
+
+**The princess:** I lost the prince. He stood there in the rain in his robes and said I'd thrown away the rose for a toy. And went home and shut the door. That's how my story ends. Singing "all is gone" in the rain.
+
+**Lacey:** I don't want mine to end that way. So last Friday, I did something. Hannah texted at four, "dumplings tonight, last chance before Christmas," with a little bowl emoji. And I typed "maybe" and then deleted it. And I typed, "Hannah, I keep saying maybe because I get nervous being seen. I'd really like to be there. Can I bring anything?" My hands were sweating. She wrote back in one minute. "I get nervous too!! Bring yourself. And maybe bread." I brought a baguette from the grocery store.
+
+**The princess:** And were you seen?
+
+**Lacey:** Completely. She asked me what I do at night, and I told her the truth. Four hours of other people's dinners. And she laughed and said, "Oh my gosh, me too, I watch the Korean grandma channel!" We spent twenty minutes talking about the same videos. And then we stopped, because the dumplings were in front of us, and they were better than anything on the screen. Real steam, in my face. Her grandma's recipe. She told me about her grandma. I told her about mine. We were at her table till eleven-thirty.
+
+**The princess:** And the pot?
+
+**Lacey:** I still watch. Maybe an hour a night. But now Hannah and I send each other the good ones, and then on Fridays we try to cook what we saw. Last week, kimchi jjigae, from the woman in Seoul. It was terrible. We laughed so much. It's the best terrible soup I've ever had. I know who has soup in a thousand kitchens. But now I have soup in one.
+
+## What the people might be feeling:
+
+The princess, as best a reader can guess, carries a fear of anything she can't control, hidden under spoiled scorn. A real rose and a real bird might disappoint her or leave. The pot plays the one tune she knows and shows her everyone else's lives while asking nothing of her heart. Her delight around the steam is genuine, and it's also the delight of a person who has found a way to feel close to a whole city without risking being close to anyone.
+
+The prince feels hurt pride when his gifts are refused, and his revenge is slow and cold. He takes her kisses as payment, lets her humiliate herself, and then condemns her in the rain. He offered real love once, and when it was refused, he turned it into a lesson.
+
+The old Emperor weeps at the nightingale because it reminds him of his dead wife's music box. He seems to understand, better than his daughter, what a living song is worth.
+
+## A middle path:
+
+One extreme says gadgets and screens are poison and anyone who loves them is shallow. The other says screens are just as good as people, and the princess was right to prefer the pot. The path between sees why the pot is so tempting, safe, entertaining, endlessly interesting, and sees what it costs: a city full of kitchens you'll never sit down in, and real people at the door who stop knocking. The pot can even be a way back to people, as when two friends cook a recipe they found together. The danger is letting it replace the rose and the bird entirely.
+
+## A misreading to watch for:
+
+A reader might side fully with the prince, as Andersen's ending invites: she was vain and shallow, so she got what she deserved. But the prince's last speech isn't wisdom. He used her loneliness and vanity to get kisses, watched her shamed and struck, and then abandoned her in the rain. And the Emperor's slipper to his grown daughter's head is violence, not justice. The story is a sharp warning about trading real things for shiny ones, and it also shows people answering a lonely, foolish girl with humiliation and blows instead of patience. Neither the slap nor the cold dismissal brings anyone closer to a living rose.
+
+## Who chose the harm:
+
+The princess chose to send away the rose and the nightingale. The prince chose to bargain for kisses and then abandon her. The Emperor chose to strike his daughter and throw her into the rain. Today, the people who own and design video and social apps choose to build feeds that show endless glimpses of other people's homes and meals, tuned to keep people watching for hours, often at the expense of the evenings they might spend at an actual table, and people who answer a lonely, scrolling friend with mockery instead of a patient invitation make the same choice the prince made.
+
+## For anyone peeking into a thousand kitchens:
+
+If you spend hours watching other people's dinners, homes and families, you're not shallow. You're probably lonely for a table, and the screen is a safe way to feel near one. One small step can be saying the true reason you keep saying maybe to someone who invites you: "I get nervous being seen, and I'd like to be there." Many people who invite others feel the same nervousness and will be relieved you said so.
+
+If you're the one with the rose and the bird, the friend who keeps inviting, a concrete invitation, like "chicken and dumplings Friday at seven, bring bread if you want," is easier to say yes to than "we should hang out sometime." And if someone keeps saying no, one gentle, direct question, like "is it the dinner or is it nerves? Either way the door's open," can sometimes open what months of invitations haven't.
+
+## Source:
+
+Hans Christian Andersen, "The Swineherd" (1841), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -20383,6 +20484,103 @@ Someone could use this scene to say angry children should be silenced or punishe
 *Afterward:* Mrs. Reed chose to call a child a liar in front of a stranger, and in Elspeth's story a mother who never asked a single question about her daughter's life for twenty years taught her that her own feelings were an inconvenience next to her mother's weather. Children raised by a parent who centers only their own feelings can grow into adults who apologize for telling the truth the moment it causes tears. Jane's "How dare I? Because it is the truth!", the husband pulling onto the highway shoulder with the hazards clicking to say "the sorry was the lie," a sticky note on the bathroom mirror and a twelve-year-old who called it brave show how a person can stand by a true sentence even after taking it back once.
 
 Source: Charlotte Brontë, Jane Eyre (1847), chapter 4, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, with the full novel in [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/jane-eyre-i-care-for-myself.md
+
+# I care for myself
+
+**Emotional energy:** Shaking and fierce and terribly alone, the moment of choosing self-respect when every feeling screams to stay with the person you love, and the cold road that waits after you walk out.
+
+> "'Oh, comply!' it said. 'Think of his misery; think of his danger—look at his state when left alone; remember his headlong nature; consider the recklessness following on despair—soothe him; save him; love him; tell him you love him and will be his. Who in the world cares for _you_? or who will be injured by what you do?'"
+
+> "Still indomitable was the reply—'_I_ care for myself. The more solitary, the more friendless, the more unsustained I am, the more I will respect myself.'"
+
+In chapter 27 of Charlotte Brontë's Jane Eyre (1847), Jane has just learned, at the altar on her wedding day, that the man she loves, Edward Rochester, is already married. His wife, Bertha, whom he married years before for money and who later became mentally ill, lives locked in the attic of Thornfield Hall. Rochester never told Jane. He planned to marry her anyway.
+
+That night, Rochester pleads with Jane to go with him to the south of France and live as his wife in all but law. He tells her his whole story. He begs. He describes his misery and his loneliness. And Jane, who loves him with her whole heart, feels everything inside her turn against her. Her own conscience and reason seem to accuse her of cruelty for resisting. Her feelings shout the first quote above: give in, think of his misery, save him, tell him you're his. And then the cruelest question: Who in the world cares for you? Who will be hurt by what you do? She's an orphan with no family she knows of, no money, no friends nearby.
+
+And from somewhere deep inside her rises the second quote: I care for myself. The more alone, friendless and unsupported I am, the more I'll respect myself. She will hold to the principles she made when she was calm, because principles are for exactly this kind of moment, when mind and body are in revolt. Rochester, seeing her resolve, grabs her arm in a fury. She doesn't give in. Before dawn, she leaves Thornfield with a small parcel and twenty shillings, takes a coach as far as the money will carry her, and is left at a crossroads called Whitcross, on a moor, with nothing. She sleeps on the heath. She begs for bread. She nearly dies of hunger and cold before strangers take her in.
+
+## The loneliness argument:
+
+The question that tears at Jane, "Who in the world cares for you?", is one of the most dangerous questions anyone can be asked. It turns a person's loneliness into a reason to accept whatever is offered. You have no family, no friends, no money, so who are you protecting by saying no? Take what love you can get, even on terms that will hurt you, because nothing else is coming.
+
+Jane's answer is astonishing because it's so lonely. She doesn't say "my friends care" or "my family cares." She has neither. She says she cares for herself, and that the more alone she is, the more her self-respect matters. Because when nobody else is guarding a person's worth, she's the last guard left.
+
+And the novel doesn't pretend the choice is free. Jane walks straight into hunger and cold. Brontë shows the cost in brutal detail. Self-respect doesn't put bread in her hand. Strangers do, eventually. But it keeps her from a life where her worth would depend on a man who'd already lied to her once at the altar.
+
+## Jane and Brielle, two women who left before dawn:
+
+*An imagined conversation between Jane Eyre and an invented modern person. Brielle Nakamura-Osei is thirty-three and works as a phlebotomist. For three years she lived with her boyfriend, Darius, in his apartment. In October, she found out he'd been secretly gambling and had taken out two loans in her name. When she confronted him, he cried and begged and then said, "Where are you going to go? Your family doesn't talk to you. You've got nobody but me." She left at five the next morning with one suitcase. When her coworker asked where she was living, Brielle said, "Oh, I'm fine. I just needed some space."*
+
+**Jane:** He asked me who in the world cared for me. I've thought about it every day since. It was the truest thing he said, and the most terrible. Nobody did. Not one living soul.
+
+**Brielle:** "You've got nobody but me." That's what Darius said. At the kitchen table, at two in the morning, with the loan papers between us. He'd been crying, really crying, telling me how sorry he was, how he couldn't live without me, how I was the only good thing in his life. And then, when I said I was leaving, his face changed and he said that. "Where are you going to go? Your family doesn't talk to you. You've got nobody but me."
+
+**Jane:** And was it true?
+
+**Brielle:** Mostly. My mom and I haven't spoken in four years. My friends drifted when I moved in with him, because he didn't like them. So yeah. Nobody. And for about an hour, sitting at that table, I almost stayed. Because he was right. And because I loved him. I still do. That's the part nobody gets. I loved him and he'd just put twenty-two thousand dollars of debt in my name.
+
+**Jane:** I loved Mr. Rochester more than my own life. And I left.
+
+**Brielle:** How? That's what I want to know. How did you get up?
+
+**Jane:** I didn't reason my way out. My reason had turned against me. I held on to what I'd decided when I was calm. When I was sane. Laws and principles aren't for easy times, I told myself, they're for the times when mind and body rise up against them. I planted my foot there. It was all I had.
+
+**Brielle:** I had a sticky note. On my phone. I wrote it in September, when I first found a weird bank statement and didn't know yet. I wrote, "If he's lying about money, I leave. Don't let him talk you out of it." When I wrote it I was calm. At two in the morning at the kitchen table, I wasn't calm. I opened my phone and read my own note. Then I packed a suitcase while he slept on the couch, and I left at five.
+
+**Jane:** And then the moor.
+
+**Brielle:** My moor was my car. Three nights in my Civic in a Walmart parking lot. I went to work every day and drew blood and said, "I'm fine, I just needed some space." I wasn't fine. I was sleeping in my car in November with twenty-two thousand dollars of debt that wasn't mine.
+
+**Jane:** I nearly died out there. People turned me away. One shopwoman wouldn't trade me a bread roll for my gloves. I begged a child's cold porridge from a farmer's wife, the porridge that was meant for the pig.
+
+**Brielle:** Nobody turned me away, because I didn't ask anybody. That was my mistake. I was too ashamed. Under "I just needed space" was, I'm homeless and scared and I still miss him and I feel stupid for not seeing it. On the fourth day, I fainted while drawing blood. My supervisor, Ms. Adeyemi, took me into the break room and gave me orange juice and said, "Brielle. Space from what? You've been wearing the same sweater since Tuesday." And I cried and told her everything.
+
+**Jane:** Someone took you in.
+
+**Brielle:** Kind of. She said her sister runs a domestic violence program. I said it wasn't violence, he never hit me. She said, "Taking out loans in your name is abuse. It's called financial abuse. And telling you you've got nobody is part of it." She told me straight what the program could and couldn't do. Their shelter had a waiting list, but they had a hotel voucher for a week, and an advocate who could help me file an identity theft report on the loans. She said the shelter had rules, like a curfew and no visitors, and some people find that difficult, but it's safe and confidential and he wouldn't be told where I was. She also said the identity theft report might mean police involvement with Darius, and I'd get to decide how far that went.
+
+**Jane:** And did you go?
+
+**Brielle:** I went. Hotel for a week, then a room at the shelter for six weeks. The advocate helped me dispute both loans. One's already been removed from my credit. The other's still in process. And here's what I didn't expect. At the shelter, there was a woman named Phyllis, sixty-two, who'd left her husband of thirty years. Every night we sat in the kitchen and she told me about her life and I told her about mine. She said, "Honey, he told you you've got nobody. Now you've got me." I've got a studio apartment now. Phyllis lives eight blocks away. Sundays we cook. And last month, I called my mom. First time in four years. She cried. We're going slow.
+
+**Jane:** I found my cousins. On the moor. Strangers who turned out to be my family. And I learned I had people after all.
+
+**Brielle:** I learned that "you've got nobody but me" was never true. It was just the last thing he had to say to keep me there.
+
+## What the people might be feeling:
+
+Jane, as best a reader can guess, is in agony: a love so strong it feels like her whole body pleading, and a terror of being utterly alone. Her refusal isn't calm. Her veins are "running fire," she says, and her heart is beating too fast to count. What carries her is something older than feeling: the commitment she made to herself while she was still steady.
+
+Rochester feels despair and rage. He's lonely and wounded, and he's also used Jane's loneliness against her. When she refuses, he grabs her arm, and for a moment the novel trembles on the edge of violence. Love doesn't excuse that grip. Brontë shows it as the moment Jane knows she must go.
+
+## A middle path:
+
+One extreme says Jane was cold and rigid, and she should have followed her heart to France. The other says love is weakness, and a strong person never feels the pull Jane felt. The path between honors how much she loved him and how much it cost her to go, and honors her self-respect as the last guard on her worth when nobody else was guarding it. It also sees that self-respect alone nearly killed her on the moor. What saved her was strangers who opened a door. Leaving needs both a self that refuses and people who take you in.
+
+## A misreading to watch for:
+
+A reader might take Jane's speech as saying a person should be proud to be friendless, or that independence means needing no one. Jane says the opposite of that, more quietly: that her loneliness makes self-respect matter more, not that loneliness is good. She nearly dies alone, and she's rescued by people who turn out to be her family. Another misreading would romanticize Rochester's desperation as proof of great love. Hiding a living wife, planning a false marriage, and grabbing a woman's arm in fury aren't love. They're harm wearing love's clothes.
+
+## Who chose the harm:
+
+Edward Rochester chose to hide his marriage, to attempt a false wedding, to press Jane to live with him on terms that would cost her everything, and to seize her arm when she refused. The villagers at Whitcross and Morton chose to turn away a starving stranger at their doors. Today, partners who take out loans in someone else's name, cut them off from friends and family, and then use the isolation they created as an argument for staying, are making the same choices. So are people who turn away a woman who's sleeping in her car because she looks like trouble.
+
+## For anyone being told "you've got nobody but me":
+
+If someone you love is lying to you about money, taking out debt in your name, cutting you off from friends and family, or using your loneliness as a reason you can't leave, that's sometimes called financial and emotional abuse, even if they've never hit you. You're allowed to leave even if you still love them. Writing down your own line while you're calm, like Brielle's sticky note, can help you hold to it when you're not.
+
+Domestic violence programs and hotlines, like the National Domestic Violence Hotline in the United States (1-800-799-7233, or text START to 88788), can talk confidentially about options, including shelters, hotel vouchers and help with identity theft from loans in your name. Shelters often have waiting lists, curfews and rules about visitors, and some people find those difficult. Asking a program upfront what its rules are, and when, if ever, it would contact police, lets you choose what fits. Filing an identity theft report about fraudulent loans may involve police contact with the person who took them out, and an advocate can explain how much of that you control.
+
+If you're the coworker who notices the same sweater three days in a row, a direct, warm question, like "Space from what? You can tell me," and a concrete offer of juice, a ride or a number, can be the door on the moor.
+
+## Source:
+
+Charlotte Brontë, Jane Eyre (1847), chapter 27, with references to chapters 26, 28 and 29, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, with a local copy in [the source texts folder](source-texts/jane-eyre.txt).
 
 
 ---

@@ -4,6 +4,16 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 186: two new Gutenberg reflections about a magic pot for peeking into kitchens and a woman who cared for herself:
+
+- **A gadget that shows everyone else's dinner can feel safer than one living friend at your door:** in Andersen's "The Swineherd," a princess refused a rose from a father's grave and a singing nightingale because they were natural, then traded kisses for a pot that let her smell every dish in the city and cried "we know who has soup."
+- **Peeking into a thousand kitchens can keep a person from being seen in one:** an imagined hygienist watched strangers' dinners for four hours a night and said "maybe, I'm a homebody" to a coworker's seventh invitation, because on the couch she saw everyone and nobody saw her.
+- **Saying the true reason for "maybe" can turn a screen habit into a shared table:** she texted that she gets nervous being seen, her coworker answered "I get nervous too," and now they cook the recipes they found together on Fridays.
+- **Humiliation and blows don't lead anyone back to the living rose:** the prince took the kisses and then abandoned the princess in the rain, and her father struck her with his slipper, which the page names as cruelty rather than a lesson.
+- **"Who in the world cares for you?" turns a person's loneliness into an argument for accepting harm:** Jane Eyre's own feelings asked her that question when Rochester begged her to live with him after his hidden marriage was revealed.
+- **Self-respect can be the last guard on a person's worth when no one else is guarding it:** Jane answered "I care for myself" and left before dawn with twenty shillings, and an imagined phlebotomist told "you've got nobody but me" by a partner who took loans in her name left at five a.m. after reading a note she wrote while calm.
+- **Leaving needs both a self that refuses and people who open a door:** Jane nearly died on the moor until strangers took her in, and the imagined woman slept in her car until her supervisor noticed the same sweater, named financial abuse, and connected her to a program, with its rules and police questions laid out plainly.
+
 ## Run 185: two new Gutenberg reflections about coins for company and a window at dawn:
 
 - **When people betray you, objects that can't betray you can take over the job of companionship:** Silas Marner, framed by his closest friend and cast out by his chapel, came to feel his gold coins were conscious of him and drew them out at night to enjoy "their companionship," his life narrowing into desire and satisfaction with no relation to any other being.
