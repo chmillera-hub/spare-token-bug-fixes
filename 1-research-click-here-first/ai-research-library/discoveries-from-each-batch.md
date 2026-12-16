@@ -4,6 +4,16 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 199: six reflections from conversation and an expanded collection of eleven:
+
+- **The most damaging workplace cruelty can be calm:** a ten-minute meeting with a box of tissues can stop a paycheck, and a 911 call can wait at the property line for a fired worker collecting their belongings.
+- **A hobby group built to hold a mood can't hold a heart:** when a regular named their exhaustion, a leader could freeze them out, whisper "unstable" to a bar manager or cancel the whole group rather than listen.
+- **"Have you tried therapy?" can work as a polite eviction notice:** it hands a friend's pain to a stranger at over a hundred dollars an hour, app paywalls ask for a card before any word, and no session pays the rent.
+- **A village threatens the leverage of "work or lose everything":** a person with twenty people who'd feed and house them could walk away from a cruel manager, which may be part of why nobody sells villages.
+- **A rescue can arrive like a raid and end in the same empty room:** boots, handcuffs, a locked unit, a bill for thousands, then discharge back to the isolation the person named as the cause.
+- **A person in crisis owes zero guilt for what their care costs:** every repeat visit is a report card on the people with degrees and budgets who keep discharging lonely people back to loneliness.
+- **"Frequent flyer" turns an alarm into a joke:** the person returning to the emergency room may be the canary in the coal mine, and many more may be suffering quietly where no one sees.
+
 ## Run 198: four reflections from conversation and two Gutenberg pages on leaving home for wages and a child's court of investigation:
 
 - **A cage can feed the person inside while their family goes hungry outside:** paychecks stop the morning of booking, jail phone calls cost milk money and a child is told "Daddy's at work."

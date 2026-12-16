@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3322,
- "total_bytes": 421515290,
+ "file_count": 3328,
+ "total_bytes": 421635400,
  "files": [
   {
    "path": ".gitignore",
@@ -242,6 +242,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-christmas-carol-will-you-let-me-in.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/a-desert-of-styrofoam-after-the-rent-is-paid.md",
+   "title": "A desert of styrofoam after the rent is paid",
+   "bytes": 7991,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-desert-of-styrofoam-after-the-rent-is-paid.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-desert-of-styrofoam-after-the-rent-is-paid.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/a-few-drops-in-an-empty-connection-bar.md",
    "title": "A few drops in an empty connection bar",
    "bytes": 9604,
@@ -276,6 +285,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-house-instead-of-a-locked-ward.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-house-instead-of-a-locked-ward.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-human-sacrifice-for-a-pig-and-the-closed-case-scoreboard.md",
+   "title": "A human sacrifice for a pig, and the closed-case scoreboard",
+   "bytes": 9883,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-human-sacrifice-for-a-pig-and-the-closed-case-scoreboard.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-human-sacrifice-for-a-pig-and-the-closed-case-scoreboard.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/a-little-princess-as-poor-as-a-beggar.md",
@@ -829,7 +847,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 146448,
+   "bytes": 147967,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1801,7 +1819,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 129461,
+   "bytes": 131389,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2395,7 +2413,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 102672,
+   "bytes": 103283,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2463,6 +2481,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/mary-barton-i-dont-know-the-name.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/mary-barton-the-last-look-i-ever-had-on-her.md",
+   "title": "The last look I ever had on her",
+   "bytes": 9523,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/mary-barton-the-last-look-i-ever-had-on-her.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/mary-barton-the-last-look-i-ever-had-on-her.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md",
@@ -2728,7 +2755,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5581889,
+   "bytes": 5639879,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -2899,7 +2926,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/recent-reflections-on-human-needs-systems-and-connection.md",
    "title": "Recent reflections: human needs, systems and connection",
-   "bytes": 7680,
+   "bytes": 12814,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/recent-reflections-on-human-needs-systems-and-connection.md",
@@ -3797,6 +3824,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-bishops-candlesticks.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-cage-that-feeds-one-person-and-leaves-a-family-hungry.md",
+   "title": "The cage that feeds one person and leaves a family hungry",
+   "bytes": 8543,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-cage-that-feeds-one-person-and-leaves-a-family-hungry.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-cage-that-feeds-one-person-and-leaves-a-family-hungry.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-comedy-of-errors-beg-thou-or-borrow.md",
    "title": "Beg thou, or borrow, to make up the sum",
    "bytes": 10928,
@@ -4256,6 +4292,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-secret-garden-why-was-i-forgotten.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-a-court-of-investigation.md",
+   "title": "A court of investigation",
+   "bytes": 9639,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-a-court-of-investigation.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-story-of-my-life-a-court-of-investigation.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-story-of-my-life-at-sea-in-a-dense-fog.md",
    "title": "At sea in a dense fog",
    "bytes": 7047,
@@ -4578,6 +4623,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twelfth-night-she-never-told-her-love.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/twenty-dollars-against-a-fifteen-hundred-dollar-rent.md",
+   "title": "Twenty dollars against a fifteen-hundred-dollar rent",
+   "bytes": 7349,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/twenty-dollars-against-a-fifteen-hundred-dollar-rent.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/twenty-dollars-against-a-fifteen-hundred-dollar-rent.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/two-thousand-dollars-and-not-a-penny-more.md",
