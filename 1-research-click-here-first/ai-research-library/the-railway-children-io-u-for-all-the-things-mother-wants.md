@@ -64,4 +64,14 @@ If you can't afford medicine or food a doctor has ordered, you can tell the doct
 
 If a child ever brings you a letter like Peter's, you can do what the old gentleman did: send the hamper, and don't collect on the I.O.U.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** three children write to an old gentleman on a passing train, "Mother is ill... We do not know anybody here but you," and ask for the food the doctor ordered. A first guess might be that the gentleman sends the food and Mother, once well, is moved by what her children did.
+
+**An alternative route:** when the children finally tell Mother about the letter, she reaches out and pulls all three of them close before she says anything else. "You were frightened I wouldn't get well, and you found a way to help me," she says. Then she explains why asking strangers can be risky and asks them to tell her or the doctor first next time, and the three of them help her write a thank-you letter to the old gentleman that afternoon. Nobody cries except from relief.
+
+**What really happened:** the old gentleman sends a hamper full of everything on the list. When the children confess, "Mother was extremely angry. She was seldom angry, and now she was angrier than they had ever known her," and then she "suddenly began to cry," until everyone is crying. She tells them, "it's quite true that we're poor, but we have enough to live on. You mustn't go telling everyone about our affairs... And you must never, never, never ask strangers to give you things." She adds that it's them she doesn't approve of, not the kind old gentleman, and writes him a letter of thanks.
+
+**The emotional energies side by side:** the real path runs through fear for a sick mother, a bold letter, a surprise hamper and then shame and tears when the children learn their care broke a rule about pride. The alternative path runs through the same letter and the same hamper, with the children's care named first and the lesson about strangers offered second. Mother's love is real in both paths. The difference is whether the children hear "thank you" before "never," which shapes whether they'll ask for help the next time someone they love is sick.
+
 Source: The Railway Children, by E. Nesbit (1906), chapters 3 and 4, quoted from the [plain-text copy in the source texts folder](source-texts/the-railway-children.txt).

@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 222: a question before a lesson and thank you before never:
+
+- **A lesson about forgiveness can land before anyone hears the pain:** in Wuthering Heights a flogged and hungry boy is told "we should learn to forgive" and answers that planning revenge stops him feeling pain, while in the alternative Nelly asks what Hindley did to him and names the cruelty out loud.
+- **The order of a parent's words can shape whether children ask for help again:** in The Railway Children Mother's anger and tears arrive before any thanks, while in the alternative she names the children's care first and the lesson about strangers second.
+
 ## Run 221: a first night on the landing and a loaf carried up the mountain:
 
 - **A whole life of revenge started with a first night on a cold landing:** in Wuthering Heights the foundling is nearly flung out of doors, spat on and left on the stairs hoping he'll be gone by morning, while in the alternative one question about whether he has eaten and a pair of old boots make room for him between the children.

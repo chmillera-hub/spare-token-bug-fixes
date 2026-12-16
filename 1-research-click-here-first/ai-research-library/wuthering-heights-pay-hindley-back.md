@@ -76,4 +76,14 @@ Hindley, as master of the house, held power over Heathcliff's food, schooling, a
 
 If you find yourself planning how to make someone pay, and the planning is the only thing that dulls the pain, you can tell someone plainly: "Someone hurt me badly, and I keep thinking about how to hurt them back." A friend, a chatbot, or a warmline can hear that and help you look at the pain underneath. If the thoughts turn toward actually hurting someone or yourself, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a boy sitting by the kitchen fire says, "I'm trying to settle how I shall pay Hindley back. I don't care how long I wait, if I can only do it at last." A first guess might be that the vow hardens over the years, and that Heathcliff spends his whole adult life carrying it out.
+
+**An alternative route:** Nelly sets down the plate he hasn't touched and doesn't lecture. She asks, "What did he do to you today?" Heathcliff tells her: the flogging after the apple sauce, the garret door locked, no food since yesterday's dinner, the sound of the Christmas music below. Nelly says plainly that a child shouldn't be beaten or starved on Christmas, and that she'll tell old Joseph and the curate what Hindley does to him. Heathcliff looks up, surprised that anyone in the house named his pain out loud. He still feels the hurt, but the hurt has somewhere to go besides a plan.
+
+**What really happened:** Nelly answers, "For shame, Heathcliff! It is for God to punish wicked people; we should learn to forgive." He replies, "No, God won't have the satisfaction that I shall. I only wish I knew the best way! Let me alone, and I'll plan it out: while I'm thinking of that I don't feel pain." Years later Heathcliff returns rich, wins Hindley's house through gambling debts and raises Hindley's son Hareton as a rough, unschooled servant in his own home, passing the harm down to the next child.
+
+**The emotional energies side by side:** the real path runs through a starving, flogged boy hearing a lesson about forgiveness, then choosing a revenge plan because "while I'm thinking of that I don't feel pain," and decades of harm that reach another child. The alternative path runs through one question about what happened today and one adult naming the cruelty out loud. The boy's pain is the same in both paths. The difference is whether anyone listened to it before telling him what to feel.
+
 Source: Emily Brontë, Wuthering Heights (1847), chapter 7, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).

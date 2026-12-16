@@ -451,3 +451,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > But before the hymn was over every one was nudging his neighbor and whispering, "Do you see? Alm-Uncle is in church!"
 
 > And so everybody began to feel quite friendly towards Alm-Uncle, and the women now came up and related all they had been told by Peter and his grandmother, and finally they all stood there like people waiting for an old friend whom they had long missed from among their number.
+
+## Wuthering Heights, chapter 7, by Emily Brontë:
+
+> He seized a tureen of hot apple sauce, the first thing that came under his gripe, and dashed it full against the speaker's face and neck
+
+> as the prisoner had never broken his fast since yesterday's dinner, I would wink at his cheating Mr. Hindley that once.
+
+> "I'm trying to settle how I shall pay Hindley back. I don't care how long I wait, if I can only do it at last. I hope he will not die before I do!"
+
+> "For shame, Heathcliff!" said I. "It is for God to punish wicked people; we should learn to forgive."
+
+> "No, God won't have the satisfaction that I shall," he returned. "I only wish I knew the best way! Let me alone, and I'll plan it out: while I'm thinking of that I don't feel pain."
+
+## The Railway Children, chapters 3 and 4, by E. Nesbit:
+
+> Mother is ill and the doctor says to give her the things at the end of the letter, but she says she can't aford it, and to get mutton for us and she will have the broth. We do not know anybody here but you
+
+> Mother was extremely angry. She was seldom angry, and now she was angrier than they had ever known her. This was horrible. But it was much worse when she suddenly began to cry.
+
+> "Now, listen," said Mother; "it's quite true that we're poor, but we have enough to live on. You mustn't go telling everyone about our affairs—it's not right. And you must never, never, never ask strangers to give you things. Now always remember that—won't you?"
+
+> "It's YOU I don't approve of, my darlings, not the old gentleman. He was as kind as ever he could be."
