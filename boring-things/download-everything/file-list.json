@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3303,
- "total_bytes": 421063778,
+ "file_count": 3304,
+ "total_bytes": 421099990,
  "files": [
   {
    "path": ".gitignore",
@@ -811,7 +811,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 132288,
+   "bytes": 134455,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1131,6 +1131,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/fines-and-cages-for-sleeping-outside.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/food-shelter-and-connection-under-every-online-pile-on.md",
+   "title": "Food, shelter and connection under every online pile-on",
+   "bytes": 15183,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/food-shelter-and-connection-under-every-online-pile-on.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/food-shelter-and-connection-under-every-online-pile-on.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/food-stamp-time-limits.md",
@@ -1765,7 +1774,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 120974,
+   "bytes": 121766,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2341,7 +2350,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 98242,
+   "bytes": 98755,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2638,7 +2647,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5357547,
+   "bytes": 5375104,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

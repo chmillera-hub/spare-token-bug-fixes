@@ -4,6 +4,16 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 191: a reflection on silencing and shaming as defending the last thread, and a Gutenberg page on a caricature of starving men:
+
+- **Reporting a political opponent to their employer can be a bet to protect the only room where a lonely person belongs:** a man whose social life lives in one online group may feel each report adds a brick to the walls of his only home, while the stranger he reports can end up facing eviction.
+- **A group held together by a shared enemy tends to stay wide and shallow:** members know each other's opinions and rarely each other's fears, and rewarding enemy-hunting teaches members to hide their own feelings, so they grow lonelier inside the group they joined to stop being lonely.
+- **"If you don't work, you don't eat" can grow from a man guarding his plate as if food were a fixed pie:** the fear often grew from real empty-fridge months, and it points at the wrong target, because stores throw away enough food that a hungry neighbor eating takes nothing from his table.
+- **"Don't whine" can carry a childhood where nobody answered:** under it may be a lonely man who worked his whole life and still feels unseen, and a reply that names a shared fear in an I-statement can reach him further than a correction.
+- **A joke passed around a table of full stomachs can show hungry people that the ones deciding their pay find their hunger funny:** in Mary Barton, Harry Carson drew the starving workers' delegation as a caricature and the owners smiled and nodded, and the gentle worker John Slater said he could laugh at himself if he weren't hungry and afraid to go home.
+- **John Barton's speech names the three needs under every wage demand:** "we donnot want dainties, we want bellyfuls," warm clothes and a roof against the storm, and the novel shows that the killing that followed fed no one and destroyed both fathers.
+- **When mockery meets rage, a plain written list of needs can be the road away from violence:** an imagined warehouse picker photographed asleep for a managers' meme told his coworkers "nobody touches anybody, delete the address," and thirty-one workers won more break time and a room with couches.
+
 ## Run 190: one new research page reading online pile-ons, bans and firings through food, shelter and connection:
 
 - **Almost everyone in an online fight is guarding the same three things:** a poster guarding belonging and an unspoken fear, a crowd guarding its grief and its place in an angry group, an employer guarding its own jobs and quiet, a threatened person guarding their body and home, and silent readers guarding their safety by saying nothing.
