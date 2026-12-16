@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 211: a servant's glance and a mother's open arms:
+
+- **The gentler branch for Jerry cancelled nothing in the gentlemen's evening:** in Black Beauty the servant tells the coughing cabman to keep waiting in the sleet, Jerry falls dangerously ill, leaves cab work and the horse is sold away from the family, while in the alternative the servant walks into the card room and the gentlemen pay Jerry and send him home.
+- **A locked city and a locked room are two separate choices:** in Little Dorrit the Sunday closures shut every museum and garden, and then Arthur's mother greets him with "one glassy kiss, and four stiff fingers," while in the alternative the same city stays locked and one mother holding out her arms turns the Sunday warm.
+
 ## Run 210: one admission on the court steps and one question at a kitchen table:
 
 - **A fight can end the day one person owns their part:** in Bleak House Gridley is jailed again and again and dies worn out while hiding from a warrant, while in the alternative the solicitor who drew fees from his case admits the fees passed the farm's worth and offers a one-page settlement.

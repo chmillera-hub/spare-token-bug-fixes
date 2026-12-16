@@ -90,6 +90,16 @@ If your free day falls when public spaces are closed, you can look for places th
 
 If you see the same person in the same place on your day off, you can say what you'd want to hear: "This is the only place I can go on my day off. Where do you go?" They might not answer. They might have been waiting for someone to ask.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a man back from twenty years abroad sits at a coffee-house window on a London Sunday where every museum and garden is locked and the bells clang like a plague bell. A first guess might be that he walks home to a family as cold and shut as the city around him.
+
+**An alternative route:** when Arthur reaches his mother's house that evening, she has the shutters open for once. She can't stand, so she holds out both arms from the sofa, and when he bends down she presses her cheek to his and says, "Twenty years. Tell me what you ate in China." He laughs, surprised, and tells her about rice and ginger and the river boats, and she asks one question after another until the kettle that has sat on the hob for fifteen years finally boils for tea. The bells outside keep clanging, but inside one room the Sunday turns warm.
+
+**What really happened:** Arthur finds his mother on "a black bier-like sofa" in a room where the same fire has burned "night and day for fifteen years." "She gave him one glassy kiss, and four stiff fingers muffled in worsted." She tells him the world has "narrowed to these dimensions" and that she never set her heart on "its hollow vanities," and her stern voice brings back "the timid chill and reserve of his childhood." The conversation turns quickly to the family business and her account books.
+
+**The emotional energies side by side:** the real path runs from a locked city to a locked room, a glassy kiss and four stiff fingers that make a grown man feel like a frightened child again. The alternative path runs from the same locked city to an open shutter, two arms held out and a mother's curiosity about what her son ate for twenty years. The city's Sunday rules stayed the same in both paths, and the difference sat inside one room, in whether the person waiting there chose warmth or stiffness.
+
 ## Source:
 
 Charles Dickens, *Little Dorrit*, book 1, chapter 3. Project Gutenberg ebook 963. The full text is in [source-texts/little-dorrit.txt](source-texts/little-dorrit.txt).

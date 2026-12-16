@@ -82,6 +82,16 @@ If you drive, deliver or wait outside for a living, you're allowed to set a limi
 
 If you're the one inside the party, you can think about the person waiting. Walking out on time, texting a real apology if you're late, tipping for the wait, and rating fairly costs little and can matter a great deal to someone sitting in the cold.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a horse remembers driver and horse waiting for hours in rain or frost while the merry people inside dance. A first guess might be that one of these long nights finally costs the driver or the horse their health.
+
+**An alternative route:** at half past twelve on New Year's night, the servant who answers Jerry's ring looks at the cabman's hoarse throat and the sleet on the horse's blanket. Instead of saying "you'll be wanted safe enough," he walks into the card room and tells the two gentlemen their cab has waited ninety minutes in the sleet. One of them, embarrassed, throws down his cards, pays Jerry for the full wait plus the fare, and tells him to go home and send another cab at one. Jerry drives home through the sleet with his throat aching but his chest still clear, and the servant brings a mug of hot coffee out to the box before he leaves.
+
+**What really happened:** the servant says, "Oh, yes, you'll be wanted safe enough... you must not go, it will soon be over." Jerry sits on the floor of his cab with his feet on the pavement, coughing, until "a quarter past one" when the gentlemen finally walk out. They "never said they were sorry to have kept us waiting so long, but were angry at the charge." Jerry falls dangerously ill with bronchitis. He survives, but the doctor warns him never to go back to cab work if he wants to live to be an old man. The family moves to the country for a coachman's job with a former employer of his wife, and the horse who told the story is sold to a new owner and separated from the family who loved him.
+
+**The emotional energies side by side:** the real path runs through two hours and a quarter of sleet, a hoarse whisper asking for gruel, a family crying in the stable and a horse sold away from his home. The alternative path runs through one servant's glance, one walk into a warm room and one mug of coffee carried outside. Nothing in the gentlemen's evening had to be cancelled for the gentler branch to happen. The only change is whether someone inside the house treated the man outside as a person who could get sick.
+
 ## Source:
 
 Anna Sewell, Black Beauty (1877), chapters 45 and 46, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](source-texts/black-beauty.txt).
