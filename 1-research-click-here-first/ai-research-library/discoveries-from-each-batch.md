@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 212: washed, not burned, and a third place at the table:
+
+- **A beautiful ending can still hide a cheaper kindness:** in The Velveteen Rabbit the doctor orders the worn toy burned, and only a fairy's magic rescues him, far from the Boy, while in the alternative a nurse who hesitates boils the rabbit clean and tucks him into the seaside trunk.
+- **A crisis can teach an old man what one question could have:** in Little Lord Fauntleroy the Earl keeps Cedric's mother outside the castle gates for months and invites her in only after a false heir threatens to take the boy, while in the alternative he asks Cedric at the first dinner who he'd want at the table.
+- **A new quotes-only file now gathers every quote from these revisited pages:** the book quote selections folder holds the quotes alone, grouped by book, so the library's owner can reflect on the words without the commentary.
+
 ## Run 211: a servant's glance and a mother's open arms:
 
 - **The gentler branch for Jerry cancelled nothing in the gentlemen's evening:** in Black Beauty the servant tells the coughing cabman to keep waiting in the sleet, Jerry falls dangerously ill, leaves cab work and the horse is sold away from the family, while in the alternative the servant walks into the card room and the gentlemen pay Jerry and send him home.

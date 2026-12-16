@@ -1,0 +1,229 @@
+# Quotes from the story branch reflections
+
+Quotes from public domain books that the AI research library revisited with a section that predicts what might happen, writes a gentler alternative route and compares both with what really happened. The quotes are copied word for word from the Project Gutenberg texts, grouped by book, with the newest additions at the bottom.
+
+## Much Ado About Nothing, by William Shakespeare:
+
+### Act 4 scene 1:
+
+> Do not live, Hero; do not ope thine eyes;
+
+### Act 5 scene 1:
+
+> I pray thee, cease thy counsel,
+> Which falls into mine ears as profitless
+> As water in a sieve: give not me counsel;
+> Nor let no comforter delight mine ear
+> But such a one whose wrongs do suit with mine:
+> Bring me a father that so lov'd his child,
+> Whose joy of her is overwhelm'd like mine,
+> And bid him speak of patience;
+
+> But there is no such man; for, brother, men
+> Can counsel and speak comfort to that grief
+> Which they themselves not feel; but, tasting it,
+> Their counsel turns to passion, which before
+> Would give preceptial medicine to rage,
+> Fetter strong madness in a silken thread,
+> Charm ache with air and agony with words.
+> No, no; 'tis all men's office to speak patience
+> To those that wring under the load of sorrow,
+> But no man's virtue nor sufficiency
+> To be so moral when he shall endure
+> The like himself. Therefore give me no counsel:
+> My griefs cry louder than advertisement.
+
+> Make those that do offend you suffer too.
+
+> Marry, beshrew my hand,
+> If it should give your age such cause of fear.
+
+> I have deceived even your very eyes: what
+> your wisdoms could not discover, these shallow fools have brought to
+> light;
+
+> Sweet Hero! now thy image doth appear
+> In the rare semblance that I lov'd it first.
+
+### Act 5 scene 4:
+
+> One Hero died defil'd, but I do live,
+> And surely as I live, I am a maid.
+
+## Oliver Twist, by Charles Dickens:
+
+### Chapter 2:
+
+> So, they established the rule, that all poor people should have the alternative (for they would compel nobody, not they), of being starved by a gradual process in the house, or by a quick one out of it.
+
+> Child as he was, he was desperate with hunger, and reckless with misery. He rose from the table; and advancing to the master, basin and spoon in hand, said: somewhat alarmed at his own temerity: "Please, sir, I want some more."
+
+> The master aimed a blow at Oliver's head with the ladle; pinioned him in his arm; and shrieked aloud for the beadle.
+
+> "That boy will be hung," said the gentleman in the white waistcoat. "I know that boy will be hung."
+
+### Chapter 7:
+
+> "Kiss me," said the child, climbing up the low gate, and flinging his little arms round Oliver's neck. "Good-b'ye, dear! God bless you!"
+
+## A Christmas Carol, by Charles Dickens:
+
+### Stave 1:
+
+> "Are there no prisons?" asked Scrooge.
+
+> "Plenty of prisons," said the gentleman, laying down the pen again.
+
+> "Nothing!" Scrooge replied.
+
+> "You wish to be anonymous?"
+
+> "I wish to be left alone," said Scrooge.
+
+### Stave 3:
+
+> "Are there no prisons?" said the Spirit, turning on him for the last time with his own words. "Are there no workhouses?"
+
+### Stave 5:
+
+> "If you please," said Scrooge. "Not a farthing less. A great many back-payments are included in it, I assure you. Will you do me that favour?"
+
+## Les Misérables, by Victor Hugo:
+
+### Volume 1, book 5, chapter 10:
+
+> "Pull out my two front teeth! Why, I should be horrible! My hair will grow again, but my teeth! Ah! what a monster of a man!"
+
+> "What is a miliary fever? Do you know?"
+
+> "Do people die of it?"
+
+> "They may," said Marguerite.
+
+> "Nothing," replied Fantine. "Quite the contrary. My child will not die of that frightful malady, for lack of succor. I am content."
+
+> The two teeth had been extracted.
+
+> After all it was a ruse of the Thénardiers to obtain money. Cosette was not ill.
+
+## Hard Times, by Charles Dickens:
+
+### Book 2 chapter 4:
+
+> Not a word was spoken. Not a sound was audible in the building, but the slight rustle of men moving a little apart, all along the centre of the room, to open a means of passing out, to the man with whom they had all bound themselves to renounce companionship.
+
+> Thus easily did Stephen Blackpool fall into the loneliest of lives, the life of solitude among a familiar crowd. The stranger in the land who looks into ten thousand faces for some answering look and never finds it, is in cheering society as compared with him who passes ten averted faces daily, that were once the countenances of friends.
+
+> He had never known before the strength of the want in his heart for the frequent recognition of a nod, a look, a word; or the immense amount of relief that had been poured into it by drops through such small means.
+
+## Middlemarch, by George Eliot:
+
+### Chapter 20:
+
+> How was it that in the weeks since her marriage, Dorothea had not distinctly observed but felt with a stifling depression, that the large vistas and wide fresh air which she had dreamed of finding in her husband's mind were replaced by anterooms and winding passages which seemed to lead nowhither?
+
+> if he would have held her hands between his and listened with the delight of tenderness and understanding to all the little histories which made up her experience, and would have given her the same sort of intimacy in return, so that the past life of each could be included in their mutual knowledge and affection
+
+> I will write to your dictation, or I will copy and extract what you tell me: I can be of no other use.
+
+> "My love," he said, with irritation reined in by propriety, "you may rely upon me for knowing the times and the seasons, adapted to the different stages of a work which is not to be measured by the facile conjectures of ignorant onlookers."
+
+> Neither of them felt it possible to speak again at present.
+
+## David Copperfield, by Charles Dickens:
+
+### Chapter 39:
+
+> "They taught us all a deal of umbleness—not much else that I know of, from morning to night. We was to be umble to this person, and umble to that; and to pull off our caps here, and to make bows there; and always to know our place, and abase ourselves before our betters. And we had such a lot of betters!"
+
+> "'People like to be above you,' says father, 'keep yourself down.' I am very umble to the present moment, Master Copperfield, but I've got a little power!"
+
+### Chapter 61:
+
+> 'I am very umble, sir!' replied Uriah Heep.
+
+> 'Far more comfortable here, than ever I was outside. I see my follies, now, sir. That's what makes me comfortable.'
+
+## Mary Barton, by Elizabeth Gaskell:
+
+### Chapter 4:
+
+> "But, as I was saying, she did not cry, though the tears was often in her eyes; and I seen her looking after me down the lane as long as I were in sight, with her hand shading her eyes—and that were the last look I ever had on her."
+
+> "You see it was a different thing going home for a week on a visit, may be with money in my pocket to give father a lift, to going home to be a burden to him."
+
+> she would not hearken to my going to th' funeral; and indeed I would have been too late, for George set off that very night by th' coach
+
+## Bleak House, by Charles Dickens:
+
+### Chapter 15:
+
+> "The system! I am told on all hands, it's the system. I mustn't look to individuals. It's the system."
+
+### Chapter 24:
+
+> "There is a tie of many suffering years between us two, and it is the only tie I ever had on earth that Chancery has not broken."
+
+> "I thought, boastfully, that they never could break my heart, Mr. Jarndyce. I was resolved that they should not."
+
+> But I am worn out. How long I have been wearing out, I don't know; I seemed to break down in an hour.
+
+## The Story of My Life, by Helen Keller:
+
+### Chapter 14:
+
+> I was brought before a court of investigation composed of the teachers and officers of the Institution, and Miss Sullivan was asked to leave me. Then I was questioned and cross-questioned with what seemed to me a determination on the part of my judges to force me to acknowledge that I remembered having had "The Frost Fairies" read to me.
+
+> I felt in every question the doubt and suspicion that was in their minds, and I felt, too, that a loved friend was looking at me reproachfully, although I could not have put all this into words.
+
+> But this kind prophecy has never been fulfilled. I have never played with words again for the mere pleasure of the game. Indeed, I have ever since been tortured by the fear that what I write is not my own.
+
+## Black Beauty, by Anna Sewell:
+
+### Chapter 44 and the New Year chapter:
+
+> "Sometimes driver and horse have to wait for hours in the rain or frost, shivering with the cold, while the merry people within are dancing away to the music. I wonder if the beautiful ladies ever think of the weary cabman waiting on his box, and his patient beast standing, till his legs get stiff with cold."
+
+> "Oh, yes, you'll be wanted safe enough," said the man; "you must not go, it will soon be over,"
+
+> When the men got out they never said they were sorry to have kept us waiting so long, but were angry at the charge
+
+> Polly asked no questions, but opened the door and held the lantern for him.
+
+## Little Dorrit, by Charles Dickens:
+
+### Book 1 chapter 3:
+
+> Nothing to see but streets, streets, streets. Nothing to breathe but streets, streets, streets. Nothing to change the brooding mind, or raise it up. Nothing for the spent toiler to do, but to compare the monotony of his seventh day with the monotony of his six days, think what a weary life he led, and make the best of it—or the worst, according to the probabilities.
+
+> 'Heaven forgive me,' said he, 'and those who trained me. How I have hated this day!'
+
+> She gave him one glassy kiss, and four stiff fingers muffled in worsted.
+
+> 'The world has narrowed to these dimensions, Arthur,' she replied, glancing round the room. 'It is well for me that I never set my heart upon its hollow vanities.'
+
+## The Velveteen Rabbit, by Margery Williams:
+
+> He was wise, for he had seen a long succession of mechanical toys arrive to boast and swagger, and by-and-by break their mainsprings and pass away, and he knew that they were only toys, and would never turn into anything else.
+
+> "That?" said the doctor. "Why, it's a mass of scarlet fever germs!-Burn it at once. What? Nonsense! Get him a new one. He mustn't have that any more!"
+
+> It was a splendid bunny, all white plush with real glass eyes, but the Boy was too excited to care very much about it.
+
+> And a tear, a real tear, trickled down his little shabby velvet nose and fell to the ground.
+
+## Little Lord Fauntleroy, by Frances Hodgson Burnett:
+
+### Chapters 2 and 5:
+
+> He could fill his castle with guests if he chose. He could give great dinners and splendid hunting parties; but he knew that in secret the people who would accept his invitations were afraid of his frowning old face and sarcastic, biting speeches.
+
+> "It's a very big house for just two people to live in, isn't it?"
+
+> "I was only thinking," he said, "that if two people lived in it who were not very good companions, they might feel lonely sometimes."
+
+### Chapter 14:
+
+> "Fauntleroy," he said in his unceremonious, authoritative way, "ask your mother when she will come to us at the Castle."
+
+> "Quite sure," he said bluntly. "We have always wanted you, but we were not exactly aware of it. We hope you will come."

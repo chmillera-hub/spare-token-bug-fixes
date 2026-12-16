@@ -88,6 +88,16 @@ If you're in a gathering where everyone talks about purchases, you can say one p
 
 If you're the Skin Horse in someone's life, the one who's been around long enough to see the shiny things arrive and vanish, you can do what he did: be the one person who is kind to the shy newcomer in the corner.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** an old Skin Horse has watched shiny mechanical toys "boast and swagger, and by-and-by break their mainsprings and pass away." A first guess might be that the shy velveteen rabbit outlasts all of them, because being loved wears a toy thin but keeps it in the nursery.
+
+**An alternative route:** when the doctor orders every toy from the sickroom burned, Nana picks up the threadbare rabbit and hesitates. She remembers the Boy refusing to sleep without him. Instead of tossing him into the rubbish sack, she boils him in the laundry copper, hangs him on the line in the sun and tucks him into the Boy's seaside trunk with a note: "Washed, not burned." The Boy finds him on the first night by the sea and falls asleep holding one worn ear.
+
+**What really happened:** the doctor calls the rabbit "a mass of scarlet fever germs!" and orders, "Burn it at once. What? Nonsense! Get him a new one. He mustn't have that any more!" The rabbit is put into a sack with old picture-books and rubbish behind the fowl-house to wait for the gardener's bonfire, while the Boy sleeps with "a splendid bunny, all white plush with real glass eyes." Shivering in the sack, the rabbit cries a real tear, and from that tear a nursery fairy appears and turns him into a real rabbit who runs off to live in the woods. Later he sees the Boy once more from the bracken, but the Boy never knows him.
+
+**The emotional energies side by side:** the real path runs through a rubbish sack, a lonely night of shivering and a magical rescue that leaves the Boy and the rabbit apart for good. The alternative path runs through one person's hesitation, a boiling copper and a note in a trunk, and keeps the rabbit in the arms of the child who loved him real. The book's ending is beautiful and needs magic. The alternative needs only an adult who weighs a child's comfort as seriously as a doctor's order.
+
 ## Source:
 
 Margery Williams, *The Velveteen Rabbit*. Project Gutenberg ebook 11757. The full text is in [source-texts/the-velveteen-rabbit.txt](source-texts/the-velveteen-rabbit.txt).

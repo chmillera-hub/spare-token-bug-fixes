@@ -88,6 +88,16 @@ If you have plenty of food and space but your connection is near zero, you might
 
 If you're the one kept away from someone you love by another person's choice, like a child kept from a parent or a grandparent kept from grandchildren, saying the grief out loud to someone, as Cedric did by the fire, can keep it from turning to stone inside you.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a little boy tells his grandfather, the old Earl, that "if two people lived in it who were not very good companions, they might feel lonely sometimes." A first guess might be that the boy's honesty slowly melts the old man, and that the house fills up over time.
+
+**An alternative route:** the Earl sets down his fork and asks, "Who would you want at this table, if you could choose?" Cedric says Dearest, without a pause. The Earl, who had refused to meet the American woman his son married, sits quiet a long while, then rings for his coachman. The next evening Mrs Errol sits at the third place in the enormous dining room, and the house feels a little smaller with three people talking in it.
+
+**What really happened:** the Earl keeps Cedric's mother at Court Lodge, a house outside the castle gates, and refuses to see her for months. He sends fruit and flowers to her house every day but never steps inside, and Cedric spends only his free hours with her. Only after a false claim to the title threatens to take Cedric away does the Earl drive to Court Lodge himself and say, "ask your mother when she will come to us at the Castle." When Mrs Errol asks if he's sure he wants her, he answers, "We have always wanted you, but we were not exactly aware of it."
+
+**The emotional energies side by side:** the real path runs through months of separation, flowers sent instead of visits and a reconciliation set off by fear of losing the heir. The alternative path runs through one question at dinner and one rung bell, and joins the family the very next evening. Both paths end in the same place. The real path needed a crisis to show the Earl what he wanted, while the alternative only needed him to ask the boy who had already told him.
+
 ## Source:
 
 Frances Hodgson Burnett, *Little Lord Fauntleroy*, chapters 2 and 5. Project Gutenberg ebook 479. The full text is in [source-texts/little-lord-fauntleroy.txt](source-texts/little-lord-fauntleroy.txt).

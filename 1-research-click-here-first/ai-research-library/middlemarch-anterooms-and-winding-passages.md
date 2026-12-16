@@ -2,7 +2,7 @@
 
 **Emotional energy:** Stifled and aching, a young bride sobbing alone in a handsome apartment in Rome on her honeymoon, longing to share every little story of her life with her husband and finding instead a polite man who reaches her a chair and goes back to his notes.
 
-> How was it that in the weeks since her marriage, Dorothea had not distinctly observed but felt with a stifling depression, that the large vistas and wide fresh air which she had dreamed of finding in her husband’s mind were replaced by anterooms and winding passages which seemed to lead nowhither.
+> How was it that in the weeks since her marriage, Dorothea had not distinctly observed but felt with a stifling depression, that the large vistas and wide fresh air which she had dreamed of finding in her husband’s mind were replaced by anterooms and winding passages which seemed to lead nowhither?
 
 > if he would have held her hands between his and listened with the delight of tenderness and understanding to all the little histories which made up her experience, and would have given her the same sort of intimacy in return, so that the past life of each could be included in their mutual knowledge and affection
 
