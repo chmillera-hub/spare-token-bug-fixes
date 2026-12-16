@@ -74,4 +74,14 @@ Hindley, by reducing Heathcliff to a laborer and beating him, made "degrade" a w
 
 If you overheard something about yourself that hurt badly, you can ask the person plainly before deciding what it means: "I heard you say this, and it hurt. What did you mean?" A friend, a chatbot, or a warmline can help you find the words first if you're too shaken. Hearing the rest might change everything, or it might confirm the hurt, and either way you'll be standing on the whole truth.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** Catherine tells the housekeeper Nelly, "It would degrade me to marry Heathcliff now," while Heathcliff is listening behind the settle. A first guess might be that he hears only the wound and acts on it before he ever hears the love.
+
+**An alternative route:** as Heathcliff rises from the bench, Nelly catches his sleeve in the dim kitchen and whispers, "Stay one more breath." He sits back down, rigid, and hears Catherine say, "he's more myself than I am. Whatever our souls are made of, his and mine are the same." Heathcliff stands up and walks around the settle. "Say that to me," he says. Catherine, startled, tells him she fears they'd both be beggars, and he says he'd rather be poor beside her than rich anywhere else. They talk until the fire burns low about how two people with no money might live, and Hindley's cruelty, though still real, no longer decides their whole lives.
+
+**What really happened:** "He had listened till he heard Catherine say it would degrade her to marry him, and then he stayed to hear no further." Nelly sees him "steal out noiselessly," and Catherine, hidden by the back of the settle, never knows he was there. Heathcliff vanishes into the night. Catherine searches for him in a storm, falls dangerously ill and later marries Edgar Linton. Heathcliff returns after three years, rich and bent on revenge, and Catherine greets him with, "To be absent and silent for three years, and never to think of me!" He answers, "A little more than you have thought of me."
+
+**The emotional energies side by side:** the real path runs through a half-heard sentence, a silent exit into the dark, three years of absence and a lifetime of revenge that harms two families and their children. The alternative path runs through one hand on a sleeve and a few more seconds of listening, and turns the same overheard speech into a declaration of love spoken face to face. Catherine's words are the same in both paths. The difference is whether Heathcliff stays long enough to hear what followed the wound.
+
 Source: Emily Brontë, Wuthering Heights (1847), chapter 9, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).

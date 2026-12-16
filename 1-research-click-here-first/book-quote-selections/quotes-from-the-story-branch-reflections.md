@@ -403,3 +403,31 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Why was I forgotten?" Mary said, stamping her foot. "Why does nobody come?"
 
 > "She'll have to alter a good deal," answered Mrs. Medlock. "And, there's nothing likely to improve children at Misselthwaite—if you ask me!"
+
+## Wuthering Heights, by Emily Brontë:
+
+### Chapter 9:
+
+> I've no more business to marry Edgar Linton than I have to be in heaven; and if the wicked man in there had not brought Heathcliff so low, I shouldn't have thought of it. It would degrade me to marry Heathcliff now; so he shall never know how I love him: and that, not because he's handsome, Nelly, but because he's more myself than I am. Whatever our souls are made of, his and mine are the same
+
+> He had listened till he heard Catherine say it would degrade her to marry him, and then he stayed to hear no further.
+
+### Chapter 10:
+
+> "And yet, cruel Heathcliff! you don't deserve this welcome. To be absent and silent for three years, and never to think of me!"
+
+> "A little more than you have thought of me," he murmured.
+
+## The Railway Children, by E. Nesbit:
+
+### Chapter 9:
+
+> "I don't care," said Perks, firmly, "not if it was a angel from Heaven. We've got on all right all these years and no favours asked. I'm not going to begin these sort of charity goings-on at my time of life, so don't you think it, Nell."
+
+> "OH!" said Phyllis, "I thought you'd be so pleased; I'll never try to be kind to anyone else as long as I live. No, I won't, not never."
+
+> "It ain't what you means so much as what you does," said Perks.
+
+> "Yes," said Perks, reflectively, "it's not so much what you does as what you means; that's what I say. Now if it had been charity—"
+
+> "Oh, drat charity," said Mrs. Perks; "nobody won't offer you charity, Bert, however much you was to want it, I lay. That was just friendliness, that was."

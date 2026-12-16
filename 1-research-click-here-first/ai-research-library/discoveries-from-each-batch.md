@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 220: one more breath of listening and notes placed on top:
+
+- **Half a sentence heard can cost a lifetime:** in Wuthering Heights Heathcliff leaves the moment Catherine says marrying him would degrade her, missing "he's more myself than I am," and the departure leads to three years of absence and a revenge that harms two families, while in the alternative a hand on his sleeve keeps him listening long enough to hear the love.
+- **The meaning of a gift has to reach a proud person before the fear of pity does:** in The Railway Children Perks shouts at the children and Phyllis vows never to be kind again until Bobbie reads the givers' notes, while in the alternative one question to Mrs Perks puts the notes on top and skips the tears.
+
 ## Run 219: a chair pulled to the fire and a letter carried ahead of a child:
 
 - **Shame can cost months of company:** in Great Expectations Pip shrinks from Magwitch "as if he had been some terrible beast" and only softens in a prison infirmary near the end, while in the alternative a chair pulled to the fire on the first night gives the two men months of open company instead of days.

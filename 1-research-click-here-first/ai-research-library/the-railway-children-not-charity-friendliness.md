@@ -68,4 +68,14 @@ People and institutions that gave help in ways that humiliated: workhouses that 
 
 If you need food or help and feel ashamed to accept it, you can say plainly to someone you trust: "I need help, but I don't want to be pitied." Mutual aid groups, food banks, and neighbors often give as equals. Accepting help isn't a failure; many givers, like Perks's village, give because they respect you. If you're giving, tell the person why you value them, and let the gift be friendship.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a proud railway porter declares, "We've got on all right all these years and no favours asked. I'm not going to begin these sort of charity goings-on at my time of life." A first guess might be that he sends the birthday gifts back and the children's kindness turns into a lasting hurt.
+
+**An alternative route:** before gathering a single present, Bobbie asks Mrs Perks what her husband would think of a birthday surprise from the whole village. Mrs Perks says, "Put the notes on top, love, so he sees who it's from before he sees what it is." The children tie each neighbor's message to each gift, and when Perks walks in, the first thing he reads is the station master's note about his years of service. He laughs instead of shouting, and the afternoon turns into a party with no tears.
+
+**What really happened:** Perks flings open the wash-house door where the children are hiding and demands, "'Ave I ever complained to you of being short, as you comes this charity lay over me?" Phyllis bursts into tears: "I thought you'd be so pleased; I'll never try to be kind to anyone else as long as I live." Bobbie, crying onto the slips, reads out the labels with each giver's words, starting with her mother's note that "he's so kind to you." Perks softens: "it's not so much what you does as what you means," and Mrs Perks answers, "Oh, drat charity... That was just friendliness, that was."
+
+**The emotional energies side by side:** the real path runs through a man's wounded pride, a slammed-open door, a little girl vowing never to be kind again and a sister reading labels through tears before the warmth arrives. The alternative path runs through one question to the person who knew him best and a stack of notes placed on top. Both paths end in friendship. The difference is whether the gift's meaning reaches Perks before his fear of being pitied does.
+
 Source: E. Nesbit, The Railway Children (1906), chapter 9, "The pride of Perks," Project Gutenberg ebook 1874 at https://www.gutenberg.org/ebooks/1874, with a local copy in [the source texts folder](source-texts/the-railway-children.txt).
