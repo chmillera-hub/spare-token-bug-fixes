@@ -4,6 +4,14 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 201: two Gutenberg reflections on forced humility and being told to heal alone:
+
+- **Forced humility can grow into a hunger for power:** in David Copperfield, Uriah Heep was taught at a charity school to bow and pull off his cap from morning to night, and when he finally got a little power he used it to squeeze the people he'd been made to bow before.
+- **Real humility and forced humility are different things:** listening and respecting everyone is one thing, while lowness demanded of the poor under threat of losing food and shelter is another, and the people who demand it may be growing the resentment they fear.
+- **A person who finally gets power can choose to use it differently than it was used on them:** an imagined assistant manager texted the coworker who used to mock him to ask what was going on instead of writing him up.
+- **"The patient must minister to himself" leaves a person alone with their weight:** in Macbeth, a doctor answered a plea to ease a rooted sorrow by handing the healing back to the sufferer.
+- **Between a pill and total solitude there's company:** an imagined grieving paralegal handed a self-care pamphlet wanted one thing nobody offered, someone to ask what her brother was like.
+
 ## Run 200: two Gutenberg reflections on shunning and the faceless "system":
 
 - **Being surrounded by people who refuse to see you is lonelier than being among strangers:** in Hard Times, Stephen Blackpool passed ten turned-away faces a day that used to be friends, which Dickens called the loneliest of lives.

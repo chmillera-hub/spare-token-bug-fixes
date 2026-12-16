@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3334,
- "total_bytes": 421756005,
+ "file_count": 3336,
+ "total_bytes": 421801187,
  "files": [
   {
    "path": ".gitignore",
@@ -665,6 +665,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-he-wos-wery-good-to-me.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/bleak-house-i-mustnt-look-to-individuals.md",
+   "title": "\"I mustn't look to individuals\"",
+   "bytes": 9975,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/bleak-house-i-mustnt-look-to-individuals.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/bleak-house-i-mustnt-look-to-individuals.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/bleak-house-in-pattens-i-am-sir.md",
    "title": "In pattens I am, sir",
    "bytes": 13321,
@@ -847,7 +856,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 149180,
+   "bytes": 150412,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1682,6 +1691,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-the-garden-that-should-have-bloomed.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/hard-times-the-life-of-solitude-among-a-familiar-crowd.md",
+   "title": "The life of solitude among a familiar crowd",
+   "bytes": 10297,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/hard-times-the-life-of-solitude-among-a-familiar-crowd.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hard-times-the-life-of-solitude-among-a-familiar-crowd.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md",
    "title": "Turtle soup and venison with a gold spoon",
    "bytes": 12496,
@@ -1837,7 +1855,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 132065,
+   "bytes": 132772,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2431,7 +2449,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 103776,
+   "bytes": 104250,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2773,7 +2791,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5703786,
+   "bytes": 5726283,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
