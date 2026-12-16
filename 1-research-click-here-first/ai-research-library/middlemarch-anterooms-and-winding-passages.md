@@ -84,6 +84,16 @@ If you're in a relationship where your partner is kind and dependable but never 
 
 If they still can't open the door, that tells you something painful and real, and you can look for other people in your life who welcome that kind of talk without leaving the relationship you have, so your need for deep connection doesn't go unmet while you figure out what to do.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a new bride alone in a grand Roman apartment, wishing her husband would hold her hands and listen to "all the little histories" of her life. A first guess might be that she finally tells him how lonely she feels, and he either softens or turns away.
+
+**An alternative route:** Mr Casaubon walks in and finds Dorothea's eyes red. Instead of returning to his notes, he sits down across from her and asks, "What were you thinking about just now?" She tells him about her uncle's house and the cottages she drew as a girl, and he admits that he doesn't know how to talk about anything but his books, and that her eagerness frightens him because he fears his great work will never be finished. Dorothea takes his hands. Neither of them fixes anything that afternoon, but they drive to the Vatican together and talk the whole way.
+
+**What really happened:** Dorothea offers to help with his book, "I will write to your dictation, or I will copy and extract what you tell me: I can be of no other use." Casaubon hears criticism and answers with icy formality, saying she may "rely upon me for knowing the times and the seasons" of his work and mocking the "impatient scorn of chatterers." Neither of them can speak again. They still drive to the Vatican, but he leaves her at the library entrance, and she wanders the sculpture galleries alone, staring at a streak of sunlight without seeing it.
+
+**The emotional energies side by side:** the real path runs through a raw offer met with wounded pride, then a silent carriage ride and a bride drifting among marble statues. The alternative path runs through a shared confession of fear, his about his work and hers about her loneliness, which turns the same carriage ride into the first real conversation of their marriage. The book shows that both of them were afraid, and the alternative shows what might change if either one had said the fear out loud.
+
 ## Source:
 
 George Eliot, *Middlemarch*, chapter 20. Project Gutenberg ebook 145. The full text is in [source-texts/middlemarch.txt](source-texts/middlemarch.txt).

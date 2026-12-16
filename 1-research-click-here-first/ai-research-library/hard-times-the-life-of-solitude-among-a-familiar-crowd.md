@@ -88,6 +88,16 @@ If people around you have stopped speaking to you, you can reach out one by one 
 
 If you're part of a group that's freezing someone out, you can still nod. A single "good morning" might not change the group's decision. It might keep one person from believing they've done something terrible.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "the loneliest of lives, the life of solitude among a familiar crowd." A weaver frozen out by every coworker he knows. A first guess might be that one old friend cracks after a week or two and nods to him at the gate, and the silence slowly thaws.
+
+**An alternative route:** as Stephen walks out between the two rows of silent men, the weaver nearest the door, a man who stood beside him at the looms for twenty years, follows him into the street. He doesn't argue about the union. He asks, "What's this promise you made, Stephen?" Stephen tells him it was a promise to a friend to stay out of trouble, and that he can't say more. The weaver says he still thinks Stephen is wrong, then shakes his hand and says he'll nod to him every morning anyway. The next morning he does, and two others notice and do the same.
+
+**What really happened:** "Not a word was spoken." The men shift apart to open a path, Stephen walks out, and Slackbridge raises the crowd's spirits with speeches. For days nobody speaks to him at work, on the street or at his door. Then the mill owner, Mr Bounderby, calls him in to inform on the union, and when Stephen refuses and speaks plainly about how the workers live, Bounderby fires him. Stephen leaves Coketown to look for work, is wrongly suspected of a bank robbery he had nothing to do with, and on his way back to clear his name he falls into an old abandoned mine shaft in the fields and dies of his injuries.
+
+**The emotional energies side by side:** the real path runs through a frozen hall, a cheering crowd, a slammed office door and a lonely fall in the dark, each step cutting Stephen off from another person and another meal. The alternative path keeps every disagreement about the union and adds one handshake and one daily nod, which is the exact thing Stephen says he never knew he needed until it was gone. A shunning holds only while every person in the room keeps it, so one coworker's question could have broken the circle without anyone changing their vote.
+
 ## Source:
 
 Charles Dickens, *Hard Times*, book 2, chapter 4. Project Gutenberg ebook 786. The full text is in [source-texts/hard-times.txt](source-texts/hard-times.txt).

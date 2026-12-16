@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 208: a handshake at the mill gate and a question in a Roman apartment:
+
+- **A shunning holds only while every person keeps it:** in Hard Times nobody speaks as Stephen walks out, and the silence leads to firing, exile and a fatal fall, while in the alternative one weaver asks about Stephen's promise, keeps his own view of the union and still offers a daily nod that others copy.
+- **Disagreement and connection can live side by side:** the weaver in the alternative never changes his vote, which shows that ending a shunning doesn't require anyone to give up their position.
+- **Dorothea's offer and Casaubon's pride both hid fear:** in Middlemarch her eager offer to copy his notes lands as criticism and he answers with icy scorn, while in the alternative one question about what she was thinking leads both of them to confess their fears and turns the same carriage ride into their first real conversation.
+
 ## Run 207: two more branches beside the real endings:
 
 - **Scrooge's real change runs on terror and the alternative runs on a question:** in the book he gives only after ghosts, chains and an unmourned grave, while in the alternative a collector asks where he will eat Christmas dinner, a memory of his little sister surfaces and a smaller gift arrives before any fear.

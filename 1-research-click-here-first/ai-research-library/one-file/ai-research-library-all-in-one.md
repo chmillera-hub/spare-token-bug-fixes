@@ -1560,6 +1560,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 208: a handshake at the mill gate and a question in a Roman apartment:
+
+- **A shunning holds only while every person keeps it:** in Hard Times nobody speaks as Stephen walks out, and the silence leads to firing, exile and a fatal fall, while in the alternative one weaver asks about Stephen's promise, keeps his own view of the union and still offers a daily nod that others copy.
+- **Disagreement and connection can live side by side:** the weaver in the alternative never changes his vote, which shows that ending a shunning doesn't require anyone to give up their position.
+- **Dorothea's offer and Casaubon's pride both hid fear:** in Middlemarch her eager offer to copy his notes lands as criticism and he answers with icy scorn, while in the alternative one question about what she was thinking leads both of them to confess their fears and turns the same carriage ride into their first real conversation.
+
 ## Run 207: two more branches beside the real endings:
 
 - **Scrooge's real change runs on terror and the alternative runs on a question:** in the book he gives only after ghosts, chains and an unmourned grave, while in the alternative a collector asks where he will eat Christmas dinner, a memory of his little sister surfaces and a smaller gift arrives before any fear.
@@ -20410,6 +20416,16 @@ If people around you have stopped speaking to you, you can reach out one by one 
 
 If you're part of a group that's freezing someone out, you can still nod. A single "good morning" might not change the group's decision. It might keep one person from believing they've done something terrible.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "the loneliest of lives, the life of solitude among a familiar crowd." A weaver frozen out by every coworker he knows. A first guess might be that one old friend cracks after a week or two and nods to him at the gate, and the silence slowly thaws.
+
+**An alternative route:** as Stephen walks out between the two rows of silent men, the weaver nearest the door, a man who stood beside him at the looms for twenty years, follows him into the street. He doesn't argue about the union. He asks, "What's this promise you made, Stephen?" Stephen tells him it was a promise to a friend to stay out of trouble, and that he can't say more. The weaver says he still thinks Stephen is wrong, then shakes his hand and says he'll nod to him every morning anyway. The next morning he does, and two others notice and do the same.
+
+**What really happened:** "Not a word was spoken." The men shift apart to open a path, Stephen walks out, and Slackbridge raises the crowd's spirits with speeches. For days nobody speaks to him at work, on the street or at his door. Then the mill owner, Mr Bounderby, calls him in to inform on the union, and when Stephen refuses and speaks plainly about how the workers live, Bounderby fires him. Stephen leaves Coketown to look for work, is wrongly suspected of a bank robbery he had nothing to do with, and on his way back to clear his name he falls into an old abandoned mine shaft in the fields and dies of his injuries.
+
+**The emotional energies side by side:** the real path runs through a frozen hall, a cheering crowd, a slammed office door and a lonely fall in the dark, each step cutting Stephen off from another person and another meal. The alternative path keeps every disagreement about the union and adds one handshake and one daily nod, which is the exact thing Stephen says he never knew he needed until it was gone. A shunning holds only while every person in the room keeps it, so one coworker's question could have broken the circle without anyone changing their vote.
+
 ## Source:
 
 Charles Dickens, *Hard Times*, book 2, chapter 4. Project Gutenberg ebook 786. The full text is in [source-texts/hard-times.txt](source-texts/hard-times.txt).
@@ -31095,6 +31111,16 @@ Casaubon chose to treat his young wife's affection as crude and startling and to
 If you're in a relationship where your partner is kind and dependable but never asks who you are inside, you can say it plainly, as a longing, not a complaint: "I want to tell you about something that shaped me, and I want to hear one of yours." The risk is that they'll answer politely and change the subject, or feel criticized. You can manage that by naming your fear out loud, like "I'm scared this sounds like a complaint, and it isn't," and by starting with one small story instead of a talk about the whole relationship.
 
 If they still can't open the door, that tells you something painful and real, and you can look for other people in your life who welcome that kind of talk without leaving the relationship you have, so your need for deep connection doesn't go unmet while you figure out what to do.
+
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a new bride alone in a grand Roman apartment, wishing her husband would hold her hands and listen to "all the little histories" of her life. A first guess might be that she finally tells him how lonely she feels, and he either softens or turns away.
+
+**An alternative route:** Mr Casaubon walks in and finds Dorothea's eyes red. Instead of returning to his notes, he sits down across from her and asks, "What were you thinking about just now?" She tells him about her uncle's house and the cottages she drew as a girl, and he admits that he doesn't know how to talk about anything but his books, and that her eagerness frightens him because he fears his great work will never be finished. Dorothea takes his hands. Neither of them fixes anything that afternoon, but they drive to the Vatican together and talk the whole way.
+
+**What really happened:** Dorothea offers to help with his book, "I will write to your dictation, or I will copy and extract what you tell me: I can be of no other use." Casaubon hears criticism and answers with icy formality, saying she may "rely upon me for knowing the times and the seasons" of his work and mocking the "impatient scorn of chatterers." Neither of them can speak again. They still drive to the Vatican, but he leaves her at the library entrance, and she wanders the sculpture galleries alone, staring at a streak of sunlight without seeing it.
+
+**The emotional energies side by side:** the real path runs through a raw offer met with wounded pride, then a silent carriage ride and a bride drifting among marble statues. The alternative path runs through a shared confession of fear, his about his work and hers about her loneliness, which turns the same carriage ride into the first real conversation of their marriage. The book shows that both of them were afraid, and the alternative shows what might change if either one had said the fear out loud.
 
 ## Source:
 
