@@ -100,6 +100,16 @@ A plan that harms no one would start by answering the hunger, a second ladle of 
 - **"Oliver should have been grateful for what he got":** a critic might say asking for more was rude. The truth underneath is that a hungry child asking politely for oatmeal is the most reasonable request in the book, and the adults who struck him for it are the ones the novel holds up for shame.
 - **"Kids like that do end up as criminals":** someone might point to the gentleman's prediction as realistic. The answer is that the board locked Oliver alone in the dark and sold him off for five pounds, so any later trouble grows from how the adults treated him and not from his hunger.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "Please, sir, I want some more." A small boy walks up to the master with his bowl and spoon and asks politely. A first guess might be that the master, startled, grumbles and gives a half ladle, or scolds him and sends him back to his bench.
+
+**An alternative route:** the master freezes, then looks down into the copper and sees gruel still clinging to the sides. He scrapes the copper into Oliver's bowl and then looks at the long rows of boys watching him. "How many of you are still hungry?" he asks. Every hand goes up. That night the master writes to the board that the portions are too small, and he signs his name.
+
+**What really happened:** the master turns pale and clings to the copper, "The master aimed a blow at Oliver's head with the ladle; pinioned him in his arm; and shrieked aloud for the beadle." Mr Bumble runs to the board, where the gentleman in the white waistcoat announces, "That boy will be hung." Oliver is locked in confinement, and the next morning a bill on the gate offers five pounds to anyone who will take him off the parish's hands.
+
+**The emotional energies side by side:** the real path turns a polite request into an emergency, with a ladle swung at a child's head, a shriek, a horrified boardroom and a price put on the boy like stock for sale. The alternative path turns the same request into a census of hunger, with a scraped copper, a show of hands and a letter that names the real problem. The words of Oliver's request stay identical in both paths. The only difference is whether the man holding the ladle hears a hungry child or hears a rebel.
+
 ## Source:
 
 - Charles Dickens, Oliver Twist (1838), Project Gutenberg: https://www.gutenberg.org/ebooks/730

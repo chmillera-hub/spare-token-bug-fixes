@@ -107,6 +107,16 @@ Don John chose to stage the deception. Claudio and Don Pedro chose to shame Hero
 
 You can say plainly what you want, for example, "I don't need advice right now. Can you ask me what this is like?" The risk is that some people may feel rebuffed and pull back. You can manage that by naming one thing they could do instead, like listening for ten minutes or giving a ride. If you're the one comforting, you can try one question before any saying, and offer something specific you can actually give, so long as giving it doesn't cost you your own food, rent or rest.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from Leonato's speech alone:** a father who refuses every comforter and says his grief cries louder than advice sounds like a man about to do something drastic. A first guess might be that he storms away from his brother and grieves alone, or that his pain spills over onto the men who shamed his daughter.
+
+**An alternative route:** Antonio stops advising and asks one question: "What did Hero say to you, the last time you two spoke before the wedding?" Leonato breaks down and admits what he shouted at the altar, "Do not live, Hero," and how the words still ring in his ears. Antonio sits with him until the shaking stops. Then Leonato walks to the room where Hero is hidden and tells her, before any proof arrives, that he believes her and that he's sorry for what he said. Hero takes his hand.
+
+**What really happened:** Antonio swings from patience to revenge, urging "Make those that do offend you suffer too," and Leonato agrees. When Claudio and Don Pedro pass by, Leonato calls Claudio a dissembler and challenges him, and Claudio sneers that he'd hate to give "your age such cause of fear." Only when the night watch drags in Borachio, who confesses "I have deceived even your very eyes," does Claudio cry "Sweet Hero! now thy image doth appear." Leonato then makes Claudio agree to marry a veiled "niece," who turns out to be Hero herself: "One Hero died defil'd, but I do live."
+
+**The emotional energies side by side:** the real path runs hot, from rage at the curb to a near duel in the street, and the relief arrives only when proof walks in and a wedding stages a happy surprise. On stage Leonato never apologizes to his daughter for wishing her dead. The alternative path runs quiet and wet with tears: a brother listening, a father believing his child before anyone proves anything, and a held hand in a hidden room. The real path ends in a celebration, and the alternative ends in a repair. A grieving father reaches the repair only if someone asks him a question first.
+
 ## Source:
 
 William Shakespeare, *Much Ado About Nothing*, act 5 scene 1, with Leonato's earlier words from act 4 scene 1. Project Gutenberg ebook 1519. The full text is in [source-texts/much-ado-about-nothing.txt](source-texts/much-ado-about-nothing.txt).

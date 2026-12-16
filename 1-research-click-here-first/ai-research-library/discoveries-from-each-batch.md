@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 206: predict, branch and compare:
+
+- **Rule 44 adds a new technique:** a reflection can predict what follows a quote or write a gentler alternative route, then set the book's real path beside it and compare the emotional energy of each, which shows that every turn in a story was a choice some character made.
+- **Leonato's real path ends in a celebration and the alternative ends in a repair:** in the play his grief runs to a near duel and relief arrives only when a confession proves his daughter innocent, while in the alternative a brother's single question leads Leonato to believe Hero and apologize before any proof.
+- **Oliver's identical words get two opposite answers:** in the book "Please, sir, I want some more" draws a ladle swung at his head and a five-pound bill on the gate, while in the alternative the same words lead the master to count every hungry hand and write to the board, so the difference lies in whether the man holding the ladle hears a hungry child or a rebel.
+
 ## Run 205: comfort that costs nothing and tenderness with no plan:
 
 - **Advice from someone who never carried the weight can sound like water in a sieve:** Leonato says every man can preach patience to grief he never felt, and the same pattern shows up when a mother whose son was jailed hears only sayings like "he made his choices" instead of a question about what the jail's phone calls feel like.
