@@ -10,8 +10,10 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by the day each page was first added, in Chicago time, with the newest pages at the top so a returning reader can see what is new since the last visit. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 16 December 2026 (31 pages):
+### Added 16 December 2026 (33 pages):
 
+- [Tend me tonight](antony-and-cleopatra-tend-me-tonight.md): Mark Antony shaking his servants' hands at a last supper in Antony and Cleopatra act 4 scene 2, telling them tomorrow they may serve another master, then closing their tears with wine, with an imagined dishwasher eating leftover hash browns behind a diner on its last night, nine days from rent.
+- [Patch grief with proverbs](much-ado-about-nothing-patch-grief-with-proverbs.md): Leonato in Much Ado About Nothing act 5 scene 1 telling his brother that men speak comfort to grief they never felt and demanding no more counsel, then hearing a call for revenge, with an imagined home health aide whose son was jailed and who gets only sayings from everyone around her.
 - [A public journal in a library that never closes](a-public-journal-in-a-library-that-never-closes.md): a reflection on keeping a journal, art, book reflections and fan fiction in a public GitHub repository through one sentence to a chatbot, how notebooks and deleted websites lost centuries of private writing, how AI agents and future employers might read such a journal, and how to manage the risks of writing in public.
 - [The creature who stayed until the grave](the-creature-who-stayed-until-the-grave.md): a reflection on the library owner's alternative Frankenstein story, in which the blind old man survives, his son dies by accident, and the creature asks for forgiveness, cares for the old man with no price attached until his death, digs his grave and finally knows in his own heart that he is no monster.
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.

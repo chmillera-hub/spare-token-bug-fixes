@@ -4,6 +4,13 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 205: comfort that costs nothing and tenderness with no plan:
+
+- **Advice from someone who never carried the weight can sound like water in a sieve:** Leonato says every man can preach patience to grief he never felt, and the same pattern shows up when a mother whose son was jailed hears only sayings like "he made his choices" instead of a question about what the jail's phone calls feel like.
+- **Both brothers skip listening:** Antonio swings from "be patient" to "make them suffer too" without once asking what Leonato's grief is like, which means advice can go from calm to revenge and never pass through understanding.
+- **A master's love lands differently on people whose roof depends on him:** Antony's last supper shows tenderness that's real, but his servants face losing food and shelter if he falls, and the kindest version of the goodbye would include concrete help with dates on it.
+- **A joke and a toast can close the most open moment in a room:** Enobarbus shames the weeping as unmanly and Antony calls for wine "to drown consideration," so nobody asks the servants what they'll need tomorrow.
+
 ## Run 204: a public journal and the creature who stayed:
 
 - **A public repository can work as a journal that outlives its writer:** readers once copied quotes into notebooks that ended up thrown out after the writer died, and company leaders later deleted whole blog sites, while a public repository under CC0 can be copied by anyone and read by any AI agent in seconds.

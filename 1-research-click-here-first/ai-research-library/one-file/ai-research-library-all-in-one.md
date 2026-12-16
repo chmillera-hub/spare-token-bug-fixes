@@ -52,6 +52,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - anne-of-green-gables-nobody-wanted-me-even-then.md
 - anne-of-green-gables-not-dressed-like-the-other-girls.md
 - anne-of-green-gables-rather-than-a-dozen-boys.md
+- antony-and-cleopatra-tend-me-tonight.md
 - antony-and-cleopatra-thou-mine-of-bounty.md
 - are-there-no-prisons.md
 - as-you-like-it-five-hundred-crowns.md
@@ -291,6 +292,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-unhistoric-acts.md
 - more-generations-under-one-roof.md
 - much-ado-about-nothing-call-me-a-fool.md
+- much-ado-about-nothing-patch-grief-with-proverbs.md
 - naming-a-feeling-out-loud-calms-the-body.md
 - no-secrets-amongst-us.md
 - no-way-to-get-there.md
@@ -491,8 +493,10 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by the day each page was first added, in Chicago time, with the newest pages at the top so a returning reader can see what is new since the last visit. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 16 December 2026 (31 pages):
+### Added 16 December 2026 (33 pages):
 
+- [Tend me tonight](antony-and-cleopatra-tend-me-tonight.md): Mark Antony shaking his servants' hands at a last supper in Antony and Cleopatra act 4 scene 2, telling them tomorrow they may serve another master, then closing their tears with wine, with an imagined dishwasher eating leftover hash browns behind a diner on its last night, nine days from rent.
+- [Patch grief with proverbs](much-ado-about-nothing-patch-grief-with-proverbs.md): Leonato in Much Ado About Nothing act 5 scene 1 telling his brother that men speak comfort to grief they never felt and demanding no more counsel, then hearing a call for revenge, with an imagined home health aide whose son was jailed and who gets only sayings from everyone around her.
 - [A public journal in a library that never closes](a-public-journal-in-a-library-that-never-closes.md): a reflection on keeping a journal, art, book reflections and fan fiction in a public GitHub repository through one sentence to a chatbot, how notebooks and deleted websites lost centuries of private writing, how AI agents and future employers might read such a journal, and how to manage the risks of writing in public.
 - [The creature who stayed until the grave](the-creature-who-stayed-until-the-grave.md): a reflection on the library owner's alternative Frankenstein story, in which the blind old man survives, his son dies by accident, and the creature asks for forgiveness, cares for the old man with no price attached until his death, digs his grave and finally knows in his own heart that he is no monster.
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
@@ -1276,6 +1280,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [O, reason not the need](king-lear-reason-not-the-need.md): an essay on King Lear's answer when his daughters cut his companions from a hundred to none and ask "What need one?", on what a human being needs beyond bare survival and why companions and dignity are part of it.
 - [Tired with all these](shakespeares-sonnets-tired-with-all-these.md): Shakespeare's Sonnet 66 read line by line as a diagnosis of a world where the deserving are born beggars, art is silenced by authority and goodness serves evil, and the one love that keeps the weary speaker alive.
 - [Thou mine of bounty](antony-and-cleopatra-thou-mine-of-bounty.md): answering the self-hatred of Enobarbus in Shakespeare's Antony and Cleopatra, who deserts Antony, receives his treasure and gentle greetings in return, and dies of shame alone, with a role-play where he rides back through the open door.
+- [Tend me tonight](antony-and-cleopatra-tend-me-tonight.md): Mark Antony shaking his servants' hands at a last supper in Antony and Cleopatra act 4 scene 2, telling them tomorrow they may serve another master, then closing their tears with wine, with an imagined dishwasher eating leftover hash browns behind a diner on its last night, nine days from rent.
 - [Here's money for my meat](cymbeline-here-is-money-for-my-meat.md): questions and answers on Imogen in Shakespeare's Cymbeline, lost and starving in the Welsh mountains, who eats in a stranger's cave and says she would have died had she not, and is welcomed to supper instead of punished.
 - [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience.
 - [Beg thou, or borrow, to make up the sum](the-comedy-of-errors-beg-thou-or-borrow.md): an essay on the opening of Shakespeare's The Comedy of Errors, where a duke says his soul would plead for a grieving old stranger condemned for his birthplace and sentences him anyway, then waives the same law with one line at the end.
@@ -1294,6 +1299,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like.
 - [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
 - [Call me a fool](much-ado-about-nothing-call-me-a-fool.md) walks through Hero's public shaming at the altar, abandoned even by her father, and the friar who believed her because he watched her face instead of listening to the powerful.
+- [Patch grief with proverbs](much-ado-about-nothing-patch-grief-with-proverbs.md): Leonato in Much Ado About Nothing act 5 scene 1 telling his brother that men speak comfort to grief they never felt and demanding no more counsel, then hearing a call for revenge, with an imagined home health aide whose son was jailed and who gets only sayings from everyone around her.
 - [Dressed in a little brief authority](measure-for-measure-a-little-brief-authority.md) answers the question inside Isabella's speech to the deputy who would execute her brother under a long-ignored law, about ordinary people handed power over lives.
 - [Like unscoured armour hung by the wall](measure-for-measure-like-unscoured-armour-hung-by-the-wall.md): Claudio marched to prison in Measure for Measure act 1 scene 2 under a law unused for nineteen years and revived "for a name" while Juliet awaits their baby, with an imagined line cook arrested under a revived ordinance against sleeping in a car.
 - [She never told her love](twelfth-night-she-never-told-her-love.md) imagines the feelings inside Viola, disguised as a boy and in love with the Duke she serves, as she describes a "sister" who "sat like patience on a monument, smiling at grief," and the cost of love kept secret.
@@ -1552,6 +1558,13 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 205: comfort that costs nothing and tenderness with no plan:
+
+- **Advice from someone who never carried the weight can sound like water in a sieve:** Leonato says every man can preach patience to grief he never felt, and the same pattern shows up when a mother whose son was jailed hears only sayings like "he made his choices" instead of a question about what the jail's phone calls feel like.
+- **Both brothers skip listening:** Antonio swings from "be patient" to "make them suffer too" without once asking what Leonato's grief is like, which means advice can go from calm to revenge and never pass through understanding.
+- **A master's love lands differently on people whose roof depends on him:** Antony's last supper shows tenderness that's real, but his servants face losing food and shelter if he falls, and the kindest version of the goodbye would include concrete help with dates on it.
+- **A joke and a toast can close the most open moment in a room:** Enobarbus shames the weeping as unmanly and Antony calls for wine "to drown consideration," so nobody asks the servants what they'll need tomorrow.
 
 ## Run 204: a public journal and the creature who stayed:
 
@@ -7055,6 +7068,106 @@ One misreading worth avoiding is the idea that Anne owed Matthew a boy's labor t
 *Afterward:* Lawmakers and officials who set disability payments below the cost of rent choose to make a disabled person's housing depend entirely on another person staying, which turns every dropped glass into a frightening calculation about where she'd sleep if her husband left. That dependency can push disabled people to apologize constantly and shrink themselves out of fear. Matthew's "rather have you than a dozen boys" and Teo's "I married you" both answer the hidden fear directly, and the Saturday tamale lessons show how a person who can no longer do a task with their hands can still pass on everything their hands knew.
 
 Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 36, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, and in full at [source-texts/anne-of-green-gables.txt](source-texts/anne-of-green-gables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/antony-and-cleopatra-tend-me-tonight.md
+
+# Tend me tonight
+
+**Emotional energy:** Tender and unbearable, a ruined general shaking each servant's hand at a last supper and telling them tomorrow they may serve another master, while the servants weep over a future that holds no paycheck and an old soldier jokes to keep anyone from crying too openly.
+
+> ANTONY. And thou art honest too.
+> I wish I could be made so many men,
+> And all of you clapped up together in
+> An Antony, that I might do you service
+> So good as you have done.
+
+> ANTONY. Tend me tonight;
+> May be it is the period of your duty.
+> Haply you shall not see me more, or if,
+> A mangled shadow. Perchance tomorrow
+> You'll serve another master. I look on you
+> As one that takes his leave. Mine honest friends,
+> I turn you not away, but, like a master
+> Married to your good service, stay till death.
+> Tend me tonight two hours, I ask no more,
+> And the gods yield you for't!
+
+## The story:
+
+In *Antony and Cleopatra* act 4 scene 2, Mark Antony has lost a sea battle and expects to fight Octavius Caesar again the next day with poor odds. He calls his household servants to supper. He takes each one by the hand, praises their service and says he wishes he could split himself into as many men as they are, so he could serve them as well as they served him.
+
+Then he tells them this may be their last night in his service. Tomorrow he may be dead or a mangled shadow, and they may be serving another master. He asks only for two more hours of their company. The servants weep. His friend Enobarbus says he too is "onion-eyed" and begs Antony to stop before he turns them all to tears, and Antony quickly flips to cheer: he only meant to comfort them, he hopes for victory, now let's eat and stop thinking.
+
+## A master's tenderness and a servant's rent:
+
+Antony's speech is moving. He sees his servants as people, wants to give back what they gave and asks for their company instead of ordering it. Few powerful people in Shakespeare speak to servants this way.
+
+But the speech also lands on the servants with a weight Antony doesn't carry in the same way. If Antony dies tomorrow, he loses his life and his empire. If Antony falls, each servant loses the roof and the meals tied to his household, and then must find a new master, maybe the very man who defeated Antony, and hope to be kept on. "Perchance tomorrow you'll serve another master" sounds like a farewell to Antony, while to a cook or a steward it sounds like "tomorrow your food and shelter belong to whoever wins."
+
+## "I turn you not away":
+
+Antony promises he's not dismissing them. He says he's married to their service until death. That promise is warm, and the promise is also beyond his power to keep, because his fortune decides theirs. A modern version is the owner who says "you're family here" on the last good night before the business closes. The love can be real while the safety net under the workers is missing.
+
+## "Transform us not to women":
+
+Enobarbus watches the servants cry and pleads with Antony to stop, joking that men shouldn't weep. Then Antony laughs, says he meant no such sadness and calls for supper "to drown consideration," which means to drink so nobody has to think about tomorrow. In a few lines the most open moment in the scene, servants crying over their future, gets closed by a joke about manhood and a toast. Nobody asks the servants what they need for the next day.
+
+## Antony and Jovan after closing:
+
+*An imagined conversation between Mark Antony and Jovan, thirty-eight, a dishwasher at a neighborhood diner. Tonight was the diner's last service. The owner raised every glass at ten o'clock, hugged each worker, said "you're family, you'll always be family," then went home. Jovan's next rent payment is due in nine days. He sits on an overturned milk crate behind the diner, mud from the alley caked on his kitchen clogs, a foil tray of leftover hash browns on his knees. Antony stands by the dumpster in his armor, a torch guttering in his hand.*
+
+**Antony:** I said something like that to my servants tonight. That I would serve them as they served me, if I could split myself apart.
+
+**Jovan:** Did you mean it?
+
+**Antony:** I did. And then my friend told me to stop making them weep, and I called for wine.
+
+**Jovan:** Yeah. That's what happened here. Big hug. Then the lights went off.
+
+**Antony:** Did he say what happens to you tomorrow?
+
+**Jovan:** He said "something will turn up." I've got nine days until rent. Nine days and a tray of hash browns.
+
+**Antony:** My servants may wake to a new master who never knew their names.
+
+**Jovan:** That's the part nobody says out loud at the party. The boss loses a business. I lose the apartment.
+
+**Antony:** What would you have wanted him to say?
+
+**Jovan:** Not "family." I'd have wanted him to say, "Here's what I can do. I'll call the place on Fifth for you tomorrow. Here's your last check and two weeks extra if I can swing it." Something with a date on it.
+
+**Antony:** I offered my servants two hours of supper.
+
+**Jovan:** Supper's not nothing. I'm eating his potatoes right now.
+
+*He tilts the tray toward Antony. Antony takes a hash brown with his bare fingers and eats it standing in the alley, his torch dripping pitch into the mud.*
+
+## What the people might be feeling:
+
+Here's a possibility. Jovan might feel grateful for the hug and the leftover food while also feeling the cold drop in his stomach every time he counts the days to rent. Antony might feel love for his servants tangled with shame, since he can offer them tenderness tonight and nothing he can guarantee for tomorrow.
+
+## A middle path:
+
+A person with power over others' food and shelter can say the tender words and also name concrete help with dates on it, such as a final check, a reference, a phone call to another employer or a few weeks of pay if they can afford it without losing their own home. Workers can say plainly what they need next instead of only absorbing the goodbye.
+
+## A misreading to watch for:
+
+This page isn't calling Antony's tenderness fake. His love for his servants seems real in the scene, and the hug at the diner may be real too. The point is that love spoken by someone who holds the paychecks lands differently on people whose roof depends on those paychecks, and the kindest version of the speech includes a plan.
+
+## Who chose the harm:
+
+In the play, Antony and Octavius chose to settle their quarrel by war, and the servants' future rides on that choice without anyone asking them. Enobarbus chose to close the weeping with a joke, and Antony chose to answer with wine instead of a plan. In Jovan's world, whoever raised the diner's lease past what the owner could pay chose part of the closing, and the owner chose a party with no word about next week's rent.
+
+## For anyone at a last shift:
+
+You can ask the person closing the business for specific things before the night ends, for example, "Can you write me a reference?" or "Is there a final check, and when?" The risk is that the owner may feel pressured on a sad night. You can manage that by keeping the ask short and saying you know the night is painful for them too. If you're the one closing, you can tell each worker one concrete thing you'll do and when, so long as doing it doesn't take the food or shelter you need yourself.
+
+## Source:
+
+William Shakespeare, *Antony and Cleopatra*, act 4 scene 2. Project Gutenberg ebook 1534. The full text is in [source-texts/antony-and-cleopatra.txt](source-texts/antony-and-cleopatra.txt).
 
 
 ---
@@ -31528,6 +31641,124 @@ In Much Ado About Nothing, a young woman named Hero is denounced at her own wedd
 The Friar's speech is a small masterpiece of quiet courage: one person in a crowd of certainty, trusting what he sees in a frightened face over what powerful men are shouting. The library's reading is that the most protective act in a room full of accusers is often the simplest: watch the accused person's face, slow everyone down, and insist on looking at the evidence before anyone's life is decided.
 
 Source: William Shakespeare, Much Ado About Nothing (about 1599), Act 4, Scene 1, Project Gutenberg ebook 1519 at https://www.gutenberg.org/ebooks/1519, with a local copy in [the source texts folder](source-texts/much-ado-about-nothing.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/much-ado-about-nothing-patch-grief-with-proverbs.md
+
+# Patch grief with proverbs
+
+**Emotional energy:** Raw and fed up, an old father shaking with sorrow in the street outside his own house while his brother keeps telling him to be patient, until the father snaps that every comforter who preaches patience has never carried a load like his.
+
+> LEONATO. I pray thee, cease thy counsel,
+> Which falls into mine ears as profitless
+> As water in a sieve: give not me counsel;
+> Nor let no comforter delight mine ear
+> But such a one whose wrongs do suit with mine:
+> Bring me a father that so lov'd his child,
+> Whose joy of her is overwhelm'd like mine,
+> And bid him speak of patience;
+
+> LEONATO. But there is no such man; for, brother, men
+> Can counsel and speak comfort to that grief
+> Which they themselves not feel; but, tasting it,
+> Their counsel turns to passion, which before
+> Would give preceptial medicine to rage,
+> Fetter strong madness in a silken thread,
+> Charm ache with air and agony with words.
+> No, no; 'tis all men's office to speak patience
+> To those that wring under the load of sorrow,
+> But no man's virtue nor sufficiency
+> To be so moral when he shall endure
+> The like himself. Therefore give me no counsel:
+> My griefs cry louder than advertisement.
+
+## The story:
+
+In *Much Ado About Nothing*, Leonato's daughter Hero is about to marry Claudio. The night before the wedding, Don John stages a deception so Claudio believes Hero was with another man. At the altar Claudio shames her in front of the whole town, Hero faints, and the friar who was meant to marry them persuades the family to hide her and announce that she died, hoping grief will soften the accusers.
+
+At the start of act 5, Leonato stands outside his house with his brother Antonio. Antonio warns him that grieving this way will kill him and urges patience. Leonato answers with the speech above: comfort sounds cheap from people who've never carried the same weight, and he wants no more advice.
+
+## Advice that costs the giver nothing:
+
+Leonato names something that grieving people still run into every day. A comforter who has never lost a child, a home or a reputation can say "be patient," "time heals" or "everything happens for a reason" without feeling any weight at all. Leonato says such advice ties madness with silk thread and treats agony with air: it sounds soothing and holds nothing.
+
+His test is simple. Bring him a father who loved a child as much, whose joy was crushed as completely, and if that man can still smile and stroke his beard and recite proverbs, Leonato will learn patience from him. Leonato's bet is that no such man exists, because the moment a comforter tastes the same grief, his calm advice turns into the same raw passion.
+
+## "Charm ache with air":
+
+The phrase "patch grief with proverbs" describes a modern habit too. A person says "my rent doubled and I'm sleeping in my car" and hears "stay positive." A person says "nobody calls me anymore" and hears "have you tried therapy?" from someone who has never priced an hour of therapy or sat in an empty apartment for a month. The words aren't cruel on their face. But they let the speaker leave the conversation feeling helpful while the grieving person is left holding exactly what they held before, plus a new sense that nobody wants to hear it.
+
+## The harm Leonato chose earlier:
+
+Leonato isn't only a victim in this play. At the altar, before anyone checked the accusation, he turned on his own daughter and wished her dead, crying "Do not live, Hero." So the same man who now demands a comforter who truly understands his pain was, days earlier, unable to give his own child that kind of listening. His grief in act 5 is partly grief at the slander and partly the bruise of what he said to her.
+
+## Where Antonio's advice goes next:
+
+A few lines later Antonio flips from preaching patience to urging revenge: "Make those that do offend you suffer too." Leonato agrees. Both pieces of advice skip the same step. Neither brother asks the other what the grief actually feels like or what would help, so the counsel swings from "be calm" to "hurt them back" without ever passing through listening.
+
+## Leonato and Rhea on the curb:
+
+*An imagined conversation between Leonato and Rhea, forty-four, a home health aide. Her son was arrested three weeks ago after a fight at a bus stop, and since then her church group, her coworkers and her sister have all told her the same three things: "pray on it," "you're never given more than you can handle" and "he made his choices." She sits on the curb outside a grocery store with a bag of discount bread at her feet, mud from the parking lot drying on her sneakers. Leonato sits beside her, still in his wedding finery, the hem of his robe dark with street water.*
+
+**Rhea:** You look like somebody ruined your day.
+
+**Leonato:** Someone ruined my daughter at her own wedding. And then my brother told me to be patient.
+
+**Rhea:** Oh, I've had a month of patient. Everybody's got a saying for me.
+
+**Leonato:** Tell me the sayings.
+
+**Rhea:** "He made his choices." "It's out of your hands." "At least he's somewhere with three meals." Like a cage is a cafeteria.
+
+**Leonato:** Did any of them lose a son to a cage?
+
+**Rhea:** Not one. My sister's boys are at college.
+
+**Leonato:** Then their counsel is water in a sieve. I said so to my brother this morning.
+
+**Rhea:** What'd he say?
+
+**Leonato:** That I should make the people who wronged me suffer.
+
+**Rhea:** See, I don't want that either. I don't want anybody hurt. I just want somebody to ask me what it's like when the phone rings and it's the jail.
+
+**Leonato:** What is it like?
+
+**Rhea:** Like my stomach drops through the sidewalk. Every time. Even when it's just a recording asking me to accept the charges.
+
+**Leonato:** I wished my own girl dead before I knew the truth. I said it aloud in front of everyone. Nobody has asked me what that feels like either.
+
+**Rhea:** What does it feel like?
+
+**Leonato:** Like my tongue belongs to a stranger I cannot forgive.
+
+*She tears the end off a loaf of bread and hands him half without asking. They chew in silence while carts rattle past.*
+
+## What the people might be feeling:
+
+Here's a possibility. Rhea might feel lonely inside a crowd of advice, surrounded by people who talk to her and none who ask her anything. Leonato might feel shame tangled with grief, since the man begging for a comforter who understands is the same man who failed to listen to his own daughter.
+
+## A middle path:
+
+A person who hasn't lived the same loss can still help, by asking instead of advising. "What is it like when the jail calls?" gives the grieving person room to speak, while "he made his choices" closes the door. When someone wants to offer something concrete, naming exactly what they can give, such as a ride to visiting hours on Saturday or a meal on Thursday, does more than any proverb.
+
+## A misreading to watch for:
+
+This page isn't saying only people with the identical loss may speak to a grieving person. Leonato's test is a cry of pain, not a law. A friend who has never lost a child can still sit on the curb, ask questions and share bread. What fails is advice handed down from comfort, not presence offered by someone who hasn't suffered the same thing.
+
+## Who chose the harm:
+
+Don John chose to stage the deception. Claudio and Don Pedro chose to shame Hero in front of the whole town instead of speaking to her privately first. Leonato chose to wish his daughter dead before any truth surfaced, and Antonio chose to answer his brother's grief with a lecture and then a call for revenge. In Rhea's world, the people who decide to lock her son in a cage and charge her for every phone call chose those costs, and the people who answer her with sayings chose to talk instead of ask.
+
+## For anyone hearing proverbs in place of listening:
+
+You can say plainly what you want, for example, "I don't need advice right now. Can you ask me what this is like?" The risk is that some people may feel rebuffed and pull back. You can manage that by naming one thing they could do instead, like listening for ten minutes or giving a ride. If you're the one comforting, you can try one question before any saying, and offer something specific you can actually give, so long as giving it doesn't cost you your own food, rent or rest.
+
+## Source:
+
+William Shakespeare, *Much Ado About Nothing*, act 5 scene 1, with Leonato's earlier words from act 4 scene 1. Project Gutenberg ebook 1519. The full text is in [source-texts/much-ado-about-nothing.txt](source-texts/much-ado-about-nothing.txt).
 
 
 ---
