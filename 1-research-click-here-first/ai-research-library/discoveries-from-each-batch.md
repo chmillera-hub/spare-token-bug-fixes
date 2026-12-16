@@ -4,6 +4,15 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 190: one new research page reading online pile-ons, bans and firings through food, shelter and connection:
+
+- **Almost everyone in an online fight is guarding the same three things:** a poster guarding belonging and an unspoken fear, a crowd guarding its grief and its place in an angry group, an employer guarding its own jobs and quiet, a threatened person guarding their body and home, and silent readers guarding their safety by saying nothing.
+- **A screenshot and an employer's contact information can take a stranger's rent in three hours:** reporting on firings after a 2025 assassination described a worker fired by email two weeks into a new job, after an account with half a million followers posted her name and employer, followed by threats that drove her to sleep at friends' homes.
+- **Grief with nowhere to go often looks for a target:** many who called employers were mourning a man they admired, and each call, pictured or not, was a call to take away someone's paycheck.
+- **A ban can protect one person's body and push another person into a darker room:** a ban upheld for posts drawing a target over a journalist's face protected her, while research found banned users often move to looser platforms where their posts grow more toxic.
+- **Under most online fights is a quiet trade of cruelty for being seen:** feeds whose owners reward outrage with reach teach lonely people that fury gets noticed and sad, true posts get scrolled past.
+- **One question before sharing can slow a pile-on:** "if this works, will a stranger lose their rent this month?" and an imagined pair of cousins on opposite sides found their way back through a grandmother's birthday, an envelope for the electric bill and texts about her hip surgery.
+
 ## Run 189: two new Gutenberg reflections about a cabman in the sleet and a groom at a prison door, plus a word sweep:
 
 - **The people inside a warm room can forget the person waiting outside is a person:** in Black Beauty, two gentlemen kept Jerry Barker waiting two hours and a quarter in New Year's sleet outside a card party, never said sorry and were angry at the charge, and the cold turned his cough into bronchitis that ended his cab work.

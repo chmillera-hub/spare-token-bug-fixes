@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3301,
- "total_bytes": 421010112,
+ "file_count": 3303,
+ "total_bytes": 421063778,
  "files": [
   {
    "path": ".gitignore",
@@ -593,6 +593,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-never-bite-or-kick-even-in-play.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/black-beauty-the-weary-cabman-waiting-on-his-box.md",
+   "title": "The weary cabman waiting on his box",
+   "bytes": 12179,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/black-beauty-the-weary-cabman-waiting-on-his-box.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/black-beauty-the-weary-cabman-waiting-on-his-box.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/black-beauty-they-are-not-fit-to-be-seen.md",
    "title": "They are not fit to be seen",
    "bytes": 12892,
@@ -802,7 +811,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 130535,
+   "bytes": 132288,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1756,7 +1765,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 120535,
+   "bytes": 120974,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2078,6 +2087,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-lear-reason-not-the-need.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/king-richard-ii-a-strange-brooch-in-this-all-hating-world.md",
+   "title": "A strange brooch in this all-hating world",
+   "bytes": 11973,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-richard-ii-a-strange-brooch-in-this-all-hating-world.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/king-richard-ii-a-strange-brooch-in-this-all-hating-world.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-richard-ii-i-live-with-bread-like-you.md",
    "title": "I live with bread like you",
    "bytes": 11051,
@@ -2323,7 +2341,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 97736,
+   "bytes": 98242,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2620,7 +2638,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5330731,
+   "bytes": 5357547,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
