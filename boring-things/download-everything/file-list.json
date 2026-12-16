@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
  "file_count": 3346,
- "total_bytes": 422256313,
+ "total_bytes": 422257060,
  "files": [
   {
    "path": ".gitignore",
@@ -370,7 +370,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/a-workplace-that-holds-every-key.md",
    "title": "A workplace that holds every key",
-   "bytes": 12301,
+   "bytes": 12307,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-workplace-that-holds-every-key.md",
@@ -2845,7 +2845,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5952235,
+   "bytes": 5952976,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",

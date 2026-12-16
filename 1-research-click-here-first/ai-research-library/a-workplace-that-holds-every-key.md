@@ -16,7 +16,7 @@ Set aside the talk of "policy" and "appropriate." Look at what held this worker 
 
 ## Why being new matters more than being any particular age:
 
-A new employee usually sits on the lowest rung of the power ladder. They haven't had time to build savings from the job, references from it, allies inside it or friendships outside it, so losing the job hits them harder than it hits someone who has been there for years. They often don't know yet which behavior is normal at that workplace and which isn't, so they may doubt their own unease and ask coworkers "is this weird?" as this worker did. And they're often the person most grateful to be there, which can make saying no feel like risking everything. That's why abuses of power tend to land hardest on whoever arrived most recently, whatever their age.
+A new employee usually sits on the lowest rung of the power ladder. They haven't had time to build savings from the job, references from it, allies inside it or friendships outside it, so losing the job hits them more heavily than it hits someone who has been there for years. They often don't know yet which behavior is normal at that workplace and which isn't, so they may doubt their own unease and ask coworkers "is this weird?" as this worker did. And they're often the person most grateful to be there, which can make saying no feel like risking everything. That's why abuses of power tend to land hardest on whoever arrived most recently, whatever their age.
 
 ## Each person's needs, as a reader can trace them:
 
