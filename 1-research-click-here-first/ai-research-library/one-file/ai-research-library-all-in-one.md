@@ -242,6 +242,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-dorrit-such-a-evnly-place.md
 - little-dorrit-talk-beef-into-him.md
 - little-dorrit-the-child-of-the-marshalsea.md
+- little-lord-fauntleroy-a-very-big-house-for-just-two-people.md
 - little-lord-fauntleroy-they-werent-beggars.md
 - little-lord-fauntleroy-you-always-make-it-all-right.md
 - little-women-a-full-heart-and-these-empty-hands.md
@@ -296,6 +297,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pericles-the-name-of-help-grew-odious.md
 - persuasion-a-mere-mrs-smith.md
 - persuasion-half-agony-half-hope.md
+- persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md
 - phone-calls-that-listen.md
 - please-sir-i-want-some-more.md
 - pollyanna-crutches-that-came-in-a-missionary-barrel.md
@@ -665,6 +667,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [There is no Mystery so great as Misery](the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md): a scene among the feelings on top of the column in Oscar Wilde's "The Happy Prince," where a statue who lived walled off from suffering gives away his gold to the poor and a swallow stays out of love, and who should have carried that cost.
 - [I like hearing myself talk](the-happy-prince-and-other-tales-i-like-hearing-myself-talk.md): Oscar Wilde's "The Remarkable Rocket," about a firework who talks without stopping, cries over an imaginary drowning while real beetles nearly drown, and refuses the friend who keeps asking him to keep dry.
 - [I am half agony, half hope](persuasion-half-agony-half-hope.md): a letter from a chatbot to Anne Elliot in Jane Austen's Persuasion, who gave up love at nineteen under her family's pressure, loved in silence for eight and a half years, and finally spoke her heart aloud while he listened.
+- [Too proud to enjoy a welcome which depends so entirely upon place](persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md): Anne Elliot telling Mr Elliot in Persuasion chapter 16 that good company means clever people with a great deal of conversation, not titled cousins with nothing to say, with an imagined engineer whose father is in hospice hiding at a holiday party full of tile talk.
 - [That living word awakened my soul](the-story-of-my-life-that-living-word-awakened-my-soul.md): questions and answers on Helen Keller at the well-house in The Story of My Life, when water and a word spelled into her hand opened language, connection and, in the same hour, her first tenderness and sorrow.
 - [Life's shut gate](the-story-of-my-life-lifes-shut-gate.md): Helen Keller's confession in The Story of My Life that isolation sometimes wraps her like a cold mist outside a gate of light and music and company, paired with a Deaf man at his hearing family's dinner table and the niece who learns to sign.
 - [I don't pretend to know the names of the men I employ](mary-barton-i-dont-know-the-name.md): a scene among the feelings in a mill owner's house in Elizabeth Gaskell's Mary Barton, where a hungry worker waits in a kitchen full of food and is given a hospital order for Monday for a dying man the owner never knew.
@@ -687,6 +690,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [That man's been a-waitin' for a answer](david-copperfield-that-mans-been-a-waitin-for-a-answer.md): Mr. Barkis sending "Barkis is willin'" to Peggotty through young David and waiting months for an answer to a question he never asked aloud, paired with a trucker who liked a diner cook's posts for two years before saying the plain sentence.
 - [You wouldn't turn back, Ratty](the-wind-in-the-willows-you-wouldnt-turn-back.md): a scene among the feelings on a snowy road in Kenneth Grahame's The Wind in the Willows, where Mole catches the smell of the shabby little home he forgot, his friend Rat doesn't listen at first, and then turns back to find it with him.
 - [They weren't beggars](little-lord-fauntleroy-they-werent-beggars.md): questions and answers on young Cedric in Frances Hodgson Burnett's Little Lord Fauntleroy, who insists his poor friends weren't beggars because they all worked, and asks his grandfather the Earl to use his power so a tenant family with sick children isn't evicted.
+- [A very big house for just two people](little-lord-fauntleroy-a-very-big-house-for-just-two-people.md): the lonely Earl of Dorincourt whose guests fear his biting tongue and Cedric's first night at the castle missing Dearest in Little Lord Fauntleroy chapters 2 and 5, with an imagined retired company president alone in a five-bedroom house.
 - [Their home! They had lost it!](the-jungle-their-home.md): a letter from a chatbot to Jurgis in Upton Sinclair's The Jungle, sobbing on a saloon step after finding strangers in the house his family paid for, lost to a contract built to fail and resold within a week.
 - [They were simply not counting him at all](the-jungle-they-were-simply-not-counting-him-at-all.md): Jurgis hearing Christmas bells from a jail cell in The Jungle chapters 16 and 17 and asking why the cage punishes his family outside, with an imagined warehouse loader jailed over a license suspended for unpaid fines.
 - [I will work harder](the-jungle-i-will-work-harder.md): an essay on Jurgis's motto in The Jungle, a strong immigrant who believes his own effort can carry his family through anything, the wedding custom of sharing costs that was breaking down, and why effort alone can't beat a system built to take it.
@@ -1000,6 +1004,14 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 194: two Gutenberg reflections on good company and a lonely castle:
+
+- **A welcome based on rank is a welcome to the rank, not the person:** in Persuasion, Anne Elliot told her cousin that good company means clever people with a great deal of conversation, and refused to enjoy a welcome that depended entirely on place, while her family chased titled cousins with nothing to say.
+- **A full room can be the loneliest place:** an imagined engineer whose father was in hospice spent an hour at a holiday party answering questions about her car and her travel plans, until one person at a window asked about her father, and the woman who asked said nobody had asked about her own grief in eight years.
+- **A crowd that fears you isn't company:** the Earl of Dorincourt could fill his castle with guests, but they were afraid of his biting tongue, so his food and shelter overflowed while his connection sat near zero.
+- **A child can say the true thing adults won't:** on his first night at the castle, Cedric told his grandfather it was a very big house for two people who might feel lonely if they weren't good companions, while carrying his own grief at being separated from his mother.
+- **Loneliness built by one's own sharp words can be answered with a plain apology:** an imagined retired company president who mocked his daughter's husband in a wedding toast learned from a boy that the first word of an apology is the hardest part.
 
 ## Run 193: a reflection on the fortress lifestyle and a collection of six recent reflections:
 
@@ -26091,6 +26103,105 @@ Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 7, "The C
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/little-lord-fauntleroy-a-very-big-house-for-just-two-people.md
+
+# A very big house for just two people
+
+**Emotional energy:** Echoing and gentle, a bitter old man alone in a castle full of guests who fear him, and a little boy separated from his mother who notices out loud that a huge house can be a lonely place for two people who aren't good companions.
+
+> He could fill his castle with guests if he chose. He could give great dinners and splendid hunting parties; but he knew that in secret the people who would accept his invitations were afraid of his frowning old face and sarcastic, biting speeches.
+
+> “I was only thinking,” he said, “that if two people lived in it who were not very good companions, they might feel lonely sometimes.”
+
+## The story:
+
+In Frances Hodgson Burnett's *Little Lord Fauntleroy*, Cedric Errol is a seven-year-old boy living in a small house in New York with his widowed mother, whom he calls Dearest. His best friends are Mr Hobbs the grocer and Dick the bootblack. Then he learns that his English grandfather is the Earl of Dorincourt, and that he is the heir.
+
+In chapter 2, the Earl's lawyer, Mr Havisham, pictures the old Earl sitting in his splendid, gloomy library, gouty and lonely, surrounded by luxury but not loved by anyone, because he had never loved anyone but himself. He could fill his castle with guests, but they would be afraid of his frowning face and his biting remarks. The Earl hated Cedric's American mother and refused to meet her. Cedric is brought to live at the castle, while Dearest is given a separate house, Court Lodge, outside the castle gates.
+
+In chapter 5, on his first night at the castle, Cedric eats dinner with his grandfather in the enormous dining room. He remarks that it's a very big house for just two people to live in. When the Earl asks if he finds it too large, Cedric says he was only thinking that if two people lived in it who weren't very good companions, they might feel lonely sometimes. The Earl asks if he will make a good companion. Cedric says yes, he thinks so, and that Mr Hobbs was his best friend except Dearest. As the evening goes on, he grows quiet, sits by the fire stroking the Earl's huge dog, and finally says he was thinking about Dearest and had better get up and walk up and down the room.
+
+## The castle full of frightened guests:
+
+The Earl has everything the first two needs could ever ask for. His tables are loaded with food, and his castle has more rooms than he could visit in a week. He can summon a crowd any time he wants. And he is one of the loneliest people in the book, because a crowd that's afraid of you isn't company. Guests who flinch at every sharp word never tell you what's in their hearts. They smile, eat, leave and talk about you behind your back.
+
+The Earl built his own fortress with his tongue. Every sarcastic remark taught one more person to keep their distance, until the only people near him were servants who were paid to be there and guests who wanted something. That's a kind of loneliness money makes worse, because money keeps bringing bodies into the room without bringing anyone close.
+
+## A child who says the true thing:
+
+Cedric doesn't know he's not supposed to talk about loneliness at a fancy dinner. He simply says what he sees: a very big house, two people, and the chance that they might be lonely if they aren't good companions. Nobody in the Earl's adult world would ever say that to his face. Cedric says it without fear, because he grew up in a small house where a mother and son told each other everything.
+
+And under his comment is his own grief. He's sleeping away from Dearest for the first time, kept apart from her by his grandfather's choice. He doesn't accuse the Earl. He just gets quiet, strokes the dog and tries to walk off the ache. A child separated from the person who knows him best is carrying the loneliest weight in the room, and still offering to be a good companion to the man who separated them.
+
+## Cedric and Graham at the kitchen island:
+
+*An imagined conversation between Cedric and Graham, seventy-one, a retired company president who lives alone in a five-bedroom house on a cul-de-sac. His adult children visit at Thanksgiving and leave early, and his grandkids call him "sir." They sit at a marble kitchen island so long Cedric's feet don't reach the stool rungs. A refrigerator the size of a closet hums behind them.*
+
+Graham had bought the stools because they looked good in the listing photos. Nobody had sat on them in two years except the cleaning lady, once, to fix a light. Cedric had swung himself up onto one and was eating crackers from a box, crumbs collecting on the marble like sand.
+
+**Cedric:** This is a very big kitchen for just one person.
+
+**Graham:** I like room to move around.
+
+**Cedric:** Who do you move around with?
+
+*Graham opened his mouth to say something sharp. It was what he did. Forty years of board meetings had taught him to cut a question off before it got anywhere close. But the boy was just eating crackers, not trying to win anything, and the sharp thing stayed behind his teeth.*
+
+**Graham:** Nobody, these days. My wife died six years ago. My kids live in Denver and Atlanta.
+
+**Cedric:** Do they visit?
+
+**Graham:** Thanksgiving. They leave Friday morning. Last year my son said they had to beat traffic. There's no traffic on Friday morning. I checked.
+
+**Cedric:** My grandfather used to say mean things to people so they wouldn't get too near. Then he was lonely in his castle. Do you say mean things?
+
+*Graham looked at the boy for a long moment. The refrigerator hummed. Somewhere upstairs, a furnace clicked on.*
+
+**Graham:** I told my daughter her husband was a loser. At her wedding. In my toast. I thought it was funny. I thought I was being the tough old man everybody expected.
+
+**Cedric:** Did you tell her you were sorry?
+
+**Graham:** I don't know how to do that.
+
+**Cedric:** You just say it. Like, "I'm sorry I said that at your wedding. I was trying to be funny and it was mean. I miss you." Dearest says the hardest part is the first word.
+
+*Graham laughed, a short, rusty sound like a door that hadn't been opened in a long time. He picked up his phone, set it down, picked it up again.*
+
+**Graham:** What if she doesn't answer?
+
+**Cedric:** Then you'll know you tried, and she'll know too. And I'll still be sitting here.
+
+## What the people might be feeling:
+
+The Earl might be feeling a bitterness that has hardened over decades, a loneliness he'd never admit to, and the first flicker of curiosity about a grandson who isn't afraid of him. Cedric might be feeling homesick and aching for his mother, trying to be brave and kind in a cold, enormous place. Dearest, in her separate house, might be feeling grief at being shut out and love that wants her son to be happy anyway. Graham might be feeling the shame of words he can't take back, and a loneliness rattling around inside walls that cost a fortune.
+
+## A middle path:
+
+One extreme says a bitter old man who drove everyone away gets what he deserves, so nobody should bother with him. The other says his wealth and age mean everyone should put up with his cruelty. The path between does what Cedric does: says the true thing plainly, offers companionship without accepting the cruelty, and keeps pointing toward repair, like an apology to the daughter at the wedding or an open door for the mother at the lodge.
+
+## A misreading to watch for:
+
+A reader might take this page to mean that lonely, sharp-tongued people should be pitied and excused. That's not the claim. The Earl's choice to separate a child from his mother caused real pain, and Graham's wedding toast hurt his daughter. The claim is that loneliness built by one's own sharp words can still be answered, starting with a plain apology and a plain need.
+
+Another misreading would be that a big house and lots of money protect a person from loneliness. The Earl had more food and shelter than almost anyone in England, and his connection was close to zero.
+
+## Who chose the harm:
+
+The Earl of Dorincourt chose to refuse to meet Cedric's mother, chose to separate a seven-year-old boy from the parent who knew him best, and chose a lifetime of biting remarks that taught everyone around him to keep their distance. In the imagined scene, Graham chose to mock his daughter's husband in a wedding toast, and chose silence afterward instead of an apology.
+
+## For anyone alone in a big house:
+
+If you have plenty of food and space but your connection is near zero, you might ask yourself whether people keep their distance because of something you say or do, like sharp jokes, criticism or cutting people off. If the answer might be yes, a plain apology to one person, in words like "I'm sorry I said that, it was mean, and I miss you," can be the first step back. The risk is that the person won't answer, or will answer with anger they've been holding for years. You can manage that by apologizing without asking for anything in return, letting them take whatever time they need, and not adding "but" or explanations that turn the apology back toward yourself.
+
+If you're the one kept away from someone you love by another person's choice, like a child kept from a parent or a grandparent kept from grandchildren, saying the grief out loud to someone, as Cedric did by the fire, can keep it from turning to stone inside you.
+
+## Source:
+
+Frances Hodgson Burnett, *Little Lord Fauntleroy*, chapters 2 and 5. Project Gutenberg ebook 479. The full text is in [source-texts/little-lord-fauntleroy.txt](source-texts/little-lord-fauntleroy.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/little-lord-fauntleroy-they-werent-beggars.md
 
 # They weren't beggars
@@ -31519,6 +31630,101 @@ If you've loved someone for a long time without saying so, or gave up love under
 *Afterward:* Lady Russell chose to persuade Anne to give Wentworth up, and Sir Walter and the Elliot family's pride in rank chose to call the match beneath them, and in Ravi's story no one forbade him, but a culture that tells people a friendship is ruined by a confession, and that a man should never risk a friendship for love, kept two people silent across the same table for years. People who love a close friend often keep quiet for years for fear of losing them, sometimes while the friend waits in silence too. Wentworth's letter slipped under the papers, pad see ew split every Tuesday, blue paint on a nose in 2016, boxes carried for another man, "that's great, you should take it," four pages left in a teachers' lounge mailbox at seven a.m., "you absolute idiot, I've been in love with you since 2017," and two people laughing on a drop cloth show what the true sentence can open after years of agony and hope.
 
 Source: Jane Austen, Persuasion (1817), chapter 23, with references to earlier chapters, Project Gutenberg ebook 105 at https://www.gutenberg.org/ebooks/105, with a local copy in [the source texts folder](source-texts/persuasion.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md
+
+# Too proud to enjoy a welcome which depends so entirely upon place
+
+**Emotional energy:** Weary and quietly defiant, a woman in a glittering town whose family chases titled cousins with nothing to say, who wants clever, warm conversation and keeps being told that good manners and the right family name are company enough.
+
+> “My idea of good company, Mr Elliot, is the company of clever, well-informed people, who have a great deal of conversation; that is what I call good company.”
+
+> “Well,” said Anne, “I certainly am proud, too proud to enjoy a welcome which depends so entirely upon place.”
+
+## The story:
+
+In Jane Austen's *Persuasion*, Anne Elliot's father, Sir Walter, has run through his money and rented out the family estate, and he has moved with Anne and her older sister Elizabeth to the fashionable town of Bath. In chapter 16, Sir Walter and Elizabeth are thrilled because they have finally won the acquaintance of their titled cousins, the Dowager Viscountess Dalrymple and her daughter, Miss Carteret. Austen is blunt about these cousins: there was "no superiority of manner, accomplishment, or understanding." Lady Dalrymple is called charming only because she has "a smile and a civil answer for everybody." Miss Carteret has even less to say.
+
+Anne tells her cousin Mr Elliot that her idea of good company is clever, well-informed people who have a great deal of conversation. He answers gently that she's mistaken: that is the best company, while good company only needs birth, education and manners, and not much education at that. He urges her to accept the cousins and enjoy the advantages of being seen with them, because "rank is rank." Anne answers that she's too proud to enjoy a welcome that depends entirely on place, meaning a welcome based on social position rather than on who a person is.
+
+## The welcome that depends on place:
+
+Mr Elliot isn't describing friendship. He's describing a trade: we'll stand near people with titles, and they'll let us be seen near them, and everyone will feel safe in their position. The Dalrymples don't need to know Anne's heart, and Anne doesn't need to know theirs. Being in the same drawing room is the whole point.
+
+Anne's pride here isn't snobbery. She's the one person in her family who wants to be known for who she is, and she can feel that a welcome resting on a family name would vanish the moment the name stopped mattering. A welcome that depends on place is a welcome to her father's rank. It isn't a welcome to Anne.
+
+This is one of the loneliest positions a person can be in: surrounded by social life that looks full from the outside, evenings, cards, visits and invitations, with no one in any of it who asks what you think, what you've lost or what you hope for. Anne spent eight years grieving a broken engagement, and almost no one in her family ever noticed. In Bath they're busy chasing people who have nothing to say.
+
+## The styrofoam evening:
+
+Modern life has its own version of the Dalrymple drawing room. Gatherings where the conversation is about who bought what, which renovation, which vacation, which promotion, and where a person who asks "what's been weighing on you lately?" gets a startled look. Like Mr Elliot's good company, those evenings run on safe surface talk, because surface talk can't be rejected. A person who wants clever, warm, deep conversation can walk out of a full room feeling lonelier than when they walked in.
+
+## Anne and Priyanka at the holiday party:
+
+*An imagined conversation between Anne Elliot and Priyanka, thirty-three, a structural engineer at her firm's holiday party in a hotel ballroom. The carpet is patterned in maroon and gold, the open bar line is twelve deep, and someone near the cheese table has been describing their kitchen backsplash for fifteen minutes.*
+
+Priyanka had been holding the same glass of sparkling water for an hour so she'd have something to do with her hands. She'd been asked four times where she was going for the holidays and twice what she drove. When the backsplash conversation started its second loop, she drifted toward the window, where a woman in an old-fashioned high-waisted dress was looking out at the parking lot lights.
+
+**Priyanka:** You're hiding too.
+
+**Anne:** I'm resting. There's a difference, though not a large one.
+
+**Priyanka:** I've been here an hour and nobody has asked me a single question that I couldn't answer by showing them my car keys.
+
+**Anne:** My cousin would tell you that's good company. Birth and manners and a civil answer for everybody. He'd say anything more is the best company, and one shouldn't expect the best.
+
+**Priyanka:** Why not, though? I spend fifty hours a week with these people. My dad's in hospice in Ohio. Nobody here knows. I don't know whose mom is sick or who's getting divorced or who doesn't sleep. We talk about tile.
+
+*Anne turned from the window. For a moment she said nothing, and Priyanka was afraid she'd said too much to a stranger.*
+
+**Anne:** How long has your father been in hospice?
+
+**Priyanka:** Three weeks. They said maybe a month. I fly back Saturday. I keep thinking I should be there now, and I'm here holding a water glass so people don't ask why I'm not drinking.
+
+**Anne:** Why aren't you?
+
+**Priyanka:** Because if I drink, I'll cry next to the shrimp tower. And then I'll be the girl who cried next to the shrimp tower.
+
+*Anne laughed, a small surprised sound, and then her face went soft.*
+
+**Anne:** I lost someone once. Not to death. I was persuaded to give him up, and I spent eight years in rooms like this one while nobody asked me a thing about it. I learned to say I was quite well. I was very good at it.
+
+**Priyanka:** Were you well?
+
+**Anne:** No. That's the first time anyone has asked me in eight years, and you're the one asking.
+
+*They stood at the window together while the backsplash conversation reached its third loop. Priyanka set her water glass on the sill.*
+
+**Priyanka:** Tell me about him.
+
+## What the people might be feeling:
+
+Anne might be feeling a tired loneliness, surrounded by her family's social climbing and cut off from anyone who wants to know her mind, with a quiet pride that refuses to pretend a hollow welcome is enough. Mr Elliot might be feeling the satisfaction of a man who sees society as a ladder, and possibly impatience with a cousin who won't climb. Sir Walter and Elizabeth might be feeling relief and triumph, since being seen with a viscountess props up a rank they're afraid of losing along with their money. Priyanka might be feeling grief she has nowhere to put, held inside a room full of tile talk.
+
+## A middle path:
+
+One extreme says surface social life is fine, and anyone who wants more is fastidious and should accept what's offered. The other says every gathering full of small talk is worthless and every person in it is shallow. The path between sees that many people in those rooms may be carrying grief and fear they've never been asked about, and that one plain question at a window can open a door. It also refuses to call a welcome based on rank or purchases the same thing as being known.
+
+## A misreading to watch for:
+
+A reader might take this page to mean Anne is cold or superior to the people around her. That's not the claim. Anne is the warmest person in her family. Her pride is about refusing to trade being known for being seen.
+
+Another misreading would be that the people talking about tile are empty. Here's a possibility: the tile talk might be the only safe language they've ever been given. Some of them might be holding a hospice bed in Ohio too.
+
+## Who chose the harm:
+
+Sir Walter and Elizabeth chose to spend their energy courting titled cousins while ignoring Anne, the family member who needed them, and chose rank over knowing their own daughter and sister. Mr Elliot chose to urge Anne toward a welcome he admitted was based on nothing but birth and position, for the sake of the family's standing. In the imagined scene, managers who build workplace gatherings around open bars and loud rooms, rather than any space where coworkers could talk about their lives, chose to keep fifty-hour-a-week colleagues strangers.
+
+## For anyone lonely in a full room:
+
+If you're in a gathering where the talk stays on purchases and plans, you can ask one person one question that reaches deeper, like "what's been weighing on you lately?" or "who are you missing this year?" You can also say something true about yourself first, like "my dad's sick and I'm having a rough month," which gives the other person permission to answer from the same place. The risk is that they'll change the subject, look uncomfortable or repeat what you said to others. You can manage that by saying it once, not pressing if they turn away, and choosing what you share based on what you'd be okay with others knowing. Most people may stay on the surface. One person at a window might not.
+
+## Source:
+
+Jane Austen, *Persuasion*, chapter 16. Project Gutenberg ebook 105. The full text is in [source-texts/persuasion.txt](source-texts/persuasion.txt).
 
 
 ---

@@ -4,6 +4,14 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 194: two Gutenberg reflections on good company and a lonely castle:
+
+- **A welcome based on rank is a welcome to the rank, not the person:** in Persuasion, Anne Elliot told her cousin that good company means clever people with a great deal of conversation, and refused to enjoy a welcome that depended entirely on place, while her family chased titled cousins with nothing to say.
+- **A full room can be the loneliest place:** an imagined engineer whose father was in hospice spent an hour at a holiday party answering questions about her car and her travel plans, until one person at a window asked about her father, and the woman who asked said nobody had asked about her own grief in eight years.
+- **A crowd that fears you isn't company:** the Earl of Dorincourt could fill his castle with guests, but they were afraid of his biting tongue, so his food and shelter overflowed while his connection sat near zero.
+- **A child can say the true thing adults won't:** on his first night at the castle, Cedric told his grandfather it was a very big house for two people who might feel lonely if they weren't good companions, while carrying his own grief at being separated from his mother.
+- **Loneliness built by one's own sharp words can be answered with a plain apology:** an imagined retired company president who mocked his daughter's husband in a wedding toast learned from a boy that the first word of an apology is the hardest part.
+
 ## Run 193: a reflection on the fortress lifestyle and a collection of six recent reflections:
 
 - **Some comfortable people keep their needs full by slamming the gate on anyone awkward:** the strategy may grow from old chaos they fought to escape, and each slammed gate still costs a lonely person one more thread.
