@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-15",
- "file_count": 3291,
- "total_bytes": 420672337,
+ "file_count": 3293,
+ "total_bytes": 420725402,
  "files": [
   {
    "path": ".gitignore",
@@ -19,7 +19,7 @@
   {
    "path": "1-research-click-here-first/README.md",
    "title": "Research",
-   "bytes": 24268,
+   "bytes": 24908,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/README.md",
@@ -2411,6 +2411,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/middlemarch-not-because-there-is-no-one-to-believe-in-you.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/middlemarch-that-involuntary-palpitating-life.md",
+   "title": "That involuntary, palpitating life",
+   "bytes": 11609,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/middlemarch-that-involuntary-palpitating-life.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/middlemarch-that-involuntary-palpitating-life.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/middlemarch-the-evils-which-lie-under-our-own-hands.md",
    "title": "The evils which lie under our own hands",
    "bytes": 7945,
@@ -2566,7 +2575,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5220688,
+   "bytes": 5248283,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -2868,6 +2877,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-lined-with-downy-patience.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-lined-with-downy-patience.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/silas-marner-the-coins-had-become-his-familiars.md",
+   "title": "The coins had become his familiars",
+   "bytes": 12826,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/silas-marner-the-coins-had-become-his-familiars.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/silas-marner-the-coins-had-become-his-familiars.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/silas-marner-the-gold-had-turned-into-the-child.md",
@@ -17992,7 +18010,7 @@
   {
    "path": "README.md",
    "title": "Research pages and free bug fixes from Charles and an AI chatbot",
-   "bytes": 21964,
+   "bytes": 22359,
    "type": "md",
    "area": "top",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/README.md",
