@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3328,
- "total_bytes": 421635400,
+ "file_count": 3334,
+ "total_bytes": 421756005,
  "files": [
   {
    "path": ".gitignore",
@@ -847,7 +847,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 147967,
+   "bytes": 149180,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1484,6 +1484,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/freezing-to-death-outside.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/frequent-flyer-and-the-canary-in-the-coal-mine.md",
+   "title": "\"Frequent flyer\" and the canary in the coal mine",
+   "bytes": 9507,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frequent-flyer-and-the-canary-in-the-coal-mine.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/frequent-flyer-and-the-canary-in-the-coal-mine.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/getting-food-fast-when-money-runs-out.md",
    "title": "Getting food fast when money runs out",
    "bytes": 17413,
@@ -1700,6 +1709,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/hate-posts-from-a-room-with-food-and-a-roof.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/have-you-tried-therapy-and-the-paywall-at-the-door.md",
+   "title": "\"Have you tried therapy?\" and the paywall at the door",
+   "bytes": 8776,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/have-you-tried-therapy-and-the-paywall-at-the-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/have-you-tried-therapy-and-the-paywall-at-the-door.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/hearing-loss-and-the-shrinking-circle.md",
    "title": "Hearing loss and the shrinking circle",
    "bytes": 13708,
@@ -1819,7 +1837,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 131389,
+   "bytes": 132065,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2413,7 +2431,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 103283,
+   "bytes": 103776,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2755,7 +2773,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5639879,
+   "bytes": 5703786,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -2868,6 +2886,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/please-sir-i-want-some-more.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/please-sir-i-want-some-more.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/polite-cruelty-and-the-money-changers-tables.md",
+   "title": "Polite cruelty and the money changers' tables",
+   "bytes": 8832,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/polite-cruelty-and-the-money-changers-tables.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/polite-cruelty-and-the-money-changers-tables.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/pollyanna-crutches-that-came-in-a-missionary-barrel.md",
@@ -4040,6 +4067,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-master-list-of-excuses-for-keeping-the-door-shut.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/the-menu-of-thirty-to-fifty-distractions.md",
+   "title": "The menu of thirty to fifty distractions",
+   "bytes": 8211,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-menu-of-thirty-to-fifty-distractions.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-menu-of-thirty-to-fifty-distractions.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md",
    "title": "Hath not a Jew eyes?",
    "bytes": 12626,
@@ -4200,6 +4236,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-railway-children-three-waves-arent-much.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-railway-children-three-waves-arent-much.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-rescue-that-arrives-like-a-raid-and-the-revolving-door.md",
+   "title": "The rescue that arrives like a raid, and the revolving door",
+   "bytes": 11464,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-rescue-that-arrives-like-a-raid-and-the-revolving-door.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-rescue-that-arrives-like-a-raid-and-the-revolving-door.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-same-shut-door-across-the-centuries.md",
@@ -4434,6 +4479,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-what-is-real.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-what-is-real.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-vibe-bouncer-and-the-cancelled-game-night.md",
+   "title": "The vibe-bouncer and the cancelled game night",
+   "bytes": 7526,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-vibe-bouncer-and-the-cancelled-game-night.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-vibe-bouncer-and-the-cancelled-game-night.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-void-under-wanting-to-look-cool.md",

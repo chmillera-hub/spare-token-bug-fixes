@@ -4,6 +4,14 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 200: two Gutenberg reflections on shunning and the faceless "system":
+
+- **Being surrounded by people who refuse to see you is lonelier than being among strangers:** in Hard Times, Stephen Blackpool passed ten turned-away faces a day that used to be friends, which Dickens called the loneliest of lives.
+- **A quiet person may not know how much a nod holds them up until it's gone:** Stephen never knew the strength of his heart's need for a nod, a look or a word until his coworkers withdrew every one.
+- **Shunning spreads shame and cuts threads to everyone who loves the person:** Stephen felt disgraced though he'd harmed no one, avoided the woman he loved to protect her, and then lost his wages too when he refused to inform.
+- **"It's the system" lets every living person who made a choice disappear:** in Bleak House, Mr Gridley lost his whole inheritance in legal costs over part of three hundred pounds and was told he mustn't look to individuals.
+- **Naming the people who chose, plainly and without threats, is the path the word "system" was built to block:** an imagined daycare owner whose case was continued six times wrote down the judge, the lawyer, the dates and what each day cost her.
+
 ## Run 199: six reflections from conversation and an expanded collection of eleven:
 
 - **The most damaging workplace cruelty can be calm:** a ten-minute meeting with a box of tissues can stop a paycheck, and a 911 call can wait at the property line for a fired worker collecting their belongings.
