@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 213: bread handed out first and a cold stove noticed:
+
+- **Bread used as a key or bread handed over first:** in The People of the Abyss the adjutant threatens to send exhausted men away with no breakfast, then feeds them only after a sermon, while in the alternative the same bread is carried out first and the service is offered to anyone who wants to stay.
+- **A disappearance nobody tried to solve:** in How the Other Half Lives the agent and tenants guessed where the old woman went and judged her "not much good," while in the alternative one cold stove and one question to a neighbor lead to a letter, at no cost to the rent.
+
 ## Run 212: washed, not burned, and a third place at the table:
 
 - **A beautiful ending can still hide a cheaper kindness:** in The Velveteen Rabbit the doctor orders the worn toy burned, and only a fairy's magic rescues him, far from the Boy, while in the alternative a nurse who hesitates boils the rabbit clean and tucks him into the seaside trunk.

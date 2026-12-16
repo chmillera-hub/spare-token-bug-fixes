@@ -86,6 +86,16 @@ When looking for free food, it can help to ask ahead whether a meal requires att
 
 If you run or volunteer at a meal program, you could serve food first and keep any service, class or conversation optional afterward, so hungry people can eat before they're asked to listen.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** an officer stands before half a thousand ragged men and, by his tone, tells them "you may eat or go hungry, as I elect." A first guess might be that he follows through and turns some of the restless men away without breakfast.
+
+**An alternative route:** when the men start shoving after an hour on their feet, the adjutant looks at the crowd, then walks back inside and has the bread carried out to the courtyard at once. "Eat first," he calls. "Anyone who wants the service can stay after. Anyone with work to look for, go and look." Most men eat standing up and leave within minutes, and about forty stay for the singing because they want to, which means the hall is full of men who chose to be there.
+
+**What really happened:** the adjutant threatens, "Stop this 'ere, now, or I'll turn you the other wy an' march you out, an' you'll get no breakfast," then repeats and "amplified" the threat into a "dead silence." Nearly seven hundred men sit down "not to meat or bread, but to speech, song, and prayer," and hear that they "will feast in Paradise." Breakfast arrives about eleven o'clock: "two slices of bread, one small piece of bread with raisins in it and called 'cake,' a wafer of cheese, and a mug of 'water bewitched.'" Some had waited since five in the morning, and afterward the men are told they must stay for another service, though many want to leave and look for work.
+
+**The emotional energies side by side:** the real path runs through four to six hours standing, a threat that stuns the crowd silent, a sermon about heaven delivered to men faint with hunger and a breakfast that leaves everyone still hungry. The alternative path runs through bread handed out first and a choice offered after, which turns the same building into a place men might want to return to. The food and the preaching are the same in both paths. The difference is whether the man holding the bread uses it as a key to a locked door or hands it over first.
+
 ## Source:
 
 Jack London, *The People of the Abyss*, chapter 11. Project Gutenberg ebook 1688. The full text is in [source-texts/the-people-of-the-abyss.txt](source-texts/the-people-of-the-abyss.txt).

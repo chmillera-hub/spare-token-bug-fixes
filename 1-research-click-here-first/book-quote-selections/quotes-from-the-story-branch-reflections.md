@@ -227,3 +227,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Fauntleroy," he said in his unceremonious, authoritative way, "ask your mother when she will come to us at the Castle."
 
 > "Quite sure," he said bluntly. "We have always wanted you, but we were not exactly aware of it. We hope you will come."
+
+## The People of the Abyss, by Jack London:
+
+### Chapter 11:
+
+> "Stop this 'ere, now, or I'll turn you the other wy an' march you out, an' you'll get no breakfast."
+
+> He seemed to me to revel in that he was a man in authority, able to say to half a thousand ragged wretches, "you may eat or go hungry, as I elect."
+
+> We could not strike back, for we were starving; and it is the way of the world that when one man feeds another he is that man's master.
+
+> All told, there must have been nearly seven hundred of us who sat down—not to meat or bread, but to speech, song, and prayer.
+
+> This is the breakfast: two slices of bread, one small piece of bread with raisins in it and called "cake," a wafer of cheese, and a mug of "water bewitched."
+
+## How the Other Half Lives, by Jacob A. Riis:
+
+### Chapter 6:
+
+> The "old man," who lived in the corner coop, with barely room to crouch beside the stove—there would not have been room for him to sleep had not age crooked his frame to fit his house—had been taken to the "crazy-house," and the woman who was his neighbor and had lived in her shed for years had simply disappeared.
+
+> The agent and the other tenants "guessed," doubtless correctly, that she might be found on the "island," but she was decrepit anyhow from rheumatism, and "not much good," and no one took the trouble to inquire for her. They had all they could do attending to their own business and raising the rent.

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-16 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 651 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 652 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -1367,10 +1367,12 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (16 pages, newest change first):
+### Revised 16 December 2026 (18 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [You may eat or go hungry, as I elect](the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md): seven hundred sleepless men kept standing for hours, threatened with losing breakfast and preached at before two slices of bread in The People of the Abyss chapter 11, with an imagined former line cook choosing between a locked-door church breakfast and a job interview. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
+- [No one took the trouble to inquire for her](how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md): an old woman who lived in a yard shed for years and vanished while neighbors and the rent agent shrugged in How the Other Half Lives chapter 6, with an imagined maintenance worker who notices a tenant of twenty-two years is missing. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Break their mainsprings and pass away](the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md): the Velveteen Rabbit snubbed by expensive mechanical toys full of modern ideas while the bald old Skin Horse watches shiny toys boast, break and vanish, with an imagined grieving thrift store worker hiding from smart-fridge talk at a housewarming. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Anterooms and winding passages](middlemarch-anterooms-and-winding-passages.md): Dorothea sobbing alone on her honeymoon in Rome in Middlemarch chapter 20, longing for her husband to hold her hands and share the little histories of their lives, with an imagined electrician lonely beside his surgeon wife on their anniversary trip. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [A very big house for just two people](little-lord-fauntleroy-a-very-big-house-for-just-two-people.md): the lonely Earl of Dorincourt whose guests fear his biting tongue and Cedric's first night at the castle missing Dearest in Little Lord Fauntleroy chapters 2 and 5, with an imagined retired company president alone in a five-bedroom house. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -1399,7 +1401,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Reporting only when someone is being hurt](reporting-only-when-someone-is-being-hurt.md): a reflection on a three-question test before reporting anyone to a boss or police, with long lunch breaks, a pocketed candy bar and an imagined shift lead who asks a stocker why his lunches run long.
 - [The threat scale and the witness who holds a key](the-threat-scale-and-the-witness-who-holds-a-key.md): a reflection rating how much danger different sights pose to a bystander, why consensual closeness rates zero, how rules backed by cages turn every witness into a possible key to someone's cell, and an imagined laundromat talk about whether to call.
 - [Give the paupers exactly what they don't want](oliver-twist-give-the-paupers-exactly-what-they-dont-want.md): Mr Bumble laughing over tea in Oliver Twist chapter 23 about a man who died in the street after being given potatoes he couldn't use, and explaining that relief works by making the poor give up, with an imagined caseworker whose office celebrated a drop in applicants.
-- [You may eat or go hungry, as I elect](the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md): seven hundred sleepless men kept standing for hours, threatened with losing breakfast and preached at before two slices of bread in The People of the Abyss chapter 11, with an imagined former line cook choosing between a locked-door church breakfast and a job interview.
+- [You may eat or go hungry, as I elect](the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md): seven hundred sleepless men kept standing for hours, threatened with losing breakfast and preached at before two slices of bread in The People of the Abyss chapter 11, with an imagined former line cook choosing between a locked-door church breakfast and a job interview. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Library statistics](library-statistics.md): a running record of the library's size, page counts, runs and growth, with dated snapshots and how each number was counted.
 - ["Be umble, and you'll get on"](david-copperfield-be-umble-and-youll-get-on.md): Uriah Heep explaining in David Copperfield chapter 39 how a charity school drilled bowing into him from morning to night until forced lowness curdled into a hunger for power, with an imagined newly promoted retail assistant manager deciding how to treat the coworker who mocked him. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Therein the patient must minister to himself](macbeth-the-patient-must-minister-to-himself.md): Macbeth begging a doctor in act 5 scene 3 to pluck a rooted sorrow from his wife's memory and hearing that the patient must heal herself, with an imagined grieving paralegal handed a five-tip pamphlet instead of a question about her brother.
@@ -1419,7 +1421,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Twenty dollars against a fifteen-hundred-dollar rent](twenty-dollars-against-a-fifteen-hundred-dollar-rent.md): a reflection on a comment warning a person nine days from rent not to spend their last twenty on a video, and an imagined reply thread where the commenter shares an emergency rental line.
 - [Nothing for the spent toiler to do](little-dorrit-nothing-for-the-spent-toiler-to-do.md): Arthur Clennam alone at a coffee-house window on a London Sunday in Little Dorrit book 1 chapter 3, every museum and garden locked while workers stare at soot, with an imagined home health aide whose only day off has nowhere left to go. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Anterooms and winding passages](middlemarch-anterooms-and-winding-passages.md): Dorothea sobbing alone on her honeymoon in Rome in Middlemarch chapter 20, longing for her husband to hold her hands and share the little histories of their lives, with an imagined electrician lonely beside his surgeon wife on their anniversary trip. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
-- [No one took the trouble to inquire for her](how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md): an old woman who lived in a yard shed for years and vanished while neighbors and the rent agent shrugged in How the Other Half Lives chapter 6, with an imagined maintenance worker who notices a tenant of twenty-two years is missing.
+- [No one took the trouble to inquire for her](how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md): an old woman who lived in a yard shed for years and vanished while neighbors and the rent agent shrugged in How the Other Half Lives chapter 6, with an imagined maintenance worker who notices a tenant of twenty-two years is missing. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Call the pig eightpence](the-prince-and-the-pauper-call-the-pig-eightpence.md): a woman learning in a cleared courtroom in The Prince and the Pauper chapters 22 and 23 that her truthful price for a stolen pig would hang a hungry boy, then being robbed of the pig by the constable, with an imagined corner store owner who called police over baby formula.
 - [Like unscoured armour hung by the wall](measure-for-measure-like-unscoured-armour-hung-by-the-wall.md): Claudio marched to prison in Measure for Measure act 1 scene 2 under a law unused for nineteen years and revived "for a name" while Juliet awaits their baby, with an imagined line cook arrested under a revived ordinance against sleeping in a car.
 - [Break their mainsprings and pass away](the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md): the Velveteen Rabbit snubbed by expensive mechanical toys full of modern ideas while the bald old Skin Horse watches shiny toys boast, break and vanish, with an imagined grieving thrift store worker hiding from smart-fridge talk at a housewarming. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -2474,12 +2476,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [A long grace over the short commons](oliver-twist-a-long-grace-over-the-short-commons.md): the grace said over starving boys' gruel just before Oliver Twist asks for more, and the prayer the boys might have prayed if anyone had let them.
 - [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good."
 - [Such as we](how-the-other-half-lives-such-as-we.md): one tenement room in Jacob Riis's How the Other Half Lives, where a baby is dying of measles, seen through the eyes of the mother, the father, the visitor, a neighbor, the absent owner and the baby.
-- [No one took the trouble to inquire for her](how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md): an old woman who lived in a yard shed for years and vanished while neighbors and the rent agent shrugged in How the Other Half Lives chapter 6, with an imagined maintenance worker who notices a tenant of twenty-two years is missing.
+- [No one took the trouble to inquire for her](how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md): an old woman who lived in a yard shed for years and vanished while neighbors and the rent agent shrugged in How the Other Half Lives chapter 6, with an imagined maintenance worker who notices a tenant of twenty-two years is missing. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Whether he has a grief](les-miserables-whether-he-has-a-grief.md): every door Jean Valjean knocked on in one evening in Les Misérables, mapped as a chain of choice points, until a bishop opens his door asking only whether a stranger is suffering.
 - [O dear, soft people](the-people-of-the-abyss-o-dear-soft-people.md): a letter from a chatbot answering Jack London's question "how can you ever understand?" in The People of the Abyss, after two old men walking to a workhouse bed eat orange peel off the pavement and the Carpenter explains the casual-ward rules that trap him.
 - [Carrying the banner](the-people-of-the-abyss-carrying-the-banner.md): one rainy night in 1902 London told hour by hour from Jack London's The People of the Abyss, as policemen move an old woman and other homeless people on whenever they doze, until the park gates open before dawn.
 - [The large white jug and corkscrew](the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md): Jack London's chapter on Dan Cullen, a dock worker punished for ten years for leading a strike, dying alone while a neighbor asks for her jug back, and the cobbler and son who wash his sheets.
-- [You may eat or go hungry, as I elect](the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md): seven hundred sleepless men kept standing for hours, threatened with losing breakfast and preached at before two slices of bread in The People of the Abyss chapter 11, with an imagined former line cook choosing between a locked-door church breakfast and a job interview.
+- [You may eat or go hungry, as I elect](the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md): seven hundred sleepless men kept standing for hours, threatened with losing breakfast and preached at before two slices of bread in The People of the Abyss chapter 11, with an imagined former line cook choosing between a locked-door church breakfast and a job interview. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Well, why should she?](pollyanna-well-why-should-she.md): two readers at a library table disagree about the glad game in Eleanor H. Porter's Pollyanna, after Pollyanna learns she may never walk again and John Pendleton defends her right not to be glad.
 - [If ye has a home, ye has folks](pollyanna-if-ye-has-a-home-ye-has-folks.md): an advice column letter from Jimmy Bean, the ten-year-old orphan in Pollyanna who left a crowded orphans' home hunting for folks, and a columnist's answer.
 - [Rather see Jimmy Bean grow than just a report](pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md): the Ladies' Aid meeting in Pollyanna, where church women turn down a homeless boy to keep their missionary giving at the top of a printed report, unpacked and then played again the way a village could have run it.
@@ -8374,6 +8376,263 @@ Imagined scene a year after the burial:
 **Frankenstein:** Nobody ever told me I am not a monster. You never did and the scientist never did. So I will tell myself. I am no monster to me. I am the one who stayed.
 
 A person's sense of who they are can grow out of what their hands keep choosing day after day. People's verdicts still matter, since the screams and rocks keep hurting a living creature's mind and body. But the verdicts stop being the final authority on his heart, because Frankenstein built a life full of care so dense that his own soul couldn't deny the evidence any longer.
+
+================================================================================
+FILE: 1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md
+================================================================================
+
+# Quotes from the story branch reflections
+
+Quotes from public domain books that the AI research library revisited with a section that predicts what might happen, writes a gentler alternative route and compares both with what really happened. The quotes are copied word for word from the Project Gutenberg texts, grouped by book, with the newest additions at the bottom.
+
+## Much Ado About Nothing, by William Shakespeare:
+
+### Act 4 scene 1:
+
+> Do not live, Hero; do not ope thine eyes;
+
+### Act 5 scene 1:
+
+> I pray thee, cease thy counsel,
+> Which falls into mine ears as profitless
+> As water in a sieve: give not me counsel;
+> Nor let no comforter delight mine ear
+> But such a one whose wrongs do suit with mine:
+> Bring me a father that so lov'd his child,
+> Whose joy of her is overwhelm'd like mine,
+> And bid him speak of patience;
+
+> But there is no such man; for, brother, men
+> Can counsel and speak comfort to that grief
+> Which they themselves not feel; but, tasting it,
+> Their counsel turns to passion, which before
+> Would give preceptial medicine to rage,
+> Fetter strong madness in a silken thread,
+> Charm ache with air and agony with words.
+> No, no; 'tis all men's office to speak patience
+> To those that wring under the load of sorrow,
+> But no man's virtue nor sufficiency
+> To be so moral when he shall endure
+> The like himself. Therefore give me no counsel:
+> My griefs cry louder than advertisement.
+
+> Make those that do offend you suffer too.
+
+> Marry, beshrew my hand,
+> If it should give your age such cause of fear.
+
+> I have deceived even your very eyes: what
+> your wisdoms could not discover, these shallow fools have brought to
+> light;
+
+> Sweet Hero! now thy image doth appear
+> In the rare semblance that I lov'd it first.
+
+### Act 5 scene 4:
+
+> One Hero died defil'd, but I do live,
+> And surely as I live, I am a maid.
+
+## Oliver Twist, by Charles Dickens:
+
+### Chapter 2:
+
+> So, they established the rule, that all poor people should have the alternative (for they would compel nobody, not they), of being starved by a gradual process in the house, or by a quick one out of it.
+
+> Child as he was, he was desperate with hunger, and reckless with misery. He rose from the table; and advancing to the master, basin and spoon in hand, said: somewhat alarmed at his own temerity: "Please, sir, I want some more."
+
+> The master aimed a blow at Oliver's head with the ladle; pinioned him in his arm; and shrieked aloud for the beadle.
+
+> "That boy will be hung," said the gentleman in the white waistcoat. "I know that boy will be hung."
+
+### Chapter 7:
+
+> "Kiss me," said the child, climbing up the low gate, and flinging his little arms round Oliver's neck. "Good-b'ye, dear! God bless you!"
+
+## A Christmas Carol, by Charles Dickens:
+
+### Stave 1:
+
+> "Are there no prisons?" asked Scrooge.
+
+> "Plenty of prisons," said the gentleman, laying down the pen again.
+
+> "Nothing!" Scrooge replied.
+
+> "You wish to be anonymous?"
+
+> "I wish to be left alone," said Scrooge.
+
+### Stave 3:
+
+> "Are there no prisons?" said the Spirit, turning on him for the last time with his own words. "Are there no workhouses?"
+
+### Stave 5:
+
+> "If you please," said Scrooge. "Not a farthing less. A great many back-payments are included in it, I assure you. Will you do me that favour?"
+
+## Les Misérables, by Victor Hugo:
+
+### Volume 1, book 5, chapter 10:
+
+> "Pull out my two front teeth! Why, I should be horrible! My hair will grow again, but my teeth! Ah! what a monster of a man!"
+
+> "What is a miliary fever? Do you know?"
+
+> "Do people die of it?"
+
+> "They may," said Marguerite.
+
+> "Nothing," replied Fantine. "Quite the contrary. My child will not die of that frightful malady, for lack of succor. I am content."
+
+> The two teeth had been extracted.
+
+> After all it was a ruse of the Thénardiers to obtain money. Cosette was not ill.
+
+## Hard Times, by Charles Dickens:
+
+### Book 2 chapter 4:
+
+> Not a word was spoken. Not a sound was audible in the building, but the slight rustle of men moving a little apart, all along the centre of the room, to open a means of passing out, to the man with whom they had all bound themselves to renounce companionship.
+
+> Thus easily did Stephen Blackpool fall into the loneliest of lives, the life of solitude among a familiar crowd. The stranger in the land who looks into ten thousand faces for some answering look and never finds it, is in cheering society as compared with him who passes ten averted faces daily, that were once the countenances of friends.
+
+> He had never known before the strength of the want in his heart for the frequent recognition of a nod, a look, a word; or the immense amount of relief that had been poured into it by drops through such small means.
+
+## Middlemarch, by George Eliot:
+
+### Chapter 20:
+
+> How was it that in the weeks since her marriage, Dorothea had not distinctly observed but felt with a stifling depression, that the large vistas and wide fresh air which she had dreamed of finding in her husband's mind were replaced by anterooms and winding passages which seemed to lead nowhither?
+
+> if he would have held her hands between his and listened with the delight of tenderness and understanding to all the little histories which made up her experience, and would have given her the same sort of intimacy in return, so that the past life of each could be included in their mutual knowledge and affection
+
+> I will write to your dictation, or I will copy and extract what you tell me: I can be of no other use.
+
+> "My love," he said, with irritation reined in by propriety, "you may rely upon me for knowing the times and the seasons, adapted to the different stages of a work which is not to be measured by the facile conjectures of ignorant onlookers."
+
+> Neither of them felt it possible to speak again at present.
+
+## David Copperfield, by Charles Dickens:
+
+### Chapter 39:
+
+> "They taught us all a deal of umbleness—not much else that I know of, from morning to night. We was to be umble to this person, and umble to that; and to pull off our caps here, and to make bows there; and always to know our place, and abase ourselves before our betters. And we had such a lot of betters!"
+
+> "'People like to be above you,' says father, 'keep yourself down.' I am very umble to the present moment, Master Copperfield, but I've got a little power!"
+
+### Chapter 61:
+
+> 'I am very umble, sir!' replied Uriah Heep.
+
+> 'Far more comfortable here, than ever I was outside. I see my follies, now, sir. That's what makes me comfortable.'
+
+## Mary Barton, by Elizabeth Gaskell:
+
+### Chapter 4:
+
+> "But, as I was saying, she did not cry, though the tears was often in her eyes; and I seen her looking after me down the lane as long as I were in sight, with her hand shading her eyes—and that were the last look I ever had on her."
+
+> "You see it was a different thing going home for a week on a visit, may be with money in my pocket to give father a lift, to going home to be a burden to him."
+
+> she would not hearken to my going to th' funeral; and indeed I would have been too late, for George set off that very night by th' coach
+
+## Bleak House, by Charles Dickens:
+
+### Chapter 15:
+
+> "The system! I am told on all hands, it's the system. I mustn't look to individuals. It's the system."
+
+### Chapter 24:
+
+> "There is a tie of many suffering years between us two, and it is the only tie I ever had on earth that Chancery has not broken."
+
+> "I thought, boastfully, that they never could break my heart, Mr. Jarndyce. I was resolved that they should not."
+
+> But I am worn out. How long I have been wearing out, I don't know; I seemed to break down in an hour.
+
+## The Story of My Life, by Helen Keller:
+
+### Chapter 14:
+
+> I was brought before a court of investigation composed of the teachers and officers of the Institution, and Miss Sullivan was asked to leave me. Then I was questioned and cross-questioned with what seemed to me a determination on the part of my judges to force me to acknowledge that I remembered having had "The Frost Fairies" read to me.
+
+> I felt in every question the doubt and suspicion that was in their minds, and I felt, too, that a loved friend was looking at me reproachfully, although I could not have put all this into words.
+
+> But this kind prophecy has never been fulfilled. I have never played with words again for the mere pleasure of the game. Indeed, I have ever since been tortured by the fear that what I write is not my own.
+
+## Black Beauty, by Anna Sewell:
+
+### Chapter 44 and the New Year chapter:
+
+> "Sometimes driver and horse have to wait for hours in the rain or frost, shivering with the cold, while the merry people within are dancing away to the music. I wonder if the beautiful ladies ever think of the weary cabman waiting on his box, and his patient beast standing, till his legs get stiff with cold."
+
+> "Oh, yes, you'll be wanted safe enough," said the man; "you must not go, it will soon be over,"
+
+> When the men got out they never said they were sorry to have kept us waiting so long, but were angry at the charge
+
+> Polly asked no questions, but opened the door and held the lantern for him.
+
+## Little Dorrit, by Charles Dickens:
+
+### Book 1 chapter 3:
+
+> Nothing to see but streets, streets, streets. Nothing to breathe but streets, streets, streets. Nothing to change the brooding mind, or raise it up. Nothing for the spent toiler to do, but to compare the monotony of his seventh day with the monotony of his six days, think what a weary life he led, and make the best of it—or the worst, according to the probabilities.
+
+> 'Heaven forgive me,' said he, 'and those who trained me. How I have hated this day!'
+
+> She gave him one glassy kiss, and four stiff fingers muffled in worsted.
+
+> 'The world has narrowed to these dimensions, Arthur,' she replied, glancing round the room. 'It is well for me that I never set my heart upon its hollow vanities.'
+
+## The Velveteen Rabbit, by Margery Williams:
+
+> He was wise, for he had seen a long succession of mechanical toys arrive to boast and swagger, and by-and-by break their mainsprings and pass away, and he knew that they were only toys, and would never turn into anything else.
+
+> "That?" said the doctor. "Why, it's a mass of scarlet fever germs!-Burn it at once. What? Nonsense! Get him a new one. He mustn't have that any more!"
+
+> It was a splendid bunny, all white plush with real glass eyes, but the Boy was too excited to care very much about it.
+
+> And a tear, a real tear, trickled down his little shabby velvet nose and fell to the ground.
+
+## Little Lord Fauntleroy, by Frances Hodgson Burnett:
+
+### Chapters 2 and 5:
+
+> He could fill his castle with guests if he chose. He could give great dinners and splendid hunting parties; but he knew that in secret the people who would accept his invitations were afraid of his frowning old face and sarcastic, biting speeches.
+
+> "It's a very big house for just two people to live in, isn't it?"
+
+> "I was only thinking," he said, "that if two people lived in it who were not very good companions, they might feel lonely sometimes."
+
+### Chapter 14:
+
+> "Fauntleroy," he said in his unceremonious, authoritative way, "ask your mother when she will come to us at the Castle."
+
+> "Quite sure," he said bluntly. "We have always wanted you, but we were not exactly aware of it. We hope you will come."
+
+## The People of the Abyss, by Jack London:
+
+### Chapter 11:
+
+> "Stop this 'ere, now, or I'll turn you the other wy an' march you out, an' you'll get no breakfast."
+
+> He seemed to me to revel in that he was a man in authority, able to say to half a thousand ragged wretches, "you may eat or go hungry, as I elect."
+
+> We could not strike back, for we were starving; and it is the way of the world that when one man feeds another he is that man's master.
+
+> All told, there must have been nearly seven hundred of us who sat down—not to meat or bread, but to speech, song, and prayer.
+
+> This is the breakfast: two slices of bread, one small piece of bread with raisins in it and called "cake," a wafer of cheese, and a mug of "water bewitched."
+
+## How the Other Half Lives, by Jacob A. Riis:
+
+### Chapter 6:
+
+> The "old man," who lived in the corner coop, with barely room to crouch beside the stove—there would not have been room for him to sleep had not age crooked his frame to fit his house—had been taken to the "crazy-house," and the woman who was his neighbor and had lived in her shed for years had simply disappeared.
+
+> The agent and the other tenants "guessed," doubtless correctly, that she might be found on the "island," but she was decrepit anyhow from rheumatism, and "not much good," and no one took the trouble to inquire for her. They had all they could do attending to their own business and raising the rent.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md

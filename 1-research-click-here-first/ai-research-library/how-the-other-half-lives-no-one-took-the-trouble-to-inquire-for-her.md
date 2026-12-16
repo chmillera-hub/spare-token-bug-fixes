@@ -84,6 +84,16 @@ If a neighbor's mail is piling up, their lights haven't changed or they've misse
 
 If you're the one living alone, telling one neighbor, "if my mail piles up for three days, please knock and call my son," and giving them the number, can make sure someone asks.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** an old woman who "lived in her shed for years had simply disappeared." A first guess might be that someone in the crowded yard eventually notices her stove has gone cold and goes looking for her.
+
+**An alternative route:** the morning after the woman's shed goes quiet, the rent agent climbs the yard with his collection book and finds her door ajar and her stove cold. Instead of crossing her name out, he asks the Italian family who dry their stock next to her shed when they saw her last. The eldest daughter says two days ago, coughing, and that she'd talked about the cold in her knees. The agent walks to the precinct and the charity office that afternoon, learns she was taken to the poorhouse on the island, and the daughter writes her a letter that he posts. A reply arrives in a month, dictated to a nurse, thanking them for remembering her.
+
+**What really happened:** the writer found the sheds "empty when I visited the settlement." The old man from the corner coop "had been taken to the 'crazy-house,' and the woman who was his neighbor and had lived in her shed for years had simply disappeared." The agent and the tenants "guessed" she was on the island, but called her "decrepit anyhow from rheumatism, and 'not much good,' and no one took the trouble to inquire for her. They had all they could do attending to their own business and raising the rent." In those same buildings one front room and two small bedrooms rented for ten dollars a month.
+
+**The emotional energies side by side:** the real path runs through a shrug, a guess, a cruel judgment about her worth and a rent book that keeps moving. The alternative path runs through one cold stove noticed, one question to a neighbor, one walk to an office and one letter, and it doesn't cost the agent a single dollar of rent. In this case the woman's disappearance wasn't a mystery anyone tried to solve. Everyone around her already decided she wasn't worth the walk.
+
 ## Source:
 
 Jacob A. Riis, *How the Other Half Lives: Studies Among the Tenements of New York* (1890), chapter 6, "The Bend." The full text is in [source-texts/how-the-other-half-lives.txt](source-texts/how-the-other-half-lives.txt).
