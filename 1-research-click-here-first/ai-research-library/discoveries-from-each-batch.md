@@ -4,6 +4,15 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 196: two Gutenberg reflections on a pig worth a hanging and a neighbor nobody looked for:
+
+- **A person reporting a wrong is often never told what the weapon does:** in The Prince and the Pauper, a woman who only wanted her stolen pig back learned in a cleared courtroom that her truthful price would hang a hungry boy, and cried that she wouldn't hang him for the whole world.
+- **The people holding the weapon decide where it points:** the constable followed the same woman into the hall and took her three-shilling pig for eightpence by threatening her with the law she had just escaped.
+- **A dollar line can turn baby formula into a prison sentence:** an imagined corner store owner learned her report of six cans crossed a felony threshold, remembered the empty car seat she saw through the man's window and decided to put up a sign saying "if you can't pay, ask me first."
+- **"No one took the trouble to inquire for her":** in How the Other Half Lives, an old woman who lived in a yard shed for years vanished, and her neighbors and rent agent called her "not much good" and went back to raising the rent.
+- **Scarcity drains connection until a neighbor's disappearance doesn't register:** forty families packed into houses built for five had nothing left over for asking, and the people who packed them in chose that scarcity.
+- **Asking costs almost nothing and can be the difference between found and vanished:** an imagined maintenance worker saw a final-notice pharmacy envelope outside a tenant's door and called hospitals and the tenant's son while the manager drafted a listing for the apartment.
+
 ## Run 195: two Gutenberg reflections on a law taken off the wall and toys that boast:
 
 - **A law can hang unused for decades like rusty armour until one official straps it on to make a name:** in Measure for Measure, Claudio was sentenced to death under a law unused for nineteen years while Juliet, his wife in all but ceremony, awaited their baby.

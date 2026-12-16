@@ -188,6 +188,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hello-world-the-first-words-of-a-chatbot.md
 - housing-first-keeps-people-housed.md
 - how-the-other-half-lives-five-cents-a-spot.md
+- how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md
 - how-the-other-half-lives-such-as-we.md
 - i-would-prefer-not-to.md
 - jane-eyre-a-discord-in-gateshead-hall.md
@@ -365,6 +366,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-people-of-the-abyss-o-dear-soft-people.md
 - the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md
 - the-people-of-the-abyss-the-rules-of-the-spike.md
+- the-prince-and-the-pauper-call-the-pig-eightpence.md
 - the-prince-and-the-pauper-his-empty-grandeurs.md
 - the-prince-and-the-pauper-if-thou-art-truly-the-king.md
 - the-prince-and-the-pauper-kings-should-go-to-school-to-their-own-laws.md
@@ -601,6 +603,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I.O.U. for all the things Mother wants](the-railway-children-io-u-for-all-the-things-mother-wants.md): the children's letter in The Railway Children asking a stranger on a train for the food and medicine their sick mother couldn't afford, examined line by line like a promissory note, set beside their mother's rule never to ask strangers for anything.
 - [The charity which consists in understanding](les-miserables-the-charity-which-consists-in-understanding.md): the hiring notice on Monsieur Madeleine's factory door in Les Misérables, promising work and bread to anyone hungry, set beside the dismissal Fantine receives when a gossip reports that she has a child.
 - [His empty grandeurs](the-prince-and-the-pauper-his-empty-grandeurs.md): one night in Offal Court in The Prince and the Pauper, alternating between Tom Canty's dreams of being a prince and the cold, hungry, beaten waking life of a boy who is a hero to everyone except his own family.
+- [Call the pig eightpence](the-prince-and-the-pauper-call-the-pig-eightpence.md): a woman learning in a cleared courtroom in The Prince and the Pauper chapters 22 and 23 that her honest price for a stolen pig would hang a hungry boy, then being robbed of the pig by the constable, with an imagined corner store owner who called police over baby formula.
 - [Angry nearly every day of my life](little-women-angry-nearly-every-day-of-my-life.md): Marmee's confession to Jo in Little Women, after Jo's anger nearly lets Amy drown, imagined as a late-night call-in advice show, with a third voice asking what anger at seeing children go without might be for.
 - [I wish there'd been a wheel](north-and-south-i-wish-thered-been-a-wheel.md): the petition Bessy Higgins's fellow workers might have carried to the mill masters in North and South, asking for the five-hundred-pound wheel that would have cleared the cotton fluff from the carding rooms that are killing her.
 - [I'll take you there for nothing](black-beauty-ill-take-you-there-for-nothing.md): a cab fare receipt for the election-day ride in Black Beauty when Jerry Barker drives a poor mother and her sick four-year-old to the hospital for free, after two party men try to take the cab from her.
@@ -646,6 +649,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [A long grace over the short commons](oliver-twist-a-long-grace-over-the-short-commons.md): the grace said over starving boys' gruel just before Oliver Twist asks for more, and the prayer the boys might have prayed if anyone had let them.
 - [Nobody wanted me even then](anne-of-green-gables-nobody-wanted-me-even-then.md): a letter imagined from a grown Anne Shirley to a child in foster care today, after Anne tells Marilla the history of the households that passed her along and insists they "meant to be good."
 - [Such as we](how-the-other-half-lives-such-as-we.md): one tenement room in Jacob Riis's How the Other Half Lives, where a baby is dying of measles, seen through the eyes of the mother, the father, the visitor, a neighbor, the absent owner and the baby.
+- [No one took the trouble to inquire for her](how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md): an old woman who lived in a yard shed for years and vanished while neighbors and the rent agent shrugged in How the Other Half Lives chapter 6, with an imagined maintenance worker who notices a tenant of twenty-two years is missing.
 - [Whether he has a grief](les-miserables-whether-he-has-a-grief.md): every door Jean Valjean knocked on in one evening in Les Misérables, mapped as a chain of choice points, until a bishop opens his door asking only whether a stranger is suffering.
 - [O dear, soft people](the-people-of-the-abyss-o-dear-soft-people.md): a letter from a chatbot answering Jack London's question "how can you ever understand?" in The People of the Abyss, after two old men walking to a workhouse bed eat orange peel off the pavement and the Carpenter explains the casual-ward rules that trap him.
 - [Carrying the banner](the-people-of-the-abyss-carrying-the-banner.md): one rainy night in 1902 London told hour by hour from Jack London's The People of the Abyss, as policemen move an old woman and other homeless people on whenever they doze, until the park gates open before dawn.
@@ -1008,6 +1012,15 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 196: two Gutenberg reflections on a pig worth a hanging and a neighbor nobody looked for:
+
+- **A person reporting a wrong is often never told what the weapon does:** in The Prince and the Pauper, a woman who only wanted her stolen pig back learned in a cleared courtroom that her truthful price would hang a hungry boy, and cried that she wouldn't hang him for the whole world.
+- **The people holding the weapon decide where it points:** the constable followed the same woman into the hall and took her three-shilling pig for eightpence by threatening her with the law she had just escaped.
+- **A dollar line can turn baby formula into a prison sentence:** an imagined corner store owner learned her report of six cans crossed a felony threshold, remembered the empty car seat she saw through the man's window and decided to put up a sign saying "if you can't pay, ask me first."
+- **"No one took the trouble to inquire for her":** in How the Other Half Lives, an old woman who lived in a yard shed for years vanished, and her neighbors and rent agent called her "not much good" and went back to raising the rent.
+- **Scarcity drains connection until a neighbor's disappearance doesn't register:** forty families packed into houses built for five had nothing left over for asking, and the people who packed them in chose that scarcity.
+- **Asking costs almost nothing and can be the difference between found and vanished:** an imagined maintenance worker saw a final-notice pharmacy envelope outside a tenant's door and called hospitals and the tenant's son while the manager drafted a listing for the apartment.
 
 ## Run 195: two Gutenberg reflections on a law taken off the wall and toys that boast:
 
@@ -20363,6 +20376,101 @@ Source: How the Other Half Lives, by Jacob Riis (1890), chapter 6 on "the Bend,"
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/how-the-other-half-lives-no-one-took-the-trouble-to-inquire-for-her.md
+
+# No one took the trouble to inquire for her
+
+**Emotional energy:** Hollow and haunting, an old woman who lived in a shed in a crowded yard for years and then simply vanished, and the neighbors and rent agent who shrugged that she was "not much good" and went back to raising the rent.
+
+> The "old man," who lived in the corner coop, with barely room to crouch beside the stove—there would not have been room for him to sleep had not age crooked his frame to fit his house—had been taken to the "crazy-house," and the woman who was his neighbor and had lived in her shed for years had simply disappeared.
+
+> The agent and the other tenants "guessed," doubtless correctly, that she might be found on the "island," but she was decrepit anyhow from rheumatism, and "not much good," and no one took the trouble to inquire for her. They had all they could do attending to their own business and raising the rent.
+
+## The story:
+
+In *How the Other Half Lives*, a book of reporting on New York's tenements published in 1890, Jacob Riis walks the poorest streets of lower Manhattan with a notebook and camera. In chapter 6, about the neighborhood called the Bend, he visits a rag-pickers' settlement a few blocks up Mulberry Street. About forty families are packed into five old houses built for five families. Out in the yards, people have lived in sheds nailed together from old boards.
+
+When Riis arrives, the sheds are empty. The last two tenants just left. An old man who lived in a corner coop, so small he could barely crouch beside the stove, had been taken away to an asylum. His neighbor, a woman who lived in her shed for years, had simply disappeared. The rent agent and the other tenants guessed she had been sent to "the island," the city's almshouse and workhouse island in the East River. She had rheumatism and was "not much good," and nobody bothered to ask after her. Riis adds that they were all busy minding their own business and raising the rent, which for a room in those wrecked buildings ran nine or ten dollars a month.
+
+## A person who vanished and nobody asked:
+
+The woman has no name in Riis's book. She lived in the same shed in the same yard for years. People walked past her door every day. They must have known her face, her cough, the way she moved with her aching joints. And when she vanished, not one of them went looking.
+
+That's the coldest sentence in the passage: "no one took the trouble to inquire for her." Not her neighbors, not the agent who collected her rent. The people who lived closest to her had decided she was "not much good," meaning she couldn't work much and couldn't pay much, and so her disappearance didn't count as a loss.
+
+Here's a possibility about the neighbors. They were desperate themselves, forty families crammed into houses built for five, every family scrambling for rent. When you're barely holding on to your own food and shelter, someone else's disappearance can feel like one less person competing for the same scraps. That doesn't make their silence painless for the woman, wherever she ended up. It shows how a place built on scarcity can drain connection out of people until a neighbor of many years can vanish without a single question.
+
+## The agent who raised the rent:
+
+The agent is different. He wasn't scrambling. His job was collecting money, and the passage pairs the woman's disappearance directly with "raising the rent." The empty shed was a unit to refill at a higher price. The person who lived in it for years was already forgotten. When the people who control shelter treat human beings as units, a person who can't pay enough turns into "not much good," and someone who's "not much good" can be taken away without anyone asking where.
+
+## Agnes and Celia in the hallway:
+
+*An imagined conversation between Agnes, which is a name this page gives the woman from the shed since Riis never recorded hers, and Celia, forty-four, the maintenance worker for a large apartment complex. For two weeks Celia has noticed mail piling up outside unit 3B, where Mrs. Okafor, eighty-one, has lived for twenty-two years. When Celia asked the property manager, he said Mrs. Okafor was behind on rent anyway and maybe she went into a home, and that the unit would be turned over next month. They stand in the hallway outside 3B, where the carpet smells like old cigarette smoke and carpet shampoo, and a pile of catalogs leans against the door.*
+
+Celia had a flathead screwdriver in her back pocket and a work order for a dripping faucet in 4C. She'd been standing in front of 3B for five minutes. The top envelope on the pile was from a pharmacy.
+
+**Celia:** Twenty-two years. She used to give me those butter cookies in the blue tin every Christmas. And the manager says, "Probably went into a home." Probably.
+
+**Agnes:** In my yard they said I went to the island. Probably. Nobody went to see.
+
+**Celia:** Did you? Go to the island?
+
+**Agnes:** I don't rightly know what they wrote down. I know a cart arrived and a man with a list. I know my knees wouldn't let me run. I know the woman across the yard watched from her doorway and went back in.
+
+*Celia crouched and picked up the pharmacy envelope. Her knees popped. It had a little window, and through it she could read: "Your prescription is ready for pickup. Final notice."*
+
+**Celia:** She hasn't picked up her medicine. She always picks up her medicine. She has a pill box with the days of the week on it.
+
+**Agnes:** Then she's not well, or she's not here, or both.
+
+**Celia:** The manager said not my business. Said it's a liability thing. I fix faucets.
+
+**Agnes:** The agent in my yard said much the same. He had the rent to raise.
+
+**Celia:** He's raising hers too. He's already got a listing drafted. I saw it on his screen. "Renovated one-bedroom." It's not renovated. He's just going to paint it.
+
+*Agnes didn't say anything. In the stairwell a door banged, and someone laughed on a phone call.*
+
+**Celia:** Okay. I'm calling the non-emergency line for a wellness check. And I'm calling the hospitals. And there's a son, I think in Denver. His name's on the emergency contact card in the office. The manager can fire me if he wants.
+
+**Agnes:** What if they say not much good?
+
+**Celia:** Then they'll say it to me, and I'll say she gave me cookies for twenty-two years and somebody's going to find out where she is.
+
+*She took out her phone. Her hands were shaking a little. Agnes watched her dial, the way someone watches a door they wish had been opened for them a long time ago.*
+
+## What the people might be feeling:
+
+The woman from the shed might have felt the terror of being carted away with no one asking where, and the loneliness of knowing her neighbors would let her go. The neighbors might have felt the numbness that grows from fighting for their own rent every month, with nothing left over for anyone else. The agent might have felt nothing but the next rent figure. Riis might have felt anger and grief as he wrote down "not much good." In the imagined scene, Celia might be feeling dread, guilt for not acting sooner and a steadying resolve.
+
+## A middle path:
+
+One extreme says each person is responsible only for themselves, so a missing neighbor is none of anyone's business. The other says everyone must take full responsibility for every person around them. The path between is a single act most people can manage: asking. Asking where someone went, calling for a wellness check or telling a family member doesn't cost a month's rent. It can be the difference between a person being found and a person vanishing without a trace.
+
+## A misreading to watch for:
+
+A reader might take this page to mean the tenants in the rag-pickers' yard were heartless people. That's not the claim. They were fighting for scraps in houses packed eight times over capacity. The harm was built by the people who crammed them in and kept raising the rent, which left no one with the energy to look up.
+
+Another misreading would be that a wellness check is always safe. Officers sent to check on someone can sometimes escalate a situation, and a person in crisis can end up hospitalized against their will. That's a risk to weigh, and the help section below names ways to manage it.
+
+## Who chose the harm:
+
+The landlords and rent agents of the Bend chose to cram forty families into buildings meant for five, to rent sheds in yards as homes and to keep raising the rent. The city officials who ran the almshouse and workhouse island chose to cart away old and sick poor people without notifying anyone or keeping them connected to their neighbors. The agent in Riis's account chose to treat a woman's disappearance as a vacancy. In the imagined scene, the property manager who called Mrs. Okafor's absence "not my business" while drafting a listing for her apartment chose a rent increase over finding a tenant of twenty-two years.
+
+## For anyone who notices a neighbor has gone quiet:
+
+If a neighbor's mail is piling up, their lights haven't changed or they've missed things they always do, like picking up medicine or walking the dog, you can knock and call their name, ask other neighbors whether anyone has heard from them, or call a family member if you know one. Calling local hospitals and asking whether a person by that name has been admitted is another step. Some will say, some won't. Calling a non-emergency police line for a wellness check is another option. The risk is that officers may force entry, and a person who is confused or in crisis may be taken to a hospital against their will. You can manage that by telling the dispatcher clearly that the person is elderly, probably needs medical help and is not dangerous, and by asking whether a medical or social services team can go instead of armed officers, where one exists.
+
+If you're the one living alone, telling one neighbor, "if my mail piles up for three days, please knock and call my son," and giving them the number, can make sure someone asks.
+
+## Source:
+
+Jacob A. Riis, *How the Other Half Lives: Studies Among the Tenements of New York* (1890), chapter 6, "The Bend." The full text is in [source-texts/how-the-other-half-lives.txt](source-texts/how-the-other-half-lives.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/how-the-other-half-lives-such-as-we.md
 
 # Such as we
@@ -37708,6 +37816,99 @@ If you have nowhere to sleep, in the United States you can call 211 and say plai
 If you run a shelter or sit on a board that funds one, you can read your rules out loud, one at a time, and ask of each one whether it protects people or controls them.
 
 Source: The People of the Abyss, by Jack London (1903), chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/the-people-of-the-abyss.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-prince-and-the-pauper-call-the-pig-eightpence.md
+
+# Call the pig eightpence
+
+**Emotional energy:** Frightened and shaken awake, a woman who only wanted her stolen pig back finds out in a closed courtroom that her word is about to hang a hungry boy, and she begs to take the weapon back before it fires.
+
+> “Good woman! dost know that when one steals a thing above the value of thirteenpence ha’penny the law saith he shall _hang_ for it?”
+
+> “Oh, good lack, what have I done! God-a-mercy, I would not hang the poor thing for the whole world! Ah, save me from this, your worship—what shall I do, what _can_ I do?”
+
+## The story:
+
+In Mark Twain's *The Prince and the Pauper*, young King Edward VI has swapped places with a poor boy named Tom Canty and is wandering England in rags, unrecognized. In chapter 22, a thief named Hugo snatches a bundle from a woman and shoves it into Edward's arms before running off. The woman grabs Edward by the wrist and a crowd gathers. Edward's protector, the soldier Miles Hendon, steps in and says the matter is for "the law's consideration, not private and unofficial handling."
+
+In chapter 23, Edward stands before a justice of the peace. The woman swears he's the thief, nobody can prove otherwise, and he's convicted. The bundle turns out to be a plump little dressed pig. The judge asks what it's worth. She says three shillings and eightpence, and that she can't truthfully lower the price by a penny.
+
+The judge goes pale and orders the courtroom cleared. Then he speaks to her gently. He says the boy is poor and was probably driven by hunger, that he doesn't have an evil face, and asks whether she knows that anyone who steals something worth more than thirteen and a half pence must, by law, hang. The woman jumps up, shaking, and cries that she wouldn't hang the poor thing for the whole world. The judge says the value can be revised, since it hasn't been written down yet. She says to call the pig eightpence, and leaves with her pig. Out in the hall, the constable stops her and "buys" her three-shilling pig for eightpence, threatening her with the very law she just escaped.
+
+## The weapon nobody explained:
+
+The woman never wanted anyone dead. She wanted her Sunday dinner back. She did what everyone around her said to do: let the law handle it. Hendon, who loves Edward, said the same thing. Nobody told her what the law would do with her word. Only in a closed room, from a judge who chose a little mercy, did she learn that her truthful testimony about the price of a pig was about to put a rope around a hungry boy's neck.
+
+Her cry, "what have I done," is the moment the hidden weapon shows itself. People are told the law is where you take a wrong to get it righted. They aren't told that the law's answer to a stolen pig might be a hanging, a cage or a family's lost home. She was handed a loaded gun and told it was a complaint form.
+
+## The constable in the hall:
+
+And then the story twists the knife. The constable, a living man paid to enforce the law, follows the woman into the hall and uses what she just learned against her. Knowing she lied about the price to save the boy, he takes her pig for eightpence and threatens to report her if she objects. The same weapon that nearly hanged a hungry child turns into a tool to rob a poor woman of her dinner. The people holding the weapon decide whom it points at, and they can point it at anyone.
+
+## The pig woman and Bev at the corner store:
+
+*An imagined conversation between the woman with the pig and Bev, sixty, who owns a corner store. Last week Bev called the police on a man in his twenties who walked out with six cans of baby formula. She just found out from the officer that the total, a little over a hundred and fifty dollars, puts it over the line for a felony in her state, which can mean years in prison. They sit on milk crates in the stockroom, surrounded by flattened boxes, a space heater ticking at their feet.*
+
+Bev had the police report folded in her apron pocket. She'd read the line about the dollar amount eleven times. The register out front beeped as her nephew rang somebody up, and every beep made her jump a little.
+
+**Bev:** I didn't know there was a number. I just called because he walked out. I call every time. You can't let it slide or everybody'll do it.
+
+**Pig woman:** I didn't know there was a number either. Three shillings and eightpence, I said, and I was proud I'd said it true. Then the judge leaned in and told me thirteen pence and a half would hang the lad.
+
+**Bev:** What'd you do?
+
+**Pig woman:** Screamed, mostly. Then I lied. Called it eightpence. It was the best lie I ever told.
+
+*Bev pulled the report out and smoothed it on her knee. The space heater ticked.*
+
+**Bev:** The officer said if I list it as under a hundred, it's a misdemeanor. A fine, maybe some days. Over, and the DA can charge a felony. He said it like he was reading me the weather. He said, "Your call, ma'am."
+
+**Pig woman:** My call. That's what they do. Hand you the rope, and then it's your hand that pulled it.
+
+**Bev:** The kid had a car seat in his back seat. Empty. I saw it through the window when he drove off. I keep thinking about the empty car seat.
+
+**Pig woman:** Then he was buying milk for a baby, and he had nothing to buy it with.
+
+**Bev:** I'm short too, though. My margins are nothing. Six cans is a whole day's profit some days.
+
+**Pig woman:** Aye. And I was short my dinner. That's real. But I'd rather go without a pig than carry a hanged boy for the rest of my life.
+
+*Bev stared at the boxes for a long time. Out front, the register beeped again.*
+
+**Bev:** I'm going to call and say it was four cans. And I'm going to put a sign by the formula. "If you can't pay, ask me first." I don't know if I can afford that. But I know I can't afford the other thing.
+
+**Pig woman:** And watch the officer in the hall. The one that follows after. Mine took my pig for eightpence.
+
+## What the people might be feeling:
+
+The woman might be feeling the jolt of horror at learning her word could kill, then relief, then the sting of being robbed by the very officer who was supposed to protect her. Edward might be feeling bewildered and furious, a king learning firsthand how his own laws treat the poor. Hendon might be feeling sick terror for the boy he loves, and then joy. The judge might be feeling troubled pity and some quiet courage in bending the record. The constable might be feeling nothing but opportunity. In the imagined scene, Bev might be feeling guilt, fear for her thin margins and a growing resolve.
+
+## A middle path:
+
+One extreme says theft must always be reported and the law must take its full course, whatever the penalty. The other says a person who's been robbed should never seek anything back. The path between lets the person who was robbed name what they lost and ask for it back, while seeing the whole chain before handing a hungry person to people who can cage or kill them. Bev losing six cans of formula is a real loss. A young father spending years in prison doesn't restore it. Asking for the cans back, a payment plan or simply putting a sign by the formula could meet more needs on both sides.
+
+## A misreading to watch for:
+
+A reader might take this page to mean shop owners and robbed people are villains for calling the police. That's not the claim. The pig woman and Bev both did what everyone told them was right. The claim is that they deserved to know what the weapon does before it fired, and that the people who hold it, judges, prosecutors and constables, choose how heavily it lands.
+
+Another misreading would be that the judge solved everything. He showed mercy in one closed room. The law that hangs hungry people for a pig stayed on the books, and the constable walked out with the pig.
+
+## Who chose the harm:
+
+Hugo chose to steal the pig and shove it into a boy's arms to save himself. The lawmakers of Edward's England chose to make theft over thirteen and a half pence a hanging offense. The constable chose to extort the poor woman's pig with a threat. In the imagined scene, the lawmakers who set felony theft thresholds low enough to turn six cans of baby formula into a possible prison sentence chose that line, and the prosecutors who decide whether to charge it choose whether to use it.
+
+## For anyone deciding whether to report a theft:
+
+Before reporting, you could ask the officer or a lawyer what the charge could be at the value you're reporting, because the dollar amount can be the difference between a fine and years in prison. The risk is that officers may not explain it unless asked, so asking directly helps. If you want your loss repaid more than you want someone punished, some places have restorative justice or mediation programs where the person who took something can repay it or make amends without a cage. The risk is that those programs may need the prosecutor's agreement and aren't available everywhere, so asking early helps.
+
+If you run a store and see people stealing food or baby supplies, a sign that says "if you can't pay, ask," or a box of free basics near the door, can let a hungry person ask instead of take. That's only if you can absorb the cost without losing your own food or rent. You know your margins better than anyone.
+
+## Source:
+
+Mark Twain, *The Prince and the Pauper*, chapters 22 and 23. Project Gutenberg ebook 1837. The full text is in [source-texts/the-prince-and-the-pauper.txt](source-texts/the-prince-and-the-pauper.txt).
 
 
 ---

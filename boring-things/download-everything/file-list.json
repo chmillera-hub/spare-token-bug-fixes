@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3316,
- "total_bytes": 421378620,
+ "file_count": 3318,
+ "total_bytes": 421423217,
  "files": [
   {
    "path": ".gitignore",
@@ -829,7 +829,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 141114,
+   "bytes": 142735,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1792,7 +1792,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 126125,
+   "bytes": 126833,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2377,7 +2377,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 101013,
+   "bytes": 101532,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2481,6 +2481,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/measure-for-measure-a-little-brief-authority.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/measure-for-measure-a-little-brief-authority.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/measure-for-measure-like-unscoured-armour-hung-by-the-wall.md",
+   "title": "Like unscoured armour hung by the wall",
+   "bytes": 10394,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/measure-for-measure-like-unscoured-armour-hung-by-the-wall.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/measure-for-measure-like-unscoured-armour-hung-by-the-wall.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/medical-debt-and-the-fear-of-getting-care.md",
@@ -2692,7 +2701,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5514821,
+   "bytes": 5536914,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -4317,6 +4326,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-ugly-duckling.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-ugly-duckling.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md",
+   "title": "Break their mainsprings and pass away",
+   "bytes": 9262,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-velveteen-rabbit-get-him-a-new-one.md",
