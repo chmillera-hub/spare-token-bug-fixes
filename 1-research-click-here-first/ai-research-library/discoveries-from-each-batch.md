@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 225: a barber's stove and a pot of soup for an old scholar:
+
+- **The child with the least gave the most:** in Les Misérables a barber beside a warm stove shoves two freezing boys out with his razor still in hand, and Gavroche, unfed for three days, spends his last coin on their bread and keeps the smallest piece, while in the alternative the barber lets them stand by his fire.
+- **The coldest distress is the one nobody knocks on:** Father Mabeuf sells his meat, his firewood and finally his books while neighbors avoid him, and the book calls an old man's misery the coldest of all, while in the alternative one student's pot of soup and question about his books turns his knowledge into rent money and company.
+
 ## Run 224: day-old loaves at a baker's door and silver offered at supper:
 
 - **Nineteen years in chains began with one unasked question:** in Les Misérables Jean Valjean smashes a bakery window for bread for seven children and is sentenced to the galleys, while in the alternative the baker notices the hungry face at his window and asks how many mouths are waiting at home.

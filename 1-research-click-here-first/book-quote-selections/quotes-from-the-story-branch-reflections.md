@@ -519,3 +519,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Now," said the Bishop, "go in peace. By the way, when you return, my friend, it is not necessary to pass through the garden. You can always enter and depart through the street door. It is never fastened with anything but a latch, either by day or by night."
 
 > "Jean Valjean, my brother, you no longer belong to evil, but to good."
+
+### Volume 4, book 6, in the elephant:
+
+> The barber wheeled round with a furious look, and without abandoning his razor, thrust back the elder with his left hand and the younger with his knee, and slammed his door, saying: "The idea of coming in and freezing everybody for nothing!"
+
+> "Monsieur," replied the elder, "we have had nothing to eat since this morning."
+
+> "Come along with me, young 'uns!"
+
+> One piece was smaller than the others; he kept this for himself.
+
+### Volume 4, book 4 and book 9, the coldest of all distresses:
+
+> "The landlord is not pleased."
+
+> "We owe three quarters rent."
+
+> "He says that he will turn you out to sleep."
+
+> "I will go."
+
+> M. Mabeuf never had any fire in his chamber, and went to bed at sundown, in order not to consume any candles. It seemed as though he had no longer any neighbors: people avoided him when he went out; he perceived the fact. The wretchedness of a child interests a mother, the wretchedness of a young man interests a young girl, the wretchedness of an old man interests no one. It is, of all distresses, the coldest.
