@@ -66,4 +66,14 @@ The people of Liverpool who walked past a starving, houseless child without stop
 
 If you've arrived in a home where you feel unwanted, you can tell a teacher, a counselor, a caseworker, or any adult you trust exactly what's happening, though some of those adults are required to report concerns to child protection agencies, which can lead to a caseworker visit, so asking first what would happen next can help. If you're taking in a child, giving the children already in the house a real role in caring for the newcomer, and listening to their feelings too, can turn rivals into protectors.
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** a weary father unwraps his greatcoat and tells his wife to take a ragged child "as a gift of God; though it's as dark almost as if it came from the devil." A first guess might be that the family argues and then slowly makes room for the boy.
+
+**An alternative route:** Mrs Earnshaw opens her mouth to scold, then sees the boy's bare feet and stops. "Has he eaten?" she asks. Nelly warms milk while Hindley, fourteen, looks at the crushed fiddle in his father's coat and then at the shivering child, and says, "He can have my old boots." Cathy shows the boy her whip-less hands and laughs, and he laughs back without understanding a word. They make him a bed between the two children, and nobody carries him out to the landing.
+
+**What really happened:** "Mrs. Earnshaw was ready to fling it out of doors," asking "how he could fashion to bring that gipsy brat into the house, when they had their own bairns to feed and fend for?" Mr Earnshaw explains he found the boy "starving, and houseless, and as good as dumb, in the streets of Liverpool." Hindley blubbers over his crushed fiddle, and Cathy, missing her lost whip, shows "her humour by grinning and spitting at the stupid little thing." The children refuse to have him in their room, and Nelly puts him "on the landing of the stairs, hoping it might be gone on the morrow." She is sent away for a few days for her "cowardice and inhumanity," and the boy is named Heathcliff after a son who died.
+
+**The emotional energies side by side:** the real path runs through a mother's fury, a crushed fiddle blamed on a stranger, a child spat on and left on a cold landing on his very first night. The alternative path runs through one question about whether he has eaten and one pair of old boots offered. Heathcliff's whole life of revenge in the book starts in this house, and the alternative shows how different a first night could have been with a warm welcome instead of a landing.
+
 Source: Emily Brontë, Wuthering Heights (1847), chapter 4, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).

@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 221: a first night on the landing and a loaf carried up the mountain:
+
+- **A whole life of revenge started with a first night on a cold landing:** in Wuthering Heights the foundling is nearly flung out of doors, spat on and left on the stairs hoping he'll be gone by morning, while in the alternative one question about whether he has eaten and a pair of old boots make room for him between the children.
+- **Years of rumor can end in a single morning, or never start:** in Heidi the village steps off the road to avoid Alm-Uncle for years and only warms to him when he walks into church holding a child's hand, while in the alternative a baker's monthly climb with a loaf gives him a friend long before Heidi arrives.
+
 ## Run 220: one more breath of listening and notes placed on top:
 
 - **Half a sentence heard can cost a lifetime:** in Wuthering Heights Heathcliff leaves the moment Catherine says marrying him would degrade her, missing "he's more myself than I am," and the departure leads to three years of absence and a revenge that harms two families, while in the alternative a hand on his sleeve keeps him listening long enough to hear the love.

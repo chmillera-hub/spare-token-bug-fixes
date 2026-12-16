@@ -431,3 +431,23 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Yes," said Perks, reflectively, "it's not so much what you does as what you means; that's what I say. Now if it had been charity—"
 
 > "Oh, drat charity," said Mrs. Perks; "nobody won't offer you charity, Bert, however much you was to want it, I lay. That was just friendliness, that was."
+
+## Wuthering Heights, chapter 4, by Emily Brontë:
+
+> "See here, wife! I was never so beaten with anything in my life: but you must e'en take it as a gift of God; though it's as dark almost as if it came from the devil."
+
+> Mrs. Earnshaw was ready to fling it out of doors: she did fly up, asking how he could fashion to bring that gipsy brat into the house, when they had their own bairns to feed and fend for?
+
+> all that I could make out, amongst her scolding, was a tale of his seeing it starving, and houseless, and as good as dumb, in the streets of Liverpool
+
+> They entirely refused to have it in bed with them, or even in their room; and I had no more sense, so I put it on the landing of the stairs, hoping it might be gone on the morrow.
+
+## Heidi, the church chapter, by Johanna Spyri:
+
+> "He will have nothing to do with anybody, and never sets his foot inside a church from one year's end to another. When he does come down once in a while, everybody clears out of the way of him and his big stick."
+
+> "Come along, Heidi! the sun is up! Put on your best frock, for we are going to church together!"
+
+> But before the hymn was over every one was nudging his neighbor and whispering, "Do you see? Alm-Uncle is in church!"
+
+> And so everybody began to feel quite friendly towards Alm-Uncle, and the women now came up and related all they had been told by Peter and his grandmother, and finally they all stood there like people waiting for an old friend whom they had long missed from among their number.

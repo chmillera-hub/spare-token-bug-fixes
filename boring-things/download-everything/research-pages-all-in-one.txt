@@ -1367,10 +1367,12 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (32 pages, newest change first):
+### Revised 16 December 2026 (34 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Starving, and houseless](wuthering-heights-starving-and-houseless.md) walks question by question through the night the starving orphan Heathcliff was carried into a household where only one person wanted him, and what a welcome could have looked like. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
+- [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [He stayed to hear no further](wuthering-heights-he-stayed-to-hear-no-further.md) is a letter to Heathcliff as he leaves the kitchen after hearing only that marrying him "would degrade" Catherine, missing her next words, "I am Heathcliff." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [It wasn't charity. That was just friendliness.](the-railway-children-not-charity-friendliness.md): questions and answers on the porter Perks in E. Nesbit's The Railway Children, offended by a pile of birthday gifts until he hears the words of respect each neighbor sent with them. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -1542,7 +1544,7 @@ These pages were changed on this day after they were first added, for example wi
 - [The rolls are for grandmother](heidi-the-rolls-are-for-grandmother.md) answers the question inside Heidi's grief when the white rolls she saved for the blind grandmother are thrown away, and the day she piles twelve soft rolls into the old woman's lap.
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
 - [I never drank any so good before](heidi-i-never-drank-any-so-good-before.md): Heidi's first supper with her grandfather written as a menu, course by course, from a bowl of goat's milk on his own chair to the three-legged stool he makes her afterward.
-- [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend.
+- [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Everything rattles and creaks](heidi-everything-rattles-and-creaks.md) walks question by question through a blind grandmother lying awake in fear of her falling-down house, the child who listened, and the hermit who picked up his hammer.
 - [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison-with-a-gold-spoon.md): a translation table of what Coketown's workers asked for in Hard Times and how the mill owner Bounderby turned every request into a fantasy of eating with a gold spoon.
@@ -1572,7 +1574,7 @@ These pages were changed on this day after they were first added, for example wi
 - [No money to buy a candle](andersens-fairy-tales-no-money-to-buy-a-candle.md): two report cards for Andersen's little Tuk, who minded his sister, read until the light ran out, and carried an old washerwoman's water instead of studying.
 - [I did not then know how happy I was](andersens-fairy-tales-i-did-not-then-know-how-happy-i-was.md): Andersen's Fir Tree telling his one story to the attic mice until the rats demand larder stories, answered by Scheherazade and Eeyore, with mono no aware and the thinning room.
 - [The same wind to twist it](wuthering-heights-the-same-wind-to-twist-it.md): a family tree of the harm handed down in Wuthering Heights, from Hindley degrading Heathcliff to Heathcliff deliberately keeping Hareton ignorant, to Catherine finally teaching Hareton to read.
-- [Starving, and houseless](wuthering-heights-starving-and-houseless.md) walks question by question through the night the starving orphan Heathcliff was carried into a household where only one person wanted him, and what a welcome could have looked like.
+- [Starving, and houseless](wuthering-heights-starving-and-houseless.md) walks question by question through the night the starving orphan Heathcliff was carried into a household where only one person wanted him, and what a welcome could have looked like. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred.
 - [I didn't know you took my part](wuthering-heights-i-didnt-know-you-took-my-part.md) answers the question inside Cathy and Hareton's mutual hatred, two young people raised in their elders' revenge, and how truth, a plain apology, and a book offered with lessons broke the chain.
 - [He stayed to hear no further](wuthering-heights-he-stayed-to-hear-no-further.md) is a letter to Heathcliff as he leaves the kitchen after hearing only that marrying him "would degrade" Catherine, missing her next words, "I am Heathcliff." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -2063,7 +2065,7 @@ These pages were written during the library's first two days. The repository's s
 - [Turtle soup and venison with a gold spoon](hard-times-turtle-soup-and-venison-with-a-gold-spoon.md): a translation table of what Coketown's workers asked for in Hard Times and how the mill owner Bounderby turned every request into a fantasy of eating with a gold spoon.
 - [Unless I knew who had got the money](hard-times-unless-i-knew-who-had-got-the-money.md): a letter from a chatbot to Sissy Jupe in Hard Times, whose "mistakes" at school, asking who has the money and insisting starving people aren't a small percentage, are wiser than the lessons.
 - [Hearing loss and the shrinking circle](hearing-loss-and-the-shrinking-circle.md) starts from a trial where older adults given hearing aids kept about one more person in their lives and explores how losing the sound of voices can quietly empty a social life.
-- [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend.
+- [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Everything rattles and creaks](heidi-everything-rattles-and-creaks.md) walks question by question through a blind grandmother lying awake in fear of her falling-down house, the child who listened, and the hermit who picked up his hammer.
 - [I never drank any so good before](heidi-i-never-drank-any-so-good-before.md): Heidi's first supper with her grandfather written as a menu, course by course, from a bowl of goat's milk on his own chair to the three-legged stool he makes her afterward.
@@ -2291,7 +2293,7 @@ These pages were written during the library's first two days. The repository's s
 - [He stayed to hear no further](wuthering-heights-he-stayed-to-hear-no-further.md) is a letter to Heathcliff as he leaves the kitchen after hearing only that marrying him "would degrade" Catherine, missing her next words, "I am Heathcliff." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [I didn't know you took my part](wuthering-heights-i-didnt-know-you-took-my-part.md) answers the question inside Cathy and Hareton's mutual hatred, two young people raised in their elders' revenge, and how truth, a plain apology, and a book offered with lessons broke the chain.
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred.
-- [Starving, and houseless](wuthering-heights-starving-and-houseless.md) walks question by question through the night the starving orphan Heathcliff was carried into a household where only one person wanted him, and what a welcome could have looked like.
+- [Starving, and houseless](wuthering-heights-starving-and-houseless.md) walks question by question through the night the starving orphan Heathcliff was carried into a household where only one person wanted him, and what a welcome could have looked like. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [The same wind to twist it](wuthering-heights-the-same-wind-to-twist-it.md): a family tree of the harm handed down in Wuthering Heights, from Hindley degrading Heathcliff to Heathcliff deliberately keeping Hareton ignorant, to Catherine finally teaching Hareton to read.
 
 <!-- dated-list-end -->
@@ -2642,7 +2644,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge.
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
-- [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend.
+- [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Consumed with homesickness](heidi-consumed-with-homesickness.md) answers the wealthy Herr Sesemann's letter as an advice column after his doctor finds Heidi sleepwalking and wasting away from homesickness in a house full of comforts. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [The rolls are for grandmother](heidi-the-rolls-are-for-grandmother.md) answers the question inside Heidi's grief when the white rolls she saved for the blind grandmother are thrown away, and the day she piles twelve soft rolls into the old woman's lap.
 - [Everything rattles and creaks](heidi-everything-rattles-and-creaks.md) walks question by question through a blind grandmother lying awake in fear of her falling-down house, the child who listened, and the hermit who picked up his hammer.
@@ -2656,7 +2658,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [He stayed to hear no further](wuthering-heights-he-stayed-to-hear-no-further.md) is a letter to Heathcliff as he leaves the kitchen after hearing only that marrying him "would degrade" Catherine, missing her next words, "I am Heathcliff." A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred.
 - [A prince in disguise](wuthering-heights-a-prince-in-disguise.md) imagines Heathcliff's feelings while Nelly washes him on Christmas morning and tells him his parents might have been an emperor and a queen, and how quickly that moment of dignity was crushed.
-- [Starving, and houseless](wuthering-heights-starving-and-houseless.md) walks question by question through the night the starving orphan Heathcliff was carried into a household where only one person wanted him, and what a welcome could have looked like.
+- [Starving, and houseless](wuthering-heights-starving-and-houseless.md) walks question by question through the night the starving orphan Heathcliff was carried into a household where only one person wanted him, and what a welcome could have looked like. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [An existence of yours beyond you](wuthering-heights-an-existence-of-yours-beyond-you.md): Catherine's kitchen-floor speech in Wuthering Heights about needing a life beyond her own body in the person who knows her, torn against the fear of being poor, with a warning against reading Heathcliff's cruelty as proof of love.
 - [Into a better shape](great-expectations-into-a-better-shape.md) answers Estella, raised to have no heart and changed by a cruel marriage, as an advice column about asking for friendship from the man whose love she once mocked.
 - [Don't be so good to me](great-expectations-dont-be-so-good-to-me.md) answers the question inside Pip's cry "Strike me, Joe" when the friend he snubbed nurses him through fever, and why Joe's friendship heals guilt that punishment never could.
@@ -8829,6 +8831,26 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Yes," said Perks, reflectively, "it's not so much what you does as what you means; that's what I say. Now if it had been charity—"
 
 > "Oh, drat charity," said Mrs. Perks; "nobody won't offer you charity, Bert, however much you was to want it, I lay. That was just friendliness, that was."
+
+## Wuthering Heights, chapter 4, by Emily Brontë:
+
+> "See here, wife! I was never so beaten with anything in my life: but you must e'en take it as a gift of God; though it's as dark almost as if it came from the devil."
+
+> Mrs. Earnshaw was ready to fling it out of doors: she did fly up, asking how he could fashion to bring that gipsy brat into the house, when they had their own bairns to feed and fend for?
+
+> all that I could make out, amongst her scolding, was a tale of his seeing it starving, and houseless, and as good as dumb, in the streets of Liverpool
+
+> They entirely refused to have it in bed with them, or even in their room; and I had no more sense, so I put it on the landing of the stairs, hoping it might be gone on the morrow.
+
+## Heidi, the church chapter, by Johanna Spyri:
+
+> "He will have nothing to do with anybody, and never sets his foot inside a church from one year's end to another. When he does come down once in a while, everybody clears out of the way of him and his big stick."
+
+> "Come along, Heidi! the sun is up! Put on your best frock, for we are going to church together!"
+
+> But before the hymn was over every one was nudging his neighbor and whispering, "Do you see? Alm-Uncle is in church!"
+
+> And so everybody began to feel quite friendly towards Alm-Uncle, and the women now came up and related all they had been told by Peter and his grandmother, and finally they all stood there like people waiting for an old friend whom they had long missed from among their number.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md
