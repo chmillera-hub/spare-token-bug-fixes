@@ -4,6 +4,15 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 187: two new Gutenberg reflections about love sent in hints and love disowned as nobody's:
+
+- **A whole heart can be squeezed into three words so tame nobody hears the cliff underneath:** Dickens's Mr. Barkis sent "Barkis is willin'" to Peggotty through a child's letter, then waited months for an answer to a question he never asked aloud, because he'd never said six words to her himself.
+- **A hint can never be refused, and it also can't be answered:** an imagined trucker liked a diner cook's every post for two years and commented "Looks good!", then answered her opening, "I wonder what a guy like you does on all those miles," with "drive, mostly."
+- **One plain sentence said out loud lets the other person give a real yes or no:** he finally said at the counter that he ate her pot roast every Tuesday because he liked being near her, his voice cracked on "near you," and she said yes, adding that she had counted a hundred and four pot roasts.
+- **A lonely person can talk themselves out of love by listing their defects and handing the longing to "nobody":** Arthur Clennam in Little Dorrit imagined a man with no charm, family or fortune, called the love nobody's weakness, and wondered if it would be better to flow away like a river, numb to happiness and to pain.
+- **Calling yourself nobody can keep you from seeing who is already treating you as somebody:** Clennam floated Pet's roses down the river and never noticed Amy Dorrit loving him, and an imagined laid-off woman who said "I'm past all that" never noticed the coworker who brought her coffee every Saturday for a year.
+- **Turning the third person back into the first person can make a longing yours again:** the coworker said "you're not past anything, I've been bringing you coffee because I like you," and the two of them threw away their lists of defects out loud on the walk home.
+
 ## Run 186: two new Gutenberg reflections about a magic pot for peeking into kitchens and a woman who cared for herself:
 
 - **A gadget that shows everyone else's dinner can feel safer than one living friend at your door:** in Andersen's "The Swineherd," a princess refused a rose from a father's grave and a singing nightingale because they were natural, then traded kisses for a pot that let her smell every dish in the city and cried "we know who has soup."
