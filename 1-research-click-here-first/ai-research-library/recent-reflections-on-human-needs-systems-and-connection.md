@@ -132,7 +132,7 @@ Fuller page: [the threat scale and the witness who holds a key](the-threat-scale
 
 When one workplace holds a person's paycheck, creative purpose, friend group and public reputation at once, any unapproved bond can turn into a threat to everyone's rent. Reading a public account of a workplace conflict at a small podcast studio through the three needs, without turning anyone into a monster, shows frightened adults reacting to survival pressure:
 
-- **The young employee:** moved alone to a new city for a dream job, so her rent, routine and community all depended on her employers. Her loneliness made a boss's intense attention feel like a lifeline, and when the secret cracked open, fear of losing her home and routine shaped both her silence and her attempt to negotiate an exit.
+- **The new employee:** lowest on the power ladder, moved alone to a new city for a dream job, so her rent, routine and community all depended on her employers. Her loneliness made a boss's intense attention feel like a lifeline, and when the secret cracked open, fear of losing her home and routine shaped both her silence and her attempt to negotiate an exit.
 - **The host who was her boss:** safe in food and shelter, yet seeking late-night closeness across a steep power gap, which turned someone else's survival into collateral. When his marriage, image and income wobbled, he turned to silence agreements and control of the story.
 - **The spouse and co-owner:** facing a sudden threat to her marriage, her family's home and the business she built, which pushed her toward fast removal and public rallying of her circle.
 - **HR:** paid staff protecting their own paychecks by turning heartbreak into legal liability and late-night settlement pressure.

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
- "file_count": 3342,
- "total_bytes": 422169170,
+ "file_count": 3346,
+ "total_bytes": 422256313,
  "files": [
   {
    "path": ".gitignore",
@@ -366,6 +366,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-phone-as-a-lifeline.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/a-workplace-that-holds-every-key.md",
+   "title": "A workplace that holds every key",
+   "bytes": 12301,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/a-workplace-that-holds-every-key.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/a-workplace-that-holds-every-key.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/after-the-door-closes.md",
@@ -865,7 +874,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 153086,
+   "bytes": 153084,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -2051,6 +2060,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/julius-caesar-the-suburbs-of-your-good-pleasure.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/keep-it-in-your-pants-and-the-enforced-distance-at-work.md",
+   "title": "\"Keep it in your pants\" and the enforced distance at work",
+   "bytes": 9011,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/keep-it-in-your-pants-and-the-enforced-distance-at-work.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/keep-it-in-your-pants-and-the-enforced-distance-at-work.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md",
    "title": "Banish plump Jack, and banish all the world",
    "bytes": 11704,
@@ -2467,7 +2485,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 105950,
+   "bytes": 106252,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2827,7 +2845,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 5904344,
+   "bytes": 5952235,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -3007,11 +3025,20 @@
   {
    "path": "1-research-click-here-first/ai-research-library/recent-reflections-on-human-needs-systems-and-connection.md",
    "title": "Recent reflections: human needs, systems and connection",
-   "bytes": 17793,
+   "bytes": 17819,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/recent-reflections-on-human-needs-systems-and-connection.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/recent-reflections-on-human-needs-systems-and-connection.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/reporting-only-when-someone-is-being-hurt.md",
+   "title": "Reporting only when someone is being hurt",
+   "bytes": 7799,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/reporting-only-when-someone-is-being-hurt.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/reporting-only-when-someone-is-being-hurt.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/romeo-and-juliet-hang-beg-starve-die-in-the-streets.md",
@@ -4497,6 +4524,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-tempest-to-feed-my-innocent-people.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-tempest-to-feed-my-innocent-people.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/the-threat-scale-and-the-witness-who-holds-a-key.md",
+   "title": "The threat scale and the witness who holds a key",
+   "bytes": 9815,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-threat-scale-and-the-witness-who-holds-a-key.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/the-threat-scale-and-the-witness-who-holds-a-key.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/the-two-noble-kinsmen-in-one-another-families.md",

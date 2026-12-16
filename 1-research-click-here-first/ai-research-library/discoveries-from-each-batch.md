@@ -10,7 +10,7 @@ This page gathers the deep emotional and spiritual discoveries found while writi
 - **Consensual closeness rates zero danger to an untouched bystander:** a tiger, a knife or a cliff edge can hurt someone nearby, while two adults kissing or being intimate across a parking lot point at nobody.
 - **The danger attached to closeness is built by the people who punish it:** firing over photos, indecency charges, blackmail and family exile turn a zero into an eight, and then many people blame the closeness.
 - **Rules backed by cages turn every witness into a possible key to someone's cell:** the more harmless acts carry cages, the more strangers fear each other's eyes, and the more people retreat behind headphones and closed blinds.
-- **When one workplace holds every key, losing the job means losing everything at once:** a young worker far from home lost her paycheck, her routine and her whole community in a single day, while the person with the most power held every key.
+- **When one workplace holds every key, losing the job means losing everything at once:** a new worker far from home lost her paycheck, her routine and her whole community in a single day, while the person with the most power held every key.
 - **"Keep it in your pants" offers nothing in place of what it takes away:** it asks people to wall off their hearts from the coworkers they see most, backed by the threat of a stopped paycheck, and an imagined dock worker was finally asked about her sister three weeks after the funeral.
 
 ## Run 202: two Gutenberg reflections on food with a leash and help designed to be refused:
