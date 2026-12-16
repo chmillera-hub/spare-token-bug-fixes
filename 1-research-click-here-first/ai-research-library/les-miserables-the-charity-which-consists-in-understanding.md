@@ -66,4 +66,14 @@ If you've been fired or threatened with firing because of something about your f
 
 If you supervise others, you can ask Hugo's question before any decision: do I have the charity of giving, or also the charity of understanding?
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** Hugo describes a factory superintendent "full of the charity which consists in giving, but not having in the same degree that charity which consists in understanding and in forgiving." A first guess might be that she does something generous and something cruel in the same breath, and the cruel part is what lands.
+
+**An alternative route:** when the gossip Madame Victurnien returns from Montfermeil and announces, "I have seen the child," the superintendent calls Fantine into her office before deciding anything. "Is it true you have a little girl?" she asks. Fantine, shaking, says yes, a daughter she pays an innkeeper to keep because no workroom would have hired her with a baby. The superintendent sits back, thinks of the mayor's fund for the workwomen, and says, "Then your wages matter more than I knew. Keep working, and tell me if the innkeepers raise their price again." Fantine walks back to her bench with her job and her secret both safe.
+
+**What really happened:** "one morning, the superintendent of the workroom handed her fifty francs from the mayor, told her that she was no longer employed in the shop, and requested her, in the mayor's name, to leave the neighborhood." It was "the very month when the Thénardiers, after having demanded twelve francs instead of six, had just exacted fifteen francs instead of twelve." Fantine "could not leave the neighborhood; she was in debt for her rent and furniture. Fifty francs was not sufficient to cancel this debt." She is ordered "to leave the shop on the instant," and Hugo says the superintendent "had instituted the suit, judged, condemned, and executed Fantine," while the mayor himself never heard a word. From there Fantine sells her hair, her teeth and finally herself, and dies before she can see her daughter again.
+
+**The emotional energies side by side:** the real path runs through a closed-door judgment, fifty francs handed over like a dismissal fee, a woman too ashamed to speak and a slide that ends in her death. The alternative path runs through one question about the child and one minute of understanding, which turns the same fund into help instead of a goodbye. The money is the same in both paths. The difference is whether the person holding it chose to understand the worker in front of her before she judged her.
+
 Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 1, Book 5, Chapters 2, 8, 9 and 10, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).

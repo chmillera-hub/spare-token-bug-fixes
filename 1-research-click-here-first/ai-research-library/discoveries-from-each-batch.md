@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 226: one question before a judgment and a lantern carried by the man who asked:
+
+- **The same fund can be a goodbye or a lifeline:** in Les Misérables the superintendent hands Fantine fifty francs and fires her for having a child, which starts her fall into ruin and death, while in the alternative she asks about the child first and the same charity fund keeps Fantine working.
+- **A child's lie can be fear wearing a mask:** Cosette lies that the horse was watered because she dreads the dark forest, and she's sent alone anyway until Jean Valjean lifts her bucket, while in the alternative the pedler hears the fear under the lie and fetches the water himself.
+
 ## Run 225: a barber's stove and a pot of soup for an old scholar:
 
 - **The child with the least gave the most:** in Les Misérables a barber beside a warm stove shoves two freezing boys out with his razor still in hand, and Gavroche, unfed for three days, spends his last coin on their bread and keeps the smallest piece, while in the alternative the barber lets them stand by his fire.

@@ -541,3 +541,27 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I will go."
 
 > M. Mabeuf never had any fire in his chamber, and went to bed at sundown, in order not to consume any candles. It seemed as though he had no longer any neighbors: people avoided him when he went out; he perceived the fact. The wretchedness of a child interests a mother, the wretchedness of a young man interests a young girl, the wretchedness of an old man interests no one. It is, of all distresses, the coldest.
+
+### Volume 1, book 5, the charity which consists in understanding:
+
+> one morning, the superintendent of the workroom handed her fifty francs from the mayor, told her that she was no longer employed in the shop, and requested her, in the mayor's name, to leave the neighborhood.
+
+> Fantine was overwhelmed. She could not leave the neighborhood; she was in debt for her rent and furniture. Fifty francs was not sufficient to cancel this debt.
+
+> a truly respectable person, firm, equitable, upright, full of the charity which consists in giving, but not having in the same degree that charity which consists in understanding and in forgiving.
+
+> It was with this full power, and the conviction that she was doing right, that the superintendent had instituted the suit, judged, condemned, and executed Fantine.
+
+### Volume 2, book 3, the child was not afraid:
+
+> "There's a brat as big as my fist who tells lies as big as the house," exclaimed the pedler.
+
+> "Mademoiselle Dog-lack-name, go and water that horse."
+
+> She walked bent forward, with drooping head, like an old woman; the weight of the bucket strained and stiffened her thin arms.
+
+> At that moment she suddenly became conscious that her bucket no longer weighed anything at all: a hand, which seemed to her enormous, had just seized the handle, and lifted it vigorously.
+
+> The child was not afraid.
+
+> "I don't think so. Other people have mothers. I have none."
