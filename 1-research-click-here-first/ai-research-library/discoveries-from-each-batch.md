@@ -4,6 +4,13 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 202: two Gutenberg reflections on food with a leash and help designed to be refused:
+
+- **Whoever holds the food holds power over the hungry:** in The People of the Abyss, an officer silenced seven hundred sleepless men by threatening their breakfast, and Jack London wrote that when one man feeds another he is that man's master.
+- **A meal held behind speeches turns food into a price:** the men sat through song and prayer before two slices of bread, though they were yearning for food, not sermons, and real care might feed people first and offer everything else as a free choice.
+- **Help can be shaped so it doesn't help:** in Oliver Twist, Mr Bumble explained that the great principle of relief was to give the poor exactly what they don't want so they get tired of asking, and laughed over tea about a man who died in the street after being handed potatoes he couldn't use.
+- **A drop in applicants is not a drop in need:** an imagined caseworker whose office added a weekday-morning orientation watched her supervisor celebrate a thirty-one percent drop, and wrote down the four people who couldn't attend because of work, buses and childcare.
+
 ## Run 201: two Gutenberg reflections on forced humility and being told to heal alone:
 
 - **Forced humility can grow into a hunger for power:** in David Copperfield, Uriah Heep was taught at a charity school to bow and pull off his cap from morning to night, and when he finally got a little power he used it to squeeze the people he'd been made to bow before.

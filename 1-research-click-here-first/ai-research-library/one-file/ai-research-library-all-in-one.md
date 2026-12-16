@@ -298,6 +298,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - nowhere-to-just-sit-together.md
 - nowhere-to-use-the-bathroom.md
 - oliver-twist-a-long-grace-over-the-short-commons.md
+- oliver-twist-give-the-paupers-exactly-what-they-dont-want.md
 - oliver-twist-none-relieved-him.md
 - oliver-twist-perhaps-she-has-sat-by-me.md
 - oliver-twist-sevenpence-halfpenny-per-small-head.md
@@ -381,6 +382,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-people-of-the-abyss-o-dear-soft-people.md
 - the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md
 - the-people-of-the-abyss-the-rules-of-the-spike.md
+- the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md
 - the-prince-and-the-pauper-call-the-pig-eightpence.md
 - the-prince-and-the-pauper-his-empty-grandeurs.md
 - the-prince-and-the-pauper-if-thou-art-truly-the-king.md
@@ -674,6 +676,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [O dear, soft people](the-people-of-the-abyss-o-dear-soft-people.md): a letter from a chatbot answering Jack London's question "how can you ever understand?" in The People of the Abyss, after two old men walking to a workhouse bed eat orange peel off the pavement and the Carpenter explains the casual-ward rules that trap him.
 - [Carrying the banner](the-people-of-the-abyss-carrying-the-banner.md): one rainy night in 1902 London told hour by hour from Jack London's The People of the Abyss, as policemen move an old woman and other homeless people on whenever they doze, until the park gates open before dawn.
 - [The large white jug and corkscrew](the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md): Jack London's chapter on Dan Cullen, a dock worker punished for ten years for leading a strike, dying alone while a neighbor asks for her jug back, and the cobbler and son who wash his sheets.
+- [You may eat or go hungry, as I elect](the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md): seven hundred sleepless men kept standing for hours, threatened with losing breakfast and preached at before two slices of bread in The People of the Abyss chapter 11, with an imagined former line cook choosing between a locked-door church breakfast and a job interview.
 - [Well, why should she?](pollyanna-well-why-should-she.md): two readers at a library table disagree about the glad game in Eleanor H. Porter's Pollyanna, after Pollyanna learns she may never walk again and John Pendleton defends her right not to be glad.
 - [If ye has a home, ye has folks](pollyanna-if-ye-has-a-home-ye-has-folks.md): an advice column letter from Jimmy Bean, the ten-year-old orphan in Pollyanna who left a crowded orphans' home hunting for folks, and a columnist's answer.
 - [Rather see Jimmy Bean grow than just a report](pollyanna-rather-see-jimmy-bean-grow-than-just-a-report.md): the Ladies' Aid meeting in Pollyanna, where church women turn down a homeless boy to keep their missionary giving at the top of a printed report, unpacked and then played again the way a village could have run it.
@@ -711,6 +714,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [It wasn't charity. That was just friendliness.](the-railway-children-not-charity-friendliness.md): questions and answers on the porter Perks in E. Nesbit's The Railway Children, offended by a pile of birthday gifts until he hears the words of respect each neighbor sent with them.
 - [Oh, my Daddy, my Daddy](the-railway-children-oh-my-daddy-my-daddy.md): Bobbie in The Railway Children learning from a newspaper wrapper that her father is in prison and going down to tea saying her head aches, paired with a thirteen-year-old who tells classmates her dad travels for work.
 - [None relieved him](oliver-twist-none-relieved-him.md): an essay on Oliver Twist's seven-day walk to London past village signs threatening jail for begging, the two strangers who fed him, and the first boy in Barnet to stop, who was recruiting him for a thief.
+- [Give the paupers exactly what they don't want](oliver-twist-give-the-paupers-exactly-what-they-dont-want.md): Mr Bumble laughing over tea in Oliver Twist chapter 23 about a man who died in the street after being given potatoes he couldn't use, and explaining that relief works by making the poor give up, with an imagined caseworker whose office celebrated a drop in applicants.
 - [To the little girl in the attic. From a friend.](a-little-princess-to-the-little-girl-in-the-attic.md): questions and answers on Sara Crewe in A Little Princess waking cold and starving to a fire, food and blankets left secretly by neighbors, and weeping not at the food but at the note saying someone cares.
 - [They are not fit to be seen](black-beauty-they-are-not-fit-to-be-seen.md): an essay on the bearing rein in Anna Sewell's Black Beauty, strapped tighter hole by hole so a lady's horses look fashionable, the coachman who knows it's wrong and washes his hands of it, and harm done for appearance.
 - [I can't feel as I've got any father but one](silas-marner-any-father-but-one.md): Eppie's letter to an advice column in George Eliot's Silas Marner after refusing the rich birth father who gave her up, choosing the weaver who raised her and a poor warm home, with an answer that lifts the guilt.
@@ -1050,6 +1054,13 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 202: two Gutenberg reflections on food with a leash and help designed to be refused:
+
+- **Whoever holds the food holds power over the hungry:** in The People of the Abyss, an officer silenced seven hundred sleepless men by threatening their breakfast, and Jack London wrote that when one man feeds another he is that man's master.
+- **A meal held behind speeches turns food into a price:** the men sat through song and prayer before two slices of bread, though they were yearning for food, not sermons, and real care might feed people first and offer everything else as a free choice.
+- **Help can be shaped so it doesn't help:** in Oliver Twist, Mr Bumble explained that the great principle of relief was to give the poor exactly what they don't want so they get tired of asking, and laughed over tea about a man who died in the street after being handed potatoes he couldn't use.
+- **A drop in applicants is not a drop in need:** an imagined caseworker whose office added a weekday-morning orientation watched her supervisor celebrate a thirty-one percent drop, and wrote down the four people who couldn't attend because of work, buses and childcare.
 
 ## Run 201: two Gutenberg reflections on forced humility and being told to heal alone:
 
@@ -31725,6 +31736,103 @@ Source: Oliver Twist, by Charles Dickens (1838), chapters 2 and 3, quoted from t
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/oliver-twist-give-the-paupers-exactly-what-they-dont-want.md
+
+# Give the paupers exactly what they don't want
+
+**Emotional energy:** Cozy and chilling, two parish officials sipping tea by a warm fire, laughing about a ragged man who said he'd die in the street if he got only potatoes, and who did, while one of them explains that the whole art of relief is making the poor give up and stop asking.
+
+> “Well, ma’am,” rejoined the beadle, “he went away; and he _did_ die in the streets. There’s a obstinate pauper for you!”
+
+> “The great principle of out-of-door relief is, to give the paupers exactly what they don’t want; and then they get tired of coming.”
+
+## The story:
+
+In Charles Dickens's *Oliver Twist*, Mr Bumble is the self-important beadle, a parish officer, who oversees the workhouse where Oliver was born. In chapter 23, on a bitter winter night, Bumble visits Mrs Corney, the workhouse matron, in her warm little room, where she's having tea.
+
+Bumble complains that the paupers are never satisfied. The parish gave away twenty loaves and some cheese that afternoon, he says, and one man with a large family who got a loaf and some cheese had the nerve to ask for a few coals as well. Another man, with hardly a rag on his back, went to the overseer's door while the overseer had company arriving for dinner and said he must be helped. The overseer sent out a pound of potatoes and half a pint of oatmeal. The man said that was no use to him. The overseer took it back and said he'd get nothing else. The man said, "Then I'll die in the streets!" The overseer said, "Oh no, you won't." Bumble finishes: the man went away and did die in the streets. "There's a obstinate pauper for you!" Mrs Corney laughs.
+
+She asks whether help given outside the workhouse is a bad thing. Bumble, smiling, explains the great principle: give the paupers exactly what they don't want, and they get tired of asking. That, he says, is why newspaper stories show sick families relieved with slices of cheese. These are official secrets, he adds, not to be spoken of outside the parish officers. Then he unpacks the fresh port wine the board ordered for the infirmary.
+
+## Help designed to be refused:
+
+Bumble says out loud what many systems of help still do quietly. The goal isn't to meet the need. The goal is to make asking so frustrating, humiliating or useless that people stop asking. Potatoes for a man with no way to cook them. Cheese for a sick family. Coals refused to a father who can't warm his children. Each "help" was technically given, and each was shaped so it didn't help.
+
+Modern versions can look different: forms that run dozens of pages, appointments only during work hours, offices miles from bus lines, requirements to reapply every few months, documents a person in crisis can't gather. Each can be explained as careful management. Together, they can do exactly what Bumble describes: people get tired of asking. When they stop, the officials can count the drop as success.
+
+## Laughing over tea:
+
+The scene is so horrifying because it's so comfortable. Bumble and Mrs Corney sit by a fire on a freezing night, sipping tea, with bottles of port wine for the infirmary on the chest. A man died in the street, and they laugh. They call him obstinate, as if dying were his stubbornness. The comfort of the room makes the cold outside invisible to them, and they talk about the poor the way people talk about a nuisance.
+
+Nobody in the room asks what the man needed. Something cooked, maybe, or a fire, or a roof for the night. The overseer had company arriving for dinner. The man's presence at the door was an embarrassment, and the potatoes were a way to make him leave.
+
+## "Official secrets":
+
+Bumble asks Mrs Corney to keep the principle quiet. That tells us he knows it wouldn't sound good in the newspapers. The people who design help to be refused rarely announce it. They describe the paperwork as accountability, the waits as fairness and the drop in applicants as fewer people in need. The principle survives by never being said plainly.
+
+## Bumble and Yvette in the break room:
+
+*An imagined conversation between Mr Bumble and Yvette, fifty-two, a caseworker at a county benefits office. Her office recently added a rule that applicants for emergency food assistance must attend an in-person orientation, held only on weekday mornings, before their application is processed. At this morning's staff meeting, her supervisor showed a slide celebrating a thirty-one percent drop in applications and called it "improved program integrity." Yvette sits in the office break room with a cup of burnt coffee. Mr Bumble sits across from her in his cocked hat, very pleased.*
+
+Yvette had sat through the slide with her pen pressed so firmly into her notepad that it tore through. Thirty-one percent. She'd personally had four people call her that week saying they couldn't get off work for the orientation.
+
+**Bumble:** A splendid result, ma'am! Thirty-one percent! The great principle, you see. Give them what they don't want, and they get tired of asking.
+
+**Yvette:** They didn't get tired. They couldn't get here. One of them works mornings at a car wash. One doesn't have a car and the bus doesn't run here before ten. One has a toddler and nobody to watch her.
+
+**Bumble:** Obstinate, all of them. If they truly needed it, they'd find a way.
+
+**Yvette:** One of them called me crying. She said, "If I miss work to sit in your orientation, I lose the job, and then I really need the food." What am I supposed to say to that?
+
+**Bumble:** In my parish, the overseer told a man he'd get nothing else. The man said he'd die in the streets. And he did. Obstinate to the last.
+
+*Yvette set her coffee down so fast it slopped over the rim.*
+
+**Yvette:** You're telling me that like it's a joke.
+
+**Bumble:** It was a very good one at the time. Mrs Corney laughed.
+
+**Yvette:** Somebody died, and you laughed over tea.
+
+*Bumble opened his mouth, then closed it. For the first time, he looked uncertain, adjusting his hat.*
+
+**Bumble:** These are official secrets, ma'am. Not to be spoken of.
+
+**Yvette:** No. I'm speaking of it.
+
+*She pulled the torn notepad toward her and wrote: "4 applicants this week unable to attend morning orientation due to work, transportation, childcare. Request: evening and phone options." Then she wrote a second line, pressing more gently: "Drop in applications is not drop in need."*
+
+## What the people might be feeling:
+
+The man at the overseer's door might have felt desperate, humiliated and furious at being handed something useless when he was freezing. Bumble might be feeling smug comfort and a puffed-up sense of his own importance. Mrs Corney might be feeling cozy amusement, and perhaps relief that the cold is outside her room. In the imagined scene, Yvette might be feeling disgust, grief for the people who called her and a growing resolve to say plainly what her supervisor's slide hides.
+
+## A middle path:
+
+One extreme says help should be easy for anyone to claim, with no checks at all. The other says help should be made difficult so that only the truly desperate keep asking. The path between keeps whatever simple checks are needed while designing every step around whether a struggling person can actually complete it: evening and phone options, help with forms, offices near transit. It measures success by needs met, not by applicants who gave up.
+
+## A misreading to watch for:
+
+A reader might take this page to mean every caseworker is a Bumble. That's not the claim. Many people inside benefits offices, like Yvette, see the harm and push against it. The claim is about the people who design help to be refused, and who count giving up as success.
+
+Another misreading would be that the man who died was stubborn. Bumble calls him obstinate. He asked for something he could use and was given something he couldn't, then turned away.
+
+## Who chose the harm:
+
+The parish overseer chose to give a freezing man potatoes he couldn't cook, take them back when he objected and send him away to die. Mr Bumble chose to treat the death as a joke and to call useless relief a "great principle." The parish board chose to order port wine for the infirmary while relieving sick families with slices of cheese. In the imagined scene, the county officials who added a weekday-morning orientation requirement chose a barrier that working people, people without cars and parents without childcare can't pass, and the supervisor chose to celebrate the drop.
+
+## For anyone facing help designed to be refused:
+
+If a benefits office requires something you can't do, like a weekday appointment, a document you don't have or an office you can't reach, you can ask in writing for an accommodation, such as a phone appointment, evening hours or help getting the document. Writing down the date and who you asked creates a record. The risk is that they may say no or not answer. You can manage that by asking a legal aid office or a benefits advocate to ask for you, since requests from advocates are often answered faster, and by applying anyway so your application date is recorded.
+
+If you work inside one of those offices, you can write down what you see, as Yvette did: who couldn't complete a step and why. A plain count of barriers can be tougher for supervisors to celebrate away.
+
+## Source:
+
+Charles Dickens, *Oliver Twist*, chapter 23. Project Gutenberg ebook 730. The full text is in [source-texts/oliver-twist.txt](source-texts/oliver-twist.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/oliver-twist-none-relieved-him.md
 
 # None relieved him
@@ -39325,6 +39433,103 @@ If you have nowhere to sleep, in the United States you can call 211 and say plai
 If you run a shelter or sit on a board that funds one, you can read your rules out loud, one at a time, and ask of each one whether it protects people or controls them.
 
 Source: The People of the Abyss, by Jack London (1903), chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/the-people-of-the-abyss.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md
+
+# You may eat or go hungry, as I elect
+
+**Emotional energy:** Faint and furious, seven hundred men who walked the streets all night standing packed for hours in a courtyard, threatened with losing their breakfast if they shuffled, then made to sit through a sermon before two slices of bread arrive in paper.
+
+> He seemed to me to revel in that he was a man in authority, able to say to half a thousand ragged wretches, “you may eat or go hungry, as I elect.”
+
+> We could not strike back, for we were starving; and it is the way of the world that when one man feeds another he is that man’s master.
+
+## The story:
+
+In *The People of the Abyss*, Jack London's 1903 account of living among the poorest people of London's East End, London spends a night "carrying the banner," walking the streets because he has nowhere to sleep. In chapter 11, at dawn, he joins a crowd outside a Salvation Army building on Blackfriars Road, where breakfast is given away on Sunday mornings. He's careful to say he knows nothing about the Salvation Army in general and is describing only this one branch.
+
+Police keep scattering the men from the doorway. At half past seven, a worker opens a small door: men with tickets, handed out by chance the night before, can step in, wash and rest. Everyone else waits outside until nine. When the gate opens, the men are crushed into a courtyard like sardines and kept standing for another hour, faint from a sleepless night with nothing to eat. Some fall asleep on their feet.
+
+When the men grow restless, an officer called the adjutant steps out and threatens to march them all out with no breakfast if they don't stop. London writes that the man seemed to revel in the power to tell hundreds of ragged men they could eat or go hungry as he chose. A dead silence falls. The men can't push back, London writes, because they are starving, and when one man feeds another, he is that man's master.
+
+Nearly seven hundred men finally sit down, not to food but to speeches, songs and prayer. The sermon promises they'll feast in Paradise if they follow directions. Around eleven, breakfast arrives in paper parcels: two slices of bread, a small piece of raisin bread, a wafer of cheese and a mug of weak tea. Many men had waited since five in the morning. Then they're told they must stay for a service. London, who needs to look for work, asks to leave.
+
+## When one person feeds another:
+
+London's sentence is the heart of this chapter: whoever holds the food holds power over the hungry. A person who has been up all night, faint and weak, can't argue with the one who decides whether breakfast arrives. The adjutant didn't need to raise a hand. He only needed to say "you'll get no breakfast," and seven hundred men went silent.
+
+That power can be used gently or cruelly. Here it was used to make men stand, wait, stay quiet, listen to preaching and stay for a service before and after a few slices of bread. The food arrived, but it arrived on a leash.
+
+## Bread with conditions:
+
+The men were "yearning, not for salvation, but for grub," London writes. A person whose stomach is empty and whose legs are shaking isn't in a state to take in anything except food. Making them sit through a sermon first turns a meal into a price: listen, sing and stay, then eat.
+
+Real care might look like the reverse: feed the hungry person first, let them sit and rest, and only then, if they want, talk with them about anything, including faith. A meal given freely can open a heart. A meal held hostage behind speeches can teach people to resent the words attached to it.
+
+## The ticket lottery:
+
+London notices one more cruelty. The men with tickets got to wash and rest inside, while the others stood outside. The tickets weren't earned by need. They were handed out on the streets by chance. Two exhausted, hungry men could be treated completely differently because one happened to be standing in the right spot the night before. Many forms of help today still work like that lottery, with limited slots going to whoever happened to hear about them first.
+
+## London and Terrance in the church hall line:
+
+*An imagined conversation between Jack London and Terrance, forty-nine, a former line cook who lost his job and his apartment in the fall and now sleeps in his car. Every Saturday a large church downtown gives away hot breakfast, but only after a ninety-minute service, and the doors lock once the service begins. Terrance missed the start last week by three minutes and went without. Now he's in line at 7:15 a.m. in a church parking lot, frost on the windshields, his hands jammed in his armpits.*
+
+The line stretched around the building. A volunteer in a bright vest walked along it saying "Service starts at eight sharp, doors lock at eight, breakfast after." She said it cheerfully, like it was a movie time.
+
+**Terrance:** Last week I got here at 8:03. Locked. I knocked. A guy walked to the glass and pointed at his watch.
+
+**London:** In my day a man stepped out and told seven hundred of us we'd get no breakfast if we didn't stand still. Not one of us made a sound. We'd been up all night. We couldn't afford to.
+
+**Terrance:** That's exactly it. You can't afford to say anything. I'm not against church. My grandma took me every Sunday. But she'd have fed me first. She'd have looked at me and seen I was shaking and put a plate down.
+
+**London:** They gave us speeches and songs and prayer before the bread. Told us we'd feast in Paradise. The men around me weren't thinking about Paradise. They were thinking about their stomachs.
+
+**Terrance:** Ninety minutes on a folding chair. The heat's on in there, which is nice. But I can't hear the sermon. I'm just listening to my stomach and watching the kitchen door.
+
+*The volunteer passed again. "Doors lock at eight!" Terrance checked his phone. 7:41.*
+
+**London:** I asked to leave, after. I needed to look for work. They didn't like it.
+
+**Terrance:** I have a shift interview at ten. Dishwasher. If the service runs long, I miss it. If I leave before breakfast, I interview hungry.
+
+*London looked at the church doors, then down the street, where a gas station sign glowed.*
+
+**London:** I have a few pennies. Not much. I gave half my bread to a man that morning, and he was still hungry at the end.
+
+**Terrance:** You don't have to do that.
+
+**London:** I know I don't. Let's go. Coffee and a roll at the gas station, and you'll walk into that interview with something in you. If they lock the doors on you here, let them.
+
+*Terrance hesitated, looking at the warm windows of the church hall. Then he stepped out of line.*
+
+## What the people might be feeling:
+
+The men in the courtyard might be feeling exhaustion deep in their minds and bodies, hunger that drowned out everything else and a silent humiliation at being threatened like animals. The adjutant might be feeling the thrill of authority, or perhaps fear of losing control of a crowd. London might be feeling anger at the needless cruelty and compassion for the men beside him. In the imagined scene, Terrance might be feeling torn between the warm room and his stomach, and between the meal and a chance at work.
+
+## A middle path:
+
+One extreme says whoever gives food has every right to attach any condition they like, so the hungry should be grateful. The other says no one who gives food should ever share their beliefs. The path between feeds the hungry person first, without waits, threats or required sermons, and then offers whatever else the giver wants to share, faith, conversation or a class, as a free choice the person can accept or walk away from without losing their meal.
+
+## A misreading to watch for:
+
+A reader might take this page to mean that religious groups who feed people are bad. That's not the claim. London himself limits his criticism to one branch on one morning, and many religious groups feed people freely. The claim is about conditions: making exhausted, hungry people stand, stay silent and sit through preaching before they eat turns a meal into a leash.
+
+## Who chose the harm:
+
+The leaders of the Blackfriars Road branch chose to make men who had been up all night stand for hours, to lock those without tickets outside and to require speeches and prayer before food. The adjutant chose to threaten seven hundred hungry men with losing their breakfast if they shuffled. The police who scattered men from the doorway all night chose to keep them moving and sleepless. In the imagined scene, the church leaders who lock the doors at eight and serve breakfast only after a ninety-minute service chose to make a meal depend on attendance.
+
+## For anyone who needs a meal with no strings:
+
+When looking for free food, it can help to ask ahead whether a meal requires attending a service, a class or an intake interview, so you don't spend hours waiting for food you can't wait through. The risk is that some programs won't say until you're there. You can manage that by asking others who've gone, or by calling the program and asking plainly, "Is the meal served whether or not I attend anything else?" Many food pantries, community fridges and some soup kitchens serve without conditions.
+
+If you run or volunteer at a meal program, you could serve food first and keep any service, class or conversation optional afterward, so hungry people can eat before they're asked to listen.
+
+## Source:
+
+Jack London, *The People of the Abyss*, chapter 11. Project Gutenberg ebook 1688. The full text is in [source-texts/the-people-of-the-abyss.txt](source-texts/the-people-of-the-abyss.txt).
 
 
 ---
