@@ -33,6 +33,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-midsummer-nights-dream-i-am-your-spaniel.md
 - a-midsummer-nights-dream-like-to-a-double-cherry.md
 - a-phone-as-a-lifeline.md
+- a-workplace-that-holds-every-key.md
 - after-the-door-closes.md
 - aging-out-of-foster-care.md
 - alls-well-that-ends-well-i-say-i-am-your-mother.md
@@ -218,6 +219,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jonathans-emotional-family-at-the-castle-window.md
 - julius-caesar-a-friend-should-bear-his-friends-infirmities.md
 - julius-caesar-the-suburbs-of-your-good-pleasure.md
+- keep-it-in-your-pants-and-the-enforced-distance-at-work.md
 - king-henry-iv-part-1-banish-plump-jack.md
 - king-henry-iv-part-1-food-for-powder.md
 - king-henry-iv-part-2-smoky-cribs.md
@@ -323,6 +325,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - posting-a-comment-safely.md
 - power-and-heat-shut-off.md
 - recent-reflections-on-human-needs-systems-and-connection.md
+- reporting-only-when-someone-is-being-hurt.md
 - romeo-and-juliet-hang-beg-starve-die-in-the-streets.md
 - romeo-and-juliet-no-world-without-verona-walls.md
 - romeo-and-juliet-whats-in-a-name.md
@@ -415,6 +418,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-tempest-mine-would-sir-were-i-human.md
 - the-tempest-the-isle-is-full-of-noises.md
 - the-tempest-to-feed-my-innocent-people.md
+- the-threat-scale-and-the-witness-who-holds-a-key.md
 - the-two-noble-kinsmen-in-one-another-families.md
 - the-ugly-duckling.md
 - the-velveteen-rabbit-break-their-mainsprings-and-pass-away.md
@@ -485,8 +489,12 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by the day each page was first added, in Chicago time, with the newest pages at the top so a returning reader can see what is new since the last visit. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 16 December 2026 (25 pages):
+### Added 16 December 2026 (29 pages):
 
+- [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
+- ["Keep it in your pants" and the enforced distance at work](keep-it-in-your-pants-and-the-enforced-distance-at-work.md): a reflection on advice to never get close to coworkers, the firing threat behind surface-only workplace talk and an imagined dock worker finally asked about her sister.
+- [Reporting only when someone is being hurt](reporting-only-when-someone-is-being-hurt.md): a reflection on a three-question test before reporting anyone to a boss or police, with long lunch breaks, a pocketed candy bar and an imagined shift lead who asks a stocker why his lunches run long.
+- [The threat scale and the witness who holds a key](the-threat-scale-and-the-witness-who-holds-a-key.md): a reflection rating how much danger different sights pose to a bystander, why consensual closeness rates zero, how rules backed by cages turn every witness into a possible key to someone's cell, and an imagined laundromat talk about whether to call.
 - [Give the paupers exactly what they don't want](oliver-twist-give-the-paupers-exactly-what-they-dont-want.md): Mr Bumble laughing over tea in Oliver Twist chapter 23 about a man who died in the street after being given potatoes he couldn't use, and explaining that relief works by making the poor give up, with an imagined caseworker whose office celebrated a drop in applicants.
 - [You may eat or go hungry, as I elect](the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md): seven hundred sleepless men kept standing for hours, threatened with losing breakfast and preached at before two slices of bread in The People of the Abyss chapter 11, with an imagined former line cook choosing between a locked-door church breakfast and a job interview.
 - [Library statistics](library-statistics.md): a running record of the library's size, page counts, runs and growth, with dated snapshots and how each number was counted.
@@ -517,7 +525,7 @@ This list is sorted by the day each page was first added, in Chicago time, with 
 
 - [A very big house for just two people](little-lord-fauntleroy-a-very-big-house-for-just-two-people.md): the lonely Earl of Dorincourt whose guests fear his biting tongue and Cedric's first night at the castle missing Dearest in Little Lord Fauntleroy chapters 2 and 5, with an imagined retired company president alone in a five-bedroom house.
 - [Too proud to enjoy a welcome which depends so entirely upon place](persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md): Anne Elliot telling Mr Elliot in Persuasion chapter 16 that good company means clever people with a great deal of conversation, not titled cousins with nothing to say, with an imagined engineer whose father is in hospice hiding at a holiday party full of tile talk.
-- [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of eleven reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, the fortress lifestyle, styrofoam socializing, polite cruelty, crisis holds and the canary in the emergency room, linking to the fuller pages.
+- [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 - [The fortress lifestyle and the voice that won't shut up](the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md): a reflection on comfortable people who keep their needs met by dropping anyone awkward and telling lonely people online to shut up, why "shut up" isn't a boundary, and an imagined comment thread between a man dropped from a game night group and a former friend.
 - [A few drops in an empty connection bar](a-few-drops-in-an-empty-connection-bar.md): a reflection comparing the three needs to The Sims' need bars, why small amounts of deep conversation matter most when connection is near zero, how practice with a chatbot can lead toward people, and an imagined break-room talk on a night shift.
 - [If neighbours doesn't see after neighbours](north-and-south-if-neighbours-doesnt-see-after-neighbours.md): John Boucher sobbing over his hungry little Jack in North and South chapter 19 and Bessy Higgins insisting her pressed family would never let the neighbours go hungry, with an imagined night cleaner carrying a bag of pasta upstairs to a family gone quiet.
@@ -1503,7 +1511,11 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [The menu of thirty to fifty distractions](the-menu-of-thirty-to-fifty-distractions.md): a reflection on the purchase-based menu of adult leisure, why a village threatens the leverage of "work or lose everything," and an imagined brewery patio talk that moves to a kitchen.
 - [The rescue that arrives like a raid, and the revolving door](the-rescue-that-arrives-like-a-raid-and-the-revolving-door.md): a reflection on crisis dispatches, involuntary holds, discharge back to isolation, zero guilt for repeat visits, what crisis lines publish about dispatch and how to build a record, with an imagined intake nurse who writes the real cause in the chart.
 - ["Frequent flyer" and the canary in the coal mine](frequent-flyer-and-the-canary-in-the-coal-mine.md): a reflection on repeat emergency room visitors as an alarm about missing housing, food and connection, with an imagined doctor who deletes the label and writes the real need.
-- [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of eleven reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, the fortress lifestyle, styrofoam socializing, polite cruelty, crisis holds and the canary in the emergency room, linking to the fuller pages.
+- [Reporting only when someone is being hurt](reporting-only-when-someone-is-being-hurt.md): a reflection on a three-question test before reporting anyone to a boss or police, with long lunch breaks, a pocketed candy bar and an imagined shift lead who asks a stocker why his lunches run long.
+- [The threat scale and the witness who holds a key](the-threat-scale-and-the-witness-who-holds-a-key.md): a reflection rating how much danger different sights pose to a bystander, why consensual closeness rates zero, how rules backed by cages turn every witness into a possible key to someone's cell, and an imagined laundromat talk about whether to call.
+- [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
+- ["Keep it in your pants" and the enforced distance at work](keep-it-in-your-pants-and-the-enforced-distance-at-work.md): a reflection on advice to never get close to coworkers, the firing threat behind surface-only workplace talk and an imagined dock worker finally asked about her sister.
+- [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 - [Library statistics](library-statistics.md): a running record of the library's size, page counts, runs and growth, with dated snapshots and how each number was counted.
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) starts from research showing there is no federal cash safety net for adults without children and that General Assistance pays as little as 79 dollars a month, and lays out a step-by-step pathway that asks government offices and hospitals for help first and shows how a person can stay nonviolent and avoid a cage.
 - [Stepping away from social media and what people did instead](stepping-away-from-social-media.md) starts from experiments where people who deactivated Facebook spent more time offline and felt slightly better and honors online friendships as real while naming the company leaders who designed feeds for scrolling and builds a middle path between quitting and endless scrolling.
@@ -1533,6 +1545,15 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 203: four reflections from conversation and a collection grown to fifteen:
+
+- **Three questions can separate protecting someone from handing them to a machine:** is anyone being attacked, touched against their will or facing death right now, and if not, a report may only start a chain that ends in eviction or a cage.
+- **Consensual closeness rates zero danger to an untouched bystander:** a tiger, a knife or a cliff edge can hurt someone nearby, while two adults kissing or being intimate across a parking lot point at nobody.
+- **The danger attached to closeness is built by the people who punish it:** firing over photos, indecency charges, blackmail and family exile turn a zero into an eight, and then many people blame the closeness.
+- **Rules backed by cages turn every witness into a possible key to someone's cell:** the more harmless acts carry cages, the more strangers fear each other's eyes, and the more people retreat behind headphones and closed blinds.
+- **When one workplace holds every key, losing the job means losing everything at once:** a young worker far from home lost her paycheck, her routine and her whole community in a single day, while the person with the most power held every key.
+- **"Keep it in your pants" offers nothing in place of what it takes away:** it asks people to wall off their hearts from the coworkers they see most, backed by the threat of a stopped paycheck, and an imagined dock worker was finally asked about her sister three weeks after the funeral.
 
 ## Run 202: two Gutenberg reflections on food with a leash and help designed to be refused:
 
@@ -5124,6 +5145,100 @@ One camp says phones are luxuries poor people don't need. The other extreme igno
 - Federal Communications Commission on Lifeline: https://www.fcc.gov/lifeline-consumer
 - USA.gov on help paying for phone and internet service: https://usa.gov/help-with-phone-internet-bills
 - USAC on Lifeline partners and discounts: https://www.usac.org/lifeline/resources/state-and-federal-partners/
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/a-workplace-that-holds-every-key.md
+
+# A workplace that holds every key
+
+**Emotional energy:** Lonely and dizzy and then freezing, a young worker far from home whose paycheck, rent, routine, friends and creative dreams all hang from one small studio and one powerful boss, and who loses every one of them in a single day when a secret closeness is discovered.
+
+This page is a reflection on a common shape of workplace collapse, drawn from a public account written by a young employee of a small podcast studio after a conflict at work. Names, dates, places and amounts are left out, because the shape matters more than the people. The account is one person's side, and the others involved didn't speak in it, so every reading of them below is a possibility.
+
+## The shape of the story:
+
+A young fan of a show is hired to work on it and moves alone to a big city where she knows no one except her new coworkers. The show turns into her paycheck, her rent, her daily routine, her friend group and the place where her creative work finally matters. Her boss, one of the show's married hosts and owners, begins spending long late-night hours talking and gaming with her, then tells her he has feelings for her. A secret relationship follows for months. In her telling, he warns her more than once that if his spouse finds out, she'll lose her job.
+
+When the spouse learns part of the story, the young worker is put on leave. A human resources representative spends hours in her apartment late into the night negotiating a payment in exchange for her silence, while the spouse sends terms through HR. She asks whether a few coworkers could be left out of the silence agreement, so she can keep even one person to talk to. Then she's removed from every group chat, the crew stops speaking to her and the boss calls her a stalker in public. She writes her account afterward and ends it by apologizing to the show's audience for losing their favorite show.
+
+## The real engine is a paycheck:
+
+Set aside the talk of "policy" and "appropriate." Look at what held this worker in place. In her telling, the same person she was close to also held her paycheck, which held her rent, her routine and her only community in a city where she knew no one. Two adults choosing closeness is one thing. When one adult can cut the other off from food and shelter with a single decision, every "yes" the other gives gets tangled with fear of hunger and eviction. The danger in this story didn't start with anyone's closeness. It started with one person holding the keys to another person's survival while asking for her heart, and from the warning about losing the job that sat on top of the relationship like a hand on a shoulder.
+
+## Each person's needs, as a reader can trace them:
+
+- **The young worker:** Her food and shelter rested on the job, since she moved across the country for it. Her connection rested on it too: she writes that the show was her life, her routine, her friends and her community, and that coworkers often saw her crying about loneliness. She says she went along partly because she was lonely and wanted to be loved and understood, and kept quiet because she believed silence kept her job safe. When the crew cut her off, she lost her paycheck and her community on the same day.
+- **The host who was her boss:** Wealthy, with a large audience, his food and shelter weren't at risk the way hers were. Here's a possibility from the messages she shared: he sought closeness through late-night talk while also guarding his marriage, his family's home and his public image. In her telling, he steered her to keep the story small and pushed her to sign the silence agreement. He held the most power in the story, so his choices carry the most weight: starting a relationship with someone whose paycheck he controlled, warning her about the job and putting a label with no events attached on her in front of a large audience.
+- **The spouse and co-owner:** Her home, marriage and the business that feeds her family were all shaken at once, and the person closest to her heart may have hidden months of his life from her. Here's a possibility: removing the worker may have felt like the fastest way to protect her children's home and the business. That explains the urgency. It still landed on the worker as the loss of her only paycheck and community.
+- **The HR representative:** Her own paycheck depended on protecting her employers. Here's a possibility: she may have felt caught between a crying young employee and the owners who sign her checks. She still chose to negotiate silence in a scared young woman's apartment late into the night. Calling that "procedure" hides that a living person chose the hour, the setting and the offer.
+- **The coworker who filed a complaint over a hurtful livestream:** His paycheck depended on the same owners, in a workplace where standing with the hosts meant everything. Here's a possibility: he may have been hurt by what she said and protecting his own place. Turning that hurt into an official file escalated a personal wound into a threat to her livelihood.
+- **The coworkers who comforted her:** Two crew members went to her home the night she was cut off and told her she didn't need to be scared. They risked their own standing with the owners who pay them to keep a thread of connection alive for someone falling. For one night, that was a village.
+- **The crew who cut her off:** Every one of them depends on the same owners for rent and groceries. Here's a possibility: going silent may have felt like the only safe way to protect their jobs and belonging. While she was bound by silence, they retold her story among themselves, and she couldn't correct a word.
+- **The audience:** Their food and shelter aren't touched, but many viewers may feel the show is a family they visit every day, so losing it can feel like a death. A grieving crowd can aim its grief at the youngest person with the least power and throw slurs at her. In her telling, the boss warned her the audience would do exactly that.
+
+## A zero turned into a ten:
+
+Two adults sharing closeness poses no danger to anyone's mind or body. Every danger in this story was built by people choosing what to do once the closeness was seen: a job threat attached to a relationship, a silence deal negotiated with a lonely person's rent on the line, a crew going silent to protect their own paychecks and a crowd looking for someone to blame. Afterward, many people pointed at the closeness and called it the danger.
+
+## The crowd wants one villain:
+
+Much of the public reaction to stories like this hunts for a single villain, because blaming one person lets everyone avoid a larger question: why do so many people get their paycheck, their creative purpose and their entire community from the same small payroll? When one workplace holds all three needs at once, losing the job means losing food, shelter and every person who knows your heart on the same morning.
+
+## Imani and Pete behind the bakery:
+
+*An imagined conversation between Imani, twenty-six, a pastry cook who moved to a new city for a job at a small family bakery, and Pete, sixty-two, a delivery driver who has dropped off flour there for twenty years. The bakery is the only place Imani knows anyone. The owner's son, her manager, has been texting her late at night. They sit on overturned crates behind the bakery at 5 a.m., steam rising from Pete's thermos.*
+
+Imani had flour on her forearms up to the elbows. She hadn't slept much. Her phone buzzed in her apron pocket and she didn't look at it.
+
+**Pete:** That him again?
+
+**Imani:** How do you know?
+
+**Pete:** You flinch every time it buzzes. Twenty years of deliveries. You learn faces.
+
+**Imani:** He's sweet. He's the only one here who talks to me about anything real. I just... his dad owns the place. If something happens and it goes wrong, I lose my job, my apartment and the only people I know in this whole city. All in one shot.
+
+**Pete:** That's a lot of eggs in one basket.
+
+**Imani:** It's every egg I have.
+
+*Pete poured coffee into the thermos cap and held it out to her. She took it with both floury hands.*
+
+**Pete:** I'm not going to tell you who to care about. That's yours. But you could use a few more baskets. My wife runs a Sunday supper at our place. Folks from the neighborhood. Nobody there signs anybody's paycheck. You could just show up and eat.
+
+**Imani:** I don't know anybody there.
+
+**Pete:** You know me. That's one.
+
+*Imani drank the coffee and looked at the phone in her apron without taking it out.*
+
+**Imani:** What time Sunday?
+
+## A middle path:
+
+One extreme says workers should never get close to anyone at work, and anyone who does deserves what happens. The other says anything between adults at work is purely private and power doesn't matter. The path between treats closeness as harmless in itself and names the real danger plainly: one person holding another's paycheck while seeking their heart. It asks people with power to keep anyone's livelihood from depending on their feelings, asks coworkers to keep speaking to a person in trouble, and encourages people to build connection in places where nobody signs their paycheck, so no single workplace holds every key.
+
+## A misreading to watch for:
+
+A reader might take this page to mean one person in the story is the only one to blame, or that no one is responsible. Neither is the claim. The person with the most power made the weightiest choices, and every other person made choices too, many of them under pressure from the same payroll.
+
+Another misreading would be that people should avoid all closeness at work. The danger here wasn't closeness. It was closeness tied to a paycheck and then punished with the loss of everything at once.
+
+## Who chose the harm:
+
+In the account, the boss chose to begin a relationship with an employee whose paycheck he controlled, to warn her about losing her job and to label her publicly without naming events. The owners chose to make a silence payment the price of her leaving. The HR representative chose to negotiate that silence late at night in her home. The crew chose silence toward her while retelling her story among themselves. Audience members who throw slurs at the youngest person in a scandal choose to strip her of any future community.
+
+## For anyone whose job holds every key:
+
+If your paycheck, your housing, your daily routine and your only friends all depend on one workplace or one person, you can start building even one connection elsewhere, a neighbor, someone online who shares your values, a regular gathering where nobody signs your checks. The risk is that it takes time and energy you may not have after work, and some attempts won't land. You can manage that by starting with one person and one plain sentence about what you're looking for.
+
+If you're pressured to sign a silence agreement, you can ask for time to talk with a lawyer before signing. Some legal aid offices and employment lawyers offer free first consultations. The risk is that the offer may be withdrawn if you wait. You can manage that by asking in writing for a specific amount of time and keeping a copy of every message. If a coworker is being cut off by everyone, you can keep saying good morning. That may cost you something with the people in charge, and it might also be the only thread keeping that person tied to the world.
+
+## Source:
+
+This page is a reflection, written from conversation with the library's owner about a public account of a workplace conflict at a small podcast studio. Names, dates, places and amounts have been left out.
 
 
 ---
@@ -24052,6 +24167,101 @@ Source: William Shakespeare, Julius Caesar (about 1599), Act 2, Scene 1, and Act
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/keep-it-in-your-pants-and-the-enforced-distance-at-work.md
+
+# "Keep it in your pants" and the enforced distance at work
+
+**Emotional energy:** Smothered and defiant, a worker told on the first day that the twelve people beside them for forty hours a week are only for talk about tasks and purchases, and a refusal to accept that a human being is nothing more than a money-making machine.
+
+This page is a reflection on the common advice that people should never get close to coworkers, and the unspoken rule that keeps workplace talk on the surface, read through food, shelter and deep connection.
+
+## "Just keep it in your pants":
+
+Under almost any story about coworkers who got close, the top comment says something like "simple, keep it in your pants and none of this happens," with hundreds of likes. Look at what that asks. It asks a human being to shut off the need to know another person's heart and be close to them around the people they see most often in their whole life, and it offers nothing in its place. That's like telling a hungry person "just don't eat near the bakery" without telling them where else food can be found.
+
+## Where adults spend their hours:
+
+Most working adults spend more waking hours with coworkers than with anyone else, eight or ten hours a day, five days a week, side by side at the same desks, break rooms and loading docks. Those are the faces a person sees when they're tired, when they're laughing and when they get bad news mid-shift. Closeness grows where people spend time together, because knowing a heart takes hours of being near. Telling adults to keep all closeness away from work tells them to wall off their hearts from the people they see most, then go find connection in the exhausted evening hours that are left.
+
+## The approved channel is a slot machine:
+
+The approved route to closeness is often a dating app: swiping through flat photos at eleven at night, reading two-line bios written like product listings, sending messages that get ignored or matching with people who vanish. The executives running those apps earn money while people keep swiping, so a person who finds their match and deletes the app stops being a customer. The advice amounts to: ignore the warm person beside you, and pour your heart into the algorithm.
+
+## The hidden "or else":
+
+Behind "keep it in your pants" sits a threat that rarely gets said plainly. If you get close to someone at work and anyone with power disapproves, your paycheck can be taken away without your consent. Losing the paycheck can mean unpaid rent, an eviction with deputies at the door, a night outside and empty cupboards. So the advice isn't neutral wisdom. It's a warning shaped by the people who hold the firing button. Living people keep choosing to fire workers over consensual closeness, and they could choose differently tomorrow.
+
+## Say the rule out loud:
+
+Picture a manager on a new worker's first day: "You'll be next to these twelve people for forty hours a week. You can talk to them about the spreadsheet, the shipping schedule, the truck you just bought and the game last night. Do not tell them you're grieving. Do not tell them you're lonely. Do not ask what they believe happens after death. Do not let them know your heart, and do not try to know theirs. If you do, and someone above you decides it's a problem, your paycheck stops."
+
+Said plainly, the rule sounds insane, like instructions for a prison yard or a factory of machines. Yet versions of it hang silently over millions of workplaces and get called professionalism. And because the firing button enforces it, with eviction and hunger at the end of the chain, the rule is a threat against a person's mind and body, aimed at keeping people from the closeness every human being needs to stay whole.
+
+## What the rule says about a person:
+
+Strip the rule to its core and it says: you're here to produce money, and every other part of you is a distraction. Your grief, your loneliness, your spiritual questions and your longing to be known are liabilities. A person who hears that message forty hours a week for forty years might start believing it, and go home feeling like a tool plugged in each morning and unplugged each night. That's a spiritual wound as much as a practical one.
+
+## Why people repeat the advice:
+
+Here's a possibility. Many people who post "keep it in your pants" may have watched someone lose a job over a workplace relationship and learned that closeness at work is dangerous, so they warn others. That's a way of protecting people from a real punishment, but it puts the whole weight on the person seeking connection and none on the people doing the punishing. Some might also feel a sting of their own loneliness when they see someone risk everything for closeness, and "simple, don't do it" can make the sting stop.
+
+## Odalys and Bram at the loading dock:
+
+*An imagined conversation between Odalys, forty, a shipping clerk whose sister died three weeks ago, and Bram, thirty-seven, who has worked the dock beside her for four years. Their supervisor once told the whole crew, "Keep it professional, folks, nobody needs to hear about your personal lives." They're sealing boxes at the end of a shift, tape guns screeching, a forklift beeping somewhere behind them.*
+
+Odalys had taped the same box three times. Her eyes were red but dry. Bram had noticed for three weeks and said nothing, because of the supervisor's speech and because he didn't know how.
+
+**Bram:** You okay? You've been... I don't know. Somewhere else.
+
+**Odalys:** We're not supposed to talk about personal stuff.
+
+**Bram:** I know what he said. I'm asking anyway.
+
+*Odalys set the tape gun down. The forklift beeped and passed.*
+
+**Odalys:** My sister died. Three weeks ago. A car accident on the highway. She was thirty-four. I've been showing up every day because if I miss shifts I lose the attendance bonus, and I need it for the funeral bill.
+
+**Bram:** Three weeks. And you've been taping boxes next to me this whole time.
+
+**Odalys:** Next to you and eleven other people. Nobody asked.
+
+**Bram:** I wanted to. I thought it'd get you in trouble. Or me.
+
+*He stopped taping too. For a moment they just stood there with the boxes between them.*
+
+**Bram:** What was her name?
+
+**Odalys:** Celeste. She sang in the car. Every song. She didn't know the words to any of them.
+
+*Bram laughed softly, and then Odalys did too, and then she was crying, and he stayed right where he was, beside the stack of boxes, until she was done.*
+
+## A middle path:
+
+One extreme says workplaces should allow anything between anyone, with no attention to power. The other says coworkers should never share anything beyond tasks and purchases. The path between lets coworkers know each other's hearts, grief, faith and loneliness included, while keeping anyone with authority over a worker's pay from tying that pay to their private life. It names the real danger as the firing button aimed at closeness, not the closeness itself.
+
+## A misreading to watch for:
+
+A reader might take this page to mean that power between a boss and a worker doesn't matter. That's not the claim. One person holding another's paycheck while seeking their heart is a real danger to food and shelter. The claim is that coworkers knowing each other's hearts is not dangerous in itself, and that people who enforce distance with the threat of firing are choosing to keep people apart.
+
+Another misreading would be that people should ignore the risk and get close to coworkers recklessly. The risk is real because people with power built it. Naming who built it is the first step toward changing it.
+
+## Who chose the harm:
+
+Owners and managers who fire workers over consensual closeness chose to turn a harmless bond into hunger and eviction. Supervisors who tell crews that nobody needs to hear about their personal lives chose to make grief and loneliness unspeakable at work. Dating app executives who profit from endless swiping chose to sell connection as a slot machine. Commenters who answer every workplace story with "keep it in your pants" choose to place the whole burden on the person seeking closeness.
+
+## For anyone told to keep their heart out of work:
+
+You can say one true thing to one coworker, like "my sister died" or "I've been lonely," and see whether they lean in. The risk is that a supervisor might disapprove or someone might repeat it. You can manage that by choosing a coworker who has shown care before, choosing a moment away from supervisors and saying only what you'd be okay with others knowing. If you're the coworker who notices someone struggling, you can ask, "You've seemed somewhere else. What's going on?" and say exactly what you can offer, like five minutes at the end of a shift.
+
+And you can say, wherever you're free to say it: human beings are more than money-making machines.
+
+## Source:
+
+This page is a reflection, written from conversation with the library's owner about the advice to never get close to coworkers and the unspoken rule that keeps workplace talk on the surface.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/king-henry-iv-part-1-banish-plump-jack.md
 
 # Banish plump Jack, and banish all the world
@@ -34492,9 +34702,9 @@ At one end sits the view that people who don't pay should lose service immediate
 
 # Recent reflections: human needs, systems and connection
 
-**Emotional energy:** Clear-eyed and searching, a gathering of eleven reflections that read internet culture, technology, courts and friend groups through the three needs every person carries.
+**Emotional energy:** Clear-eyed and searching, a gathering of fifteen reflections that read internet culture, technology, courts, workplaces and friend groups through the three needs every person carries.
 
-A collection of reflections examining modern internet culture, technology, justice, health care and social dynamics through the foundational lens of **food, shelter and deep human connection**. Several of these have fuller pages in the library, linked at the end of each section.
+A collection of reflections examining modern internet culture, technology, justice, health care, workplaces and social dynamics through the foundational lens of **food, shelter and deep human connection**. Several of these have fuller pages in the library, linked at the end of each section.
 
 ## 1. Irony, social risk and the ambiguous faith post:
 
@@ -34602,6 +34812,47 @@ A person in crisis owes hospitals, police and psychiatric units **zero concern**
 
 Fuller pages: [the rescue that arrives like a raid, and the revolving door](the-rescue-that-arrives-like-a-raid-and-the-revolving-door.md) and ["frequent flyer" and the canary in the coal mine](frequent-flyer-and-the-canary-in-the-coal-mine.md).
 
+## 12. Reporting culture and proportionality blindness:
+
+Reporting someone to authorities makes sense when there is **physical violence, touch against someone's will or an immediate threat to life**. Much everyday reporting swaps that clear filter for obedience theater, treating a twenty-minute lunch break, a pocketed candy bar or a plant used at home with the same urgency as an assault.
+
+- **Proportionality blindness:** reporting a nonviolent act to a boss or the police brings firing, lost rent, criminal records or armed agents into a room where nobody was physically hurt.
+- **What can drive it:** a mix of hall-monitor training from childhood, where rule-following was treated as goodness, and the resentment of seeing a coworker break a small rule a person felt too scared to break. Keeping quiet when nobody is being hurt is refusing to set off a chain that could end in someone's eviction or cage.
+
+Fuller page: [reporting only when someone is being hurt](reporting-only-when-someone-is-being-hurt.md).
+
+## 13. Manufactured threat and the involuntary deputy:
+
+A tiger in the bushes or a person swinging a weapon is a real eight or nine out of ten danger to a bystander. Two consenting adults hugging, kissing or being intimate nearby is a **zero out of ten** danger to an untouched bystander. Yet many people react with an eight out of ten panic, because lawmakers, employers and families have wired catastrophic penalties, indecency charges, firing, blackmail and family exile, directly to harmless closeness.
+
+- **The witness-panic loop:** the danger doesn't start with the behavior. It starts with the cage. Once lawmakers attach prison or ruin to a nonviolent act, any bystander with eyes and a phone turns into an **involuntary deputy**, a possible key to someone else's cell.
+- **The blinders reflex:** because simply seeing turns risky, many people put their headphones in, stare at the sidewalk and retreat into their apartments, feeding the isolation that keeps everyone apart.
+
+Fuller page: [the threat scale and the witness who holds a key](the-threat-scale-and-the-witness-who-holds-a-key.md).
+
+## 14. A workplace that holds every key:
+
+When one workplace holds a person's paycheck, creative purpose, friend group and public reputation at once, any unapproved bond can turn into a threat to everyone's rent. Reading a public account of a workplace conflict at a small podcast studio through the three needs, without turning anyone into a monster, shows frightened adults reacting to survival pressure:
+
+- **The young employee:** moved alone to a new city for a dream job, so her rent, routine and community all depended on her employers. Her loneliness made a boss's intense attention feel like a lifeline, and when the secret cracked open, fear of losing her home and routine shaped both her silence and her attempt to negotiate an exit.
+- **The host who was her boss:** safe in food and shelter, yet seeking late-night closeness across a steep power gap, which turned someone else's survival into collateral. When his marriage, image and income wobbled, he turned to silence agreements and control of the story.
+- **The spouse and co-owner:** facing a sudden threat to her marriage, her family's home and the business she built, which pushed her toward fast removal and public rallying of her circle.
+- **HR:** paid staff protecting their own paychecks by turning heartbreak into legal liability and late-night settlement pressure.
+- **The coworkers:** a tight-knit group on camera that went silent toward a colleague once her presence seemed to threaten the show and their own rent.
+
+Many people watching want a neat morality play with one villain, because blaming one person lets everyone avoid how dangerous it is for human beings to get both their survival money and their belonging from the same small payroll.
+
+Fuller page: [a workplace that holds every key](a-workplace-that-holds-every-key.md).
+
+## 15. Enforced loneliness and the myth of "professional" distance:
+
+Telling adults to "just keep it in their pants," ignore the people they spend forty hours a week beside and go beg dating apps for connection after work is **enforced loneliness**.
+
+- A person whose need for deep connection is near empty can't be told to simply be grateful for food and shelter while emotional and spiritual closeness is treated as a workplace hazard.
+- Telling human minds they're only in a building to make money and talk about purchases is a quiet threat, backed by the firing button and the eviction that can follow. Here's a possibility about why the rule persists: coworkers who stay guarded and transactional may be easier to manage, since real solidarity can weaken the leverage of the paycheck. Human beings are more than money-making machines, and that can be said plainly every single time.
+
+Fuller page: ["keep it in your pants" and the enforced distance at work](keep-it-in-your-pants-and-the-enforced-distance-at-work.md).
+
 ## A middle path:
 
 Across all six reflections, the path between extremes is the same: take each person's fear for their food, shelter and connection seriously, and still refuse the harm that fear can lead to, whether that's a silenced post, an eventless accusation, a false promise or a court order nobody explained.
@@ -34621,6 +34872,87 @@ Each fuller page linked above has its own section on what a person can do, with 
 ## Source:
 
 A collection written from conversation with the library's owner, gathering reflections on an ambiguous faith post's quiet reception, what counts as a lie, AI and physical needs, The Sims need bars, false accusations and the legal system, and the fortress lifestyle.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/reporting-only-when-someone-is-being-hurt.md
+
+# Reporting only when someone is being hurt
+
+**Emotional energy:** Uneasy and clear-eyed, a coworker hovering at a supervisor's door over a five-minute-long lunch break, a stranger watching a candy bar slide into a pocket, and the plain test that separates protecting someone from handing a person over to a machine that can take their home.
+
+This page is a reflection on reporting other people to someone with power, a boss, a store manager or the police, read through food, shelter and deep connection.
+
+## The three-question test:
+
+Before reporting another person, a person can ask three questions. Is anyone being physically attacked or threatened with real violence? Is anyone being touched without their consent? Is anyone facing death or serious destruction right now? If the answer to all three is no, the report doesn't protect anyone's mind or body. It only hands a person to people who might take their paycheck or put them in a cage. Keeping quiet in that case isn't covering for harm, since there's no harm to cover. It refuses to start a chain that could end in hunger, homelessness and handcuffs for someone who hurt nobody.
+
+## The twenty-minute lunch break:
+
+A coworker takes twenty minutes for lunch instead of fifteen. Maybe their kid's school called. Maybe they sat in their car crying for five minutes because their mother is sick. Maybe they needed five more minutes to breathe. Someone who runs to the supervisor about those five minutes could set off a write-up. The write-up turns into a pattern in a file, the file turns into a firing, the firing stops a paycheck and the stopped paycheck can lead to an eviction and a family sleeping in a car. Five minutes of a sandwich can turn into a family losing their home, and the person who reported it may never see the end of the chain they started.
+
+## The candy bar:
+
+Someone slips a candy bar into their pocket at a gas station. The store loses about two dollars. If a customer reports it, officers might arrive, put hands on the person, search their pockets and cuff them. The person might end up with a record that blocks future jobs and apartments. If they're poor, frightened or slow to obey, the encounter can turn violent. Here's a possibility: the person with the candy bar might be hungry and out of money until Friday. A witness who has two dollars to spare could quietly pay at the counter, as long as paying doesn't take from the witness's own food. The store is whole, and the person keeps their freedom.
+
+## The long list of things people are told to report:
+
+Many people were taught to report on sight things like someone using a psychoactive plant in their own home or driving off without paying for gas. Run the test on each one. A person using a plant alone in their apartment isn't attacking anyone, touching anyone without consent or putting anyone in immediate danger of death. A person who drove off without paying took money from a station, which the owner can try to recover in many ways without armed officers dragging someone into a cell. In both cases a report hands the person to the most forceful tool in the building for something that harmed no one's mind or body.
+
+## Why people report anyway:
+
+Here's a possibility. Many people were trained from childhood to tell the teacher and run to the person in charge, praised for it and punished for "covering" for friends. At work, some people report because they fear being blamed if they knew and stayed silent. Some report because a supervisor's approval feels like belonging, a small taste of connection in a cold workplace. Some report because they're scared for their own job, and handing someone else over feels like protecting their own paycheck. Some might feel a sting when a coworker breaks a small rule they themselves were too scared to break. That explains the habit. It doesn't change what happens to the person reported.
+
+## Wanda and Rico in the stockroom:
+
+*An imagined conversation between Wanda, fifty-one, a grocery store shift lead whose manager told her to "keep an eye on" break lengths, and Rico, twenty-nine, a stocker who has taken long lunches three times this week. They're in the stockroom among towers of cereal boxes, a pallet jack beeping somewhere behind them.*
+
+Wanda had the break log on a clipboard. Three lines in Rico's column were circled in red pen. Her manager had said, "Just let me know who's pushing it," like it was nothing.
+
+**Wanda:** Rico. Can I ask you something before I hand this in?
+
+**Rico:** You're gonna write me up.
+
+**Wanda:** I'm supposed to tell the manager. I haven't yet. What's going on with the lunches?
+
+*Rico leaned on a box of oatmeal and looked at the floor for a long time.*
+
+**Rico:** My grandma's in a nursing home across town. They only let me call during lunch. She doesn't remember me for the first few minutes. I have to wait till she does. Sometimes that takes ten.
+
+*Wanda looked at the clipboard. Then she looked at Rico's face, which was doing its best not to fall apart.*
+
+**Wanda:** Nobody got hurt by those minutes.
+
+**Rico:** You're gonna get in trouble if you don't report it.
+
+**Wanda:** Maybe. I'll tell him I watched the breaks and they're handled. Which they are. And I'll ask him to let you take your lunch later in the day when the home has more staff. Then she might know you faster.
+
+*She tore the page off the clipboard, folded it and put it in her apron pocket.*
+
+**Rico:** Thank you.
+
+**Wanda:** Tell me her name.
+
+## A middle path:
+
+One extreme says every rule break must be reported, since rules exist for a reason. The other says no one should ever tell anyone in authority anything. The path between keeps reporting for moments when someone's mind or body is in danger: an attack, a threat to kill, touch against someone's will or a child or dependent adult being hurt. In those moments calling for help protects a person, and the risks of armed responders can be worth it. Below that line, talking to the person, covering a small loss if you can spare it or letting it go can protect everyone's food and shelter.
+
+## A misreading to watch for:
+
+A reader might take this page to mean that people should stay quiet about violence or abuse. That's not the claim. The test keeps the door wide open for reports that protect a mind or body from harm. The claim is that many reports aimed at harmless acts can start a chain that ends in someone's eviction or cage.
+
+## Who chose the harm:
+
+Managers who ask workers to monitor and report each other's break lengths chose to turn coworkers into watchers and turn minutes into firing material. Lawmakers who attach arrests and records to nonviolent acts like a pocketed candy bar or a plant used at home chose to make reporting dangerous for the person reported. Store owners and executives who call police over small losses instead of other options chose the most forceful response for the least harm.
+
+## For anyone deciding whether to report:
+
+You can ask the three questions first. If nobody is being hurt, threatened with death or touched against their will, you can choose to talk with the person, cover a small loss if you have it to spare, or let it go. The risk is that some jobs require workers to report certain things, and staying quiet could get you written up. You can manage that by reading your workplace's written policy to see what it actually requires, since many policies cover far less than managers imply, and by asking for the policy in writing if you're pressured. Professions like teaching and health care are legally required to report suspected abuse of children or dependent adults, and those reports fall inside the test anyway.
+
+## Source:
+
+This page is a reflection, written from conversation with the library's owner about reporting people to authority for acts that hurt no one.
 
 
 ---
@@ -42532,6 +42864,113 @@ If you're mocked for imagining a world where no one goes hungry, you can say pla
 *Afterward:* Antonio and Sebastian chose to mock a kind old man's dream of a land where no one goes hungry, then drew a sword on a sleeping king. Commenters in Beatriz's neighborhood group chose to mock a refrigerator full of eggs and milk, and someone chose to file the complaint that could have had it hauled away. City officials chose rules that demand four hundred dollars and three months of forms before strangers can leave food for each other, which means a mother with hungry children can walk up to a taped door during the weeks the paperwork drags on. The pencil note in the empty egg carton, the taqueria's nightly rice and beans and the church that lent its insurance show Gonzalo's commonwealth working one shelf at a time.
 
 Source: William Shakespeare, The Tempest (about 1611), Act 2, Scene 1, with a reference to Act 1, Scene 2, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-threat-scale-and-the-witness-who-holds-a-key.md
+
+# The threat scale and the witness who holds a key
+
+**Emotional energy:** Startled and then very clear, a person in a parked car realizing that the two adults across the lot pose no danger to anyone, that the only danger in the scene was written into a rule book, and that every pair of eyes on every street has been turned into a possible key to someone else's cage.
+
+This page is a reflection on how much danger different sights actually pose to a bystander, and how rules backed by cages turn harmless sights into dangerous ones, read through food, shelter and deep connection.
+
+## A scale from zero to ten:
+
+Picture a scale where the number means how much danger something poses to the mind and body of a person standing nearby who isn't involved.
+
+- **A tiger crouched in tall grass ten feet away:** near the top, since claws and teeth can end a life in seconds.
+- **Someone screaming threats while waving a knife or pointing a gun at someone else:** high, maybe a seven or more, because the weapon can swing toward the bystander in half a second.
+- **A crumbling cliff edge under your shoes:** high, because gravity doesn't negotiate.
+- **A fistfight:** high for anyone close enough, since a swinging fist can land on whoever stands nearby.
+- **Two women hugging on a sidewalk, two men kissing at a bus stop, a man and woman kissing goodbye:** zero for the bystander, since nothing those people do reaches out and harms the onlooker.
+- **Two adults having sex across a parking lot while a stranger sits in a parked car:** a one or two at most for the person in the car, covering only the small chance that something unrelated happens, like one of them walking over angry. The sex itself points at nobody.
+
+Violence spills onto bystanders because violence is aimed at bodies. Consensual closeness doesn't spill, because it isn't aimed at anyone outside the people sharing it. The onlooker can feel shocked or uncomfortable, and those feelings are real, but a person can turn their head or drive on and their mind and body stay whole.
+
+## Where the eight out of ten actually starts:
+
+So why do many people react to consensual closeness like a tiger just stepped out of the bush? The danger was never in the closeness. It sits in what other people choose to do after they see it.
+
+- **An employer who sees a photo** can fire the people in it. The stopped paycheck leads to unpaid rent, an eviction with armed deputies at the door, and a note in the file that makes the next job tougher to get.
+- **Lawmakers who write indecency ordinances** let officers put hands on consenting adults, cuff them and cage them, and some charges put people on public lists that block housing and jobs for years.
+- **A blackmailer holding a photo** can threaten to send it to an employer, a spouse or a congregation, and the threat only works because other people will punish the couple.
+- **Relatives who call closeness "shameful"** often carry a hidden sentence under the word: we'll stop inviting you, stop calling and stop catching you when you fall.
+
+The behavior gets labeled as the danger, while the people punishing it hold every actual tool of harm: handcuffs, cages, pink slips and locked doors.
+
+## How a rule turns a witness into a target:
+
+Once a rule attaches a cage to a harmless act, a strange thing happens to every witness. The couple in the truck knows the person in the parked car could pick up a phone and bring armed officers. So the witness stops being a harmless onlooker in their eyes and turns into the person who can destroy their food, shelter and connection with one call. In a rare case that fear could push a panicked person to confront the witness to keep them quiet. Whatever small danger the bystander faces exists mostly because of the ordinance.
+
+## Every phone is a key to the cage:
+
+Stretch that across a whole society. Every person on every street corner carries a phone that can bring armed agents within minutes, so every pair of eyes works like a possible key to someone else's cell. It doesn't matter whether a given person would ever dial, because a person breaking a rule can't see inside a witness's heart. They can only see the phone and the eyes.
+
+Then count the rules that carry cages, fines or records: sleeping in a car, smoking a plant, selling loose cigarettes, driving on a suspended license, sitting on a bench too long, taking a candy bar when hungry. Each new rule turns more ordinary people into lawbreakers, and each lawbreaker has a reason to fear every witness. The lawmakers who keep adding rules with cages attached are also adding fear between strangers.
+
+A person who has already decided to break a serious rule might not care much about other rules, and if they believe a witness could bring years in a cage, they might try to scare or silence that witness. Threatening a witness aims at a real person's mind and body and can't be excused. It shows where the pressure starts: a setup where being seen can mean losing your whole life.
+
+## Blinders and tiny apartments:
+
+If looking can make you a target and being looked at can make you a suspect, the safest move seems to be looking at nobody. People stare at their phones on the bus so they don't catch anyone's eye, keep the blinds closed and say "mind your own business" and "I didn't see anything" as if those were manners. Neighbors stop learning each other's names, because knowing someone means knowing their business. A street full of people avoiding each other's eyes is a street where nobody notices the old woman whose mail is piling up, the kid who hasn't eaten or the man crying in his car. A society built around armed punishment can slowly turn every stranger into a possible threat and push people into the isolation that keeps them from knowing and being known.
+
+## Leon and Marisa at the laundromat window:
+
+*An imagined conversation between Leon, forty-six, a bus mechanic folding towels in a laundromat at 10 p.m., and Marisa, thirty-four, a home health aide waiting for her dryer. Through the window, in the dark parking lot, two people are kissing against a car. Leon has his phone in his hand. Marisa sees him looking at it.*
+
+The dryers thumped. Fluorescent lights buzzed over the folding tables. Leon had been staring out the window for a while.
+
+**Marisa:** You calling somebody?
+
+**Leon:** I was thinking about it. That's a lot for a parking lot.
+
+**Marisa:** Is anybody getting hurt?
+
+*Leon watched for a second.*
+
+**Leon:** No. They look happy, really.
+
+**Marisa:** Then who are you protecting?
+
+**Leon:** I don't know. It's just... you're supposed to, right?
+
+**Marisa:** My cousin got arrested for something like that. In his own car, on a dark road. A cop shined a light in. He lost his job at the school over the charge. He wasn't hurting anybody. Neither was the girl.
+
+*Leon put the phone face down on the folding table.*
+
+**Leon:** I didn't think about what happens after I call.
+
+**Marisa:** Nobody does. That's the whole problem.
+
+*Outside, the two people got in the car and drove away. Leon went back to folding towels. After a minute he said, without looking up:*
+
+**Leon:** Your cousin okay now?
+
+**Marisa:** Driving a delivery van. He used to coach basketball. The kids still ask about him.
+
+## A middle path:
+
+One extreme says any sight that makes people uncomfortable should be reported and punished. The other says no one should ever call for help about anything. The path between measures the actual danger to the bystander and to the people involved. Violence, threats and touch against someone's will are real dangers, and calling for help can protect someone. Consensual closeness poses no danger to a bystander, who can look away and drive on without starting a chain that ends in cages and lost jobs.
+
+## A misreading to watch for:
+
+A reader might take this page to mean that any touch rates zero. That's not the claim. Touch forced on someone who didn't choose it is an attack on that person's mind and body. The scale here measures the danger to an untouched bystander from closeness that the people sharing it chose freely.
+
+Another misreading would be that witnesses deserve to be threatened. Threats against anyone's mind and body are harm. The point is that the people who attach cages to harmless acts create the fear that can make witnesses into targets.
+
+## Who chose the harm:
+
+Lawmakers who write ordinances that cage adults for consensual closeness chose to turn a harmless sight into a reason for handcuffs. Officers who enforce those ordinances choose to put hands on people who harmed no one. Employers who fire workers over photos of consensual closeness choose to convert a zero-danger moment into hunger and eviction. Relatives who cut off family members over closeness choose to take away their belonging. Each new law attaching cages to nonviolent acts was chosen by people who could have chosen otherwise.
+
+## For anyone who sees harmless closeness or harmless rule-breaking:
+
+You can ask whether anyone is being hurt, threatened with death or touched against their will. If not, you can look away and move on, keeping your hand off a chain that could end with someone in a cage. If the people involved see you and look frightened, you can say calmly from a distance, "You're good, I'm not calling anybody," and keep walking. The risk is that some people may not believe you or may still react with fear, which you can manage by keeping your distance and simply continuing on your way. If you see real violence against someone's mind or body, calling for help can protect a person, even with the risks armed responders carry.
+
+## Source:
+
+This page is a reflection, written from conversation with the library's owner about how much danger different sights pose to a bystander and how rules backed by cages make witnesses into possible threats.
 
 
 ---
