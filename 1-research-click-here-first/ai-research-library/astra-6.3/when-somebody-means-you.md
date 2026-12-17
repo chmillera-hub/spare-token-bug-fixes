@@ -8,6 +8,8 @@ Twenty passages spoken by the creature, from the glacier to the last cabin aboar
 
 The opening quotations link to the original passages. Dialogue and scenes added in the reflections are fictional. Includes spoilers.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [A way to stay in the room](#reading-1) · Chapter 10
@@ -73,6 +75,33 @@ Victor follows.
 
 For once, when this creature goes somewhere, somebody wants to know where he’s going.
 
+### A dispute in the wrists
+
+**Longing**  
+If my hands are here he can hear me.
+
+**Victor’s alarm**  
+If your hands are here how do I know when you’ll let me go?
+
+**Shame**  
+I was trying to give him the dark.
+
+### A different piece of stage business
+
+“Could you close your eyes, then?”
+
+“I’d sooner see where you are.”
+
+A long pause.
+
+“I see. I would too.”
+
+They sit on the same side of a bench looking out at the ice.
+
+### Who gets the hut
+
+Give each man a clear way out and someplace warm to go if the talk breaks down. Victor can arrange provisions through a third person even if he won’t sit beside his creation tonight. A man who has to finish his story before he can get in out of the cold will tell you a very particular version of it.
+
 ---
 
 <a id="reading-2"></a>
@@ -114,6 +143,36 @@ That’s worse.
 Victor will spend a great deal of the book trying to establish the precise moment at which he ought to have stopped.
 
 I wish he’d stayed up another hour.
+
+### The hour nobody volunteered for
+
+**Exhaustion**  
+I will drop him.
+
+**Duty**  
+Then put him somewhere safe and call out.
+
+**Pride**  
+How shall I explain the size of him?
+
+**Duty**  
+Begin with the size of the blanket.
+
+### A knock at the next door
+
+“I can manage until daylight. How will he know me?”
+
+“He won’t.”
+
+“Then sit where he can see you while I come in.”
+
+“I thought you were coming to relieve me.”
+
+“I am. Give us five minutes to meet.”
+
+### The bit between shifts
+
+Pay for the overlap. Write down what he drank, which touch made him flinch and whether he slept. Tell the person awake in the bed who’s leaving and who’ll answer him now. At six, if the door fails to open, somebody already on the premises needs to know who can cover.
 
 ---
 
@@ -159,6 +218,27 @@ I’m glad Shelley gives him the words “in my own mode.” He’s already curi
 
 I’d like to hear that voice before he learns to speak beautiful French. I’d like to hear the second noise he’d have made if somebody had liked the first one.
 
+### The bird declines a commission
+
+**The thrush**  
+I can show him my song. I don’t know his.
+
+**The echo**  
+I can send him back exactly what he sent me.
+
+**A possible friend**  
+I could get it wrong and let him correct me.
+
+### A lesson on a fallen log
+
+He taps the wood twice. She taps it twice. He looks away. The next three taps she keeps to herself.
+
+Presently he reaches down and turns her stick around. He wants the end with the bark on it.
+
+### The risk in an imitation
+
+One person’s glorious duet can sound to another like being mocked. Ask before copying an unfamiliar voice. If talking hurts, keep a pencil or a way to point within reach. Wait through the stretch when you’d usually supply the answer. Someone might be composing a joke.
+
 ---
 
 <a id="reading-4"></a>
@@ -197,6 +277,33 @@ I’m going to leave him out beside the shed a minute.
 
 Inside, I imagine, there’s a slight difficulty about getting the music started again. Agatha may still have hold of one of the hands he needs to play.
 
+### Two wishes at the same window
+
+**Envy**  
+He heard her the very first time.
+
+**Relief**  
+Thank God he heard her the very first time.
+
+**Loneliness**  
+Where do I stand so somebody will hear me?
+
+### Agatha gets a verse
+
+“Father, I’d like the shutter mended.”
+
+“I thought you liked a little light in here.”
+
+“I do. Sometimes I want to cry quite privately.”
+
+“I can play louder.”
+
+She laughs into his sleeve. “You can do both.”
+
+### A way to be heard elsewhere
+
+The watcher needs a place to take his grief where he can speak openly and Agatha can have her privacy. A village supper could keep a pair of hosts available after the dishes are done. Tell people where, when and how to ask for a quieter table. Let them come for weeks just to eat.
+
 ---
 
 <a id="reading-5"></a>
@@ -234,6 +341,29 @@ I can picture him out there on the first mild night of spring with a perfectly s
 There ought to be something a person can do around here once all the work is done.
 
 Sit on the step, for instance. Have a difference of opinion about whether it’s going to rain. Watch a very slow beetle negotiate the crack between your boot and the other fellow’s.
+
+### A bargain proposed at the woodpile
+
+**Evil Genius**  
+Leave a single log each night. Soon they’ll need you. Keep the rest where they have to come looking for you.
+
+**Cold**  
+I hate how good that sounds.
+
+**Affection**  
+I liked the day he didn’t have to come looking for anything.
+
+### One wet week
+
+“No wood this morning.”
+
+“Is the fellow all right?”
+
+I want to know how long it would take for that to become the household’s first question.
+
+### A winter agreement
+
+Several households could keep a common stack and buy the next load together, with a share set aside for anyone short of cash. Anyone who wants a check-in when they miss their turn can say how to reach them. Invite the people with sore backs to the evening game of cards too.
 
 ---
 
@@ -291,6 +421,31 @@ My creator.
 
 He keeps claiming the man.
 
+### A possessive pronoun objects
+
+**My**  
+I keep getting blamed for wanting to own somebody. Listen to what I’m doing in ‘my father.’ I’m telling you who’ll come if I get lost.
+
+**Doubt**  
+Has he said he’ll come?
+
+**My**  
+I’d like to ask him.
+
+### The first emergency contact
+
+“Can I put your name down?”
+
+“I can come in the daytime. At night I can’t leave my mother.”
+
+“I thought you’d just say yes.”
+
+“I want you to know which train you can expect me on.”
+
+### Kin made visible
+
+Sit down together and find a second willing name for nights. Make sure both people have the address and know who else may be told. The following week, arrange a visit when everybody is perfectly well. There’s a reason a person might want family even on days when no train needs catching.
+
 ---
 
 <a id="reading-7"></a>
@@ -334,6 +489,33 @@ So I’d like to put a date on the evidence.
 On this particular morning, or afternoon, in whatever light the water had available, a face appeared among the reflections of the trees. Its owner had recently given up stealing food because he’d discovered that other people were hungry.
 
 If we’re going to keep the picture, I want that on the back.
+
+### The witness who threw a stone
+
+**Fear**  
+I thought he was going to hurt us.
+
+**Conscience**  
+Then why does the back of his head have a cut?
+
+**Fear**  
+I suppose by then he was leaving.
+
+### A correction in the village
+
+“You’d know him again anywhere?”
+
+“Yes.”
+
+“Who threw first?”
+
+“I didn’t look.”
+
+“Interesting. We have six descriptions of the man running away and nobody can tell us who had his arm up.”
+
+### Where to put the lantern
+
+Light the route to the inn. Offer to walk beside the injured traveler if he wants company. Ask the innkeeper to save him a room while witnesses give separate accounts of what they actually saw. A public correction should reach the same people who heard the warning about his face. Keep his room number private.
 
 ---
 
@@ -383,6 +565,27 @@ I’d like the family to have to stay late tonight.
 
 He can go home early. He knows his lines.
 
+### The thousandth rehearsal ends
+
+**Hope**  
+One more time, from the knock.
+
+**Fatigue**  
+Suppose we get it right. What kind of friend will I be if it takes all day to prepare to see me?
+
+**Curiosity**  
+Do we even like them all equally?
+
+### A picture with somebody missing
+
+In this version he meets Felix away from the house. They talk for ten minutes. Felix is very pleasant. To his considerable embarrassment the creature finds that Felix goes on about gardening for rather longer than he cares for.
+
+Halfway home he starts laughing.
+
+### A meeting you can dislike
+
+Arrange a short first visit in a shared place, with separate ways home. Afterwards ask each person privately whether they want another. Keep the meal and lodging arrangements intact whatever they decide. It takes a little material security to discover your own taste in company.
+
 ---
 
 <a id="reading-9"></a>
@@ -420,6 +623,33 @@ That night Felix and his father stay up talking about Safie. The creature listen
 He’s just had a glimpse of an advanced form of belonging.
 
 You can go to bed and leave a room full of people happy to talk about you.
+
+### Results of the oral examination
+
+**Vanity**  
+Ask me the French for twenty things. Any twenty.
+
+**Jealousy**  
+Ask her the French for welcome.
+
+**Safie’s pride**  
+Ask me how I got here.
+
+### Safie sets the next paper
+
+She draws the road she took, making a small cross wherever she had to ask directions.
+
+“How many words did you know at this turning?”
+
+“None that the man who helped me knew.”
+
+“What did you do?”
+
+She tears off a bit of bread and starts arranging the crumbs.
+
+### The price of a lesson
+
+Offer directions to meals, beds and the meeting room in pictures as well as words. Pair newcomers who want to trade skills and pay interpreters for the serious business. Someone who’s still learning the word for bread may be the only person in the room who knows the road home.
 
 ---
 
@@ -539,6 +769,31 @@ Mary Shelley · [*Frankenstein*, Chapter 13](https://github.com/chmillera-hub/sp
 
 “There you are. I’ve been trying to tell Laura how she did it. Wait a minute. Laura? Get back in here. Danny knows.”
 
+### The cost of a family photograph
+
+**Danny’s embarrassment**  
+I’ve just made her feel terrible about a perfectly nice Sunday.
+
+**Aunt Jo’s surprise**  
+I’ve been counting the number of times he came. I should have been counting the number of shifts he traded.
+
+**Resentment**  
+And who’s been working them?
+
+### The call after the call
+
+“Thursday all right, Danny?”
+
+“What’s Thursday?”
+
+“We’re testing the scissors on baked potatoes. Just us. Laura wants to join if you’re up for it.”
+
+“Can we eat at seven? I get in at ten to.”
+
+### Move the occasion
+
+Rotate the family meal occasionally, including the work of making it. Cover the ride for whoever gets off late. Leave a little time after the group hangs up for someone who’d sooner talk to one aunt than try to be lonely out loud in front of fourteen cousins.
+
 ---
 
 <a id="reading-11"></a>
@@ -578,6 +833,33 @@ Later he’ll read the papers in the pocket of the clothes he took from Victor�
 For now he’s still in the shed, listening to a lesson about families.
 
 For now, as far as he knows, there might be somebody walking around with an old ache in her shoulder who could tell him which side.
+
+### The vacancy speaks
+
+**Hope**  
+Please leave enough room for a woman with a sore shoulder.
+
+**Grief**  
+Please leave enough room for me if she never existed.
+
+**Memory**  
+I have one morning I can swear to. There was dew.
+
+### A school assignment returned
+
+“I said bring the earliest photograph you have.”
+
+“I brought this leaf.”
+
+“Did somebody press it for you?”
+
+“I did. It’s from the first tree I remember.”
+
+The teacher moves the drawing pins apart to make room for the stem.
+
+### Another way to keep a history
+
+Offer everyone a choice of starting points before anyone has to explain a missing family. If a child wants help collecting memories, ask which ones they’d like written down and who gets to read them. Put the book where the child can take it along when they move.
 
 ---
 
@@ -623,6 +905,33 @@ Shelley gives us no inventory of what Victor does with the papers after those th
 
 Here. Read me the part where you were looking forward to me.
 
+### Notes in two margins
+
+**Victor’s ambition**  
+I was describing a difficulty in my work.
+
+**The creature’s disgust**  
+I’ve been living in the difficulty.
+
+**Anger**  
+Give me the pen. There’s another side to this paper.
+
+### A page Victor never kept
+
+“On this date I rose without assistance.”
+
+“I was ill then.”
+
+“On this date I learned to keep a fire.”
+
+“I didn’t know.”
+
+“That’s going to be a long column. Shall we give it a page of its own?”
+
+### Reading a file together
+
+When a person asks for help reading records written about them, offer company and let them set the pace. Separate the writer’s judgments from observable events. Help attach their account to the record where possible, and give them a copy they can keep. Ask who’ll be there when they get home with it.
+
 ---
 
 <a id="reading-13"></a>
@@ -660,6 +969,32 @@ I hope you’ll forgive me for knowing so much about your affairs. I understand 
 I’ve been trying these last few minutes to bring this letter to a close.
 
 What kind of wood is that guitar made of?
+
+### What the guitar overheard
+
+**Hospitality**  
+What a beautifully spoken guest.
+
+**Alarm**  
+How does he know just when I fetch my father’s coat?
+
+**Gratitude**  
+I’d like to tell you every kindness I saw.
+
+**Discretion**  
+Begin by telling them where you stood.
+
+### De Lacey replies
+
+“I believe it’s maple. I’ll have to ask my son.”
+
+He folds the page, then opens it again.
+
+“You’ll understand why I intend to tell my children about the shed. Is there a place away from the house where you can receive a letter?”
+
+### A second address
+
+Arrange a dry place to sleep away from the family’s windows. A shopkeeper willing to hold a letter could make contact possible without disclosing either household’s movements. Stop listening at the wall. Let each person decide whether there’s to be another lesson.
 
 ---
 
@@ -703,6 +1038,33 @@ I think that’s where I’d have started crying.
 
 He holds out until the old man asks for the names.
 
+### The astonishing inconvenience of being addressed
+
+**Hunger**  
+Say yes to everything. He might stop.
+
+**Suspicion**  
+Ask whether he says this to all strangers.
+
+**Delight**  
+I quite like the idea that he does.
+
+### The first correction
+
+“You’re a long way from your friends, then.”
+
+“No. I can hear them putting their shoes on.”
+
+“You’re very near.”
+
+“Yes.”
+
+“I think I’d better begin that question again.”
+
+### A kindness that can be corrected
+
+At the next gathering, try asking the visitor you’ve seen three times what name they like to hear. Listen for the pronunciation. If they’ve been standing by the door because the room is too loud, take your own plate outside with them if they’d like. Remember where to offer them a seat next week.
+
 ---
 
 <a id="reading-15"></a>
@@ -745,6 +1107,31 @@ That evening the creature destroys the garden and sets fire to the cottage. It�
 
 It also takes quite a while to sit in a dark shed after the hour somebody usually gets up, listening for the first small domestic sound that will tell you there’s still a chance to apologize.
 
+### Counsel for a second visit
+
+**Evil Genius**  
+You only need five minutes alone with the old man. You know when the others leave.
+
+**Remorse**  
+I want to tell him I’m sorry I frightened him.
+
+**Protection**  
+Can you bear to let him choose whether he hears it?
+
+### A night away from the garden
+
+“I want to break every blessed thing I planted.”
+
+“Walk with me the other way.”
+
+“You haven’t heard what he did.”
+
+“I’ll listen while we walk. Leave the tools here.”
+
+### A different morning’s work
+
+Get clear of the house and anything that could start a fire. Seek immediate help if someone’s in danger. Find shelter elsewhere and talk through the humiliation with someone outside the family. A neighbor could help the family recover their rent and harvest without disclosing where they’ve gone. An apology can stay on paper.
+
 ---
 
 <a id="reading-16"></a>
@@ -784,6 +1171,32 @@ What a job to give a half-drowned child.
 I’d settle for news of a cough. The ugly, tearing, thoroughly convincing sound of a body getting rid of some river.
 
 I’d like it to carry quite a long way through the trees.
+
+### Two reports from the bank
+
+**Panic**  
+He has hold of her.
+
+**Attention**  
+He’s wet clear up to his neck.
+
+**Panic**  
+Get her away from him.
+
+**Attention**  
+Do you hear how hard he’s breathing too?
+
+### A witness farther downstream
+
+“I saw her fall. That man went in after her.”
+
+“Stay there, both of you.”
+
+“I can do that. Send somebody for help. I’ll stand where the road turns so they can find us.”
+
+### The second person in the water
+
+Call for emergency help immediately and tell the responders how many people went into the river. Keep a clear route down to the bank. Once the danger passes, offer the rescuer dry clothes and a chance to tell what happened. Any news shared about the child should respect her privacy. Gratitude can travel without an address.
 
 ---
 
@@ -828,6 +1241,34 @@ He’ll hear the family name, decide to take revenge on Victor and kill the boy.
 An enormous hand opens.
 
 He runs home with a story so outlandish his brother Ernest insists on going back with him the next day to see the place where it happened.
+
+### A case for another second
+
+**Evil Genius**  
+If you let go now he’ll always think you meant him harm.
+
+**William’s terror**  
+I want to run.
+
+**Longing**  
+I want him to know me.
+
+**Conscience**  
+Then the one thing he can know about you is that you let go.
+
+### The boy gets the last word
+
+“I didn’t mean to frighten you.”
+
+“You did.”
+
+“Yes.”
+
+William takes a step backwards. The man takes two. For the rest of the distance between them there’s only the sound of William’s feet.
+
+### Who hears the rest
+
+Release the child immediately, move away and let him reach safety. A trusted adult can listen without making him defend his terror or return to the scene. The grown person needs help from other adults right away if he fears he might hurt someone. He can tell them the whole aching story.
 
 ---
 
@@ -887,6 +1328,33 @@ The entire human race is going to be on speaking terms with him for the sake of 
 
 Could we give him a neighbor too? Somebody who’s expecting him at eight to help get a stuck wheel off a cart. Somebody with whom he’s had a perfectly satisfactory quarrel before.
 
+### An extravagant exchange rate
+
+**Gratitude**  
+It’s a very good scarf.
+
+**Fear**  
+If I just say thank you she’ll never find out what it meant.
+
+**The giver’s unease**  
+If I accept the mountain, what happens when I can’t knit next winter?
+
+### A neighbor sets a limit
+
+“The wheel’s off. Coffee?”
+
+“I should finish your fence first.”
+
+“I’ve spent ten years keeping that gap open. My sister comes through it.”
+
+“Oh.”
+
+“Coffee?”
+
+### Leave the gap
+
+Ask what help is welcome before spending a week on it. Keep a regular meeting with someone whose company you enjoy even when there’s nothing to fix. If a threat ever enters the bargain, bring in outside help and make a separate safety plan. Nobody owes a relationship in exchange for other people’s safety.
+
 ---
 
 <a id="reading-19"></a>
@@ -932,6 +1400,34 @@ It’s extraordinary how readily I recognize her once she becomes inconvenient t
 He turns.
 
 She’s found something he walked right past.
+
+### Evidence from the unborn
+
+**Curiosity**  
+What do berries taste like?
+
+**Caution**  
+How far back is it to the last house?
+
+**Desire**  
+I might want to kiss him.
+
+**Caution**  
+I would still like an answer about the house.
+
+### A map spread on the grass
+
+“This line takes us to the coast.”
+
+“Draw the one that takes me back.”
+
+“Are you thinking of leaving?”
+
+“I’m thinking of how nice it would be to wake up one morning and know I’d chosen to stay.”
+
+### What goes into each pack
+
+Before moving somewhere isolated together, make sure each person has access to food, money, transport and private contact with people elsewhere. Work out where each could sleep if the arrangement ends. A tender promise can feel entirely different when the person making it knows the fare home.
 
 ---
 
@@ -980,3 +1476,24 @@ A door opens so hard the handle leaves a little white dent in the plaster.
 There’s a brief, exasperated search for a place to wipe two hands.
 
 “All right. Show me.”
+
+### A captain’s divided loyalties
+
+**Grief**  
+This was my friend’s enemy.
+
+**Recognition**  
+He’s just quoted a letter he can’t possibly have read.
+
+**Duty**  
+There are men asleep below who trusted me to bring them home.
+
+### A line to Margaret
+
+“My dear sister, I have met a man who might have understood the very best hour of this voyage. I wish to God I could have met him in it.”
+
+Walton lays down the pen. From the passage comes the perfectly ordinary sound of somebody asking who’s on watch.
+
+### Where the living sleep
+
+Walton can summon another watchman, keep the crew clear and offer help from a safe distance to someone threatening his own life. He can also ask a shipmate to stay with him after the encounter. Come morning, give the sailors time and paper to write home. Somebody might be waiting to share the news that they’re coming back.
