@@ -4,6 +4,10 @@
 
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
+## [How Did Thursday Go?](how-did-thursday-go.md)
+
+A newcomer hears about welcoming strangers and goes home to eat alone. Ten reflections on church, loneliness, and the freedom to choose a relationship explore what might happen between one Sunday and the next. The essay includes a conversation with Loneliness and links to the World English Bible Updated.
+
 ## [I Love Them, Too](i-love-them-too.md)
 
 - [What do you hate about Christ?](i-love-them-too.md#i-what-do-you-hate-about-christ) Can you love someone and still refuse to let them into your home?
