@@ -2284,3 +2284,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > TOUCHSTONE. Most shallow man! Thou worm's meat in respect of a good piece of flesh indeed! Learn of the wise and perpend. Civet is of a baser birth than tar, the very uncleanly flux of a cat. Mend the instance, shepherd.
 
 > CORIN. Sir, I am a true labourer. I earn that I eat, get that I wear, owe no man hate, envy no man's happiness, glad of other men's good, content with my harm; and the greatest of my pride is to see my ewes graze and my lambs suck.
+
+## Andersen's Fairy Tales, by Hans Christian Andersen, I would willingly go to the manor-house, be boiled, and laid on a silver dish:
+
+### The Happy Family:
+
+> They had never been outside it, but they knew that there was still something more in the world, which was called the manor-house, and that there they were boiled, and then they became black, and were then placed on a silver dish; but what happened further they knew not; or, in fact, what it was to be boiled, and to lie on a silver dish, they could not possibly imagine; but it was said to be delightful, and particularly genteel.
+
+> "I am very happy to think that we have our good house, and the little one has his also! There is more done for us than for all other creatures, sure enough; but can you not see that we are folks of quality in the world? We are provided with a house from our birth, and the burdock forest is planted for our sakes!"
+
+> "Yes," said the dame. "I would willingly go to the manorhouse, be boiled, and laid on a silver dish; all our forefathers have been treated so; there is something extraordinary in it, you may be sure!"
+
+> "Black snails, I dare say, there are enough of," said the old one. "Black snails without a house--but they are so common, and so conceited."
+
+> And the rain beat on the dock-leaves to make drum-music for their sake, and the sun shone in order to give the burdock forest a color for their sakes; and they were very happy, and the whole family was happy; for they, indeed were so.

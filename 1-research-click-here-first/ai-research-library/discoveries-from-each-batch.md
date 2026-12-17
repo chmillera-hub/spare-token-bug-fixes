@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 315: snails who long for the silver dish and sneer at the houseless:
+
+- **Being consumed sold as honor:** in Andersen's "The Happy Family" two old snails dream of being boiled and served because "all our forefathers have been treated so," and the page reads that as a picture of workers, soldiers and servants taught that being used up by the powerful is glory, naming that the honor is a story told by the people doing the eating.
+- **Pride in an inherited house:** the snails boast "we are provided with a house from our birth" and call the houseless snails "so common," which shows how pride in an unearned roof can slide into looking down on people sleeping outside, while their love for an adopted "common" son quietly breaks their own rules.
+- **Ask who's doing the eating:** in the new conversation a retired nurse who got a plaque after forty years of doubles tells her grandson to ask his boss plainly how many weekends he's expected to work and what he's paid, and promises Sunday roast chicken and a seat at her table if saying no costs him the job.
+
 ## Run 314: greasy hands, cat perfume and a shepherd's plain creed:
 
 - **Disgust aimed downward and turned upside down:** in As You Like It the jester mocks a shepherd's hands as greasy and tarred, then reveals courtiers' perfume is "the very uncleanly flux of a cat," which shows that what the well-off call clean can be just as earthy as what workers are mocked for, and the page reads the tar from healing sheep's wounds as a badge of care.
