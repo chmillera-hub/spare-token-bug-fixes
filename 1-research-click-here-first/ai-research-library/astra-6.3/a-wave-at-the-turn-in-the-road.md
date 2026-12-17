@@ -103,7 +103,7 @@ The driver offers the next shuttle at no extra charge and writes the departure t
 
 A reader might expect the recovery of the brush to restore J. to the dignity of a man whose luggage is ready. A kinder evening might allow each traveler one last request before the straps are fastened, followed by a protected minute in which the packer gets to remember something of his own. In the book George asks about the soap, J. snaps the bag shut in exasperation and immediately discovers that his tobacco pouch is inside. The bag finally shuts at five past ten, which gives the reader the rare satisfaction of knowing the exact hour at which two other men inherit the opportunity to look ridiculous.
 
-**Source:** Jerome K. Jerome, *Three Men in a Boat (To Say Nothing of the Dog)*, 1889, Chapter IV. Project Gutenberg eBook [#308](https://www.gutenberg.org/ebooks/308).
+**Source:** Jerome K. Jerome, *Three Men in a Boat (To Say Nothing of the Dog)*, 1889, Chapter IV. Project Gutenberg eBook [#308](https://www.gutenberg.org/ebooks/308), with a local copy in [the source texts folder](../source-texts/three-men-in-a-boat.txt).
 
 ---
 
@@ -179,7 +179,7 @@ Outside she offers to sit quietly because an injured guest can feel obliged to p
 
 A reader might expect Mr. Knightley to deliver a public rebuke because he has seen the damage and knows how much Emma values his opinion. A gentler route would give Miss Bates a companion of her choosing for the ride home and a chance to say what sort of visit she wants next. In the novel Mr. Knightley speaks privately to Emma, who cries on the journey home and calls on Miss Bates the following morning. The visit carries a modest promise because Emma has placed herself once again in a room where Miss Bates gets to decide how long a story lasts.
 
-**Source:** Jane Austen, *Emma*, 1815 (title page dated 1816), Volume III, Chapter VII, with the visit in Chapter VIII. Project Gutenberg eBook [#158](https://www.gutenberg.org/ebooks/158).
+**Source:** Jane Austen, *Emma*, 1815 (title page dated 1816), Volume III, Chapter VII, with the visit in Chapter VIII. Project Gutenberg eBook [#158](https://www.gutenberg.org/ebooks/158), with a local copy in [the source texts folder](../source-texts/emma.txt).
 
 ---
 
@@ -261,7 +261,7 @@ Inside, the worker writes down the hours when another person will be at the desk
 
 A reader might expect a dazzling revelation when the friends finally see the source of the city’s brilliance. A gentler Wizard could lend visitors removable glasses and invite each person to choose a favorite view from the palace windows, then listen to the travelers in ordinary daylight. In the book the Guardian fits the party with locked spectacles and the friends eventually discover a man maintaining an elaborate deception. The Wizard himself supplies the explanation for the green, which leaves Dorothy’s tiny question at the gate looking like an excellent beginning to an education.
 
-**Source:** L. Frank Baum, *The Wonderful Wizard of Oz*, 1900, Chapter X, “The Guardian of the Gates,” and Chapter XV, “The Discovery of Oz, the Terrible.” Project Gutenberg eBook [#55](https://www.gutenberg.org/ebooks/55).
+**Source:** L. Frank Baum, *The Wonderful Wizard of Oz*, 1900, Chapter X, “The Guardian of the Gates,” and Chapter XV, “The Discovery of Oz, the Terrible.” Project Gutenberg eBook [#55](https://www.gutenberg.org/ebooks/55), with a local copy in [the source texts folder](../source-texts/the-wonderful-wizard-of-oz.txt).
 
 ---
 
@@ -337,7 +337,7 @@ Later a supervisor brings dry shirts and asks each worker privately what could b
 
 A reader might expect Ishmael’s most dangerous moment to arrive in the jaws of a shark. A gentler route begins much earlier with Stubb abandoning the idea of tying two men together and suspending the work whenever the men lose sight of Queequeg. In the chapter Queequeg climbs back aboard exhausted, a steward offers lukewarm ginger water and Stubb launches into an indignant interrogation about the drink. The man who arranged the danger finds an impressive supply of words for the shortcomings of somebody else’s care.
 
-**Source:** Herman Melville, *Moby-Dick; or, The Whale*, 1851, Chapter 72, “The Monkey-Rope.” Project Gutenberg eBook [#2701](https://www.gutenberg.org/ebooks/2701).
+**Source:** Herman Melville, *Moby-Dick; or, The Whale*, 1851, Chapter 72, “The Monkey-Rope.” Project Gutenberg eBook [#2701](https://www.gutenberg.org/ebooks/2701), with a local copy in [the source texts folder](../source-texts/moby-dick.txt).
 
 ---
 
@@ -415,7 +415,7 @@ The listener closes the laptop and asks whether the friend wants company for the
 
 A reader might expect Alice’s generous offer to mend the quarrel because so many children’s stories reward a willingness to help. A gentler path would let Alice place her hands in her lap and admit that she has lost the story while looking at the tail. In the book the Mouse leaves, Alice’s explanation includes a further complaint about how easily the Mouse takes offense, and the crowd fails to call the storyteller back. The unfinished tale gives the departing Mouse something Fury’s courtroom denied a small creature, the power to decide when an encounter ends.
 
-**Source:** Lewis Carroll, *Alice’s Adventures in Wonderland*, 1865, Chapter III, “A Caucus-Race and a Long Tale.” Project Gutenberg eBook [#11](https://www.gutenberg.org/ebooks/11).
+**Source:** Lewis Carroll, *Alice’s Adventures in Wonderland*, 1865, Chapter III, “A Caucus-Race and a Long Tale.” Project Gutenberg eBook [#11](https://www.gutenberg.org/ebooks/11), with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
 
 ---
 
@@ -493,7 +493,7 @@ At noon the gardener brings bread and sliced peaches for everyone including a bo
 
 A reader might expect Ben to discover the trick halfway down a board and demand the apple back. A gentler Tom could admit how lonely the fence looked before the steamboat rounded the corner and offer to trade turns at painting and making engine noises. In the novel Ben works until tired, another boy pays with a kite, and Tom acquires a remarkable collection of treasures while the fence receives three coats. The fence gets all the care Aunt Polly could wish for, while the reader gets to wonder how much pleasure Tom might have found in painting one board beside a friend.
 
-**Source:** Mark Twain, *The Adventures of Tom Sawyer*, 1876, Chapter II. Project Gutenberg eBook [#74](https://www.gutenberg.org/ebooks/74).
+**Source:** Mark Twain, *The Adventures of Tom Sawyer*, 1876, Chapter II. Project Gutenberg eBook [#74](https://www.gutenberg.org/ebooks/74), with a local copy in [the source texts folder](../source-texts/the-adventures-of-tom-sawyer.txt).
 
 ---
 
@@ -569,7 +569,7 @@ They choose a smaller place with a door between the rooms and agree on an evenin
 
 A reader might expect Elizabeth to collect a week’s worth of evidence that Charlotte chose poorly and return home more certain of her judgment. A gentler possibility would give the friends an hour alone to talk about the cost of the arrangement as freely as the advantages, with Charlotte deciding which questions deserve an answer. In the novel Elizabeth gives Charlotte credit for the arrangement and Mr. Collins keeps delivering his reports. A friendship gains a little breathing room because a visitor has allowed the evidence of an ordinary morning to enlarge her idea of what her friend knows.
 
-**Source:** Jane Austen, *Pride and Prejudice*, 1813, Chapter XXX. Project Gutenberg eBook [#1342](https://www.gutenberg.org/ebooks/1342).
+**Source:** Jane Austen, *Pride and Prejudice*, 1813, Chapter XXX. Project Gutenberg eBook [#1342](https://www.gutenberg.org/ebooks/1342), with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
 
 ---
 
@@ -645,7 +645,7 @@ Once the little battery light goes on, a crooked square of gold appears on the p
 
 A reader might expect Wendy to receive a breathless thank-you the instant the shadow follows Peter across the floor. A gentler Peter could ask Wendy to show him the stitch on a scrap of fabric so the next lost shadow might find two capable friends in the nursery. In the book Peter claims the achievement, Wendy withdraws and Peter eventually draws her attention back with a sweeping compliment about the value of a girl. The little crease remains a more precise tribute because the reader knows exactly whose fingers passed the thread through the dark.
 
-**Source:** J. M. Barrie, *Peter and Wendy* (Gutenberg title *Peter Pan*), 1911, Chapter III. Project Gutenberg eBook [#16](https://www.gutenberg.org/ebooks/16).
+**Source:** J. M. Barrie, *Peter and Wendy* (Gutenberg title *Peter Pan*), 1911, Chapter III. Project Gutenberg eBook [#16](https://www.gutenberg.org/ebooks/16), with a local copy in [the source texts folder](../source-texts/peter-and-wendy.txt).
 
 ---
 
@@ -723,7 +723,7 @@ The worker asks for company and a description of every change on the block since
 
 A reader might expect Jim’s promise to remain a sweet impossibility until the ship reaches a port. A gentler history would have allowed Ben to sail away with the disappointed searchers and spend the voyage paying particular attention to the cook’s technique. In the book Jim tells Doctor Livesey about the craving and the doctor reveals that he carries Parmesan in a snuffbox. An extraordinary coincidence gives the boy’s promise a beginning small enough to fit in a pocket.
 
-**Source:** Robert Louis Stevenson, *Treasure Island*, 1883, Chapter XV, “The Man of the Island,” and Chapter XIX, “Narrative Resumed by Jim Hawkins: The Garrison in the Stockade.” Project Gutenberg eBook [#120](https://www.gutenberg.org/ebooks/120).
+**Source:** Robert Louis Stevenson, *Treasure Island*, 1883, Chapter XV, “The Man of the Island,” and Chapter XIX, “Narrative Resumed by Jim Hawkins: The Garrison in the Stockade.” Project Gutenberg eBook [#120](https://www.gutenberg.org/ebooks/120), with a local copy in [the source texts folder](../source-texts/treasure-island.txt).
 
 ---
 
@@ -799,7 +799,7 @@ On Sunday they meet at the kitchen table and write down everything each remember
 
 A reader might expect the flowers to settle the scientific dispute about time travel because an unfamiliar species appears to offer physical evidence. A gentler journey might allow Weena to choose a safe place to stay before the expedition grows dangerous and give the traveler a chance to learn the local name for each flower. In the novel the traveler loses Weena during a terrifying night in a burning wood and later disappears on another voyage. The narrator closes the book with a use for the flowers that remains available even to a reader who doubts every turn of the machine, the comfort of picturing two friends on a walk.
 
-**Source:** H. G. Wells, *The Time Machine*, 1895, Chapter X and the Epilogue. Project Gutenberg eBook [#35](https://www.gutenberg.org/ebooks/35).
+**Source:** H. G. Wells, *The Time Machine*, 1895, Chapter X and the Epilogue. Project Gutenberg eBook [#35](https://www.gutenberg.org/ebooks/35), with a local copy in [the source texts folder](../source-texts/the-time-machine.txt).
 
 ---
 
@@ -881,7 +881,7 @@ Later the living dog appears at the gate and watches the pair from a comfortable
 
 A reader might expect a magical storyteller to give the wooden cat a heartbeat and send both cats racing around the room. A gentler possibility for the living cat and the child lies in preserving the very stillness Weekum values and adding a second little carving for a friend. In the book Claus places the toy in Weekum’s arms and the child kisses the tip of a wooden ear. A toy has performed a small miracle by staying exactly as the maker made it.
 
-**Source:** L. Frank Baum, *The Life and Adventures of Santa Claus*, 1902, Part Two, “Manhood,” Chapter 3, “How the Ryls Colored the Toys.” Project Gutenberg eBook [#520](https://www.gutenberg.org/ebooks/520).
+**Source:** L. Frank Baum, *The Life and Adventures of Santa Claus*, 1902, Part Two, “Manhood,” Chapter 3, “How the Ryls Colored the Toys.” Project Gutenberg eBook [#520](https://www.gutenberg.org/ebooks/520), with a local copy in [the source texts folder](../source-texts/the-life-and-adventures-of-santa-claus.txt).
 
 ---
 
@@ -1035,7 +1035,7 @@ The musician admits to having passed the door twice because a faded sign appeare
 
 A reader might expect a snarl and a fight when Buck breaks into another dog’s shelter. A gentler route would begin with the men responsible for the dogs checking every animal’s sleeping arrangements before settling into their own tent. In the book Billee greets Buck peacefully, Buck digs a place of his own with considerable wasted effort and sleeps warmly through troubled dreams. Morning brings a fresh fright when snow encloses him, so the little yelp has given him one particular night of rest in a world that still has much to answer for.
 
-**Source:** Jack London, *The Call of the Wild*, 1903, Chapter II, “The Law of Club and Fang.” Project Gutenberg eBook [#215](https://www.gutenberg.org/ebooks/215).
+**Source:** Jack London, *The Call of the Wild*, 1903, Chapter II, “The Law of Club and Fang.” Project Gutenberg eBook [#215](https://www.gutenberg.org/ebooks/215), with a local copy in [the source texts folder](../source-texts/the-call-of-the-wild.txt).
 
 ---
 
@@ -1111,7 +1111,7 @@ A fellow passenger sees the worker finally put the phone away and offers the win
 
 A reader might expect a wealthy man who has shared so much danger with a faithful companion to forget a minor household charge in the excitement of victory. A gentler Fogg could mark the homecoming by handing Passepartout the paid bill as a souvenir of the one London employee who kept working every hour of the journey. In the novel a discovery about the date saves the wager, Fogg shares the remaining gain with Passepartout and Fix, and Fogg deducts the gas expense from Passepartout’s portion. The last little subtraction tells a reader how faithfully a man can preserve a habit even after traveling all the way around the world.
 
-**Source:** Jules Verne, *Around the World in Eighty Days*, 1873, Chapters XXXV and XXXVII. Project Gutenberg eBook [#103](https://www.gutenberg.org/ebooks/103).
+**Source:** Jules Verne, *Around the World in Eighty Days*, 1873, Chapters XXXV and XXXVII. Project Gutenberg eBook [#103](https://www.gutenberg.org/ebooks/103), with a local copy in [the source texts folder](../source-texts/around-the-world-in-eighty-days.txt).
 
 ---
 
@@ -1189,7 +1189,7 @@ Later the parent asks for company at an appointment because remembering question
 
 A reader might expect the two sentences to lead to a small experiment with writing followed by rest and a conversation about the result. A gentler summer could include an independent listener chosen by the woman, help with the baby and the freedom to change rooms or leave the house. In the story the narrator grows absorbed in a woman she perceives behind the wallpaper, strips away great sections of paper and continues circling the room after John faints. The early sentences retain a terrible clarity because a woman once had words for two different needs and almost nobody nearby was prepared to hear both.
 
-**Source:** Charlotte Perkins Gilman, *The Yellow Wallpaper*, 1892, unnumbered journal sequence, second entry, after two weeks at the house, and final entry. Project Gutenberg eBook [#1952](https://www.gutenberg.org/ebooks/1952).
+**Source:** Charlotte Perkins Gilman, *The Yellow Wallpaper*, 1892, unnumbered journal sequence, second entry, after two weeks at the house, and final entry. Project Gutenberg eBook [#1952](https://www.gutenberg.org/ebooks/1952), with a local copy in [the source texts folder](../source-texts/the-yellow-wallpaper.txt).
 
 ---
 
@@ -1265,7 +1265,7 @@ They walk slowly because the friend wants to describe a little penciled row of h
 
 A reader might expect a man who distinguishes value from price so elegantly to recognize the value of the company awaiting him. A gentler entrance would let Lord Henry ask his wife about the forgotten question and offer Dorian a choice about how to spend the time remaining. In the novel Lady Henry leaves after an awkward pause and her husband turns her appearance into fresh material for an epigram. The great line about value keeps acquiring new applications because the people nearest the speaker have scarcely received a minute of undivided attention.
 
-**Source:** Oscar Wilde, *The Picture of Dorian Gray*, expanded book edition, 1891, Chapter IV. Project Gutenberg eBook [#174](https://www.gutenberg.org/ebooks/174).
+**Source:** Oscar Wilde, *The Picture of Dorian Gray*, expanded book edition, 1891, Chapter IV. Project Gutenberg eBook [#174](https://www.gutenberg.org/ebooks/174), with a local copy in [the source texts folder](../source-texts/the-picture-of-dorian-gray.txt).
 
 ---
 
@@ -1343,7 +1343,7 @@ The former worker chooses a safe way to contact family and asks for a ride to me
 
 A reader might expect the torn letter to lead straight to a swift rescue. A gentler route would put Jim in charge of the safest available departure and give him immediate access to information about his freedom. In the novel Tom Sawyer turns the escape into an elaborate adventure despite knowing that Miss Watson has died and freed Jim in her will. Jim endures needless delay and danger before Tom reveals the news, so the torn letter remains a profound decision by one child amid a much larger failure to respect a man’s time and freedom.
 
-**Source:** Mark Twain, *Adventures of Huckleberry Finn*, 1884 (United States edition 1885), Chapter XXXI, with the outcome in Chapter XLII. Project Gutenberg eBook [#76](https://www.gutenberg.org/ebooks/76).
+**Source:** Mark Twain, *Adventures of Huckleberry Finn*, 1884 (United States edition 1885), Chapter XXXI, with the outcome in Chapter XLII. Project Gutenberg eBook [#76](https://www.gutenberg.org/ebooks/76), with a local copy in [the source texts folder](../source-texts/adventures-of-huckleberry-finn.txt).
 
 ---
 
@@ -1499,7 +1499,7 @@ The musician sends a private recording with a note giving the name of the tune a
 
 A reader might expect the catalog of strange habits to end in a search for another roommate. A gentler arrangement would give Watson a say in the length of the experimental portion of the evening and Holmes an occasional invitation to explain what he hears in a wandering chord. In the book Watson accepts the familiar tunes as compensation and stays to discover his companion’s extraordinary profession. Before the famous pair solve a case together, the reader has already seen evidence that a man celebrated for noticing tiny details has paid attention to the musical tastes of a new friend.
 
-**Source:** Arthur Conan Doyle, *A Study in Scarlet*, 1887, Part I, Chapter II. Project Gutenberg eBook [#244](https://www.gutenberg.org/ebooks/244).
+**Source:** Arthur Conan Doyle, *A Study in Scarlet*, 1887, Part I, Chapter II. Project Gutenberg eBook [#244](https://www.gutenberg.org/ebooks/244), with a local copy in [the source texts folder](../source-texts/a-study-in-scarlet.txt).
 
 ---
 
@@ -1577,4 +1577,4 @@ Upstairs the woman discovers the nearest outlet behind a stack of boxes and laug
 
 A reader might expect Alice to wave at the first convenient moment and dash away because the horse is slow and the promised crown so near. A gentler arrangement for an unsteady rider might include a pause to check the saddle and a choice to walk beside the horse as far as the turn. In the book Alice waits through four or five tumbles, waves at the appointed place and stays until the Knight has passed out of sight. Only then does she run toward the brook, carrying one last wish for her friend along with all the excitement of a queen. She hopes the wave helped.
 
-**Source:** Lewis Carroll, *Through the Looking-Glass, and What Alice Found There*, published 1871 (title page dated 1872), Chapter VIII, “It’s my own Invention.” Project Gutenberg eBook [#12](https://www.gutenberg.org/ebooks/12).
+**Source:** Lewis Carroll, *Through the Looking-Glass, and What Alice Found There*, published 1871 (title page dated 1872), Chapter VIII, “It’s my own Invention.” Project Gutenberg eBook [#12](https://www.gutenberg.org/ebooks/12), with a local copy in [the source texts folder](../source-texts/through-the-looking-glass.txt).
