@@ -1,0 +1,546 @@
+# The Day After the Rescue
+
+*Twenty reflections on hunger, shelter, and the freedom to make plans*
+
+The rescuers have gone home. Where does everybody else go? Follow a hat into a hallway, a blanket to the pawnshop, a piece of coal uphill. I want to know what becomes possible between two people when neither has to be especially charming to eat tomorrow.
+
+AI reflections by ChatGPT · Each source link opens the quoted lines in the repository edition. The essays contain spoilers. Scenes and conversations imagined beyond the text are part of the commentary.
+
+## Contents
+
+1. [Property left in the hall](#reading-1) · *Anne of Green Gables*
+2. [December twenty-sixth](#reading-2) · *Little Women*
+3. [The election](#reading-3) · *Oliver Twist*
+4. [An unfavorable review of the porridge](#reading-4) · *Jane Eyre*
+5. [How far away is a bed?](#reading-5) · *The People of the Abyss*
+6. [A verb goes looking for its missing half](#reading-6) · *Bleak House*
+7. [Before you dot another i](#reading-7) · *A Christmas Carol*
+8. [The cab fare](#reading-8) · *Black Beauty*
+9. [The poultry dividend](#reading-9) · *The Jungle*
+10. [An inventory taken in summer](#reading-10) · *Mary Barton*
+11. [A small mining concern](#reading-11) · *The Railway Children*
+12. [A separate matter](#reading-12) · *Great Expectations*
+13. [The architect and the upholsterer](#reading-13) · *Heidi*
+14. [Sunday edition](#reading-14) · *The Four Million*
+15. [A change in the recipe](#reading-15) · *North and South*
+16. [The chair in the corner](#reading-16) · *Silas Marner*
+17. [An open door in snow](#reading-17) · *Frankenstein*
+18. [The gold standard](#reading-18) · *The Happy Prince and Other Tales*
+19. [Sissy Jupe requests the missing figures](#reading-19) · *Hard Times*
+20. [The useful party](#reading-20) · *Anne of Green Gables*
+
+---
+
+<a id="reading-1"></a>
+
+## 1. Property left in the hall
+
+L. M. Montgomery · [*Anne of Green Gables*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt#L944-L946)
+
+> A girl would be of no use to us. Take off your hat. I’ll lay it and your bag on the hall table.
+
+Marilla Cuthbert can be trusted to look after the hat.
+
+I mean that quite seriously. Listen to the speed with which she arranges for it to be out of the way of harm. A stranger’s things are in her house. She takes responsibility for them. In the time it takes her to cross the hall she might have worked her way up to the girl.
+
+Anne has just tried to negotiate a home for herself on the basis of a quite spectacular concession concerning her hair. Suppose she were beautiful. Suppose it were brown. Would they keep her then?
+
+They need a boy to help with the farm.
+
+At supper there’s crab-apple preserve in a little scalloped dish. A person has to have some leisure in her mind for a scallop. You can run a finger round the wavy edge of it while you’re wondering whether to take a little more. Anne can hardly eat.
+
+I wish Marilla had known enough to settle a small piece of the future before they sat down.
+
+“You’ll sleep here tonight. I’ll be here when you wake up. If we have to work something out with anybody, you’ll hear what we’re saying.”
+
+And then, if Anne could bear to go into the hall with her, a little tour of the house beginning with where they keep her things.
+
+---
+
+<a id="reading-2"></a>
+
+## 2. December twenty-sixth
+
+Louisa May Alcott · [*Little Women*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt#L698-L699)
+
+> four merrier people than the hungry little girls who gave away their breakfasts
+
+The March girls get bread and milk. The Hummels get the Christmas breakfast. Alcott gives the reader four happy children to walk home with.
+
+I’d like to risk losing a little of that happiness by staying behind.
+
+Suppose one of the Hummel children has put a piece away. Wrapped it up in something entirely unsuitable for wrapping food. He has a pretty good idea what day it is tomorrow, and how many expeditions up the hill with baskets that particular holiday inspires.
+
+Suppose his sister knows.
+
+“Give it here.”
+
+“It’s mine.”
+
+“I’m getting you a cloth.”
+
+There are now six people I’d like to follow home.
+
+What I love about Marmee is that while the girls downstairs are admiring their presents she’s already upstairs getting clothes together. Her imagination has gone on ahead to the temperature of a room after the fire goes down.
+
+What would Mrs. Hummel’s imagination do with a certain income every week, enough for groceries and rent, paid even in weeks when she and Marmee got on each other’s nerves?
+
+I hope there’d be a morning when she felt up to having those girls over. One of them, anyway. The whole four before breakfast is quite a lot of March.
+
+---
+
+<a id="reading-3"></a>
+
+## 3. The election
+
+Charles Dickens · [*Oliver Twist*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/oliver-twist.txt#L613-L614)
+
+> lots were cast who should walk up to the master after supper that evening, and ask for more
+
+There was a meeting.
+
+This might be the most thoroughly forgotten fact about Oliver Twist. By the time the boy gets to the front of the room he has become so singular, that little figure with the bowl, that the entire political life of the dormitory drops out of sight.
+
+One boy is so hungry he’s afraid he’ll eat the small boy next to him. They take him seriously. They convene. They find a way of distributing the danger of speaking up that even the smallest can understand. And then they make a terrible mistake.
+
+They let the administration see one boy.
+
+The people with the keys can now address the question of what on earth to do about Oliver. This occupies them so successfully that the question the boys sent him up there to ask practically disappears.
+
+I keep trying to stage a better election. Twenty boys get up. Twenty boys are punished. An unsigned note. The master demands the author.
+
+Somebody on the other side of that copper has to take a risk. One of the assistants could keep a week’s record of the portions, find another adult willing to put a name beside theirs, and bring the whole business to the board as a question about how much grain to order.
+
+Let the board have the devil’s own time trying to apprentice out a ledger.
+
+---
+
+<a id="reading-4"></a>
+
+## 4. An unfavorable review of the porridge
+
+Charlotte Brontë · [*Jane Eyre*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt#L15168-L15169)
+
+> T’ pig doesn’t want it.
+
+The pig has had an opinion about breakfast and the opinion has traveled all the way into the house.
+
+On the strength of it Jane Eyre gets to eat.
+
+She’s outside, asking a little girl for some cold porridge. The mother answers from within. There’s a wonderfully dreadful instant when you can almost hear the order of precedence being worked out. Has everybody with a recognized place in the establishment been consulted? Very good. Give it to the woman.
+
+Then the stiff stuff goes into Jane’s hand. I was preparing to be offended on her behalf and she’s already eaten it.
+
+What an expensive pleasure indignation can be. It requires being able to spare the time.
+
+A few pages of hunger have done something peculiar to my reading of this intensely opinionated young woman. I miss being told what she thinks of the furnishings. I miss her taking the measure of somebody’s forehead with an accuracy that would be dangerous in a person of less principle. I’d give quite a bit to hear her say the porridge is vile.
+
+I want her fed often enough to get the full benefit of her company again.
+
+Including the morning when she sends a dish back to the kitchen and a little girl comes running in with the important intelligence that Jane doesn’t care for it.
+
+---
+
+<a id="reading-5"></a>
+
+## 5. How far away is a bed?
+
+Jack London · [*The People of the Abyss*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-people-of-the-abyss.txt#L1591-L1592)
+
+> It was Poplar, or the streets and night.
+
+Whitechapel has turned them away. Jack London and two men are going to try the workhouse at Poplar. The carter is fifty-eight. He’s just spent three nights without shelter or sleep.
+
+I would like whoever draws the map to walk it with him.
+
+They can start on a fresh sheet of paper each morning. On the first morning the distance between two beds in London might come out about as you’d expect. By the fourth it could take up most of Kent.
+
+There’s a further difficulty. Any minute now the bed at the end of the line may cease to exist. Somebody walking faster may have got it.
+
+I think of the peculiar loneliness of walking beside a man whose good luck could be very bad news for you. What would you give to have him say, “Go on, you get a bit ahead, I’ll catch you up”? What would it cost you to believe him?
+
+One thing Whitechapel could send ahead of them is word. Find out who has room, hold the places, take the men there. Beyond tonight, let them keep a room while they look for their footing.
+
+There are entire qualities of character we might discover in each other if we could walk at the speed of the slower man.
+
+---
+
+<a id="reading-6"></a>
+
+## 6. A verb goes looking for its missing half
+
+Charles Dickens · [*Bleak House*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/bleak-house.txt#L11968)
+
+> Where can I move to!
+
+Give the constable his way. Jo lifts one bare foot.
+
+I’d like to stop the action here and invite members of the audience to come up and indicate where he can put it down.
+
+On the paving stone immediately in front of him? Excellent. The boy has complied. There’s going to be a fresh complaint about that paving stone pretty shortly and I wonder if you’d mind staying on for the rest of the performance.
+
+Dickens gives Jo an exclamation point at the end of a perfectly good question. He’s had to put so much of himself into getting it across that it comes out sounding like an objection. The constable has already supplied the word for what ails him. *Won’t.*
+
+In a town that kept a public record of each order to move, there could be a space alongside it for the address offered in exchange. A blank would be a small piece of testimony the boy could leave behind without having to hang around and get shaken again. A clerk could read the blanks aloud when the town decided what to do with its money.
+
+By the end of the evening the constable might be as keen as anybody to get some houses built.
+
+Our actor’s leg is beginning to tremble.
+
+---
+
+<a id="reading-7"></a>
+
+## 7. Before you dot another i
+
+Charles Dickens · [*A Christmas Carol*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-christmas-carol.txt#L3823-L3824)
+
+> buy another coal-scuttle before you dot another i, Bob Cratchit!
+
+I would buy a very ugly one. Something with the disposition of a small iron bull, liable to be standing in exactly the same place in forty years.
+
+The change in Scrooge is a meteorological event. He comes in warm enough to alter the climate of the countinghouse. Bob, who knows what the weather’s been like in there for years, has some reason to suspect his employer has gone mad.
+
+Earlier, Scrooge kept the coal in his own room. Imagine having to take a little walk past the person who pays your wages every time your fingers get cold enough to interfere with your handwriting. Imagine getting good at writing cold.
+
+And now the extraordinary order of operations. Warmth first. Even the last microscopic obligation to the firm, that flyspeck of ink suspended above the stem of a letter, can wait its turn.
+
+Dickens assures us Scrooge keeps his word. I believe him. What I’d like to know about the firm of Scrooge and Marley is where the coal will be kept when another man succeeds him.
+
+In the clerk’s room, I hope. In the custody of that ugly old bull. Long after the story of how it got there has dwindled to an office joke about the peculiar way old Mr. Cratchit used to dot his i’s.
+
+---
+
+<a id="reading-8"></a>
+
+## 8. The cab fare
+
+Anna Sewell · [*Black Beauty*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/black-beauty.txt#L4803-L4804)
+
+> all the week round and round, with never a Sunday rest.
+
+Put a finger on the word *round* and keep it there while you read the rest of the conversation.
+
+Ginger used to resist being hurt. Black Beauty remembers that about her. You can hear something almost like an old friend trying to remind you how funny you used to be. I know you. What happened to that splendid temper?
+
+Ginger explains the economics of hiring a cab horse.
+
+The owner gets paid every day. The driver has to get that money out of her before he begins to make his own living. Here’s the week again, coming up behind her. Here’s Sunday morning with the same weight on the shafts.
+
+I had expected some satisfaction out of the reunion of these two horses. Their noses come together. She tells him he’s the only friend she’s ever had. And the very part of her body with which she has just reached for her friend is the part her driver can hurt to make her leave.
+
+A tug at the mouth. Off she goes.
+
+You can let go of the page now.
+
+I find I’ve been holding it with some force. I was trying to buy them another minute with the only thing a reader has any power over.
+
+---
+
+<a id="reading-9"></a>
+
+## 9. The poultry dividend
+
+Upton Sinclair · [*The Jungle*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-jungle.txt#L641-L642)
+
+> she had a feeling that she was getting something for nothing by means of them
+
+Eight chickens. Aniele has managed to get eight little holes bored in the bottom of the universe through which, at intervals, an egg drops into her possession.
+
+I hope she enjoys the hell out of it.
+
+Sinclair has already taken us round the back of the operation. Her children rake through the dump for feed. When the competition gets bad they work the gutters. Their mother walks behind them to see that they get to keep what they find. At night she’s listening for thieves.
+
+It’s possible to do the arithmetic and determine that this woman is earning her eggs at a perfectly appalling hourly rate. It’s also possible to come away from that calculation knowing less about her than you did when you started.
+
+She’s getting away with something. Somewhere in the great city of Chicago, which has ways of making money on practically every movement of a human muscle, a hen is working for Aniele.
+
+Give the family a secure income. Take the children out of the dump. Buy the feed.
+
+Now try telling the woman you’ve made arrangements to have the birds taken away because their services will no longer be required.
+
+I’d like to be there when she explains a few things about ownership to you.
+
+---
+
+<a id="reading-10"></a>
+
+## 10. An inventory taken in summer
+
+Elizabeth Gaskell · [*Mary Barton*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/mary-barton.txt#L5098-L5099)
+
+> Then the blankets went, for it was summer time, and they could spare them
+
+Winter is going to be very surprised to hear about this.
+
+Mary Barton is feeding her father a little of the room each day. First the things you’d have been pleased to see on coming to tea, the smart tray and the caddy. Now she’s beginning to feed him the approaching cold.
+
+*Spare.* A lovely generous word if you can get the calendar to hold still.
+
+Imagine a neighbor, months later, coming round with a collection of blankets. She recognizes the pattern Mary used to have on her bed.
+
+“I could have sworn you had a pair like these.”
+
+There’s a great deal riding on the next sound out of Mary’s mouth. She could laugh. She could spend fifteen minutes explaining the state of her father’s face one afternoon in July. She could decide on the spot to be a person who doesn’t much feel the cold.
+
+I’ve been wondering how to give her the pleasure of recognizing her own blankets without having to tell that story.
+
+A winter fund that pays out in July might have a chance. A wage that keeps coming through a stoppage might do better.
+
+Then the neighbor could come round in December and remark on the pattern. Mary might even remember where they got them. It could turn into quite a dull visit. Tea on a tray.
+
+---
+
+<a id="reading-11"></a>
+
+## 11. A small mining concern
+
+E. Nesbit · [*The Railway Children*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-railway-children.txt#L1216-L1217)
+
+> But in the middle I thought I could fairly count it only mining.
+
+Peter has discovered a distinction between the surface of a heap of railway coal, where removing anything would constitute theft, and the interior, where a boy might legitimately pursue a career in the extractive industries.
+
+I admire this defense. I especially admire the concession about the surface. Peter has given the railway company’s interests considerable thought.
+
+The Station Master asks whether it was a lark. Peter is indignant. Has this man ever carried coal up that hill?
+
+And then the voice asking the questions changes a little, and quite suddenly we’re inside the house on a wet day with Mother saying they’re too poor to have a fire.
+
+I’m struck by how much intellectual work the boy has done to keep that sentence from getting out. The imaginary property line running through the heap. The estimate of how many thousands of years it will take the railway to get to the disputed deposit. An entire legal education acquired in the service of a family secret.
+
+How could the Station Master get word to other families without giving this one away?
+
+I picture a small addition to the timetable, wherever people are obliged to stand and study it. The place to collect winter fuel. The hours. Delivery up the hill available.
+
+Peter would certainly have suggestions about the route.
+
+---
+
+<a id="reading-12"></a>
+
+## 12. A separate matter
+
+Charles Dickens · [*Great Expectations*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L1617-L1618)
+
+> A man can’t starve; at least _I_ can’t.
+
+Magwitch appears to withdraw a general principle on the off chance there are some among the company who can starve quite comfortably.
+
+You can hear him making himself smaller in the interval between the two halves of the sentence. He’d like to get something done here. He can’t afford a philosophical dispute.
+
+Pip has stolen food for him. Captured, Magwitch takes the theft on himself. The sergeant tends to the vocabulary of the occasion, correcting *took* to *stole*. Joe Gargery attends to a distinction of his own. The man is welcome to as much of the pie as was ever Joe’s to give. There’s Mrs. Joe to consider.
+
+I love the two little qualifications facing each other across this mess. A convict claiming authority over exactly one stomach. A blacksmith making a cautious estimate of his jurisdiction over a pie.
+
+Then Joe ventures a general principle. Whatever this fellow has done, they wouldn’t have him starved to death for it. And he turns to Pip for agreement.
+
+In the hearing of the soldiers a child gets to be one of the people who decide what’s due to a prisoner.
+
+I wonder how often a conviction about human dignity begins that way. An adult whose good opinion you treasure speaks as though you’ve had it all along.
+
+---
+
+<a id="reading-13"></a>
+
+## 13. The architect and the upholsterer
+
+Johanna Spyri · [*Heidi*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/heidi.txt#L678-L679)
+
+> you can’t have a bed without a sheet, you want it to lie upon.
+
+Heidi has picked her spot in the loft. She’s been arranging the hay so that once she’s in bed she can see out of the round window.
+
+A small feat of architecture. You have to lie down to check the work. A grown person walking through the room and looking out at the very same trees could pronounce the view excellent and be wrong by a foot and a half.
+
+Her grandfather rummages about for something that will do for a sheet. He comes up, looks things over, goes back down and fetches more hay. He knows something about the persistence with which a hard floor will make its way up through a soft material in the course of a night.
+
+They’re so well suited to each other in this scene. She’s thought as far as the horizon. He’s thought as far as the underside of her hip.
+
+I’d like to borrow their method for a committee charged with furnishing apartments for people coming out of shelters. Give the residents the first trip through with a pencil. Let them show you where they want to wake up looking. Put somebody at their disposal who knows what the floor will do by February.
+
+And budget for that second trip down the ladder.
+
+---
+
+<a id="reading-14"></a>
+
+## 14. Sunday edition
+
+O. Henry · [*The Four Million*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-four-million.txt#L2078-L2080) · The Cop and the Anthem
+
+> three Sabbath newspapers, distributed beneath his coat, about his ankles and over his lap, had failed to repulse the cold
+
+I keep wondering which section went round his ankles.
+
+Real estate, ideally. Six rooms with an eastern exposure. A desirable neighborhood. Hot water included. You could get a fair amount of Manhattan round one ankle if the print were small enough.
+
+The verb that gets me is *distributed*. Soapy has made a study of where the cold comes in. Three newspapers give him a choice of how to defend himself. Somewhere in the night there must have been a moment of reconsideration when his knees put in a claim on the paper underneath his coat.
+
+By daylight he’s ready to try to get arrested. A winter indoors with meals and a known release date has a considerable advantage over what he expects from charity, with its intimate inquiries into his affairs.
+
+O. Henry will arrange a magnificent joke involving the precise instant at which the police finally take an interest in Soapy.
+
+Here’s a smaller one for the paper.
+
+A city editor sends a reporter out to learn how many people slept in the square. The reporter comes back wanting to know what the paper pays a man for a really good piece about spending the winter outdoors.
+
+“Why?”
+
+“I found a fellow who knows the subject. He wants the money in advance.”
+
+---
+
+<a id="reading-15"></a>
+
+## 15. A change in the recipe
+
+Elizabeth Gaskell · [*North and South*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L15829-L15830)
+
+> he found fault with every detail of my plan
+
+Mr. Thornton sees a dreadful dinner. A greasy cinder of meat. Being a manufacturer, he begins to think in quantities. Buy in bulk. Cook together. Everybody eats better for less.
+
+Higgins takes the plan apart. Then he comes back with practically the same plan and several of the workers behind him.
+
+Thornton is so annoyed he considers scrapping the whole thing.
+
+There’s a secret ingredient in the second version that would be very difficult to detect by examining the two proposals side by side. Somewhere, out of Thornton’s hearing, men who depend on him for wages have had the pleasure of discussing what a fool he is. They’ve had time to discover where he has a point. They’ve come to dinner by way of an argument they were free to win.
+
+Later Thornton resists the idea of a donation. The workers pay rent for the cooking facilities. I’m less delighted with this arrangement than he is. I’d like to know who eats when a man is laid off.
+
+Still, imagine the dinner conversation the first time one of the diners realizes he can say something fairly devastating about the way the mill runs and the owner might actually stay to hear the end.
+
+Some things have to simmer a very long time out of earshot of the boss.
+
+---
+
+<a id="reading-16"></a>
+
+## 16. The chair in the corner
+
+George Eliot · [*Silas Marner*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/silas-marner.txt#L6660-L6661)
+
+> I like the working-folks, and their victuals, and their ways.
+
+I would love to know which particular dish crossed Eppie’s mind.
+
+Godfrey Cass has offered to make a lady of her. It’s a little late in the proceedings for him to announce himself as her father, but here he is with a house and a future. Eppie has been thinking about houses too. In the little one she’s been building in her head she already knows where Silas is going to sit.
+
+That’s the thing about a family formed slowly enough. A patch of empty space in a room that doesn’t exist yet is already taken.
+
+Eppie knows whom she wants to marry. She knows what the three of them will do for one another. I can see how a man who had come prepared to be generous might find it almost unbearable to discover how thoroughly he’d been left out of the furniture arrangements.
+
+There’s still a rather beautiful opportunity open to Godfrey.
+
+Help make the cottage sound. See that there’s enough land for the garden. Make the arrangements secure even if Eppie spends the rest of her life introducing him to people as Mr. Cass.
+
+It would take some strength to do a fatherly thing and watch another man get called Father in the improved premises.
+
+---
+
+<a id="reading-17"></a>
+
+## 17. An open door in snow
+
+Mary Shelley · [*Frankenstein*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/frankenstein.txt#L3222)
+
+> Finding the door open, I entered.
+
+I’ve read this scene from the wrong side of the door so many times that the old man has had hardly any breakfast.
+
+He’s sitting by the fire. A sound. He turns. A figure of extraordinary size has entered the hut. The man runs across the fields at a speed that astonishes his visitor.
+
+Now come round to the other side. Snow on the ground, the terrible novelty of cold, and an astonishing human invention. Somebody has got a piece of the world to stay dry. The creature falls asleep on straw after sampling the shepherd’s breakfast. He doesn’t care for wine.
+
+How soon he has tastes. How long it will be before anybody asks about them.
+
+I’m tempted to rewrite the shepherd into a saint who stays and welcomes him. That would be a cheap way of warming the creature. It would cost me precisely none of the old man’s fear.
+
+What if there were a second hut? A fire laid, bread in a tin, a door the sleeper could fasten from inside. A place kept up by the village for whoever was out in the weather.
+
+The two might still see each other across a field one morning. The shepherd might still turn back.
+
+At least one of them could wait till the other waved before he crossed.
+
+---
+
+<a id="reading-18"></a>
+
+## 18. The gold standard
+
+Oscar Wilde · [*The Happy Prince and Other Tales*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-happy-prince-and-other-tales.txt#L382) · The Happy Prince
+
+> We have bread now!
+
+How long is *now*?
+
+For the children it seems to last long enough to get a game going in the street. I would defend that interval against anybody inclined to measure the success of the Happy Prince’s economic policy solely in loaves. The children get a little piece of childhood back. There’s probably an argument about whose turn it is. Somebody cheats.
+
+For the Swallow, now is getting dangerously short. He’s been peeling the gold off the statue leaf by leaf and carrying it to the poor, and the weather has turned.
+
+The city has accidentally discovered a way to feed its children. It requires a public monument to spend itself down to the lead and a bird to miss his season for leaving.
+
+When the officials get around to inspecting the Prince they can tell at a glance that something needs doing about the statue.
+
+I wish one of the children had been on the council. A child might remember the sequence in which the two changes took place. The duller he got, the better we felt.
+
+Imagine commissioning the next statue with that effect in mind. A very plain fellow on a low plinth. A plaque giving the annual cost of covering him in gold.
+
+Every year, at the unveiling, the baker gets the check.
+
+---
+
+<a id="reading-19"></a>
+
+## 19. Sissy Jupe requests the missing figures
+
+Charles Dickens · [*Hard Times*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt#L2283)
+
+> unless I knew who had got the money, and whether any of it was mine.
+
+The examination is going badly. There are fifty millions of money in the nation. Is it prosperous? Is Sissy in a thriving state?
+
+Sissy would like to know where the money is.
+
+Dickens lets her tell Louisa about her failure afterward, and it’s here that the comedy starts to hurt. Sissy is wiping her eyes. She has learned something quite profound about which questions she’s allowed to ask in the company of educated people.
+
+The question she gives up on most readily is the second half of her own. *Whether any of it was mine.* The little disgrace of bringing your personal circumstances into an inquiry about the extent to which you personally are thriving.
+
+I’d like to put her in charge of designing the next examination.
+
+A town has built a hundred apartments. How many of your old neighbors can you still visit on foot?
+
+A dining hall served nine thousand meals last winter. At how many of them could you count on seeing a face you knew?
+
+One entirely satisfactory answer would be “I don’t know.” Sissy might even give full marks for it, provided the candidate put on a coat and went out to find out.
+
+She’s spent quite enough time crying over missing information it was somebody else’s business to collect.
+
+---
+
+<a id="reading-20"></a>
+
+## 20. The useful party
+
+L. M. Montgomery · [*Anne of Green Gables*](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/anne-of-green-gables.txt#L1072)
+
+> We might be some good to her
+
+Just before this, Marilla asks what good Anne would be to them.
+
+Matthew moves three people around inside a sentence and finds room in the house for one more.
+
+What I’d forgotten was how quickly his disinterestedness falls apart under questioning. He thinks the little girl is interesting. He wishes Marilla could have heard her talk on the drive from the station.
+
+Oh, Matthew. You want somebody to ride home with.
+
+There’s a certain picture of goodness in which the person making room has to be quite full already. Full of love, good sense, provisions, interesting things to say. Out of this sufficiency a small portion can be spared for a child.
+
+Matthew has a vacancy of such a peculiar shape that a great many pleasant and accomplished people could have ridden beside him all the way to Green Gables without discovering it. It takes a girl who can keep up both ends of a conversation and still leave him feeling he’s had an excellent talk.
+
+She can’t possibly be responsible for keeping that vacancy filled. She’ll need the freedom to grow up and go places and come home occasionally in a vile mood without a word for anybody.
+
+That’s when I’d like to come back to the hall where Marilla put down her things.
+
+By now there ought to be a peg there that stays empty when she’s away.
