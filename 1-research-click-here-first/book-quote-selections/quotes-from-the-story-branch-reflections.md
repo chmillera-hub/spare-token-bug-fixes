@@ -1238,3 +1238,17 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > KING RICHARD. I shall despair. There is no creature loves me,
 > And if I die no soul will pity me.
+
+## Bleak House, by Charles Dickens, Move on:
+
+### Chapter 19, Moving On:
+
+> Mr. Snagsby descends and finds the two 'prentices intently contemplating a police constable, who holds a ragged boy by the arm.
+
+> "He won't move on," says the constable calmly, with a slight professional hitch of his neck involving its better settlement in his stiff stock, "although he has been repeatedly cautioned, and therefore I am obliged to take him into custody. He's as obstinate a young gonoph as I know. He WON'T move on."
+
+> "Oh, my eye! Where can I move to!" cries the boy, clutching quite desperately at his hair and beating his bare feet upon the floor of Mr. Snagsby's passage.
+
+> "Don't you come none of that or I shall make blessed short work of you!" says the constable, giving him a passionless shake. "My instructions are that you are to move on. I have told you so five hundred times."
+
+> "I can't go and live in no nicer place, sir," replies Jo. "They wouldn't have nothink to say to me if I wos to go to a nice innocent place fur to live. Who ud go and let a nice innocent lodging to such a reg'lar one as me!"

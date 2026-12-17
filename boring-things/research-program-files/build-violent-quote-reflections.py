@@ -21,6 +21,7 @@ PAGES = [
     ('les-miserables-the-child-was-not-afraid.md', 'Les Misérables, by Victor Hugo'),
     ('othello-sing-willow-willow-willow.md', 'Othello, by William Shakespeare'),
     ('king-richard-iii-if-sorrow-can-admit-society.md', 'King Richard III, by William Shakespeare'),
+    ('bleak-house-move-on.md', 'Bleak House, by Charles Dickens'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",

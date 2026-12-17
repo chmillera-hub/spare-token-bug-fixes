@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 266: a barefoot boy ordered to keep moving with nowhere to go:
+
+- **A threat with no answer to where:** in Bleak House the constable shakes Jo by the arm and says "I shall make blessed short work of you," and when asked where the boy should go answers "My instructions don't go to that," which shows a man with the power to cage hiding his choice behind orders.
+- **Being moved on as abandonment that never stops:** Jo says he has been moving on "ever since I was born," and the new conversation describes how never being allowed to rest can make a person believe they themselves are the problem.
+- **A warm kitchen one flight up:** the shopkeeper asks "Where, you know?" and quietly vouches for Jo, yet fear of his household keeps the door shut, which shows how close shelter stood and how little it took to withhold it.
+
 ## Run 265: two brothers smothered while holding each other:
 
 - **Children renamed enemies:** in Richard III the king calls two boys "two deep enemies, / Foes to my rest, and my sweet sleep's disturbers," which turns children into threats so the order to kill them can be given, and the killing passes through three sets of hands so each can feel it belonged to someone else.
