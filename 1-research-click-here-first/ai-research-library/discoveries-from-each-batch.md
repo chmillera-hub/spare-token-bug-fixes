@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 255: a book thrown at a child's head in a house that looked away:
+
+- **Four kinds of harm in one afternoon:** in Jane Eyre John Reed throws a book that cuts Jane's head, calls her "Rat!", tells her she "ought to beg" instead of eating their meals, and Mrs. Reed has her locked in the red-room by "four hands," so a ten-year-old meets physical violence, dehumanizing, a threat to her food and roof and forced confinement in one scene.
+- **Violence growing from ownership and silence:** John says "all the house belongs to me," the servants won't take Jane's part for fear of offending "their young master," and Mrs. Reed "never saw him strike" though he did it in her presence, which shows a powerful adult choosing not to see.
+- **Worth measured by work:** the lady's-maid tells Jane "you are less than a servant, for you do nothing for your keep," a quieter dehumanizing that ties a child's place at the table to what she produces.
+
 ## Run 254: a man blinded for giving an old king shelter:
 
 - **Violence aimed at a witness:** in King Lear Cornwall says "Lest it see more, prevent it. Out, vile jelly!", which shows the powerful destroying a man's ability to see what they do, and calling a living eye "jelly" is the dehumanizing step that lets the hand act.

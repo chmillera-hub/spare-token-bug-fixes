@@ -1033,3 +1033,21 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > THIRD SERVANT. Go thou: I'll fetch some flax and whites of eggs
 > To apply to his bleeding face.
+
+## Jane Eyre, by Charlotte Brontë, A discord in Gateshead Hall:
+
+### Chapter 1:
+
+> the servants did not like to offend their young master by taking my part against him, and Mrs. Reed was blind and deaf on the subject: she never saw him strike or heard him abuse me, though he did both now and then in her very presence, more frequently, however, behind her back.
+
+> "You have no business to take our books; you are a dependent, mama says; you have no money; your father left you none; you ought to beg, and not to live here with gentlemen's children like us, and eat the same meals we do, and wear clothes at our mama's expense. Now, I'll teach you to rummage my bookshelves: for they are mine; all the house belongs to me, or will do in a few years. Go and stand by the door, out of the way of the mirror and the windows."
+
+> I did so, not at first aware what was his intention; but when I saw him lift and poise the book and stand in act to hurl it, I instinctively started aside with a cry of alarm: not soon enough, however; the volume was flung, it hit me, and I fell, striking my head against the door and cutting it. The cut bled, the pain was sharp: my terror had passed its climax; other feelings succeeded.
+
+> "Wicked and cruel boy!" I said. "You are like a murderer—you are like a slave-driver—you are like the Roman emperors!"
+
+> "Take her away to the red-room, and lock her in there." Four hands were immediately laid upon me, and I was borne upstairs.
+
+### Chapter 2:
+
+> "No; you are less than a servant, for you do nothing for your keep. There, sit down, and think over your wickedness."
