@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 316: magic galoshes and two men who each envy the other:
+
+- **Comparing insides to outsides:** in Andersen's "The Shoes of Fortune" a watchman envies the lieutenant's warm room and free suppers, and the lieutenant envies the watchman's family, so one wish shows both men judging the other's life by what they could see from the street.
+- **Well fed and alone, short of money and loved:** the lieutenant has every comfort and no one to weep with him, and the watchman, missing "the dear little ones; who almost tear me to pieces for sheer love," is richer in the connection that keeps a heart alive, while the page still honors that the watchman's worry about feeding his household is real.
+- **A trade without magic:** in the new conversation a night security guard with five kids and a lonely executive at a laundromat swap what each lacks, Sunday stew and a crowded table for an hour of coding lessons for his oldest daughter.
+
 ## Run 315: snails who long for the silver dish and sneer at the houseless:
 
 - **Being consumed sold as honor:** in Andersen's "The Happy Family" two old snails dream of being boiled and served because "all our forefathers have been treated so," and the page reads that as a picture of workers, soldiers and servants taught that being used up by the powerful is glory, naming that the honor is a story told by the people doing the eating.

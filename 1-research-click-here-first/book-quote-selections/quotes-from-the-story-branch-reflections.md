@@ -2298,3 +2298,15 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Black snails, I dare say, there are enough of," said the old one. "Black snails without a house--but they are so common, and so conceited."
 
 > And the rain beat on the dock-leaves to make drum-music for their sake, and the sun shone in order to give the burdock forest a color for their sakes; and they were very happy, and the whole family was happy; for they, indeed were so.
+
+## Andersen's Fairy Tales, by Hans Christian Andersen, The poor watchman out there in the street is far happier than I:
+
+### The Shoes of Fortune, part 3, The Watchman's Adventure:
+
+> "Such a pair of shoes must be very warm and comfortable," said he; "the leather is so soft and supple." They fitted his feet as though they had been made for him.
+
+> "Every evening he goes to a party, where his nice supper costs him nothing: would to Heaven I could but change with him! How happy should I be!"
+
+> "The poor watchman out there in the street is far happier than I. He knows not what I term privation. He has a home, a wife, and children, who weep with him over his sorrows, who rejoice with him when he is glad."
+
+> "That was an unpleasant dream," said he; "but 'twas droll enough altogether. I fancied that I was the lieutenant over there: and yet the thing was not very much to my taste after all. I missed my good old mother and the dear little ones; who almost tear me to pieces for sheer love."
