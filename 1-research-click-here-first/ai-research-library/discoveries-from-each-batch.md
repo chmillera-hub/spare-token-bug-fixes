@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 248: a boy mourning the thanks he never said:
+
+- **Grief for a conversation that never happened:** in Bleak House Jo weeps "I wished he could have heerd me tell him so," which shows the deepest part of his loss is the gratitude he carried around and never got to speak to the clerk.
+- **Meeting as equals in loneliness:** the clerk answered Jo's lack of a friend with "Neither have I. Not one!", so the two met as two lonely people rather than as a giver and a beggar, and the later questions about sleep, cold and hunger were what Jo remembered most.
+- **Kindness carried forward:** Jo never thanked the clerk, and yet he kept the phrase alive, telling the brickmaker's wife "For YOU wos wery good to me too, and I knows it."
+
 ## Run 247: four short sentences at a dining-room door:
 
 - **A self announced with nothing attached:** in A Christmas Carol Scrooge says "It's I. Your uncle Scrooge. I have come to dinner. Will you let me in, Fred?", naming the family tie before the surname and offering no excuse, so the reunion rests on presence rather than explanation.

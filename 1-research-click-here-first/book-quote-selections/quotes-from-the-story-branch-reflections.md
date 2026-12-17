@@ -885,3 +885,17 @@ Quotes from public domain books that the AI research library revisited with a se
 > "It's I. Your uncle Scrooge. I have come to dinner. Will you let me in, Fred?"
 
 > Let him in! It is a mercy he didn't shake his arm off. He was at home in five minutes. Nothing could be heartier. His niece looked just the same.
+
+## Bleak House, by Charles Dickens, He wos wery good to me:
+
+### Chapter 11, Our Dear Brother:
+
+> That one cold winter night when he, the boy, was shivering in a doorway near his crossing, the man turned to look at him, and came back, and having questioned him and found that he had not a friend in the world, said, "Neither have I. Not one!" and gave him the price of a supper and a night's lodging.
+
+> That when the man had no money, he would say in passing, "I am as poor as you to-day, Jo," but that when he had any, he had always (as the boy most heartily believes) been glad to give him some.
+
+> "He was wery good to me," says the boy, wiping his eyes with his wretched sleeve. "Wen I see him a-layin' so stritched out just now, I wished he could have heerd me tell him so. He wos wery good to me, he wos!"
+
+### Chapter 46, Stop Him!:
+
+> "For YOU wos wery good to me too, and I knows it."
