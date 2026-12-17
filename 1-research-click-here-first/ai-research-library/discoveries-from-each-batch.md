@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 306: green hair, a mirror turned to the wall and a scarecrow insult:
+
+- **Escaping a teased feature:** in Anne of Green Gables Anne dyes the red hair she was mocked for and gets "a queer, dull, bronzy green," which is funny in a storybook and points at the real risks people take with harsh chemicals and procedures to escape a feature others used against them.
+- **Refusing a mirror penance:** Anne vows to look at herself every day "and see how ugly I am," and the page hears a hidden question about whether she is still lovable and offers a kinder daily practice of saying "this is my face today, and the people who love me are glad to see it."
+- **Care hidden in sarcasm:** Marilla's jokes about the green hair hide a love she cannot say plainly, shown when she says she has "got so used to" Anne's chatter, "Marilla's way of saying that she liked to hear it," and the page imagines the plain words Anne needed first.
+
 ## Run 305: burned curls, little black pancakes and a family that piles into the room:
 
 - **Pain to look acceptable:** in Little Women Meg's tight slippers, Jo's nineteen stabbing hairpins and the burned curls are summed up as "let us be elegant or die," a joke that also pictures how much pain people accept to be seen as fine, which the page treats as a quiet warning when a standard starts to hurt mind and body.

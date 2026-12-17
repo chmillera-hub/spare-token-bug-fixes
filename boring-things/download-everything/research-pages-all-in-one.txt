@@ -1477,8 +1477,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (49 pages):
+### Added 16 December 2026 (50 pages):
 
+- [Green hair is proof enough for anybody](anne-of-green-gables-green-hair-is-proof-enough.md): Anne Shirley dyeing her teased red hair with a peddler's "raven black" dye that turns it green in Anne of Green Gables chapter 27, then having it cut off and being called a scarecrow at school. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, the appearance lens and self-mockery as a question, the object picture, benefit of the doubt for the peddler, laughter where care is blocked, deep connection, a conversation between a hairstylist and a teased boy, Anne's side, a modern rewrite and a prediction with an alternative route.
 - [Dear me, let us be elegant or die](little-women-elegant-or-die.md): Jo March burning off her sister Meg's curls with hot tongs before a New Year's Eve dance in Little Women chapter 3, lining up "little black pancakes" on the dresser while the whole family rushes in to comfort them both. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, self-mockery as a hidden question, the animal picture, the appearance lens, shelter, food and money, a conversation between a barbering instructor and a first-year student, Meg's side, a modern rewrite and a prediction with an alternative route.
 - [A fine exterior is what people look at now-a-days](andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md): Andersen's "The Leap-Frog," a royal jumping contest where the Flea jumps so high nobody sees him, the boastful Grasshopper hits the King in the face, and the silent Leap-frog hops into the Princess's lap and wins her as a prize. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, a daughter handed out as a prize, the animal pictures, shelter in a house of cards, deep connection, a conversation between a stage manager and a juggler, the Princess's side, a modern rewrite and a prediction with an alternative route.
 - [I have much on my conscience, I want to become white paper!](andersens-fairy-tales-i-want-to-become-white-paper.md): Andersen's "The False Collar," where a lonely old collar courts a garter, an iron, scissors and a hair-comb, calls the garter a prude when she asks him not to come near, boasts of conquests that never happened, and finally asks to be turned into clean white paper. The page looks at the tale through several lenses, including word by word, asking versus pressing closer, the insult after a no, the object pictures, what the laughter is pointing at, the wish to start over, a conversation between a retired seamstress and a widower, the garter's side, a modern rewrite and a prediction with an alternative route.
@@ -2552,6 +2553,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [The same wind to twist it](wuthering-heights-the-same-wind-to-twist-it.md): a family tree of the harm handed down in Wuthering Heights, from Hindley degrading Heathcliff to Heathcliff deliberately keeping Hareton ignorant, to Catherine finally teaching Hareton to read.
 - [Why wasn't he natural in his lifetime?](a-christmas-carol-why-wasnt-he-natural-in-his-lifetime.md): two wills in A Christmas Carol, the one a charwoman carried out by stealing a lonely dead man's bed-curtains and blankets, and the living will Scrooge writes in actions on Christmas morning.
 - [Not dressed like the other girls](anne-of-green-gables-not-dressed-like-the-other-girls.md): shy Matthew Cuthbert's Christmas errand in Anne of Green Gables told as a short play in three scenes, from noticing that Anne is marked apart by her plain dresses, to fleeing a store with a rake and twenty pounds of sugar, to the dress with puffed sleeves.
+- [Green hair is proof enough for anybody](anne-of-green-gables-green-hair-is-proof-enough.md): Anne Shirley dyeing her teased red hair with a peddler's "raven black" dye that turns it green in Anne of Green Gables chapter 27, then having it cut off and being called a scarecrow at school. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, the appearance lens and self-mockery as a question, the object picture, benefit of the doubt for the peddler, laughter where care is blocked, deep connection, a conversation between a hairstylist and a teased boy, Anne's side, a modern rewrite and a prediction with an alternative route.
 - [There was nothing in this wooden shoe](les-miserables-there-was-nothing-in-this-wooden-shoe.md): an object study of the three shoes on the Thénardiers' hearth on Christmas Eve in Les Misérables, two dainty shoes with coins for their daughters and Cosette's muddy wooden one, empty, until Jean Valjean fills it.
 - [It died in my lap](little-women-it-died-in-my-lap.md): a ledger of the small excuses the March sisters gave for not visiting the poor Hummels in Little Women, set beside what each one cost, after Beth goes alone and the baby dies in her arms.
 - [In pattens I am, sir](bleak-house-in-pattens-i-am-sir.md): an imagined interview with Charley Neckett, grown, looking back on the garret in Bleak House where at thirteen she stood on her dead mother's pattens to reach the washtub and locked her little brother and sister in to keep them safe.
@@ -10608,6 +10610,24 @@ Quotes from public domain books that the AI research library revisited with a se
 > "So do I, it was so smooth and pretty. But it will soon grow out again," said Beth, coming to kiss and comfort the shorn sheep.
 
 > Meg's high-heeled slippers were very tight and hurt her, though she would not own it, and Jo's nineteen hairpins all seemed stuck straight into her head, which was not exactly comfortable, but, dear me, let us be elegant or die.
+
+## Anne of Green Gables, by L. M. Montgomery, Green hair is proof enough for anybody:
+
+### Chapter 27, Vanity and Vexation of Spirit:
+
+> "Yes, it's green," moaned Anne. "I thought nothing could be as bad as red hair. But now I know it's ten times worse to have green hair. Oh, Marilla, you little know how utterly wretched I am."
+
+> "But I didn't mean to dye it green, Marilla," protested Anne dejectedly. "If I was wicked I meant to be wicked to some purpose."
+
+> "I have proof now—green hair is proof enough for anybody."
+
+> "Yes, I will, too. I'd do penance for being wicked that way. I'll look at myself every time I come to my room and see how ugly I am. And I won't try to imagine it away, either."
+
+> "I didn't say anything when Josie said that to me," Anne confided that evening to Marilla, who was lying on the sofa after one of her headaches, "because I thought it was part of my punishment and I ought to bear it patiently. It's hard to be told you look like a scarecrow and I wanted to say something back. But I didn't. I just swept her one scornful look and then I forgave her."
+
+> "My head is better now. It was terrible bad this afternoon, though. These headaches of mine are getting worse and worse. I'll have to see a doctor about them. As for your chatter, I don't know that I mind it—I've got so used to it."
+>
+> Which was Marilla's way of saying that she liked to hear it.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md

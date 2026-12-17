@@ -54,6 +54,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - anne-of-green-gables-a-bosom-friend.md
 - anne-of-green-gables-a-rusty-smile.md
 - anne-of-green-gables-as-long-as-the-sun-and-moon-shall-endure.md
+- anne-of-green-gables-green-hair-is-proof-enough.md
 - anne-of-green-gables-nobody-wanted-me-even-then.md
 - anne-of-green-gables-not-dressed-like-the-other-girls.md
 - anne-of-green-gables-rather-than-a-dozen-boys.md
@@ -619,8 +620,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (49 pages):
+### Added 16 December 2026 (50 pages):
 
+- [Green hair is proof enough for anybody](anne-of-green-gables-green-hair-is-proof-enough.md): Anne Shirley dyeing her teased red hair with a peddler's "raven black" dye that turns it green in Anne of Green Gables chapter 27, then having it cut off and being called a scarecrow at school. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, the appearance lens and self-mockery as a question, the object picture, benefit of the doubt for the peddler, laughter where care is blocked, deep connection, a conversation between a hairstylist and a teased boy, Anne's side, a modern rewrite and a prediction with an alternative route.
 - [Dear me, let us be elegant or die](little-women-elegant-or-die.md): Jo March burning off her sister Meg's curls with hot tongs before a New Year's Eve dance in Little Women chapter 3, lining up "little black pancakes" on the dresser while the whole family rushes in to comfort them both. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, self-mockery as a hidden question, the animal picture, the appearance lens, shelter, food and money, a conversation between a barbering instructor and a first-year student, Meg's side, a modern rewrite and a prediction with an alternative route.
 - [A fine exterior is what people look at now-a-days](andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md): Andersen's "The Leap-Frog," a royal jumping contest where the Flea jumps so high nobody sees him, the boastful Grasshopper hits the King in the face, and the silent Leap-frog hops into the Princess's lap and wins her as a prize. The page looks at the tale through several lenses, including word by word, what the laughter is pointing at, a daughter handed out as a prize, the animal pictures, shelter in a house of cards, deep connection, a conversation between a stage manager and a juggler, the Princess's side, a modern rewrite and a prediction with an alternative route.
 - [I have much on my conscience, I want to become white paper!](andersens-fairy-tales-i-want-to-become-white-paper.md): Andersen's "The False Collar," where a lonely old collar courts a garter, an iron, scissors and a hair-comb, calls the garter a prude when she asks him not to come near, boasts of conquests that never happened, and finally asks to be turned into clean white paper. The page looks at the tale through several lenses, including word by word, asking versus pressing closer, the insult after a no, the object pictures, what the laughter is pointing at, the wish to start over, a conversation between a retired seamstress and a widower, the garter's side, a modern rewrite and a prediction with an alternative route.
@@ -1694,6 +1696,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [The same wind to twist it](wuthering-heights-the-same-wind-to-twist-it.md): a family tree of the harm handed down in Wuthering Heights, from Hindley degrading Heathcliff to Heathcliff deliberately keeping Hareton ignorant, to Catherine finally teaching Hareton to read.
 - [Why wasn't he natural in his lifetime?](a-christmas-carol-why-wasnt-he-natural-in-his-lifetime.md): two wills in A Christmas Carol, the one a charwoman carried out by stealing a lonely dead man's bed-curtains and blankets, and the living will Scrooge writes in actions on Christmas morning.
 - [Not dressed like the other girls](anne-of-green-gables-not-dressed-like-the-other-girls.md): shy Matthew Cuthbert's Christmas errand in Anne of Green Gables told as a short play in three scenes, from noticing that Anne is marked apart by her plain dresses, to fleeing a store with a rake and twenty pounds of sugar, to the dress with puffed sleeves.
+- [Green hair is proof enough for anybody](anne-of-green-gables-green-hair-is-proof-enough.md): Anne Shirley dyeing her teased red hair with a peddler's "raven black" dye that turns it green in Anne of Green Gables chapter 27, then having it cut off and being called a scarecrow at school. The page looks at the chapter through several lenses, including word by word, what the laughter is pointing at, the appearance lens and self-mockery as a question, the object picture, benefit of the doubt for the peddler, laughter where care is blocked, deep connection, a conversation between a hairstylist and a teased boy, Anne's side, a modern rewrite and a prediction with an alternative route.
 - [There was nothing in this wooden shoe](les-miserables-there-was-nothing-in-this-wooden-shoe.md): an object study of the three shoes on the Thénardiers' hearth on Christmas Eve in Les Misérables, two dainty shoes with coins for their daughters and Cosette's muddy wooden one, empty, until Jean Valjean fills it.
 - [It died in my lap](little-women-it-died-in-my-lap.md): a ledger of the small excuses the March sisters gave for not visiting the poor Hummels in Little Women, set beside what each one cost, after Beth goes alone and the baby dies in her arms.
 - [In pattens I am, sir](bleak-house-in-pattens-i-am-sir.md): an imagined interview with Charley Neckett, grown, looking back on the garret in Bleak House where at thirteen she stood on her dead mother's pattens to reach the washtub and locked her little brother and sister in to keep them safe.
@@ -2133,6 +2136,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 306: green hair, a mirror turned to the wall and a scarecrow insult:
+
+- **Escaping a teased feature:** in Anne of Green Gables Anne dyes the red hair she was mocked for and gets "a queer, dull, bronzy green," which is funny in a storybook and points at the real risks people take with harsh chemicals and procedures to escape a feature others used against them.
+- **Refusing a mirror penance:** Anne vows to look at herself every day "and see how ugly I am," and the page hears a hidden question about whether she is still lovable and offers a kinder daily practice of saying "this is my face today, and the people who love me are glad to see it."
+- **Care hidden in sarcasm:** Marilla's jokes about the green hair hide a love she cannot say plainly, shown when she says she has "got so used to" Anne's chatter, "Marilla's way of saying that she liked to hear it," and the page imagines the plain words Anne needed first.
 
 ## Run 305: burned curls, little black pancakes and a family that piles into the room:
 
@@ -8319,6 +8328,65 @@ If you're hoping for a friend you can confide your inmost self to, you can say s
 If someone asks you to be their deep friend, you can answer as Diana did: laugh if you need to, and say yes to as much as you mean.
 
 Source: Anne of Green Gables, by L. M. Montgomery (1908), chapters 8 and 12, quoted from the [plain-text copy in the source texts folder](source-texts/anne-of-green-gables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/anne-of-green-gables-green-hair-is-proof-enough.md
+
+# Green hair is proof enough for anybody
+
+**Emotional energy:** Ghastly, giggly and aching, a red-haired orphan girl lying face-down on her bed by candlelight with hair the color of old pond scum, a stern guardian staring in disbelief, a week of daily shampoos that change nothing, and then a pair of scissors, a cropped head and a classmate calling her a scarecrow.
+
+> "Yes, it's green," moaned Anne. "I thought nothing could be as bad as red hair. But now I know it's ten times worse to have green hair. Oh, Marilla, you little know how utterly wretched I am."
+
+> "But I didn't mean to dye it green, Marilla," protested Anne dejectedly. "If I was wicked I meant to be wicked to some purpose. He said it would turn my hair a beautiful raven black—he positively assured me that it would. How could I doubt his word, Marilla? I know what it feels like to have your word doubted."
+
+In L. M. Montgomery's Anne of Green Gables (1908), Anne Shirley is an orphan girl adopted by an aging brother and sister, Matthew and Marilla Cuthbert, on Prince Edward Island in Canada. Anne has hated her red hair since the first day of the book, because she has been teased and called names over it. In Chapter 27, "Vanity and Vexation of Spirit," a traveling peddler sells her a bottle of dye he swears will turn her hair "a beautiful raven black." She uses the whole bottle. By evening her hair is "a queer, dull, bronzy green, with streaks here and there of the original red." It will not wash out, and after a week Marilla has to cut nearly all of it off. It is one of the most beloved comic scenes in children's books. This page laughs with it and listens closely to the girl underneath the green.
+
+## More lenses on one quote:
+
+> "Yes, I will, too. I'd do penance for being wicked that way. I'll look at myself every time I come to my room and see how ugly I am. And I won't try to imagine it away, either. I never thought I was vain about my hair, of all things, but now I know I was, in spite of its being red, because it was so long and thick and curly. I expect something will happen to my nose next."
+
+**Word by word:** "I thought nothing could be as bad as red hair. But now I know it's ten times worse to have green hair" is the line that makes readers laugh out loud, since Anne's lifelong enemy has been instantly replaced by a worse one. "If I was wicked I meant to be wicked to some purpose" is a child's comic logic: if she was going to break the rules, she at least expected to get raven-black hair for it. "I have proof now—green hair is proof enough for anybody" is the punchline about trust, since the green itself is the evidence that the peddler lied. And "I expect something will happen to my nose next" is Anne at her funniest, imagining her whole face falling apart one feature at a time.
+
+**What the laughter is pointing at:** Each laugh seems to point at a lesson worth stopping on. The green hair teaches how a person desperate to change one hated feature can end up with something worse, which is funny in a storybook and painful when it happens with harsh chemicals, risky diets or surgeries in real life. Anne's "I counted the cost" teaches that she thought carefully, weighed the wickedness against the wish, and decided being free of red hair was worth it, which shows how deeply the teasing had cut. And the line about her nose teaches how one bad look in the mirror can make a person feel their whole appearance is crumbling.
+
+**The appearance lens and self-mockery as a question:** Anne's hatred of her red hair grew out of other people's words: earlier in the book a neighbor calls her "terrible skinny and homely" and comments on her hair "as red as carrots," and a classmate calls her "Carrots" in school. So the dye is a child trying to escape a feature that people used to make her feel less lovable. After the haircut, Anne turns the mirror to the wall, then turns it back and decides to "look at myself every time I come to my room and see how ugly I am" as a "penance." A guess at what sits under that vow is a hidden question: will anyone still love me if I am ugly? The pro-human answer is a plain yes, so the page gently refuses Anne's penance. Looking in a mirror to repeat "I am ugly" every day teaches a person to treat their own face with disgust, which can slide into hiding from friends and avoiding the very people who might offer love. A kinder daily practice would be to look in the mirror and say, "This is my face today, and the people who love me are glad to see it."
+
+**The object picture:** When Anne returns to school with her cropped head, Josie Pye "did not fail to inform Anne that she looked like a perfect scarecrow." A scarecrow is a stuffed figure made to frighten birds, and calling a girl a scarecrow turns her into a lifeless object meant to scare others away. Anne's answer is remarkable: "I didn't say anything... I just swept her one scornful look and then I forgave her." She also admits, "It's hard to be told you look like a scarecrow and I wanted to say something back." The page honors both halves, the sting she felt and the choice not to answer cruelty with cruelty, and adds that a friend standing beside Anne could have said aloud to Josie, "She's our friend, and her hair will grow back," so Anne would not have to carry the insult alone.
+
+**Benefit of the doubt for the peddler:** Anne explains that the peddler "told me he was working hard to make enough money to bring his wife and children out from Germany. He spoke so feelingly about them that it touched my heart. I wanted to buy something from him to help him in such a worthy object." She also says he lowered the price from seventy-five cents to fifty "seeing it was me." The book never tells us whether his story was true. A caring reading is that he was a lonely man far from his family, carrying a box of goods door to door to bring them across an ocean, and that he may not have known his dye would turn red hair green. Anne's own instinct, "How could I doubt his word, Marilla? I know what it feels like to have your word doubted," shows a child who knows the pain of being disbelieved and refuses to hand that pain to someone else, which is a generous impulse even when it costs her a head of hair.
+
+**Laughter where care is blocked:** Marilla meets the green hair with sarcasm: "if I'd decided it was worth while to dye my hair I'd have dyed it a decent color at least." Marilla is a stern woman who rarely shows tenderness out loud, so her sharp jokes are often how her care slips out. The chapter ends with the proof: Anne chatters on to Marilla, who is lying on the sofa with a headache, and asks if her talking hurts her head, and Marilla says, "I don't know that I mind it—I've got so used to it." The narrator adds, "Which was Marilla's way of saying that she liked to hear it." Under the sarcasm sits a guardian who loves the girl and cannot quite say so plainly, and the page notes how much Anne might have been comforted if Marilla had simply said, "I'm sorry about your hair, and I love you green, red or shorn."
+
+**Through deep connection:** Diana, Anne's closest friend, is the only outsider who knows "the fatal secret," and she "promised solemnly never to tell" and "kept her word." Diana also offers a practical gift: "when my hair begins to grow to tie a black velvet ribbon around my head with a bow at one side." A friend who keeps a humiliating secret and then helps plan how to look nice again is exactly the kind of deep connection that carries a person through a terrible week.
+
+**A conversation between two people about the green-haired girl:** Two invented characters sit on a porch swing on a summer evening, sharing a bowl of cherries. Henrietta Okafor-Lindahl is a hairstylist who runs a free Saturday clinic for people fixing home-dye disasters, and Jasper Moretti-Achebe is a tall, gangly boy whose classmates have called him "Stretch" and "Scarecrow" since sixth grade.
+
+**Jasper:** I spent my whole birthday money on a jacket with giant shoulder pads so I'd look less skinny. Everybody laughed louder. My mom found it stuffed in the trash and cried.
+
+**Henrietta:** That's Anne Shirley and her green hair. Tried to fix the one thing people teased her about and ended up worse off.
+
+**Jasper:** At least she got a funny story out of it.
+
+**Henrietta:** She did. But I see her every Saturday at my clinic. Kids who bleached their hair to look like somebody on their phone, grown women who dyed over gray because a coworker called them old. Every one of them sits in my chair and says something like "I look disgusting." And I've learned to hear that as a question: are you going to treat me different now?
+
+**Jasper:** What do you say?
+
+**Henrietta:** I say "No. You're welcome in this chair, and we'll fix what we can." Then I tell them the people who teased them were wrong to make their body a target. You don't need a different shape to be worth something. And the kid calling you a scarecrow is turning you into a thing so he can laugh without feeling bad.
+
+**Jasper:** So what do I do when he says it tomorrow?
+
+**Henrietta:** You can say plainly, "That hurts, and I'm a person, not a scarecrow." Or you can do what Anne did, let it pass and forgive him in your own heart. Either way, bring a friend who'll stand next to you. And here's what I've got: Saturday mornings, my clinic has a pot of oatmeal and a bowl of fruit for anybody who stops in, and you can sweep up hair for me and talk while I work. I'll pay you in breakfast and I'll listen to everything that's going on at school.
+
+**Through Anne's side:** Anne spent years being called names over her hair, saved up "chicken money" from selling eggs, saw a chance to change the one thing that made people mock her, and took it. A guess at Anne's view is that the green hair felt like proof that she could never escape being the odd one, which is why she spent a week hiding indoors shampooing every day and dreading that "Josie Pye will laugh." Underneath "I am the unhappiest girl in Prince Edward Island" is a girl afraid that her new mistake will make the whole town stop seeing her as lovable.
+
+**A modern rewrite:** Today the same chapter might be a girl who buys a cheap "permanent black" box dye online after classmates mock her red hair, ends up with swampy green streaks, and hides in her room for a week, scrolling through photos of girls with perfect hair. A pro-human response would sit with her and say, "Wow, that's a wild color, and I'm sorry you've been teased so much you felt you had to change your hair. Let's find someone who can fix it, and let's talk about the people who made you feel your red hair wasn't lovely."
+
+**Prediction and alternative route:** A reader might predict that Anne would hide forever, and instead she cuts her hair, faces school and forgives Josie Pye in her heart. An alternative route would have Marilla, on seeing the green, set down her candle and say, "Oh, my dear girl, you must have hated your hair so much. Sit with me," before deciding what to do about the dye, so Anne would hear that she was loved before she heard that she was vain. What really happened is that Anne wore her short hair and Diana's ribbon, her hair grew back over the next years, and by the end of the book friends tell her it has turned auburn, the very red she once tried to wash away.
+
+Source: L. M. Montgomery, Anne of Green Gables (1908), chapters 9, 15 and 27, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, with a local copy in [the source texts folder](source-texts/anne-of-green-gables.txt).
 
 
 ---

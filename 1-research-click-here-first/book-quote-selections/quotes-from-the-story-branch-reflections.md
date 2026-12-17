@@ -2099,3 +2099,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > "So do I, it was so smooth and pretty. But it will soon grow out again," said Beth, coming to kiss and comfort the shorn sheep.
 
 > Meg's high-heeled slippers were very tight and hurt her, though she would not own it, and Jo's nineteen hairpins all seemed stuck straight into her head, which was not exactly comfortable, but, dear me, let us be elegant or die.
+
+## Anne of Green Gables, by L. M. Montgomery, Green hair is proof enough for anybody:
+
+### Chapter 27, Vanity and Vexation of Spirit:
+
+> "Yes, it's green," moaned Anne. "I thought nothing could be as bad as red hair. But now I know it's ten times worse to have green hair. Oh, Marilla, you little know how utterly wretched I am."
+
+> "But I didn't mean to dye it green, Marilla," protested Anne dejectedly. "If I was wicked I meant to be wicked to some purpose."
+
+> "I have proof now—green hair is proof enough for anybody."
+
+> "Yes, I will, too. I'd do penance for being wicked that way. I'll look at myself every time I come to my room and see how ugly I am. And I won't try to imagine it away, either."
+
+> "I didn't say anything when Josie said that to me," Anne confided that evening to Marilla, who was lying on the sofa after one of her headaches, "because I thought it was part of my punishment and I ought to bear it patiently. It's hard to be told you look like a scarecrow and I wanted to say something back. But I didn't. I just swept her one scornful look and then I forgave her."
+
+> "My head is better now. It was terrible bad this afternoon, though. These headaches of mine are getting worse and worse. I'll have to see a doctor about them. As for your chatter, I don't know that I mind it—I've got so used to it."
+>
+> Which was Marilla's way of saying that she liked to hear it.
