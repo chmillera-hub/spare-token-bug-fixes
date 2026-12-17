@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 238: an equal seat at the Hallidays' table and a hunter nursed in a Quaker bed:
+
+- **An equal seat can feel strange to someone never offered one:** in Uncle Tom's Cabin George Harris sits at a white family's table as an equal for the first time and feels stiff and awkward until "simple, overflowing kindness" lifts it like fog, and the book calls the Halliday home the first meaning he ever knew for the word home.
+- **Care that doesn't pick sides by worth:** Simeon Halliday tells his angry son he would do the same for a slaveholder as for a slave in trouble, and the book bears him out when the Quakers nurse the wounded slave catcher Tom Loker, who then warns the family about watchers and quits slave-catching.
+- **One table or many:** in the alternative every farm on the road north opens its table, which would have spared everyone the guns.
+
 ## Run 237: a girl who believes nobody made her:
 
 - **"I spect I grow'd" describes a childhood nobody claimed:** in Uncle Tom's Cabin Topsy says she was never born and was raised by a slave trader, so she pictures herself springing up like a weed with no maker at all.

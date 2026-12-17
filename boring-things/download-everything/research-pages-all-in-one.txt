@@ -1367,10 +1367,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (59 pages, newest change first):
+### Revised 16 December 2026 (60 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine. A later section looks at George's first seat at an equal table through several lenses, including a word-by-word reading, Simeon second's questions, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [We are just the same](a-little-princess-we-are-just-the-same.md): a scene among the feelings when rich Sara finds the exhausted scullery maid Becky asleep in her chair in Frances Hodgson Burnett's A Little Princess and tells her "it's just an accident that I am not you, and you are not me." A later section looks at "we are just the same" through several lenses, including a word-by-word reading, Becky's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [To the little girl in the attic. From a friend.](a-little-princess-to-the-little-girl-in-the-attic.md): questions and answers on Sara Crewe in A Little Princess waking cold and starving to a fire, food and blankets left secretly by neighbors, and weeping not at the food but at the note saying someone cares. A later section looks at the note "To the little girl in the attic. From a friend." through several lenses, including a word-by-word reading, the giver's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
@@ -1617,7 +1618,7 @@ These pages were changed on this day after they were first added, for example wi
 - [What men live by](what-men-live-by.md) is a quote-by-quote reflection on Tolstoy's story of a poor shoemaker who almost walks past a freezing stranger, a wife counting her last bread, and a locked shrine.
 - [Wages that can't reach rent](wages-that-cant-reach-rent.md) starts from a report finding a full-time worker needs 33.63 dollars an hour for a modest two-bedroom and a minimum wage worker would need nearly 116 hours a week, and names what that gap takes from people's homes and time.
 - [The letters that spell the word](uncle-toms-cabin-the-letters-that-spell-the-word.md): the speech Senator Bird in Uncle Tom's Cabin might give after voting to make it a crime to feed people escaping slavery and then finding Eliza, frozen and bleeding, in his own kitchen.
-- [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine.
+- [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine. A later section looks at George's first seat at an equal table through several lenses, including a word-by-word reading, Simeon second's questions, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Two thousand dollars and not a penny more](two-thousand-dollars-and-not-a-penny-more.md) starts from the SSI savings limit frozen at 2000 dollars since 1989 and the marriage penalty it creates, and names the lawmakers keeping it frozen.
 - [She never told her love](twelfth-night-she-never-told-her-love.md) imagines the feelings inside Viola, disguised as a boy and in love with the Duke she serves, as she describes a "sister" who "sat like patience on a monument, smiling at grief," and the cost of love kept secret.
@@ -2301,7 +2302,7 @@ These pages were written during the library's first two days. The repository's s
 - [She never told her love](twelfth-night-she-never-told-her-love.md) imagines the feelings inside Viola, disguised as a boy and in love with the Duke she serves, as she describes a "sister" who "sat like patience on a monument, smiling at grief," and the cost of love kept secret.
 - [Two thousand dollars and not a penny more](two-thousand-dollars-and-not-a-penny-more.md) starts from the SSI savings limit frozen at 2000 dollars since 1989 and the marriage penalty it creates, and names the lawmakers keeping it frozen.
 - [I spect I grow'd](uncle-toms-cabin-i-spect-i-growd.md): the questions nobody asked Topsy in Uncle Tom's Cabin, an enslaved child raised by a trader with no mother or father, set beside the questions she was asked about sewing and catechism. A later section looks at Topsy's "I spect I grow'd" through several lenses, including a word-by-word reading, Eva's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
-- [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine.
+- [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine. A later section looks at George's first seat at an equal table through several lenses, including a word-by-word reading, Simeon second's questions, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [The letters that spell the word](uncle-toms-cabin-the-letters-that-spell-the-word.md): the speech Senator Bird in Uncle Tom's Cabin might give after voting to make it a crime to feed people escaping slavery and then finding Eliza, frozen and bleeding, in his own kitchen.
 - [Wages that can't reach rent](wages-that-cant-reach-rent.md) starts from a report finding a full-time worker needs 33.63 dollars an hour for a modest two-bedroom and a minimum wage worker would need nearly 116 hours a week, and names what that gap takes from people's homes and time.
 - [What men live by](what-men-live-by.md) is a quote-by-quote reflection on Tolstoy's story of a poor shoemaker who almost walks past a freezing stranger, a wife counting her last bread, and a locked shrine.
@@ -2453,7 +2454,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Not because there is no one to believe in you?](middlemarch-not-because-there-is-no-one-to-believe-in-you.md): two imagined text threads from Middlemarch, the town's gossip about Lydgate and Dorothea's message that she believes in him, the first such words he had heard.
 - [Hushed up to sleep by its mother's lullaby](north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md): the lullaby dying Bessy Higgins asked for in North and South, and why reading to her could not reach her until someone heard what was tormenting her.
 - [Five cents a spot](how-the-other-half-lives-five-cents-a-spot.md): an imagined postcard home from a lodger in Jacob Riis's How the Other Half Lives, read against the room where twelve people slept on a floor under thirteen feet across and the midnight count that drove a hundred and fifty lodgers out.
-- [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine.
+- [On equal terms at any white man's table](uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md): the seating chart of the Quaker breakfast in Uncle Tom's Cabin, where George, Eliza and Harry eat with the Hallidays and a father calmly says he would pay his fine. A later section looks at George's first seat at an equal table through several lenses, including a word-by-word reading, Simeon second's questions, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [No money to buy a candle](andersens-fairy-tales-no-money-to-buy-a-candle.md): two report cards for Andersen's little Tuk, who minded his sister, read until the light ran out, and carried an old washerwoman's water instead of studying.
 - [You always make it all right](little-lord-fauntleroy-you-always-make-it-all-right.md): classified ads for the leaking cottages of Earl's Court in Little Lord Fauntleroy, which the Earl knew about all along and mended only because his grandson trusted him.
 - [A sort of warm, supported feeling](the-secret-garden-a-sort-of-warm-supported-feeling.md): a time-lapse of The Secret Garden from winter to late summer, ending when Susan Sowerby walks the garden between two lonely children and tells Colin his father must return home.
@@ -9173,6 +9174,22 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I've always had a prejudice against negroes," said Miss Ophelia, "and it's a fact, I never could bear to have that child touch me; but, I don't think she knew it."
 
 > "Trust any child to find that out," said St. Clare; "there's no keeping it from them."
+
+### Chapters 13, 17 and 37, on equal terms at any white man's table:
+
+> It was the first time that ever George had sat down on equal terms at any white man's table; and he sat down, at first, with some constraint and awkwardness; but they all exhaled and went off like fog, in the genial morning rays of this simple, overflowing kindness.
+
+> This, indeed, was a home,—home,—a word that George had never yet known a meaning for
+
+> "Father, what if thee should get found out again?" said Simeon second, as he buttered his cake.
+
+> "I should pay my fine," said Simeon, quietly.
+
+> "I am surprised at thee, son," said Simeon; "thy mother never taught thee so. I would do even the same for the slaveholder as for the slave, if the Lord brought him to my door in affliction."
+
+> "Well, do stop, then," said Eliza, "and do something for that poor man; he's groaning dreadfully."
+
+> Tom always spoke reverently of the Quakers. "Nice people," he would say; "wanted to convert me, but couldn't come it, exactly. But, tell ye what, stranger, they do fix up a sick fellow first rate,—no mistake."
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md

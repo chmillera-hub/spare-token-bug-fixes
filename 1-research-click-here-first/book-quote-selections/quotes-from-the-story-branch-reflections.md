@@ -747,3 +747,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > "I've always had a prejudice against negroes," said Miss Ophelia, "and it's a fact, I never could bear to have that child touch me; but, I don't think she knew it."
 
 > "Trust any child to find that out," said St. Clare; "there's no keeping it from them."
+
+### Chapters 13, 17 and 37, on equal terms at any white man's table:
+
+> It was the first time that ever George had sat down on equal terms at any white man's table; and he sat down, at first, with some constraint and awkwardness; but they all exhaled and went off like fog, in the genial morning rays of this simple, overflowing kindness.
+
+> This, indeed, was a home,—home,—a word that George had never yet known a meaning for
+
+> "Father, what if thee should get found out again?" said Simeon second, as he buttered his cake.
+
+> "I should pay my fine," said Simeon, quietly.
+
+> "I am surprised at thee, son," said Simeon; "thy mother never taught thee so. I would do even the same for the slaveholder as for the slave, if the Lord brought him to my door in affliction."
+
+> "Well, do stop, then," said Eliza, "and do something for that poor man; he's groaning dreadfully."
+
+> Tom always spoke reverently of the Quakers. "Nice people," he would say; "wanted to convert me, but couldn't come it, exactly. But, tell ye what, stranger, they do fix up a sick fellow first rate,—no mistake."
