@@ -2748,8 +2748,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (54 pages):
+### Added 16 December 2026 (55 pages):
 
+- [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
 - [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
 - [So Otter goes there every night and watches—on the chance](the-wind-in-the-willows-just-on-the-chance.md): Mole and Rat rowing all night to search for the lost baby otter Portly in The Wind in the Willows chapter 7, finding him asleep between the hooves of a horned Friend and Helper at dawn, forgetting the vision, and returning him to his father's lonely vigil at the ford. The page looks at the chapter through several lenses, including word by word, deep connection, the parent at the ford, the horned guardian and the animal picture, the mystical lens and the gift of forgetfulness, the lost child's waking, shelter and return, a conversation between a search volunteer and a worried father, Otter's side, a modern rewrite and a prediction with an alternative route.
 - [I dare say it is rather hard to be a rat](a-little-princess-rather-hard-to-be-a-rat.md): Sara Crewe, moved into a freezing attic and worked as a servant in A Little Princess chapter 9, befriending a rat she names Melchisedec, feeding him crumbs for his family and telling her terrified friend "He IS a person." The page looks at the chapter through several lenses, including word by word, the animal picture turned inside out, the vermin label and where it leads, food, the mystical lens, what the laughter is pointing at, shelter, a conversation between a pest control worker and a newly housed man, Melchisedec's side, a modern rewrite and a prediction with an alternative route.
@@ -4031,6 +4032,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [What's in a name?](romeo-and-juliet-whats-in-a-name.md) answers Juliet's balcony question as an advice column, about love across an inherited feud and bringing it into the open slowly enough that no one dies.
 - [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
 - [Misery acquaints a man with strange bed-fellows](the-tempest-strange-bed-fellows.md): the jester Trinculo calling Caliban a fish by his smell and then crawling under his cloak to hide from thunder, while the drunk butler Stephano plans to keep him tame and sell him, in The Tempest act 2 scene 2. The page looks at the scene through several lenses, including word by word, the animal and object pictures, shelter, food, the moon picture, disgust, a conversation between a mail carrier and a youth pastor who runs a free laundry night, Caliban's side, a modern rewrite and a prediction with an alternative route.
+- [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
 - [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Percival Vane and Rosalind Okafor, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
@@ -12075,6 +12077,41 @@ Quotes from public domain books that the AI research library revisited with a se
 > PUCK. Jack shall have Jill;
 > Nought shall go ill;
 > The man shall have his mare again, and all shall be well.
+
+## The Tempest, by William Shakespeare, Do you love me, master? no?:
+
+### Act 1, Scene 2:
+
+> PROSPERO. If thou more murmur'st, I will rend an oak
+> And peg thee in his knotty entrails till
+> Thou hast howl'd away twelve winters.
+
+> ARIEL. Full fathom five thy father lies.
+> Of his bones are coral made.
+> Those are pearls that were his eyes.
+> Nothing of him that doth fade
+> But doth suffer a sea-change
+> Into something rich and strange.
+
+### Act 4, Scene 1:
+
+> ARIEL. Before you can say "Come" and "Go,"
+> And breathe twice, and cry "so, so,"
+> Each one, tripping on his toe,
+> Will be here with mop and mow.
+> Do you love me, master? no?
+
+> PROSPERO. Dearly, my delicate Ariel.
+
+### Act 5, Scene 1:
+
+> ARIEL. Where the bee sucks, there suck I:
+> In a cowslip's bell I lie;
+> There I couch when owls do cry.
+> On the bat's back I do fly
+> After summer merrily.
+> Merrily, merrily shall I live now
+> Under the blossom that hangs on the bough.
 
 
 ---

@@ -435,6 +435,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-story-of-my-life-that-living-word-awakened-my-soul.md
 - the-swallow-who-stayed-too-long.md
 - the-taming-of-the-shrew-starved-for-meat.md
+- the-tempest-do-you-love-me-master.md
 - the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md
 - the-tempest-mine-would-sir-were-i-human.md
 - the-tempest-strange-bed-fellows.md
@@ -624,8 +625,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (54 pages):
+### Added 16 December 2026 (55 pages):
 
+- [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
 - [Lord, what fools these mortals be!](a-midsummer-nights-dream-what-fools-these-mortals-be.md): Puck laughing from the trees as four enchanted lovers in A Midsummer Night's Dream act 3 scene 2 turn on each other, Hermia and Helena trading "puppet" and "painted maypole" over their heights. The page looks at the scene through several lenses, including word by word, what the laughter is pointing at, the laugh that stops seeing a person, feelings changed without anyone's yes, the object and appearance pictures, the threat in the middle of the laughter, the animal picture at the end, shelter and rest, a conversation between a school counselor and an eighth grader who posted a fight, Hermia's side, a modern rewrite and a prediction with an alternative route.
 - [So Otter goes there every night and watches—on the chance](the-wind-in-the-willows-just-on-the-chance.md): Mole and Rat rowing all night to search for the lost baby otter Portly in The Wind in the Willows chapter 7, finding him asleep between the hooves of a horned Friend and Helper at dawn, forgetting the vision, and returning him to his father's lonely vigil at the ford. The page looks at the chapter through several lenses, including word by word, deep connection, the parent at the ford, the horned guardian and the animal picture, the mystical lens and the gift of forgetfulness, the lost child's waking, shelter and return, a conversation between a search volunteer and a worried father, Otter's side, a modern rewrite and a prediction with an alternative route.
 - [I dare say it is rather hard to be a rat](a-little-princess-rather-hard-to-be-a-rat.md): Sara Crewe, moved into a freezing attic and worked as a servant in A Little Princess chapter 9, befriending a rat she names Melchisedec, feeding him crumbs for his family and telling her terrified friend "He IS a person." The page looks at the chapter through several lenses, including word by word, the animal picture turned inside out, the vermin label and where it leads, food, the mystical lens, what the laughter is pointing at, shelter, a conversation between a pest control worker and a newly housed man, Melchisedec's side, a modern rewrite and a prediction with an alternative route.
@@ -1905,6 +1907,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [What's in a name?](romeo-and-juliet-whats-in-a-name.md) answers Juliet's balcony question as an advice column, about love across an inherited feud and bringing it into the open slowly enough that no one dies.
 - [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
 - [Misery acquaints a man with strange bed-fellows](the-tempest-strange-bed-fellows.md): the jester Trinculo calling Caliban a fish by his smell and then crawling under his cloak to hide from thunder, while the drunk butler Stephano plans to keep him tame and sell him, in The Tempest act 2 scene 2. The page looks at the scene through several lenses, including word by word, the animal and object pictures, shelter, food, the moon picture, disgust, a conversation between a mail carrier and a youth pastor who runs a free laundry night, Caliban's side, a modern rewrite and a prediction with an alternative route.
+- [Do you love me, master? no?](the-tempest-do-you-love-me-master.md): the spirit Ariel in The Tempest, who sings "Full fathom five" to a prince who wrongly believes his father drowned, and who ends a skipping rhyme about summoning goblins by asking Prospero whether he is loved, after Prospero has threatened to imprison him in an oak for twelve years. The page looks at the play through several lenses, including word by word, what the laughter is pointing at, the threat under the service, the picture of the drowned father read for its gift and its lesson, the animal picture of Caliban, shelter and freedom, a conversation between a night supervisor and a young dishwasher, Ariel's side, a modern rewrite and a prediction with an alternative route.
 - [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route. That section also holds a conversation between Mr. Percival Vane and Rosalind Okafor, in which an evil genius dresses the violence in polite words and hollow threats and a speaker names the harm plainly, then stays with the pain, abandonment and isolation underneath and how a person can process them.
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
@@ -2148,6 +2151,12 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Run 311: a spirit who serves under threat and still asks to be loved:
+
+- **A question with fear in it:** in The Tempest Ariel ends a skipping goblin rhyme with "Do you love me, master? no?", putting the "no" first to soften it, and the page reads the question against Prospero's earlier threat to "peg thee in his knotty entrails" for twelve winters, which shows how a threat of a cage can sit under cheerful service.
+- **A beautiful song used to steer grief:** "Full fathom five" turns a drowned father's bones to coral and eyes to pearls, a comforting picture of grief changing into "something rich and strange," and it is also sung to a son whose father is alive, so the page names the harm of letting someone believe a loved one is dead.
+- **The plain version of the question:** in the new conversation a night supervisor tells a young dishwasher that asking a manager "am I doing good" means asking someone who controls his roof, helps him ask plainly about a promised raise, and offers to walk in with him and to leave rice and beans in the microwave every night.
 
 ## Run 310: a fairy who calls heartbreak a pageant and friends who turn on each other's height:
 
@@ -47154,6 +47163,86 @@ The falcon speech at the top of this page, Petruchio explaining that his new wif
 **Prediction and alternative route:** A reader who saw Katherina's fierce spirit in the first acts might predict she would fight her way out of Petruchio's house, and instead hunger and sleeplessness wore her down until she agreed the sun was the moon because he said so. An alternative route could have Grumio, the next morning, slip Katherina a loaf of bread and a message to her father, so her family arrives at the country house and she sleeps in her own bed again before deciding anything about her marriage. What really happened is that the play ends with her giving a long public speech about a wife's duty to obey, which many readers hear as the voice of a person worn down by hunger and exhaustion until she says what keeps her fed.
 
 Source: William Shakespeare, The Taming of the Shrew (about 1591), Act 4, Scenes 1 and 3, Project Gutenberg ebook 1508 at https://www.gutenberg.org/ebooks/1508, with a local copy in [the source texts folder](source-texts/the-taming-of-the-shrew.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/the-tempest-do-you-love-me-master.md
+
+# Do you love me, master? no?
+
+**Emotional energy:** Airy, glittering and secretly aching, an invisible spirit who can fly on the north wind, sing a drowned man's bones into coral and summon a crowd of goblins in two breaths, pausing in the middle of a spell to ask the one who holds his freedom whether he is loved.
+
+> ARIEL. Before you can say "Come" and "Go,"
+> And breathe twice, and cry "so, so,"
+> Each one, tripping on his toe,
+> Will be here with mop and mow.
+> Do you love me, master? no?
+
+> ARIEL. Full fathom five thy father lies.
+> Of his bones are coral made.
+> Those are pearls that were his eyes.
+> Nothing of him that doth fade
+> But doth suffer a sea-change
+> Into something rich and strange.
+
+In Shakespeare's The Tempest (about 1611), Ariel is an airy spirit who serves the magician Prospero on his island. Long before Prospero arrived, a witch named Sycorax imprisoned Ariel inside a split pine tree for twelve years because Ariel refused her cruel commands, and Prospero's magic opened the tree and let Ariel out. Since then Ariel has worked for Prospero, raising storms, leading shipwrecked lords in circles, playing music in the air, all on the promise of freedom someday. In Act 1, Ariel sings the eerie song "Full fathom five" to a young prince, Ferdinand, who believes his father drowned in the shipwreck. In Act 4, after Prospero gives a quick order, Ariel answers with a bouncing little rhyme about summoning goblins and then slips in a question at the end: "Do you love me, master? no?" This page reads two of the most magical moments in the play for what they say about grief, power and a servant's longing to be loved.
+
+## More lenses on one quote:
+
+> PROSPERO. If thou more murmur'st, I will rend an oak
+> And peg thee in his knotty entrails till
+> Thou hast howl'd away twelve winters.
+>
+> ARIEL. Pardon, master:
+> I will be correspondent to command,
+> And do my spriting gently.
+
+> ARIEL. Where the bee sucks, there suck I:
+> In a cowslip's bell I lie;
+> There I couch when owls do cry.
+> On the bat's back I do fly
+> After summer merrily.
+> Merrily, merrily shall I live now
+> Under the blossom that hangs on the bough.
+
+**Word by word:** "Before you can say 'Come' and 'Go,' / And breathe twice, and cry 'so, so'" is Ariel bragging about speed in a skipping rhyme that sounds like a child's game. "Each one, tripping on his toe, / Will be here with mop and mow" pictures a troop of spirits tumbling in, making faces ("mop and mow" means pulling silly grimaces), which is pure wacky comedy. Then the last line breaks the rhythm: "Do you love me, master? no?" The question mark after "no" makes it sound like Ariel is half-joking and half-afraid of the answer, offering the "no" first to soften the blow. Prospero answers, "Dearly, my delicate Ariel," which is the most tender thing he says to Ariel in the whole play.
+
+**What the laughter is pointing at:** The goblin rhyme is funny and fast, and the question at its end lands like a skipped heartbeat. A laugh that turns into a hush like that seems to point at something hidden under the play: a being who serves without pay, who has been threatened with a tree prison, who works day and night for a promise of freedom, still wants to hear that the one in charge loves him. Many people who work for someone with power over their lives, a boss who controls their paycheck, a landlord who controls their roof, an adult who controls a child's home, carry the same quiet question under their cheerful service.
+
+**The threat under the service:** Earlier, in Act 1, when Ariel asks for the freedom Prospero promised, Prospero calls Ariel "moody," reminds Ariel of the pine-tree torment, and then threatens: "I will rend an oak / And peg thee in his knotty entrails till / Thou hast howl'd away twelve winters." That is a threat to imprison Ariel inside a tree for twelve years, the same torture Prospero once rescued Ariel from. Ariel answers at once, "Pardon, master: / I will be correspondent to command," which shows how a threat of confinement can silence a request for freedom in a single breath. The page names it plainly: Prospero holds the power to cage Ariel, uses the memory of a past cage to keep Ariel working, and then later asks to be loved, which makes Ariel's "Do you love me, master? no?" carry fear as well as hope. The pro-human route for anyone with power over another's freedom is to keep the promise on time without threats, so that any love offered back is freely given.
+
+**The picture of the drowned father:** "Full fathom five thy father lies. / Of his bones are coral made. / Those are pearls that were his eyes" is one of the most famous songs in English, and it is read here for its gift and its lesson. Read for its gift, the song imagines grief changing into "something rich and strange," a loved one's bones turned to coral and eyes to pearls, a picture that can comfort someone mourning a person lost at sea by imagining them transformed into beauty rather than simply gone. Read for its lesson, the song is also a deliberate deception, because Ferdinand's father is alive on another part of the island, and Prospero has Ariel sing it to steer Ferdinand toward Miranda while his heart is raw. Ferdinand says, "The ditty does remember my drown'd father," so a grieving son is being moved like a game piece with a song about his father's corpse. The page honors the song's beauty and also names the harm of letting someone believe a loved one is dead when the person who knows the truth could tell them.
+
+**The animal picture of Caliban:** In the same Act 1 scene where Prospero threatens Ariel, he describes the island before he arrived as empty "Save for the son that she did litter here, / A freckl'd whelp, hag-born—not honour'd with / A human shape." "Litter" and "whelp" are words for animals giving birth to pups, and "not honour'd with / A human shape" denies Caliban his humanity outright. That is the animal picture used the most dangerous way, and it sits beside Prospero's threats to Ariel, which shows how a person who calls one servant an animal can also threaten another with a cage. A page on this same play, [Misery acquaints a man with strange bed-fellows](the-tempest-strange-bed-fellows.md), follows how other characters pick up the same labels for Caliban.
+
+**Through shelter and freedom:** Ariel's song of freedom near the end, "Where the bee sucks, there suck I: / In a cowslip's bell I lie," dreams of the tiniest shelters in the world, curled inside a yellow flower, riding on a bat's back, living "under the blossom that hangs on the bough." For a being who spent twelve years trapped in a split tree and many more bound to service, the song is a picture of a home chosen freely, small and soft and safe. Prospero answers, "Why, that's my dainty Ariel! I shall miss thee; / But yet thou shalt have freedom," which shows a master who has grown fond of his servant and still keeps his promise to let go.
+
+**A conversation between two people about the spirit who asked to be loved:** Two invented characters sit in the break room of a hotel laundry at two in the morning, sharing a microwaved container of rice and beans. Theodora Achebe-Vanderlinde is a night housekeeping supervisor who has worked under nine different managers, and Florian Mwangi-Castellano is a young dishwasher who keeps working extra shifts hoping his manager will notice him.
+
+**Florian:** I asked my manager if I was doing a good job. He laughed and said "you're fine." Then he told me I could pick up another double.
+
+**Theodora:** That's Ariel in The Tempest. Spirit flies around doing every impossible thing the master asks, and then in the middle of a rhyme says "Do you love me, master? no?" Puts the "no" in first so it won't hurt as much.
+
+**Florian:** Does the master love him?
+
+**Theodora:** He says "Dearly." But earlier in the play, when Ariel asks for the freedom he was promised, the master threatens to lock him in a tree for twelve years. So the question's got fear in it as well as hope.
+
+**Florian:** My manager doesn't threaten to lock me in a tree.
+
+**Theodora:** No. But he controls your hours and your rent money, so when you ask "am I doing good," you're asking somebody who can take your roof away. That's a lot to carry in one question. Here's the thing: you deserve to hear plainly how you're doing and when you'll get the raise you were promised, without having to earn it by burning yourself out.
+
+**Florian:** So what do I say?
+
+**Theodora:** Ask the plain version, like "I was told I'd get a raise after three months. It's been five. When will it happen?" Write it down after, with the date. And here's what I've got: I'm a steward for the workers' committee, so if he brushes you off, I'll walk in with you next time. And every night at two, there's rice and beans in this microwave with your name on it, and someone in this break room who'll tell you plainly that you do good work, because you do.
+
+**Through Ariel's side:** Ariel has been trapped in a tree for twelve years, freed by a magician, and then kept in service for years more on a promise. A guess at Ariel's view is a mix of real gratitude toward the one who opened the tree, steady fear of being sent back, and a wish to be seen as more than a useful tool, which is why the question slips out at the end of a joke instead of being asked straight. When Prospero finally says, "then to the elements / Be free, and fare thou well!", Ariel's long wait ends, and the play leaves Ariel's last feelings to the imagination.
+
+**A modern rewrite:** Today Ariel might be a gig worker who completes every delivery in record time, sends the dispatcher a cheerful "all done! you happy with me? no? lol," and gets back an automated thumbs-up and a new job. A pro-human response would name the person behind the dispatch screen, answer the real question with "Yes, you're doing great work, and here is exactly when your pay increase will start," and never use a threat of lost work to keep someone running.
+
+**Prediction and alternative route:** A reader might predict that Prospero would keep putting off Ariel's freedom forever, and instead he keeps his promise in the final act and sets Ariel free. An alternative route would have Prospero answer Ariel's first request for liberty with "You're right, I promised, and I'm sorry I've made you wait. Help me with one last task if you're willing, and then you're free either way," so Ariel's service would have rested on trust rather than the fear of a tree. What really happened is that Prospero threatened, then grew fond, then let go, and Ariel flew off to live "merrily, merrily" under the blossoms, a freedom earned through years of work that might have been given with kindness much sooner.
+
+Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, Act 4, Scene 1, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
 
 
 ---

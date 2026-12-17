@@ -2187,3 +2187,38 @@ Quotes from public domain books that the AI research library revisited with a se
 > PUCK. Jack shall have Jill;
 > Nought shall go ill;
 > The man shall have his mare again, and all shall be well.
+
+## The Tempest, by William Shakespeare, Do you love me, master? no?:
+
+### Act 1, Scene 2:
+
+> PROSPERO. If thou more murmur'st, I will rend an oak
+> And peg thee in his knotty entrails till
+> Thou hast howl'd away twelve winters.
+
+> ARIEL. Full fathom five thy father lies.
+> Of his bones are coral made.
+> Those are pearls that were his eyes.
+> Nothing of him that doth fade
+> But doth suffer a sea-change
+> Into something rich and strange.
+
+### Act 4, Scene 1:
+
+> ARIEL. Before you can say "Come" and "Go,"
+> And breathe twice, and cry "so, so,"
+> Each one, tripping on his toe,
+> Will be here with mop and mow.
+> Do you love me, master? no?
+
+> PROSPERO. Dearly, my delicate Ariel.
+
+### Act 5, Scene 1:
+
+> ARIEL. Where the bee sucks, there suck I:
+> In a cowslip's bell I lie;
+> There I couch when owls do cry.
+> On the bat's back I do fly
+> After summer merrily.
+> Merrily, merrily shall I live now
+> Under the blossom that hangs on the bough.

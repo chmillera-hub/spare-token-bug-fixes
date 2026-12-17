@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 311: a spirit who serves under threat and still asks to be loved:
+
+- **A question with fear in it:** in The Tempest Ariel ends a skipping goblin rhyme with "Do you love me, master? no?", putting the "no" first to soften it, and the page reads the question against Prospero's earlier threat to "peg thee in his knotty entrails" for twelve winters, which shows how a threat of a cage can sit under cheerful service.
+- **A beautiful song used to steer grief:** "Full fathom five" turns a drowned father's bones to coral and eyes to pearls, a comforting picture of grief changing into "something rich and strange," and it is also sung to a son whose father is alive, so the page names the harm of letting someone believe a loved one is dead.
+- **The plain version of the question:** in the new conversation a night supervisor tells a young dishwasher that asking a manager "am I doing good" means asking someone who controls his roof, helps him ask plainly about a promised raise, and offers to walk in with him and to leave rice and beans in the microwave every night.
+
 ## Run 310: a fairy who calls heartbreak a pageant and friends who turn on each other's height:
 
 - **The onlooker who feels nothing:** in A Midsummer Night's Dream Puck calls four weeping, lost young people a "pageant" and "sport," and the page reads his famous "Lord, what fools these mortals be!" as the laugh of someone safe from the pain in front of him, while noting that Oberon makes him undo the harm.
