@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 252: a gunshot, an untreated wound and a vow against everyone:
+
+- **One person's violence spreading toward everyone:** in Frankenstein the creature, shot after pulling a girl from a river, vows "eternal hatred and vengeance to all mankind," which turns a single stranger's gunshot into a sentence against people who never touched him.
+- **Deprivation between the harms:** for weeks he lay with the ball in his shoulder and "no means of extracting it," with no doctor, shelter or food brought to him, so a treatable wound turned into weeks of pain and daily vows of revenge.
+- **A real need pursued by force:** near Geneva he decides to "seize" a child as a companion, and the boy's death shows that a need for deep connection pursued by grabbing a body turns into violence, while the gunshot he suffered gives no permission for harming a child.
+
 ## Run 251: a man who calls the people he hurts worms:
 
 - **Force before words:** in Wuthering Heights Heathcliff "seized, and thrust" Isabella from the room before saying "The more the worms writhe, the more I yearn to crush out their entrails," so the speech follows real physical force, and calling people worms strips their faces away so he need not see a person in pain.

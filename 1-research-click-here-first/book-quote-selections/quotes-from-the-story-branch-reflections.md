@@ -962,3 +962,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > I only wish to hear from herself how she is, and why she has been ill; and to ask if anything that I could do would be of use to her.
 
 > If Edgar Linton meets me, I shall not hesitate to knock him down, and give him enough to insure his quiescence while I stay. If his servants oppose me, I shall threaten them off with these pistols.
+
+## Frankenstein, by Mary Shelley, The reward of my benevolence:
+
+### Chapter 16:
+
+> I followed speedily, I hardly knew why; but when the man saw me draw near, he aimed a gun, which he carried, at my body and fired. I sank to the ground, and my injurer, with increased swiftness, escaped into the wood.
+
+> "This was then the reward of my benevolence! I had saved a human being from destruction, and as a recompense I now writhed under the miserable pain of a wound which shattered the flesh and bone. The feelings of kindness and gentleness which I had entertained but a few moments before gave place to hellish rage and gnashing of teeth. Inflamed by pain, I vowed eternal hatred and vengeance to all mankind.
+
+> The ball had entered my shoulder, and I knew not whether it had remained there or passed through; at any rate I had no means of extracting it.
+
+> If, therefore, I could seize him and educate him as my companion and friend, I should not be so desolate in this peopled earth.
+
+> The child still struggled and loaded me with epithets which carried despair to my heart; I grasped his throat to silence him, and in a moment he lay dead at my feet.
+
+> I gazed on my victim, and my heart swelled with exultation and hellish triumph; clapping my hands, I exclaimed, 'I too can create desolation; my enemy is not invulnerable; this death will carry despair to him, and a thousand other miseries shall torment and destroy him.'

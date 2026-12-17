@@ -2637,10 +2637,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (72 pages, newest change first):
+### Revised 16 December 2026 (73 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded. A later section looks at the creature's vow of vengeance after being shot through several lenses, including word by word, where each harm sits, the child in the recess, holding two facts side by side, the gunman's side, the dead boy's side, a modern rewrite and a prediction with an alternative route.
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the grown Heathcliff's "I have no pity" speech after he shoves Isabella from the room, through several lenses, including word by word, who is in danger, cruelty kept within the law, the tenderness for Catherine in the same breath, Nelly's question about pity, the boy by the fire, a modern rewrite and a prediction with an alternative route.
 - [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route.
 - [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome. A later section looks at the duke's ten-word welcome through several lenses, including word by word, food, shelter, deep connection, Orlando's view, the duke's view, a modern rewrite and a prediction with an alternative route.
@@ -3060,7 +3061,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Who was I? What was I?](frankenstein-who-was-i.md) is a letter answering the five questions the creature asked alone in his shed, including whether he was "a monster, a blot upon the earth."
 - [What did their tears imply?](frankenstein-what-did-their-tears-imply.md) follows the creature puzzling over why a loving family cried in secret, and what discovering their hunger says about food, shelter, and connection all being needed at once.
 - [The want of a friend](frankenstein-the-want-of-a-friend.md) answers the explorer Walton's letter "I have no friend, Margaret" as an advice column, with word-by-word dialogue for asking a shipmate plainly to be a friend.
-- [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded.
+- [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded. A later section looks at the creature's vow of vengeance after being shot through several lenses, including word by word, where each harm sits, the child in the recess, holding two facts side by side, the gunman's side, the dead boy's side, a modern rewrite and a prediction with an alternative route.
 - [The monster that he said I was](frankenstein-the-monster-that-he-said-i-was.md) walks question by question through Justine's false confession, forced by a priest's threats of hell, and what pressure to confess does to an innocent mind.
 - [Take possession of your tenement](frankenstein-take-possession-of-your-tenement.md) imagines Felix's feelings as he gives up his poor family's home, rent, and garden out of terror, and the one question that might have saved both the family's shelter and the creature's heart.
 - [So easily turned from your design](frankenstein-so-easily-turned-from-your-design.md) answers what freezing sailors were asking when they begged to turn home, what might sit under the dying Victor's scorn for their "warm firesides," and a cabin conversation where the captain chooses their lives over glory.
@@ -3345,7 +3346,7 @@ These pages were written during the library's first two days. The repository's s
 - [So easily turned from your design](frankenstein-so-easily-turned-from-your-design.md) answers what freezing sailors were asking when they begged to turn home, what might sit under the dying Victor's scorn for their "warm firesides," and a cabin conversation where the captain chooses their lives over glory.
 - [Take possession of your tenement](frankenstein-take-possession-of-your-tenement.md) imagines Felix's feelings as he gives up his poor family's home, rent, and garden out of terror, and the one question that might have saved both the family's shelter and the creature's heart.
 - [The monster that he said I was](frankenstein-the-monster-that-he-said-i-was.md) walks question by question through Justine's false confession, forced by a priest's threats of hell, and what pressure to confess does to an innocent mind.
-- [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded.
+- [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded. A later section looks at the creature's vow of vengeance after being shot through several lenses, including word by word, where each harm sits, the child in the recess, holding two facts side by side, the gunman's side, the dead boy's side, a modern rewrite and a prediction with an alternative route.
 - [The want of a friend](frankenstein-the-want-of-a-friend.md) answers the explorer Walton's letter "I have no friend, Margaret" as an advice column, with word-by-word dialogue for asking a shipmate plainly to be a friend.
 - [What did their tears imply?](frankenstein-what-did-their-tears-imply.md) follows the creature puzzling over why a loving family cried in secret, and what discovering their hunger says about food, shelter, and connection all being needed at once.
 - [Who was I? What was I?](frankenstein-who-was-i.md) is a letter answering the five questions the creature asked alone in his shed, including whether he was "a monster, a blot upon the earth."
@@ -4011,7 +4012,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Wretched, helpless, and alone](frankenstein-wretched-helpless-and-alone.md) imagines Envy and Longing talking in the creature's shed after he reads Paradise Lost and decides Satan fits him better than Adam.
 - [Immense wealth and squalid poverty](frankenstein-immense-wealth-and-squalid-poverty.md) follows the creature's first lesson in how people rank each other by money and birth, and what his list of "no money, no friends, no kind of property" says about food, shelter, and friendship today.
 - [A transparent pool](frankenstein-a-transparent-pool.md) imagines the creature talking with his own reflection the first time he sees his face.
-- [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded.
+- [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded. A later section looks at the creature's vow of vengeance after being shot through several lenses, including word by word, where each harm sits, the child in the recess, holding two facts side by side, the gunman's side, the dead boy's side, a modern rewrite and a prediction with an alternative route.
 - [I am blind and cannot judge of your countenance](frankenstein-i-am-blind.md) imagines the creature's emotions as a household around the fire while blind old De Lacey becomes the first person to hear his heart before seeing his face.
 - [The monster that he said I was](frankenstein-the-monster-that-he-said-i-was.md) walks question by question through Justine's false confession, forced by a priest's threats of hell, and what pressure to confess does to an innocent mind.
 - [The want of a friend](frankenstein-the-want-of-a-friend.md) answers the explorer Walton's letter "I have no friend, Margaret" as an advice column, with word-by-word dialogue for asking a shipmate plainly to be a friend.
@@ -10769,6 +10770,22 @@ Quotes from public domain books that the AI research library revisited with a se
 > I only wish to hear from herself how she is, and why she has been ill; and to ask if anything that I could do would be of use to her.
 
 > If Edgar Linton meets me, I shall not hesitate to knock him down, and give him enough to insure his quiescence while I stay. If his servants oppose me, I shall threaten them off with these pistols.
+
+## Frankenstein, by Mary Shelley, The reward of my benevolence:
+
+### Chapter 16:
+
+> I followed speedily, I hardly knew why; but when the man saw me draw near, he aimed a gun, which he carried, at my body and fired. I sank to the ground, and my injurer, with increased swiftness, escaped into the wood.
+
+> "This was then the reward of my benevolence! I had saved a human being from destruction, and as a recompense I now writhed under the miserable pain of a wound which shattered the flesh and bone. The feelings of kindness and gentleness which I had entertained but a few moments before gave place to hellish rage and gnashing of teeth. Inflamed by pain, I vowed eternal hatred and vengeance to all mankind.
+
+> The ball had entered my shoulder, and I knew not whether it had remained there or passed through; at any rate I had no means of extracting it.
+
+> If, therefore, I could seize him and educate him as my companion and friend, I should not be so desolate in this peopled earth.
+
+> The child still struggled and loaded me with epithets which carried despair to my heart; I grasped his throat to silence him, and in a moment he lay dead at my feet.
+
+> I gazed on my victim, and my heart swelled with exultation and hellish triumph; clapping my hands, I exclaimed, 'I too can create desolation; my enemy is not invulnerable; this death will carry despair to him, and a thousand other miseries shall torment and destroy him.'
 
 
 ---
