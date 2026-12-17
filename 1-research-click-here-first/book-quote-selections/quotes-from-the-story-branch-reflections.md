@@ -2310,3 +2310,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > "The poor watchman out there in the street is far happier than I. He knows not what I term privation. He has a home, a wife, and children, who weep with him over his sorrows, who rejoice with him when he is glad."
 
 > "That was an unpleasant dream," said he; "but 'twas droll enough altogether. I fancied that I was the lieutenant over there: and yet the thing was not very much to my taste after all. I missed my good old mother and the dear little ones; who almost tear me to pieces for sheer love."
+
+## Andersen's Fairy Tales, by Hans Christian Andersen, Come, let us be men!:
+
+### The Shoes of Fortune, part 5, Metamorphosis of the Copying-Clerk:
+
+> "So you are going away again!" said the clerk. "You are a very free and happy being; we others are chained by the leg and held fast to our desk."
+>
+> "Yes; but it is a chain, friend, which ensures you the blessed bread of existence," answered the poet.
+
+> "Noisy creature! Will you be quiet!" screamed the lady of the house, covering the cage with an embroidered white pocket handkerchief.
+
+> "Oh, yes," said the Parrot; "but I am far better off here. I am well fed, and get friendly treatment. I know I am a clever fellow; and that is all I care about. Come, let us be men."
+
+> "Spare us your elegiac tones," said the Parrot giggling. "Rather speak of something at which one may laugh heartily. Laughing is an infallible sign of the highest degree of mental development. Can a dog, or a horse laugh? No, but they can cry. The gift of laughing was given to man alone."
+
+> "Poor little Danish grey-bird," said the Canary; "you have been caught too. It is, no doubt, cold enough in your woods, but there at least is the breath of liberty; therefore fly away. In the hurry they have forgotten to shut your cage, and the upper window is open. Fly, my friend; fly away. Farewell!"

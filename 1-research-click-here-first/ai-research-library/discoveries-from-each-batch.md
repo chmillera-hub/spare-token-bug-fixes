@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 317: a caged lark, a smug parrot and a canary who opens the window:
+
+- **A laugh that refuses another's pain:** in Andersen's "The Shoes of Fortune" the parrot answers the canary's homesick songs with "Spare us your elegiac tones" and claims laughing is the highest gift of the mind, and the page reads crying with someone as the more human gift, since the canary's longing for home is what moves it to set the clerk free.
+- **Two ways to live in a cage:** the parrot says "I am well fed, and get friendly treatment... I cost more," while the canary keeps singing about home and gets covered with a handkerchief, which pictures people who make peace with a cage for its food and people who never stop grieving the flock and sky taken from them.
+- **A beast of burden chained to a desk:** the clerk calls himself a "poor beast of burden," and in the new conversation a billing clerk who jokes when new hires cry is asked instead to say the workload is too much and walk them to the supervisor, and is invited to Sunday fried plantain in the laundry break room.
+
 ## Run 316: magic galoshes and two men who each envy the other:
 
 - **Comparing insides to outsides:** in Andersen's "The Shoes of Fortune" a watchman envies the lieutenant's warm room and free suppers, and the lieutenant envies the watchman's family, so one wish shows both men judging the other's life by what they could see from the street.
