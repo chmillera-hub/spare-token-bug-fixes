@@ -2434,3 +2434,51 @@ Quotes from public domain books that the AI research library revisited with a se
 > In this way it came to pass that those scattered linen-weavers—emigrants from the town into the country—were to the last regarded as aliens by their rustic neighbours, and usually contracted the eccentric habits which belong to a state of loneliness.
 
 > “Is there anything you can fancy that you would like to eat?” I once said to an old labouring man, who was in his last illness, and who had refused all the food his wife had offered him. “No,” he answered, “I’ve never been used to nothing but common victual, and I can’t eat that.” Experience had bred no fancies in him that could raise the phantasm of appetite.
+
+## Persuasion, by Jane Austen, She was only Anne:
+
+### Chapter 1:
+
+> Sir Walter Elliot, of Kellynch Hall, in Somersetshire, was a man who, for his own amusement, never took up any book but the Baronetage; there he found occupation for an idle hour, and consolation in a distressed one; there his faculties were roused into admiration and respect, by contemplating the limited remnant of the earliest patents; there any unwelcome sensations, arising from domestic affairs changed naturally into pity and contempt as he turned over the almost endless creations of the last century; and there, if every other leaf were powerless, he could read his own history with an interest which never failed.
+
+> Anne, with an elegance of mind and sweetness of character, which must have placed her high with any people of real understanding, was nobody with either father or sister; her word had no weight, her convenience was always to give way—she was only Anne.
+
+> To Lady Russell, indeed, she was a most dear and highly valued god-daughter, favourite, and friend. Lady Russell loved them all; but it was only in Anne that she could fancy the mother to revive again.
+
+## Pride and Prejudice, by Jane Austen, Their pleasantest preservative from want:
+
+### Chapter 22:
+
+> Mr. Collins, to be sure, was neither sensible nor agreeable: his society was irksome, and his attachment to her must be imaginary. But still he would be her husband. Without thinking highly either of men or of matrimony, marriage had always been her object: it was the only honourable provision for well-educated young women of small fortune, and, however uncertain of giving happiness, must be their pleasantest preservative from want. This preservative she had now obtained; and at the age of twenty-seven, without having ever been handsome, she felt all the good luck of it.
+
+> “I see what you are feeling,” replied Charlotte; “you must be surprised, very much surprised, so lately as Mr. Collins was wishing to marry you. But when you have had time to think it all over, I hope you will be satisfied with what I have done. I am not romantic, you know. I never was. I ask only a comfortable home; and, considering Mr. Collins’s character, connections, and situation in life, I am convinced that my chance of happiness with him is as fair as most people can boast on entering the marriage state.”
+
+## Emma, by Jane Austen, The wedding-cake, which had been a great distress to him:
+
+### Volume I, Chapter 2:
+
+> But never did she go without Mr. Woodhouse’s giving a gentle sigh, and saying, “Ah, poor Miss Taylor! She would be very glad to stay.”
+
+> the wedding-cake, which had been a great distress to him, was all eat up. His own stomach could bear nothing rich, and he could never believe other people to be different from himself. What was unwholesome to him he regarded as unfit for any body;
+
+> There was a strange rumour in Highbury of all the little Perrys being seen with a slice of Mrs. Weston’s wedding-cake in their hands: but Mr. Woodhouse would never believe it.
+
+## The People of the Abyss, by Jack London, Here's sixpence; go and get a bed:
+
+### Chapter 12, Coronation Day:
+
+> Fifty thousand people must have passed the bench while I sat upon it, and not one, on such a jubilee occasion as the crowning of the King, felt his heart-strings touched sufficiently to come up and say to the woman: “Here’s sixpence; go and get a bed.”
+
+> “Coronations is some good,” he went on. “They give work to men.” “But your belly is empty,” I said.
+
+> “’Ow dirty I am, bein’ around the w’y I ’ave,” the woman said, as she sat down in a coffee-house, wiping the sleep and grime from the corners of her eyes. “An’ the sights I ’ave seen this d’y, an’ I enjoyed it, though it was lonesome by myself. An’ the duchesses an’ the lydies ’ad sich gran’ w’ite dresses. They was jest bu’ful, bu’ful.”
+
+## Wuthering Heights, by Emily Brontë, I won't hear it, I won't hear it!:
+
+### Chapter 9:
+
+> “And so do I. I’ve dreamt in my life dreams that have stayed with me ever after, and changed my ideas: they’ve gone through and through me, like wine through water, and altered the colour of my mind. And this is one: I’m going to tell it—but take care not to smile at any part of it.”
+
+> “I won’t hear it, I won’t hear it!” I repeated, hastily.
+
+> I was only going to say that heaven did not seem to be my home; and I broke my heart with weeping to come back to earth; and the angels were so angry that they flung me out into the middle of the heath on the top of Wuthering Heights; where I woke sobbing for joy.
