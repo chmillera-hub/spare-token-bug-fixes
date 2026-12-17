@@ -1367,10 +1367,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (71 pages, newest change first):
+### Revised 16 December 2026 (72 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route.
 - [Sit down and feed, and welcome to our table](as-you-like-it-sit-down-and-feed.md) answers the question inside Orlando's drawn sword when he demands food for a dying old man, and the exiled duke who answers with a welcome. A later section looks at the duke's ten-word welcome through several lenses, including word by word, food, shelter, deep connection, Orlando's view, the duke's view, a modern rewrite and a prediction with an alternative route.
 - [He wos wery good to me](bleak-house-he-wos-wery-good-to-me.md): a letter from a chatbot to Jo, the crossing-sweeper whose testimony a coroner refused to hear, weeping for the friendless man who found him shivering in a doorway, said "Neither have I. Not one!" and paid for his supper. A later section looks at Jo's grief for the clerk through several lenses, including word by word, food, shelter, deep connection, the dead man's view, the court's view, a modern rewrite and a prediction with an alternative route.
 - [Will you let me in, Fred?](a-christmas-carol-will-you-let-me-in.md) is a letter to Scrooge pacing past his nephew's door on Christmas morning after years of refusing every invitation, about the door that was held open all along and the few plain words that are enough to knock. A later section looks at Scrooge's four sentences at Fred's door through several lenses, including word by word, food, shelter, deep connection, Fred's view, the niece's view, a modern rewrite and a prediction with an alternative route.
@@ -1687,7 +1688,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Carrying the banner](the-people-of-the-abyss-carrying-the-banner.md): one rainy night in 1902 London told hour by hour from Jack London's The People of the Abyss, as policemen move an old woman and other homeless people on whenever they doze, until the park gates open before dawn.
 - [The quality of mercy is not strain'd](the-merchant-of-venice-the-quality-of-mercy.md) is an essay on Portia's famous plea for mercy and the court that, minutes later, strips Shylock of the means he lives by and forces his conversion.
 - [I know not why I am so sad](the-merchant-of-venice-i-know-not-why-i-am-so-sad.md): answering the unnamed sadness of Antonio at the opening of Shakespeare's The Merchant of Venice, whose friends guess at ships and love and joke instead of asking, with a role-play where his dearest friend asks and stays for the answer.
-- [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge.
+- [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route.
 - [The master list of excuses for keeping the door shut](the-master-list-of-excuses-for-keeping-the-door-shut.md): every excuse the Gutenberg reflections caught people with power using to keep the pantry, the house and the circle shut, from "are there no prisons?" to "for your safety," with links to each page and an invented doorman's notebook.
 - [The little match girl](the-little-match-girl.md) is a freeform reflection on Andersen's "The Little Match Girl," about a child freezing outside lit windows on a holiday night while a whole street walks past.
 - [Their home! They had lost it!](the-jungle-their-home.md): a letter from a chatbot to Jurgis in Upton Sinclair's The Jungle, sobbing on a saloon step after finding strangers in the house his family paid for, lost to a contract built to fail and resold within a week.
@@ -2260,7 +2261,7 @@ These pages were written during the library's first two days. The repository's s
 - [I will work harder](the-jungle-i-will-work-harder.md): an essay on Jurgis's motto in The Jungle, a strong immigrant who believes his own effort can carry his family through anything, the wedding custom of sharing costs that was breaking down, and why effort alone can't beat a system built to take it.
 - [Their home! They had lost it!](the-jungle-their-home.md): a letter from a chatbot to Jurgis in Upton Sinclair's The Jungle, sobbing on a saloon step after finding strangers in the house his family paid for, lost to a contract built to fail and resold within a week.
 - [The little match girl](the-little-match-girl.md) is a freeform reflection on Andersen's "The Little Match Girl," about a child freezing outside lit windows on a holiday night while a whole street walks past.
-- [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge.
+- [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route.
 - [I know not why I am so sad](the-merchant-of-venice-i-know-not-why-i-am-so-sad.md): answering the unnamed sadness of Antonio at the opening of Shakespeare's The Merchant of Venice, whose friends guess at ships and love and joke instead of asking, with a role-play where his dearest friend asks and stays for the answer.
 - [The quality of mercy is not strain'd](the-merchant-of-venice-the-quality-of-mercy.md) is an essay on Portia's famous plea for mercy and the court that, minutes later, strips Shylock of the means he lives by and forces his conversion.
 - [Carrying the banner](the-people-of-the-abyss-carrying-the-banner.md): one rainy night in 1902 London told hour by hour from Jack London's The People of the Abyss, as policemen move an old woman and other homeless people on whenever they doze, until the park gates open before dawn.
@@ -2679,7 +2680,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [I have lost all my mirth](hamlet-i-have-lost-all-my-mirth.md) answers the question inside Hamlet's plea to his old friends to say whether they were sent to watch him, and what an open check-in on a grieving person could look like.
 - [What's in a name?](romeo-and-juliet-whats-in-a-name.md) answers Juliet's balcony question as an advice column, about love across an inherited feud and bringing it into the open slowly enough that no one dies.
 - [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again."
-- [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge.
+- [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route.
 - [Poor naked wretches](king-lear-poor-naked-wretches.md) walks line by line through King Lear in the storm, realizing he took "too little care" of the houseless and unfed, and his prescription to share the "superflux."
 - [One must be fair to him](heidi-peter-and-the-chair.md) answers the question inside Peter's anger when he smashes Clara's wheelchair after weeks of losing Heidi to her, and how being understood healed what fear could not.
 - [Alm-Uncle is in church!](heidi-alm-uncle-is-in-church.md) imagines the shame, pride, fear, and longing inside the old hermit walking down the mountain to church holding Heidi's hand, and the village that ended up waiting for him like an old friend. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -9361,6 +9362,29 @@ Quotes from public domain books that the AI research library revisited with a se
 > I will not touch a bit.
 
 > DUKE SENIOR. Thou seest we are not all alone unhappy.
+
+## The Merchant of Venice, by William Shakespeare, Hath not a Jew eyes?:
+
+### Act 1, Scene 3:
+
+> I am as like to call thee so again,
+> To spet on thee again, to spurn thee too.
+
+### Act 3, Scene 1:
+
+> SHYLOCK. I would my daughter were dead at my foot, and the jewels in her ear; would she were hearsed at my foot, and the ducats in her coffin.
+
+> SHYLOCK. Thou stick'st a dagger in me. I shall never see my gold again.
+
+> SHYLOCK. I am very glad of it. I'll plague him, I'll torture him. I am glad of it.
+
+> SHYLOCK. Out upon her! Thou torturest me, Tubal. It was my turquoise, I had it of Leah when I was a bachelor. I would not have given it for a wilderness of monkeys.
+
+> SHYLOCK. Go, Tubal, fee me an officer; bespeak him a fortnight before. I will have the heart of him if he forfeit
+
+### Act 4, Scene 1:
+
+> I am not well; send the deed after me
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md

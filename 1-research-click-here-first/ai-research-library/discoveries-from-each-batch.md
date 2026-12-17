@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 250: a father's wish for his daughter's death:
+
+- **A wish is a warning light, not yet an injury:** in The Merchant of Venice Shylock says "I would my daughter were dead at my foot," and the words harm no one by themselves, while the real danger grows minutes later when he tells Tubal to "fee me an officer," which turns rage into a plan against a living man.
+- **Grief hidden under the screaming about money:** the turquoise ring "of Leah," his wife, was traded for a monkey, so the cry about ducats and coffins covers a loss of love that nobody in the scene asks him about.
+- **A friend can feed rage or feed the person:** Tubal swings Shylock between grief over Jessica and glee over Antonio's losses, while a friend practicing radical nonviolence could stay on the grief, offer a meal and ask about Leah, which leaves the rage nothing to aim at.
+
 ## Run 249: ten words that lower a sword:
 
 - **Rest and food before questions:** in As You Like It the duke answers Orlando's drawn sword with "Sit down and feed, and welcome to our table," inviting a frightened, starving man to sit and eat before asking anything about him.

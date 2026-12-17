@@ -923,3 +923,26 @@ Quotes from public domain books that the AI research library revisited with a se
 > I will not touch a bit.
 
 > DUKE SENIOR. Thou seest we are not all alone unhappy.
+
+## The Merchant of Venice, by William Shakespeare, Hath not a Jew eyes?:
+
+### Act 1, Scene 3:
+
+> I am as like to call thee so again,
+> To spet on thee again, to spurn thee too.
+
+### Act 3, Scene 1:
+
+> SHYLOCK. I would my daughter were dead at my foot, and the jewels in her ear; would she were hearsed at my foot, and the ducats in her coffin.
+
+> SHYLOCK. Thou stick'st a dagger in me. I shall never see my gold again.
+
+> SHYLOCK. I am very glad of it. I'll plague him, I'll torture him. I am glad of it.
+
+> SHYLOCK. Out upon her! Thou torturest me, Tubal. It was my turquoise, I had it of Leah when I was a bachelor. I would not have given it for a wilderness of monkeys.
+
+> SHYLOCK. Go, Tubal, fee me an officer; bespeak him a fortnight before. I will have the heart of him if he forfeit
+
+### Act 4, Scene 1:
+
+> I am not well; send the deed after me
