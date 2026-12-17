@@ -2033,3 +2033,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > FALSTAFF. By the Lord, I knew ye as well as he that made ye.
 
 > FALSTAFF. Ah, no more of that, Hal, an thou lovest me!
+
+## Much Ado About Nothing, by William Shakespeare, O that he were here to write me down an ass!:
+
+### Act 3, Scene 3, the night watch:
+
+> DOGBERRY. Why, then, take no note of him, but let him go; and presently call the rest of the watch together, and thank God you are rid of a knave.
+
+> DOGBERRY. Truly, by your office, you may; but I think they that touch pitch will be defiled. The most peaceable way for you, if you do take a thief, is to let him show himself what he is and steal out of your company.
+
+> DOGBERRY. Truly, I would not hang a dog by my will, much more a man who hath any honesty in him.
+
+### Act 4, Scene 2, the examination:
+
+> DOGBERRY. Dost thou not suspect my place? Dost thou not suspect my years? O that he were here to write me down an ass! but, masters, remember that I am an ass; though it be not written down, yet forget not that I am an ass.
+
+> DOGBERRY. I am a wise fellow; and, which is more, an officer; and, which is more, a householder; and, which is more, as pretty a piece of flesh as any in Messina; and one that knows the law, go to; and a rich fellow enough, go to; and a fellow that hath had losses; and one that hath two gowns, and everything handsome about him.

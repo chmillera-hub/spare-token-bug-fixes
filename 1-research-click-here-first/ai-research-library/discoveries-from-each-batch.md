@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 302: a constable who wanted his insult written down:
+
+- **Wanting the wrong on the record:** in Much Ado About Nothing Dogberry is so wounded by "you are an ass" that he wishes it written down and then repeats it again and again, which shows how badly a hurt person can want pain acknowledged, and his list of a house, losses and two gowns shows a person reaching for proof that he matters.
+- **The clown's pro-human sentence:** Dogberry tells his watch to let a man go rather than force him and says "I would not hang a dog by my will, much more a man," so a comic constable voices a gentler line than the clever lords, while the page still names the moments he orders men bound with rope.
+- **Two notebooks:** in the new conversation a retired bus driver tells a night stocker who records customers' insults to keep a second notebook of thanks and waves, and offers chicken noodle soup at three in the morning on Fridays to hear a page from each.
+
 ## Run 301: a lie that grows from two men to eleven and the plea under it:
 
 - **A lie that needs constant feeding:** in King Henry IV, Part 1 Falstaff's attackers multiply from two to eleven as he talks, and each laugh marks a lesson about how a story told to protect pride invites new questions until it trips over its own details, such as seeing "Kendal green" in a night too dark to see a hand.

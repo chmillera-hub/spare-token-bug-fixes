@@ -1477,8 +1477,9 @@ These pages were changed on this day after they were first added, for example wi
 - [A workplace that holds every key](a-workplace-that-holds-every-key.md): a reflection, with names, dates and places left out, on a public account of a conflict at a small podcast studio, tracing each person's food, shelter and connection, with an imagined bakery cook offered a Sunday supper where nobody signs her paycheck.
 - [Recent reflections: human needs, systems and connection](recent-reflections-on-human-needs-systems-and-connection.md): a collection of fifteen reflections, from the quiet around an ambiguous faith post and what counts as a lie to the legal system as a hidden weapon, crisis holds, reporting culture, the threat scale, a workplace that holds every key and enforced distance at work, linking to the fuller pages.
 
-### Added 16 December 2026 (45 pages):
+### Added 16 December 2026 (46 pages):
 
+- [O that he were here to write me down an ass!](much-ado-about-nothing-write-me-down-an-ass.md): the constable Dogberry in Much Ado About Nothing, wounded when a prisoner calls him an ass and wishing the insult were written down, then listing his house, his losses and his two gowns to prove his worth, along with his comic orders to the watch to let people go. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, the animal pictures, the constable who would rather let a man go, shelter, the child crying in the night, a conversation between a night stocker and a retired bus driver, Dogberry's side, a modern rewrite and a prediction with an alternative route.
 - [Eleven buckram men grown out of two](king-henry-iv-part-1-eleven-buckram-men.md): Falstaff in the Boar's Head Tavern turning two attackers into eleven to hide that he ran, in King Henry IV, Part 1 act 2 scene 4, after he and his friends robbed and tied up two travelers on the road. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, laughter where care is blocked, the disgust lens and the animal pictures in the body insults, the people on the road, food, deep connection, a conversation between a retired fisherman and his granddaughter, Falstaff's side, a modern rewrite and a prediction with an alternative route.
 - [Not black in my mind, though yellow in my legs](twelfth-night-yellow-in-my-legs.md): Malvolio grinning before Olivia in yellow stockings and tight cross-garters after a forged love letter in Twelfth Night act 3 scene 4, while the pranksters laugh from hiding. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, laughter where care is blocked, the laugh that stops seeing a person, the double meaning, deep connection, a conversation between a stand-up comic and a night custodian, Malvolio's side, a modern rewrite and a prediction with an alternative route.
 - [All over black and blue from three little peas](andersens-fairy-tales-black-and-blue-from-three-little-peas.md): Andersen's tale "The Real Princess," where a soaked stranger in a storm is secretly tested by a queen who hides three peas under forty beds, and a lonely prince waits to learn if she is "real." The page looks at the tale through several lenses, including word by word, the secret test, sorting people into real and not real, the peas read for their gift and their lesson, shelter, deep connection, a conversation between a hotel housekeeper and a man with a mental checklist, the guest's side, a modern rewrite and a prediction with an alternative route.
@@ -2724,6 +2725,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [O kiss me through the hole of this vile wall](a-midsummer-nights-dream-kiss-me-through-the-hole.md): the workmen's play of Pyramus and Thisbe in A Midsummer Night's Dream act 5 scene 1, where a tinker plays the wall between two fathers' land and the lovers kiss through his fingers while nobles heckle. The page looks at the scene through several lenses, including word by word, the double meanings as a shield for people who are touch starved, food, shelter, the animal imagery in a noble's sneer at the workmen, a conversation between a theater director and a widowed bus driver, Flute's side, a modern rewrite and a prediction with an alternative route.
 - [Call me a fool](much-ado-about-nothing-call-me-a-fool.md) walks through Hero's public shaming at the altar, abandoned even by her father, and the friar who believed her because he watched her face instead of listening to the powerful.
 - [Patch grief with proverbs](much-ado-about-nothing-patch-grief-with-proverbs.md): Leonato in Much Ado About Nothing act 5 scene 1 telling his brother that men speak comfort to grief they never felt and demanding no more counsel, then hearing a call for revenge, with an imagined home health aide whose son was jailed and who gets only sayings from everyone around her. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
+- [O that he were here to write me down an ass!](much-ado-about-nothing-write-me-down-an-ass.md): the constable Dogberry in Much Ado About Nothing, wounded when a prisoner calls him an ass and wishing the insult were written down, then listing his house, his losses and his two gowns to prove his worth, along with his comic orders to the watch to let people go. The page looks at the scene through several lenses, including word by word, what each laugh is pointing at, the animal pictures, the constable who would rather let a man go, shelter, the child crying in the night, a conversation between a night stocker and a retired bus driver, Dogberry's side, a modern rewrite and a prediction with an alternative route.
 - [Dressed in a little brief authority](measure-for-measure-a-little-brief-authority.md) answers the question inside Isabella's speech to the deputy who would execute her brother under a long-ignored law, about ordinary people handed power over lives.
 - [Like unscoured armour hung by the wall](measure-for-measure-like-unscoured-armour-hung-by-the-wall.md): Claudio marched to prison in Measure for Measure act 1 scene 2 under a law unused for nineteen years and revived "for a name" while Juliet awaits their baby, with an imagined line cook arrested under a revived ordinance against sleeping in a car.
 - [She never told her love](twelfth-night-she-never-told-her-love.md) imagines the feelings inside Viola, disguised as a boy and in love with the Duke she serves, as she describes a "sister" who "sat like patience on a monument, smiling at grief," and the cost of love kept secret.
@@ -10534,6 +10536,22 @@ Quotes from public domain books that the AI research library revisited with a se
 > FALSTAFF. By the Lord, I knew ye as well as he that made ye.
 
 > FALSTAFF. Ah, no more of that, Hal, an thou lovest me!
+
+## Much Ado About Nothing, by William Shakespeare, O that he were here to write me down an ass!:
+
+### Act 3, Scene 3, the night watch:
+
+> DOGBERRY. Why, then, take no note of him, but let him go; and presently call the rest of the watch together, and thank God you are rid of a knave.
+
+> DOGBERRY. Truly, by your office, you may; but I think they that touch pitch will be defiled. The most peaceable way for you, if you do take a thief, is to let him show himself what he is and steal out of your company.
+
+> DOGBERRY. Truly, I would not hang a dog by my will, much more a man who hath any honesty in him.
+
+### Act 4, Scene 2, the examination:
+
+> DOGBERRY. Dost thou not suspect my place? Dost thou not suspect my years? O that he were here to write me down an ass! but, masters, remember that I am an ass; though it be not written down, yet forget not that I am an ass.
+
+> DOGBERRY. I am a wise fellow; and, which is more, an officer; and, which is more, a householder; and, which is more, as pretty a piece of flesh as any in Messina; and one that knows the law, go to; and a rich fellow enough, go to; and a fellow that hath had losses; and one that hath two gowns, and everything handsome about him.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
