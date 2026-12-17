@@ -8,6 +8,8 @@ A spoon appears just before disaster. Two girls find different uses for a thimbl
 
 Each opening quotation links to its passage in the repository. The added scenes and dialogue are imagined. Includes spoilers.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [Before anybody gets hurt](#reading-1) · *Three Men in a Boat*
@@ -67,6 +69,28 @@ Harris throws the tin into the river.
 
 I wonder what he did with the spoon. I hope he put it in his breast pocket early on for safekeeping and that evening, bending over to examine his wounds, got a little tap on the chin from the last surviving optimist on the boat.
 
+### The two optimists
+
+**Appetite**  
+When I said I could murder a pineapple, I was employing a figure of speech.
+
+**Pride**  
+Give me the mast.
+
+### An amendment to the packing list
+
+“George, what would you say to a sandwich?”
+
+“After all this?”
+
+“Especially after all this.”
+
+There’s a pause while each man remembers how long it’s been since he ate. Harris begins to butter the bread with the back of his spoon.
+
+### Who can call a halt
+
+In a crew where everybody’s fond of a good story, it takes courage to be the fellow who spoils one. Agree before setting out that anybody can stop a dangerous job. Feed everybody first. Let the man who called the halt tell the story over supper.
+
 ---
 
 <a id="reading-2"></a>
@@ -102,6 +126,30 @@ I wonder whether this is a familiar household arrangement. Emma gets the food sa
 Somewhere in Highbury I hope there’s a kitchen in which a woman has just looked at the astonishing quantity of meat on the table and asked another woman the pleasantest question available to them in quite some time.
 
 How would you like it?
+
+### Inside the parcel
+
+**Delight**  
+We could have the neighbors in.
+
+**Economy**  
+We could eat for days.
+
+**Dread**  
+How long will it keep?
+
+**Hospitality**  
+We could be the neighbors who have people in for a change.
+
+### A note back to Hartfield
+
+“Miss Woodhouse, could your man possibly drop off a little firewood?”
+
+Emma reaches for her pen to inquire what they mean to cook. She puts it down and goes to see what’s left in the woodpile.
+
+### The other half of a dinner
+
+A generous parcel can arrive in a kitchen with an empty fuel bin. Ask what would make the food usable. If the answer is smaller portions delivered weekly, arrange the next visit while you’re there. Let the household enjoy the luxury of inviting somebody.
 
 ---
 
@@ -139,6 +187,28 @@ It’s a beautiful piece of work. You’d swear she was about to take a step.
 
 I wonder how many mornings Dorothy would come downstairs and check whether she had.
 
+### From opposite sides of the basket
+
+**Dorothy’s loneliness**  
+You’d be the only person in Kansas who knew what I was talking about.
+
+**The Princess’s alarm**  
+You’d be the only person in Kansas who knew I was alive.
+
+### A visitor goes home
+
+At tea, Aunt Em says, “And then you left her there?”
+
+“She lives there.”
+
+“So she does. What was her house like?”
+
+Dorothy pushes the sugar bowl a little way across the table to make room for a map.
+
+### Keeping a whole country
+
+Sometimes what a traveler needs most is a willing audience back home. Set aside an evening to learn the names of people somebody misses. Ask about them again next week. A friendship gains room to breathe when its survival doesn’t depend on one person agreeing to move.
+
 ---
 
 <a id="reading-4"></a>
@@ -170,6 +240,33 @@ Let him lie there a minute longer under the excellent, unambiguous information s
 Then turn the page.
 
 I’d like the next illustration to show Queequeg sound asleep, entirely unaware that his right to another inch of the blanket is under such elaborate philosophical consideration.
+
+### On waking
+
+**Relief**  
+Somebody’s holding me.
+
+**Alarm**  
+I’d like to turn over.
+
+**Relief**  
+Must I give up the first thing to get the second?
+
+### Two inches of negotiation
+
+“Arm’s asleep,” says one of them.
+
+“Which one?”
+
+They both look down. This takes some time.
+
+“Here. Is that better?”
+
+“Much. And if you’ll move your knee I think we can both breathe.”
+
+### What the inn owes its guests
+
+The price of a room ought to buy a real choice about sharing a bed. Arrange another sleeping place before asking. Between people who welcome an embrace, the lovely discovery may be that you can ask to shift an elbow and still be welcome in someone’s arms.
 
 ---
 
@@ -215,6 +312,26 @@ Somebody really ought to take the check out of her hand.
 
 And if what you’ve got in mind is a little speech about how wonderful she is at these things, I’m going to need you to look in your own pocket first.
 
+### A minority report
+
+**The thimble**  
+I have served on two committees today, first as revenue and then as expenditure.
+
+**The pocket**  
+They’re coming back. Look empty.
+
+### The Mouse takes the chair
+
+“Next race,” says the Mouse, “we shall decide who supplies the prizes before we decide who wins.”
+
+“We haven’t any prizes,” says the Dodo.
+
+“Excellent,” says Alice. “I shall come and run.”
+
+### A chance to show up empty-handed
+
+Try inviting the usual organizer to one gathering whose date, cost, food and cleanup somebody else has settled. Check what she’d enjoy. If she loves baking the cake, leave her the cake. The point is that the party can still happen on a day when she can barely get herself there.
+
 ---
 
 <a id="reading-6"></a>
@@ -250,6 +367,30 @@ Twain takes a moment to let us feel the peculiar bitterness of the boys who reco
 I can see the boy turning over a marble in his pocket while the distinguished visitor holds forth on the lasting rewards of industry.
 
 He remembers exactly how happy he was with both deals.
+
+### A theological dispute
+
+**Evil Genius**  
+Put each boy’s name on his tickets. We can have the whole business honest by Sunday.
+
+**A boy in the back**  
+I know the verse about visiting the sick. Do I lose my place if I go and visit somebody?
+
+### An afternoon without a ticket
+
+“Would you like me to read to you?”
+
+“What have you brought?”
+
+“The Bible.”
+
+“Well, I was hoping for the baseball scores.”
+
+The boy sets off in search of a newspaper.
+
+### Who gets to choose the service
+
+Invite someone who’s been housebound to say what company would suit them, even if it’s a short visit and an argument about baseball. Arrange a second visitor for weeks the first can’t come. Keep the person’s name out of the awards ceremony.
 
 ---
 
@@ -291,6 +432,33 @@ Lady Catherine calls across the room to find out what they’re talking about.
 
 It’s an inquiry I’m very glad she makes. It allows us to appreciate one of the finer technical accomplishments of the scene. With a colonel beside them, an audience in the room and practically no control over the volume of the instrument, they’ve managed to have a private conversation.
 
+### The troublesome pronoun
+
+**Attraction**  
+Say “we” again.
+
+**Caution**  
+He’s volunteered you for a society of two.
+
+**Curiosity**  
+I’d quite like to see the rules.
+
+### A variation for the left hand
+
+“Do you always know when someone has ceased to be a stranger, Mr. Darcy?”
+
+“I should be glad of some indication.”
+
+“You might begin by asking whether I want the page turned.”
+
+“Do you?”
+
+“In four bars.”
+
+### Practicing the duet
+
+A small, welcome collaboration gives two strangers something honest to learn about each other. Does the person wait the four bars? Can they take a correction with good humor? Enjoy the flirtation and let the answer about the page apply to the page.
+
 ---
 
 <a id="reading-8"></a>
@@ -326,6 +494,33 @@ Later, in flight over an island, she’s struck by an arrow. The button takes th
 It’s one of the most extravagant rewards in children’s fiction for a small act of tact. A girl puts something on a chain because she’d like a boy to understand that the present he thought he was giving her is a perfectly good present.
 
 It turns out to be exactly the size and shape of the piece of armor she’s going to need.
+
+### Two private dictionaries
+
+**Peter’s pride**  
+I can give as good a present as anybody.
+
+**Wendy’s disappointment**  
+I had my eyes shut for a reason.
+
+**Wendy’s affection**  
+Look at the little stem on it.
+
+### A lesson with props
+
+“Peter, sometimes people mean a kiss on the cheek. Would you like one of those?”
+
+He considers this.
+
+“I’d like to see the thimble again.”
+
+“Here it is.”
+
+“Which end does your finger go in?”
+
+### Let the hands come down
+
+A missed signal can be funny and still sting. Put the gesture into words once and give the other person room to decline. Disappointment can have a whole page of a private diary. It needn’t be settled by getting somebody to do the gesture over.
 
 ---
 
@@ -368,6 +563,31 @@ I’ve got a long list of objections to Israel Hands, some of which will be shar
 Let us hear the footsteps going the other way.
 
 We can bring the sea back now.
+
+### What the barrel knows
+
+**Affection**  
+He taught me that song.
+
+**Terror**  
+He’s arranging to kill people.
+
+**Affection**  
+I keep trying to remember whether he was kind to me on purpose.
+
+### A different question for Jim
+
+“Are you certain it was Silver?”
+
+“Yes.”
+
+“Then why didn’t you tell us sooner?”
+
+The captain catches himself. “Belay that. Where can we talk where he can’t see you?”
+
+### Who takes the next watch
+
+An adult who hears a credible threat can move the child to safety, find trustworthy help and take responsibility for warning those in danger. Don’t send the child back to gather proof. Make space later for the astonishing grief of missing the very person he was right to hide from.
 
 ---
 
@@ -413,6 +633,26 @@ I love the question he asks the room before he lights it.
 
 For once he’s in a century where somebody else can have a look around.
 
+### The absent box applies for credit
+
+**The match**  
+I have crossed the ages.
+
+**The striking surface**  
+I’ve come as far as the lining of your pocket. If you could just put down the fate of humanity for one second and fish me out.
+
+### An inquiry over coffee
+
+“Surely you had a light.”
+
+“I had all the parts of a light.”
+
+One of the guests quietly looks at the staircase the Traveller will have to climb to bed and takes a lamp up ahead of him.
+
+### Try the door at midnight
+
+Give somebody a key to a warm room and walk the route together if they want company. Does the last bus arrive after the outer door locks? Can a person carrying a sleeping child work the latch? Fix the obstacle and leave a reachable contact for the first night.
+
 ---
 
 <a id="reading-11"></a>
@@ -448,6 +688,31 @@ She’s taking things out of one and putting them into another. Two of the child
 It’s nearly two in the morning.
 
 I’d like to introduce this woman to the gentleman on the roof. I think she’d be fascinated to learn that the particular Christmas custom she’s been observing for the last forty-five minutes originated in a brilliant idea somebody had about how to get to bed earlier.
+
+### The orange raises a grievance
+
+**The orange**  
+I was bought on my merits.
+
+**Exhaustion**  
+You were bought because you’re round.
+
+**The orange**  
+I am also exceedingly good to eat.
+
+### A fifth report, from next door
+
+“There’s a little boy staying with us till his mother finds a place. I’ve no idea how long.”
+
+“What does he like?”
+
+“Trains. He can tell which one’s coming by the sound.”
+
+“What name shall I put on the stocking?”
+
+### An address for the morning
+
+A child moving between houses can slip off everybody’s holiday list. Ask the family privately where a gift can reach them, and who has breakfast covered when the school kitchen closes. Take a turn getting it there. Give the woman on the rug a chance to sleep.
 
 ---
 
@@ -489,6 +754,26 @@ Buck survives. I’m glad he gets to keep that small private country in which th
 
 I’d like to extend the borders of that country far enough to include the dog who licked his hand.
 
+### In the jury box
+
+**Evil Genius**  
+He came back to the hand. Shall we take that as a vote of confidence?
+
+**A witness**  
+Open the gate. Put water and food somewhere he can reach without passing that hand. Then perhaps we can begin asking what he prefers.
+
+### The question a friend takes back
+
+“But you sounded so affectionate on the phone with him.”
+
+“He was standing beside me.”
+
+“Oh. Is there a way you’d like me to reach you?”
+
+### A first freedom
+
+Someone living with violence may depend on the person hurting them for rent, meals or transport. Offer a way to get those things separately. Agree on a safe way to communicate before sending messages, and keep the offer open if leaving today would make them less safe.
+
 ---
 
 <a id="reading-13"></a>
@@ -528,6 +813,31 @@ One has just been handed a fortune and is almost certain to spend the next sever
 The other has been given a much smaller sum with the extraordinary privilege of being allowed to let it go. She can get shoes. She can get supper. She can put the child down somewhere warm and count what’s left.
 
 Nobody’s asked her to bring any of it back.
+
+### The servant’s wrist
+
+**Duty**  
+Grip tighter.
+
+**Fear**  
+Did he say twenty thousand?
+
+**Indignation**  
+He knew the weight of this bag before I took the position.
+
+### A small revision to the contract
+
+“If I am robbed, monsieur?”
+
+“That will be my loss.”
+
+“And if I must choose between the bag and a passenger who has fallen overboard?”
+
+Fogg consults his watch. “I should prefer that you ask me that question now.”
+
+### Before the train leaves
+
+When the terms of a job suddenly change, put the new risks, pay and right to decline in writing. Set aside fare home that the worker can actually reach. The freedom to be as generous as Fogg begins with knowing whose supper will be lost if the money disappears.
 
 ---
 
@@ -569,6 +879,33 @@ I can’t get any uncomplicated satisfaction out of their change of positions.
 
 I can get a little out of that moment in the yard when a leaf lifts and there, exactly where she said it would be, is the key.
 
+### A consultation with the leaf
+
+**Authority**  
+She couldn’t possibly know what’s good for her in this condition.
+
+**The leaf**  
+I can testify to one small matter.
+
+**Anger**  
+How ill may I become before everything I tell you turns into evidence against me?
+
+### An earlier knock
+
+“It’s Jennie. Shall I come in?”
+
+“Will you read what I’ve written?”
+
+“Only the part you want me to.”
+
+“Will you leave it here when you go?”
+
+“Yes.”
+
+### A witness of her choosing
+
+A person can be in real distress and accurately describe what makes it worse. Help her reach someone independent of the person controlling her care. Ask whom she wants present, what contact feels safe and where she can rest. Keep her own account intact when passing on concerns with her permission.
+
 ---
 
 <a id="reading-15"></a>
@@ -606,6 +943,31 @@ Then I look back up the page.
 I’ve had a lovely time with that screen. I’ve put three households behind it. I’ve even taken the trouble to give the old gentleman cold feet.
 
 I’ve given Sibyl Vane two words for a name and left her there.
+
+### An actress asks for her scene
+
+**Sibyl’s fury**  
+He liked me better when the anguish belonged to somebody else.
+
+**Sibyl’s bewilderment**  
+Yesterday I could earn my living doing something I was suddenly too happy to do.
+
+**Her craft**  
+I wonder how I’d play tonight if I could get my breath.
+
+### Backstage, an hour earlier
+
+A dresser holds up two pins. “Do you want help getting that out of your hair?”
+
+Sibyl nods.
+
+“You can have my room tonight. We can talk or I can mend that hem.”
+
+“Could you talk about the hem?”
+
+### Somewhere to go after the curtain
+
+A person humiliated at work may need a safe journey home, company and a way to cover lost pay. Offer those before asking for the story. Let her decide later whether any message from the person who hurt her gets through.
 
 ---
 
@@ -645,6 +1007,26 @@ Huck’s been trying to remember something that will harden his heart sufficient
 
 I keep seeing a boy blinking in a surplus of morning light.
 
+### Two accounts of a debt
+
+**A voice Huck learned**  
+After all he’s done for you, how can you give him up?
+
+**Jim’s claim**  
+Suppose I’d slept every minute of my own watch. Who would have the right to sell me then?
+
+### At the other end of the raft
+
+“I figured I’d tell you my plan.”
+
+“You can listen to mine first.”
+
+Huck settles himself. For once the adventure will have to wait while Jim speaks about the people he wants to reach.
+
+### Who holds the map
+
+Jim’s freedom is his even if he never does Huck a kindness. When helping someone escape violence, ask what they’ve already arranged and who can know their location. Offer transport, a place to rest and a private way to reach loved ones. Leave the route in their hands.
+
 ---
 
 <a id="reading-17"></a>
@@ -680,6 +1062,34 @@ He asked him to.
 Somewhere in the early days of a celebrated partnership, between the scientific experiments and a fairly serious difference of opinion about the value of astronomy, one young man found himself sufficiently at home to ask another whether he knew any of his favorites.
 
 I’d like to know how many of those the great detective had room for before he met Watson. And how many he made room for afterward.
+
+### The furniture talks back
+
+**A filing cabinet**  
+I contain everything of consequence.
+
+**A chair**  
+Watson sits in me.
+
+**A second chair**  
+He moved me nearer the first one yesterday.
+
+**The filing cabinet**  
+I have no heading under which to put this.
+
+### A knock from below
+
+“Do you remember the piece I asked for?”
+
+“Perfectly.”
+
+“I wonder if you could leave off playing it at two in the morning.”
+
+“Ah,” says Holmes. “I hadn’t retained the hour.”
+
+### A useful thing to remember
+
+A shared home gets more intimate when people can complain without risking the friendship or the roof. Agree on quiet hours, then invite the other person to pick an evening’s music. The same tune can say “I remember you” at eight and “I forgot you” at two.
 
 ---
 
@@ -721,6 +1131,33 @@ Two fires of exactly the same size. Two rooms with apparently identical furnishi
 
 How warm a room is depends a good deal on where you’re allowed to stand.
 
+### Two sides of the glass
+
+**The child by the hearth**  
+My toes are beginning to hurt.
+
+**The adult across the room**  
+I can see a spark landing on that skirt.
+
+**The chair**  
+If anybody thinks to move me, I can be quite warm a little farther back.
+
+### A municipal looking-glass
+
+“Our records show the warming room was open.”
+
+“What time?”
+
+“Until five.”
+
+“That’s when I get off work.”
+
+The clerk turns the little card with the hours on it around to face herself.
+
+### Change one line on the card
+
+Ask the people outside when and where they need warmth. With their permission, carry those hours to whoever controls the building and its staffing budget. Arrange a warm place for tonight while seeking a regular evening shift. Come back after five to see who can actually get in.
+
 ---
 
 <a id="reading-19"></a>
@@ -758,6 +1195,27 @@ A loan would have been an excellent arrangement. She’d have had to return it. 
 I hope he gets a decent downpour on the way home.
 
 I hate to think of him carrying the thing shut.
+
+### The umbrella’s divided loyalties
+
+**Hope**  
+Perhaps she’ll come back for me.
+
+**Jealousy**  
+What has he got that I haven’t?
+
+**The umbrella**  
+An appointment.
+
+### A letter that stays in his pocket
+
+“I was dreadfully disappointed that you could manage in the rain. What a shabby little weather system I have become, wishing you just enough inconvenience to make me welcome.”
+
+He folds the page twice. Somewhere in Bath a friend owes him dinner.
+
+### A perfectly legitimate evening
+
+He can leave her to her walk and spend the evening thinking as hard as he likes about what he hoped would happen. A friend might ask, “Which part of having someone to come home to did you miss most today?” There’s a whole conversation available without asking Anne to reverse a single answer.
 
 ---
 
@@ -798,3 +1256,28 @@ We began with a man on the Thames getting a spoon ready for some pineapple.
 It’s a dangerous moment to catch anybody in. The spoon is in his hand. He knows exactly how sweet the next few minutes are going to be.
 
 If you ever have to tell somebody what I was like, I’d be grateful if you could remember one thing I was looking forward to.
+
+### The price of the stone
+
+**Grief**  
+I want one person in Venice who remembers her hand.
+
+**Rage**  
+I know a man I can make suffer.
+
+**Grief**  
+Does he remember her hand?
+
+### Another errand for Tubal
+
+“Shall I go after the fellow who says he saw it?”
+
+“Sit down a minute.”
+
+“What was she like?”
+
+Shylock starts to describe the turquoise again. This time Tubal waits until he gets to Leah.
+
+### What a friend can refuse
+
+Stop bringing an injured man rumors that feed his appetite for retaliation. Take any threat seriously and get help protecting the person in danger. There’s room too for a regular invitation to supper where somebody knows Leah’s name. Nobody has to endorse revenge to understand why he keeps looking at his hand.
