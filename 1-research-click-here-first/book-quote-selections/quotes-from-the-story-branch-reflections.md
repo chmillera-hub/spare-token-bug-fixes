@@ -2482,3 +2482,51 @@ Quotes from public domain books that the AI research library revisited with a se
 > “I won’t hear it, I won’t hear it!” I repeated, hastily.
 
 > I was only going to say that heaven did not seem to be my home; and I broke my heart with weeping to come back to earth; and the angels were so angry that they flung me out into the middle of the heath on the top of Wuthering Heights; where I woke sobbing for joy.
+
+## Les Misérables, by Victor Hugo, There is evidently a mistake here:
+
+### Volume I, Book First, Chapter II, M. Myriel Becomes M. Welcome:
+
+> “That was the number which I counted,” said the Bishop.
+
+> “Hold, Monsieur the director of the hospital, I will tell you something. There is evidently a mistake here. There are thirty-six of you, in five or six small rooms. There are three of us here, and we have room for sixty. There is some mistake, I tell you; you have my house, and I have yours. Give me back my house; you are at home here.”
+
+> On the following day the thirty-six patients were installed in the Bishop’s palace, and the Bishop was settled in the hospital.
+
+## A Study in Scarlet, by Arthur Conan Doyle, Just as well for two fellows to know the worst of one another:
+
+### Part I, Chapter I, Mr. Sherlock Holmes:
+
+> The sight of a friendly face in the great wilderness of London is a pleasant thing indeed to a lonely man.
+
+> “Let me see—what are my other shortcomings. I get in the dumps at times, and don’t open my mouth for days on end. You must not think I am sulky when I do that. Just let me alone, and I’ll soon be right. What have you to confess now? It’s just as well for two fellows to know the worst of one another before they begin to live together.”
+
+## Three Men in a Boat, by Jerome K. Jerome, Oh, you leave that to me:
+
+### Chapter III:
+
+> “Oh, you leave that to *me*. Don’t you, any of you, worry yourselves about that. *I’ll* do all that.”
+
+> Aunt Maria would mildly observe that, next time Uncle Podger was going to hammer a nail into the wall, she hoped he’d let her know in time, so that she could make arrangements to go and spend a week with her mother while it was being done.
+
+> Let your boat of life be light, packed with only what you need—a homely home and simple pleasures, one or two friends, worth the name, someone to love and someone to love you, a cat, a dog, and a pipe or two, enough to eat and enough to wear,
+
+## The Time Machine, by H. G. Wells, Their lack of interest:
+
+### Chapters V and VI:
+
+> “A queer thing I soon discovered about my little hosts, and that was their lack of interest. They would come to me with eager cries of astonishment, like children, but, like children they would soon stop examining me, and wander away after some other toy.
+
+> It is odd, too, how speedily I came to disregard these little people. I went out through the portal into the sunlit world again as soon as my hunger was satisfied.
+
+## Middlemarch, by George Eliot, Look up, Nicholas:
+
+### Chapter LXXIV:
+
+> There is a forsaking which still sits at the same board and lies on the same couch with the forsaken soul, withering it the more by unloving proximity.
+
+> I will mourn and not reproach.
+
+> “Look up, Nicholas.”
+
+> His confession was silent, and her promise of faithfulness was silent.

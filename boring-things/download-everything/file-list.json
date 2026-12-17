@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
- "file_count": 3445,
- "total_bytes": 434734054,
+ "file_count": 3450,
+ "total_bytes": 435058372,
  "files": [
   {
    "path": ".gitignore",
@@ -370,7 +370,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 503669,
+   "bytes": 508572,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1279,7 +1279,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 257022,
+   "bytes": 264862,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -1572,6 +1572,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/eating-every-meal-alone.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/eating-every-meal-alone.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/emma-the-wedding-cake-was-all-eat-up.md",
+   "title": "The wedding-cake, which had been a great distress to him",
+   "bytes": 26908,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/emma-the-wedding-cake-was-all-eat-up.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/emma-the-wedding-cake-was-all-eat-up.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/eviction-records-follow-people.md",
@@ -2287,7 +2296,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 199222,
+   "bytes": 204125,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -2935,7 +2944,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 180193,
+   "bytes": 180830,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -3331,7 +3340,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 7539729,
+   "bytes": 7696442,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -3417,6 +3426,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-half-agony-half-hope.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-half-agony-half-hope.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-was-only-anne.md",
+   "title": "She was only Anne",
+   "bytes": 31602,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-was-only-anne.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-she-was-only-anne.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md",
@@ -3507,6 +3525,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/power-and-heat-shut-off.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/power-and-heat-shut-off.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-preservative-from-want.md",
+   "title": "Their pleasantest preservative from want",
+   "bytes": 28226,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-preservative-from-want.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-preservative-from-want.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md",
@@ -4083,6 +4110,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-carrying-the-banner.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-carrying-the-banner.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-go-and-get-a-bed.md",
+   "title": "Here's sixpence; go and get a bed",
+   "bytes": 32055,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-go-and-get-a-bed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-go-and-get-a-bed.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-o-dear-soft-people.md",
@@ -4949,6 +4985,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-i-didnt-know-you-took-my-part.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-i-wont-hear-it.md",
+   "title": "I won't hear it, I won't hear it!",
+   "bytes": 27302,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-i-wont-hear-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-i-wont-hear-it.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/wuthering-heights-pay-hindley-back.md",
    "title": "How I shall pay Hindley back",
    "bytes": 19519,
@@ -4978,7 +5023,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/source-texts/README.md",
    "title": "Source texts for the AI research library",
-   "bytes": 21809,
+   "bytes": 22164,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md",
@@ -6310,7 +6355,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 139794,
+   "bytes": 142668,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
