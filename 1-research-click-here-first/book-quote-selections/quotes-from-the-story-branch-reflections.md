@@ -697,3 +697,25 @@ Quotes from public domain books that the AI research library revisited with a se
 > "But ye see, now she—she can't play it herself, an' it worries her. She says she can't think of a thing—not a thing about this not walkin' again, ter be glad about."
 
 > "Well, why should she?" retorted the man, almost savagely.
+
+### Chapters 7 and 9, as poor as a beggar:
+
+> "Don't put on grand airs," she said. "The time for that sort of thing is past. You are not a princess any longer. Your carriage and your pony will be sent away—your maid will be dismissed. You will wear your oldest and plainest clothes—your extravagant ones are no longer suited to your station. You are like Becky—you must work for your living."
+
+> "Don't talk nonsense about people liking you," said Miss Minchin.
+
+> If you don't please me, you will be sent away. Remember that. Now go.
+
+> "Are you very poor now, Sara?" she had asked confidentially the first morning her friend took charge of the small French class. "Are you as poor as a beggar?"
+
+> "Beggars have nowhere to live," she said courageously. "I have a place to live in."
+
+### Chapters 15 and 17, to the little girl in the attic:
+
+> "To the little girl in the attic. From a friend."
+
+> When she saw that—wasn't it a strange thing for her to do—she put her face down upon the page and burst into tears.
+
+> "I don't know who it is," she said; "but somebody cares for me a little. I have a friend."
+
+> "Ram Dass told me of this child's miseries, and together we invented a romantic plan to help her. I suppose it was a childish thing to do; but it gave me something to plan and think of."
