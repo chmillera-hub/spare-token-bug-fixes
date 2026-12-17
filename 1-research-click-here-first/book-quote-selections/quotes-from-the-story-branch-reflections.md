@@ -2340,3 +2340,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Oh! were I but loose; my dizziness would then cease; oh, were my head but loose!"
 >
 > You see he ought to have said that sooner; for the moment he expressed the wish his head was free;
+
+## Silas Marner, by George Eliot, For the smell's what I go by:
+
+### Chapter 6:
+
+> "There's folks, i' my opinion, they can't see ghos'es, not if they stood as plain as a pike-staff before 'em. And there's reason i' that. For there's my wife, now, can't smell, not if she'd the strongest o' cheese under her nose. I never see'd a ghost myself; but then I says to myself, 'Very like I haven't got the smell for 'em.'"
+
+> "Tut, tut," he said, setting down his glass with refreshed irritation; "what's the smell got to do with it? Did ever a ghost give a man a black eye? That's what I should like to know. If ghos'es want me to believe in 'em, let 'em leave off skulking i' the dark and i' lone places—let 'em come where there's company and candles."
+
+### Chapter 7:
+
+> Yet the next moment there seemed to be some evidence that ghosts had a more condescending disposition than Mr. Macey attributed to them; for the pale thin figure of Silas Marner was suddenly seen standing in the warm light, uttering no word, but looking round at the company with his strange unearthly eyes. The long pipes gave a simultaneous movement, like the antennae of startled insects.
+
+> "If it was you stole my money," said Silas, clasping his hands entreatingly, and raising his voice to a cry, "give it me back—and I won't meddle with you. I won't set the constable on you. Give it me back, and I'll let you—I'll let you have a guinea."
+
+> "You're as wet as a drownded rat. Sit down and dry yourself, and speak straight forrard."

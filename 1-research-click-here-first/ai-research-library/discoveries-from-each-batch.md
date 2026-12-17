@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 319: a tavern ghost debate and a lonely weaver mistaken for a spirit:
+
+- **So alone he looks like a ghost:** in Silas Marner the tavern men argue about whether ghosts exist, and when Silas walks in soaked after his gold is stolen, every man thinks he sees "an apparition," which pictures how a person cut off for fifteen years can stop being seen as a living neighbor at all.
+- **"Let 'em come where there's company and candles":** the farrier's scoffing demand accidentally names the cure, and the landlord sits Silas "in the direct rays of the fire," while the page names the threats in the room plainly, a can aimed at an eye and being "strapped for a madman," against Silas's merciful offer of a guinea and no constable to whoever took his gold.
+- **The warmest seat:** in the new conversation a night waitress seats a newly widowed man over the heating vent, asks about his wife, and invites him to the six a.m. crossword club where regulars argue over every clue.
+
 ## Run 318: a head stuck in the railings and the shame that keeps people stuck:
 
 - **Shame heavier than the trap:** in Andersen's "The Shoes of Fortune" a young man with his head jammed through a hospital fence in a downpour will not ring the bell because "how ashamed would he have been to be found caught in a trap, like an outwitted fox," which pictures how many people stay stuck locked out, lost or out of food because asking feels more humiliating than staying stuck.
