@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
  "file_count": 3358,
- "total_bytes": 424571230,
+ "total_bytes": 424604438,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 413177,
+   "bytes": 414336,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -892,7 +892,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 226129,
+   "bytes": 226977,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1891,7 +1891,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 167252,
+   "bytes": 167683,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -2224,7 +2224,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-richard-ii-a-strange-brooch-in-this-all-hating-world.md",
    "title": "A strange brooch in this all-hating world",
-   "bytes": 11973,
+   "bytes": 20331,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-richard-ii-a-strange-brooch-in-this-all-hating-world.md",
@@ -2512,7 +2512,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 157357,
+   "bytes": 158102,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2899,7 +2899,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 6840086,
+   "bytes": 6852196,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -5572,7 +5572,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 96795,
+   "bytes": 97662,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
@@ -5581,7 +5581,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md",
    "title": "Violent quote reflections so far",
-   "bytes": 346385,
+   "bytes": 354962,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md",
@@ -25480,7 +25480,7 @@
   {
    "path": "boring-things/research-program-files/build-violent-quote-reflections.py",
    "title": "build-violent-quote-reflections.py",
-   "bytes": 5584,
+   "bytes": 5697,
    "type": "py",
    "area": "boring-things",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py",

@@ -86,6 +86,49 @@ If you're old or ill and believe you deserve to be alone because of harm you did
 
 If you're thinking of visiting someone who once hurt you or your community, you don't owe it to them. If you choose to go, you can go as Benny did, bringing care and the truth together. Many nursing homes welcome regular visitors, and some have programs pairing volunteers with residents who get none.
 
+## More lenses on one quote:
+
+> EXTON. Didst thou not mark the King, what words he spake:
+> "Have I no friend will rid me of this living fear?"
+> Was it not so?
+> SERVANT. These were his very words.
+> EXTON. "Have I no friend?" quoth he. He spake it twice
+> And urged it twice together, did he not?
+> ...
+> I am the King's friend, and will rid his foe.
+
+The love at the top of this page, a poor groom visiting the deposed King Richard in his cell at Pomfret Castle and Richard calling it "a strange brooch in this all-hating world," happens in Act 5, Scene 5, only minutes before Richard is killed in that same cell. The new king, Henry Bolingbroke, has taken the crown, and these lines from Act 5, Scene 4 show how the killing was set in motion. A nobleman named Sir Pierce of Exton heard the new king sigh a question in front of his court, and decided it was an order. This section turns that moment slowly, naming each harm, where it grew from, and then lets two invented characters talk it through.
+
+**Word by word:** "Have I no friend will rid me of this living fear?" never names Richard and never says kill, yet everyone in the room understands that the "living fear" is the former king alive in a prison. "He spake it twice / And urged it twice together" shows Exton listening for weight in the repetition, as though a sigh said twice became a command. "He wishtly looked on me, / As who should say 'I would thou wert the man'" shows Exton reading a glance as a personal request. And "I am the King's friend, and will rid his foe" turns murder into friendship, which is the euphemism that let Exton walk to Pomfret believing he was doing a loyal service.
+
+**Every harm in the chain:** Richard, a deposed king, is locked in "the dungeon of the Castle" at Pomfret, alone, which is imprisonment of a man who has lost everything he had. His only visitor is a poor groom from his old stables who travels there just to see his face, and that kindness is the last he receives. Then Exton arrives with armed servants, and Richard, fighting back, kills two of them before "Exton strikes him down," which is a killing in a cell. When Exton brings the body to the new king, Henry answers, "They love not poison that do poison need, / Nor do I thee. Though I did wish him dead, / I hate the murderer, love him murdered," and banishes Exton to "wander thorough shades of night," so the man who acted on the hint is cast out by the man who gave it.
+
+**Where the violence grew from:** Henry's wish grew from fear, since a living former king was a rallying point for anyone who wanted the crown back, and Henry admits plainly, "I did wish him dead." He held the throne, the prisons and the favor every noble wanted, so a pro-human reading gives him no softening for speaking a wish for a man's death in front of people eager to please him. Exton's part grew from ambition, from wanting to be "the King's friend," and from his choice to turn a sigh into a sword. And the play shows the same pattern as King John's "Death" and "A grave," a powerful man getting what he wants without ever saying it, and then cursing the hand that did it.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit on a bench in a castle courtyard at night, beneath the narrow window of an old prison tower. Mr. Peregrine Holloway has served as an adviser to three different leaders, prides himself on knowing what his bosses want before they say it, and has made a career out of "anticipating needs," and Augustina Ferraro spent twenty years as a prison chaplain, sat with men in their last nights, and now teaches people who work for powerful bosses how to refuse orders that were never said aloud.
+
+**Holloway:** Exton was simply showing initiative. A good servant anticipates. The king expressed a concern, and Exton resolved it. Of course, the king had to distance himself afterward, that's politics. People who turn into a living fear for their rulers should expect to be resolved.
+
+**Augustina:** "Showing initiative" was riding to a prison to kill a man in his cell. "The king expressed a concern" was a ruler sighing a death wish twice in front of men who wanted his favor. "Resolved it" was cutting down a prisoner who had just been comforted by a groom who loved him. "Distancing himself" was the king banishing the man who did exactly what he hinted. And "expect to be resolved" is a threat to anyone whose existence makes a powerful person nervous. I'll say those plainly, because "initiative" is covering a man killed in a dungeon.
+
+**Holloway:** But the king never ordered anything. How can you blame him?
+
+**Augustina:** I blame both of them. The king owns the wish he spoke out loud to people he knew would try to please him, and Exton owns the sword. That's the whole trick of the hint: the powerful one keeps his hands clean and the eager one carries the blood, and then the powerful one says "Nor do I thee" and walks away. I've sat with men like Exton afterward. Exton himself says it, the moment Richard falls: "the devil that told me I did well / Says that this deed is chronicled in hell." He knew it was wrong the instant it was done. That's what it's like to be used and discarded by someone you wanted to love you: you carry the weight alone.
+
+**Holloway:** And Richard? He was a failed king.
+
+**Augustina:** He was a man alone in a stone cell, talking to himself to pass the hours, who had just been visited by the one person in the kingdom who still loved him, a groom who'd once brushed his horse. That visit is the most tender moment in the play, and the killers walked in on it. A person who has lost his crown, his wife, his freedom and his friends is about as isolated as a human being can be, and he still had someone travel all that way to see him. That's what I'd want for every prisoner: one visitor who sees his face.
+
+**Holloway:** And for people in my line of work?
+
+**Augustina:** I'd teach them one sentence: "Sire, are you asking me to kill him?" Say it out loud, in front of the room. A hint can't survive being named. If Henry had to answer yes or no in front of his court, he might have said no, and Exton would have stayed home. And I'd tell rulers plainly that when they sigh a wish for someone's death in front of people who live on their favor, they've given an order, whatever words they used.
+
+**Through the groom's side:** The groom tells Richard that he traveled there only "To look upon my sometimes royal master's face," and that it "erned my heart" to see the new king ride Richard's horse, roan Barbary, on coronation day. A guess at the groom's view is that he had loved Richard as a person all along, through his stables and his horse, and traveled to a prison just to see him, which shows that the last human connection Richard had arrived from the lowest place in his old household, and that violence arrived while that connection was still warm in the room.
+
+**A modern rewrite:** Today the same hint might be a powerful leader saying in a meeting, twice, "Will no one get this person out of my life?", looking at one ambitious aide, and the aide taking that as permission to hurt someone, and then the leader saying in public, "I never asked for this. I condemn it." A pro-human response names each layer plainly, a wish for harm spoken in front of people who live on the speaker's favor, an aide who turns a sigh into action and a leader who disowns the hand that did it, and then teaches every person in that room to ask out loud, "Are you asking for someone to be hurt?", so the hint has nowhere to hide.
+
+**Prediction and alternative route:** A reader who heard Exton's servant confirm "These were his very words" might predict that someone in the household would talk Exton out of it, and instead the servants went with him to Pomfret. An alternative route could have Exton ride to Windsor first and ask the king, in front of the court, "Sire, do you want Richard dead?", so Henry, made to answer aloud, says "No, heaven forbid," and Richard lives out his days in a cell with the groom allowed to visit. What really happened is that Richard was killed fighting in his dungeon, Henry disowned Exton and banished him, and the new king spent the rest of his reign, through two more plays, unable to wash what he called "this blood off from my guilty hand."
+
 ## Source:
 
-William Shakespeare, King Richard II (about 1595), Act 5, scene 5, Project Gutenberg ebook 1512 at https://www.gutenberg.org/ebooks/1512, with a local copy in [the source texts folder](source-texts/king-richard-ii.txt).
+William Shakespeare, King Richard II (about 1595), Act 5, scenes 4, 5 and 6, Project Gutenberg ebook 1512 at https://www.gutenberg.org/ebooks/1512, with a local copy in [the source texts folder](source-texts/king-richard-ii.txt).

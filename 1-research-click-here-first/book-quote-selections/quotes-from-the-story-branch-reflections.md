@@ -1776,3 +1776,31 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > PISANIO. Hence, vile instrument!
 > Thou shalt not damn my hand.
+
+## King Richard II, by William Shakespeare, A strange brooch in this all-hating world:
+
+### Act 5, Scene 4:
+
+> EXTON. Didst thou not mark the King, what words he spake:
+> "Have I no friend will rid me of this living fear?"
+> Was it not so?
+
+> EXTON. I am the King's friend, and will rid his foe.
+
+### Act 5, Scene 5:
+
+> GROOM. I was a poor groom of thy stable, king,
+> When thou wert king; who, travelling towards York,
+> With much ado at length have gotten leave
+> To look upon my sometimes royal master's face.
+
+> EXTON. As full of valour as of royal blood!
+> Both have I spilled. O, would the deed were good!
+> For now the devil that told me I did well
+> Says that this deed is chronicled in hell.
+
+### Act 5, Scene 6:
+
+> KING HENRY. They love not poison that do poison need,
+> Nor do I thee. Though I did wish him dead,
+> I hate the murderer, love him murdered.

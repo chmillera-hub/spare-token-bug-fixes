@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 290: a sigh turned into a sword:
+
+- **An order that is never spoken:** in Richard II the new king asks twice "Have I no friend will rid me of this living fear?", and Exton, reading a glance as a request, decides "I am the King's friend, and will rid his foe," renaming murder as friendship.
+- **The hand used and discarded:** after Exton kills Richard in his cell, Henry says "Though I did wish him dead, / I hate the murderer, love him murdered," and banishes him, while Exton knows at once "this deed is chronicled in hell."
+- **Naming the hint out loud:** the new conversation offers one sentence for anyone who works for the powerful, "Are you asking me to kill him?", said in front of the room, since a hint cannot survive being named, and notes that Richard's last human connection was a poor groom who traveled just to see his face.
+
 ## Run 289: a husband's death order and the servant who threw away the sword:
 
 - **Murder handed to another's hands:** in Cymbeline Posthumus, believing a con man's lie, writes "Let thine own hands take away her life" and threatens his servant that refusing will make him "equally to me disloyal," so the husband never has to see his wife's face.
