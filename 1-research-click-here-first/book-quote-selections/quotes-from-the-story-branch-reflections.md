@@ -1313,3 +1313,31 @@ Quotes from public domain books that the AI research library revisited with a se
 > That hunger broke stone walls, that dogs must eat,
 > That meat was made for mouths, that the gods sent not
 > Corn for the rich men only.
+
+## Julius Caesar, by William Shakespeare, Dwell I but in the suburbs of your good pleasure?:
+
+### Act 2, Scene 1:
+
+> BRUTUS. Let's kill him boldly, but not wrathfully;
+> Let's carve him as a dish fit for the gods,
+> Not hew him as a carcass fit for hounds.
+
+> BRUTUS. Which so appearing to the common eyes,
+> We shall be call'd purgers, not murderers.
+
+### Act 3, Scene 1:
+
+> BRUTUS. Stoop, Romans, stoop,
+> And let us bathe our hands in Caesar's blood
+> Up to the elbows, and besmear our swords:
+> Then walk we forth, even to the market-place,
+> And waving our red weapons o'er our heads,
+> Let's all cry, "Peace, freedom, and liberty!"
+
+### Act 3, Scene 3:
+
+> CINNA. I am Cinna the poet, I am Cinna the poet.
+
+> FOURTH CITIZEN. Tear him for his bad verses, tear him for his bad verses.
+
+> FOURTH CITIZEN. It is no matter, his name's Cinna; pluck but his name out of his heart, and turn him going.

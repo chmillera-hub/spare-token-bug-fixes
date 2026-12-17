@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 270: purgers, not murderers, and a poet torn apart for his name:
+
+- **Polite words as preparation for killing:** in Julius Caesar Brutus asks "gentle friends" to "carve him as a dish fit for the gods" so they "shall be call'd purgers, not murderers," which says out loud that the careful language exists to give a stabbing a cleaner name.
+- **Clean words, messy streets:** the killing meant to be calm led to bloody hands raised to cries of "Peace, freedom, and liberty!", then to a mob tearing apart an innocent poet with "It is no matter, his name's Cinna," then to firebrands thrown at homes.
+- **A murder carried alone:** the same night, Brutus will not tell Portia what keeps him awake, and the new conversation suggests that fear spoken aloud to someone who loves you can hold the pause open long enough to find another way.
+
 ## Run 269: a starving crowd and a soldier both dreaming of killing:
 
 - **Two threats in one street:** in Coriolanus the hungry crowd votes "Let us kill him, and we'll have corn at our own price," and Martius answers that if the nobles would stop showing pity he would "make a quarry / With thousands of these quartered slaves," so a reader sees a weak threat and a far larger one side by side.

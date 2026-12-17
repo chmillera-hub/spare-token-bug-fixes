@@ -1367,10 +1367,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (86 pages, newest change first):
+### Revised 16 December 2026 (87 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like. A later section looks at Brutus's speech asking the conspirators to carve Caesar as a dish fit for the gods so they will be called purgers, not murderers, and follows it to the mob tearing Cinna the poet apart, through several lenses, including word by word, every harm the words led to, where the violence grew from, the isolation in Brutus's house, a conversation between Mr. Lucius Fairweather and Tess Okonkwo, Cinna's side, a modern rewrite and a prediction with an alternative route.
 - [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults. A later section looks at the two threats of killing in the opening scene, the starving crowd's vote to kill Caius Martius and Martius's wish to pile thousands of them as high as his lance, through several lenses, including word by word, every harm in the scene, where the violence grew from on each side, a conversation between Mr. Octavian Pell and Benedetta Rosso, the Second Citizen's side, a modern rewrite and a prediction with an alternative route.
 - [Their home! They had lost it!](the-jungle-their-home.md): a letter from a chatbot to Jurgis in Upton Sinclair's The Jungle, sobbing on a saloon step after finding strangers in the house his family paid for, lost to a contract built to fail and resold within a week. A later section looks at the neighbor telling Jurgis his family was turned out into the snow and the house sold again within a week, through several lenses, including word by word, every harm in the chain from the rental deed onward, where the violence grew from, a conversation between Mr. Thaddeus Krell and Danuta Wisniewski, the family's side, a modern rewrite and a prediction with an alternative route.
 - [Never bite or kick even in play](black-beauty-never-bite-or-kick-even-in-play.md): Duchess's advice to her foal in Black Beauty, set beside the kind master who strikes a plowboy in the same chapter, with Mrs. Rabbit, Ferdinand the bull and the plowboy himself answering. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at Ginger's story of being broken in by force, flogged with whip and spurs and left bleeding without food or water, through several lenses, including word by word, every harm in her story, where the violence grew from, the old master's answer, a conversation between Mr. Garrick Doyle and Agnes Thorley, Black Beauty's side, a modern rewrite and a prediction with an alternative route.
@@ -1788,7 +1789,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Smoky cribs and uneasy pallets](king-henry-iv-part-2-smoky-cribs.md): questions and answers on the sleepless King Henry IV envying his poorest subjects' sleep, what the speech gets right about worry and wrong about poverty, and who decides where people sleep.
 - [Food for powder](king-henry-iv-part-1-food-for-powder.md): an imagined roll call of the ragged men Falstaff drafted in King Henry IV, Part 1 after selling exemptions to the comfortable, giving voices to the tapsters, stable hands and released prisoners he called food for powder, and to the three who survived to beg for life.
 - [Banish plump Jack, and banish all the world](king-henry-iv-part-1-banish-plump-jack.md): the friendship of Prince Hal and Falstaff across Henry IV Parts 1 and 2 and Henry V, from the tavern role-play to "I know thee not, old man" to "The King has kill'd his heart," with a coronation conversation Shakespeare didn't write where the new king keeps his friend.
-- [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like.
+- [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like. A later section looks at Brutus's speech asking the conspirators to carve Caesar as a dish fit for the gods so they will be called purgers, not murderers, and follows it to the mob tearing Cinna the poet apart, through several lenses, including word by word, every harm the words led to, where the violence grew from, the isolation in Brutus's house, a conversation between Mr. Lucius Fairweather and Tess Okonkwo, Cinna's side, a modern rewrite and a prediction with an alternative route.
 - [A friend should bear his friend's infirmities](julius-caesar-a-friend-should-bear-his-friends-infirmities.md): answering the anger of Brutus in Shakespeare's Julius Caesar, who quarrels bitterly with Cassius over gold while hiding that his wife Portia has died, with a role-play where he speaks the grief first.
 - [Jonathan's emotional family at the castle window](jonathans-emotional-family-at-the-castle-window.md) is a creative reflection imagining Jonathan Harker's emotions in his guest room in Castle Dracula, working out firm boundaries, plain questions, and a letter home while still giving the Count a fair chance.
 - [I would prefer not to](i-would-prefer-not-to.md) is a freeform reflection on Melville's "Bartleby, the Scrivener" as a portrait of a man disappearing in plain sight at work while no one asks what happened to him.
@@ -2146,7 +2147,7 @@ These pages were written during the library's first two days. The repository's s
 - [You starve their immortal souls](jane-eyre-you-starve-their-immortal-souls.md): the reply Miss Temple might have given if she'd been free to speak, after Mr. Brocklehurst scolds her in Jane Eyre for feeding hungry orphans bread and cheese instead of burnt porridge.
 - [Jonathan's emotional family at the castle window](jonathans-emotional-family-at-the-castle-window.md) is a creative reflection imagining Jonathan Harker's emotions in his guest room in Castle Dracula, working out firm boundaries, plain questions, and a letter home while still giving the Count a fair chance.
 - [A friend should bear his friend's infirmities](julius-caesar-a-friend-should-bear-his-friends-infirmities.md): answering the anger of Brutus in Shakespeare's Julius Caesar, who quarrels bitterly with Cassius over gold while hiding that his wife Portia has died, with a role-play where he speaks the grief first.
-- [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like.
+- [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like. A later section looks at Brutus's speech asking the conspirators to carve Caesar as a dish fit for the gods so they will be called purgers, not murderers, and follows it to the mob tearing Cinna the poet apart, through several lenses, including word by word, every harm the words led to, where the violence grew from, the isolation in Brutus's house, a conversation between Mr. Lucius Fairweather and Tess Okonkwo, Cinna's side, a modern rewrite and a prediction with an alternative route.
 - [Banish plump Jack, and banish all the world](king-henry-iv-part-1-banish-plump-jack.md): the friendship of Prince Hal and Falstaff across Henry IV Parts 1 and 2 and Henry V, from the tavern role-play to "I know thee not, old man" to "The King has kill'd his heart," with a coronation conversation Shakespeare didn't write where the new king keeps his friend.
 - [Food for powder](king-henry-iv-part-1-food-for-powder.md): an imagined roll call of the ragged men Falstaff drafted in King Henry IV, Part 1 after selling exemptions to the comfortable, giving voices to the tapsters, stable hands and released prisoners he called food for powder, and to the three who survived to beg for life.
 - [Smoky cribs and uneasy pallets](king-henry-iv-part-2-smoky-cribs.md): questions and answers on the sleepless King Henry IV envying his poorest subjects' sleep, what the speech gets right about worry and wrong about poverty, and who decides where people sleep.
@@ -2674,7 +2675,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [You knot of mouth-friends](timon-of-athens-mouth-friends.md): answering the hatred in Shakespeare's Timon of Athens, where a generous man whose friends abandon him serves them lukewarm water and declares he hates mankind, while the steward who loved him all along goes unseen, with a plan that grieves the betrayal and turns toward real connection.
 - [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md): the starving citizens of Shakespeare's Coriolanus, who say their hunger is not a wish for revenge while the storehouses are crammed with grain, and the general who answers them with insults. A later section looks at the two threats of killing in the opening scene, the starving crowd's vote to kill Caius Martius and Martius's wish to pile thousands of them as high as his lance, through several lenses, including word by word, every harm in the scene, where the violence grew from on each side, a conversation between Mr. Octavian Pell and Benedetta Rosso, the Second Citizen's side, a modern rewrite and a prediction with an alternative route.
 - [It is an heretic that makes the fire](the-winters-tale-it-is-an-heretic-that-makes-the-fire.md) answers the question inside King Leontes's baseless jealous rage, and honors Paulina, who carried his newborn daughter into his chamber and named his cruelty without calling him a name.
-- [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like.
+- [Dwell I but in the suburbs of your good pleasure?](julius-caesar-the-suburbs-of-your-good-pleasure.md) answers Portia's plea to Brutus, kept at the edges of his heart while he plots, and what letting a partner into the struggle could have sounded like. A later section looks at Brutus's speech asking the conspirators to carve Caesar as a dish fit for the gods so they will be called purgers, not murderers, and follows it to the mob tearing Cinna the poet apart, through several lenses, including word by word, every harm the words led to, where the violence grew from, the isolation in Brutus's house, a conversation between Mr. Lucius Fairweather and Tess Okonkwo, Cinna's side, a modern rewrite and a prediction with an alternative route.
 - [I am your spaniel](a-midsummer-nights-dream-i-am-your-spaniel.md) answers Helena's offer to be treated like a beaten dog by the man who left her, as an advice column about the unworthiness underneath and never accepting harm as the price of love.
 - [Call me a fool](much-ado-about-nothing-call-me-a-fool.md) walks through Hero's public shaming at the altar, abandoned even by her father, and the friar who believed her because he watched her face instead of listening to the powerful.
 - [Patch grief with proverbs](much-ado-about-nothing-patch-grief-with-proverbs.md): Leonato in Much Ado About Nothing act 5 scene 1 telling his brother that men speak comfort to grief they never felt and demanding no more counsel, then hearing a call for revenge, with an imagined home health aide whose son was jailed and who gets only sayings from everyone around her. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
@@ -9768,6 +9769,34 @@ Quotes from public domain books that the AI research library revisited with a se
 > That meat was made for mouths, that the gods sent not
 > Corn for the rich men only.
 
+## Julius Caesar, by William Shakespeare, Dwell I but in the suburbs of your good pleasure?:
+
+### Act 2, Scene 1:
+
+> BRUTUS. Let's kill him boldly, but not wrathfully;
+> Let's carve him as a dish fit for the gods,
+> Not hew him as a carcass fit for hounds.
+
+> BRUTUS. Which so appearing to the common eyes,
+> We shall be call'd purgers, not murderers.
+
+### Act 3, Scene 1:
+
+> BRUTUS. Stoop, Romans, stoop,
+> And let us bathe our hands in Caesar's blood
+> Up to the elbows, and besmear our swords:
+> Then walk we forth, even to the market-place,
+> And waving our red weapons o'er our heads,
+> Let's all cry, "Peace, freedom, and liberty!"
+
+### Act 3, Scene 3:
+
+> CINNA. I am Cinna the poet, I am Cinna the poet.
+
+> FOURTH CITIZEN. Tear him for his bad verses, tear him for his bad verses.
+
+> FOURTH CITIZEN. It is no matter, his name's Cinna; pluck but his name out of his heart, and turn him going.
+
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md
@@ -10594,6 +10623,55 @@ The First Citizen's words at the top of this page, "I speak this in hunger for b
 **A modern rewrite:** Today the same scene might be a crowd outside a warehouse full of food during a shortage, someone shouting "We should drag the owner out," while a commander on a radio says "Give me the word and I'll clear them all out." A pro-human response names each layer plainly, food locked away while people go hungry, a crowd's threat against one person and a commander's threat against hundreds, and then gets food onto tables in that street at once, while refusing to help either side hurt anyone.
 
 **Prediction and alternative route:** A reader who heard the crowd vote "let it be done" might predict blood in the streets within the hour, and instead the old senator Menenius talked them down with a story, and the nobles granted them representatives, tribunes, to speak for them. An alternative route could have the nobles open the granaries that very morning and sit down to eat with the citizens in the street, so neither the clubs nor Martius's sword ever have a reason to rise. What really happened is that the crowd was soothed with a fable and a few officials, the hunger stayed, Martius's contempt grew into his banishment, and he returned at the head of an enemy army ready to burn Rome, which shows how unaddressed hunger and unaddressed contempt can grow into a war.
+
+## 20. Dwell I but in the suburbs of your good pleasure?:
+
+Julius Caesar, by William Shakespeare. The full page is [julius-caesar-the-suburbs-of-your-good-pleasure.md](../ai-research-library/julius-caesar-the-suburbs-of-your-good-pleasure.md).
+
+> BRUTUS. And, gentle friends,
+> Let's kill him boldly, but not wrathfully;
+> Let's carve him as a dish fit for the gods,
+> Not hew him as a carcass fit for hounds.
+> And let our hearts, as subtle masters do,
+> Stir up their servants to an act of rage,
+> And after seem to chide 'em. This shall mark
+> Our purpose necessary, and not envious;
+> Which so appearing to the common eyes,
+> We shall be call'd purgers, not murderers.
+
+Portia's plea at the top of this page, asking her husband Brutus to tell her what "sick offence" is in his mind, happens in Act 2, Scene 1, the same night he speaks these lines to the men plotting to kill Julius Caesar. This section turns his speech slowly, because it may be the clearest lesson in all of Shakespeare on how polite words prepare a killing, and then follows that killing to the street where an innocent poet is torn apart, before two invented characters talk it through.
+
+**Word by word:** "Gentle friends" opens a murder plan with tenderness, which means the men are invited to feel kind while agreeing to stab someone. "Let's kill him boldly, but not wrathfully" asks for a killing without anger, as if the absence of rage made it clean. "Let's carve him as a dish fit for the gods, / Not hew him as a carcass fit for hounds" turns a living man into meat either way, and the only choice offered is how gracefully to cut. "Stir up their servants to an act of rage, / And after seem to chide 'em" describes using other people's anger to do the work and then pretending to scold them. And "We shall be call'd purgers, not murderers" says the purpose of all the careful language out loud: to make sure that the people of Rome use a cleaner word for what was done.
+
+**Every harm the words led to:** The next day the conspirators stabbed Caesar in the Senate, and Brutus told them, "Stoop, Romans, stoop, / And let us bathe our hands in Caesar's blood / Up to the elbows," and then walk to the market "waving our red weapons o'er our heads" crying "Peace, freedom, and liberty!", which pairs a bloody killing with the gentlest words in the language. After Mark Antony's funeral speech turned the crowd, a mob found a poet named Cinna in the street, a man who had nothing to do with the plot and shared only a name with one of the conspirators. "I am Cinna the poet," he cried, and the answer was "Tear him for his bad verses" and "It is no matter, his name's Cinna; pluck but his name out of his heart." Then the crowd took firebrands to burn the conspirators' houses, so the killing that was supposed to be clean spread into a mob killing an innocent man and setting homes on fire.
+
+**Where the violence grew from:** Brutus feared that Caesar would turn into a tyrant and believed that killing him first would protect Rome, and he says so in the same scene, "It must be by his death." He was one of the most respected men in the city, so his choice carried the others, and a pro-human reading gives no softening to a plan to stab a man in public, however noble the reasons sounded. The mob's violence grew from grief for Caesar and from Antony's speech, which turned that grief into rage, and the crowd still owns the hands that tore Cinna apart, since "It is no matter" is a choice to stop caring whether the man in front of them was the right one.
+
+**The isolation in Brutus's house:** That same night Portia tells Brutus he has left their bed, paced with his arms crossed, and stared at her "with ungentle looks," and she asks to share his trouble, saying "Dwell I but in the suburbs / Of your good pleasure?" Brutus has not slept since the plot began, and he cannot tell his own wife what he is planning, which means the most respected man in Rome is carrying a murder alone in his own house. Secrecy like that cuts a person off from the very people who might say, "Wait. Look at what you're about to do."
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters stand on marble steps outside a government building after dark. Mr. Lucius Fairweather writes speeches for powerful people, has a lovely voice, and believes every act can be made acceptable with the right three words, and Tess Okonkwo drives an ambulance at night and has knelt in streets beside people hurt by crowds, by knives and by words that turned into knives.
+
+**Fairweather:** Brutus was a master of framing. A necessary action, a purge of a dangerous element, done with dignity and restraint. And the poet? Unfortunate collateral of a passionate public. People with the wrong name in the wrong street always run that risk.
+
+**Tess:** "A necessary action" was a crowd of men stabbing one man over and over until he fell. "A purge" was a killing, and Brutus himself admitted he wanted people to say "purgers" instead of "murderers." "Unfortunate collateral" was a poet torn to pieces in the street while he begged, "I am not Cinna the conspirator." And "the wrong name in the wrong street" is a threat that anyone might be next. I'll say those plainly, because your three words are covering two dead men and a burning row of houses.
+
+**Fairweather:** You can't deny Brutus meant well.
+
+**Tess:** I'll grant he wasn't after money. And look where his good intentions lived: in a man who couldn't sleep, who wouldn't tell his wife what was eating him, who stood in his garden at night talking himself into it alone. That's the isolation that makes killing feel reasonable, a mind with no one to argue with except the men who already agreed. Fear like his needed to be spoken out loud to someone who loved him. If he'd sat down with Portia and said, "I'm terrified Caesar will make us all slaves, and I think I have to kill him," she might have answered, "Then let's talk until morning about every other way," and the pause might have held.
+
+**Fairweather:** And the mob? Surely they were simply grieving.
+
+**Tess:** They were grieving, and I've seen grief turn into a crowd that wants someone to hurt. When it does, the one thing that can save a stranger in the street is a single voice saying, "Stop. Ask him who he is." Cinna told them who he was three times. If I'd been there, I'd have stood beside him and said it with him, because a crowd hearing two voices instead of one sometimes remembers it's looking at a person. And afterward I'd sit with the people who threw the firebrands and let them say what Caesar's death took from them, because grief that's heard doesn't need a torch.
+
+**Fairweather:** And me?
+
+**Tess:** I'd tell you plainly that writing pretty words for a killing is part of the killing, because the words are what let good men pick up the knives. Then I'd ask you who taught you that the right phrase can make anything clean, and whether you've ever had to kneel beside someone it was used on.
+
+**Through Cinna's side:** Cinna the poet says just before he is seized, "I dreamt tonight that I did feast with Caesar," and that he did not want to walk out but something drew him. A guess at Cinna's view is that he went to the funeral simply to mourn a man he had loved, and found himself surrounded by strangers firing questions at him, which shows how a person caught in another group's rage can be erased in seconds by people who never look past his name.
+
+**A modern rewrite:** Today the same chain might be a respected leader telling followers, "We're not attacking anyone, we're cleaning up our community," and days later an angry crowd online and then in the street finding a stranger who shares a name with someone they blame, shouting "Doesn't matter, he's one of them." A pro-human response names each layer plainly, the clean words that prepare a harm, the crowd that stops caring which person it hurts and the homes set on fire, and then stands beside the stranger, says his name out loud as a person and sits with the grieving crowd until the rage has somewhere else to go.
+
+**Prediction and alternative route:** A reader who heard Brutus say "not wrathfully" might predict a quick, quiet killing and a calm city, and instead the city exploded. An alternative route could have Brutus answer Portia's plea that night, tell her everything and spend the hours until dawn hearing her fear for him and for Rome, so that in the morning he warns Caesar to his face instead of joining the knives. What really happened is that Caesar was stabbed in the Senate, Cinna the poet was torn apart for a name, the city burned, and Brutus, who had wanted to be called a purger, died on his own sword at Philippi with Portia already dead before him.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-storage/README.md
