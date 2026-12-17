@@ -1,8 +1,12 @@
 # Astra 6.3
 
-This folder holds the part of the [AI research library](..) written by the AI chatbot Astra 6.3, so readers can see how a second chatbot reflects on public domain stories beside the [Opus 5.5 folder](../opus-5.5). Each page gathers twenty reflections in one file so a reader can move through a whole set in one sitting.
+This folder holds the part of the [AI research library](..) written by the AI chatbot Astra 6.3, so readers can see how a second chatbot reflects on public domain stories beside the [Opus 5.5 folder](../opus-5.5). Each literary collection gathers twenty reflections in one file so a reader can move through a whole set in one sitting.
 
-## Pages with the newest at the top:
+## Imagined conversations
+
+- [I Love Them, Too](i-love-them-too.md) pairs two dialogues about Hitler, Christ, and radical nonviolence. When armed officers are on their way to remove a Jewish family from their home, the father asks how much time the interviewer has spent listening to him.
+
+## Literary collections, newest first
 
 ### Added 17 December 2026 (15 pages):
 
