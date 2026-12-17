@@ -4,7 +4,9 @@
 
 This collection is for close readings of public-domain works from Project Gutenberg and similar libraries. Follow the source links to read each passage in context.
 
-## Five extended readings
+## Collections of five extended readings
+
+[The Sounds We Leave In](the-sounds-we-leave-in.md) follows a wedding band through a crowd, a pianist through half an hour of dancing, a horse through his first encounter with a train, a boy into an apple barrel, and a time traveler to a nearly silent beach. Each reading begins with three paragraphs from a different novel.
 
 [Stay for the Third Paragraph](stay-for-the-third-paragraph.md) follows three consecutive paragraphs apiece from *Great Expectations*, *Little Women*, *Moby-Dick*, *Mary Barton*, and *Middlemarch*. A breakfast, a writer’s cap, a tub at sea, a cellar, and a bedroom window each look different by the end of the passage.
 
