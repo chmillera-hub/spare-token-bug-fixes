@@ -8,6 +8,8 @@ A girl waits at a railway station. An actor waits for applause. In between, a bo
 
 Each opening quotation links to its passage in the repository. The added scenes and dialogue are imagined. Includes spoilers.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [The night in the cherry tree](#reading-1) · *Anne of Green Gables*
@@ -59,6 +61,33 @@ I’m awfully glad he says it.
 
 It establishes, a little ahead of the facts, that he had an appointment with this particular girl. That she had every right to expect him. That of the two people standing on the platform at Bright River the one who owes the other an explanation is the one with a horse and a house to go home to.
 
+### A tenant applies for marble halls
+
+**Imagination**  
+The blossoms will do nicely for a ceiling.
+
+**Pride**  
+If he knows about the palace he won’t have to feel bad.
+
+**The cherry tree**  
+I should like it understood that I drop things in the night.
+
+### A second apology
+
+“Were you frightened, Anne?”
+
+“I’d made it quite lovely.”
+
+“I expect you did.”
+
+She waits. For once the grown person seems to have room for more than one answer.
+
+“Yes. A little before the train went out of sight.”
+
+### The last train rule
+
+Keep a responsible adult with the child until the expected person arrives and their identity is confirmed. Arrange a second pickup and a place indoors with food if the first falls through. Tell Anne the plan while the train is still in sight. She can furnish her palace for pleasure on the ride home.
+
 ---
 
 <a id="reading-2"></a>
@@ -97,6 +126,35 @@ Then, without letting go, one turned sideways. His brother did the same. They we
 
 Leave the door.
 
+### A twin objects to the curtain call
+
+**Relief**  
+So that was you they sent for the money.
+
+**Indignation**  
+So that was me they hit for it.
+
+**A brother’s curiosity**  
+Has anybody ever looked under your sleeve after one of those jokes?
+
+### The first hour offstage
+
+“I know an excellent way to tell us apart.”
+
+“Go on.”
+
+“Send for one of us.”
+
+“And?”
+
+“Neither comes.”
+
+The brothers enjoy this so thoroughly that for a little while the dinner bell has no effect whatever.
+
+### After the laugh
+
+Offer each man care for his injuries and a safe place to stay away from the masters who beat him. Ask separately how each wants to challenge the abuse. A witness with enough standing to be heard can offer to go along and cover the wages lost that day. Keep the joke for their own use.
+
 ---
 
 <a id="reading-3"></a>
@@ -126,6 +184,33 @@ I love Rat for taking such an active interest in the domestic possibilities of t
 It takes some skill to be a guest at a house whose owner has just spent half the journey apologizing for it.
 
 One of the nicest things you can do is get hungry.
+
+### Weather from inside the hole
+
+**Hospitality**  
+A guest! Quick, count the plates.
+
+**Embarrassment**  
+Count what we have to put on them first.
+
+**Home**  
+There’s still the little scratch on the wall where you tried to hang that shelf.
+
+### A guest makes a mistake
+
+“A proper feast, Mole!”
+
+“Rat, that’s the rest of the week.”
+
+Rat puts back the second tin.
+
+“How about I go to the shop? I’d like to contribute to this entertainment.”
+
+“Take the short path. I’ll put the kettle on.”
+
+### An easier invitation
+
+A hungry guest can also be a costly one. Ask what’s spare before opening the cupboard. Bring provisions to leave behind and invite the host over next time, even if their place is tiny and yours could comfortably accommodate the whole party. They might like an evening of coming home to a clean kitchen.
 
 ---
 
@@ -160,6 +245,33 @@ What an extraordinary setting for a declaration of love. You can see exactly how
 And the daughter, who’s been listening to her father describe the gradual education of his hands, has a version of events in which he saved her from the workhouse and a life without anybody to love her.
 
 They sit beside a fortune, each privately convinced of having got the better of the bargain.
+
+### A third claimant to the gold
+
+**Silas’s fear**  
+I could lose her.
+
+**Eppie’s gratitude**  
+I could never leave him.
+
+**The gold**  
+I’ve recently come into a position to make those two sentences a little less dependent on each other.
+
+### A use for the recovered fortune
+
+“What if there came a day I couldn’t weave?”
+
+“I’d stay home to tend you.”
+
+“I wonder what Dolly would charge to come in the mornings.”
+
+“Father!”
+
+“I’d like to have something to ask you about when you came back.”
+
+### A daughter’s free afternoon
+
+Price the care a household quietly expects one relative to give forever. Use some of the savings for relief, make a plan for lean weeks and leave both people a say in where they live. They may choose the same house. Let them have something new to tell each other at supper.
 
 ---
 
@@ -198,6 +310,33 @@ When she mentions the mole, let one of you touch the spot on your own forehead w
 The audience has had a good long look at how much you resemble each other.
 
 Let us see which one of you got it from him.
+
+### Two invitations for the same day
+
+**Mourning**  
+We ought to go somewhere quiet and say his name.
+
+**Joy**  
+We’ve just got one another back. I want fiddles.
+
+**Guilt**  
+How loudly are we permitted to laugh on the day he died?
+
+### A birthday committee of two
+
+“I’d like to hear the story of how we were born.”
+
+“Father told it differently every year.”
+
+“On my side of the bed I always came first.”
+
+“How odd. On mine too.”
+
+That settles the question of the first toast.
+
+### Leave the afternoon open
+
+Ask each sibling privately how they want to mark the date. Offer transport to the grave, keep supper warm for late arrivals and make it possible to skip either gathering without having to explain in public. Check in the morning after. It can be a lonely business putting away the extra plates.
 
 ---
 
@@ -239,6 +378,33 @@ And at last there’s somebody available to answer a direct question.
 
 A peculiar pleasure of childhood friendship gets very little press beside the pleasures of sharing and being kind. It’s the enormous relief of meeting somebody whose manners are bad in precisely the area where you’ve got a lot of inquiries to make.
 
+### The standing order goes astray
+
+**Colin’s fear**  
+She won’t come twice of her own accord.
+
+**Mary’s suspicion**  
+If they make me come, how will I know he likes me?
+
+**Martha’s alarm**  
+How have I come to be the one who gets in trouble if she goes out to play?
+
+### A negotiation between ghosts
+
+“I shall be in the garden tomorrow.”
+
+“All day?”
+
+“I may come in if it rains.”
+
+“I hope it pours.”
+
+Mary grins. “I’ll bring you something if it doesn’t.”
+
+### Free the messenger
+
+The adults can tell Martha clearly that her job is safe if either child declines a visit. Arrange other company for Colin and time outdoors for Mary. Leave them a way to send messages directly. A small, muddy envelope smuggled in from the garden might answer a question that daily attendance never could.
+
 ---
 
 <a id="reading-7"></a>
@@ -276,6 +442,27 @@ I find this almost unbearably sweet. The little boy’s going a long way from th
 He has no idea what the message means. He knows from the time it took to get it out of Mr. Barkis that it must be important.
 
 So he sends it in the loudest handwriting he’s got.
+
+### The postscript makes a request
+
+**Barkis’s shyness**  
+Let him say it for me.
+
+**David’s loyalty**  
+I’ll say it twice.
+
+**Homesickness**  
+When he gets back there, could he find out whether anybody’s been willing to come and see me?
+
+### Peggotty’s return post
+
+“Dear Davy, you’ve delivered your message beautifully. I’ll take up the matter with Mr. Barkis myself. Now, I’ve found a stocking in your drawer. Have you taken its partner to school, or shall I continue my inquiries among the mice?”
+
+David looks down. He can hear her laughing.
+
+### A letter entirely his
+
+Give a child away at school a date for the next visit, paper and postage of their own, and a private way to say if they’re unhappy or being hurt. Write back even when there’s no family news. Let the adults carry the uncertainty of a courtship themselves.
 
 ---
 
@@ -315,6 +502,35 @@ Try it once with no pause at all.
 
 See whether we can give the audience the experience, rare enough to qualify as island magic, of telling the person in charge that he ought to be ashamed of himself and getting an immediate change in the conditions of the prisoners.
 
+### A little weather inside the word sir
+
+**Rage**  
+Tell him what he’s done.
+
+**Prudence**  
+He remembers every syllable of an insult and has a terrible memory for dates.
+
+**Compassion**  
+Gonzalo’s still standing there in his wet beard. Say what will get him loose.
+
+### The prisoners take attendance
+
+“Is everyone free?”
+
+“Yes, my lord.”
+
+“Who is answering?”
+
+“Ariel.”
+
+Gonzalo turns round.
+
+“I make us one short.”
+
+### Check the messenger’s hands
+
+After a worker speaks up about mistreatment, check privately whether the conditions changed and what it cost them to report it. Look at the next rota, pay packet and promised departure date. Someone with authority independent of the supervisor should be able to restore lost hours or wages. Courage is a poor substitute for next month’s rent.
+
 ---
 
 <a id="reading-9"></a>
@@ -351,6 +567,35 @@ But there’s a piece of equipment Anne will have access to now that she could h
 
 She’ll be able to open the door from the inside.
 
+### The bread has a question for charity
+
+**Generosity**  
+I’ve bought enough for every child who asks.
+
+**The crust**  
+What about the one who walks past six times?
+
+**Anne’s memory**  
+What about the one I dislike? I know a girl who used to laugh at me.
+
+### A shop rule in chalk
+
+“One loaf to every child?”
+
+“My brother’s at home with a bad foot.”
+
+Anne wipes out the last two words.
+
+“How many are you feeding?”
+
+“Three, if I count myself.”
+
+“Do.”
+
+### Sunday is a day too
+
+Set aside a regular bread fund with someone to replenish it. Arrange another pickup point when the shop shuts and a delivery for families who can’t come. Give Anne paid shifts away from the counter if she wants them. A child can collect food without supplying the baker with a moving account of yesterday.
+
 ---
 
 <a id="reading-10"></a>
@@ -384,6 +629,31 @@ I’d make the chair an ordinary one. A little worn across the front edge. We ne
 Then the king opens his mouth.
 
 Let the painter get some rest. I’ll take the next few seconds in sound. I want to hear what happens to the room when the only man in it sitting comfortably is the one they’ve just called a clown.
+
+### The chair petitions the Crown
+
+**Honor**  
+He gave his word and I shall sit here if it kills me.
+
+**The chair**  
+I’ve a perfectly serviceable companion against the other wall.
+
+**Weariness**  
+Would anybody mind asking how long that fellow by the door has been on his feet?
+
+### A private privilege escapes
+
+“His Majesty permits this gentleman and his heirs to sit.”
+
+“The girl with the tray is swaying.”
+
+“Is she related to him?”
+
+The boy looks at Miles. Miles slides over.
+
+### A test with the king away
+
+Put seats within reach of staff and visitors. Let people sit without disclosing an illness or securing a personal exception. Schedule relief so someone can also go eat or use the lavatory. Come back on a day when the person who granted the privilege is absent and see who dares use the chairs.
 
 ---
 
@@ -421,6 +691,31 @@ When Orlando leaves, every single one of them is doing what he asked.
 
 He can take the sword with him.
 
+### The old servant gets a speech
+
+**Orlando’s panic**  
+He’s given me everything and I can’t even bring him a meal.
+
+**Adam’s devotion**  
+I’d sooner go hungry than have him killed over my supper.
+
+**A stranger’s fear**  
+I’d like to put this plate down without losing a finger.
+
+### A shorter embassy
+
+“I’ve frightened you. I’m putting the sword away and stepping back. There’s an old man down the path who can’t come any farther. Could I take him some food?”
+
+“How far down?”
+
+“I’ll show you.”
+
+“Wait. Let me fetch a blanket.”
+
+### A table with a radius
+
+When there’s a drawn weapon, get to safety and summon help. Once it’s safe, send a meal to the person who couldn’t reach the gathering. Ask where he’ll sleep. Tomorrow, give somebody the job of taking food down the path before the shouting starts.
+
 ---
 
 <a id="reading-12"></a>
@@ -456,6 +751,31 @@ The tailors have made off with silk and gold. They’ve also managed to put a ma
 The whole town can afford to laugh. He’s got six inches between himself and the next man in line and a decision to make about what happens if that man keeps walking.
 
 Andersen gives the crowd the pleasure of a revolution and the staff the balance of the afternoon.
+
+### A vacancy in the procession
+
+**Evil Genius**  
+Go ahead. Put your hands down. I know six men with hungry families who’d be delighted to hold that train.
+
+**The man on the left**  
+My family’s hungry too.
+
+**The man on the right**  
+What would happen if all eight of us came to dinner?
+
+### Supper below stairs
+
+“Did you see me shaking?”
+
+“I thought you were trying to tell me to let go.”
+
+“I was. After the first half mile it became involuntary.”
+
+They try the signal again over supper. This time both men stop.
+
+### Who can afford the truth
+
+Get several accounts of what workers were asked to pretend. With their permission, a representative can bring the evidence without naming the lowest-paid witness. Build a shared fund for meals and rent if shifts disappear. Let the people taking the risk choose when to speak.
 
 ---
 
@@ -493,6 +813,31 @@ Could we put the hands together now, before we get there?
 
 Let the king go on rubbing at the dirt with his thumb, if he must. Let him get a little confused about which hand belongs to whom. It’s been a fairly long time since either of these men had anybody take such pains over him.
 
+### A dialogue conducted by smell
+
+**Shame**  
+He’ll know how long I’ve been outside.
+
+**Gloucester’s impatience**  
+I’ve just lost the use of my eyes. Must I now observe court etiquette by smell?
+
+**Tenderness**  
+I remember when you used to make that joke in front of everybody.
+
+### A third possibility
+
+“My hand is just here, old friend. Shall I give you my arm instead?”
+
+“Where are we going?”
+
+“I had hoped you knew.”
+
+They stand a moment, each leaning on the other, then call to someone who knows the road.
+
+### Before the basin
+
+Offer directions, warmth, water to wash with and a clean change in private. Ask how each man likes to be guided before touching him. Neither needs to make himself presentable to come inside. A familiar voice saying where the chair is can restore a little of the ease both men once commanded in crowded rooms.
+
 ---
 
 <a id="reading-14"></a>
@@ -524,6 +869,31 @@ There’s an astonishing economy to the way she tells it. All dead except two. T
 I’d like somebody coming on duty in the morning to ask her a question which may take the rest of the shift to answer.
 
 What were the others called?
+
+### The other two enter the sum
+
+**Grief**  
+I can tell you eleven names.
+
+**Exhaustion**  
+If I say the first I’ll never get through the shift.
+
+**A surviving child**  
+She’s just downstairs. Do you know how long it’s been since we had breakfast together?
+
+### A question before the names
+
+“Shall I take over here?”
+
+“You’ll tell them about the bottle.”
+
+“We need someone fit to look after the baby. You need a rest. Who’d you like me to fetch?”
+
+“Which of mine is up?”
+
+### Three generations on one ward
+
+Get competent care to the mother and newborn immediately. Arrange relief for the nurse, a meal with her surviving children if they wish and a private chance to ask for help. Let her decide whether to speak of the dead. Someone should look into what keeps children in this house from living to grow up.
 
 ---
 
@@ -567,6 +937,36 @@ Then somebody will have to explain the other rabbit.
 
 There are two of them in the bracken. He’s brought somebody along to see the Boy. I wonder how much this other rabbit has heard about him on the way over.
 
+### Two rabbits compare notes
+
+**The companion**  
+You left out how big he was.
+
+**Pride**  
+He’s grown since I saw him.
+
+**The companion**  
+You also said he had a terrible cough.
+
+**Relief**  
+I’ve been standing here listening for it. I’d almost forgotten what his laugh sounded like.
+
+### The visit ends
+
+“Do you want to go closer?”
+
+“I think he’s through with being watched.”
+
+They hop a little way together.
+
+“Would you mind if I told you about the time we went to sea in a laundry basket?”
+
+“I know. I brought you to see the pond.”
+
+### Company after caregiving
+
+Invite someone whose days revolved around a sick loved one to take a walk or share a regular meal after the visits stop. Make room for the hundredth telling of an old story. Ask what they’d like to try together now that there’s a free afternoon. Leave the recovering person free to play.
+
 ---
 
 <a id="reading-16"></a>
@@ -607,6 +1007,31 @@ What an extraordinary few minutes of theater. Two people in the same tent. Each 
 
 One of them gets permission to go back to sleep.
 
+### A dispute over a lullaby
+
+**Brutus’s loneliness**  
+If he stops singing I’ll hear myself think.
+
+**Lucius’s pride**  
+I can manage one more verse.
+
+**Sleep**  
+I’ve taken the liberty of submitting my resignation on behalf of both hands.
+
+### Orders for the night watch
+
+“If I call for music again, remind me I’ve sent the boy to bed.”
+
+“And if you see the ghost?”
+
+“Come sit with me yourself, if you can.”
+
+“I’m on till two. Afterwards you’ll have to teach the other fellow the tune.”
+
+### When the request comes from the boss
+
+Protect a young worker’s rest by putting the end of the shift in someone else’s hands. Pay for extra hours already worked. A person with authority who needs company can ask a peer directly and hear an honest refusal. It’s hard to tell a man you’re too tired to sing when he controls tomorrow’s breakfast.
+
 ---
 
 <a id="reading-17"></a>
@@ -640,6 +1065,31 @@ I’m particularly interested in the young lady beside Amy who, in the split sec
 Amy came to school that morning with enough currency to find out who her friends were.
 
 One of them identified herself for free.
+
+### Three uses for a sour mouth
+
+**Anger**  
+I want her to know we’re fighting.
+
+**Pride**  
+I’d like to be able to afford a quarrel.
+
+**Loneliness**  
+I’d rather she asked what was wrong while there was still a bit left to share.
+
+### The witness at recess
+
+“Were you saving one for me?”
+
+“I was going to eat it right in front of you.”
+
+“I know. I was going to look the other way.”
+
+They sit on the step and consider how much preparation has gone into a recess neither has enjoyed.
+
+### A snack within everyone’s reach
+
+Keep an ordinary snack available to everybody, including children with nothing to trade. Deal privately with prohibited treats and stop adults from hurting or humiliating children over them. Give the girls somewhere to talk through the insult if they want to. They can eat separately and still owe each other no interest by Friday.
 
 ---
 
@@ -679,6 +1129,31 @@ For some portion of the afternoon the man on the first bench has had that rarest
 
 An excellent reason to stay perfectly still.
 
+### Three possible witnesses
+
+**An aching arm**  
+Wake her and let me shift an inch.
+
+**A passerby**  
+How beautiful to be held like that.
+
+**The bench**  
+I was empty for six hours last night. I’d like to know who decided I was more useful that way.
+
+### An offer from a neighbor
+
+“There’s a room for two tonight.”
+
+“Can we see it separately first?”
+
+“Yes. There’s food here either way.”
+
+London’s sentence can’t tell us what either person would choose. I’m interested in a city prepared to hear two different answers.
+
+### Where the bench goes in the budget
+
+Offer each person a private chance to ask for safe accommodation, together or apart. With permission, neighbors can bring anonymized accounts of nighttime displacement to a public budget meeting and request funds for lasting housing and daily meals. Ask for a written response and report back at the bench. Nobody has to risk an encounter with officials to be counted.
+
 ---
 
 <a id="reading-19"></a>
@@ -714,6 +1189,25 @@ Into a room belonging to an English earl comes a fairly loud piece of American s
 I’d have liked to hear Dick explain square to somebody back in New York.
 
 There was this kid, he might have begun.
+
+### The boots cross-examine the definition
+
+**The Earl**  
+Does he charge a fair price?
+
+**The boots**  
+You’ve been asking about the man who shines us. Who sets the price?
+
+**Dick’s pride**  
+I’d rather tell you what a shine is worth myself.
+
+### A letter from New York
+
+“There was this kid. He’d stop and talk even if his shoes were clean. I know because once I told him right out they didn’t need doing. He took a seat anyway. I had to tell him to put his feet down so the next fellow could have a turn.”
+
+### A fair transaction and ten minutes more
+
+Pay the price a worker names for their skill. Ask when they have time to talk and get out of the way when trade picks up. If a friendship grows, arrange to meet somewhere neither person has to buy an excuse to see the other. Ask Dick where he likes to eat.
 
 ---
 
@@ -754,3 +1248,33 @@ I like to think of an actor standing alone in front of a dark house, having just
 Somewhere up near the ceiling a man drops a program.
 
 His hands are free.
+
+### A small rebellion in the cheap seats
+
+**Fatigue**  
+It’s a miracle we made it.
+
+**Delight**  
+We laughed at the very same bit.
+
+**Anxiety**  
+He still has to drive us home.
+
+**The program**  
+There’s a timetable printed on my back if somebody will kindly pick me up.
+
+### The question after the curtain
+
+“Were you asleep when he said we’d been asleep?”
+
+“I was coming round.”
+
+“Do you want me to tell you what you missed?”
+
+“Start at the donkey. I’d like to get my money’s worth.”
+
+They have forty minutes till the bus.
+
+### The hands that get you home
+
+Make late transport part of planning a night out. If the driver’s exhausted, find a safe ride and cover the fare, then help retrieve the car tomorrow. A theater could arrange a shared ride fund or schedule a matinee around shift changes. Leave a little time for the child’s version. It might take the whole journey.
