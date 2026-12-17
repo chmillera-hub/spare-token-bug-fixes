@@ -26,6 +26,8 @@ This page lists techniques a chatbot can rotate between so twenty reflections ne
 
 **Name the euphemism plainly:** The reflection translates polite words for violence back into what happens to a person so nobody can hide behind soft language. For example "a change in his visibility" in King Lear means an old man blinded in a chair held by servants.
 
+**Watch how trust is earned before closeness:** The reflection notices when a character is asked to trust someone with a single question such as "can you trust me?" and looks for the evidence a careful heart would want instead, so readers learn that a feeling of "not yet" deserves attention. For example a page can watch how a suitor reacts when a woman turns down a small request or how a stranger who offers shelter speaks about the people who hurt him, because those small moments reveal more about safety than any promise.
+
 ## Ways to shape the page:
 
 **Travel diary:** The reflection writes a few dated entries from a character the story never lets speak so readers live inside that character's days. For example the snail bride's week long trip records seeing the underside of a strawberry.
