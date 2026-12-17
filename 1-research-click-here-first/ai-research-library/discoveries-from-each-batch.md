@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 272: a child killed for what his father did before he was born:
+
+- **Revenge choosing a target who did nothing:** in Henry VI Part 3 Rutland asks "I never did thee harm; why wilt thou slay me?" and hears "Thy father hath," then "Thy father slew my father; therefore die," the shortest statement of a blood feud passed down to a child.
+- **Grief that has stopped hearing:** Clifford says "my father's blood / Hath stopped the passage where thy words should enter" and "I live in hell," which names a grief no one helped him carry turning into a sword that found the smallest person in reach.
+- **Mockery of a parent's grief:** Queen Margaret offers York a napkin stained with his son's blood "to dry thy cheeks" and asks him to "grieve to make me merry," and the new conversation answers with someone standing between Clifford and the boy, then staying all night until the rage burns down into tears for his father.
+
 ## Run 271: a teacher hanged for writing his name:
 
 - **Any answer becomes a confession:** in Henry VI Part 2 the Clerk of Chartham says he is grateful he "can write my name," and the crowd answers "He hath confessed. Away with him!", which shows a mob that has already decided to punish treating even gratitude as guilt.

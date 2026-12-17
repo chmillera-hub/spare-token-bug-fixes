@@ -111,4 +111,49 @@ King Henry VI, pushed off the battlefield by his own queen and generals, sits al
 
 The molehill scene is Shakespeare's starkest image of civil war: a father and son who never had a quarrel destroying each other for powerful men's ambitions, and a king weeping instead of ending it. The library's call-out names the people who hold power to stop such wars and don't. And its gentler answer is Evelyn's: when people with no stake in a feud refuse to take a side, they sometimes lead everyone else back across the field.
 
-Source: William Shakespeare, King Henry VI, Part 3 (about 1591), Act 2, Scene 5, Project Gutenberg ebook 1502 at https://www.gutenberg.org/ebooks/1502, with a local copy in [the source texts folder](source-texts/king-henry-vi-part-3.txt).
+## More lenses on one quote:
+
+> RUTLAND. I never did thee harm; why wilt thou slay me?
+> CLIFFORD. Thy father hath.
+> RUTLAND. But 'twas ere I was born.
+> Thou hast one son; for his sake pity me,
+> Lest in revenge thereof, sith God is just,
+> He be as miserably slain as I.
+> Ah, let me live in prison all my days,
+> And when I give occasion of offence
+> Then let me die, for now thou hast no cause.
+> CLIFFORD. No cause? Thy father slew my father; therefore die.
+
+King Henry at the top of this page wishes he were a shepherd while sons kill fathers and fathers kill sons in the Wars of the Roses, and his phrase "poor harmless lambs" describes the ordinary people caught between powerful families. Earlier in the same play, in Act 1, Scene 3, a nobleman named Clifford corners Rutland, the young son of the Duke of York, after dragging away the boy's tutor, and this exchange is what passes between them. This section turns it slowly, naming each harm, where it grew from, and then lets two invented characters talk it through.
+
+**Word by word:** "I never did thee harm; why wilt thou slay me?" is the plainest question a child can ask, and it has no good answer. "Thy father hath" moves the guilt from the boy to his father in three words, which is how revenge chooses a target who did nothing. "But 'twas ere I was born" shows Rutland understanding that he is being punished for something that happened before he existed. "Thou hast one son; for his sake pity me" asks Clifford to picture his own child in Rutland's place, and "let me live in prison all my days" shows a boy offering his whole future as a captive just to keep breathing. "Thy father slew my father; therefore die" is the shortest statement of the revenge cycle in the play, a death for a death, passed down to a child.
+
+**Every harm in the scene:** Rutland's tutor begs, "murder not this innocent child," and is "dragged off by Soldiers," which leaves a child alone with an armed man. Clifford calls Rutland "the brat of this accursed duke," which turns a child into the property of a hated name. He tells the boy, "my father's blood / Hath stopped the passage where thy words should enter," meaning grief has made him deaf to anything the child says. Then "Clifford stabs him," which is physical violence ending a young life. In the next scene, Queen Margaret shows Rutland's father a napkin "stained ... with the blood / That valiant Clifford with his rapier's point / Made issue from the bosom of the boy," offers it to him "to dry thy cheeks," and says "I prithee grieve to make me merry," which turns a father's grief over his murdered child into entertainment.
+
+**Where the violence grew from:** Clifford says it himself: York's family killed his father in battle, and "The sight of any of the house of York / Is as a fury to torment my soul; / And till I root out their accursed line / And leave not one alive, I live in hell." That is grief for his father that no one helped him carry, which grew into a vow to kill every member of another family down to the children. He was a nobleman with soldiers under his command, and he chose to stab a pleading boy, so a pro-human reading gives no softening to the blade, and also names plainly what Clifford himself named, the hell of a grief that had nowhere to go but a sword.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit by a fire in a ruined field chapel after a battle. Lady Morwenna Grail advises noble families on feuds and alliances, speaks of every killing as "settling accounts," and smiles at every story of revenge as if it were a well-balanced ledger, and Silas Adeyemi-Reed grew up in a neighborhood where two families had been killing each other's sons for twenty years, and now spends his nights talking with young men who have just lost someone and want to hit back.
+
+**Morwenna:** Clifford was simply settling the account. His father was taken, so he took from the other side. Blood debts must be paid, and the house of York knew the terms. Families who start feuds shouldn't be surprised when their youngest pay the bill.
+
+**Silas:** "Settling the account" was a grown man stabbing a child who begged to live in a prison cell forever rather than die. "Blood debts must be paid" was a boy paying with his life for something done "ere I was born." "Their youngest pay the bill" is a threat aimed at every child in every family that has ever been in a feud. I'll say those plainly, because "account" and "bill" are covering a small body on a battlefield.
+
+**Morwenna:** Clifford was grieving. Surely you respect that.
+
+**Silas:** I respect his grief more than you do, because you want to turn it into a ledger and I want to sit with it. I've held young men whose fathers were just killed, and the pain doesn't feel like sadness at first. It feels like a fire in the chest that says someone has to pay right now or you'll burn up. Clifford tells us exactly that: "I live in hell." He's saying his grief has no place to go. Nobody sat with him after his father died. Nobody let him cry over the body and say, "I loved him and he's gone and I can't stand it." So the grief turned into a sword, and the sword found the smallest person within reach.
+
+**Morwenna:** And what would you have done, with a man that angry?
+
+**Silas:** First, put myself between him and the boy, and get the child out the back with his tutor, because a child's life stands first. Then I'd stay with Clifford all night, and I'd let him say the worst things, "I want them all dead, every one of them," without arguing, because rage that gets spoken to a person who stays tends to burn down instead of out. And when the rage was spent, I'd ask him about his father, what his voice sounded like, what they did together, until the tears flowed, because the tears are what the sword was trying to avoid. And I'd ask him the question Rutland asked, about his own son, because the cycle only stops when a man in Clifford's place can see his own child's face in the enemy's.
+
+**Morwenna:** And Margaret, with her napkin?
+
+**Silas:** I'd tell her plainly that handing a father a cloth soaked in his son's blood and asking him to grieve so she can dance is cruelty aimed straight at the deepest place in a person. And I'd remember that her own son would be killed in front of her later in this same war, and that she'd scream for someone to kill her too. A woman who mocks another parent's grief is often one loss away from the same scream, and the only way out for any of them was for someone to stop paying the bill.
+
+**Through the tutor's side:** Rutland's tutor is a priest, and Clifford tells him, "Thy priesthood saves thy life," yet the tutor answers, "And I, my lord, will bear him company," choosing to stay with the child even if it meant dying, until soldiers drag him away. A guess at the tutor's view is that he understood the boy's only protection was an adult beside him, which shows the pro-human instinct at its plainest, refusing to leave a child alone with a weapon.
+
+**A modern rewrite:** Today the same exchange might happen between two families in a long feud, when a young man whose brother was shot finds a teenager from the other family and the teenager says, "I didn't do anything, I wasn't even there," and the answer is, "Your cousin did. That's enough." A pro-human response names each layer plainly, a weapon raised at someone who did nothing, grief turned into a debt paid with another family's child and the cycle that will send the next young man looking for revenge, and then gets the teenager to safety and stays all night with the grieving young man until he can cry for his brother instead.
+
+**Prediction and alternative route:** A reader who heard Rutland's plea about Clifford's own son might predict that the image would stop Clifford's hand, since few parents could hear that without flinching, and instead grief had "stopped the passage" where the words should enter. An alternative route could have the tutor break free from the soldiers, put his arms around Rutland and say to Clifford, "Then kill me too, and look your own boy in the eye tonight," so Clifford, faced with two people instead of one frightened child, lowers the rapier and weeps for his father in the dirt. What really happened is that Rutland was stabbed, his blood was used to mock his father before York too was killed, and the cycle rolled on until, as King Henry sees later on this page, sons were killing fathers and fathers were killing sons on the same field.
+
+Source: William Shakespeare, King Henry VI, Part 3 (about 1591), Act 1, Scenes 3 and 4, and Act 2, Scene 5, Project Gutenberg ebook 1502 at https://www.gutenberg.org/ebooks/1502, with a local copy in [the source texts folder](source-texts/king-henry-vi-part-3.txt).

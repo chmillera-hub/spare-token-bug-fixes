@@ -27,6 +27,7 @@ PAGES = [
     ('coriolanus-in-hunger-for-bread.md', 'Coriolanus, by William Shakespeare'),
     ('julius-caesar-the-suburbs-of-your-good-pleasure.md', 'Julius Caesar, by William Shakespeare'),
     ('king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md', 'King Henry VI, Part 2, by William Shakespeare'),
+    ('king-henry-vi-part-3-poor-harmless-lambs.md', 'King Henry VI, Part 3, by William Shakespeare'),
 ]
 readme = open(os.path.join(LIB, 'README.md'), encoding='utf-8').read()
 out = ["# Violent quote reflections so far\n",

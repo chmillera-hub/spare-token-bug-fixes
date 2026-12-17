@@ -1358,3 +1358,32 @@ Quotes from public domain books that the AI research library revisited with a se
 > ALL. He hath confessed. Away with him! He's a villain and a traitor.
 
 > CADE. Away with him, I say! Hang him with his pen and inkhorn about his neck.
+
+## King Henry VI, Part 3, by William Shakespeare, Poor harmless lambs:
+
+### Act 1, Scene 3:
+
+> TUTOR. Ah, Clifford, murder not this innocent child,
+> Lest thou be hated both of God and man.
+
+> CLIFFORD. In vain thou speak'st, poor boy; my father's blood
+> Hath stopped the passage where thy words should enter.
+
+> CLIFFORD. The sight of any of the house of York
+> Is as a fury to torment my soul;
+> And till I root out their accursed line
+> And leave not one alive, I live in hell.
+
+> RUTLAND. I never did thee harm; why wilt thou slay me?
+> CLIFFORD. Thy father hath.
+> RUTLAND. But 'twas ere I was born.
+
+> CLIFFORD. No cause? Thy father slew my father; therefore die.
+
+### Act 1, Scene 4:
+
+> QUEEN MARGARET. Look, York, I stained this napkin with the blood
+> That valiant Clifford with his rapier's point
+> Made issue from the bosom of the boy;
+> And if thine eyes can water for his death,
+> I give thee this to dry thy cheeks withal.
