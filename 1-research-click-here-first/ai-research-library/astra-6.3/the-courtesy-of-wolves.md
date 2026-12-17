@@ -8,6 +8,8 @@ Twenty unsettling passages that lead from a welcome at the castle door to an inv
 
 The opening quotations link to the original passages. Dialogue and scenes added in the reflections are fictional. Includes spoilers.
 
+*Further readings include imagined conversations and inner voices. They explore possible motives. The opening quotations come from the linked texts.*
+
 ## Contents
 
 1. [The work of the guest](#reading-1) · Count Dracula
@@ -69,6 +71,29 @@ There’s only one witness available.
 
 That night, somewhere upstairs, he gets out his little book and writes down, with the painstaking accuracy that makes him so valuable to his employer, that he did.
 
+### The guest consults his luggage
+
+**Professional pride**  
+Mr. Hawkins trusted you with this account.
+
+**Hunger**  
+Hands up everybody who can smell the supper.
+
+**The suitcase**  
+Will somebody please establish who has the horses?
+
+### An expense claim in Exeter
+
+“You stayed at an inn? The client had a room made up.”
+
+“I couldn’t be sure of a ride back.”
+
+“Put the inn down to the firm. And tell the next fellow where it is.”
+
+### Who pays for discretion
+
+Give a junior employee enough money in advance to choose separate lodgings, eat elsewhere and get home early. Put the promise in writing before the trip. A right to refuse a client’s hospitality can cost a month’s wages when the firm only reimburses expenses that end in a sale.
+
 ---
 
 <a id="reading-2"></a>
@@ -106,6 +131,29 @@ I went back to see if the woman ever gets a name. I couldn’t find one.
 It’s a peculiar advantage the Count has over her, quite apart from the height of the tower and the number of wolves. He’s had us to himself for hours before she arrives.
 
 He’s already told us what to call the sound.
+
+### A critic in the courtyard
+
+**The Count**  
+Can’t you hear the harmony?
+
+**A horse**  
+I can feel the other horse shaking through the harness.
+
+**The driver’s seat**  
+I should like my opinion recorded before anyone tells me who’s driving.
+
+### The innkeeper interrupts the recital
+
+“He called them his children.”
+
+“The woman at the gate. What did she call out?”
+
+Jonathan has to begin the story again. For the first time in the telling, the Count loses the opening line.
+
+### Whose account goes on the door
+
+Ask people who travel the road on foot which stretches they fear. Pay for safe passage and a warm waiting room at either end. If someone disappears on the way, raise the alarm promptly. Let the family give the name and description they want circulated. No visitor needs a lecture on the scenery first.
 
 ---
 
@@ -153,6 +201,31 @@ There’s a final refinement to the horror of these lessons. An error as small a
 
 And here I sit with a pencil, halfway through correcting it for him.
 
+### Two examinations
+
+**Embarrassment**  
+When I speak, everybody hears the country I left.
+
+**Power**  
+When I speak, I want nobody to suspect what I can do.
+
+**A language teacher**  
+There’s no pronunciation test that tells me which of you came for a lesson.
+
+### The passenger tries again
+
+“Did he sound foreign?”
+
+“I’m trying to tell you he stood between me and the carriage door.”
+
+“How did he pronounce the word ‘seat’?”
+
+“Could I have another carriage, please?”
+
+### Change the question
+
+Check whether the traveler can move freely, offer a different seat and stay nearby if asked. Take a report about blocking an exit seriously whatever accent either person speaks with. A newcomer with halting English should have an equal chance to explain what happened without the other passenger interpreting.
+
 ---
 
 <a id="reading-4"></a>
@@ -190,6 +263,29 @@ Somewhere between the library and the last door a young man has had to admit to 
 I wish we’d been there for the first handle.
 
 I wonder how quietly he turned it.
+
+### An objection from the handle
+
+**Courtesy**  
+It would look terrible to be caught trying me.
+
+**Curiosity**  
+Where does this stair go?
+
+**Self-preservation**  
+I’ve got a smaller question. Which side of the door is the key on?
+
+### A visitor at a different house
+
+“Of course you’ll want to spend the night.”
+
+“Actually I’d like to go.”
+
+The host’s face falls. She gets his coat. Both these things take place in full view of the guest. He comes again next Wednesday.
+
+### The use of a disappointed face
+
+A boundary is easier to trust once you’ve seen what disappointment costs you. Show visitors how to leave, return their belongings promptly and let the invitation stand another day if you still want it to. Someone else’s disappointment needn’t become a second fare, an hour’s argument or a night on a sofa.
 
 ---
 
@@ -237,6 +333,33 @@ How much of a room can you see in the back of a watch?
 
 How close would somebody have to be?
 
+### An argument over the word accident
+
+**The razor**  
+I’ll accept responsibility for the chin.
+
+**Shame**  
+Good. Let’s finish there.
+
+**The beads**  
+I’d like to say something about the throat.
+
+### Mina takes dictation
+
+“I’m certain I cut myself. I can’t explain the mirror.”
+
+“We can leave a space for that.”
+
+“You believe me?”
+
+“I believe you were frightened. Where was his hand?”
+
+Jonathan points. She writes it down without asking him to do it again.
+
+### Make room for an unfinished account
+
+A friend can help someone get away from the person who grabbed them and find urgent care for an injury while details remain uncertain. Ask before making a record and agree where it can safely be kept. Let the stranger detail stay strange. It needn’t swallow the one thing the witness can describe precisely.
+
 ---
 
 <a id="reading-6"></a>
@@ -274,6 +397,36 @@ A sanctuary, he calls it.
 I’d like to put that on the little card you find on the nightstand in a hotel, just below the checkout time.
 
 If at any point during your stay you should cease to feel safe in your room, management will be pleased to show you our other accommodations.
+
+### The couch makes its defense
+
+**Homesickness**  
+For ten minutes the moon was shining on my part of England too.
+
+**Sleep**  
+I’ve been keeping the watch for nights on end. I’m entitled to go off duty.
+
+**Blame**  
+Who picked the room?
+
+**Anger**  
+Who came into it?
+
+### A bed in another town
+
+“We’ve made up the room next to ours.”
+
+“Can I move the bed?”
+
+“Where would you like it?”
+
+“So I can see the door when I wake up.”
+
+They roll back the rug.
+
+### The first night out
+
+Offer a place the host can’t enter at will. Agree on a knock and wait for an answer, including in the morning with breakfast. If the guest wants company, arrange who’ll be awake nearby. Check that the bed is still available tomorrow so nobody has to return to the castle for lack of sleep.
 
 ---
 
@@ -317,6 +470,35 @@ The dispute is settled. The women can have him later.
 
 I wonder whether Mina, when she finally got to this page, read straight through the sentence he was so afraid would hurt her and had to put the book down when she got to the one about him being strong enough.
 
+### A closed session of the diary
+
+**Desire**  
+If you tear out my line the story will be a lie.
+
+**Terror**  
+If you leave it in, somebody will say I could have stopped them.
+
+**The pen**  
+I’ve got room for you both.
+
+### A possible reader in England
+
+“I wanted the kiss, Mina.”
+
+“I read that.”
+
+“I lay quite still.”
+
+“I read that too.”
+
+“Would you mind sitting on the other chair? The bed dips when anybody sits there.”
+
+She moves it close enough to talk.
+
+### One chair’s worth of control
+
+Ask where to sit and whether touch would be welcome. Respect the answer even if the person reached for you yesterday. Give them room to talk about pleasure, confusion or fear without treating any of those feelings as permission someone else had to touch them. Ask who can keep them company when you go.
+
 ---
 
 <a id="reading-8"></a>
@@ -356,6 +538,31 @@ This time we get a sound from the other end of the journey. A woman has run up t
 I can’t establish that the child in the first scene is hers. The two entries in the journal are weeks apart.
 
 I wish that made it better.
+
+### At floor level
+
+**Uncertainty**  
+I can’t swear that was a child.
+
+**Terror**  
+What will he do if he hears me call out?
+
+**Responsibility**  
+Who else could hear us from here?
+
+### The night porter’s entry
+
+“A guest reports movement inside a bag. A sound like a child crying. He cannot see inside.”
+
+“Leave that last part in.”
+
+“Will they come on the strength of that?”
+
+“Read them the first two sentences now.”
+
+### Enough to seek help
+
+Report a possible child in immediate danger to emergency responders from a safe place. Give the location and what you heard. Resist filling in missing names or sending the frightened witness back alone for better proof. Arrange a safe place for anyone coming to report a missing child, even if the two reports turn out to concern different families.
 
 ---
 
@@ -407,6 +614,31 @@ On the letters he writes the dates.
 
 In his diary he writes, “I know now the span of my life.”
 
+### The calendar takes the stand
+
+**June 12**  
+I have an alibi. I wasn’t there when he wrote this.
+
+**June 19**  
+Neither was I.
+
+**June 29**  
+You’ve made me the last person to see him alive. I haven’t even arrived.
+
+### A question at the office
+
+“The hand is certainly his.”
+
+“When did anyone last speak to him?”
+
+“Last Thursday we received…”
+
+“I’m sorry. I meant, when did anyone hear him answer a question that we’d only just thought of?”
+
+### An appointment the post can’t keep
+
+Agree before a journey on direct contact and what to do if it fails. Have the employer keep an independent contact at the destination and take responsibility for arranging help if there’s a concern. Mina should be able to spend an evening looking forward to dinner without also having to authenticate the mail.
+
 ---
 
 <a id="reading-10"></a>
@@ -449,6 +681,31 @@ You’ve been asked to finish concealing what he’s done.
 
 He’s waiting politely while you do it.
 
+### A sermon from the envelope
+
+**The seal**  
+I can tell you roughly when I was broken.
+
+**The sheet**  
+I can tell you I’ve been folded twice.
+
+**The fire**  
+The only witness who knew what Jonathan wanted to say has gone up the chimney.
+
+### On the other side of the desk
+
+“You can write anything here. We respect your privacy.”
+
+“Who collects it?”
+
+“The man in charge of your floor.”
+
+“That’s who I’m writing about.”
+
+### Where the complaint goes
+
+Give residents a way to speak privately to someone outside the chain of people who control rooms and meals. Let them choose whether a reply can safely arrive at home. Check back through the agreed channel. A posted notice promising confidentiality is remarkably little use to a person who’s just watched the collector open the box.
+
 ---
 
 <a id="reading-11"></a>
@@ -488,6 +745,36 @@ The guest asked to leave. I took him downstairs myself. I opened the door. He re
 Every word of that account would stand up to an examination of Jonathan’s diary.
 
 And now the hospitality extended on the first night is complete. The Count’s got a guest who entered of his own free will and who, with the door wide enough to show him precisely what freedom looks like, has begged to stay.
+
+### The wolves enter a correction
+
+**The door**  
+I was open.
+
+**The road**  
+I was impassable.
+
+**Shame**  
+I begged him to shut it.
+
+**The road**  
+I would have begged him too.
+
+### A later conversation at a station
+
+“You went back inside?”
+
+“Yes.”
+
+“Did you still want to leave?”
+
+“More than I ever wanted anything.”
+
+The clerk tears up the little slip on which he’d written ‘changed his mind.’
+
+### Price the entire journey
+
+When someone returns to a dangerous home, ask what happened between the front step and the next safe bed. Arrange transport that actually reaches the door, money for the trip and a confirmed place to sleep on arrival. Keep the offer open after a failed attempt. That person already knows the price of getting halfway out.
 
 ---
 
@@ -533,6 +820,31 @@ I wonder how many times, later on, Arthur goes back over the first greeting, try
 
 I hate that he has to keep two copies.
 
+### A quarrel between two memories
+
+**Arthur’s mouth**  
+I knew exactly what to do when she said my name.
+
+**His bruised shoulder**  
+I can still feel where I landed.
+
+**Grief**  
+Must I remember the man who stopped me every time I remember her wanting me close?
+
+### Before the second greeting
+
+“Arthur, I’m worried about what’s happening to Lucy. If I ask you to step back, will you?”
+
+“How will she know I’m here?”
+
+“Ask her what she’d like you to say.”
+
+“She’ll ask me to do the voice of the dog.”
+
+### Preserve a private language
+
+When closeness at a bedside carries danger, explain the concern early and agree on safe ways to be near. Offer to read, hold a hand if welcome or do the ridiculous voice. Keep an ordinary memory available to the bereaved alongside the frightening one. Let them choose which story to tell today.
+
 ---
 
 <a id="reading-13"></a>
@@ -566,6 +878,34 @@ A few hours ago this same man was brushing her hair so that when Arthur came int
 I keep putting the two objects into his hands. The hairbrush. The knife.
 
 I’m afraid he loves her just as much both times.
+
+### The teacher’s old advantage
+
+**Loyalty**  
+He taught me everything I know.
+
+**Revulsion**  
+My hand won’t move.
+
+**Professional pride**  
+I’d hate him to think I’ve lost my nerve.
+
+**Conscience**  
+Make him explain it in front of somebody he never taught.
+
+### A second signature
+
+“You would call in a stranger?”
+
+“Yes.”
+
+“Who could love her more than we do?”
+
+“I should like somebody whose chief desire this evening is to get home to his own dinner.”
+
+### The usefulness of a stranger
+
+Put an irreversible act on hold while an independent person examines the purpose, authority and alternatives. Find out what Lucy herself wanted. In an actual care setting, make sure a junior colleague can raise an objection privately and get an answer before anyone proceeds. Expertise ought to make an explanation better.
 
 ---
 
@@ -617,6 +957,31 @@ Go back a few lines. The sharp cry is over. Stoker gives us a quieter sound that
 
 The child is lying there moaning.
 
+### Three people want to be held
+
+**Arthur’s grief**  
+She said husband. Did you hear her say it?
+
+**Lucy’s hunger**  
+I’d like everybody else to leave.
+
+**The child**  
+I fell a long way. Everybody keeps looking up.
+
+### The person who kneels
+
+One man calls for help. Another kneels where the little one can see him.
+
+“I’m going to stay here with you.”
+
+“Is she coming back?”
+
+“My friends are keeping her away. What would you like me to call you?”
+
+### A second pair of arms
+
+Get the child out of danger and arrange immediate medical attention. Have a familiar safe adult stay with them if possible. Give Arthur a companion of his own who can hear exactly why he wanted to go to Lucy. He needs space to say it where a hurt child won’t have to listen.
+
 ---
 
 <a id="reading-15"></a>
@@ -656,6 +1021,33 @@ These are the minutes I believe in most.
 The professor’s promised him joy. When they do look, they’ll see the face they remember and Arthur will be glad. I’m grateful Stoker lets an appreciable amount of time go by before he collects on that promise.
 
 For a little while the only evidence available to the men that they’ve done the right thing is each other’s word. On the floor between them is a man who can’t get his breath.
+
+### A correction to the professor’s watch
+
+**Courage**  
+I can last through this minute.
+
+**Horror**  
+I can play it again any time I like.
+
+**Faith**  
+What shall I do if the prayer brings the sound back too?
+
+### The next service
+
+Arthur stops outside the church.
+
+“Would you mind very much if we walked instead?”
+
+“I thought you wanted to hear the prayers.”
+
+“I do. Could you say one I didn’t hear that day?”
+
+They take the long way round.
+
+### What the congregation could do
+
+Question anyone proposing violence as a test of love. Give the grieving person an ally who will help them refuse. When a group has pressed someone through an ordeal, its members can share the following weeks of visits, grocery runs and quiet walks. Let the person decide whether any of it includes a prayer.
 
 ---
 
@@ -698,6 +1090,31 @@ What he does get is a visit from Mina Harker. There’s something terribly deple
 The next time Dracula comes through the window Renfield tries to hold him back.
 
 Of all the lives the Count assembled on that lawn, I doubt it occurred to him that there was one inside the house Renfield would be willing to die for.
+
+### An offer at the window
+
+**Evil Genius**  
+You’ve asked nicely. You’ve begged. Who here has ever given you anything you really wanted?
+
+**Renfield’s fury**  
+He’s right about the cat.
+
+**Concern**  
+I’m worried about the cat too. And I’d like to hear what you were hoping it would change.
+
+### Another visit from the doctor
+
+“You won’t give it to me.”
+
+“I’m afraid it would be hurt. I’ll keep it safe.”
+
+“Then why are you still here?”
+
+“You asked to speak to me yesterday. I’ve been a day getting round to it.”
+
+### Don’t surrender the visiting hours
+
+Keep the animal safe and offer Renfield regular uninterrupted time with someone he can speak to about the offer and the threat. Take his warning about Mina seriously. Send help to check on her directly. The person who noticed the danger shouldn’t have to fight it single-handed to earn a hearing.
 
 ---
 
@@ -747,6 +1164,29 @@ He.
 
 He.
 
+### The arithmetic breaks down
+
+**Doubt**  
+I ought to be able to give them a number.
+
+**Terror**  
+If I’m wrong about Tuesday they’ll think I’m wrong about tonight.
+
+**Anger**  
+He’s the only one claiming to have kept count. Since when did we take his word for anything?
+
+### A different use for the pencil
+
+“Mina, would you like me to make a copy?”
+
+“No. Give it here.”
+
+She draws a line after the last thing she remembers for herself. Below it she puts what he told her. Then she closes the book.
+
+### Let her keep the page
+
+Ask who can stay, who should leave and whether she wants help getting to a safe place and urgent care. Make no copies of an intimate account without her permission. Arrange meals and a private place to sleep while there are still blanks in the story. She can leave them blank.
+
 ---
 
 <a id="reading-18"></a>
@@ -791,6 +1231,31 @@ At the far end of the wire, in the dark, somebody shifts his weight on a deck bo
 
 Mrs. Harker gets that too.
 
+### The operator hangs up
+
+**Fear**  
+If every walk might be his idea we’d better stay in.
+
+**Defiance**  
+Then he can keep me indoors without ever sending a message.
+
+**Weariness**  
+Must I spend my one free afternoon helping everybody find him?
+
+### A day without a transmission
+
+“What can you hear, Madam Mina?”
+
+“The kettle. And you asking me to go back into that darkness.”
+
+“Shall I go?”
+
+“Leave the tea. Ask Jonathan to come walk with me if he’s free.”
+
+### Who has the switch
+
+Offer company and agree on a route and a way to turn back. Let Mina choose when to stop helping with the search. When a frightened person wonders whether an impulse is their own, listen without claiming to know its source. Help them find trusted support and make one decision they feel comfortable with today.
+
 ---
 
 <a id="reading-19"></a>
@@ -832,6 +1297,27 @@ I’d like to try the scene with a coin that lands on its edge. Give it a nice l
 Then have it fall flat.
 
 See if we can get him to look.
+
+### The coin hires an accountant
+
+**Terror**  
+He has centuries.
+
+**The innkeeper**  
+What does he have for Thursday night?
+
+**The bookkeeper**  
+Actually I’m worried about what Mrs. Harker has for Thursday night. We’ve paid for half a dozen journeys. Who’s covering her room?
+
+### Two columns in the ledger
+
+On the left, the cost of pursuing one man across Europe. On the right, the cost of keeping the people he threatened fed and housed while they wait.
+
+There’s a great deal of white paper on the right.
+
+### A longer attention span
+
+Take a long threat seriously enough to plan beyond the first alarm. Set aside money for shelter, changes of route and lost work. Agree who’ll call after the crowd goes home, then put a date on the calendar to renew the arrangements. Let the threatened person say which costs you’ve missed.
 
 ---
 
@@ -878,3 +1364,30 @@ At the beginning of this book an old man stood perfectly still in a doorway and 
 It’s taken a long journey through the snow to hear the invitation again with all the extra words blown away.
 
 Come.
+
+### The family interviews a candidate
+
+**Longing**  
+I miss having a woman to tell things to.
+
+**Alarm**  
+They haven’t even asked my name.
+
+**Grief**  
+For half a second I thought one of them might say Lucy’s.
+
+### An answer from the fireside
+
+“Professor, suppose I’d been glad to see them?”
+
+He puts the wood down.
+
+“I’d have been afraid.”
+
+“Would you still have kept the fire going?”
+
+“Yes. Hand me that other stick if you can reach it.”
+
+### The test of the fire
+
+Offer warmth and protection even when someone admits missing people who hurt them. Keep a bed open if they need to leave again. Help them find company outside the group, especially people with whom they can discuss the part of belonging they still hunger for. Relief at hearing the word sister is a very human thing.
