@@ -2637,10 +2637,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (73 pages, newest change first):
+### Revised 16 December 2026 (74 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword. A later section looks at Macbeth's order to kill Macduff's wife and children through several lenses, including word by word, the pause between impulse and hand, who holds the power, the messenger who stepped in, Lady Macduff's answer, the killers' dehumanizing words, a modern rewrite and a prediction with an alternative route.
 - [The reward of my benevolence](frankenstein-the-reward-of-my-benevolence.md) answers the question inside the creature's rage after he saves a drowning girl and is shot for it, with what he might hate, what he needs, and dialogue for a passerby who finds him wounded. A later section looks at the creature's vow of vengeance after being shot through several lenses, including word by word, where each harm sits, the child in the recess, holding two facts side by side, the gunman's side, the dead boy's side, a modern rewrite and a prediction with an alternative route.
 - [How I shall pay Hindley back](wuthering-heights-pay-hindley-back.md) answers the question inside the boy Heathcliff's first revenge plan, made by the fire after a Christmas beating, and why "while I'm thinking of that I don't feel pain" points to the need under the hatred. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book. A later section looks at the grown Heathcliff's "I have no pity" speech after he shoves Isabella from the room, through several lenses, including word by word, who is in danger, cruelty kept within the law, the tenderness for Catherine in the same breath, Nelly's question about pity, the boy by the fire, a modern rewrite and a prediction with an alternative route.
 - [Hath not a Jew eyes?](the-merchant-of-venice-hath-not-a-jew-eyes.md) answers the question inside Shylock's speech, honoring its claim to shared humanity while parting ways with its turn toward revenge. A later section looks at Shylock's wish for his daughter's death through several lenses, including word by word, where the words sit on the path toward harm, the ring from Leah, Tubal's side, Jessica's side, Antonio's side, what really happened at the trial, a modern rewrite and a prediction with an alternative route.
@@ -3023,7 +3024,7 @@ These pages were changed on this day after they were first added, for example wi
 - [Dressed in a little brief authority](measure-for-measure-a-little-brief-authority.md) answers the question inside Isabella's speech to the deputy who would execute her brother under a long-ignored law, about ordinary people handed power over lives.
 - [Which we are accustomed to call valueless](mary-barton-which-we-are-accustomed-to-call-valueless.md): a field guide to Old Alice Wilson's damp cellar in Mary Barton, the wild plants she gathers to doctor neighbors who can't pay, her broth for the sick, and Alice herself.
 - [More needs she the divine than the physician](macbeth-more-needs-she-the-divine.md) answers the question inside Lady Macbeth's nightly hand-washing, a person drowning in guilt who tells her secrets only to her pillow, and what a companion who stayed might have done.
-- [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword.
+- [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword. A later section looks at Macbeth's order to kill Macduff's wife and children through several lenses, including word by word, the pause between impulse and hand, who holds the power, the messenger who stepped in, Lady Macduff's answer, the killers' dehumanizing words, a modern rewrite and a prediction with an alternative route.
 - [Visit the speechless sick](loves-labours-lost-visit-the-speechless-sick.md): questions and answers on the end of Shakespeare's Love's Labour's Lost, where Rosaline sets the mocking Berowne a year of visiting the sick and dying, because a jest's prosperity lies in the ear of the one who hears it.
 - [You always make it all right](little-lord-fauntleroy-you-always-make-it-all-right.md): classified ads for the leaking cottages of Earl's Court in Little Lord Fauntleroy, which the Earl knew about all along and mended only because his grandson trusted him.
 - [Such a Ev'nly place](little-dorrit-such-a-evnly-place.md): Maggy's memory of a charity hospital in Little Dorrit, the first place of peace she ever knew after a childhood of gin and beatings, written as an imagined five-star review. A later section looks at Maggy's cry about the hospital through several lenses, including a word-by-word reading, Little Dorrit's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
@@ -3448,7 +3449,7 @@ These pages were written during the library's first two days. The repository's s
 - [Lonely at work](lonely-at-work.md) starts from a global survey finding one in five employees felt lonely a lot of the previous day, and asks why people can spend 40 hours a week beside coworkers without being known.
 - [Looked at as though air](looked-at-as-though-air.md) starts from an experiment where strangers who got eye contact felt less disconnected than strangers who were looked past, and sits with what being looked through hundreds of times a day does to a person.
 - [Visit the speechless sick](loves-labours-lost-visit-the-speechless-sick.md): questions and answers on the end of Shakespeare's Love's Labour's Lost, where Rosaline sets the mocking Berowne a year of visiting the sick and dying, because a jest's prosperity lies in the ear of the one who hears it.
-- [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword.
+- [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword. A later section looks at Macbeth's order to kill Macduff's wife and children through several lenses, including word by word, the pause between impulse and hand, who holds the power, the messenger who stepped in, Lady Macduff's answer, the killers' dehumanizing words, a modern rewrite and a prediction with an alternative route.
 - [More needs she the divine than the physician](macbeth-more-needs-she-the-divine.md) answers the question inside Lady Macbeth's nightly hand-washing, a person drowning in guilt who tells her secrets only to her pillow, and what a companion who stayed might have done.
 - [I don't pretend to know the names of the men I employ](mary-barton-i-dont-know-the-name.md): a scene among the feelings in a mill owner's house in Elizabeth Gaskell's Mary Barton, where a hungry worker waits in a kitchen full of food and is given a hospital order for Monday for a dying man the owner never knew.
 - [We mun do summut for 'em](mary-barton-we-mun-do-summut-for-em.md): an essay on John Barton in Mary Barton, a struggling weaver who pawns his only good coat and bright handkerchief to bring food, light and warmth to a starving family in a cellar.
@@ -3892,7 +3893,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [If sorrow can admit society](king-richard-iii-if-sorrow-can-admit-society.md): an essay on three grieving mothers, once enemies, sitting together on the ground in Shakespeare's King Richard III, and Queen Elizabeth's answer that words of sorrow help nothing else yet ease the heart.
 - [Sing willow, willow, willow](othello-sing-willow-willow-willow.md): questions and answers on Desdemona singing the willow song in Shakespeare's Othello the night after her husband struck her in public, the friend Emilia who sees the danger, and what help for someone unsafe at home could look like.
 - [O mother, mother! What have you done?](coriolanus-o-mother-mother-what-have-you-done.md): a scene among the feelings in Coriolanus's tent as his mother, wife and son kneel to beg him not to burn Rome, and how love reached a man consumed by a wrong, at the cost of his life.
-- [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword.
+- [I must also feel it as a man](macbeth-i-must-also-feel-it-as-a-man.md): answering Macduff's grief in Shakespeare's Macbeth when he learns his wife and children were killed and is told to "dispute it like a man," and why grief deserves company rather than being sharpened into a sword. A later section looks at Macbeth's order to kill Macduff's wife and children through several lenses, including word by word, the pause between impulse and hand, who holds the power, the messenger who stepped in, Lady Macduff's answer, the killers' dehumanizing words, a modern rewrite and a prediction with an alternative route.
 - [Hang, beg, starve, die in the streets](romeo-and-juliet-hang-beg-starve-die-in-the-streets.md): a letter from a chatbot to Juliet the night her father threatens to throw her out to starve unless she marries his choice, her mother abandons her and her Nurse fails her, and what a young person threatened with homelessness needs.
 - [Famine and no other hath slain me](king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md): an essay on the starving rebel Jack Cade climbing into a squire's garden to eat grass in Shakespeare's King Henry VI Part 2, the owner who boasts of feeding the poor at his gate and kills him for trespass, and the reward paid for his head.
 - [An ever-fixed mark](shakespeares-sonnets-an-ever-fixed-mark.md): Shakespeare's Sonnet 116 read away from weddings and into a hospital room, where love that alters not when it alteration finds is tested by illness and aging, and what caregivers who stay need from everyone else.
@@ -10786,6 +10787,37 @@ Quotes from public domain books that the AI research library revisited with a se
 > The child still struggled and loaded me with epithets which carried despair to my heart; I grasped his throat to silence him, and in a moment he lay dead at my feet.
 
 > I gazed on my victim, and my heart swelled with exultation and hellish triumph; clapping my hands, I exclaimed, 'I too can create desolation; my enemy is not invulnerable; this death will carry despair to him, and a thousand other miseries shall torment and destroy him.'
+
+## Macbeth, by William Shakespeare, I must also feel it as a man:
+
+### Act 4, Scene 1:
+
+> MACBETH. From this moment
+> The very firstlings of my heart shall be
+> The firstlings of my hand. And even now,
+> To crown my thoughts with acts, be it thought and done:
+> The castle of Macduff I will surprise;
+> Seize upon Fife; give to th' edge o' th' sword
+> His wife, his babes, and all unfortunate souls
+> That trace him in his line. No boasting like a fool;
+> This deed I'll do before this purpose cool
+
+### Act 4, Scene 2:
+
+> MESSENGER. If you will take a homely man's advice,
+> Be not found here; hence, with your little ones.
+
+> LADY MACDUFF. Whither should I fly?
+> I have done no harm. But I remember now
+> I am in this earthly world, where to do harm
+> Is often laudable; to do good sometime
+> Accounted dangerous folly
+
+> FIRST MURDERER. What, you egg!
+> Young fry of treachery!
+
+> SON. He has kill'd me, mother:
+> Run away, I pray you!
 
 
 ---

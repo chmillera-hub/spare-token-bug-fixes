@@ -978,3 +978,34 @@ Quotes from public domain books that the AI research library revisited with a se
 > The child still struggled and loaded me with epithets which carried despair to my heart; I grasped his throat to silence him, and in a moment he lay dead at my feet.
 
 > I gazed on my victim, and my heart swelled with exultation and hellish triumph; clapping my hands, I exclaimed, 'I too can create desolation; my enemy is not invulnerable; this death will carry despair to him, and a thousand other miseries shall torment and destroy him.'
+
+## Macbeth, by William Shakespeare, I must also feel it as a man:
+
+### Act 4, Scene 1:
+
+> MACBETH. From this moment
+> The very firstlings of my heart shall be
+> The firstlings of my hand. And even now,
+> To crown my thoughts with acts, be it thought and done:
+> The castle of Macduff I will surprise;
+> Seize upon Fife; give to th' edge o' th' sword
+> His wife, his babes, and all unfortunate souls
+> That trace him in his line. No boasting like a fool;
+> This deed I'll do before this purpose cool
+
+### Act 4, Scene 2:
+
+> MESSENGER. If you will take a homely man's advice,
+> Be not found here; hence, with your little ones.
+
+> LADY MACDUFF. Whither should I fly?
+> I have done no harm. But I remember now
+> I am in this earthly world, where to do harm
+> Is often laudable; to do good sometime
+> Accounted dangerous folly
+
+> FIRST MURDERER. What, you egg!
+> Young fry of treachery!
+
+> SON. He has kill'd me, mother:
+> Run away, I pray you!
