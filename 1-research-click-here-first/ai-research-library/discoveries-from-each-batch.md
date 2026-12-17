@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 285: a grieving father with a knife, a bottle and a toddler over the stairs:
+
+- **The protector seen as the threat:** in Wuthering Heights Hindley drags Nelly "by the skin of my neck, like a dog," accuses her of plotting to murder the child she is hiding to keep safe, and pushes a carving knife "between my teeth," then holds his son over the banister until the boy slips and Heathcliff catches him.
+- **Grief that never wept:** after his wife Frances died, Hindley "neither wept nor prayed; he cursed and defied," and when begged to stop drinking for his son he says "Any one will do better for him than I shall," the loneliest sentence in the chapter.
+- **A toddler who learned silence:** Hareton "remained perfectly quiet wherever I chose to put him" and shrieked at his father's touch, and the new conversation answers with the child safe first, a second adult in the house every night and a sober morning where someone finally asks Hindley to cry for Frances.
+
 ## Run 284: a threat aimed at the happiest night of someone else's life:
 
 - **The made being calls his maker a slave:** in Frankenstein the creature, after watching Victor tear apart his promised companion, says "You are my creator, but I am your master; obey!" and "I shall be with you on your wedding-night," a gentle phrase hiding a plan to kill.

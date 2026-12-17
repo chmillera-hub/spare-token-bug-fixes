@@ -1648,3 +1648,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > "It is well. I go; but remember, I shall be with you on your wedding-night."
 
 > I burned with rage to pursue the murderer of my peace and precipitate him into the ocean.
+
+## Wuthering Heights, by Emily Brontë, He stayed to hear no further:
+
+### Chapter 8:
+
+> He neither wept nor prayed; he cursed and defied: execrated God and man, and gave himself up to reckless dissipation.
+
+### Chapter 9:
+
+> Hareton was impressed with a wholesome terror of encountering either his wild beast's fondness or his madman's rage; for in one he ran a chance of being squeezed and kissed to death, and in the other of being flung into the fire, or dashed against the wall; and the poor thing remained perfectly quiet wherever I chose to put him.
+
+> "There, I've found it out at last!" cried Hindley, pulling me back by the skin of my neck, like a dog. "By heaven and hell, you've sworn between you to murder that child! I know how it is, now, that he is always out of my way. But, with the help of Satan, I shall make you swallow the carving-knife, Nelly!
+
+> He held the knife in his hand, and pushed its point between my teeth
+
+> Poor Hareton was squalling and kicking in his father's arms with all his might, and redoubled his yells when he carried him upstairs and lifted him over the banister.
+
+> "Any one will do better for him than I shall," he answered.
