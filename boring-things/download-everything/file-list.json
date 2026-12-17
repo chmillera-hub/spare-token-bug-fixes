@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-17",
- "file_count": 3385,
- "total_bytes": 425479455,
+ "file_count": 3386,
+ "total_bytes": 425544530,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 443576,
+   "bytes": 483142,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -469,7 +469,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/andersens-fairy-tales-come-let-us-be-men.md",
    "title": "Come, let us be men!",
-   "bytes": 10828,
+   "bytes": 11099,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/andersens-fairy-tales-come-let-us-be-men.md",
@@ -1027,7 +1027,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 256879,
+   "bytes": 257022,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -1952,6 +1952,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-i-never-drank-any-so-good-before.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/heidi-it-isnt-i-its-the-kittens.md",
+   "title": "It isn't I, it's the kittens",
+   "bytes": 10836,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/heidi-it-isnt-i-its-the-kittens.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/heidi-it-isnt-i-its-the-kittens.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/heidi-peter-and-the-chair.md",
    "title": "One must be fair to him",
    "bytes": 14915,
@@ -2665,7 +2674,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 175712,
+   "bytes": 176432,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -3061,7 +3070,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 7257805,
+   "bytes": 7271344,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
