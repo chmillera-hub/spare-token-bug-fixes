@@ -193,17 +193,80 @@ details .chronicle{cursor:crosshair}.allband,.riskband{height:8px;background:#e1
 .peach{display:flex;align-items:center;flex-wrap:wrap;gap:9px;border-radius:10px;padding:9px 12px;background:#f5e9d2;margin-bottom:14px;font-size:.92rem}
 .peach span{flex:1 1 175px}.peach button{padding:8px 12px;font-size:.9rem}
 .childcard.special{padding:12px;background:#fff0c1;border-radius:7px}
+
+/* A compact, playable front row. The timeline lives below the village. */
+#stories{margin:0 0 16px}
+.storyRow{gap:5px 14px;justify-content:flex-start;flex-wrap:wrap;margin:0 2px 7px}
+.storyRow span{font-size:.93rem;font-weight:600;color:#365858}
+#scenes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+#scenes button{padding:7px 6px;justify-content:flex-start;gap:clamp(5px,.85vw,14px);text-align:left;font-size:clamp(.94rem,1.23vw,1.11rem);line-height:1.14;border-radius:13px}
+#scenes canvas{width:clamp(37px,3.55vw,52px);height:auto;flex-shrink:0;margin-left:.28vw}
+#scenes small{display:block;font-size:clamp(.76rem,.96vw,.91rem);font-weight:600;margin-top:4px;color:#405955}
+#scenes button[aria-pressed=true]{background:#ffda74;box-shadow:0 3px var(--sh),inset 0 0 0 2px #fff1aa}
+#watch{display:flex;align-items:center;gap:12px;font-size:1rem;line-height:1.3;padding:10px 14px;background:#fff7dc;border-bottom:2px solid var(--ink);font-weight:650;min-height:64px}
+#happyNow{flex-shrink:0;font-size:.92rem;color:#713f21;background:#ffdea3;padding:6px 10px;border-radius:8px;white-space:nowrap}
+#happyNow.utopia{background:#b5eab8;color:#0f513c}
+#world .labstrip{margin:0;border:none;border-block:2px solid var(--ink);box-shadow:none;border-radius:0}
+#world #status,#works:not([hidden]){border-top:0}#works:not([hidden]){border-bottom:2px solid var(--ink)}
+#app>header{margin-bottom:11px}
+.tools #audio{padding-inline:7px}
+@media(max-width:1120px){
+ #scenes{gap:7px}#scenes button{padding:6px 4px;font-size:.91rem;gap:5px}#scenes small{font-size:.75rem}
+ #scenes canvas{width:34px;margin:0}
+}
+@media(max-width:940px){
+ #scenes{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#scenes button{gap:10px;padding:4px 10px}#scenes canvas{width:36px}
+ #watch{min-height:58px;font-size:.94rem}#app>header .tools{gap:6px}
+}
+@media(max-width:650px){
+ #app>header .tools{gap:5px}.tools button{min-width:36px;padding-inline:7px}.tools #audio{padding-inline:5px}
+ .storyRow{margin-bottom:6px;justify-content:space-between;gap:3px}.storyRow span{font-size:.79rem}
+ #stories{margin:0 1px 11px}#scenes{gap:7px 5px}
+ #scenes button{min-height:46px;padding:3px 2px;gap:4px;justify-content:center;font-size:clamp(.8rem,3.5vw,1rem);border-radius:9px}
+ #scenes small{display:none}#scenes canvas{width:clamp(25px,8.2vw,38px)}#scenes span{max-width:7em}
+ #watch{gap:7px;font-size:.87rem;min-height:66px;padding:6px 8px}#happyNow{font-size:.77rem;padding:6px}
+ #world .labstrip{padding:3px 5px}#world #compare{padding:6px}
+}
+@media(max-width:370px){
+ #app>header .tools{gap:4px}.tools button{min-width:32px;padding-inline:5px}.tools .speeds button{min-width:30px}
+ #scenes button{font-size:.78rem;gap:2px}#scenes canvas{width:24px}
+ .storyRow span{font-size:.75rem}
+}
+
+</style><style>
+#mixer{position:fixed;inset:0;margin:auto;width:min(380px,94vw);padding:22px;max-height:90dvh;overflow:auto}
+#mixer .mixRow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#mixer h2{font-size:1.34rem}
+#mixClose{font-size:1.42rem;line-height:1;padding:4px 8px;width:35px;height:35px}
+#mixMeter{width:42px;height:18px;flex:none}
+.mixTrack{display:flex;align-items:center;gap:12px;padding:14px 12px;border-radius:10px;background:#62a18c21;margin:17px 0 20px}
+.mixTrack small{display:block;font-size:.88rem;margin-top:3px}
+.mixStrip{display:grid;grid-template-columns:42px 1fr 46px;align-items:center;gap:2px 11px;margin-bottom:22px}
+.mixStrip label{font-size:1rem;font-weight:bold}
+.mixStrip output{text-align:right;font-variant-numeric:tabular-nums;font-size:.9rem}
+.mixStrip button{grid-row:1 / 3;width:42px;height:42px;padding:6px}
+.mixStrip input{grid-column:2 / 4;padding:0;margin:0;width:100%;min-width:0;touch-action:pan-y;accent-color:var(--green,#eabc66);height:25px;cursor:pointer}
+#mixDone{min-width:95px;background:#ffda78;color:#243f3f}
+#mixDone,#allSound{min-height:42px}
+#audio svg{display:block}
+#audioHint{position:fixed;z-index:12;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);border-radius:20px;padding:8px 16px;white-space:nowrap;font-size:.92rem;box-shadow:0 3px 9px #0004}
+#audioHint[hidden]{display:none}
+
 </style></head><body>
 <div id="app">
 <header><div class="brand"><canvas id="potato" width="36" height="32"></canvas><div><canvas id="title" width="236" height="23" aria-label="Small Potatoes"></canvas><span class="tag">A village that plays itself</span></div></div>
-<div class="tools"><button id="pause" aria-label="Pause"></button><div class="speeds"><button data-speed="1" class="on">1×</button><button data-speed="2">2×</button><button data-speed="5">5×</button></div><button id="redo" title="Restart world" aria-label="Restart world"></button><button id="help" title="How to play" aria-label="How to play">?</button></div></header>
-<div class="labstrip"><button id="compare">Compare villages</button><button id="streak" title="See the happiness timeline"></button><button id="liveChart" aria-label="Show happiness timeline"></button></div>
+<div class="tools"><button id="pause" aria-label="Pause"></button><div class="speeds"><button data-speed="1" class="on">1×</button><button data-speed="2">2×</button><button data-speed="5">5×</button></div><button id="redo" title="Restart world" aria-label="Restart world"></button><button id="audio" title="Sound settings" aria-label="Sound settings"></button><button id="help" title="How to play" aria-label="How to play">?</button></div></header>
+<section id="stories" aria-labelledby="storyTitle">
+<div class="row storyRow"><h2 id="storyTitle">Pick a story</h2><span>Tap to start a new village at 2×</span></div>
+<div id="scenes"></div>
+</section>
 <main>
 <section id="world" class="panel">
-<div class="topline"><button id="worldBtn"><span data-icon="world"></span><span id="worldName">Build day</span><span class="chev"></span></button>
+<div id="watch"><span id="happyNow"></span><span id="watchFor"></span></div><div class="topline"><button id="worldBtn"><span data-icon="world"></span><span id="worldName">Build day</span><span class="chev"></span></button>
 <div id="time"><span id="sun"></span><b id="day"></b><span id="clock"></span></div>
 <button id="happy" title="Happiness score"><span data-icon="star"></span><span><small>Happiness</small><strong id="score">0</strong></span><b id="rate">+0/s</b></button></div>
 <div class="scene"><canvas id="scene" aria-label="Live map with six villagers. Choose a villager below to inspect their needs." width=960 height=640></canvas><div id="bubbles"></div></div>
+<div class="labstrip"><button id="compare">Compare villages</button><button id="streak" title="See the happiness timeline"></button><button id="liveChart" aria-label="Show happiness timeline"></button></div>
 <div id="works" hidden></div><div id="status"><span data-icon="lock" id="stateIcon"></span><span id="statusTxt"></span></div>
 </section>
 <section class="panel people">
@@ -295,7 +358,8 @@ function drawCastle(ctx,level,back=false) {
  ctx.restore();
 }
 
-</script><script>
+</script>
+<script>
 function drawVillage(ctx,castleLevel=-1) {
  ctx.save();ctx.imageSmoothingEnabled=false;
  let seed=73;
@@ -468,7 +532,8 @@ function drawVillage(ctx,castleLevel=-1) {
  ctx.restore()
 }
 
-</script><script>
+</script>
+<script>
 // Six villagers, drawn on a 22 x 28 pixel grid. The origin is between the feet.
 function drawCritter(ctx,id,x,y,phase=0,action='idle',flip=false) {
   const t=phase+id*.739, walk=action==='walk', eat=action==='eat',
@@ -627,7 +692,8 @@ function drawCritter(ctx,id,x,y,phase=0,action='idle',flip=false) {
   ctx.restore();
 }
 
-</script><script>
+</script>
+<script>
 "use strict";
 // One rolling village day. A brief invitation or a conversation cut short never counts.
 const DAY_TICKS=1200;
@@ -750,7 +816,8 @@ function socialReport(g){
  return '<details class="socialreport"><summary>Conversation goals · '+late.length+' overdue</summary><p>Completed adult conversations · '+times.same+' same gender · '+times.different+' different genders.</p><p>Adults with daily goals · '+goals.length+'. Without enough possible partners · '+reach.length+'. Repeat talks with one person count once per rolling day.</p>'+(times.shortTicks?'<p><b>'+times.shortPoints.toLocaleString('en-US')+' Happiness points</b> earned during '+(times.shortTicks/10).toFixed(1)+' seconds with at least one missed goal. Utopia was impossible during those seconds.</p>':'')+'<div class="socialpeople">'+people.map(a=>'<p class="'+(a.overdue?'veto':'')+'"><b>'+a.n+'</b> · '+socialSummary(g,a)+(a.cappedTicks?' · '+(a.cappedTicks/10).toFixed(1)+'s overdue':'')+'</p>').join('')+'</div></details>'
 }
 
-</script><script>
+</script>
+<script>
 "use strict";
 // Each hazard has a different strain on needs, travel, supply, or voluntary talks.
 // name, detail, food/shelter/connection loss, walking speed, food/rest/chat gains
@@ -899,7 +966,8 @@ class HistoryLog{
  }
 }
 
-</script><script>
+</script>
+<script>
 "use strict";
 const bios=[
  // name, role, thought, food / shelter / connection depletion per second, starting bars, topic
@@ -1270,7 +1338,8 @@ class Valley{
  }
 }
 
-</script><script>
+</script>
+<script>
 "use strict";
 // Each person has a different stake in the five plans. A hard no wins over every incentive.
 const plans=[
@@ -1435,7 +1504,8 @@ class Town{
  }
 }
 
-</script><script>
+</script>
+<script>
 function drawProject(ctx,key,x,y,progress){
  ctx.save();ctx.translate(Math.round(x),Math.round(y));
  const ink='#45383c',walnut='#743f2d',pine='#af6337',oak='#d68c49',hay='#f8bf69',milk='#fff1ba',moss='#27563e';
@@ -1518,7 +1588,8 @@ function drawProject(ctx,key,x,y,progress){
  ctx.restore();
 }
 
-</script><script>
+</script>
+<script>
 "use strict";
 const interests=['Broccoli','Berries','Tiny cottages','Big houses','Story circles','Meeting strangers'];
 const channels={auto:'Choose each time',person:'In person only',online:'Computer only',classic:'Classic rules'};
@@ -1655,7 +1726,8 @@ function worldSettings(g){
  return '<div class="chatprefs">'+field('channel','Conversations',channels,g.channel)+field('webGain','Computer gain',connectionRates,g.opts.webGain||16)+field('supply','Starting menu',menus,g.menu)+'<p>New stalls can offer other dishes. Classic restores the earlier rules and ignores these two settings.</p></div>'
 }
 
-</script><script>
+</script>
+<script>
 // The displayed group is a view of the full run. It never affects the simulation.
 const zonePicks = new WeakMap();
 function zoneResults(g, mask) {
@@ -1706,7 +1778,475 @@ function wireZones(g,container) {
  };
 }
 
-</script><script>
+</script>
+<script>
+// Tiny storybook illustrations for the six quick starts.
+function drawPreset(canvas, mode) {
+  canvas.width = canvas.height = 32;
+  const c = canvas.getContext('2d');
+  const ink='#243f3f', gold='#ffc447', orange='#e88429', cream='#fff1a0',
+        snow='#fffbea', white='#e6f9ff', blue='#81bbde', steel='#526d95',
+        red='#e95561', brown='#9b492e', pink='#ff8396';
+  function r(color,x,y,w=1,h=1) {
+    c.fillStyle=color; c.fillRect(x,y,w,h);
+  }
+  function oval(col,x,y,a,b) {
+    for(let j=-b;j<=b;j++){
+      const i=Math.round(a*Math.sqrt(1-(j/(b+.28))**2));
+      r(col,x-i,y+j,2*i+1);
+    }
+  }
+  function star(x,y) {
+    r(ink,x-3,y-1,7,3);r(ink,x-1,y-3,3,7);r(ink,x-2,y-2,5,5);
+    r(gold,x-2,y,5);r(gold,x,y-2,1,5);r(cream,x,y);
+  }
+  function smile(x,y) {
+    for(const dx of [-6,4]){
+      r(ink,x+dx,y,2,3);r(snow,x+dx,y);
+    }
+    r(ink,x-2,y+2,1,1);r(ink,x+1,y+2);r(ink,x-1,y+3,2);
+  }
+  if(mode==='build'){
+    // Oblique mallet, iron end caps and a yellow safety helmet.
+    for(let i=0;i<14;i++){
+      r(ink,18-i,10+i,7,7);
+      r(brown,19-i,12+i,4,4);r(orange,19-i,11+i,3,3);
+    }
+    for(let j=0;j<2;j++){
+      for(let i=0;i<13;i++){
+        const x=17+i,y=2+i;
+        if(!j)for(let k=0;k<7;k++)r(ink,x-k-1,y+k-1,4,4);
+        else for(let k=0;k<7;k++)
+          r((i<3||i>9)?[white,white,blue,blue,blue,steel,steel][k]:
+            (i===3||i===9)?ink:[cream,gold,orange,orange,orange,brown,brown][k],x-k,y+k,2);
+      }
+    }
+
+    oval(ink,13,23,11,8); // brim covers lower half
+    r(ink,1,24,26,5);r(ink,3,28,22,2);
+    oval(orange,13,23,9,7);oval(gold,12,22,8,6);
+    r(ink,10,12,7,10);r(orange,11,14,5,10);r(gold,11,14,3,9);r(cream,11,14,2,5);
+    r(cream,6,18,3,2);r(cream,5,20,2,2);r(orange,17,21,2,3);
+    r(ink,3,24,21);r(orange,3,25,22,3);r(gold,3,25,22);r(cream,4,25,9);
+    r(ink,4,28,20,2);c.clearRect(0,30,32,2);
+    star(5,7);
+  } else if(mode==='castle'){
+    r(ink,14,1,3,11);r(ink,16,2,10,6);r(ink,24,3,4,4);
+    r(red,16,3,8,4);r(red,23,4,3,2);r(pink,16,3,4);
+    r(ink,9,9,14,20);r(blue,11,11,10,14);r(white,11,11,8,10);
+    r(ink,14,13,3,5);r(gold,15,15,1,3);
+    r(ink,3,18,26,12);r(steel,4,19,24,9);r(blue,5,19,21,8);
+    for(const x of [1,21]){
+      r(ink,x,10,4,5);r(ink,x+6,10,4,5);r(ink,x,13,10,5);
+      r(ink,x+1,17,8,12);r(blue,x+2,13,6,3);r(white,x+1,11,2,4);r(white,x+7,11,2,4);
+      r(white,x+2,14,6);r(steel,x+3,17,4,11);r(blue,x+3,18,3,9);
+      r(ink,x+4,19,2,4);r(white,x+3,24,2);
+    }
+    oval(ink,15,24,5,4);r(ink,10,24,11,6);r(ink,19,23,3,7);
+    r(brown,12,24,8,5);r(brown,14,22,4,2);
+    for(let i=0;i<3;i++)r(orange,13+2*i,24,1,5);
+    r(ink,1,27,9,3);r(ink,22,27,9,3);r('#90ce58',3,28,6);r('#90ce58',23,28,6);
+  } else if(mode==='gate'){
+    oval(ink,14,15,13,10);r(ink,2,15,24,7);
+    oval(brown,14,15,11,8);oval(orange,14,14,11,7);oval(gold,13,13,9,6);
+    for(let x of [9,15,21]){
+      for(let i=0;i<3;i++){
+        r(brown,x-i,8+2*i,3,2);r(cream,x-i-1,8+2*i,2,2);
+      }
+    }
+    r(cream,4,13,2,3);r(snow,5,12,2);r(brown,9,17,2);r(brown,7,16);
+    oval(ink,22,15,6,6);oval(white,22,15,4,4);oval(ink,22,15,3,3);
+    r(ink,16,15,13,5);r(white,18,15,1,4);r(blue,26,15,1,4);
+    r(ink,14,17,17,11);r(ink,16,16,13,14);
+    r(orange,16,18,13,10);r(gold,16,18,12,8);r(cream,16,18,12);r(snow,17,19,2);
+    r(ink,21,20,3,3);r(ink,22,23,1,2);r(ink,21,24,3);
+  } else if(mode==='storm'){
+    for(let i=0;i<3;i++){
+      const col=[ink,steel,blue][i];
+      oval(col,8,13-i,7-i,6-i);oval(col,22,13-i,8-i,6-i);
+      oval(col,16,10,9-i,8-i);r(col,7,12,16,8-i*2);
+    }
+    r(white,11,6,2,2);r(white,13,5,5,2);r(white,5,10,4,2);r(white,22,9,4,2);
+    for (const [x,y] of [[6,21],[25,21],[28,17]]){
+      for(let i=0;i<4;i++)r(ink,x-(i>>1)-1,y+i,4,4);
+      for(let i=0;i<4;i++)r(i===0?white:'#45ccff',x-(i>>1),y+1+i,2,2);
+    }
+    for(let j=0;j<2;j++)for(let i=0;i<2;i++)for(let k=0;k<8;k++){
+      const x=(i?16:15)-Math.floor(.65*k),y=13+i*8+k;
+      if(!j)r(ink,x-2,y-1,(i?6-Math.floor(k*.68):7)+4,3);
+      else r(k===0?cream:gold,x,y,i?6-Math.floor(k*.68):7);
+    }
+    r(cream,13,18,2,3);r(cream,14,16,2,2);
+  } else if(mode==='commons'){
+    const rows=[[5,6],[4,8],[3,10],[2,12],[2,13],[2,14],[2,14],[2,14],[2,14],[2,14],[3,13],[3,13],[4,12],[5,11],[6,10],[7,9],[8,8],[9,7],[10,6],[11,5],[12,4],[13,3],[14,2]];
+    for(let j=0;j<2;j++)rows.forEach(([x,w],i)=>{
+      for(const a of [x,32-x-w]){
+        if(!j)r(ink,a-1,5+i,w+2,4);
+        else {r('#c53966',a,7+i,w);if(i<20)r(i>12?red:pink,a,7+i,w-1)}
+      }
+    });
+    r(pink,14,12,4,8);r(red,14,20,4,5);r(red,15,25,2);
+    r('#ffd2cd',5,10,5,2);r(snow,6,10,3,2);r('#ffd2cd',4,12,2,3);
+    r('#e75066',7,17,3,2);r('#e75066',22,17,3,2);
+    smile(16,14);star(27,5);star(5,25);
+  } else if(mode==='feast'){
+    for (const [x,y] of [[9,4],[15,2],[21,3]]){
+      for(let i=0;i<7;i++)r(ink,x+Math.round(Math.sin(i))-1,y+i,4,3);
+      for(let i=0;i<7;i++)r(snow,x+Math.round(Math.sin(i)),y+i+1,2);
+    }
+    oval(ink,15,17,13,7);oval(orange,15,17,11,5);oval(gold,15,16,10,4);
+    for(const x of [10,15,20]){
+      r(brown,x,14,2,2);r(brown,x-1,16,2,2);r(cream,x-2,16);
+    }
+    r(ink,3,19,26,6);r(ink,5,25,22,3);r(ink,7,28,18,2);
+    r(steel,5,21,22,3);r(steel,7,24,18,4);r(blue,6,21,20,3);r(blue,7,24,16,3);
+    for(let i=0;i<5;i++)oval(ink,4+6*i,19,3,3);
+    r(ink,3,18,26,4);
+    for(let i=0;i<5;i++)r(orange,3+6*i,17,4);
+    for(let i=0;i<5;i++){r(orange,3+6*i,18,4,3);r(cream,3+6*i,18,4);r(gold,4+6*i,19,i===4?2:5)}
+    smile(16,23);r(pink,8,25,2);r(pink,22,25,2);
+  }
+}
+
+</script>
+<script>
+// Single-tap starts use the same six villagers and scoring as custom worlds.
+const quickStories = {
+ build: { name:'Build day', mode:'build', tag:'Five projects',
+  hook:'Can six neighbors build all five projects while keeping everyone fed, safe and connected?',
+  report:g=>g.town.opened===5?'All five are open! Can everyone stay happy for two minutes?':g.town.p[2].open&&!g.town.p[3].open?'The cottage is open! Can the crew finish the big house too?':g.town.p[3].open?'The big house is ready. Watch who gets a bed.':'The big house takes 12 shifts. The cottage needs only 4. Which opens first?' },
+ castle: { name:'Fort rescue',mode:'castle',tag:'Save the valley',
+  hook:'Two villagers are safe in the fort. Will they build shelters for the four outside?',
+  report:g=>g.level===3?'All three shelters are up. The green patches now protect people outside.':g.level?'The first shelter lets both groups meet. Watch for more safe ground.':'Bean and Fig can send building supplies over the wall. Watch the brown grass.' },
+ gate: { name:'Toast toll',mode:'gate',tag:'Talk to eat',
+  hook:'Pip demands a chat for toast. Will hungry Miso talk or try the crowded garden?',
+  report:g=>!g.gate?'The bakery is open to everyone. Watch who finally gets breakfast.':g.garden?'The villagers opened a second stand to get around Pip’s toll.':('A chat with Pip buys 30 seconds of bakery access. Active passes · '+g.a.filter(a=>a.i&&a.pass>g.t).length) },
+ storm: { name:'Rain rush',mode:'storm', tag:'Leaky roofs',
+  hook:'The village is soaked. Can everyone get dry with only two good beds?',
+  options:{beds:2}, report:g=>'Below their shelter target · '+g.a.filter(a=>a.v[1]<a.goals[1]).length+'/6. Watch who gets a bed when it rains.' },
+ feast: { name:'Pie revolt',mode:'build',tag:'Broccoli only',
+  hook:'Both kitchens serve broccoli. Miso hates it. Can the crew open a pie cart in time?',
+  options:{menu:'broccoli'}, report:g=>g.town.p[1].open?'The pie cart is open! Total visits so far · '+g.town.p[1].uses:'Miso has '+Math.floor(g.a[1].v[0])+' food left. Pie cart progress · '+g.town.p[1].work+' of 4 shifts.' },
+ commons: { name:'Easy street',mode:'commons',tag:'Chase Utopia',
+  hook:'Plenty of seats, fair queues and clear skies. How long can all six stay happy together?',
+  options:{food:4,beds:4,daily:'off'}, report:g=>'Best time with all six happy so far is '+mmss(g.best/10)+'. Watch for the next streak.' }
+};
+function quickWorld(key){
+ const s=quickStories[key],g=new Valley(s.mode,{channel:'auto',menu:'mixed',webGain:16,coop:true,...s.options});
+ g.story=key;
+ if(key==='feast'){
+  g.town.propose(1,1);g.bubble(g.a[1],'Pie or bust!',4);
+  g.post('food','Both starting kitchens serve broccoli. Miso wants to build a berry pie cart.');
+ }
+ if(key==='commons'){
+  g.next=Infinity;g.drain=.78;
+  g.post('sun','Fair queues, slower need loss, extra places, no daily chat goals and a clear forecast.');
+ }
+ if(key==='storm')g.post('rain','One bed at the lodge and one at camp. Rain doubles outdoor shelter loss.');
+ return g;
+}
+function worldLabel(g){return quickStories[g.story]?.name||worlds[g.mode][0]}
+function startStory(key){
+ speed=2;document.querySelectorAll('[data-speed]').forEach(b=>b.classList.toggle('on',+b.dataset.speed===speed));
+ changeVillage(quickWorld(key));
+}
+function drawStory(g){
+ const s=quickStories[g.story];
+ const caption=$('watchFor');
+ set(caption,s?g.t<15?s.hook:s.report(g):worlds[g.mode][1]);
+ const n=g.rate;
+ set($('happyNow'),n===6?'6/6 · Utopia!':n+'/6 happy');
+ $('happyNow').classList.toggle('utopia',n===6);
+ if(g!==drawStory.current){
+  drawStory.current=g;
+  document.querySelectorAll('[data-story]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.story===g.story)));
+ }
+}
+function installStories(){
+ for(const [key,s] of Object.entries(quickStories)){
+  const b=document.createElement('button');b.dataset.story=key;
+  b.innerHTML='<canvas width="32" height="32" aria-hidden="true"></canvas><span>'+s.name+'<small>'+s.tag+'</small></span>';
+  b.setAttribute('aria-label','Start '+s.name);b.title=s.hook;
+  drawPreset(b.firstChild,key);
+  b.onclick=()=>startStory(key);
+  $('scenes').append(b);
+ }
+}
+
+</script>
+<script>
+// "The Green Behind the Mill" — 48 bars, 4/4, quarter = 92.
+// Each tune entry pairs an eighth-note position with a scale tone.
+// Uppercase starts on D4. Lowercase a–c are below, d–f above. A dash is a breath.
+function villageScore(bar, mood, n) {
+  const i = bar % 48, phrase = Math.floor(i / 8), measure = i % 8;
+  const bright = mood === 'utopia', dusk = mood === 'trouble';
+  const echo = Math.floor(bar / 48) % 2;
+  const [chord, tune] = [
+    // The lane. Short pickup on the last two eighths of the first bar.
+    ['D','0F2A3B4A6F7E'], ['G','0D3E4G6-'], ['F','0F2E3D4a6D'], ['A','0E4-6E7F'],
+    ['B','0B2A3F4F6E7D'], ['G','0G3F4E5D6b'], ['A','0a2c4E6F7E'], ['D','0D4-'],
+    // A call across the fields, then the reply in the lower register.
+    ['B','2F3A4B6d'], ['V','0A3F4E6D'], ['G','0B2A3G4D6G'], ['A','0E3-5A6B7C'],
+    ['B','0d3B4A6F'], ['F','0A2F4D5-'], ['G','2D3E4G6B'], ['A','0A4-6E7G'],
+    // The lane again, with an answering phrase.
+    ['D','0F2A3B4A6F7E'], ['G','0D3G4B6A'], ['F','0F2E3D4a6D'], ['A','0E4-6A7C'],
+    ['G','0d2B4G6B'], ['F','0A3E4F6D'], ['E','0E2D3b4G6F7E'], ['D','0D5-'],
+    // The pond. Leave space for the low strings and the water-like plucks.
+    ['E','0b4D7E'], ['B','0F4-'], ['G','2G4D6b'], ['D','0a4-6D'],
+    ['E','0E3F4G6B'], ['B','0A4F6-'], ['G','0G3B4d6B'], ['A','0A4-'],
+    // Market dance. The high point only occurs here.
+    ['G','0G2B3d4B6A7G'], ['D','0F3A4d6-'], ['E','0e2d3B4G6E'], ['A','0C3B4A6-'],
+    ['B','0B2d3e4f6d'], ['F','0A2F4A6B'], ['G','0d2B3A4G6F'], ['A','0E4-6E7G'],
+    // Homeward. Land on the tonic and let the strings resolve.
+    ['D','0F2A3B4A6F7E'], ['G','0D3E4G6-'], ['B','0F2B4A6F7D'], ['A','0E4-6E7F'],
+    ['G','0G2B3A4G6D'], ['F','0F3E4D6a'], ['A','0c2E4A5G6F7E'], ['D','0D5-']
+  ][i];
+  // Bass, then four strings of the lute. F and V are first and second inversions of D.
+  const [root, ...lute] = {
+    D:[50,57,62,66,69], F:[42,57,62,66,69], V:[45,54,57,62,66],
+    G:[43,55,59,62,67], A:[45,57,61,64,69], B:[47,54,59,62,66], E:[40,55,59,64,67]
+  }[chord];
+  const pitch = {a:57,b:59,c:61,D:62,E:64,F:66,G:67,A:69,B:71,C:73,d:74,e:76,f:78};
+  const lilt = x => x * 0.5 + (x % 2 ? 0.075 : 0);
+  const hush = phrase === 3 || (measure === 7 && phrase !== 1);
+  const level = [0.94, 1, 0.93, 0.78, 1.04, 0.88][phrase] * (measure === 7 ? 0.86 : 1);
+  function play(sound, key, at, length, vel) {
+    // Parallel Dorian keeps the tonic and most melody notes in place when weather changes.
+    if (dusk && sound !== 'drum' && sound !== 'tick' && (key % 12 === 6 || key % 12 === 1)) key--;
+    n(sound, key, at, Math.min(length, 4 - at), vel * level);
+  }
+
+  play('bass', root, 0, hush ? 3.55 : 1.85, 0.56);
+  if (!hush && (measure % 2 || phrase === 4)) play('bass', lute[0] - 12, 2.01, 1.22, 0.39);
+  const plucks = hush ? [[0,0],[2,1],[3,2],[5,3]] :
+    (i + echo) % 2 ? [[0,0],[1,1],[3,2],[6,3]] : [[0,0],[2,2],[3,1],[5,3]];
+  for (const [step, string] of plucks) {
+    play('harp', lute[string], lilt(step) + 0.012, 1.12, step === 0 ? 0.52 : step % 2 ? 0.36 : 0.43);
+  }
+  if (hush || dusk || (phrase === 2 && measure % 2 === 0)) {
+    play('strings', lute[1], 0, 3.86, dusk ? 0.30 : 0.23);
+    if (hush) play('strings', lute[2], 0.05, 3.79, 0.19);
+  }
+  const pluckedTune = phrase === 3 || (echo && (phrase === 0 || phrase === 2));
+  for (let t = 0; t < tune.length; t += 2) {
+    const step = +tune[t], key = pitch[tune[t+1]];
+    if (!key) continue;
+    const onset = lilt(step), space = lilt(+(tune[t+2] || 8)) - onset;
+    const accent = step === 0 ? 0.68 : step % 2 ? 0.49 : 0.59;
+    play(pluckedTune ? 'harp' : 'flute', key + (pluckedTune ? 12 : 0), onset, space * (pluckedTune ? 0.98 : 0.88), accent);
+    if (bright && !pluckedTune && !step && measure % 2 === 0) play('bell', key + 12, 0.028, 1.7, 0.28);
+  }
+  if (bright && measure % 2 && !hush) play('bell', lute[2]+12, lilt(5), 1.1, 0.27);
+  if (dusk || phrase === 4) play('drum', 40, 0, 0.55, dusk ? 0.43 : 0.31);
+  if (!hush && !dusk && (bright || phrase === 1 || phrase === 4)) {
+    play('tick', 62, 1.015, 0.12, 0.23);
+    play('tick', 62, 3.015, 0.12, 0.19);
+  }
+}
+
+</script>
+<script>
+'use strict';
+// A shared Web Audio orchestra. Music follows the audio clock, never simulation speed.
+function gameAudio({name,track,score,bpm,mood,soft,palette,paused}){
+ const button=document.getElementById('audio'), key=name+'.mix.v1';
+ const defaults={music:54,fx:64,muted:false}, mix={...defaults};
+ try{
+  const old=JSON.parse(localStorage.getItem(key)||'{}');
+  for(const k of ['music','fx'])if(Number.isFinite(old[k]))mix[k]=Math.max(0,Math.min(100,old[k]));
+  mix.muted=old.muted===true;
+ }catch{}
+ const last={music:mix.music||54,fx:mix.fx||64};
+ const prompt=document.createElement('button');
+ prompt.id='audioHint';prompt.textContent='♫  Tap anywhere for sound';
+ prompt.hidden=true;document.body.append(prompt);
+ const panel=document.createElement('dialog');
+ panel.id='mixer';panel.setAttribute('aria-labelledby','mixTitle');
+ const svg=on=>'<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3z '+(on?'M16 8q4 4 0 8 M19 4q7 8 0 16':'M16 10l5 5m0-5-5 5')+'"/></svg>';
+ const strip=(k,label)=>'<div class="mixStrip"><button id="'+k+'Switch" aria-label="'+label+'" type="button"></button><label for="'+k+'Gain">'+label+'</label><output id="'+k+'Value"></output><input type="range" id="'+k+'Gain" min="0" max="100" value="'+mix[k]+'"></div>';
+ panel.innerHTML='<div class="mixRow"><h2 id="mixTitle">Sound settings</h2><button aria-label="Close sound settings" id="mixClose">×</button></div><div class="mixTrack"><canvas width="84" height="36" id="mixMeter" aria-hidden="true"></canvas><div><strong>'+track+'</strong><small id="mixState"></small></div></div>'+strip('music','Music')+strip('fx','Sound effects')+'<div class="mixRow"><button id="allSound"></button><button id="mixDone">Done</button></div>';
+ document.body.append(panel);
+ const $=id=>panel.querySelector('#'+id);
+ let ctx,music,fx,noise,master,analyser,unavailable=false,ever=false,ducked;
+ const beat=60/bpm, waves={}, active=new Set(),lim={},queue=[];
+ let bar=0,at=0;
+ const patterns={
+  bass:[1,.48,.19,.1,.06,.04],flute:[1,.17,.08,.027,.014],harp:[1,.42,.23,.045,.09,.038,.016,.009],
+  horn:[.86,1,.57,.45,.26,.13,.09,.05,.02,.02],strings:[1,.66,.42,.29,.28,.18,.12,.07,.05,.04,.025,.016,.018],
+  bell:[1,.26,.027,.018,.055,.01],woody:[1,.07,.36,.04,.05]
+ };
+ function connect(){
+  const A=window.AudioContext||window.webkitAudioContext;
+  if(!A)throw Error('Web Audio');
+  ctx=new A();
+  const bus=()=>ctx.createGain();
+  music=bus();fx=bus();master=bus();master.gain.value=.9;
+  music.connect(master);fx.connect(master);
+  const comp=ctx.createDynamicsCompressor();
+  comp.threshold.value=-12;comp.ratio.value=5;comp.knee.value=9;comp.attack.value=.004;comp.release.value=.22;
+  analyser=ctx.createAnalyser();analyser.fftSize=1024;analyser.smoothingTimeConstant=.63;
+  master.connect(comp);comp.connect(analyser);analyser.connect(ctx.destination);
+  // A filtered room echo is fed from the music bus only.
+  const delay=ctx.createDelay(1),tail=bus(),filter=ctx.createBiquadFilter();
+  delay.delayTime.value=beat*.75;filter.frequency.value=1950;tail.gain.value=soft?.12:.21;
+  music.connect(delay);delay.connect(filter);filter.connect(tail);tail.connect(master);tail.connect(delay);
+  noise=ctx.createBuffer(1,ctx.sampleRate,ctx.sampleRate);
+  let z=53;const data=noise.getChannelData(0);
+  for(let i=0;i<data.length;i++){z=(Math.imul(z,1664525)+1013904223)>>>0;data[i]=z/2147483648-1}
+  for(let [k,h] of Object.entries(patterns)){
+   waves[k]=ctx.createPeriodicWave(new Float32Array(h.length+1),new Float32Array([0,...h]))
+  }
+  ctx.onstatechange=()=>{if(ctx.state==='running'){ever=true;schedule()}paint()};
+  setInterval(schedule,60); levels();
+ }
+ function any(){return !mix.muted&&(mix.music>0||mix.fx>0)}
+ function unlock(){
+  if(document.hidden||!any()||unavailable)return;
+  try{
+   if(!ctx)connect();
+   if(ctx.state!=='running')ctx.resume().then(()=>{schedule();paint()}).catch(paint);
+   else if(!ever){ever=true;schedule();paint()}
+  }catch{unavailable=true;paint()}
+ }
+ function levels(){
+  if(!ctx||unavailable)return;
+  ducked=paused()&&!panel.open;
+  music.gain.setTargetAtTime(mix.music/100*(ducked?.37:1),ctx.currentTime,.055);
+  fx.gain.setTargetAtTime(mix.fx/100,ctx.currentTime,.018);
+  master.gain.setTargetAtTime(any()?.9:0,ctx.currentTime,.016);
+ }
+ // All voices are finite, with attack/release ramps to avoid clicks.
+ function voice(bus,w,f,t,d,amp,attack=.005,hold=0,to=f,pan=0,vib=0){
+  if(active.size>60||amp<=0)return;
+  const src=w==='noise'?ctx.createBufferSource():ctx.createOscillator(),env=ctx.createGain();
+  let node=src;
+  if(w==='noise'){
+   src.buffer=noise;
+   node=ctx.createBiquadFilter();node.type='bandpass';node.frequency.value=f;node.Q.value=.85;src.connect(node)
+  }else{
+   if(waves[w])src.setPeriodicWave(waves[w]);else src.type=w;
+   src.frequency.setValueAtTime(f,t);
+   if(to!==f)src.frequency.exponentialRampToValueAtTime(to,t+d*.86);
+   if(vib)for(let x=.14;x<d;x+=.05)src.detune.linearRampToValueAtTime(vib*Math.sin(x*30),t+x);
+  }
+  env.gain.setValueAtTime(0,t);env.gain.linearRampToValueAtTime(amp,t+attack);
+  if(hold>attack)env.gain.linearRampToValueAtTime(amp*.81,t+hold);
+  env.gain.exponentialRampToValueAtTime(.00001,t+d);
+  node.connect(env);
+  if(pan&&ctx.createStereoPanner){let p=ctx.createStereoPanner();p.pan.value=pan;env.connect(p);p.connect(bus)}
+  else env.connect(bus);
+  active.add(src);src.onended=()=>{active.delete(src);src.disconnect();env.disconnect()};
+  src.start(t);src.stop(t+d+.012)
+ }
+ const hz=p=>440*Math.pow(2,(p-69)/12);
+ function play(i,p,t,len,v){
+  let f=hz(p),d=beat*len;
+  const a=(wave,m,s,vol,up,hold,pan,vib=0)=>voice(music,wave,f*m,t,s,v*vol,up,hold,f*m,pan,vib);
+  switch(i){
+   case 'bass': a(i,1,d+.44,.26,.019,d*.41,0);break;
+   case 'harp': a(i,1,d+.64,.23,.007,.055,-.25);a('sine',2.004,.28,.045,.003,0,-.27);break;
+   case 'flute': a(i,1,d+.21,.115,.061,d*.86,.12,7);a('noise',3.1,.16,.028,.037,0,.12);break;
+   case 'horn': a(i,1,d+.4,.207,.1,d*.82,.08,4);break;
+   case 'strings':
+    for(const m of [.997,1.003])a(i,m,d+.64,.124,.28,d*.79,m<1?-.42:.42,3);break;
+   case 'bell':a('bell',1,d+.78,.163,.006,0,.28);a('sine',2.74,.43,.027,.005,0,.33);break;
+   case 'drum':voice(music,'sine',f*1.8,t,.49,v*.25,.004,.02,f*.63);a('noise',6,.14,.14,.003,0,0);break;
+   case 'tick':a('noise',10,.145,.18,.007,.02,-.19);break;
+  }
+ }
+ function schedule(){
+  if(!ctx||ctx.state!=='running'||document.hidden||unavailable)return;
+  if(ducked!==(paused()&&!panel.open))levels();
+  if(!mix.music||mix.muted){queue.length=0;at=0;return}
+  const t=ctx.currentTime,until=t+.18;
+  if(at<t-.25){queue.length=0;at=0}
+  if(!at)at=t+.03;
+  if(at<until){
+   score(bar++,mood(),(i,p,b,len,v)=>queue.push([i,p,at+b*beat,len,v]));
+   queue.sort((a,b)=>a[2]-b[2]);at+=beat*4;
+  }
+  while(queue.length&&queue[0][2]<until){
+   const ev=queue.shift();if(ev[2]<t-.06)continue;
+   ev[2]=Math.max(ev[2],t);play(...ev)
+  }
+ }
+ function cue(event,crit=false){
+  if(!ctx||!mix.fx||mix.muted||ctx.state!=='running'||document.hidden)return;
+  const t=ctx.currentTime+.005,rule=palette[event];if(!rule||(lim[event]||0)>t)return;
+  lim[event]=t+rule[0];
+  const note=(w,f,end,d,amp,delay=0,pan=0)=>voice(fx,w,f,t+delay,d,amp,.005,0,end,pan);
+  const noise=(hz,d,amp,delay=0)=>note('noise',hz,hz,d,amp,delay);
+  const chime=(keys,step=.085,vol=.13,w='bell',life=.61)=>keys.forEach((n,i)=>note(w,hz(n),hz(n),life,vol,i*step));
+  rule[1](note,noise,chime,crit)
+ }
+ function paint(){
+  const live=any()&&ctx?.state==='running';
+  button.innerHTML=svg(live);
+  prompt.hidden=!!(live||!any()||unavailable||ever||panel.open);
+  button.title=unavailable?'Sound unavailable':live?'Sound settings':'Sound settings · tap for audio';
+  button.setAttribute('aria-label','Sound settings');
+  $('mixState').textContent=unavailable?'Audio unavailable in this browser':!any()?'Muted':!live?'Tap a control to enable audio':!mix.music?'Effects only':!mix.fx?'Music only':'Music and effects';
+  $('allSound').textContent=any()?'Mute all':'Unmute';
+  for(const k of ['music','fx']){
+   $(k+'Gain').value=mix[k];$(k+'Value').textContent=mix[k]+'%';
+   const sw=$(k+'Switch');sw.innerHTML=svg(!mix.muted&&mix[k]);sw.setAttribute('aria-pressed',String(!!(!mix.muted&&mix[k])));
+  }
+ }
+ function changed(){
+  if(mix.music||mix.fx)unlock();
+  levels();paint();
+  try{localStorage.setItem(key,JSON.stringify(mix))}catch{}
+ }
+ for(const k of ['music','fx']){
+  $(k+'Switch').onclick=()=>{
+   mix[k]=mix[k]&&!mix.muted?0:last[k];mix.muted=false;changed();
+   if(k==='fx')cue('sample')
+  };
+  $(k+'Gain').oninput=e=>{
+   mix[k]=Number(e.target.value);if(mix[k]){last[k]=mix[k];mix.muted=false}
+   changed()
+  }
+ }
+ $('fxGain').onchange=()=>cue('sample');
+ $('allSound').onclick=()=>{
+  mix.muted=!!any();
+  if(!mix.muted&&!mix.music&&!mix.fx)Object.assign(mix,last);
+  changed()
+ };
+ const meter=$('mixMeter').getContext('2d'),bins=new Uint8Array(512);
+ function bars(){
+  if(!panel.open)return;
+  meter.clearRect(0,0,84,36);meter.fillStyle=soft?'#24775c':'#f6c36a';
+  bins.fill(0);analyser?.getByteFrequencyData(bins);
+  for(let i=0;i<12;i++){
+   const h=Math.max(3,Math.floor(34*bins[i+1]/255));
+   meter.fillRect(i*7,36-h,5,h)
+  }
+  requestAnimationFrame(bars)
+ }
+ button.onclick=()=>{panel.showModal();paint();levels();bars()};
+ $('mixDone').onclick=$('mixClose').onclick=()=>panel.close();
+ panel.onclose=()=>levels();
+ panel.onclick=e=>{
+  const r=panel.getBoundingClientRect();
+  if(e.target===panel&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))panel.close()
+ };
+ // Some mobile browsers defer audio until a gesture inside the game.
+ for(const event of ['pointerdown','touchend','click'])document.addEventListener(event,unlock,{passive:true,capture:true});
+ document.addEventListener('keydown',e=>{if(['Space','Enter','1','2','4','5'].includes(e.code)||['1','2','4','5'].includes(e.key))unlock()},true);
+ document.addEventListener('visibilitychange',()=>{
+  if(!ctx)return;
+  if(document.hidden)ctx.suspend().catch(()=>{});
+  else if(ever)unlock()
+ });
+ window.addEventListener('pageshow',unlock);
+ unlock();paint();
+ return {cue,open:()=>panel.open}
+}
+
+</script>
+<script>
 "use strict";
 const $=id=>document.getElementById(id), ink='#243f3f';
 const sv=(p,size=20)=>'<svg aria-hidden="true" class="pixel" viewBox="0 0 16 16" width="'+size+'" height="'+size+'" fill="none" stroke="'+ink+'" stroke-width="1.3" stroke-linejoin="round">'+p+'</svg>';
@@ -1743,7 +2283,8 @@ function titleArt(){
  rect(10,17,2,3,ink);rect(21,17,2,3,ink);rect(14,20,2,1,ink);rect(18,20,2,1,ink);rect(16,21,2,1,ink);rect(8,20,3,2,'#fa8067');rect(22,20,3,2,'#fa8067');
 }
 titleArt();document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon,el.parentNode.id==='happy'?25:18));$('redo').innerHTML=icon('redo');
-let world=new Valley("build"),speed=1,paused=false,focus=-1;
+installStories();
+let world=quickWorld("build"),speed=1,paused=false,focus=-1;
 const worlds={build:['Build day','Broccoli or pies? A cottage or a mansion? Villagers choose which projects to build, who to help and when to walk away.'],castle:['Hilltop fort','Bean and Fig live inside the walls. Dangerous grass drains shelter. Can they build three safe outposts before the valley falls apart?'],mixed:['Odd ducks','Different thresholds for everyone. Pip needs 20 / 20 / 50. Miso needs 70 / 50 / 10.'],gate:['Pantry toll','Pip controls the bakery. Talk first or try the small public garden.'],normal:['Everyday chaos','Open bakery, pushy neighbors and the occasional disaster.'],commons:['Good neighbors','Open doors, fair queues and no pestering. Everyone still needs to agree to a chat.'],storm:['Soggy season','Wet socks galore. Frequent downpours and surprise closures.']};
 const sky=$('scene'),cx=sky.getContext('2d'),map=document.createElement('canvas');
 map.width=480;map.height=320;drawVillage(map.getContext('2d'));cx.imageSmoothingEnabled=false;cx.scale(2,2);
@@ -1808,11 +2349,11 @@ let lastMap=-1;function draw(){
 function entry(l){return '<div class="line">'+icon(l.type,16)+'<span class="stamp">'+clockText(l.t)+'</span><span>'+l.msg+'</span></div>'}
 function render(){
  let g=world;
- updateStats(g);
+ updateStats(g);drawStory(g);
  set($('score'),g.score.toLocaleString('en-US'));set($('rate'),'+'+g.rate+'/s');set($('earning'),g.rate+'/6 scoring');
  $('earning').classList.toggle('zero',!g.rate);$('rate').classList.toggle('zero',!g.rate);
  set($('day'),'Day '+dayNum(g.t));set($('clock'),clockText(g.t));markup($('sun'),icon(g.wet?'rain':g.night?'moon':'sun',21));
- set($('worldName'),worlds[g.mode][0]);
+ set($('worldName'),worldLabel(g));
  for(let a of g.a){
   let [e,j,s,m]=row[a.i];set(j,a.job);
   let badge=s.nextElementSibling;set(badge,(a.gender==='man'?'M':'W')+(a.dailyTarget?' · '+Math.min(a.dayCount,a.dailyTarget)+'/'+a.dailyTarget+' '+(a.dailyGender==='man'?'M':'W'):''));
@@ -1861,8 +2402,11 @@ function groupScores(g){
 }
 function helpStatus(g){return g.toggled?'Helping changed':g.coop?'Helping on':'Helping off'}
 function fresh(mode,coop=world.opts.coop??true,channel=world.channel,menu=world.menu,webGain=world.opts.webGain||16){
- if(world.seconds)oldRuns.unshift([worlds[world.mode][0],world.score,world.seconds,percent(world),helpStatus(world),world.castle?groupScores(world):""]);oldRuns.length=Math.min(oldRuns.length,8);
- world=new Valley(mode,{coop,channel,menu,webGain});acc=0;paused=false;box.close();render();draw()
+ changeVillage(new Valley(mode,{coop,channel,menu,webGain}));
+}
+function changeVillage(next){
+ if(world.seconds)oldRuns.unshift([worldLabel(world),world.score,world.seconds,percent(world),helpStatus(world),world.castle?groupScores(world):""]);oldRuns.length=Math.min(oldRuns.length,8);
+ world=next;acc=0;paused=false;box.close();render();draw()
 }
 function chooseWorld(){
  modal('Choose a starting world','<p>Picking a world starts a fresh score. Your last eight runs stay on the scoreboard until you reload.</p>'+worldSettings(world)+'<label class="world-settings"><input type="checkbox" id="give" checked> Villagers volunteer when their needs are met</label>'+['build','castle','gate','mixed','normal','commons','storm'].map(k=>'<button class="scenario" data-mode="'+k+'"><b>'+worlds[k][0]+(k===world.mode?' · current':'')+'</b><span>'+worlds[k][1]+'</span></button>').join(''));
@@ -1874,11 +2418,11 @@ function scores(){let g=world;
 $('happy').onclick=$('earning').onclick=scores;
 $('worldBtn').onclick=chooseWorld;
 $('history').onclick=()=>modal('Village chatter','<p>Newest first · '+world.stats.talk+' complete chats, '+world.stats.cut+' cut short.</p>'+world.log.map(entry).join(''));
-$('redo').onclick=()=>{modal('Restart '+worlds[world.mode][0]+'?','<p>Restart with the original needs, rules and clock. Your score will go into previous runs.</p><div class="dialogrow"><button id="confirm">Restart</button><button id="cancel">Cancel</button></div>');$('confirm').onclick=()=>fresh(world.mode);$('cancel').onclick=()=>box.close()};
-$('help').onclick=()=>{modal('Welcome to Small Potatoes','<p>Six animals run their own tiny world. Compare villages runs timed experiments with up to 100 founders. Let it play, or change the conditions and watch what happens. One day takes two minutes at 1×.</p><h3>Read the bars</h3><p>'+icon('food')+' Food comes from the bakery or garden. '+icon('home')+' Shelter means safety, warmth and a dry place to rest. Rain and night make it fall faster. '+icon('heart')+' Connection grows during a conversation both animals accept.</p><p>Each villager usually chases their biggest shortfall. A friend can say no, leave to eat or get warm, or look for you again later. A pushy repeat request hurts trust. The icon by a name marks the biggest shortfall. Shared interests and remembering a friend make talks more rewarding.</p><h3>'+icon('star')+' Keep everyone above the marks</h3><p>Every second, each villager meeting all three targets adds one point. The default is 50% for each bar. Tap a villager to change their thresholds or how fast their needs fall. Tap Happiness to compare scores.</p><p>At zero the villager struggles and stops scoring. Emergency food or blankets arrive after three seconds at zero. Connection still needs a willing partner. Nobody dies.</p><h3>Likes, dislikes & relationships</h3>'+traitGuide+geneGuide+'<h3>Daily conversations</h3><p>M and W mean man and woman. The first letter identifies the villager. “W · 1/2 W” means a woman has talked to one of two different women she wants to connect with. Tap a villager to set the goal or turn it off. A completed, willing conversation counts for each person independently. Other conversations still matter.</p><p>After the first 120 seconds of adulthood, a missed rolling goal caps connection just below its target until the goal is met. Only that villager stops earning points. Tap Happiness to see who was affected. Attraction influences whom people seek out and is separate from friendship.</p><h3>Build day</h3><p>Tap a building plan to see its crew. Change preferences by tapping a villager. A dislike rules out building and using that project. An optional emergency bite is available at the original food sites. A favorite can motivate a shift when a villager has that need and enough energy to work. Others may volunteer after 2.5 seconds of meeting their marks. A shift costs 3 food, 2 shelter and some time.</p><p>After 55 seconds and three openings, villagers start planning ahead. A full meal at a new stall, rest at a new home or a completed fireside talk comes with a short-lived benefit. Packed lunches, warm coats and plans to meet again slow that need’s decline by 52% for about 50 seconds. A conversation always requires two willing friends.</p><h3>Try an experiment</h3><p>Choose a world at the top left. Open a gate, serve soup, bring rain, or change Fair play to stop seat hoarding and pestering. After 2.5 seconds above all three marks, a villager can volunteer to share supplies or listen. Emergency deliveries still work when Helping is off. In Hilltop fort, the two insiders can build three outposts from behind the wall. It takes two shifts to finish each one. Outside the fort, villagers can rest in them. Brown grass drains shelter 2.35× as fast, while the green patches around outposts halve the usual drain. Try the same world with volunteering unchecked and compare scores. Work in progress can finish.</p><p>Dialogs pause the simulation. Space pauses or resumes, 1, 2 and 5 set speed. This is a fictional simulation. Weather and decisions vary from run to run.</p><button id="scenarios">Choose a world</button>');$('scenarios').onclick=chooseWorld};
+$('redo').onclick=()=>{modal('Restart '+worldLabel(world)+'?','<p>Restart with the original needs, rules and clock. Your score will go into previous runs.</p><div class="dialogrow"><button id="confirm">Restart</button><button id="cancel">Cancel</button></div>');$('confirm').onclick=()=>world.story?changeVillage(quickWorld(world.story)):fresh(world.mode);$('cancel').onclick=()=>box.close()};
+$('help').onclick=()=>{modal('Welcome to Small Potatoes','<p>Pick any story to watch six animals run their own tiny world. The highlighted button shows the current story. Tap it again for a fresh run. Look for the stars — six happy villagers at once means Utopia. Compare villages runs timed experiments with up to 100 founders. Let it play, or change the conditions and watch what happens. One day takes two minutes at 1×.</p><h3>Read the bars</h3><p>'+icon('food')+' Food comes from the bakery or garden. '+icon('home')+' Shelter means safety, warmth and a dry place to rest. Rain and night make it fall faster. '+icon('heart')+' Connection grows during a conversation both animals accept.</p><p>Each villager usually chases their biggest shortfall. A friend can say no, leave to eat or get warm, or look for you again later. A pushy repeat request hurts trust. The icon by a name marks the biggest shortfall. Shared interests and remembering a friend make talks more rewarding.</p><h3>'+icon('star')+' Keep everyone above the marks</h3><p>Every second, each villager meeting all three targets adds one point. The default is 50% for each bar. Tap a villager to change their thresholds or how fast their needs fall. Tap Happiness to compare scores.</p><p>At zero the villager struggles and stops scoring. Emergency food or blankets arrive after three seconds at zero. Connection still needs a willing partner. Nobody dies.</p><h3>Likes, dislikes & relationships</h3>'+traitGuide+geneGuide+'<h3>Daily conversations</h3><p>M and W mean man and woman. The first letter identifies the villager. “W · 1/2 W” means a woman has talked to one of two different women she wants to connect with. Tap a villager to set the goal or turn it off. A completed, willing conversation counts for each person independently. Other conversations still matter.</p><p>After the first 120 seconds of adulthood, a missed rolling goal caps connection just below its target until the goal is met. Only that villager stops earning points. Tap Happiness to see who was affected. Attraction influences whom people seek out and is separate from friendship.</p><h3>Build day</h3><p>Tap a building plan to see its crew. Change preferences by tapping a villager. A dislike rules out building and using that project. An optional emergency bite is available at the original food sites. A favorite can motivate a shift when a villager has that need and enough energy to work. Others may volunteer after 2.5 seconds of meeting their marks. A shift costs 3 food, 2 shelter and some time.</p><p>After 55 seconds and three openings, villagers start planning ahead. A full meal at a new stall, rest at a new home or a completed fireside talk comes with a short-lived benefit. Packed lunches, warm coats and plans to meet again slow that need’s decline by 52% for about 50 seconds. A conversation always requires two willing friends.</p><h3>Try an experiment</h3><p>Choose a world at the top left. Open a gate, serve soup, bring rain, or change Fair play to stop seat hoarding and pestering. After 2.5 seconds above all three marks, a villager can volunteer to share supplies or listen. Emergency deliveries still work when Helping is off. In Hilltop fort, the two insiders can build three outposts from behind the wall. It takes two shifts to finish each one. Outside the fort, villagers can rest in them. Brown grass drains shelter 2.35× as fast, while the green patches around outposts halve the usual drain. Try the same world with volunteering unchecked and compare scores. Work in progress can finish.</p><p>Dialogs pause the simulation. Space pauses or resumes, 1, 2 and 5 set speed. This is a fictional simulation. Weather and decisions vary from run to run.</p><button id="scenarios">Choose a world</button>');$('scenarios').onclick=chooseWorld};
 $('pause').onclick=()=>{paused=!paused;render()};
 document.querySelectorAll('[data-speed]').forEach(el=>el.onclick=()=>{speed=Number(el.dataset.speed);paused=false;document.querySelectorAll('[data-speed]').forEach(b=>b.classList.toggle('on',b===el));render()});
-document.addEventListener('keydown',e=>{if(box.open||e.repeat)return;if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();$('pause').click()}if(['1','2','5'].includes(e.key))document.querySelector('[data-speed="'+e.key+'"]').click()});
+document.addEventListener('keydown',e=>{if(box.open||$('mixer')?.open||e.repeat)return;if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();$('pause').click()}if(['1','2','5'].includes(e.key))document.querySelector('[data-speed="'+e.key+'"]').click()});
 sky.onclick=e=>{let b=sky.getBoundingClientRect(),x=(e.clientX-b.left)*480/b.width,y=(e.clientY-b.top)*320/b.height+12;let a=world.a.slice().sort((a,b)=>dist(a,x,y)-dist(b,x,y))[0];if(dist(a,x,y)<18){inspect(a.i);return}if(world.town){let p=world.town.p.find(p=>p.lead!==-1&&dist(p,x,y+6)<28);if(p)projectInfo(p.j)}};
 sky.style.cursor='pointer';
 for(let [id,type] of [['soupBtn','soup'],['fairBtn','fair'],['weatherBtn','rain'],['gateBtn','gate'],['assist','aid']]){
@@ -1891,7 +2435,7 @@ for(let [id,type] of [['soupBtn','soup'],['fairBtn','fair'],['weatherBtn','rain'
 let prev=performance.now(),acc=0,paint=0,panel=0;
 function frame(now){
  const dt=Math.min(.25,(now-prev)/1000);prev=now;
- if(!paused&&!box.open&&!document.hidden){
+ if(!paused&&!box.open&&!$('mixer')?.open&&!document.hidden){
   acc+=dt*speed;
   while(acc>=.1){world.step(.1);acc-=.1}
   if(now-panel>135){panel=now;render()}
@@ -1902,7 +2446,8 @@ function frame(now){
 window.addEventListener('DOMContentLoaded',()=>{render();draw();requestAnimationFrame(frame)});
 window.addEventListener('resize',draw);
 
-</script><script>
+</script>
+<script>
 "use strict";
 const mmss=n=>{n=Math.floor(n);return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
 const showPct=(a,b)=>!b?'—':a===b?'100%':!a?'0%':a/b>.9995?'&gt;99.9%':a/b<.0005?'&lt;0.1%':(a/b*100).toFixed(1)+'%';
@@ -2074,4 +2619,55 @@ function runTrials(e,peach=false){
 }
 box.addEventListener('close',()=>{trialNumber++;running=false});
 
-</script></body></html>
+</script>
+<script>
+'use strict';
+(()=>{
+ const sound=gameAudio({
+  name:'small-potatoes',soft:true,score:villageScore,track:'The Green Behind the Mill',bpm:92,
+  mood:()=>world.united?'utopia':world.wet||world.busy||world.a.some(a=>Math.min(...a.v)<10)?'trouble':'calm',
+  paused:()=>paused||box.open,
+  palette:{
+   sample:[.14,(n,s,c)=>c([69,74],.088,.12)],
+   start:[.3,(n,s,c)=>c([62,69,74],.086,.15,'harp')],
+   click:[.12,n=>n('woody',492,337,.1,.055)],
+   gate:[.2,(n,s)=>{n('woody',345,183,.13,.15);s(900,.12,.14);n('bell',996,994,.32,.062,.09)}],
+   soup:[.6,n=>[310,395,526].forEach((f,i)=>n('sine',f,f*1.68,.15,.13,.08*i))],
+   meal:[2.7,(n,s)=>{s(1870,.105,.102);s(1260,.081,.068,.094);n('woody',280,190,.11,.058)}],
+   work:[1.5,(n,s)=>[0,.164].forEach((t,i)=>{s(800,.075,.11,t);n('woody',300-i*39,194-i*21,.14,.12,t)})],
+   open:[.55,(n,s,c)=>c([62,66,69,74],.091,.14,'bell',.83)],
+   talk:[3.5,n=>{n('flute',410,596,.17,.072,0,-.28);n('flute',526,360,.22,.06,.19,.28)}],
+   listen:[4,(n,s,c)=>c([69,74],.098,.064,'harp')],
+   rain:[3,(n,s)=>{for(let j=0;j<8;j++){s(1120+j*320,.77,.042,j*.168);if(j%2===0)n('sine',1200-j*40,624,.12,.03,.21*j)}}],
+   trouble:[4,(n,s,c)=>c([57,52],.135,.095,'woody',.49)],
+   utopia:[14,(n,s,c)=>{c([66,69,74,78],.12,.138,'bell',1.33);c([50,57,62],.03,.108,'harp',1.5)}],
+   day:[5,n=>[0,.11,.36,.446].forEach((d,i)=>n('sine',1370+i*110,i%2?1080:1950,.122,.037,d))],
+  }
+ });
+ const cue=sound.cue;
+ // Only observe live play. Bulk simulations never emit hundreds of overlapping cues.
+ let previous=null;
+ function observe(){
+  const g=world,now={g,wet:g.wet,clock:dayNum(g.t),work:(g.town?.shifts||0)+g.level*2+g.builds,opened:(g.town?.opened||0)+g.level+Number(g.garden),zero:g.stats.zero,door:g.busy,utopia:g.united>=10,meals:g.a.reduce((s,a)=>s+a.meals.reduce((a,b)=>a+b),0),talk:g.stats.talk,pairs:g.a.filter(a=>a.pair).length};
+  const b=previous;previous=now;
+  if(!b||b.g!==g){if(b)cue('start');if(g.wet)cue('rain');return}
+  if(now.wet&&!b.wet)cue('rain');
+  if(now.utopia&&!b.utopia)cue('utopia');
+  else if(now.opened>b.opened)cue('open');
+  else if(now.zero>b.zero||now.door&&!b.door)cue('trouble');
+  else if(now.work>b.work)cue('work');
+  else if(now.clock!==b.clock)cue('day');
+  else if(now.pairs>b.pairs)cue('talk');
+  else if(now.talk>b.talk)cue('listen');
+  else if(now.meals>b.meals)cue('meal');
+ }
+ observe();setInterval(observe,160);
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('button');
+  if(!b||b.closest('#mixer')||b.dataset.story||b.id==='audio')return;
+  cue(({soupBtn:'soup',gateBtn:'gate',weatherBtn:'rain',audioHint:'sample'})[b.id]||'click')
+ },true)
+})();
+
+</script>
+</body></html>
