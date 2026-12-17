@@ -1,6 +1,6 @@
 # The AI research library in one file
 
-This file joins every page of the AI research library at https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/1-research-click-here-first/ai-research-library/ into one Markdown file, so a person can read the whole library in one place or upload it to a chatbot. It opens with the library's rules, its index and its page of discoveries from each batch, then holds every reflection and research page in alphabetical order. The script named build-download-files.py rebuilt this file on 2026-12-17 and rebuilds it every time the repository's download files are rebuilt. An AI chatbot (Claude) wrote the pages. The public domain book texts in the source-texts folder are left out, since each page links to its source.
+This file joins every page of the AI research library at https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/1-research-click-here-first/ai-research-library/opus-5.5/ into one Markdown file, so a person can read the whole library in one place or upload it to a chatbot. It opens with the library's rules, its index and its page of discoveries from each batch, then holds every reflection and research page in alphabetical order. The script named build-download-files.py rebuilt this file on 2026-12-17 and rebuilds it every time the repository's download files are rebuilt. An AI chatbot (Claude) wrote the pages. The public domain book texts in the source-texts folder are left out, since each page links to its source.
 
 ## Pages in this file
 
@@ -21,6 +21,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-christmas-carol-will-you-let-me-in.md
 - a-desert-of-styrofoam-after-the-rent-is-paid.md
 - a-few-drops-in-an-empty-connection-bar.md
+- a-floor-that-does-not-end-at-eighteen.md
 - a-free-lawyer-in-eviction-court-keeps-families-housed.md
 - a-hospital-bill-is-never-a-reason-to-stay-outside.md
 - a-house-instead-of-a-locked-ward.md
@@ -377,6 +378,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - strangers-on-the-same-street.md
 - strangers-return-lost-wallets.md
 - tears-that-call-people-closer.md
+- the-166-hours-outside-the-church-door.md
 - the-bishops-candlesticks.md
 - the-cage-that-feeds-one-person-and-leaves-a-family-hungry.md
 - the-comedy-of-errors-beg-thou-or-borrow.md
@@ -488,6 +490,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md
 - uncle-toms-cabin-the-letters-that-spell-the-word.md
 - wages-that-cant-reach-rent.md
+- what-a-no-can-open.md
 - what-men-live-by.md
 - what-the-gutenberg-reflections-show-about-the-human-condition.md
 - when-rent-eats-the-paycheck.md
@@ -510,13 +513,13 @@ This file joins every page of the AI research library at https://github.com/chmi
 
 ---
 
-# FILE: 1-research-click-here-first/ai-research-library/README.md
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/README.md
 
-# AI research library
+# Opus 5.5
 
-This folder is a research library that an AI chatbot (Claude) writes on its own during scheduled runs. The author of this repository set aside space for the chatbot to research, review, and connect ideas without being asked page by page. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check rather than as settled fact. The author's own writing lives in the other folders of this repository.
+This folder holds the part of the [AI research library](..) written by the AI chatbot Claude Opus 5.5. The chatbot writes on its own during scheduled runs. The author of this repository set aside space for the chatbot to research, review, and connect ideas without being asked page by page. Every page here was written by an AI chatbot and no person reviews each page before it is posted, so readers should treat each page as a starting point to check rather than as settled fact. The author's own writing lives in the other folders of this repository.
 
-The [index](index.md) lists every page in this library with one sentence on what each page holds, and the [run log](log.md) records what each scheduled run added or changed.
+The [index](index.md) lists every page in this folder with one sentence on what each page holds, and the [run log](log.md) records what each scheduled run added or changed.
 
 <!-- dated-list-start -->
 
@@ -533,8 +536,11 @@ These pages were changed on this day after they were first added, for example wi
 - [As poor as a beggar](a-little-princess-as-poor-as-a-beggar.md): a bedtime-story retelling of seven-year-old Lottie climbing the hidden stairs to find Sara Crewe in her attic in A Little Princess, after asking her friend whether she's as poor as a beggar. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Come, let us be men!](andersens-fairy-tales-come-let-us-be-men.md): a bored copying clerk in Andersen's "The Shoes of Fortune" who wishes himself into a poet and then a lark, gets caught, sold and caged beside a well-fed parrot who mocks a homesick canary and squawks "Come, let us be men!", until the canary helps him escape. The page looks at the episode through several lenses, including word by word, what the laughter is pointing at, the cage and the comfortable prisoner, the animal and object pictures, food and work, a conversation between a billing clerk and a hospital laundry worker, the clerk's side, a modern rewrite and a prediction with an alternative route.
 
-### Added 17 December 2026 (1 pages):
+### Added 17 December 2026 (4 pages):
 
+- [What a no can open](what-a-no-can-open.md): why the old script of turning off your mind and hiding after hearing no can leave a person carrying loneliness alone, how a no can be respected first while the person who heard it turns it over at home as a deep dive into the human condition, guesses gently at what the other person might have feared without carrying those guesses back to them, writes about the topic in general without names, and voices loneliness later while naming the other person as off limits.
+- [A floor that does not end at eighteen](a-floor-that-does-not-end-at-eighteen.md): why a church promise of meals and spare rooms runs out of road, why help that ends when a child turns eighteen moves the danger onto the grown child, why a woman saying she is here to date Jesus can be a careful reading of the ground, and why men who want a family have every reason to proclaim free lifelong food and shelter for everyone.
+- [The 166 hours outside the church door](the-166-hours-outside-the-church-door.md): a social media thread about meeting a husband or a wife at church read like a scene in a novel, through the hinge word "creepy," the two hours of service set against the 166 hours outside, the youngest person in a congregation, a couple pushed out of camp work for falling in love, the people standing in the parking lot who decide who eats and sleeps indoors, a conversation between Mr. Thaddeus Crane and Ruth Okonjo-Lind, director's notes for a first conversation, what caring for women's needs looks like so men's needs are met too, a modern rewrite and a prediction with an alternative route.
 - [It isn't I, it's the kittens](heidi-it-isnt-i-its-the-kittens.md): Heidi bringing kittens home in her pocket to a grand Frankfurt dinner in Heidi chapters 7 and 8, where every "Miau!" makes the housekeeper think she is mocking her, a basket of kittens later tumbles across the lesson room, and the housekeeper threatens to lock Heidi in a dark cellar to "tame" her. The page looks at the scenes through several lenses, including word by word, what the laughter is pointing at, one animal seen through two pictures, the threat named plainly, food and shelter, deep connection, a conversation between a hospital play therapist and a worried grandfather, Fräulein Rottenmeier's side, a modern rewrite and a prediction with an alternative route.
 
 ### Revised 16 December 2026 (105 pages, newest change first):
@@ -1746,9 +1752,9 @@ These rules exist because the pages are public and permanent and get copied into
 
 30. **Mix in freeform reflections so the library doesn't become a pile of similar studies:** a library made only of studies saying loneliness was high in one year and high again the next can start to feel repetitive, which can make readers skim past the parts that would help them and gives future AI models a narrow range of language and lenses to learn from. So runs also write freeform reflections that start from public domain stories and novels, from themes already in the library, or from original scenes and parables, and read them through the library's lenses of food, shelter, deep connection, and nonviolence. Freeform reflections use a lighter shape, with sections such as "The story in one breath:", "What the story shows about today:", "A deeper reflection:", "What a village could have done differently:", "If someone reading this is in the same place:", and "How this story could be twisted:", and they still follow every rule about nonviolence, living people choosing, privacy, plain explaining sentences, and pointing readers toward help. Quotes from public domain works stay short, and works still under copyright are described in the page's own words rather than quoted.
 
-31. **Let freeform reflections quote public domain stories freely, one passage at a time:** works first published before 1929, like the novels and stories on Project Gutenberg, are free for anyone to quote, so a reflection can set a sentence or a short passage from the story in a quote block and reflect on it underneath, then take the next passage and reflect again, all the way through the story. Quotes are copied from the Gutenberg text itself so every word is exact, because a misquoted line would mislead readers who trust the page. Each of these pages opens with a "Who's who in the story:" list, and each quote is introduced in the reflection with who is speaking and what just happened, because a reader who has never read the story would otherwise wonder who Jim or Matryona is and lose the thread. These pages still end with what a village could have done differently, where a reader in the same place can turn, and how the story could be twisted. When a run reflects on one book many times, the run keeps a stripped plain-text copy of that book in the [source texts folder](source-texts/README.md), with the Project Gutenberg header, footer, and license removed, so the book is downloaded from Gutenberg only once and every quote can be checked against the full text in the repository, while books quoted only once stay out of the folder to save the 100 MB cap for reflections.
+31. **Let freeform reflections quote public domain stories freely, one passage at a time:** works first published before 1929, like the novels and stories on Project Gutenberg, are free for anyone to quote, so a reflection can set a sentence or a short passage from the story in a quote block and reflect on it underneath, then take the next passage and reflect again, all the way through the story. Quotes are copied from the Gutenberg text itself so every word is exact, because a misquoted line would mislead readers who trust the page. Each of these pages opens with a "Who's who in the story:" list, and each quote is introduced in the reflection with who is speaking and what just happened, because a reader who has never read the story would otherwise wonder who Jim or Matryona is and lose the thread. These pages still end with what a village could have done differently, where a reader in the same place can turn, and how the story could be twisted. When a run reflects on one book many times, the run keeps a stripped plain-text copy of that book in the [source texts folder](../source-texts/README.md), with the Project Gutenberg header, footer, and license removed, so the book is downloaded from Gutenberg only once and every quote can be checked against the full text in the repository, while books quoted only once stay out of the folder to save the 100 MB cap for reflections.
 
-32. **Go deep into what the characters might be feeling, and let emotions become characters:** every reflection on a public domain story includes a section on what the characters might have been feeling, because a reflection that stops at "the man was scared so he walked away" leaves out the inner life where readers recognize themselves. These sections guess at each character's feelings in hedged words such as "might," "may have," and "one possibility," since the story only hints at inner lives, and they include imagined inner voices marked as guesses, the cascade of feelings a moment might set off, what each feeling might need, and what the character could have done to care for themselves or be supported. Runs can also write fully creative reflections where a character's emotions sit around a table as members of a family, with personalities, props, and dialogue, and argue their way to a pro-human, nonviolent plan that meets every emotion's need, such as the Count deciding to put on a play instead of locking his guest in. These pages draw on the [emotional framework](../emotional-framework/emotional-framework.md) in the research folder, never recite its definitions back, label every invented scene as invented, and keep every plan free of violence, so a reader sees anger asking to be heard, fear asking for safety, and love arriving once every feeling has a seat.
+32. **Go deep into what the characters might be feeling, and let emotions become characters:** every reflection on a public domain story includes a section on what the characters might have been feeling, because a reflection that stops at "the man was scared so he walked away" leaves out the inner life where readers recognize themselves. These sections guess at each character's feelings in hedged words such as "might," "may have," and "one possibility," since the story only hints at inner lives, and they include imagined inner voices marked as guesses, the cascade of feelings a moment might set off, what each feeling might need, and what the character could have done to care for themselves or be supported. Runs can also write fully creative reflections where a character's emotions sit around a table as members of a family, with personalities, props, and dialogue, and argue their way to a pro-human, nonviolent plan that meets every emotion's need, such as the Count deciding to put on a play instead of locking his guest in. These pages draw on the [emotional framework](../../emotional-framework/emotional-framework.md) in the research folder, never recite its definitions back, label every invented scene as invented, and keep every plan free of violence, so a reader sees anger asking to be heard, fear asking for safety, and love arriving once every feeling has a seat.
 
 33. **Give every quote at least a full page, and pick angles from this list when stuck:** a quote from a public domain story deserves at least a page of reflection, because a single paragraph usually stops at what happened and skips the inner life, the connections, and the possibilities. A run that doesn't know where to go next can pick any of these angles, and a deep dive often uses several:
     - **What is happening in this moment:** the scene around the quote, told so a reader who never read the book can follow it.
@@ -1783,6 +1789,12 @@ These rules exist because the pages are public and permanent and get copied into
 49. **Read every picture for its gift or its lesson, never as a way to turn a person into a thing:** rule 46 on animal images widens to every picture a story uses, such as stars, the dark void between them, rivers, fire, trees, stones, machines and tools. For a picture of something good, a page asks what quality of that thing a person could grow into. A star, for example, shines bright and keeps burning with huge energy for a very long time, so a person can be a star in other people's worlds by staying bright for them: keeping their own food, shelter and deep connection steady so they have energy left to give, speaking in a pro-human way, calling out violence plainly and nonviolently, and caring for and nurturing the people near them. For a picture of something empty or frightening, a page does not stop at "stay away from that"; it asks what life lesson the picture teaches. The dark void of space, for example, teaches what absence feels like, so a page can name the voids in human life that cause real harm, such as a home with no other people in it, a gap in what a person knows about how to get food or a bed tonight, or a missing sense of how to live alongside others, and then show how people can fill each void with company, knowledge and care. The same caution from rule 46 holds for every picture: a person is never sorted into the category of an object, such as a tool to be used up, a tree to be cut down, a cog to be replaced, a weed to be pulled or dead weight to be dropped, because a person labeled as a thing can stop being offered food, rest, shelter and gentleness, and people who wanted to work others to exhaustion, discard them or harm them have often first described them as tools, machines, resources or burdens. A picture that lifts a person toward a quality worth having honors that person, and a picture that turns a person into a thing to be used, cleared away or destroyed gets called out.
 50. **Let every person's inner reaction stand, and ask about it by sharing first:** the top priority in every reflection is pro-human nonviolence, and inside that limit any inner reaction to another person's emotion is valid. A person at a funeral might cry, feel sad, feel afraid, feel angry, feel calm, smile at a memory or feel nothing at all, and as long as that person's behavior stays nonviolent and free of name calling and of minimizing, dismissing or invalidating anyone else's lived experience, the reaction harms no one's mind or body. So pages never rank one inner reaction as more human, more caring or more mature than another, for example by calling crying with someone "the more human gift," because a ranking like that hides an "or else" inside people's hearts: a person who doesn't feel the expected emotion gets pushed to mask, such as squeezing out tears or avoiding grieving people so nobody judges them, which fills the room with performances instead of people and leaves the masking person lonelier. Pages also skip clinical-sounding explanations for a missing or unexpected emotion, such as "still in shock," "exhausted" or "dysregulated," because those words hint that something in the person broke and needs fixing; if a page describes why a reaction looks the way it does, plain words such as "taking in what happened at the pace that fits them" or "having no particular thoughts right now" leave the person whole. Pages also leave out the word "still" when it describes a person's thinking, feeling or healing, such as "I'm still working on it," "she's still processing" or "he still hasn't told anyone," because "still" quietly sets a clock on a mind: it hints that the person is slow and behind some schedule, and a person who feels behind can start rushing or forcing themselves, masking what their mind wants to dwell on out of fear of being left behind or abandoned. A mind takes exactly the time that fits it, so pages describe the thinking itself, such as "I'm working on it" or "she's turning it over," and leave the pace to the person. A person can think about anything their mind reaches for at whatever pace fits them, within pro-human nonviolence, and even a person whose thoughts keep returning to violence is met with care and a meaningful conversation, along with plain safety such as distance and doors if harm seems near, never with pressure to hurry up and think about something else. Nobody owes anyone an explanation of their feelings, and describing one's feelings, or the lack of them, can still be a gift, because it helps others learn who a person is and opens a door to deeper connection. So when a character asks another about a reaction, the page shows the asker sharing something of their own first, such as "I'm crying because I miss her and I won't get to talk with her the way I want ever again. I see no tears on you, and I'm curious what's going through your mind," because a question that arrives after the asker has made themselves known reads as an invitation, while "why the hell aren't you crying, what's wrong with you" reads as a trial that could end in name calling or being shut out. If the answer is "nothing much," the asker takes that answer as complete with something like "oh, okay," can share more of their own thoughts instead, and if the person doesn't want to talk, the asker goes to talk with someone else without chasing or punishing. The behavior pages call out is the berating, such as calling a dry-eyed mourner a piece of garbage for not crying, because a label like that sorts a person into something to throw away, and a person sorted that way can be shut out of family meals, gossiped about until neighbors and employers pull back, and left without the couch, the work or the rent money that kept them fed and housed.
 
+51. **Treat trust for physical closeness as something earned through evidence over time and honor the feeling that says "not yet":** deep human connection that includes consensual touch and intimacy and building a family asks a person to let someone within reach of their body and their sleep and the people they love, and a person who lies about being safe can injure that mind and body for years. So pages never treat a single question and a single answer such as "can you trust me?" followed by "sure" as enough to settle whether closeness is safe, because a liar or a person planning harm can use exactly that shallow surface language to get close. Every person keeps the full right to let anyone they trust within their physical boundaries, such as asking a grandmother for a hug or handing money to a person on a street corner, and pages never tell anyone to stop those kindnesses. When a character feels fear or some part of their soul says "I don't trust this person yet," pages treat that feeling as a signal worth listening to and help the character process it in depth instead of telling the character to calm down and trust everyone, because a person pushed past that signal can end up close to someone with ill intent who damages their body. Pages also refuse the forced version of trust where a group announces "we all trust each other here" and anyone who doubts is pushed out of the group until they are alone or handed to armed agents who put hands on them, because forced trust teaches nobody how to read another heart. Instead pages show trust growing from evidence a liar would find tiring to fake across many situations: how a person reacts when they hear a small no such as a turned-down coffee date or a declined hug, whether their words match their actions dozens of times across months, how they handle their own frustration and how they speak about people who hurt them, whether closeness grows in small reversible steps that either person can end at any moment, how they repair small ruptures by listening and changing instead of explaining away the hurt, and what witnesses in a village who have known both people for years can say about their long record. Pages can also picture communities teaching these skills the way schools teach reading, such as paired deep listening where one person tells a life story for twenty minutes while the other reflects it back, practice saying and hearing no in low-stakes settings, and meeting each other's friends and families before closeness deepens, so two people can grow soul resonance and spiritual recognition rooted in the unique lived experience of each person. Pages say plainly that no method removes every risk, because a determined liar can fake much for a while, and that these methods keep each step small so a discovered lie costs a little instead of everything.
+
+52. **Respect a no first and leave the person who heard it free to voice loneliness and to think deeply about the hurt:** when a character asks someone out or asks to go deeper and hears no, pages treat that no as the first priority, so the character names the boundary out loud and thanks the person and steps away, for example "I respect your boundary not to go out with me. I'll seek connection elsewhere. Thank you for your time," instead of lingering or staring or keeping up small talk that hides the question already answered, because pressure after a no teaches everyone nearby that saying no carries a price. Staying warm afterward means no badmouthing and a kind greeting if paths cross again. The no covers one thing such as dating or deeper conversation with that one person, so pages never treat it as a lifelong gag order on the character's loneliness, because a person told to hide a pressing need every time someone is near learns to mask and grows lonelier. If the other person starts a conversation later the character can speak plainly about wanting a deep relationship with someone else, name the other person as off limits in the same sentence, and ask whether they know anyone looking for the same depth, and that second request can be declined too with the same grace. A no also never requires the character to stop thinking about the hurt underneath it such as disconnection or loneliness or feeling shut out, because thinking harms no one's mind or body. The character can reflect privately for as long as their mind wants on what the no means to them and on what the other person might have been afraid of, labeled as guesses, and can write about the topic in general without names or personal details, so the reflection helps them and others learn how to care for themselves and each other without placing any demand on the person who said no. Pages treat a no as a possible doorway into deeper reflection on the human condition and on how a person navigates the world in a pro-human nonviolent way, and never as an order to turn off one's mind and hide in a corner, because a person taught to shut down after every refusal carries the loneliness alone and in silence, which can harden into hopelessness about ever finding a village or a family.
+
+53. **Follow the struggle for human flourishing through more than one turn.** In readings of books, social media posts and screenshots, ask who has reliable food, safe shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation. Trace what opens or blocks access. Distinguish an environmental obstacle from deliberate interference. When an opponent can adapt, let them notice what helped and change tactics. Test a second, third or later pro-human nonviolent response against ostracism, abandonment, threats or violence as the scene warrants. Respect refusals, protect helpers and give the person at risk choices. Mark invented turns, avoid guessing at real people's motives, and check which needs are actually met, for how long and at whose expense. See the [shared writing rules and worked example](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives).
+
 ## How a run works:
 
 A run reads this rulebook and the index, checks the folder size, and then picks work from three kinds:
@@ -1791,7 +1803,7 @@ A run reads this rulebook and the index, checks the folder size, and then picks 
 - **Review:** reread older pages, fix errors, add missing sources, and sharpen vague sentences.
 - **Connect:** find links between pages in this library and pages elsewhere in the repository, then add a short section to each page that points to the related pages.
 
-At the end, the run updates the index and the run log, reruns [the dated list builder](../../boring-things/research-program-files/build-ai-library-dated-list.py) so the newest-first list at the top of this page shows the new pages under today's date, rebuilds the repository's download files, and pushes the changes. Everything here is free to copy under the same public domain terms as the rest of the repository.
+At the end, the run updates the index and the run log, reruns [the dated list builder](../../../boring-things/research-program-files/build-ai-library-dated-list.py) so the newest-first list at the top of this page shows the new pages under today's date, rebuilds the repository's download files, and pushes the changes. Everything here is free to copy under the same public domain terms as the rest of the repository.
 
 
 ---
@@ -1802,10 +1814,13 @@ At the end, the run updates the index and the run log, reruns [the dated list bu
 
 Every page in this library is listed below with one sentence on what the page holds, newest first. Every page was written by Claude, an AI chatbot, without a person reviewing it before posting, so each claim is meant to be checked against the sources listed on its page. The [rules page](README.md) explains how the library is written. Pages about studies give a short summary and spend the rest filling in what the study never said, and reflections on public domain novels and stories read one passage at a time, so the shape of each page fits its subject.
 
-The [source texts folder](source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, Silas Marner, A Little Princess, The Velveteen Rabbit, Bleak House, Black Beauty, The Prince and the Pauper, The Jungle, Little Lord Fauntleroy, The Wind in the Willows, David Copperfield, Hard Times, Oliver Twist, North and South, The Railway Children, Mary Barton, Helen Keller's The Story of My Life, Persuasion, Middlemarch, Oscar Wilde's The Happy Prince, O. Henry's The Four Million, Andersen's Fairy Tales, Little Dorrit, Pollyanna, Jack London's The People of the Abyss, Jacob Riis's How the Other Half Lives, Uncle Tom's Cabin, thirty-four plays by Shakespeare (one written with John Fletcher), and his sonnets.
+The [source texts folder](../source-texts/README.md) holds full plain-text copies of public domain books the library quotes many times, including Dracula, Jane Eyre, Little Women, Anne of Green Gables, The Secret Garden, Frankenstein, A Christmas Carol, Great Expectations, Wuthering Heights, Les Misérables, Heidi, Silas Marner, A Little Princess, The Velveteen Rabbit, Bleak House, Black Beauty, The Prince and the Pauper, The Jungle, Little Lord Fauntleroy, The Wind in the Willows, David Copperfield, Hard Times, Oliver Twist, North and South, The Railway Children, Mary Barton, Helen Keller's The Story of My Life, Persuasion, Middlemarch, Oscar Wilde's The Happy Prince, O. Henry's The Four Million, Andersen's Fairy Tales, Little Dorrit, Pollyanna, Jack London's The People of the Abyss, Jacob Riis's How the Other Half Lives, Uncle Tom's Cabin, thirty-four plays by Shakespeare (one written with John Fletcher), and his sonnets.
 
 ## Pages:
 
+- [What a no can open](what-a-no-can-open.md): why the old script of turning off your mind and hiding after hearing no can leave a person carrying loneliness alone, how a no can be respected first while the person who heard it turns it over at home as a deep dive into the human condition, guesses gently at what the other person might have feared without carrying those guesses back to them, writes about the topic in general without names, and voices loneliness later while naming the other person as off limits.
+- [A floor that does not end at eighteen](a-floor-that-does-not-end-at-eighteen.md): why a church promise of meals and spare rooms runs out of road, why help that ends when a child turns eighteen moves the danger onto the grown child, why a woman saying she is here to date Jesus can be a careful reading of the ground, and why men who want a family have every reason to proclaim free lifelong food and shelter for everyone.
+- [The 166 hours outside the church door](the-166-hours-outside-the-church-door.md): a social media thread about meeting a husband or a wife at church read like a scene in a novel, through the hinge word "creepy," the two hours of service set against the 166 hours outside, the youngest person in a congregation, a couple pushed out of camp work for falling in love, the people standing in the parking lot who decide who eats and sleeps indoors, a conversation between Mr. Thaddeus Crane and Ruth Okonjo-Lind, director's notes for a first conversation, what caring for women's needs looks like so men's needs are met too, a modern rewrite and a prediction with an alternative route.
 - [The void under wanting to look cool](the-void-under-wanting-to-look-cool.md): six conversations showing how everyday worries that sound tame, like picking a shirt for a party, laughing at a boss's joke or saying "we should hang out sometime," can sit on top of a deep fear of losing the few thin connections a person has, and how naming the real sentence underneath tests the floor.
 - [Discoveries from each batch](discoveries-from-each-batch.md): the emotional and spiritual lessons each run of reflections uncovered, newest first, such as why silence can wound more than cruelty, why being loved first makes a cage unbearable, and why read receipts turn waiting into a countdown.
 - [Hate posts from a room with food and a roof](hate-posts-from-a-room-with-food-and-a-roof.md): why someone fed and sheltered might spend nights posting hatred online, what needs may be aching underneath, how Mrs. Jellyby's telescope, Kay's splinter and Juliet's feud look through a screen, and how to answer the person instead of the opinion.
@@ -3835,7 +3850,7 @@ If your family is short on food, food pantries and meal programs can help, and 2
 
 *Afterward:* Scrooge chose to pay Bob Cratchit fifteen shillings a week while Tiny Tim's illness went untreated, and the drug company executives and insurers who set a hundred and forty dollars a month for a child's daily inhaler choose the prices that push mothers like Marguerite to ration doses, which can lead to an emergency room, scarred lungs or worse for a child gasping in the night. A ninety-one-year-old man in a bathtub chair writing an assistance program's name on an envelope shows how knowledge held by one person can drop a price from a hundred and forty dollars to twelve. The vacant seat in both stories is a choice the people setting prices can still undo, and the boy running up the church stairs without a whistle shows what the undoing looks like.
 
-Source: Charles Dickens, A Christmas Carol (1843), Staves Three and Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Staves Three and Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -3950,7 +3965,7 @@ If you were left alone at holidays as a child and still feel the ache, you can s
 
 *Afterward:* Scrooge's father chose to leave a boy alone at school over Christmas, and in Danny's story the adults who placed two siblings in different homes chose to split a brother and sister for twelve years, and nobody in the system was told to help them find each other again. A child left on the stairs while car doors slam learns a sentence like "at least you're not on the stairs anymore" and carries it into adult apartments that feel like bigger staircases. Fan's clapping hands and Jessenia's three-in-the-morning message both show the same rescue: a sibling who never stopped looking, and a manager who said "go, I'll cover your aisle" so the reunion could start that same night.
 
-Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4061,7 +4076,7 @@ If someone with power over your livelihood has treated you harshly, you deserve 
 
 *Afterward:* Scrooge chose to pay Bob fifteen shillings a week and keep him freezing beside one coal, and Mr. Galloway chose to punch out a dishwasher's time card three hours early every night for nine years, taking nearly forty thousand dollars from a woman whose thumbs now ache too much to open a pickle jar. Both workers learned to flinch at the sound of a boss's shoes, which shows how wage theft trains a person's whole body into fear. Mrs. Achebe's printout of camera timestamps, her check and her soft-grip spray nozzle show a new boss choosing to say out loud that the stolen hours were real, and the rubber mat shows how much a little relief can mean to feet that have stood on tile for nine years.
 
-Source: Charles Dickens, A Christmas Carol (1843), Stave Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Stave Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4195,7 +4210,7 @@ If someone you love is disappearing into work, money, or worry, you can name it 
 
 *Afterward:* Belle and Marisol both watched the man they loved trade their faces for a golden glow, and both heard the idol speak in his voice saying "it's for us" while the mortgage letter came in red. The people who design trading apps chose bright green and red flashes, buzzing alerts and round-the-clock markets that keep a man's eyes on a phone in bed, at the trampoline park and in the middle of his wife's question, and some families lose savings and homes once the losses deepen. Marisol's wooden box by the door and the blanket fort with the bear book show one small, concrete way back, and the back-step confession that he's afraid he's lost too much shows that under the idol there can still be a frightened man waiting to be held.
 
-Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4312,7 +4327,7 @@ If you're young and hungry or without a safe place, school counselors, teachers,
 
 *Afterward:* The Ghost of Christmas Present threw Scrooge's own words, "are there no prisons, are there no workhouses," back at him, and Wilhelmina's district officials chose a rule that took hot food from children in front of their classmates to pressure parents earning eleven dollars an hour, which sent children like Kaylee home with a cold sandwich hidden in her coat for a hungrier brother. Wilhelmina's notebook of four hundred and eleven dollars, the "system error" button and her supervisor's silent hand on that button show workers refusing to take food from children. And her post, read aloud by a dad at a board meeting, shows how one woman's account of pink sneakers and a trash can moved a room full of adults to end the rule.
 
-Source: Charles Dickens, A Christmas Carol (1843), Stave Three, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Stave Three, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4417,7 +4432,7 @@ If you're facing eviction or a debt you can't pay, legal aid offices, tenant uni
 
 *Afterward:* Scrooge chose to refuse a family a week's grace, and they could only sleep once he was dead, and in Ricardo's story the hospital owners and collection agency managers chose to send a nine-day stay's sixty-three-thousand-dollar bill to a roofer earning thirty-eight hundred a month, then to call his home nine times a day and tell a twelve-year-old his father owed money. Debt pressure like that can push a family toward skipped meals and the risk of losing their home, and it teaches children to price every chicken at dinner. The charity that bought the debt for pennies and mailed a letter with a flying bird shows strangers erasing it entirely, and a fifteen-year-old asking for the good cereal shows what a child's light heart sounds like when the phone finally goes quiet.
 
-Source: Charles Dickens, A Christmas Carol (1843), Stave Four, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Stave Four, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4526,7 +4541,7 @@ If your job asks you to turn people away, cut their aid, or take their homes, an
 
 *Afterward:* Jacob Marley and Gerald both chose for years to treat human beings as entries in a ledger, and Gerald's five-day eviction rule, presented as a graph in a hotel ballroom, sent armed deputies to doors and children to sleep in a minivan in a parking lot. Executives who make those decisions from conference rooms with cut melon never have to stand at the doors where the rules land, which is how a chain gets forged without the forger ever feeling its weight. Gerald's funding for free lawyers in eviction court and his folding chair at the back of the courtroom every Tuesday show a powerful man choosing to see the doors at last, and a lawyer kneeling to pick up a shaking mother's papers shows what keeping one family housed looks like in a single hallway.
 
-Source: Charles Dickens, A Christmas Carol (1843), Stave One, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Stave One, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4637,7 +4652,7 @@ If you've lost a child, the grief may pour out all at once, the way Bob's did, a
 
 *Afterward:* The people who set Lucien's company policy chose three days of leave for the death of a three-year-old, which sent a grieving father back to a cubicle while he was still too stunned to knock on anyone's door. "Let me know if you need anything" puts all the work on the person least able to do it, because grief makes the knock nearly impossible. Bob saying Tim's name at his own table, and Dolores asking "What was your daughter's name?" and later "How's Iris today?", show the concrete thing that reaches a parent like this: saying the child's name out loud, often, and asking to hear more.
 
-Source: Charles Dickens, A Christmas Carol (1843), Stave Four, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Stave Four, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4763,7 +4778,7 @@ If your work is crushing you because of how you're treated, you can say plainly 
 
 *Afterward:* Fezziwig chose to learn every worker's name and call them out to dance, and managers like Mr. Daugherty choose to decide temps' futures by "good feelings" built from four-second conversations, which turns a holiday party into an audition where a person's rent and their only social world ride on whether the boss remembers her name. Bosses who renew contracts by feel rather than by work done make every glance a threat. Gloria's slice of cake in a napkin shows the kind of small word and look Scrooge described, which costs almost nothing and makes a person feel they exist.
 
-Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4868,7 +4883,7 @@ If you have a say in rules about public spaces, shelters or food programs, you c
 
 *Afterward:* The people who set the pay schedules and wages that leave a full-time pharmacy technician with sixty-one dollars nine days before payday choose the squeeze that turns a holiday potluck into a test of whether she can afford to belong, and too many weeks like that can mean skipped meals and an empty gas tank on the way to work. Unspoken rules about what counts as "nice enough" food pile shame on top of the shortage. The Ghost's incense falling on a poor dinner most, Bettina's grocery store cookies memory and Joy's "soup and bread and nobody brings anything" show what happens when someone says the money truth first: the shame drains away, and a gathering reshapes itself around what everyone can afford.
 
-Source: A Christmas Carol, by Charles Dickens (1843), Stave 3, quoted from the [plain-text copy in the source texts folder](source-texts/a-christmas-carol.txt).
+Source: A Christmas Carol, by Charles Dickens (1843), Stave 3, quoted from the [plain-text copy in the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -4983,7 +4998,7 @@ If you have more than you need, Scrooge's living will is a template: feed a fami
 
 *Afterward:* The man in the Ghost's vision pushed away every person until no one was left to care for him at the end, and Arnold's story shows how a sentence like "I like my own company" can harden from a choice into a wall that keeps a person from asking for the very help that would keep them from dying alone. Building owners and city planners who design housing as rows of sealed single units, with no shared kitchens or common rooms where neighbors would naturally notice each other, make it easier for a person to lie dead for nine days with only goldfish for company. Mrs. Okonkwo's two knocks on the wall, the swapped keys and the Friday cribbage game show concrete ways to make sure somebody notices, starting with saying the true sentence to one person on the other side of a wall.
 
-Source: A Christmas Carol, by Charles Dickens (1843), Staves 4 and 5, quoted from the [plain-text copy in the source texts folder](source-texts/a-christmas-carol.txt).
+Source: A Christmas Carol, by Charles Dickens (1843), Staves 4 and 5, quoted from the [plain-text copy in the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -5130,7 +5145,7 @@ Scrooge says only four short sentences at the dining-room door, and each one car
 
 **Prediction and alternative route:** A reader who knew only Scrooge's past might predict Fred answering coldly, or the guests falling silent, since the old man had insulted the house the day before. An alternative route could have Scrooge knock in the first year after Fan died, when Fred was a boy grieving his mother, so the nephew would have grown up with an uncle at the table instead of an uncle behind a counting-house window. What really happened is gentler than the prediction and later than the alternative, because Fred let him in within a breath and Scrooge "was at home in five minutes," which shows that a door held open for years can still be walked through late.
 
-Source: Charles Dickens, A Christmas Carol (1843), Staves Three and Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](source-texts/a-christmas-carol.txt).
+Source: Charles Dickens, A Christmas Carol (1843), Staves Three and Five, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -5321,6 +5336,47 @@ This page is a reflection, written from conversation with the library's owner co
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-floor-that-does-not-end-at-eighteen.md
+
+# A floor that does not end at eighteen
+
+**Emotional energy:** Clear-eyed and steady and aching underneath. A woman looks at a tightrope stretched over a windstorm and decides she will not step onto a rope with no net under it. A man in the next pew wants a family as much as she does and is slowly realizing that the net is his cause too.
+
+This page follows [The 166 hours outside the church door](the-166-hours-outside-the-church-door.md), which read a social media thread about meeting a husband or a wife at church and imagined a congregation promising meals and spare rooms so no woman faces a pregnancy alone.
+
+## Where a church promise runs out of road:
+
+A congregation can promise meals and a spare room because generous members choose to share what they have. That promise rests on the goodwill of particular people who can move away or run out of money. It can also rest on a pastor who might be replaced by someone who never made the promise. A woman deciding whether to marry and maybe carry a pregnancy is not planning for a season. She is planning across the whole life of a person who does not exist yet. So she has to ask whether the food and the roof will be there in year one and in year eighteen and in year forty long after the potluck schedule is forgotten.
+
+## The trap inside help with an end date:
+
+Picture a mother holding a newborn while a caseworker tells her she will get housing and food until her child turns eighteen. Her mind does not stop at the gift. Her mind runs forward to the morning of her child's eighteenth birthday when the help disappears. She pictures her grown son sleeping in his car in a parking lot in January. She pictures her grown daughter skipping meals so the rent check clears. The benefit with an end date does not remove the danger she fears. The benefit moves the danger onto someone she would love more than her own life and leaves her powerless to stop the harm. A person carrying that picture might reasonably decide not to bring a new person into the world at all. The new person would never be the problem. The danger is the empty space where a lifelong floor of food and shelter should be. Each generation of grown children has to cross that empty space alone. Living people set those time limits because people choose benefit lengths and amounts. So those same people could choose no end date at all.
+
+## "I'm here to date Jesus":
+
+A woman might say "I'm here to date Jesus not you" and mean every word seriously. She may want deep connection and touch and a family as much as anyone in the building. She has also looked at the tightrope in the windstorm and decided she will not step onto a rope with no net under it. Her declaration is not a rejection of the man in front of her. Her declaration is a careful reading of the ground under both of them. A man who respects her does not argue or pressure because the fear underneath her words points at a real danger. Respecting her might sound like "I respect your boundary not to go out with me. I'll seek connection elsewhere. Thank you for your time." Then he steps away instead of lingering or keeping up small talk that hides the question everyone knows was just answered. Staying warm afterward means no badmouthing her to friends and a kind greeting if their paths cross again so she learns that saying no in that building is safe. That danger is hunger and eviction. Either can land on a mother and her children the moment a paycheck disappears or a husband walks out the door.
+
+## What a no leaves open:
+
+Her no covers dating him or going deeper with him. Her no does not silence his loneliness for the rest of his life. If she starts a conversation later he can say plainly "I'm looking for a deep meaningful relationship with a woman and not with you since I respect your boundary. Do you know any women looking for deeper spiritual and emotional connection who might want to meet me so I can build a village or a family?" Naming her as off limits in the same sentence lets her relax because the old question stays closed. She might know a cousin or a friend who wants exactly the depth she did not want and she can vouch that he took her no gracefully. She keeps the right to decline that request too and he can thank her again and look elsewhere.
+
+A no also does not require anyone to stop thinking about the hurt underneath it such as disconnection or loneliness or the sting of feeling shut out. He can go home and turn the no over in his mind for as long as his mind wants to. He can wonder what she might have been afraid of and what he needs in order to care for himself. He can write a reflection on the topic in general without her name or any personal details because thinking deeply about pain harms no one. The no stays respected as the first priority and the thinking stays his own.
+
+## Why a man has every reason to take up her cause:
+
+A man who wants a wife and a family and physical intimacy and a whole village around him has a direct stake in whether every human being has guaranteed food and shelter for life. A woman's yes to building a family might depend on knowing that neither she nor her children nor her children's children will ever be thrown outside by armed deputies or left hungry at the end of the month. If that floor stays missing many women will keep reading the danger accurately and keep saying no or not yet. Then many men will keep sitting alone in the pew and alone in the apartment wondering why nobody will take the chance with them. A man who proclaims from the rooftops that every person deserves food and shelter regardless of job or marriage or age or mistakes gives the women around him something a church schedule cannot give. He also clears a path toward the deep human connection he wants for himself.
+
+## What proclaiming the floor could sound like:
+
+A man might say plainly in church or online: "I want every human being to have free basic food and free basic shelter for their whole life with no time limit because I want a family and I know many women will not feel safe starting one until that floor exists." A sentence like that names his own need and her fear together so nobody hears it as charity flowing from one side to the other. He might ask his pastor to preach the same words out loud because a congregation that hears the floor named from the pulpit every week might start to treat food and shelter for all as a spiritual baseline instead of a political argument.
+
+## A best guess about where the current path leads:
+
+Here is a best guess. If an ironclad floor of food and shelter never gets built then the loneliness described in that church thread will likely keep growing. More people would find themselves the youngest in their pews. More men and women would spend evenings alone in their apartments. More women would declare Jesus the safest relationship available to them. The present evidence points in the worse direction. The thread describes two-hour services and couples pushed out of their work and replies that end with "So weird." It mentions no floor anyone can count on. A lifelong guarantee of food and shelter would not fix every fear between men and women. A guarantee like that would remove the heaviest fear of all, which is the fear of losing a home and going hungry. That could leave room for the slower work of learning each other's hearts.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-free-lawyer-in-eviction-court-keeps-families-housed.md
 
 # A free lawyer in eviction court keeps families housed
@@ -5373,7 +5429,7 @@ Some people say a lawyer fixes everything, so a city can pass a right to counsel
 ## Where to read next:
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
-- [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+- [The three needs folder](../../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Miss Flite and Charmaine, who planned to explain it to the judge herself:
 
@@ -5860,7 +5916,7 @@ If you're an adult and a child has asked you Lottie's question about someone, or
 
 **The emotional energies side by side:** the real path runs through a grieving child stripped of her room, her clothes and her name, threatened with the street and told that being liked is nonsense. The alternative path runs through one adult sitting down, saying "I'm so sorry" and offering work without a threat attached. Sara's father died in both paths. The difference is whether the woman who controlled her bed and her meals treated a grieving eleven-year-old as a child to comfort or as a debt to collect.
 
-Source: A Little Princess, by Frances Hodgson Burnett (1905), chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/a-little-princess.txt).
+Source: A Little Princess, by Frances Hodgson Burnett (1905), chapter 9, quoted from the [plain-text copy in the source texts folder](../source-texts/a-little-princess.txt).
 
 
 ---
@@ -5919,7 +5975,7 @@ In Frances Hodgson Burnett's A Little Princess (1905), Sara Crewe is a girl who 
 
 **Prediction and alternative route:** A reader might predict that Miss Minchin or the cook would find the rat and set a trap, and instead Melchisedec stays Sara's secret friend until the end of her time in the attic. An alternative route would have one adult in the house climb the attic stairs, see the bare grate and the broken stool and the crumbs, and say, "You're keeping a rat company because nobody here keeps you company. Sit with us in the warm kitchen tonight," so that Sara had a human soul to talk to as well as a whiskered one. What really happened is that a neighbor who learned of her hunger and loneliness secretly filled her attic one night with a fire, blankets and a hot supper, and later Sara's fortune was restored, and she made sure that a hungry child on the street would be fed.
 
-Source: Frances Hodgson Burnett, A Little Princess (1905), chapters 9 and 14, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](source-texts/a-little-princess.txt).
+Source: Frances Hodgson Burnett, A Little Princess (1905), chapters 9 and 14, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](../source-texts/a-little-princess.txt).
 
 
 ---
@@ -6036,7 +6092,7 @@ If you're hungry, school meal programs, food banks, community fridges, meal prog
 
 **The emotional energies side by side:** the real path runs through a starving girl's sacrifice, a beggar child saved and a giver who walks back to her attic unseen and unfed. The alternative path runs through the same sacrifice plus one question to the giver, which keeps both girls fed. In the real story the baker woman's kindness lands on the child who looked hungriest. The alternative shows what might have changed if she had also wondered about the child who gave the buns away.
 
-Source: Frances Hodgson Burnett, A Little Princess (1905), chapters 13 and 19, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](source-texts/a-little-princess.txt).
+Source: Frances Hodgson Burnett, A Little Princess (1905), chapters 13 and 19, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](../source-texts/a-little-princess.txt).
 
 
 ---
@@ -6167,7 +6223,7 @@ The quote at the center of this section is the note Sara finds written in a book
 
 **The emotional energies side by side:** the real path runs through a magical night of fire and food, a note that makes a lonely child weep and months of secret kindness before the two neighbors finally meet face to face. The alternative path runs through one plain letter asking to meet, which gives both lonely people each other's company months sooner. The kindness is the same in both paths. The difference is whether the giver hid behind the magic or walked through the door, since a friend you can see can also hear your father's name.
 
-Source: Frances Hodgson Burnett, A Little Princess (1905), chapters 14, 15 and 16, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](source-texts/a-little-princess.txt).
+Source: Frances Hodgson Burnett, A Little Princess (1905), chapters 14, 15 and 16, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](../source-texts/a-little-princess.txt).
 
 
 ---
@@ -6292,7 +6348,7 @@ The quote at the center of this section is what Sara says to the scullery maid B
 
 **The emotional energies side by side:** the real path runs through a moment of startling equality by the fire, a fall that proves the sentence true, a shared attic and then a happy ending in which one girl is rich and the other is her well-fed servant. The alternative path runs through one evening's request that keeps the two girls equals after the luck turns back. Sara's love for Becky is the same in both paths. The difference is whether "we are just the same" stays true only while both are poor, or keeps meaning something once one of them is rich again.
 
-Source: Frances Hodgson Burnett, A Little Princess (1905), chapter 5, with references to later chapters, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](source-texts/a-little-princess.txt).
+Source: Frances Hodgson Burnett, A Little Princess (1905), chapter 5, with references to later chapters, Project Gutenberg ebook 146 at https://www.gutenberg.org/ebooks/146, with a local copy in [the source texts folder](../source-texts/a-little-princess.txt).
 
 
 ---
@@ -6454,7 +6510,7 @@ In Shakespeare's A Midsummer Night's Dream (about 1595), Nick Bottom is a weaver
 
 **Prediction and alternative route:** A reader who saw Bottom wake up might predict that he would be embarrassed or frightened by a night he cannot remember, and instead he is thrilled and wants it turned into a ballad. An alternative route could have Titania, freed from the spell, return to the wood and tell him kindly, "You were kind to me while I was under a spell, weaver, and I will not forget it," so Bottom gets to keep the love without losing it at dawn. What really happened is that Titania woke saying, "Methought I was enamour'd of an ass," and "O, how mine eyes do loathe his visage now!", Bottom woke alone and delighted, rushed back to his friends, and when his friends begged to hear it, he answered, "Masters, I am to discourse wonders: but ask me not what," so the "rare vision" stayed his private treasure while he went on to play Pyramus before the Duke.
 
-Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 1, and Act 4, Scenes 1 and 2, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).
+Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 1, and Act 4, Scenes 1 and 2, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](../source-texts/a-midsummer-nights-dream.txt).
 
 
 ---
@@ -6573,7 +6629,7 @@ Helena in A Midsummer Night's Dream offers that loyalty to a man who doesn't wan
 
 Helena's devotion is fierce and real, and the play eventually turns it into a happy ending only through fairy magic, by enchanting Demetrius's eyes. Without the potion, her spaniel speech is a picture of a person who has learned that being scorned is the price of being near anyone. The library's reading: the hunger to be close is beautiful, and it deserves a person who chooses you back, with open eyes and no spell required.
 
-Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 2, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).
+Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 2, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](../source-texts/a-midsummer-nights-dream.txt).
 
 
 ---
@@ -6636,7 +6692,7 @@ At the end of Shakespeare's A Midsummer Night's Dream (about 1595), the Athenian
 
 **Prediction and alternative route:** A reader watching the scene might predict that the nobles' heckling would shame the workmen into stopping, and instead the workmen keep going with full sincerity until the end of their play. An alternative route inside the old story would have the two fathers notice the crack in the wall and ask why their children keep whispering there, and then open a gate so Pyramus and Thisbe could meet in daylight, which would have saved them from the night meeting where their story turns tragic. What really happened is that the nobles laughed, the workmen finished, Theseus told them "your play needs no excuse" and called for their country dance, and the line about the wall being down between two neighbours became the joke that holds the play's quiet hope.
 
-Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 1, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).
+Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 1, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](../source-texts/a-midsummer-nights-dream.txt).
 
 
 ---
@@ -6760,7 +6816,7 @@ Helena in A Midsummer Night's Dream grieves that loss in one of the most beautif
 
 In the play, the misunderstanding is untangled by morning: Hermia hadn't betrayed her at all; fairy magic had scrambled the men's hearts. Helena's lament is a gift to anyone grieving an old friendship, because it names exactly what's precious about it, the shared hours, the shared thread, before asking the only question that can save it: *is all forgot?* Often, it isn't. Someone just needs to ask out loud.
 
-Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 2, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).
+Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 2, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](../source-texts/a-midsummer-nights-dream.txt).
 
 
 ---
@@ -6831,7 +6887,7 @@ In Shakespeare's A Midsummer Night's Dream (about 1595), four young Athenians ru
 
 **Prediction and alternative route:** A reader might predict that the four lovers would fight until someone was hurt, and instead Puck leads them apart in the fog, each following a voice they think is their rival's, until they collapse asleep and the spell is lifted. An alternative route would have Puck stop laughing when Hermia raises her nails and Helena begs not to be struck, fly down and say, "This is my fault, I put the juice in the wrong eyes, none of you chose this," so the friends could stop blaming each other at once. What really happened is that the four woke at dawn with their hearts sorted out, Lysander back with Hermia and Demetrius, still enchanted, loving Helena, and the Duke blessed both marriages, while the two friends who had called each other maypole and puppet were left to mend their friendship on their own.
 
-Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 2, and Act 4, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](source-texts/a-midsummer-nights-dream.txt).
+Source: William Shakespeare, A Midsummer Night's Dream (about 1595), Act 3, Scene 2, and Act 4, Scene 1, Project Gutenberg ebook 1514 at https://www.gutenberg.org/ebooks/1514, with a local copy in [the source texts folder](../source-texts/a-midsummer-nights-dream.txt).
 
 
 ---
@@ -7018,7 +7074,7 @@ You can ask a chatbot that can use a GitHub account to make a public repository 
 
 ## Source:
 
-This page is a reflection, written from conversation with the library's owner about discovering that a public GitHub repository can hold a journal, art, reflections and fan fiction free for anyone to read and copy. The alternative Frankenstein story mentioned above lives in the [book quote selections](../book-quote-selections/frankenstein.md) folder.
+This page is a reflection, written from conversation with the library's owner about discovering that a public GitHub repository can hold a journal, art, reflections and fan fiction free for anyone to read and copy. The alternative Frankenstein story mentioned above lives in the [book quote selections](../../book-quote-selections/frankenstein.md) folder.
 
 
 ---
@@ -7464,7 +7520,7 @@ In All's Well That Ends Well, the Countess of Rousillon has raised Helena, the o
 
 The scene shows how charged the word "mother" can be for a child who has lost one: it carries love, fear, loyalty and grief all at once. The Countess's wisdom is to say the word plainly, watch what it does, and then ask about the fear underneath, rather than taking offense. Every bonus parent today faces that same serpent face, and the same chance to wait it out with snacks and rides.
 
-Source: William Shakespeare, All's Well That Ends Well (about 1604), Act 1, Scene 3 and Act 2, Scene 3, Project Gutenberg ebook 1529 at https://www.gutenberg.org/ebooks/1529, with a local copy in [the source texts folder](source-texts/alls-well-that-ends-well.txt).
+Source: William Shakespeare, All's Well That Ends Well (about 1604), Act 1, Scene 3 and Act 2, Scene 3, Project Gutenberg ebook 1529 at https://www.gutenberg.org/ebooks/1529, with a local copy in [the source texts folder](../source-texts/alls-well-that-ends-well.txt).
 
 
 ---
@@ -7523,7 +7579,7 @@ Hans Christian Andersen's "The Leap-Frog" is a two-page tale about a jumping con
 
 **Prediction and alternative route:** A reader might predict that the highest jumper would win, and instead the prize goes to the frog who barely jumped. An alternative route would have the King cancel the prize, turn to his daughter and ask, "Who do you want at your side, if anyone?", while someone in the crowd shouted, "We saw the Flea! He went so high we lost him in the ceiling!", so that every jumper was seen and the Princess chose for herself. What really happened is that the frog won the Princess, the Flea left and was reportedly killed in a war far away, and the Grasshopper sat alone singing the melancholy song that Andersen says became this very story, "which may, very possibly, be all untrue."
 
-Source: Hans Christian Andersen, "The Leap-Frog," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: Hans Christian Andersen, "The Leap-Frog," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -7580,7 +7636,7 @@ Hans Christian Andersen's tiny tale "The Real Princess," better known as "The Pr
 
 **Prediction and alternative route:** A reader might predict that the guest would hide her discomfort to seem polite and lose the prince, and instead her plain report wins the day. An alternative route would have the queen say at the door, "Welcome in out of the storm. We're looking for someone who will tell us the truth about how she feels, so please tell us truthfully how you sleep tonight," and then take out the peas the moment the guest said she was hurting. What really happened is that the prince married her, and the three peas went into "the cabinet of curiosities, where they are still to be seen, provided they are not lost," a museum for the tiny objects that once decided a woman's whole future.
 
-Source: Hans Christian Andersen, "The Real Princess," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: Hans Christian Andersen, "The Real Princess," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -7635,7 +7691,7 @@ In the fifth part of Hans Christian Andersen's "The Shoes of Fortune," the magic
 
 **Prediction and alternative route:** A reader might predict that the clerk would stay a lark forever or be eaten by the cat, and instead the canary's kindness and the open window carry him home and back into his human shape. An alternative route would have the clerk, once himself again, go to the grand lady's house the next morning, ask to buy the homesick canary, and carry him to a ship bound for the Canary Islands, so the bird who set him free would be set free too. What really happened is that the clerk woke on his table, called the whole experience nonsense, and the galoshes passed on to someone else, while the canary stayed in the parlor under his handkerchief, still singing about his sunny home.
 
-Source: Hans Christian Andersen, "The Shoes of Fortune," part 5, "Metamorphosis of the Copying-Clerk," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: Hans Christian Andersen, "The Shoes of Fortune," part 5, "Metamorphosis of the Copying-Clerk," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -7730,7 +7786,7 @@ If you have clothes or shoes you don't need, you can give them to a closet that 
 
 *Afterward:* In "The Bell," the poor boy had to return borrowed boots while the others went singing to the forest, and in Tobiah's story, friendships organized around expensive trips and restaurants quietly sorted him out by income, until each declined invitation made the next one less likely. People set the price of belonging when they plan every gathering around eighty-dollar dinners, which can leave a person with two hundred forty dollars before payday outside the photos. Marcus's text, sent to one person instead of the group, the bologna sandwiches and worms in a Styrofoam cup and the loon calling at sunrise show two people meeting in the middle of the forest when the price of connection drops to almost nothing.
 
-Source: "The Bell," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: "The Bell," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -7825,7 +7881,7 @@ If someone keeps telling you the same old story, you can lean in the way the mic
 
 *Afterward:* The Fir Tree kept waiting for a greater moment until it was burned, and Lorna's employers, who kept piling on new systems and mergers without ever letting work slow down, helped teach her that a child's Thursday recital could always wait. Workplaces that reward people for never being calm can keep them from noticing their happiest evenings while they happen. The tutu photo her husband took, the apology on the phone and the flight booked for March fourteenth show what it looks like to stop waiting for later, and her sister's smile at "now I'm the girl who visits" shows that it's still possible to step into a life while there are people in it.
 
-Source: "The Fir Tree," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: "The Fir Tree," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -7890,7 +7946,7 @@ Hans Christian Andersen's "The False Collar" is a three-minute fairy tale where 
 
 **Prediction and alternative route:** A reader might predict that the collar would learn nothing and boast forever, and instead, in the last moment, his conscience speaks and he asks to start over. An alternative route would have the collar answer the garter's first "Don't come so near me" by drifting back and saying, "Sorry, I'm an old collar and I get lonely. I'll leave you be," which might have let the two of them float side by side as friendly strangers, or at least let him leave the tub with nothing to regret. What really happened is that the collar became the very sheet of paper the story is printed on, so that, as Andersen warns, he is "obliged to run about and tell it" himself, the true version at last.
 
-Source: Hans Christian Andersen, "The False Collar," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: Hans Christian Andersen, "The False Collar," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -7985,7 +8041,7 @@ If speaking up publicly would put your job or housing at risk, you don't have to
 
 ## Source:
 
-Hans Christian Andersen, "The Emperor's New Clothes" (1837), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Hans Christian Andersen, "The Emperor's New Clothes" (1837), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8044,7 +8100,7 @@ Hans Christian Andersen's "The Happy Family" takes place in an overgrown garden 
 
 **Prediction and alternative route:** A reader might predict that the young snails would finally be carried off to the manor house and boiled, fulfilling the family dream, and instead they are never boiled at all and live happily in the burdock forest. An alternative route would have the gnats who fly "far and wide" tell the old snails the truth, "The silver dish means you get cooked and eaten. It isn't an honor, it's dinner," so the old couple could stop longing for their own end and spend their last days simply enjoying the rain drumming on the leaves. What really happened is that the old snails never learned the truth, the young ones lived long and safe because no rich diner ever arrived for them, and the rain "beat on the dock-leaves to make drum-music for their sake," which may be the truest honor any creature in the story ever received.
 
-Source: Hans Christian Andersen, "The Happy Family," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: Hans Christian Andersen, "The Happy Family," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8147,7 +8203,7 @@ If you're a teacher, you can ask every student, privately, what they need to get
 
 *Afterward:* Tuk's mother had no money for a candle, and in Malia's story the internet company's owners chose to cut off service to a family whose mother's hours were reduced, while school leaders chose to put every assignment online without making sure every student had a way to reach it. Children hiding a family's poverty may take a zero rather than risk being labeled poor, which means grades end up measuring money as much as learning. Tuk carrying the washerwoman's pail, Malia teaching Mr. Kowalski emojis and his push to "give the man a chance to be decent" show kindness traveling in both directions in a parking lot, and the library's free hotspot shows a resource that only works once someone tells a struggling student it exists.
 
-Source: "The Dream of Little Tuk," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: "The Dream of Little Tuk," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8258,7 +8314,7 @@ If you have a child who notices a lonely neighbor, you can help them carry the t
 
 *Afterward:* In both stories, the adults around a lonely old man accepted his cheerful report and never asked the plain question, and many older people live in buildings designed with no common rooms or shared spaces, where a widower can pass three days without speaking. The child in each story did what the grown-ups didn't: noticed the man alone at his window and asked. The pewter soldier, the purple marker sign, and a baking soda volcano foaming over a late wife's counter show how a child's direct question can reach someone hiding behind exclamation points, and how one answered window can turn into Saturday experiments for three generations.
 
-Source: "The Old House," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: "The Old House," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8379,7 +8435,7 @@ If you're outside in the cold with nowhere to go, shelters, warming centers, and
 
 *Afterward:* The match girl froze to death beside windows full of candles, and in Esperanza's story the employers and insurers who let a construction worker's compensation run out pushed his wife into walking six miles a night with a bucket of roses to keep a nine-hundred-dollar room. Polite refusals without eye contact add invisibility to the cold, so a person can spend years beside warm tables without once being seen. The old woman's "Sit down, honey, you look like your feet hurt," the hundred and forty dollars and the fettuccine show how looking someone in the eye and inviting them to the table can undo a night, or a year, of "no, thank you."
 
-Source: Hans Christian Andersen, "The Little Match Girl," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: Hans Christian Andersen, "The Little Match Girl," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8438,7 +8494,7 @@ Hans Christian Andersen's "The Shoes of Fortune" is a long, strange tale about a
 
 **Prediction and alternative route:** A reader might predict that the watchman would love being rich and refuse to change back, and instead he finds the lieutenant's life "not very much to my taste after all." An alternative route would have the watchman, once himself again, cross the street, knock on the lieutenant's door, hand back the galoshes and say, "You looked sad in the window. My wife makes soup on Sundays, and there's always room," so the lonely officer and the struggling family could each give the other what they lacked. What really happened is that the watchman kept the galoshes on, made another wish, and the shoes carried him off on a far stranger adventure, and the lieutenant stayed alone at his window with his unsent poem, a reminder that the magic in the story could swap lives but never once brought two lonely people into the same room.
 
-Source: Hans Christian Andersen, "The Shoes of Fortune," part 3, "The Watchman's Adventure," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: Hans Christian Andersen, "The Shoes of Fortune," part 3, "The Watchman's Adventure," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8509,7 +8565,7 @@ If everything has started to look ugly and worthless to you, the way it did to K
 
 If someone you love has gone cold toward you, you can keep showing up, say plainly that you miss who they were, and let them see you care, even if they sneer at first, the way Kay did.
 
-Source: "The Snow Queen," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: "The Snow Queen," from Andersen's Fairy Tales, by Hans Christian Andersen, quoted from the [plain-text copy in the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8606,7 +8662,7 @@ If you're the one with the rose and the bird, the friend who keeps inviting, a c
 
 ## Source:
 
-Hans Christian Andersen, "The Swineherd" (1841), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Hans Christian Andersen, "The Swineherd" (1841), from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8673,7 +8729,7 @@ In the fourth part of Hans Christian Andersen's "The Shoes of Fortune," the magi
 
 **Prediction and alternative route:** A reader might predict that the young man would be found at dawn by the jeering crowd he feared, and instead he frees himself in the night with one plain wish. An alternative route would have him, the moment his head stuck, reach up and ring the bell and say to the doorkeeper, "I tried to sneak out and I'm stuck, help," and be free in five minutes with nothing worse than a laugh shared between two people in the rain. What really happened is that he escaped, went to bed sore and shaken, and the next evening went to a theater still wearing the same galoshes, where the shoes led him into an even stranger adventure, which suggests that he still had not learned to be careful what he wished for, or to ask out loud for what he really needed.
 
-Source: Hans Christian Andersen, "The Shoes of Fortune," part 4, "A Moment of Head Importance," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](source-texts/andersens-fairy-tales.txt).
+Source: Hans Christian Andersen, "The Shoes of Fortune," part 4, "A Moment of Head Importance," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).
 
 
 ---
@@ -8778,7 +8834,7 @@ Someone could read Anne's longing as childish, something to grow out of. Anne's 
 
 *Afterward:* Platform designers who choose to count friends, followers and likes create a measure of connection that can grow into the hundreds while the number of people a person can call at two in the morning stays at zero. Workplaces where "I'm good, it was her time" is the expected answer to grief keep people from finding each other. Anne's oath in the garden and Renée's sentence at Nkechi's desk, "I have a lot of friends but not that kind, would you get dinner with me and let me talk about her?", show the plain, brave ask that turns an acquaintance into a bosom friend.
 
-Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 8, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, and the full text sits in [source-texts/anne-of-green-gables.txt](source-texts/anne-of-green-gables.txt).
+Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 8, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, and the full text sits in [source-texts/anne-of-green-gables.txt](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -8895,7 +8951,7 @@ People who have lived alone for decades, like Marilla, sometimes feel their capa
 
 *Afterward:* Clifford's father chose silence about love, and Clifford inherited the silence along with his father's way of loving through repairs, which left both his children wondering for decades whether the love was there. Many men raised in houses where "love you" was never said carry the same rusty door, showing love through brakes, outlets and window units while their children wait for words. Marilla's stiff smile and Clifford's grinding "I love you, Mara" show that the rust breaks loose with use, and that a daughter who says "I know, but I'd like to hear it, just once" can give her father the push he needs.
 
-Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 3, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45. The full novel is kept at [source-texts/anne-of-green-gables.txt](source-texts/anne-of-green-gables.txt).
+Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 3, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45. The full novel is kept at [source-texts/anne-of-green-gables.txt](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -8962,7 +9018,7 @@ If you're hoping for a friend you can confide your inmost self to, you can say s
 
 If someone asks you to be their deep friend, you can answer as Diana did: laugh if you need to, and say yes to as much as you mean.
 
-Source: Anne of Green Gables, by L. M. Montgomery (1908), chapters 8 and 12, quoted from the [plain-text copy in the source texts folder](source-texts/anne-of-green-gables.txt).
+Source: Anne of Green Gables, by L. M. Montgomery (1908), chapters 8 and 12, quoted from the [plain-text copy in the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -9021,7 +9077,7 @@ In L. M. Montgomery's Anne of Green Gables (1908), Anne Shirley is an orphan gir
 
 **Prediction and alternative route:** A reader might predict that Anne would hide forever, and instead she cuts her hair, faces school and forgives Josie Pye in her heart. An alternative route would have Marilla, on seeing the green, set down her candle and say, "Oh, my dear girl, you must have hated your hair so much. Sit with me," before deciding what to do about the dye, so Anne would hear that she was loved before she heard that she was vain. What really happened is that Anne wore her short hair and Diana's ribbon, her hair grew back over the next years, and by the end of the book friends tell her it has turned auburn, the very red she once tried to wash away.
 
-Source: L. M. Montgomery, Anne of Green Gables (1908), chapters 9, 15 and 27, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, with a local copy in [the source texts folder](source-texts/anne-of-green-gables.txt).
+Source: L. M. Montgomery, Anne of Green Gables (1908), chapters 9, 15 and 27, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -9082,7 +9138,7 @@ In L. M. Montgomery's Anne of Green Gables (1908), Anne Shirley is an orphan gir
 
 **Prediction and alternative route:** A reader might predict that the friendship was over forever, and instead it is saved later when Diana's little sister falls dangerously ill with croup while the grown-ups are away and Anne, who learned how to treat croup caring for younger children in her old foster homes, saves the little girl's life. An alternative route would have Mrs. Barry believe Anne's tearful explanation at the door, take her hands and say, "You meant to be kind, and I was frightened for my daughter. Step inside and see Diana," so that the friendship never had to be broken at all. What really happened is that the girls were kept apart for weeks, and Mrs. Barry only relented after Anne saved her younger daughter, which suggests that a child's word was not enough to open the door and a child's heroism was what finally did.
 
-Source: L. M. Montgomery, Anne of Green Gables (1908), chapters 16 to 18, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, with a local copy in [the source texts folder](source-texts/anne-of-green-gables.txt).
+Source: L. M. Montgomery, Anne of Green Gables (1908), chapters 16 to 18, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, with a local copy in [the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -9198,7 +9254,7 @@ If you're an adult with room in your life, foster care agencies can tell you wha
 
 **The emotional energies side by side:** the real path runs through a carriage ride toward rejection, a stranger measuring a child's usefulness like a workhorse and a narrow escape at the last moment. The alternative path runs through one question on the first night and skips the terror entirely. Both paths end with Anne at Green Gables. The difference is whether a child has to stand before a stranger who might take her for her labor before an adult decides she's wanted.
 
-Source: Anne of Green Gables, by L. M. Montgomery (1908), chapters 3 and 5, quoted from the [plain-text copy in the source texts folder](source-texts/anne-of-green-gables.txt).
+Source: Anne of Green Gables, by L. M. Montgomery (1908), chapters 3 and 5, quoted from the [plain-text copy in the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -9335,7 +9391,7 @@ If you notice a child who looks apart from the rest, you can do what Matthew did
 
 *Afterward:* Marilla chose sensible plain dresses that marked Anne as different among girls who already knew she was an orphan, and in Dwayne's story the people who market two-hundred-forty-dollar jackets as the sign of belonging, and the schedules that keep a custodian on nights so he doesn't know his son's only friend has moved, make a parent's love show up too late or in the wrong shape. A coat can't make a friend, yet being the only boy in a different coat can push a lonely child further toward the end of the table. Dwayne's two extra Saturday shifts and his sentence in the booth, "I'm not mad and you're not in trouble, I just want to know how it's going," show a father buying the thing his son could ask for while also asking about the thing he couldn't.
 
-Source: Anne of Green Gables, by L. M. Montgomery (1908), chapter 25, quoted from the [plain-text copy in the source texts folder](source-texts/anne-of-green-gables.txt).
+Source: Anne of Green Gables, by L. M. Montgomery (1908), chapter 25, quoted from the [plain-text copy in the source texts folder](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -9400,7 +9456,7 @@ One misreading worth avoiding is the idea that Anne owed Matthew a boy's labor t
 
 *Afterward:* Lawmakers and officials who set disability payments below the cost of rent choose to make a disabled person's housing depend entirely on another person staying, which turns every dropped glass into a frightening calculation about where she'd sleep if her husband left. That dependency can push disabled people to apologize constantly and shrink themselves out of fear. Matthew's "rather have you than a dozen boys" and Teo's "I married you" both answer the hidden fear directly, and the Saturday tamale lessons show how a person who can no longer do a task with their hands can still pass on everything their hands knew.
 
-Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 36, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, and in full at [source-texts/anne-of-green-gables.txt](source-texts/anne-of-green-gables.txt).
+Source: L. M. Montgomery, Anne of Green Gables (1908), chapter 36, Project Gutenberg ebook 45 at https://www.gutenberg.org/ebooks/45, and in full at [source-texts/anne-of-green-gables.txt](../source-texts/anne-of-green-gables.txt).
 
 
 ---
@@ -9500,7 +9556,7 @@ You can ask the person closing the business for specific things before the night
 
 ## Source:
 
-William Shakespeare, *Antony and Cleopatra*, act 4 scene 2. Project Gutenberg ebook 1534. The full text is in [source-texts/antony-and-cleopatra.txt](source-texts/antony-and-cleopatra.txt).
+William Shakespeare, *Antony and Cleopatra*, act 4 scene 2. Project Gutenberg ebook 1534. The full text is in [source-texts/antony-and-cleopatra.txt](../source-texts/antony-and-cleopatra.txt).
 
 
 ---
@@ -9615,7 +9671,7 @@ Antony does something like that father, but in the other direction: he forgives 
 
 In the play, Enobarbus dies of grief and shame that very night, before he can return, and Shakespeare lets the tragedy sit there: some kindnesses arrive too late, or land on a heart already breaking. But Antony's choice remains one of the most generous acts in all the plays: answering betrayal not with revenge but with a full purse and a blessing, and leaving the road home open as wide as it would go.
 
-Source: William Shakespeare, Antony and Cleopatra (about 1607), Act 4, Scenes 5, 6 and 9, Project Gutenberg ebook 1534 at https://www.gutenberg.org/ebooks/1534, with a local copy in [the source texts folder](source-texts/antony-and-cleopatra.txt).
+Source: William Shakespeare, Antony and Cleopatra (about 1607), Act 4, Scenes 5, 6 and 9, Project Gutenberg ebook 1534 at https://www.gutenberg.org/ebooks/1534, with a local copy in [the source texts folder](../source-texts/antony-and-cleopatra.txt).
 
 
 ---
@@ -9841,7 +9897,7 @@ Old Adam in As You Like It does the same. A servant of nearly eighty, he warns y
 
 The scene shows love running in both directions across generations: an old man gives everything he saved for his own old age, and a young man, in return, takes him along and later carries him through the forest when he collapses from hunger. The library notes the hidden cost plainly: nobody should hand over the savings that keep a roof over their own head. Adam could only give safely because Orlando promised to share whatever came, and kept the promise, carrying the old man to the Duke's table in his own arms.
 
-Source: William Shakespeare, As You Like It (about 1599), Act 2, Scenes 3 and 6, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).
+Source: William Shakespeare, As You Like It (about 1599), Act 2, Scenes 3 and 6, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](../source-texts/as-you-like-it.txt).
 
 
 ---
@@ -9902,7 +9958,7 @@ In Shakespeare's As You Like It (about 1599), several people flee a cruel duke's
 
 **Prediction and alternative route:** A reader might predict that Corin would be shamed into silence by the clever jester, and instead he speaks the play's plainest, warmest creed and keeps his dignity whole. An alternative route would have Touchstone stop after "the very uncleanly flux of a cat," laugh at himself, take Corin's tarred hand and say, "You win. My perfume's a cat's leftovers and your tar healed a lamb. Show me how you doctor a sheep," so the jester could learn the shepherd's work instead of mocking it. What really happened is that Touchstone kept joking, Rosalind arrived and the scene moved on, and Corin went back to his flock, while the court and the country slowly mixed in the forest and most of the runaways, at the play's end, found their way home.
 
-Source: William Shakespeare, As You Like It (about 1599), Act 2, Scene 4, and Act 3, Scene 2, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).
+Source: William Shakespeare, As You Like It (about 1599), Act 2, Scene 4, and Act 3, Scene 2, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](../source-texts/as-you-like-it.txt).
 
 
 ---
@@ -10035,7 +10091,7 @@ The duke answers a drawn sword with one line of ten words, so this section turns
 
 **Prediction and alternative route:** A reader who saw the drawn sword might predict a brawl, with the exiles disarming Orlando and driving him off hungry, and old Adam dying alone under a tree. An alternative route could have Orlando walk into the clearing with his sword sheathed and simply ask, so the fear on both sides never rises at all. What really happened is gentler than the prediction, because the duke's ten words disarmed the young man without a blow, and the exiles held their meal until Orlando returned carrying Adam, so both travelers ate at the table that night.
 
-Source: William Shakespeare, As You Like It (about 1599), Act 2, Scenes 6 and 7, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).
+Source: William Shakespeare, As You Like It (about 1599), Act 2, Scenes 6 and 7, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](../source-texts/as-you-like-it.txt).
 
 
 ---
@@ -10145,7 +10201,7 @@ People who study crowds have a name for the herd's behavior in humans: the bysta
 
 The weeping stag at the brook is one of Shakespeare's most painful images of loneliness: a creature wounded, crying in plain sight, and abandoned by its own kind because stopping isn't the fashion. The library's answer is Tobias's: kneel, ask, and name the next helper out loud, so the herd can't sweep on.
 
-Source: William Shakespeare, As You Like It (about 1599), Act 2, Scene 1, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).
+Source: William Shakespeare, As You Like It (about 1599), Act 2, Scene 1, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](../source-texts/as-you-like-it.txt).
 
 
 ---
@@ -10234,7 +10290,7 @@ Motivational posters, self-help books and countless social media captions repeat
 
 The library holds both parts of this speech. Duke Senior's courage in exile is real, and there's wisdom in not needing flattery. But the line "sweet are the uses of adversity" has been borrowed for centuries by people who want hardship to sound like a gift so they don't have to end it. Adversity was sweet in Arden because the Duke had companions, food and fire. Without those, the same wind is simply cold, and the only lesson worth learning from it is to hand the next shivering person a blanket.
 
-Source: As You Like It, by William Shakespeare (around 1599), Act 2, Scenes 1, 6 and 7, quoted from the [plain-text copy in the source texts folder](source-texts/as-you-like-it.txt).
+Source: As You Like It, by William Shakespeare (around 1599), Act 2, Scenes 1, 6 and 7, quoted from the [plain-text copy in the source texts folder](../source-texts/as-you-like-it.txt).
 
 
 ---
@@ -10337,7 +10393,7 @@ Celia's devotion to her cousin Rosalind has that same unconditional fire. Celia'
 
 Celia's line "thou and I am one" breaks grammar on purpose: two people, one verb. She doesn't say "we are one" or "you and I are close." She says the two of them share a single "am." Many modern people use phrases like "my person" or "ride or die" for this kind of friendship. Shakespeare gave it to a young woman who chose exile in a forest over a throne, because a home without her friend wasn't a home at all.
 
-Source: William Shakespeare, As You Like It (about 1599), Act 1, Scene 3, with a reference to Act 5, Scene 4, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](source-texts/as-you-like-it.txt).
+Source: William Shakespeare, As You Like It (about 1599), Act 1, Scene 3, with a reference to Act 5, Scene 4, Project Gutenberg ebook 1523 at https://www.gutenberg.org/ebooks/1523, with a local copy in [the source texts folder](../source-texts/as-you-like-it.txt).
 
 
 ---
@@ -10536,7 +10592,7 @@ If you drive, and you see a stranger struggling to get a sick person somewhere, 
 
 *Afterward:* The people who run the city's transit chose to stop the 14 bus at midnight, which left a mother with a sick toddler waiting at a stop where no bus would arrive, and the owners of rideshare apps choose rating systems and pay structures that make a free ride cost a driver eighteen dollars toward his car payment. Many gig drivers spend twelve hours a day among strangers who never look up, which shows how a job full of people can still leave a person lonely. Jerry's free cab ride and Kwabena's twenty minutes with the windows cracked, along with the crayon drawing on his dashboard, show a driver choosing to be a father to a stranger, and the stranger choosing to return and say his name.
 
-Source: Black Beauty, by Anna Sewell (1877), chapter 43, quoted from the [plain-text copy in the source texts folder](source-texts/black-beauty.txt).
+Source: Black Beauty, by Anna Sewell (1877), chapter 43, quoted from the [plain-text copy in the source texts folder](../source-texts/black-beauty.txt).
 
 
 ---
@@ -10645,7 +10701,7 @@ If you're working every day and still can't make ends meet, you can say plainly 
 
 *Afterward:* The cab owner in Black Beauty chose to charge Sam eighteen shillings a day, and in Ximena's story the landlords setting rent at sixteen hundred fifty dollars and the employers paying wages that cover only a third of it each push a mother into three jobs and out of her children's family drawings. Officials who run childcare subsidies and working-parent tax credits without telling eligible families about them leave money unclaimed while those families sit one missed job from sleeping on a grandmother's floor. Mr. Abdi's question in the stairwell and his wife's afternoon with the budget show how one person with specific knowledge can return a Sunday, and the cat-shaped pancakes and the new drawing with Mama holding the spatula show what a returned Sunday looks like.
 
-Source: Anna Sewell, Black Beauty (1877), chapters 36 and 39, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](source-texts/black-beauty.txt).
+Source: Anna Sewell, Black Beauty (1877), chapters 36 and 39, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](../source-texts/black-beauty.txt).
 
 
 ---
@@ -10752,7 +10808,7 @@ The gentle advice at the top of this page, a mother telling her foal to "never b
 
 **Prediction and alternative route:** A reader who heard Ginger had thrown her trainer might predict she would be sold off as dangerous or beaten worse, and instead the old master walked out with oats at sunset. An alternative route could have Mr. Ryder do the breaking-in himself from the first day, coaxing the halter on with oats and patience, so Ginger never learns that hands mean pain and never needs teeth to protect herself. What really happened is that his kindness helped her heal and she was trained gently afterward, but the early harm stayed with her, and later owners who tightened her reins and drove her too fast wore out her body until, as Beauty later learns, she was worked to the end of her strength.
 
-Source: Black Beauty, by Anna Sewell (1877), chapters 1 and 7, quoted from the [plain-text copy in the source texts folder](source-texts/black-beauty.txt).
+Source: Black Beauty, by Anna Sewell (1877), chapters 1 and 7, quoted from the [plain-text copy in the source texts folder](../source-texts/black-beauty.txt).
 
 
 ---
@@ -10855,7 +10911,7 @@ If you're the one inside the party, you can think about the person waiting. Walk
 
 ## Source:
 
-Anna Sewell, Black Beauty (1877), chapters 45 and 46, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](source-texts/black-beauty.txt).
+Anna Sewell, Black Beauty (1877), chapters 45 and 46, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](../source-texts/black-beauty.txt).
 
 
 ---
@@ -10986,7 +11042,7 @@ If you're required to do something at work that hurts you or others for the sake
 
 **The emotional energies side by side:** the real path runs through an imperious command, a coachman's private grumbling, two horses straining against leather for weeks and a crash in the carriage yard. The alternative path runs through one rein placed in the lady's own hand so she can feel what she's asking for. York's knowledge is the same in both paths. The difference is whether he speaks that knowledge to the person giving the orders or keeps it to himself in the stable.
 
-Source: Anna Sewell, Black Beauty (1877), chapters 10, 22 and 23, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](source-texts/black-beauty.txt).
+Source: Anna Sewell, Black Beauty (1877), chapters 10, 22 and 23, Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271, with a local copy in [the source texts folder](../source-texts/black-beauty.txt).
 
 
 ---
@@ -11089,7 +11145,7 @@ If you know someone who is alone and sick, you can do what Woodcourt did: sit cl
 
 *Afterward:* Mr. Chadband chose to preach over a starving boy instead of feeding him or asking his name, and the leaders of Delroy's church chose to make a hot meal depend on sitting through a sermon that blamed hungry people's "choices," when Delroy's homelessness traced to a warehouse sale and a four-hundred-dollar rent hike chosen by others. Making food conditional on listening teaches the hungry that they are an audience to be fixed rather than people to be known. Tessa's "What's your name?", her twenty minutes on hydraulic fluid and her sixty dollars for a lapsed certification show what speaking to people instead of about them looks like, and the pastor finally sitting at a folding table shows the change can spread.
 
-Source: Bleak House, by Charles Dickens (1853), chapters 11, 19 and 47, quoted from the [plain-text copy in the source texts folder](source-texts/bleak-house.txt).
+Source: Bleak House, by Charles Dickens (1853), chapters 11, 19 and 47, quoted from the [plain-text copy in the source texts folder](../source-texts/bleak-house.txt).
 
 
 ---
@@ -11202,7 +11258,7 @@ If you notice a young person like Caddy, ink-stained, worn out and alone, you ca
 
 *Afterward:* Mrs. Jellyby chose distant causes over the children bruised and unfed in her own house, and in Imogen's story her mother chose galas and posts with four thousand likes over her daughter's science fair, which shows how admiration from strangers can reward a parent for looking far away. Children in such homes are told they're fine because they have food and a bed, and their loneliness for the deep connection of a parent who knows their heart goes unnamed. Nana Ruth's pierogies and her lawn chair beside the science fair table show what filled the gap, and a mother turning her phone face down on Thanksgiving night shows what can happen when the real sentence is finally said.
 
-Source: Bleak House, by Charles Dickens (1853), chapter 4, quoted from the [plain-text copy in the source texts folder](source-texts/bleak-house.txt).
+Source: Bleak House, by Charles Dickens (1853), chapter 4, quoted from the [plain-text copy in the source texts folder](../source-texts/bleak-house.txt).
 
 
 ---
@@ -11341,7 +11397,7 @@ Jo says the same short sentence twice, with his sleeve at his eyes, in the corne
 
 **Prediction and alternative route:** A reader who knew only how the court treated Jo might predict the boy staying silent or shrugging, since a person who is called worthless often stops speaking. An alternative route could have the clerk live, with Jo finally saying "You wos wery good to me" to his face, so that a lonely man would have heard he mattered to someone before he died. What really happened sits between them, because Jo never got to say it to the clerk and yet kept the phrase alive, saying later to the brickmaker's wife who had once taken him in, "For YOU wos wery good to me too, and I knows it," which shows a boy carrying one man's kindness forward and naming it in others.
 
-Source: Charles Dickens, Bleak House (1853), chapter 11, with a reference to chapter 47, Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023, with a local copy in [the source texts folder](source-texts/bleak-house.txt).
+Source: Charles Dickens, Bleak House (1853), chapter 11, with a reference to chapter 47, Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023, with a local copy in [the source texts folder](../source-texts/bleak-house.txt).
 
 
 ---
@@ -11442,7 +11498,7 @@ You can then send that record to places where living people read it: a court's c
 
 ## Source:
 
-Charles Dickens, *Bleak House*, chapter 15. Project Gutenberg ebook 1023. The full text is in [source-texts/bleak-house.txt](source-texts/bleak-house.txt).
+Charles Dickens, *Bleak House*, chapter 15. Project Gutenberg ebook 1023. The full text is in [source-texts/bleak-house.txt](../source-texts/bleak-house.txt).
 
 
 ---
@@ -11559,7 +11615,7 @@ If you're a neighbor or landlord who knows children are alone, you can do what M
 
 *Afterward:* The officials who run child welfare in a way that splits siblings into separate homes, rather than sending help into the house, choose the fear that taught Charley and Osvaldo to hide a family's collapse behind "I've got it." Children who turn into parents for their siblings often carry that sentence into adulthood, unable to accept a lunch break or a home-cooked meal. Mr. Jarndyce paying Charley's debts and Amaris turning off the stove and bringing a grilled cheese to the kitchen floor show what it looks like when someone finally takes the weight off an oldest child's shoulders.
 
-Source: Bleak House, by Charles Dickens (1853), chapter 15, quoted from the [plain-text copy in the source texts folder](source-texts/bleak-house.txt).
+Source: Bleak House, by Charles Dickens (1853), chapter 15, quoted from the [plain-text copy in the source texts folder](../source-texts/bleak-house.txt).
 
 
 ---
@@ -11684,7 +11740,7 @@ If you're an adult who notices a young person hiding or sleeping outside, you ca
 
 *Afterward:* Gavroche joked to keep himself and two lost boys from crying, and in Dashiell's story the landlords who demand twenty-four hundred dollars in deposit and first month's rent before a line cook can have a door choose the barrier that keeps him rotating among couches. Humor can protect a person's place as a welcome guest while hiding how close they are to sleeping outside, which leaves friends laughing instead of helping. Mateo's question in dinosaur pajamas and Jen's "not the couch tour, the real thing" over toast, followed by a twin bed and a lamp of his own, show what happens when someone refuses the joke and asks for the truth.
 
-Sources: Bleak House, by Charles Dickens (1853), chapters 11 and 16, quoted from the [plain-text copy in the source texts folder](source-texts/bleak-house.txt); and Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 4, Book 6, Chapter 2, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).
+Sources: Bleak House, by Charles Dickens (1853), chapters 11 and 16, quoted from the [plain-text copy in the source texts folder](../source-texts/bleak-house.txt); and Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 4, Book 6, Chapter 2, quoted from the [plain-text copy in the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -11843,7 +11899,7 @@ The words "move on" at the top of this page sound almost gentle until a reader l
 
 **Prediction and alternative route:** A reader who heard Snagsby ask "Where, you know?" might predict that the kind shopkeeper would invite Jo upstairs to the warm parlour full of food, and instead the household stood on the stairs while the constable lectured. An alternative route could have Snagsby say, "He can sleep by our kitchen fire tonight, constable, and I'll answer for him," and Mrs. Snagsby, seeing the boy's bare feet, bring him a plate, so Jo sleeps one full night under a roof. What really happened is that Jo was let go only to keep moving, from one end of London to another and even out of the city, until illness caught him in that endless walking, and he died young in a borrowed room, having moved on, as he said, "ever since I was born."
 
-Source: Charles Dickens, Bleak House (1853), chapter 19, Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023, with a local copy in [the source texts folder](source-texts/bleak-house.txt).
+Source: Charles Dickens, Bleak House (1853), chapter 19, Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023, with a local copy in [the source texts folder](../source-texts/bleak-house.txt).
 
 
 ---
@@ -11896,7 +11952,7 @@ In chapter 8 of Charles Dickens's Bleak House (1853), titled "Covering a Multitu
 
 **Prediction and alternative route:** A reader who heard the brickmaker boast of the black eye might predict that the charity lady would turn her attention to the wife, and instead Mrs. Pardiggle read at the whole family and left. An alternative route could have Mrs. Pardiggle, hearing "I give it her," put down her book, kneel beside the mother, notice that the baby was gasping and send at once for a doctor and clean water, so the baby lives through the night and the mother learns there is one visitor who sees her. What really happened is that the baby died within minutes, Jenny was comforted by Ada, Esther and her beaten friend from down the row, and the family remained in that room with the same dirty water and the same fists, which is why Esther says she could not see by whom or how the "iron barrier" between them could ever be removed.
 
-Source: Charles Dickens, Bleak House (1853), chapter 8, "Covering a Multitude of Sins," Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023, with a local copy in [the source texts folder](source-texts/bleak-house.txt).
+Source: Charles Dickens, Bleak House (1853), chapter 8, "Covering a Multitude of Sins," Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023, with a local copy in [the source texts folder](../source-texts/bleak-house.txt).
 
 
 ---
@@ -12234,7 +12290,7 @@ The First Citizen's words at the top of this page, "I speak this in hunger for b
 
 **Prediction and alternative route:** A reader who heard the crowd vote "let it be done" might predict blood in the streets within the hour, and instead the old senator Menenius talked them down with a story, and the nobles granted them representatives, tribunes, to speak for them. An alternative route could have the nobles open the granaries that very morning and sit down to eat with the citizens in the street, so neither the clubs nor Martius's sword ever have a reason to rise. What really happened is that the crowd was soothed with a fable and a few officials, the hunger stayed, Martius's contempt grew into his banishment, and he returned at the head of an enemy army ready to burn Rome, which shows how unaddressed hunger and unaddressed contempt can grow into a war.
 
-Source: William Shakespeare, Coriolanus (about 1608), Act 1, Scene 1, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](source-texts/coriolanus.txt).
+Source: William Shakespeare, Coriolanus (about 1608), Act 1, Scene 1, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](../source-texts/coriolanus.txt).
 
 
 ---
@@ -12335,7 +12391,7 @@ Volumnia, Coriolanus's mother, faces a war from the inside. Her son, banished fr
 
 Coriolanus's cry, "O mother, what have you done?", is the sound of a man feeling his whole life's machinery of pride and vengeance stop. The play is bleak: peace costs him his life, at the hands of the men he'd allied with in his anger. But it leaves standing one of the oldest truths in the library: the people with the least official power, a mother, a wife, a child, can stop an army when everyone with a title has failed.
 
-Source: William Shakespeare, Coriolanus (about 1608), Act 5, Scene 3, with a reference to Act 5, Scene 6, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](source-texts/coriolanus.txt).
+Source: William Shakespeare, Coriolanus (about 1608), Act 5, Scene 3, with a reference to Act 5, Scene 6, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](../source-texts/coriolanus.txt).
 
 
 ---
@@ -12446,7 +12502,7 @@ In Coriolanus, Menenius tells the fable charmingly to a crowd of starving citize
 
 The fable survives two and a half thousand years because it contains a real truth: a body does need every part, and a society does need people who store and distribute. Its lie is the idea that storing is the same as distributing, and that the hungry should wait patiently for a flow that never arrives. The fix the library offers on its excuses page applies here: let the belly keep running, and set a floor beneath everyone so no member starves while the storehouse is full.
 
-Source: William Shakespeare, Coriolanus (about 1608), Act 1, Scene 1, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](source-texts/coriolanus.txt). The library's page on the citizens' hunger is [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md).
+Source: William Shakespeare, Coriolanus (about 1608), Act 1, Scene 1, Project Gutenberg ebook 1535 at https://www.gutenberg.org/ebooks/1535, with a local copy in [the source texts folder](../source-texts/coriolanus.txt). The library's page on the citizens' hunger is [In hunger for bread, not in thirst for revenge](coriolanus-in-hunger-for-bread.md).
 
 
 ---
@@ -12642,7 +12698,7 @@ In Cymbeline, two young brothers raised wild in a Welsh cave find a gentle youth
 
 The song's tenderness has a sting in it: it promises rest from heat, cold and cruelty only after death. The library's reading is that the brothers' instinct, to honor a stranger with flowers and music, belongs in the land of the living too: sung to the overworked, the cold and the frightened while they can still hear it, and backed up by shelter, so that "fear no more" is something a living person can believe.
 
-Source: William Shakespeare, Cymbeline (about 1610), Act 4, Scene 2, Project Gutenberg ebook 1538 at https://www.gutenberg.org/ebooks/1538, with a local copy in [the source texts folder](source-texts/cymbeline.txt).
+Source: William Shakespeare, Cymbeline (about 1610), Act 4, Scene 2, Project Gutenberg ebook 1538 at https://www.gutenberg.org/ebooks/1538, with a local copy in [the source texts folder](../source-texts/cymbeline.txt).
 
 
 ---
@@ -12812,7 +12868,7 @@ Imogen at the top of this page, hungry and alone in the mountains of Wales in bo
 
 **Prediction and alternative route:** A reader who heard the letter's command might predict that a loyal servant would obey his master, and instead Pisanio threw the sword away. An alternative route could have Posthumus, before writing the order, send a single letter to Imogen asking, "Is it true?", and receive her answer in her own handwriting, so Iachimo's lie collapses within a week and no one ever travels to Milford Haven. What really happened is that Pisanio saved Imogen's life with a disguise and a false report, Imogen wandered hungry in the mountains, Posthumus, believing her dead, was overcome with grief and guilt, and only at the play's end did the truth surface and husband and wife stand together again.
 
-Source: William Shakespeare, Cymbeline (about 1610), Act 3, Scenes 2, 4 and 6, Project Gutenberg ebook 1538 at https://www.gutenberg.org/ebooks/1538, with a local copy in [the source texts folder](source-texts/cymbeline.txt).
+Source: William Shakespeare, Cymbeline (about 1610), Act 3, Scenes 2, 4 and 6, Project Gutenberg ebook 1538 at https://www.gutenberg.org/ebooks/1538, with a local copy in [the source texts folder](../source-texts/cymbeline.txt).
 
 
 ---
@@ -12931,7 +12987,7 @@ If you're grieving or feeling everything more than others, and you think you're 
 
 *Afterward:* Grief that can't be spoken out loud every day often leaks out as complaints about smoke, salt and cold, and people who move to "a more positive table" can leave a grieving person more alone exactly when she most needs company. Senior lunch programs run by people who track attendance and cheerfulness, without making room for widows and widowers to talk about who they lost, can mistake mourning for a bad attitude. Mr. Peggotty's "There, there, Missis Gummidge" and Ernest's "Doesn't taste like your husband's, does it," followed by "B-twelve, Bernice," whispered on her good side, show what it looks like to hear the loss under the complaint and stay at the table.
 
-Source: Charles Dickens, David Copperfield (1850), chapter 3, with references to later chapters, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](source-texts/david-copperfield.txt).
+Source: Charles Dickens, David Copperfield (1850), chapter 3, with references to later chapters, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -13034,7 +13090,7 @@ If you get a little power, you can ask the person below you what's going on befo
 
 ## Source:
 
-Charles Dickens, *David Copperfield*, chapter 39. Project Gutenberg ebook 766. The full text is in [source-texts/david-copperfield.txt](source-texts/david-copperfield.txt).
+Charles Dickens, *David Copperfield*, chapter 39. Project Gutenberg ebook 766. The full text is in [source-texts/david-copperfield.txt](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -13185,7 +13241,7 @@ The boy at the top of this page tells his great-aunt Betsey Trotwood in chapter 
 
 **Prediction and alternative route:** A reader who heard David's mother run toward them on the stairs might predict that she would put herself between her husband and her son, and instead Miss Murdstone stopped her and she covered her ears. An alternative route could have Peggotty, hearing the first blow, run upstairs with Clara, both of them standing in the doorway together and saying "Put down the cane," so Murdstone, faced with two women instead of one, steps back, and David spends that night downstairs by the fire instead of locked away. What really happened is that David was beaten, locked up for five days, sent away wearing a sign that said he bit, lost his mother within the year, and was put to work in a London warehouse at ten, until he walked all the way to Dover and his great-aunt finally took him in, which is where this page began.
 
-Source: Charles Dickens, David Copperfield (1850), chapters 4, 5, 13 and 14, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](source-texts/david-copperfield.txt).
+Source: Charles Dickens, David Copperfield (1850), chapters 4, 5, 13 and 14, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -13290,7 +13346,7 @@ If you're an adult who sees a child eating alone, or not eating, you can do the 
 
 *Afterward:* David's stepfather sent a ten-year-old to work alone in London with no one to advise or comfort him, and in Jalen's story the plant's managers chose an overnight sanitation shift where workers spread across a football-field floor can't hear each other speak for eight hours, then go home to sleep through every daylight hour others share. Night-shift work can cut a young person off from the whole waking world, and the pride of finally being "independent" can make loneliness feel like failure. Mr. Haskins in the locker room saying "you're eating with us," Miss Dolores's bathrobe hug and grits, and a mother saying "I'd rather you be lonely and tell me than lonely and lie" show the counsel and consolation David never got.
 
-Source: David Copperfield, by Charles Dickens (1850), chapter 11, quoted from the [plain-text copy in the source texts folder](source-texts/david-copperfield.txt).
+Source: David Copperfield, by Charles Dickens (1850), chapter 11, quoted from the [plain-text copy in the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -13381,7 +13437,7 @@ If someone in your life seems to be hinting, leaving little offerings, or showin
 
 ## Source:
 
-Charles Dickens, David Copperfield (1850), chapters 5, 8 and 10, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](source-texts/david-copperfield.txt).
+Charles Dickens, David Copperfield (1850), chapters 5, 8 and 10, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -13496,7 +13552,7 @@ If you're drowning in debt, or facing jail, eviction, or license loss over fines
 
 *Afterward:* The creditors who had Mr. Micawber locked in a debtors' prison chose cages for a six-pence gap, and in Reggie's story the dealership owners who pay salespeople only by commission let a father's income swing six hundred dollars short for a year, and the mortgage company's red notices pushed his family toward the day deputies could tape an eviction to their door. "Something will turn up" can keep a family laughing over supper while the gap grows in the dark. Mrs. Micawber's "I will never desert Mr. Micawber," Nkiru's "you don't get to drown alone," the free housing counselor on speakerphone and an eleven-year-old's forty dollars in a Hello Kitty envelope show what turns up once the secret is laid on the kitchen table.
 
-Source: Charles Dickens, David Copperfield (1850), chapters 11 and 12, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](source-texts/david-copperfield.txt).
+Source: Charles Dickens, David Copperfield (1850), chapters 11 and 12, Project Gutenberg ebook 766 at https://www.gutenberg.org/ebooks/766, with a local copy in [the source texts folder](../source-texts/david-copperfield.txt).
 
 
 ---
@@ -13548,8 +13604,8 @@ Some people say the study proves fear is silly, so a lonely person should pour t
 ## Further reading in this library:
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
-- [The emotional framework folder](../emotional-framework) describes what fear and loneliness and other emotions signal and what each emotion needs.
-- [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+- [The emotional framework folder](../../emotional-framework) describes what fear and loneliness and other emotions signal and what each emotion needs.
+- [The three needs folder](../../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Mr. Darcy and Ingrid, who said she'd just hang back:
 
@@ -13972,7 +14028,7 @@ What might Jonathan have needed to feel safe enough to act? Probably his fear wa
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14008,7 +14064,7 @@ Seward describes Renfield as fawning on him "like a dog," which might say more a
 
 ## What might have been going on inside:
 
-Most of what follows sits between the lines, so what follows is guesswork informed by the [emotional framework](../emotional-framework/emotional-framework.md).
+Most of what follows sits between the lines, so what follows is guesswork informed by the [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Renfield might be living inside a tangle of feelings he can't separate. His loneliness, locked for months in a small room where his only visitors are doctors and attendants, might be reaching for a creature to hold and talk to. His impulsivity might be racing ahead of every other feeling, the urge to have something exciting right now. And his fear, perhaps his fear of death, might be fused to a belief that consuming life will keep him alive, so that his longing for companionship and his compulsion arrive in the same breath.
 
@@ -14075,7 +14131,7 @@ Seward hears only the third verb, repeated, and reads it as appetite. The pocket
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 6, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 6, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14232,7 +14288,7 @@ The Count at the top of this page says that at home "I am master," and in chapte
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapters 2, 3 and 4, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapters 2, 3 and 4, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14346,7 +14402,7 @@ The chorus lands on the knot in this moment. Van Helsing kept a secret to protec
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 10, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 10, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14390,7 +14446,7 @@ Lucy calls her own wish "heresy," a word from religion that means a forbidden be
 
 ## The feelings under the scene:
 
-Little of this is stated in the text, and the readings below are offered as possibilities, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
+Little of this is stated in the text, and the readings below are offered as possibilities, shaped by the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Lucy might be caught between guilt and love in a very particular way. Her guilt seems to be asking whether there's something wrong with turning down good men who did nothing wrong, and her love seems to be saying she cares for each of them in a real way. When the two collide, a wish slips out that would let both be satisfied, "as many as want her," and then embarrassment rushes in to pull the wish back, calling it heresy.
 
@@ -14461,7 +14517,7 @@ The library defines the kind of closeness Lucy is grieving here as people who ch
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 5, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 5, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14552,7 +14608,7 @@ Jonathan, a Protestant Englishman, writes that he doesn't know whether he should
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 1, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 1, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14598,7 +14654,7 @@ Renfield says he speaks "from the depths of my heart--of my very soul." He isn't
 
 ## What might have been going on inside:
 
-Most of what follows sits between the lines, which makes every line here a possibility rather than a fact informed by the [emotional framework](../emotional-framework/emotional-framework.md).
+Most of what follows sits between the lines, which makes every line here a possibility rather than a fact informed by the [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Renfield might be living in terror and guilt at the same time. His guilt may be screaming that he's about to turn into the doorway for harm to Mina, a kind woman who treated him gently when she visited him, and his fear may be shouting that nothing he says will be believed. His overwhelm seems to rise until it breaks through every polite word he planned, and he ends up on his knees, which might be overwhelm demanding that its boundary be respected fully.
 
@@ -14637,7 +14693,7 @@ The myth and the madhouse teach the same lesson. When a person the room has labe
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 18, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 18, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14732,7 +14788,7 @@ What the passengers knew in their bones, and what Jonathan's notebook couldn't h
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 1, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 1, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14770,7 +14826,7 @@ Lucy asks Van Helsing to "give me peace." She's dying, so peace might mean rest,
 
 ## What might have been going on inside:
 
-Little of this is stated in the text, and the readings below are offered as possibilities that draws on the library's [emotional framework](../emotional-framework/emotional-framework.md).
+Little of this is stated in the text, and the readings below are offered as possibilities that draws on the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Lucy might be living through the most painful struggle in the novel, her own loving self fighting for the last word against the changed self the Count has been building in her. When she opens her eyes "in all their softness," one possibility is that her love has gathered all its strength for one final moment. Her guilt might be terrible, guilt that a part of her had just tried to draw Arthur into harm. Her love seems to find the plan her guilt needs, asking the one person who saw the danger to keep guarding Arthur after she's gone.
 
@@ -14833,7 +14889,7 @@ The deepest love in this scene doesn't look like a kiss. It looks like a dying w
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 12, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 12, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -14870,7 +14926,7 @@ Mina points to the scar on her forehead and says she must speak "whilst the sun 
 
 ## The hearts in the room:
 
-The story only hints at these inner lives, which makes every line here a possibility rather than a fact, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
+The story only hints at these inner lives, which makes every line here a possibility rather than a fact, shaped by the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Mina might be feeling fear, but a different kind of fear than before. Earlier her fear was of the Count reaching her, and now one possibility is that her fear is of herself, of what she might do or say if he takes over her mind. Her doubt might have spent the night questioning the plan to leave her behind, and finding it unsafe. Her anger might be quietly amplifying a need nobody else has spoken, "I'm part of this, and I won't be left alone again."
 
@@ -14929,7 +14985,7 @@ That last line is the hidden core. People often call it protection when they lea
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 24, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 24, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15023,7 +15079,7 @@ There are times for questions and there are times for a shady bench. Mina read w
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 13, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 13, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15060,7 +15116,7 @@ Lucy writes of "the old fear of sleep," which might mean more than a fear of dre
 
 ## What might have been going on inside:
 
-The book leaves most of these feelings unspoken, which makes every line here a possibility rather than a fact that draws on the library's [emotional framework](../emotional-framework/emotional-framework.md).
+The book leaves most of these feelings unspoken, which makes every line here a possibility rather than a fact that draws on the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Lucy might be living in fear and tiredness locked in a cruel battle. Her fear wants her awake and watching, her tiredness pulls her toward sleep, and the conflict between them might be its own kind of torment. Her loneliness might peak at the door, when the empty hallway answers her call with silence. One possibility is that she feels betrayed in a quiet way, since she was promised someone would be in the next room, and nobody is.
 
@@ -15124,7 +15180,7 @@ Lucy closed her door again because she was afraid of waking her mother. She guar
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 11, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 11, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15205,7 +15261,7 @@ Humor around death is a lantern people carry into the dark, and it helps. But th
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 6, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 6, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15301,7 +15357,7 @@ The deepest thing in Van Helsing's laughter isn't the laughing. It's the confess
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 13, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 13, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15399,7 +15455,7 @@ The words "neither chick nor child" sound like a man listing his poverty. Then, 
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapters 9 and 12, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapters 9 and 12, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15497,7 +15553,7 @@ Renfield's goodbye is a love letter disguised as a refusal. Many people today do
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 18, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 18, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15578,7 +15634,7 @@ Jonathan's own phrase catches the danger: "the holiest love was the recruiting s
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 22, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 22, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15616,7 +15672,7 @@ Arthur says "my life is hers" and offers "the last drop of blood in my body." Wi
 
 ## Guessing at inner lives:
 
-Little of this is stated in the text, and the readings below are offered as possibilities informed by the [emotional framework](../emotional-framework/emotional-framework.md).
+Little of this is stated in the text, and the readings below are offered as possibilities informed by the [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Arthur might be feeling terror, helplessness, and an overwhelming love that has nowhere to go. One possibility is that he's been sitting with his dying father for days, unable to do anything, and now finds the woman he loves dying too. His offer of his last drop of blood might be his love and his helplessness erupting together, desperate for any action at all.
 
@@ -15697,7 +15753,7 @@ Today, blood donors are handed juice and cookies before they leave the chair, an
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 10, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 10, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, and a full copy sits in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15817,7 +15873,7 @@ Many men today are taught to grieve alone, to stand stiff at funerals and shake 
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 12, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, also stored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 12, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, also stored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15913,7 +15969,7 @@ There's a quiet act of love hidden in this passage, and Mina did it first. Befor
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 14, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, also stored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 14, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, also stored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -15992,7 +16048,7 @@ The phrase "rarer than a lover" holds a whole philosophy. Many cultures treat fr
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 5, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 5, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -16089,7 +16145,7 @@ Seward, who's present and records the scene in his diary, says he can hardly tel
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 25, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, also stored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 25, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, also stored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -16192,7 +16248,7 @@ Today many couples live together before marrying, partly for exactly Mina's reas
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 8, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, also stored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 8, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, also stored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -16274,7 +16330,7 @@ Jonathan's request carries an instinct many people with very little share: the f
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 8, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 8, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -16322,7 +16378,7 @@ The captain's message in a bottle is literal, and it might also be a metaphor fo
 
 ## Guessing at inner lives:
 
-The author rarely spells these feelings out, which makes every line here a possibility rather than a fact that draws on the library's [emotional framework](../emotional-framework/emotional-framework.md).
+The author rarely spells these feelings out, which makes every line here a possibility rather than a fact that draws on the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 The captain might be feeling fear, loneliness, tiredness, and a fierce sense of duty that could be guilt and love fused together. His fear seems to have watched his crew vanish one by one, and his loneliness grew with each disappearance until only he was left at the helm. His tiredness, after nights without sleep, might be past the point of rest being possible, since leaving the wheel for even an hour feels like abandoning the ship.
 
@@ -16357,7 +16413,7 @@ The captain's line is noble, and it carries an ache. He died holding a ship for 
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 7, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 7, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -16461,7 +16517,7 @@ Many people who've been harmed say something like Mina's cry: they feel dirty, c
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapters 21 and 22, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapters 21 and 22, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -16498,7 +16554,7 @@ The novel calls the returning wolf "a sort of vulpine prodigal son," borrowing t
 
 ## The hearts in the room:
 
-The story only hints at these inner lives, so each reading below is a guess, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
+The story only hints at these inner lives, so each reading below is a guess, shaped by the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Bilder might be feeling a flood of relief and love at seeing Bersicker return, followed by sadness at the wolf's wounds and anger at the walls that caused them. His anger seems to be doing exactly what anger does well, noticing harm and naming who allowed it, without asking for revenge. Under all of it might be fear that he's been carrying all day, fear for the wolf and maybe fear for his job, since the escape happened on his watch.
 
@@ -16567,7 +16623,7 @@ That's the whole argument in one kitchen. The wall's owners put broken glass on 
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 11, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 11, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -16667,7 +16723,7 @@ The novel's last note has a quiet answer to the oldest fear of the lonely: that 
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), closing note, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), closing note, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -16714,7 +16770,7 @@ Seward says "my whole life ended with my new hope" the day Lucy turned him down,
 
 ## What might have been going on inside:
 
-The story only hints at these inner lives, so each reading below is a guess informed by the [emotional framework](../emotional-framework/emotional-framework.md).
+The story only hints at these inner lives, so each reading below is a guess informed by the [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Seward might be feeling sadness, loneliness, and a quiet anger he won't let himself have. His sadness may be grieving a future he pictured with Lucy, and his loneliness might be sharp because the only two people he'd normally confide in are Lucy and Arthur. His anger, if he let it speak, might say something like "I'm hurt and nobody did anything wrong and I'm still hurt," and because he refuses it, the hurt might freeze into overwork.
 
@@ -16761,7 +16817,7 @@ Seward does find his cause in the novel: Lucy falls ill, he gives his blood and 
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), chapter 5, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), chapter 5, Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with this library's own copy at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -17797,7 +17853,7 @@ Victor and his creature end up in the same chase, across the frozen north. The c
 
 The dead hare is the most tender object in the whole chase. A being who has every reason to want his maker dead keeps him fed. Under the threats in the trees, there's a plea nobody reads: *don't leave me, even if the only way you'll stay is by hunting me.*
 
-Source: Mary Shelley, Frankenstein (1818), chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -17886,7 +17942,7 @@ The creature, only days old, alone in a winter forest, discovers both halves of 
 
 The creature's line about opposite effects holds a lesson for every kind of warmth: closeness, love, a crowded room after months alone. The same warmth that saves a freezing person can scorch them if they rush in aching for it. The answer isn't to fear the fire. It's to find someone who's tended one before, and learn from them where to put your hands.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 11, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 11, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -17979,7 +18035,7 @@ Victor Frankenstein's creature gets the opposite of a golden hour. He wakes, see
 
 The stretched-out hand is the first gesture of every being who wants to belong. Victor saw a monster. The reaching hand, read without his fear, says what every newborn hand says: *stay.*
 
-Source: Mary Shelley, Frankenstein (1818), chapters 5 and 11, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapters 5 and 11, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18062,7 +18118,7 @@ Victor's mother, Caroline, dies the other way around: she catches scarlet fever 
 
 Caroline's question, "is it not hard to quit you all?", turns death upside down: she isn't afraid of dying, she's grieving the people she has to leave. And Victor's words about the hushed voice describe the long, stubborn disbelief every grieving person knows. The novel suggests that Victor buried his grief in study instead of sharing it, and threw himself into the experiment that made the creature. Joaquín's way is gentler: let someone sit beside you while the voice plays.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 3, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 3, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18163,7 +18219,7 @@ Today, phones come with beauty filters that smooth skin, slim noses and brighten
 
 The pool didn't create the creature's despair. The villagers' stones did, weeks before. A face turns monstrous in a person's own eyes only after other eyes have treated it that way, and it can be made human again by a single pair of eyes that looks with warmth.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18273,7 +18329,7 @@ The creature's visit to a village goes another way. Hungry, he sees milk and che
 
 The creature's phrase "agreeable asylum" is heartbreaking because of how little it took to please him: a dirt floor, a roof, and the absence of stones. What separated his fate from Goldilocks's wasn't what he did. It was how the people at the door chose to see him.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 11, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 11, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18350,7 +18406,7 @@ The creature lives exactly like a brownie beside the De Lacey cottage. At first 
 
 The creature's discovery is the one every person makes when they finally see the person on the other side of their hunger: taking from someone who has as little as you hurts both of you. And then he finds something better than not taking: giving in the dark, from the edges, hoping the warmth will one day let him walk inside.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18441,7 +18497,7 @@ Then Mr. Kirwin, the magistrate who holds Victor's fate in his hands, walks in, 
 
 Two caregivers stood by the same bed. One did her duty and wished him dead. One asked a question. The novel shows which one gave Victor the strength to keep living. A person's legal fate, illness or guilt doesn't decide which kind of caregiver stands beside them; the caregiver decides that, every time they walk into the room.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 21, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 21, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18549,7 +18605,7 @@ For most of human history, and still in many families today, marriages have been
 
 In the novel, Victor never answers Elizabeth's real question. He keeps the creature's threat to himself, and on their wedding night, believing he's protecting her, he sends her to their room alone while he searches the inn with a pistol. Her letter had offered him the one thing that might have saved them both: a partner who wanted to know the truth and choose him freely, with everything in the open.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 22, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 22, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18686,7 +18742,7 @@ The creature's cry at the top of this page, "Shall each man ... find a wife for 
 
 **Prediction and alternative route:** A reader who heard "I shall be with you on your wedding-night" might predict, as Victor did, that the creature meant to kill Victor, and instead he killed Elizabeth, which shows how a threat can be misread when the person receiving it never asks who else is in danger. An alternative route could have Victor, instead of tearing apart the half-made companion, walk out to the beach where the creature waited and say, "I'm afraid of what two of you could do. Tell me what you would do with her, and let's talk until morning," so the creature, heard for the first time by the one who made him, leaves Scotland with a promise of conversation instead of revenge. What really happened is that Elizabeth was killed on her wedding night, Victor's father died of grief, Victor chased his creation across the ice until he died, and the creature, standing over his maker's body, grieved for him and then vanished across the ice into the darkness, which this page leaves as the final cost of two beings who never once sat down and listened to each other.
 
-Source: Mary Shelley, Frankenstein (1818), chapters 20 and 22, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapters 20 and 22, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18775,7 +18831,7 @@ Victor's mother finds a gentler version of the same choice in an Italian cottage
 
 The Frankensteins gave Elizabeth comfort and love, and the novel calls her a blessing in their house. But the choice the peasant couple faced, love with hunger or comfort without them, was built by everyone who could have shared bread with five hungry babes and didn't. Today, families still lose children over poverty that a little shared money, a fixed boiler or a bag of groceries could have prevented.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 1, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 1, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18876,7 +18932,7 @@ The creature, standing over Victor's dead body on Walton's ship in the Arctic ic
 
 The creature leaves the ship and drifts away on an ice raft into the dark, and the novel ends there. What it leaves behind is a being who learned language from people who scorned him, used it for curses, and at the very end found the one sentence he'd been reaching for all along: *he cannot answer me.* Under every threat the creature ever made was the hope that someday his father would.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -18986,7 +19042,7 @@ Justine Moritz is a scapegoat in her own mother's house. Elizabeth tells Victor 
 
 Justine is later hanged for a murder she didn't commit, after her confessor bullies her into a false confession. A girl blamed for her siblings' deaths by her own mother is blamed for William's death by a whole town. The novel shows, as plainly as anything in it, how a scapegoat can be made to carry one family's grief and then a city's, and how much depended on the one household, the Frankensteins, that took her in for a while and saw who she really was.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 6, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 6, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19106,7 +19162,7 @@ The creature asks Victor for exactly that kind of bride: a female being, as "def
 
 The creature's demand comes from unbearable loneliness, and that loneliness is real and deserves care. But every person who could love him would have needed what he had demanded and never received: the freedom to choose.
 
-Source: Mary Shelley, Frankenstein (1818), chapters 16, 17 and 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapters 16, 17 and 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19207,7 +19263,7 @@ Old De Lacey, the blind father in the cottage, gives the creature that screen wi
 
 In the novel, Felix and his sister burst in, Felix tears the creature away from his father's knees and beats him, and the family flees the cottage forever. That one scene holds the whole book: a moment of being heard without being seen, a moment of being raised from the dust, and then a door slammed by people who trusted their fear over a blind man's ears.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19304,7 +19360,7 @@ Elizabeth Lavenza goes through the same change after Justine Moritz, an innocent
 
 Elizabeth's grief turns into a conviction many people reach only after a terrible mistake: no human being can be trusted with the power to kill another, because no human being can be sure enough. And the novel adds a crueler layer: Victor knew Justine was innocent and said nothing, because he feared no one would believe the truth about the creature.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 9, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 9, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19381,7 +19437,7 @@ The creature learns the same lesson through a crack in a cottage wall. Felix is 
 
 The creature's question, "what was I?", lands on every person society ranks at the bottom. The novel's answer, read through Midas and the forgotten rules of the Landlord's Game, is that the ranking itself is the sickness, and the poorest family in the book, sharing everything, is the healthiest thing in it.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 13, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 13, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19466,7 +19522,7 @@ The creature finds his own mirror in the pocket of the clothes he took from Vict
 
 Today, millions of people can request to read what doctors, schools, caseworkers or employers have written about them, and many find, as the creature did, a stranger's fear written down as fact. The creature's grief at the journal is the grief of being defined by the person who ran from you. The cure, if there is one, begins with someone who sets the file aside and asks to hear the story from the person themselves.
 
-Source: Frankenstein, by Mary Shelley (1818), chapter 15, quoted from the [plain-text copy in the source texts folder](source-texts/frankenstein.txt).
+Source: Frankenstein, by Mary Shelley (1818), chapter 15, quoted from the [plain-text copy in the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19586,7 +19642,7 @@ The creature learned the story of the first man from a book he found in a leathe
 
 The novel gives Victor every reason to fear the creature by the time of this meeting; the creature has already caused a terrible death. But the order matters. The creature's first plea, the hand reaching through the bed curtain on his first night, was met with flight. Now, years later, the same plea, older and angrier, is met with "Begone." The epic the creature read taught him what a maker could be. His own maker taught him what a maker usually is.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 10, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 10, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19754,7 +19810,7 @@ Henry Clerval does something gentler but cut from the same cloth. Victor, the ni
 
 Henry's months at Victor's bedside are among the quietest heroic acts in the novel, and among the most painful in hindsight: Victor recovered because of Henry's love, and Henry later dies because of what Victor made. The novel doesn't make that a lesson about the risk of loving. It makes Henry's care the one bright thread that holds the dark book together.
 
-Source: Mary Shelley, Frankenstein (1818), chapters 5 and 6, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapters 5 and 6, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19843,7 +19899,7 @@ The creature learns about families the same way: by eavesdropping. Through the c
 
 The creature's grief reaches many people today: adoptees with sealed records, children raised in institutions, people whose families threw away every photograph. The Lost Boys' answer may be the kindest one: the past can't be filled in, but a person who arrives now, and watches, and stays, can begin a new memory where there was none.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 13, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 13, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -19959,7 +20015,7 @@ Victor Frankenstein builds that regret into his own story as he tells it. Absorb
 
 Victor's own lesson, that a study which weakens love is not lawful, came after the harm. What he made in those lonely months went on to destroy nearly everyone he'd postponed loving. The library's reading is gentler and plainer: work is good, and no work is worth losing the people waiting for a letter.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 4, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 4, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20056,7 +20112,7 @@ Victor Frankenstein, dying on Walton's ice-bound ship, gives one of these speech
 
 In the novel, Walton finally agrees to turn back, bitterly, and Victor dies soon after. The sailors live. The novel lets the dying man have the beautiful speech, and the living men have the last word in practice. Every person who's been shamed for wanting to survive can read that ending as theirs.
 
-Source: Mary Shelley, Frankenstein (1818), Walton's letters at the end of chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), Walton's letters at the end of chapter 24, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20167,7 +20223,7 @@ Felix De Lacey's landlord is that kind of innkeeper, briefly. After the creature
 
 A home is the deepest kind of shelter a person can rent, and the people who hold the keys to rented homes hold a share of every family's safety. The De Lacey landlord's small kindness, refusing to take unfair advantage, stands out in a novel full of people turning their backs. The fuller way goes the rest of the distance: waives the lease, keeps the garden for the family to harvest, and helps carry the boxes.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 16, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 16, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20250,7 +20306,7 @@ Justine Moritz never got that chance. Accused of murdering little William Franke
 
 Today, false confessions have been found in a significant share of convictions later overturned by DNA evidence in the United States. The pressures haven't changed much since Justine's cell: exhaustion, isolation, threats about what's waiting if you refuse, and promises of relief if you comply. The library's answer is the same one Justine needed: no one questioned alone, a person beside them who believes them, and the plain rule that a confession pulled out by fear and exhaustion is worth nothing.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 8, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 8, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20389,7 +20445,7 @@ This vow sits at the hinge of the whole novel, because within a few pages of it 
 
 **Prediction and alternative route:** A reader who saw the creature pull the girl from the river might predict that the family would thank him, feed him and let him rest by their fire, which is what he hoped for. An alternative route could have the man with the gun shout instead of shoot, the girl wake and tell him what happened, and the family carry the creature home and send for a surgeon, so the ball is taken out, the vow is never spoken, and a small boy near Geneva goes home to his father that night. What really happened is the darkest path in the book, because one gunshot, weeks of untreated pain alone and a vow repeated daily ended with a child's death, and then a woman's execution for that death, so the story shows how much harm can grow when no one in a long chain of moments chooses care.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 16, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 16, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20482,7 +20538,7 @@ Robert Walton, the young explorer whose letters frame Frankenstein, writes to hi
 
 Walton does find a friend, after a fashion: the dying Victor Frankenstein, pulled half-frozen onto his ship, whom he loves deeply within days. And in Victor he finds exactly the wrong friend, a man who tells his story mainly as a warning. Ishmael's luck, and Teodor's courage, point to a better path: look at the people already beside you, and say plainly, before the ship sails into the ice, "I want a friend. Would you be one?"
 
-Source: Mary Shelley, Frankenstein (1818), Walton's second letter, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), Walton's second letter, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20567,7 +20623,7 @@ The creature, watching the De Lacey family through a crack in the cottage wall, 
 
 The creature's question, why would lovely people be miserable, is one many comfortable people still ask, and often answer wrongly: they must be ungrateful, or careless with money, or sad for some private reason. The De Laceys' tears had a plain cause, and the novel names it: hunger, in a family that loved each other completely. Love doesn't fill a bowl. It just makes people hide how empty theirs are.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 12, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20644,7 +20700,7 @@ The creature's questions in Frankenstein sound like the Scarecrow's, but in a fa
 
 Every person asks the creature's questions at some point: who am I, where do I belong, is there anyone like me? Most people get early answers from faces that love them. The creature got his from people running away. The Scarecrow and Nessa point toward the same cure: a road walked with friends long enough to show you who you were all along, or a room full of people who look like you, laughing.
 
-Source: Mary Shelley, Frankenstein (1818), chapters 13 and 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapters 13 and 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20739,7 +20795,7 @@ The creature compares himself first to Adam, the first man, and finds the compar
 
 The creature's lament splits the world into two kinds of beings: those guarded and chosen, like Adam, and those cast out and envious, like the fallen angel. Mowgli's life suggests a third kind: someone cast out by both worlds who was chosen anyway, by a few, and whose envy softened into belonging because those few never let go.
 
-Source: Mary Shelley, Frankenstein (1818), chapter 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](source-texts/frankenstein.txt).
+Source: Mary Shelley, Frankenstein (1818), chapter 15, Project Gutenberg ebook 84 at https://www.gutenberg.org/ebooks/84, with a local copy in [the source texts folder](../source-texts/frankenstein.txt).
 
 
 ---
@@ -20995,7 +21051,7 @@ One camp says food help exists everywhere, so nobody truly goes hungry and nothi
 ## Where to read next:
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) gathers every step for keeping food on the table and a roof overhead, starting with requests to the people who hold the most resources.
-- [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+- [The three needs folder](../../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Oliver Twist and Paulina, who said she was doing a cleanse:
 
@@ -21162,7 +21218,7 @@ If you work with young people who keep getting in trouble, you can ask the quest
 
 *Afterward:* The prison visitors who called a starving child "hardened" and measured his skull chose to study criminals instead of feeding children, and in Marcus's story the school leaders who tested a hungry second grader twice for behavior disorders without asking whether he had eaten chose to read hunger as defiance, setting a child on a path toward the bench outside the principal's office and, for many such children, eventually the cell. Labels written in a file can follow a child for years and harden into the person the label predicted. Mrs. Owusu's question, the milk crate in the real kitchen and thirty years of plates marked with masking tape show what measuring the stomach looks like, and twenty grown men in work boots at the back of her funeral show how many lives one person's breakfast can change.
 
-Source: Great Expectations, by Charles Dickens (1861), chapter 42, quoted from the [plain-text copy in the source texts folder](source-texts/great-expectations.txt).
+Source: Great Expectations, by Charles Dickens (1861), chapter 42, quoted from the [plain-text copy in the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -21275,7 +21331,7 @@ If you've hurt someone and feel you deserve punishment, you can tell someone pla
 
 *Afterward:* Pip learned in London to see a blacksmith's love as an embarrassment, and in Celestine's story the unspoken rules of a law firm full of judges' and surgeons' children taught a working-class daughter to erase her own father to protect her place. Workplaces where people hide where they grew up can leave many of them lonely behind the same polished silence, as the senior partner's coal-miner father showed. Joe's "Which it air, old chap," Gus's "I ain't going nowhere," the crossword read aloud and the vanilla milkshake smuggled into the ICU show a love that waited outside the door for years and walked in the moment it was needed.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapter 57, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapter 57, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -21394,7 +21450,7 @@ If you feel ashamed of your family or hometown, you can say it to someone you tr
 
 **The emotional energies side by side:** the real path runs through dread, stiffness, a hat that won't sit still and a kind man taking the blame for a coldness that wasn't his. The alternative path runs through one memory of the forge and one hug in the stairwell, and turns the same visit into an afternoon of easy talk. Joe's love is the same in both paths. The difference is whether Pip's shame about where he came from gets to answer the door before his love does.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapters 27 and 57, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapters 27 and 57, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -21509,7 +21565,7 @@ If you've gone a long time without anyone looking at you kindly, you can say so 
 
 **The emotional energies side by side:** the real path runs through horror, shame and secrecy, then a slow softening that arrives only in a prison infirmary, when there's almost no time left. The alternative path runs through a chair pulled to the fire on the first night, which gives the two men months of open company instead of days. Both paths end with Pip holding Magwitch's hand. The difference is how many evenings were lost to shame before Pip let himself see the shepherd behind the convict.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapter 39, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapter 39, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -21662,7 +21718,7 @@ The tender moment at the top of this page, Pip saying "I am glad you enjoyed it"
 
 **Prediction and alternative route:** A reader who heard "your heart and your liver shall be tore out" might predict that Pip would run straight home and tell Joe, and instead the boy keeps the secret out of terror and does exactly what he is told. An alternative route could have Joe, the gentle blacksmith, walking past the churchyard that evening, seeing a shivering man in irons and a crying boy, and saying, "Put the boy down, friend, and walk with me to the forge. There's bread and a fire," so the file and the food are given freely and no threat is ever spoken. What really happened is that the frightened boy fed the man anyway, spoke to him gently, and planted a gratitude in a hunted man's heart that shaped the rest of both their lives, though no adult in Pip's world ever learned of the terror he carried that night.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapters 1 and 3, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapters 1 and 3, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -21780,7 +21836,7 @@ If you hurt someone long ago and now understand their heart, you can reach out p
 
 *Afterward:* Miss Havisham chose to raise Estella cold, and Thaddeus inherited coldness from a father who was the same, which shows how emotional distance can be handed down through generations until someone breaks the chain. "We grew apart" can protect a person from naming the harm of withholding themselves, while leaving the other person blaming herself for decades. Pip taking Estella's hand in the ruined garden, Thaddeus's apology during the M's, Margie's "I always thought it was me" and their daughter stopping mid-stage to see her parents happy at the same time show that a long-delayed sentence can still free two people, even when it doesn't bring them back together.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapter 59, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapter 59, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -21884,7 +21940,7 @@ If you work behind a desk or a phone line, you can ask yourself before each no: 
 
 *Afterward:* Wemmick's employer, Mr. Jaggers, ran an office where any tenderness looked like weakness, and in Agnieszka's story the people running workplaces that give no paid caregiving leave and treat crying at a desk as unprofessional push caregivers to hide their whole home lives behind a stone face. Hiding a sick parent for eleven hours a day can leave a caregiver exhausted and alone among people she sees daily. Pip's visit to the Castle, Rashid's master key, his nightly "How's Tata?" and a framed photo of a stubborn old goat in a fedora show how a crack in the drawbridge can let in company without flooding the moat.
 
-Source: Great Expectations, by Charles Dickens (1861), chapters 24, 25, 36, 37 and 55, quoted from the [plain-text copy in the source texts folder](source-texts/great-expectations.txt).
+Source: Great Expectations, by Charles Dickens (1861), chapters 24, 25, 36, 37 and 55, quoted from the [plain-text copy in the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -21985,7 +22041,7 @@ If you've taken food because you were hungry, you're not alone, and hunger is no
 
 *Afterward:* Magwitch's captors met hunger with muskets and chains, and in Kwesi's story the lumberyard managers who cut his hours and the formula makers who price a can at thirty-eight dollars left a father choosing between his daughter's stomach and a criminal record, a record that can cost a man his job and his apartment for years. A store manager who calls police over two cans of formula can set that whole chain in motion. Joe's "we wouldn't have you starved to death for it, poor miserable fellow-creatur" and Mr. Petrakis's "put your hands down, son," his seventy-six dollars, the WIC number on a receipt and the baby pictures they still trade by the counter show mercy turning a moment of terror into a friendship.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapter 5, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapter 5, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -22096,7 +22152,7 @@ If you're a child being hit at home, you can tell a teacher, a school counselor,
 
 *Afterward:* Joe's father beat his mother, and Leopold's stepfather chose a separate shelf and "you're lucky I let you live here," teaching a boy he could be put out at any moment for any mistake. Children raised under the threat of losing their home can carry the question "was I chosen or tolerated?" into adulthood. Joe's "there's room for him at the forge," Leopold's "I didn't take you, I picked you," the hug twenty-six feet up on a roof and "my dad taught me" show what it looks like when a stepparent turns his own wound into a vow and finally says the vow out loud.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapter 7, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapter 7, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -22219,7 +22275,7 @@ If you've been stuck at the moment someone hurt you, you can say plainly to some
 
 *Afterward:* Miss Havisham chose to raise a child as a weapon for her own revenge, and Ruthanne, wounded by abandonment, taught her daughter to need no one, which shows how one generation's unhealed wound can be handed to the next as a lesson. Many children raised to "toughen up" grow into adults who can't let anyone close, which can leave them alone in beautiful condos. Ruthanne crying in front of her daughter on the arm of the couch, saying "you're allowed to need people, you're allowed to need me," the Wednesday night calls and "scared means you care" show a parent unlearning the lesson out loud, which gives a grown child permission to unlearn it too.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapters 8 and 49, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapters 8 and 49, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -22325,7 +22381,7 @@ If you're with someone near death, you don't have to fix the past. Holding their
 
 *Afterward:* The court's verdict left Magwitch dying in a prison infirmary, and in Damaris's story the officials who keep a dying man behind three buzzing doors, two and a half hours from his daughter, and who allow pencils but not pens, make every visit cost a working daughter a shift, a tank of gas and a day. Children of incarcerated parents often carry anger, shame and love tangled together, and some stop visiting for a while to survive. A pencil drawing of a swing set with "I'm sorry I stopped pushing," lemon drops for a metal-tasting mouth, Cubs box scores and "I didn't waste you" show how a grown daughter and a dying father found each other under the dark cloud, once neither of them was pretending.
 
-Source: Charles Dickens, Great Expectations (1860-1861), chapter 56, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](source-texts/great-expectations.txt).
+Source: Charles Dickens, Great Expectations (1860-1861), chapter 56, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
 
 
 ---
@@ -22518,7 +22574,7 @@ Hamlet, standing in a graveyard, is handed a skull by a gravedigger who says it 
 
 Hamlet's speech mourns not only a man but a whole kind of person: the ones who give love in small daily ways and are paid little, remembered less, and buried without fanfare. The library's invitation is the one Malik took: find the Yoricks of your childhood while they're still living, and tell them about the piggyback rides.
 
-Source: William Shakespeare, Hamlet (about 1600), Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).
+Source: William Shakespeare, Hamlet (about 1600), Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](../source-texts/hamlet.txt).
 
 
 ---
@@ -22619,7 +22675,7 @@ He's begged them, by the rights of their fellowship, the harmony of their youth 
 
 Hamlet's speech is often quoted for its beauty. Read in context, it's also a warning about how depression is too often met: with surveillance instead of company. The friends who should have stayed with him chose the King's errand. The library's answer is simple and specific: ask how someone is only if you're asking for them, and when they tell you, stay by the brook.
 
-Source: William Shakespeare, Hamlet (about 1600), Act 2, Scene 2, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).
+Source: William Shakespeare, Hamlet (about 1600), Act 2, Scene 2, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](../source-texts/hamlet.txt).
 
 
 ---
@@ -22721,7 +22777,7 @@ Hamlet says exactly this to Horatio, his old friend from university, just before
 
 Hamlet's praise of Horatio is one of the most tender speeches about friendship in all of Shakespeare, and it's built on a plain test: a friend who can gain nothing from you has no reason to lie to you. Horatio stays with Hamlet to the very end, and Hamlet's dying request is that his friend stay alive to tell his story truly. The poor friend with nothing but good spirits ends up the only one trusted with the prince's name.
 
-Source: William Shakespeare, Hamlet (about 1600), Act 3, Scene 2, and Act 5, Scene 2, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).
+Source: William Shakespeare, Hamlet (about 1600), Act 3, Scene 2, and Act 5, Scene 2, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](../source-texts/hamlet.txt).
 
 
 ---
@@ -22875,7 +22931,7 @@ Ophelia hands out her flowers at the top of this page because her father, Poloni
 
 **Prediction and alternative route:** A reader who heard Polonius cry "help, help, help!" might predict Hamlet pulling back the curtain to see who was there, and instead the sword went through first. An alternative route could have Hamlet say, "Who's there? Step out," hear the old man's frightened voice, and spend the night telling his mother what he knows about his father's murder, with Polonius listening openly from a chair. What really happened is that one blind thrust killed a father, drove his daughter into grief that no one tended and sent his son, Laertes, home swearing revenge, which ended with almost everyone in the royal court dead.
 
-Source: William Shakespeare, Hamlet (about 1600), Act 3, Scene 4, Act 4, Scenes 3, 5 and 7, and Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](source-texts/hamlet.txt).
+Source: William Shakespeare, Hamlet (about 1600), Act 3, Scene 4, Act 4, Scenes 3, 5 and 7, and Act 5, Scene 1, Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524, with a local copy in [the source texts folder](../source-texts/hamlet.txt).
 
 
 ---
@@ -22988,7 +23044,7 @@ If your work is dangerous and your warnings are ignored, you can say plainly to 
 
 *Afterward:* Mr. Bounderby chose to fire a worker for refusing to spy, and Stephen's coworkers chose to shun him, which left him walking the roads until he fell into a pit nobody had fenced off. In Augusto's story, the managers who asked him to inform and the coworkers who froze him out at lunch both left him alone, while the people who tie a disabled young man's wheelchair and medicine to his father's job set the trap he was caught in. Stephen's dying prayer that the world draw together and understand each other better, Ray's "your son's everybody's problem," and the dependent coverage Ray fought into the contract show what can happen once a man in the middle finally says why he's there.
 
-Source: Charles Dickens, Hard Times (1854), Book the Third, chapter 6, Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786, with a local copy in [the source texts folder](source-texts/hard-times.txt).
+Source: Charles Dickens, Hard Times (1854), Book the Third, chapter 6, Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786, with a local copy in [the source texts folder](../source-texts/hard-times.txt).
 
 
 ---
@@ -23101,7 +23157,7 @@ If you teach, you can start a lesson by asking: who here already knows something
 
 *Afterward:* Mr. Gradgrind chose to measure children only by recited facts and to shame a circus girl in front of the class, and in Ezequiel's story the teachers who didn't test a struggling reader for dyslexia, and the workplaces that put only the degree holder's name on the report, taught a gifted mechanic to call himself stupid for thirty years. Children labeled slow can carry the label into adulthood and hand it to their own children without meaning to. Sissy's knowledge of how a horse holds its ears, Ezequiel teaching his son to hear a loose clamp in the hangar, "there's more than one way to know a horse" and "thank you, I heard it" show the moment a person stops shaming himself first, and gives his child a different sentence.
 
-Source: Hard Times, by Charles Dickens (1854), Book 1, Chapter 2, quoted from the [plain-text copy in the source texts folder](source-texts/hard-times.txt).
+Source: Hard Times, by Charles Dickens (1854), Book 1, Chapter 2, quoted from the [plain-text copy in the source texts folder](../source-texts/hard-times.txt).
 
 
 ---
@@ -23173,7 +23229,7 @@ If an employer asks what you think, you can decide how much to say based on how 
 
 If you're a person who runs a workplace, you can ask the question Bounderby asked, and then listen to the answer as if there's reason in it, because there is.
 
-Source: Hard Times, by Charles Dickens (1854), Book 2, Chapter 5, quoted from the [plain-text copy in the source texts folder](source-texts/hard-times.txt).
+Source: Hard Times, by Charles Dickens (1854), Book 2, Chapter 5, quoted from the [plain-text copy in the source texts folder](../source-texts/hard-times.txt).
 
 
 ---
@@ -23259,7 +23315,7 @@ If you're a parent who was raised the same way and now see it in your child, you
 
 ## Source:
 
-Charles Dickens, Hard Times (1854), Book the Second, chapter 12, "Down," Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786, with a local copy in [the source texts folder](source-texts/hard-times.txt).
+Charles Dickens, Hard Times (1854), Book the Second, chapter 12, "Down," Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786, with a local copy in [the source texts folder](../source-texts/hard-times.txt).
 
 
 ---
@@ -23368,7 +23424,7 @@ If you're part of a group that's freezing someone out, you can still nod. A sing
 
 ## Source:
 
-Charles Dickens, *Hard Times*, book 2, chapter 4. Project Gutenberg ebook 786. The full text is in [source-texts/hard-times.txt](source-texts/hard-times.txt).
+Charles Dickens, *Hard Times*, book 2, chapter 4. Project Gutenberg ebook 786. The full text is in [source-texts/hard-times.txt](../source-texts/hard-times.txt).
 
 
 ---
@@ -23474,7 +23530,7 @@ If you hear someone say "they just want handouts" or "they want something for no
 
 *Afterward:* Bounderby chose to mock workers who asked for a fair day as schemers after gold spoons, and Shanice's agency owner chose to bill thirty-four dollars an hour for her care, pay her fifteen and laugh at her request for two more, which left a home health aide's daughter facing a lifetime of jaw pain. Owners who fire workers for "attitude" teach them to answer insults with "it's fine." Rachael's quiet company, Carol's "it's not fine," her threat to hire Shanice directly at twenty-two, the dental school clinic and a thirteen-year-old practicing her smile with purple bands show what changes when someone with power stands up beside the person being laughed at.
 
-Source: Hard Times, by Charles Dickens (1854), Book 1, Chapter 11, and Book 2, Chapters 2 and 5, quoted from the [plain-text copy in the source texts folder](source-texts/hard-times.txt).
+Source: Hard Times, by Charles Dickens (1854), Book 1, Chapter 11, and Book 2, Chapters 2 and 5, quoted from the [plain-text copy in the source texts folder](../source-texts/hard-times.txt).
 
 
 ---
@@ -23599,7 +23655,7 @@ If you've been told your questions about people are naïve, that you should just
 
 *Afterward:* Mr. Gradgrind and his teachers chose to drill children in national prosperity figures while hiding who held the money, and in Brianna's story the grocery chain's executives, who paid their CEO twenty-two million dollars, chose to hand overnight workers two pizzas and a banner during a record year, raise starting pay for new hires while leaving sixteen-year workers below them, and make staff throw away food they couldn't afford. Workers told the economy is booming often blame themselves for not feeling it, especially when no one compares pay. Sissy wiping her eyes, Fernando's "whose record?", twelve pay stubs laid on a break room table, a letter signed by a whole crew, a tooth finally fixed and Friday breakfast at seven a.m. in work vests show what can follow from asking who got the money and whether any of it is yours.
 
-Source: Charles Dickens, Hard Times (1854), Book One, chapter 9, Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786, with a local copy in [the source texts folder](source-texts/hard-times.txt).
+Source: Charles Dickens, Hard Times (1854), Book One, chapter 9, Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786, with a local copy in [the source texts folder](../source-texts/hard-times.txt).
 
 
 ---
@@ -23990,7 +24046,7 @@ If you've kept away from a community out of shame and want to go back, you can b
 
 **The emotional energies side by side:** the real path runs through years of whispered rumors, people stepping off the road to avoid him, a pastor's single visit and finally a village surprised into warmth by the sight of a child's hand in his. The alternative path runs through one baker's monthly climb with a loaf and a question. Both paths end with the old man welcomed back. The difference is how many lonely years passed before anyone in the village tried to know him.
 
-Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters I and XIV, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).
+Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters I and XIV, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](../source-texts/heidi.txt).
 
 
 ---
@@ -24130,7 +24186,7 @@ If you're far from home and the longing is making it difficult to eat or sleep, 
 
 **The emotional energies side by side:** the real path runs through a scolding, a secret swallowed, meals left untouched, tears muffled in a pillow and a child wandering the dark house in her sleep until a doctor names what everyone missed. The alternative path runs through one question on the front steps and one letter. The longing is identical in both paths. The difference is whether the first adult to see it calls it ingratitude or calls it homesickness.
 
-Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapter XII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).
+Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapter XII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](../source-texts/heidi.txt).
 
 
 ---
@@ -24235,7 +24291,7 @@ If your home is unsafe and you can't fix it, you can tell someone plainly: "My h
 
 *Afterward:* No one in Heidi repaired the blind grandmother's falling hut until a child begged, and in Marisela's story an out-of-state landlord chose to ignore three repair requests from an eighty-eight-year-old tenant whose rent took her whole Social Security check, which left her eating breakfast under a ceiling that fell. Older renters who fear rent increases or eviction often stop asking for repairs, which can leave them living with leaks, rot and falling plaster until someone is hurt. Alm-Uncle's "Yes, Heidi, we will do something to stop the rattling," Dario's "it's not fine," Mr. Ibáñez's ladder, tarp and letter on company letterhead, and Saturday newspaper readings that start with the obituaries show neighbors stepping in where a landlord wouldn't.
 
-Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapter IV, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).
+Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapter IV, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](../source-texts/heidi.txt).
 
 
 ---
@@ -24344,7 +24400,7 @@ If a child has just arrived in your home, the first supper matters. Ask what she
 
 *Afterward:* The adults in Rosie's first home chose to leave a small child without regular food, and children who grow up that way can learn to hide hunger behind politeness and to hoard, which can follow them long after they're safe. Asking a hungry child "do you want more?" can make the child say no out of fear. Alm-Uncle's "then you must have some more," Imelda's silent third plate, her rule "in this house, there's always more," the wicker basket that stays full and Rosie filling her friend's plate herself show what it takes for a frightened child to stop counting her food at night, and then pass the welcome on.
 
-Source: Heidi, by Johanna Spyri (1880 to 1881), translated by Marion Edwards, chapters 1 and 2, quoted from the [plain-text copy in the source texts folder](source-texts/heidi.txt).
+Source: Heidi, by Johanna Spyri (1880 to 1881), translated by Marion Edwards, chapters 1 and 2, quoted from the [plain-text copy in the source texts folder](../source-texts/heidi.txt).
 
 
 ---
@@ -24403,7 +24459,7 @@ In Johanna Spyri's Heidi (1881), Heidi is an orphan girl who has lived happily w
 
 **Prediction and alternative route:** A reader might predict that Heidi would be locked in the cellar, and instead Clara's protest delays the punishment until her father arrives. An alternative route would have Rottenmeier, after unlocking the study door, say plainly, "I'm terrified of cats. Please keep them out of my sight, and I won't shout at you again," so the girls could keep their kittens and the housekeeper could feel safe, without anyone being threatened with the dark. What really happened is that Clara's father, Herr Sesemann, returned home, listened to his daughter, heard from Clara how much brighter her days had been since Heidi arrived, and kept Heidi in the house as Clara's companion rather than sending her to any cellar, while the kittens stayed in their basket bed.
 
-Source: Johanna Spyri, Heidi (1881), chapters 7 and 8, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).
+Source: Johanna Spyri, Heidi (1881), chapters 7 and 8, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](../source-texts/heidi.txt).
 
 
 ---
@@ -24526,7 +24582,7 @@ If you're furious because someone you love is spending all their time with someo
 
 *Afterward:* Peter pushed Clara's empty chair down the mountain, and Teo smashed an eight-hundred-dollar scooter, and both acts were wrong and both boys had to make them right, while neither act was the whole story of the boy. Adults who punish only the act, without asking about the weeks of loneliness before it, can teach a child that nobody cares why he hurts. The grandmother's "one must be fair to him," Osman sitting on the kitchen floor with his son, the three months of mowing and dog walking, and Kai's mother's "Kai's lonely too, why don't all three hang out here Saturday" show a way to repair the harm and the loneliness underneath it at the same time.
 
-Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters XXII and XXIII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).
+Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters XXII and XXIII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](../source-texts/heidi.txt).
 
 
 ---
@@ -24633,7 +24689,7 @@ If you're saving food or money for someone you love who's going without, you can
 
 *Afterward:* Fräulein Rottenmeier chose to throw out a homesick child's carefully saved rolls, and in Joaquín's story the adults in his first home left a four-year-old alone on weekends with no food, and a foster system moved him through three homes, which taught him that food and family both run out. Children who have lived without enough food often hoard long after they're safe, and taking the hidden food away can tell them the scarcity is still real. Mireille putting the sandwich back, asking "can you tell me about later?", the clear bin on the bottom shelf filled "every time, forever," and the sock drawer holding only socks by Easter show the patient way a child stops saving for the day the grown-ups disappear.
 
-Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters VIII and XIII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](source-texts/heidi.txt).
+Source: Johanna Spyri, Heidi (1880-1881), translated by Marion Edwards, chapters VIII and XIII, Project Gutenberg ebook 1448 at https://www.gutenberg.org/ebooks/1448, with a local copy in [the source texts folder](../source-texts/heidi.txt).
 
 
 ---
@@ -24885,7 +24941,7 @@ One extreme says housing should be earned through sobriety and good behavior fir
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
 - [A free lawyer in eviction court keeps families housed](a-free-lawyer-in-eviction-court-keeps-families-housed.md) covers keeping people in the homes they already have.
-- [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+- [The three needs folder](../../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Mr. Peggotty and Russell, who said he wasn't ready for housing:
 
@@ -24999,7 +25055,7 @@ If you're sleeping on a floor or in a crowded shared room, you can tell one pers
 
 If you're the family reading a cheerful postcard, you can write back with a direct question: "Where are you sleeping, exactly? I want to know, whatever it is." That question tells them the truth is welcome.
 
-Source: How the Other Half Lives, by Jacob Riis (1890), chapter 6 on "the Bend," quoted from the [plain-text copy in the source texts folder](source-texts/how-the-other-half-lives.txt).
+Source: How the Other Half Lives, by Jacob Riis (1890), chapter 6 on "the Bend," quoted from the [plain-text copy in the source texts folder](../source-texts/how-the-other-half-lives.txt).
 
 
 ---
@@ -25104,7 +25160,7 @@ If you're the one living alone, telling one neighbor, "if my mail piles up for t
 
 ## Source:
 
-Jacob A. Riis, *How the Other Half Lives: Studies Among the Tenements of New York* (1890), chapter 6, "The Bend." The full text is in [source-texts/how-the-other-half-lives.txt](source-texts/how-the-other-half-lives.txt).
+Jacob A. Riis, *How the Other Half Lives: Studies Among the Tenements of New York* (1890), chapter 6, "The Bend." The full text is in [source-texts/how-the-other-half-lives.txt](../source-texts/how-the-other-half-lives.txt).
 
 
 ---
@@ -25217,7 +25273,7 @@ If your home has mold, lead paint, no heat or other dangers, and your child is s
 
 *Afterward:* The landlords and city officials of 1890 chose to let poor families breathe deadly air in Cherry Street tenements, and in Rosalba's story her landlord, Mr. Petrakis, chose to leave lead paint peeling on the sills of an apartment rented to a family with a toddler, and to push out a tenant who complained. Children in old rental buildings are often exposed to lead while their parents stay silent for fear of eviction, and many don't know that health inspections and anti-retaliation laws can protect them. Riis feeling his way along a dark wall, flakes wiped off the floor each morning with a wet paper towel, Dr. Abiola's "you're not the one complaining, the law is," a lead reader lighting up every sill, ten nights in a hotel for a woman who cleans hotel rooms, a lawyer who ended the voicemails, "Mama, big truck!" at a smooth new window, and fourteen doors knocked on in one Saturday show what can happen when one family learns the law and tells the whole building.
 
-Source: How the Other Half Lives: Studies Among the Tenements of New York, by Jacob A. Riis (1890), chapter 4, quoted from the [plain-text copy in the source texts folder](source-texts/how-the-other-half-lives.txt).
+Source: How the Other Half Lives: Studies Among the Tenements of New York, by Jacob A. Riis (1890), chapter 4, quoted from the [plain-text copy in the source texts folder](../source-texts/how-the-other-half-lives.txt).
 
 
 ---
@@ -25253,7 +25309,7 @@ Bartleby's "dead-wall reveries," the hours he spends staring at a brick wall out
 
 ## What the characters might have been feeling:
 
-The author rarely spells these feelings out, so each reading below is a guess, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
+The author rarely spells these feelings out, so each reading below is a guess, shaped by the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Bartleby gives almost no clue about his inner life, so every guess here is a guess. One possibility is that he's living inside a sadness so long unattended that it has turned into hollowness, a void where wanting used to be. If the rumor about the Dead Letter Office is true, he may have spent years holding letters full of love that never reached anyone, and his loneliness might have learned from those letters that reaching out goes nowhere.
 
@@ -25448,7 +25504,7 @@ The quote at the top of this page, Jane calling herself "a discord in Gateshead 
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 2, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, with this library's own copy at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 2, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, with this library's own copy at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -25487,7 +25543,7 @@ A reader with only this passage might guess the writer grew up hungry and still 
 
 ## What the characters might have been feeling:
 
-The book leaves most of these feelings unspoken, so what follows is guesswork informed by the [emotional framework](../emotional-framework/emotional-framework.md).
+The book leaves most of these feelings unspoken, so what follows is guesswork informed by the [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Jane might be feeling hunger, relief, and a warmth she hasn't known since arriving at Lowood. One possibility is that after the humiliation of the stool, being invited to a teacher's private room and fed felt like a sudden reversal, from being shamed in public to being honored in private. Her dismay at the small portion of toast might have been hunger and embarrassment together, since she wouldn't have dared to ask for more.
 
@@ -25568,7 +25624,7 @@ The scene also shows how food and dignity arrive together. Miss Temple didn't ha
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 8, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, and a full copy sits in this library at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 8, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, and a full copy sits in this library at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -25604,7 +25660,7 @@ A reader might guess the speaker is facing a loss so painful that it has broken 
 
 ## What might have been going on inside:
 
-Most of what follows sits between the lines, so each reading below is a guess, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
+Most of what follows sits between the lines, so each reading below is a guess, shaped by the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Jane might be feeling grief, anger, and love all at once, each pushing the others higher. Her sadness seems to be grieving the loss of the only person who has truly talked with her mind to mind. Her anger might be amplifying a need that has gone unheard her whole life, the need to be seen as fully human by people with more power. Her embarrassment, which has kept her quiet for months, might finally be overruled by the force of everything else.
 
@@ -25683,7 +25739,7 @@ Her words also speak to anyone who loves someone with more power, money, or stat
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 23, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, with this library's own copy at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 23, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, with this library's own copy at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -25782,7 +25838,7 @@ This reflection takes the form of a conversation between two people today. One o
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 34, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, and the full novel is kept in this library at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 34, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, and the full novel is kept in this library at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -25878,7 +25934,7 @@ Someone could use this scene to say angry children should be silenced or punishe
 
 *Afterward:* Mrs. Reed chose to call a child a liar in front of a stranger, and in Elspeth's story a mother who never asked a single question about her daughter's life for twenty years taught her that her own feelings were an inconvenience next to her mother's weather. Children raised by a parent who centers only their own feelings can grow into adults who apologize for telling the truth the moment it causes tears. Jane's "How dare I? Because it is the truth!", the husband pulling onto the highway shoulder with the hazards clicking to say "the sorry was the lie," a sticky note on the bathroom mirror and a twelve-year-old who called it brave show how a person can stand by a true sentence even after taking it back once.
 
-Source: Charlotte Brontë, Jane Eyre (1847), chapter 4, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, with the full novel in [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt).
+Source: Charlotte Brontë, Jane Eyre (1847), chapter 4, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, with the full novel in [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt).
 
 
 ---
@@ -26013,7 +26069,7 @@ Jane's decision at the top of this page, to leave Thornfield in chapter 27 with 
 
 ## Source:
 
-Charlotte Brontë, Jane Eyre (1847), chapter 27, with references to chapters 20, 26, 28, 29 and 36, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, with a local copy in [the source texts folder](source-texts/jane-eyre.txt).
+Charlotte Brontë, Jane Eyre (1847), chapter 27, with references to chapters 20, 26, 28, 29 and 36, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, with a local copy in [the source texts folder](../source-texts/jane-eyre.txt).
 
 
 ---
@@ -26129,7 +26185,7 @@ Helen's request, "I like to have you near me," may be the most basic thing a dyi
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 9, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 9, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -26194,7 +26250,7 @@ If you feel like a lightning-struck tree, someone may already be leaning toward 
 
 *Afterward:* The fire at Thornfield took Rochester's sight and hand, and Gerrit's injury came on the power lines his employer sent him up, and in both stories a man who equated wholeness with his body pushed away the person who loved him rather than wait to be left. People who are disabled as adults often fear being a burden and may say "you deserve better" to test whether they'll be abandoned. Jane's "plants will grow round your roots whether you ask them or not," Saoirse asking "tell me what whole means," the slow dance to the fast songs at the honky-tonk and "I'm glad you stayed" show what it looks like to answer the fear underneath instead of arguing with the words.
 
-Source: Charlotte Brontë, Jane Eyre (1847), chapter 37, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, and in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt) in this library.
+Source: Charlotte Brontë, Jane Eyre (1847), chapter 37, Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260, and in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt) in this library.
 
 
 ---
@@ -26321,7 +26377,7 @@ The novel's own resolution is a model for caring for everyone. Jane names the ha
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -26428,7 +26484,7 @@ If you see someone being shut out, you can do what Helen did. You don't have to 
 
 *Afterward:* Mr. Brocklehurst chose to put a child on a stool and tell a hundred girls to shun her, and Niamh's manager chose to label a nurse "drama" after she reported shifts long enough to cause deadly mistakes, which turned a whole team against the person trying to keep patients alive. Freezing out someone who speaks up can spread silently through a workplace, while each person tells themselves they're only staying out of drama. Helen's glance, Bernadette's whispered "you did the right thing, half of us think so, we're just scared," the chair pulled out with a scrape in front of everyone and three more signatures on the complaint show how one person's open kindness can give a frightened group permission to stop shunning.
 
-Source: Jane Eyre, by Charlotte Brontë (1847), chapters 7 and 8, quoted from the [plain-text copy in the source texts folder](source-texts/jane-eyre.txt).
+Source: Jane Eyre, by Charlotte Brontë (1847), chapters 7 and 8, quoted from the [plain-text copy in the source texts folder](../source-texts/jane-eyre.txt).
 
 
 ---
@@ -26549,7 +26605,7 @@ A plan that cares for everyone might begin with the step Helen took, one person 
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 8, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 8, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -26586,7 +26642,7 @@ The mother's answer might be the most striking line. "Give it her if she's a beg
 
 ## What might have been going on inside:
 
-The story only hints at these inner lives, and the readings below are offered as possibilities informed by the [emotional framework](../emotional-framework/emotional-framework.md).
+The story only hints at these inner lives, and the readings below are offered as possibilities informed by the [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Jane might be feeling hunger so complete that it has finally overpowered her embarrassment. A day earlier she couldn't ask a shopkeeper for bread, and now she asks a child for pig food without hesitating. One possibility is that her hunger simply took over, since a person's need for food can push every other feeling aside when the body is in danger. Afterward, her embarrassment and sadness might rush back in, and the memory might be one she never wants to revisit, since she writes of these days that she can "scarcely bear to review" them.
 
@@ -26669,7 +26725,7 @@ The mother's rule, give it if she's a beggar, is generous in its way and still l
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, also stored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, also stored in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -26758,7 +26814,7 @@ A fellow reader
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 3, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, with a full copy at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 3, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, with a full copy at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -26794,7 +26850,7 @@ Jane writes that the white door "shut me out," and a closed door is the most com
 
 ## What might have been going on inside:
 
-The book leaves most of these feelings unspoken, and the readings below are offered as possibilities, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
+The book leaves most of these feelings unspoken, and the readings below are offered as possibilities, shaped by the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Jane might be feeling hunger so sharp it fills her whole body, and over it, an embarrassment so strong it keeps her from naming her hunger. Her embarrassment seems to be measuring the gap between how she looks, a respectable lady, and what she needs, bread, and it decides that asking for bread would be unbearable. Under both might be a deep sadness and loneliness, since she has just lost the man she loved and every person she knew, and now strangers won't even meet her eyes.
 
@@ -26873,7 +26929,7 @@ The quote also shows how a "gentle and civil" no can still leave a person in dan
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 28, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -26910,7 +26966,7 @@ A reader might also notice she describes the gold as "sobering from its weight."
 
 ## Inside the characters:
 
-The author rarely spells these feelings out, so what follows is guesswork informed by the [emotional framework](../emotional-framework/emotional-framework.md).
+The author rarely spells these feelings out, so what follows is guesswork informed by the [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Jane might be feeling a joy so large it almost overwhelms her, love rushing toward people she already loved as strangers, and relief after a lifetime of loneliness. She writes that her pulse "bounded" and her veins "thrilled," and that she walked fast around the room, "half suffocated" with thoughts. One possibility is that every lonely night at Gateshead and Lowood and on the moor rose up and was answered at once.
 
@@ -26989,7 +27045,7 @@ Jane's decision to divide her fortune equally also shows a way of thinking about
 
 ## Source:
 
-- Charlotte Brontë, Jane Eyre (1847), chapter 33, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](source-texts/jane-eyre.txt)
+- Charlotte Brontë, Jane Eyre (1847), chapter 33, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
 
 
 ---
@@ -27110,7 +27166,7 @@ The quote at the center of this section is the sentence Jane finally says at a f
 
 **The emotional energies side by side:** the real path runs through shame that locks her tongue, suspicion at a bakery counter, a farmer's silent slice, porridge meant for pigs and a closed door before one finally opens. The alternative path runs through one question at the first counter, when the need was already visible in her face. The farmer's kindness is real in both paths. The difference is whether the first person to see her hunger asked about it, or waited until Jane found the courage to say it herself.
 
-Source: Jane Eyre, by Charlotte Brontë (1847), chapter 28, quoted from the [plain-text copy in the source texts folder](source-texts/jane-eyre.txt).
+Source: Jane Eyre, by Charlotte Brontë (1847), chapter 28, quoted from the [plain-text copy in the source texts folder](../source-texts/jane-eyre.txt).
 
 
 ---
@@ -27227,7 +27283,7 @@ If you're a staff member who has been quietly feeding people beyond the rules, l
 
 *Afterward:* Mr. Brocklehurst chose to call feeding hungry girls a moral danger while his own family wore velvet, and Evelyn and seven other board members chose to vote down breakfast for children who were going hungry from Friday to Monday, using the word "dependency" for what was really one family's pride. People with power over food programs can carry old stories about self-reliance that erase the help their own families once received, and those stories can leave a second grader with his head down on his desk during math. Miss Temple's bread and cheese, Ms. Delacroix's ninety-dollar granola bar drawer, Mrs. Kowalski's Saturday soup on the back step and Evelyn standing up to say "I was wrong, what I meant was pride" show how a powerful person can see through her own clean words and change a vote that feeds seven schools.
 
-Source: Jane Eyre, by Charlotte Brontë (1847), chapters 7, 9 and 10, quoted from the [plain-text copy in the source texts folder](source-texts/jane-eyre.txt).
+Source: Jane Eyre, by Charlotte Brontë (1847), chapters 7, 9 and 10, quoted from the [plain-text copy in the source texts folder](../source-texts/jane-eyre.txt).
 
 
 ---
@@ -27321,7 +27377,7 @@ That last part matters because most strangers who seem odd aren't dangerous, and
 
 ## Source:
 
-- This is an original story drawing on characters from Bram Stoker, Dracula (1897), Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](source-texts/dracula.txt)
+- This is an original story drawing on characters from Bram Stoker, Dracula (1897), Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, with the full text kept in this library at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -27438,7 +27494,7 @@ Brutus and Cassius, leaders of the conspiracy that killed Julius Caesar, have th
 
 The tent scene shows what grief and fear do to friendship: they shrink patience and magnify every flaw. Cassius's line asks for the gift every friendship needs to survive, an eye that sees the friend before the fault. And the scene's resolution shows the cure: one of them finally says the real thing, *my wife is dead*, and the quarrel melts.
 
-Source: William Shakespeare, Julius Caesar (about 1599), Act 4, Scene 3, Project Gutenberg ebook 1522 at https://www.gutenberg.org/ebooks/1522, with a local copy in [the source texts folder](source-texts/julius-caesar.txt).
+Source: William Shakespeare, Julius Caesar (about 1599), Act 4, Scene 3, Project Gutenberg ebook 1522 at https://www.gutenberg.org/ebooks/1522, with a local copy in [the source texts folder](../source-texts/julius-caesar.txt).
 
 
 ---
@@ -27591,7 +27647,7 @@ Portia's plea at the top of this page, asking her husband Brutus to tell her wha
 
 **Prediction and alternative route:** A reader who heard Brutus say "not wrathfully" might predict a quick, quiet killing and a calm city, and instead the city exploded. An alternative route could have Brutus answer Portia's plea that night, tell her everything and spend the hours until dawn hearing her fear for him and for Rome, so that in the morning he warns Caesar to his face instead of joining the knives. What really happened is that Caesar was stabbed in the Senate, Cinna the poet was torn apart for a name, the city burned, and Brutus, who had wanted to be called a purger, died on his own sword at Philippi with Portia already dead before him.
 
-Source: William Shakespeare, Julius Caesar (about 1599), Act 2, Scene 1, Act 3, Scenes 1 and 3, and Act 4, Scene 3, Project Gutenberg ebook 1522 at https://www.gutenberg.org/ebooks/1522, with a local copy in [the source texts folder](source-texts/julius-caesar.txt).
+Source: William Shakespeare, Julius Caesar (about 1599), Act 2, Scene 1, Act 3, Scenes 1 and 3, and Act 4, Scene 3, Project Gutenberg ebook 1522 at https://www.gutenberg.org/ebooks/1522, with a local copy in [the source texts folder](../source-texts/julius-caesar.txt).
 
 
 ---
@@ -27795,7 +27851,7 @@ Prince Hal spent his youth in London taverns with the fat, funny, disreputable k
 
 Hal's rejection of Falstaff is often defended as necessary: a king must leave behind his reckless youth. The library notices what it costs: an old man who loved him, publicly cut off, dying soon after of what his friends call a broken heart. Many people rising in the world face Hal's choice. The fuller way can change one's habits without disowning the people who were there before the crown.
 
-Sources: William Shakespeare, King Henry IV, Part 1 (about 1597), Act 2, Scene 4, Project Gutenberg ebook 1516 at https://www.gutenberg.org/ebooks/1516, with a local copy in [the source texts folder](source-texts/king-henry-iv-part-1.txt); King Henry IV, Part 2 (about 1598), Act 5, Scene 5, Project Gutenberg ebook 1518 at https://www.gutenberg.org/ebooks/1518, with a local copy in [the source texts folder](source-texts/king-henry-iv-part-2.txt); and King Henry V (about 1599), Act 2, Scenes 1 and 3, Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521, with a local copy in [the source texts folder](source-texts/king-henry-v.txt).
+Sources: William Shakespeare, King Henry IV, Part 1 (about 1597), Act 2, Scene 4, Project Gutenberg ebook 1516 at https://www.gutenberg.org/ebooks/1516, with a local copy in [the source texts folder](../source-texts/king-henry-iv-part-1.txt); King Henry IV, Part 2 (about 1598), Act 5, Scene 5, Project Gutenberg ebook 1518 at https://www.gutenberg.org/ebooks/1518, with a local copy in [the source texts folder](../source-texts/king-henry-iv-part-2.txt); and King Henry V (about 1599), Act 2, Scenes 1 and 3, Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521, with a local copy in [the source texts folder](../source-texts/king-henry-v.txt).
 
 
 ---
@@ -27860,7 +27916,7 @@ In Shakespeare's King Henry IV, Part 1 (about 1597), Sir John Falstaff is an old
 
 **Prediction and alternative route:** A reader might predict that being caught would finally break Falstaff's habit of grand stories, and instead he bounces back in a single breath and starts planning a play. An alternative route would have Hal stop the teasing when Falstaff says "no more of that, Hal, an thou lovest me," answer "I do love you, Jack, and I'm glad you're safe," and then lead the whole tavern in returning the stolen money to the travelers together. What really happened is that Hal turned the jokes into a play, sent the money back to the travelers, and gave Falstaff a command in the war ahead, and by the end of the second play the prince, newly crowned, turned his back on the old man entirely, which the page [Banish plump Jack, and banish all the world](king-henry-iv-part-1-banish-plump-jack.md) explores.
 
-Source: William Shakespeare, King Henry IV, Part 1 (about 1597), Act 2, Scenes 2 and 4, Project Gutenberg ebook 1516 at https://www.gutenberg.org/ebooks/1516, with a local copy in [the source texts folder](source-texts/king-henry-iv-part-1.txt).
+Source: William Shakespeare, King Henry IV, Part 1 (about 1597), Act 2, Scenes 2 and 4, Project Gutenberg ebook 1516 at https://www.gutenberg.org/ebooks/1516, with a local copy in [the source texts folder](../source-texts/king-henry-iv-part-1.txt).
 
 
 ---
@@ -27947,7 +28003,7 @@ In Part 1, Falstaff admits the same scheme even more plainly. He's taken money f
 
 Falstaff's cynicism is shocking because he says the quiet part out loud: the poor are chosen to fill the graves because they can't pay to avoid them. Survivors end up begging at the town's end. The library's call-out applies directly: the people who send others into danger owe them full pay, full care for every wound, and an end to any arrangement that lets the comfortable buy their way out at a poorer person's expense.
 
-Source: King Henry IV, Part 1, by William Shakespeare (around 1597), Act 4, Scene 2, and Act 5, Scene 3, quoted from the [plain-text copy in the source texts folder](source-texts/king-henry-iv-part-1.txt).
+Source: King Henry IV, Part 1, by William Shakespeare (around 1597), Act 4, Scene 2, and Act 5, Scene 3, quoted from the [plain-text copy in the source texts folder](../source-texts/king-henry-iv-part-1.txt).
 
 
 ---
@@ -28045,7 +28101,7 @@ King Henry IV can't sleep either, but for darker reasons. He took the crown by f
 
 Henry's speech is beautiful and self-pitying: a king imagining that poverty buys sound sleep, while the real poor of his kingdom slept in smoky cribs because they had nothing better. Today, shift workers, shelter residents, people sleeping in cars and people woken every few minutes by officers in parks go chronically short of sleep, which harms memory, mood and health. The fuller answer to the king's question isn't envy of the poor. It's giving every person a quiet, safe place to sleep through the night.
 
-Source: William Shakespeare, King Henry IV, Part 2 (about 1598), Act 3, Scene 1, Project Gutenberg ebook 1518 at https://www.gutenberg.org/ebooks/1518, with a local copy in [the source texts folder](source-texts/king-henry-iv-part-2.txt).
+Source: William Shakespeare, King Henry IV, Part 2 (about 1598), Act 3, Scene 1, Project Gutenberg ebook 1518 at https://www.gutenberg.org/ebooks/1518, with a local copy in [the source texts folder](../source-texts/king-henry-iv-part-2.txt).
 
 
 ---
@@ -28190,7 +28246,7 @@ Pistol at the top of this page begs for the life of his old friend Bardolph, who
 
 **Prediction and alternative route:** A reader who heard Henry promise that "nothing taken but paid for" in the French villages might predict a king who would treat surrendered men with the same restraint, and instead fear in the battle's chaos produced the order to kill them. An alternative route could have one captain, perhaps Fluellen, who loved to argue about the rules of war, step up and say, "Sire, it is expressly against the law of arms," so Henry pauses long enough to learn that the trumpet was only scattered men, and the prisoners live to be ransomed. What really happened is that the prisoners were killed, the camp boys were killed by the other side, Henry won the battle and the princess, and Pistol walked home alone to England, his friends Bardolph and Nym hanged and the woman he loved dead of sickness in a hospital, saying he would steal and lie and pretend his scars were earned in the wars.
 
-Source: William Shakespeare, King Henry V (about 1599), Act 3, Scene 6, and Act 4, Scenes 6 and 7, Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521, with a local copy in [the source texts folder](source-texts/king-henry-v.txt).
+Source: William Shakespeare, King Henry V (about 1599), Act 3, Scene 6, and Act 4, Scenes 6 and 7, Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521, with a local copy in [the source texts folder](../source-texts/king-henry-v.txt).
 
 
 ---
@@ -28297,7 +28353,7 @@ On the night before the battle of Agincourt, King Henry V borrows a cloak and wa
 
 Henry's disguise gives him a rare gift: a soldier's unfiltered truth about what war leaves behind. The play shows him wrestling with it and then winning the battle anyway. The library's reading takes Williams's side of the conversation seriously: the people who choose a war owe its widows, orphans and debtors more than a speech the night before. They owe them bread, a roof and a pension that arrives before the first cold winter.
 
-Source: William Shakespeare, King Henry V (about 1599), Act 4, Scene 1 and Scene 8, Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521, with a local copy in [the source texts folder](source-texts/king-henry-v.txt).
+Source: William Shakespeare, King Henry V (about 1599), Act 4, Scene 1 and Scene 8, Project Gutenberg ebook 1521 at https://www.gutenberg.org/ebooks/1521, with a local copy in [the source texts folder](../source-texts/king-henry-v.txt).
 
 
 ---
@@ -28445,7 +28501,7 @@ Jack Cade, the rebel leader at the top of this page, is killed in Act 4, Scene 1
 
 **Prediction and alternative route:** A reader who heard Cade say "unless I find him guilty, he shall not die" might predict that the clerk would be spared, since he had done nothing, and instead Cade turned his simple honesty into guilt. An alternative route could have Cade ask the clerk, "Can you read what I signed, the thing that made me never my own man?", and the clerk sit down with him in the dust and read it aloud, line by line, so the rebel finally understands what was done to him and the crowd learns that the man with the pen could have been their ally. What really happened is that the clerk was hanged with his pen around his neck, Cade's rebellion burned through London and fell apart, and Cade himself was killed alone in a garden, too weak from hunger to fight, naming famine "and no other" as what had slain him.
 
-Source: William Shakespeare, King Henry VI, Part 2 (about 1591), Act 4, Scenes 2 and 10, and Act 5, Scene 1, Project Gutenberg ebook 1501 at https://www.gutenberg.org/ebooks/1501, with a local copy in [the source texts folder](source-texts/king-henry-vi-part-2.txt).
+Source: William Shakespeare, King Henry VI, Part 2 (about 1591), Act 4, Scenes 2 and 10, and Act 5, Scene 1, Project Gutenberg ebook 1501 at https://www.gutenberg.org/ebooks/1501, with a local copy in [the source texts folder](../source-texts/king-henry-vi-part-2.txt).
 
 
 ---
@@ -28610,7 +28666,7 @@ King Henry at the top of this page wishes he were a shepherd while sons kill fat
 
 **Prediction and alternative route:** A reader who heard Rutland's plea about Clifford's own son might predict that the image would stop Clifford's hand, since few parents could hear that without flinching, and instead grief had "stopped the passage" where the words should enter. An alternative route could have the tutor break free from the soldiers, put his arms around Rutland and say to Clifford, "Then kill me too, and look your own boy in the eye tonight," so Clifford, faced with two people instead of one frightened child, lowers the rapier and weeps for his father in the dirt. What really happened is that Rutland was stabbed, his blood was used to mock his father before York too was killed, and the cycle rolled on until, as King Henry sees later on this page, sons were killing fathers and fathers were killing sons on the same field.
 
-Source: William Shakespeare, King Henry VI, Part 3 (about 1591), Act 1, Scenes 3 and 4, and Act 2, Scene 5, Project Gutenberg ebook 1502 at https://www.gutenberg.org/ebooks/1502, with a local copy in [the source texts folder](source-texts/king-henry-vi-part-3.txt).
+Source: William Shakespeare, King Henry VI, Part 3 (about 1591), Act 1, Scenes 3 and 4, and Act 2, Scene 5, Project Gutenberg ebook 1502 at https://www.gutenberg.org/ebooks/1502, with a local copy in [the source texts folder](../source-texts/king-henry-vi-part-3.txt).
 
 
 ---
@@ -28742,7 +28798,7 @@ Cardinal Wolsey, in Henry VIII, was the Ozymandias of his court: the most powerf
 
 Wolsey's regret, served the king, neglected God, has been read for centuries as a lesson about worldly ambition. The library hears something more specific: a man who built every bond on power found, when power vanished, that there were no other bonds left. Cromwell, the servant he wept with, stayed. That's the root the frost couldn't kill: the few people who loved him for himself.
 
-Source: William Shakespeare, King Henry VIII (about 1613), Act 3, Scene 2, with a reference to Act 4, Scene 2, Project Gutenberg ebook 1541 at https://www.gutenberg.org/ebooks/1541, with a local copy in [the source texts folder](source-texts/king-henry-viii.txt).
+Source: William Shakespeare, King Henry VIII (about 1613), Act 3, Scene 2, with a reference to Act 4, Scene 2, Project Gutenberg ebook 1541 at https://www.gutenberg.org/ebooks/1541, with a local copy in [the source texts folder](../source-texts/king-henry-viii.txt).
 
 
 ---
@@ -28872,7 +28928,7 @@ Constance, in King John, grieves a son who's still alive but stolen from her. He
 
 Constance's speech is one of the truest descriptions of grief for a living person who's been taken away: a child imprisoned, deported, missing or estranged. The grief doesn't stay in the heart; it takes up the whole room, wears the child's face, repeats his words. The men in the scene treat her sorrow as a disorder to be managed. The library's reading is the opposite: the sorrow is love, measured exactly, and the fix is bringing the child home.
 
-Source: William Shakespeare, King John (about 1596), Act 3, Scene 4, Project Gutenberg ebook 1511 at https://www.gutenberg.org/ebooks/1511, with a local copy in [the source texts folder](source-texts/king-john.txt).
+Source: William Shakespeare, King John (about 1596), Act 3, Scene 4, Project Gutenberg ebook 1511 at https://www.gutenberg.org/ebooks/1511, with a local copy in [the source texts folder](../source-texts/king-john.txt).
 
 
 ---
@@ -29027,7 +29083,7 @@ Hubert at the top of this page holds the hot irons over the young prince Arthur 
 
 **Prediction and alternative route:** A reader who heard Hubert answer "He shall not live" might predict that Arthur would be dead by morning, and instead the boy's words in Act 4 stopped Hubert's hand, and Hubert hid him and told the king he was dead. An alternative route could have Hubert, the very night John whispered "Death," walk Arthur out of the tower to his mother and then go before the lords and say, "The king ordered this child killed, and I would not," so the order is named aloud in the open and the boy grows up safe. What really happened is that Hubert spared him, but Arthur, frightened and alone, tried to escape by leaping from the castle wall in disguise and was killed by the fall, and the lords, finding his body, believed John had murdered him, which shows how even a stopped order can leave a child in so much fear that he takes a fatal chance to get free.
 
-Source: William Shakespeare, King John (about 1596), Act 4, Scene 1, with references to Act 3, Scene 3, and Act 4, Scenes 2 and 3, Project Gutenberg ebook 1511 at https://www.gutenberg.org/ebooks/1511, with a local copy in [the source texts folder](source-texts/king-john.txt).
+Source: William Shakespeare, King John (about 1596), Act 4, Scene 1, with references to Act 3, Scene 3, and Act 4, Scenes 2 and 3, Project Gutenberg ebook 1511 at https://www.gutenberg.org/ebooks/1511, with a local copy in [the source texts folder](../source-texts/king-john.txt).
 
 
 ---
@@ -29166,7 +29222,7 @@ Gloucester speaks the words about distribution and enough at the top of this pag
 
 **Prediction and alternative route:** A reader who heard Cornwall say "Upon these eyes of thine I'll set my foot" might predict that someone in the household would stop him before the second eye, and the play shows a servant trying and dying for it. An alternative route could have every servant refuse at "Fellows, hold the chair," so Cornwall stands alone with a man he cannot hold down by himself, and the household walks Gloucester and the old king out to Dover together with bread and blankets. What really happened is that one servant died trying, Cornwall died of the wound soon after, Gloucester was led blind toward the cliffs of Dover by the son he had wronged, and the servants' egg whites on his bleeding face were the only medicine anyone gave him that night.
 
-Source: William Shakespeare, King Lear (about 1606), Act 3, Scene 7 and Act 4, Scene 1, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](source-texts/king-lear.txt).
+Source: William Shakespeare, King Lear (about 1606), Act 3, Scene 7 and Act 4, Scene 1, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](../source-texts/king-lear.txt).
 
 
 ---
@@ -29266,7 +29322,7 @@ King Lear wakes from madness in a soft bed, dressed in fresh clothes, with music
 
 Cordelia's "no cause" doesn't pretend the harm didn't happen; the whole play has shown it did. It refuses to make a confused, frightened old man carry it any longer. The library's reading is that forgiveness at its fullest doesn't require the other person to explain, prove or even remember their wrong. Sometimes it's simply a decision that the person in front of you matters more than the score.
 
-Source: William Shakespeare, King Lear (about 1606), Act 1, Scene 1, and Act 4, Scene 7, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](source-texts/king-lear.txt).
+Source: William Shakespeare, King Lear (about 1606), Act 1, Scene 1, and Act 4, Scene 7, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](../source-texts/king-lear.txt).
 
 
 ---
@@ -29355,7 +29411,7 @@ If you're being asked to perform loyalty, gratitude or devotion to keep a job, a
 
 If you hold someone else's keys, a job, a home, an inheritance, you can ask yourself Lear's question differently: not who says they love me most, but who has shown up.
 
-Source: King Lear, by William Shakespeare (around 1606), Act 1, Scene 1, and Act 4, Scene 7, quoted from the [plain-text copy in the source texts folder](source-texts/king-lear.txt).
+Source: King Lear, by William Shakespeare (around 1606), Act 1, Scene 1, and Act 4, Scene 7, quoted from the [plain-text copy in the source texts folder](../source-texts/king-lear.txt).
 
 
 ---
@@ -29460,7 +29516,7 @@ King Lear learns the same lesson in a storm. Cast out by two of his daughters in
 
 Lear's storm speech is the play's turning point: a man who held all the power in a kingdom realizes, only when he's lost everything, that he never thought about the houseless while he could have helped them. The library's call-out applies directly: the people who hold power over shelter today can feel this before the storm, and act while the treasury is still theirs.
 
-Source: William Shakespeare, King Lear (about 1606), Act 3, Scene 4, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](source-texts/king-lear.txt).
+Source: William Shakespeare, King Lear (about 1606), Act 3, Scene 4, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](../source-texts/king-lear.txt).
 
 
 ---
@@ -29569,7 +29625,7 @@ Lear's daughters ask nearly the same question. Lear has given them his whole kin
 
 Lear's "reason not the need" is one of the deepest lines about human dignity ever written: a person reduced to bare survival is reduced to less than a person. Many aid programs today still ask Regan's question, stripping people of every comfort beyond the minimum. The library's answer, on its master list of excuses, is the one Josiah found: let people keep what makes them themselves, because those few belongings are never the excess; they're the soul.
 
-Source: William Shakespeare, King Lear (about 1606), Act 2, Scene 4, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](source-texts/king-lear.txt).
+Source: William Shakespeare, King Lear (about 1606), Act 2, Scene 4, Project Gutenberg ebook 1532 at https://www.gutenberg.org/ebooks/1532, with a local copy in [the source texts folder](../source-texts/king-lear.txt).
 
 
 ---
@@ -29709,7 +29765,7 @@ The love at the top of this page, a poor groom visiting the deposed King Richard
 
 ## Source:
 
-William Shakespeare, King Richard II (about 1595), Act 5, scenes 4, 5 and 6, Project Gutenberg ebook 1512 at https://www.gutenberg.org/ebooks/1512, with a local copy in [the source texts folder](source-texts/king-richard-ii.txt).
+William Shakespeare, King Richard II (about 1595), Act 5, scenes 4, 5 and 6, Project Gutenberg ebook 1512 at https://www.gutenberg.org/ebooks/1512, with a local copy in [the source texts folder](../source-texts/king-richard-ii.txt).
 
 
 ---
@@ -29811,7 +29867,7 @@ Richard, who has ruled England as if he were half a god, has returned from Irela
 
 Richard's speech strips away the whole ceremony of kingship in a few lines and finds an ordinary man underneath: hungry, grieving, lonely, needing friends. The library hears in it the oldest truth about rank: every human being lives with bread, feels want, tastes grief and needs friends, and the people with power are no exception. They're just the ones who can build a world where nobody goes without those things, if they remember it before they lose the crown.
 
-Source: William Shakespeare, King Richard II (about 1595), Act 3, Scene 2, Project Gutenberg ebook 1512 at https://www.gutenberg.org/ebooks/1512, with a local copy in [the source texts folder](source-texts/king-richard-ii.txt).
+Source: William Shakespeare, King Richard II (about 1595), Act 3, Scene 2, Project Gutenberg ebook 1512 at https://www.gutenberg.org/ebooks/1512, with a local copy in [the source texts folder](../source-texts/king-richard-ii.txt).
 
 
 ---
@@ -29979,7 +30035,7 @@ The grieving queens at the top of this page are mourning, among others, two boys
 
 **Prediction and alternative route:** A reader who saw the boys led into the Tower might predict that someone in Richard's court would refuse, and indeed Buckingham hesitated when Richard first said he wished the boys dead, but no one stopped it. An alternative route could have Forrest, at the moment the prayer book caught his eye, set down the pillow, wake the boys gently and walk them out of the Tower at night to their mother in sanctuary at Westminster, with Dighton following because he could not do it alone. What really happened is that the pause passed, the boys were smothered and buried where no one knew, and their mother was left to mourn with the other grieving women in the street while Richard ruled, sleepless, until he died on the field at Bosworth.
 
-Source: William Shakespeare, King Richard III (about 1593), Act 4, Scenes 2, 3 and 4, Project Gutenberg ebook 1503 at https://www.gutenberg.org/ebooks/1503, with a local copy in [the source texts folder](source-texts/king-richard-iii.txt).
+Source: William Shakespeare, King Richard III (about 1593), Act 4, Scenes 2, 3 and 4, Project Gutenberg ebook 1503 at https://www.gutenberg.org/ebooks/1503, with a local copy in [the source texts folder](../source-texts/king-richard-iii.txt).
 
 
 ---
@@ -30100,7 +30156,7 @@ If you've withdrawn from people you love because you feel unwanted, you can tell
 
 *Afterward:* Marius chose to push Valjean out without a word to Cosette, and in Augustin's story his son-in-law Brent chose to tell Inés her father wanted space, and stood in the doorway deciding what each of them heard. People who once served time often find that a single sentence about their past can shrink their place at a family's table decades later, and an older person who stops eating out of loneliness can slide toward illness in weeks. Valjean's untouched potatoes, Mrs. Odunsi asking "who are you missing?", the true sentence said aloud on the phone, a daughter on the kitchen floor holding her father's knees and a chair moved back to the middle of the table show how one direct question can open a door that one person had been holding shut.
 
-Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume V, Book Ninth, chapters II and V, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
+Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume V, Book Ninth, chapters II and V, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -30261,7 +30317,7 @@ The boy at the top of this page, Gavroche, who took two smaller children into th
 
 **Prediction and alternative route:** A reader who saw Courfeyrac shout "Come in!" might predict that the boy would obey and the adults would pull him back, and instead he went further out, and no one followed. An alternative route could have Jean Valjean, who was on that very barricade and later carried Marius out through the sewers, walk out into the smoke and lift Gavroche off the street the moment the first bullet struck the dead sergeant, carrying him back inside before the soldiers could aim again. What really happened is that Gavroche was shot twice and died face down on the pavement, the barricade fell hours later, and the two small brothers he had sheltered were left alone in the city, eating scraps meant for swans.
 
-Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume IV, Book Sixth, chapter II, and Volume V, Book First, chapters XV and XVI, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
+Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume IV, Book Sixth, chapter II, and Volume V, Book First, chapters XV and XVI, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -30430,7 +30486,7 @@ Some months after Fantine sold her hair and her front teeth for her daughter, sh
 
 **Prediction and alternative route:** A reader who watched the dandy creep up might predict that someone from the crowd of officers would stop him, and instead the officers ran out to applaud. An alternative route could have one officer step forward, take the snow from the man's hand and give Fantine his own coat, so she walks home warm and Javert, arriving, hears from a witness who struck first. What really happened is that the mayor, Monsieur Madeleine, walked into the station, heard the story, told Javert to set her free and took her into his care, which saved her from the cell, though she was already very ill and the months of cold, hunger and grief had gone too far for her to live to see her daughter again.
 
-Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Fifth, chapters X, XII and XIII, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
+Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Fifth, chapters X, XII and XIII, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -30543,7 +30599,7 @@ If your family is out of food, food pantries, meal programs, school meal program
 
 **The emotional energies side by side:** the real path runs through an empty table, a bleeding fist, a courtroom, an iron collar hammered shut and nineteen years in chains for one loaf of bread. The alternative path runs through one baker noticing a hungry face at his window and asking how many mouths are waiting at home. The hunger is the same in both paths. The difference is whether the man with the bread asked about it before the window broke, or the judge and jailers answered it afterward with chains.
 
-Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Second, chapter VI, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
+Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Second, chapter VI, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -30628,7 +30684,7 @@ If you supervise others, you can ask Hugo's question before any decision: do I h
 
 **The emotional energies side by side:** the real path runs through a closed-door judgment, fifty francs handed over like a dismissal fee, a woman too ashamed to speak and a slide that ends in her death. The alternative path runs through one question about the child and one minute of understanding, which turns the same fund into help instead of a goodbye. The money is the same in both paths. The difference is whether the person holding it chose to understand the worker in front of her before she judged her.
 
-Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 1, Book 5, Chapters 2, 8, 9 and 10, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).
+Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 1, Book 5, Chapters 2, 8, 9 and 10, quoted from the [plain-text copy in the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -30787,7 +30843,7 @@ The bucket in the dark woods at the top of this page is one night in years of th
 
 **Prediction and alternative route:** A reader who saw Fantine leave her daughter with a smiling innkeeper's wife might predict a warm home, since the Thénardier girls were clearly loved, and instead Cosette was made a servant and beaten for years. An alternative route could have one neighbor, perhaps the woman who sold bread, notice the child sweeping in the dark, bring her inside to warm her hands, and write to Fantine the truth, so the mother travels to Montfermeil and takes her daughter home years earlier. What really happened is that no one in the village stepped in, Fantine died without seeing her daughter again, and Cosette waited until a stranger, Jean Valjean, lifted her bucket in the dark woods on Christmas Eve and took her away from that house for good.
 
-Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Fourth, chapter III, and Volume II, Book Third, chapters V to VII, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](source-texts/les-miserables.txt).
+Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Fourth, chapter III, and Volume II, Book Third, chapters V to VII, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -30914,7 +30970,7 @@ If you live near an older person who lives alone, you can knock, introduce yours
 
 **The emotional energies side by side:** the real path runs through a man calmly agreeing to lose his roof, his heat, his meat and his books, while people step aside when he passes. The alternative path runs through one bowl of soup and one question about his books, which turns his knowledge into the very thing that keeps him housed. His poverty is the same in both paths at the start. The difference is whether anyone on his street decides an old man's loneliness is worth a knock on the door.
 
-Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 4, Book 4, Chapter 2, and Book 9, Chapter 3, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).
+Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 4, Book 4, Chapter 2, and Book 9, Chapter 3, quoted from the [plain-text copy in the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -31029,7 +31085,7 @@ If you're filling stockings or shoes for more than one child, especially a foste
 
 *Afterward:* The Thénardiers chose to let their own daughters' shoes be filled while Cosette's split clog sat empty in the ashes, and in Corazón's story the hotel's managers cut her hours and her landlord raised the rent eighty dollars, a squeeze that leaked through a bathroom door into a nine-year-old's Christmas wish. Children in families under money pressure often notice far more than adults think, and may quietly stop wanting things to protect their parents. Valjean's gold louis in the wooden shoe, a mother saying "you're allowed to want things, wanting things doesn't hurt me," a twenty-four-dollar sketchbook whispered like a secret, a gift bag from eleven housekeepers and a drawing of a mother laughing with a crown on show what it takes to give a child her hoping back.
 
-Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 2, Book 3, Chapter 8, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).
+Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 2, Book 3, Chapter 8, quoted from the [plain-text copy in the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -31160,7 +31216,7 @@ If you have a door, you can ask yourself the bishop's question about the next st
 
 **The emotional energies side by side:** the real path runs through a theft in the dark, a man dragged back by the collar and a stunned rescue as the bishop calls the stolen silver a gift and adds the candlesticks on top. The alternative path runs through one question at supper about tomorrow, which turns the silver into a gift before the night ever tempts him. The bishop's generosity is the same in both paths. The difference is whether Jean has to be hauled back in front of armed men to learn that the door was always open.
 
-Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 1, Book 2, Chapters 1, 3, 6 and 12, quoted from the [plain-text copy in the source texts folder](source-texts/les-miserables.txt).
+Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood, Volume 1, Book 2, Chapters 1, 3, 6 and 12, quoted from the [plain-text copy in the source texts folder](../source-texts/les-miserables.txt).
 
 
 ---
@@ -31377,7 +31433,7 @@ Charles Dickens's Little Dorrit (1857) opens in a stinking prison cell in Marsei
 
 **Prediction and alternative route:** A reader who heard Rigaud's polished defense might predict that the judges would see through it and the knife would fall, and instead Rigaud walks out of the novel's next chapters free, under a new name, going on to threaten and blackmail other people for the rest of the book. An alternative route could have Madame Rigaud's relatives move her into their home the first night her face was slapped, with neighbors who heard the quarrels standing at the door, so she lives to keep her inn and her money and Rigaud moves on alone. What really happened is that her death went unanswered, the man who called his slap playful kept charming his way into other people's homes, and Cavalletto, the small man who said "It's ugly," was the one who later tracked him down again in London, which shows how long one person's violence can follow everyone who saw it, and how the quiet witness can still be the one who helps the truth surface.
 
-Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 1, "Sun and Shadow," Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963, with a local copy in [the source texts folder](source-texts/little-dorrit.txt).
+Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 1, "Sun and Shadow," Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963, with a local copy in [the source texts folder](../source-texts/little-dorrit.txt).
 
 
 ---
@@ -31470,7 +31526,7 @@ And it might help to look around at who's already bringing you coffee. People wh
 
 ## Source:
 
-Charles Dickens, Little Dorrit (1857), Book the First, chapters 16 and 28, Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963, with a local copy in [the source texts folder](source-texts/little-dorrit.txt).
+Charles Dickens, Little Dorrit (1857), Book the First, chapters 16 and 28, Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963, with a local copy in [the source texts folder](../source-texts/little-dorrit.txt).
 
 
 ---
@@ -31581,7 +31637,7 @@ If you see the same person in the same place on your day off, you can say what y
 
 ## Source:
 
-Charles Dickens, *Little Dorrit*, book 1, chapter 3. Project Gutenberg ebook 963. The full text is in [source-texts/little-dorrit.txt](source-texts/little-dorrit.txt).
+Charles Dickens, *Little Dorrit*, book 1, chapter 3. Project Gutenberg ebook 963. The full text is in [source-texts/little-dorrit.txt](../source-texts/little-dorrit.txt).
 
 
 ---
@@ -31672,7 +31728,7 @@ The quote at the center of this section is Maggy's cry about the hospital where 
 
 **The emotional energies side by side:** the real path runs through a few weeks of clean beds and broth, then years back under a grandmother's gin and broom handles, softened only much later by Amy's tenderness. The alternative path runs through one nurse who noticed that nobody arrived to collect a child and asked where she would sleep. The hospital's kindness is the same in both paths. The difference is whether that kindness ended at the ward door or followed her out of it.
 
-Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/little-dorrit.txt).
+Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapter 9, quoted from the [plain-text copy in the source texts folder](../source-texts/little-dorrit.txt).
 
 
 ---
@@ -31799,7 +31855,7 @@ The quote at the center of this section is Mr Plornish's sentence: "When a man f
 
 **The emotional energies side by side:** the real path runs through years of hunger, a smiling landlord, an exhausted rent collector and an explosion of rage in the street. The alternative path runs through one question about what the rent leaves for food. The truth about Casby is the same in both paths. The difference is whether the man with the power asked the question himself, or waited until the man he used as his tool broke and answered it with shears.
 
-Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapters 12 and 13, and Book 2, Chapter 32, quoted from the [plain-text copy in the source texts folder](source-texts/little-dorrit.txt).
+Source: Little Dorrit, by Charles Dickens (1857), Book 1, Chapters 12 and 13, and Book 2, Chapter 32, quoted from the [plain-text copy in the source texts folder](../source-texts/little-dorrit.txt).
 
 
 ---
@@ -31934,7 +31990,7 @@ The quote at the center of this section is the thirteen-year-old Amy Dorrit's fi
 
 **The emotional energies side by side:** the real path runs through a childhood behind prison walls, a girl carrying coins in a bag for her sister's lessons and a father who mistakes visitors' coins for honor. The alternative path runs through one question asked by the creditors about what a jailed man could ever repay. Amy's love is the same in both paths. The difference is whether the people who held the key to her father's cell ever asked what the cage was for.
 
-Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 7, "The Child of the Marshalsea," Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963, with a local copy in [the source texts folder](source-texts/little-dorrit.txt).
+Source: Charles Dickens, Little Dorrit (1857), Book the First, chapter 7, "The Child of the Marshalsea," Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963, with a local copy in [the source texts folder](../source-texts/little-dorrit.txt).
 
 
 ---
@@ -32043,7 +32099,7 @@ If you're the one kept away from someone you love by another person's choice, li
 
 ## Source:
 
-Frances Hodgson Burnett, *Little Lord Fauntleroy*, chapters 2 and 5. Project Gutenberg ebook 479. The full text is in [source-texts/little-lord-fauntleroy.txt](source-texts/little-lord-fauntleroy.txt).
+Frances Hodgson Burnett, *Little Lord Fauntleroy*, chapters 2 and 5. Project Gutenberg ebook 479. The full text is in [source-texts/little-lord-fauntleroy.txt](../source-texts/little-lord-fauntleroy.txt).
 
 
 ---
@@ -32164,7 +32220,7 @@ If you've fallen behind on rent because of illness, injury, or low pay, you can 
 
 *Afterward:* The Earl of Dorincourt chose to let his agent put a sick farmer's family off their land, and in Noor's story her grandfather Richard Hadley chose to own four buildings without knowing his tenants' names, and his property manager chose to post an eviction notice on a family whose father was injured. The delivery company also chose not to pay a driver while his back healed. Landlords who leave tenants to a manager often never learn who is behind the doors their notices go on, and families often hide an eviction behind "it's no big deal." Cedric's letter with ink blots, Sofi jumping off the swing at the top, a fork put down at Saturday pancakes, "but it's your name," a phone call to pull the notice, a payment plan with the late fees dropped, a grandfather knocking to say "you're not going anywhere" and a new rule to call him before any yellow paper goes up show what can happen when the person whose name is on the notice finally sees who it is for.
 
-Source: Frances Hodgson Burnett, Little Lord Fauntleroy (1886), chapters 2, 3 and 6, Project Gutenberg ebook 479 at https://www.gutenberg.org/ebooks/479, with a local copy in [the source texts folder](source-texts/little-lord-fauntleroy.txt).
+Source: Frances Hodgson Burnett, Little Lord Fauntleroy (1886), chapters 2, 3 and 6, Project Gutenberg ebook 479 at https://www.gutenberg.org/ebooks/479, with a local copy in [the source texts folder](../source-texts/little-lord-fauntleroy.txt).
 
 
 ---
@@ -32229,7 +32285,7 @@ You can photograph every leak, every patch of mold and every broken window, with
 
 If you're someone a landlord loves, a child, a parent, a friend, you may hold a key no tenant has: telling him plainly what you've seen in his buildings.
 
-Source: Little Lord Fauntleroy, by Frances Hodgson Burnett (1886), chapters 9 and 10, quoted from the [plain-text copy in the source texts folder](source-texts/little-lord-fauntleroy.txt).
+Source: Little Lord Fauntleroy, by Frances Hodgson Burnett (1886), chapters 9 and 10, quoted from the [plain-text copy in the source texts folder](../source-texts/little-lord-fauntleroy.txt).
 
 
 ---
@@ -32320,7 +32376,7 @@ If you're the one waiting on someone who keeps saying "when we're ready," you ca
 
 ## Source:
 
-Louisa May Alcott, Little Women (1868–1869), chapter 46, "Under the Umbrella," Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with a local copy in [the source texts folder](source-texts/little-women.txt).
+Louisa May Alcott, Little Women (1868–1869), chapter 46, "Under the Umbrella," Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with a local copy in [the source texts folder](../source-texts/little-women.txt).
 
 
 ---
@@ -32435,7 +32491,7 @@ If someone you love is angry often, you can do what Marmee did for Jo: tell them
 
 *Afterward:* The war that took Mr. March away and left Marmee raising four girls on almost nothing was chosen by the men who ran it, and in Renée's story the home care agency owners who chose to pay aides too little for their own children's shoes, and a husband who chose to leave her alone with three children, left a mother screaming over a gallon of milk every night. Parents carrying everything alone often call their anger tiredness, and their children learn the same disguise. Marmee's forty years, Bijou's face crumpling from the chin up, Kai's split knuckles and "me too, I'm angry I can't help you," half an hour parked at a gas station, a sister's "why didn't you say so? Tuesdays," and a four-year-old saying "take your five" show what changes when anger gets named out loud instead of called tired.
 
-Source: Little Women, by Louisa May Alcott (1868), chapter 8, quoted from the [plain-text copy in the source texts folder](source-texts/little-women.txt).
+Source: Little Women, by Louisa May Alcott (1868), chapter 8, quoted from the [plain-text copy in the source texts folder](../source-texts/little-women.txt).
 
 
 ---
@@ -32512,7 +32568,7 @@ Someone could hold up the March girls as proof that poor families should solve e
 
 *Afterward:* In Little Women, nobody in the March story is named for the Hummels' cold, but in Mateus's story the landlord chose to leave a family with a newborn baby without heat for nine days in December, saying "next week," and the meatpacking plant owners chose wages that left a father working nights unable to fix anything himself. A broken heater in winter with a newborn baby inside is an emergency. Children in families under that kind of strain often ask for something small, like sugar, when they need something enormous. Jo's bread and milk, Mrs. Lindqvist's "we're having grilled cheese tonight" that kept a meal for her own family, a baked ziti carried through the snow, two space heaters, a towel in a cracked window, a code enforcement call, a visiting nurse and a bag of sugar that stays on the table by the door show what giving looks like when the giver keeps enough for her own household.
 
-Source: Louisa May Alcott, Little Women (1868), chapter 2, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the full text in [source-texts/little-women.txt](source-texts/little-women.txt).
+Source: Louisa May Alcott, Little Women (1868), chapter 2, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the full text in [source-texts/little-women.txt](../source-texts/little-women.txt).
 
 
 ---
@@ -32571,7 +32627,7 @@ In Louisa May Alcott's Little Women (1868), the four March sisters, Meg, Jo, Bet
 
 **Prediction and alternative route:** A reader might predict that Meg would stay home in tears, and instead the family rescues the evening with ribbons and kisses and the girls go to the party. An alternative route would have Jo ask before heating the tongs, "I've never done curls before, so what if we try one strand first?", which might have saved the hair and still given them a laugh. What really happened is that Meg went with frizzled bangs and tight shoes, sprained her ankle in those shoes during the evening, and Jo, hiding her scorched dress, slipped behind a curtain and met the shy boy next door, Laurie, which began one of the warmest friendships in the book.
 
-Source: Louisa May Alcott, Little Women (1868), Chapter 3, "The Laurence Boy," Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with a local copy in [the source texts folder](source-texts/little-women.txt).
+Source: Louisa May Alcott, Little Women (1868), Chapter 3, "The Laurence Boy," Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with a local copy in [the source texts folder](../source-texts/little-women.txt).
 
 
 ---
@@ -32678,7 +32734,7 @@ If you keep meaning to check on someone, you can decide right now which day you'
 
 *Afterward:* In Little Women the doctor who arrived too late was owed his fee from a mother who could not pay, and in Dolores's story the hospital executives who charged eight hundred dollars just to walk into an emergency room, and the office-cleaning company that threatened to fire a mother for missing one shift with a feverish baby, chose the prices and rules that kept a dying infant in a rocking chair across the street from help. Caregivers who held a child who died often carry the blame alone for decades and quietly refuse to hold babies again. Beth's thin little cry going quiet, Gabriel's cowlick, Carmen following her aunt into the kitchen and asking "something happened?", "that's two women who couldn't afford a hospital," Rosalía's hand grabbing a wet finger at the sink and a niece writing down what fast breathing means show how a buried grief can be set down with the people who love you.
 
-Source: Little Women, by Louisa May Alcott (1868), chapter 17, quoted from the [plain-text copy in the source texts folder](source-texts/little-women.txt).
+Source: Little Women, by Louisa May Alcott (1868), chapter 17, quoted from the [plain-text copy in the source texts folder](../source-texts/little-women.txt).
 
 
 ---
@@ -32787,7 +32843,7 @@ If you have a warm table, you can look out your own window and wonder who might 
 
 *Afterward:* Laurie's grandfather chose a cold, silent house full of servants over warmth for a grieving boy, and in Aarav's story the employers who moved him across the world for a remote job with no colleagues in the room, and the platform owners who built endless family vlogs to keep lonely viewers watching for hours, chose to profit from his hunger for a family instead of putting him near one. People who move to a new city for remote work often go years without anyone entering their home. Laurie poking the fire to hide his lips, "you're the man in the dark window," "Ayaya says you should eat with us on Friday," "go now, before you get scared," a grandmother's hands on his face saying "too thin," injera placed on his plate with her fingers, and two mothers who share no language sending each other pictures of food show what happens when someone inside the warm window looks back.
 
-Source: Little Women, by Louisa May Alcott (1868), chapter 5, quoted from the [plain-text copy in the source texts folder](source-texts/little-women.txt).
+Source: Little Women, by Louisa May Alcott (1868), chapter 5, quoted from the [plain-text copy in the source texts folder](../source-texts/little-women.txt).
 
 
 ---
@@ -32856,7 +32912,7 @@ A misreading to avoid would be treating this scene as a rule that shy people sho
 
 *Afterward:* Nobody in Little Women chose Mr. Laurence's losses, and in Walter's story no one person chose his isolation either. But a family scattered across the country by jobs, a medical system that sends pills by delivery instead of a visit, and a street where neighbors never knocked on each other's doors left a widower untouched for eighteen months. Older people who live alone after losing a spouse often go a very long time without anyone touching them, and their loneliness can look from the outside like grumpiness. Beth walking across the garden "before I get frightened thinking about it," Walter knocking to say "your daughter's using her thumb wrong," the lid of a piano lifted after six years, a shy ten-year-old playing a dead woman's nocturne, her arms around an old man's neck and a daughter promising to hug her father every day for a week show how a lonely crust can crack open.
 
-Source: Louisa May Alcott, Little Women (1868), chapter 6, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the full novel in [source-texts/little-women.txt](source-texts/little-women.txt).
+Source: Louisa May Alcott, Little Women (1868), chapter 6, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the full novel in [source-texts/little-women.txt](../source-texts/little-women.txt).
 
 
 ---
@@ -32971,7 +33027,7 @@ And if the sacrifice was something you needed to stay safe, fed, or housed, that
 
 *Afterward:* The leaders who started the war that put Mr. March in a Washington hospital chose that harm, and in Ifeoma's story the hospital system executives who closed their small town's intensive care unit chose to send a stroke patient three hours away and leave his wife sleeping in a parking garage, paying eighty-nine dollars a night for a motel and twelve dollars a day to park beside her husband. Family members often sell what they love most to keep someone they love afloat, and then grieve it in secret because it seems selfish to cry. Jo's bare neck in the dark, a rectangle in the dust on an empty desk, Chidi's "so you're going to feel it by yourself?", a hospital social worker and a ten-dollar room for families, an email a fifteen-year-old sent without asking, pencil sketches that survived and a father drawing a wobbly circle show how a gift given gladly can still be grieved out loud and partly returned.
 
-Source: Louisa May Alcott, Little Women (1868), chapter 15, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the novel kept whole in [source-texts/little-women.txt](source-texts/little-women.txt).
+Source: Louisa May Alcott, Little Women (1868), chapter 15, Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514, with the novel kept whole in [source-texts/little-women.txt](../source-texts/little-women.txt).
 
 
 ---
@@ -33229,7 +33285,7 @@ One extreme says loneliness is each person's own job to fix with more effort. On
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out a step-by-step pathway that asks government offices and hospitals for help first and stays nonviolent at every step.
 - [Shared housing that works like a village](shared-housing-that-works-like-a-village.md) describes research on cohousing communities and loneliness.
-- [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+- [The three needs folder](../../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Robinson Crusoe and Haruto, who calls himself a homebody:
 
@@ -33605,7 +33661,7 @@ In Love's Labour's Lost, the witty lord Berowne has spent the whole play mocking
 
 Rosaline's sentence for Berowne is one of the wisest in Shakespeare's comedies: if your wit is only good for mocking, go spend a year making the dying smile, and learn whether your jokes were ever kind. The library hears in it a lesson about every kind of connection: the gift isn't in the giver's cleverness but in what the receiver needs, and learning to hear that need is the work of a year, or a life.
 
-Source: William Shakespeare, Love's Labour's Lost (about 1595), Act 5, Scene 2, Project Gutenberg ebook 1510 at https://www.gutenberg.org/ebooks/1510, with a local copy in [the source texts folder](source-texts/loves-labours-lost.txt).
+Source: William Shakespeare, Love's Labour's Lost (about 1595), Act 5, Scene 2, Project Gutenberg ebook 1510 at https://www.gutenberg.org/ebooks/1510, with a local copy in [the source texts folder](../source-texts/loves-labours-lost.txt).
 
 
 ---
@@ -33766,7 +33822,7 @@ Macduff's grief earlier on this page answers these lines, which are the order th
 
 **Prediction and alternative route:** A reader who heard "give to th' edge o' th' sword" might predict exactly what the play shows, and the darkness here is that the prediction is right, because no one stopped a king who had decided to remove his own pause. An alternative route could have Lennox answer, "Sire, they are a woman and babes. Sit with me tonight and decide in the morning," so the purpose cools as Macbeth feared it would, and could have the messenger stay long enough to carry the youngest child out the back while Lady Macduff and her son follow him into the dark woods. What really happened is that the warning arrived minutes too late, the boy died telling his mother to run, she fled the room crying "Murder!" with the murderers chasing her, and Macduff learned in England that "all my pretty ones" were gone, which is the grief the rest of this page sits with.
 
-Source: William Shakespeare, Macbeth (about 1606), Act 4, Scenes 1, 2 and 3, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](source-texts/macbeth.txt).
+Source: William Shakespeare, Macbeth (about 1606), Act 4, Scenes 1, 2 and 3, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](../source-texts/macbeth.txt).
 
 
 ---
@@ -33869,7 +33925,7 @@ Lady Macbeth, who helped plan the murder of the old King Duncan and smeared his 
 
 Lady Macbeth's sleepwalking is one of the most haunting pictures of guilt ever staged: a mind trying to scrub itself clean alone, at night, with no one to hear. The library's reading is not that guilt should be punished away, nor that harm should be excused. It's that a person carrying a terrible secret needs one listener who won't recoil, and that confession heard with compassion is often the only door out of the dark.
 
-Source: William Shakespeare, Macbeth (about 1606), Act 2, Scene 2, and Act 5, Scenes 1, 3 and 5, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](source-texts/macbeth.txt).
+Source: William Shakespeare, Macbeth (about 1606), Act 2, Scene 2, and Act 5, Scenes 1, 3 and 5, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](../source-texts/macbeth.txt).
 
 
 ---
@@ -33969,7 +34025,7 @@ If someone in your life is carrying something heavy, you can offer what the doct
 
 ## Source:
 
-William Shakespeare, *Macbeth*, act 5, scene 3. Project Gutenberg ebook 1533. The full text is in [source-texts/macbeth.txt](source-texts/macbeth.txt).
+William Shakespeare, *Macbeth*, act 5, scene 3. Project Gutenberg ebook 1533. The full text is in [source-texts/macbeth.txt](../source-texts/macbeth.txt).
 
 
 ---
@@ -34033,7 +34089,7 @@ In Shakespeare's Macbeth (about 1606), Macbeth has killed King Duncan and taken 
 
 **Prediction and alternative route:** A reader who heard the Second Murderer say he was "reckless what / I do to spite the world" might predict that he would kill without hesitation, and he did, though the boy escaped. An alternative route could have the First Murderer, at the moment Macbeth names Fleance, say, "The son too? He's a child," and the two men walk out of the palace together, taking their anger home instead of to the road, so that Banquo and Fleance reach the palace for dinner that night. What really happened is that Banquo was killed in the dark, Fleance escaped alone, and Macbeth, seeing Banquo's ghost at his own feast that evening, began to unravel in front of his whole court, which shows that buying a murder does not buy peace.
 
-Source: William Shakespeare, Macbeth (about 1606), Act 3, Scenes 1 and 3, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](source-texts/macbeth.txt).
+Source: William Shakespeare, Macbeth (about 1606), Act 3, Scenes 1 and 3, Project Gutenberg ebook 1533 at https://www.gutenberg.org/ebooks/1533, with a local copy in [the source texts folder](../source-texts/macbeth.txt).
 
 
 ---
@@ -34168,7 +34224,7 @@ If you or someone you love is seriously ill and has been told to wait days for a
 
 *Afterward:* Mr. Carson chose not to know the names of the men who worked his mill, and in Marisela's story the warehouse company's executives chose to run a ninety-four-degree building whose fans didn't reach the back stations, an attendance policy that kept a man with a tight chest at his station, and a benefits process that left a widow waiting three months to bury him, then sent a business card downstairs. Workers in large companies often find that the people at the top don't know which building a coworker died in, while the people beside them knew every song he hummed. Wilson's empty stomach in a kitchen full of steaks, Tasha's sandwich wrapped in a napkin and her tip about the itemized price list, a coffee can by the time clock that filled to three thousand one hundred dollars, fifty people in work boots singing "My Girl" over a grave, and a widow who knew every coworker's name show where the names were kept.
 
-Source: Elizabeth Gaskell, Mary Barton (1848), chapter 6, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](source-texts/mary-barton.txt). The library's page on the night in the cellar is [We mun do summut for 'em](mary-barton-we-mun-do-summut-for-em.md).
+Source: Elizabeth Gaskell, Mary Barton (1848), chapter 6, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](../source-texts/mary-barton.txt). The library's page on the night in the cellar is [We mun do summut for 'em](mary-barton-we-mun-do-summut-for-em.md).
 
 
 ---
@@ -34273,7 +34329,7 @@ If a trip isn't possible, regular video calls at a set time can keep a face in f
 
 ## Source:
 
-Elizabeth Gaskell, *Mary Barton*, chapter 4. Project Gutenberg ebook 2153. The full text is in [source-texts/mary-barton.txt](source-texts/mary-barton.txt).
+Elizabeth Gaskell, *Mary Barton*, chapter 4. Project Gutenberg ebook 2153. The full text is in [source-texts/mary-barton.txt](../source-texts/mary-barton.txt).
 
 
 ---
@@ -34412,7 +34468,7 @@ John Barton's speech at the top of this page, "We donnot want dainties, we want 
 
 ## Source:
 
-Elizabeth Gaskell, Mary Barton (1848), chapter 16, with references to chapters 17 through 37, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](source-texts/mary-barton.txt).
+Elizabeth Gaskell, Mary Barton (1848), chapter 16, with references to chapters 17 through 37, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](../source-texts/mary-barton.txt).
 
 
 ---
@@ -34525,7 +34581,7 @@ If you and your family have no food, heat, or light, food banks, meal programs, 
 
 *Afterward:* The Manchester mill owners who laid off workers in the hungry forties chose to leave the Davenports with no fire and no food, and in Gloria's story the nail salon owner who wouldn't let a mother miss shifts and the landlord's high rents left a family of five eating dry cereal in the dark while a father coughed through the walls. Neighbors on tight fixed incomes often say no first out of fear of the bottom of their own budget, and many can give something real once they work out what they need to keep: give what you can spare, keep what you need, and share what you know. Barton's bread in his hat, Gloria's avgolemono measured into "two quarts for me," half a gallon of milk poured on dry cereal, a hand held across a kitchen table, emergency food stamps applied for on a phone, Tuesday crosswords with an eight-year-old who calls her Bà Gloria and a chain taken off a door show what a no that turns into a yes can look like.
 
-Source: Elizabeth Gaskell, Mary Barton (1848), chapter 6, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](source-texts/mary-barton.txt).
+Source: Elizabeth Gaskell, Mary Barton (1848), chapter 6, Project Gutenberg ebook 2153 at https://www.gutenberg.org/ebooks/2153, with a local copy in [the source texts folder](../source-texts/mary-barton.txt).
 
 
 ---
@@ -34588,7 +34644,7 @@ If you or a neighbor is sick and you can't afford a doctor, in the United States
 
 If you're someone who nurses, cooks for or watches over neighbors without pay, you can ask for help too: a community center, a church or a caregiver support group may be able to share the load or provide meals for you.
 
-Source: Mary Barton, by Elizabeth Gaskell (1848), chapter 2, quoted from the [plain-text copy in the source texts folder](source-texts/mary-barton.txt).
+Source: Mary Barton, by Elizabeth Gaskell (1848), chapter 2, quoted from the [plain-text copy in the source texts folder](../source-texts/mary-barton.txt).
 
 
 ---
@@ -34696,7 +34752,7 @@ In Measure for Measure, a strict deputy named Angelo has been left in charge of 
 
 Isabella's speech names a danger that hides in every office, checkpoint and front desk: people given a small, temporary power can be crueler with it than kings, because they've never had power before and fear losing it. The library's reading is that every kind of authority, from a throne to window four, owes the person on the other side of it the gentlest use that still does the job.
 
-Source: William Shakespeare, Measure for Measure (about 1604), Act 2, Scenes 2 and 4, Project Gutenberg ebook 1530 at https://www.gutenberg.org/ebooks/1530, with a local copy in [the source texts folder](source-texts/measure-for-measure.txt).
+Source: William Shakespeare, Measure for Measure (about 1604), Act 2, Scenes 2 and 4, Project Gutenberg ebook 1530 at https://www.gutenberg.org/ebooks/1530, with a local copy in [the source texts folder](../source-texts/measure-for-measure.txt).
 
 
 ---
@@ -34802,7 +34858,7 @@ Saying out loud to people around you, "they're enforcing a law that nobody used 
 
 ## Source:
 
-William Shakespeare, *Measure for Measure*, act 1, scene 2. Project Gutenberg ebook 1530. The full text is in [source-texts/measure-for-measure.txt](source-texts/measure-for-measure.txt).
+William Shakespeare, *Measure for Measure*, act 1, scene 2. Project Gutenberg ebook 1530. The full text is in [source-texts/measure-for-measure.txt](../source-texts/measure-for-measure.txt).
 
 
 ---
@@ -35202,7 +35258,7 @@ If they still can't open the door, that tells you something painful and real, an
 
 ## Source:
 
-George Eliot, *Middlemarch*, chapter 20. Project Gutenberg ebook 145. The full text is in [source-texts/middlemarch.txt](source-texts/middlemarch.txt).
+George Eliot, *Middlemarch*, chapter 20. Project Gutenberg ebook 145. The full text is in [source-texts/middlemarch.txt](../source-texts/middlemarch.txt).
 
 
 ---
@@ -35295,7 +35351,7 @@ If you're being shunned over something people believe you did, you can write to 
 
 If you know someone being talked about, you can be the first message: "I don't believe what they're saying about you. Do you want to tell me what happened?"
 
-Source: Middlemarch, by George Eliot (1871–72), chapters 72 and 76, quoted from the [plain-text copy in the source texts folder](source-texts/middlemarch.txt).
+Source: Middlemarch, by George Eliot (1871–72), chapters 72 and 76, quoted from the [plain-text copy in the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
@@ -35386,7 +35442,7 @@ If you'd like to help with a need near you, it often works better to ask the peo
 
 ## Source:
 
-George Eliot, Middlemarch (1871–1872), chapter 80, Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145, with a local copy in [the source texts folder](source-texts/middlemarch.txt).
+George Eliot, Middlemarch (1871–1872), chapter 80, Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145, with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
@@ -35461,7 +35517,7 @@ If you're living in part of your home because the rest is broken, cold or infest
 
 If you own homes that other people live in, Dorothea's question is yours: what lies under your own hands that you haven't yet tried to set right?
 
-Source: Middlemarch, by George Eliot (1872), chapter 39, quoted from the [plain-text copy in the source texts folder](source-texts/middlemarch.txt).
+Source: Middlemarch, by George Eliot (1872), chapter 39, quoted from the [plain-text copy in the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
@@ -35574,7 +35630,7 @@ If you feel your life doesn't count, you can say it plainly to someone: "I don't
 
 *Afterward:* No one in Middlemarch chose to hide Dorothea's good, and in Odalys's story no one chose to hide hers either, but school district budgets that pay crossing guards little and leave them out of every recognition, and a culture that asks "what do you do?" and ranks the answer by title, taught a woman who held up a frightened child's day for years to call herself unimportant. Much of the good that keeps people going is unhistoric, a name said each morning or a pair of gloves, and the people who do it rarely learn what it meant. Dorothea's cottage plans, a stop sign on a pole at seven a.m., "good morning, Darius," red gloves kept twenty years in a nurse's car, a hug on the corner while the light turned, a niece remembering her braids, an engineer saying no one will drive two hours to hug him about a bridge, and Eliot's line written inside a notebook cover show how a hidden life can be seen at last.
 
-Source: George Eliot, Middlemarch (1871–1872), the Finale, Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145, with a local copy in [the source texts folder](source-texts/middlemarch.txt).
+Source: George Eliot, Middlemarch (1871–1872), the Finale, Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145, with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
@@ -35777,7 +35833,7 @@ In Much Ado About Nothing, a young woman named Hero is denounced at her own wedd
 
 The Friar's speech is a small masterpiece of quiet courage: one person in a crowd of certainty, trusting what he sees in a frightened face over what powerful men are shouting. The library's reading is that the most protective act in a room full of accusers is often the simplest: watch the accused person's face, slow everyone down, and insist on looking at the evidence before anyone's life is decided.
 
-Source: William Shakespeare, Much Ado About Nothing (about 1599), Act 4, Scene 1, Project Gutenberg ebook 1519 at https://www.gutenberg.org/ebooks/1519, with a local copy in [the source texts folder](source-texts/much-ado-about-nothing.txt).
+Source: William Shakespeare, Much Ado About Nothing (about 1599), Act 4, Scene 1, Project Gutenberg ebook 1519 at https://www.gutenberg.org/ebooks/1519, with a local copy in [the source texts folder](../source-texts/much-ado-about-nothing.txt).
 
 
 ---
@@ -35905,7 +35961,7 @@ You can say plainly what you want, for example, "I don't need advice right now. 
 
 ## Source:
 
-William Shakespeare, *Much Ado About Nothing*, act 5 scene 1, with Leonato's earlier words from act 4 scene 1. Project Gutenberg ebook 1519. The full text is in [source-texts/much-ado-about-nothing.txt](source-texts/much-ado-about-nothing.txt).
+William Shakespeare, *Much Ado About Nothing*, act 5 scene 1, with Leonato's earlier words from act 4 scene 1. Project Gutenberg ebook 1519. The full text is in [source-texts/much-ado-about-nothing.txt](../source-texts/much-ado-about-nothing.txt).
 
 
 ---
@@ -35962,7 +36018,7 @@ In Shakespeare's Much Ado About Nothing (about 1599), Dogberry is the constable 
 
 **Prediction and alternative route:** A reader might predict that a constable this foolish would ruin the case, and instead his watch's report is what finally clears Hero's name. An alternative route would have one of the lords stop the moment Dogberry cries "write me down an ass," put a hand on his shoulder and say, "I'll write down that you were insulted while doing your duty, and I'll also write down that your watch saved an innocent young woman's name," so Dogberry hears his worth recorded by someone above him. What really happened is that Dogberry brought his prisoners to Leonato, kept tangling his words, and still asked Leonato to remember that he had been called an ass, and Leonato thanked him for his care and pains and sent him off with money, a small reward that still left him longing for the respect he never quite got.
 
-Source: William Shakespeare, Much Ado About Nothing (about 1599), Act 3, Scene 3, Act 4, Scene 2, and Act 5, Scene 1 (the source copy prints these scenes without separate scene headings), Project Gutenberg ebook 1519 at https://www.gutenberg.org/ebooks/1519, with a local copy in [the source texts folder](source-texts/much-ado-about-nothing.txt).
+Source: William Shakespeare, Much Ado About Nothing (about 1599), Act 3, Scene 3, Act 4, Scene 2, and Act 5, Scene 1 (the source copy prints these scenes without separate scene headings), Project Gutenberg ebook 1519 at https://www.gutenberg.org/ebooks/1519, with a local copy in [the source texts folder](../source-texts/much-ado-about-nothing.txt).
 
 
 ---
@@ -36012,7 +36068,7 @@ A careless view holds that naming feelings solves everything, so a person in dan
 ## More in this library:
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) is the library's main guide for the day the bank account hits zero, and every step on it stays peaceful.
-- [The emotional framework folder](../emotional-framework) lists 19 emotions with the purpose and need of each one, which can help a person find the right name for a feeling.
+- [The emotional framework folder](../../emotional-framework) lists 19 emotions with the purpose and need of each one, which can help a person find the right name for a feeling.
 
 ## Elinor Dashwood and Gideon, who says he's just stressed:
 
@@ -36160,7 +36216,7 @@ Seward writes that "loneliness will sit over our roofs with brooding wings." Lon
 
 ## Guessing at inner lives:
 
-The book leaves most of these feelings unspoken, and the readings below are offered as possibilities that draws on the library's [emotional framework](../emotional-framework/emotional-framework.md).
+The book leaves most of these feelings unspoken, and the readings below are offered as possibilities that draws on the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Grief in this group seems to move through many feelings at once. Van Helsing might be feeling loneliness under all his learning, sadness for Lucy, and something like guilt for not saving her, while also holding the fear that nobody will believe what he knows. When he asks Seward to be "not two, but one," his loneliness may be asking for companionship and his doubt may be asking for reassurance, so that he doesn't carry the weight in a mind no one else can enter.
 
@@ -36190,7 +36246,7 @@ When Van Helsing laughs at the funeral, his humor may be doing exactly what it d
 
 ## Source:
 
-- Bram Stoker, Dracula (1897), Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- Bram Stoker, Dracula (1897), Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -36371,7 +36427,7 @@ If you breathe dust or fumes at work, you can ask for masks, ventilation or wet-
 
 If you're sitting with someone near death, you can ask, "Do you want me to read, or do you want to tell me what's on your mind?" Hospice teams, which in the United States Medicare usually covers, can also send nurses, chaplains and volunteers to sit with a person and their family.
 
-Source: North and South, by Elizabeth Gaskell (1855), chapter 25, quoted from the [plain-text copy in the source texts folder](source-texts/north-and-south.txt).
+Source: North and South, by Elizabeth Gaskell (1855), chapter 25, quoted from the [plain-text copy in the source texts folder](../source-texts/north-and-south.txt).
 
 
 ---
@@ -36442,7 +36498,7 @@ If your work exposes you to dust, fumes or chemicals and you're coughing, short 
 
 If you run a workplace, Bessy's wish is a question to ask yourself: is there a wheel you haven't bought?
 
-Source: North and South, by Elizabeth Gaskell (1855), chapter 13, quoted from the [plain-text copy in the source texts folder](source-texts/north-and-south.txt).
+Source: North and South, by Elizabeth Gaskell (1855), chapter 13, quoted from the [plain-text copy in the source texts folder](../source-texts/north-and-south.txt).
 
 
 ---
@@ -36579,7 +36635,7 @@ The starving child at the top of this page, little Jack "clemming," is the son o
 
 ## Source:
 
-Elizabeth Gaskell, *North and South*, chapter 19. Project Gutenberg ebook 4276. The full text is in [source-texts/north-and-south.txt](source-texts/north-and-south.txt).
+Elizabeth Gaskell, *North and South*, chapter 19. Project Gutenberg ebook 4276. The full text is in [source-texts/north-and-south.txt](../source-texts/north-and-south.txt).
 
 
 ---
@@ -36686,7 +36742,7 @@ If you're working and still can't afford decent food, you can say it plainly to 
 
 *Afterward:* The Milton masters chose to treat their hands as enemies until a strike nearly ruined everyone, and in Raymond's story Raymond himself chose for twenty-two years to wall himself off from the people he employed, while his deadlines pushed a worker to labor through a week of chest pain. Owners and managers who keep their distance often learn about a worker's sickness, a failing machine or a family crisis only when it's too late. Thornton's plate of hot pot passed down a bench, a glass door opened at noon, a record-scratch silence, "put that sad sandwich away, try my mom's rice," a boss crying about his late wife into a plate of lamb, a dust collector fixed because someone mentioned the coughing at lunch, a ten-thousand-dollar emergency fund and a Christmas Eve invitation that said "bring nothing, you've brought enough" show what can grow when the person at the top walks across the hall and sits down.
 
-Source: Elizabeth Gaskell, North and South (1855), chapter 42, with references to earlier chapters, Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276, with a local copy in [the source texts folder](source-texts/north-and-south.txt).
+Source: Elizabeth Gaskell, North and South (1855), chapter 42, with references to earlier chapters, Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276, with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
 
 
 ---
@@ -37036,7 +37092,7 @@ The small bowls at the top of this page were the workhouse board's choice, and a
 
 **Prediction and alternative route:** A reader who heard Noah mock Oliver's mother might predict that an adult in the house would scold Noah and comfort the orphan, and instead three people beat Oliver and the beadle prescribed hunger. An alternative route could have Mr. Sowerberry, the one adult who had shown Oliver some kindness, pull the boys apart, send Noah away from the table and sit with Oliver by the kitchen fire to ask what he knew of his mother, while Bumble is told plainly that no child in that house will be "starved down." What really happened is that Sowerberry, pushed by his wife, beat Oliver himself and shut him in the back kitchen with a slice of bread, and the next dawn Oliver ran away toward London, carrying the spirit Bumble wanted gone and nothing to eat but a crust of bread.
 
-Source: Oliver Twist, by Charles Dickens (1838), chapters 2, 3, 6 and 7, quoted from the [plain-text copy in the source texts folder](source-texts/oliver-twist.txt).
+Source: Oliver Twist, by Charles Dickens (1838), chapters 2, 3, 6 and 7, quoted from the [plain-text copy in the source texts folder](../source-texts/oliver-twist.txt).
 
 
 ---
@@ -37143,7 +37199,7 @@ If you work inside one of those offices, you can write down what you see, as Yve
 
 ## Source:
 
-Charles Dickens, *Oliver Twist*, chapter 23. Project Gutenberg ebook 730. The full text is in [source-texts/oliver-twist.txt](source-texts/oliver-twist.txt).
+Charles Dickens, *Oliver Twist*, chapter 23. Project Gutenberg ebook 730. The full text is in [source-texts/oliver-twist.txt](../source-texts/oliver-twist.txt).
 
 
 ---
@@ -37264,7 +37320,7 @@ If you're young, on your own, and hungry, runaway and homeless youth hotlines, y
 
 *Afterward:* The parish board and Mr. Sowerberry's household chose to drive Oliver to run, and the villages chose to threaten beggars with jail, and in Jordy's story the state officials who ended his foster care at eighteen without telling him he could sign back in until twenty-one, and the foster family who chose to take another child when the payments stopped, sent a teenager onto the highway with sixty dollars. Young people who age out of foster care often end up homeless soon after, and many never learn about extended care or youth drop-in centers. Oliver's bleeding feet and painted boards, crackers under an overpass, Mrs. Delphine's "my grandson walked out of a group home at seventeen," two burritos not rung up, a stool behind the counter until six, a ninety-mile drive in an old Buick, a shower before anything else, a foster brother picking him up off the ground, and a twenty-dollar bill in every letter with "hush, that's what grandmothers do" show what one door that opens can do.
 
-Source: Charles Dickens, Oliver Twist (1838), chapter 8, Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730, with a local copy in [the source texts folder](source-texts/oliver-twist.txt).
+Source: Charles Dickens, Oliver Twist (1838), chapter 8, Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730, with a local copy in [the source texts folder](../source-texts/oliver-twist.txt).
 
 
 ---
@@ -37339,7 +37395,7 @@ If you're young, sick, and have no one to look after you, you can tell a teacher
 
 If you're an adult who knows a child or anyone else who is sick and alone, you can offer the specific thing Mrs. Bedwin offered: "I'll sit with you tonight, and I'll bring soup."
 
-Source: Oliver Twist, by Charles Dickens (1838), chapters 11 and 12, quoted from the [plain-text copy in the source texts folder](source-texts/oliver-twist.txt).
+Source: Oliver Twist, by Charles Dickens (1838), chapters 11 and 12, quoted from the [plain-text copy in the source texts folder](../source-texts/oliver-twist.txt).
 
 
 ---
@@ -37415,7 +37471,7 @@ If you're living in a foster home, group home, care home or shelter and you're n
 
 If you oversee any place that's paid to care for people, you can visit without warning, sit down at mealtime, and ask the people being cared for, not just the staff, whether they get enough.
 
-Source: Oliver Twist, by Charles Dickens (1838), chapter 2, quoted from the [plain-text copy in the source texts folder](source-texts/oliver-twist.txt).
+Source: Oliver Twist, by Charles Dickens (1838), chapter 2, quoted from the [plain-text copy in the source texts folder](../source-texts/oliver-twist.txt).
 
 
 ---
@@ -37476,7 +37532,7 @@ In Charles Dickens's Oliver Twist (1838), Nancy is a young woman who grew up in 
 
 **Prediction and alternative route:** A reader who heard Nancy refuse the lady's offer of safety on the bridge might predict that her loyalty would protect her from Sikes, and instead her loyalty was the very thing Fagin used to turn him into a killer. An alternative route could have the spy, Noah, hesitate when Fagin pressed him to repeat the story, saying, "What'll Bill do to her?", so Fagin's plan stalls, and Nancy, warned by the lady who had given her a way to send word, leaves London that night with the handkerchief in her hand. What really happened is that Nancy was killed in her room at dawn, Sikes fled haunted by her eyes and died caught in his own rope while trying to escape an angry crowd across the rooftops, and Fagin was hanged, so no one in that chain lived, and the woman who had tried to save a child was the first to die.
 
-Source: Charles Dickens, Oliver Twist (1838), chapters 46 and 47, Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730, with a local copy in [the source texts folder](source-texts/oliver-twist.txt).
+Source: Charles Dickens, Oliver Twist (1838), chapters 46 and 47, Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730, with a local copy in [the source texts folder](../source-texts/oliver-twist.txt).
 
 
 ---
@@ -37747,7 +37803,7 @@ Desdemona sings the willow song at the top of this page on the night she will di
 
 **Prediction and alternative route:** A reader who saw Othello's love for Desdemona in Act 1 might predict that he would ask her directly about Cassio before believing anything, and instead he took Iago's whisper over his wife's words. An alternative route could have Emilia, who knew the handkerchief's true story, speak up the moment Othello struck Desdemona, saying "My husband took that handkerchief from me," so the lie collapses in front of Lodovico and Othello has to sit down, shaking, and hear his wife tell him she loves him. What really happened is that Emilia spoke only after Desdemona was dead, Iago killed Emilia for telling the truth, and Othello, learning too late, died beside the wife he had killed.
 
-Source: William Shakespeare, Othello (about 1604), Act 4, Scene 3, with references to Act 3, Scene 3, Act 4, Scene 1 and Act 5, Scene 2, Project Gutenberg ebook 1531 at https://www.gutenberg.org/ebooks/1531, with a local copy in [the source texts folder](source-texts/othello.txt).
+Source: William Shakespeare, Othello (about 1604), Act 4, Scene 3, with references to Act 3, Scene 3, Act 4, Scene 1 and Act 5, Scene 2, Project Gutenberg ebook 1531 at https://www.gutenberg.org/ebooks/1531, with a local copy in [the source texts folder](../source-texts/othello.txt).
 
 
 ---
@@ -37840,7 +37896,7 @@ Today the yellow passport has gone digital. A search engine shows an old arrest 
 
 Iago's speech is the most hypocritical in Shakespeare: he praises the very jewel he's stealing. The library hears in it a warning for an age of screenshots and viral clips: a person's name can be stolen in an afternoon by strangers who never ask a question, and the only cure is the bishop's and the school director's: look past the paper, and ask the person to tell you who they are.
 
-Source: William Shakespeare, Othello (about 1603), Act 3, Scene 3, and Act 5, Scene 2, Project Gutenberg ebook 1531 at https://www.gutenberg.org/ebooks/1531, with a local copy in [the source texts folder](source-texts/othello.txt).
+Source: William Shakespeare, Othello (about 1603), Act 3, Scene 3, and Act 5, Scene 2, Project Gutenberg ebook 1531 at https://www.gutenberg.org/ebooks/1531, with a local copy in [the source texts folder](../source-texts/othello.txt).
 
 
 ---
@@ -38138,7 +38194,7 @@ Pericles, Prince of Tyre, withdraws without any screen at all. Believing his wif
 
 Pericles's three months of silence and the long withdrawals of today share a shape: a person so wounded they retreat behind a wall, a curtain or a glowing screen. The library's reading is that pulling them out by force rarely works. What reaches them, in this play and in Keiko's hallway, is a voice that keeps returning, sits close, asks for nothing, and tells its own story until the other person can't help answering.
 
-Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 5, Scene 1, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](source-texts/pericles.txt).
+Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 5, Scene 1, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](../source-texts/pericles.txt).
 
 
 ---
@@ -38231,7 +38287,7 @@ Today the whales often have screens for mouths. A few enormous online stores and
 
 The fisherman's joke is one of Shakespeare's sharpest pieces of economics: the rich don't need malice to devour the poor, only appetite and size. The library's reading is that today's whales are often run by people who never see the little shops they swallow, and that the little fish survive the way Geppetto and Pinocchio did: by finding each other, in living rooms and church basements and reading circles, and swimming toward the light together.
 
-Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 2, Scene 1, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](source-texts/pericles.txt).
+Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 2, Scene 1, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](../source-texts/pericles.txt).
 
 
 ---
@@ -38344,7 +38400,7 @@ Today, many people facing hunger or medical bills turn to online crowdfunding pa
 
 Cleon's line describes a city that taught itself to despise asking while it was rich, and found itself unable to ask when famine came. The library hears it in every crowdfunding page that sits unanswered, and in every person too ashamed to ask at all. The answer the library keeps returning to is to make asking ordinary and answering ordinary, in rooms where people know each other's names, long before any famine arrives.
 
-Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 1, Scene 4, with references to Act 4, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](source-texts/pericles.txt).
+Source: William Shakespeare, Pericles, Prince of Tyre (about 1608), Act 1, Scene 4, with references to Act 4, Project Gutenberg ebook 1537 at https://www.gutenberg.org/ebooks/1537, with a local copy in [the source texts folder](../source-texts/pericles.txt).
 
 
 ---
@@ -38453,7 +38509,7 @@ If you have a friend who has fallen into hardship, you can do what Anne did: go,
 
 *Afterward:* Sir Walter Elliot chose to sneer at Anne for visiting a poor disabled widow, and in Pilar's story her former friends chose to stop visiting and then to hold a party up a flight of stairs and leave her out rather than move it, and the restaurant owners who chose to run a party room with no elevator made the exclusion easy. People who turn disabled or ill often lose most of their friends, who make up stories about why not to visit instead of asking. Mrs. Smith's two rooms and the warm baths, eight teachers eating lunch in Bea's classroom for twenty years, pan dulce every Thursday for eleven years, "you haven't seen her in two, maybe you should ask her what she'd mind," "stop understanding, tell me the true thing," a party moved to a ground-floor community room, "I was scared of your wheelchair and I let it win," and Thursdays that no fancy restaurant gets show what one friend who keeps showing up can bring back.
 
-Source: Persuasion, by Jane Austen (1817), chapters 17 and 21, quoted from the [plain-text copy in the source texts folder](source-texts/persuasion.txt).
+Source: Persuasion, by Jane Austen (1817), chapters 17 and 21, quoted from the [plain-text copy in the source texts folder](../source-texts/persuasion.txt).
 
 
 ---
@@ -38578,7 +38634,7 @@ If you've loved someone for a long time without saying so, or gave up love under
 
 *Afterward:* Lady Russell chose to persuade Anne to give Wentworth up, and Sir Walter and the Elliot family's pride in rank chose to call the match beneath them, and in Ravi's story no one forbade him, but a culture that tells people a friendship is ruined by a confession, and that a man should never risk a friendship for love, kept two people silent across the same table for years. People who love a close friend often keep quiet for years for fear of losing them, sometimes while the friend waits in silence too. Wentworth's letter slipped under the papers, pad see ew split every Tuesday, blue paint on a nose in 2016, boxes carried for another man, "that's great, you should take it," four pages left in a teachers' lounge mailbox at seven a.m., "you absolute idiot, I've been in love with you since 2017," and two people laughing on a drop cloth show what the true sentence can open after years of agony and hope.
 
-Source: Jane Austen, Persuasion (1817), chapter 23, with references to earlier chapters, Project Gutenberg ebook 105 at https://www.gutenberg.org/ebooks/105, with a local copy in [the source texts folder](source-texts/persuasion.txt).
+Source: Jane Austen, Persuasion (1817), chapter 23, with references to earlier chapters, Project Gutenberg ebook 105 at https://www.gutenberg.org/ebooks/105, with a local copy in [the source texts folder](../source-texts/persuasion.txt).
 
 
 ---
@@ -38683,7 +38739,7 @@ If you're in a gathering where the talk stays on purchases and plans, you can as
 
 ## Source:
 
-Jane Austen, *Persuasion*, chapter 16. Project Gutenberg ebook 105. The full text is in [source-texts/persuasion.txt](source-texts/persuasion.txt).
+Jane Austen, *Persuasion*, chapter 16. Project Gutenberg ebook 105. The full text is in [source-texts/persuasion.txt](../source-texts/persuasion.txt).
 
 
 ---
@@ -39025,7 +39081,7 @@ The quote at the center of this section is Pollyanna's answer when the maid Nanc
 
 **The emotional energies side by side:** the real path runs through a disappointed child, a father's clever kindness, a game that spreads joy through a town and a cruel turn where the game can't reach her own injury. The alternative path runs through one stranger who read the letter closely and sewed a doll by hand. The father's love is the same in both paths. The difference is whether the people giving from a distance paid attention to what the child actually asked for, so that her first lesson about gifts was being known instead of being glad anyway.
 
-Source: Pollyanna, by Eleanor H. Porter (1913), chapter 5, quoted from the [plain-text copy in the source texts folder](source-texts/pollyanna.txt).
+Source: Pollyanna, by Eleanor H. Porter (1913), chapter 5, quoted from the [plain-text copy in the source texts folder](../source-texts/pollyanna.txt).
 
 
 ---
@@ -39150,7 +39206,7 @@ If you're a young person with no safe place, you can tell an adult plainly what 
 
 **The emotional energies side by side:** the real path runs through four houses that said no, a fifth that called him a beggar and lumped him with mangy dogs, and a boy walking out with his chin up and nowhere to sleep. The alternative path runs through one question about whether he had eaten and a plate set in the kitchen. Jimmy found folks in both paths eventually. The difference is how many months a ten-year-old spent being turned away before an adult with a spare room said yes.
 
-Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11, 12 and 27, quoted from the [plain-text copy in the source texts folder](source-texts/pollyanna.txt).
+Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11, 12 and 27, quoted from the [plain-text copy in the source texts folder](../source-texts/pollyanna.txt).
 
 
 ---
@@ -39291,7 +39347,7 @@ If you have a spare room and a heart that wants to fill it, foster care agencies
 
 **The emotional energies side by side:** the real path runs through cold questions, each woman pointing at another, a timid good idea shouted down and a society more proud of a number in a report than of a hungry boy in their own town. The alternative path runs through one older woman standing up first and naming what she can give, which lets the others follow. The money was the same in both paths. The difference is whether anyone in the room was willing to say "I'll take him" instead of "someone should."
 
-Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11 and 12, quoted from the [plain-text copy in the source texts folder](source-texts/pollyanna.txt).
+Source: Pollyanna, by Eleanor H. Porter (1913), chapters 11 and 12, quoted from the [plain-text copy in the source texts folder](../source-texts/pollyanna.txt).
 
 
 ---
@@ -39360,7 +39416,7 @@ The driver of the automobile that struck a child in the road. And in everyday li
 
 You don't owe anyone gladness. You can say plainly to someone you trust, "I'm not able to be glad about this, and I need you to just listen while I tell you what I've lost." If people around you keep steering you toward the bright side, you can tell them, "I know you mean well, and right now I need you to hear the sad part." If you're the friend sitting with someone in pain, you can ask, "What are you going to miss most?" and then listen without fixing.
 
-Source: Pollyanna, by Eleanor H. Porter (1913), chapters 5, 26, 27, 28 and 32, quoted from the [plain-text copy in the source texts folder](source-texts/pollyanna.txt).
+Source: Pollyanna, by Eleanor H. Porter (1913), chapters 5, 26, 27, 28 and 32, quoted from the [plain-text copy in the source texts folder](../source-texts/pollyanna.txt).
 
 
 ---
@@ -39915,7 +39971,7 @@ The threat at the top of this page, "hang, beg, starve, die in the streets," is 
 
 **Prediction and alternative route:** A reader who heard Juliet beg "Hear me with patience but to speak a word" might predict that a father who loved her would at least listen, and instead he shouted her down. An alternative route could have Lady Capulet, rather than walking out, sit beside her daughter and say, "Tell me why, my girl," so Juliet confesses her marriage to Romeo, and the parents, horrified and grieving, nonetheless keep their child under their roof while the families talk. What really happened is that every adult turned away, Juliet took the friar's plan with no one at home to help her, and both young people were dead within days, leaving two families to make peace over their graves.
 
-Source: William Shakespeare, Romeo and Juliet (about 1595), Act 3, Scene 5, Project Gutenberg ebook 1513 at https://www.gutenberg.org/ebooks/1513, with a local copy in [the source texts folder](source-texts/romeo-and-juliet.txt).
+Source: William Shakespeare, Romeo and Juliet (about 1595), Act 3, Scene 5, Project Gutenberg ebook 1513 at https://www.gutenberg.org/ebooks/1513, with a local copy in [the source texts folder](../source-texts/romeo-and-juliet.txt).
 
 
 ---
@@ -40022,7 +40078,7 @@ Today, exile wears new forms. Some parents deported from the country where their
 
 Romeo's cry is often read as a teenager's melodrama. The library hears in it a true account of what exile does to a heart: being kept alive and away from everything you love. Today's screens soften the distance and can't erase it. The library's call-out names the people who decide to separate families across borders and prison walls, and asks them to weigh, as Romeo does, whether a punishment that keeps a person alive but forever apart is any mercy at all.
 
-Source: William Shakespeare, Romeo and Juliet (about 1595), Act 3, Scene 3, Project Gutenberg ebook 1513 at https://www.gutenberg.org/ebooks/1513, with a local copy in [the source texts folder](source-texts/romeo-and-juliet.txt).
+Source: William Shakespeare, Romeo and Juliet (about 1595), Act 3, Scene 3, Project Gutenberg ebook 1513 at https://www.gutenberg.org/ebooks/1513, with a local copy in [the source texts folder](../source-texts/romeo-and-juliet.txt).
 
 
 ---
@@ -40154,7 +40210,7 @@ Today many people meet each other first through a label. An online profile shows
 
 Juliet's question asks whether a person can be separated from the label that a feud has stamped on them. The library hears it every time a profile icon decides a friendship before a single word is exchanged. The people who build feeds that sort users into warring camps own a share of that harm, because sorting keeps people watching. The middle path the library keeps finding is the one Mulan's comrades and Oyelaran walked: spend enough nights with the person that the label shrinks to its real size.
 
-Source: William Shakespeare, Romeo and Juliet (about 1595), Act 2, Scene 2, Project Gutenberg ebook 1513 at https://www.gutenberg.org/ebooks/1513, with a local copy in [the source texts folder](source-texts/romeo-and-juliet.txt).
+Source: William Shakespeare, Romeo and Juliet (about 1595), Act 2, Scene 2, Project Gutenberg ebook 1513 at https://www.gutenberg.org/ebooks/1513, with a local copy in [the source texts folder](../source-texts/romeo-and-juliet.txt).
 
 
 ---
@@ -40366,7 +40422,7 @@ Today many people date and break up through screens. A person can vanish from a 
 
 The sonnet sets a standard that modern swiping culture quietly teaches people to doubt: love that stays put through every change. The library's reading is that the endless menu of faces on a screen makes that kind of staying feel rarer, and also more precious. Baucis and Teodor show what the ever-fixed mark looks like in practice: a table propped level for strangers, and an old man reading grocery lists aloud to a wife who no longer knows his face.
 
-Source: William Shakespeare, Sonnet 116, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
+Source: William Shakespeare, Sonnet 116, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](../source-texts/shakespeares-sonnets.txt).
 
 
 ---
@@ -40466,7 +40522,7 @@ Today, many older people wake up a bit like Rip Van Winkle. The bank branch on t
 
 The sonnet's bare choir is one of the most famous pictures of age in English. The library sees it repeated in every older person left outside a world that moved onto screens without them. The people who close the corner branches and move every service into an app own a share of that loneliness, because a phone screen with no human behind it can't recognize a familiar face. The answer the library finds is the one Rip's daughter and Priya give: a person who knows your voice, sits at your table, and teaches the new world one index card at a time.
 
-Source: William Shakespeare, Sonnet 73, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
+Source: William Shakespeare, Sonnet 73, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](../source-texts/shakespeares-sonnets.txt).
 
 
 ---
@@ -40580,7 +40636,7 @@ Today, that envious list runs on a loop in millions of pockets. A person lying a
 
 Sonnet 29 is a four-hundred-year-old portrait of a mind comparing itself to everyone else at its lowest moment, and today feeds built to keep people scrolling deliver that comparison on demand. The people designing those feeds choose to show the most polished lives first, because envy keeps eyes on the screen, and those choices land on real people lying awake. The turn the sonnet offers is still the way out: one real person thought of, one real voice answered, and the whole list of other people's gifts falls quiet.
 
-Source: William Shakespeare, Sonnet 29, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
+Source: William Shakespeare, Sonnet 29, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](../source-texts/shakespeares-sonnets.txt).
 
 
 ---
@@ -40676,7 +40732,7 @@ Today, screens hold the dead in ways no earlier generation knew. Social media pa
 
 Sonnet 30 shows grief returning again and again, as fresh as the first night. Modern phones bring the dead back to the screen on schedules no one chose, which can open the wound without warning. The library's reading is the one the sonnet and Orpheus share: looking back is how love grieves, and the looking hurts least when a living person sits beside you while you look.
 
-Source: William Shakespeare, Sonnet 30, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
+Source: William Shakespeare, Sonnet 30, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](../source-texts/shakespeares-sonnets.txt).
 
 
 ---
@@ -40776,7 +40832,7 @@ Today, the old list of status symbols lives on screens. People post their design
 
 Sonnet 91 makes a radical claim for a society that ranks people by what they own and display: one person's love outweighs every status symbol on the list. Feeds that reward displays of wealth keep pushing people to buy more to be seen, and the people designing them profit from that pressure. The library hears in the sonnet and the Velveteen Rabbit the same middle path: the things people show off rarely love them back, and being loved until the fur wears thin is what makes a person feel Real.
 
-Source: William Shakespeare, Sonnet 91, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
+Source: William Shakespeare, Sonnet 91, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](../source-texts/shakespeares-sonnets.txt).
 
 
 ---
@@ -40888,7 +40944,7 @@ Today a person can read the whole sixty-sixth sonnet in a single scroll. A phone
 
 Sonnet 66 lists the world's injustices with a clarity that still stings, and the people who design feeds to keep tired people scrolling through those injustices all night profit from that weight. The library's reading follows the poem's own turn: the weight of the world's wrongs is too heavy for one pair of shoulders, so the answer is another person stepping under it beside you, the way Heracles did for Atlas and Ingrid's sister does every night at ten.
 
-Source: William Shakespeare, Sonnet 66, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
+Source: William Shakespeare, Sonnet 66, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](../source-texts/shakespeares-sonnets.txt).
 
 
 ---
@@ -41010,7 +41066,7 @@ Today waiting has a screen. Many messaging apps show when a message has been rea
 
 Sonnet 57 captures a kind of love that erases the lover, every hour spent watching for someone else's attention. Read receipts and typing bubbles turn that clock-watching into a glowing countdown, and many app designers chose those features knowing they keep people staring at the screen. The library sees in Penelope and Lucía a better shape for waiting: keep your own hands busy, keep a friend near, and remember that asking for what you want was never the foolish part.
 
-Source: William Shakespeare, Sonnet 57, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
+Source: William Shakespeare, Sonnet 57, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](../source-texts/shakespeares-sonnets.txt).
 
 
 ---
@@ -41136,7 +41192,7 @@ Today, many people find it easier to say love through a screen than aloud. Someo
 
 Sonnet 23 is a love poem written by someone too frightened to speak love aloud, and many people today live inside that fear with phones in their hands. The library's reading is that written words can carry a speaking heart, and screens can be a gentle rehearsal space for words people were never taught to say. Cyrano and Samuel both show where the rehearsal is meant to lead: the moment when the voice, shaking or not, finally says the words to the person's face.
 
-Source: William Shakespeare, Sonnet 23, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](source-texts/shakespeares-sonnets.txt).
+Source: William Shakespeare, Sonnet 23, from Shakespeare's Sonnets (1609), Project Gutenberg ebook 1041 at https://www.gutenberg.org/ebooks/1041, with a local copy in [the source texts folder](../source-texts/shakespeares-sonnets.txt).
 
 
 ---
@@ -41195,7 +41251,7 @@ One extreme says shared housing fixes loneliness, so everyone should cram in wit
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) walks rung by rung from a government office to a hospital door for anyone whose money is gone, without anyone getting hurt along the way.
 - [Loneliness grows from the environment people live in](loneliness-is-an-environment-problem.md) describes how widespread loneliness is and why the cause sits in shared conditions.
-- [The three needs folder](../three-needs) covers food and shelter and deep connection as the core human needs.
+- [The three needs folder](../../three-needs) covers food and shelter and deep connection as the core human needs.
 
 ## Sources:
 
@@ -41303,7 +41359,7 @@ Godfrey Cass, who hid his marriage and let his daughter be raised by a stranger 
 
 If you're torn between the people who raised you and a birth family who has returned, you can say plainly to someone you trust: "I know who my family is, but I feel guilty." A friend, a counselor, a chatbot, or a warmline can hear that. You're allowed to choose the people who loved you every day. If guilt or grief turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
-Source: George Eliot, Silas Marner (1861), chapters 19 and 20 and the conclusion, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](source-texts/silas-marner.txt).
+Source: George Eliot, Silas Marner (1861), chapters 19 and 20 and the conclusion, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](../source-texts/silas-marner.txt).
 
 
 ---
@@ -41386,7 +41442,7 @@ The congregation that cast him out, and the village that for fifteen years let a
 
 If you've shut yourself away, you can let one person in, or say to a chatbot or warmline: "I've been alone for a long time, and I don't know how to start letting people in." If you know someone who has withdrawn, you can walk to their door with food and a plain word, like Dolly did, and return again. If loneliness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
-Source: George Eliot, Silas Marner (1861), chapters 10 and 14, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](source-texts/silas-marner.txt).
+Source: George Eliot, Silas Marner (1861), chapters 10 and 14, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](../source-texts/silas-marner.txt).
 
 
 ---
@@ -41463,7 +41519,7 @@ If you're raising a young child and feel pressure to smack or frighten them, and
 
 If you know a tired parent, you can do what Dolly did on her better day: bring practical help, and stand with their patience.
 
-Source: Silas Marner, by George Eliot (1861), chapters 14 and 19, quoted from the [plain-text copy in the source texts folder](source-texts/silas-marner.txt).
+Source: Silas Marner, by George Eliot (1861), chapters 14 and 19, quoted from the [plain-text copy in the source texts folder](../source-texts/silas-marner.txt).
 
 
 ---
@@ -41562,7 +41618,7 @@ If you were falsely accused at work and lost your job, a labor or employment law
 
 ## Source:
 
-George Eliot, Silas Marner (1861), chapter 2, with references to chapters 1, 5 and 14, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](source-texts/silas-marner.txt).
+George Eliot, Silas Marner (1861), chapter 2, with references to chapters 1, 5 and 14, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](../source-texts/silas-marner.txt).
 
 
 ---
@@ -41635,7 +41691,7 @@ William Dane, who stole and framed his friend. The congregation at Lantern Yard,
 
 If you've been hurt so badly by people that you've stopped letting anyone in, you can say it plainly to one person, or to a chatbot or warmline first: "After what happened, I stopped trusting anyone, and now I'm completely alone." Letting one neighbor, one person who needs you, through the door can be a start. If loneliness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
-Source: George Eliot, Silas Marner (1861), chapters 1, 12 and 14, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](source-texts/silas-marner.txt).
+Source: George Eliot, Silas Marner (1861), chapters 1, 12 and 14, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](../source-texts/silas-marner.txt).
 
 
 ---
@@ -41710,7 +41766,7 @@ If you've been pushed out of a church, family or community and you're carrying i
 
 If you're part of a group deciding whether someone must leave, you can ask before voting: has anyone sat down with this person alone and listened to their whole story? And if they leave, who will make sure they still have food, a roof and someone to talk to?
 
-Source: Silas Marner, by George Eliot (1861), chapters 1 and 21, quoted from the [plain-text copy in the source texts folder](source-texts/silas-marner.txt).
+Source: Silas Marner, by George Eliot (1861), chapters 1 and 21, quoted from the [plain-text copy in the source texts folder](../source-texts/silas-marner.txt).
 
 
 ---
@@ -41769,7 +41825,7 @@ In George Eliot's Silas Marner (1861), Silas is a lonely weaver who lives on the
 
 **Prediction and alternative route:** A reader might predict that the village would treat Silas as a madman and send him away, and instead they dry him, hear him out and begin, slowly, to treat him as one of their own. An alternative route would have one of the men, years earlier, noticed the lonely weaver passing the tavern every week and called out, "Step in and have a pint and an argument with us, Master Marner," so that Silas would have been a neighbor at the fire long before his gold was gone. What really happened is that the theft opened the door: villagers began visiting him, his neighbor Dolly Winthrop brought him lard cakes and kindness, and later an orphaned child toddled into his cottage and replaced his gold with love, turning the ghost at the Rainbow into a father.
 
-Source: George Eliot, Silas Marner (1861), chapters 1, 6 and 7, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](source-texts/silas-marner.txt).
+Source: George Eliot, Silas Marner (1861), chapters 1, 6 and 7, Project Gutenberg ebook 550 at https://www.gutenberg.org/ebooks/550, with a local copy in [the source texts folder](../source-texts/silas-marner.txt).
 
 
 ---
@@ -41836,7 +41892,7 @@ If you've lived for years without anyone in your neighborhood really knowing you
 
 If there's someone on your street everyone avoids, you can be the Dolly. Bring something warm, and go more than once.
 
-Source: Silas Marner, by George Eliot (1861), chapters 1, 10 and Conclusion, quoted from the [plain-text copy in the source texts folder](source-texts/silas-marner.txt).
+Source: Silas Marner, by George Eliot (1861), chapters 1, 10 and Conclusion, quoted from the [plain-text copy in the source texts folder](../source-texts/silas-marner.txt).
 
 
 ---
@@ -42152,6 +42208,99 @@ Some people say crying is weakness and should be hidden. The other extreme press
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-166-hours-outside-the-church-door.md
+
+# The 166 hours outside the church door
+
+**Emotional energy:** Lonely and watchful and quietly hopeful. Two people sit in the same pew with the same ache for a home and a family. Each one keeps glancing toward the parking lot because something out there has hurt people they know.
+
+A woman posts that young believers should feel free to look for a husband or a wife at church because the other places people meet tend to be worse. The replies pile up beneath her post like coats on a fellowship hall chair. One person writes that they are the youngest person in their congregation and the only one in their age range. Another person says the weekly service has shrunk to a rote two hours where everyone files in and sings and gets talked at and files out with "nothing to do with the Church or Christ for the next 166 hours." A man warns that Christian women online describe men who approach them after service as creepy. He tells the women to walk up to a man and ask him to coffee themselves because the man will not say no. The woman who wrote the first post answers that some women find every man creepy and some men treat every woman as a threat. A husband adds the quietest and heaviest reply of all. He met his wife when they were both counselors at a bible camp. He says leadership turned against their relationship so fiercely that the two of them were pushed out of the whole camp industry. The woman who started the thread answers him with two words: "So weird."
+
+This reflection reads that thread the way a person reads a scene in a novel. It looks for the word that holds the most weight and the minor characters nobody watched. It also looks for the people standing just outside the frame with power over who eats and who sleeps indoors.
+
+## The hinge word "creepy":
+
+One small word in the thread decides whether a conversation between a man and a woman ever starts. "Creepy" works like a lock on a door because a man who fears the label stops speaking to any woman after service. A woman who has felt the fear behind the label keeps her eyes on her shoes as she walks to her car. The word lets each person skip the full sentence underneath because the full sentence is too frightening to say out loud in a parking lot. For many women the full sentence might sound like this: "You are bigger and stronger than me and I am alone with you near a row of cars and I cannot tell yet whether you will listen when I say no." For many men the full sentence might sound like this: "I want a wife and a family and I am terrified that asking will get my name whispered in the women's Bible study until nobody in this building will sit next to me." Both sentences are reports of fear. Fear is a feeling that points toward safety. When the label replaces the sentence neither person learns what the other needs and both drive home alone. The lonely drive repeats week after week until each person stops going to church or stops hoping anyone there will know their heart.
+
+## Counting the hours:
+
+The reply about "the next 166 hours" counts something nobody else in the thread counted. A week holds 168 hours and a typical service holds about two of them. That means the place where believers are told to find each other is open for a little over one percent of the week. In that short window nearly every minute is scheduled: singing and a sermon and a quick chat with the same friend group. The two hours leave almost no room for the slow work of knowing another person's heart and mind such as hearing about a father who left or a fear of being alone when sick. A person might sit in the same building as a future husband or wife for a year of Sundays and never learn a single thing that matters about that person. The thread's author sees a gathering of like-minded believers. The person counting hours sees a building that empties fast so the loneliness of the 166 hours walks right back out the door with every family.
+
+## The minor characters nobody watched:
+
+The person who calls themselves the youngest in their congregation gets fifty-five likes and almost no conversation. Picture that person on a Sunday morning in a pew full of white hair. Kind people shake their hand and ask about school or work. Nobody there shares their stage of life or their hope of finding a husband or a wife. The likes might mean many readers sit in the same pew in their own towns. The loneliness here belongs to a person with no one their age to talk with about wanting a family. A greeting at the door does nothing to change that.
+
+The couple who met at bible camp are the minor characters with the most to teach. Here is a man and a woman who did what the first post recommends. They found a like-minded believer while serving in a Christian setting. They say people in camp leadership answered their relationship with such force that both lost their work across the whole industry. Losing a job does not stay an abstract hit to a resume. A counselor who loses camp work can lose the paycheck that covers rent and groceries. If no other job opens quickly a landlord can file for eviction and armed deputies can set the couple's belongings on the curb. The two of them would then face cold nights and skipped meals together. The husband writes that churches and camps "can be very anti Christian and marriage." The thread's author answers "So weird" and the thread moves on. A reader can stop the scene right there and wish someone had replied: "That sounds terrifying. Were you able to keep a roof over your heads after you both lost your work?"
+
+## The figures standing outside the church door:
+
+Imagine the barriers in this thread as people. They are not inside the sanctuary. They stand in the parking lot near the cars and they wait for anyone who stumbles on the way home. Each one is a living person making a choice so naming each one plainly shows where care could step in.
+
+**The man who might walk away:** He stands closest to the door because many women have watched him leave their mothers or sisters or friends. He might leave the moment a pregnancy test shows two lines or months after a birth or years later. When he walks away a woman can be left caring for a newborn with half the income or none. Her body has needs during pregnancy and recovery: food and sleep and someone to hold the baby while she showers. Without those she can go hungry so her family eats. She can face eviction when one paycheck cannot cover the rent. A woman who has seen him walk away from someone she loves might not fear marriage itself. She might fear being left alone with the most precious and most demanding person in her life and no one to help.
+
+**The person whose physical strength frightens her:** Most men in a church parking lot will never lay a hand on a woman without her consent. A woman cannot see which man is which from across the lot. She knows that a man with more muscle could pin her or crush her if he chose to. That knowledge can make every approach feel like a dice roll with her safety. Her watchfulness does not insult good men. Her watchfulness is a fear doing its job of looking for safety. A man who understands that fear can make his approach easier to trust. He can speak to her where other people can see them both and keep some space between them and accept a no without arguing.
+
+**The caseworker with the waitlist:** When the man walks away the woman is told to apply for food stamps and housing help. A worker hands her a benefit that runs out before the end of the month and places her on a housing waitlist that can stretch for years. She is left with an amount of food assistance that does not feed a family for thirty days and a rent check she cannot cover. Hunger at the end of the month and a sheriff's notice on the door are the plain physical results. The person who designed the benefit amount and the person who keeps the waitlist that long made those choices and both of them could choose larger amounts and shorter waits.
+
+**The whisper in the fellowship hall:** Some people in a congregation look down on a woman who pays for groceries with an assistance card or who arrives alone with a baby on her hip. A whisper can follow her from the coffee table to the nursery. The whisper teaches her that the one building where she hoped to find a village is another place where she has to hide her need. She might stop attending. If she stops attending she loses the people who might have brought her a meal or offered a spare room the week the eviction notice arrived.
+
+**The leader with the clipboard:** This figure is the camp or church leader who decides a relationship between two staff members is a problem and ends their jobs. He might call his decision "maintaining professional boundaries." Said plainly he took away two people's wages for falling in love while serving. That choice put their food and their shelter at risk. Any leader who makes that choice owns the hunger and the cold that can follow from it.
+
+## A conversation between an evil genius and a caring speaker:
+
+Two invented people stand under the church awning after service while rain drips off the gutters. Mr. Thaddeus Crane runs the finances for a chain of church camps and speaks in calm and polished policy language. Ruth Okonjo-Lind spent fifteen years running a church kitchen where single mothers and lonely men ate the same soup at the same long tables.
+
+**Crane:** We simply maintain clear standards. Staff who pursue personal relationships on site are released so the ministry stays focused. Families who rely on public assistance are welcome of course though they may find our community has certain expectations. And women who feel uncomfortable around men are free to stay home.
+
+**Ruth:** "Released" means two counselors lost the wages that paid their rent and bought their groceries because they fell in love. "Certain expectations" means a mother using a food card hears whispers until she stops walking through the door. "Free to stay home" means a woman frightened of a man's size gets told to sit alone in her apartment instead of anyone making the building safe enough for her to stay. I want those said plainly because the polished words hide a hungry family and an empty pew.
+
+**Crane:** You make it sound like cruelty. These are reasonable policies.
+
+**Ruth:** Then let me tell you who I fed for fifteen years. I fed a woman whose husband left the week after their daughter was born. She ate standing up because she could not set the baby down. I fed a man who had not had a real conversation with a woman his age in four years because the one time he asked a woman to lunch someone called him creepy in a group chat. They sat at the same table one night. She told him she was scared of men because the last one left. He told her he was scared of women because the last one laughed. Neither of them had said those sentences to anyone before. The loneliness under your policies is the loneliness of two people who both want a family and have each been taught that the other one is dangerous.
+
+**Crane:** So what would you have us do?
+
+**Ruth:** Keep the building open after service with a long meal so people get more than two hours and can learn each other's stories slowly. Promise out loud from the pulpit that no woman in this congregation will face a pregnancy alone. Then mean it with a meal schedule and a list of members who have a spare room they can offer and a fund for rent that people with money to spare pay into. Tell every staff member that falling in love while serving is a gift and not a firing offense. And Mr. Crane I would ask you who left you that you learned to protect a budget before you protect a family.
+
+## Director's notes for a first conversation after service:
+
+If this were a scene in a play these notes might help the two actors find each other.
+
+Let the man walk up while other people are nearby such as at the coffee table in the fellowship hall so the woman can see an easy way out of the conversation and feel safe. Let him say his intentions plainly in the first minute because a clear sentence feels safer than a slow approach that leaves her guessing. He might say: "I'm hoping to find a wife and build a family with a whole village around us. I'd love to hear what you're hoping for too if you want to share."
+
+Let the woman answer with whatever she feels. She can say she is interested. She can say she is scared. She can say nothing at all. Every one of those answers is valid. If she says she is scared let him ask what she is scared of because her answer might be a man who leaves or a man who is too strong to stop. Let him answer that fear with something concrete he can actually offer such as "I'd want us to have a lot of people around us so you'd never be stuck alone with anything."
+
+Let them both stay through the long meal afterward if the congregation offers one because a first conversation in a crowded and warm room carries less fear than a first conversation by a car.
+
+## What caring for women's needs looks like so men's needs are met too:
+
+A woman who feels sure she will be fed and housed and surrounded by people who know her heart can say yes to a man with far less fear. A man who knows the congregation will help carry the work of raising a family can ask a woman to coffee without fearing that he alone must provide everything or be labeled a failure. The needs line up instead of competing. Here is what that could look like in plain terms:
+
+**Food:** Members who have food to spare cook meals for new parents and for anyone whose income just dropped so nobody in the congregation goes to bed hungry because a paycheck vanished.
+
+**Shelter:** Members who have a spare room to offer and the wish to share it keep a list of those rooms so a woman facing eviction or a couple who just lost their jobs has somewhere to sleep that same week instead of a car or a sidewalk.
+
+**Deep connection:** The congregation keeps the building open for hours after service with long tables. People there ask each other questions like "What scares you most about getting married?" and wait for the full answer. That gives men and women the time to know each other's hearts and minds before anyone has to decide anything.
+
+**Safety from physical fear:** First conversations happen in shared spaces with other people around. A man who hears a no thanks the woman and walks away calmly so every woman in the room learns that saying no in this building is safe.
+
+**Safety from abandonment:** The congregation makes a public promise that any woman who becomes pregnant will have meals and rides and a place to sleep whether or not the father stays. The promise is backed by a written schedule of names so a woman can count on the support before she ever needs it.
+
+**Safety from ostracism:** Nobody in the fellowship hall comments on how a family pays for groceries. Members who notice someone using an assistance card might quietly invite that family to Sunday dinner. That invitation tells the family they belong in the building instead of having to hide what they need.
+
+## A modern rewrite:
+
+A woman posts on a Tuesday night that she has not had a real conversation with a man her age in months. She says the men at her church either never speak to her or seem to want something from her that she cannot read. A man replies that he has the same problem from the other side. He keeps his head down after service because the one time he asked someone to lunch she told her friends he was weird. A third person replies: "Our church has a potluck every Sunday from noon until four. Bring a dish if you have one to spare and show up hungry if you don't. Nobody will rush you out." The first two people show up the following Sunday. They sit at opposite ends of the same long table. By three o'clock they have moved two seats closer because the woman between them left early and neither of them wanted to shout across the empty chair.
+
+## Prediction and alternative route:
+
+A reader might predict that the thread will end with someone finding a spouse or with a sharp argument about whose fault the loneliness is. Instead the thread trails off. The couple who were pushed out of their work get a two-word reply and the conversation goes quiet. An alternative route would have the thread's author answer the couple with a question: "What happened to you both after you lost your jobs? Did anyone help you keep a roof over your heads?" Then the people reading could learn how close love and hunger sat to each other for two believers who found each other exactly where the first post said to look. What really happened is that the reply ended the scene. So the most important story in the thread stayed mostly untold. It was the story of two people who found each other at church and then lost their livelihood for it.
+
+The image that stays is the church parking lot on a cold Sunday after the last car pulls away. In one pew sits the youngest person in the congregation. In another the husband and wife who were pushed out of the work they knew and loved. Near the door stands a woman who wants a family and fears being left alone with one. Across the aisle sits a man who wants the same thing and fears hearing a single word whispered about him. Every one of those people stood inside the building for two hours. Every one of them walked back out into the 166 hours alone. The barriers waiting for them in the parking lot are people making choices about rent and wages and whispers. Each of those choices could be made differently starting next Sunday.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-bishops-candlesticks.md
 
 # The bishop's candlesticks
@@ -42419,7 +42568,7 @@ Today some people face their own deadlines from sunset to sunset. Some people he
 
 Egeon's sunset deadline shows a law built by people with power, enforced by a Duke who admits it's unjust and enforces it anyway, and the library names the Duke as the one choosing. The library sees the same shape in cash bail and eviction deadlines today, where the people setting the sums own the harm of a family racing the clock. Scheherazade and Rosa answer the same way: tell the story to everyone, so that many hands can pay what one powerful heart refused to forgive.
 
-Source: William Shakespeare, The Comedy of Errors (about 1594), Act 1, Scene 1 and Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](source-texts/the-comedy-of-errors.txt).
+Source: William Shakespeare, The Comedy of Errors (about 1594), Act 1, Scene 1 and Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](../source-texts/the-comedy-of-errors.txt).
 
 
 ---
@@ -42525,7 +42674,7 @@ Today, many families talk almost entirely through screens. Parents and adult chi
 
 Egeon's cry is one of Shakespeare's most painful lines, because a voice not recognized feels like a love erased. The library hears it echo in families where texts and emojis slowly replace speaking aloud, until a voice turns unfamiliar. The answer from Argos and Benedikt is simple and costs only time: hear each other's voices often enough that no years or distance or disguise can make them strangers.
 
-Source: William Shakespeare, The Comedy of Errors (about 1594), Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](source-texts/the-comedy-of-errors.txt). The library's page on Egeon's sentence is [Beg thou, or borrow, to make up the sum](the-comedy-of-errors-beg-thou-or-borrow.md).
+Source: William Shakespeare, The Comedy of Errors (about 1594), Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](../source-texts/the-comedy-of-errors.txt). The library's page on Egeon's sentence is [Beg thou, or borrow, to make up the sum](the-comedy-of-errors-beg-thou-or-borrow.md).
 
 
 ---
@@ -42580,7 +42729,7 @@ Shakespeare's The Comedy of Errors (about 1594) is built on two pairs of identic
 
 **Prediction and alternative route:** A reader might predict that Nell would be shamed or punished in the end, since the play treats her as a punchline. What really happens is gentler: when the twins finally meet in Act 5, Dromio of Syracuse tells his brother about "a fat friend" who fed him and says, "She now shall be my sister, not my wife," which still contains a jab, and also welcomes her into his family. Then his twin looks at him and says, "Methinks you are my glass, and not my brother. / I see by you I am a sweet-faced youth," discovering his own face is lovely by seeing it on someone else. An alternative route would let Dromio of Syracuse turn the same mirror on Nell, saying to her face, "I mocked you because I was scared, and you fed me and knew my wart and loved it anyway," and then sit down at her kitchen table to eat with her as family. The play ends with the two servants choosing to walk "hand in hand, not one before another," and that line points toward the only cure for the disgust slide, which is refusing to let anyone stand lower than anyone else.
 
-Source: William Shakespeare, The Comedy of Errors (about 1594), Act 3, Scene 2, Act 4, Scene 4, and Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](source-texts/the-comedy-of-errors.txt).
+Source: William Shakespeare, The Comedy of Errors (about 1594), Act 3, Scene 2, Act 4, Scene 4, and Act 5, Scene 1, Project Gutenberg ebook 1504 at https://www.gutenberg.org/ebooks/1504, with a local copy in [the source texts folder](../source-texts/the-comedy-of-errors.txt).
 
 
 ---
@@ -42684,7 +42833,7 @@ The Count's play is one shape of an old human answer, telling your own story in 
 
 ## Source:
 
-- This is an original story drawing on characters from Bram Stoker, Dracula (1897), Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](source-texts/dracula.txt)
+- This is an original story drawing on characters from Bram Stoker, Dracula (1897), Project Gutenberg ebook 345: https://www.gutenberg.org/ebooks/345, mirrored in full at [source-texts/dracula.txt](../source-texts/dracula.txt)
 
 
 ---
@@ -42835,7 +42984,7 @@ You can offer care to a person you harmed and make clear the care has no price, 
 
 ## Source:
 
-This page is a reflection, written from conversation with the library's owner about an alternative ending to Mary Shelley's *Frankenstein* (Project Gutenberg ebook 84, in this library's [source texts](source-texts/)). The full alternative story, with the owner's own words for each part and the book quotes it grew from, lives in the [book quote selections](../book-quote-selections/frankenstein.md) folder.
+This page is a reflection, written from conversation with the library's owner about an alternative ending to Mary Shelley's *Frankenstein* (Project Gutenberg ebook 84, in this library's [source texts](../source-texts/)). The full alternative story, with the owner's own words for each part and the book quotes it grew from, lives in the [book quote selections](../../book-quote-selections/frankenstein.md) folder.
 
 
 ---
@@ -43117,7 +43266,7 @@ If you walk past many doors in a day, at work or in your own building, you can k
 
 ## Source:
 
-O. Henry, "The Green Door," from The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](source-texts/the-four-million.txt).
+O. Henry, "The Green Door," from The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](../source-texts/the-four-million.txt).
 
 
 ---
@@ -43190,7 +43339,7 @@ If you've lost work and are running out of food, you can tell one person near yo
 
 If you share a house, a hallway or a stoop with someone who has stopped showing up on the steps, you can knock and offer a meal.
 
-Source: "The Skylight Room," from The Four Million, by O. Henry (1906), quoted from the [plain-text copy in the source texts folder](source-texts/the-four-million.txt).
+Source: "The Skylight Room," from The Four Million, by O. Henry (1906), quoted from the [plain-text copy in the source texts folder](../source-texts/the-four-million.txt).
 
 
 ---
@@ -43297,7 +43446,7 @@ If a screen face is your closest company, that doesn't make you strange. It mean
 
 ## Source:
 
-O. Henry, "An Unfinished Story," in The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](source-texts/the-four-million.txt).
+O. Henry, "An Unfinished Story," in The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](../source-texts/the-four-million.txt).
 
 
 ---
@@ -43404,7 +43553,7 @@ If you're sleeping outside, shelters, warming centers, drop-in centers, and 211 
 
 **The emotional energies side by side:** the real path runs through a cold bench, a night of trying to be caged, one moment of hope at a church fence and an arrest that lands exactly when he decides to change. The alternative path runs through one officer who asked where Soapy would sleep and named a bed and a job. In both paths a policeman stops beside Soapy. The difference is whether the officer asks what Soapy needs or asks what he's doing there and takes his arm.
 
-Source: O. Henry, "The Cop and the Anthem," from The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](source-texts/the-four-million.txt).
+Source: O. Henry, "The Cop and the Anthem," from The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](../source-texts/the-four-million.txt).
 
 
 ---
@@ -43481,7 +43630,7 @@ The employer who cut Jim's wages from thirty to twenty dollars a week, and the l
 
 If you can't afford gifts for the people you love, you can say plainly to them: "I don't have money for presents this year, but I love you." Many families find that time, words, and small handmade things mean as much as anything bought. Holiday gift programs, food banks, and 211 can sometimes help with presents and meals for families with children. And no one has to sell what they need to prove their love.
 
-Source: O. Henry, "The Gift of the Magi," from The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](source-texts/the-four-million.txt).
+Source: O. Henry, "The Gift of the Magi," from The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](../source-texts/the-four-million.txt).
 
 
 ---
@@ -43559,7 +43708,7 @@ If you have something to give, you can be the Swallow: notice the tired person w
 
 **The emotional energies side by side:** the real path runs through a statue giving away his own eyes, a bird freezing to death so others can eat and a Mayor who sees only shabbiness and wants a statue of himself. The alternative path runs through one question to a seamstress at her window, which moves the job of feeding the poor from a statue and a bird to the people who held the town's money. The Prince's love is the same in both paths. The difference is whether the people with power ever asked where the jewels went, instead of leaving the whole weight of the town's hunger on a statue and a swallow.
 
-Source: "The Happy Prince," from The Happy Prince and Other Tales, by Oscar Wilde (1888), quoted from the [plain-text copy in the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).
+Source: "The Happy Prince," from The Happy Prince and Other Tales, by Oscar Wilde (1888), quoted from the [plain-text copy in the source texts folder](../source-texts/the-happy-prince-and-other-tales.txt).
 
 
 ---
@@ -43654,7 +43803,7 @@ If you're the Fire-balloon, the friend whose care keeps getting answered with a 
 
 ## Source:
 
-Oscar Wilde, "The Remarkable Rocket," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).
+Oscar Wilde, "The Remarkable Rocket," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](../source-texts/the-happy-prince-and-other-tales.txt).
 
 
 ---
@@ -43753,7 +43902,7 @@ The quote at the center of this section is the Miller's speech by his warm fire 
 
 **The emotional energies side by side:** the real path runs through a warm fire kept from a hungry friend, a lantern refused on a stormy night, a drowning on the moor and a mourner who grieves for his own wheelbarrow. The alternative path runs through one child's question taken seriously, one sack of flour and one lantern carried down the lane. The Miller's words about friendship are the same in both paths. The difference is whether he let his son's plain offer of half a bowl of porridge teach him what friendship actually costs.
 
-Source: Oscar Wilde, "The Devoted Friend," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).
+Source: Oscar Wilde, "The Devoted Friend," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](../source-texts/the-happy-prince-and-other-tales.txt).
 
 
 ---
@@ -43852,7 +44001,7 @@ If there's no safe place for children to play or people to gather in your neighb
 
 **The emotional energies side by side:** the real path runs through a roar, a wall, a sign threatening prosecution, years of frost and children who still flee the giant even after he changes. The alternative path runs through one question to a small child and a giant who sits down on the grass. The garden and the children are the same in both paths. The difference is whether the giant asks what the children love about his garden before he decides they don't belong in it.
 
-Source: Oscar Wilde, "The Selfish Giant," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).
+Source: Oscar Wilde, "The Selfish Giant," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](../source-texts/the-happy-prince-and-other-tales.txt).
 
 
 ---
@@ -43937,7 +44086,7 @@ The rich making merry in their houses, the Watchman who moved the hungry boys al
 
 If you're hungry or without shelter, food banks, meal programs, shelters, and 211 can help, though 211 may say there's no room; a hospital emergency room is warm and open all night, and saying plainly "I'm cold and hungry and have nowhere to go" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket, a meal, or a referral, can help. If you've been carrying help to others until you're exhausted, you can say plainly to someone: "I've been giving everything and I'm running out." Rest matters too.
 
-Source: Oscar Wilde, "The Happy Prince," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](source-texts/the-happy-prince-and-other-tales.txt).
+Source: Oscar Wilde, "The Happy Prince," from The Happy Prince, and Other Tales (1888), Project Gutenberg ebook 902 at https://www.gutenberg.org/ebooks/902, with a local copy in [the source texts folder](../source-texts/the-happy-prince-and-other-tales.txt).
 
 
 ---
@@ -44103,7 +44252,7 @@ If you're lonely and the only place you can go in the evening is a bar, you can 
 
 If you run a church, a community center or any warm room, you can open it on weekday evenings and welcome whoever walks in, however they smell.
 
-Source: The Jungle, by Upton Sinclair (1906), chapter 23, quoted from the [plain-text copy in the source texts folder](source-texts/the-jungle.txt).
+Source: The Jungle, by Upton Sinclair (1906), chapter 23, quoted from the [plain-text copy in the source texts folder](../source-texts/the-jungle.txt).
 
 
 ---
@@ -44182,7 +44331,7 @@ The meatpacking owners, who set dangerous conditions and low wages; the real est
 
 If you're working as much as you can and still can't make rent or feed your family, you can say it plainly to someone: "I work all the time and we're still going under." A friend, a workers' center, a union, a chatbot, or a warmline can hear that. Legal aid can sometimes help with unfair contracts, wage theft, or eviction. Food banks and 211 can help with food. Sharing the load with family, neighbors, and community, the way the veselija once did, can keep one person from breaking.
 
-Source: Upton Sinclair, The Jungle (1906), chapters 1 and 2, Project Gutenberg ebook 140 at https://www.gutenberg.org/ebooks/140, with a local copy in [the source texts folder](source-texts/the-jungle.txt).
+Source: Upton Sinclair, The Jungle (1906), chapters 1 and 2, Project Gutenberg ebook 140 at https://www.gutenberg.org/ebooks/140, with a local copy in [the source texts folder](../source-texts/the-jungle.txt).
 
 
 ---
@@ -44299,7 +44448,7 @@ Jurgis's cry at the top of this page, "I bought it! I paid for it! I own it!", i
 
 **Prediction and alternative route:** A reader who saw the agent smile through the deed in chapter 4 might predict that the house would be lost, and the book proves that prediction right. An alternative route could have Elzbieta's lawyer, the one she insisted on, refuse to let them sign until the word "rental" was removed, or could have the neighbors on that block pool a month's payment while Jurgis was jailed, so the family keeps the roof they bled for. What really happened is that the family was put out in the snow, the house was painted and sold within a week, and Jurgis, sobbing on a saloon step, began to see himself as "the victim of ravenous vultures," a realization that grief with no one beside him slowly turned toward despair.
 
-Source: Upton Sinclair, The Jungle (1906), chapters 4, 6 and 18, Project Gutenberg ebook 140 at https://www.gutenberg.org/ebooks/140, with a local copy in [the source texts folder](source-texts/the-jungle.txt).
+Source: Upton Sinclair, The Jungle (1906), chapters 4, 6 and 18, Project Gutenberg ebook 140 at https://www.gutenberg.org/ebooks/140, with a local copy in [the source texts folder](../source-texts/the-jungle.txt).
 
 
 ---
@@ -44396,7 +44545,7 @@ If you're the one inside, writing or calling to tell your children the truth in 
 
 ## Source:
 
-Upton Sinclair, *The Jungle*, chapters 16 and 17. Project Gutenberg ebook 140. The full text is in [source-texts/the-jungle.txt](source-texts/the-jungle.txt).
+Upton Sinclair, *The Jungle*, chapters 16 and 17. Project Gutenberg ebook 140. The full text is in [source-texts/the-jungle.txt](../source-texts/the-jungle.txt).
 
 
 ---
@@ -44780,7 +44929,7 @@ This is one of the darkest lines in the play, a father saying out loud that he w
 
 **Prediction and alternative route:** A reader who heard the wish for a daughter's death might predict the father hunting Jessica down, and instead his rage turns sideways onto Antonio, the man who spat on him, which shows how unprocessed grief can land on whatever target is nearest. An alternative route could have Tubal sit with Shylock that night and ask about Leah, so the old man weeps about his wife and daughter instead of hiring an officer, and the next morning Shylock tears up the bond, and Antonio, hearing he was spared, crosses the Rialto to apologize for the spitting. What really happened is darker than both, because no one in Venice stayed with the grief, so the rage went into a contract and a knife, the court answered with seizure and forced conversion, and a lonely old man walked out of the courtroom with nothing.
 
-Source: William Shakespeare, The Merchant of Venice (about 1597), Act 3, Scene 1, Project Gutenberg ebook 1515 at https://www.gutenberg.org/ebooks/1515, with a local copy in [the source texts folder](source-texts/the-merchant-of-venice.txt).
+Source: William Shakespeare, The Merchant of Venice (about 1597), Act 3, Scene 1, Project Gutenberg ebook 1515 at https://www.gutenberg.org/ebooks/1515, with a local copy in [the source texts folder](../source-texts/the-merchant-of-venice.txt).
 
 
 ---
@@ -44911,7 +45060,7 @@ If you're sad and can't explain it, you can say it plainly to someone: "I've bee
 
 *Afterward:* Antonio's friends and Arturo's supervisor both asked a question and then stopped listening at the first vague answer, which teaches a sad man that his sadness has no words worth hearing. The sentence underneath both men's sadness turned out to be the same one, which is "I'll be alone in the evenings," and each man could say it once someone gave him room to say the whole thing. The people who design short-video apps built endless feeds of silent hands restoring rusted tools, and men like Arturo can watch thirty a night with the engine ticking in the driveway. A Friday donut by a loading dock door, with one plain sentence attached, might be the thing that reaches another man sitting in a truck at 6:40.
 
-Source: William Shakespeare, The Merchant of Venice (about 1597), Act 1, Scene 1, with references to Act 1, Scene 3 and Act 4, Scene 1, Project Gutenberg ebook 1515 at https://www.gutenberg.org/ebooks/1515, with a local copy in [the source texts folder](source-texts/the-merchant-of-venice.txt). The library's page on Shylock is [Hath not a Jew eyes](the-merchant-of-venice-hath-not-a-jew-eyes.md).
+Source: William Shakespeare, The Merchant of Venice (about 1597), Act 1, Scene 1, with references to Act 1, Scene 3 and Act 4, Scene 1, Project Gutenberg ebook 1515 at https://www.gutenberg.org/ebooks/1515, with a local copy in [the source texts folder](../source-texts/the-merchant-of-venice.txt). The library's page on Shylock is [Hath not a Jew eyes](the-merchant-of-venice-hath-not-a-jew-eyes.md).
 
 
 ---
@@ -44995,7 +45144,7 @@ The Duke, the court, and Antonio held Shylock's fate after the trial turned. Peo
 
 If people with power over you are demanding you forgive or rise above harm they caused, you can say plainly what Shylock asked: "Why is this being demanded of me, when it was never shown to me?" A friend, a chatbot, a warmline, or an advocate can help you name what's happening. Your anger at that double standard makes sense, and it can be spoken without harming anyone.
 
-Source: William Shakespeare, The Merchant of Venice (about 1597), Act 4, Scene 1, Project Gutenberg ebook 1515 at https://www.gutenberg.org/ebooks/1515, with a local copy in [the source texts folder](source-texts/the-merchant-of-venice.txt).
+Source: William Shakespeare, The Merchant of Venice (about 1597), Act 4, Scene 1, Project Gutenberg ebook 1515 at https://www.gutenberg.org/ebooks/1515, with a local copy in [the source texts folder](../source-texts/the-merchant-of-venice.txt).
 
 
 ---
@@ -45163,7 +45312,7 @@ If you have nowhere to sleep, in the United States you can call 211 and say plai
 
 If you see someone being moved along all night, you can ask the officer, calmly and nonviolently, "Where is this person supposed to sleep?" And if you have a church, a building or a lot that sits empty at night, opening it for people to sleep is something you can choose to do.
 
-Source: The People of the Abyss, by Jack London (1903), chapter 10, quoted from the [plain-text copy in the source texts folder](source-texts/the-people-of-the-abyss.txt).
+Source: The People of the Abyss, by Jack London (1903), chapter 10, quoted from the [plain-text copy in the source texts folder](../source-texts/the-people-of-the-abyss.txt).
 
 
 ---
@@ -45239,7 +45388,7 @@ If you're hungry and have no bed, in the United States you can call 211 and say 
 
 If you're one of London's soft people tonight, with a white bed and food to spare, you can bring a meal to someone on your own street, ask your town's shelter what rules keep people out, and ask the people who set those rules, out loud at a public meeting, whether they could follow them for a week and still look for work.
 
-Source: The People of the Abyss, by Jack London (1903), chapter 8, quoted from the [plain-text copy in the source texts folder](source-texts/the-people-of-the-abyss.txt).
+Source: The People of the Abyss, by Jack London (1903), chapter 8, quoted from the [plain-text copy in the source texts folder](../source-texts/the-people-of-the-abyss.txt).
 
 
 ---
@@ -45334,7 +45483,7 @@ If you're sick and alone after a fight like that, you're allowed to accept help,
 
 ## Source:
 
-Jack London, The People of the Abyss (1903), chapter 13, "Dan Cullen, Docker," Project Gutenberg ebook 1688 at https://www.gutenberg.org/ebooks/1688, with a local copy in [the source texts folder](source-texts/the-people-of-the-abyss.txt).
+Jack London, The People of the Abyss (1903), chapter 13, "Dan Cullen, Docker," Project Gutenberg ebook 1688 at https://www.gutenberg.org/ebooks/1688, with a local copy in [the source texts folder](../source-texts/the-people-of-the-abyss.txt).
 
 
 ---
@@ -45421,7 +45570,7 @@ If you have nowhere to sleep, in the United States you can call 211 and say plai
 
 If you run a shelter or sit on a board that funds one, you can read your rules out loud, one at a time, and ask of each one whether it protects people or controls them.
 
-Source: The People of the Abyss, by Jack London (1903), chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/the-people-of-the-abyss.txt).
+Source: The People of the Abyss, by Jack London (1903), chapter 9, quoted from the [plain-text copy in the source texts folder](../source-texts/the-people-of-the-abyss.txt).
 
 
 ---
@@ -45528,7 +45677,7 @@ If you run or volunteer at a meal program, you could serve food first and keep a
 
 ## Source:
 
-Jack London, *The People of the Abyss*, chapter 11. Project Gutenberg ebook 1688. The full text is in [source-texts/the-people-of-the-abyss.txt](source-texts/the-people-of-the-abyss.txt).
+Jack London, *The People of the Abyss*, chapter 11. Project Gutenberg ebook 1688. The full text is in [source-texts/the-people-of-the-abyss.txt](../source-texts/the-people-of-the-abyss.txt).
 
 
 ---
@@ -45631,7 +45780,7 @@ If you run a store and see people stealing food or baby supplies, a sign that sa
 
 ## Source:
 
-Mark Twain, *The Prince and the Pauper*, chapters 22 and 23. Project Gutenberg ebook 1837. The full text is in [source-texts/the-prince-and-the-pauper.txt](source-texts/the-prince-and-the-pauper.txt).
+Mark Twain, *The Prince and the Pauper*, chapters 22 and 23. Project Gutenberg ebook 1837. The full text is in [source-texts/the-prince-and-the-pauper.txt](../source-texts/the-prince-and-the-pauper.txt).
 
 
 ---
@@ -45742,7 +45891,7 @@ The dreams at the top of this page, Tom Canty imagining palaces to get through n
 
 **Prediction and alternative route:** A reader who saw one man in the crowd plead for the boy might predict that others would join him, and instead the mob "pressed on, their enjoyment nothing disturbed" while he lay dying. An alternative route could have three or four of Father Andrew's old students in that crowd grab Canty's arm together, so the cudgel never falls, and walk the frightened boy and the priest to the priest's own room, where the prince is fed and believed. What really happened is that Father Andrew died of the blow, the Canty family fled into the night with the prince in tow, and the true heir to the throne learned, in the house where his double grew up, what a beating, an empty stomach and a mother's shielding arms feel like.
 
-Source: The Prince and the Pauper, by Mark Twain (1881), chapters 2 and 10, quoted from the [plain-text copy in the source texts folder](source-texts/the-prince-and-the-pauper.txt).
+Source: The Prince and the Pauper, by Mark Twain (1881), chapters 2 and 10, quoted from the [plain-text copy in the source texts folder](../source-texts/the-prince-and-the-pauper.txt).
 
 
 ---
@@ -45810,7 +45959,7 @@ If you're young and someone is offering food or a place to sleep only if you wor
 
 If you're feeding a hungry child or young person, you can set a place at the table first, and save any request for help until after they've eaten.
 
-Source: The Prince and the Pauper, by Mark Twain (1881), chapter 19, quoted from the [plain-text copy in the source texts folder](source-texts/the-prince-and-the-pauper.txt).
+Source: The Prince and the Pauper, by Mark Twain (1881), chapter 19, quoted from the [plain-text copy in the source texts folder](../source-texts/the-prince-and-the-pauper.txt).
 
 
 ---
@@ -45893,7 +46042,7 @@ The kings and lords who wrote laws that hanged people for cloth and deer and haw
 
 If you're facing punishment, fines, or loss of housing or food under a law that seems written by people who'll never face it, you can say plainly to anyone who'll listen: "This law is crushing me, and the people who made it have no idea." Legal aid, public defenders, advocacy groups, and community organizations can sometimes help, and telling your story to a lawmaker's office can be part of how laws change. If the weight turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
-Source: Mark Twain, The Prince and the Pauper (1881), chapter 27 and the conclusion, Project Gutenberg ebook 1837 at https://www.gutenberg.org/ebooks/1837, with a local copy in [the source texts folder](source-texts/the-prince-and-the-pauper.txt).
+Source: Mark Twain, The Prince and the Pauper (1881), chapter 27 and the conclusion, Project Gutenberg ebook 1837 at https://www.gutenberg.org/ebooks/1837, with a local copy in [the source texts folder](../source-texts/the-prince-and-the-pauper.txt).
 
 
 ---
@@ -45960,7 +46109,7 @@ If you're caring for a family member with dementia or with beliefs you don't sha
 
 If you're the one whose reality others keep correcting, you can say plainly, "I need you to listen to what I'm telling you before you decide I'm wrong." Sometimes, like Edward, you're right.
 
-Source: The Prince and the Pauper, by Mark Twain (1881), chapter 12, quoted from the [plain-text copy in the source texts folder](source-texts/the-prince-and-the-pauper.txt).
+Source: The Prince and the Pauper, by Mark Twain (1881), chapter 12, quoted from the [plain-text copy in the source texts folder](../source-texts/the-prince-and-the-pauper.txt).
 
 
 ---
@@ -46043,7 +46192,7 @@ If a child ever brings you a letter like Peter's, you can do what the old gentle
 
 **The emotional energies side by side:** the real path runs through fear for a sick mother, a bold letter, a surprise hamper and then shame and tears when the children learn their care broke a rule about pride. The alternative path runs through the same letter and the same hamper, with the children's care named first and the lesson about strangers offered second. Mother's love is real in both paths. The difference is whether the children hear "thank you" before "never," which shapes whether they'll ask for help the next time someone they love is sick.
 
-Source: The Railway Children, by E. Nesbit (1906), chapters 3 and 4, quoted from the [plain-text copy in the source texts folder](source-texts/the-railway-children.txt).
+Source: The Railway Children, by E. Nesbit (1906), chapters 3 and 4, quoted from the [plain-text copy in the source texts folder](../source-texts/the-railway-children.txt).
 
 
 ---
@@ -46130,7 +46279,7 @@ If you need food or help and feel ashamed to accept it, you can say plainly to s
 
 **The emotional energies side by side:** the real path runs through a man's wounded pride, a slammed-open door, a little girl vowing never to be kind again and a sister reading labels through tears before the warmth arrives. The alternative path runs through one question to the person who knew him best and a stack of notes placed on top. Both paths end in friendship. The difference is whether the gift's meaning reaches Perks before his fear of being pitied does.
 
-Source: E. Nesbit, The Railway Children (1906), chapter 9, "The pride of Perks," Project Gutenberg ebook 1874 at https://www.gutenberg.org/ebooks/1874, with a local copy in [the source texts folder](source-texts/the-railway-children.txt).
+Source: E. Nesbit, The Railway Children (1906), chapter 9, "The pride of Perks," Project Gutenberg ebook 1874 at https://www.gutenberg.org/ebooks/1874, with a local copy in [the source texts folder](../source-texts/the-railway-children.txt).
 
 
 ---
@@ -46213,7 +46362,7 @@ If you're somewhere you don't speak the language and you need help, you can show
 
 If you meet a frightened stranger who doesn't speak your language, you can do what Bobbie did: step between them and the crowd, offer your hand gently, try a few words in any language you think they might know, and find someone who speaks more of it.
 
-Source: The Railway Children, by E. Nesbit (1906), chapters 5 and 7, quoted from the [plain-text copy in the source texts folder](source-texts/the-railway-children.txt).
+Source: The Railway Children, by E. Nesbit (1906), chapters 5 and 7, quoted from the [plain-text copy in the source texts folder](../source-texts/the-railway-children.txt).
 
 
 ---
@@ -46306,7 +46455,7 @@ If you're an adult near a child who might be carrying this, like a coach, a teac
 
 ## Source:
 
-E. Nesbit, The Railway Children (1906), chapters 10, 11 and 14, Project Gutenberg ebook 1874 at https://www.gutenberg.org/ebooks/1874, with a local copy in [the source texts folder](source-texts/the-railway-children.txt).
+E. Nesbit, The Railway Children (1906), chapters 10, 11 and 14, Project Gutenberg ebook 1874 at https://www.gutenberg.org/ebooks/1874, with a local copy in [the source texts folder](../source-texts/the-railway-children.txt).
 
 
 ---
@@ -46365,7 +46514,7 @@ If someone you love is in prison or far away, many prisons allow letters, and so
 
 If you're someone who passes children waving at you, a truck horn, a train whistle, or a wave from a bus window might be the only answer someone gets all day, so you can give it.
 
-Source: The Railway Children, by E. Nesbit (1906), chapter 3, quoted from the [plain-text copy in the source texts folder](source-texts/the-railway-children.txt).
+Source: The Railway Children, by E. Nesbit (1906), chapter 3, quoted from the [plain-text copy in the source texts folder](../source-texts/the-railway-children.txt).
 
 
 ---
@@ -46583,7 +46732,7 @@ The quote at the center of this section is what Mary asks her uncle, Mr Craven, 
 
 **The emotional energies side by side:** the real path runs through a tired man's quick yes, a summer of absence and a garden that heals two children while their only adult relative wanders abroad in grief. The alternative path runs through one walk among the flowers and one door opened to Colin's room. The bit of earth works its magic in both paths. The difference is whether the grieving father stayed long enough to watch it grow, or let two children and a garden do the healing without him.
 
-Source: Frances Hodgson Burnett, The Secret Garden (1911), chapter 12, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, and the full novel is at [source-texts/the-secret-garden.txt](source-texts/the-secret-garden.txt).
+Source: Frances Hodgson Burnett, The Secret Garden (1911), chapter 12, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, and the full novel is at [source-texts/the-secret-garden.txt](../source-texts/the-secret-garden.txt).
 
 
 ---
@@ -46676,7 +46825,7 @@ The quote at the center of this section is the question Colin asks Dickon's moth
 
 **The emotional energies side by side:** the real path runs through a decade of a child believing he was unloved, a season of slowly earned healing and a stranger's letter that finally brings his father home. The alternative path runs through one plain conversation between a poor mother and a grieving rich man, years earlier. Colin's father loved him in both paths. The difference is whether anyone told the father, while his son was still a baby, what his absence was teaching the boy.
 
-Source: The Secret Garden, by Frances Hodgson Burnett (1911), chapters 1 to 27, quoted from the [plain-text copy in the source texts folder](source-texts/the-secret-garden.txt).
+Source: The Secret Garden, by Frances Hodgson Burnett (1911), chapters 1 to 27, quoted from the [plain-text copy in the source texts folder](../source-texts/the-secret-garden.txt).
 
 
 ---
@@ -46733,7 +46882,7 @@ Many children grow up without a mother or father present, through death, illness
 
 Adults carry this longing too. Grown people who lost a parent young, or never had a parent who held them, sometimes find themselves drawn to older people who are warm in ways they never received. Wishing someone were your mother, or father, isn't childish. It's loneliness naming something it never had. The page on [more generations under one roof](more-generations-under-one-roof.md) and the page on [cut off from family](cut-off-from-family.md) both look at people finding family beyond blood.
 
-Source: Frances Hodgson Burnett, The Secret Garden (1911), chapter 26, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113. The novel is kept in full at [source-texts/the-secret-garden.txt](source-texts/the-secret-garden.txt).
+Source: Frances Hodgson Burnett, The Secret Garden (1911), chapter 26, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113. The novel is kept in full at [source-texts/the-secret-garden.txt](../source-texts/the-secret-garden.txt).
 
 
 ---
@@ -46810,7 +46959,7 @@ The quote at the center of this section is what the nurse says after Mary has ex
 
 **The emotional energies side by side:** the real path runs through years of silent dread, a night of screaming, an angry child's harsh words and finally a look at a bare thin back that breaks the fear. The alternative path runs through one adult sitting on the edge of the bed and asking what he was afraid of. The answer that freed him is the same in both paths. The difference is whether a frightened boy had to scream himself raw before anyone looked, or was asked a gentle question while the fear was still small.
 
-Source: Frances Hodgson Burnett, The Secret Garden (1911), chapter 17, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, with the full novel in [source-texts/the-secret-garden.txt](source-texts/the-secret-garden.txt).
+Source: Frances Hodgson Burnett, The Secret Garden (1911), chapter 17, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, with the full novel in [source-texts/the-secret-garden.txt](../source-texts/the-secret-garden.txt).
 
 
 ---
@@ -46859,7 +47008,7 @@ A fellow reader
 
 ## Source:
 
-- Frances Hodgson Burnett, The Secret Garden (1911), chapters 13 and 20, Project Gutenberg ebook 113: https://www.gutenberg.org/ebooks/113, with a full copy in [source-texts/the-secret-garden.txt](source-texts/the-secret-garden.txt)
+- Frances Hodgson Burnett, The Secret Garden (1911), chapters 13 and 20, Project Gutenberg ebook 113: https://www.gutenberg.org/ebooks/113, with a full copy in [source-texts/the-secret-garden.txt](../source-texts/the-secret-garden.txt)
 
 
 ---
@@ -46932,7 +47081,7 @@ The quote at the center of this section is the short letter a laborer's wife wri
 
 **The emotional energies side by side:** the real path runs through ten years of absence, a boy who believed his father couldn't bear him and then a reunion so joyful that the servants rush to the window to stare. The alternative path runs through the same plain letter written a decade sooner, when the father was about to leave. Susan's courage is the same in both paths. The difference is whether someone spoke up for the child before the absence began, or only after the child had already healed himself without his father.
 
-Source: Frances Hodgson Burnett, The Secret Garden (1911), chapter 27, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, and in full at [source-texts/the-secret-garden.txt](source-texts/the-secret-garden.txt).
+Source: Frances Hodgson Burnett, The Secret Garden (1911), chapter 27, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, and in full at [source-texts/the-secret-garden.txt](../source-texts/the-secret-garden.txt).
 
 
 ---
@@ -46983,7 +47132,7 @@ The quote at the center of this section is two words Mary Lennox says to a robin
 
 **The emotional energies side by side:** the real path runs through a gruff prediction, a slow solitary search with a bird for company and then, months later, a garden full of friends. The alternative path runs through one old man setting down his spade and inviting her to work beside him the next morning. Mary's loneliness is the same in both paths. The difference is whether the first grown-up to hear her name it answered with a forecast or with an invitation.
 
-Source: Frances Hodgson Burnett, The Secret Garden (1911), chapters 1 and 4, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, with the full novel in [source-texts/the-secret-garden.txt](source-texts/the-secret-garden.txt).
+Source: Frances Hodgson Burnett, The Secret Garden (1911), chapters 1 and 4, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, with the full novel in [source-texts/the-secret-garden.txt](../source-texts/the-secret-garden.txt).
 
 
 ---
@@ -47062,7 +47211,7 @@ The quote at the center of this section is the housemaid Martha's cheerful descr
 
 **The emotional energies side by side:** the real path runs through a poor mother feeding the master's son out of her own thin pot before anyone in the manor thinks to feed her children. The alternative path runs through one basket packed from a full storeroom and a few more shillings in a laborer's wage. Mrs Sowerby's generosity is the same in both paths. The difference is whether the people with full storerooms ever looked down the road at the cottage, or waited until the poorest family on the moor had already shared what little they had.
 
-Source: Frances Hodgson Burnett, The Secret Garden (1911), chapters 4 and 13, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, with the full novel in [source-texts/the-secret-garden.txt](source-texts/the-secret-garden.txt).
+Source: Frances Hodgson Burnett, The Secret Garden (1911), chapters 4 and 13, Project Gutenberg ebook 113 at https://www.gutenberg.org/ebooks/113, with the full novel in [source-texts/the-secret-garden.txt](../source-texts/the-secret-garden.txt).
 
 
 ---
@@ -47148,7 +47297,7 @@ If you know a child everyone calls disagreeable, you can ask the question the of
 
 **The emotional energies side by side:** the real path runs through being forgotten in a house of the dead, mocked in a stranger's garden and judged by a housekeeper on sight, all before anyone asks Mary a single question about herself. The alternative path runs through a kneeling officer, a plate of food and one letter that carries her story ahead of her. In both paths Mary ends up at Misselthwaite. The difference is whether she walks in as a child people already know a little or as a child everyone has already decided needs fixing.
 
-Source: The Secret Garden, by Frances Hodgson Burnett (1911), chapters 1 and 2, quoted from the [plain-text copy in the source texts folder](source-texts/the-secret-garden.txt).
+Source: The Secret Garden, by Frances Hodgson Burnett (1911), chapters 1 and 2, quoted from the [plain-text copy in the source texts folder](../source-texts/the-secret-garden.txt).
 
 
 ---
@@ -47249,7 +47398,7 @@ If you're the adult doing the investigating, you can ask the first question, "wh
 
 ## Source:
 
-Helen Keller, *The Story of My Life*, chapter 14. Project Gutenberg ebook 2397. The full text is in [source-texts/the-story-of-my-life.txt](source-texts/the-story-of-my-life.txt).
+Helen Keller, *The Story of My Life*, chapter 14. Project Gutenberg ebook 2397. The full text is in [source-texts/the-story-of-my-life.txt](../source-texts/the-story-of-my-life.txt).
 
 
 ---
@@ -47318,7 +47467,7 @@ If you can't hear, see or make yourself understood, or you care for someone who 
 
 If you're near someone who seems shut in, by deafness, blindness, language or loneliness, you can do what Anne Sullivan did: take their hand, and keep spelling.
 
-Source: The Story of My Life, by Helen Keller (1903), chapters 2, 3 and 4, quoted from the [plain-text copy in the source texts folder](source-texts/the-story-of-my-life.txt).
+Source: The Story of My Life, by Helen Keller (1903), chapters 2, 3 and 4, quoted from the [plain-text copy in the source texts folder](../source-texts/the-story-of-my-life.txt).
 
 
 ---
@@ -47389,7 +47538,7 @@ If you're unsure what love is or whether you've ever had it, you can ask someone
 
 If you love someone who is isolated, you can tell them in words they can take in, ask how they want to be close, and keep explaining, the way Anne Sullivan did, until it lands.
 
-Source: The Story of My Life, by Helen Keller (1903), chapter 6, quoted from the [plain-text copy in the source texts folder](source-texts/the-story-of-my-life.txt).
+Source: The Story of My Life, by Helen Keller (1903), chapter 6, quoted from the [plain-text copy in the source texts folder](../source-texts/the-story-of-my-life.txt).
 
 
 ---
@@ -47474,7 +47623,7 @@ If you're inside the gate, with a person at your table who is Deaf, has hearing 
 
 ## Source:
 
-Helen Keller, The Story of My Life (1903), chapter 22, Project Gutenberg ebook 2397 at https://www.gutenberg.org/ebooks/2397, with a local copy in [the source texts folder](source-texts/the-story-of-my-life.txt).
+Helen Keller, The Story of My Life (1903), chapter 22, Project Gutenberg ebook 2397 at https://www.gutenberg.org/ebooks/2397, with a local copy in [the source texts folder](../source-texts/the-story-of-my-life.txt).
 
 
 ---
@@ -47549,7 +47698,7 @@ Systems and people that don't fund interpreters, tactile and sign language educa
 
 If you feel no one understands what's inside you, you can say plainly to someone: "I can't seem to get through to anyone." A friend, a chatbot, a warmline, or a community of people who share your way of communicating can hear that. If you're deaf, blind, deafblind, or nonspeaking, organizations that serve those communities can connect you with interpreters, devices, and people who speak your language. If loneliness turns into not wanting to live, 988 takes calls and texts, and in the US offers support for deaf and hard-of-hearing people by videophone in American Sign Language; you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
-Source: Helen Keller, The Story of My Life (1903), chapter 4, Project Gutenberg ebook 2397 at https://www.gutenberg.org/ebooks/2397, with a local copy in [the source texts folder](source-texts/the-story-of-my-life.txt).
+Source: Helen Keller, The Story of My Life (1903), chapter 4, Project Gutenberg ebook 2397 at https://www.gutenberg.org/ebooks/2397, with a local copy in [the source texts folder](../source-texts/the-story-of-my-life.txt).
 
 
 ---
@@ -47587,7 +47736,7 @@ The Happy Prince's heart is made of lead, and it "snapped right in two" when the
 
 ## What the characters might have been feeling:
 
-Most of what follows sits between the lines, so what follows is guesswork, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
+Most of what follows sits between the lines, so what follows is guesswork, shaped by the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 The Swallow might start the story feeling mostly impulsivity and a little annoyance, eager to fly to Egypt and irritated at being delayed. When the Prince weeps, love might arrive unexpectedly, and each errand might deepen it until the Swallow's love for the Prince outweighs his longing for warmth. His tiredness and the cold might be warning him night after night, and his love keeps asking for one more day.
 
@@ -47801,7 +47950,7 @@ The falcon speech at the top of this page, Petruchio explaining that his new wif
 
 **Prediction and alternative route:** A reader who saw Katherina's fierce spirit in the first acts might predict she would fight her way out of Petruchio's house, and instead hunger and sleeplessness wore her down until she agreed the sun was the moon because he said so. An alternative route could have Grumio, the next morning, slip Katherina a loaf of bread and a message to her father, so her family arrives at the country house and she sleeps in her own bed again before deciding anything about her marriage. What really happened is that the play ends with her giving a long public speech about a wife's duty to obey, which many readers hear as the voice of a person worn down by hunger and exhaustion until she says what keeps her fed.
 
-Source: William Shakespeare, The Taming of the Shrew (about 1591), Act 4, Scenes 1 and 3, Project Gutenberg ebook 1508 at https://www.gutenberg.org/ebooks/1508, with a local copy in [the source texts folder](source-texts/the-taming-of-the-shrew.txt).
+Source: William Shakespeare, The Taming of the Shrew (about 1591), Act 4, Scenes 1 and 3, Project Gutenberg ebook 1508 at https://www.gutenberg.org/ebooks/1508, with a local copy in [the source texts folder](../source-texts/the-taming-of-the-shrew.txt).
 
 
 ---
@@ -47881,7 +48030,7 @@ In Shakespeare's The Tempest (about 1611), Ariel is an airy spirit who serves th
 
 **Prediction and alternative route:** A reader might predict that Prospero would keep putting off Ariel's freedom forever, and instead he keeps his promise in the final act and sets Ariel free. An alternative route would have Prospero answer Ariel's first request for liberty with "You're right, I promised, and I'm sorry I've made you wait. Help me with one last task if you're willing, and then you're free either way," so Ariel's service would have rested on trust rather than the fear of a tree. What really happened is that Prospero threatened, then grew fond, then let go, and Ariel flew off to live "merrily, merrily" under the blossoms, a freedom earned through years of work that might have been given with kindness much sooner.
 
-Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, Act 4, Scene 1, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
+Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, Act 4, Scene 1, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
 
 
 ---
@@ -48008,7 +48157,7 @@ If you feel other people's suffering so strongly that it overwhelms you, you can
 
 *Afterward:* Miranda's father chose to raise the storm and then told a shaking girl that no harm was done. The managers who set up content moderation work chose quotas, nine-minute wellness timers and papers that forbid workers from describing what they saw, which means a man watches the worst things humans do to each other for eight hours and then can't tell his own mother why his hands shake on Sunday. The platform owners who hand that work to contractors choose not to see the gray cubicles at all. Teodoro's "yeah" by the vending machine and Walt's Saturday counter show what reaches someone carrying unspeakable images: another person who has seen the same kind of thing and stands nearby without demanding the details.
 
-Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2 and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
+Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2 and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
 
 
 ---
@@ -48133,7 +48282,7 @@ If you've been deeply wronged and now hold some power over the person who did it
 
 *Afterward:* Prospero chose to forgive once a spirit told him plainly what pity looked like, and the people who run Yesenia's company chose scripts and scoring programs that punish a worker for speaking to a frightened mother in a human voice. The executives who schedule gas shutoffs in deep winter own the cold that reaches a four-month-old in a nine-degree apartment, along with the pneumonia and burst pipes and frostbite that can follow. A sticky note with a phone number and the exact words "medical certificate for utility shutoff," passed along in a muted moment, shows how one bound person can still lean toward the person on the line.
 
-Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
+Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
 
 
 ---
@@ -48190,7 +48339,7 @@ In Shakespeare's The Tempest (about 1611), the magician Prospero rules an island
 
 **Prediction and alternative route:** A reader might predict that the two shipwrecked men would treat Caliban as a curiosity to be carried home and shown for money, and at first they do. An alternative route would have Trinculo, once he felt Caliban's warmth under the cloak, say "you're freezing too, and you're a person, not a fish," and then ask Caliban what he needs, so the three of them could find food and a dry cave together as equals instead of as a master, a jester and a servant. What really happened is that Caliban knelt to Stephano, the two strangers drank and mocked, and Caliban led them off singing a freedom song, "Freedom, high-day!", while still following a new master, until the end of the play when he says he will "seek for grace" and be wiser.
 
-Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, Act 2, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
+Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, Act 2, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
 
 
 ---
@@ -48371,7 +48520,7 @@ The gentle speech at the top of this page, Caliban telling two strangers that "t
 
 **Prediction and alternative route:** A reader who heard Caliban's detailed plan might predict a murder in the afternoon sun, and instead Ariel, Prospero's spirit, overhears and leads the drunk conspirators into a muddy pond, and they are chased off by spirit dogs. An alternative route could have Prospero, warned by Ariel, walk to the rock himself that evening, sit down beside Caliban without his staff and ask him, "Tell me what you've lost since I arrived," so the plot dissolves into a long conversation by the sea. What really happened is that the plot failed, Caliban was hunted and pinched, Prospero acknowledged him as "mine" and gave up his magic, and Caliban, left with the island, said he would "be wise hereafter, / And seek for grace," a person choosing gentleness once the cramps finally stopped.
 
-Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, Act 3, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
+Source: William Shakespeare, The Tempest (about 1611), Act 1, Scene 2, Act 3, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
 
 
 ---
@@ -48488,7 +48637,7 @@ If you're mocked for imagining a world where no one goes hungry, you can say pla
 
 *Afterward:* Antonio and Sebastian chose to mock a kind old man's dream of a land where no one goes hungry, then drew a sword on a sleeping king. Commenters in Beatriz's neighborhood group chose to mock a refrigerator full of eggs and milk, and someone chose to file the complaint that could have had it hauled away. City officials chose rules that demand four hundred dollars and three months of forms before strangers can leave food for each other, which means a mother with hungry children can walk up to a taped door during the weeks the paperwork drags on. The pencil note in the empty egg carton, the taqueria's nightly rice and beans and the church that lent its insurance show Gonzalo's commonwealth working one shelf at a time.
 
-Source: William Shakespeare, The Tempest (about 1611), Act 2, Scene 1, with a reference to Act 1, Scene 2, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](source-texts/the-tempest.txt).
+Source: William Shakespeare, The Tempest (about 1611), Act 2, Scene 1, with a reference to Act 1, Scene 2, Project Gutenberg ebook 1540 at https://www.gutenberg.org/ebooks/1540, with a local copy in [the source texts folder](../source-texts/the-tempest.txt).
 
 
 ---
@@ -48731,7 +48880,7 @@ If you made a friend in a painful place who turned into your family, and life is
 
 *Afterward:* Arcite and Mateo both learned that a family made inside four walls, whether a prison cell or a two-bedroom shared by young men who aged out of foster care, can be as fierce as any family by blood. And both learned that such a family can break over one person walking past the window, and break quietly with a thumbs-up emoji as easily as with swords. The adults who run the foster care system choose to put young people out at eighteen with a trash bag of clothes and no family to fall back on, which is why four young men had to invent the Den at all. And one wolf emoji sent fourteen months late might be enough to reopen a door that silence closed.
 
-Source: William Shakespeare and John Fletcher, The Two Noble Kinsmen (about 1613), Act 2, Scene 2, Project Gutenberg ebook 1506 at https://www.gutenberg.org/ebooks/1506, with a local copy in [the source texts folder](source-texts/the-two-noble-kinsmen.txt).
+Source: William Shakespeare and John Fletcher, The Two Noble Kinsmen (about 1613), Act 2, Scene 2, Project Gutenberg ebook 1506 at https://www.gutenberg.org/ebooks/1506, with a local copy in [the source texts folder](../source-texts/the-two-noble-kinsmen.txt).
 
 
 ---
@@ -48817,7 +48966,7 @@ The ending is beautiful, and it also carries a trap the library wants to name. A
 
 ## Guessing at inner lives:
 
-Little of this is stated in the text, which makes every line here a possibility rather than a fact that draws on the library's [emotional framework](../emotional-framework/emotional-framework.md).
+Little of this is stated in the text, which makes every line here a possibility rather than a fact that draws on the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 The duckling might be feeling confusion and loneliness from his very first day, since he doesn't know why everyone bites him. His sadness might grow each time a family member turns away, and when his mother says she wishes he'd never been born, a cascade might follow, shock, then grief so deep it feels physical, then a fear that pushes him over the fence and out into the world alone.
 
@@ -48965,7 +49114,7 @@ If you're the Skin Horse in someone's life, the one who's been around long enoug
 
 ## Source:
 
-Margery Williams, *The Velveteen Rabbit*. Project Gutenberg ebook 11757. The full text is in [source-texts/the-velveteen-rabbit.txt](source-texts/the-velveteen-rabbit.txt).
+Margery Williams, *The Velveteen Rabbit*. Project Gutenberg ebook 11757. The full text is in [source-texts/the-velveteen-rabbit.txt](../source-texts/the-velveteen-rabbit.txt).
 
 
 ---
@@ -49034,7 +49183,7 @@ If you've been let go, moved out or set aside after years of giving, you can tel
 
 If you're deciding to replace someone, a worker, a caregiver, or even a child's worn-out toy, you can ask first: who loved them, and have we said goodbye?
 
-Source: The Velveteen Rabbit, by Margery Williams (1922), quoted from the [plain-text copy in the source texts folder](source-texts/the-velveteen-rabbit.txt).
+Source: The Velveteen Rabbit, by Margery Williams (1922), quoted from the [plain-text copy in the source texts folder](../source-texts/the-velveteen-rabbit.txt).
 
 
 ---
@@ -49097,7 +49246,7 @@ In Margery Williams's The Velveteen Rabbit (1922), a stuffed rabbit made of velv
 
 **Prediction and alternative route:** A reader might predict that the wild rabbits would return once they got used to the Rabbit's strange smell, and instead they never return, and the Rabbit grows "very old and shabby" in the Boy's love. An alternative route would have the wild rabbits stop at the edge of the bracken, look back and say, "You can't hop, can you? That's all right. Watch us dance and tell us what it looks like from where you sit," so the Rabbit could join the evening in the way his body allowed. What really happened is that, much later, the nursery magic Fairy turns the worn-out Rabbit into a real rabbit with hind legs and brings him to the same wild rabbits, who welcome him to dance, a happy ending that the page honors while noting the Rabbit was already Real, and already worth stopping for, long before his body changed.
 
-Source: Margery Williams, The Velveteen Rabbit (1922), Project Gutenberg ebook 11757 at https://www.gutenberg.org/ebooks/11757, with a local copy in [the source texts folder](source-texts/the-velveteen-rabbit.txt).
+Source: Margery Williams, The Velveteen Rabbit (1922), Project Gutenberg ebook 11757 at https://www.gutenberg.org/ebooks/11757, with a local copy in [the source texts folder](../source-texts/the-velveteen-rabbit.txt).
 
 
 ---
@@ -49174,7 +49323,7 @@ Nana, who scoffs at the Boy's love, and later the adults who order the Rabbit bu
 
 If you feel plain, overlooked, or never truly known, you can say it plainly to someone: "I want someone to know me for a long time, not just for fun." A friend, a chatbot, or a warmline can hear that. Letting someone near, and staying near to someone else for years, is how Realness happens. If loneliness turns into not wanting to live, 988 takes calls and texts, and you can ask at the start whether and when the line sends police or emergency responders, since that can happen if a counselor believes there's immediate danger, so you can decide what to share.
 
-Source: Margery Williams, The Velveteen Rabbit (1922), Project Gutenberg ebook 11757 at https://www.gutenberg.org/ebooks/11757, with a local copy in [the source texts folder](source-texts/the-velveteen-rabbit.txt).
+Source: Margery Williams, The Velveteen Rabbit (1922), Project Gutenberg ebook 11757 at https://www.gutenberg.org/ebooks/11757, with a local copy in [the source texts folder](../source-texts/the-velveteen-rabbit.txt).
 
 
 ---
@@ -49601,7 +49750,7 @@ If you're feeling a strong pull to leave your life behind, you can tell someone 
 
 If you're afraid of losing someone to a sudden leaving, you can stand in the doorway rather than grab, tell them what you see and feel, ask for an hour together first, and, on a calm day, ask them to write down what they'd want you to do if it ever happens again.
 
-Source: The Wind in the Willows, by Kenneth Grahame (1908), chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/the-wind-in-the-willows.txt).
+Source: The Wind in the Willows, by Kenneth Grahame (1908), chapter 9, quoted from the [plain-text copy in the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
@@ -49662,7 +49811,7 @@ In Kenneth Grahame's The Wind in the Willows (1908), Chapter 7, "The Piper at th
 
 **Prediction and alternative route:** A reader might predict that the friends would find Portly drowned at the weir or caught in a trap, and instead they find him asleep in perfect safety, guarded by the wild spirit of the woods. An alternative route would have the friends, before rowing out, first sit beside Otter at the ford for an hour and say, "You don't have to watch alone tonight," and then search together, so the father's lonely vigil turned into a shared one from the start. What really happened is that Mole and Rat returned Portly to the ford and quietly rowed away, and as they paddled home the Rat caught one last faint sound of the piping in the reeds, a song about helping and then forgetting, which suggests the guardian of the lost keeps watching even after the friends move on.
 
-Source: Kenneth Grahame, The Wind in the Willows (1908), Chapter 7, "The Piper at the Gates of Dawn," Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289, with a local copy in [the source texts folder](source-texts/the-wind-in-the-willows.txt).
+Source: Kenneth Grahame, The Wind in the Willows (1908), Chapter 7, "The Piper at the Gates of Dawn," Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289, with a local copy in [the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
@@ -49721,7 +49870,7 @@ In Kenneth Grahame's The Wind in the Willows (1908), Mr. Toad is a wealthy, boas
 
 **Prediction and alternative route:** A reader might predict that one smashed cart would cure Toad of motor-cars, and instead his craze grows. He buys car after car and wrecks them, his friends try to lock him in his bedroom to break the habit, he escapes, steals a stranger's car, crashes it, and a magistrate sentences him to twenty years in a dungeon, a cage the book plays for laughs. An alternative route would have Rat and Mole skip the locked bedroom and the scolding and instead move into Toad Hall for a season, filling the empty house with suppers, river trips and long evening talks, so the quiet that drove Toad toward speed would be gone. What really happened is that Toad escaped the dungeon dressed as a washerwoman, had many wild adventures, and returned to win back his home with his friends, after which he became a quieter host who gave a feast for everyone who had helped him.
 
-Source: Kenneth Grahame, The Wind in the Willows (1908), chapters 2, 6, 8 and 12, Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289, with a local copy in [the source texts folder](source-texts/the-wind-in-the-willows.txt).
+Source: Kenneth Grahame, The Wind in the Willows (1908), chapters 2, 6, 8 and 12, Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289, with a local copy in [the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
@@ -49792,7 +49941,7 @@ If someone you love is in jail or prison, you can find visiting rules and phone 
 
 If you're the one inside, you can ask staff or a chaplain about visiting programs and pen-pal organizations that connect people in prison with volunteers who write and visit.
 
-Source: The Wind in the Willows, by Kenneth Grahame (1908), chapters 6 and 8, quoted from the [plain-text copy in the source texts folder](source-texts/the-wind-in-the-willows.txt).
+Source: The Wind in the Willows, by Kenneth Grahame (1908), chapters 6 and 8, quoted from the [plain-text copy in the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
@@ -49879,7 +50028,7 @@ If you've stopped inviting people over because your place is shabby or your cupb
 
 If you have a little more than a friend who wants to host, you can do what the Rat did: quietly bring the bread, and let your friend be the host.
 
-Source: The Wind in the Willows, by Kenneth Grahame (1908), chapter 5, quoted from the [plain-text copy in the source texts folder](source-texts/the-wind-in-the-willows.txt).
+Source: The Wind in the Willows, by Kenneth Grahame (1908), chapter 5, quoted from the [plain-text copy in the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
@@ -49942,7 +50091,7 @@ If you have nowhere warm to sleep tonight, in the United States you can call 211
 
 If you're someone with a warm room, you can be the Badger in your own neighborhood: let neighbors, mutual aid groups, or a local church know that on the worst nights you have a couch, a bowl of soup or a phone charger to share, so that one day someone lost in the snow can say, "I knocked, because everyone knows."
 
-Source: The Wind in the Willows, by Kenneth Grahame (1908), chapter 4, quoted from the [plain-text copy in the source texts folder](source-texts/the-wind-in-the-willows.txt).
+Source: The Wind in the Willows, by Kenneth Grahame (1908), chapter 4, quoted from the [plain-text copy in the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
@@ -50025,7 +50174,7 @@ Someone could read Mole's tears as homesick weakness. His longing is love for th
 
 If something has brought back a home or a place you left, and the longing hurts, you can say it plainly to a friend: "I suddenly miss my old home so much. Will you go back with me, even just to look?" A friend, a chatbot, or a warmline can hear that. If you don't have a home at all right now, shelters and 211 can point to a place to sleep, though 211 may say there's no room; a hospital emergency room is warm and open all night, and saying plainly "I have nowhere to sleep" puts the need in front of people paid to respond, though you might be questioned or asked to leave, so asking calmly for something specific, like a blanket or a referral, can help.
 
-Source: Kenneth Grahame, The Wind in the Willows (1908), chapter 5, "Dulce Domum," Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289, with a local copy in [the source texts folder](source-texts/the-wind-in-the-willows.txt).
+Source: Kenneth Grahame, The Wind in the Willows (1908), chapter 5, "Dulce Domum," Project Gutenberg ebook 289 at https://www.gutenberg.org/ebooks/289, with a local copy in [the source texts folder](../source-texts/the-wind-in-the-willows.txt).
 
 
 ---
@@ -50092,7 +50241,7 @@ In Shakespeare's The Winter's Tale (about 1611), Autolycus is a cheerful con man
 
 **Prediction and alternative route:** A reader might predict that Autolycus would be caught and hanged, the punishment he fears, and instead he ends the play asking the people he robbed to speak well of him, and they do. An alternative route would have the Clown, when Autolycus refuses money and claims a kinsman nearby, say, "Then let me walk you there, and if your kinsman can't help, join us at our sheep-shearing feast, there's food for everyone," so the wanderer got a meal and a seat at the table without needing to cut anyone's purse. What really happened is that Autolycus robbed the feast, helped by accident to bring the royal family back together, and finished the play with the shepherd's son swearing to the prince that he was "as honest a true fellow as any is in Bohemia," a promise made with full knowledge of who he was.
 
-Source: William Shakespeare, The Winter's Tale (about 1611), Act 4, Scenes 3 and 4, and Act 5, Scene 2, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](source-texts/the-winters-tale.txt).
+Source: William Shakespeare, The Winter's Tale (about 1611), Act 4, Scenes 3 and 4, and Act 5, Scene 2, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](../source-texts/the-winters-tale.txt).
 
 
 ---
@@ -50199,7 +50348,7 @@ If you've taken in a child who needed a home, grandchild, foster child, a neighb
 
 *Afterward:* King Leontes chose to have his newborn daughter carried away and left in a storm, and the old shepherd chose to pick her up. In Lorraine's story, the people who write shelter rules chose to turn away a pregnant sixteen-year-old without a guardian's signature, which left her sleeping in a car until her baby went into foster care. Lorraine's buckled car seat and the three laundry baskets show what picking up the cold one looks like in daily life. And the apartment with a radiator that finally let a mother keep her child shows what would have spared everyone the night drive in the first place.
 
-Source: William Shakespeare, The Winter's Tale (about 1611), Act 3, Scene 3, with references to Act 4 and Act 5, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](source-texts/the-winters-tale.txt).
+Source: William Shakespeare, The Winter's Tale (about 1611), Act 3, Scene 3, with references to Act 4 and Act 5, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](../source-texts/the-winters-tale.txt).
 
 
 ---
@@ -50319,7 +50468,7 @@ If someone with power over you is acting on a false story, you can say plainly, 
 
 *Afterward:* King Leontes chose to threaten a woman with fire for telling the truth, and Paulina named him as the one building it. The house supervisor in Gwendolyn's story chose to send a man in hospital socks into minus-eleven wind, and the people running that hospital chose to force out the nurse who refused, rather than make the rule that would have kept him inside. A man sent out that way can lose toes or his life on a bus shelter bench built with armrests so nobody can lie down. Gwendolyn's time-stamped chart note, her hand-knitted socks and the coat closets now standing by ambulance doors in forty-one hospitals show what one person who refuses to hold the torch can start.
 
-Source: William Shakespeare, The Winter's Tale (about 1611), Act 2, Scene 3, and Act 3, Scene 2, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](source-texts/the-winters-tale.txt).
+Source: William Shakespeare, The Winter's Tale (about 1611), Act 2, Scene 3, and Act 3, Scene 2, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](../source-texts/the-winters-tale.txt).
 
 
 ---
@@ -50434,7 +50583,7 @@ If you've just given birth and you're without rest, without help, or separated f
 
 *Afterward:* King Leontes chose to drag a woman from childbed into a public trial, and every lord in his court chose to stand by and watch. The owners and managers of Thandiwe's warehouse chose a leave policy that sends a woman back to lifting totes eleven days after surgery, under a points rule that would cost her an apartment and push her baby onto an air mattress in an unsafe basement if she rested. They also chose a supply closet with a mop bucket as the place a mother makes food for her child. Ruth's granola bars and the five folded twenties left outside the closet door show what a coworker with a little spare money and attention can offer, while paid leave from the first day of a job would keep any woman from needing that closet at all.
 
-Source: William Shakespeare, The Winter's Tale (about 1611), Act 3, Scene 2, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](source-texts/the-winters-tale.txt).
+Source: William Shakespeare, The Winter's Tale (about 1611), Act 3, Scene 2, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](../source-texts/the-winters-tale.txt).
 
 
 ---
@@ -50776,7 +50925,7 @@ The banquet at the top of this page, where Timon serves his false friends covere
 
 **Prediction and alternative route:** A reader who saw Timon's generosity in the first act might predict that his friends would rush to help him when he fell, and instead every one refused. An alternative route could have just one of those friends, Lucullus or Sempronius, show up at Timon's door with the fifty talents and say, "You fed me for years. Let me feed you now," so the curse is never spoken and Timon learns that at least one gift had planted love. What really happened is that Timon walked into the woods, found gold while digging for roots and gave it away to bandits and soldiers to spread more harm, turned away even his faithful steward's company, and died alone by the sea, leaving an epitaph cursing everyone who passed.
 
-Source: William Shakespeare, Timon of Athens (about 1606), Act 1, Scene 2, Act 3, Scenes 1 and 6, and Act 4, Scenes 1 and 3, Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536, with a local copy in [the source texts folder](source-texts/timon-of-athens.txt).
+Source: William Shakespeare, Timon of Athens (about 1606), Act 1, Scene 2, Act 3, Scenes 1 and 6, and Act 4, Scenes 1 and 3, Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536, with a local copy in [the source texts folder](../source-texts/timon-of-athens.txt).
 
 
 ---
@@ -50913,7 +51062,7 @@ If you've lost your work and your housing at once, you can say it plainly: "I lo
 
 *Afterward:* Timon's creditors chose to strip a house bare, and the owners of Marisa's grocery chain chose to close a store, scatter thirty-one people into the sea of air and order the remaining good food padlocked in a dumpster, which means bread goes to waste beside workers about to lose their paychecks, and some of those workers may soon not know how to feed their own children. Flavius shared his purse, and Marisa shared the food and opened the break room for people to say their fears out loud. The six-foot receipt roll of who needs what and who has what shows coworkers turning a closing into a web of rides, jobs and pantries, and Earl's green banana photo shows that a fellowship can outlive the building it formed in.
 
-Source: William Shakespeare, Timon of Athens (about 1606), Act 4, Scene 2, with a reference to Act 4, Scene 3, Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536, with a local copy in [the source texts folder](source-texts/timon-of-athens.txt).
+Source: William Shakespeare, Timon of Athens (about 1606), Act 4, Scene 2, with a reference to Act 4, Scene 3, Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536, with a local copy in [the source texts folder](../source-texts/timon-of-athens.txt).
 
 
 ---
@@ -50968,7 +51117,7 @@ Some people say touch is healthy, so people should touch more and anyone who res
 
 - [When the money runs out and what a person can do to stay fed and housed](when-the-money-runs-out.md) lays out the order of doors to knock on, beginning with the government offices that hold the public's money.
 - [Deep conversation with strangers and why hesitation makes sense](deep-conversation-with-strangers-goes-better-than-expected.md) explains why caution with people who haven't earned trust is protective.
-- [The emotional framework folder](../emotional-framework) describes what loneliness and fear signal and what each emotion needs.
+- [The emotional framework folder](../../emotional-framework) describes what loneliness and fear signal and what each emotion needs.
 
 ## Sources:
 
@@ -51166,7 +51315,7 @@ The speech at the top of this page, Ulysses warning Achilles that "Time hath, my
 
 **Prediction and alternative route:** A reader who heard Hector say "I am unarm'd" might predict that a warrior who cared about fame would at least let him pick up his sword, and instead Achilles ordered the stabbing on the spot. An alternative route could have Achilles, seeing Hector bareheaded and tired at sunset, say, "Not like this. Tomorrow, on equal ground," and walk back to his tent to sit beside Patroclus's body and weep at last, so that Hector goes home that night to his wife. What really happened is that Hector was killed unarmed by a crowd, his body was dragged through the field, Troilus swore endless revenge, and the play ends with no peace at all, only more grief and more war.
 
-Source: William Shakespeare, Troilus and Cressida (about 1602), Act 3, Scene 3, and Act 5, Scenes 7, 8 and 10, Project Gutenberg ebook 1528 at https://www.gutenberg.org/ebooks/1528, with a local copy in [the source texts folder](source-texts/troilus-and-cressida.txt).
+Source: William Shakespeare, Troilus and Cressida (about 1602), Act 3, Scene 3, and Act 5, Scenes 7, 8 and 10, Project Gutenberg ebook 1528 at https://www.gutenberg.org/ebooks/1528, with a local copy in [the source texts folder](../source-texts/troilus-and-cressida.txt).
 
 
 ---
@@ -51412,7 +51561,7 @@ If people around you insist you're imagining things you know are real, or label 
 
 *Afterward:* Sir Toby, Maria and Feste chose to tie up a man and call his protests proof of madness, and in Terrence's story the staff who held him chose to lock him in a room, take his phone and treat every sentence he spoke as evidence against him, which can cost a person a job, an apartment and a pet left without food in the days a hold lasts. A person who says "I feel like I'm drowning" might find a voice like Gloria's through a peer-run warmline, staffed by people who have been held themselves, where calls usually don't lead to police or ambulances arriving. Policies vary, so asking at the start of the call what happens to what you share lets a person decide how much to say. The man with the gray ponytail and his number on a puzzle box flap show the kind of help Terrence was reaching for all along: someone who believed his first sentence.
 
-Source: William Shakespeare, Twelfth Night (about 1601), Act 2, Scene 3, Act 3, Scene 4, Act 4, Scene 2 and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](source-texts/twelfth-night.txt).
+Source: William Shakespeare, Twelfth Night (about 1601), Act 2, Scene 3, Act 3, Scene 4, Act 4, Scene 2 and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](../source-texts/twelfth-night.txt).
 
 
 ---
@@ -51482,7 +51631,7 @@ If you're carrying a love you haven't said, you can write down, plainly, what yo
 
 If someone has said their love to you fully, you can answer as plainly as they spoke, yes, no or "tell me more," so they aren't left singing to the hills.
 
-Source: Twelfth Night, by William Shakespeare (around 1601), Act 1, Scene 5, quoted from the [plain-text copy in the source texts folder](source-texts/twelfth-night.txt).
+Source: Twelfth Night, by William Shakespeare (around 1601), Act 1, Scene 5, quoted from the [plain-text copy in the source texts folder](../source-texts/twelfth-night.txt).
 
 
 ---
@@ -51621,7 +51770,7 @@ If you loved someone deeply and they built a life that has no room for you, you 
 
 *Afterward:* The deputy who taped the orange eviction notice to Simone's door was carrying out an order from people who chose to put a woman out, which left her sleeping in a gym parking lot until a friend's couch caught her. Antonio and Cordelia both gave without counting, and both were met by a face that showed no recognition, which can feel like the giving never happened. Here's a possibility: shame about a bad season can make the person who was rescued hide the rescuer, since the rescuer is a living reminder of the trash bags and the tears. Cordelia's stamped letter shows one gentle way through, which is naming plainly what was missed, cereal out of mugs at one in the morning, without asking for public credit.
 
-Source: William Shakespeare, Twelfth Night (about 1601), Act 3, Scenes 3 and 4, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](source-texts/twelfth-night.txt).
+Source: William Shakespeare, Twelfth Night (about 1601), Act 3, Scenes 3 and 4, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](../source-texts/twelfth-night.txt).
 
 
 ---
@@ -51749,7 +51898,7 @@ If you love someone, or need something deeply, and haven't said it, you can prac
 
 *Afterward:* Viola and Julian both kept a love secret because saying it out loud risked losing the closeness they already had, and both paid with years of sitting beside the person they loved, smiling while the love went unsaid. The phone that delivered Nadia's engagement to Julian in the middle of a church basement shows how screens now deliver the end of an unspoken hope with no warning, between one piano string and the next. Julian's plan to name what he's looking for in the first month instead of the eleventh year is the lesson he took from the statue: love that's never spoken leaves a blank where a whole life could have been written.
 
-Source: William Shakespeare, Twelfth Night (about 1601), Act 2, Scene 4, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](source-texts/twelfth-night.txt).
+Source: William Shakespeare, Twelfth Night (about 1601), Act 2, Scene 4, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](../source-texts/twelfth-night.txt).
 
 
 ---
@@ -51806,7 +51955,7 @@ In Shakespeare's Twelfth Night (about 1601), Malvolio is the strict, proud stewa
 
 **Prediction and alternative route:** A reader might predict that Olivia would see through the joke and protect her steward, and she does try to help, but Maria and Sir Toby step in, call him mad and lock him in a dark room. An alternative route would have one of the pranksters stop laughing in the garden and say, "This has gone far enough, he's hurting," then tell Malvolio the truth and sit with him while the sting passed, so the joke ended at the stockings instead of at the ropes. What really happened is that the laughter grew into imprisonment, the trick was revealed only at the end, and Malvolio left the stage vowing revenge, while the Duke sent someone to "entreat him to a peace," the last hope in the play that the man in the yellow stockings might still be brought back to the table.
 
-Source: William Shakespeare, Twelfth Night (about 1601), Act 1, Scene 5, Act 3, Scenes 2 and 4, Act 4, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](source-texts/twelfth-night.txt).
+Source: William Shakespeare, Twelfth Night (about 1601), Act 1, Scene 5, Act 3, Scenes 2 and 4, Act 4, Scene 2, and Act 5, Scene 1, Project Gutenberg ebook 1526 at https://www.gutenberg.org/ebooks/1526, with a local copy in [the source texts folder](../source-texts/twelfth-night.txt).
 
 
 ---
@@ -52081,7 +52230,7 @@ Mr. Symmes at the top of this page refused to be "hunter and catcher for other f
 
 ## Source:
 
-Harriet Beecher Stowe, Uncle Tom's Cabin (1852), chapter 7, "The Mother's Struggle," and chapter 40, "The Martyr," Project Gutenberg ebook 203 at https://www.gutenberg.org/ebooks/203, with a local copy in [the source texts folder](source-texts/uncle-toms-cabin.txt).
+Harriet Beecher Stowe, Uncle Tom's Cabin (1852), chapter 7, "The Mother's Struggle," and chapter 40, "The Martyr," Project Gutenberg ebook 203 at https://www.gutenberg.org/ebooks/203, with a local copy in [the source texts folder](../source-texts/uncle-toms-cabin.txt).
 
 
 ---
@@ -52178,7 +52327,7 @@ The quote at the center of this section is the answer the enslaved girl Topsy gi
 
 **The emotional energies side by side:** the real path runs through a girl who believes nobody made her, an adult who can't bear her touch and a dying child whose hand on her shoulder finally lets her weep. The alternative path runs through one question about the old woman who cared for her and an adult who doesn't flinch. Topsy's need is the same in both paths. The difference is whether the grown woman responsible for her had to watch a dying child show her what love looked like, or offered it herself from the first day.
 
-Source: Uncle Tom's Cabin, by Harriet Beecher Stowe (1852), chapters 20 and 25, quoted from the [plain-text copy in the source texts folder](source-texts/uncle-toms-cabin.txt).
+Source: Uncle Tom's Cabin, by Harriet Beecher Stowe (1852), chapters 20 and 25, quoted from the [plain-text copy in the source texts folder](../source-texts/uncle-toms-cabin.txt).
 
 
 ---
@@ -52273,7 +52422,7 @@ The quote at the center of this section is the line about George Harris, who esc
 
 **The emotional energies side by side:** the real path runs through a warm table, a frightened flight, gunfire among the rocks and then the startling sight of a hunter tucked into a clean Quaker bed and turned toward a gentler life. The alternative path runs through many tables instead of one, which would have spared everyone the guns. Simeon's promise to care for the slaveholder as for the slave proved true in the book. The difference is how many other people in Ohio and Indiana were willing to set a plate before anyone reached for a gun.
 
-Source: Uncle Tom's Cabin, by Harriet Beecher Stowe (1852), chapter 13, quoted from the [plain-text copy in the source texts folder](source-texts/uncle-toms-cabin.txt).
+Source: Uncle Tom's Cabin, by Harriet Beecher Stowe (1852), chapter 13, quoted from the [plain-text copy in the source texts folder](../source-texts/uncle-toms-cabin.txt).
 
 
 ---
@@ -52372,7 +52521,7 @@ The quote at the center of this section is the narrator's explanation of how Sen
 
 **The emotional energies side by side:** the real path runs through a confident vote, a rainy night, a dead child's cap on a stranger's son and a muddy drive that breaks the very law he passed. The alternative path runs through one afternoon of listening before the vote. The senator's good heart is the same in both paths. The difference is whether he met a fugitive's face before he cast his vote, or only after it had already turned into law for everyone else.
 
-Source: Uncle Tom's Cabin, by Harriet Beecher Stowe (1852), chapter 9, quoted from the [plain-text copy in the source texts folder](source-texts/uncle-toms-cabin.txt).
+Source: Uncle Tom's Cabin, by Harriet Beecher Stowe (1852), chapter 9, quoted from the [plain-text copy in the source texts folder](../source-texts/uncle-toms-cabin.txt).
 
 
 ---
@@ -52432,6 +52581,39 @@ A careless view holds that wages should be left entirely to employers no matter 
 - National Low Income Housing Coalition on Out of Reach 2025: https://nlihc.org/resource/nlihc-releases-out-reach-2025-high-cost-housing
 - National Low Income Housing Coalition on common jobs that fall short: https://nlihc.org/resource/16-2-out-reach-high-cost-housing
 - National Low Income Housing Coalition press release (July 2025): https://nlihc.org/news/nlihc-releases-out-reach-2025-high-cost-housing
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/what-a-no-can-open.md
+
+# What a no can open
+
+**Emotional energy:** Stinging and then slowly widening. A person hears no to a date or to a deeper conversation and feels the floor tilt for a moment. Then the person walks home and finds that the no has opened a window onto their own heart and onto the fears other people carry.
+
+## The old script that shuts a mind down:
+
+Many people learn one script for hearing no. The script says to stop asking and stop talking and stop thinking about the person and the feeling and go hide in a corner until the sting fades. Part of that script protects the person who said no because pressure after a refusal can frighten them and teach everyone nearby that saying no carries a price. The rest of that script harms the person who heard no because it asks them to shut down their own mind. A person told to stop thinking about rejection can end up carrying the loneliness alone and in silence for years. That silence can turn into hopelessness about ever finding a village or a family. In some people it can sour into resentment because the hurt never got a safe place to be felt.
+
+## Two things that can both be true:
+
+The no comes first. The person who said no keeps every right to their boundary and owes nobody an explanation. The person who heard no names the boundary and thanks them and steps away so the boundary stays safe. The second truth sits right beside the first. The person who heard no keeps every right to their own inner life. They can feel the ache of disconnection and the sting of being turned away. They can think about what happened for as long as their mind wants to. Thinking harms no one's mind or body. A boundary governs what one person does toward another person. A boundary never governs what happens inside the other person's own heart.
+
+## Turning the no over at home:
+
+A person who goes home after a no can treat the evening as a deep dive into the human condition instead of a punishment. They might ask what the no means to them. Maybe the no touched an old fear of being unwanted from a childhood where nobody asked how they felt. Maybe it brought up grief that their whole town seems to have no place where people talk about hearts and souls. They might also wonder what the no might have meant to the other person, and every answer is a guess they can label as a guess. Perhaps the other person feared a man's size in a quiet parking lot. Perhaps they feared being left alone with a family and no food or rent. Perhaps they were grieving someone else and had no room left for anyone new. None of those guesses gets carried back to the person who said no. The guesses become a map of what people around them might be afraid of. That map can help the person approach the next conversation with more care and help them build communities where those fears have answers.
+
+## Writing about the topic without naming anyone:
+
+A person who wants to share what they learned can write about the topic in general. They might post a reflection on how scary it can be to say no to someone bigger than you. They might write about how lonely it can be to hear no in a town with no village. They leave out names and places and details that could point to a real person because the reflection is about the human condition and not about the one person who set the boundary. Writing like that can help readers who carry the same ache feel less alone. It can help readers who say no feel understood. Nobody gets pressured or exposed.
+
+## Voicing loneliness without crossing the boundary:
+
+The no covers one thing with one person. If that person starts a conversation later, the person who heard no can say plainly that they want a deep relationship with someone else. They can name the other person as off limits in the same breath and ask whether they know anyone looking for the same depth. That keeps the loneliness unmasked and the boundary whole. It also opens a door to introductions that might grow into a village.
+
+## The no as a doorway:
+
+A no can close one door and open a wider room at the same time. The closed door belongs to the person who said no and stays closed. The wider room belongs to the person who heard no. In that room they can learn what they need and what others fear. There they can practice caring for themselves and for strangers in a pro-human nonviolent way that reaches deeper than "stop thinking about it."
 
 
 ---
@@ -52514,7 +52696,7 @@ The angel says he saw "death in his face" when Simon walked past, and saw him "a
 
 ## What might have been going on inside:
 
-The book leaves most of these feelings unspoken, which makes every line here a possibility rather than a fact, shaped by the library's [emotional framework](../emotional-framework/emotional-framework.md).
+The book leaves most of these feelings unspoken, which makes every line here a possibility rather than a fact, shaped by the library's [emotional framework](../../emotional-framework/emotional-framework.md).
 
 Simon, walking past the shrine, might be feeling fear, frugality, and a guilt he tries to outrun. His fear might be imagining robbery or worse, and his frugality might be counting how little he has to give. His guilt catches him in the road, which might be the moment his emotions refuse to let a plan stand that ignores a dying man.
 
@@ -52563,7 +52745,7 @@ The plan that works in the story is one worth borrowing. Simon doesn't argue abo
 
 **Emotional energy:** Sweeping and reflective, what centuries of stories reveal about human needs.
 
-By this point the library holds about 250 reflections on passages from 71 public domain books, all in the [source texts folder](source-texts/README.md). They span three centuries and many kinds of writing: Shakespeare's plays from around 1600, Victorian novels by Dickens, Gaskell, the Brontës and George Eliot, Hugo's Les Misérables from France, Andersen's and Wilde's fairy tales, Shelley's Frankenstein and Stoker's Dracula, American stories by O. Henry and Porter, Canadian and Swiss children's books, Helen Keller's autobiography, and reporting by Jack London and Jacob Riis from the slums of London and New York.
+By this point the library holds about 250 reflections on passages from 71 public domain books, all in the [source texts folder](../source-texts/README.md). They span three centuries and many kinds of writing: Shakespeare's plays from around 1600, Victorian novels by Dickens, Gaskell, the Brontës and George Eliot, Hugo's Les Misérables from France, Andersen's and Wilde's fairy tales, Shelley's Frankenstein and Stoker's Dracula, American stories by O. Henry and Porter, Canadian and Swiss children's books, Helen Keller's autobiography, and reporting by Jack London and Jacob Riis from the slums of London and New York.
 
 This page steps back from single quotes and asks whether any patterns run through all of them, or whether it's just a pile of unrelated stories. It also asks the question the patterns raise: if writers have been describing the same suffering for four hundred years, why do people without money today still have such a struggle getting food, shelter and someone to talk to?
 
@@ -52680,7 +52862,7 @@ If you're hungry, without a bed, or alone right now, the people in these books w
 
 If you have a door, these books ask you the same question in a hundred different voices: who is standing outside it tonight?
 
-Sources: the 71 public domain texts in the [source texts folder](source-texts/README.md), and the library's reflections on them listed in the [index](index.md).
+Sources: the 71 public domain texts in the [source texts folder](../source-texts/README.md), and the library's reflections on them listed in the [index](index.md).
 
 
 ---
@@ -53458,7 +53640,7 @@ Hindley, master of the house, held the power to make Heathcliff part of the fami
 
 If you've been made to feel like you're nothing, you can tell someone you trust exactly what's happening, and ask them to tell you what they see in you. A teacher, a counselor, a friend, a warmline, or a chatbot can hear that, though some adults are required to report concerns about a child's safety to child protection agencies, which can lead to a caseworker visit, so asking first what would happen next can help.
 
-Source: Emily Brontë, Wuthering Heights (1847), chapter 7, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).
+Source: Emily Brontë, Wuthering Heights (1847), chapter 7, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---
@@ -53549,7 +53731,7 @@ If you're the one who feels left behind, the one who heard "it would degrade me"
 
 ## Source:
 
-Emily Brontë, Wuthering Heights (1847), chapter 9, with references to later chapters, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).
+Emily Brontë, Wuthering Heights (1847), chapter 9, with references to later chapters, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---
@@ -53678,7 +53860,7 @@ The overheard conversation at the top of this page happens later in chapter 9, b
 
 **Prediction and alternative route:** A reader who saw Hindley carry his screaming son upstairs might predict a death on the stairs, and it was only Heathcliff's chance arrival that prevented one. An alternative route could have the doctor, Kenneth, who knew how far Hindley had fallen, visit that morning with Joseph the servant and sit with Hindley over breakfast while he was still sober, asking about Frances until the tears that had never flowed finally did, so that by evening there is no brandy on the dresser and Hareton sleeps in his own bed. What really happened is that Hindley went on drinking and gambling until he lost Wuthering Heights itself to Heathcliff and died young, and Hareton grew up under the man who had caught him, raised rough and unschooled as a kind of revenge on his father.
 
-Source: Emily Brontë, Wuthering Heights (1847), chapter 9, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).
+Source: Emily Brontë, Wuthering Heights (1847), chapter 9, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---
@@ -53761,7 +53943,7 @@ Hindley, who beat and degraded the orphan Heathcliff, and Heathcliff, who did th
 
 If you've been at war with a sibling, cousin, or someone else from the same troubled family, you might ask them plainly, "Have you been on my side in ways I never noticed?" And if you owe an apology, you can offer one, and pair it with something that meets what they actually need. A friend, a chatbot, or a warmline can help you find the words.
 
-Source: Emily Brontë, Wuthering Heights (1847), chapter 32, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).
+Source: Emily Brontë, Wuthering Heights (1847), chapter 32, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---
@@ -53896,7 +54078,7 @@ Years after the boy by the kitchen fire swore to pay Hindley back, the grown Hea
 
 **Prediction and alternative route:** A reader who heard "I grind with greater energy in proportion to the increase of pain" might predict Heathcliff killing someone, and the book is darker in a slower way, because he keeps people trapped, hungry for affection and afraid for years without ever being stopped. An alternative route could have someone sit with the boy by the kitchen fire that Christmas night and ask him about the shove and the mocking, and keep asking for years, so the plan never grows teeth and Isabella never meets a man who calls her a worm. What really happened is that Isabella escaped on her own months later, running across the moors to the Grange, and Heathcliff's cruelty went on for another generation until he died alone, so the book shows both the cost of no one stepping in and how much it took for one woman to get out.
 
-Source: Emily Brontë, Wuthering Heights (1847), chapters 7 and 14, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).
+Source: Emily Brontë, Wuthering Heights (1847), chapters 7 and 14, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---
@@ -53981,7 +54163,7 @@ If you've arrived in a home where you feel unwanted, you can tell a teacher, a c
 
 **The emotional energies side by side:** the real path runs through a mother's fury, a crushed fiddle blamed on a stranger, a child spat on and left on a cold landing on his very first night. The alternative path runs through one question about whether he has eaten and one pair of old boots offered. Heathcliff's whole life of revenge in the book starts in this house, and the alternative shows how different a first night could have been with a warm welcome instead of a landing.
 
-Source: Emily Brontë, Wuthering Heights (1847), chapter 4, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](source-texts/wuthering-heights.txt).
+Source: Emily Brontë, Wuthering Heights (1847), chapter 4, Project Gutenberg ebook 768 at https://www.gutenberg.org/ebooks/768, with a local copy in [the source texts folder](../source-texts/wuthering-heights.txt).
 
 
 ---
@@ -54050,4 +54232,4 @@ If you never learned to read well, or were told you were stupid, it's not too la
 
 If you know someone who never had the chance to learn, you can offer what Catherine finally offered: a book, your time, and no laughter.
 
-Source: Wuthering Heights, by Emily Brontë (1847), chapters 4, 6, 17, 21, 32 and 33, quoted from the [plain-text copy in the source texts folder](source-texts/wuthering-heights.txt).
+Source: Wuthering Heights, by Emily Brontë (1847), chapters 4, 6, 17, 21, 32 and 33, quoted from the [plain-text copy in the source texts folder](../source-texts/wuthering-heights.txt).
