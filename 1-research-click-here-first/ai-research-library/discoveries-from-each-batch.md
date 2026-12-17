@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 241: fourteen people on sixteen shillings, and help that flowed uphill:
+
+- **A joke about eating grass sits beside an empty pot:** in The Secret Garden Martha laughs that the moor air fattens her eleven siblings and they eat grass like the wild ponies, because twelve children on sixteen shillings a week leaves porridge as the struggle.
+- **The poorest house was richest in connection:** the Sowerby cottage is cramped and hungry, but Mrs Sowerby is the warmest, wisest adult in the book, and stories of her cottage bring two lonely rich children to life.
+- **Help flowed uphill before it flowed down:** Mrs Sowerby sends pails of milk and hot currant buns to the master's son before anyone at the manor thinks of her children, while in the alternative the manor's housekeeper packs a basket and the estate owner raises the laborers' wages.
+
 ## Run 240: the shortest true sentence at a farmhouse door:
 
 - **A request stripped to its bones:** in Jane Eyre, after a day of offering gloves and a handkerchief and asking about work, Jane says only "Will you give me a piece of bread? for I am very hungry," and the farmer cuts her a thick slice without a word.

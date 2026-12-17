@@ -793,3 +793,13 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Will you give me a piece of bread? for I am very hungry." He cast on me a glance of surprise; but without answering, he cut a thick slice from his loaf, and gave it to me.
 
 > "Well lass," replied a voice within, "give it her if she's a beggar. T' pig doesn't want it."
+
+### Chapters 4, 14 and 24, sixteen shillings a week:
+
+> "Eh! you should see 'em all," she said. "There's twelve of us an' my father only gets sixteen shilling a week. I can tell you my mother's put to it to get porridge for 'em all. They tumble about on th' moor an' play there all day an' mother says th' air of th' moor fattens 'em. She says she believes they eat th' grass same as th' wild ponies do."
+
+> To talk about Dickon meant to talk about the moor and about the cottage and the fourteen people who lived in it on sixteen shillings a week—and the children who got fat on the moor grass like the wild ponies.
+
+> two tin pails and revealed that one was full of rich new milk with cream on the top of it, and that the other held cottage-made currant buns folded in a clean blue and white napkin, buns so carefully tucked in that they were still hot
+
+> They actually awoke to the fact that as Mrs. Sowerby had fourteen people to provide food for she might not have enough to satisfy two extra appetites every day. So they asked her to let them send some of their shillings to buy things.
