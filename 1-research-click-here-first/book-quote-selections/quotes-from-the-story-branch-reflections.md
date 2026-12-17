@@ -1109,3 +1109,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > They washed his wounds,—they provided a rude bed, of some refuse cotton, for him to lie down on; and one of them, stealing up to the house, begged a drink of brandy of Legree, pretending that he was tired, and wanted it for himself. He brought it back, and poured it down Tom's throat.
 
 > "O, Tom!" said Quimbo, "we's been awful wicked to ye!"
+
+## Great Expectations, by Charles Dickens, Glad you enjoy it:
+
+### Chapter 1:
+
+> "You young dog," said the man, licking his lips, "what fat cheeks you ha' got."
+
+> "You get me a file." He tilted me again. "And you get me wittles." He tilted me again. "You bring 'em both to me." He tilted me again. "Or I'll have your heart and liver out." He tilted me again.
+
+> I was dreadfully frightened, and so giddy that I clung to him with both hands, and said, "If you would kindly please to let me keep upright, sir, perhaps I shouldn't be sick, and perhaps I could attend more."
+
+> You fail, or you go from my words in any partickler, no matter how small it is, and your heart and your liver shall be tore out, roasted, and ate.
+
+> A boy may lock his door, may be warm in bed, may tuck himself up, may draw the clothes over his head, may think himself comfortable and safe, but that young man will softly creep and creep his way to him and tear him open.
+
+### Chapter 3:
+
+> He was gobbling mincemeat, meatbone, bread, cheese, and pork pie, all at once: staring distrustfully while he did so at the mist all round us, and often stopping—even stopping his jaws—to listen.

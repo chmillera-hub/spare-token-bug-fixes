@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 259: a starving man in leg irons threatening a child at his parents' graves:
+
+- **A threat that turns a child into meat:** in Great Expectations the escaped convict tells Pip his "heart and your liver shall be tore out, roasted, and ate" unless he brings a file and food, tilting the boy backward over a tombstone "so as to give me a greater sense of helplessness and danger."
+- **A fear planted in a child's bed:** the invented "young man" who can "softly creep and creep his way" to a boy locked warm in bed takes away a child's last safe place, and Pip carries that terror home alone.
+- **Hunger explains the want, never the terror:** the man is soaked, lamed and starving, so bread and a file were emergencies someone should have met, and the next morning, fed and spoken to kindly, the threats fall away and he wipes his eyes and says "Thankee, my boy."
+
 ## Run 258: a man killed for refusing to hunt two hiding women:
 
 - **A life reduced to obey or die:** in Uncle Tom's Cabin Simon Legree tells Tom "I'll conquer ye, or kill ye!" and "I'll count every drop of blood there is in you," turning a person into a container to be emptied, all to force him to betray two women hiding for their lives.
