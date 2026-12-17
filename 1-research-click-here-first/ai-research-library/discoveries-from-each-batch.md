@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 279: a room of hungry men drawing lots for a killing:
+
+- **How fast a hurt room climbs:** in Mary Barton the men go from "a bit on a fright" to "beaten within an inch of his life" to "beaten till no life were left in him" in three voices, then draw lots on scraps of the very paper Harry Carson's mocking cartoon was drawn on, so the killing is spread across many hands.
+- **Hunger, refusal and mockery stacked together:** starving children, masters saying "No" while trade mends, and then a cartoon that John Slater says makes "game on what they've never knowed" turn a plea for "bellyfuls" into rage at being treated as less than people.
+- **The story that pointed the other way:** that same morning Barton saw a strikebreaker blinded by acid crying for his wife Mary, and the striker who threw it sold his mother's watch to send the man money, which shows the room the real body on the end of violence, a lesson the new conversation says to stay with until no one draws a lot.
+
 ## Run 278: a woman between a starving crowd and a silent mill owner:
 
 - **Speak to them as human beings:** in North and South Margaret begs Thornton to "Speak to your workmen as if they were human beings" and not let soldiers "cut down poor creatures who are driven mad," while he calls the strikers "men that make themselves into wild beasts."

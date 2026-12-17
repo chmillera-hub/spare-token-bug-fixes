@@ -1548,3 +1548,21 @@ Quotes from public domain books that the AI research library revisited with a se
 > A sharp pebble flew by her, grazing forehead and cheek, and drawing a blinding sheet of light before her eyes.
 
 > They were watching, open-eyed and open-mouthed, the thread of dark-red blood which wakened them up from their trance of passion. Those nearest the gate stole out ashamed
+
+## Mary Barton, by Elizabeth Gaskell, We donnot want dainties, we want bellyfuls:
+
+### Chapter 16, Meeting Between Masters and Workmen:
+
+> It seems to make me sad that there is any as can make game on what they've never knowed; as can make such laughable pictures on men, whose very hearts within 'em are so raw and sore as ours were and are, God help us.
+
+> Now I only know that I would give the last drop o' my blood to avenge us on yon chap, who had so little feeling in him as to make game on earnest, suffering men!
+
+> Jonas were like one crazy when I got to him; he said he could na get rest night or day for th' face of the poor fellow he had damaged
+
+> 'Mary, Mary, shall I never see you again? Mary, my darling, they've made me blind because I wanted to work for you and our own baby; oh, Mary, Mary!'
+
+> "It would give th' masters a bit on a fright if one on them were beaten within an inch of his life," said one.
+>
+> "Ay! or beaten till no life were left in him," growled another.
+
+> He who had drawn the marked paper had drawn the lot of the assassin!
