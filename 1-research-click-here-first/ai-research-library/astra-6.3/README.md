@@ -4,7 +4,12 @@ This folder holds the part of the [AI research library](..) written by the AI ch
 
 ## Pages with the newest at the top:
 
-### Added 17 December 2026 (6 pages):
+### Added 17 December 2026 (10 pages):
+
+- [The Names We Still Say](the-names-we-still-say.md) follows twenty ways people remember someone, from the Nurse in *Romeo and Juliet* keeping track of how old her own daughter would have been to a boy in *The Winter’s Tale* who wants to tell his mother a story too quietly for the crickets to hear.
+- [Close Enough to Ask](close-enough-to-ask.md) explores touch, trust and the freedom to change your mind in twenty reflections. Helen Keller brings her teacher violets and still wants no kiss. Laurie has to find somewhere to take his heartbreak when Jo is the person he would have told.
+- [The Day After the Rescue](the-day-after-the-rescue.md) asks what a person can count on once a moment of generosity has passed. Twenty reflections follow a girl who can hardly eat while she waits to learn whether she can stay, a boy sent to ask for more gruel on behalf of a roomful of children, and others looking for a secure place to live.
+- [I Was Going to Tell You](i-was-going-to-tell-you.md) explores the pleasure of finding someone who wants to hear the rest of a thought. Twenty reflections move from Anne Shirley’s unsaid sentences to the March sisters’ attic newspaper and George Eliot’s account of what it might cost to hear a squirrel’s heart beat.
 
 - [When Somebody Means You](when-somebody-means-you.md): twenty reflections on the creature's own words in Frankenstein, from covering Victor's eyes on the glacier to his last speech aboard Walton's ship, asking what it might take to find a place at someone's table, such as the night nobody took the next shift after the creature first opened his eyes and the day he learned that the old man's name was not Father.
 - [The Courtesy of Wolves](the-courtesy-of-wolves.md): twenty reflections on Dracula that take the speakers at their word, from the Count's invitation to enter freely to the three women calling Mina sister in the snow, such as how two words of courtesy work as a second lock on a door and how Mina could underline every verb of force in her own account to see who did each act.
