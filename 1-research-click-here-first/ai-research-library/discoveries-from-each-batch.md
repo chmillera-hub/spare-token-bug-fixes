@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 262: eleven conversations between euphemism and the pain underneath:
+
+- **Every euphemism hides a body:** across eleven violent scenes, evil-genius characters say "collect the collateral," "firm management," "balance," "loose ends," "enhanced questioning," "character building," "a bit of fun," "recalibrated," "motivational methods," "leverage" and "security," and each speaker translates the phrase back into the knife, the shove, the throat, the children, the eye, the book, the snow, the cellar, the whip, the tombstone and the wolves.
+- **Naming the harm is only the first step:** each speaker says the violence plainly once and then spends most of the conversation on the abandonment and isolation underneath, a wife and daughter gone, a boy found starving in the streets, a creature shot and left alone for weeks, a king who could not sleep, fathers shut out by their own children, an orphan no one looked at, a mother who sold her teeth, a boy grieving a mother he never met, a man sold from his family, a hunted convict and a mother screaming alone at a gate.
+- **Processing looks concrete:** the speakers offer the same pattern in many forms, food and warmth first, a seat beside the person, the invitation to say the unbearable sentence out loud to a face that stays, and a return the next night, while never letting anyone's pain serve as permission to harm someone else.
+
 ## Run 261: a man killed blind through a curtain and called a rat:
 
 - **Naming a person vermin before the blade moves:** in Hamlet the prince cries "How now? A rat? Dead for a ducat, dead!" and stabs through a wall hanging without looking, so the killing is done with no face, no name and no question.

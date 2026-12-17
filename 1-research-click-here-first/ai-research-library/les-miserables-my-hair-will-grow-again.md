@@ -138,6 +138,24 @@ Some months after Fantine sold her hair and her front teeth for her daughter, sh
 
 **From Javert's side:** A guess at Javert's view is that he believes order means protecting men with property from women without it, since he sees only the dandy's scratched face and a woman "outside all pales." He holds the cage and the men to carry her there, which means he owns the choice to drag her in and the choice to never ask about the snow, and the story soon shows another man, the mayor, who did ask, so the question was always available to him.
 
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters stand under a café awning while snow falls on a cobbled square. Mr. Fitzgerald Plume is a wealthy man with nothing to do all day, who films strangers for laughs and calls everything "a bit of fun," and Inés Calder spent ten winters walking the streets at night with a thermos of soup, talking with people who had nowhere warm to go.
+
+**Plume:** Truly, it was a bit of harmless fun. A snowball, a joke about her teeth, and she flew off the handle. The law sorted it out, as it should. Women who scratch learn where they stand.
+
+**Inés:** "A bit of fun" was a man in a heavy cloak shoving snow down the bare back of a sick, half-starved woman in January, after an hour of telling her she was ugly and had no teeth. "The law sorted it out" was an officer dragging her by the dress to a cell and sentencing her to six months while the man walked away. Those are the facts under the joke, and I wanted them said.
+
+**Plume:** You don't know what she was. She was out there selling herself.
+
+**Inés:** I know exactly what she was. She was a mother. She sold her hair, and then her two front teeth, to send money to the people keeping her little girl, and when that wasn't enough she went out into the snow in a ball dress. Every night she walked past men like you to keep a child alive somewhere far away. That's a person cut off from everyone who ever loved her, carrying shame she didn't earn, so frozen inside she couldn't even look at you.
+
+**Plume:** So she's a saint now.
+
+**Inés:** She's a person. And I'd have treated her like one: my coat over her shoulders first, soup in her hands, and then a seat somewhere warm where she could say, "I sold my teeth and nobody knows," and cry for as long as she needed. Shame loosens when it's spoken to someone who doesn't flinch. And I'd have stayed with her the next night too, and asked about her daughter, because talking about the child she was doing all this for would remind her that she is someone's mother and not what those men called her.
+
+**Plume:** And me? I suppose you'd lecture me.
+
+**Inés:** I'd tell you plainly that pushing snow onto a freezing person's bare skin is violence and that the cell belonged to nobody. Then I'd ask what your days are like. A man who needs to torment a stranger to feel something often has an emptiness of his own that nobody has asked about.
+
 **A modern rewrite:** Today the same scene might be a person sleeping in a doorway in winter, mocked by a man leaving a bar, who then pours a cold drink down the sleeper's back and films it while friends laugh; the sleeper lunges at him, and when officers arrive they cuff the one who lunged. A pro-human response names each layer plainly, the cold liquid on a body with no warm place to go, the laughter and the filming that turn suffering into a show, and the cuffs placed on the wrong wrists, and then looks for food, a warm room and a listener for the person who was attacked.
 
 **Prediction and alternative route:** A reader who watched the dandy creep up might predict that someone from the crowd of officers would stop him, and instead the officers ran out to applaud. An alternative route could have one officer step forward, take the snow from the man's hand and give Fantine his own coat, so she walks home warm and Javert, arriving, hears from a witness who struck first. What really happened is that the mayor, Monsieur Madeleine, walked into the station, heard the story, told Javert to set her free and took her into his care, which saved her from the cell, though she was already very ill and the months of cold, hunger and grief had gone too far for her to live to see her daughter again.

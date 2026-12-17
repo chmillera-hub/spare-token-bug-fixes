@@ -130,6 +130,24 @@ Macduff's grief earlier on this page answers these lines, which are the order th
 
 **The killers and the word "egg":** When her son defends his father, the first murderer calls him "you egg" and stabs him, crying "Young fry of treachery!" Calling a child an egg and fish spawn turns a small boy into something less than a person, which is the dehumanizing step that lets a hand strike a child. The murderers had power over that room even if a king sent them, and they own the choice they made with the knife, so a pro-human reading never excuses them as only following orders. The boy's last words, "He has kill'd me, mother: / Run away, I pray you!", show a dying child using his final breath to try to save his mother, which is the opposite of everything the men in the room were doing.
 
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters walk the ruins of a castle in the rain. Mr. Desmond Vail is a political consultant who loves the words "decisive" and "efficient" and treats every family as a line on a chart, and Marguerite Osei is a midwife who has caught hundreds of babies and sat with dozens of frightened parents through the longest nights of their lives.
+
+**Vail:** Macbeth showed real leadership here. Decisive action. Neutralize the threat before it matures, clean slate, no loose ends. Families who back the wrong horse pay for it, and everyone else learns where to stand.
+
+**Marguerite:** "Loose ends" in this scene are a mother and her small children, and "neutralize" means hired men walking into their home with knives and stabbing a boy who was trying to defend his father's name. I've held babies the age of Macduff's youngest. I want that picture on the table before any talk of leadership.
+
+**Vail:** Sentiment doesn't run kingdoms.
+
+**Marguerite:** Then let me tell you what was running this king. He couldn't sleep. After the first killing he heard a voice cry "Macbeth does murder sleep," and from then on every night was full of fear of losing the crown, fear of the friends he'd betrayed, fear of the children who might grow up and take it. He stopped telling his wife what he planned. That's isolation of the deepest kind, a man surrounded by servants and soldiers with no one who knows his heart, and a frightened, isolated man with soldiers at his command is one of the most dangerous things on earth.
+
+**Vail:** So what would you have done? Hugged him?
+
+**Marguerite:** I'd have sat by his bed at three in the morning when he couldn't sleep and said, "You're terrified. Tell me what you're afraid of losing." Fear that gets said aloud to a person who stays tends to shrink to its real size, and fear that gets carried alone tends to grow teeth. When he said "before this purpose cool," I'd have answered, "Then let's let it cool. Sit with me until morning, and if you still want to send men to a house of children in daylight, you'll have to say so to my face." The rush to act before the feeling fades is the exact signal that the feeling needs company first.
+
+**Vail:** And the mother? Lady Macduff?
+
+**Marguerite:** She needed what that one messenger tried to give her and more: a cart at the back door, bread for the road and people beside her who would not leave. And Mr. Vail, when you call children loose ends, I wonder who once treated you as one.
+
 **A modern rewrite:** Today the same order might be a message sent by a person with power over others, such as a man who controls armed guards writing, "Do it tonight, before I change my mind. The whole family." Every person who reads that message on its way down the chain holds the same choice Lennox and the messenger held, so a pro-human response looks like refusing to pass it on, warning the family directly and getting them to a place with a roof and food, while the people closest to the man with power stay with him and refuse to leave his rage unattended until it cools.
 
 **Prediction and alternative route:** A reader who heard "give to th' edge o' th' sword" might predict exactly what the play shows, and the darkness here is that the prediction is right, because no one stopped a king who had decided to remove his own pause. An alternative route could have Lennox answer, "Sire, they are a woman and babes. Sit with me tonight and decide in the morning," so the purpose cools as Macbeth feared it would, and could have the messenger stay long enough to carry the youngest child out the back while Lady Macduff and her son follow him into the dark woods. What really happened is that the warning arrived minutes too late, the boy died telling his mother to run, she fled the room crying "Murder!" with the murderers chasing her, and Macduff learned in England that "all my pretty ones" were gone, which is the grief the rest of this page sits with.

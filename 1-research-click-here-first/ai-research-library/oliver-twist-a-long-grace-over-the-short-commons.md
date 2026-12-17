@@ -122,6 +122,24 @@ The small bowls at the top of this page were the workhouse board's choice, and a
 
 **Through Noah's side:** A guess at Noah's view is that he spent years as the lowest boy in his own world, a "charity-boy" mocked in the streets, and Oliver was the first person ranked below him, so cruelty to Oliver felt like rising. That guess explains how the taunts grew without excusing them, since Noah chose to aim at a dead mother, and a pro-human plan would have given Noah someone who knew his heart too, so he did not need a smaller boy to stand on.
 
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit at a long steel table in a school kitchen after the last lunch has been served. Mr. Barnaby Crisp is a policy adviser who speaks only in charts and portion sizes and has never eaten a meal he didn't approve of in advance, and Hattie Moon has cooked for hungry children for thirty years and knows each child's name and which ones hide bread in their pockets.
+
+**Crisp:** Mr. Bumble was ahead of his time. Lean rations build character. We simply right-size the portions so the incentive structure works, and the spirited ones get recalibrated. A few days in a quiet room until they're a little less excitable never hurt anyone.
+
+**Hattie:** "Recalibrated" means a boy locked in a dark cellar until hunger takes the fight out of him, and "right-size the portions" means gruel on purpose so children are too weak to protest. "A quiet room" was a cellar door slammed on a beaten child. I'll say it once: that's using hunger as a weapon against a little boy.
+
+**Crisp:** He attacked another boy.
+
+**Hattie:** He did, and I'd have pulled them apart. Now look at what happened right before. An older boy told him that his dead mother was "a regular right-down bad 'un" and that it was better she died before she could be hung. Oliver never met his mother. She died the night he was born in a workhouse, and the only thing he has of her is the idea that she loved him. Somebody aimed straight at that, and a grieving child broke.
+
+**Crisp:** And your solution is a bigger plate.
+
+**Hattie:** A full plate is part of it, because a hungry child is a frightened child, and a frightened child can't think. The rest is sitting down across from him with that plate and saying, "Tell me what you know about your mother." Most children who never knew a parent carry a hole that gets louder when it's mocked, and what helps is someone letting them talk about the parent, guess about her, even cry about her, without anybody laughing. I've watched kids eat their whole dinner for the first time after a talk like that.
+
+**Crisp:** And the bully? Noah?
+
+**Hattie:** Noah gets a full plate too, and a talk, because he was a charity boy mocked in the streets himself, and a boy who's been ranked at the bottom often goes looking for someone lower to stand on. He gets told plainly that a dead mother is never a joke at my table. And Mr. Crisp, when did someone last cook you something just because they wanted you to be full?
+
 **A modern rewrite:** Today the same speech might sound like a person running a group home saying of a teenager who fought back after being mocked about a dead parent, "That's what happens when you give them too much. Cut the snacks, take the phone, keep them on the basics until they learn their place." A pro-human response names each layer plainly, the mockery about a dead parent that turns grief into a target, the food and contact taken away as punishment, and the belief that a young person's spirit is a problem, and then answers with full meals that are never used as leverage and an adult who asks about the parent who died.
 
 **Prediction and alternative route:** A reader who heard Noah mock Oliver's mother might predict that an adult in the house would scold Noah and comfort the orphan, and instead three people beat Oliver and the beadle prescribed hunger. An alternative route could have Mr. Sowerberry, the one adult who had shown Oliver some kindness, pull the boys apart, send Noah away from the table and sit with Oliver by the kitchen fire to ask what he knew of his mother, while Bumble is told plainly that no child in that house will be "starved down." What really happened is that Sowerberry, pushed by his wife, beat Oliver himself and shut him in the back kitchen with a slice of bread, and the next dawn Oliver ran away toward London, carrying the spirit Bumble wanted gone and nothing to eat but a crust of bread.

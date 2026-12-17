@@ -108,6 +108,24 @@ Gloucester speaks the words about distribution and enough at the top of this pag
 
 **From the blinded man to "each man have enough":** The man who lost his eyes for sheltering a king is the one who, a scene later, hands his purse to a beggar and says "So distribution should undo excess, / And each man have enough." He says that a person who "will not see / Because he does not feel" should feel the power of heaven quickly, which shows that being blinded taught him to see the hunger and homelessness he had looked past while he had eyes and a castle, and turns his own wound toward feeding a stranger rather than toward revenge.
 
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit in the back of a van parked at the edge of a city on a freezing night. Ms. Verity Crane is a fixer for powerful families who speaks in the softest corporate language and never raises her voice, and Elijah Moss drives that van every winter night, handing out blankets and soup and sitting with people who have been put out of their homes.
+
+**Crane:** Cornwall handled a disloyal staff member. Enhanced questioning, followed by a change in his visibility, and then he was shown the door. People who shelter the wrong guests learn quickly whose house it is.
+
+**Elijah:** "Enhanced questioning" was an old man tied to a chair while servants held it still. "A change in his visibility" was a duke putting his foot on one of his eyes and tearing out the other. "Shown the door" was a blind, bleeding man pushed out of his own home and told to smell his way to Dover. That's what happened to the person, and I want it said once without the velvet.
+
+**Crane:** You're very attached to vivid detail.
+
+**Elijah:** I'm attached to the people. Think about the night before. Gloucester found an old king locked out of his daughters' houses in a storm, an old man who had given his daughters everything and been shut out by both. Gloucester gave him a fire and food. Then Gloucester himself was blinded and put out by his own guests, after learning that his son Edmund had betrayed him. That's two fathers abandoned by their own children in one night, and both of them out on the heath with no roof. I meet people like that every winter, people whose own family closed the door, and the pain under the cold is the abandonment.
+
+**Crane:** And what do you do with them, besides the soup?
+
+**Elijah:** The soup first, and a blanket, because a body shivering in the wind can't hear anything else. Then I sit, and I let them say it: "My own child did this to me." I don't hurry them to forgive and I don't tell them to look on the bright side. I say, "That's a betrayal, and it makes sense that it hurts this much," and I return the next night. Gloucester's servants did the first part, egg whites on his face and someone to lead him. If I'd been there, I'd have added the second part: someone to walk beside him for weeks while he told the whole story.
+
+**Crane:** And the duke?
+
+**Elijah:** The duke chose every step with full power, and I'd tell him so plainly. And I'd still ask him, if he ever sat in my van, what made him so afraid of an old man seeing.
+
 **A modern rewrite:** Today the same scene might look like a person with power over a building punishing a worker for letting a freezing stranger sleep in the lobby, having guards drag the worker out and calling them "garbage" in front of everyone. A pro-human response names each layer plainly, the hands that grabbed the worker, the word "garbage" that turned a person into trash and the loss of a job that keeps a roof over that worker's head, and then does what the servants did, bringing the worker food and a place to stay and refusing to be the hands that hold anyone down.
 
 **Prediction and alternative route:** A reader who heard Cornwall say "Upon these eyes of thine I'll set my foot" might predict that someone in the household would stop him before the second eye, and the play shows a servant trying and dying for it. An alternative route could have every servant refuse at "Fellows, hold the chair," so Cornwall stands alone with a man he cannot hold down by himself, and the household walks Gloucester and the old king out to Dover together with bread and blankets. What really happened is that one servant died trying, Cornwall died of the wound soon after, Gloucester was led blind toward the cliffs of Dover by the son he had wronged, and the servants' egg whites on his bleeding face were the only medicine anyone gave him that night.

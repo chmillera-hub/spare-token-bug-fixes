@@ -133,6 +133,24 @@ The quote at the top of this page, Jane calling herself "a discord in Gateshead 
 
 **"Less than a servant":** On the way to the red-room, the lady's-maid tells Jane, "you are less than a servant, for you do nothing for your keep." That sentence ranks a ten-year-old girl below the people paid to serve, measured by what she can produce, which is dehumanizing in a quieter voice, and it reaches the deepest need of all, because it tells Jane her place at the table and under the roof depends on earning it.
 
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit in the empty dining room of an old boarding school. Mrs. Honoria Blythe once ran a strict school, speaks of children as projects to be corrected and smiles very thinly, and Samuel Oduya has fostered over thirty children in his small house and still keeps a drawer of each child's drawings.
+
+**Blythe:** The Reed household simply had firm discipline. The boy asserted his place, the girl reacted badly, and she was sent to the red room for quiet reflection. Character building. Children who bite the hand that feeds them learn where that hand ends.
+
+**Samuel:** A boy of fourteen threw a heavy book at a ten-year-old girl's head and it cut her scalp open. He called her a rat and told her she should beg instead of eating their meals. Then four hands dragged her upstairs and locked her alone in the room where her uncle died, until she fainted in terror. "The hand that feeds" turned out to be a threat about her food. I want to say that plainly, because "quiet reflection" was a child screaming at a locked door.
+
+**Blythe:** You make every correction sound like cruelty.
+
+**Samuel:** Let me tell you what I see when I picture her. I see a girl whose mother and father both died before she could remember them, living in a house where no one takes her side, where the servants are afraid for their jobs and the lady of the house looks right past the boy hitting her. That's abandonment while surrounded by people, which may be the loneliest kind there is. Children in my house who lived that way often tell me later the worst part wasn't the blows, it was that nobody looked.
+
+**Blythe:** And your method, I suppose, is softness.
+
+**Samuel:** My method is a bed that is always hers, dinner that is never threatened and one adult who sits on the edge of that bed and says, "Tell me everything that happened today, the whole thing, and I'll believe you." When a child gets to say "he threw a book at me and everyone took his side," and the grown-up answers "that was wrong, and you're safe here," something in her shoulders loosens. Not all at once, sometimes it takes years, and I keep showing up.
+
+**Blythe:** And the boy?
+
+**Samuel:** I'd take the book out of his hand and stand between them, every single time. Then I'd sit with him too, because Jane says he had "not much affection" for anyone in his own family, and a boy that alone often grabs at power because he never got closeness. He'd get my full attention and no permission to hurt her.
+
 **A modern rewrite:** Today the same scene might happen in a foster or kinship home, where the household's own teenager throws a phone at the head of a younger relative, says "you're a charity case, you should be grateful we feed you," and the adults hear the crash and punish the one who screamed. A pro-human response names each layer plainly, the thrown phone and the cut it leaves, the words "charity case" that turn a child into a burden and the threat behind "we feed you," and then makes sure the younger child has a safe room, food that is never used as leverage and one adult who listens to the whole story.
 
 **Prediction and alternative route:** A reader who saw John take aim might predict that a servant would step between them, since Bessie and Abbot are near, and instead the adults arrive only to seize Jane. An alternative route could have Bessie walk in as the book lifts, take it from John's hand, kneel by the bleeding girl and then sit with John afterward to ask why he hates her so, while Mrs. Reed for once sees what her son does and stops it. What really happened is that Jane was carried upstairs by four hands and locked in the red-room until she fainted from terror, which is where she named herself "a discord," and the first adult who asked her how she was turned out to be a visiting apothecary, who gently pressed her about her unhappiness and suggested she be sent away to school.

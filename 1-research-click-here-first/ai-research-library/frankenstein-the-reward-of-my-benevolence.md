@@ -108,6 +108,24 @@ This vow sits at the hinge of the whole novel, because within a few pages of it 
 
 **Through the dead boy's side:** William was a small child playing in the evening, and when a huge stranger grabbed him, he did exactly what a frightened child does, covering his eyes, screaming and threatening to tell his father. His insults were the words of a terrified child, and nothing he said or could have said makes his death acceptable, so a radically nonviolent reading keeps him at the center as the person whose life was taken and whose family was left grieving.
 
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit at a fire by a river in the woods. Dr. Ambrose Kell is a cold, precise man who speaks of people as experiments and of every harm as "balance," and Tobiah Grant is a man who lived outside for six years, was once beaten in a park while sleeping, and now spends his evenings sitting with people in that same park and listening.
+
+**Kell:** The creature's response was perfectly balanced. Society fired first, so society paid. People reap what they sow. The boy was simply a message addressed to the right family, and anyone else who mistreats the creature should read that message carefully.
+
+**Tobiah:** The "message" was a small boy's throat squeezed by enormous hands until he stopped breathing, and "society paid" means a child who had never fired anything at anyone. I want to say that first and leave no fog around it, because a child is the one person in this chain who had done nothing at all.
+
+**Kell:** And the gunshot? You'd just forget that?
+
+**Tobiah:** Never. Let me stay with the gunshot, because nobody in the book did. He pulled a girl out of a fast river, and a man shot him in the shoulder for it, and then he lay alone in the woods for weeks with a lead ball inside him and no one to dig it out, no one to bring him bread, no one to say his name, because he had no name. I know what lying on cold ground hurt and unseen does to a mind. Every hour you replay the moment you were punished for being kind, and the replay grows until it covers the whole world, and that's when a person says "all mankind."
+
+**Kell:** Precisely. So he was justified.
+
+**Tobiah:** He was in agony, and the agony needed company, and nothing in that agony makes a child's death acceptable. Those two facts can sit side by side without one eating the other. If I had found him in those woods, I'd have sat by his fire and said, "You saved that girl. I saw it. That was a good thing your hands did, and what happened to you after was cruel." Then I'd have asked him to tell me the whole story from the first day he woke up alone, because a person who finally gets to say out loud "I was abandoned at birth and shot for helping and no one ever stayed" can start to feel the replay loosen.
+
+**Kell:** And if he still wanted his revenge?
+
+**Tobiah:** I'd stay between him and the road to Geneva, and I'd keep talking, and I'd ask you, Doctor, why you keep calling a dead child "balance." Usually a person who talks that way is holding a loss so heavy that they've decided feelings are a weakness.
+
 **A modern rewrite:** Today the same chain might look like a man who stops to help at a roadside crash, gets mistaken for the cause and beaten by a bystander, spends weeks hurt and alone without a clinic he can afford, and then posts at night, "That's what I get for helping. I'm done with all of them. Every last one." A reader who sees that post is looking at a warning light, so a pro-human response treats the injury and the isolation as the emergencies they are, such as offering a ride to a clinic, a meal and a long conversation, without arguing with the anger, and without ever agreeing that "all of them" deserve harm, because the people that sentence points at include children on the way home from school.
 
 **Prediction and alternative route:** A reader who saw the creature pull the girl from the river might predict that the family would thank him, feed him and let him rest by their fire, which is what he hoped for. An alternative route could have the man with the gun shout instead of shoot, the girl wake and tell him what happened, and the family carry the creature home and send for a surgeon, so the ball is taken out, the vow is never spoken, and a small boy near Geneva goes home to his father that night. What really happened is the darkest path in the book, because one gunshot, weeks of untreated pain alone and a vow repeated daily ended with a child's death, and then a woman's execution for that death, so the story shows how much harm can grow when no one in a long chain of moments chooses care.

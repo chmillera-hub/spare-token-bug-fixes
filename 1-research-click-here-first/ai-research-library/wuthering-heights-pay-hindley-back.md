@@ -104,6 +104,24 @@ Years after the boy by the kitchen fire swore to pay Hindley back, the grown Hea
 
 **From the boy by the fire to the man in the parlour:** The boy who said "I'm trying to settle how I shall pay Hindley back" was beaten, shoved out of a Christmas dinner and left hungry, and nobody that night asked him about the hurt under the plan. The grown man who says "I have no pity" shows what that unprocessed plan can turn into after years without anyone staying with his pain, so the line works as a measure of how far the harm has spread, from one child's wish to an adult hurting a wife who never harmed him. The book shows that each person he hurts carries new harm forward, such as Isabella hoping to see him dead, so the chain only breaks where someone answers with care instead of more force.
 
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters stand at a stone wall above the moors in the wind. Mr. Ignatius Rook owns a large country house, collects legal loopholes the way some people collect stamps and always speaks of people as if they were furniture, and Bea Lindqvist spent fifteen years keeping a house with a locked front door where people leaving dangerous homes could sleep, eat and talk through the night.
+
+**Rook:** Heathcliff ran a tight household, that's all. Firm management. And he kept within the law, which is more than most. His wife is free to leave whenever she likes, though wives who complain tend to find the doors get heavier.
+
+**Bea:** "Firm management" in this book means a man seizing his wife and shoving her out of a room, hanging her small dog in front of her and calling the people he hurts worms whose entrails he wants to crush. "Heavier doors" means she tried to leave once and is now too frightened to try again. I'll name that plainly, and then I want to talk about the boy.
+
+**Rook:** The boy?
+
+**Bea:** Heathcliff was found as a small child "starving, and houseless" in the streets of Liverpool, carried home in a coat, hated by the son of the house and beaten on Christmas Day. The one person who knew his heart, Catherine, chose to marry someone else, and he heard her say it would degrade her to marry him. That is a life made of abandonment, and a man who has been left over and over can start holding people by force, because he has stopped believing anyone will stay by choice.
+
+**Rook:** So the wife should pity him and stay put.
+
+**Bea:** No. Isabella's safety stands first, which means a room far from him with a lock on her side of the door, food, a bed and people who listen to every word of what happened in that house. Pity never asks her to stay in reach of his hands. And separately, if anyone could reach Heathcliff, I'd want that person to say, "You were left in the street as a child, and then the one person you loved chose someone else, and you have been carrying that alone ever since. Tell me about Catherine." Grief that gets told has a chance of easing, and grief that stays locked inside a man tends to get aimed at whoever is nearest.
+
+**Rook:** Sentimental nonsense.
+
+**Bea:** Then here is something plain. Every person who shoved someone in that house had been shoved first, and the chain only stops where someone chooses care instead of force. I'd rather be that someone than stand at a wall admiring the loopholes.
+
 **A modern rewrite:** Today the same words might be typed into a group chat by a person who just shoved a partner out of a room: "I don't feel sorry for anyone. The more they squirm the more I want to crush them." A reader who sees that message is looking at a person in the house who may be in physical danger right now, so a pro-human response puts that partner's safety first, such as quietly offering the partner a place to stay and a phone, and separately speaking to the writer without insults, asking what happened today and who they are grieving, which keeps both people human without ever helping the harm continue.
 
 **Prediction and alternative route:** A reader who heard "I grind with greater energy in proportion to the increase of pain" might predict Heathcliff killing someone, and the book is darker in a slower way, because he keeps people trapped, hungry for affection and afraid for years without ever being stopped. An alternative route could have someone sit with the boy by the kitchen fire that Christmas night and ask him about the shove and the mocking, and keep asking for years, so the plan never grows teeth and Isabella never meets a man who calls her a worm. What really happened is that Isabella escaped on her own months later, running across the moors to the Grange, and Heathcliff's cruelty went on for another generation until he died alone, so the book shows both the cost of no one stepping in and how much it took for one woman to get out.

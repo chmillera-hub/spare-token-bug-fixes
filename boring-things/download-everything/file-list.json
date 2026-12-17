@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-16",
  "file_count": 3353,
- "total_bytes": 423457481,
+ "total_bytes": 423510909,
  "files": [
   {
    "path": ".gitignore",
@@ -127,7 +127,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 365702,
+   "bytes": 375590,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -892,7 +892,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 199999,
+   "bytes": 201391,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/discoveries-from-each-batch.md",
@@ -919,7 +919,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
    "title": "A stranger in a strange land",
-   "bytes": 21585,
+   "bytes": 24264,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/dracula-a-stranger-in-a-strange-land.md",
@@ -1477,7 +1477,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/frankenstein-the-reward-of-my-benevolence.md",
    "title": "The reward of my benevolence",
-   "bytes": 18197,
+   "bytes": 20790,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/frankenstein-the-reward-of-my-benevolence.md",
@@ -1585,7 +1585,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/great-expectations-glad-you-enjoy-it.md",
    "title": "I am glad you enjoy it",
-   "bytes": 20227,
+   "bytes": 22766,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/great-expectations-glad-you-enjoy-it.md",
@@ -1891,7 +1891,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/index.md",
    "title": "Index of the AI research library",
-   "bytes": 152039,
+   "bytes": 155335,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md",
@@ -1900,7 +1900,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md",
    "title": "A discord in Gateshead Hall",
-   "bytes": 23297,
+   "bytes": 25856,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md",
@@ -2179,7 +2179,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/king-lear-each-man-have-enough.md",
    "title": "So distribution should undo excess, and each man have enough",
-   "bytes": 16034,
+   "bytes": 18586,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/king-lear-each-man-have-enough.md",
@@ -2269,7 +2269,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md",
    "title": "My hair will grow again, but my teeth!",
-   "bytes": 22301,
+   "bytes": 24743,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/les-miserables-my-hair-will-grow-again.md",
@@ -2503,7 +2503,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 135472,
+   "bytes": 136340,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/log.md",
@@ -2548,7 +2548,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/macbeth-i-must-also-feel-it-as-a-man.md",
    "title": "I must also feel it as a man",
-   "bytes": 15240,
+   "bytes": 17795,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/macbeth-i-must-also-feel-it-as-a-man.md",
@@ -2818,7 +2818,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md",
    "title": "A long grace over the short commons",
-   "bytes": 20954,
+   "bytes": 23468,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md",
@@ -2872,7 +2872,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 6485097,
+   "bytes": 6494850,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/one-file/ai-research-library-all-in-one.md",
@@ -4195,7 +4195,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md",
    "title": "Hath not a Jew eyes?",
-   "bytes": 19483,
+   "bytes": 22112,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md",
@@ -4834,7 +4834,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md",
    "title": "Hunter and catcher for other folks",
-   "bytes": 18906,
+   "bytes": 21529,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md",
@@ -5014,7 +5014,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/wuthering-heights-pay-hindley-back.md",
    "title": "How I shall pay Hindley back",
-   "bytes": 16970,
+   "bytes": 19516,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/wuthering-heights-pay-hindley-back.md",

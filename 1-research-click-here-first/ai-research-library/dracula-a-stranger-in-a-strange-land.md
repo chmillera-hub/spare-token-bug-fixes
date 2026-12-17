@@ -124,6 +124,24 @@ The Count at the top of this page says that at home "I am master," and in chapte
 
 **Through Jonathan's side:** Jonathan heard the wail from the bag and the cry at the gate, saw the woman's face, and could only watch through bars, so he carried the guilt of a witness who could not move. Shortly before, he had called to some wagon drivers in the courtyard for help, and "no effort of mine, no piteous cry or agonised entreaty, would make them even look at me. They resolutely turned away." That shows the fear the Count spread across the valley, people so afraid of the master that they would not even look at a man calling for help, which is the same silence that left the mother alone.
 
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters stand at the foot of a mountain road at night, looking up at a dark castle. Mr. Sebastian Wrenfield owns most of the valley, speaks of the villagers as "resources," and describes every cruelty as "security," and Odalys Reyes organizes lantern vigils for families searching for missing people and has stood beside more grieving parents than she can count.
+
+**Wrenfield:** The Count managed the valley's resources as he saw fit. A child went missing, regrettably, and the mother was handled. Security measures. People who shout at gates in the night tend to get handled the same way, so the sensible ones stay home.
+
+**Odalys:** "Went missing" was a small child carried up the mountain in a bag and handed over to be fed upon. "Handled" was a mother beating her bare hands on a castle door, calling for her baby, until the master called the wolves and her voice stopped. "Stay home" is a threat telling every other parent to keep quiet. I'll name it plainly before anything else.
+
+**Wrenfield:** She knew the risks.
+
+**Odalys:** She knew her child was gone, and she ran up a mountain road in the dark to the most dangerous house in the land, alone, with nothing in her hands. That's the bravest thing anyone does in those chapters. And think about how alone she was. Not one neighbor walked with her. Not one person in authority searched. She carried the worst grief a parent can carry by herself, and the man who caused it answered with death. That kind of isolation, being left to scream into the dark with no one beside you, is its own wound on top of the loss.
+
+**Wrenfield:** So you'd organize a mob.
+
+**Odalys:** I'd organize a vigil. Twenty people with lanterns standing quietly at that gate, so the mother's cry is held by many voices and not just one, and so the man in the tower has to look at a crowd of faces instead of a single woman in the dark. And before that, I'd sit with her in her kitchen and let her rage and weep and say the unbearable things, "my baby is gone, I want him dead, I want my child back," without telling her to calm down, because a grieving parent needs to be heard all the way to the bottom before she can think about anything else.
+
+**Wrenfield:** And the Count?
+
+**Odalys:** I'd say to his face that stealing a child and killing her mother is violence, and that no title makes it anything else. And I'd remember what he said about himself, that a stranger in a strange land "is no one; men know him not." A man that afraid of being unknown has made himself a master so no one can ever leave him, and no one ever has to know him either.
+
 **A modern rewrite:** Today the same cry might be a parent standing outside a locked facility or a powerful person's gated property, shouting, "Where is my kid? Give me back my child!", while guards and dogs are sent out and passers-by look away. A pro-human response names each layer plainly, the child taken from home, the parent's demand answered with force and the crowd that turns its eyes away, and then stands beside the parent with others holding phones and lights so the demand cannot be quietly silenced, and helps the parent find food, a place to sleep and people who will keep searching with them.
 
 **Prediction and alternative route:** A reader who heard the child's wail from the bag might predict that Jonathan would break out and try to save the child, and instead he was locked in and fainted from horror. An alternative route could have the mother arrive at the gate with the whole village behind her, lanterns lifted, so the Count's call to the wolves meets a crowd too large and too many eyes to silence, and Jonathan, hearing so many voices, shouts from his window what he heard that night. What really happened is that the mother stood alone, the wolves left "licking their lips," and her cry stayed in Jonathan's memory as the clearest proof of what the master of that castle was, a man who answered a mother's grief with death.
