@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 233: a plate set in the kitchen and a woman who says "I'll take him":
+
+- **A ten-year-old turned away five times:** in Pollyanna Jimmy Bean tries four houses, then Miss Polly calls him a ragged little beggar beside tramp cats and mangy dogs, and he walks out with his chin up, while in the alternative she asks whether he has eaten and sets a plate in the kitchen.
+- **A society prouder of a report than of a boy:** the Ladies' Aid each point at someone else and shout down the idea of supporting Jimmy because their mission total might fall in the report, while in the alternative one older woman stands up first and names what she can give.
+
 ## Run 232: flour and friendship spelt differently:
 
 - **A word game played beside a full fire:** in Wilde's "The Devoted Friend" the Miller argues that flour and friendship are spelt differently and so must never be confused, which lets him keep calling Hans his best friend while keeping his flour, fire and wine from a hungry man all winter.

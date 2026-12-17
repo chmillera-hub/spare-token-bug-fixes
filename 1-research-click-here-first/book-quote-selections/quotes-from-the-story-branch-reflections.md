@@ -669,3 +669,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > "'A great loss to me at any rate,' answered the Miller; 'why, I had as good as given him my wheelbarrow, and now I really don't know what to do with it.'"
 
 > "'I will certainly take care not to give away anything again. One always suffers for being generous.'"
+
+## Pollyanna, by Eleanor H. Porter:
+
+### Chapters 11 and 12, Jimmy Bean:
+
+> I'd LIKE a home—jest a common one, ye know, with a mother in it, instead of a Matron. If ye has a home, ye has folks; an' I hain't had folks since—dad died.
+
+> "That will do, Pollyanna. This is a little the most absurd thing you've done yet. As if tramp cats and mangy dogs weren't bad enough but you must needs bring home ragged little beggars from the street, who—"
+
+> "I ain't a beggar, marm, an' I don't want nothin' o' you. I was cal'latin' ter work, of course, fur my board an' keep."
+
+> She did gather, after a time, however, that there was no woman there who had a home to give him, though every woman seemed to think that some of the others might take him
+
+> it sounded almost as if they did not care at all what the money DID, so long as the sum opposite the name of their society in a certain "report" "headed the list"
+
+> "But they acted as if little boys HERE weren't any account—only little boys 'way off. I should THINK, though, they'd rather see Jimmy Bean grow—than just a report!"
