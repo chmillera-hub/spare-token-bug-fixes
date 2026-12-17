@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 242: two words to a robin:
+
+- **Naming the feeling under the sourness:** in The Secret Garden Mary tells a robin "I'm lonely" and discovers for the first time that loneliness is what made her sour and cross, a name nobody around her had offered when they called her disagreeable and contrary.
+- **Two lonely people recognize each other:** old Ben Weatherstaff predicts she'll be lonelier, then admits the robin is his only friend and says they were "wove out of th' same cloth."
+- **A forecast or an invitation:** in the book Mary finds her way to friendship slowly with a bird for company, while in the alternative Ben sets down his spade and invites her to plant seedlings with him the next morning.
+
 ## Run 241: fourteen people on sixteen shillings, and help that flowed uphill:
 
 - **A joke about eating grass sits beside an empty pot:** in The Secret Garden Martha laughs that the moor air fattens her eleven siblings and they eat grass like the wild ponies, because twelve children on sixteen shillings a week leaves porridge as the struggle.

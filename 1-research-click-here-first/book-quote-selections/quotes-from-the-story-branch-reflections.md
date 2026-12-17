@@ -803,3 +803,19 @@ Quotes from public domain books that the AI research library revisited with a se
 > two tin pails and revealed that one was full of rich new milk with cream on the top of it, and that the other held cottage-made currant buns folded in a clean blue and white napkin, buns so carefully tucked in that they were still hot
 
 > They actually awoke to the fact that as Mrs. Sowerby had fourteen people to provide food for she might not have enough to satisfy two extra appetites every day. So they asked her to let them send some of their shillings to buy things.
+
+### Chapter 4, I'm lonely:
+
+> "There's no knowin'. The old ones turn 'em out o' their nest an' make 'em fly an' they're scattered before you know it. This one was a knowin' one an' he knew he was lonely."
+
+> "I'm lonely," she said.
+
+> She had not known before that this was one of the things which made her feel sour and cross. She seemed to find it out when the robin looked at her and she looked at the robin.
+
+> "Then no wonder tha'rt lonely. Tha'lt be lonlier before tha's done," he said.
+
+> "I'm lonely mysel' except when he's with me," and he jerked his thumb toward the robin. "He's th' only friend I've got."
+
+> "I have no friends at all," said Mary. "I never had. My Ayah didn't like me and I never played with anyone."
+
+> "Tha' an' me are a good bit alike," he said. "We was wove out of th' same cloth."

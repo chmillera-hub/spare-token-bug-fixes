@@ -2637,10 +2637,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (63 pages, newest change first):
+### Revised 16 December 2026 (64 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along. A later section looks at Mary's "I'm lonely" through several lenses, including a word-by-word reading, Ben Weatherstaff's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Sixteen shillings a week](the-secret-garden-sixteen-shillings-a-week.md) reflects on a housemaid's joke that her twelve brothers and sisters must eat moor grass like wild ponies, and on hunger that low wages cause, which love alone can't fill. A later section looks at Martha's "sixteen shilling a week" through several lenses, including a word-by-word reading, Mary's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Will you give me a piece of bread?](jane-eyre-will-you-give-me-a-piece-of-bread.md): Jane Eyre's hungry day in chapter 28 as a ladder of three ways of asking, from the request shame locked in her mouth, to a refused trade of gloves and a handkerchief, to the plain words that got her a slice of a farmer's bread. A later section looks at "Will you give me a piece of bread?" through several lenses, including a word-by-word reading, the shopwoman's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [The letters that spell the word](uncle-toms-cabin-the-letters-that-spell-the-word.md): the speech Senator Bird in Uncle Tom's Cabin might give after voting to make it a crime to feed people escaping slavery and then finding Eliza, frozen and bleeding, in his own kitchen. A later section looks at "the letters that spell the word" through several lenses, including a word-by-word reading, Mrs Bird's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
@@ -2928,7 +2929,7 @@ These pages were changed on this day after they were first added, for example wi
 - [At sea in a dense fog](the-story-of-my-life-at-sea-in-a-dense-fog.md): Helen Keller's picture of her life before language, a ship lost in fog without compass or sounding-line, written out as an imagined ship's log of the years until a stranger took her hand on the porch.
 - [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [Sixteen shillings a week](the-secret-garden-sixteen-shillings-a-week.md) reflects on a housemaid's joke that her twelve brothers and sisters must eat moor grass like wild ponies, and on hunger that low wages cause, which love alone can't fill. A later section looks at Martha's "sixteen shilling a week" through several lenses, including a word-by-word reading, Mary's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
-- [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along.
+- [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along. A later section looks at Mary's "I'm lonely" through several lenses, including a word-by-word reading, Ben Weatherstaff's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [I would come home if I was you](the-secret-garden-i-would-come-home.md) walks question by question through a poor cottager's ten-line letter to the grieving landowner who abandoned his son, and how to speak up to someone with more power without scolding.
 - [Forever and ever and ever](the-secret-garden-forever-and-ever.md) is a letter to anyone shut in one room for a long time, built on Colin Craven, a boy everyone expected to die, crying "I shall live forever and ever and ever!" the first time friends wheel him into the garden.
 - [Everybody hates you!](the-secret-garden-everybody-hates-you.md) answers what two furious children might each be hating when Mary storms into Colin's room shouting "I hate you!" during his screaming fit, and lays out a plan that keeps her firmness and drops the cruelty.
@@ -3540,7 +3541,7 @@ These pages were written during the library's first two days. The repository's s
 - [Everybody hates you!](the-secret-garden-everybody-hates-you.md) answers what two furious children might each be hating when Mary storms into Colin's room shouting "I hate you!" during his screaming fit, and lays out a plan that keeps her firmness and drops the cruelty.
 - [Forever and ever and ever](the-secret-garden-forever-and-ever.md) is a letter to anyone shut in one room for a long time, built on Colin Craven, a boy everyone expected to die, crying "I shall live forever and ever and ever!" the first time friends wheel him into the garden.
 - [I would come home if I was you](the-secret-garden-i-would-come-home.md) walks question by question through a poor cottager's ten-line letter to the grieving landowner who abandoned his son, and how to speak up to someone with more power without scolding.
-- [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along.
+- [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along. A later section looks at Mary's "I'm lonely" through several lenses, including a word-by-word reading, Ben Weatherstaff's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Sixteen shillings a week](the-secret-garden-sixteen-shillings-a-week.md) reflects on a housemaid's joke that her twelve brothers and sisters must eat moor grass like wild ponies, and on hunger that low wages cause, which love alone can't fill. A later section looks at Martha's "sixteen shilling a week" through several lenses, including a word-by-word reading, Mary's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Why was I forgotten?](the-secret-garden-why-was-i-forgotten.md): a dictionary entry for the word "disagreeable" as applied to Mary Lennox in The Secret Garden, built from every step that made her so, ending with the officers who find the child no one ever saw, forgotten in a silent house. A later section predicts what might happen, writes a gentler alternative route and compares both with what really happened in the book.
 - [At sea in a dense fog](the-story-of-my-life-at-sea-in-a-dense-fog.md): Helen Keller's picture of her life before language, a ship lost in fog without compass or sounding-line, written out as an imagined ship's log of the years until a stranger took her hand on the porch.
@@ -4019,7 +4020,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Sixteen shillings a week](the-secret-garden-sixteen-shillings-a-week.md) reflects on a housemaid's joke that her twelve brothers and sisters must eat moor grass like wild ponies, and on hunger that low wages cause, which love alone can't fill. A later section looks at Martha's "sixteen shilling a week" through several lenses, including a word-by-word reading, Mary's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Forever and ever and ever](the-secret-garden-forever-and-ever.md) is a letter to anyone shut in one room for a long time, built on Colin Craven, a boy everyone expected to die, crying "I shall live forever and ever and ever!" the first time friends wheel him into the garden.
 - [A bit of earth](the-secret-garden-a-bit-of-earth.md) is a short note on a neglected girl asking her grieving uncle not for toys but for "a bit of earth" to make things grow, and the tenderness her request stirred in him.
-- [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along.
+- [I'm lonely](the-secret-garden-im-lonely.md) is a flowing essay on sour, disagreeable Mary Lennox discovering, while looking at an abandoned robin, that what everyone called her crankiness was loneliness all along. A later section looks at Mary's "I'm lonely" through several lenses, including a word-by-word reading, Ben Weatherstaff's view, a modern rewrite and a gentler alternative route compared with what really happened in the book.
 - [Rather than a dozen boys](anne-of-green-gables-rather-than-a-dozen-boys.md) is a short reflection on shy Matthew Cuthbert telling Anne on the last evening of his life that he'd rather have her than a dozen boys, and on saying words like that while there's still time.
 - [My one beauty](little-women-my-one-beauty.md) is a scene among Jo March's emotions on the night she cries in secret over the hair she sold for her mother's train fare, about grieving a sacrifice you would make again.
 - [Love casts out fear](little-women-love-casts-out-fear.md) is a flowing essay on shy Beth March hugging the grieving old neighbor who gave her his dead granddaughter's piano, and on courage that moves before fear can stop it.
@@ -10601,6 +10602,22 @@ Quotes from public domain books that the AI research library revisited with a se
 > two tin pails and revealed that one was full of rich new milk with cream on the top of it, and that the other held cottage-made currant buns folded in a clean blue and white napkin, buns so carefully tucked in that they were still hot
 
 > They actually awoke to the fact that as Mrs. Sowerby had fourteen people to provide food for she might not have enough to satisfy two extra appetites every day. So they asked her to let them send some of their shillings to buy things.
+
+### Chapter 4, I'm lonely:
+
+> "There's no knowin'. The old ones turn 'em out o' their nest an' make 'em fly an' they're scattered before you know it. This one was a knowin' one an' he knew he was lonely."
+
+> "I'm lonely," she said.
+
+> She had not known before that this was one of the things which made her feel sour and cross. She seemed to find it out when the robin looked at her and she looked at the robin.
+
+> "Then no wonder tha'rt lonely. Tha'lt be lonlier before tha's done," he said.
+
+> "I'm lonely mysel' except when he's with me," and he jerked his thumb toward the robin. "He's th' only friend I've got."
+
+> "I have no friends at all," said Mary. "I never had. My Ayah didn't like me and I never played with anyone."
+
+> "Tha' an' me are a good bit alike," he said. "We was wove out of th' same cloth."
 
 
 ---
