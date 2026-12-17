@@ -118,6 +118,10 @@ Rules for writing about emotions
   - Before: The guest drove home with the same hunger and nothing at the table had fed the guest.
   - After: The guest drove home with the same loneliness because nobody at the table had asked about the guest's heart or mind.
 
+- Describe a person working on a thought or a feeling or a task with words such as "I'm working on it" or "I've been thinking about it" or "she is turning it over" and leave out the word "still" in front of those words because "still" sets a clock on the person's mind and hints that the person is slow and behind a schedule that nobody agreed to which can push the person to rush or force a thought or hide what the mind wants to dwell on out of fear of being left behind when each mind works at its own God given pace.
+  - Before: I've been thinking about what you said and I'm still working on it.
+  - After: I've been thinking about what you said and I'm working on it.
+
 A caring question that hides the reason for asking can lead the other person to answer "I'm fine" for safety and the chance to give support is then lost.
 
 A written reply that uses firm words without evidence in the same sentence can lead the reader to believe an unproven claim and the reader may then repeat the unproven claim to other people as if somebody had proven the claim.
@@ -127,3 +131,5 @@ A text that names no path toward food or shelter or deep meaningful emotionally 
 A text about emotional or spiritual growth that is described as playful can lead a reader to treat the text as a pastime and the reader may then leave before reaching the part that could help.
 
 A phrase such as "true anger" or "real joy" can lead a reader to doubt whether the reader's own emotion is the proper kind and the reader may then hide the emotion when the emotion was a valid signal that needed to be heard.
+
+A sentence such as "I'm still working on it" can lead a reader to feel behind on a schedule and the reader may then rush or force a thought or hide what the reader's mind needs to stay with in place of working at the pace that fits the reader.
