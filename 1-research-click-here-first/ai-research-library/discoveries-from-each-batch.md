@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 277: hunger and sleeplessness called kindness:
+
+- **Cruelty planned in the language of love:** in The Taming of the Shrew Petruchio plans to keep Katherina awake by shouting whenever she nods, and that "all is done in reverend care of her," calling it "a way to kill a wife with kindness."
+- **The person harmed names the euphemism:** Katherina says she is "starv'd for meat, giddy for lack of sleep" and that what hurts most is that "He does it under name of perfect love," which shows how being told harm is love can make a person doubt her own mind.
+- **Food and sleep before anything else:** in the new conversation a woman who lived through six years of controlled meals and sleep says the first answer is bread and soup, then a room with a lock on her side and as much sleep as her body needs, then someone who says plainly, "You saw it clearly. Your mind is fine."
+
 ## Run 276: a father's fingers itching over his kneeling daughter:
 
 - **Threats of force, a fist and the street in one outburst:** in Romeo and Juliet Capulet threatens to "drag thee on a hurdle," the frame used for condemned prisoners, says "My fingers itch," calls his thirteen-year-old "green-sickness carrion" and "a curse," and then promises she may "beg, starve, die in the streets."

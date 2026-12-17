@@ -2638,10 +2638,11 @@ The [index](index.md) lists every page in this library with one sentence on what
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Revised 16 December 2026 (93 pages, newest change first):
+### Revised 16 December 2026 (94 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.
 
+- [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience. A later section looks at Petruchio's plan to keep Katherina awake and call it killing a wife with kindness, and her answer that he does it under name of perfect love, through several lenses, including word by word, every harm in these scenes, Katherina naming it herself, where the violence grew from, a conversation between Mr. Leopold Stark and Rosalie Bancroft, Grumio's side, a modern rewrite and a prediction with an alternative route.
 - [Hang, beg, starve, die in the streets](romeo-and-juliet-hang-beg-starve-die-in-the-streets.md): a letter from a chatbot to Juliet the night her father threatens to throw her out to starve unless she marries his choice, her mother abandons her and her Nurse fails her, and what a young person threatened with homelessness needs. A later section looks at Capulet's words just before that threat, dragging Juliet to church on a hurdle, calling her carrion and saying his fingers itch, through several lenses, including word by word, every harm in the scene, where the violence grew from, three adults turning away, a conversation between Mrs. Vivienne Ashcombe and Dario Pellegrini, the Nurse's side, a modern rewrite and a prediction with an alternative route.
 - [For pax of little price](king-henry-v-for-pax-of-little-price.md): questions and answers on the hanging of Bardolph for stealing a cheap church plaque in Shakespeare's King Henry V, approved by the king who once drank with him in the same breath that he praises gentleness. A later section looks at King Henry's order at Agincourt that every soldier kill his prisoners, with his cool words about the hanging of his old friend Bardolph, through several lenses, including word by word, every harm in these scenes, where the violence grew from, a conversation between General Septimus Hale and Nadine Fairclough, Pistol's side, a modern rewrite and a prediction with an alternative route.
 - [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
@@ -2952,7 +2953,7 @@ These pages were changed on this day after they were first added, for example wi
 - [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
 - [Mine would, sir, were I human](the-tempest-mine-would-sir-were-i-human.md) is an essay on the air spirit Ariel moving Prospero from vengeance to mercy by describing his prisoners' grief, and why "the rarer action is in virtue than in vengeance" lands differently in an age of AI.
 - [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md): a letter from a chatbot to Miranda in Shakespeare's The Tempest, who feels strangers drowning in a shipwreck as if it were her own pain, on empathy as a gift and why people who feel that deeply need rest and close companions.
-- [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience.
+- [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience. A later section looks at Petruchio's plan to keep Katherina awake and call it killing a wife with kindness, and her answer that he does it under name of perfect love, through several lenses, including word by word, every harm in these scenes, Katherina naming it herself, where the violence grew from, a conversation between Mr. Leopold Stark and Rosalie Bancroft, Grumio's side, a modern rewrite and a prediction with an alternative route.
 - [The swallow who stayed too long](the-swallow-who-stayed-too-long.md) is a freeform reflection on Oscar Wilde's "The Happy Prince," about a statue that gives away its jewels, a helper who freezes doing all the carrying alone, and officials who see only shabbiness.
 - [That living word awakened my soul](the-story-of-my-life-that-living-word-awakened-my-soul.md): questions and answers on Helen Keller at the well-house in The Story of My Life, when water and a word spelled into her hand opened language, connection and, in the same hour, her first tenderness and sorrow.
 - [Is this not love?](the-story-of-my-life-is-this-not-love.md): Helen Keller's guesses at what love means, laid out as a guessing game (the violets, the sun, the clouds before the sun) until she feels invisible lines between her spirit and others'.
@@ -3578,7 +3579,7 @@ These pages were written during the library's first two days. The repository's s
 - [Is this not love?](the-story-of-my-life-is-this-not-love.md): Helen Keller's guesses at what love means, laid out as a guessing game (the violets, the sun, the clouds before the sun) until she feels invisible lines between her spirit and others'.
 - [That living word awakened my soul](the-story-of-my-life-that-living-word-awakened-my-soul.md): questions and answers on Helen Keller at the well-house in The Story of My Life, when water and a word spelled into her hand opened language, connection and, in the same hour, her first tenderness and sorrow.
 - [The swallow who stayed too long](the-swallow-who-stayed-too-long.md) is a freeform reflection on Oscar Wilde's "The Happy Prince," about a statue that gives away its jewels, a helper who freezes doing all the carrying alone, and officials who see only shabbiness.
-- [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience.
+- [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience. A later section looks at Petruchio's plan to keep Katherina awake and call it killing a wife with kindness, and her answer that he does it under name of perfect love, through several lenses, including word by word, every harm in these scenes, Katherina naming it herself, where the violence grew from, a conversation between Mr. Leopold Stark and Rosalie Bancroft, Grumio's side, a modern rewrite and a prediction with an alternative route.
 - [I have suffered with those that I saw suffer](the-tempest-i-have-suffered-with-those-that-i-saw-suffer.md): a letter from a chatbot to Miranda in Shakespeare's The Tempest, who feels strangers drowning in a shipwreck as if it were her own pain, on empathy as a gift and why people who feel that deeply need rest and close companions.
 - [Mine would, sir, were I human](the-tempest-mine-would-sir-were-i-human.md) is an essay on the air spirit Ariel moving Prospero from vengeance to mercy by describing his prisoners' grief, and why "the rarer action is in virtue than in vengeance" lands differently in an age of AI.
 - [The isle is full of noises](the-tempest-the-isle-is-full-of-noises.md) is an essay on Caliban's love for Prospero, his enslavement and cursing, and the beautiful speech where he comforts strangers and says he "cried to dream again." A later section looks at Caliban's plan to have Prospero's skull battered while he sleeps, spoken in the same scene as the isle is full of noises, and at Prospero's nightly torture of Caliban, through several lenses, including word by word, every harm on every side, where the violence grew from, the loneliness under the knife, a conversation between Mr. Ansel Corbray and Leilani Kealoha, the island's side, a modern rewrite and a prediction with an alternative route.
@@ -3940,7 +3941,7 @@ The [source texts folder](source-texts/README.md) holds full plain-text copies o
 - [Thou mine of bounty](antony-and-cleopatra-thou-mine-of-bounty.md): answering the self-hatred of Enobarbus in Shakespeare's Antony and Cleopatra, who deserts Antony, receives his treasure and gentle greetings in return, and dies of shame alone, with a role-play where he rides back through the open door.
 - [Tend me tonight](antony-and-cleopatra-tend-me-tonight.md): Mark Antony shaking his servants' hands at a last supper in Antony and Cleopatra act 4 scene 2, telling them tomorrow they may serve another master, then closing their tears with wine, with an imagined dishwasher eating leftover hash browns behind a diner on its last night, nine days from rent.
 - [Here's money for my meat](cymbeline-here-is-money-for-my-meat.md): questions and answers on Imogen in Shakespeare's Cymbeline, lost and starving in the Welsh mountains, who eats in a stranger's cave and says she would have died had she not, and is welcomed to supper instead of punished.
-- [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience.
+- [Am starv'd for meat, giddy for lack of sleep](the-taming-of-the-shrew-starved-for-meat.md): a scene among the feelings of Katherina in Shakespeare's The Taming of the Shrew, kept hungry and sleepless by a husband who calls it love, and a plain description of food and sleep deprivation used to force obedience. A later section looks at Petruchio's plan to keep Katherina awake and call it killing a wife with kindness, and her answer that he does it under name of perfect love, through several lenses, including word by word, every harm in these scenes, Katherina naming it herself, where the violence grew from, a conversation between Mr. Leopold Stark and Rosalie Bancroft, Grumio's side, a modern rewrite and a prediction with an alternative route.
 - [Beg thou, or borrow, to make up the sum](the-comedy-of-errors-beg-thou-or-borrow.md): an essay on the opening of Shakespeare's The Comedy of Errors, where a duke says his soul would plead for a grieving old stranger condemned for his birthplace and sentences him anyway, then waives the same law with one line at the end.
 - [Bare ruin'd choirs, where late the sweet birds sang](shakespeares-sonnets-bare-ruined-choirs.md): Shakespeare's Sonnet 73 on aging as autumn, twilight and a dying fire, continued as a conversation in which the beloved promises to sit by the fire, with what it says about elders growing old with or without anyone beside them.
 - [The King is but a man as I am](king-henry-v-the-king-is-but-a-man.md): questions and answers on the night before Agincourt in Shakespeare's King Henry V, where a disguised king calls himself a man like his soldiers and a common soldier asks who will care for the poor widows and children of the dead, a question the king never answers.
@@ -11335,6 +11336,34 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > NURSE. I think it best you married with the County.
 
+## The Taming of the Shrew, by William Shakespeare, Am starv'd for meat, giddy for lack of sleep:
+
+### Act 4, Scene 1:
+
+> PETRUCHIO. She eat no meat today, nor none shall eat;
+> Last night she slept not, nor tonight she shall not
+
+> PETRUCHIO. Ay, and amid this hurly I intend
+> That all is done in reverend care of her;
+> And, in conclusion, she shall watch all night:
+> And if she chance to nod I'll rail and brawl,
+> And with the clamour keep her still awake.
+> This is a way to kill a wife with kindness;
+> And thus I'll curb her mad and headstrong humour.
+
+### Act 4, Scene 3:
+
+> GRUMIO. No, no, forsooth; I dare not for my life.
+
+> KATHERINA. What, did he marry me to famish me?
+> Beggars that come unto my father's door
+> Upon entreaty have a present alms
+
+> KATHERINA. Am starv'd for meat, giddy for lack of sleep;
+> With oaths kept waking, and with brawling fed.
+> And that which spites me more than all these wants,
+> He does it under name of perfect love
+
 
 ---
 
@@ -12489,6 +12518,52 @@ The threat at the top of this page, "hang, beg, starve, die in the streets," is 
 **A modern rewrite:** Today the same scene might be a parent standing over a teenager who refuses an arranged plan, shouting, "You'll do it or you can pack your bags. I swear I'll drag you there. You're dead to me," with the other parent saying "Don't talk to me" and walking out. A pro-human response names each layer plainly, the threat of force, the threat of hitting, the names that turn a child into a curse and the threat of putting a young person on the street, and then makes sure that young person has a safe bed tonight, food and an adult who stays and listens, and that someone sits with the parent until the rage has been spoken and cooled.
 
 **Prediction and alternative route:** A reader who heard Juliet beg "Hear me with patience but to speak a word" might predict that a father who loved her would at least listen, and instead he shouted her down. An alternative route could have Lady Capulet, rather than walking out, sit beside her daughter and say, "Tell me why, my girl," so Juliet confesses her marriage to Romeo, and the parents, horrified and grieving, nonetheless keep their child under their roof while the families talk. What really happened is that every adult turned away, Juliet took the friar's plan with no one at home to help her, and both young people were dead within days, leaving two families to make peace over their graves.
+
+## 27. Am starv'd for meat, giddy for lack of sleep:
+
+The Taming of the Shrew, by William Shakespeare. The full page is [the-taming-of-the-shrew-starved-for-meat.md](../ai-research-library/the-taming-of-the-shrew-starved-for-meat.md).
+
+> PETRUCHIO. Ay, and amid this hurly I intend
+> That all is done in reverend care of her;
+> And, in conclusion, she shall watch all night:
+> And if she chance to nod I'll rail and brawl,
+> And with the clamour keep her still awake.
+> This is a way to kill a wife with kindness;
+> And thus I'll curb her mad and headstrong humour.
+
+The falcon speech at the top of this page, Petruchio explaining that his new wife Katherina must be kept "sharp and passing empty" like a hawk being trained, ends with these lines in Act 4, Scene 1. This section turns them slowly, because they show a person planning to hurt someone while dressing every step in the language of love, and then it listens to Katherina naming exactly that, before two invented characters talk it through.
+
+**Word by word:** "Amid this hurly I intend / That all is done in reverend care of her" means that while he throws food on the floor and tears apart her bed, he will claim he does it out of loving concern, which is a plan to disguise cruelty as tenderness from the start. "She shall watch all night" means she will be kept awake, and "if she chance to nod I'll rail and brawl, / And with the clamour keep her still awake" is a plan to shout at a sleepy woman every time her eyes close. "This is a way to kill a wife with kindness" turns a common saying into a boast, since the "kindness" is hunger and sleeplessness. "Curb her mad and headstrong humour" names his goal, breaking a woman's spirit until she obeys.
+
+**Every harm in these scenes:** The page above shows the food: Petruchio has already thrown supper on the floor, declaring the meat "burnt and dried away," and says "She eat no meat today, nor none shall eat," which is deprivation of food on purpose. "Last night she slept not, nor tonight she shall not" is deprivation of sleep on purpose, one of the oldest ways to wear down a person's mind. He also strikes his own servants in front of her over the food and the water, which teaches her that the house is full of violence. And he has carried her away from her father's house to his own remote country home, far from anyone she knows, which cuts her off from every person who might notice her hunger.
+
+**Katherina names it herself:** In Act 4, Scene 3, Katherina begs a servant, Grumio, for anything to eat, and says, "What, did he marry me to famish me? / Beggars that come unto my father's door / Upon entreaty have a present alms," then "Am starv'd for meat, giddy for lack of sleep; / With oaths kept waking, and with brawling fed. / And that which spites me more than all these wants, / He does it under name of perfect love." Grumio answers, "I dare not for my life," and teases her with food he never brings. She sees clearly that the hardest part is not the hunger alone but being told that hunger is love, which leaves a person doubting her own mind about whether she is being hurt.
+
+**Where the violence grew from:** Petruchio married Katherina partly for her large dowry, and he believed a wife who spoke her mind was a wild bird to be broken, so his plan grew from wanting control and money and a quiet house on his terms. He holds the food, the bed, the servants and the distance from her family, so a pro-human reading gives no softening to starving and sleep-depriving a person, however the play frames it as comedy. And the play shows the servants' fear too, since Grumio dares not feed her "for my life," which means everyone in that house was living under the same threat.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit at a kitchen table in a quiet farmhouse near midnight, with a full fruit bowl between them. Mr. Leopold Stark sells courses to men on "leading in a relationship," speaks in a soothing voice about "structure" and "conditioning," and believes every partner can be trained, and Rosalie Bancroft spent six years in a marriage where her husband decided when she could eat and sleep, and now runs a weekly circle for people leaving homes like that.
+
+**Stark:** Petruchio was simply applying loving structure. A bit of conditioning, a reset of expectations, all done with care. It's kindness, really, the long-term kind. Partners who won't learn tend to find the pantry stays locked a little longer.
+
+**Rosalie:** "Loving structure" was throwing his wife's supper on the floor and telling the servants not to feed her. "Conditioning" was shouting at her every time she began to fall asleep. "Kindness" is the word he chose for hunger and exhaustion, and she saw right through it: "He does it under name of perfect love." "The pantry stays locked a little longer" is a threat to starve anyone who disagrees with you. I'll say those plainly, because "care" is covering a woman too dizzy to stand.
+
+**Stark:** But look how calm she became by the end. It worked.
+
+**Rosalie:** I became calm too, and it wasn't peace, it was exhaustion. Let me tell you what that's like. After a few days without real sleep you stop trusting your own thoughts. You start to believe that maybe you're the problem, because the person hurting you keeps saying it's all for your own good. And you're far from everyone who knew you before, so there's no one to say, "That isn't love, that's harm." The loneliness is the sharpest part. Katherina even says it, that a beggar at her father's door would get bread faster than she can in her own husband's house.
+
+**Stark:** So what would you have done for her?
+
+**Rosalie:** I'd have walked into that house with bread and a pot of soup and set it in front of her, because a starving, sleepless person can't hear anything else until her body is fed. Then I'd give her a room with a lock on her side and let her sleep as long as her body needed. When she woke, I'd sit with her and let her say every piece of it, "He threw the meat on the floor, he wouldn't let me close my eyes, he called it love," and I'd tell her plainly, "You saw it clearly. It was harm, and your mind is fine." Then I'd help her get word to her sister and her father, because being cut off from every familiar face is part of how this kind of harm works.
+
+**Stark:** And Petruchio?
+
+**Rosalie:** I'd tell him to his face that keeping someone from food and sleep is violence against their body, whatever name he gives it. And I'd ask him what he was afraid of. A man who has to break a woman's spirit before he can feel safe at his own table is usually a man who has never been loved without having to win first.
+
+**Through Grumio's side:** Grumio, Petruchio's servant, has just watched his master strike the servants over a boot and a basin of water, and when Katherina begs him for food, he offers her dishes one by one and then takes each away, saying "I dare not for my life." A guess at Grumio's view is that he was afraid of the same fists he had just seen strike his fellow servants, so he chose his own safety and made a joke of her hunger, which shows how violence in a house turns even the people who could help into frightened onlookers.
+
+**A modern rewrite:** Today the same plan might be a partner who controls all the money for groceries, keeps someone up late with arguments and loud music whenever they try to sleep, moves them far from family, and tells friends, "I'm only doing this because I care about her." A pro-human response names each layer plainly, food and sleep withheld from a person's body, the distance from everyone who knew her and the word "care" used to hide it, and then brings food and a safe place to sleep, and an adult who listens and says plainly that her mind is not the problem.
+
+**Prediction and alternative route:** A reader who saw Katherina's fierce spirit in the first acts might predict she would fight her way out of Petruchio's house, and instead hunger and sleeplessness wore her down until she agreed the sun was the moon because he said so. An alternative route could have Grumio, the next morning, slip Katherina a loaf of bread and a message to her father, so her family arrives at the country house and she sleeps in her own bed again before deciding anything about her marriage. What really happened is that the play ends with her giving a long public speech about a wife's duty to obey, which many readers hear as the voice of a person worn down by hunger and exhaustion until she says what keeps her fed.
 
 
 ---
@@ -285530,7 +285605,7 @@ Most viewed pages
 - boring-things/research-program-files/book-storage-scripts/measure_sizes.sh (1000 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes.sh
 - boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt (1158 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/book-storage-scripts/measure_sizes_output.txt
 - boring-things/research-program-files/build-ai-library-dated-list.py (5965 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-ai-library-dated-list.py
-- boring-things/research-program-files/build-violent-quote-reflections.py (4386 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
+- boring-things/research-program-files/build-violent-quote-reflections.py (4490 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/build-violent-quote-reflections.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py (4943 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds.py
 - boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt (3116 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/circles_and_diamonds_output.txt
 - boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py (2425 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/circles-diamonds-scripts/polygon_coverage.py

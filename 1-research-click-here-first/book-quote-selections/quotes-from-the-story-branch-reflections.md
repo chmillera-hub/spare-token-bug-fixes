@@ -1504,3 +1504,31 @@ Quotes from public domain books that the AI research library revisited with a se
 > Do as thou wilt, for I have done with thee.
 
 > NURSE. I think it best you married with the County.
+
+## The Taming of the Shrew, by William Shakespeare, Am starv'd for meat, giddy for lack of sleep:
+
+### Act 4, Scene 1:
+
+> PETRUCHIO. She eat no meat today, nor none shall eat;
+> Last night she slept not, nor tonight she shall not
+
+> PETRUCHIO. Ay, and amid this hurly I intend
+> That all is done in reverend care of her;
+> And, in conclusion, she shall watch all night:
+> And if she chance to nod I'll rail and brawl,
+> And with the clamour keep her still awake.
+> This is a way to kill a wife with kindness;
+> And thus I'll curb her mad and headstrong humour.
+
+### Act 4, Scene 3:
+
+> GRUMIO. No, no, forsooth; I dare not for my life.
+
+> KATHERINA. What, did he marry me to famish me?
+> Beggars that come unto my father's door
+> Upon entreaty have a present alms
+
+> KATHERINA. Am starv'd for meat, giddy for lack of sleep;
+> With oaths kept waking, and with brawling fed.
+> And that which spites me more than all these wants,
+> He does it under name of perfect love

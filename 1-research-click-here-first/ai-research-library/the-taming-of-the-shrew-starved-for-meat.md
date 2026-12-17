@@ -131,4 +131,48 @@ If someone you live with is withholding food, sleep, money, or contact to contro
 
 *Afterward:* Petruchio chose to keep a woman from food and sleep and called the choice love, and the audience in the play applauds while he wins his bet. Renata's husband chose to hold the bank card and the passwords for six years, which turned every bag of groceries into a written request she had to rehearse in a parking lot. The people who built banking and messaging apps without any easy way for one partner to see accounts privately or hide a conversation from the other have left that door open. Bernadette's envelope rubber-banded to a jar of honey shows one stranger's concrete answer: she noticed the weight loss out loud and handed over money and a phone number in a shape that could be hidden in a tampon box. Shelters can bring their own risks, such as strict curfews and rules about who can visit and short time limits on stays, and a person can manage those risks by calling ahead to ask about rules and keeping a cousin or a friend's couch as a second door.
 
+## More lenses on one quote:
+
+> PETRUCHIO. Ay, and amid this hurly I intend
+> That all is done in reverend care of her;
+> And, in conclusion, she shall watch all night:
+> And if she chance to nod I'll rail and brawl,
+> And with the clamour keep her still awake.
+> This is a way to kill a wife with kindness;
+> And thus I'll curb her mad and headstrong humour.
+
+The falcon speech at the top of this page, Petruchio explaining that his new wife Katherina must be kept "sharp and passing empty" like a hawk being trained, ends with these lines in Act 4, Scene 1. This section turns them slowly, because they show a person planning to hurt someone while dressing every step in the language of love, and then it listens to Katherina naming exactly that, before two invented characters talk it through.
+
+**Word by word:** "Amid this hurly I intend / That all is done in reverend care of her" means that while he throws food on the floor and tears apart her bed, he will claim he does it out of loving concern, which is a plan to disguise cruelty as tenderness from the start. "She shall watch all night" means she will be kept awake, and "if she chance to nod I'll rail and brawl, / And with the clamour keep her still awake" is a plan to shout at a sleepy woman every time her eyes close. "This is a way to kill a wife with kindness" turns a common saying into a boast, since the "kindness" is hunger and sleeplessness. "Curb her mad and headstrong humour" names his goal, breaking a woman's spirit until she obeys.
+
+**Every harm in these scenes:** The page above shows the food: Petruchio has already thrown supper on the floor, declaring the meat "burnt and dried away," and says "She eat no meat today, nor none shall eat," which is deprivation of food on purpose. "Last night she slept not, nor tonight she shall not" is deprivation of sleep on purpose, one of the oldest ways to wear down a person's mind. He also strikes his own servants in front of her over the food and the water, which teaches her that the house is full of violence. And he has carried her away from her father's house to his own remote country home, far from anyone she knows, which cuts her off from every person who might notice her hunger.
+
+**Katherina names it herself:** In Act 4, Scene 3, Katherina begs a servant, Grumio, for anything to eat, and says, "What, did he marry me to famish me? / Beggars that come unto my father's door / Upon entreaty have a present alms," then "Am starv'd for meat, giddy for lack of sleep; / With oaths kept waking, and with brawling fed. / And that which spites me more than all these wants, / He does it under name of perfect love." Grumio answers, "I dare not for my life," and teases her with food he never brings. She sees clearly that the hardest part is not the hunger alone but being told that hunger is love, which leaves a person doubting her own mind about whether she is being hurt.
+
+**Where the violence grew from:** Petruchio married Katherina partly for her large dowry, and he believed a wife who spoke her mind was a wild bird to be broken, so his plan grew from wanting control and money and a quiet house on his terms. He holds the food, the bed, the servants and the distance from her family, so a pro-human reading gives no softening to starving and sleep-depriving a person, however the play frames it as comedy. And the play shows the servants' fear too, since Grumio dares not feed her "for my life," which means everyone in that house was living under the same threat.
+
+**A conversation between an evil genius and a speaker who stays with the pain:** Two invented characters sit at a kitchen table in a quiet farmhouse near midnight, with a full fruit bowl between them. Mr. Leopold Stark sells courses to men on "leading in a relationship," speaks in a soothing voice about "structure" and "conditioning," and believes every partner can be trained, and Rosalie Bancroft spent six years in a marriage where her husband decided when she could eat and sleep, and now runs a weekly circle for people leaving homes like that.
+
+**Stark:** Petruchio was simply applying loving structure. A bit of conditioning, a reset of expectations, all done with care. It's kindness, really, the long-term kind. Partners who won't learn tend to find the pantry stays locked a little longer.
+
+**Rosalie:** "Loving structure" was throwing his wife's supper on the floor and telling the servants not to feed her. "Conditioning" was shouting at her every time she began to fall asleep. "Kindness" is the word he chose for hunger and exhaustion, and she saw right through it: "He does it under name of perfect love." "The pantry stays locked a little longer" is a threat to starve anyone who disagrees with you. I'll say those plainly, because "care" is covering a woman too dizzy to stand.
+
+**Stark:** But look how calm she became by the end. It worked.
+
+**Rosalie:** I became calm too, and it wasn't peace, it was exhaustion. Let me tell you what that's like. After a few days without real sleep you stop trusting your own thoughts. You start to believe that maybe you're the problem, because the person hurting you keeps saying it's all for your own good. And you're far from everyone who knew you before, so there's no one to say, "That isn't love, that's harm." The loneliness is the sharpest part. Katherina even says it, that a beggar at her father's door would get bread faster than she can in her own husband's house.
+
+**Stark:** So what would you have done for her?
+
+**Rosalie:** I'd have walked into that house with bread and a pot of soup and set it in front of her, because a starving, sleepless person can't hear anything else until her body is fed. Then I'd give her a room with a lock on her side and let her sleep as long as her body needed. When she woke, I'd sit with her and let her say every piece of it, "He threw the meat on the floor, he wouldn't let me close my eyes, he called it love," and I'd tell her plainly, "You saw it clearly. It was harm, and your mind is fine." Then I'd help her get word to her sister and her father, because being cut off from every familiar face is part of how this kind of harm works.
+
+**Stark:** And Petruchio?
+
+**Rosalie:** I'd tell him to his face that keeping someone from food and sleep is violence against their body, whatever name he gives it. And I'd ask him what he was afraid of. A man who has to break a woman's spirit before he can feel safe at his own table is usually a man who has never been loved without having to win first.
+
+**Through Grumio's side:** Grumio, Petruchio's servant, has just watched his master strike the servants over a boot and a basin of water, and when Katherina begs him for food, he offers her dishes one by one and then takes each away, saying "I dare not for my life." A guess at Grumio's view is that he was afraid of the same fists he had just seen strike his fellow servants, so he chose his own safety and made a joke of her hunger, which shows how violence in a house turns even the people who could help into frightened onlookers.
+
+**A modern rewrite:** Today the same plan might be a partner who controls all the money for groceries, keeps someone up late with arguments and loud music whenever they try to sleep, moves them far from family, and tells friends, "I'm only doing this because I care about her." A pro-human response names each layer plainly, food and sleep withheld from a person's body, the distance from everyone who knew her and the word "care" used to hide it, and then brings food and a safe place to sleep, and an adult who listens and says plainly that her mind is not the problem.
+
+**Prediction and alternative route:** A reader who saw Katherina's fierce spirit in the first acts might predict she would fight her way out of Petruchio's house, and instead hunger and sleeplessness wore her down until she agreed the sun was the moon because he said so. An alternative route could have Grumio, the next morning, slip Katherina a loaf of bread and a message to her father, so her family arrives at the country house and she sleeps in her own bed again before deciding anything about her marriage. What really happened is that the play ends with her giving a long public speech about a wife's duty to obey, which many readers hear as the voice of a person worn down by hunger and exhaustion until she says what keeps her fed.
+
 Source: William Shakespeare, The Taming of the Shrew (about 1591), Act 4, Scenes 1 and 3, Project Gutenberg ebook 1508 at https://www.gutenberg.org/ebooks/1508, with a local copy in [the source texts folder](source-texts/the-taming-of-the-shrew.txt).
