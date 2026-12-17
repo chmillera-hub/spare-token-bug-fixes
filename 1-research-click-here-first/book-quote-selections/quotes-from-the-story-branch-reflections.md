@@ -1071,3 +1071,23 @@ Quotes from public domain books that the AI research library revisited with a se
 > "Six months! six months of prison!" she exclaimed. "Six months in which to earn seven sous a day! But what will become of Cosette? My daughter! my daughter!
 
 > Has any one the right to put snow down our backs when we are walking along peaceably, and doing no harm to any one?
+
+## Oliver Twist, by Charles Dickens, A long grace over the short commons:
+
+### Chapter 6:
+
+> "A regular right-down bad 'un, Work'us," replied Noah, coolly. "And it's a great deal better, Work'us, that she died when she did, or else she'd have been hard labouring in Bridewell, or transported, or hung; which is more likely than either, isn't it?"
+
+> Charlotte's fist was by no means a light one; but, lest it should not be effectual in calming Oliver's wrath, Mrs. Sowerberry plunged into the kitchen, and assisted to hold him with one hand, while she scratched his face with the other. In this favourable position of affairs, Noah rose from the ground, and pommelled him behind.
+
+### Chapter 7:
+
+> "It's not madness, ma'am," replied Mr. Bumble, after a few moments of deep meditation. "It's meat."
+
+> "Meat, ma'am, meat," replied Bumble, with stern emphasis. "You've overfed him, ma'am. You've raised a artificial soul and spirit in him, ma'am unbecoming a person of his condition: as the board, Mrs. Sowerberry, who are practical philosophers, will tell you. What have paupers to do with soul or spirit? It's quite enough that we let 'em have live bodies. If you had kept the boy on gruel, ma'am, this would never have happened."
+
+> "the only thing that can be done now, that I know of, is to leave him in the cellar for a day or so, till he's a little starved down; and then to take him out, and keep him on gruel all through the apprenticeship.
+
+> "He called my mother names," replied Oliver.
+
+> "She didn't," said Oliver.

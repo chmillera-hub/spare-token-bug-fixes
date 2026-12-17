@@ -4,6 +4,12 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 257: hunger prescribed to starve out a child's spirit:
+
+- **A beadle naming deprivation as policy:** in Oliver Twist Mr. Bumble says "What have paupers to do with soul or spirit? It's quite enough that we let 'em have live bodies," and blames Oliver's courage on "meat," which shows the people running the workhouse choosing thin food on purpose to keep children too weak to protest.
+- **Grief mistaken for madness:** Oliver fought only after Noah called his dead mother "a regular right-down bad 'un," three people then beat him and locked him in a cellar, and Bumble planned to keep him there "till he's a little starved down."
+- **The spirit that gruel could not remove:** bruised and scratched, Oliver answers four adults with "He called my mother names" and "She didn't," a child's love for a mother he never knew, which was the very "soul or spirit" Bumble wanted gone.
+
 ## Run 256: snow down a bare back and a cage for the one who was hit:
 
 - **Violence born of idleness and wanting a reaction:** in Les Misérables a warmly cloaked man "one of these unemployed" mocks Fantine's missing teeth, the ones she sold for her child, then creeps up "with the gait of a wolf" and thrusts snow between her bare shoulders because she would not look at him.
