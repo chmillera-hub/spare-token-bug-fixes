@@ -22,7 +22,7 @@ This file holds the reading pages and the plain text data files of the research 
 - 1-research-click-here-first/ai-comment-reflections/tag-guide.md
 - 1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md
 - 1-research-click-here-first/ai-research-library/README.md
-- 1-research-click-here-first/ai-research-library/index.md
+- 1-research-click-here-first/ai-research-library/opus-5.5/index.md
 - 1-research-click-here-first/ai-research-library/source-texts/README.md
 - 1-research-click-here-first/ai-video-conversations/README.md
 - 1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-first-video.md
@@ -3910,9 +3910,9 @@ At the end, the run updates the index and the run log, reruns [the dated list bu
 
 ---
 
-# FILE: 1-research-click-here-first/ai-research-library/index.md
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/index.md
 
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md
 
 # Index of the AI research library
 
@@ -12437,7 +12437,7 @@ This file keeps track of the violent-quote reflections in the AI research librar
 
 ## 1. Hath not a Jew eyes?:
 
-The Merchant of Venice, by William Shakespeare. The full page is [the-merchant-of-venice-hath-not-a-jew-eyes.md](../ai-research-library/the-merchant-of-venice-hath-not-a-jew-eyes.md).
+The Merchant of Venice, by William Shakespeare. The full page is [the-merchant-of-venice-hath-not-a-jew-eyes.md](../ai-research-library/opus-5.5/the-merchant-of-venice-hath-not-a-jew-eyes.md).
 
 > SHYLOCK. I would my daughter were dead at my foot, and the jewels in her ear; would she were hearsed at my foot, and the ducats in her coffin.
 
@@ -12481,7 +12481,7 @@ This is one of the darkest lines in the play, a father saying out loud that he w
 
 ## 2. How I shall pay Hindley back:
 
-Wuthering Heights, by Emily Brontë. The full page is [wuthering-heights-pay-hindley-back.md](../ai-research-library/wuthering-heights-pay-hindley-back.md).
+Wuthering Heights, by Emily Brontë. The full page is [wuthering-heights-pay-hindley-back.md](../ai-research-library/opus-5.5/wuthering-heights-pay-hindley-back.md).
 
 > He seized, and thrust her from the room; and returned muttering—"I have no pity! I have no pity! The more the worms writhe, the more I yearn to crush out their entrails! It is a moral teething; and I grind with greater energy in proportion to the increase of pain."
 
@@ -12523,7 +12523,7 @@ Years after the boy by the kitchen fire swore to pay Hindley back, the grown Hea
 
 ## 3. The reward of my benevolence:
 
-Frankenstein, by Mary Shelley. The full page is [frankenstein-the-reward-of-my-benevolence.md](../ai-research-library/frankenstein-the-reward-of-my-benevolence.md).
+Frankenstein, by Mary Shelley. The full page is [frankenstein-the-reward-of-my-benevolence.md](../ai-research-library/opus-5.5/frankenstein-the-reward-of-my-benevolence.md).
 
 > "This was then the reward of my benevolence! I had saved a human being from destruction, and as a recompense I now writhed under the miserable pain of a wound which shattered the flesh and bone. The feelings of kindness and gentleness which I had entertained but a few moments before gave place to hellish rage and gnashing of teeth. Inflamed by pain, I vowed eternal hatred and vengeance to all mankind."
 
@@ -12565,7 +12565,7 @@ This vow sits at the hinge of the whole novel, because within a few pages of it 
 
 ## 4. I must also feel it as a man:
 
-Macbeth, by William Shakespeare. The full page is [macbeth-i-must-also-feel-it-as-a-man.md](../ai-research-library/macbeth-i-must-also-feel-it-as-a-man.md).
+Macbeth, by William Shakespeare. The full page is [macbeth-i-must-also-feel-it-as-a-man.md](../ai-research-library/opus-5.5/macbeth-i-must-also-feel-it-as-a-man.md).
 
 > MACBETH. From this moment
 > The very firstlings of my heart shall be
@@ -12614,7 +12614,7 @@ Macduff's grief earlier on this page answers these lines, which are the order th
 
 ## 5. So distribution should undo excess, and each man have enough:
 
-King Lear, by William Shakespeare. The full page is [king-lear-each-man-have-enough.md](../ai-research-library/king-lear-each-man-have-enough.md).
+King Lear, by William Shakespeare. The full page is [king-lear-each-man-have-enough.md](../ai-research-library/opus-5.5/king-lear-each-man-have-enough.md).
 
 > CORNWALL. Lest it see more, prevent it. Out, vile jelly!
 > Where is thy lustre now?
@@ -12659,7 +12659,7 @@ Gloucester speaks the words about distribution and enough at the top of this pag
 
 ## 6. A discord in Gateshead Hall:
 
-Jane Eyre, by Charlotte Brontë. The full page is [jane-eyre-a-discord-in-gateshead-hall.md](../ai-research-library/jane-eyre-a-discord-in-gateshead-hall.md).
+Jane Eyre, by Charlotte Brontë. The full page is [jane-eyre-a-discord-in-gateshead-hall.md](../ai-research-library/opus-5.5/jane-eyre-a-discord-in-gateshead-hall.md).
 
 > I did so, not at first aware what was his intention; but when I saw him lift and poise the book and stand in act to hurl it, I instinctively started aside with a cry of alarm: not soon enough, however; the volume was flung, it hit me, and I fell, striking my head against the door and cutting it. The cut bled, the pain was sharp: my terror had passed its climax; other feelings succeeded.
 
@@ -12701,7 +12701,7 @@ The quote at the top of this page, Jane calling herself "a discord in Gateshead 
 
 ## 7. My hair will grow again, but my teeth!:
 
-Les Misérables, by Victor Hugo. The full page is [les-miserables-my-hair-will-grow-again.md](../ai-research-library/les-miserables-my-hair-will-grow-again.md).
+Les Misérables, by Victor Hugo. The full page is [les-miserables-my-hair-will-grow-again.md](../ai-research-library/opus-5.5/les-miserables-my-hair-will-grow-again.md).
 
 > The small effect which he produced no doubt piqued the lounger; and taking advantage of a moment when her back was turned, he crept up behind her with the gait of a wolf, and stifling his laugh, bent down, picked up a handful of snow from the pavement, and thrust it abruptly into her back, between her bare shoulders.
 
@@ -12743,7 +12743,7 @@ Some months after Fantine sold her hair and her front teeth for her daughter, sh
 
 ## 8. A long grace over the short commons:
 
-Oliver Twist, by Charles Dickens. The full page is [oliver-twist-a-long-grace-over-the-short-commons.md](../ai-research-library/oliver-twist-a-long-grace-over-the-short-commons.md).
+Oliver Twist, by Charles Dickens. The full page is [oliver-twist-a-long-grace-over-the-short-commons.md](../ai-research-library/opus-5.5/oliver-twist-a-long-grace-over-the-short-commons.md).
 
 > "Meat, ma'am, meat," replied Bumble, with stern emphasis. "You've overfed him, ma'am. You've raised a artificial soul and spirit in him, ma'am unbecoming a person of his condition: as the board, Mrs. Sowerberry, who are practical philosophers, will tell you. What have paupers to do with soul or spirit? It's quite enough that we let 'em have live bodies. If you had kept the boy on gruel, ma'am, this would never have happened."
 
@@ -12785,7 +12785,7 @@ The small bowls at the top of this page were the workhouse board's choice, and a
 
 ## 9. Hunter and catcher for other folks:
 
-Uncle Tom's Cabin, by Harriet Beecher Stowe. The full page is [uncle-toms-cabin-hunter-and-catcher-for-other-folks.md](../ai-research-library/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md).
+Uncle Tom's Cabin, by Harriet Beecher Stowe. The full page is [uncle-toms-cabin-hunter-and-catcher-for-other-folks.md](../ai-research-library/opus-5.5/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md).
 
 > "Hark 'e, Tom!—ye think, 'cause I've let you off before, I don't mean what I say; but, this time, I've made up my mind, and counted the cost. You've always stood it out again' me: now, I'll conquer ye, or kill ye!—one or t' other. I'll count every drop of blood there is in you, and take 'em, one by one, till ye give up!"
 
@@ -12827,7 +12827,7 @@ Mr. Symmes at the top of this page refused to be "hunter and catcher for other f
 
 ## 10. I am glad you enjoy it:
 
-Great Expectations, by Charles Dickens. The full page is [great-expectations-glad-you-enjoy-it.md](../ai-research-library/great-expectations-glad-you-enjoy-it.md).
+Great Expectations, by Charles Dickens. The full page is [great-expectations-glad-you-enjoy-it.md](../ai-research-library/opus-5.5/great-expectations-glad-you-enjoy-it.md).
 
 > "You bring me, to-morrow morning early, that file and them wittles. You bring the lot to me, at that old Battery over yonder. You do it, and you never dare to say a word or dare to make a sign concerning your having seen such a person as me, or any person sumever, and you shall be let to live. You fail, or you go from my words in any partickler, no matter how small it is, and your heart and your liver shall be tore out, roasted, and ate."
 
@@ -12867,7 +12867,7 @@ The tender moment at the top of this page, Pip saying "I am glad you enjoyed it"
 
 ## 11. A stranger in a strange land:
 
-Dracula, by Bram Stoker. The full page is [dracula-a-stranger-in-a-strange-land.md](../ai-research-library/dracula-a-stranger-in-a-strange-land.md).
+Dracula, by Bram Stoker. The full page is [dracula-a-stranger-in-a-strange-land.md](../ai-research-library/opus-5.5/dracula-a-stranger-in-a-strange-land.md).
 
 > "Monster, give me my child!"
 
@@ -12909,7 +12909,7 @@ The Count at the top of this page says that at home "I am master," and in chapte
 
 ## 12. There's rosemary, that's for remembrance:
 
-Hamlet, by William Shakespeare. The full page is [hamlet-there-is-rosemary-for-remembrance.md](../ai-research-library/hamlet-there-is-rosemary-for-remembrance.md).
+Hamlet, by William Shakespeare. The full page is [hamlet-there-is-rosemary-for-remembrance.md](../ai-research-library/opus-5.5/hamlet-there-is-rosemary-for-remembrance.md).
 
 > HAMLET. How now? A rat? [Draws.]
 > Dead for a ducat, dead!
@@ -12954,7 +12954,7 @@ Ophelia hands out her flowers at the top of this page because her father, Poloni
 
 ## 13. The child was not afraid:
 
-Les Misérables, by Victor Hugo. The full page is [les-miserables-the-child-was-not-afraid.md](../ai-research-library/les-miserables-the-child-was-not-afraid.md).
+Les Misérables, by Victor Hugo. The full page is [les-miserables-the-child-was-not-afraid.md](../ai-research-library/opus-5.5/les-miserables-the-child-was-not-afraid.md).
 
 > Cosette could not make a motion which did not draw down upon her head a heavy shower of violent blows and unmerited chastisement. The sweet, feeble being, who should not have understood anything of this world or of God, incessantly punished, scolded, ill-used, beaten, and seeing beside her two little creatures like herself, who lived in a ray of dawn!
 
@@ -12992,7 +12992,7 @@ The bucket in the dark woods at the top of this page is one night in years of th
 
 ## 14. Sing willow, willow, willow:
 
-Othello, by William Shakespeare. The full page is [othello-sing-willow-willow-willow.md](../ai-research-library/othello-sing-willow-willow-willow.md).
+Othello, by William Shakespeare. The full page is [othello-sing-willow-willow-willow.md](../ai-research-library/opus-5.5/othello-sing-willow-willow-willow.md).
 
 > OTHELLO. I will chop her into messes. Cuckold me!
 > IAGO. O, 'tis foul in her.
@@ -13038,7 +13038,7 @@ Desdemona sings the willow song at the top of this page on the night she will di
 
 ## 15. If sorrow can admit society:
 
-King Richard III, by William Shakespeare. The full page is [king-richard-iii-if-sorrow-can-admit-society.md](../ai-research-library/king-richard-iii-if-sorrow-can-admit-society.md).
+King Richard III, by William Shakespeare. The full page is [king-richard-iii-if-sorrow-can-admit-society.md](../ai-research-library/opus-5.5/king-richard-iii-if-sorrow-can-admit-society.md).
 
 > TYRREL. Dighton and Forrest, who I did suborn
 > To do this piece of ruthless butchery,
@@ -13093,7 +13093,7 @@ The grieving queens at the top of this page are mourning, among others, two boys
 
 ## 16. Where can I possibly move to?:
 
-Bleak House, by Charles Dickens. The full page is [bleak-house-move-on.md](../ai-research-library/bleak-house-move-on.md).
+Bleak House, by Charles Dickens. The full page is [bleak-house-move-on.md](../ai-research-library/opus-5.5/bleak-house-move-on.md).
 
 > "Oh, my eye! Where can I move to!" cries the boy, clutching quite desperately at his hair and beating his bare feet upon the floor of Mr. Snagsby's passage.
 >
@@ -13133,7 +13133,7 @@ The words "move on" at the top of this page sound almost gentle until a reader l
 
 ## 17. Never bite or kick even in play:
 
-Black Beauty, by Anna Sewell. The full page is [black-beauty-never-bite-or-kick-even-in-play.md](../ai-research-library/black-beauty-never-bite-or-kick-even-in-play.md).
+Black Beauty, by Anna Sewell. The full page is [black-beauty-never-bite-or-kick-even-in-play.md](../ai-research-library/opus-5.5/black-beauty-never-bite-or-kick-even-in-play.md).
 
 > "But when it came to breaking in, that was a bad time for me; several men came to catch me, and when at last they closed me in at one corner of the field, one caught me by the forelock, another caught me by the nose and held it so tight I could hardly draw my breath; then another took my under jaw in his hard hand and wrenched my mouth open, and so by force they got on the halter and the bar into my mouth; then one dragged me along by the halter, another flogging behind, and this was the first experience I had of men's kindness; it was all force."
 
@@ -13173,7 +13173,7 @@ The gentle advice at the top of this page, a mother telling her foal to "never b
 
 ## 18. Their home! They had lost it!:
 
-The Jungle, by Upton Sinclair. The full page is [the-jungle-their-home.md](../ai-research-library/the-jungle-their-home.md).
+The Jungle, by Upton Sinclair. The full page is [the-jungle-their-home.md](../ai-research-library/opus-5.5/the-jungle-their-home.md).
 
 > Grandmother Majauszkiene came to the door herself. She cried out when she saw Jurgis, wild-eyed and shaking. Yes, yes, she could tell him. The family had moved; they had not been able to pay the rent and they had been turned out into the snow, and the house had been repainted and sold again the next week.
 
@@ -13211,7 +13211,7 @@ Jurgis's cry at the top of this page, "I bought it! I paid for it! I own it!", i
 
 ## 19. In hunger for bread, not in thirst for revenge:
 
-Coriolanus, by William Shakespeare. The full page is [coriolanus-in-hunger-for-bread.md](../ai-research-library/coriolanus-in-hunger-for-bread.md).
+Coriolanus, by William Shakespeare. The full page is [coriolanus-in-hunger-for-bread.md](../ai-research-library/opus-5.5/coriolanus-in-hunger-for-bread.md).
 
 > FIRST CITIZEN. Let us kill him, and we'll have corn at our own price. Is't a verdict?
 > ALL. No more talking on't; let it be done. Away, away!
@@ -13255,7 +13255,7 @@ The First Citizen's words at the top of this page, "I speak this in hunger for b
 
 ## 20. Dwell I but in the suburbs of your good pleasure?:
 
-Julius Caesar, by William Shakespeare. The full page is [julius-caesar-the-suburbs-of-your-good-pleasure.md](../ai-research-library/julius-caesar-the-suburbs-of-your-good-pleasure.md).
+Julius Caesar, by William Shakespeare. The full page is [julius-caesar-the-suburbs-of-your-good-pleasure.md](../ai-research-library/opus-5.5/julius-caesar-the-suburbs-of-your-good-pleasure.md).
 
 > BRUTUS. And, gentle friends,
 > Let's kill him boldly, but not wrathfully;
@@ -13304,7 +13304,7 @@ Portia's plea at the top of this page, asking her husband Brutus to tell her wha
 
 ## 21. Famine and no other hath slain me:
 
-King Henry VI, Part 2, by William Shakespeare. The full page is [king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md](../ai-research-library/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md).
+King Henry VI, Part 2, by William Shakespeare. The full page is [king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md](../ai-research-library/opus-5.5/king-henry-vi-part-2-famine-and-no-other-hath-slain-me.md).
 
 > CLERK. Sir, I thank God, I have been so well brought up that I can write my name.
 > ALL. He hath confessed. Away with him! He's a villain and a traitor.
@@ -13344,7 +13344,7 @@ Jack Cade, the rebel leader at the top of this page, is killed in Act 4, Scene 1
 
 ## 22. Poor harmless lambs:
 
-King Henry VI, Part 3, by William Shakespeare. The full page is [king-henry-vi-part-3-poor-harmless-lambs.md](../ai-research-library/king-henry-vi-part-3-poor-harmless-lambs.md).
+King Henry VI, Part 3, by William Shakespeare. The full page is [king-henry-vi-part-3-poor-harmless-lambs.md](../ai-research-library/opus-5.5/king-henry-vi-part-3-poor-harmless-lambs.md).
 
 > RUTLAND. I never did thee harm; why wilt thou slay me?
 > CLIFFORD. Thy father hath.
@@ -13391,7 +13391,7 @@ King Henry at the top of this page wishes he were a shepherd while sons kill fat
 
 ## 23. You knot of mouth-friends:
 
-Timon of Athens, by William Shakespeare. The full page is [timon-of-athens-mouth-friends.md](../ai-research-library/timon-of-athens-mouth-friends.md).
+Timon of Athens, by William Shakespeare. The full page is [timon-of-athens-mouth-friends.md](../ai-research-library/opus-5.5/timon-of-athens-mouth-friends.md).
 
 > TIMON. Bankrupts, hold fast;
 > Rather than render back, out with your knives
@@ -13442,7 +13442,7 @@ The banquet at the top of this page, where Timon serves his false friends covere
 
 ## 24. The isle is full of noises:
 
-The Tempest, by William Shakespeare. The full page is [the-tempest-the-isle-is-full-of-noises.md](../ai-research-library/the-tempest-the-isle-is-full-of-noises.md).
+The Tempest, by William Shakespeare. The full page is [the-tempest-the-isle-is-full-of-noises.md](../ai-research-library/opus-5.5/the-tempest-the-isle-is-full-of-noises.md).
 
 > CALIBAN. Why, as I told thee, 'tis a custom with him
 > I' th' afternoon to sleep: there thou mayst brain him,
@@ -13490,7 +13490,7 @@ The gentle speech at the top of this page, Caliban telling two strangers that "t
 
 ## 25. For pax of little price:
 
-King Henry V, by William Shakespeare. The full page is [king-henry-v-for-pax-of-little-price.md](../ai-research-library/king-henry-v-for-pax-of-little-price.md).
+King Henry V, by William Shakespeare. The full page is [king-henry-v-for-pax-of-little-price.md](../ai-research-library/opus-5.5/king-henry-v-for-pax-of-little-price.md).
 
 > KING HENRY. But hark! what new alarum is this same?
 > The French have reinforc'd their scatter'd men.
@@ -13531,7 +13531,7 @@ Pistol at the top of this page begs for the life of his old friend Bardolph, who
 
 ## 26. Hang, beg, starve, die in the streets:
 
-Romeo and Juliet, by William Shakespeare. The full page is [romeo-and-juliet-hang-beg-starve-die-in-the-streets.md](../ai-research-library/romeo-and-juliet-hang-beg-starve-die-in-the-streets.md).
+Romeo and Juliet, by William Shakespeare. The full page is [romeo-and-juliet-hang-beg-starve-die-in-the-streets.md](../ai-research-library/opus-5.5/romeo-and-juliet-hang-beg-starve-die-in-the-streets.md).
 
 > CAPULET. But fettle your fine joints 'gainst Thursday next
 > To go with Paris to Saint Peter's Church,
@@ -13581,7 +13581,7 @@ The threat at the top of this page, "hang, beg, starve, die in the streets," is 
 
 ## 27. Am starv'd for meat, giddy for lack of sleep:
 
-The Taming of the Shrew, by William Shakespeare. The full page is [the-taming-of-the-shrew-starved-for-meat.md](../ai-research-library/the-taming-of-the-shrew-starved-for-meat.md).
+The Taming of the Shrew, by William Shakespeare. The full page is [the-taming-of-the-shrew-starved-for-meat.md](../ai-research-library/opus-5.5/the-taming-of-the-shrew-starved-for-meat.md).
 
 > PETRUCHIO. Ay, and amid this hurly I intend
 > That all is done in reverend care of her;
@@ -13627,7 +13627,7 @@ The falcon speech at the top of this page, Petruchio explaining that his new wif
 
 ## 28. If neighbours doesn't see after neighbours:
 
-North and South, by Elizabeth Gaskell. The full page is [north-and-south-if-neighbours-doesnt-see-after-neighbours.md](../ai-research-library/north-and-south-if-neighbours-doesnt-see-after-neighbours.md).
+North and South, by Elizabeth Gaskell. The full page is [north-and-south-if-neighbours-doesnt-see-after-neighbours.md](../ai-research-library/opus-5.5/north-and-south-if-neighbours-doesnt-see-after-neighbours.md).
 
 > "Mr. Thornton," said Margaret, shaking all over with her passion, "go down this instant, if you are not a coward. Go down and face them like a man. Save these poor strangers, whom you have decoyed here. Speak to your workmen as if they were human beings. Speak to them kindly. Don't let the soldiers come in and cut down poor creatures who are driven mad. I see one there who is. If you have any courage or noble quality in you, go out and speak to them, man to man!"
 
@@ -13667,7 +13667,7 @@ The starving child at the top of this page, little Jack "clemming," is the son o
 
 ## 29. We donnot want dainties, we want bellyfuls:
 
-Mary Barton, by Elizabeth Gaskell. The full page is [mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md](../ai-research-library/mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md).
+Mary Barton, by Elizabeth Gaskell. The full page is [mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md](../ai-research-library/opus-5.5/mary-barton-we-donnot-want-dainties-we-want-bellyfuls.md).
 
 > "It would give th' masters a bit on a fright if one on them were beaten within an inch of his life," said one.
 >
@@ -13711,7 +13711,7 @@ John Barton's speech at the top of this page, "We donnot want dainties, we want 
 
 ## 30. I have a light hand:
 
-Little Dorrit, by Charles Dickens. The full page is [little-dorrit-i-have-a-light-hand.md](../ai-research-library/little-dorrit-i-have-a-light-hand.md).
+Little Dorrit, by Charles Dickens. The full page is [little-dorrit-i-have-a-light-hand.md](../ai-research-library/opus-5.5/little-dorrit-i-have-a-light-hand.md).
 
 > 'I may have been seen to slap her face--nothing more. I have a light hand; and if I have been seen apparently to correct Madame Rigaud in that manner, I have done it almost playfully.'
 
@@ -13749,7 +13749,7 @@ Little Dorrit, by Charles Dickens. The full page is [little-dorrit-i-have-a-ligh
 
 ## 31. I should wash him!:
 
-David Copperfield, by Charles Dickens. The full page is [david-copperfield-i-should-wash-him.md](../ai-research-library/david-copperfield-i-should-wash-him.md).
+David Copperfield, by Charles Dickens. The full page is [david-copperfield-i-should-wash-him.md](../ai-research-library/opus-5.5/david-copperfield-i-should-wash-him.md).
 
 > He had my head as in a vice, but I twined round him somehow, and stopped him for a moment, entreating him not to beat me. It was only a moment that I stopped him, for he cut me heavily an instant afterwards, and in the same instant I caught the hand with which he held me in my mouth, between my teeth, and bit it through. It sets my teeth on edge to think of it.
 >
@@ -13791,7 +13791,7 @@ The boy at the top of this page tells his great-aunt Betsey Trotwood in chapter 
 
 ## 32. His empty grandeurs:
 
-The Prince and the Pauper, by Mark Twain. The full page is [the-prince-and-the-pauper-his-empty-grandeurs.md](../ai-research-library/the-prince-and-the-pauper-his-empty-grandeurs.md).
+The Prince and the Pauper, by Mark Twain. The full page is [the-prince-and-the-pauper-his-empty-grandeurs.md](../ai-research-library/opus-5.5/the-prince-and-the-pauper-his-empty-grandeurs.md).
 
 > A sounding blow upon the Prince's shoulder from Canty's broad palm sent him staggering into goodwife Canty's arms, who clasped him to her breast, and sheltered him from a pelting rain of cuffs and slaps by interposing her own person. ...
 >
@@ -13833,7 +13833,7 @@ The dreams at the top of this page, Tom Canty imagining palaces to get through n
 
 ## 33. Stop before you spill my blood:
 
-Oliver Twist, by Charles Dickens. The full page is [oliver-twist-stop-before-you-spill-my-blood.md](../ai-research-library/oliver-twist-stop-before-you-spill-my-blood.md).
+Oliver Twist, by Charles Dickens. The full page is [oliver-twist-stop-before-you-spill-my-blood.md](../ai-research-library/opus-5.5/oliver-twist-stop-before-you-spill-my-blood.md).
 
 > "Hear me speak a word," rejoined Fagin, laying his hand upon the lock. "You won't be—"
 >
@@ -13879,7 +13879,7 @@ Oliver Twist, by Charles Dickens. The full page is [oliver-twist-stop-before-you
 
 ## 34. And each beast have his mate:
 
-Frankenstein, by Mary Shelley. The full page is [frankenstein-each-beast-have-his-mate.md](../ai-research-library/frankenstein-each-beast-have-his-mate.md).
+Frankenstein, by Mary Shelley. The full page is [frankenstein-each-beast-have-his-mate.md](../ai-research-library/opus-5.5/frankenstein-each-beast-have-his-mate.md).
 
 > "Slave, I before reasoned with you, but you have proved yourself unworthy of my condescension. Remember that I have power; you believe yourself miserable, but I can make you so wretched that the light of day will be hateful to you. You are my creator, but I am your master; obey!"
 >
@@ -13919,7 +13919,7 @@ The creature's cry at the top of this page, "Shall each man ... find a wife for 
 
 ## 35. He stayed to hear no further:
 
-Wuthering Heights, by Emily Brontë. The full page is [wuthering-heights-he-stayed-to-hear-no-further.md](../ai-research-library/wuthering-heights-he-stayed-to-hear-no-further.md).
+Wuthering Heights, by Emily Brontë. The full page is [wuthering-heights-he-stayed-to-hear-no-further.md](../ai-research-library/opus-5.5/wuthering-heights-he-stayed-to-hear-no-further.md).
 
 > "There, I've found it out at last!" cried Hindley, pulling me back by the skin of my neck, like a dog. "By heaven and hell, you've sworn between you to murder that child! I know how it is, now, that he is always out of my way. But, with the help of Satan, I shall make you swallow the carving-knife, Nelly!"
 >
@@ -13957,7 +13957,7 @@ The overheard conversation at the top of this page happens later in chapter 9, b
 
 ## 36. I care for myself:
 
-Jane Eyre, by Charlotte Brontë. The full page is [jane-eyre-i-care-for-myself.md](../ai-research-library/jane-eyre-i-care-for-myself.md).
+Jane Eyre, by Charlotte Brontë. The full page is [jane-eyre-i-care-for-myself.md](../ai-research-library/opus-5.5/jane-eyre-i-care-for-myself.md).
 
 > In the deep shade, at the farther end of the room, a figure ran backwards and forwards. What it was, whether beast or human being, one could not, at first sight, tell: it grovelled, seemingly, on all fours; it snatched and growled like some strange wild animal: but it was covered with clothing, and a quantity of dark, grizzled hair, wild as a mane, hid its head and face.
 >
@@ -13997,7 +13997,7 @@ Jane's decision at the top of this page, to leave Thornfield in chapter 27 with 
 
 ## 37. Have you the heart?:
 
-King John, by William Shakespeare. The full page is [king-john-have-you-the-heart.md](../ai-research-library/king-john-have-you-the-heart.md).
+King John, by William Shakespeare. The full page is [king-john-have-you-the-heart.md](../ai-research-library/opus-5.5/king-john-have-you-the-heart.md).
 
 > KING JOHN. Good Hubert, Hubert, Hubert, throw thine eye
 > On yon young boy. I'll tell thee what, my friend,
@@ -14048,7 +14048,7 @@ Hubert at the top of this page holds the hot irons over the young prince Arthur 
 
 ## 38. The vile blows and buffets of the world:
 
-Macbeth, by William Shakespeare. The full page is [macbeth-the-vile-blows-and-buffets-of-the-world.md](../ai-research-library/macbeth-the-vile-blows-and-buffets-of-the-world.md).
+Macbeth, by William Shakespeare. The full page is [macbeth-the-vile-blows-and-buffets-of-the-world.md](../ai-research-library/opus-5.5/macbeth-the-vile-blows-and-buffets-of-the-world.md).
 
 > MACBETH. Know
 > That it was he, in the times past, which held you
@@ -14091,7 +14091,7 @@ Macbeth, by William Shakespeare. The full page is [macbeth-the-vile-blows-and-bu
 
 ## 39. Here's money for my meat:
 
-Cymbeline, by William Shakespeare. The full page is [cymbeline-here-is-money-for-my-meat.md](../ai-research-library/cymbeline-here-is-money-for-my-meat.md).
+Cymbeline, by William Shakespeare. The full page is [cymbeline-here-is-money-for-my-meat.md](../ai-research-library/opus-5.5/cymbeline-here-is-money-for-my-meat.md).
 
 > IMOGEN. [Reads.] That part thou, Pisanio, must act for me, if thy faith be not tainted with the breach of hers. Let thine own hands take away her life; I shall give thee opportunity at Milford Haven; she hath my letter for the purpose; where, if thou fear to strike, and to make me certain it is done, thou art the pandar to her dishonour, and equally to me disloyal.
 >
@@ -14134,7 +14134,7 @@ Imogen at the top of this page, hungry and alone in the mountains of Wales in bo
 
 ## 40. A strange brooch in this all-hating world:
 
-King Richard II, by William Shakespeare. The full page is [king-richard-ii-a-strange-brooch-in-this-all-hating-world.md](../ai-research-library/king-richard-ii-a-strange-brooch-in-this-all-hating-world.md).
+King Richard II, by William Shakespeare. The full page is [king-richard-ii-a-strange-brooch-in-this-all-hating-world.md](../ai-research-library/opus-5.5/king-richard-ii-a-strange-brooch-in-this-all-hating-world.md).
 
 > EXTON. Didst thou not mark the King, what words he spake:
 > "Have I no friend will rid me of this living fear?"
@@ -14179,7 +14179,7 @@ The love at the top of this page, a poor groom visiting the deposed King Richard
 
 ## 41. In the elephant:
 
-Les Misérables, by Victor Hugo. The full page is [les-miserables-in-the-elephant.md](../ai-research-library/les-miserables-in-the-elephant.md).
+Les Misérables, by Victor Hugo. The full page is [les-miserables-in-the-elephant.md](../ai-research-library/opus-5.5/les-miserables-in-the-elephant.md).
 
 > The National Guardsmen and the soldiers laughed as they took aim at him. ...
 >
@@ -14215,7 +14215,7 @@ The boy at the top of this page, Gavroche, who took two smaller children into th
 
 ## 42. Why, I give it her:
 
-Bleak House, by Charles Dickens. The full page is [bleak-house-why-i-give-it-her.md](../ai-research-library/bleak-house-why-i-give-it-her.md).
+Bleak House, by Charles Dickens. The full page is [bleak-house-why-i-give-it-her.md](../ai-research-library/opus-5.5/bleak-house-why-i-give-it-her.md).
 
 > "Is my daughter a-washin? Yes, she IS a-washin. Look at the water. Smell it! That's wot we drinks. How do you like it, and what do you think of gin instead! An't my place dirty? Yes, it is dirty—it's nat'rally dirty, and it's nat'rally onwholesome ... I've been drunk for three days; and I'da been drunk four if I'da had the money. ... And how did my wife get that black eye? Why, I give it her; and if she says I didn't, she's a Lie!"
 
@@ -14253,7 +14253,7 @@ Bleak House, by Charles Dickens. The full page is [bleak-house-why-i-give-it-her
 
 ## 43. Alms for oblivion:
 
-Troilus and Cressida, by William Shakespeare. The full page is [troilus-and-cressida-alms-for-oblivion.md](../ai-research-library/troilus-and-cressida-alms-for-oblivion.md).
+Troilus and Cressida, by William Shakespeare. The full page is [troilus-and-cressida-alms-for-oblivion.md](../ai-research-library/opus-5.5/troilus-and-cressida-alms-for-oblivion.md).
 
 > HECTOR. I am unarm'd; forego this vantage, Greek.
 > ACHILLES. Strike, fellows, strike; this is the man I seek.

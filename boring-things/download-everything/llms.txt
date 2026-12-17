@@ -24,7 +24,7 @@
 - [Calling a chatbot into a comment section](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/tag-guide.md)
 - [Answer the words and not the eyebrow](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md)
 - [AI research library](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md)
-- [Index of the AI research library](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/index.md)
+- [Index of the AI research library](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md)
 - [Source texts for the AI research library](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/README.md)
 - [AI video conversations:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/README.md)
 - [authors-reflections-on-the-first-video.md](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-video-conversations/authors-reflections-on-the-first-video.md)

@@ -13,7 +13,11 @@ import re
 import subprocess
 
 ROOT = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
-LIB_REL = "1-research-click-here-first/ai-research-library"
+# Opus 5.5 pages moved into their own folder on 17 December 2026, so the history
+# before the move sits under OLD_REL and the history after the move under LIB_REL.
+OLD_REL = "1-research-click-here-first/ai-research-library"
+LIB_REL = OLD_REL + "/opus-5.5"
+DIRS = {OLD_REL, LIB_REL}
 LIB = os.path.join(ROOT, LIB_REL)
 SKIP = {"README.md", "index.md", "log.md", "discoveries-from-each-batch.md"}
 START = "<!-- dated-list-start -->"
@@ -27,14 +31,14 @@ def git(*args):
 
 root_commits = set(git("rev-list", "--max-parents=0", "HEAD").split())
 added = {}
-out = git("log", "--diff-filter=A", "--format=C %H %at", "--name-only", "--", f"{LIB_REL}/*.md")
+out = git("log", "--no-renames", "--diff-filter=A", "--format=C %H %at", "--name-only", "--", f"{OLD_REL}/*.md")
 commit = stamp = None
 for line in out.splitlines():
     if line.startswith("C "):
         _, commit, stamp = line.split()
         continue
     line = line.strip()
-    if not line or "/" in line[len(LIB_REL) + 1:]:
+    if not line or os.path.dirname(line) not in DIRS:
         continue
     name = os.path.basename(line)
     # git log runs newest first, so the last value seen is the first time the file was added
@@ -45,13 +49,13 @@ for line in out.splitlines():
 # under the day of the revision as well as under the day they were first added.
 TZ6 = datetime.timezone(datetime.timedelta(hours=-6))
 updated = {}
-out = git("log", "--diff-filter=M", "--format=C %H %at", "--name-only", "--", f"{LIB_REL}/*.md")
+out = git("log", "--no-renames", "--diff-filter=M", "--format=C %H %at", "--name-only", "--", f"{OLD_REL}/*.md")
 for line in out.splitlines():
     if line.startswith("C "):
         _, _c, stamp = line.split()
         continue
     line = line.strip()
-    if not line or "/" in line[len(LIB_REL) + 1:]:
+    if not line or os.path.dirname(line) not in DIRS:
         continue
     name = os.path.basename(line)
     day = datetime.datetime.fromtimestamp(int(stamp), TZ6).date()

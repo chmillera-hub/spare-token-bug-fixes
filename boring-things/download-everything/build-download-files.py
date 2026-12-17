@@ -14,7 +14,7 @@ HERE = "boring-things/download-everything/"
 RESEARCH = "1-research-click-here-first/"
 GENERATED = {HERE + n for n in ("file-list.json", "file-list.txt", "research-pages-all-in-one.txt", "llms.txt", "everything-in-one.md")}
 GPT4O = RESEARCH + "gpt-4o-conversations/"  # the gpt-4o conversations are about 230 MB of text so only the folder pages go into the joined files
-LIBRARY = RESEARCH + "ai-research-library/"  # the AI research library may grow to 100 MB of text so only the folder pages go into the joined files
+LIBRARY = RESEARCH + "ai-research-library/opus-5.5/"  # the AI research library may grow to 100 MB of text so only the folder pages go into the joined files
 def gpt4o_bulk(p): return (p.startswith(GPT4O) or p.startswith(LIBRARY)) and not (p.endswith("README.md") or p.endswith("index.md"))
 SMALL_TEXT_LIMIT = 100_000  # bytes; larger .txt files are data files and stay out of the all-in-one file
 

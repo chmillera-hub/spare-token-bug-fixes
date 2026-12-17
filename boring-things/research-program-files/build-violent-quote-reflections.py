@@ -3,7 +3,7 @@ from the "More lenses on one quote" sections of the AI research library pages th
 violent quotes. Add a new (page, book) pair to PAGES after each violent-quote run, then rerun."""
 import os, re
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '1-research-click-here-first')
-LIB = os.path.join(ROOT, 'ai-research-library')
+LIB = os.path.join(ROOT, 'ai-research-library', 'opus-5.5')
 OUT = os.path.join(ROOT, 'book-quote-selections', 'violent-quote-reflections-so-far.md')
 PAGES = [
     ('the-merchant-of-venice-hath-not-a-jew-eyes.md', 'The Merchant of Venice, by William Shakespeare'),
@@ -59,6 +59,6 @@ for n, (f, book) in enumerate(PAGES, 1):
     i = s.find('## More lenses on one quote:')
     m = re.search(r'^Source: |^## ', s[i + 5:], re.M)
     sec = s[i:i + 5 + m.start()].replace('## More lenses on one quote:', '').strip()
-    out.append(f"## {n}. {title}:\n\n{book}. The full page is [{f}](../ai-research-library/{f}).\n\n{sec}\n")
+    out.append(f"## {n}. {title}:\n\n{book}. The full page is [{f}](../ai-research-library/opus-5.5/{f}).\n\n{sec}\n")
 open(OUT, 'w', encoding='utf-8').write('\n'.join(out))
 print('wrote', OUT)

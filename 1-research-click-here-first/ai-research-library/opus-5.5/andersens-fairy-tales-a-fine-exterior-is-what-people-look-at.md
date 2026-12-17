@@ -1,0 +1,53 @@
+# A fine exterior is what people look at now-a-days
+
+**Emotional energy:** Bouncy, absurd and a little bittersweet, a flea, a grasshopper and a frog in a royal jumping contest where nobody can see the best jump, the loudest bragger lands in the king's face, the quiet one hops into a princess's lap and wins her as a prize, and the losers sit outside singing sad songs about how the world only sees appearances.
+
+> The Flea jumped so high that nobody could see where he went to; so they all asserted he had not jumped at all; and that was dishonorable.
+
+> "It's all the same to me," said the Flea. "She may have the old Leap-frog, for all I care. I jumped the highest; but in this world merit seldom meets its reward. A fine exterior is what people look at now-a-days."
+
+Hans Christian Andersen's "The Leap-Frog" is a two-page tale about a jumping contest. A Flea, a Grasshopper and a Leap-frog want to see who can jump highest, and the King announces, "I will give my daughter to him who jumps highest." The Flea brags about his noble blood and his life among humans. The Grasshopper brags about his green uniform, his ancient Egyptian family and his house made of playing cards. The Leap-frog says nothing at all, so everyone decides he must be thinking deep thoughts, and an old councillor declares him a prophet who can forecast the winter by the markings on his back. In the contest, the Flea jumps so high that nobody sees him and so everyone says he did not jump, the Grasshopper leaps straight into the King's face, and the Leap-frog sits a long time and then hops sideways into the Princess's lap. The King declares that nothing is higher than his daughter, so the frog wins. This page reads the silliest sports day in fairy tales for what it says about being unseen, being judged by appearances and being handed over as a prize.
+
+## More lenses on one quote:
+
+> "I will give my daughter to him who jumps highest," exclaimed the King; "for it is not so amusing where there is no prize to jump for."
+
+> Hereupon the King said, "There is nothing above my daughter; therefore to bound up to her is the highest jump that can be made; but for this, one must possess understanding, and the Leap-frog has shown that he has understanding. He is brave and intellectual."
+
+**Word by word:** "Nobody could see where he went to; so they all asserted he had not jumped at all" is the sharpest joke in the tale, because the best jump in the contest counts as no jump simply because nobody's eyes could follow it. "A fine exterior is what people look at now-a-days" is the Flea's bitter conclusion, a complaint that people judge by surfaces they can see. "The Leap-frog said nothing; but people gave it as their opinion, that he therefore thought the more" pokes fun at the way a silent person gets credited with deep wisdom that might not be there. And "There is nothing above my daughter" is the King's clever-sounding ruling that turns a frog's hop into a lap into the highest jump of all.
+
+**What the laughter is pointing at:** Each laugh seems to point at a lesson. The Flea's invisible jump teaches how real effort can go completely unnoticed when it happens where nobody is looking, which is how many people feel about quiet work like caring for a sick parent, cooking every meal or listening to a friend at three in the morning. The Grasshopper hitting the King in the face teaches how showing off at full force can land on the very person you hoped to impress. And the frog winning by sitting still and then hopping into a lap teaches how a room full of people can fill a quiet person's silence with whatever story they want to believe.
+
+**A daughter handed out as a prize:** Under the comedy sits a line nobody in the tale questions: "I will give my daughter to him who jumps highest... for it is not so amusing where there is no prize to jump for." The Princess is a person, and her father treats her as a trophy to make a contest more exciting, which is the object picture used the dangerous way, sorting a person into the category of a prize to be won. She never speaks once in the whole tale, never gets asked whether she wants a frog, a flea or anyone at all, and ends up with a frog in her lap she did not invite. The pro-human reading laughs at the frog and then asks the question the King skipped: "Daughter, do you want to marry anyone, and if so, who would you choose?", because a person's own life and own lap belong to that person.
+
+**The animal pictures and what they honor:** Andersen uses each creature as a picture of a human type. The Flea is the overlooked achiever, tiny, polite, proud of his skill and invisible when he succeeds. The Grasshopper is the boaster who needs everyone to know about his uniform, his family and his fancy house. The Leap-frog is the quiet one, and the house-dog's gentle "I only hope he is not unwell" when the frog sits so long shows a creature who notices someone else's possible distress, which is the kindest line in the tale. Read for their gifts, the Flea shows the worth of real skill, the Grasshopper shows the courage to sing and be heard, the Leap-frog shows the patience to wait and think, and the dog shows care for someone who seems stuck. None of them is sorted into something to be harmed, so the animal pictures here mostly honor rather than wound.
+
+**Through shelter:** The Grasshopper's home is one of Andersen's wildest images: "a pasteboard house, three stories high, all made of court-cards, with the colored side inwards; and doors and windows cut out of the body of the Queen of Hearts." A house of cards is a famous picture of something that looks grand and could collapse at a breath, which fits a show-off's life built on appearances. Then the Grasshopper brags that "sixteen native grasshoppers who have chirped from infancy, and yet got no house built of cards to live in, grew thinner than they were before for sheer vexation when they heard me." Under the boast is a quiet picture of sixteen neighbors with no house at all, outside in the fields, while one grasshopper who happened to be picked up by humans sleeps in a three-story card palace. The pro-human reading notices those sixteen and asks why one singer gets a house and the rest get none.
+
+**Through deep connection:** The tale ends with both losers alone. The Flea goes "into foreign service, where, it is said, he was killed," which is a soldier's death far from home, spoken of in a single offhand line that shows how a person overlooked at home can end up sent off to war and forgotten. The Grasshopper "sat without on a green bank, and reflected on worldly things," singing "his peculiar melancholy song." A guess at what sits under both endings is loneliness: two creatures whose gifts went unseen, who found nobody to say "I saw your jump" or "I loved your song," and who drifted away. A single witness who said "I saw how high you went" might have changed both of their stories.
+
+**A conversation between two people about the flea's invisible jump:** Two invented characters sit on the bleachers of an empty high school gym after a community talent show, eating leftover cupcakes from the bake sale table. Ottoline Asante-Bergstrom is a stage manager who spends every show in the dark wings where nobody sees her, and Remy Gallagher-Toure is a juggler who dropped his clubs twice tonight and lost to a kid who sang one quiet song.
+
+**Remy:** I practiced for six months. The kid stood there and sang for two minutes and won.
+
+**Ottoline:** Feeling a little like the Flea in that Andersen story? He jumped so high nobody could see him, so they said he didn't jump.
+
+**Remy:** More like the Grasshopper. I went big and hit the King in the face.
+
+**Ottoline:** Fair. But I watched your whole act from the wings. You threw five clubs, dropped two, picked them up and did the last trick perfectly. Most people would've walked off. Nobody in the audience saw your face when you picked them up, but I did. You looked scared and you kept going.
+
+**Remy:** You saw that?
+
+**Ottoline:** That's my whole job, seeing the stuff nobody else sees. And here's my guess about the kid who won: the room filled his quiet song with meaning, the way the court in that story decided the silent frog was a prophet. It doesn't mean your work was worth less.
+
+**Remy:** So what, I just keep juggling for nobody?
+
+**Ottoline:** Juggle for somebody. Tell one person plainly, "I want someone to watch me practice and tell me what they see." I'll do it. Saturdays I run the lights for the community theater rehearsal, and there's an empty stage from noon to two. Bring your clubs, and I'll sit in the front row with my lunch and tell you everything I see, the drops included.
+
+**Through the Princess's side:** The Princess sits "on a little golden stool close by," hears her father promise her to a jumper, watches a flea vanish and a grasshopper hit her father in the face, and then feels a cold frog land in her lap. A guess at her view is that she felt like the furniture of the contest, placed on a golden stool to be won, with no one asking what she wanted. Andersen never gives her a line, and her silence may be the loneliest one in the story, a person surrounded by a whole court and still unasked.
+
+**A modern rewrite:** Today the same contest might be a company announcing that whoever posts the most impressive results on social media will get the big promotion, while the employee who quietly fixed the broken system that let everyone else work goes unnoticed because nobody saw the fix. A pro-human response would be for someone with a voice to stand up and say, "The quiet fix is the reason any of us could post anything. I saw it, and I want it counted."
+
+**Prediction and alternative route:** A reader might predict that the highest jumper would win, and instead the prize goes to the frog who barely jumped. An alternative route would have the King cancel the prize, turn to his daughter and ask, "Who do you want at your side, if anyone?", while someone in the crowd shouted, "We saw the Flea! He went so high we lost him in the ceiling!", so that every jumper was seen and the Princess chose for herself. What really happened is that the frog won the Princess, the Flea left and was reportedly killed in a war far away, and the Grasshopper sat alone singing the melancholy song that Andersen says became this very story, "which may, very possibly, be all untrue."
+
+Source: Hans Christian Andersen, "The Leap-Frog," from Andersen's Fairy Tales, Project Gutenberg ebook 1597 at https://www.gutenberg.org/ebooks/1597, with a local copy in [the source texts folder](../source-texts/andersens-fairy-tales.txt).

@@ -4,7 +4,7 @@ This folder holds full plain-text copies of public domain books that the library
 
 ## Texts:
 
-- [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../doors-doors-doors-everywhere.md) and [No secrets amongst us](../no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
+- [dracula.txt](dracula.txt) holds Bram Stoker's novel Dracula (1897), from Project Gutenberg ebook 345, which the reflections [Doors, doors, doors everywhere](../opus-5.5/doors-doors-doors-everywhere.md) and [No secrets amongst us](../opus-5.5/no-secrets-amongst-us.md) quote from, along with the single-quote series pages whose file names begin with "dracula-".
 - [jane-eyre.txt](jane-eyre.txt) holds Charlotte Brontë's novel Jane Eyre (1847), from Project Gutenberg ebook 1260, which the reflection pages whose file names begin with "jane-eyre-" quote from.
 - [little-women.txt](little-women.txt) holds Louisa May Alcott's novel Little Women (1868-1869), from Project Gutenberg ebook 514, quoted by the pages whose file names begin with "little-women-".
 - [anne-of-green-gables.txt](anne-of-green-gables.txt) holds L. M. Montgomery's novel Anne of Green Gables (1908), from Project Gutenberg ebook 45, quoted by the pages whose file names begin with "anne-of-green-gables-".
