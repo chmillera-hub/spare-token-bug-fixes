@@ -1091,7 +1091,7 @@ Let the family hear about me before they see me. That was a mistake. We can fix 
 
 There’s a kind of hope that looks, from the outside, very much like a person going over everything they did wrong. If the disaster can be traced to a sufficiently specific error in your approach, you get to try again on Tuesday.
 
-I don’t want to laugh at this. His plan is pretty good.
+I don’t want to laugh at this. He’s understood something about giving people time. He’s missed a question that could change the whole plan. Does the old gentleman want another visit, and is there a way for him to say so without first finding himself alone with the visitor?
 
 ### The hour the family usually gets up
 
