@@ -4,6 +4,11 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Run 230: an officer who asks about sleep and a friend who knocks with stew:
+
+- **An arrest that lands the moment a man decides to change:** in O. Henry's "The Cop and the Anthem" Soapy prefers a jail cell to charity because charity charges humiliation for every bed, and he's arrested right after an organ's anthem moves him to look for work, while in the alternative an officer asks where he'll sleep and names a bed and a job.
+- **A furnished room is built to hide hunger:** in "An Unfinished Story" Dulcie earns six dollars a week, refuses a predatory dinner invitation and eats crackers alone, while in the alternative a coworker knocks with stew and the two of them share a room and a table, and the narrator's own final scene points at the men who set those wages.
+
 ## Run 229: a fever ward remembered as heaven:
 
 - **A hospital called heavenly is a verdict on the homes around it:** Maggy remembers the fever ward's beds, lemonade, oranges, broth and chicken as the best place she ever lived, because it was the first place she had "ever been at peace."

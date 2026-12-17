@@ -605,3 +605,27 @@ Quotes from public domain books that the AI research library revisited with a se
 > 'Such beds there is there!' cried Maggy. 'Such lemonades! Such oranges! Such d'licious broth and wine! Such Chicking! Oh, AIN'T it a delightful place to go and stop at!'
 
 > 'She earns her own living entirely. Entirely, sir!' said Little Dorrit, in a lower and triumphant tone. 'Really does!'
+
+## The Four Million, by O. Henry:
+
+### The Cop and the Anthem:
+
+> Three months on the Island was what his soul craved. Three months of assured board and bed and congenial company, safe from Boreas and bluecoats, seemed to Soapy the essence of things desirable.
+
+> If not in coin you must pay in humiliation of spirit for every benefit received at the hands of philanthropy. As Caesar had his Brutus, every bed of charity must have its toll of a bath, every loaf of bread its compensation of a private and personal inquisition.
+
+> To-morrow he would go into the roaring downtown district and find work. A fur importer had once offered him a place as driver. He would find him to-morrow and ask for the position.
+
+> Soapy felt a hand laid on his arm. He looked quickly around into the broad face of a policeman.
+
+> "Three months on the Island," said the Magistrate in the Police Court the next morning.
+
+### An Unfinished Story:
+
+> Of what she earned, Dulcie received six dollars per week.
+
+> Dulcie lived in a furnished room. There is this difference between a furnished room and a boarding-house. In a furnished room, other people do not know it when you go hungry.
+
+> "Don't eat it if you don't want to," said Dulcie. "And don't put on so many airs and scold so with your eyes. I wonder if you'd be so superior and snippy if you had to live on six dollars a week."
+
+> "Why," said he, "they are the men who hired working-girls, and paid 'em five or six dollars a week to live on. Are you one of the bunch?"

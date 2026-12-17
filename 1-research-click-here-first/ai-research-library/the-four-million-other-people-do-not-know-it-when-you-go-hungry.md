@@ -86,6 +86,16 @@ If someone online or in person is offering meals, rent or money and you sense th
 
 If a screen face is your closest company, that doesn't make you strange. It means you're lonely for someone to see you. One step that sometimes helps is saying the true thing to one living person in a short sentence: "I'm lonely, and I'd like to eat dinner with someone this week."
 
+## A prediction, an alternative route and what really happened:
+
+**A prediction from the quote alone:** "In a furnished room, other people do not know it when you go hungry." A first guess might be that the young woman in that room goes hungry quietly, and that nobody in the building ever finds out.
+
+**An alternative route:** on the evening Dulcie turns down the dinner invitation from the man the girls call Piggy, her friend Sadie from the store knocks on her door. "You didn't go?" Sadie asks. "Then eat with me. My mother sent a pot of stew." The two of them split the stew at Sadie's table and add up their wages on a scrap of paper. They find that two girls sharing one room and one gas ring could each save a dollar a week. By the next month they're roommates, nobody eats crackers alone at nine o'clock, and a man with a fat wallet and bad intentions has no hungry evening to wait for.
+
+**What really happened:** Dulcie earns "six dollars per week" at a department store, and the narrator says plainly, "It would be instructive to know how she lived on that amount." She accepts a dinner date with Piggy, a man who takes poor working girls to expensive restaurants for his own ends. At the last moment the photograph of a general on her dresser seems to watch her, and she tells the landlady, "Tell him I can't go." She cries for ten minutes, eats "a tin box of crackers and a little pot of raspberry jam" alone and says to the photograph, "I wonder if you'd be so superior and snippy if you had to live on six dollars a week." The narrator warns that the rest of the story will happen "when Piggy asks Dulcie again to dine with him, and she is feeling lonelier than usual," and then imagines a policeman pointing at the men "who hired working-girls, and paid 'em five or six dollars a week to live on."
+
+**The emotional energies side by side:** the real path runs through a locked door, ten minutes of crying, crackers alone with a photograph for company and a narrator warning that loneliness and hunger might win next time. The alternative path runs through one friend's knock and one pot of stew, which turns two lonely rooms into one shared table. Dulcie's wage is the same in both paths, and the store owners who chose that wage are the same. The difference is whether anyone in her life noticed the hunger that a furnished room is built to hide.
+
 ## Source:
 
 O. Henry, "An Unfinished Story," in The Four Million (1906), Project Gutenberg ebook 2776 at https://www.gutenberg.org/ebooks/2776, with a local copy in [the source texts folder](source-texts/the-four-million.txt).
